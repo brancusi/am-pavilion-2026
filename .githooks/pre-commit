@@ -1,0 +1,4 @@
+#!/bin/sh
+# Blocks a commit that stages something that looks like a key or private detail (rules: .gitleaks.toml).
+# Turn on once per clone: git config core.hooksPath .githooks
+exec node scripts/qa/secrets.mjs --staged

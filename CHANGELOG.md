@@ -2,6 +2,24 @@
 
 <!-- Append new entries above this line -->
 
+## 2026-11-30 — THE STUDIO, a game on the home page; a secrets check
+
+- **THE STUDIO**: a top-down game of running Tesa 41 from 5 May to the Golden Lion, behind "Click to play the
+  game" on the home page (`src/amp/pages/landing/game.cljs`). Nothing loads until Play: then
+  `/data/game/the-studio.js` (built from `game/` by `npm run game:build`) opens a full-screen overlay. The
+  city is Three.js over a baked map of Venice; the studio is the real hall, baked from Folio. ElevenLabs
+  soundtrack and sound effects. All 99 national pavilions are on the map, with a pavilion atlas (P), and
+  a witty, passive-aggressive rivalry: spec cards, debates in the campi, studio visits, counter press
+  releases, rival walks and standoffs, and an opening-night seating plan. Words in all three languages
+  (`resources/i18n/<l>/game*.json`; Armenian awaits native review). All code is in `game/`; how to remove
+  it is in `game/DESIGN.md`. The pavilion research stays out of the repo (Dropbox research_notes).
+- **Secrets check**: `npm run qa:secrets` (gitleaks; rules in `.gitleaks.toml`) scans what's about to
+  ship for keys and private details (home-folder paths, personal emails, the staffing roster). It also
+  runs as a pre-commit hook (`.githooks/`, `git config core.hooksPath .githooks`) and as the "Secrets"
+  GitHub workflow, and is step 0 of push-to-production. A full-history scan found no keys; a personal
+  email in a `wrangler.jsonc` comment is gone from the tree.
+
+
 ## 2026-11-26 — Graded stills, and a grading script
 
 - The 21 November stills in **An Alive Gesture** were flat (Black Box's neutral look). They are now graded to

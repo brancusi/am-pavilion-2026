@@ -1,0 +1,48 @@
+// Build THE STUDIO for the website:
+//
+//   npm run game:build
+//
+// Bundles game/site/entry.js (the stage, the city, the studio and Three.js from node_modules) with esbuild
+// into resources/data/game/, which the site's data:dev / data:release copy to /data/game/. The page loads
+// the-studio.js?v=<git hash> on the first click; the chunks it imports carry a content hash. The map
+// (venice.json) and the studio model (tesa41.glb) are copied beside them, since the game fetches them
+// relative to its own code, and so are its words: resources/i18n/<locale>/game.json becomes i18n/<locale>.json,
+// fetched with a hash of all three (__TSG_I18N__) so new code never reads old words from a cache. Re-run after
+// any change under game/prototype/ or game/data/, or to the game.json catalogues.
+import { build } from 'esbuild';
+import { cpSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const repo = fileURLToPath(new URL('../../', import.meta.url));
+const out = join(repo, 'resources/data/game');
+const keep = f => f.startsWith('poster-');            // the card's still, made by hand
+
+mkdirSync(out, { recursive: true });
+for (const f of readdirSync(out)) if (!keep(f)) rmSync(join(out, f), { recursive: true });
+
+const LOCALES = ['en', 'it', 'hy'], catalog = l => join(repo, 'resources/i18n', l, 'game.json');
+const pavCat = l => join(repo, 'resources/i18n', l, 'game-pavilions.json');
+const stamp = createHash('sha256').update(LOCALES.flatMap(l => [readFileSync(catalog(l)), readFileSync(pavCat(l))]).join('\0')).digest('hex').slice(0, 10);
+
+await build({
+  entryPoints: { 'the-studio': join(repo, 'game/site/entry.js') },
+  bundle: true, splitting: true, format: 'esm', target: 'es2022',
+  minify: true, legalComments: 'none', chunkNames: '[name]-[hash]',
+  outdir: out, logLevel: 'warning', define: { __TSG_I18N__: JSON.stringify(stamp) },
+});
+for (const f of ['venice.json', 'tesa41.glb', 'pavilions.json']) cpSync(join(repo, 'game/data', f), join(out, f));
+mkdirSync(join(out, 'audio'));
+for (const f of readdirSync(join(repo, 'game/audio'))) if (f.endsWith('.mp3')) cpSync(join(repo, 'game/audio', f), join(out, 'audio', f));
+// The pavilions' words, one small file per pavilion and language, fetched only when that pavilion speaks.
+for (const l of LOCALES) {
+  const by = {};
+  for (const [k, v] of Object.entries(JSON.parse(readFileSync(pavCat(l), 'utf8')))) { const i = k.indexOf('.'); (by[k.slice(0, i)] ||= {})[k.slice(i + 1)] = v; }
+  mkdirSync(join(out, 'pavilions', l), { recursive: true });
+  for (const [id, w] of Object.entries(by)) writeFileSync(join(out, 'pavilions', l, id + '.json'), JSON.stringify(w));
+}
+mkdirSync(join(out, 'i18n'));
+for (const l of LOCALES) cpSync(catalog(l), join(out, 'i18n', `${l}.json`));
+
+for (const f of readdirSync(out).sort()) if (!['i18n', 'audio', 'pavilions'].includes(f)) console.log(`${(statSync(join(out, f)).size / 1024).toFixed(0).padStart(6)} KB  ${f}`);

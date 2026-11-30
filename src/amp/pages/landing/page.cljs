@@ -13,6 +13,7 @@
    [amp.lib.defnc :refer [defnc]]
    [amp.pages.landing.bench :refer [on-the-bench]]
    [amp.pages.landing.curators :refer [curators-section]]
+   [amp.pages.landing.game :refer [game-teaser]]
    [amp.pages.landing.supporters :refer [supporters-section]]
    [amp.pages.landing.in-minor-keys :refer [in-minor-keys]]
    [amp.pages.landing.studio :refer [about-studio]]
@@ -418,6 +419,7 @@
          ($ unit-chapter)
          ($ on-the-bench)
          ($ works-gallery)
+         ($ game-teaser)
          ($ story-teaser)
          ($ portage-teaser)
          ($ films-section)

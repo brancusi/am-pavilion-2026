@@ -1,0 +1,46 @@
+{
+  "about": "THE STUDIO's sound, generated with ElevenLabs by game/tools/make-audio.mjs (sound effects v2, multilingual v2 speech, music). Each entry is generated once into game/audio/<id>.mp3; delete a file to make it again. Loops are seamless loops; chatter lines are nonsense on purpose: in the game they are pitched, filtered and kept quiet, so a passer-by seems to say something without saying anything.",
+  "sfx": [
+    { "id": "amb-city", "loop": true, "seconds": 30, "gain": -20, "text": "Quiet Venetian back street ambience: distant crowd murmur with no clear words, footsteps on stone, a few pigeons cooing, faint water lapping against a quay, very far off seagulls. Calm, spacious, no music." },
+    { "id": "amb-crowd", "loop": true, "seconds": 30, "gain": -20, "text": "Busy open-air piazza walla: many tourists talking indistinctly in many languages, no clear words, footsteps, pigeons, a child laughing far away. Even and steady, no music." },
+    { "id": "amb-water", "loop": true, "seconds": 20, "gain": -22, "text": "Gentle canal water lapping against old stone walls and wooden poles, a moored boat creaking softly. Calm, close, no voices." },
+    { "id": "amb-rain", "loop": true, "seconds": 20, "gain": -22, "text": "Steady light rain on stone streets and a canal, water dripping from gutters, no thunder, no voices." },
+    { "id": "amb-studio", "loop": true, "seconds": 30, "gain": -21, "text": "Inside a large brick warehouse art studio: plaster being mixed in a bucket, a trowel scraping, a saw on plywood far away, footsteps on concrete, a radio murmuring indistinctly, roomy echo." },
+    { "id": "bell", "seconds": 6, "gain": -18, "text": "A single deep church bell toll heard from across a city, long natural decay." },
+    { "id": "vaporetto", "seconds": 4, "gain": -20, "text": "A water bus horn, one low short blast, heard from a distance across water." },
+    { "id": "suitcase", "seconds": 4, "gain": -20, "text": "A rolling suitcase with hard plastic wheels clattering over stone paving, passing by from left to right." },
+    { "id": "pigeons", "seconds": 2.5, "gain": -18, "text": "A small flock of pigeons suddenly taking off, wings flapping." },
+    { "id": "whistle", "seconds": 1.5, "gain": -16, "text": "One short sharp police whistle blast outdoors." },
+    { "id": "coins", "seconds": 1.5, "gain": -18, "text": "A few coins dropped into a wooden donation box." },
+    { "id": "card", "seconds": 1.5, "gain": -16, "text": "A soft warm marimba two-note chime, rising, for a friendly notification. Clean, no reverb tail." },
+    { "id": "stamp", "seconds": 1, "gain": -16, "text": "A rubber stamp thumped firmly onto paper on a wooden desk." },
+    { "id": "ooh", "seconds": 3.5, "gain": -18, "text": "A small outdoor crowd going ooh in surprise, then brief light applause, no words." },
+    { "id": "shutter", "seconds": 1.2, "gain": -20, "text": "Phone camera shutter sound, two quick clicks." },
+    { "id": "barge", "seconds": 6, "gain": -20, "text": "A small work boat's diesel engine chugging closer, then idling at a quay." },
+    { "id": "click", "seconds": 0.8, "gain": -20, "text": "One crisp short tap of a wooden pencil on a wooden desk, close, dry, clearly audible." }
+  ],
+  "chatter": {
+    "model": "eleven_multilingual_v2",
+    "voices": [
+      ["FGY2WhTYpPnrIDTdsKH5", "f"], ["cgSgspJ2msm6clMCkdW9", "f"], ["pFZP5JQG7iQjIQuC4Bku", "f"],
+      ["N2lVS1w4EtoT3dr4eOWO", "m"], ["bIHbv24MWmeRgasZH58o", "m"], ["pqHfZKP75CvOlQylNhV4", "m-old"]
+    ],
+    "lines": [
+      "Mebba lo sina, pahto venni?",
+      "Oh! Nari bo, tella mi doo.",
+      "Hmm, sabba nee... flori ka?",
+      "Bweh, tona la, minni pa!",
+      "Aha, zebbi lo, kuna kuna.",
+      "Wati mo? Bela sun da.",
+      "Eh, rino bappa lo...",
+      "Mm, fala di, pelo manu!",
+      "Ooh, gessa vona, ti la la?",
+      "Pfff, dobbi naro, sim sim.",
+      "Ah! Kela kela, bruno pa.",
+      "Nnno, sefa lu, mira doh."
+    ]
+  },
+  "music": [
+    { "id": "music-day", "ms": 120000, "gain": -22, "prompt": "Light, playful, low-key instrumental for a cosy top-down management game set in Venice in summer. Pizzicato strings, marimba, soft accordion and mandolin, upright bass, brushed light percussion. Warm, sunny, curious and unhurried, gentle swing, around 96 BPM. Sparse, so it sits under street ambience without crowding it. No vocals. Ends cleanly on the tonic so it can loop." }
+  ]
+}

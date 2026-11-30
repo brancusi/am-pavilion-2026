@@ -26,13 +26,16 @@ Do not ask for confirmation between steps — the phrase "push to production" is
 - `npx wrangler whoami` must be logged into the Cloudflare account that owns the `armenianpavilion.org`
   zone. If it is not logged in or shows the wrong account, stop and ask the user to run `! npx wrangler login`
   themselves. Never enter credentials.
+- `npm run qa:secrets` must pass (the repo is public: it scans staged, unstaged and new files and the
+  branch's commits for keys and private details; rules in `.gitleaks.toml`). If it fails, stop: move the
+  value out of the repo, or, for a genuine false positive, allow it in `.gitleaks.toml` and say so.
 - If there is nothing to commit and `release/` already matches HEAD, say so and continue from step 5.
 
 ## 1. Source commit
 
 `git add` only source paths: `src/`, `resources/`, `shadow-cljs.edn`, `deps.edn`, `package.json`,
 `package-lock.json`, `tailwind.config.js`, `postcss.config.js`, `public/index.html`, `scripts/`, `wrangler.jsonc`, `cloudflare/`, `build/`, `.gitignore`,
-`docs/`, `.claude/skills/`, `.claude/launch.json`, `.github/`.
+`docs/`, `.claude/skills/`, `.claude/launch.json`, `.github/`, `game/`, `.gitleaks.toml`, `.gitleaksignore`, `.githooks/`.
 Commit with a message that says what changed and why, ending with the attribution trailer from the
 system reminder. Then capture the short hash: `H=$(git rev-parse --short HEAD)`.
 

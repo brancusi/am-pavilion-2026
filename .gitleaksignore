@@ -1,0 +1,4 @@
+# Findings already in old commits (public history; fixed in the tree since). One fingerprint per line.
+0469466d25d201fd377402d4e74aadf9abe48474:wrangler.jsonc:personal-email:7
+87cf5bcc079031038c52a60f5cf6315d6882131b:src/amp/components/sections/contact_section.cljs:personal-email:74
+87cf5bcc079031038c52a60f5cf6315d6882131b:src/amp/components/sections/contact_section.cljs:personal-email:81

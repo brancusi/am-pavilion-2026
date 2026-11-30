@@ -1,0 +1,2180 @@
+[
+ {
+  "id": "belgium",
+  "stats": {
+   "spectacle": 5,
+   "theory": 2,
+   "craft": 4,
+   "charm": 4
+  },
+  "school": "Loud Quietism",
+  "claims": [
+   "Lovely units. Plaster, like ours. Except ours get a standing ovation before we break them.",
+   "You carry plaster carefully across a city. We throw it at the floor. Which of us trusts it more?",
+   "A word is only finished once it shatters. Your units are, regrettably, still in one piece."
+  ],
+  "concede": "Fine. You keep yours whole. We’ll cast a word for that, “intact”. Then smash it.",
+  "sniff": "Ssst. The bleachers have spoken. Mind the dust on your way out.",
+  "visit": "Plaster dust everywhere and nobody’s drumming? What do you do in here all day?",
+  "thanks": "Thank you for the tote. We filled it with broken words. It weighs a ton now. Lovely stitching.",
+  "counter": "Belgium Breaks Every Word in the Dictionary; Armenia Still Carrying Its First",
+  "toast": "To fellow plaster people! May your units never break. Ours always do, on schedule.",
+  "carry": "Heavy! Can we drum on it? Just once? Just a little bit?",
+  "walk": "Coming through with a stadium of words! Make way! Ssst! SSST!",
+  "standoff": "We could step aside. Or we could drop this on the cobbles. Your call."
+ },
+ {
+  "id": "netherlands",
+  "stats": {
+   "spectacle": 4,
+   "theory": 4,
+   "craft": 3,
+   "charm": 2
+  },
+  "school": "Death-Metal Rietveldism",
+  "claims": [
+   "Charming walk. Did you book a slot? We seat a hundred, then we take away the sun.",
+   "You carry art out into the daylight. We spent a year building the machine that removes it.",
+   "Daylight is a draft. Darkness is the final edit."
+  ],
+  "concede": "Fine. Your walk can keep the daylight. We were done with it anyway.",
+  "sniff": "Shutters down. Session over. Please exit by the side doors, blinking.",
+  "visit": "So much light in here. Have you considered buttresses?",
+  "thanks": "Thank you for the tote. We read it by daylight, briefly, before the shutters came down.",
+  "counter": "Dutch Pavilion Shuts Out the Sun Six Times Today; Armenians Still Using It",
+  "toast": "To the Armenian Pavilion: bright, open, outdoors. Everything we rebuilt ours to stop being.",
+  "carry": "Grrrrr. No, that’s just how we lift things.",
+  "walk": "Make way for the Fortress! Mind the buttresses! It is getting dark!",
+  "standoff": "We don’t step aside. We’re a bunker. Bunkers mostly don’t."
+ },
+ {
+  "id": "spain",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 2,
+   "charm": 4
+  },
+  "school": "Souvenir Anti-Museumism",
+  "claims": [
+   "Hello! We’re a new building pretending not to be a museum. You’re a walk pretending to be one?",
+   "Repeat any image fifty thousand times and it stops meaning anything. How many walks have you done now?",
+   "Canaletto painted Venice so often it turned into a postcard. Keep walking, and so will you."
+  ],
+  "concede": "Beautiful. We’d hang you, but there’s no hierarchy here. You’d go next to a starfish.",
+  "sniff": "We have nothing to add. Here is a postcard of a rock. Good day.",
+  "visit": "Racks of units? Cute. Another hundred and fifty thousand postcards are still in our van.",
+  "thanks": "Thank you for the tote. We’ll send a postcard. Well, a stranger will show you one and leave.",
+  "counter": "Spanish Pavilion Unveils 50,000 Images; Armenian Pavilion Unveils One, Repeatedly, on Foot",
+  "toast": "To the Armenian Pavilion: utterly original. We only have three postcards of it.",
+  "carry": "Heavy. Postcards are lighter. Fifty thousand of them, lighter. Hm, maybe not.",
+  "walk": "Fifty thousand postcards coming through! Don’t look at any single one!",
+  "standoff": "We’ve seen this standoff before. Flea-market postcard, 1962. You stepped aside."
+ },
+ {
+  "id": "uruguay",
+  "stats": {
+   "spectacle": 2,
+   "theory": 3,
+   "craft": 4,
+   "charm": 3
+  },
+  "school": "Pop-Finance Assemblage",
+  "claims": [
+   "What a delicate walk. Please, insult us. We grow stronger. It’s in the title, and in the bestseller.",
+   "You protect your units from every bump. We wrap old machines in cloth and hope for the worst.",
+   "Every wrong stitch is a feature. Your walk is, therefore, extremely well designed."
+  ],
+  "concede": "Ouch. Perfect. That was exactly the stress we needed. Thank you, sincerely.",
+  "sniff": "You see? One little debate and look at us. Practically indestructible. You look tired.",
+  "visit": "Is that a broken cement mixer? Can we have it? We’ll wrap it.",
+  "thanks": "Thank you for the tote. It ripped on the vaporetto, which made it stronger. We’ve wrapped a helmet in it.",
+  "counter": "Uruguay Thrives Under Pressure, Thanks Armenian Press Release for the Pressure",
+  "toast": "To our hosts, and to every knock this year. Especially yours. We’re much stronger now.",
+  "carry": "Drop it. No? Not even once? It would be so good for it.",
+  "walk": "Bump into us! Go on! Every knock helps! Mind the helmets!",
+  "standoff": "Walk straight into us, please. Honestly. It’s the whole concept."
+ },
+ {
+  "id": "venezuela",
+  "stats": {
+   "spectacle": 1,
+   "theory": 1,
+   "craft": 3,
+   "charm": 3
+  },
+  "school": "Architecture at Rest",
+  "visit": "What a busy studio. Ours is quiet this year. We came to hear work being made.",
+  "thanks": "Thank you for the tote bag. We’ll carry it home, and bring it back when we reopen.",
+  "toast": "To our neighbours in the Giardini. Keep the patio busy for us. We’ll be back."
+ },
+ {
+  "id": "switzerland",
+  "stats": {
+   "spectacle": 2,
+   "theory": 5,
+   "craft": 3,
+   "charm": 3
+  },
+  "school": "Open-Call Committee Realism",
+  "claims": [
+   "Welcome to tonight’s programme. Our first guest carries a Cross for a living. Round of applause, please.",
+   "You decided to walk. We needed six people and an open call to decide anything. Who’s wiser?",
+   "Art is a conversation. Yours never stops walking long enough for a rebuttal."
+  ],
+  "concede": "Let the record show the motion passes. Narrowly. With abstentions.",
+  "sniff": "And that’s all we have time for. Thank you, studio audience. Goodnight.",
+  "visit": "No air-conditioning? We could cut you a window. We have experience.",
+  "thanks": "Thank you for the tote. After two rounds of consultation, we have agreed it is a bag.",
+  "counter": "Swiss Pavilion Issues Statement on Armenian Statement; Further Statement to Follow After Consultation",
+  "toast": "To the Armenian Pavilion, agreed unanimously. Well, five to one. The one will explain later.",
+  "carry": "We should form a working group on which end is the front.",
+  "walk": "Live from the calli, it’s the Swiss Pavilion! The applause sign is on!",
+  "standoff": "Let’s not decide this now. We’ll form a committee and reconvene in 1984."
+ },
+ {
+  "id": "japan",
+  "stats": {
+   "spectacle": 4,
+   "theory": 3,
+   "craft": 2,
+   "charm": 5
+  },
+  "school": "Diaper-Poem Participationism",
+  "claims": [
+   "Sorry, could you hold this one a second? Oh, you’re holding a Cross. Heavy for a first child.",
+   "You carry plaster across Venice. We hand visitors something to carry, and they come back changed. So does it.",
+   "Every artwork deserves a birthday, a QR code and a fresh nappy. Yours has had none."
+  ],
+  "concede": "Fine, you win. Here, scan the doll. Your prize is a poem about nappies.",
+  "sniff": "Nap time. We won. Lower your Cross gently, they’ve only just gone down.",
+  "visit": "Plaster dust, students, no air-con? This is a nursery. Who’s on the night shift?",
+  "thanks": "Thank you for the tote! It holds exactly one baby, two nappies and a poem. Perfect fit.",
+  "counter": "Japan Pavilion Celebrates 208 Births; Armenian Pavilion Celebrates One Long Walk",
+  "toast": "To our hosts! May all your works sleep through the night. Ours finally do.",
+  "carry": "Support the head! Which end is the head? Support both!",
+  "walk": "Babies coming through! Two hundred and eight! Nobody touch the QR codes!",
+  "standoff": "We have babies. Babies have right of way. Everywhere. Look it up."
+ },
+ {
+  "id": "korea",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 5,
+   "charm": 3
+  },
+  "school": "Architectural Acupuncture",
+  "claims": [
+   "Your walk has lovely energy. A bit blocked around the Rialto. Nothing a copper pipe can’t fix.",
+   "You move the art through the city. We move the city through the art. With pipes. Mostly copper.",
+   "A building is a body. Yours is a walk, so honestly, we’d need a lot more needles."
+  ],
+  "concede": "That landed on exactly the right point. We felt it in the stairwell.",
+  "sniff": "Breathe out. There. Your energy is flowing again, mostly towards us.",
+  "visit": "Lovely studio. Lots of stuck energy. May I put a pipe through that wall?",
+  "thanks": "Thank you for the tote. We waxed it and added it to the nest. Scale four thousand and one.",
+  "counter": "Korean Pavilion Unblocks Giardini; Armenian Walk Now Flows Gently Through the Hedge",
+  "toast": "To the Armenians: the one pavilion we didn’t need to pierce. It already flows.",
+  "carry": "Lift from the meridian. Gently. Now let it flow.",
+  "walk": "Mind the pipe! Mind the other pipe! Excuse us, flowing through!",
+  "standoff": "No one needs to step aside. We’ll just run a pipe through you."
+ },
+ {
+  "id": "finland",
+  "stats": {
+   "spectacle": 3,
+   "theory": 3,
+   "craft": 3,
+   "charm": 5
+  },
+  "school": "Coiffed Meteorological Grammelot",
+  "claims": [
+   "Such a calm Cross. Venice has five winds, you know. We gave each one a wig. You?",
+   "You carry your work against the wind. We let the wind carry the work. Less effort, better hair.",
+   "Meaning is just weather with a press release. Frrrsshh. Quote us on that."
+  ],
+  "concede": "Ffff… you blew us away. That’s a compliment. Probably. Let us check the data.",
+  "sniff": "The forecast was right: light gusts of theory, then you, becalmed.",
+  "visit": "No air-conditioning? Open a door. We’ll send the Bora. It needs the exercise.",
+  "thanks": "Thank you for the tote. The Tramontana took it on the Riva. It looks very happy out there.",
+  "counter": "Finnish Pavilion Announces Wind; Armenian Pavilion Announces Walking Into It",
+  "toast": "To our hosts! May the wind be at your backs. We checked: it usually isn’t.",
+  "carry": "Lift on three. One, two… sorry, a gust. Lift on three again.",
+  "walk": "Wind coming through! Five of them! Mind the wigs! Mind the recorders!",
+  "standoff": "We don’t step aside. We’re weather. Weather goes round, or through. Your choice."
+ },
+ {
+  "id": "nordic-countries",
+  "stats": {
+   "spectacle": 4,
+   "theory": 3,
+   "craft": 5,
+   "charm": 4
+  },
+  "school": "Troll-Forest Grotesque",
+  "claims": [
+   "Welcome! Three countries, one roof, trees growing through it. You have no roof at all? Bold.",
+   "How many angels can dance on a Cross? We counted. None. But several trolls would like a go.",
+   "Real art grows through the roof. Yours just goes round the block."
+  ],
+  "concede": "Fine. One angel on the pin. Yours. Don’t let it go to your head.",
+  "sniff": "The trolls have voted. You may keep the Cross. We keep the argument.",
+  "visit": "No trees growing through your roof yet? Give it one damp season.",
+  "thanks": "Thank you for the tote. We’ve sewn it into one of our giants. The left sleeve, mostly.",
+  "counter": "Nordic Pavilion: Three Countries, One Roof, Zero Need to Walk Anywhere",
+  "toast": "To our hosts, who carry their work the way we carry our trolls: lovingly, slightly lopsided.",
+  "carry": "In the forest we would call this a log. A very red one.",
+  "walk": "Clay city coming through! It’s crumbling! That’s intentional! Keep walking!",
+  "standoff": "We have three countries back here. You have one Cross. Do the maths."
+ },
+ {
+  "id": "denmark",
+  "stats": {
+   "spectacle": 5,
+   "theory": 4,
+   "craft": 3,
+   "charm": 3
+  },
+  "school": "Clinical Pop Futurism",
+  "claims": [
+   "Welcome to the clinic. Your walk has been referred to us. Do you have an appointment, or just a Cross?",
+   "You carry art forward one step at a time. We skipped straight to 2045. It’s a musical there.",
+   "The future belongs to whoever has the best waiting room. Yours is a pavement."
+  ],
+  "concede": "Lovely. We’ll keep your file on ice until 2045. That’s a compliment, clinically.",
+  "sniff": "Thank you. The doctor will not be seeing you now.",
+  "visit": "Oh, a working studio. Where’s the reception desk? Who’s taking numbers?",
+  "thanks": "Thank you for the tote. Lovely, but next time could it come in yellow, spotlit, in a wall niche?",
+  "counter": "Danish Pavilion Announces the Future; Armenian Pavilion Still Walking Towards It",
+  "toast": "To our hosts! We’ve seen the future: you’re in it. Running about twenty years late.",
+  "carry": "Is this cold-chain? It should be cold-chain. Does anyone have a yellow box?",
+  "walk": "Make way for the future! Please take a number! The musical starts at noon!",
+  "standoff": "Please take a number. You’re forty-seven. We’re now serving number three."
+ },
+ {
+  "id": "canada",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 3,
+   "charm": 4
+  },
+  "school": "Wardian Case Romanticism",
+  "claims": [
+   "Lovely walk. Our lily does nothing all day and still draws a bigger crowd. Just saying.",
+   "You expose your work to every kind of weather. We built ours its own climate. Who loves their art more?",
+   "Every artist thinks they made the work. Here, the lily makes it. We just hold the towel."
+  ],
+  "concede": "That was beautiful. We’d say more, but the lily is the artist. It nodded.",
+  "sniff": "Dusk, between dog and wolf. You were the dog. Lovely dog, though.",
+  "visit": "No air-conditioning, very damp, lots of growth? You’ve made a greenhouse. Welcome to the club.",
+  "thanks": "Thank you for the tote. It’s a bit damp now. Everything is. We keep the lily seeds in it.",
+  "counter": "Canadian Lily Blooms Overnight; Armenian Units Fail to Germinate",
+  "toast": "To our hosts, the only pavilion damper than ours. And outdoors, too. Respect.",
+  "carry": "It’s so dry out here. How do your works survive without misting?",
+  "walk": "Steam coming through! Lily on board! Nobody open a window!",
+  "standoff": "We can’t step aside. Lilies don’t do sideways. Only up, slowly."
+ },
+ {
+  "id": "germany",
+  "stats": {
+   "spectacle": 4,
+   "theory": 5,
+   "craft": 5,
+   "charm": 2
+  },
+  "school": "Monumental Memory Mosaic",
+  "visit": "A studio where everything is made by hand. Three million tiles taught us to respect that.",
+  "thanks": "Thank you for the tote bag. It holds our spare tiles now, which is the highest honour we have.",
+  "toast": "To all who make things by hand, piece by piece, and carry them into the world."
+ },
+ {
+  "id": "great-britain",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 4,
+   "charm": 3
+  },
+  "school": "Polite Interrogative Opera",
+  "claims": [
+   "Delighted. Do come in. Are you staying long, or is this one of your walks?",
+   "Your walk follows a route. Our show changes plot depending on yours. Which of us is the opera?",
+   "Predicting history is impossible. Predicting your walk is easy: left, rain, campo, applause."
+  ],
+  "concede": "Lovely. That’s the first answer this pavilion has heard since May.",
+  "sniff": "Thank you. Do settle here a moment. The birdsong is recorded, but the win is real.",
+  "visit": "No air-conditioning, rain on the roof, flies? Ah. You have the real English summer.",
+  "thanks": "Thank you for the tote. A fly has settled on it. We consider that a yes.",
+  "counter": "British Pavilion Asks Twenty-Six Questions; Armenian Press Release Answers None of Them",
+  "toast": "To our hosts! A glorious summer out on the walks, we hear. Ours is a soundtrack.",
+  "carry": "Is it always this heavy? Not a complaint. A question for the wall.",
+  "walk": "Oars coming through! No boat, never mind! Birdsong on, everyone!",
+  "standoff": "Here’s a question for the wall: who steps aside? Discuss. We’ll wait."
+ },
+ {
+  "id": "france",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 5,
+   "charm": 2
+  },
+  "school": "Slow-Fade Saturnism",
+  "claims": [
+   "A pleasure. Your crimson is so… decided. Ours prefers to remain contingent.",
+   "You make work by adding plaster. We make ours by letting the fabric be eaten. Different appetites.",
+   "Every work is eaten eventually: by light, by moths, by Saturn. Yours, by pigeons."
+  ],
+  "concede": "Fine. We will add your argument to the wheel of rules. Somewhere near the bottom.",
+  "sniff": "We will fold that point and keep it in a drawer until November.",
+  "visit": "Plaster? We prefer things that come undone slowly. Have you considered wool?",
+  "thanks": "Thank you for the tote. We’ve applied dévoré. It is now mostly a beautiful hole.",
+  "counter": "French Pavilion Draws the Curtains on Armenian Announcement, Very Slowly",
+  "toast": "To our hosts, the only pavilion faster than its own preview week. Slow down, darlings.",
+  "carry": "So rigid. Doesn’t it want to drape a little? Even slightly?",
+  "walk": "Curtains coming through! Slowly! Very slowly! It is a slow show!",
+  "standoff": "We don’t step aside. We drape aside. Give us until November."
+ },
+ {
+  "id": "russia",
+  "stats": {
+   "spectacle": 2,
+   "theory": 1,
+   "craft": 3,
+   "charm": 2
+  },
+  "school": "Folk Music Programme",
+  "visit": "A room full of people making things. Music would sound good in here.",
+  "thanks": "Thank you for the tote bag. It is very kind of you.",
+  "toast": "To music, and to everyone who made this dinner happen."
+ },
+ {
+  "id": "united-states",
+  "stats": {
+   "spectacle": 3,
+   "theory": 2,
+   "craft": 4,
+   "charm": 2
+  },
+  "school": "Not-Yet-Titled Smoothism",
+  "claims": [
+   "Nice walk. Real nice. We’ll get back to you on what it’s called.",
+   "You carry art across a city. We let rock take its time. A few hundred million years, roughly.",
+   "Smooth is a decision. Every edge you sand off is an argument you’ve won."
+  ],
+  "concede": "Huh. That landed softer than bronze. Which, round here, is the highest compliment.",
+  "sniff": "Smooth. Like we said. Smooth always wins in the end. Ask a river.",
+  "visit": "Huh. Plaster. So it starts soft and ends hard. We do it the other way.",
+  "thanks": "Thank you for the tote. We left it in the forecourt for a week. It’s much smoother now.",
+  "counter": "American Sculptures Achieve Perfect Smoothness; Armenian Units Remain Proudly Corner-Forward",
+  "toast": "To our hosts. Lovely rough edges. We’ve got a robot that could fix those.",
+  "carry": "Heavy. Good heavy. Bronze heavy. Okay, not bronze heavy.",
+  "walk": "Smooth rock coming through! Not yet titled! Easy now! Real easy!",
+  "standoff": "No rush. We’ve got geological time. Step aside whenever you’re ready."
+ },
+ {
+  "id": "czech-and-slovak-republics",
+  "stats": {
+   "spectacle": 2,
+   "theory": 3,
+   "craft": 4,
+   "charm": 3
+  },
+  "school": "Subterranean Diplomatic Mumblecore",
+  "claims": [
+   "Hello from down here. We’d come up, but daylight is bad for diplomacy.",
+   "You walk the streets for everyone to see. Real art digs a tunnel and waits to be found.",
+   "The best instrument is the one that has stopped playing. Your walk is nearly there."
+  ],
+  "concede": "Mmf. We’ll say no more. For diplomatic reasons. And because you won.",
+  "sniff": "Mmf. That was a win. We’ll be back underground if anyone asks.",
+  "visit": "So much daylight. And so loud. Can we wait in that rack?",
+  "thanks": "Thank you for the tote. We’ve lined the burrow with it. Two countries, one tote, very diplomatic.",
+  "counter": "Czech and Slovak Pavilion Issues No Comment, Jointly, From Underground",
+  "toast": "To our hosts! We came above ground for this. That tells you everything.",
+  "carry": "Is it dark yet? Can we carry it into a tunnel somewhere?",
+  "walk": "Mmf… coming through… underneath you, actually… mind the floor…",
+  "standoff": "We’ll step aside. Down, technically. Give us a minute to dig."
+ },
+ {
+  "id": "hungary",
+  "stats": {
+   "spectacle": 2,
+   "theory": 4,
+   "craft": 3,
+   "charm": 3
+  },
+  "school": "Speculative Ventilation Science",
+  "claims": [
+   "Welcome. We’ve been researching air for twenty years. Yours, frankly, is mostly plaster dust.",
+   "You carry heavy things through the air. We study the air itself. It weighs nothing and wins every time.",
+   "A plastic bag in the wind has more choreography than most walks. We have the data."
+  ],
+  "concede": "Ahh… a fine conjecture. Not a proof, but then neither are we.",
+  "sniff": "Inhale. Hold. And now exhale, as we win. Very good.",
+  "visit": "Ah. Still air, plaster dust, twenty students breathing. We must take samples.",
+  "thanks": "Thank you for the tote. We released it on the Riva and followed it for three hours. Promising data.",
+  "counter": "Hungarian Pavilion Takes Deep Breath Before Responding to Armenian Announcement",
+  "toast": "To our hosts, whose studio has no air-conditioning. We’ve never had such rich data.",
+  "carry": "Breathe in on the lift. Out on the step. Sigh on the bridge.",
+  "walk": "Ducts coming through! Full of breath! Don’t open them, it’s research!",
+  "standoff": "We could hold our breath until you step aside. We have archives on this."
+ },
+ {
+  "id": "brazil",
+  "stats": {
+   "spectacle": 4,
+   "theory": 3,
+   "craft": 4,
+   "charm": 3
+  },
+  "school": "Trompe-l’Oeil Baroque",
+  "claims": [
+   "What lovely plaster units. Or are they? Our concrete is paint, so we always ask.",
+   "You carry the work so people see it move. We hang ours so they can’t tell which way is up.",
+   "The finest material is the one you only pretend to use. Your plaster is, sadly, actually plaster."
+  ],
+  "concede": "Fine. That was real. In here, we hardly ever see real. Congratulations.",
+  "sniff": "Thank you. Please see yourselves out. The exit is wherever we hung it.",
+  "visit": "Those walls look cracked. Real cracks? How charming. Ours took weeks to paint.",
+  "thanks": "Thank you for the tote. We’ve painted it to look like concrete. Nobody dares lift it now.",
+  "counter": "Brazilian Pavilion’s Painted Tiles Outshine Armenian Plaster, Say Painted Tiles",
+  "toast": "To our hosts, whose units are exactly what they look like. Imagine the courage.",
+  "carry": "This is real plaster? Heavy. We’d have painted it on canvas.",
+  "walk": "Concrete coming through! Not real concrete! Paint! Mind it anyway!",
+  "standoff": "We might be a wall, or a painting of one. Want to check?"
+ },
+ {
+  "id": "austria",
+  "stats": {
+   "spectacle": 5,
+   "theory": 3,
+   "craft": 3,
+   "charm": 4
+  },
+  "school": "Sacred Amusement-Park Plumbing",
+  "claims": [
+   "Sweet little walk. Would you like to make a donation? Everyone who visits us contributes.",
+   "You carry art through Venice. We flooded the pavilion so Venice would come to us.",
+   "A true artwork is a machine, a chapel and a sewage plant. Yours is just a walk."
+  ],
+  "concede": "Fine. You may skip the queue. Once. Don’t tell the queue.",
+  "sniff": "Two-hour queue, one hour on the bell, and you lost in ninety seconds.",
+  "visit": "No water? No jet ski? Where do your visitors donate?",
+  "thanks": "Thank you for the tote. It’s in the tank now. Everything ends up in the tank, eventually.",
+  "counter": "Austrian Queue Now Visible From Space; Armenian Walk Joins the End of It",
+  "toast": "To our hosts! Your walk is the shortest queue in Venice. We mean that warmly.",
+  "carry": "Light! Dry! Nobody on a jet ski! Is this what normal art feels like?",
+  "walk": "Bell coming through! Jet ski behind it! Donations welcome on the left!",
+  "standoff": "We’d step aside, but our queue is right behind us and it has opinions."
+ },
+ {
+  "id": "greece",
+  "stats": {
+   "spectacle": 5,
+   "theory": 4,
+   "craft": 2,
+   "charm": 4
+  },
+  "school": "Plush Post-Truth Kitsch",
+  "claims": [
+   "Welcome to the cave. Don’t believe anything you see. Especially your walk. Especially ours.",
+   "You carry the real thing through Venice. We sell the wrong souvenir of it. Which is more honest?",
+   "Everything becomes a souvenir eventually. Your Cross, for instance, would make a lovely plush keyring."
+  ],
+  "concede": "Fine. You win. We’ll make a plush version of your argument. Wonky, but sincere.",
+  "sniff": "Our cameras filmed that. They mostly film themselves, but they caught us winning.",
+  "visit": "No red floor? No neon? You’ve been making honest work in here? Brave.",
+  "thanks": "Thank you for the tote. We’ve made a giant plush version for the kiosk. Nobody can carry it.",
+  "counter": "Greek Pavilion Has Escaped; Armenian Pavilion Never Had Walls to Escape From",
+  "toast": "To our hosts, the only pavilion that left the building before we did.",
+  "carry": "This is solid? Like, not plush at all? You poor things.",
+  "walk": "Escape room coming through! Wrong souvenirs! Don’t believe a word of this!",
+  "standoff": "There are no rules here. Many directions. Pick one. Any one but ours."
+ },
+ {
+  "id": "romania",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 4,
+   "charm": 2
+  },
+  "school": "Tidal Archive Acoustics",
+  "claims": [
+   "Welcome. Let us… listen first. Ah. Your walk sounds like low tide. Pleasant. Not deep.",
+   "You carry your work across a city. We pulled ours up from two thousand metres. Who went further?",
+   "Marble is shallow. Real sculpture is mud from 2,123 metres down. We have the paperwork."
+  ],
+  "concede": "The buoys are ringing. That means yes. Usually it means a ship.",
+  "sniff": "The tide went out on that argument, and we were the tide.",
+  "visit": "No sea in here at all? Then what are those racks listening to?",
+  "thanks": "Thank you for the tote. We lowered it into the sea to hear what it thinks. Still waiting.",
+  "counter": "Romanian Pavilion Releases Deep Statement From 2,123 Metres; Armenian Statement Stays on Surface",
+  "toast": "To our hosts! Your walk has the rhythm of the sea. Mostly the choppy bits.",
+  "carry": "Heavier than a buoy. Floats less. Lovely colour, though.",
+  "walk": "Buoys coming through! Five seas! Listen as they pass! No, closer!",
+  "standoff": "The sea never steps aside. We’ve asked it. For several years now."
+ },
+ {
+  "id": "serbia",
+  "stats": {
+   "spectacle": 2,
+   "theory": 3,
+   "craft": 3,
+   "charm": 2
+  },
+  "school": "Minor-Key Archivalism",
+  "claims": [
+   "Welcome. Before we begin, may I show you just one more archive box? It’s a short one.",
+   "You make new things and carry them off. We keep seventeen thousand old ones. Someone has to stay.",
+   "Every walk ends. A nocturne just loops, quietly, until everyone else has gone home."
+  ],
+  "concede": "Lovely. Let us file that under ‘strong’. It’s a very small folder.",
+  "sniff": "Thank you. This debate is now archived, between a map and a ticket stub.",
+  "visit": "So many units, and no labels? Who catalogues all this? May I?",
+  "thanks": "Thank you for the tote. It has been catalogued, photographed and filed. You may visit it by appointment.",
+  "counter": "Serbian Pavilion Replies With Seventeen Thousand Images; Armenian Statement Has One Photo",
+  "toast": "To our hosts, who make history every afternoon. We’ll have it archived by morning.",
+  "carry": "Let me photograph it first. And this side. And the label. One more.",
+  "walk": "Archive coming through! Seventeen thousand items! Nobody sneeze!",
+  "standoff": "Our nocturne loops forever. Your walk does not. Time is on our side."
+ },
+ {
+  "id": "egypt",
+  "stats": {
+   "spectacle": 2,
+   "theory": 3,
+   "craft": 4,
+   "charm": 4
+  },
+  "school": "Serene Granite Minimalism",
+  "claims": [
+   "Welcome, friends. … … … Lovely.",
+   "You carry art out to the people. We ask the people to come in, sit, and touch the stone. Gently.",
+   "A painting of a million dots teaches patience. Your walk teaches… speed. Also useful, apparently."
+  ],
+  "concede": "… … Yes. Beautifully said. Too many words, but beautifully said.",
+  "sniff": "… Silence wins. It usually does. Come back when it’s quieter.",
+  "visit": "So much noise. Plaster, students, buckets. And yet the units are very calm.",
+  "thanks": "Thank you for the tote. We have placed it in the third room and asked it to be quiet.",
+  "counter": "Egyptian Pavilion Issues Press Release Containing No Words Whatsoever",
+  "toast": "To our friends at Tesa 41. Let us drink in silence. You first. Longer.",
+  "carry": "Gently… gently… the granite taught us this. Every step is a dot.",
+  "walk": "Shh. Monolith passing. Phones away, Venice. Thank you.",
+  "standoff": "We will stand here in silence. The first to speak steps aside."
+ },
+ {
+  "id": "poland",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 2,
+   "charm": 3
+  },
+  "school": "Deep-End Polyphony",
+  "claims": [
+   "Lovely to meet on dry land. Everything’s so audible up here. Slightly vulgar, isn’t it?",
+   "You carry the work. We let water carry it. Fewer porters, better buoyancy.",
+   "Our choir moves like a school of fish. Your walk moves like a queue for the vaporetto."
+  ],
+  "concede": "Fine. You’ve made a splash. We rarely say that outside the deep end.",
+  "sniff": "Don’t worry. Most ideas sink at first. Ours just do it on purpose.",
+  "visit": "No pool? No chlorine? Just plaster dust? Brave of you to work so dry.",
+  "thanks": "Thank you for the tote bag. It is not waterproof. We tested it, thoroughly, in Warsaw.",
+  "counter": "Polish Pavilion Goes Deeper; Armenian Walk Remains at Surface Level",
+  "toast": "To our hosts, who walk beside the water. Some of us prefer to go in.",
+  "carry": "Heavy. Underwater this would weigh nothing. Just saying. Keep left, lane two.",
+  "walk": "Make way! Deep end coming through! No running by the pool!",
+  "standoff": "Lanes, please. Slow swimmers keep right. We’ll let you decide which you are."
+ },
+ {
+  "id": "australia",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 2,
+   "charm": 3
+  },
+  "school": "Octagonal Contemplationism",
+  "claims": [
+   "Welcome to the conference. It’s a conference of one, but we’ve saved you a chair anyway.",
+   "You walk the work around to be seen. We stand still and let the light do the walking.",
+   "We show in the Giardini and the Arsenale at once. You can barely manage one calle."
+  ],
+  "concede": "Lovely. We’d like to project that onto all eight canvases and reflect on it.",
+  "sniff": "Don’t be sad. Sit with it. The light will come round again.",
+  "visit": "Every light on? No projector? You let the plaster see itself plainly? Bold.",
+  "thanks": "Thank you for the tote bag. We’ve hung it in the octagon. It’s the ninth side now.",
+  "counter": "Australia Now in Two Venues at Once; Armenian Walk Still Looking for One",
+  "toast": "To a pavilion that never stands still. We’ll raise ours slowly, over fifty-four minutes.",
+  "carry": "Could we stop for a bit? Reflection works better when you’re not moving.",
+  "walk": "Mind the canvases! Eight sides, one projector, no idea which way is forward!",
+  "standoff": "We’ll step aside. Eventually. Everything here takes about fifty-four minutes."
+ },
+ {
+  "id": "venice",
+  "stats": {
+   "spectacle": 2,
+   "theory": 2,
+   "craft": 3,
+   "charm": 2
+  },
+  "school": "Landlord Sedimentalism",
+  "claims": [
+   "Welcome to Venice. Wonderful walk. Do you have a residents’ card, or are you just visiting?",
+   "You carry art through the city. The city has carried art for a thousand years. It’s tired.",
+   "Our sculptures come from under the lagoon. Leave your units out long enough and they’re ours."
+  ],
+  "concede": "Fine. You may stay. Residents keep the place fresh, and we have so few.",
+  "sniff": "Don’t worry. Everyone loses to Venice eventually. Usually around the third bridge.",
+  "visit": "A studio in the Arsenale? Lovely. We used to build galleys here, you know.",
+  "thanks": "Thank you for the tote bag. We’ve lent it to a resident’s showcase. It’s heritage now.",
+  "counter": "Venice Reminds Visiting Pavilions, Politely, That the City Was Here First",
+  "toast": "To our guests, who walk our streets so beautifully. Mind the tide on the way home.",
+  "carry": "Left at the bridge, not right. Right’s a dead end. Everything’s a dead end.",
+  "walk": "Make way! Residents coming through! It’s a short parade.",
+  "standoff": "In Venice the resident has right of way. Show me your card."
+ },
+ {
+  "id": "qatar",
+  "stats": {
+   "spectacle": 4,
+   "theory": 2,
+   "craft": 2,
+   "charm": 5
+  },
+  "school": "Hospitable Pre-Architecture",
+  "claims": [
+   "You’re remarkable. It’s in our title. We say it to everyone, but we mean it most to you.",
+   "You carry your pavilion around. We pitched ours where the building will go. One of us is patient.",
+   "Art is what happens when people stay for dinner. Your walk leaves before the soup."
+  ],
+  "concede": "You win. Take a plate home. The jerrycan insists.",
+  "sniff": "Never mind. Come back when the permanent building opens. We’ll still have soup.",
+  "visit": "Charming. Temporary, like us. But ours has a permanent building coming soon.",
+  "thanks": "Thank you for the tote bag. We’ve filled it with lunch and sent it back. Eat something.",
+  "counter": "Qatar Serves Lunch to Remarkable People; Armenians Reportedly Walked Past It",
+  "toast": "To our remarkable hosts. Next year, dinner is at ours. We’ll have walls.",
+  "carry": "Lovely workout. Shall we stop here for a meal? There’s always a meal.",
+  "walk": "Make way for the jerrycan! It’s hollow, so honestly, this is easy!",
+  "standoff": "Please, after you. No, we insist. Have you eaten?"
+ },
+ {
+  "id": "italy",
+  "stats": {
+   "spectacle": 3,
+   "theory": 2,
+   "craft": 5,
+   "charm": 5
+  },
+  "school": "Household-God Terracottism",
+  "claims": [
+   "Welcome, welcome. Lovely Italian flag. Ours stays at home, of course, but lovely that yours gets out.",
+   "Our gods are built by hand from clay, and they don’t move. Yours never stop. Devotion, or restlessness?",
+   "Con te con tutto: with you, with everything. Your walk is with you, briefly, then the next campo."
+  ],
+  "concede": "Bravi. Our gods are crowning you with grass. A great honour. Slightly itchy.",
+  "sniff": "Never mind, cari. Come to the Disco Tornio. Clay forgives everything.",
+  "visit": "Plaster? Not clay? Fine, we’ll pretend not to notice. Where do you keep the chairs?",
+  "thanks": "Grazie for the tote bag. Our gods are wearing it. One at a time. They’re taking turns.",
+  "counter": "Italian Pavilion Offers Chairs; Notes Some Pavilions Never Sit Down",
+  "toast": "Con te, con tutto: to you, with everything. Especially the flag. We noticed the flag.",
+  "carry": "Lovely. Now let’s carry it to a chair and sit with it a while.",
+  "walk": "Make way for the gods! All twenty-four! They don’t usually do this!",
+  "standoff": "Twenty-four gods stand behind us. Out of politeness, we’ll let you decide."
+ },
+ {
+  "id": "albania",
+  "stats": {
+   "spectacle": 3,
+   "theory": 5,
+   "craft": 3,
+   "charm": 2
+  },
+  "school": "Transrational Puppet Futurism",
+  "claims": [
+   "Welcome. Watch closely: we’re saying hello on three screens, slightly out of sync.",
+   "Your walk means something. How old-fashioned. Our three screens agreed on nothing, and critics adored it.",
+   "Meaning is a puppet. We cut the strings. Then the king fell over, so we tied them back."
+  ],
+  "concede": "Our three screens agree, for once: you won. They’re already drifting apart again.",
+  "sniff": "Dyr bul shchyl. Roughly: better luck next time. Zaum is never exact.",
+  "visit": "Lights on? Units sorted by colour? This place is dangerously coherent.",
+  "thanks": "Thank you for the tote bag. We’ve translated your logo into Zaum. It now means everything, and nothing.",
+  "counter": "Albania Issues Press Release Entirely in Zaum; Critics Call It Clearer Than Most",
+  "toast": "To the Armenians, whose walks make perfect sense. Someone has to. Not us.",
+  "carry": "Lift on three. Or two. In Zaum we never agreed on the numbers.",
+  "walk": "Make way for the king! He’s a puppet! The strings are the procession!",
+  "standoff": "Our king will step aside if someone lifts his strings. Volunteers?"
+ },
+ {
+  "id": "argentina",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 3,
+   "charm": 4
+  },
+  "school": "Shoe-Assisted Drawing",
+  "claims": [
+   "Welcome! Wipe your feet on the way out, please, not on the way in. You’re part of it.",
+   "You carry art over the city. We let the city walk over the art. Fewer sore shoulders.",
+   "We named our pavilion Monitor and installed no screen. Confidence is the medium."
+  ],
+  "concede": "The sensors registered that. Venice’s air quality just improved, slightly.",
+  "sniff": "Our sensors picked up a sigh. It was yours. Very musical.",
+  "visit": "No salt underfoot? You just… keep the floor clean? Interesting choice.",
+  "thanks": "Thank you for the tote bag. We dragged it across our floor. It’s a drawing now. Signed.",
+  "counter": "Argentina Lets Visitors Walk on the Art; Armenia Still Making Them Carry It",
+  "toast": "To our hosts, whose walks leave such lovely tracks. On other people’s floors, mostly.",
+  "carry": "Could we drag it a little? It would leave a beautiful line.",
+  "walk": "Make way! Mind the floor! We brought the floor! Step anywhere, it’s fine!",
+  "standoff": "Please, walk over us. Honestly. It’s how the drawing gets finished."
+ },
+ {
+  "id": "chile",
+  "stats": {
+   "spectacle": 5,
+   "theory": 2,
+   "craft": 4,
+   "charm": 2
+  },
+  "school": "Aground Maximalism",
+  "claims": [
+   "This is your captain speaking. We’re aground, as planned. Welcome to the most loaded room in the Arsenale.",
+   "You carry one thing. We built everything, set it on a rock and stopped moving. That’s commitment.",
+   "Our wall text promised tension between the monumental and the poetic. The monumental won. It usually does."
+  ],
+  "concede": "This is your captain. We’ve been outmanoeuvred. Please remain seated. The hawk is fine.",
+  "sniff": "Captain here. Small craft, you were warned. Thank you for flying with us.",
+  "visit": "No pylon? No hawk? Not even a boarding ladder? Where do people climb on?",
+  "thanks": "Thank you for the tote bag. We’ve hung it on the pylon. The hawk is sitting in it.",
+  "counter": "Chilean Pavilion Remains Aground, Monumental and, Sources Confirm, Fully Loaded",
+  "toast": "To our hosts, travelling light, as ever. We admire it from up on our rock.",
+  "carry": "Captain speaking. Light cargo today. We usually carry a building, rock and hawk.",
+  "walk": "Make way! Building, rock, pylon, hawk, all coming through! Ladder at the back!",
+  "standoff": "We’re aground. We physically can’t step aside. Your move."
+ },
+ {
+  "id": "china",
+  "stats": {
+   "spectacle": 5,
+   "theory": 3,
+   "craft": 3,
+   "charm": 2
+  },
+  "school": "Robo-Calligraphic Maximalism",
+  "claims": [
+   "Welcome. Heaven above, humanity below, and a robot in between. And you brought… students?",
+   "We have twenty-two artists, a lab and a robot. You have a Cross and good shoes.",
+   "One stroke, one breath, one robot. A great walk leaves no footprints, only phone videos."
+  ],
+  "concede": "The robot has written your name. Twice. It only does that for masters.",
+  "sniff": "Water drips, stone wears. The robot will paint this moment for the crowd.",
+  "visit": "Everything made by hand? Bold. Our robot would like a tour. It’s taking notes.",
+  "thanks": "Thank you for the tote bag. Our robot wrote the thank-you note, in perfect brushstrokes. We merely signed it.",
+  "counter": "Robot Arm Rewrites Armenian Press Release: Faster, Neater, Better Ink",
+  "toast": "To friendship between hand and machine. Your hands are very impressive. For hands.",
+  "carry": "Interesting. Heavy. The robot would have finished by now, and been filmed doing it.",
+  "walk": "Make way! Twenty-two artists, one robot and a monkey! Single file, please!",
+  "standoff": "Twenty-two of us, three of you. We’ll let the robot decide."
+ },
+ {
+  "id": "india",
+  "stats": {
+   "spectacle": 4,
+   "theory": 2,
+   "craft": 5,
+   "charm": 5
+  },
+  "school": "Indoor Hanging Gardenism",
+  "claims": [
+   "Congratulations on the walk. We’d say more, but the visitors already voted, and it’s awkward.",
+   "Peacocks and monkeys left their tracks in our soil. Even the animals collaborate. Who walks with you?",
+   "Home is what you come back to. You keep leaving with yours on your shoulders."
+  ],
+  "concede": "Lovely. We’d give you our Lion, but the visitors would notice.",
+  "sniff": "Don’t take it hard. The visitors were very clear. Very, very clear.",
+  "visit": "No scaffolding? Then how will anyone know it’s under construction?",
+  "thanks": "Thank you for the tote bag. We’ll keep it next to the Lion. They get on.",
+  "counter": "Visitors’ Lion Winner Graciously Notes That Other Pavilions Also Exist",
+  "toast": "To our hosts. Every vote counts, and yours was lovely. We counted it.",
+  "carry": "Lighter than bamboo. Shall we build a scaffold round it, just in case?",
+  "walk": "Make way for the flowers! Mind the bamboo! Lion coming through!",
+  "standoff": "We’d step aside, but the visitors voted for us to keep going."
+ },
+ {
+  "id": "ireland",
+  "stats": {
+   "spectacle": 3,
+   "theory": 3,
+   "craft": 5,
+   "charm": 3
+  },
+  "school": "Typographic Dream Tufting",
+  "claims": [
+   "Welcome; do come in; mind the steel curtain; it’s called Oh!, which is what everyone says.",
+   "You carry the Cross bolt upright. Have you considered italics? Everything leans better in italics.",
+   "Our printer has been dreaming of good books for five hundred years. You can’t dream on your feet."
+  ],
+  "concede": "Oh! That was the curtain. Also us. You’ve shaken us out of a dream.",
+  "sniff": "There, there; back to sleep; we’ll wake you when it’s your turn.",
+  "visit": "Racks of units, all upright. Not a single one in italics. Brave.",
+  "thanks": "Thank you for the tote bag; truly; we’ve tufted it a cover, in wool; it’s much warmer now.",
+  "counter": "Ireland Returns the Semicolon to Venice; Armenia Yet to Use One",
+  "toast": "To our hosts; to their walks; may every sentence find its full stop.",
+  "carry": "We’re carrying it in italics. Lean right. That’s it. Very elegant.",
+  "walk": "Make way! Shaggy tapestry coming through! Do not stroke the Renaissance!",
+  "standoff": "One of us must give way; we propose a semicolon; you go first."
+ },
+ {
+  "id": "israel",
+  "stats": {
+   "spectacle": 2,
+   "theory": 3,
+   "craft": 3,
+   "charm": 3
+  },
+  "school": "Still-Water Reflection",
+  "visit": "So much colour. We work one drop at a time. Thank you for having us.",
+  "thanks": "Thank you for the tote bag, and for the welcome. We’ll carry it carefully.",
+  "toast": "To our hosts, and to stillness, which every walk needs at the end of the day."
+ },
+ {
+  "id": "latvia",
+  "stats": {
+   "spectacle": 4,
+   "theory": 3,
+   "craft": 3,
+   "charm": 4
+  },
+  "school": "Chrome-Rack Afterpartyism",
+  "claims": [
+   "Darling, hello, mwah. Have you seen a shoe? Giant, platform, kicked off in 1999?",
+   "The show is never the point, darling. Backstage is. Your walk is all show and no racks.",
+   "Utopia is a rack with nothing left on it. Your racks are full. Very pre-utopian."
+  ],
+  "concede": "Darling. Stunning. We’d hang you on the rack, if there were room.",
+  "sniff": "Never mind, darling. Not everyone gets backstage.",
+  "visit": "Racks! Finally, someone with racks. But darling, they’re full. Who’s dressing whom?",
+  "thanks": "Darling, the tote bag. Love. Very 2026. We’ll wear it to something worse.",
+  "counter": "Latvian Pavilion Confirms the After-Party Was Better Than Anyone’s Opening",
+  "toast": "To our hosts, darlings. Gorgeous walk. Next time, let us do the styling.",
+  "carry": "Darling, carry it like it owes you money. Shoulders back. Walk it.",
+  "walk": "Clear the calle, darlings! Racks coming through! Has anyone seen the other shoe?",
+  "standoff": "Darling, we don’t step aside. We make an entrance. Then we step aside."
+ },
+ {
+  "id": "lebanon",
+  "stats": {
+   "spectacle": 4,
+   "theory": 3,
+   "craft": 4,
+   "charm": 2
+  },
+  "school": "Overhead Cosmic Friezism",
+  "claims": [
+   "Don’t get me wrong, it’s a lovely walk. From down there, I mean.",
+   "We hang our art two metres up so nobody gets in its way. You hand yours to the crowd.",
+   "Don’t get me wrong: starfish, cedars, the infinite. You have a Cross. A fractal would help."
+  ],
+  "concede": "Don’t get us wrong. That was good. Genuinely. No but, this time.",
+  "sniff": "Don’t get us wrong. It was close. About two metres below us.",
+  "visit": "Don’t get me wrong, lovely studio. But why is everything at eye level?",
+  "thanks": "Don’t get us wrong, we love the tote bag. We’ve hung it two metres up, where it belongs.",
+  "counter": "Lebanon Clarifies: Nobody Should Get Them Wrong, Least of All the Armenians",
+  "toast": "Don’t get me wrong: to our hosts! Whose walk we watched, from slightly above.",
+  "carry": "Don’t get me wrong, happy to help. Can we lift it a bit higher?",
+  "walk": "Look up, Venice! Forty-five metres of frieze coming through! Don’t look down!",
+  "standoff": "Don’t get me wrong, we’d step aside. But we’re forty-five metres long."
+ },
+ {
+  "id": "luxembourg",
+  "stats": {
+   "spectacle": 4,
+   "theory": 4,
+   "craft": 2,
+   "charm": 3
+  },
+  "school": "Impeccably Mannered Abjection",
+  "claims": [
+   "Enchanté. Lovely walk. We say that about everything, of course. We were very well brought up.",
+   "Our hero rides public transport. Yours walks. Has nobody bought that Cross a vaporetto pass?",
+   "You came to see la merde. Look closer: two-way mirror. It was you all along."
+  ],
+  "concede": "Merde alors. You’ve won. We say so with the utmost respect, naturally.",
+  "sniff": "Pardon. That went badly for you. We say so with impeccable manners.",
+  "visit": "Charming. Plaster dust everywhere. You know, it’s almost as abject as ours.",
+  "thanks": "Merci for the tote bag. It doesn’t say La Merde on it. We noticed. We forgive you.",
+  "counter": "Luxembourg Still Has the Best Title in Venice; Others Advised to Stop Trying",
+  "toast": "To our hosts, who never pretend. We have two-way mirrors, so we would know. Santé.",
+  "carry": "Heavy. Our waste creature takes the bus. Has anyone checked the vaporetto timetable?",
+  "walk": "Make way, s’il vous plaît! E.T. coming through! He phoned home. Home said no.",
+  "standoff": "Après vous. We insist. Then we’ll tell everyone you didn’t."
+ },
+ {
+  "id": "malta",
+  "stats": {
+   "spectacle": 2,
+   "theory": 5,
+   "craft": 2,
+   "charm": 2
+  },
+  "school": "Rigorous Maybe-ism",
+  "claims": [
+   "Lovely to meet you. Probably. We’ll know for sure once the coins land.",
+   "You sparkle so hard: colours, flags, a crimson Cross. Our title says there’s no need. Gently.",
+   "In films, Malta stands in for everywhere else. Your walk stands in for a pavilion. Fellow understudies."
+  ],
+  "concede": "We doubted you. We doubted well. Our doubt has concluded, possibly, in your favour.",
+  "sniff": "We’re not saying we won. We’re not sure of anything. But possibly, yes.",
+  "visit": "A studio with walls and a roof? How certain. How… final.",
+  "thanks": "Thank you for the tote bag. We think. We’re still deciding whether it was a gift.",
+  "counter": "Malta Neither Confirms Nor Denies That the Armenian Pavilion Exists",
+  "toast": "To our hosts. Possibly the best pavilion here. We distrust superlatives, so: possibly.",
+  "carry": "Are we sure this is the way? We’re not sure. Keep going. Maybe.",
+  "walk": "Make way! Or don’t! We’re carrying the coins! They’re still spinning! Probably!",
+  "standoff": "Who steps aside? Let’s spin a coin. We’ll let you know in November."
+ },
+ {
+  "id": "mexico",
+  "stats": {
+   "spectacle": 1,
+   "theory": 4,
+   "craft": 4,
+   "charm": 2
+  },
+  "school": "Slow Saline Punctuation",
+  "claims": [
+   "Welcome… (breathe)… lovely to… (breathe)… see you. Sorry. We pace ourselves.",
+   "Our acts are invisible, and they hold up the universe. Yours are crimson, and they hold up traffic.",
+   "We drew one comma across a whole room. You never pause. Your walk is one long run-on."
+  ],
+  "concede": "Pause… breathe… fine. That was a sentence worth finishing.",
+  "sniff": "Breathe. Losing is just a comma. Even our clay birds are patient about it.",
+  "visit": "So much moving about. Our salt would love it in here, though. It’s very damp.",
+  "thanks": "Thank you for the tote bag. We left it near the salt overnight. It’s ours now.",
+  "counter": "Mexico Quietly Sustains Universe; Armenian Walk Briefly Blocks It",
+  "toast": "To our hosts… (a pause)… who never pause. Salud. Slowly.",
+  "carry": "Slower. Slower. Breathe between steps. We’ll be there by closing day.",
+  "walk": "Make way… slowly… for the comma… still coming… nearly… here.",
+  "standoff": "Let’s both pause here. Whoever breathes first steps aside."
+ },
+ {
+  "id": "morocco",
+  "stats": {
+   "spectacle": 4,
+   "theory": 2,
+   "craft": 5,
+   "charm": 4
+  },
+  "school": "Monumental Threshold Weaving",
+  "claims": [
+   "Welcome. Before we begin, may we introduce our 166 collaborators? By name? It won’t take long.",
+   "Your work rests on a few shoulders. Ours rests on 166 pairs of hands. Very fast ones.",
+   "Our title has a schwa and a dotted letter. Yours anyone can type. Where’s the effort?"
+  ],
+  "concede": "Beautifully argued. We’ll weave it in. Somewhere near the edge, but in.",
+  "sniff": "Never mind. We’ll add your argument to the credits. Name 167.",
+  "visit": "Lovely studio. It needs a jumper. We could knit the Arsenale one; we’ve practised.",
+  "thanks": "Thank you for the tote bag. Machine-woven, we see. Lovely. Very… quick.",
+  "counter": "Morocco Thanks All 166 Artisans by Name; Release Runs to Eleven Pages",
+  "toast": "To our hosts, whose pavilion has no walls. We’d be happy to weave you some.",
+  "carry": "We’re used to carrying three hundred square metres. This is a lovely warm-up.",
+  "walk": "Make way! Three hundred square metres of weaving! We need the whole calle, sorry!",
+  "standoff": "We’re three hundred square metres wide. Step aside, or come in and sit."
+ },
+ {
+  "id": "oman",
+  "stats": {
+   "spectacle": 4,
+   "theory": 2,
+   "craft": 3,
+   "charm": 4
+  },
+  "school": "Adorned-Visitor Kineticism",
+  "claims": [
+   "Welcome. Please move slowly. Everything here chimes when you fidget, and you’ve fidgeted twice.",
+   "We adorn the visitor. You hand the visitor a plaster unit and point at the Rialto.",
+   "Our artist curated himself. No arguments. How many of you does it take to choose a route?"
+  ],
+  "concede": "The whole canopy chimed at once. That has never happened. Well played.",
+  "sniff": "Shh. Listen. The ceiling is laughing, very softly, in silver.",
+  "visit": "So quiet in here. Nothing chimes when you move. How do you know you’re adorned?",
+  "thanks": "Thank you for the tote bag. It didn’t jingle. We’ve added bells. You’re welcome.",
+  "counter": "Oman’s Canopy Chimes for Every Visitor; Armenian Units Remain Strangely Silent",
+  "toast": "To our hosts, who adorn Venice in colour. We used silver. Both lovely, really.",
+  "carry": "Heavy, and it doesn’t chime. Shall we hang a bell on it? For dignity.",
+  "walk": "Make way! Jingling through! If you hear silver, step aside gracefully!",
+  "standoff": "Listen. If the canopy chimes, you step aside. It’s chiming."
+ },
+ {
+  "id": "peru",
+  "stats": {
+   "spectacle": 3,
+   "theory": 2,
+   "craft": 5,
+   "charm": 4
+  },
+  "school": "Continuous-Line Maximalism",
+  "claims": [
+   "Welcome. Your flag walks, we noticed. Ours waves in a film. Less tiring for everyone.",
+   "We painted our largest work in four months, resting on Saturdays. When do your units rest?",
+   "Our lines never lift the pen. Your walk keeps stopping in every campo. Commit to the line."
+  ],
+  "concede": "Beautiful. Take next Saturday off. You’ve earned it.",
+  "sniff": "Shh. Listen. That’s the sound of a room agreeing with us.",
+  "visit": "No mosquito nets? In this heat? You are very brave, or very bitten.",
+  "thanks": "Thank you for the tote bag. We’ve painted it all over. It’s finally finished.",
+  "counter": "Peru Unveils Largest Painting of the Season; Armenia’s Largest Thing Remains a Cross",
+  "toast": "To our hosts, who never sit still. We rest on Saturdays. Join us sometime.",
+  "carry": "Lighter than a canvas, but it doesn’t fold. Have you tried rolling it?",
+  "walk": "Make way for the nets! Floating through! Mosquitoes, this is not for you!",
+  "standoff": "Our lines never break. So you’ll have to go round. Gently."
+ },
+ {
+  "id": "philippines",
+  "stats": {
+   "spectacle": 3,
+   "theory": 3,
+   "craft": 3,
+   "charm": 3
+  },
+  "school": "Containerised Horizonism",
+  "claims": [
+   "Dear Armenia, wish you were here. Weather: indoor. Horizon: twenty panels. Love, us.",
+   "Our show fits one container: logistics as poetry. Yours fits three students: logistics as cardio.",
+   "We built a horizon in a room with no windows. You walk past real ones and don’t look."
+  ],
+  "concede": "Lovely. We’re attaching to that idea, like a mussel. You can’t shake us off now.",
+  "sniff": "Don’t worry. The mussels filter everything. Even that.",
+  "visit": "Every unit on a rack, and no container at all? How do you sleep at night?",
+  "thanks": "Thank you for the tote bag. It fits in our container. Just. Everything fits, eventually.",
+  "counter": "Entire Philippine Pavilion Ships Home in One Box; Others Still Packing",
+  "toast": "To our hosts. Wish you were here. Oh, you are. Lovely. Cheers.",
+  "carry": "Fits a container? Barely. We’ll measure it again. Twice.",
+  "walk": "Make way! Horizon coming through, twenty panels, door-sized! Mind the mussels!",
+  "standoff": "We’re exactly one container wide. We measured. Can you say the same?"
+ },
+ {
+  "id": "saudi-arabia",
+  "stats": {
+   "spectacle": 4,
+   "theory": 3,
+   "craft": 5,
+   "charm": 2
+  },
+  "school": "Hand-Laid Clay Mosaic",
+  "visit": "Plaster, casting, many hands: we know this kind of studio well. It feels like home.",
+  "thanks": "Thank you for the tote bag. It’s going home with one of our thirty-two makers.",
+  "toast": "To every pair of hands that made something this season, yours and ours alike."
+ },
+ {
+  "id": "singapore",
+  "stats": {
+   "spectacle": 1,
+   "theory": 4,
+   "craft": 3,
+   "charm": 5
+  },
+  "school": "Competitive Lying Down",
+  "claims": [
+   "Welcome. Please, sit. No? Lean? No? You’re still standing. Interesting choice.",
+   "You carry monuments through a city of monuments. We resisted monumentality. It was very restful.",
+   "Twenty-nine minutes of someone watering a plant. Your walk would need a plot twist to compete."
+  ],
+  "concede": "That was compelling. We’re lying down to process it properly.",
+  "sniff": "Don’t get up. It’s much easier to lose lying down.",
+  "visit": "No platforms? Where do your visitors lie down? Oh. On the floor, with the plaster.",
+  "thanks": "Thank you for the tote bag. We’ve been using it as a pillow. It’s a little lumpy.",
+  "counter": "Singapore Pavilion Pauses; Armenian Pavilion Somehow Still Walking",
+  "toast": "To our hosts. We’d stand, but honestly, you understand. Cheers from down here.",
+  "carry": "Lovely. Now, could we carry it horizontally? Everything is better horizontally.",
+  "walk": "Make way… for the pause. We’ll be stopping every few metres. Please wait.",
+  "standoff": "We pause. You pause. Whoever lies down first wins."
+ },
+ {
+  "id": "slovenia",
+  "stats": {
+   "spectacle": 1,
+   "theory": 5,
+   "craft": 2,
+   "charm": 2
+  },
+  "school": "Recycled Listening Architecture",
+  "visit": "Your offcuts, your plaster dust: we can hear a whole future pavilion in here.",
+  "thanks": "Thank you for the tote bag. It will be reused, like everything we love.",
+  "toast": "To our hosts, and to everything that keeps being useful long after the opening."
+ },
+ {
+  "id": "timor-leste",
+  "stats": {
+   "spectacle": 2,
+   "theory": 3,
+   "craft": 5,
+   "charm": 3
+  },
+  "school": "Many-Voiced Weaving",
+  "visit": "So many voices in one studio. It sounds just like our room. Thank you.",
+  "thanks": "Thank you for the tote bag, and for walking quietly past our room. It meant a lot.",
+  "toast": "To our hosts, in every language at this table, and there are many."
+ },
+ {
+  "id": "turkiye",
+  "stats": {
+   "spectacle": 4,
+   "theory": 3,
+   "craft": 4,
+   "charm": 4
+  },
+  "school": "Belt-and-Braces Sublime",
+  "claims": [
+   "Your units stand so upright. Brave. In our hall, everything leans, hangs or hovers. Much less tiring.",
+   "You carry art through town. We strap ours down with belts and rope. Otherwise art wanders off.",
+   "A walk is a letter with no sign-off. Ours ends properly: kisses on your eyes."
+  ],
+  "concede": "Fine, you win. We’re loosening one belt, a single notch, in your honour.",
+  "sniff": "Sealed with a kiss, fastened with a belt. Better luck next walk.",
+  "visit": "Plaster dust everywhere. Lovely. We’d have it all strapped down by Thursday.",
+  "thanks": "Thanks for the tote. We added four belts; now it actually holds things. Kisses on your eyes.",
+  "counter": "Local Temple Still Standing; Leans Only Slightly, As Intended",
+  "toast": "To the Armenian Pavilion, always on its feet. Sit down once. Kisses on your eyes.",
+  "carry": "Hold still. One belt round the middle and this unit goes nowhere. Ever.",
+  "walk": "Mind the skirt! Seven metres of temple, coming through, gently leaning!",
+  "standoff": "We could step aside, but our temple only leans. You step; we’ll lean."
+ },
+ {
+  "id": "united-arab-emirates",
+  "stats": {
+   "spectacle": 4,
+   "theory": 3,
+   "craft": 4,
+   "charm": 4
+  },
+  "school": "Stage-Whisper Relationalism",
+  "claims": [
+   "Psst. Lovely walk. Everyone says so. Well, they whisper it. Mostly about the noise.",
+   "You carry art so people see it. We whisper it so people lean in. Leaning is engagement.",
+   "A shout is heard once. A whisper is repeated by everyone, all season. Pass it on."
+  ],
+  "concede": "Fine, you win. We’ll whisper it to everyone. Very quietly. Constantly.",
+  "sniff": "Don’t worry, nobody heard you lose. Well. The bench heard.",
+  "visit": "Psst. Who’s the one at the door? She knows everyone. We need her on our bench.",
+  "thanks": "Thank you for the tote bag. We whispered our thanks into it. Open it carefully; it echoes.",
+  "counter": "Sources Close to the Gossip Bench Confirm: Everyone Already Knew",
+  "toast": "To the Armenian Pavilion! Raise your glasses. Lower your voices. Especially you.",
+  "carry": "Whisper which way. No, quieter. The wooden faces are watching us carry this.",
+  "walk": "Psst! Excuse us. Sorry. Pardon. Fifty-two speakers, coming through, apologising as we go.",
+  "standoff": "Sorry, sorry. We’ll step aside. Just whisper who taught you to walk that loudly."
+ },
+ {
+  "id": "uzbekistan",
+  "stats": {
+   "spectacle": 3,
+   "theory": 3,
+   "craft": 4,
+   "charm": 5
+  },
+  "school": "Sandbox Oceanography",
+  "claims": [
+   "Your units are very colourful. Our children could model better ones in salt before lunch.",
+   "You carry art to the people. We let the children make the art. Far less lifting.",
+   "You walk to be seen. We hum, and people come to us. The tide always wins."
+  ],
+  "concede": "You win. We’ll let the children model you in salt. Highest honour we have.",
+  "sniff": "Salt keeps everything. Including this result. Better luck at high tide.",
+  "visit": "Plaster? Lovely. Have you tried salt? The children say it’s much more forgiving.",
+  "thanks": "Thank you for the tote. The children filled it with salt and called it a sea. It leaks.",
+  "counter": "Eight-Year-Olds in Salt Pit Outsculpt Professionals, Sources Confirm",
+  "toast": "To Armenia, who carry their art on foot. We let the tide do it. Cheers.",
+  "carry": "Heavy! In our pavilion, the eight-year-olds do this part. Where are yours?",
+  "walk": "Make way for the cradles! Mind your heads, they hang low and rock.",
+  "standoff": "We could step aside, but the tide decides. Ask the tide."
+ },
+ {
+  "id": "azerbaijan",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 5,
+   "charm": 3
+  },
+  "school": "Contemplative Woven Sculpture",
+  "visit": "So many units on the racks. Each one deserves a moment of full attention.",
+  "thanks": "Thank you for the tote bag. A fine weave. We noticed every stitch.",
+  "toast": "To attention, to the hands that make, and to everyone who slows down to look."
+ },
+ {
+  "id": "bahamas",
+  "stats": {
+   "spectacle": 3,
+   "theory": 3,
+   "craft": 5,
+   "charm": 4
+  },
+  "school": "Junkanoo Cardboard Sculpture",
+  "visit": "Plaster and pigment, made by many hands. Junkanoo would recognise this workshop.",
+  "thanks": "Thank you for the tote bag. Strong enough for cardboard oars. We will carry it with pride.",
+  "toast": "To everything made by hand, carried together, and celebrated loudly. To the procession."
+ },
+ {
+  "id": "bosnia-and-herzegovina",
+  "stats": {
+   "spectacle": 2,
+   "theory": 4,
+   "craft": 3,
+   "charm": 4
+  },
+  "school": "Hands-On Home Archive",
+  "visit": "A studio where people make things together. That is a kind of home.",
+  "thanks": "Thank you for the tote bag. It already feels like it belongs somewhere. We will carry it home.",
+  "toast": "To every home we carry with us, and to friends who open the door."
+ },
+ {
+  "id": "bulgaria",
+  "stats": {
+   "spectacle": 2,
+   "theory": 5,
+   "craft": 2,
+   "charm": 2
+  },
+  "school": "Post-Sovereign Lab Bureaucracy",
+  "claims": [
+   "Welcome, delegates. In our archive, your walk is a rumour. Charming, unverified, somewhat loud.",
+   "You carry objects. We rebuild society with a controller. Fewer blisters, more consequences.",
+   "Every practice is minor once enough time has passed. We have checked. It’s 2080."
+  ],
+  "concede": "Noted. The federation votes to make your walk a public holiday. Retroactively.",
+  "sniff": "Game over. Would you like to rebuild your argument? Press start.",
+  "visit": "In 2080 this is a heritage site. Please, nobody touch the dust.",
+  "thanks": "Thank you for the tote bag. We have archived it as an early carrying technology.",
+  "counter": "Future Federation Confirms Armenian Walk; Files It Under Early Transport",
+  "toast": "To the Armenian Pavilion, so ahead of its time. Well, of yours.",
+  "carry": "Hold on, which button lifts it? No buttons? Remarkable. Very analogue.",
+  "walk": "Make way for the federation! Four films, one game, extension cables, coming through!",
+  "standoff": "Per the federation’s traffic protocol, the older practice steps aside. That’s you."
+ },
+ {
+  "id": "cameroon",
+  "stats": {
+   "spectacle": 3,
+   "theory": 2,
+   "craft": 4,
+   "charm": 5
+  },
+  "school": "Barefoot Frequency Healing",
+  "claims": [
+   "Welcome. You seem tense. That’s thirty-six feet of Cross on your shoulder, talking.",
+   "Art shouldn’t need carrying. Ours stays put and lets people come to it. And breathe.",
+   "You go out to find people. We open a door, and people find themselves."
+  ],
+  "concede": "Your frequency is stronger than we thought. Slightly off-key. But strong.",
+  "sniff": "Breathe in. Breathe out. You lost. Breathe in again. Better?",
+  "visit": "Lovely. A little volcanic sand on this floor and you’d all calm down.",
+  "thanks": "Thank you for the tote bag. We filled it with medicinal herbs. Open it after every walk, and breathe.",
+  "counter": "Cameroon Pavilion Opens Twelve Rooms in Two Days; Armenian Studio Still Casting",
+  "toast": "To the Armenian Pavilion: may you one day put everything down and simply sit.",
+  "carry": "Lift with the breath. Inhale at the campo. Exhale at the bridge.",
+  "walk": "Make way: volcanic sand, medicinal plants and a woven mat, all coming through barefoot!",
+  "standoff": "No need to step aside. Let’s both sit down here and meditate on it."
+ },
+ {
+  "id": "congo-democratic-republic",
+  "stats": {
+   "spectacle": 4,
+   "theory": 4,
+   "craft": 5,
+   "charm": 4
+  },
+  "school": "Transformative Forge Practice",
+  "visit": "A workshop of fire and plaster. Everything here is being transformed. We feel at home.",
+  "thanks": "Thank you for the tote bag. We carried it to the forge and back. It held up beautifully.",
+  "toast": "To first pavilions, to hands that make, and to the fire that transforms."
+ },
+ {
+  "id": "croatia",
+  "stats": {
+   "spectacle": 3,
+   "theory": 3,
+   "craft": 5,
+   "charm": 2
+  },
+  "school": "Silent Bell Sculpture",
+  "visit": "So much work on these racks, made with care. It speaks without a single label.",
+  "thanks": "Thank you for the tote bag. We will keep it carefully, without a word, as we keep our bells.",
+  "toast": "To beauty that needs no wall text, and to the friends who see it."
+ },
+ {
+  "id": "cuba",
+  "stats": {
+   "spectacle": 4,
+   "theory": 2,
+   "craft": 5,
+   "charm": 3
+  },
+  "school": "Visible-Seam Monumentalism",
+  "claims": [
+   "Your units are lovely. So smooth. Not a scar between them. Suspicious.",
+   "You cast new things every day. We salvage old ones and let the joins talk.",
+   "A thing carried is admired. A thing mended is believed. Show us one repair."
+  ],
+  "concede": "Fine. Your argument has seams everywhere. On you, it works.",
+  "sniff": "Our heads watched that whole debate. None of them blinked. You did.",
+  "visit": "A broken unit in the corner? Give it here. We’ll make it a head.",
+  "thanks": "Thank you for the tote bag. It was perfect, so we cut it up and stitched it back better.",
+  "counter": "Giant Heads Watch Armenian Walk Go By; Remain Unimpressed, Unblinking",
+  "toast": "To the Armenian Pavilion, flawless as ever. We’ll wait for the first crack.",
+  "carry": "This unit has a chip. Don’t sand it. That’s the best part.",
+  "walk": "Mind the forklift! Giant heads coming through Via Garibaldi, all staring at you!",
+  "standoff": "Our heads don’t turn. They can’t. So, logically, you step aside."
+ },
+ {
+  "id": "cyprus",
+  "stats": {
+   "spectacle": 2,
+   "theory": 4,
+   "craft": 4,
+   "charm": 4
+  },
+  "school": "Tender Archival Sculpture",
+  "visit": "So much patient making. Our little sparrow would like it here, among the hands at work.",
+  "thanks": "Thank you for the tote bag. It is beautiful. We will keep it in our archive, with everything else.",
+  "toast": "To the songs we keep, the things we make, and the friends who listen."
+ },
+ {
+  "id": "ecuador",
+  "stats": {
+   "spectacle": 2,
+   "theory": 4,
+   "craft": 3,
+   "charm": 4
+  },
+  "school": "Sci-Fi Geology Duet",
+  "claims": [
+   "Your units are so solid. — So earthbound. — We mean that kindly. — Mostly.",
+   "You carry art across a city. — We carried a meteorite across a galaxy. — Sort of.",
+   "A walk covers ground. — A good work covers worlds. — Two at least, in 70 square metres."
+  ],
+  "concede": "We’re moved. — Truly. — We both agree, which is rarer than meteorite.",
+  "sniff": "Good effort. — Small, but good. — Like our gallery.",
+  "visit": "So much plaster. — Any stardust in it? — Never mind, it’s charming.",
+  "thanks": "Thank you for the tote bag. — We lined it with motherboard. — It now thinks for itself.",
+  "counter": "Small Castello Gallery Confirms Contact with Outer Space; Armenian Walk Still Local",
+  "toast": "To our hosts. — To their units. — May they one day leave the atmosphere.",
+  "carry": "Heavy. — Not meteorite heavy. — Earth heavy. — Pleasantly ordinary.",
+  "walk": "Make way! One shirt, one motherboard, one forest dream, coming through Via Garibaldi!",
+  "standoff": "We’re two voices. — You’re one walk. — Majority says you step aside."
+ },
+ {
+  "id": "el-salvador",
+  "stats": {
+   "spectacle": 3,
+   "theory": 3,
+   "craft": 4,
+   "charm": 3
+  },
+  "school": "Weighted Concrete Figuration",
+  "visit": "Carrying, together, by hand. We know this weight. Thank you for showing us your work.",
+  "thanks": "Thank you for the tote bag. Light to carry, kindly given. We will remember your studio.",
+  "toast": "To a first Biennale, and to the friends who made us feel welcome."
+ },
+ {
+  "id": "equatorial-guinea",
+  "stats": {
+   "spectacle": 3,
+   "theory": 2,
+   "craft": 2,
+   "charm": 3
+  },
+  "school": "Collective Undergrowth Immersionism",
+  "claims": [
+   "Welcome to the undergrowth. We’d shake hands, but there are twenty-three of us.",
+   "You carry art into the city. We grow it indoors, where the unconscious is warmer.",
+   "One Cross is a statement. Twenty-three voices is a forest. Forests always win, eventually."
+  ],
+  "concede": "The forest has discussed it. All twenty-three agree you won. Some reluctantly.",
+  "sniff": "Twenty-three to one. Democracy is beautiful, isn’t it?",
+  "visit": "Only a handful of artists? How do you ever decide anything so quickly?",
+  "thanks": "Thank you for the tote bag. We will share it between twenty-three artists. The rota starts Monday.",
+  "counter": "Twenty-Three Artists Sign Joint Statement; Took Only Four Months to Agree",
+  "toast": "To the Armenian Pavilion, from all twenty-three of us. In turn. Please, sit back.",
+  "carry": "Twenty-three of us could carry this. You do it with so few?",
+  "walk": "Undergrowth coming through! Twenty-three artists, one forest, please don’t step on the marble.",
+  "standoff": "We’re a forest. Forests don’t step aside. You go around, like the vaporetto."
+ },
+ {
+  "id": "estonia",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 5,
+   "charm": 4
+  },
+  "school": "Open-Studio Durationalism",
+  "claims": [
+   "You walk off with your work every week. We stay put and finish one painting. Eventually.",
+   "You carry art to people. We let them watch it happen. Wednesday to Sunday, mind.",
+   "A walk is over by dinner. A painting is never over. That’s the whole point."
+  ],
+  "concede": "Fine. We’ll paint you in somewhere. Near the free-throw line. Place of honour.",
+  "sniff": "Closed Mondays and Tuesdays. Come back Wednesday and lose again.",
+  "visit": "Twenty-five thousand tiles taught us one thing: your floor needs a mop.",
+  "thanks": "Thank you for the tote bag. We tiled it. Twenty-five thousand and one now.",
+  "counter": "Estonian Painting Grows Another Metre; Armenian Walk Leaves Town Again",
+  "toast": "To the Armenian Pavilion: forever on the move. Some of us have a painting to finish.",
+  "carry": "Careful, it’s wet. Oh, plaster. Sorry, occupational reflex.",
+  "walk": "Make way! Twenty-two metres of canvas, still wet, coming through! Mind the sky!",
+  "standoff": "We’d step aside, but this canvas is twenty-two metres long. You do the maths."
+ },
+ {
+  "id": "ethiopia",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 4,
+   "charm": 2
+  },
+  "school": "Anti-Wall-Text Abstraction",
+  "claims": [
+   "Welcome. Coffee? Sit. No, don’t explain the walk. We’d rather not know.",
+   "You explain everything as you walk. Art doesn’t need a tour guide. Or a megaphone.",
+   "Labels silence art. Your walk is one long label, moving."
+  ],
+  "concede": "…Fine. We have no words. Which, for us, is high praise.",
+  "sniff": "We won’t say we won. We never say anything. But we won.",
+  "visit": "No wall text in here? Good. Now, who wants coffee?",
+  "thanks": "Thank you for the tote bag. We removed the printed text. It is much better now.",
+  "counter": "Ethiopian Pavilion Issues No Statement Today; Considers It Its Strongest Yet",
+  "toast": "To the Armenian Pavilion. That’s the whole toast. Some things don’t need explaining.",
+  "carry": "Lovely. Heavy. Let’s carry it without saying anything about it, for once.",
+  "walk": "Make way, quietly. Four-metre canvases, coming through. No commentary, please.",
+  "standoff": "We won’t say who steps aside. We’ll just stand here, meaningfully."
+ },
+ {
+  "id": "georgia",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 2,
+   "charm": 2
+  },
+  "school": "Cipher-Voyage Mythology",
+  "claims": [
+   "Ahoy. Lovely little expedition. We crossed seas for gold. You crossed a bridge for a campo.",
+   "Art is a voyage, and a voyage needs a ship. Yours seems to need good shoes.",
+   "Every great journey has a fleece at the end. What’s at the end of yours? Lunch?"
+  ],
+  "concede": "Fine. You found your fleece. It’s plaster, but it’s golden in this light.",
+  "sniff": "Decoded: you lost. We scrambled it into three scripts, to be kind.",
+  "visit": "A workshop for a voyage! Where’s the ship? Oh. You walk. Bravely.",
+  "thanks": "Thank you for the tote bag. We encrypted our gratitude across all three Georgian scripts. Good luck.",
+  "counter": "Seventeen Argonauts Decode Armenian Press Release; Find Message: We Went for a Walk",
+  "toast": "To our Armenian friends, explorers of the calle. Someday, perhaps, a boat.",
+  "carry": "Heave! Cargo aboard! Which way, captain? Left at the bakery? Very epic.",
+  "walk": "Make way for the Argo! Seventeen artists, one golden fleece, zero oars!",
+  "standoff": "Argonauts never turn back. It’s in the myth. Check the myth."
+ },
+ {
+  "id": "grenada",
+  "stats": {
+   "spectacle": 2,
+   "theory": 4,
+   "craft": 2,
+   "charm": 3
+  },
+  "school": "Epistolary Relationalism",
+  "claims": [
+   "Dear colleagues, thank you for stopping. We’ve drafted a reply to your walk. Twelve pages.",
+   "You carry art to people. We write to them. Letters arrive; walks just… pass by.",
+   "Per Glissant, everything is relation. Per Ingold, everything is correspondence. Per us: please reply."
+  ],
+  "concede": "Received, with gratitude. We concede, in writing, in triplicate. Yours in relation.",
+  "sniff": "We’ll confirm our win in writing. Please acknowledge receipt.",
+  "visit": "Lovely studio. Where’s your letterbox? How does anyone write to you?",
+  "thanks": "Dear Armenia, thank you for the tote bag. Please find our thank-you note enclosed, in the tote bag.",
+  "counter": "Grenada Pavilion Replies to Armenian Press Release Before Receiving It. Yours in Relation.",
+  "toast": "To our hosts, whom we have written to so often. One day, a reply.",
+  "carry": "Shall I take this end? Fine. I’ll write you a note confirming I did.",
+  "walk": "Make way! Correspondence coming through! Glissant, Ingold and Doctor Bob, all cc’d!",
+  "standoff": "Dear Armenia, re: this calle. Who steps aside? Awaiting your reply. Kind regards."
+ },
+ {
+  "id": "guatemala",
+  "stats": {
+   "spectacle": 2,
+   "theory": 4,
+   "craft": 4,
+   "charm": 4
+  },
+  "school": "Hearthside Memory Practice",
+  "claims": [
+   "Good morning. You’re up early. So are the people nobody sees. They started first.",
+   "You carry the work through the streets. Who carried you here? That’s the real work.",
+   "Applause lasts a minute. The hands behind the work last for ever. Look at the hands."
+  ],
+  "concede": "Very well. You see the unseen. We’ll make room for you by the hearth.",
+  "sniff": "Next time, start at dawn. Everything important happens before the crowd arrives.",
+  "visit": "Ah, a real workshop. Warm, busy, nobody posing. We feel at home.",
+  "thanks": "Thank you for the tote bag. Lovely design. Who printed it, though? We’d like to thank them too.",
+  "counter": "Guatemala Pavilion Thanks, by Name, Everyone Who Made the Armenian Press Release",
+  "toast": "To the Armenian Pavilion, and to everyone in the kitchen tonight. They’re the real hosts.",
+  "carry": "Happy to carry. Whoever cast this deserves the credit, not whoever carries it.",
+  "walk": "Make way, gently. We carry what nobody sees. It’s heavier than it looks.",
+  "standoff": "We always step aside. That’s how invisible work gets done. Go on."
+ },
+ {
+  "id": "guinea",
+  "stats": {
+   "spectacle": 3,
+   "theory": 2,
+   "craft": 4,
+   "charm": 3
+  },
+  "school": "Island Rhythmic Tapestry",
+  "claims": [
+   "Welcome ashore. Oh, you’re not ashore. You’re on a street. How mainland of you.",
+   "You bring art to the crowd. We make the crowd catch a boat. Commitment filters.",
+   "Art has rhythm. Your walk has footsteps. Close, but the drummers noticed."
+  ],
+  "concede": "Fine, your rhythm wins. Sixty-five artists are tapping along. Grudgingly.",
+  "sniff": "Better luck next crossing. The boat is late. Plenty of time to reflect.",
+  "visit": "No boat to get here? Just a door? Remarkably convenient. Almost suspicious.",
+  "thanks": "Thank you for the tote bag. It kept our papers dry on the crossing. Mostly. Sixty-five of us signed this.",
+  "counter": "Guinea Pavilion Announces Sixty-Five Artists; Armenian Walk Announces Several Students",
+  "toast": "To the Armenian Pavilion, so easy to reach. Some of us had to take a boat.",
+  "carry": "On the island we’d just row this. Where’s your boat? No boat? Right.",
+  "walk": "Make way! Tapestries ahoy! Sixty-five artists, one island, now on foot! Rhythmically!",
+  "standoff": "We’re an island. Islands don’t move. Simple geography: you go around."
+ },
+ {
+  "id": "haiti",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 2,
+   "charm": 4
+  },
+  "school": "Loop-Quantum Sunset Painting",
+  "claims": [
+   "Welcome to the garden. Your walk looks lovely at sunset. At noon, less so.",
+   "You move the art through space. We let space move through the art. Much less sweating.",
+   "Every point of view is relative. Ours is simply relatively better."
+  ],
+  "concede": "How generous. In some frame of reference, you’ve just won. This one, apparently.",
+  "sniff": "Relatively speaking, you did well. Absolutely speaking, we won.",
+  "visit": "Square racks, square units. Have you considered a hexagon? Six sides, endless possibilities.",
+  "thanks": "Thank you for the tote bag. We placed it at the centre of the hexagon. It looks almost cosmic.",
+  "counter": "Haiti Pavilion Measures Armenian Press Release Against Spacetime; Finds It Small",
+  "toast": "To the Armenian Pavilion: bright as a sunset and, like every sunset, brief.",
+  "carry": "Interesting. In spacetime, this unit weighs nothing. On this bridge, it weighs a lot.",
+  "walk": "Make way! Sunsets, one glass sphere, all of spacetime, coming through! Loop the corner!",
+  "standoff": "In a curved universe, nobody steps aside. We just loop round each other."
+ },
+ {
+  "id": "holy-see",
+  "stats": {
+   "spectacle": 4,
+   "theory": 4,
+   "craft": 2,
+   "charm": 5
+  },
+  "school": "Headphone Garden Listening",
+  "claims": [
+   "Lovely to see you. Sorry, we can’t hear you. Headphones. Something very ambient is happening.",
+   "You carry art to be seen. We let people listen to it among the courgettes.",
+   "You perform for the eye. We composed for the ear. The ear stays longer."
+  ],
+  "concede": "Beautifully put. The courgettes agree, and they are very hard to impress.",
+  "sniff": "Don’t take it hard. You were up against two dozen stars and an herb bed.",
+  "visit": "A studio without headphones? Brave. You can hear everything. Even the plaster setting.",
+  "thanks": "Thank you for the tote bag. It holds exactly one pair of headphones. Perfect fit.",
+  "counter": "Holy See Pavilion Answers Armenian Press Release With Seven Minutes of Ambient Silence",
+  "toast": "To our hosts. We’d say more, but the garden asked us to keep it down.",
+  "carry": "Lift on three. Quietly. One, two… that was loud. The basil heard.",
+  "walk": "Walking slowly through the garden… sorry, the calle. Headphones on, everyone. Shh.",
+  "standoff": "Sorry, can’t hear you. Headphones. We’ll just stand here listening until you pass."
+ },
+ {
+  "id": "iceland",
+  "stats": {
+   "spectacle": 4,
+   "theory": 2,
+   "craft": 3,
+   "charm": 5
+  },
+  "school": "Lucky-Number Blue Mysticism",
+  "claims": [
+   "Welcome! You’re walking on a Tuesday? Bold. Tuesday has terrible numbers.",
+   "You carry art where you like. We let chance decide. Draw a card: you’re walking home.",
+   "Every great work starts from the first rock. You started from plaster. Close enough."
+  ],
+  "concede": "Lucky you! The dice say you win. We never argue with the dice.",
+  "sniff": "Unlucky! It’s not you, it’s the numbers. Today was never your date.",
+  "visit": "So many colours! Have you considered blue? Just blue? Everywhere?",
+  "thanks": "Thank you for the tote bag. It’s in our New Luck Museum now. Visitors draw it for luck.",
+  "counter": "Creature Zero Finds the Original Rock; Armenian Pavilion Still Casting New Ones",
+  "toast": "To the Armenian Pavilion! A lucky number of units. We counted. We won’t say which.",
+  "carry": "Seven steps, then turn. Eight is unlucky. Nine is fine. Trust me.",
+  "walk": "Make way for Creature Zero! Seeking the first rock! Anyone seen a rock?",
+  "standoff": "Let’s draw lots. Ah, you drew ‘step aside’. Sorry. The universe has spoken."
+ },
+ {
+  "id": "indonesia",
+  "stats": {
+   "spectacle": 3,
+   "theory": 5,
+   "craft": 5,
+   "charm": 2
+  },
+  "school": "Reverse-Discovery Archivalism",
+  "claims": [
+   "Greetings, locals. Our fleet discovered Venice in 1486. We’ve noted your walk as a local custom.",
+   "You carry one object through the city. We print it a hundred times. Editions travel lighter.",
+   "History belongs to whoever writes it down. Gold-embossed. In leather. You only walked."
+  ],
+  "concede": "Very well. We’ll add you to the 1486 report. A footnote, gold-embossed, very small.",
+  "sniff": "Recorded in the archive: visitors debated, lost, and were given a stamp.",
+  "visit": "Plaster? Charming. Our archivist will log this as a local casting ritual.",
+  "thanks": "Thank you for the tote bag. Logged, stamped, embossed in gold, and declared at customs.",
+  "counter": "Archipelago Fleet’s 1486 Report Already Covered Armenian Walk; See Page 212",
+  "toast": "To our hosts, the charming locals of Castello, as our archivist would put it.",
+  "carry": "Hold on, let me pull a print of it first. For the archive.",
+  "walk": "Make way! One gold-embossed book, forty-two by fifty-four, coming through! Mind the monsoon!",
+  "standoff": "Per the 1486 harbour rules, the later arrival yields. We arrived first."
+ },
+ {
+  "id": "kazakhstan",
+  "stats": {
+   "spectacle": 2,
+   "theory": 4,
+   "craft": 4,
+   "charm": 3
+  },
+  "school": "Low-Register Pastoralism",
+  "claims": [
+   "Welcome. Where we come from, a debate is a poetry duel. Improvise. We already have.",
+   "You carry art out into the city. We brought the steppe indoors and waited. Grass doesn’t walk.",
+   "Listen. Hear that? Distant hooves. Great art arrives like that: from very far away, and quietly."
+  ],
+  "concede": "You out-duelled us. In the steppe we’d bow. Here we’ll just lower the hoofbeats.",
+  "sniff": "Silence wins again. It usually does, if you wait long enough.",
+  "visit": "A white room. Good start. Where do the horses go?",
+  "thanks": "Thank you for the tote. We’ve lined it with camel wool. It’s much better now.",
+  "counter": "Kazakhstan Pavilion Announces Even Quieter Day; Visitors Asked to Notice It Less",
+  "toast": "To the Armenian Pavilion: bright, brave, always moving. We’ll toast you again when you sit down.",
+  "carry": "Heavy. Could we not just put it on a horse? A felt one, even?",
+  "walk": "Make way! Felt horses coming through! Mind the grass, it’s imported!",
+  "standoff": "In the steppe, the herd has right of way. We are the herd."
+ },
+ {
+  "id": "kosovo",
+  "stats": {
+   "spectacle": 3,
+   "theory": 3,
+   "craft": 4,
+   "charm": 3
+  },
+  "school": "Processional Painting",
+  "visit": "Racks of colour and students casting. Thank you for letting us watch you work.",
+  "thanks": "Thank you for the tote bag. It came with us to the church and waited very patiently.",
+  "toast": "To everyone who waited for this evening, and the friends who made it worth the wait."
+ },
+ {
+  "id": "kyrgyz-republic",
+  "stats": {
+   "spectacle": 3,
+   "theory": 3,
+   "craft": 3,
+   "charm": 3
+  },
+  "school": "Unfired Hydro-Romanticism",
+  "claims": [
+   "Welcome. Before we start, may I recite our reference? It’s half a million verses. Get comfortable.",
+   "You cast your units hard and permanent. Our clay is unfired. One good storm and it’s landscape again.",
+   "A gift only counts if it’s heavy to give. You of all people should know."
+  ],
+  "concede": "Fine. Your walk is a gift. Heavy, wet and slightly inconvenient, like all the best ones.",
+  "sniff": "We’ll pour you a glass anyway. Losing is thirsty work.",
+  "visit": "Unfired clay would love it here. No air-conditioning, plenty of humidity.",
+  "thanks": "Thank you for the tote. We filled it with glacier water. It is now on the floor of the church.",
+  "counter": "Kyrgyz Pavilion Reaches Verse 41,000 of Its Reference; Visitors Urged to Stay Seated",
+  "toast": "Water, not wine, from our mountains. To the Armenian Pavilion: may your plaster never be thirsty.",
+  "carry": "Lighter than a centaur, heavier than water. You’ve found the middle path.",
+  "walk": "Make way for the centaur! He’s unfired, so no sudden movements!",
+  "standoff": "Our water, your plaster. If we collide here, we both set. Step aside."
+ },
+ {
+  "id": "lithuania",
+  "stats": {
+   "spectacle": 2,
+   "theory": 4,
+   "craft": 2,
+   "charm": 3
+  },
+  "school": "Photocopied Matriarchal Animism",
+  "claims": [
+   "So nice to meet you. We’ll answer in three voices at once. You may want to pick one.",
+   "You carry the Cross upright and steady. We prefer to tremble. A sacred object should never feel too sure.",
+   "Anarchy is lower case now. Shouting is for pavilions with capital letters."
+  ],
+  "concede": "The room went quiet. In our practice, silence is the fourth voice. You found it.",
+  "sniff": "We’ve hummed a small chord of victory. Minor key, of course.",
+  "visit": "Plaster goddesses! Oh, they’re units. Still. May we photocopy one?",
+  "thanks": "Thank you for the tote. We photocopied it twice for our altar. The original is safe somewhere.",
+  "counter": "lithuania pavilion responds in lower case. it is still anarchy.",
+  "toast": "To our hosts, who walk so steadily. We’ll tremble on your behalf. Cheers, in three parts.",
+  "carry": "We’re shaking. Don’t worry, it’s the choreography, not the weight. Mostly the weight.",
+  "walk": "Excuse us! Trembling goddesses coming through, forty minutes behind schedule!",
+  "standoff": "We could step aside, but it would take forty minutes and three voices."
+ },
+ {
+  "id": "moldova",
+  "stats": {
+   "spectacle": 4,
+   "theory": 3,
+   "craft": 3,
+   "charm": 4
+  },
+  "school": "Rotor-Assisted Folk Weaving",
+  "claims": [
+   "Welcome, friends from ground level. We’ll keep this short. The rugs get restless after twenty minutes.",
+   "You carry art on your shoulders. Our carpets were woven to be carried by the air.",
+   "A thousand nights of stories, and the best one is a rug that refuses to touch the floor."
+  ],
+  "concede": "Fine. You stayed grounded and won. Our carpets are hovering at you respectfully.",
+  "sniff": "We rest our case. Well above the floor, where cases belong.",
+  "visit": "A floor! With things on it! How… traditional.",
+  "thanks": "Thank you for the tote bag. We tried to make it fly. It prefers to be carried, like your Cross.",
+  "counter": "Moldovan Carpets Rise Above the News of the Day. Literally.",
+  "toast": "To the Armenian Pavilion, whose art is carried with love. Ours just floats. Different gravity.",
+  "carry": "Heavy! So this is why everyone in the old stories wanted a flying carpet.",
+  "walk": "Mind your heads! Dowry rugs, low altitude, coming through the calle!",
+  "standoff": "We’ll go over you. Nothing personal. It’s just what carpets do now."
+ },
+ {
+  "id": "mongolia",
+  "stats": {
+   "spectacle": 2,
+   "theory": 4,
+   "craft": 4,
+   "charm": 3
+  },
+  "school": "Trade-Route Entanglementism",
+  "claims": [
+   "Welcome. Tea first, then seven hundred years of trade routes, then your question. Sugar?",
+   "Your walk crosses five bridges. Ours crossed Eurasia. Distance is also a material.",
+   "We wrote your walk in binary. It’s mostly ones. Very upright. Try a zero sometimes."
+  ],
+  "concede": "Fine. Our connectivities now cross yours. That’s an entanglement. You’re in the catalogue.",
+  "sniff": "Entangled and defeated. It happens to everyone eventually. Have some tea.",
+  "visit": "Plaster everywhere and not one piece of felt. How do you sit down?",
+  "thanks": "Thank you for the tote. Lovely cotton. We’ve felted it. You won’t recognise it, and it’s warmer.",
+  "counter": "Mongolian Pavilion Adds Second Colon: Entanglements: Connectivities: Across Borders",
+  "toast": "To our friends from the Arsenale: may your routes be long and your shoes be felt.",
+  "carry": "Hold on, let us wrap it in felt first. There. Much nicer to carry.",
+  "walk": "Make way! Felt and lapis on the move! The old trade route, short version!",
+  "standoff": "Two caravans, one calle. Tradition says we trade something. A tote for some felt?"
+ },
+ {
+  "id": "montenegro",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 3,
+   "charm": 2
+  },
+  "school": "Under-Glass Domestic Serialism",
+  "claims": [
+   "Welcome. Mind the glass floor. Everyone looks down on our work. We designed it that way.",
+   "You take your work out into the city. We built a city from one flat and kept it under glass.",
+   "Out of the blue, I’m swept away. That’s our title. It’s also how we’d like to leave this debate."
+  ],
+  "concede": "We’ve been swept away again. It’s in the title, so it still counts as winning.",
+  "sniff": "Lovely effort. We’ll keep it under glass, with the other identical little efforts.",
+  "visit": "So many rooms in one tesa! Could I take a floor plan home?",
+  "thanks": "Thank you for the tote. It looks exactly like everyone else’s tote. We’ll display it under glass.",
+  "counter": "Montenegro Issues Identical Press Release, Under Glass, With Pink Noise",
+  "toast": "To the Armenian Pavilion, out of the blue, sweeping us all away. Mostly into the canal.",
+  "carry": "Heavier than a floating hand. Those are much easier to manage.",
+  "walk": "Mind out! Tiny identical apartments coming through! All one floor plan!",
+  "standoff": "Our flats are identical. Yours are all different. The interesting one steps aside."
+ },
+ {
+  "id": "nauru",
+  "stats": {
+   "spectacle": 2,
+   "theory": 4,
+   "craft": 2,
+   "charm": 3
+  },
+  "school": "Acronymic Group-Show Futurism",
+  "claims": [
+   "Welcome. Give us a moment to confer. We are ten artists and three curators.",
+   "You carry one Cross between many hands. We hang one show between ten artists. Same physics.",
+   "AIM stands for something. We’ll explain after the debate. It’s in the catalogue, volume two."
+  ],
+  "concede": "Agreed, unanimously. That never happens with ten artists. Take it as the compliment it is.",
+  "sniff": "Our three curators have reviewed your answer. The verdict fills a two-volume catalogue.",
+  "visit": "Only two artists in this whole tesa? Where do you hold the meetings?",
+  "thanks": "Thank you for the tote. One tote, ten artists, three curators. We’re drawing up a rota.",
+  "counter": "Nauru Pavilion Issues Joint Statement, Signed by Everyone, in Two Volumes",
+  "toast": "To the Armenian Pavilion, from all of us. All of us. It takes a while.",
+  "carry": "Ten artists on one unit? Easy. Three curators to decide which end is up.",
+  "walk": "Make way! Ten artists, three curators, one sail! Can someone hold the acronym?",
+  "standoff": "Stepping aside needs a vote. Ten artists, three curators. Make yourselves comfortable."
+ },
+ {
+  "id": "new-zealand",
+  "stats": {
+   "spectacle": 3,
+   "theory": 3,
+   "craft": 4,
+   "charm": 4
+  },
+  "school": "Towering Ornitho-Portraiture",
+  "claims": [
+   "Welcome. Please lower your voices. Seventeen birds are listening, and they’ve heard better.",
+   "You carry your work at shoulder height. We hang ours where you have to look up. Respect is a height.",
+   "A portrait asks you to stand still. Your whole practice refuses to. We find that brave. And exhausting."
+  ],
+  "concede": "The kākāpō blinked. In portrait terms, that’s a standing ovation.",
+  "sniff": "Hold that pose. You lost beautifully. We’d frame it.",
+  "visit": "Plaster, dust, and not one frame. Do the units never want to hang somewhere quiet?",
+  "thanks": "Thank you for the tote. It’s now framed and hung at a height you’ll need to look up to.",
+  "counter": "Seventeen Birds Decline to Comment on Armenian Walk, Look Magnificent Doing So",
+  "toast": "To our hosts, the loudest colour in Venice. Our birds approve, silently, from a great height.",
+  "carry": "Heavy. Our birds just hang there looking majestic. We’d forgotten what work feels like.",
+  "walk": "Quietly, please! Large portraits passing! Do not startle the owl!",
+  "standoff": "A portrait never steps aside. It waits for you to walk round."
+ },
+ {
+  "id": "north-macedonia",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 2,
+   "charm": 2
+  },
+  "school": "Provisional Foil Monumentalism",
+  "claims": [
+   "Welcome. You walked all the way to San Pietro di Castello. That’s commitment. Or a wrong turn.",
+   "You lift the monument and carry it. We wrap it and let it shine. Both fragile. Ours crinkles.",
+   "A monument wants to last forever. Ours glints and shifts with every draught. Permanence is so last century."
+  ],
+  "concede": "We’ll reflect on that. Literally. The foil shows your point from every angle.",
+  "sniff": "We’ll fold this one away carefully. Gold side up.",
+  "visit": "So much plaster, so little shine. May we wrap something? Just one unit?",
+  "thanks": "Thank you for the tote. We lined it with gold foil. It crinkles now, but it glints.",
+  "counter": "North Macedonian Pavilion Issues Statement in Gold Foil, Reflecting on Yours",
+  "toast": "To our hosts: radiant without any foil. Imagine what you’d do with a little.",
+  "carry": "Careful. Anything we carry, we usually wrap first. Even just a corner?",
+  "walk": "Mind the crinkle! Gold foil coming through! Don’t worry, it’s mostly reflection!",
+  "standoff": "We’ll step aside. Slowly. Foil in a narrow calle is a whole sound piece."
+ },
+ {
+  "id": "pakistan",
+  "stats": {
+   "spectacle": 3,
+   "theory": 3,
+   "craft": 5,
+   "charm": 4
+  },
+  "school": "Collective Hand-Spun Authorship",
+  "claims": [
+   "Welcome. Before I answer, I should thank everyone who made this debate possible. All of them.",
+   "You walk the work through the city. We weave the city into the work. Five rivers, one loom.",
+   "A thread is a walk too. Ours goes over, under and back again. Yours only goes forward."
+  ],
+  "concede": "We’ll weave your answer in. Full credit. Bottom corner, small font.",
+  "sniff": "Lovely try. Every thread counts. Some just end up on the back.",
+  "visit": "Plaster, dust, students at work. Who gets the credit for all this? Tell me it’s everyone.",
+  "thanks": "Thank you for the tote. Machine-woven, we noticed. It’s fine. Not everyone can hand-spin.",
+  "counter": "Pakistan Pavilion Credits Everyone, Including You. Especially Whoever Carried Something.",
+  "toast": "To the Armenian Pavilion, and to every hand that carries it. Even the hands that complain.",
+  "carry": "Where we come from, carrying this would earn you a credit on the wall.",
+  "walk": "Make way! Five rivers of cotton coming through! Mind the fringe!",
+  "standoff": "In weaving, one thread goes over and one goes under. Which are you?"
+ },
+ {
+  "id": "panama",
+  "stats": {
+   "spectacle": 4,
+   "theory": 3,
+   "craft": 4,
+   "charm": 4
+  },
+  "school": "Horizontal Indigo Maximalism",
+  "claims": [
+   "Hello, neighbour. We’d stand up to greet you, but standing isn’t really our medium.",
+   "You carry your work out the door every morning. Ours stays. It’s hung. That’s commitment, neighbour.",
+   "Art should hold you, not the other way round. Every hammock knows that."
+  ],
+  "concede": "Fine, you win. We’re lying down about it, but you win.",
+  "sniff": "Don’t take it hard. Come next door and lie down. It helps.",
+  "visit": "Oh, so this is what Tesa 41 looks like vertical.",
+  "thanks": "Thank you for the tote, neighbour. We’re using it as a pillow. It’s a bit flat.",
+  "counter": "Tesa 42 Confirms It Is Still Lying Down, Has No Further Comment",
+  "toast": "To our neighbours at Tesa 41: may you one day sit down. Even just once.",
+  "carry": "Could we carry it lying down? We’re trying something. Okay, standing. Fine.",
+  "walk": "Hammock coming through! Seven metres! Or twenty! Somebody grab the other end!",
+  "standoff": "Neighbours meet in a calle. Whoever lives at Tesa 41 steps aside. House rules."
+ },
+ {
+  "id": "portugal",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 4,
+   "charm": 3
+  },
+  "school": "Catfish-Led Seismic Romanticism",
+  "claims": [
+   "Welcome. The catfish knew you were coming yesterday. We’ve prepared some notes.",
+   "You move your work to meet the world. We sit still and the world moves us. Much less walking.",
+   "Art should sense what’s coming. Yours carries the past around on its shoulders. Heavy, isn’t it?"
+  ],
+  "concede": "The green call just sounded. It only does that for real tremors. Congratulations.",
+  "sniff": "The catfish saw this ending coming. Frankly, so did we.",
+  "visit": "Plaster dust everywhere. The Réplicas would hate it. Their whiskers would never recover.",
+  "thanks": "Thank you for the tote. The Réplicas twitched when we opened it. They twitch at everything.",
+  "counter": "Portuguese Réplicas Detect Armenian Press Release; Readings Inconclusive",
+  "toast": "To the Armenian Pavilion! May your walks shake the city, gently, around magnitude two.",
+  "carry": "Steady. Steady. Somewhere in Lima, a Réplica just felt that.",
+  "walk": "Clear the calle! Sentinels on the move! If they twitch, something’s coming!",
+  "standoff": "Nobody move. The catfish will decide who steps aside. It always knows first."
+ },
+ {
+  "id": "san-marino",
+  "stats": {
+   "spectacle": 3,
+   "theory": 3,
+   "craft": 3,
+   "charm": 3
+  },
+  "school": "Audible Abstraction",
+  "claims": [
+   "Welcome. Your units are lovely. The yellow one is humming slightly flat.",
+   "You carry colour through the streets so people see it. We hang it still and people hear it.",
+   "Paint is louder than plaster. Ask anyone with synaesthesia. Or just ask the orange."
+  ],
+  "concede": "That answer was pure ultramarine. We have nothing to add, in any colour.",
+  "sniff": "Thank you. That was a lovely grey. Very restful. Very quiet.",
+  "visit": "So much white plaster! It’s like a held breath. When does the music start?",
+  "thanks": "Thank you for the tote. It’s off-white, so very quiet. We’ve hung it near the orange to balance.",
+  "counter": "San Marino Paints Its Reply in Electric Blue; Neighbours Complain About the Volume",
+  "toast": "To our hosts, the loudest colours in Venice. Here’s to an encore, at lower volume.",
+  "carry": "Interesting. Carried, the crimson sounds lower. Like a cello going downstairs.",
+  "walk": "Earplugs ready, everyone! Orange coming through!",
+  "standoff": "Two loud palettes, one narrow calle. Whoever clashes first steps aside."
+ },
+ {
+  "id": "senegal",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 4,
+   "charm": 3
+  },
+  "school": "Asterisked Orbital Brasswork",
+  "claims": [
+   "Welcome. We calculated your arrival to the second. You were late. Astronomically speaking, that’s fine.",
+   "You haul one heavy shape through the city. We hang thin brass lines and let the light do the walking.",
+   "Every great work needs an asterisk. Yours is missing one. We could lend you ours."
+  ],
+  "concede": "Recalculated. You were right all along. The mirrors agree, from every angle.",
+  "sniff": "Elegant attempt. Somewhere in the mirrors, one version of you won.",
+  "visit": "No mirrors? You only get one of each unit? How do you cope?",
+  "thanks": "Thank you for the tote. We hung it among our brass lines. It is now the asterisk.",
+  "counter": "Senegal Responds* (*Details in a Footnote, Several Light-Years Away...)",
+  "toast": "To the Armenian Pavilion: bright, steady, nearly gold. Nearly.",
+  "carry": "Heavy. Gravitationally speaking, you should be orbiting this, not lifting it.",
+  "walk": "Mind the lines! Thin brass coming through at roughly the speed of light!",
+  "standoff": "Two bodies, one narrow orbit. Physics says the lighter one yields. That’s you."
+ },
+ {
+  "id": "seychelles",
+  "stats": {
+   "spectacle": 2,
+   "theory": 2,
+   "craft": 4,
+   "charm": 3
+  },
+  "school": "Island-Paced Carving",
+  "claims": [
+   "Welcome. Take your time. On an island, a debate can last until the tide turns.",
+   "Your units come out of a mould. A carving comes out of a tree, one slow cut at a time.",
+   "You walk out to the city. We sit still, and the city comes to the island."
+  ],
+  "concede": "Fine. You’ve carved a path through Venice. Rougher than we’d do it, but a path.",
+  "sniff": "No rush to agree. The tide will bring you round.",
+  "visit": "Moulds, for everything? So many identical specimens. Our old biology class would be thrilled.",
+  "thanks": "Thank you for the tote. We took it to Palazzo Mora. It’s the calmest thing in there.",
+  "counter": "Seychelles Pavilion Responds, Unhurriedly, Possibly Next Week",
+  "toast": "To our hosts, who never stand still. May you one day visit an island, and stay.",
+  "carry": "Heavier than driftwood. Lighter than a tree. You chose well.",
+  "walk": "No hurry, everyone! Island pace! We’ll reach the campo when we reach it!",
+  "standoff": "Islands don’t step aside. You walk round us. Everyone does."
+ },
+ {
+  "id": "sierra-leone",
+  "stats": {
+   "spectacle": 2,
+   "theory": 3,
+   "craft": 3,
+   "charm": 5
+  },
+  "school": "Non-Hierarchical Hospitality",
+  "claims": [
+   "Welcome, welcome. Sit anywhere. In our pavilion, no seat is better than another.",
+   "You carry the work to the people. We invite people to the work, and they stay. Ask them.",
+   "A good host listens first. We have listened to you. Now the lesson can begin."
+  ],
+  "concede": "Lovely answer. Full marks. Please don’t tell the other students.",
+  "sniff": "Thank you for coming. As hosts, we never say we won. We just did.",
+  "visit": "Students casting plaster! We’re in a school too. Shall we swap timetables?",
+  "thanks": "Thank you for the tote bag. We’ve introduced it to everyone. It’s part of the show now.",
+  "counter": "Sierra Leone Pavilion Hosts Armenian Press Release, Offers It Tea and a Chair",
+  "toast": "As your hosts tonight… sorry, as your guests. Old habit. To the Armenian Pavilion!",
+  "carry": "Happy to help. Next time, though, the Cross comes to us and sits down.",
+  "walk": "Excuse us! Art school on a field trip! Everyone stay with the group!",
+  "standoff": "We’re the hosts here. Hosts always step aside. Please, after you. We insist."
+ },
+ {
+  "id": "somalia",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 4,
+   "charm": 4
+  },
+  "school": "Poetry in Threes",
+  "visit": "Three things we noticed: the colour, the dust, the care. Thank you.",
+  "thanks": "Thank you for the tote. It climbed all three floors with us, and liked the top one best.",
+  "toast": "To good company, good poems and good friends, always in threes."
+ },
+ {
+  "id": "syria",
+  "stats": {
+   "spectacle": 5,
+   "theory": 3,
+   "craft": 4,
+   "charm": 3
+  },
+  "school": "Monumental Reconstruction",
+  "visit": "A studio full of colour and work. It reminds us how much building takes.",
+  "thanks": "Thank you for the tote. It sits by the tower door, and visitors keep asking where to get one.",
+  "toast": "To the hands that build things, and to the friends who come to see them."
+ },
+ {
+  "id": "tanzania",
+  "stats": {
+   "spectacle": 3,
+   "theory": 3,
+   "craft": 3,
+   "charm": 4
+  },
+  "school": "Lateral-Listening Stagecraft",
+  "claims": [
+   "Welcome. Before we begin: how are you feeling? Really. We have time. We have a stage.",
+   "Your walk is Gesture. Our pavilion also has Body, Archive and Mind. You’re missing three rooms.",
+   "Art should listen back. Your Cross has been listening all day. Ask it what it heard."
+  ],
+  "concede": "Beautiful. We’re filing you under Mind. That’s our highest shelf.",
+  "sniff": "We heard you. Truly. Then we filed it under Gesture.",
+  "visit": "No stage? No curtains? Where does the plaster go to feel seen?",
+  "thanks": "Thank you for the tote. We’ve hung it as a backdrop. It needs more colour.",
+  "counter": "Tanzania Pavilion Responds Laterally; Readers Advised to Tilt Head Ninety Degrees",
+  "toast": "To our hosts! And how is everyone feeling? No, honestly. We’ll wait. Cheers.",
+  "carry": "Carrying is Body. Complaining is Archive. We’re doing both. Very complete.",
+  "walk": "Make way! Body, Gesture, Archive and Mind, all through one calle!",
+  "standoff": "Before anyone steps aside, let’s just check in. How is everyone feeling?"
+ },
+ {
+  "id": "uganda",
+  "stats": {
+   "spectacle": 2,
+   "theory": 2,
+   "craft": 3,
+   "charm": 4
+  },
+  "school": "Caffeinated Civic Portraiture",
+  "claims": [
+   "Welcome! Coffee? Robusta or Arabica? We argue after the coffee. That’s the civilised order.",
+   "You walk one city all day. We brought a whole city here, in capitals, so you’d notice.",
+   "A pavilion should keep you awake. Yours is lovely, but somebody yawned in the campo."
+  ],
+  "concede": "Fine. You win. We’ll need another coffee to absorb this.",
+  "sniff": "Good effort. Have a cup on us. Hot and strong, like our argument.",
+  "visit": "Plaster dust and no coffee machine? How does anyone in this tesa wake up?",
+  "thanks": "Thank you for the tote. It’s the perfect size for a bag of beans. We’ve filled it.",
+  "counter": "KAMPALA RESPONDS. IN CAPITALS. WITH COFFEE.",
+  "toast": "To our hosts, who walk all day on no coffee at all. Respect, and concern.",
+  "carry": "Heavy. Good thing we had a double before we came.",
+  "walk": "Make way! A whole city coming through! All capitals! Coffee at the back!",
+  "standoff": "Whoever had the stronger coffee this morning goes first. That’s us. Always."
+ },
+ {
+  "id": "ukraine",
+  "stats": {
+   "spectacle": 5,
+   "theory": 3,
+   "craft": 3,
+   "charm": 4
+  },
+  "school": "Suspended Sculpture",
+  "visit": "So much careful work in one room. You can tell everything here is made by hand.",
+  "thanks": "Thank you for the tote. It hangs beside the Deer’s orange straps, one more bright colour.",
+  "toast": "To friends who walk their art through the city, and to everyone who stops to look."
+ },
+ {
+  "id": "viet-nam",
+  "stats": {
+   "spectacle": 3,
+   "theory": 2,
+   "craft": 5,
+   "charm": 3
+  },
+  "school": "Slow-Cure Lacquerism",
+  "claims": [
+   "Welcome. Excuse the smell, the latest coat is drying. Please don’t lean on anything.",
+   "You cast a unit in an afternoon. Lacquer teaches patience: layer, wait, sand, repeat. For months.",
+   "Your surface is plaster. Ours is eggshell, gold leaf and mother-of-pearl. Both crack. Ours on purpose."
+  ],
+  "concede": "Fine. Your argument has depth. We counted the layers. At least nine.",
+  "sniff": "A good first coat. Come back after the next twenty.",
+  "visit": "So much plaster, and nothing polished? We could lend you a cloth. And a year.",
+  "thanks": "Thank you for the tote. We gave it three coats of lacquer. It stands up on its own now.",
+  "counter": "Viet Nam Response Still Curing; Expected Shortly After the Biennale Closes",
+  "toast": "To our hosts, who finish things so quickly. We admire it. We never could.",
+  "carry": "Careful with the edges. In our work, one knock means sanding back a month.",
+  "walk": "Wet lacquer! Wet lacquer! Please don’t touch the palazzo!",
+  "standoff": "We can’t step aside. We’re still tacky. Anything we touch, we keep."
+ },
+ {
+  "id": "zimbabwe",
+  "stats": {
+   "spectacle": 2,
+   "theory": 4,
+   "craft": 3,
+   "charm": 3
+  },
+  "school": "Rewired Second-Naturalism",
+  "claims": [
+   "Welcome! Our eighth Biennale. We know where everything is. Ask us anything. Especially the toilets.",
+   "You repeat the walk until it becomes habit. That’s neuroplasticity. Congratulations: you’re our thesis now.",
+   "When the machine becomes second nature, what remains of the human? Judging by your walk, plaster dust."
+  ],
+  "concede": "That landed somewhere deep. We’ll be thinking about it for at least eight Biennales.",
+  "sniff": "Don’t worry. Losing is only a habit. Habits can be rewired.",
+  "visit": "Plaster, students, no air-conditioning. Your neurons must be adapting beautifully.",
+  "thanks": "Thank you for the tote. We now reach for it without thinking. Second nature. Annoyingly.",
+  "counter": "Zimbabwe Pavilion Responds | Second Release | Same Day, Rewired",
+  "toast": "To our hosts, who taught Venice a new habit: stepping aside for a Cross.",
+  "carry": "Do this every day and it becomes second nature. That’s the theory, anyway.",
+  "walk": "Make way! New route, same pavilion! We’re rewiring the calle as we go!",
+  "standoff": "Eighth Biennale. We know the shortcut. You step aside, we’ll show you."
+ }
+]

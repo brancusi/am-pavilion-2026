@@ -1,0 +1,65 @@
+# Secrets check for this public repo (gitleaks 8.x). Run `npm run qa:secrets` before shipping; the
+# pre-commit hook in .githooks/ and the "Secrets" GitHub workflow run the same rules.
+# Keys live in Worker secrets (`wrangler secret put`), the macOS keychain or ~/.config, never in the repo.
+
+title = "am-pavilion-2026"
+
+[extend]
+useDefault = true
+
+# Things that look like keys but aren't.
+[allowlist]
+description = "Known false positives"
+regexTarget = "match"
+regexes = [
+  '''key":\s*"press/[0-9a-f]+''',                  # R2 image keys in the press data
+  '''shadow\.cljs\.devtools[^"]*":"[0-9a-f]+''',     # shadow-cljs build hashes
+  '''pk\.eyJ[A-Za-z0-9_.-]+''',                      # the Mapbox public token (pk.*), browser-only by design
+  '''invKeySchedule|keyRotateSpeed|this\.key=this\.subtle''',  # minified libraries
+]
+
+# Keys the default rules don't know.
+[[rules]]
+id = "elevenlabs-api-key"
+description = "ElevenLabs API key"
+regex = '''\bsk_[a-f0-9]{40,}\b'''
+keywords = ["sk_"]
+
+[[rules]]
+id = "runway-api-key"
+description = "Runway API key"
+regex = '''\bkey_[a-f0-9]{64,}\b'''
+keywords = ["key_"]
+
+[[rules]]
+id = "mapbox-secret-token"
+description = "Mapbox secret token (sk.*)"
+regex = '''\bsk\.eyJ[A-Za-z0-9_.-]{20,}'''
+keywords = ["sk.eyj"]
+
+# Private, not secret: things from this Mac that shouldn't be published.
+[[rules]]
+id = "local-home-path"
+description = "A path inside someone's home folder or a temp scratch folder"
+regex = '''/(?:Users|home)/[A-Za-z0-9._-]+/|/private/tmp/claude-'''
+keywords = ["/users/", "/home/", "/private/tmp/"]
+  [[rules.allowlists]]
+  paths = ['''^release/''', '''^public/''', '''package-lock\.json$''']
+
+[[rules]]
+id = "staff-roster"
+description = "The internal staffing roster (first names only may be used)"
+regex = '''INTERNAL_ROSTER'''
+keywords = ["internal_roster"]
+
+[[rules]]
+id = "personal-email"
+description = "An email address that isn't the pavilion's public one"
+regex = '''\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b'''
+keywords = ["@"]
+  [[rules.allowlists]]
+  regexes = [
+    '''@armenianpavilion(?:2026)?\.org''',
+    '''^(?:your@email\.com|tua@email\.it|x@y\.org|noreply@anthropic\.com)$''',
+  ]
+  paths = ['''^release/''', '''^public/''', '''package-lock\.json$''', '''^node_modules/''']
