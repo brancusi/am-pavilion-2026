@@ -40,6 +40,8 @@ const ROUND_W = [1, 1.2, 1.4], TOUCHE = 22, WIN = 12;
 const COST = { wall: 30, tote: 12, counter: 150, louder: 200 };
 const PLACE = { sanMarco: 'Piazza San Marco', rialto: 'Rialto', zanipolo: 'Campo Santi Giovanni e Paolo', formosa: 'Campo Santa Maria Formosa', viaGaribaldi: 'Via Garibaldi', giardini: 'Giardini', accademia: 'Accademia', stradaNova: 'Strada Nova', santoStefano: 'Campo Santo Stefano' };
 
+import { createCollectors } from './collectors.js';
+
 export function createRivals(G) {
   const { t, lines, pick, rnd, clamp, A } = G;
   const S = () => G.S, PV = () => G.PV;
@@ -55,6 +57,7 @@ export function createRivals(G) {
   const free = () => G.cardHidden();
 
   function meet(e) { const r = rec(e.id); r.met = true; return r; }
+  const collectors = createCollectors(G, { st, who, nm });
   // Standing with us moves one step at a time; a change of name is news.
   function shift(e, d) {
     const r = meet(e), was = r.r;
@@ -117,7 +120,7 @@ export function createRivals(G) {
       if (!quiet && e.d && peek(e.id).duel !== S0.day) actions.unshift([t('rv.talk'), () => duel(e)]);
       G.showCard({
         kicker: t('pv.kicker.' + G.VENUE[e.v]) + (rk ? ' · #' + rk : ''), title: nm(e), tone: col(e), art: PV().art(e),
-        body: [['', w.title ? `«${w.title}»` + (w.who ? ' · ' + w.who : '') : w.who], ['', w.what], [t('pv.press'), w.press], [t('rv.move'), !quiet && w.crit ? q(w.crit) : null]],
+        body: [['', w.title ? `«${w.title}»` + (w.who ? ' · ' + w.who : '') : w.who], ['', w.what], [t('pv.said'), w.said], [t('pv.aside'), !quiet ? w.aside : null], [t('pv.press'), w.press], [t('rv.move'), !quiet && w.crit ? q(w.crit) : null]],
         extra: spec, actions,
       });
     });
@@ -149,17 +152,28 @@ export function createRivals(G) {
     G.stage.dataset.duel = 'on';      // the clock stops and cards wait from the click, not from the download
     duelsIn().catch(() => { delete G.stage.dataset.duel; G.nextCard(); }).then(D => D && D.start(e, 'pavilion', res => {
       if (!res) return [];
-      const S0 = S(), r = meet(e), fx = [];
+      const S0 = S(), r = meet(e), fx = [], by = res.byType, pav = nm(e);
       r.duel = S0.day; r.weak = true;
       const won = res.room === 'won', lost = res.room === 'lost';
-      const buzz = won ? 80 + Math.round((res.c - 50) * 2) : lost ? -30 : 20;
-      if (won) { r.w++; S0.heard += 40; S0.recent += 150; } else if (lost) r.l++;
+      if (won) r.w++; else if (lost) r.l++;
+      // The room: buzz, and everyone we won tells someone.
+      let buzz = won ? 80 + 12 * (res.ours - res.theirs) : lost ? -30 : 20;
+      S0.heard += res.ours * 8; S0.recent += res.ours * 20;
+      // The influencers we won post it; the tourists we won post it too, to fewer people.
+      const followers = (by.influencer || 0) * 350 + (by.tourist || 0) * 40;
+      if (followers) { S0.followers = (S0.followers || 0) + followers; buzz += Math.round(followers / 50); fx.push(t('duel.fx.followers', { n: G.num(followers) })); }
       S0.buzz = Math.max(0, S0.buzz + buzz);
-      fx.push(t(buzz >= 0 ? 'duel.fx.buzz' : 'duel.fx.buzzDown', { n: Math.abs(buzz) }));
+      fx.unshift(t(buzz >= 0 ? 'duel.fx.buzz' : 'duel.fx.buzzDown', { n: Math.abs(buzz) }));
+      // A critic we won writes it up (nobody paid for it); a collector we won asks for a card.
+      if (by.critic && won) {
+        fx.push(t('duel.fx.critic'));
+        G.react?.('review', 2); G.queueCard({ kicker: t('duel.press.kicker'), title: t('duel.press.title'), body: t('duel.press.body', { pav }), tone: '#1b1a17', actions: [[t('card.ok'), () => { S().heard += 150; S().buzz += 60; }]] });
+      }
+      if (by.collector) { (st().leads ||= []).push({ id: e.id, day: S0.day }); fx.push(t('duel.fx.collector')); }
+      // Their regard: one step on the standing scale either way; warm enough, an introduction.
       const step = res.regard === 'warm' ? 1 : res.regard === 'cold' ? -1 : 0;
       if (step) { shift(e, step); fx.push(t('duel.fx.rel', { rel: t('rv.rel.' + REL[r.r + 2]) })); }
       if (res.intro) { (st().intros ||= []).push({ id: e.id, who: res.intro, day: S0.day }); fx.push(t('duel.fx.intro', { who: res.intro })); }
-      fx.push(t('duel.fx.weak', { st: t('rv.st.' + e.weak) }));
       return fx;
     }));
   }
@@ -336,7 +350,7 @@ export function createRivals(G) {
       G.toast('julda', t('rv.visit.door', { name: nm(e) }), 'blue');
       const g = s.guest, quiet = !!e.q, have = S().units;
       G.queueCard({
-        kicker: t('rv.visit.kicker'), title: q(w.visit), tone: col(e), art: pv.art(e), menu: true,
+        kicker: (G.react?.('rival', 1), t('rv.visit.kicker')), title: q(w.visit), tone: col(e), art: pv.art(e), menu: true,
         body: t(quiet ? 'rv.visit.bodyQuiet' : 'rv.visit.body', { name: nm(e) }), extra: relEl(e),
         actions: [
           [t('rv.visit.tour'), () => quiet ? kindTour(e, w) : startDebate(e, 'studio', i), { sub: t(quiet ? 'rv.visit.tourQuietSub' : 'rv.visit.tourSub') }],
@@ -595,6 +609,7 @@ export function createRivals(G) {
   // The end of a studio day: wall texts read, thank-you notes, what friends and enemies did.
   function day() {
     const S0 = S(), s = st(), pv = PV(); if (!pv) return;
+    collectors.day();
     for (const x of s.wall.splice(0)) {
       const [id, student] = x.split(':'), e = pv.byId(id); if (!e) continue;
       meet(e).weak = true;
@@ -628,6 +643,7 @@ export function createRivals(G) {
     rel: id => G.S?.rv?.p[id]?.r ?? 0,
     debate: (id, where = 'campo') => { const e = PV().byId(id); if (e) startDebate(e, where); },
     duel: id => { const e = PV().byId(id); if (e) duel(e); },
+    collectors,
     visit, spawnWalk, get state() { return st(); },
   };
 }

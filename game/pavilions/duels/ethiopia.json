@@ -1,0 +1,904 @@
+{
+  "id": "ethiopia",
+  "version": 2,
+  "note": "The silent patchwork abstractionist (Tegene Kunbi): soft, slow, few words, long pauses; answers in images, turns questions back, offers coffee; never says ‘identity’ or ‘what it means is’. Rattled, the pauses lengthen and they say ‘it’s just colour’. Jokes stay on wall text, silence, coffee and the size of the canvases; never conflicts, politics, family, or where the artist lives.",
+  "where": {
+    "en": "Outside the Ethiopian Pavilion, in a little courtyard by the Pietà"
+  },
+  "intro": {
+    "en": "the Ethiopian Pavilion’s curator"
+  },
+  "crowd": ["tourist","tourist","tourist","tourist","influencer","critic","critic","student","student","collector","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "…Welcome. Coffee? Sit. No. Don’t explain the walk. We saw it from the window. That was enough."
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator",
+              "critic"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "We stood in front of the yellow one for ten minutes and didn’t read a single label."
+            },
+            "react": {
+              "en": "…Good. Ten minutes. The label would have taken one. You won nine."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Don’t worry. The walk explains itself. Loudly. With a flag."
+            },
+            "react": {
+              "en": "…Yes. We heard it. Flags are louder than they look."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "We brought our own silence. It’s in the units."
+            },
+            "react": {
+              "en": "…Hm. Plaster is very quiet. …We’ll see."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "…Four metres. Paint, then cloth, then paint again. Knitting. Mattress ticking. Thirty years of looking. …And your units? …One colour each?"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "One colour each, so the walk makes the patchwork. Venice does the stitching."
+            },
+            "react": {
+              "en": "…Venice as the needle. Hm. …Yes. Fine. That’s good."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "One colour each. It saves a lot of explaining."
+            },
+            "react": {
+              "en": "…Ha. Yes. …So does four metres. People just stand there."
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "One colour each. The students argue about which. That’s our layering."
+            },
+            "react": {
+              "en": "…Arguing is a layer. Good. Paint over it. Keep the edges."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "…The colourful is also the silence. You walk with a flag, a Cross, a crowd… and talking. So much talking. …Where is the silence? …Coffee?"
+        },
+        "tell": {
+          "en": "The pauses are getting longer. Someone checks whether they’ve finished."
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector",
+              "curator"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A museum curator stood at your yellow painting and said nothing for ages. They meant it as praise."
+            },
+            "react": {
+              "en": "…Good. The best review. …Which museum? …No. Don’t say. Say nothing. Better."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "…"
+            },
+            "react": {
+              "en": "…Yes. That. …More of that. …Coffee?"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "It’s wonderful how much you say by saying so little. Almost a strategy."
+            },
+            "react": {
+              "en": "…It’s not a strategy. …It’s just colour."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You’ve offered us coffee four times instead of an answer."
+            },
+            "react": {
+              "en": "…Five. …It’s good coffee. …The answer is in the coffee."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "…See them looking? Nobody reading. Just looking. …And out there, a flag, a Cross, someone explaining. …Explaining is a wall text. …Walking."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "It’s true. Aram explains. We’ve tried to stop him. The units don’t mind."
+            },
+            "react": {
+              "en": "…Units are patient. …Let him talk. …The plaster isn’t listening."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "A wall text people follow for three kilometres. Nobody follows a label."
+            },
+            "react": {
+              "en": "…People follow a label to the toilets. …The arrow. …It works."
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Where does the cloth come from? Or is that a wall-text question?"
+            },
+            "react": {
+              "en": "…Home. Factories. Old garments. A mattress. …That’s enough. The rest is in the paint."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": {
+          "en": "…We like a walk. Hands, effort, colour. …But you talk. On bridges. In campi. Into phones. …Must art always explain itself?"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Yours doesn’t. It’s the one room in Venice where we forgot to read."
+            },
+            "react": {
+              "en": "…Good. …Forgetting to read. Put that… no. Don’t put it anywhere."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Silence is easy at four metres. Ours are the size of a brick. They have to shout."
+            },
+            "react": {
+              "en": "…A brick that shouts. …Hm. …Some of the best bricks do."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Only when it gets stuck on a bridge. Then it explains a lot."
+            },
+            "react": {
+              "en": "…Yes. Stuck things explain. …Free things don’t need to."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "…Someone called it decorative. Patchwork. Nice for a wall. …It’s not a quilt. …It’s not a cushion. …It’s… …it’s just colour."
+        },
+        "tell": {
+          "en": "They say “it’s just colour”, and look away at the yellow canvas."
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Decorative is what critics say when they didn’t stand there long enough."
+            },
+            "react": {
+              "en": "…Long enough. Yes. …Ten minutes. …They stood two."
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": [
+              "student"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "How do you know when a canvas is done? Our students never know when to stop."
+            },
+            "react": {
+              "en": "…You don’t know. …You stop. …Then you look for a year. Then you know."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "A four-metre cushion. Our units would love a nap on it."
+            },
+            "react": {
+              "en": "…Nobody naps. …Well. One guard. On Tuesdays."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You said “just colour” and turned to the yellow one. It’s doing the talking for you."
+            },
+            "react": {
+              "en": "…It is. …That’s the point. …It talks. …I don’t."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "…See? They nod. Quietly. …A walk is lovely. …A walk is what you do before you stand still. …Then you look. …Then you see."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "We stood still once, in your courtyard. The students called it the best five minutes of the walk."
+            },
+            "react": {
+              "en": "…Five minutes. …A beginning. …Come back for ten."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Walk, stand, see. Very efficient. Very few words. Your curator must be relieved."
+            },
+            "react": {
+              "en": "…The curator writes. …I paint. …We each have our silence."
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "We stand still a lot. Mostly waiting for the Cross to get round a corner."
+            },
+            "react": {
+              "en": "…That is looking. …You just didn’t notice."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": {
+          "en": "…After Venice. A museum. A big white room. Long benches. No labels. …Do you know a museum like that? …You walk everywhere."
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "A museum director asked about you at dinner. They want a room with no labels at all."
+            },
+            "react": {
+              "en": "…No labels. …Which museum? …No. Tell them yes. …Then tell me which."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "We know a church with long benches. Good light. Lots of labels."
+            },
+            "react": {
+              "en": "…Churches have the best silence. …And the worst labels."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "No labels? Museums love labels. They’d give you a whole wall of them."
+            },
+            "react": {
+              "en": "…Then we paint over it. …Slowly. …It’s what we do."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "…A big room. Four canvases. No captions. No audio guide. No… …explaining. …And yours? …Where do units go after Venice? …A shelf? …With a label?"
+        },
+        "tell": {
+          "en": "They pour a coffee nobody asked for."
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Any museum that takes yours will have to switch off the audio guide. That’s real institutional change."
+            },
+            "react": {
+              "en": "…Switch it off. …Yes. …A whole building, listening. …That would be something."
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Some go home with the people who carried them. No labels. Just a kitchen."
+            },
+            "react": {
+              "en": "…A kitchen is a good wall. …The best paintings I know are in kitchens."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "collector",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Everything ends up with a label. Even silence. Especially silence."
+            },
+            "react": {
+              "en": "…Hm. …Yes. …That’s why we keep painting. …To stay ahead of the label."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "That’s the third coffee you’ve poured instead of answering."
+            },
+            "react": {
+              "en": "…Fourth. …The answer is: drink it. …Slowly."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "…People ask us what it means. …We say: look. …They look. …They stop asking. …And people ask the walkers? …What it means?"
+        },
+        "replies": [
+          {
+            "tac": "deflect",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Where the Pietà is, mostly. We point them here."
+            },
+            "react": {
+              "en": "…Good. …They come in. …Look. …Leave quieter. …Thank you."
+            }
+          },
+          {
+            "tac": "elevate",
+            "plays": [
+              "curator",
+              "critic"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "They ask what it means. We hand them a unit. They stop asking."
+            },
+            "react": {
+              "en": "…Hm. …Weight instead of words. …We’re closer than we thought."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "collector",
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "They ask what a unit costs. Nobody has ever asked what silence costs."
+            },
+            "react": {
+              "en": "…Silence costs time. …Everyone can afford it. …Almost nobody pays."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "…A question. For everyone. …Do labels silence a work? …Or does a work need a few words to be heard? …Your walk: …words, or no words?"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Our walk is a label that moves. It points at the city and says: look there."
+            },
+            "react": {
+              "en": "…A moving label. …Pointing away from itself. …A good label. …Rare."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Some words. Otherwise people think a four-metre painting is a very big rug."
+            },
+            "react": {
+              "en": "…Hm. …A rug is not an insult. …Rugs are honest. …But no."
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": [
+              "student"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Our students sat in your rooms for an hour without a word. First time all year."
+            },
+            "react": {
+              "en": "…An hour. …Quiet students. …That is the work. …Not mine. …Theirs."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "…Labels claim authority. …The painting answers with… cloth. …Time. …Being close. …Not words. …You walk with words. …Many words. …So many."
+        },
+        "tell": {
+          "en": "The pause before each sentence is now longer than the sentence."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Honestly? We talk because we’re nervous. Steering a Cross through Venice is nerve-racking."
+            },
+            "react": {
+              "en": "…Nervous. …Yes. …Silence is nerves too. …Just with better posture."
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A collector stood in your rooms an hour and never asked the price. They said it was a first."
+            },
+            "react": {
+              "en": "…An hour. …Good. …A price is a label too. …It can wait."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Words are free. Four-metre canvases aren’t. We use what we can carry."
+            },
+            "react": {
+              "en": "…Hm. …Carry less. …Look more."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "That pause was longer than our walk."
+            },
+            "react": {
+              "en": "…Then we both… …took our time. …Good."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "…Let’s ask them. …Who here read a label today? …Ah. Many. …And who stood ten minutes in front of one painting? …Fewer. …Sweet."
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": [
+              "critic",
+              "student"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Lovely. And who can tell us what the yellow one is about? No reading."
+            },
+            "react": {
+              "en": "…Nobody. …Good. …That’s what it’s about."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Hands down, everyone. It’s a small courtyard, and the lanterns are low."
+            },
+            "react": {
+              "en": "…Yes. …Mind the lanterns. …They were here first."
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "A crowd that looks before it reads is every curator’s dream. Ask the one by the lions."
+            },
+            "react": {
+              "en": "…The one by the stone lions read everything. …Twice. …We forgive them."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "…Between us. …The canvases are heavy. …The coffee goes cold. …Nobody reads the wall text. …I have never been happier. …Yours?"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "The talking. We’d love one walk without a word. We’ve never managed it."
+            },
+            "react": {
+              "en": "…Try. …One bridge. …Then two. …Silence is a practice."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Going home to a studio where nobody’s quiet. It feels so unambitious."
+            },
+            "react": {
+              "en": "…Ha. …Come here. …Sit. …We’ll be unambitious together."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "There’s no worst part. It’s art, not a silent retreat."
+            },
+            "react": {
+              "en": "…Hm. …It is a little bit a retreat. …You’re welcome to leave."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "…Off the record. …The canvases are heavy. …The coffee goes cold. …Nobody reads the wall text, and I like that. …Never happier. …Your turn."
+        },
+        "tell": {
+          "en": "“Off the record,” they whisper. It’s the loudest thing they’ve said."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Not knowing if a unit will hold until we lift it. Nobody breathes."
+            },
+            "react": {
+              "en": "…Nobody breathes. …Yes. …Lifting a canvas. …Same breath. …Same quiet."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "The worst part? Nobody reads our wall text either. We don’t have one."
+            },
+            "react": {
+              "en": "…No wall text. …Ha. …We’re jealous. …Quietly."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "We’ll never know how it feels when nobody reads your wall text. Must be peaceful."
+            },
+            "react": {
+              "en": "…It is. …You should try. …Start by not writing one."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You whispered “off the record”, and everyone leaned in."
+            },
+            "react": {
+              "en": "…Yes. …That’s how silence works. …You lean in. …Now you understand."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "…Since we are friends. …The canvases are heavy, …the coffee is cold, …and everyone is HERE. Quiet. …And you, walkers? …So much noise. …Isn’t it lonely?"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Never. On the last bridge home, everyone goes quiet. It’s our favourite part."
+            },
+            "react": {
+              "en": "…The last bridge. …Yes. …That is a painting. …Keep it."
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Lonely? A collector walked the whole route with us yesterday. Didn’t say a word."
+            },
+            "react": {
+              "en": "…A good collector. …Bring them. …Coffee."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Lonely’s fine. At least nobody has to stand still ten minutes to see us."
+            },
+            "react": {
+              "en": "…That is… …not a boast. …Is it? …Hm. …Stand still. …See."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross and they follow the crowd, without a word. A card for Aram, almost blank: “Our curator.”"
+    },
+    "friends": {
+      "en": "The crowd drifts back into the courtyard. They don’t. They pour you a coffee and say nothing, kindly."
+    },
+    "room": {
+      "en": "The crowd is yours. They watch it go and say nothing. This time, it doesn’t sound like praise."
+    },
+    "cold": {
+      "en": "A very long pause. Then the carved door closes. You’ve made a rival who will never, ever mention you."
+    },
+    "lost": {
+      "en": "The yellow canvas catches the light. All twelve go in and stand before it, silent. Nobody reads a label."
+    },
+    "draw": {
+      "en": "The bells ring over the courtyard. Everyone looks up. Nobody won, and nobody says so."
+    }
+  }
+}

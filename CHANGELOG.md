@@ -2,6 +2,22 @@
 
 <!-- Append new entries above this line -->
 
+## 2026-11-30 — THE STUDIO: every pavilion talks back, money bites, Venice grumbles
+
+- **Duels everywhere**: 45 Giardini and Arsenale pavilions now have a battle of wits in front of their own
+  animated paper-cutout scene (`game/pavilions/duels/`, `game/scenes/`), each played thousands of times by
+  `npm run game:sim` until "Balanced.". The pavilion card adds what the curator says, and our own aside on it.
+- **Money can run out**: €34,000 to start, Tony's daily stipend follows his mood, three days below zero and
+  the bank calls (close for a week once, Tony's advance, an Instagram fundraiser, a unit to a dealer); run out
+  again and the Armenian Pavilion closes for good. Tuned with `npm run game:sim:money`.
+- **Collectors**: red alerts on the days the money is in town, leads from a duel's crowd, offers with Tony's
+  half, hold out or ask for double (`game/prototype/collectors.js`).
+- **The studio has its people**: Zadik, Aram, Julda and Tony drawn and posed, with lines and banter that react
+  to the press, reviews, rivals, collectors, money, thefts and permits.
+- **Venice talks**: 15 kinds of tourist behaviour (selfie sticks jam the bridges and slow the procession),
+  Venetians grumbling in dialect with subtitles in your language, Rialto vendors who sneer aside and smile to
+  sell (`game/city/lines.json`, `npm run game:city`). Armenian copy awaits native review; the Venetian too.
+
 ## 2026-11-30 — THE STUDIO: a splash, a how-to, the way home, and the first battle of wits
 
 - **Start**: a splash with real loading progress (the city is built in steps behind it and warmed up, so the

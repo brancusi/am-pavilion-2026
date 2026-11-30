@@ -1,0 +1,280 @@
+{
+  "id": "iceland",
+  "version": 2,
+  "note": "A playful, whispery oracle who giggles and does numerology: square zero, talisman, original rock, coincidence; never preaches, never explains the joke. Rattled, they add up digits, declare it the wrong date to decide anything and hand out amulets instead of answers. Jokes stay on the blue, the luck, the empty chair and the costume; never the artist’s body.",
+  "where": { "en": "On the quay outside the Icelandic Pavilion, by the blue-and-white boat" },
+  "intro": { "en": "the Icelandic Pavilion’s artist" },
+  "crowd": ["tourist","tourist","influencer","influencer","influencer","critic","critic","student","student","collector","curator","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": { "en": "Oh! You came at 3:33. Very lucky. Or very unlucky. We’ll find out. Welcome to square zero, where everything begins. Even you." },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
+            "text": { "en": "We saw your blue through the boatyard door. It’s the bluest thing in Castello." },
+            "react": { "en": "Bluer than the lagoon! The lagoon is jealous. We hear it at night. Shh." } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "Square zero? We’ve only just reached square one." },
+            "react": { "en": "Oh no, you went the wrong way. Everyone does. Go back one. There. Now you’re here." } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": { "en": "It’s 3:34 now." },
+            "react": { "en": "Oh. OH. Well. Then it’s a different conversation. Luckier for you. Don’t tell anyone." } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": { "en": "Blue carpet, glowing buoys, a museum where you draw your own luck, an angel on an empty chair. And you? A Cross of thirty-six feet? Three plus six: nine. Lucky." },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": { "en": "An angel on an empty chair is the best performance at the Biennale. Nobody can film it." },
+            "react": { "en": "Nobody! It’s alive because it isn’t recorded. You understand. You get an amulet. Two." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Your angel never turns up. Ours is thirty-six feet and turns up daily." },
+            "react": { "en": "The angel turns up! Just not for phones. Phones are very bad luck for angels." } },
+          { "tac": "deflect", "plays": ["student"], "rapport": 0,
+            "text": { "en": "Our students cast units at night. Some come out lucky, some come out lopsided." },
+            "react": { "en": "Lopsided IS lucky. Take the world apart, put it back differently. They’re already doing it." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They start adding up the digits of everything in sight." },
+        "they": { "en": "Your Cross is a line. A line is a one. The loneliest number! Our carpet is a circle, a zero, and zero is where everything begins. Which would you rather be?" },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
+            "text": { "en": "A collector drew an amulet in your museum and bought a unit from us the same afternoon." },
+            "react": { "en": "Of COURSE they did. Coincidence is a method. Tell them to come back on the eleventh, at eleven." } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "A one. With students. Who are also ones." },
+            "react": { "en": "Lots of ones make a big number! You were lucky all along. Hee." } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": { "en": "It’s lovely how much meaning you find in a number. Some of us just count." },
+            "react": { "en": "Counting IS meaning. You count units, you count bridges. You’re a numerologist and you don’t know it." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "You just added up the vaporetto number. It came to luck again." },
+            "react": { "en": "It always comes to luck! That isn’t a trick. That’s the universe being polite." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Everyone feels it, don’t they? Playful, blue, lucky. And a walk is so serious. Heavy things, careful faces. Where’s the play? Even Fluxus played." },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": { "en": "We play. The students race units to the next campo. Nobody has won yet." },
+            "react": { "en": "Nobody wins! Perfect. A game that keeps going. The art is never over. It just continues." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "We play. You’re just not on our board." },
+            "react": { "en": "Everyone is on the board! That’s the rule. You just haven’t drawn your card. Here." } },
+          { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
+            "text": { "en": "Is play still serious once it’s on every must-see list?" },
+            "react": { "en": "Ooh. Clever. Play gets very serious when people queue for it. That’s why we hand out amulets. To keep it light." } }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": { "en": "I love your units. They’re talismans, you know. You just carry them the wrong way round. And not one of them is blue. Why is none of them blue?" },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "Your blue is so good we’ve stopped arguing about colour." },
+            "react": { "en": "Everyone stops arguing in the blue. It goes in through the eyes and calms the numbers. Stay longer." } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "Blue everywhere isn’t a colour choice. It’s a filter." },
+            "react": { "en": "A filter! On LIFE! Yes! Exactly. You meant it as a jab. It’s a compliment. Ha." } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "One was blue. It cracked. Bad luck." },
+            "react": { "en": "No! Cracks are doors. Put it back together differently. Square zero." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They press an amulet into your hand instead of an answer." },
+        "they": { "en": "Here. Take it. Don’t open it yet; it’s the wrong date to know things. Your walk wants to KNOW: where, when, how long. We prefer chance. Who’s more alive?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "A walk is chance with a route. Every corner is a coin toss." },
+            "react": { "en": "A coin toss with a Cross! Oh, that’s good. Heads it fits, tails it doesn’t. Ha." } },
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": { "en": "Can chance be a method? Our students want to know if it can be graded." },
+            "react": { "en": "Grade it by luck! Draw from a box. A, B, C, angel. Angel is the top mark." } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": -1,
+            "text": { "en": "We plan the routes. The Cross plans the rest." },
+            "react": { "en": "See? The Cross is your oracle. It decides. You just carry the oracle." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": { "en": "That’s the second amulet you’ve given us instead of an answer." },
+            "react": { "en": "Two amulets IS an answer. A very good one. Twice as lucky. You’re welcome." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Look at them smiling. Blue does that. A procession is a ritual, a ritual is a game, a game is luck. You just forgot the luck. Want to borrow some?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Yes, please. The Cross got stuck three times yesterday. Three is too many." },
+            "react": { "en": "Three is fine! Three is a triangle. The fourth time, it fits. Trust the fourth." } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "Luck you can borrow from a carpet. That would make a great tote bag." },
+            "react": { "en": "We’d make it blue. With a number on it. You’d draw your tote at random. Ooh." } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "Luck doesn’t fit on the vaporetto. Too heavy." },
+            "react": { "en": "Then put it in your pocket. Luck folds small. Ask the Norse ship that fits in a pocket." } }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": { "en": "We only perform on lucky dates. The next one is soon! Who should come? Do you know people who believe in luck? Collectors LOVE luck." },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": { "en": "A collector we walked with today carries a lucky coin. They’d come on any number you like." },
+            "react": { "en": "ANY number? That’s the dream collector. Bring them on the eleventh. At eleven past eleven." } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "Everyone we know believes in luck. Mostly on the vaporetto." },
+            "react": { "en": "That’s the right place. Nowhere needs more luck than the vaporetto." } },
+          { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
+            "text": { "en": "We know a critic who calls luck whimsy with a press release." },
+            "react": { "en": "Whimsy is a word for people who’ve never drawn an amulet. Let them draw one. They’ll stop." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They announce that today is the wrong date to decide anything." },
+        "they": { "en": "Oh. Oh no. I just counted. Today is not a deciding day. Nobody can decide anything today. Not even who won. Isn’t that lucky? For me, I mean?" },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "Then let’s not decide. Your blue room is the best argument on this side of Castello." },
+            "react": { "en": "You didn’t decide! You just said it! That’s allowed. Ha. You’re very good at days." } },
+          { "tac": "confess", "plays": ["student"], "rapport": 0,
+            "text": { "en": "Every day is a deciding day for us. The plaster decides by noon." },
+            "react": { "en": "The plaster is an oracle too! Everything is an oracle. Except calendars. Calendars lie." } },
+          { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
+            "text": { "en": "Convenient. And tomorrow, will it be lucky for us?" },
+            "react": { "en": "Tomorrow is a… seven. No. An eight. No. Ask me tomorrow. On the right date." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "You decided it isn’t a deciding day. That’s a decision." },
+            "react": { "en": "That’s… oh. OH. A paradox! Paradoxes are lucky. I think. Today they are." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "People come to us for the blue, for luck, for an amulet, for the boat. And people come to you for… shade from the Cross? What do they ask a walk for?" },
+        "replies": [
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
+            "text": { "en": "What day it is. We’ve started telling them it’s a lucky one." },
+            "react": { "en": "Oh! Good! Always say lucky. It comes true. Mostly. On the right date." } },
+          { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
+            "text": { "en": "They ask where it ends. It doesn’t. The art is never over; it just continues." },
+            "react": { "en": "Hey! That’s mine! That’s exactly mine. Oh, you’re good. Have an amulet." } },
+          { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
+            "text": { "en": "They ask what a unit costs. Nobody ever asks what luck costs." },
+            "react": { "en": "Luck is free. That’s why it’s so precious. The vases, on the other hand… ask me on a better date." } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": { "en": "A riddle. Is a performance more alive when nobody records it? Our angel has never been filmed. Your walk has been filmed by everyone. Is it still alive?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "It’s alive because it happens again tomorrow. Filming only proves it happened once." },
+            "react": { "en": "Again tomorrow! A ritual. Yes. That’s another way of never being over. I like your way too." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": { "en": "Your angel is alive because nobody can check." },
+            "react": { "en": "Exactly! That is the POINT. Some things are better unchecked. Angels. Luck. The vaporetto timetable." } },
+          { "tac": "flatter", "plays": ["student"], "rapport": 2,
+            "text": { "en": "Our students sat with the empty chair for ten minutes. They swear it moved." },
+            "react": { "en": "It moved! Of course it moved! Students see angels. That’s why we need students." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They switch from riddles to numerology and back, mid-sentence." },
+        "they": { "en": "Playful is serious! People think whimsy is easy. Easy and… cheesy. Is a blue carpet less serious than a heavy Cross? Discuss. Two minutes. No, three. Three is better." },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": { "en": "Honestly? The carpet is harder. A Cross only has to be carried. Joy has to be believed." },
+            "react": { "en": "Oh. That’s lovely. Joy has to be believed. Can I put it on an amulet? I’m putting it on an amulet." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": { "en": "A collector told us your blue carpet was the most serious thing they’d seen all week." },
+            "react": { "en": "They’re right! Tell them it isn’t for sale. Carpets are for walking on. Barefoot, on a lucky day." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Less serious. More comfortable." },
+            "react": { "en": "More comfortable IS more serious! Ask any chair. Especially the angel’s." } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "You said cheesy before we could." },
+            "react": { "en": "I say it first so nobody else can. That’s a talisman too. A word talisman. Ha." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Let’s ask! Who drew an amulet today? Hands! Lucky hands. And who walked behind a Cross today? One hand. Hmm. Brave. Unlucky? No. Brave." },
+        "replies": [
+          { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
+            "text": { "en": "Lovely. And who knows what their amulet actually says?" },
+            "react": { "en": "Nobody! You don’t read it straight away. You wait for the right day. That’s the rule. Some of you cheated." } },
+          { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
+            "text": { "en": "Careful. Count the hands. That’s a number now." },
+            "react": { "en": "Ha! It IS a number. Eleven. Oh, that’s lucky. Nobody move. Nobody lower anything." } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "A whole quay of people holding talismans. Curators dream of a crowd like that." },
+            "react": { "en": "And they’re all smiling! Smiling crowds are rare at a Biennale. That’s the luck. That’s the blue." } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": { "en": "A secret. Sometimes I worry it’s all too sweet: luck, amulets, blue. Then a child draws an amulet and shrieks with joy. What do you worry about?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "That nobody knows where the work is. Then someone follows us for a mile and we stop worrying." },
+            "react": { "en": "Following is enough! You don’t need to know where. Here, an amulet for the worry." } },
+          { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
+            "text": { "en": "Too sweet? We’d love too sweet. We’re mostly too heavy." },
+            "react": { "en": "Then take some sweet! Here. And some blue. You need blue. Everybody needs blue." } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -2,
+            "text": { "en": "You’re right to worry. Luck is a lovely theme and a thin argument." },
+            "react": { "en": "Ouch. Thin is fine. Thin things fold small, like the Norse ship, and unfold huge. Wait and see." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They giggle, then stop, then look out at the boat." },
+        "they": { "en": "Okay. Not a riddle. The boat, the buoys, the creature looking for the first rock. People call it cute. I want it to be a beginning. Is a beginning enough?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Every walk is a beginning. We go home, cast new units, start again. It’s never enough. That’s why it works." },
+            "react": { "en": "Never enough is why it works. Square zero, every day. You get it. You really do." } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "Plenty. Ours is still looking for its first rock too." },
+            "react": { "en": "Ha! Then Creature Zero should visit your studio. Lots of rocks. Plaster rocks. Close enough." } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "Cute is underrated. It gets you on every must-see list." },
+            "react": { "en": "It DID get us on the lists. I’m grateful. And slightly cross. Is that lucky? It feels lucky." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "You stopped giggling. That’s the first serious thing you’ve said." },
+            "react": { "en": "…Oops. Bad luck. Undo. Hee. There. Back to normal. Don’t tell the angel." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "We’re all friends now, on the quay. And you, walking every day: the same Cross, no blue, no boat. Doesn’t it ever feel a bit unlucky?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Sometimes. Then a gondolier stops to let the Cross through. That’s our luck." },
+            "react": { "en": "A gondolier! That’s a VERY lucky number. Gondoliers never stop. You’re charmed." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": { "en": "Unlucky? Three collectors walked with us today. Three is a triangle." },
+            "react": { "en": "A triangle! You remembered! Three collectors is very lucky. Bring them on the right date." } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "We don’t believe in luck. We believe in plaster." },
+            "react": { "en": "Plaster is just rock that got lucky twice. You believe in luck. You just call it plaster." } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": { "en": "The crowd follows the Cross and they follow the crowd, counting steps. Aram is handed an amulet: “For the Cross. Open it on 11/11. Then come back.”" },
+    "friends": { "en": "The crowd drifts back to the blue. They stay on the quay with you: “Not today. Wrong date. Come back on a seven.”" },
+    "room": { "en": "The crowd is yours. They go inside, sit on the blue carpet and quietly add up the digits of the day." },
+    "cold": { "en": "“Unlucky,” they say, not giggling, and go inside. The empty chair, somehow, looks at you." },
+    "lost": { "en": "Twelve hands draw twelve amulets. They giggle and bow to the empty chair. The Cross waits on the quay, unlucky." },
+    "draw": { "en": "Every yellow buoy on the boat bobs at once. Everyone turns to look. It’s the wrong date for a winner." }
+  }
+}

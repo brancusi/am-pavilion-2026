@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Dreamshook (Ireland, 2026), as a paper cutout. Isabel Nolan's Artiglierie room: the arched bedroom tapestry with
+     the dreaming printer and the harping angel, the sun tapestry, the pink door 'Oh!' and the steel-and-cherrywood
+     'Dreamshook' on its starburst of diamonds. The green steel curtain of 'Oh!' swings open and shut; stars twinkle;
+     the printer opens his eyes and turns a page; the waves roll and the sun's rays pulse. One 12 s loop. -->
+<defs>
+  <filter id="ie-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <pattern id="ie-ck" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#fffcf5"/><rect width="3" height="3" fill="#C8102E"/><rect x="3" y="3" width="3" height="3" fill="#C8102E"/></pattern>
+  <clipPath id="ie-c1"><path d="M54 112V58a24 24 0 0 1 48 0v54z"/></clipPath>
+  <style>
+    .ie-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .ie-cur { transform-origin: 226px 60px; animation: ie-cur 4s ease-in-out infinite; }
+    .ie-st { animation: ie-tw 2s ease-in-out infinite; }
+    .ie-eye { transform-origin: 0 0; animation: ie-eye 6s ease-in-out infinite; }
+    .ie-pg { transform-origin: 152px 80px; animation: ie-pg 6s ease-in-out infinite; }
+    .ie-wv { animation: ie-wv 3s ease-in-out infinite alternate; }
+    .ie-ray { transform-origin: 78px 66px; animation: ie-ray 3s ease-in-out infinite; }
+    @keyframes ie-cur { 0%, 100% { transform: scaleX(1); } 35%, 65% { transform: scaleX(.22); } }
+    @keyframes ie-tw { 0%, 100% { opacity: 1; } 50% { opacity: .2; } }
+    @keyframes ie-eye { 0%, 40%, 96%, 100% { transform: scaleY(.15); } 48%, 90% { transform: scaleY(1); } }
+    @keyframes ie-pg { 0%, 58% { transform: scaleX(1); } 70% { transform: scaleX(-1); } 100% { transform: scaleX(-1); } }
+    @keyframes ie-wv { from { transform: translateX(-5px); } to { transform: translateX(5px); } }
+    @keyframes ie-ray { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.12); } }
+    @media (prefers-reduced-motion: reduce) { .ie-cur, .ie-st, .ie-eye, .ie-pg, .ie-wv, .ie-ray { animation: none; } }
+  </style>
+</defs>
+<!-- back: cream walls, the riveted beam, the trusses -->
+<rect width="320" height="180" fill="#F5F1E8"/>
+<path d="M0 0h320v8H0z" fill="#d9d3c6"/>
+<path d="M20 8l40-8M100 8l40-8M180 8l40-8M260 8l40-8" stroke="#a9a49a" stroke-width="1.4"/>
+<g filter="url(#ie-p)">
+  <rect x="-2" y="8" width="324" height="6" fill="#6b6a66" class="ie-e"/>
+  <path d="M8 11h.1M28 11h.1M48 11h.1M68 11h.1M88 11h.1M232 11h.1M252 11h.1M272 11h.1M292 11h.1M312 11h.1" stroke="#c9c6bf" stroke-width="2" stroke-linecap="round"/>
+  <rect x="18" y="14" width="6" height="102" fill="#6b6a66" class="ie-e"/><rect x="296" y="14" width="6" height="102" fill="#6b6a66" class="ie-e"/>
+</g>
+<!-- the sun tapestry -->
+<g filter="url(#ie-p)">
+  <path d="M54 112V58a24 24 0 0 1 48 0v54z" fill="#8fc3e6" class="ie-e"/>
+  <g clip-path="url(#ie-c1)">
+    <g class="ie-ray"><path d="M78 44v-6M78 88v6M56 66h-6M100 66h6M62 50l-4-4M94 50l4-4M62 82l-4 4M94 82l4 4" stroke="#F4C430" stroke-width="3" stroke-linecap="round"/><circle cx="78" cy="66" r="15" fill="#F4C430"/></g>
+    <path d="M70 44l-8-4 6 6zm16 0l8-4-6 6z" fill="#fffcf5"/><circle cx="78" cy="44" r="2.4" fill="#e9c6a2"/>
+    <g class="ie-wv">
+      <path d="M44 92c6-5 10 5 16 0s10 5 16 0 10 5 16 0 10 5 16 0v24H44z" fill="#1F3A93"/>
+      <path d="M44 99c6-5 10 5 16 0s10 5 16 0 10 5 16 0 10 5 16 0v24H44z" fill="#2E8B57"/>
+      <path d="M44 106c6-5 10 5 16 0s10 5 16 0 10 5 16 0 10 5 16 0v24H44z" fill="#fffcf5"/>
+    </g>
+  </g>
+</g>
+<!-- the bedroom tapestry: a starry Venetian night, the angel, the dreaming printer -->
+<g filter="url(#ie-p)">
+  <path d="M112 110V50a48 36 0 0 1 96 0v60z" fill="#1F3A93" class="ie-e"/>
+  <path d="M116 110V92h88v18z" fill="#9C5A3C"/>
+  <path d="M122 34h6v8h-6zM130 28h5v7h-5zM136 36l5-4 3 5-5 3z" fill="#F5F1E8" opacity=".9"/>
+  <!-- the angel and her harp -->
+  <path d="M176 50c-8-6-12-2-10 4 4 0 7-1 10-4zm8 0c8-6 12-2 10 4-4 0-7-1-10-4z" fill="#fffcf5"/>
+  <path d="M176 50h8l3 16h-14z" fill="#F2A7C3"/><circle cx="180" cy="46" r="3.4" fill="#e9c6a2"/>
+  <path d="M186 54c6 2 8 8 6 14h-8z" fill="none" stroke="#F4C430" stroke-width="1.6"/>
+  <!-- the bed: headboard, pillow, the checked duvet -->
+  <path d="M124 74h8v26h-8z" fill="#9C5A3C" class="ie-e"/>
+  <ellipse cx="138" cy="84" rx="8" ry="4" fill="#fffcf5"/>
+  <path d="M136 86h60v12h-60z" fill="url(#ie-ck)" class="ie-e"/>
+  <!-- the printer, nightcap on, a book in his hands -->
+  <circle cx="140" cy="80" r="5" fill="#e9c6a2" class="ie-e"/>
+  <path d="M135 78c1-7 8-9 12-6l6 6c-4 0-6-2-8-3-2 2-6 3-10 3z" fill="#C8102E" class="ie-e"/><circle cx="154" cy="78" r="1.6" fill="#fffcf5"/>
+  <g transform="translate(141.5 80)"><ellipse class="ie-eye" cx="0" cy="0" rx=".9" ry="1" fill="#1b1a17"/></g>
+  <path d="M146 84l6-4 6 4-6 3z" fill="#fffcf5" class="ie-e"/>
+  <path class="ie-pg" d="M152 80l6 4-6 3z" fill="#F4C430"/>
+</g>
+<g fill="#F4C430"><path class="ie-st" d="M124 62l1 3 3 1-3 1-1 3-1-3-3-1 3-1z"/><path class="ie-st" style="animation-delay:-.7s" d="M160 28l1 2.4 2.4 1-2.4 1-1 2.4-1-2.4-2.4-1 2.4-1z"/><path class="ie-st" style="animation-delay:-1.3s" d="M196 74l1 3 3 1-3 1-1 3-1-3-3-1 3-1z"/><path class="ie-st" style="animation-delay:-.4s" d="M150 50l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/><path class="ie-st" style="animation-delay:-1s" d="M200 46l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/><circle class="ie-st" style="animation-delay:-1.6s" cx="168" cy="66" r="1"/><circle class="ie-st" style="animation-delay:-.2s" cx="132" cy="50" r="1"/></g>
+<!-- right: 'Oh!' and the arches screen -->
+<g filter="url(#ie-p)">
+  <path d="M266 124V84a8 8 0 0 1 16 0v40M284 124V96a6 6 0 0 1 12 0v28" fill="none" stroke="#C8102E" stroke-width="2.4"/>
+  <circle cx="274" cy="74" r="6" fill="none" stroke="#2E8B57" stroke-width="2.4"/><path d="M276 104h20" stroke="#1F3A93" stroke-width="2.4"/>
+  <path d="M290 112v8m-4-2c2 3 6 3 8 0" fill="none" stroke="#1F3A93" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M224 132V60h30v72" fill="none" stroke="#fffcf5" stroke-width="5.2"/>
+  <path d="M224 132V60h30v72" fill="none" stroke="#F2A7C3" stroke-width="3.4"/>
+  <g class="ie-cur" stroke="#1d5e3a" stroke-width="1.3"><path d="M227 62v68M230 62v68M233 62v68M236 62v68M239 62v68M242 62v68M245 62v68M248 62v68M251 62v68"/></g>
+</g>
+<!-- the floor and 'Dreamshook' on its starburst -->
+<rect x="0" y="116" width="320" height="64" fill="#b9b7b1"/>
+<path d="M0 116h320" stroke="#a5a39c" stroke-width="1"/>
+<g filter="url(#ie-p)" transform="translate(0 9)">
+  <g fill="none" stroke-width="2.2" stroke-linejoin="round">
+    <path d="M160 114l-30 12 30 10 30-10zM160 112l-50 18M160 112l50 18" stroke="#F2A7C3"/>
+    <path d="M126 116l-20 8 18 4M194 116l20 8-18 4" stroke="#F2A7C3"/>
+    <path d="M112 132c10-14 86-14 96 0M124 136c8-8 64-8 72 0" stroke="#F4C430"/>
+  </g>
+  <rect x="134" y="110" width="52" height="7" rx="1" fill="#9C5A3C" class="ie-e"/>
+  <path d="M138 110V98h44v12M138 98l6-4h44v12l-6 4M144 94v12M150 98v12M158 98v12M166 98v12M174 98v12" fill="none" stroke="#fffcf5" stroke-width="1.2"/>
+</g>
+</svg>

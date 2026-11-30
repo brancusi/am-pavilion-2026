@@ -1,0 +1,820 @@
+{
+  "id": "uzbekistan",
+  "version": 2,
+  "note": "Five bright, many-voiced curators finishing each other’s sentences, mixing myth, ecology and play (swordfish, salt, goddesses) and refusing doom; rattled, they recite enzyme chemistry and bottle counts. Humour on the title pun, the salt pit, the dissolving plastic, the five curators and the swordfish; never the sea’s loss, the region or its people.",
+  "where": {
+    "en": "Outside the Uzbekistan Pavilion, at the far end of the Arsenale",
+    "it": "Davanti al Padiglione Uzbekistan, in fondo all’Arsenale",
+    "hy": "Ուզբեկստանի տաղավարի դիմաց՝ Արսենալեի հեռավոր ծայրում"
+  },
+  "intro": {
+    "en": "the Uzbekistan Pavilion’s five curators",
+    "it": "la curatela a cinque del Padiglione Uzbekistan",
+    "hy": "Ուզբեկստանի տաղավարի հինգ համադրողները"
+  },
+  "crowd": ["tourist","tourist","tourist","tourist","influencer","influencer","critic","critic","student","student","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Neighbours! Welcome to the Aural Sea. Listen. Hear that hum? That’s the sea. You don’t see it, you hear it. Mind the children. They’re sculpting.",
+          "it": "Vicini! Benvenuti nell’Aural Sea. Ascoltate. Sentite il ronzio? È il mare. Non si vede, si sente. Attenti ai bambini. Stanno scolpendo.",
+          "hy": "Հարևաննե՜ր։ Բարի գալուստ «The Aural Sea»։ Լսեք։ Բզզոցը լսո՞ւմ եք։ Ծովն է։ Այն չեն տեսնում, լսում են։ Երեխաներին ուշադիր։ Քանդակում են։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
+            "text": {
+              "en": "A child made a swordfish in your salt. I’ve never been so moved by a sandbox.",
+              "it": "Un bambino ha fatto un pesce spada nel vostro sale. Mai una sabbiera ci aveva commosso tanto.",
+              "hy": "Մի երեխա ձեր աղի մեջ թրաձուկ սարքեց։ Ավազարկղն ինձ երբեք այսքան չէր հուզել։"
+            },
+            "react": {
+              "en": "Not a sandbox. A salt pit. Very different. Sand forgets. Salt keeps.",
+              "it": "Non è una sabbiera. È una vasca di sale. La sabbia dimentica. Il sale conserva.",
+              "hy": "Ավազարկղ չէ։ Աղի փոս է։ Շատ տարբեր է։ Ավազը մոռանում է։ Աղը պահում է։"
+            } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": {
+              "en": "We hear it. We thought it was the vaporetto.",
+              "it": "Lo sentiamo. Pensavamo fosse il vaporetto.",
+              "hy": "Լսում ենք։ Կարծում էինք՝ վապորետտոն է։"
+            },
+            "react": {
+              "en": "The vaporetto is a sea creature too. Slow, loud, very loyal.",
+              "it": "Anche il vaporetto è una creatura marina. Lenta, rumorosa, fedelissima.",
+              "hy": "Վապորետտոն էլ է ծովային արարած։ Դանդաղ, աղմկոտ, շատ հավատարիմ։"
+            } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": {
+              "en": "Aural. Aral. We got it on the third read.",
+              "it": "Aural. Aral. Ci siamo arrivati alla terza lettura.",
+              "hy": "Aural։ Aral։ Երրորդ անգամ կարդալուց հասկացանք։"
+            },
+            "react": {
+              "en": "Third read is good! Most people get it on the fourth. Then they hum.",
+              "it": "La terza va benissimo! Quasi tutti ci arrivano alla quarta. Poi canticchiano.",
+              "hy": "Երրորդ անգամը լավ է։ Շատերը չորրորդից են հասկանում։ Հետո բզզում են։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Our salt pit: anyone can model a sea creature. Children queue for it. Children! At a Biennale! And yours? Do children queue to carry the Cross?",
+          "it": "La nostra vasca di sale: chiunque può modellare una creatura marina. I bambini fanno la coda. I bambini! A una Biennale! E voi? I bambini fanno la coda per portare la Croce?",
+          "hy": "Մեր աղի փոսում ամեն ոք կարող է ծովային արարած քանդակել։ Երեխաները հերթ են կանգնում։ Երեխանե՜րը։ Բիենալեո՜ւմ։ Իսկ դո՞ւք։ Երեխաները հերթ կանգնո՞ւմ են Խաչը տանելու համար։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","tourist"], "rapport": 2,
+            "text": {
+              "en": "No. They point and ask if it’s a sword. We say yes. For a swordfish.",
+              "it": "No. La indicano e chiedono se è una spada. Diciamo di sì. Per un pesce spada.",
+              "hy": "Ոչ։ Մատնացույց են անում ու հարցնում՝ թո՞ւր է։ Ասում ենք՝ այո։ Թրաձկան համար։"
+            },
+            "react": {
+              "en": "A swordfish! You see? You’re in our myth now. Welcome. Mind the salt.",
+              "it": "Un pesce spada! Visto? Ora siete nel nostro mito. Benvenuti. Attenti al sale.",
+              "hy": "Թրաձո՜ւկ։ Տեսնո՞ւմ եք։ Հիմա մեր առասպելի մեջ եք։ Բարի գալուստ։ Աղին ուշադիր։"
+            } },
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 0,
+            "text": {
+              "en": "Participation with sticky hands. The most honest kind.",
+              "it": "Partecipazione a mani appiccicose. La più onesta.",
+              "hy": "Կպչուն ձեռքերով մասնակցություն։ Ամենաազնիվը։"
+            },
+            "react": {
+              "en": "Sticky is honest. Clean participation is just a survey.",
+              "it": "Appiccicoso è onesto. La partecipazione pulita è solo un sondaggio.",
+              "hy": "Կպչունն ազնիվ է։ Մաքուր մասնակցությունը պարզապես հարցում է։"
+            } },
+          { "tac": "counter", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": {
+              "en": "Children queueing for salt. Your best reviewers are all under ten.",
+              "it": "Bambini in coda per il sale. I vostri migliori recensori hanno meno di dieci anni.",
+              "hy": "Աղի համար հերթ կանգնած երեխաներ։ Ձեր լավագույն գրախոսները տասը տարեկանից փոքր են։"
+            },
+            "react": {
+              "en": "Under ten, and the most honest critics in Venice. One wrote: “More fish.” We agree.",
+              "it": "Meno di dieci anni, e i critici più onesti di Venezia. Uno ha scritto: «Più pesci». Siamo d’accordo.",
+              "hy": "Տասից փոքր, ու Վենետիկի ամենաազնիվ քննադատները։ Մեկը գրել է՝ «Ավելի շատ ձուկ»։ Համաձայն ենք։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "One curator starts counting plastic bottles out loud. Another joins in.",
+          "it": "Una testa della curatela conta le bottiglie ad alta voce. Un’altra si unisce.",
+          "hy": "Համադրողներից մեկը սկսում է բարձրաձայն հաշվել պլաստիկ շշերը։ Մյուսը միանում է։"
+        },
+        "they": {
+          "en": "And the woven plastic in the tanks, digested by enzymes all season. Smaller at closing than at opening. Hundreds of bottles. We counted. Three of us counted.",
+          "it": "E la plastica intrecciata nelle vasche, digerita dagli enzimi per tutta la stagione. Più piccola alla chiusura che all’apertura. Centinaia di bottiglie. Le abbiamo contate. In tre.",
+          "hy": "Ու բաքերի հյուսված պլաստիկը, որ ֆերմենտներն ամբողջ սեզոն մարսում են։ Փակմանն ավելի փոքր է, քան բացմանը։ Հարյուրավոր շշեր։ Հաշվել ենք։ Երեքով ենք հաշվել։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "A sculpture that gets smaller on purpose. Every install crew’s dream.",
+              "it": "Una scultura che rimpicciolisce apposta. Il sogno di ogni squadra di allestimento.",
+              "hy": "Քանդակ, որ դիտմամբ է փոքրանում։ Ամեն մոնտաժային թիմի երազանքը։"
+            },
+            "react": {
+              "en": "The crew loves it! Less to pack. Imagination solves logistics. Write that down.",
+              "it": "La squadra la adora! Meno roba da imballare. L’immaginazione risolve la logistica. Scrivetelo.",
+              "hy": "Թիմը պաշտում է։ Քիչ բան կա փաթեթավորելու։ Երևակայությունը լոգիստիկա է լուծում։ Գրի առեք։"
+            } },
+          { "tac": "ask", "plays": ["student"], "rapport": 1,
+            "text": {
+              "en": "Which enzymes? The students want to try them on our failed units.",
+              "it": "Quali enzimi? Gli studenti vogliono provarli sui nostri elementi venuti male.",
+              "hy": "Ո՞ր ֆերմենտները։ Ուսանողներն ուզում են փորձել մեր չստացված միավորների վրա։"
+            },
+            "react": {
+              "en": "Don’t! Plaster isn’t plastic. Plaster just sulks. Bring them, though. We’ll explain.",
+              "it": "No! Il gesso non è plastica. Il gesso tiene il broncio e basta. Portateli, però. Vi spieghiamo.",
+              "hy": "Չէ՛։ Գիպսը պլաստիկ չէ։ Գիպսը պարզապես նեղանում է։ Բայց բերեք։ Կբացատրենք։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Smaller at closing. Like most Biennale budgets.",
+              "it": "Più piccola alla chiusura. Come i budget della Biennale.",
+              "hy": "Փակմանն ավելի փոքր։ Բիենալեի բյուջեների մեծ մասի պես։"
+            },
+            "react": {
+              "en": "Ha. Cynical. But ours shrinks on purpose. Everyone else’s shrinks by surprise.",
+              "it": "Ah. Che cinismo. Ma la nostra si rimpicciolisce apposta. Quella degli altri, a sorpresa.",
+              "hy": "Հա։ Ցինիկ է։ Բայց մերը դիտմամբ է փոքրանում։ Մյուսներինը՝ անսպասելի։"
+            } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": {
+              "en": "You’re counting bottles now. Where did the swordfish go?",
+              "it": "Adesso contate le bottiglie. Dov’è finito il pesce spada?",
+              "hy": "Հիմա շշեր եք հաշվում։ Ո՞ւր գնաց թրաձուկը։"
+            },
+            "react": {
+              "en": "…The swordfish is in the tank. Swimming. Through the bottles. It’s all connected. Stop counting.",
+              "it": "…Il pesce spada è nella vasca. Nuota. Tra le bottiglie. È tutto collegato. Smettete di contare.",
+              "hy": "…Թրաձուկը բաքում է։ Լողում է։ Շշերի միջով։ Ամեն ինչ կապված է։ Դադարեք հաշվել։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See, everyone’s hands are white with salt. Everyone made something. On your walk, I imagine, they mostly… watch someone else carry?",
+          "it": "Guardate, tutti hanno le mani bianche di sale. Tutti hanno fatto qualcosa. Nella vostra passeggiata, immagino, la gente per lo più… guarda qualcun altro portare?",
+          "hy": "Նայեք՝ բոլորի ձեռքերն աղից սպիտակ են։ Բոլորը մի բան են սարքել։ Ձեր զբոսանքին, կարծում եմ, հիմնականում… նայո՞ւմ են, թե ուրիշն ինչպես է տանում։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","tourist"], "rapport": 2,
+            "text": {
+              "en": "Mostly. Until the Cross gets stuck. Then everybody carries. Instant participation.",
+              "it": "Per lo più. Finché la Croce non si incastra. Allora portano tutti. Partecipazione istantanea.",
+              "hy": "Հիմնականում։ Մինչև Խաչը խրվի։ Հետո բոլորն են տանում։ Ակնթարթային մասնակցություն։"
+            },
+            "react": {
+              "en": "Instant participation! Like salt. Add one problem and everyone joins in.",
+              "it": "Partecipazione istantanea! Come il sale. Aggiungi un problema e partecipano tutti.",
+              "hy": "Ակնթարթային մասնակցությո՜ւն։ Աղի պես։ Մի խնդիր ավելացրու, ու բոլորը միանում են։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Watching is an art too. Ask anyone who’s queued at the Biennale.",
+              "it": "Anche guardare è un’arte. Chiedete a chiunque abbia fatto la coda alla Biennale.",
+              "hy": "Նայելն էլ է արվեստ։ Հարցրեք բոլոր նրանց, ովքեր Բիենալեում հերթ են կանգնել։"
+            },
+            "react": {
+              "en": "Watching is lovely. Making is lovelier. And saltier.",
+              "it": "Guardare è bello. Fare è più bello. E più salato.",
+              "hy": "Նայելը հաճելի է։ Անելն ավելի հաճելի է։ Ու ավելի աղի։"
+            } },
+          { "tac": "elevate", "plays": ["critic"], "rapport": 0,
+            "text": {
+              "en": "Carrying is slow sculpture. Every bridge changes the shape of the crowd.",
+              "it": "Portare è scultura lenta. Ogni ponte cambia la forma della folla.",
+              "hy": "Տանելը դանդաղ քանդակ է։ Ամեն կամուրջ փոխում է ամբոխի ձևը։"
+            },
+            "react": {
+              "en": "Changing the shape of the crowd. Yes. That’s a myth. It goes in the catalogue.",
+              "it": "Cambiare la forma della folla. Sì. Questo è un mito. Va nel catalogo.",
+              "hy": "Փոխել ամբոխի ձևը։ Այո։ Սա առասպել է։ Կատալոգ է գնում։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "wall-text",
+      "even": {
+        "they": {
+          "en": "Our text says myths aren’t escape, they’re a response. Imagination as a tool for rethinking reality. Five of us wrote it. It took a while. It’s very hopeful.",
+          "it": "Il nostro testo dice che i miti non sono fuga, sono una risposta. L’immaginazione come strumento per ripensare la realtà. L’abbiamo scritto in cinque. Ci è voluto un po’. È pieno di speranza.",
+          "hy": "Մեր տեքստում ասվում է՝ առասպելները փախուստ չեն, պատասխան են։ Երևակայությունը՝ որպես իրականությունը վերաիմաստավորելու գործիք։ Հինգով ենք գրել։ Երկար տևեց։ Շատ հուսադրող է։"
+        },
+        "replies": [
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "How do five curators write one sentence? The students are dying to know.",
+              "it": "Come si scrive una frase sola in cinque? Gli studenti muoiono dalla curiosità.",
+              "hy": "Ինչպե՞ս են հինգ համադրող մեկ նախադասություն գրում։ Ուսանողները մեռնում են հետաքրքրությունից։"
+            },
+            "react": {
+              "en": "One writes it, four add a swordfish. Then we vote. The swordfish always wins.",
+              "it": "Una testa scrive, quattro aggiungono un pesce spada. Si vota. Vince sempre il pesce spada.",
+              "hy": "Մեկը գրում է, չորսը թրաձուկ են ավելացնում։ Հետո քվեարկում ենք։ Թրաձուկը միշտ հաղթում է։"
+            } },
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 0,
+            "text": {
+              "en": "Imagination as a tool. Ours is a trolley. Also a tool.",
+              "it": "Immaginazione come strumento. Il nostro è un carrello. Pure quello.",
+              "hy": "Երևակայությունը՝ որպես գործիք։ Մերը սայլակ է։ Դա էլ է գործիք։"
+            },
+            "react": {
+              "en": "A trolley is very imaginative. It believes it can climb bridges.",
+              "it": "Un carrello è molto immaginativo. Crede di poter salire sui ponti.",
+              "hy": "Սայլակը շատ երևակայող է։ Կարծում է, թե կարող է կամուրջ բարձրանալ։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Five curators, one sentence. That’s a lot of commas.",
+              "it": "Cinque teste, una frase. Quante virgole.",
+              "hy": "Հինգ համադրող, մեկ նախադասություն։ Դա շատ ստորակետ է։"
+            },
+            "react": {
+              "en": "We love commas. A comma is a little wave. The text is a sea.",
+              "it": "Adoriamo le virgole. Una virgola è una piccola onda. Il testo è un mare.",
+              "hy": "Ստորակետ շատ ենք սիրում։ Ստորակետը փոքրիկ ալիք է։ Տեքստը ծով է։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They finish each other’s sentences, then start finishing yours.",
+          "it": "Si finiscono le frasi a vicenda, poi passano alle vostre.",
+          "hy": "Իրար նախադասություններն են ավարտում, հետո սկսում են ձերն ավարտել։"
+        },
+        "they": {
+          "en": "It’s not about loss, it’s about imagination. Not about the past, it’s about— the future. A living place, not— not only an absence. You see? We all agree.",
+          "it": "Non si tratta di perdita, si tratta di immaginazione. Non del passato, si tratta del— futuro. Un luogo vivo, non— non solo un’assenza. Visto? Siamo d’accordo, in cinque.",
+          "hy": "Խոսքը կորստի մասին չէ, երևակայության մասին է։ Ոչ թե անցյալի, այլ— ապագայի։ Կենդանի վայր, ոչ թե— ոչ միայն բացակայություն։ Տեսնո՞ւմ եք։ Բոլորս համաձայն ենք։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "Five people agreeing on a wall text. That’s the real miracle in this room.",
+              "it": "Cinque persone d’accordo su un testo di sala. Ecco il vero miracolo di questa sala.",
+              "hy": "Հինգ հոգի համաձայն են պատի տեքստի շուրջ։ Ահա այս սրահի իսկական հրաշքը։"
+            },
+            "react": {
+              "en": "Agreeing took months. Then a swordfish arrived and settled everything.",
+              "it": "Metterci d’accordo ha richiesto mesi. Poi è arrivato un pesce spada e ha risolto tutto.",
+              "hy": "Համաձայնվելն ամիսներ տևեց։ Հետո մի թրաձուկ եկավ ու ամեն ինչ լուծեց։"
+            } },
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": {
+              "en": "We can’t even agree which way to turn at the Rialto.",
+              "it": "Noi non riusciamo nemmeno a decidere dove girare a Rialto.",
+              "hy": "Մենք նույնիսկ չենք կարողանում որոշել՝ Ռիալտոյում որ կողմ թեքվենք։"
+            },
+            "react": {
+              "en": "Turn toward the hum. Always toward the hum. That’s our whole method.",
+              "it": "Girate verso il ronzio. Sempre verso il ronzio. È tutto il nostro metodo.",
+              "hy": "Թեքվեք դեպի բզզոցը։ Միշտ դեպի բզզոցը։ Մեր ամբողջ մեթոդը դա է։"
+            } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": {
+              "en": "So hopeful. It must be lovely never having a bad day in the catalogue.",
+              "it": "Che ottimismo. Dev’essere bello non avere mai una brutta giornata in catalogo.",
+              "hy": "Այնքա՜ն հուսադրող է։ Երևի հաճելի է կատալոգում երբեք վատ օր չունենալը։"
+            },
+            "react": {
+              "en": "We have bad days. We turn them into goddesses. Very efficient.",
+              "it": "Le brutte giornate le abbiamo. Le trasformiamo in dee. Molto efficiente.",
+              "hy": "Վատ օրեր ունենում ենք։ Դրանք աստվածուհիների ենք վերածում։ Շատ արդյունավետ է։"
+            } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": {
+              "en": "You finished my sentence. I hadn’t started it.",
+              "it": "Avete finito la mia frase. Non l’avevo ancora cominciata.",
+              "hy": "Իմ նախադասությունն ավարտեցիք։ Դեռ չէի սկսել։"
+            },
+            "react": {
+              "en": "We know where it was going. Toward the sea. Everything goes toward the sea. Sorry.",
+              "it": "Sappiamo dove andava. Verso il mare. Tutto va verso il mare. Scusate.",
+              "hy": "Գիտենք, թե ուր էր գնում։ Դեպի ծով։ Ամեն ինչ գնում է դեպի ծով։ Ներեցեք։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Everyone has read our text, look, and they’re smiling. Hope is very popular this year. And yours? Is the walk hopeful? Or just… sporty?",
+          "it": "Tutti hanno letto il nostro testo, guardate, e sorridono. La speranza va fortissimo quest’anno. E voi? La passeggiata è piena di speranza? O solo… sportiva?",
+          "hy": "Բոլորը կարդացել են մեր տեքստը, նայեք, ու ժպտում են։ Հույսն այս տարի շատ նորաձև է։ Իսկ դո՞ւք։ Զբոսանքը հուսադրո՞ղ է։ Թե՞ պարզապես… սպորտային։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "Hopeful. We hope the Cross fits through the next calle. It rarely does.",
+              "it": "Piena di speranza. Speriamo che la Croce passi nella prossima calle. Succede di rado.",
+              "hy": "Հուսադրող։ Հուսով ենք, որ Խաչը կանցնի հաջորդ կալլեով։ Հազվադեպ է անցնում։"
+            },
+            "react": {
+              "en": "That’s the most hopeful thing I’ve heard all week. Hope without evidence. That’s myth.",
+              "it": "È la cosa più piena di speranza sentita in tutta la settimana. Speranza senza prove. Questo è mito.",
+              "hy": "Ամբողջ շաբաթվա ամենահուսադրող բանն է, որ լսել եմ։ Հույս՝ առանց ապացույցի։ Դա է առասպելը։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Sporty. Somebody has to do cardio at this Biennale.",
+              "it": "Sportiva. A questa Biennale qualcuno il cardio deve pur farlo.",
+              "hy": "Սպորտային։ Այս Բիենալեում մեկը պետք է կարդիո անի։"
+            },
+            "react": {
+              "en": "Cardio is a myth too. In our stories, swordfish do it through the desert.",
+              "it": "Anche il cardio è un mito. Nelle nostre storie lo fanno i pesci spada, nel deserto.",
+              "hy": "Կարդիոն էլ է առասպել։ Մեր պատմություններում թրաձկներն են այն անում՝ անապատով։"
+            } },
+          { "tac": "deadpan", "plays": ["student"], "rapport": 0,
+            "text": {
+              "en": "Hopeful. And sweaty. In that order.",
+              "it": "Speranza. E sudore. In quest’ordine.",
+              "hy": "Հույս։ Ու քրտինք։ Այդ հերթով։"
+            },
+            "react": {
+              "en": "Sweat is salt. You’re making a salt work. Welcome to the pavilion.",
+              "it": "Il sudore è sale. State facendo un’opera di sale. Benvenuti nel padiglione.",
+              "hy": "Քրտինքն աղ է։ Աղից գործ եք անում։ Բարի գալուստ տաղավար։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "A real question. Can an artwork be made to disappear? Ours dissolves all season, slowly, on purpose. Yours just… goes home at six.",
+          "it": "Una domanda vera. Si può fare un’opera perché scompaia? La nostra si scioglie tutta la stagione, piano, apposta. La vostra… torna a casa alle sei.",
+          "hy": "Իսկական հարց։ Կարելի՞ է գործ ստեղծել, որ անհետանա։ Մերն ամբողջ սեզոն լուծվում է՝ դանդաղ, դիտմամբ։ Ձերը պարզապես… ժամը վեցին տուն է գնում։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": {
+              "en": "Every walk disappears. Yours just takes a whole season to do it gracefully.",
+              "it": "Ogni passeggiata scompare. La vostra ci mette solo un’intera stagione, con grazia.",
+              "hy": "Ամեն զբոսանք անհետանում է։ Ձերը պարզապես մի ամբողջ սեզոն է ծախսում՝ նրբագեղորեն։"
+            },
+            "react": {
+              "en": "Gracefully. Yes. Enzymes are very graceful. Slow, but graceful.",
+              "it": "Con grazia. Sì. Gli enzimi sono pieni di grazia. Lenti, ma pieni di grazia.",
+              "hy": "Նրբագեղորեն։ Այո։ Ֆերմենտները շատ նրբագեղ են։ Դանդաղ, բայց նրբագեղ։"
+            } },
+          { "tac": "confess", "plays": ["student"], "rapport": 0,
+            "text": {
+              "en": "Ours disappears every evening and comes back every morning, slightly chipped.",
+              "it": "La nostra scompare ogni sera e torna ogni mattina, un po’ sbeccata.",
+              "hy": "Մերն ամեն երեկո անհետանում է ու ամեն առավոտ վերադառնում՝ մի քիչ կոտրտված։"
+            },
+            "react": {
+              "en": "Chipped is a kind of dissolving. Slower. More stubborn.",
+              "it": "Sbeccarsi è un modo di sciogliersi. Più lento. Più testardo.",
+              "hy": "Կոտրտվելն էլ լուծվելու ձև է։ Ավելի դանդաղ։ Ավելի համառ։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": {
+              "en": "Every artwork disappears. Most wait until the review comes out.",
+              "it": "Ogni opera scompare. Quasi tutte aspettano che esca la recensione.",
+              "hy": "Ամեն գործ անհետանում է։ Շատերը սպասում են, որ գրախոսությունը դուրս գա։"
+            },
+            "react": {
+              "en": "Ouch. Ha. Ours disappears before the review. Very strategic.",
+              "it": "Ahi. Ah. La nostra scompare prima della recensione. Molto strategico.",
+              "hy": "Ա՜յ։ Հա։ Մերն անհետանում է գրախոսությունից առաջ։ Շատ ռազմավարական է։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They begin explaining tank temperatures, in degrees, to the children.",
+          "it": "Cominciano a spiegare ai bambini le temperature delle vasche, in gradi.",
+          "hy": "Սկսում են երեխաներին բացատրել բաքերի ջերմաստիճանը՝ աստիճաններով։"
+        },
+        "they": {
+          "en": "The tank is heated, you see. Enzymes like it warm. Not too warm. The plastic softens, then— well. It’s chemistry. Hopeful chemistry. Very hopeful.",
+          "it": "La vasca è riscaldata, vedete. Agli enzimi piace il caldo. Non troppo. La plastica si ammorbidisce, poi— be’. È chimica. Chimica piena di speranza. Pienissima.",
+          "hy": "Բաքը տաքացվում է, տեսնո՞ւմ եք։ Ֆերմենտները տաք են սիրում։ Ոչ շատ տաք։ Պլաստիկը փափկում է, հետո— դե։ Քիմիա է։ Հուսադրող քիմիա։ Շատ հուսադրող։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "“Hopeful chemistry.” The most beautiful phrase in the Arsenale.",
+              "it": "«Chimica piena di speranza». La frase più bella dell’Arsenale.",
+              "hy": "«Հուսադրող քիմիա»։ Արսենալեի ամենագեղեցիկ արտահայտությունը։"
+            },
+            "react": {
+              "en": "Isn’t it? Put it on a tote bag. A tote bag that dissolves.",
+              "it": "Vero? Mettetela su una tote bag. Una tote bag che si scioglie.",
+              "hy": "Չէ՞։ Տպեք տոպրակի վրա։ Լուծվող տոպրակի։"
+            } },
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": {
+              "en": "Our chemistry is plaster, water and prayer. Mostly prayer.",
+              "it": "La nostra chimica è gesso, acqua e preghiera. Soprattutto preghiera.",
+              "hy": "Մեր քիմիան գիպս է, ջուր ու աղոթք։ Հիմնականում՝ աղոթք։"
+            },
+            "react": {
+              "en": "Prayer is a catalyst. Ask any installer. Ask any curator. Ask us.",
+              "it": "La preghiera è un catalizzatore. Chiedete a chi allestisce, a chi cura. A noi.",
+              "hy": "Աղոթքը կատալիզատոր է։ Հարցրեք ցանկացած մոնտաժողի։ Ցանկացած համադրողի։ Հարցրեք մեզ։"
+            } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": -1,
+            "text": {
+              "en": "The children look worried. Did somebody fall in?",
+              "it": "I bambini sembrano preoccupati. È caduto dentro qualcuno?",
+              "hy": "Երեխաները մտահոգ տեսք ունեն։ Ինչ-որ մեկն ընկա՞վ մեջը։"
+            },
+            "react": {
+              "en": "No! Nobody falls in. The children are fine. They’re in the salt. Salt is very safe.",
+              "it": "No! Non cade dentro nessuno. I bambini stanno benissimo. Sono nel sale. Il sale è sicurissimo.",
+              "hy": "Ո՛չ։ Ոչ ոք մեջը չի ընկնում։ Երեխաները լավ են։ Աղի մեջ են։ Աղը շատ անվտանգ է։"
+            } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": {
+              "en": "You’re lecturing eight-year-olds on enzyme temperatures.",
+              "it": "Spiegate gli enzimi a bambini di otto anni. In gradi.",
+              "hy": "Ութ տարեկաններին ֆերմենտների ջերմաստիճանի դասախոսություն եք կարդում։"
+            },
+            "react": {
+              "en": "…They asked. Well. One of them asked. The others wanted a swordfish.",
+              "it": "…L’hanno chiesto loro. Be’. Uno l’ha chiesto. Gli altri volevano un pesce spada.",
+              "hy": "…Իրենք հարցրին։ Դե։ Մեկը հարցրեց։ Մյուսները թրաձուկ էին ուզում։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "They love it, look. A work that disappears. Very generous. Nothing to sell, nothing to store. And your units? Will they be with us forever?",
+          "it": "Guardate, la adorano. Un’opera che scompare. Molto generosa. Niente da vendere, niente da immagazzinare. E i vostri elementi? Resteranno con noi per sempre?",
+          "hy": "Նայեք, պաշտում են։ Անհետացող գործ։ Շատ առատաձեռն։ Ոչինչ վաճառելու, ոչինչ պահեստավորելու։ Իսկ ձեր միավորնե՞րը։ Հավերժ մեզ հետ կմնա՞ն։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","tourist"], "rapport": 2,
+            "text": {
+              "en": "Forever, probably. Plaster is stubborn. Like the students.",
+              "it": "Per sempre, probabilmente. Il gesso è testardo. Come gli studenti.",
+              "hy": "Հավերժ, հավանաբար։ Գիպսը համառ է։ Ուսանողների պես։"
+            },
+            "react": {
+              "en": "Stubborn things become myths. Give it three hundred years. Very hopeful.",
+              "it": "Le cose testarde diventano miti. Dategli trecento anni. Molto promettente.",
+              "hy": "Համառ բաները առասպել են դառնում։ Երեք հարյուր տարի տվեք։ Շատ հուսադրող է։"
+            } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -1,
+            "text": {
+              "en": "Nothing to sell. A very convenient kind of generosity.",
+              "it": "Niente da vendere. Un tipo di generosità molto comodo.",
+              "hy": "Ոչինչ վաճառելու։ Առատաձեռնության շատ հարմար տեսակ։"
+            },
+            "react": {
+              "en": "Convenient AND generous. The best kind. We recommend it.",
+              "it": "Comoda E generosa. La migliore. La consigliamo.",
+              "hy": "Հարմար ՈՒ առատաձեռն։ Լավագույն տեսակը։ Խորհուրդ ենք տալիս։"
+            } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": {
+              "en": "A collector asked if they could buy the empty tank at the end. Very conceptual.",
+              "it": "Un collezionista ha chiesto se alla fine può comprare la vasca vuota. Molto concettuale.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ վերջում կարո՞ղ է դատարկ բաքը գնել։ Շատ կոնցեպտուալ է։"
+            },
+            "react": {
+              "en": "The empty tank! Brilliant. Sold. No. Not sold. Talk to the swordfish.",
+              "it": "La vasca vuota! Geniale. Venduta. No. Non venduta. Parlate col pesce spada.",
+              "hy": "Դատարկ բա՜քը։ Հանճարեղ է։ Վաճառված է։ Ոչ։ Վաճառված չէ։ Խոսեք թրաձկան հետ։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "introduce",
+      "even": {
+        "they": {
+          "en": "You must meet the curators. All five of us. Well, you have. But one by one. Each of us has a myth. One has a goddess, one has a fish. We take turns.",
+          "it": "Dovete conoscere la curatela. Tutte e cinque le teste. Be’, l’avete già fatto. Ma una alla volta. Ognuna ha un mito. Una ha una dea, una ha un pesce. Facciamo a turno.",
+          "hy": "Պիտի ծանոթանաք համադրողներին։ Հինգիս էլ։ Դե, արդեն ծանոթացաք։ Բայց մեկ առ մեկ։ Ամեն մեկս առասպել ունի։ Մեկը՝ աստվածուհի, մեկը՝ ձուկ։ Հերթով ենք։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "Five curators and one sea. The best-staffed shoreline in Venice.",
+              "it": "Cinque teste e un mare. La riva con più personale di Venezia.",
+              "hy": "Հինգ համադրող ու մեկ ծով։ Վենետիկի ամենահագեցած անձնակազմով ափը։"
+            },
+            "react": {
+              "en": "Best-staffed! We’ll take that. One curator per wave. Two at weekends.",
+              "it": "Con più personale! Ce lo prendiamo. Una testa per onda. Due nel weekend.",
+              "hy": "Ամենահագեցա՜ծ։ Ընդունում ենք։ Մեկ համադրող՝ մեկ ալիքին։ Շաբաթ-կիրակի՝ երկու։"
+            } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": {
+              "en": "We have two artists and one Cross. We also take turns. Mostly arguing.",
+              "it": "Noi: due artisti e una Croce. Facciamo a turno anche noi. Soprattutto a litigare.",
+              "hy": "Մենք երկու արվեստագետ ու մեկ Խաչ ունենք։ Մենք էլ ենք հերթով։ Հիմնականում՝ վիճելու։"
+            },
+            "react": {
+              "en": "Arguing is taking turns, loudly. We do it too. In five voices.",
+              "it": "Litigare è fare a turno, ad alta voce. Lo facciamo anche noi. A cinque voci.",
+              "hy": "Վիճելը հերթ պահելն է՝ բարձրաձայն։ Մենք էլ ենք անում։ Հինգ ձայնով։"
+            } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": {
+              "en": "Five curators for seven artists. Who curates the curators?",
+              "it": "Cinque teste per sette artisti. E chi cura chi cura?",
+              "hy": "Հինգ համադրող՝ յոթ արվեստագետի համար։ Իսկ համադրողներին ո՞վ է համադրում։"
+            },
+            "react": {
+              "en": "The swordfish. Obviously. The swordfish has the final say.",
+              "it": "Il pesce spada. Ovvio. L’ultima parola spetta al pesce spada.",
+              "hy": "Թրաձուկը։ Իհարկե։ Վերջին խոսքը թրաձկանն է։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "All five start introducing themselves at once.",
+          "it": "Tutte e cinque le teste cominciano a presentarsi insieme.",
+          "hy": "Հինգն էլ միաժամանակ սկսում են ներկայանալ։"
+        },
+        "they": {
+          "en": "I do the goddesses— I do the tapestry— the salt is mine— the tanks— the cradles, and the hum. You see? Everyone has a myth. Who does what in yours?",
+          "it": "Io faccio le dee— io l’arazzo— il sale è mio— le vasche— le culle, e il ronzio. Visto? Ogni testa ha un mito. Nel vostro, chi fa cosa?",
+          "hy": "Ես՝ աստվածուհիները— ես՝ գոբելենը— աղն իմն է— բաքերը— օրորոցներն ու բզզոցը։ Տեսնո՞ւմ եք։ Ամեն մեկը մի առասպել ունի։ Ձեզ մոտ ո՞վ ինչ է անում։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "You introduce yourselves like a choir. We introduce ourselves like a removal company.",
+              "it": "Vi presentate come un coro. Noi ci presentiamo come una ditta di traslochi.",
+              "hy": "Դուք ներկայանում եք երգչախմբի պես։ Մենք՝ բեռնափոխադրող ընկերության պես։"
+            },
+            "react": {
+              "en": "A removal company is also a choir. Just with more lifting. Lovely.",
+              "it": "Anche una ditta di traslochi è un coro. Solo con più sollevamenti. Che bello.",
+              "hy": "Բեռնափոխադրողն էլ է երգչախումբ։ Ուղղակի ավելի շատ բարձրացնում է։ Հրաշալի է։"
+            } },
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": {
+              "en": "Zadik carries the idea, Aram carries the phone, the students carry everything else.",
+              "it": "Zadik porta l’idea, Aram porta il telefono, gli studenti portano tutto il resto.",
+              "hy": "Զադիկը տանում է գաղափարը, Արամը՝ հեռախոսը, ուսանողները՝ մնացած ամեն ինչը։"
+            },
+            "react": {
+              "en": "The students carry everything. That’s every myth. Heroes get named; students carry.",
+              "it": "Gli studenti portano tutto. Succede in ogni mito. Gli eroi hanno un nome; gli studenti portano.",
+              "hy": "Ուսանողներն ամեն ինչ տանում են։ Ամեն առասպելում այդպես է։ Հերոսներն անուն ունեն, ուսանողները տանում են։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": -1,
+            "text": {
+              "en": "One of us carries. The other says “left”.",
+              "it": "Uno di noi porta. L’altro dice «sinistra».",
+              "hy": "Մեզնից մեկը տանում է։ Մյուսն ասում է՝ «ձախ»։"
+            },
+            "react": {
+              "en": "Left! A myth of direction. Very ancient. Very unreliable.",
+              "it": "Sinistra! Un mito dell’orientamento. Antichissimo. Inaffidabilissimo.",
+              "hy": "Ձա՜խ։ Ուղղության առասպել։ Շատ հնագույն։ Շատ անհուսալի։"
+            } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": {
+              "en": "You all spoke at once. Nobody caught a single name.",
+              "it": "Avete parlato tutti insieme. Nessuno ha capito un solo nome.",
+              "hy": "Բոլորդ միասին խոսեցիք։ Ոչ ոք ոչ մի անուն չլսեց։"
+            },
+            "react": {
+              "en": "…The names aren’t the point. The hum is the point. Hmmmm. See?",
+              "it": "…I nomi non sono il punto. Il punto è il ronzio. Mmmmm. Visto?",
+              "hy": "…Անունները կարևոր չեն։ Կարևորը բզզոցն է։ Մմմմ։ Տեսնո՞ւմ եք։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Look, everyone wants a curator. We have five; there’s plenty. And yours? Have you got one? Or does the Cross curate itself?",
+          "it": "Guardate, tutti vogliono una curatela. Noi abbiamo cinque teste: ce n’è per tutti. E voi? Ce l’avete? O la Croce si cura da sola?",
+          "hy": "Նայեք, բոլորն ուզում են համադրող։ Մենք հինգն ունենք, բոլորին կհերիքի։ Իսկ դո՞ւք։ Ունե՞ք։ Թե՞ Խաչն ինքն իրեն է համադրում։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","tourist"], "rapport": 2,
+            "text": {
+              "en": "The Cross curates. It decides which calli we can use. It’s very strict.",
+              "it": "La Croce cura. Decide quali calli possiamo prendere. È severissima.",
+              "hy": "Խաչն է համադրում։ Որոշում է, թե որ կալլեներով կարող ենք անցնել։ Շատ խիստ է։"
+            },
+            "react": {
+              "en": "A strict curator, very tall. Every pavilion needs one. Ours is a swordfish.",
+              "it": "Una curatela severa, altissima. Ogni padiglione ne ha bisogno. La nostra è un pesce spada.",
+              "hy": "Խիստ համադրող՝ շատ բարձրահասակ։ Ամեն տաղավարի պետք է։ Մերը թրաձուկ է։"
+            } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": {
+              "en": "We have one. They’re at lunch with two of yours, comparing notes.",
+              "it": "Ce l’abbiamo. È a pranzo con due dei vostri, a confrontare appunti.",
+              "hy": "Ունենք։ Ձեր երկուսի հետ ճաշի է՝ նոթեր են համեմատում։"
+            },
+            "react": {
+              "en": "Comparing myths. Good. Ours will win. Ours has a swordfish.",
+              "it": "A confrontare miti. Bene. Vincerà il nostro. Il nostro ha un pesce spada.",
+              "hy": "Առասպելներ են համեմատում։ Լավ։ Մերը կհաղթի։ Մերն ունի թրաձուկ։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Five curators? We’d have to walk in single file.",
+              "it": "Cinque teste? Dovremmo camminare in fila indiana.",
+              "hy": "Հինգ համադրո՞ղ։ Ստիպված կլինեինք շարքով քայլել։"
+            },
+            "react": {
+              "en": "Single file is a procession. A procession is a myth. You’re welcome.",
+              "it": "La fila indiana è una processione. Una processione è un mito. Prego.",
+              "hy": "Շարքով քայլելը թափոր է։ Թափորն առասպել է։ Խնդրեմ։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "recruit",
+      "even": {
+        "they": {
+          "en": "An idea. Let the children model your next unit, in salt. Better than plaster. Lighter. Forgives everything. Then it melts in the rain. Very poetic.",
+          "it": "Un’idea. Fate modellare ai bambini il vostro prossimo elemento, in sale. Meglio del gesso. Più leggero. Perdona tutto. Poi si scioglie sotto la pioggia. Poeticissimo.",
+          "hy": "Մի միտք։ Թող երեխաները ձեր հաջորդ միավորն աղից քանդակեն։ Գիպսից լավ է։ Ավելի թեթև։ Ամեն ինչ ներում է։ Հետո անձրևից հալվում է։ Շատ բանաստեղծական։"
+        },
+        "replies": [
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "Could our students come and learn? They’re good with plaster. Salt would humble them.",
+              "it": "Possono venire i nostri studenti a imparare? Col gesso sono bravi. Il sale li renderebbe umili.",
+              "hy": "Մեր ուսանողները կարո՞ղ են գալ սովորելու։ Գիպսի հետ լավ են։ Աղը նրանց համեստ կդարձնի։"
+            },
+            "react": {
+              "en": "Salt humbles everyone. Send them. They can share with the eight-year-olds. Briefly.",
+              "it": "Il sale rende umili tutti. Mandateli. Possono dividere la vasca con quelli di otto anni. Per poco.",
+              "hy": "Աղը բոլորին է համեստ դարձնում։ Ուղարկեք։ Կարող են կիսել ութ տարեկանների հետ։ Կարճ ժամանակով։"
+            } },
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 0,
+            "text": {
+              "en": "A unit that melts in the rain. A walk that ends itself.",
+              "it": "Un elemento solubile. Una passeggiata che finisce da sé.",
+              "hy": "Անձրևից հալվող միավոր։ Զբոսանք, որն ինքն իրեն է ավարտվում։"
+            },
+            "react": {
+              "en": "A walk that ends itself. Yes. That’s a myth. We’ll write it tonight. All five of us.",
+              "it": "Una passeggiata che finisce da sé. Sì. È un mito. Lo scriviamo stasera. In cinque.",
+              "hy": "Ինքն իրեն ավարտվող զբոսանք։ Այո։ Առասպել է։ Այսօր երեկոյան կգրենք։ Հինգով։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Melting in the rain? In Venice? We’d be done by Tuesday.",
+              "it": "Sciogliersi con la pioggia? A Venezia? Finiti entro martedì.",
+              "hy": "Անձրևից հալվե՞լ։ Վենետիկո՞ւմ։ Երեքշաբթի արդեն ոչինչ չէր մնա։"
+            },
+            "react": {
+              "en": "By Tuesday. Very efficient. Most pavilions take six months to vanish.",
+              "it": "Entro martedì. Efficientissimo. Gli altri padiglioni ci mettono sei mesi a sparire.",
+              "hy": "Երեքշաբթի։ Շատ արդյունավետ։ Տաղավարների մեծ մասը վեց ամիս է ծախսում անհետանալու համար։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "One curator is already sketching a salt Cross on a napkin.",
+          "it": "Una delle teste sta già schizzando una Croce di sale su un tovagliolo.",
+          "hy": "Համադրողներից մեկն արդեն անձեռոցիկի վրա աղե Խաչ է ուրվագծում։"
+        },
+        "they": {
+          "en": "A salt Cross! Eleven metres! The children could make it in an afternoon. We carry it together, it dissolves at the Rialto, everyone cries. Hopefully.",
+          "it": "Una Croce di sale! Undici metri! I bambini la fanno in un pomeriggio. La portiamo insieme, si scioglie a Rialto, tutti piangono. Si spera.",
+          "hy": "Աղե Խա՜չ։ Տասնմեկ մետր։ Երեխաները մի կեսօրում կսարքեն։ Միասին կտանենք, Ռիալտոյում կլուծվի, բոլորը կլացեն։ Հուսով ենք։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "The students would love that. Then they’d sleep for a week.",
+              "it": "Agli studenti piacerebbe tantissimo. Poi dormirebbero una settimana.",
+              "hy": "Ուսանողները շատ կսիրեին։ Հետո մի շաբաթ կքնեին։"
+            },
+            "react": {
+              "en": "Sleep is part of the myth. Every hero sleeps. Usually in a cradle. We have cradles.",
+              "it": "Il sonno fa parte del mito. Ogni eroe dorme. Di solito in una culla. Noi le culle le abbiamo.",
+              "hy": "Քունն առասպելի մասն է։ Ամեն հերոս քնում է։ Սովորաբար օրորոցում։ Մենք օրորոցներ ունենք։"
+            } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 1,
+            "text": {
+              "en": "That napkin is the best drawing in the Arsenale. Sign it.",
+              "it": "Quel tovagliolo è il disegno migliore dell’Arsenale. Firmatelo.",
+              "hy": "Այդ անձեռոցիկն Արսենալեի լավագույն գծանկարն է։ Ստորագրեք։"
+            },
+            "react": {
+              "en": "We’ll all sign it. Five signatures. The most curated napkin in Venice.",
+              "it": "Lo firmiamo in cinque. Cinque firme. Il tovagliolo più curato di Venezia.",
+              "hy": "Հինգով կստորագրենք։ Հինգ ստորագրություն։ Վենետիկի ամենահամադրված անձեռոցիկը։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": -1,
+            "text": {
+              "en": "Children. Salt. Eleven metres. What could possibly go wrong.",
+              "it": "Bambini. Sale. Undici metri. Cosa mai potrebbe andare storto.",
+              "hy": "Երեխաներ։ Աղ։ Տասնմեկ մետր։ Ի՞նչ կարող է սխալ գնալ։"
+            },
+            "react": {
+              "en": "Nothing! Optimism is a method. Salt is forgiving. Children are… mostly forgiving.",
+              "it": "Niente! L’ottimismo è un metodo. Il sale perdona. I bambini… perdonano, quasi sempre.",
+              "hy": "Ոչինչ։ Լավատեսությունը մեթոդ է։ Աղը ներողամիտ է։ Երեխաները… հիմնականում ներողամիտ են։"
+            } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": {
+              "en": "You’re redesigning our Cross. On a napkin. In salt.",
+              "it": "State ridisegnando la nostra Croce. Su un tovagliolo. In sale.",
+              "hy": "Մեր Խաչն եք վերագծում։ Անձեռոցիկի վրա։ Աղից։"
+            },
+            "react": {
+              "en": "…It’s a tribute. A dissolving tribute. Very respectful. Very temporary.",
+              "it": "…È un omaggio. Un omaggio solubile. Molto rispettoso. Molto temporaneo.",
+              "hy": "…Հարգանքի տուրք է։ Լուծվող հարգանքի տուրք։ Շատ հարգալից։ Շատ ժամանակավոր։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "They’d all join, look! A salt walk: children, curators, a swordfish. And you two at the front, carrying… plaster. Plaster’s fine. Plaster is lovely.",
+          "it": "Guardate, si unirebbero tutti! Una passeggiata di sale: bambini, curatela, un pesce spada. E voi due davanti, a portare… gesso. Il gesso va bene. Il gesso è bellissimo.",
+          "hy": "Նայեք, բոլորը կմիանային։ Աղի զբոսանք՝ երեխաներ, համադրողներ, թրաձուկ։ Ու դուք երկուսով առջևում՝ տանելով… գիպս։ Գիպսը լավ է։ Գիպսը հրաշալի է։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","tourist"], "rapport": 2,
+            "text": {
+              "en": "Plaster is lovely, and heavy. We’ll take the swordfish, if it’s offering.",
+              "it": "Il gesso è bellissimo, e pesante. Prendiamo il pesce spada, se si offre.",
+              "hy": "Գիպսը հրաշալի է, ու ծանր։ Թրաձուկը կվերցնենք, եթե առաջարկում է։"
+            },
+            "react": {
+              "en": "The swordfish is always offering. It’s very generous. In our stories it carries the boats.",
+              "it": "Il pesce spada si offre sempre. È generosissimo. Nelle nostre storie porta le barche.",
+              "hy": "Թրաձուկը միշտ առաջարկում է։ Շատ առատաձեռն է։ Մեր պատմություններում նավակներն է տանում։"
+            } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": {
+              "en": "We’ll walk at the back. Somebody has to sweep up the salt.",
+              "it": "Noi camminiamo in fondo. Qualcuno dovrà spazzare il sale.",
+              "hy": "Մենք հետևից կքայլենք։ Մեկը պետք է աղն ավլի։"
+            },
+            "react": {
+              "en": "Sweeping is participation! Mythic sweeping. The broom is a sacred object.",
+              "it": "Spazzare è partecipazione! Spazzata mitica. La scopa è un oggetto sacro.",
+              "hy": "Ավլելը մասնակցությո՜ւն է։ Առասպելական ավլում։ Ավելը սրբազան առարկա է։"
+            } },
+          { "tac": "counter", "plays": ["influencer","critic"], "rapport": -1,
+            "text": {
+              "en": "Salt walk, plaster walk. Ours will still be here in the morning.",
+              "it": "Passeggiata di sale, passeggiata di gesso. La nostra domattina sarà ancora qui.",
+              "hy": "Աղի զբոսանք, գիպսի զբոսանք։ Մերը վաղն առավոտյան դեռ այստեղ կլինի։"
+            },
+            "react": {
+              "en": "So will the salt. Salt keeps. That’s its whole myth. Salt always keeps.",
+              "it": "Anche il sale. Il sale conserva. È tutto il suo mito. Il sale conserva sempre.",
+              "hy": "Աղն էլ։ Աղը պահում է։ Նրա ամբողջ առասպելը դա է։ Աղը միշտ պահում է։"
+            } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the walk, and so do all five curators, finishing your sentences. A card for Aram, signed five times: “Come back. Bring students. Bring salt.”",
+      "it": "La folla segue la passeggiata, e con lei le cinque teste, a finire le vostre frasi. Un biglietto per Aram, firmato cinque volte: «Tornate. Portate gli studenti. Portate il sale.»",
+      "hy": "Ամբոխը գնում է զբոսանքի հետևից, հետն էլ՝ հինգ համադրողները՝ ավարտելով ձեր նախադասությունները։ Մի այցեքարտ Արամին՝ հինգ անգամ ստորագրված՝ «Վերադարձեք։ Ուսանողներին բերեք։ Աղ բերեք»։"
+    },
+    "friends": {
+      "en": "The crowd stays in the salt pit. They walk you out, five abreast. “Come back soon. We’ll have a swordfish waiting for you.”",
+      "it": "La folla resta nella vasca di sale. La curatela vi accompagna fuori, in fila per cinque. «Tornate presto. Vi aspetterà un pesce spada.»",
+      "hy": "Ամբոխը մնում է աղի փոսում։ Նրանք ձեզ ճանապարհում են՝ հինգով կողք կողքի։ «Շուտ եկեք։ Թրաձուկը ձեզ կսպասի»։"
+    },
+    "room": {
+      "en": "The crowd is yours. Behind you, five curators are explaining enzymes to an eight-year-old who only wanted a fish.",
+      "it": "La folla è vostra. Alle vostre spalle, cinque teste spiegano gli enzimi a qualcuno di otto anni che voleva solo un pesce.",
+      "hy": "Ամբոխը ձերն է։ Ձեր թիկունքում հինգ համադրող ֆերմենտներ են բացատրում մի ութամյա երեխայի, որ ուղղակի ձուկ էր ուզում։"
+    },
+    "cold": {
+      "en": "“Hopeful to meet you,” they say, five times over, and turn back to the tanks. The hum drops, very slightly.",
+      "it": "«Piacere. Anzi, speranza», dicono, cinque volte, e tornano alle vasche. Il ronzio cala, appena appena.",
+      "hy": "«Հուսադրված ենք ծանոթությունից»,— ասում են հինգ անգամ ու վերադառնում բաքերին։ Բզզոցը մի փոքր իջնում է։"
+    },
+    "lost": {
+      "en": "All twelve kneel in the salt pit and start sculpting. Five hands wave at once. The hum gets louder. You’ve been out-mythed.",
+      "it": "Tutti e dodici si inginocchiano nella vasca di sale e cominciano a scolpire. Cinque mani salutano insieme. Il ronzio sale. Vi hanno battuti sul mito.",
+      "hy": "Տասներկուսն էլ ծնկի են գալիս աղի փոսում ու սկսում քանդակել։ Հինգ ձեռք միաժամանակ թափահարում է։ Բզզոցն ուժեղանում է։ Առասպելով ձեզ հաղթեցին։"
+    },
+    "draw": {
+      "en": "A child holds up a salt swordfish. Everyone applauds it, curators and walkers alike. The swordfish wins.",
+      "it": "Un bambino solleva un pesce spada di sale. Tutti applaudono, curatela e passeggiatori insieme. Vince il pesce spada.",
+      "hy": "Մի երեխա աղե թրաձուկ է բարձրացնում։ Բոլորը ծափահարում են՝ թե՛ համադրողները, թե՛ քայլողները։ Թրաձուկը հաղթում է։"
+    }
+  }
+}

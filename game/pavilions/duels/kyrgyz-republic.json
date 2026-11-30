@@ -1,0 +1,1186 @@
+{
+  "id": "kyrgyz-republic",
+  "version": 2,
+  "note": "A grand, earnest, hospitable sculptor (Alexey Morosov) mixing epic and engineering, who offers water first and talks gifts, centaurs and Veronese green; rattled, they recite Manas and mention 8K and the jeep-roof camera. Jokes stay on unfired clay, the centaurs, the 8K film, the water-pouring and the church; never glacier loss or water politics, never the kok-börü carcass.",
+  "where": {
+    "en": "Outside the Kyrgyz Pavilion, beside the clay centaur on its plinth",
+    "it": "Davanti al Padiglione Kirghizistan, accanto al centauro d’argilla sul suo plinto",
+    "hy": "Ղրղզստանի տաղավարի դիմաց՝ պատվանդանի վրա կանգնած կավե կենտավրոսի կողքին"
+  },
+  "intro": {
+    "en": "the Kyrgyz Pavilion’s artist",
+    "it": "l’artista del Padiglione Kirghizistan",
+    "hy": "Ղրղզստանի տաղավարի արվեստագետը"
+  },
+  "crowd": [
+    "tourist",
+    "tourist",
+    "tourist",
+    "influencer",
+    "influencer",
+    "critic",
+    "critic",
+    "student",
+    "student",
+    "collector",
+    "collector",
+    "curator"
+  ],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Friends! Walkers! First, water. Always water first. Drink, please. In our show water is the gift, and nobody argues before accepting a gift.",
+          "it": "Amici! Camminatori! Prima, l’acqua. Sempre prima l’acqua. Bevete, prego. Nella nostra mostra l’acqua è il dono, e nessuno discute prima di accettare un dono.",
+          "hy": "Ընկերնե՜ր։ Քայլողնե՜ր։ Նախ՝ ջուր։ Միշտ նախ ջուր։ Խմեք, խնդրում եմ։ Մեր ցուցահանդեսում ջուրը նվեր է, իսկ նվերն ընդունելուց առաջ ոչ ոք չի վիճում։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator",
+              "critic"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "We’ll drink to the centaurs. They held the whole nave when we looked in.",
+              "it": "Beviamo ai centauri. Reggevano tutta la navata quando abbiamo dato un’occhiata.",
+              "hy": "Կխմենք կենտավրոսների կենացը։ Երբ ներս նայեցինք, ամբողջ նավը նրանք էին պահում։"
+            },
+            "react": {
+              "en": "They hold it. Like caryatids, with four more legs. Drink, drink.",
+              "it": "La reggono. Come cariatidi, con quattro zampe in più. Bevete, bevete.",
+              "hy": "Պահում են։ Կարիատիդների պես, միայն չորս ոտք ավել։ Խմեք, խմեք։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Water? We live in Venice now. We’ve been offered plenty of water.",
+              "it": "Acqua? Ora viviamo a Venezia. Di acqua ce ne hanno offerta parecchia.",
+              "hy": "Ջո՞ւր։ Հիմա Վենետիկում ենք ապրում։ Ջուր մեզ շատ են առաջարկել։"
+            },
+            "react": {
+              "en": "Lagoon water is not a gift. It is a guest that never leaves. This is from the mountains. In spirit. In fact, a bottle.",
+              "it": "L’acqua della laguna non è un dono. È un ospite che non se ne va mai. Questa viene dalle montagne. In spirito. Di fatto, da una bottiglia.",
+              "hy": "Ծովածոցի ջուրը նվեր չէ։ Հյուր է, որ երբեք չի հեռանում։ Սա լեռներից է։ Հոգով։ Իրականում՝ շշից։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "We brought our own. In a bucket. For the plaster.",
+              "it": "Ce la siamo portata. In un secchio. Per il gesso.",
+              "hy": "Մերը բերել ենք։ Դույլով։ Գիպսի համար։"
+            },
+            "react": {
+              "en": "For the plaster! You give the gift to plaster! … Fine. Plaster is also thirsty.",
+              "it": "Per il gesso! Fate il dono al gesso! … Va bene. Anche il gesso ha sete.",
+              "hy": "Գիպսի՜ համար։ Նվերը գիպսին եք տալիս։ … Լավ։ Գիպսն էլ է ծարավ։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Inside: a video fresco seven and a half metres wide, in 8K, where Veronese once hung. Centaurs of raw earth. Riders filmed from a jeep roof. And out here, your… units.",
+          "it": "Dentro: un affresco video largo sette metri e mezzo, in 8K, dove un tempo c’era Veronese. Centauri di terra cruda. Cavalieri filmati dal tetto di una jeep. E qui fuori, i vostri… elementi.",
+          "hy": "Ներսում՝ յոթուկես մետր լայնությամբ վիդեոորմնանկար, 8K-⁠ով, այնտեղ, ուր ժամանակին Վերոնեզեն էր կախված։ Չթրծված հողից կենտավրոսներ։ Ջիպի տանիքից նկարահանված ձիավորներ։ Իսկ այստեղ՝ ձեր… միավորները։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "A fresco that moves, where a painting stood still. Veronese would have asked for the remote.",
+              "it": "Un affresco che si muove, dove un quadro stava fermo. Veronese avrebbe chiesto il telecomando.",
+              "hy": "Շարժվող որմնանկար այնտեղ, ուր կտավն անշարժ էր։ Վերոնեզեն հեռակառավարման վահանակը կխնդրեր։"
+            },
+            "react": {
+              "en": "He would! And I would say no. Not even Veronese touches the 8K.",
+              "it": "L’avrebbe chiesto! E io avrei detto di no. Nemmeno Veronese tocca l’8K.",
+              "hy": "Կխնդրե՜ր։ Ու ես կասեի՝ ոչ։ Նույնիսկ Վերոնեզեն 8K-⁠ին ձեռք չի տա։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Seven and a half metres is big. Our Cross is eleven, and it climbs bridges.",
+              "it": "Sette metri e mezzo sono tanti. La nostra Croce ne misura undici, e sale sui ponti.",
+              "hy": "Յոթուկես մետրը շատ է։ Մեր Խաչը տասնմեկ է, ու կամուրջներ է բարձրանում։"
+            },
+            "react": {
+              "en": "Climbing is not galloping. Come inside. I will show you galloping.",
+              "it": "Salire non è galoppare. Entrate. Vi faccio vedere il galoppo.",
+              "hy": "Բարձրանալը քառատրոփ չէ։ Ներս եկեք։ Ցույց կտամ, թե ինչ է քառատրոփը։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Our students filmed the walk from a gondola once. It was mostly sky.",
+              "it": "Una volta gli studenti hanno filmato la passeggiata da una gondola. Era quasi tutto cielo.",
+              "hy": "Մի անգամ մեր ուսանողները զբոսանքը նկարահանեցին գոնդոլից։ Հիմնականում երկինք էր։"
+            },
+            "react": {
+              "en": "Mostly sky is good. The jeep roof was mostly dust. Every great camera sees mostly something.",
+              "it": "Quasi tutto cielo va bene. Dalla jeep era quasi tutto polvere. Ogni grande cinepresa vede quasi tutto qualcosa.",
+              "hy": "Հիմնականում երկինքը լավ է։ Ջիպի տանիքից հիմնականում փոշի էր։ Ամեն մեծ տեսախցիկ հիմնականում ինչ-որ բան է տեսնում։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They begin to describe the jeep-roof camera rig, in detail, with both hands.",
+          "it": "Si mette a descrivere la cinepresa sul tetto della jeep, nei dettagli, con tutte e due le mani.",
+          "hy": "Սկսում է նկարագրել ջիպի տանիքի տեսախցիկի հարմարանքը՝ մանրամասն, երկու ձեռքով։"
+        },
+        "they": {
+          "en": "You don’t understand the jeep. A camera on the roof, riders all around, the dust, the speed, IN 8K. Have you ever filmed anything at a gallop?",
+          "it": "Non capite la jeep. Una cinepresa sul tetto, cavalieri tutt’intorno, la polvere, la velocità, IN 8K. Avete mai filmato qualcosa al galoppo?",
+          "hy": "Դուք ջիպը չեք հասկանում։ Տեսախցիկը տանիքին, շուրջը ձիավորներ, փոշի, արագություն, 8K-⁠ՈՎ։ Երբևէ որևէ բան քառատրոփի մեջ նկարահանե՞լ եք։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector",
+              "curator"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A collector asked us if the jeep is in the show. They’d like to buy the jeep.",
+              "it": "Un collezionista ci ha chiesto se la jeep è nella mostra. Vorrebbe comprare la jeep.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ ջիպը ցուցահանդեսի մա՞սն է։ Ուզում է ջիպը գնել։"
+            },
+            "react": {
+              "en": "The jeep is not for sale. The jeep is a collaborator. The centaurs, perhaps. Speak to me later.",
+              "it": "La jeep non è in vendita. La jeep è una collaboratrice. I centauri, forse. Parliamone dopo.",
+              "hy": "Ջիպը վաճառքի չէ։ Ջիպը համահեղինակ է։ Կենտավրոսները՝ գուցե։ Հետո խոսենք։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "We once filmed a pigeon at a trot. It came out blurry.",
+              "it": "Una volta abbiamo filmato un piccione al trotto. È venuto mosso.",
+              "hy": "Մի անգամ վարգող աղավնի նկարահանեցինք։ Պղտոր ստացվեց։"
+            },
+            "react": {
+              "en": "Ha! Blurry is honest. Blurry is the dust. Fine. You have the instinct.",
+              "it": "Ah! Il mosso è onesto. Il mosso è la polvere. Va bene. Avete l’istinto.",
+              "hy": "Հա՜։ Պղտորն ազնիվ է։ Պղտորը փոշին է։ Լավ։ Բնազդն ունեք։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "student"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Amazing how much resolution it takes to show dust.",
+              "it": "Incredibile quanta risoluzione serva per mostrare la polvere.",
+              "hy": "Զարմանալի է, թե որքան թույլատվություն է պետք փոշու համար։"
+            },
+            "react": {
+              "en": "Dust deserves resolution! Dust is the steppe in the air. Respect the dust.",
+              "it": "La polvere merita la risoluzione! La polvere è la steppa nell’aria. Rispetto per la polvere.",
+              "hy": "Փոշին արժանի է թույլատվության։ Փոշին օդում կախված տափաստանն է։ Հարգեք փոշին։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You’re steering an invisible jeep in a campo. Should we stand back?",
+              "it": "State guidando una jeep invisibile in un campo. Dobbiamo farci indietro?",
+              "hy": "Հրապարակում անտեսանելի ջիպ եք վարում։ Հետ կանգնե՞նք։"
+            },
+            "react": {
+              "en": "Stand back, yes! Riders on the left! … Fine. I was steering. It was a very good jeep.",
+              "it": "Indietro, sì! Cavalieri a sinistra! … Va bene. Stavo guidando. Era un’ottima jeep.",
+              "hy": "Հետ կանգնեք, այո՜։ Ձիավորները ձախից են։ … Լավ։ Վարում էի։ Շատ լավ ջիպ էր։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "You see, friends? A gallop in 8K, or plaster at walking pace. A gift from the mountains, or a stroll from the Arsenale. No offence. Strolls are nice.",
+          "it": "Vedete, amici? Un galoppo in 8K, o gesso a passo d’uomo. Un dono delle montagne, o una passeggiata dall’Arsenale. Senza offesa. Le passeggiate sono carine.",
+          "hy": "Տեսնո՞ւմ եք, ընկերներ։ Քառատրոփ 8K-⁠ով, թե՞ գիպս՝ քայլքի արագությամբ։ Նվեր լեռներից, թե՞ զբոսանք Արսենալեից։ Չնեղանաք։ Զբոսանքները սիրուն են։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "None taken. We stroll because the Cross won’t gallop. We tried once. Near San Marco.",
+              "it": "Nessuna offesa. Passeggiamo perché la Croce non galoppa. Ci abbiamo provato una volta. Vicino a San Marco.",
+              "hy": "Չենք նեղանում։ Զբոսնում ենք, որովհետև Խաչը չի քառատրոփում։ Մի անգամ փորձեցինք։ Սան Մարկոյի մոտ։"
+            },
+            "react": {
+              "en": "Near San Marco! Brave. The pigeons gallop for you there.",
+              "it": "Vicino a San Marco! Coraggiosi. Lì galoppano i piccioni al posto vostro.",
+              "hy": "Սան Մարկոյի մո՜տ։ Համարձակ է։ Այնտեղ աղավնիներն են ձեր փոխարեն վազում։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "A stroll from the Arsenale is how we found your centaur. It was on its plinth. Strolling.",
+              "it": "È passeggiando dall’Arsenale che abbiamo trovato il vostro centauro. Era sul plinto. A passeggio.",
+              "hy": "Արսենալեից զբոսնելիս գտանք ձեր կենտավրոսին։ Պատվանդանի վրա էր։ Զբոսնում էր։"
+            },
+            "react": {
+              "en": "Crouching. Not strolling. A centaur crouches before it springs. Look again.",
+              "it": "Accovacciato. Non a passeggio. Un centauro si accovaccia prima di balzare. Guardate meglio.",
+              "hy": "Կծկված էր, ոչ թե զբոսնում։ Կենտավրոսը ցատկելուց առաջ կծկվում է։ Նորից նայեք։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "And the dams in the film, are they part of the gift, or the price of it?",
+              "it": "E le dighe nel film, fanno parte del dono o ne sono il prezzo?",
+              "hy": "Իսկ ֆիլմի ամբարտակները նվերի մա՞սն են, թե՞ դրա գինը։"
+            },
+            "react": {
+              "en": "Both. A gift and a sacrifice. That is the whole film. You asked the right thing.",
+              "it": "Tutte e due. Un dono e un sacrificio. È tutto il film. Avete chiesto la cosa giusta.",
+              "hy": "Երկուսն էլ։ Նվեր ու զոհողություն։ Ամբողջ ֆիլմը դա է։ Ճիշտ բան հարցրիք։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": {
+          "en": "Your units are cast? Hard? Forever? Mine are unfired clay. One good storm and they go back to the land. Yours will outlive the lagoon. Is that brave, or stubborn?",
+          "it": "I vostri elementi sono colati? Duri? Per sempre? I miei sono argilla cruda. Un bel temporale e tornano alla terra. I vostri sopravvivranno alla laguna. È coraggio, o testardaggine?",
+          "hy": "Ձեր միավորները ձուլվա՞ծ են։ Կարծր։ Հավիտյա՞ն։ Իմը չթրծված կավ է։ Մի լավ փոթորիկ, ու նորից հող են դառնում։ Ձերը ծովածոցից էլ երկար կապրի։ Սա համարձակությո՞ւն է, թե՞ համառություն։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator",
+              "collector"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Brave is making a centaur that can melt back into the ground. We’d never dare.",
+              "it": "Coraggio è fare un centauro che può sciogliersi di nuovo nel terreno. Noi non oseremmo mai.",
+              "hy": "Համարձակությունը կենտավրոս սարքելն է, որ կարող է նորից հողի մեջ հալվել։ Մենք երբեք չէինք համարձակվի։"
+            },
+            "react": {
+              "en": "It takes courage. Every rainy night I come to check on them. Every one.",
+              "it": "Ci vuole coraggio. Ogni notte di pioggia vengo a controllarli. Uno per uno.",
+              "hy": "Համարձակություն է պետք։ Ամեն անձրևոտ գիշեր գալիս եմ ստուգելու։ Ամեն մեկին։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Stubborn. But ours can go outside without a nervous artist checking on it.",
+              "it": "Testardaggine. Ma i nostri possono stare fuori senza un artista in ansia a controllarli.",
+              "hy": "Համառություն։ Բայց մերը կարող է դրսում լինել՝ առանց անհանգիստ արվեստագետի հսկողության։"
+            },
+            "react": {
+              "en": "Mine IS outside. On a plinth, in the street. Very brave. Very watched.",
+              "it": "Il mio È fuori. Su un plinto, in strada. Molto coraggioso. Molto sorvegliato.",
+              "hy": "Իմը ՀԵՆՑ դրսում է։ Պատվանդանին, փողոցում։ Շատ համարձակ։ Շատ հսկվող։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Venice will sort us both out eventually.",
+              "it": "Prima o poi Venezia sistemerà tutti e due.",
+              "hy": "Վաղ թե ուշ Վենետիկը երկուսիս էլ տեղը կդնի։"
+            },
+            "react": {
+              "en": "Venice sorts out everything. Slowly. With water. We have the same plan.",
+              "it": "Venezia sistema tutto. Piano. Con l’acqua. Abbiamo lo stesso piano.",
+              "hy": "Վենետիկն ամեն ինչ տեղը դնում է։ Դանդաղ։ Ջրով։ Մենք նույն ծրագիրն ունենք։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They begin reciting the Manas, from verse one of half a million.",
+          "it": "Comincia a recitare il Manas, dal primo verso di mezzo milione.",
+          "hy": "Սկսում է արտասանել «Մանասը»՝ կես միլիոնից առաջին տողից։"
+        },
+        "they": {
+          "en": "Permanence is a museum habit. In the Manas the verse goes on and on: half a million lines. Shall I start? We have time. We have… a great deal of time.",
+          "it": "La permanenza è un vizio da museo. Nel Manas il verso va avanti e avanti: mezzo milione di versi. Comincio? Abbiamo tempo. Abbiamo… moltissimo tempo.",
+          "hy": "Մշտականությունը թանգարանային սովորություն է։ «Մանասում» տողը շարունակվում ու շարունակվում է՝ կես միլիոն տող։ Սկսե՞մ։ Ժամանակ ունենք։ Ունենք… շա՜տ ժամանակ։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "A walk is an epic too. It just stops for coffee between verses.",
+              "it": "Anche una passeggiata è un’epica. Solo che tra un verso e l’altro si ferma per un caffè.",
+              "hy": "Զբոսանքն էլ է էպոս։ Պարզապես տողերի արանքում սուրճ խմելու կանգ է առնում։"
+            },
+            "react": {
+              "en": "Coffee between verses. Even epics need a break. The singers would approve.",
+              "it": "Il caffè tra i versi. Anche l’epica ha bisogno di una pausa. I cantori approverebbero.",
+              "hy": "Սուրճ տողերի արանքում։ Էպոսին էլ է ընդմիջում պետք։ Ասացողները հավանություն կտային։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": [
+              "student"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "How do the singers hold half a million lines? Our students forget the route.",
+              "it": "Come fanno i cantori a ricordare mezzo milione di versi? I nostri studenti scordano il percorso.",
+              "hy": "Ինչպե՞ս են ասացողները մտքում պահում կես միլիոն տող։ Մեր ուսանողները երթուղին են մոռանում։"
+            },
+            "react": {
+              "en": "They don’t hold it. It runs through them, like water through a gorge. Tell your students to sing the route.",
+              "it": "Non lo tengono a mente. Li attraversa, come l’acqua una gola. Dite ai vostri studenti di cantare il percorso.",
+              "hy": "Չեն պահում։ Այն հոսում է նրանց միջով՝ կիրճով անցնող ջրի պես։ Ասեք ուսանողներին՝ երթուղին երգեն։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Half a million lines? Go ahead. We’ll walk while you recite.",
+              "it": "Mezzo milione di versi? Prego. Noi camminiamo mentre recitate.",
+              "hy": "Կես միլիոն տո՞ղ։ Խնդրեմ։ Մենք կքայլենք, մինչ դուք արտասանում եք։"
+            },
+            "react": {
+              "en": "By verse ninety thousand you would be in Trieste. Walk slowly.",
+              "it": "Al verso novantamila sareste a Trieste. Camminate piano.",
+              "hy": "Իննսուն հազարերորդ տողին արդեն Տրիեստում կլինեիք։ Դանդաղ քայլեք։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You’re on verse three. The crowd is on its phones.",
+              "it": "Siete al verso tre. La folla è al telefono.",
+              "hy": "Երրորդ տողին եք։ Ամբոխը հեռախոսների մեջ է։"
+            },
+            "react": {
+              "en": "Phones are the new singers. They also never stop. … Verse four.",
+              "it": "I telefoni sono i nuovi cantori. Anche loro non si fermano mai. … Verso quattro.",
+              "hy": "Հեռախոսները նոր ասացողներն են։ Նրանք էլ երբեք կանգ չեն առնում։ … Չորրորդ տող։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Friends! Come inside. Unfired earth, a poplar pole joining earth and sky, water in every frame. Out here: plaster, sweat and a flag. Which will the rain remember?",
+          "it": "Amici! Entrate. Terra cruda, un palo di pioppo che unisce terra e cielo, acqua in ogni inquadratura. Qui fuori: gesso, sudore e una bandiera. Cosa ricorderà la pioggia?",
+          "hy": "Ընկերնե՜ր։ Ներս եկեք։ Չթրծված հող, բարդու ձող, որ միացնում է երկիրն ու երկինքը, ջուր՝ ամեն կադրում։ Այստեղ՝ գիպս, քրտինք ու դրոշ։ Անձրևն ո՞րը կհիշի։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "The flag. It got soaked in June and we had to wring it out on a bridge.",
+              "it": "La bandiera. A giugno si è inzuppata e abbiamo dovuto strizzarla su un ponte.",
+              "hy": "Դրոշը։ Հունիսին թրջվեց, ու ստիպված կամրջի վրա քամեցինք։"
+            },
+            "react": {
+              "en": "Wringing a flag on a bridge! That is a performance. That is an epic, a small one.",
+              "it": "Strizzare una bandiera su un ponte! Questa è una performance. Questa è un’epica, piccola.",
+              "hy": "Դրոշ քամել կամրջի վրա՜։ Սա պերֆորմանս է։ Սա էպոս է՝ փոքրիկ։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "A pole joining earth and sky. Our Cross does that too. Horizontally. In a calle.",
+              "it": "Un palo che unisce terra e cielo. Lo fa anche la nostra Croce. In orizzontale. In una calle.",
+              "hy": "Երկիրն ու երկինքը միացնող ձող։ Մեր Խաչն էլ է դա անում։ Հորիզոնական։ Նրբանցքում։"
+            },
+            "react": {
+              "en": "Horizontal is just modest vertical. You are modest. Too modest.",
+              "it": "L’orizzontale è solo un verticale modesto. Siete modesti. Troppo modesti.",
+              "hy": "Հորիզոնականը պարզապես համեստ ուղղահայացն է։ Դուք համեստ եք։ Չափից համեստ։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "The rain remembers everything in Venice. Usually on our shoes.",
+              "it": "A Venezia la pioggia ricorda tutto. Di solito sulle nostre scarpe.",
+              "hy": "Վենետիկում անձրևն ամեն ինչ հիշում է։ Սովորաբար՝ մեր կոշիկների վրա։"
+            },
+            "react": {
+              "en": "Then your shoes are an archive. Unfired. Very good.",
+              "it": "Allora le vostre scarpe sono un archivio. Crudo. Molto bene.",
+              "hy": "Ուրեմն ձեր կոշիկները արխիվ են։ Չթրծված։ Շատ լավ։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "A real question. Can a sculpture be made to dissolve? Mine is waiting for its storm. Yours is built to last. So which of us trusts the landscape more?",
+          "it": "Una domanda vera. Si può fare una scultura perché si dissolva? La mia aspetta il suo temporale. La vostra è fatta per durare. Allora chi si fida di più del paesaggio?",
+          "hy": "Իսկական հարց։ Կարելի՞ է քանդակ սարքել, որ լուծվի։ Իմը սպասում է իր փոթորկին։ Ձերը ստեղծված է՝ դիմանալու համար։ Ուրեմն մեզնից ո՞վ է բնապատկերին ավելի վստահում։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "We trust the city. Every walk dissolves at six o’clock and sets again in the morning.",
+              "it": "Noi ci fidiamo della città. Ogni passeggiata si dissolve alle sei e fa presa di nuovo al mattino.",
+              "hy": "Մենք վստահում ենք քաղաքին։ Ամեն զբոսանք ժամը վեցին լուծվում է ու առավոտյան նորից պնդանում։"
+            },
+            "react": {
+              "en": "Dissolves at six, sets in the morning. A daily cycle. Like a river. I accept this.",
+              "it": "Si dissolve alle sei, fa presa al mattino. Un ciclo quotidiano. Come un fiume. Lo accetto.",
+              "hy": "Վեցին լուծվում է, առավոտյան պնդանում։ Ամենօրյա շրջապտույտ։ Գետի պես։ Ընդունում եմ։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "If it’s waiting for a storm, why is it indoors?",
+              "it": "Se aspetta un temporale, perché sta al chiuso?",
+              "hy": "Եթե փոթորկի է սպասում, ինչո՞ւ է ներսում։"
+            },
+            "react": {
+              "en": "Because the storm is not my curator. The church is. The church says inside.",
+              "it": "Perché il temporale non cura la mia mostra. La chiesa sì. E la chiesa dice dentro.",
+              "hy": "Որովհետև փոթորիկն իմ համադրողը չէ։ Եկեղեցին է։ Եկեղեցին ասում է՝ ներսում։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": [
+              "student"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Yours, clearly. Our students went very quiet when they heard the centaurs go back to earth.",
+              "it": "Voi, chiaramente. I nostri studenti si sono zittiti quando hanno saputo che i centauri tornano alla terra.",
+              "hy": "Դուք, իհարկե։ Մեր ուսանողները լռեցին, երբ լսեցին, որ կենտավրոսները հող են դառնալու։"
+            },
+            "react": {
+              "en": "Good. Quiet is a kind of water too. A small gift. Thank them for me.",
+              "it": "Bene. Anche il silenzio è una specie d’acqua. Un piccolo dono. Ringraziateli per me.",
+              "hy": "Լավ է։ Լռությունն էլ է մի տեսակ ջուր։ Փոքրիկ նվեր։ Իմ կողմից շնորհակալություն հայտնեք։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They mention the video’s resolution, unprompted, then the size of the screen.",
+          "it": "Cita la risoluzione del video senza che nessuno lo chieda, poi le dimensioni dello schermo.",
+          "hy": "Առանց հարցնելու հիշատակում է տեսանյութի թույլատվությունը, հետո էկրանի չափը։"
+        },
+        "they": {
+          "en": "Everything returns! The clay, the river, the rider, the dust. Except the film. 8K. Seven and a half metres. That one I am keeping.",
+          "it": "Tutto ritorna! L’argilla, il fiume, il cavaliere, la polvere. Tranne il film. 8K. Sette metri e mezzo. Quello me lo tengo.",
+          "hy": "Ամեն ինչ վերադառնում է՝ կավը, գետը, ձիավորը, փոշին։ Բացի ֆիլմից։ 8K։ Յոթուկես մետր։ Այդ մեկը պահում եմ։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Same. Everything we make goes back to dust, except what the students post.",
+              "it": "Uguale. Tutto ciò che facciamo torna polvere, tranne quello che postano gli studenti.",
+              "hy": "Նույնը։ Մեր արածն ամբողջը փոշի է դառնում, բացի ուսանողների հրապարակածից։"
+            },
+            "react": {
+              "en": "The posts! Yes. They outlive us all. Unfired, but permanent. Strange material.",
+              "it": "I post! Sì. Sopravvivono a tutti noi. Crudi, ma permanenti. Strano materiale.",
+              "hy": "Գրառումնե՜րը։ Այո։ Բոլորիցս երկար կապրեն։ Չթրծված, բայց մշտական։ Տարօրինակ նյութ է։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A collector asked if the film comes in a smaller size. For the boat.",
+              "it": "Un collezionista chiede se il film esiste in formato più piccolo. Per la barca.",
+              "hy": "Մի կոլեկցիոներ հարցնում է՝ ֆիլմն ավելի փոքր չափով կա՞։ Զբոսանավի համար։"
+            },
+            "react": {
+              "en": "Smaller? It is a fresco. You do not ask Veronese for a smaller size. For the boat.",
+              "it": "Più piccolo? È un affresco. A Veronese non si chiede un formato più piccolo. Per la barca.",
+              "hy": "Ավելի փո՞քր։ Դա որմնանկար է։ Վերոնեզեից ավելի փոքր չափ չեն խնդրում։ Զբոսանավի համար։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "So the clay is the metaphor and the film is the backup.",
+              "it": "Quindi l’argilla è la metafora e il film è il backup.",
+              "hy": "Ուրեմն կավը փոխաբերությունն է, իսկ ֆիլմը՝ պահուստային պատճենը։"
+            },
+            "react": {
+              "en": "The film is a WITNESS. A very sharp witness. 8K.",
+              "it": "Il film è un TESTIMONE. Un testimone nitidissimo. 8K.",
+              "hy": "Ֆիլմը ՎԿԱ է։ Շատ սուր աչքով վկա։ 8K։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "That’s three times you’ve said 8K. Is the resolution the subject?",
+              "it": "Sono tre volte che dite 8K. Il soggetto è la risoluzione?",
+              "hy": "Երրորդ անգամ եք 8K ասում։ Թեման թույլատվությո՞ւնն է։"
+            },
+            "react": {
+              "en": "The subject is water. The resolution is respect. You show water in 8K or not at all.",
+              "it": "Il soggetto è l’acqua. La risoluzione è rispetto. L’acqua si mostra in 8K o niente.",
+              "hy": "Թեման ջուրն է։ Թույլատվությունը հարգանք է։ Ջուրը կամ 8K-⁠ով ես ցույց տալիս, կամ ընդհանրապես չես տալիս։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "You see? The crowd agrees. Plaster is stubborn. Earth is wise. Earth goes back to the mountain. And plaster goes back to… the Arsenale?",
+          "it": "Vedete? La folla è d’accordo. Il gesso è testardo. La terra è saggia. La terra torna alla montagna. E il gesso torna… all’Arsenale?",
+          "hy": "Տեսնո՞ւմ եք։ Ամբոխը համաձայն է։ Գիպսը համառ է։ Հողն իմաստուն է։ Հողը վերադառնում է լեռ։ Իսկ գիպսը վերադառնում է… Արսենալե՞։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Honestly, yes. Every evening. The students settle the units in for the night, like horses.",
+              "it": "Sinceramente, sì. Ogni sera. Gli studenti sistemano gli elementi per la notte, come cavalli.",
+              "hy": "Անկեղծ ասած՝ այո։ Ամեն երեկո։ Ուսանողները միավորներին գիշերելու են տեղավորում՝ ձիերի պես։"
+            },
+            "react": {
+              "en": "Like horses! Good. Then you are riders after all. Slow riders. Very slow.",
+              "it": "Come cavalli! Bene. Allora siete cavalieri, dopotutto. Cavalieri lenti. Lentissimi.",
+              "hy": "Ձիերի պե՜ս։ Լավ։ Ուրեմն, ի վերջո, ձիավորներ եք։ Դանդաղ ձիավորներ։ Շատ դանդաղ։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Earth is wise. Earth also needs a church to stand in.",
+              "it": "La terra è saggia. Ma per stare in piedi le serve una chiesa.",
+              "hy": "Հողն իմաստուն է։ Բայց կանգնելու համար եկեղեցի էլ է պետք։"
+            },
+            "react": {
+              "en": "Every wise thing needs a roof in November. Even me.",
+              "it": "Ogni cosa saggia a novembre ha bisogno di un tetto. Anch’io.",
+              "hy": "Նոյեմբերին ամեն իմաստուն բանի տանիք է պետք։ Ինձ էլ։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "To the Arsenale, then to the bar. Plaster is a social material.",
+              "it": "All’Arsenale, poi al bar. Il gesso è un materiale sociale.",
+              "hy": "Արսենալե, հետո բար։ Գիպսը հասարակական նյութ է։"
+            },
+            "react": {
+              "en": "A bar! Then plaster is not stubborn. Plaster is thirsty. Like everyone.",
+              "it": "Un bar! Allora il gesso non è testardo. Il gesso ha sete. Come tutti.",
+              "hy": "Բա՜ր։ Ուրեմն գիպսը համառ չէ։ Գիպսը ծարավ է։ Բոլորի պես։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "the-collector",
+      "even": {
+        "they": {
+          "en": "I want a museum to take the centaurs. Unfired! They will need humidity, a big room and patience. Has a museum ever asked for yours?",
+          "it": "Voglio che un museo prenda i centauri. Crudi! Avranno bisogno di umidità, di una sala grande e di pazienza. Un museo ha mai chiesto i vostri?",
+          "hy": "Ուզում եմ, որ մի թանգարան վերցնի կենտավրոսներին։ Չթրծված։ Խոնավություն, մեծ սրահ ու համբերություն կպահանջեն։ Երբևէ թանգարանը ձերը խնդրե՞լ է։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "A collector in this crowd has a big room and plenty of patience. Shall we introduce you?",
+              "it": "Un collezionista qui tra la folla ha una sala grande e tanta pazienza. Ve lo presentiamo?",
+              "hy": "Այս ամբոխի մեջ մի կոլեկցիոներ կա՝ մեծ սրահով ու շատ համբերությամբ։ Ծանոթացնե՞նք։"
+            },
+            "react": {
+              "en": "Yes! Please! After water. Always after water. Hello! Do you like humidity?",
+              "it": "Sì! Prego! Dopo l’acqua. Sempre dopo l’acqua. Salve! Le piace l’umidità?",
+              "hy": "Այո՜։ Խնդրում եմ։ Ջրից հետո։ Միշտ ջրից հետո։ Բարև՜։ Խոնավություն սիրո՞ւմ եք։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A museum once asked us to stop leaning the Cross on its door.",
+              "it": "Un museo una volta ci ha chiesto di non appoggiare più la Croce alla sua porta.",
+              "hy": "Մի անգամ մի թանգարան խնդրեց, որ Խաչն այլևս իր դռանը չհենենք։"
+            },
+            "react": {
+              "en": "That is still a relationship. That is how it starts.",
+              "it": "È comunque una relazione. È così che comincia.",
+              "hy": "Միևնույն է՝ հարաբերություն է։ Այդպես է սկսվում։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Humidity, a big room and patience? You’ve just described Venice. Leave them here.",
+              "it": "Umidità, una sala grande e pazienza? Avete appena descritto Venezia. Lasciateli qui.",
+              "hy": "Խոնավություն, մեծ սրահ ու համբերությո՞ւն։ Հենց նոր Վենետիկը նկարագրեցիք։ Թողեք այստեղ։"
+            },
+            "react": {
+              "en": "In Venice they would be underwater in ten Novembers. Very poetic. Very no.",
+              "it": "A Venezia finirebbero sott’acqua in dieci novembri. Molto poetico. Molto no.",
+              "hy": "Վենետիկում տասը նոյեմբերից ջրի տակ կլինեին։ Շատ բանաստեղծական է։ Շատ ոչ։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They start pricing the centaurs, stop, and offer everyone water again.",
+          "it": "Comincia a dare un prezzo ai centauri, si ferma e offre di nuovo acqua a tutti.",
+          "hy": "Սկսում է կենտավրոսներին գին դնել, կանգ է առնում ու նորից բոլորին ջուր առաջարկում։"
+        },
+        "they": {
+          "en": "Three-metre centaurs of raw earth, a poplar pole, paintings in Veronese green… not for sale. Not exactly. For gifting. To the right home. Water?",
+          "it": "Centauri di terra cruda alti tre metri, un palo di pioppo, dipinti in verde Veronese… non in vendita. Non proprio. Da donare. Alla casa giusta. Acqua?",
+          "hy": "Չթրծված հողից երեք մետրանոց կենտավրոսներ, բարդու ձող, վերոնեզյան կանաչով կտավներ… վաճառքի չեն։ Ոչ իսկապես։ Նվիրելու համար են։ Ճիշտ տանը։ Ջո՞ւր։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "To the right home, a centaur is priceless. Nobody else in Venice has made one.",
+              "it": "Per la casa giusta, un centauro non ha prezzo. Nessun altro a Venezia ne ha fatto uno.",
+              "hy": "Ճիշտ տան համար կենտավրոսն անգին է։ Վենետիկում ուրիշ ոչ ոք կենտավրոս չի սարքել։"
+            },
+            "react": {
+              "en": "Nobody! Others brought horses. Others brought heads. I brought the WHOLE idea.",
+              "it": "Nessuno! Altri hanno portato cavalli. Altri hanno portato teste. Io ho portato l’idea INTERA.",
+              "hy": "Ոչ ո՜ք։ Ուրիշները ձիեր բերեցին։ Ուրիշները գլուխներ բերեցին։ Ես բերեցի ԱՄԲՈՂՋ գաղափարը։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "We give units away too. Mostly by forgetting them on bridges.",
+              "it": "Anche noi regaliamo elementi. Soprattutto dimenticandoli sui ponti.",
+              "hy": "Մենք էլ ենք միավորներ նվիրում։ Հիմնականում՝ կամուրջների վրա մոռանալով։"
+            },
+            "react": {
+              "en": "Forgetting is a gift to whoever finds it. You are very generous. Accidentally.",
+              "it": "Dimenticare è un dono per chi trova. Siete molto generosi. Per sbaglio.",
+              "hy": "Մոռանալը նվեր է նրան, ով գտնում է։ Շատ առատաձեռն եք։ Պատահաբար։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Gifting. Is that like selling, with more hugging?",
+              "it": "Donare. È come vendere, ma con più abbracci?",
+              "hy": "Նվիրե՞լ։ Այսինքն՝ վաճառել, բայց ավելի շատ գրկախառնվելո՞վ։"
+            },
+            "react": {
+              "en": "Gifting is selling with more WATER. Drink first. Then we talk about the home.",
+              "it": "Donare è vendere con più ACQUA. Prima si beve. Poi si parla della casa.",
+              "hy": "Նվիրելը վաճառել է՝ ավելի շատ ՋՐՈՎ։ Նախ խմեք։ Հետո կխոսենք տան մասին։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "collector",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "That’s the fourth glass you’ve offered. Are you watering us for a sale?",
+              "it": "È il quarto bicchiere che offrite. Ci state annaffiando per una vendita?",
+              "hy": "Չորրորդ բաժակն եք առաջարկում։ Մեզ ջրում եք վաճառքի համա՞ր։"
+            },
+            "react": {
+              "en": "Hydrating! Not selling! … The collector at the back may stay hydrated, though.",
+              "it": "Idratare! Non vendere! … Il collezionista in fondo, però, resti pure idratato.",
+              "hy": "Ջրազրկումից փրկում եմ, ոչ թե վաճառում։ … Բայց հետևի կոլեկցիոները թող ջրված մնա։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Collectors, look. A centaur, unfired, in a church where Veronese hung. Or a unit of plaster that fits in a tote bag. Which one goes in the museum?",
+          "it": "Collezionisti, guardate. Un centauro, crudo, in una chiesa dove stava Veronese. O un elemento di gesso che entra in una borsa di tela. Quale va al museo?",
+          "hy": "Կոլեկցիոներներ, նայեք։ Կենտավրոս՝ չթրծված, եկեղեցում, ուր Վերոնեզեն էր կախված։ Թե՞ գիպսե միավոր, որ տեղավորվում է կտորե տոպրակում։ Ո՞րը թանգարան կգնա։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Yours. Ours goes to the studio, then on a walk, then back. It’s happier that way.",
+              "it": "Il vostro. Il nostro va in studio, poi a passeggio, poi torna. È più felice così.",
+              "hy": "Ձերը։ Մերը գնում է արվեստանոց, հետո զբոսանքի, հետո վերադառնում։ Այդպես ավելի երջանիկ է։"
+            },
+            "react": {
+              "en": "Happy plaster. Good. Not every work wants a museum. Mine does. Mine is VERY ready.",
+              "it": "Gesso felice. Bene. Non tutte le opere vogliono un museo. La mia sì. La mia è PRONTISSIMA.",
+              "hy": "Երջանիկ գիպս։ Լավ։ Ամեն գործ չէ, որ թանգարան է ուզում։ Իմն ուզում է։ Իմը ԼԻՈՎԻՆ պատրաստ է։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Ours fits in a tote bag. A collector already took one home on the vaporetto.",
+              "it": "Il nostro entra in una borsa di tela. Un collezionista se n’è già portato uno a casa in vaporetto.",
+              "hy": "Մերը տեղավորվում է կտորե տոպրակում։ Մի կոլեկցիոներ արդեն վապորետտոյով մեկը տուն տարավ։"
+            },
+            "react": {
+              "en": "On the vaporetto! Then yours is already touring. … I need a bigger vaporetto.",
+              "it": "In vaporetto! Allora il vostro è già in tournée. … Mi serve un vaporetto più grande.",
+              "hy": "Վապորետտոյո՜վ։ Ուրեմն ձերն արդեն հյուրախաղերի մեջ է։ … Ինձ ավելի մեծ վապորետտո է պետք։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "The one that fits through the museum door.",
+              "it": "Quello che passa dalla porta del museo.",
+              "hy": "Այն, որ թանգարանի դռնով անցնում է։"
+            },
+            "react": {
+              "en": "Doors can be widened. Churches were. Minds also.",
+              "it": "Le porte si allargano. Quelle delle chiese l’hanno fatto. Le menti pure.",
+              "hy": "Դռները կարելի է լայնացնել։ Եկեղեցիներինը լայնացրին։ Մտքերն էլ։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Between us. Every rainy night I come to check the centaurs. Unfired clay gets nervous. What keeps YOU up at night?",
+          "it": "Tra noi. Ogni notte di pioggia vengo a controllare i centauri. L’argilla cruda si agita. Cosa tiene sveglio VOI la notte?",
+          "hy": "Մեր մեջ ասած։ Ամեն անձրևոտ գիշեր գալիս եմ կենտավրոսներին ստուգելու։ Չթրծված կավը նյարդայնանում է։ Իսկ ՁԵԶ ի՞նչն է գիշերը քնել չտալիս։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "The units setting. We sit up listening to them tick, waiting to see if they crack.",
+              "it": "Gli elementi che fanno presa. Restiamo svegli a sentirli ticchettare, aspettando di vedere se si crepano.",
+              "hy": "Պնդացող միավորները։ Արթուն նստում ենք, լսում, թե ինչպես են չխկչխկում, ու սպասում՝ կճաքե՞ն։"
+            },
+            "react": {
+              "en": "Listening to them tick. Like a centaur breathing. We are the same, you and I. Worried parents.",
+              "it": "Sentirli ticchettare. Come un centauro che respira. Siamo uguali, voi e io. Genitori in ansia.",
+              "hy": "Լսել, թե ինչպես են չխկչխկում։ Կենտավրոսի շնչառության պես։ Մենք նույնն ենք, դուք ու ես։ Անհանգիստ ծնողներ։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Your water. We’ve had four glasses. We’ll be up all night.",
+              "it": "La vostra acqua. Quattro bicchieri. Staremo svegli tutta la notte.",
+              "hy": "Ձեր ջուրը։ Չորս բաժակ խմեցինք։ Ամբողջ գիշեր արթուն կլինենք։"
+            },
+            "react": {
+              "en": "That is the gift working. Water keeps you alive AND awake. Two gifts.",
+              "it": "È il dono che funziona. L’acqua vi tiene in vita E svegli. Due doni.",
+              "hy": "Նվերն է աշխատում։ Ջուրը քեզ կենդանի ՈՒ արթուն է պահում։ Երկու նվեր։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Nothing. Our work can’t dissolve. We sleep like plaster.",
+              "it": "Niente. Il nostro lavoro non può dissolversi. Dormiamo come il gesso.",
+              "hy": "Ոչինչ։ Մեր գործը չի կարող լուծվել։ Գիպսի պես ենք քնում։"
+            },
+            "react": {
+              "en": "Sleep like plaster. Hard, heavy, no dreams. I pity you, a little.",
+              "it": "Dormire come il gesso. Duro, pesante, senza sogni. Un po’ mi fate pena.",
+              "hy": "Գիպսի պես քնել։ Կարծր, ծանր, առանց երազների։ Մի քիչ խղճում եմ ձեզ։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They refill everyone’s glass, though nobody has drunk from it.",
+          "it": "Riempie di nuovo il bicchiere di tutti, anche se nessuno ha bevuto.",
+          "hy": "Նորից լցնում է բոլորի բաժակները, թեև ոչ ոք չի խմել։"
+        },
+        "they": {
+          "en": "Truly. The big reviews didn’t come. One fine review, a warm feature at home… then quiet. Does Venice ever just… not notice you?",
+          "it": "Davvero. Le grandi recensioni non sono arrivate. Una bella recensione, un servizio caloroso in patria… poi silenzio. A voi Venezia capita mai di… non notarvi?",
+          "hy": "Իսկապես։ Մեծ գրախոսականները չեկան։ Մի լավ գրախոսական, մի ջերմ անդրադարձ հայրենիքում… հետո լռություն։ Վենետիկը երբևէ պարզապես… ձեզ չի՞ նկատում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Every day. Someone asked if the Cross was a delivery. We said yes. It sort of is.",
+              "it": "Ogni giorno. Qualcuno ha chiesto se la Croce era una consegna. Abbiamo detto di sì. Più o meno lo è.",
+              "hy": "Ամեն օր։ Մեկը հարցրեց՝ Խաչն առաքո՞ւմ է։ Ասացինք՝ այո։ Մի տեսակ այդպես էլ է։"
+            },
+            "react": {
+              "en": "A delivery! Then you are a gift too. Unsigned. Unnoticed. Delivered.",
+              "it": "Una consegna! Allora anche voi siete un dono. Senza firma. Inosservato. Consegnato.",
+              "hy": "Առաքո՜ւմ։ Ուրեմն դուք էլ եք նվեր։ Անստորագիր։ Աննկատ։ Առաքված։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "The big reviewers can’t find Cannaregio. Nobody can. You’re in good company.",
+              "it": "I grandi recensori non trovano Cannaregio. Nessuno ci riesce. Siete in buona compagnia.",
+              "hy": "Մեծ գրախոսները Կաննարեջոն չեն գտնում։ Ոչ ոք չի գտնում։ Լավ ընկերակցության մեջ եք։"
+            },
+            "react": {
+              "en": "Lost reviewers. Yes. Out there in the calli, thirsty. I would give them water.",
+              "it": "Recensori persi. Sì. Là fuori nelle calli, assetati. Darei loro dell’acqua.",
+              "hy": "Կորած գրախոսներ։ Այո։ Այնտեղ՝ նրբանցքներում, ծարավ։ Ես նրանց ջուր կտայի։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "One fine review is very exclusive. Most pavilions have to share theirs.",
+              "it": "Una sola bella recensione è molto esclusiva. Gli altri padiglioni devono dividersela.",
+              "hy": "Մեկ լավ գրախոսականը շատ էքսկլյուզիվ է։ Տաղավարների մեծ մասը ստիպված է իրենցը կիսել։"
+            },
+            "react": {
+              "en": "Exclusive. Yes. I will say exclusive. It sounds better than quiet.",
+              "it": "Esclusiva. Sì. Dirò esclusiva. Suona meglio di silenzio.",
+              "hy": "Էքսկլյուզիվ։ Այո։ Կասեմ՝ էքսկլյուզիվ։ Լռությունից ավելի լավ է հնչում։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You’ve refilled a glass nobody is drinking. Is that a metaphor?",
+              "it": "Avete riempito un bicchiere che nessuno beve. È una metafora?",
+              "hy": "Լցրիք մի բաժակ, որից ոչ ոք չի խմում։ Փոխաբերությո՞ւն է։"
+            },
+            "react": {
+              "en": "The glass is a gift. A gift waits. … Drink, please. I am serious.",
+              "it": "Il bicchiere è un dono. Un dono aspetta. … Bevete, prego. Dico sul serio.",
+              "hy": "Բաժակը նվեր է։ Նվերը սպասում է։ … Խմեք, խնդրում եմ։ Լուրջ եմ ասում։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we are friends. Inside, people look up at the centaurs and forget their phones. Out here they look at you and… remember their phones. Does it hurt?",
+          "it": "Visto che siamo amici. Dentro, la gente alza gli occhi sui centauri e dimentica il telefono. Qui fuori guarda voi e… si ricorda del telefono. Fa male?",
+          "hy": "Քանի որ ընկերներ ենք։ Ներսում մարդիկ նայում են կենտավրոսներին ու մոռանում հեռախոսները։ Այստեղ նայում են ձեզ ու… հիշում հեռախոսները։ Ցավո՞ւմ է։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "A little. But yesterday one visitor put their phone away to help carry. That was the whole summer.",
+              "it": "Un po’. Ma ieri un visitatore ha messo via il telefono per aiutare a portare. Quella è stata tutta l’estate.",
+              "hy": "Մի քիչ։ Բայց երեկ մի այցելու հեռախոսը մի կողմ դրեց, որ օգնի տանել։ Ամբողջ ամառը դա էր։"
+            },
+            "react": {
+              "en": "Put it away to help carry. That is the gift. You see? You understand gifts after all.",
+              "it": "Messo via per aiutare a portare. Quello è il dono. Visto? I doni li capite, dopotutto.",
+              "hy": "Մի կողմ դրեց, որ օգնի տանել։ Սա է նվերը։ Տեսնո՞ւմ եք։ Ի վերջո, նվերներից հասկանում եք։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "A collector put their phone away for us. To get out their chequebook.",
+              "it": "Un collezionista ha messo via il telefono per noi. Per tirare fuori il libretto degli assegni.",
+              "hy": "Մի կոլեկցիոներ մեզ համար հեռախոսը մի կողմ դրեց։ Չեկային գրքույկը հանելու համար։"
+            },
+            "react": {
+              "en": "Ha! That also counts. A different gift. More paperwork.",
+              "it": "Ah! Vale anche quello. Un dono diverso. Più scartoffie.",
+              "hy": "Հա՜։ Դա էլ է հաշվվում։ Ուրիշ նվեր։ Ավելի շատ թղթաբանությամբ։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "No. The Cross is very photogenic. It’s the plaster that’s shy.",
+              "it": "No. La Croce è molto fotogenica. È il gesso che è timido.",
+              "hy": "Ոչ։ Խաչը շատ ֆոտոգենիկ է։ Գիպսն է ամաչկոտ։"
+            },
+            "react": {
+              "en": "Shy plaster, photogenic Cross. You are a whole family. I see.",
+              "it": "Gesso timido, Croce fotogenica. Siete una famiglia intera. Capisco.",
+              "hy": "Ամաչկոտ գիպս, ֆոտոգենիկ Խաչ։ Մի ամբողջ ընտանիք եք։ Հասկանում եմ։"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross and they follow the crowd, bottle in hand. In Aram’s hand, a full glass: “For the units. A gift.”",
+      "it": "La folla segue la Croce e il Kirghizistan segue la folla, bottiglia in mano. In mano ad Aram, un bicchiere pieno: «Per gli elementi. Un dono.»",
+      "hy": "Ամբոխը հետևում է Խաչին, իսկ նա՝ ամբոխին՝ շիշը ձեռքին։ Արամի ձեռքում լիքը բաժակ է՝ «Միավորների համար։ Նվեր»։"
+    },
+    "friends": {
+      "en": "The crowd drifts back to the centaur. They don’t. “Come inside at dusk. I’ll show you the riders. Bring a glass.”",
+      "it": "La folla torna pian piano verso il centauro. Il Kirghizistan no. «Venite dentro al tramonto. Vi faccio vedere i cavalieri. Portate un bicchiere.»",
+      "hy": "Ամբոխը կամաց վերադառնում է կենտավրոսի մոտ։ Նա՝ ոչ։ «Մթնշաղին ներս եկեք։ Ձիավորներին ցույց կտամ։ Բաժակ բերեք»։"
+    },
+    "room": {
+      "en": "The crowd is yours. They stand by the centaur, pouring water for no one, already composing a very long verse about it.",
+      "it": "La folla è vostra. Il Kirghizistan resta accanto al centauro, versando acqua per nessuno, già intento a comporre un verso lunghissimo sull’accaduto.",
+      "hy": "Ամբոխը ձերն է։ Նա կանգնած է կենտավրոսի կողքին, ջուր է լցնում ոչ մեկի համար ու արդեն մի շատ երկար տող է հորինում այդ մասին։"
+    },
+    "cold": {
+      "en": "They take back the water, every glass. You’ve made a rival with a centaur and a long memory.",
+      "it": "Il Kirghizistan si riprende l’acqua, bicchiere per bicchiere. Ora avete una rivalità con un centauro e la memoria lunga.",
+      "hy": "Նա հետ է վերցնում ջուրը՝ բոլոր բաժակները։ Դուք կենտավրոսով ու երկար հիշողությամբ մրցակից ձեռք բերեցիք։"
+    },
+    "lost": {
+      "en": "They lead all twelve inside to the giant screen. The riders gallop. Nobody looks back. Somebody is handed water.",
+      "it": "Il Kirghizistan porta tutti e dodici dentro, davanti allo schermo gigante. I cavalieri galoppano. Nessuno si volta. Qualcuno riceve dell’acqua.",
+      "hy": "Նա տասներկուսին էլ ներս է տանում՝ հսկա էկրանի մոտ։ Ձիավորները քառատրոփում են։ Ոչ ոք հետ չի նայում։ Ինչ-որ մեկին ջուր են տալիս։"
+    },
+    "draw": {
+      "en": "A vaporetto horn. Everyone turns to the lagoon. The conversation is over; nobody won, and everybody has a glass.",
+      "it": "La sirena di un vaporetto. Tutti si voltano verso la laguna. La conversazione è finita: non ha vinto nessuno, e tutti hanno un bicchiere in mano.",
+      "hy": "Վապորետտոյի ազդանշան։ Բոլորը շրջվում են դեպի ծովածոցը։ Զրույցն ավարտվեց՝ ոչ ոք չհաղթեց, և բոլորի ձեռքին բաժակ կա։"
+    }
+  }
+}

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- IT NEVER SSST (Belgium, 2026), as a paper cutout. On the pine bleacher of plaster word tablets, a performer slams
+     an SSST tablet down every 4 s and it bursts into shards and dust; two others relay a spinning tablet; the
+     striped-tunic performer turns on the spot; the kick drum thumps twice a second. One 8 s loop. -->
+<defs>
+  <filter id="be-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <pattern id="be-t" width="16" height="16" patternUnits="userSpaceOnUse" x="8" y="34"><rect x="2" y="1.5" width="12" height="10" rx=".6" fill="#fffcf5" stroke="#d6d0c2" stroke-width=".6"/><rect y="12" width="16" height="4" fill="#D9B98A"/><path d="M0 15.6h16" stroke="#b08c58" stroke-width=".8"/></pattern>
+  <style>
+    .be-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .be-w { font: 900 4.4px Arial, Helvetica, sans-serif; fill: #a9a394; text-anchor: middle; }
+    .be-arm { transform-origin: 160px 78px; animation: be-slam 4s cubic-bezier(.6,0,.9,.6) infinite; }
+    .be-tab { animation: be-tab 4s linear infinite; }
+    .be-bits { opacity: 0; animation: be-bits 4s ease-out infinite; }
+    .be-dust { opacity: 0; transform-origin: 160px 104px; animation: be-dust 4s ease-out infinite; }
+    .be-fly { transform-box: fill-box; transform-origin: center; animation: be-fly 2s linear infinite; }
+    .be-spin { transform-origin: 100px 110px; animation: be-spin 1s linear infinite; }
+    .be-kick { transform-origin: 256px 53px; animation: be-kick .5s ease-out infinite; }
+    @keyframes be-slam { 0%, 52% { transform: scaleY(1); } 56% { transform: scaleY(1.08); } 62%, 80% { transform: scaleY(-.72); } 100% { transform: scaleY(1); } }
+    @keyframes be-tab { 0%, 62% { opacity: 1; } 63%, 90% { opacity: 0; } 100% { opacity: 1; } }
+    @keyframes be-bits { 0%, 61% { opacity: 0; transform: translateY(-4px); } 63% { opacity: 1; transform: translateY(-4px); } 72%, 92% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
+    @keyframes be-dust { 0%, 61% { opacity: 0; transform: scale(.3); } 64% { opacity: .95; transform: scale(.8); } 85% { opacity: 0; transform: scale(1.6); } 100% { opacity: 0; } }
+    @keyframes be-fly { 0% { transform: translate(0, 0) rotate(0); } 25% { transform: translate(16px, -8px) rotate(90deg); } 50% { transform: translate(32px, 16px) rotate(180deg); } 75% { transform: translate(16px, -8px) rotate(270deg); } 100% { transform: translate(0, 0) rotate(360deg); } }
+    @keyframes be-spin { 0%, 50%, 100% { transform: scaleX(1); } 25%, 75% { transform: scaleX(.3); } }
+    @keyframes be-kick { 0% { transform: scale(.88); } 30%, 100% { transform: scale(1); } }
+    @media (prefers-reduced-motion: reduce) { .be-arm, .be-tab, .be-bits, .be-dust, .be-fly, .be-spin, .be-kick { animation: none; } }
+  </style>
+</defs>
+<!-- back: white hall, skylight, towels on hooks -->
+<rect width="320" height="180" fill="#F4F2EC"/>
+<rect width="320" height="9" fill="#fdfcf8"/><path d="M0 9h320M40 0v9M80 0v9M120 0v9M160 0v9M200 0v9M240 0v9M280 0v9" stroke="#dcd8ce" stroke-width=".8"/>
+<g filter="url(#be-p)" class="be-e">
+  <path d="M4 14h12v14H4z" fill="#2E5FA8"/><path d="M18 14h12v16H18z" fill="#C8322B"/><path d="M290 14h12v15h-12z" fill="#C8C3B8"/><path d="M304 14h12v13h-12z" fill="#2E5FA8"/>
+</g>
+<g font-family="Arial, sans-serif" font-weight="900" font-size="5" fill="#fffcf5" text-anchor="middle"><text x="10" y="23">7</text><text x="24" y="24">12</text><text x="296" y="23">3</text><text x="310" y="22">9</text></g>
+<!-- mid: the pine bleacher of plaster tablets -->
+<g filter="url(#be-p)">
+  <rect x="8" y="34" width="304" height="96" fill="url(#be-t)"/>
+  <path d="M8 34v96M312 34v96" stroke="#b08c58" stroke-width="2"/>
+</g>
+<g class="be-w">
+  <text x="48" y="43.5">DAI</text><text x="112" y="59.5">CURA</text><text x="208" y="43.5">NU</text><text x="64" y="91.5">OK</text>
+  <text x="256" y="75.5">HA</text><text x="288" y="107.5">YOU</text><text x="32" y="123.5">SSST</text><text x="192" y="123.5">PIANO</text>
+</g>
+<!-- drums on the upper right tiers -->
+<g filter="url(#be-p)">
+  <path d="M270 40l10-3M275 38.5v23" stroke="#8a8478" stroke-width="1"/><ellipse cx="275" cy="38.5" rx="7" ry="1.6" fill="#d8b44a" class="be-e"/>
+  <rect x="234" y="50" width="12" height="7" fill="#141414" class="be-e"/><ellipse cx="240" cy="50" rx="6" ry="1.5" fill="#f4f2ec"/>
+  <g class="be-kick"><circle cx="256" cy="53" r="8.5" fill="#141414" class="be-e"/><circle cx="256" cy="53" r="6" fill="#f4f2ec"/><circle cx="256" cy="53" r="2" fill="#C8322B"/></g>
+</g>
+<!-- the performers: black tops, black shorts, boots, one red sock and one grey -->
+<defs><g id="be-f" transform="scale(1.3)">
+  <path d="M-4 -3h3v3h-3zM1 -3h3v3h-3z" fill="#141414"/><path d="M-4 -6h3v3h-3z" fill="#C8322B"/><path d="M1 -6h3v3h-3z" fill="#C8C3B8"/>
+  <path d="M-4 -11h3v5h-3zM1 -11h3v5h-3z" fill="#e2b894"/>
+  <path d="M-5 -26h10l.5 15h-11z" fill="#141414" class="be-e"/><ellipse cx="2" cy="-14" rx="2" ry="1.2" fill="#f4f2ec" opacity=".8"/>
+  <circle cy="-29.5" r="3.6" fill="#e2b894" class="be-e"/><path d="M-3.6 -30c0-4 7.2-4 7.2 0c-1-1.5-6-1.5-7.2 0z" fill="#4a3424"/>
+</g></defs>
+<g filter="url(#be-p)">
+  <!-- relay pair, a tablet spinning between them -->
+  <use href="#be-f" x="204" y="94"/><path d="M200 62l-1 -11M208 62l1 -11" stroke="#e2b894" stroke-width="2" stroke-linecap="round"/>
+  <use href="#be-f" x="236" y="110"/><path d="M232 78l-2 -10M240 78l-4 -10" stroke="#e2b894" stroke-width="2" stroke-linecap="round"/>
+  <g class="be-fly"><rect x="197" y="40" width="14" height="10" rx=".6" fill="#fffcf5" stroke="#bdb6a6" stroke-width=".6"/><text x="204" y="46.6" class="be-w">HA</text></g>
+  <!-- the striped-tunic spinner -->
+  <g class="be-spin"><use href="#be-f" x="100" y="126"/><g transform="translate(100 126) scale(1.3)"><path d="M-5 -26h10l8 20h-26z" fill="#fffcf5" stroke="#141414" stroke-width=".5"/><path d="M-6 -21h12M-8 -16h16M-10 -11h20" stroke="#141414" stroke-width="1.8"/><text y="-22.4" font-family="Arial, sans-serif" font-weight="900" font-size="4" text-anchor="middle" fill="#C8322B">5</text></g></g>
+  <!-- the smasher -->
+  <use href="#be-f" x="160" y="110"/>
+</g>
+<g class="be-arm" filter="url(#be-p)">
+  <path d="M155 78l-4 -15M165 78l4 -15" stroke="#e2b894" stroke-width="2.4" stroke-linecap="round"/>
+  <g class="be-tab"><rect x="148" y="49" width="24" height="15" rx=".8" fill="#fffcf5" class="be-e"/><text x="160" y="58.6" font-family="Arial, sans-serif" font-weight="900" font-size="6.6" text-anchor="middle" fill="#6f6a60">SSST</text></g>
+</g>
+<!-- the smash: dust and shards -->
+<g class="be-dust" fill="#fffcf5" stroke="#d0c9b9" stroke-width=".6"><circle cx="150" cy="102" r="7"/><circle cx="170" cy="103" r="6.5"/><circle cx="160" cy="98" r="8"/><circle cx="160" cy="107" r="6"/></g>
+<g class="be-bits" fill="#fffcf5" stroke="#bdb6a6" stroke-width=".5"><path d="M144 110l6-5 2 5z"/><path d="M154 110l3-7 5 7z"/><path d="M165 110l4-4 3 4z"/><path d="M172 110l3-6 4 6z"/></g>
+<!-- front: plywood floor, blue blankets, plaster crumbs -->
+<rect y="130" width="320" height="50" fill="#e9dcc0"/>
+<path d="M0 150h320M0 166h320M60 130v20M150 130v20M240 130v20M100 150v16M200 150v16M290 150v16" stroke="#d6c7a6" stroke-width=".8"/>
+<g filter="url(#be-p)" class="be-e" fill="#2E5FA8"><path d="M14 131l50 2-4 9-48-2z"/><path d="M258 133l50-2 2 9-50 2z"/></g>
+<path d="M20 136l40 2M264 136l40-1" stroke="#244c88" stroke-width=".8"/>
+<g fill="#fffcf5" stroke="#cfc8b8" stroke-width=".4"><path d="M90 136l4-2 1 3z"/><path d="M220 138l3-3 2 3z"/><path d="M128 134l5-1-1 3z"/></g>
+</svg>

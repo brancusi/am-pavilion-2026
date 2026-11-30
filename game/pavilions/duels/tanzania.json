@@ -1,0 +1,280 @@
+{
+  "id": "tanzania",
+  "version": 2,
+  "note": "Soft, unhurried, therapeutic listeners who ask how you’re feeling before answering, file every remark under Body, Gesture, Archive or Mind, and never say ‘statement’. Rattled, they ask again, move your point to another section and go quiet, calling it opacity. Jokes stay on the loofah, the listening, the stage and the four sections; never who is or isn’t from the nation.",
+  "where": { "en": "Outside the Tanzania Pavilion, on the Fondamenta della Sensa" },
+  "intro": { "en": "the Tanzania Pavilion’s curators" },
+  "crowd": ["tourist","tourist","influencer","influencer","critic","critic","student","student","student","collector","curator","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": { "en": "Welcome. Before anything: how are you feeling? Really. Take your time. We’re in no hurry. The fondamenta is listening. So are we." },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
+            "text": { "en": "Better now. We heard your room from the canal. It sounded like it was listening back." },
+            "react": { "en": "It was. That’s the room’s job: a space that listens in return. You felt it. We’re so glad." } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "Honestly? Our arms feel like a Cross." },
+            "react": { "en": "Thank you for sharing that. We’ll file it under Body. Body is a very full drawer today." } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": { "en": "Fine." },
+            "react": { "en": "Fine. Hm. We hear a lot underneath ‘fine’. We’ll file it under Archive. For later." } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": { "en": "Four sections: Body, Gesture, Archive, Mind. A curtain of loofah grown in Morogoro. A sound archive of abandoned dreams. A far bigger space than last time. And you have…?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": { "en": "A walk. Pure Gesture. We came to be filed." },
+            "react": { "en": "Pure Gesture! Oh, that’s lovely. Self-filing. That almost never happens. Gesture is on the left." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "A loofah curtain. At last, a pavilion that can clean up after itself." },
+            "react": { "en": "Ha. It’s grown, dyed with earth pigments, stitched. It doesn’t clean. It holds. Very different." } },
+          { "tac": "deflect", "plays": ["student"], "rapport": 0,
+            "text": { "en": "We brought students. Which drawer are they?" },
+            "react": { "en": "Students are Mind, mostly. Body after lunch. Archive, never. They forget everything." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They tilt their head ninety degrees and listen to you sideways." },
+        "they": { "en": "We don’t proclaim. We tune in, sideways, to the background noise. Your walk proclaims. A thirty-six-foot Cross is a very loud sentence. How does that feel?" },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
+            "text": { "en": "A collector asked how your loofah is stitched. We said ask the curators. Gently." },
+            "react": { "en": "Gently is right. Grown by women in Morogoro, stitched square by square. Tell them that. Slowly." } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "Heavy, mostly." },
+            "react": { "en": "Heavy. Thank you. That’s honest. We’ll put it under Body. Body can take it." } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": { "en": "It must be restful, never having to say anything out loud." },
+            "react": { "en": "Restful? Listening is exhausting. You try hearing a whole country’s background noise. Sideways." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "You’re listening to us sideways. Is the left one your good ear?" },
+            "react": { "en": "There is no good ear. That’s the method. But yes. Left. Thank you for asking." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Look, everyone’s tilting their heads, listening laterally. You can feel the room soften. A walk is wonderful, but it talks. Who does it listen to?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": { "en": "The students. They tell us when we’re lost. Every few minutes." },
+            "react": { "en": "That’s listening. You’re doing it. We’ll file that under Mind. And maybe Gesture. Borderline." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Venice talks back. Mostly in the form of a gondolier shouting." },
+            "react": { "en": "A gondolier shouting is a frequency. Very low. Very old. We’d archive it." } },
+          { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
+            "text": { "en": "Can a pavilion listen instead of speak? How would we know it was listening?" },
+            "react": { "en": "You’d feel it. Like now. Notice your shoulders. They’ve dropped. That’s how." } }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": { "en": "We love your walk, truly. It’s all Gesture. But where’s the Archive? Where’s the Mind? You’re missing three rooms. That’s a lot of rooms." },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "Your four rooms make us want to build three more. That’s the nicest kind of envy." },
+            "react": { "en": "Envy is a feeling. Thank you for naming it. We’ll file it under Mind. With care." } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "Four drawers is very tidy. Real life doesn’t fit in four." },
+            "react": { "en": "No. It doesn’t. That’s why the drawers leak. That’s… actually the point. Thank you. It still stings." } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "Our Archive is the studio floor. It’s mostly plaster." },
+            "react": { "en": "A floor as archive. Every step remembered. Yes. A beautiful Archive. Dusty, but beautiful." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They move your last point to a different section, out loud." },
+        "they": { "en": "Hm. What you just said: we had it under Gesture. Now we’re moving it to Archive. It needs more time. How are you feeling about the move?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "Archive is fine. A walk is an archive kept in the feet." },
+            "react": { "en": "Kept in the feet. Oh. That’s Body and Archive at once. A new drawer. We may need a fifth room." } },
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": { "en": "How do you choose the drawer? Our students are trying to sort their portfolios." },
+            "react": { "en": "You listen to it until it tells you. It always does. Students: listen to your portfolios. Sideways." } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": -1,
+            "text": { "en": "We feel filed." },
+            "react": { "en": "Filed is safe. Filed is held. Not everyone gets a drawer. You got two." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": { "en": "You’ve moved us twice. Is there a drawer for being moved?" },
+            "react": { "en": "…There isn’t. You’ve found the edge of the system. Thank you. We’re… processing." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Everyone feels held in here. Four rooms, one tuning fork, a curtain that breathes. Your walk is lovely, but where do people go to feel held?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Under the Cross, honestly. When it rains, we all huddle beneath it." },
+            "react": { "en": "Huddling under the Cross. That’s held. That’s Body. That’s a whole room. You just carry it." } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "Held, yes. Very soft furnishings." },
+            "react": { "en": "Soft furnishings. Ha. That’s… a fair note. The backdrops are bright. Brightness can hold too." } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "The bar on the corner. It holds very well." },
+            "react": { "en": "A bar is a room that listens. Most bartenders are lateral listeners. We’ve seen it." } }
+        ]
+      }
+    },
+    {
+      "move": "the-dinner",
+      "even": {
+        "they": { "en": "There’s a dinner tonight. Small. People who listen. We’d love the right people at the table. Who do you know who listens? Truly listens?" },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": { "en": "A sound curator we know wants to hear your archive of abandoned dreams. All night." },
+            "react": { "en": "All night. Lovely. Bring them. The archive of abandoned dreams likes a long listener." } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "We know a pigeon. It listens to everything. Tells no one." },
+            "react": { "en": "A pigeon with opacity. Very Glissant. Seat it next to us." } },
+          { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
+            "text": { "en": "We know critics. They listen until dessert, then leave to write." },
+            "react": { "en": "That’s… a known pattern. We’ll serve dessert first. Then they’ll have to stay." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They go very quiet for a long time, and call it opacity." },
+        "they": { "en": "…That silence was opacity. Everyone has a right to it. Not everything needs explaining at dinner. Your walk explains itself all the time. Is that tiring?" },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "Your silences are the best-curated thing on the fondamenta." },
+            "react": { "en": "Curated silence. Thank you. People usually ask if we’ve finished. We hadn’t. We were listening." } },
+          { "tac": "confess", "plays": ["student"], "rapport": 0,
+            "text": { "en": "Very. The students explain the Cross to everyone. Even gondoliers." },
+            "react": { "en": "Explaining to gondoliers is Gesture and Mind. A rare overlap. We’ll note it." } },
+          { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
+            "text": { "en": "Opacity is a lovely word for not answering the question." },
+            "react": { "en": "…It is also a right. But yes. Sometimes it’s a lovely word for that. We’ll sit with it." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "That silence was twenty seconds. Are we still at the table?" },
+            "react": { "en": "Still at the table. Silence doesn’t clear the plates. We were digesting. Laterally." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Our dinner is all listeners. Yours must be very loud: everyone talking about routes and bridges. Who listens at yours?" },
+        "replies": [
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
+            "text": { "en": "The waiter. We send the loud ones to you for dessert." },
+            "react": { "en": "Send them. We’ll ask how they’re feeling. Nobody stays loud after that question." } },
+          { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
+            "text": { "en": "At ours, the city listens. You can hear it go quiet when the Cross turns a corner." },
+            "react": { "en": "The city going quiet at a corner. That’s a frequency. You’ve been deep listening by accident." } },
+          { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
+            "text": { "en": "The collectors listen. For prices." },
+            "react": { "en": "Prices are a frequency too. Low and constant. We file them under Archive. Far back." } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": { "en": "Our question. Is the minor more radical than the monumental? Small, intimate, background. Your Cross is thirty-six feet. Is that minor?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "Monumental, but carried by two people. That makes it minor very quickly." },
+            "react": { "en": "Monumental, carried, becomes minor. Oh. That’s exactly the tuning fork. File it under Mind." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": { "en": "A minor key, on a very big stage, with very bright backdrops." },
+            "react": { "en": "The stage is so people can see the small things. That’s… the theory. The backdrops are… enthusiastic." } },
+          { "tac": "flatter", "plays": ["student"], "rapport": 2,
+            "text": { "en": "Our students sat by your loofah curtain for an hour, listening. They came out whispering." },
+            "react": { "en": "Whispering. That’s the minor reaching them. Bring them back. They’re ready for the Archive." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They ask how you’re feeling. Again. Very kindly." },
+        "they": { "en": "And how are you feeling now? Really. Not the walk. You. Because the minor is intimate, and you keep answering with the monument." },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": { "en": "Tired. Happy. A bit lost. Mostly lost. That’s the minor, isn’t it?" },
+            "react": { "en": "Tired, happy, a bit lost. That’s the inner life of a walk. Thank you. That was very minor. Perfect." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": { "en": "A collector asked how the loofah feels. We said: ask the room." },
+            "react": { "en": "Ask the room. Yes. The room listens. And the loofah is softer than it looks. Tell them." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "We’re feeling asked how we’re feeling." },
+            "react": { "en": "Ha. That’s a feeling too. We’ll file it under Mind. Top shelf." } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "That’s the third time you’ve asked how we feel." },
+            "react": { "en": "And each time the answer changes. That’s why we keep asking. It’s… data. Lovely data." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Let’s check in. Everyone: how is the room feeling? Soft? Held? Lovely. And who felt held by a walk today? One. Hmm. At arm’s length, perhaps." },
+        "replies": [
+          { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
+            "text": { "en": "And who can name the four sections without looking?" },
+            "react": { "en": "Body, Gesture, Archive… everyone forgets Mind. That’s very telling. We’ll note it." } },
+          { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
+            "text": { "en": "Everyone’s feeling hungry. That’s Body." },
+            "react": { "en": "Hungry is Body. Correct. Very good filing. There are biscuits by the Archive." } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "A whole room checking in with itself. We’ve never seen a calmer crowd in Venice." },
+            "react": { "en": "And it took no proclamation. Just a question. Asked often. Very often." } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": { "en": "Can we share something? The home press was proud. Abroad, silence. And silence is our medium, so we can’t even complain. How do you sit with silence?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Badly. We fill it with plaster. A new unit every night. That’s how we cope." },
+            "react": { "en": "Plaster as coping. Thank you for telling us. That’s Body and Archive. And a little Mind." } },
+          { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
+            "text": { "en": "Silence is a gift. We get reviewed by every tourist on every bridge." },
+            "react": { "en": "Every bridge! Then you’re heard constantly. That must be very loud. Come in. It’s quiet." } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -2,
+            "text": { "en": "Silence from the press isn’t opacity. It’s just silence." },
+            "react": { "en": "…Yes. It is just silence. We know. We hoped you wouldn’t say it. You said it kindly. Mostly." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They lower their voices to the level of the background noise." },
+        "they": { "en": "Honestly? Sometimes we worry the backdrops are too bright and the minor gets drowned out. You walk so plainly. How do you stay audible?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "We stop. When the Cross is down and everyone goes quiet, that’s when people hear us." },
+            "react": { "en": "When everyone goes quiet. Yes. That’s the minor. That’s it exactly. You found the frequency." } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "Thirty-six feet helps." },
+            "react": { "en": "Ha. Yes. Size is a frequency too. A very low one. You feel it in your feet." } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "Bright backdrops are fine. Some pavilions can’t be heard at all." },
+            "react": { "en": "Kind. And a little rough. Like a good loofah. We’ll take it." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "You’ve gone so quiet we can hear the canal over you." },
+            "react": { "en": "The canal is part of the archive. We let it speak. That’s… the method. Also, we lost our place." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "We’re all listening together now. And you two, out walking in all that noise, nobody asking how you are. Who checks in on the walkers?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "The students. Every bridge: “How are your arms?” Every single bridge." },
+            "react": { "en": "Every bridge! Students who check in. That’s a lateral practice. You’ve trained them well." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": { "en": "A collector does. Every morning, by text. Mostly about the units." },
+            "react": { "en": "Mostly about the units. Still counts. Care can be practical. File it under Gesture." } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Nobody. We prefer it." },
+            "react": { "en": "Hm. We hear that. We’ll gently note it. Under Archive. For a later conversation." } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": { "en": "The crowd follows the Cross and they follow too, asking everyone how they feel. Aram is filed, kindly, under Mind: “Come back. We’ll listen.”" },
+    "friends": { "en": "The crowd drifts in to the loofah. They stay with you on the fondamenta: “And how are you, really? Come back and tell us.”" },
+    "room": { "en": "The crowd is yours. They go inside and listen to the room, sideways, for a long while." },
+    "cold": { "en": "They go quiet and call it opacity, then go inside. You’ve been filed under Archive. Far back." },
+    "lost": { "en": "The crowd goes in to the loofah, heads tilted. Everyone feels held. The Cross waits on the fondamenta." },
+    "draw": { "en": "A boat goes by. Everyone tilts their head to listen. When they straighten up, nobody remembers who was winning." }
+  }
+}

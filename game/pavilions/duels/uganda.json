@@ -1,0 +1,280 @@
+{
+  "id": "uganda",
+  "version": 2,
+  "note": "Warm, quick, salesy city ambassadors who pour before they argue: invitations, ‘family’, ‘destination’, Robusta; rattled, they refill full cups and say ‘come to Kampala and see’. Jokes stay on the coffee hour, the capital-letter title and the wall text; never the country’s economy, the tribute to Koyo Kouoh, or any artist’s research history.",
+  "where": { "en": "Outside the Uganda Pavilion on the Riva, just after coffee hour" },
+  "intro": { "en": "the Uganda Pavilion’s curator" },
+  "crowd": ["tourist","tourist","tourist","tourist","influencer","influencer","influencer","critic","critic","student","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": { "en": "Welcome, welcome! Coffee first, opinions after. You’re just in time. Robusta or Arabica? In Kampala we don’t make guests choose. Have both." },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
+            "text": { "en": "A pavilion with a coffee hour. Finally, someone in Venice admits what the art world runs on." },
+            "react": { "en": "Exactly! Every opening runs on it. We just had the courage to put it in the wall text." } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "We’d love one. We’ve been carrying a Cross since nine." },
+            "react": { "en": "Since NINE? Sit. Nobody carries anything before coffee. That’s the first rule of the coffee hour." } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": { "en": "Is the coffee the work, or is the work in there?" },
+            "react": { "en": "The coffee is the welcome. The welcome is the work. The work is ALSO in there. Take the cup with you." } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": { "en": "We didn’t bring a theme. We brought a whole city. Seven artists, three generations, one name in capitals: KAMPALA. And you brought… a route?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": { "en": "You put a city in a room. We let a city be the room." },
+            "react": { "en": "Ooh. A city in a room. Can we print that? Bigger than the title. No. Same size as the title." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Venice is a city too. We just didn’t have to fly it in." },
+            "react": { "en": "Fly it in? We flew barkcloth, carved wood, drone footage and the coffee. Excess baggage is a medium." } },
+          { "tac": "deflect", "plays": ["student"], "rapport": 0,
+            "text": { "en": "We brought art students. Also multigenerational. Some of them are nearly twenty-one." },
+            "react": { "en": "A family! That’s what we call ours, the family of Kampala. Bring them at ten. Cups for everyone." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They top up every cup in reach, including two that were already full." },
+        "they": { "en": "A whole city! A royal hunting ground, the hill of impalas, now an art and coffee destination. From impalas to espresso in one wall text. Can your walk do that?" },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
+            "text": { "en": "A collector at breakfast said your indigo portrait watched them sideways all morning." },
+            "react": { "en": "It does that. It watches everyone sideways. Tell them it watches better in person. In Kampala." } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "Ours goes from the Arsenale to the vaporetto. Same arc. Fewer impalas." },
+            "react": { "en": "Fewer impalas is a real loss. Okay. That one gets a refill." } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": { "en": "It’s a wonderful wall text. I nearly booked flights." },
+            "react": { "en": "You SHOULD book flights. That is the point. Destination! Sorry. The point is also art." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "That’s the third refill of the same cup. Is coffee hour now coffee day?" },
+            "react": { "en": "Coffee hour is a minimum, not a maximum. Ask any artist. Ask your students." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Hands up if you’ve had a cup. See? A pavilion that GIVES you something. Walks are lovely, but who ever went home from a walk with a coffee?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": { "en": "Nobody. Our students bring a flask. By noon it’s mostly plaster dust." },
+            "react": { "en": "Plaster coffee. No. Students, come at ten, bring the flask. We’ll rinse it. We’ll fill it." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "People follow ours for three kilometres. Nobody follows a cup." },
+            "react": { "en": "Everybody follows a cup. Watch me walk to the door. See? Three tourists." } },
+          { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
+            "text": { "en": "Is the coffee in the catalogue? Asking because a critic will." },
+            "react": { "en": "Page one. Before the essay. Nobody reads an essay before coffee anyway." } }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": { "en": "I love a walk, truly. But plaster along the Riva at noon, and nobody stops you for a cup? That isn’t a procession, that’s a delivery." },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","tourist"], "rapport": 2,
+            "text": { "en": "Honestly? Your indigo portrait stopped us on the Riva. Through the door." },
+            "react": { "en": "It stops everyone. It looks sideways at the door to see who stops. You passed." } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "A delivery people follow. Your wall text could get a job at a tourist board." },
+            "react": { "en": "A tourist board would CUT half of it. Too much art. Not enough hotels." } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "Zadik doesn’t stop for coffee. Zadik stops for campi." },
+            "react": { "en": "Then stop here. This is basically a campo. With cups." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They start reading out coffee varieties like a wine list, unprompted." },
+        "they": { "en": "No, really. A walk with no rest stop? We have a coffee hour, a table and seven artists to talk to. Your Cross doesn’t even get a chair." },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "The stops are the work. Every campo is a rest the city never planned." },
+            "react": { "en": "Hm. A rest the city never planned. That’s very Kampala, actually. You’d like it there." } },
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": { "en": "How do you pour for that many at once? Our students would love the method." },
+            "react": { "en": "Six cups a tray, pot low, never ask twice. Students, write it down. Hospitality is a technique." } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": -1,
+            "text": { "en": "It doesn’t fit on a chair. We tried. The chair lost." },
+            "react": { "en": "Ha! Then it leans. Leaning is how tall things rest. Lean it on our wall." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": { "en": "That’s three coffees and no answer. Is the wall text decaf too?" },
+            "react": { "en": "The wall text is FULL strength. People just read it after the coffee, when it’s too late." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Look, everyone’s holding a cup. Art you can taste, art you can hold. Yours you watch from a distance, going past. Lovely. Like a bus." },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Our best walk ended at a bar. The barista held the Cross while we ordered. Best review we’ve had." },
+            "react": { "en": "THAT is a city artwork. The barista is a collaborator. Put the barista in the credits." } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "Art you can taste. Every other pavilion only manages a tote bag. Clever marketing." },
+            "react": { "en": "Not marketing. HOSPITALITY. Marketing gives you a tote. We give you a cup AND a city." } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "We are a bus. All stops, no tickets, terrible air-conditioning." },
+            "react": { "en": "Ha! Then stop here. Every good route has a coffee stop. We’re it." } }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": { "en": "Tell me, who are your collectors? We want them on a plane. Seven artists, the studios, the hills, the coffee. One visit and they never leave." },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": { "en": "Two of ours are in your crowd. They’ve had two cups each and asked who painted the blue face." },
+            "react": { "en": "Two cups! That’s a collector. Point them out. Gently. With a third cup." } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "Ours mostly ask if the units come in a smaller size." },
+            "react": { "en": "Everything comes in a smaller size. Ask any espresso." } },
+          { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
+            "text": { "en": "We’d send them. They love a destination. They’re less sure about art." },
+            "react": { "en": "They are VERY sure about the art. And the coffee. And the view from the hills. Mostly the art." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They’ve started saying “come to Kampala and see” to people just walking past." },
+        "they": { "en": "Come to Kampala and see! Studios, galleries, hills, coffee. Every collector who comes, comes back. Does anyone ever come back to a walk?" },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","collector"], "rapport": 2,
+            "text": { "en": "Seven artists in one room made a better case than any brochure ever could." },
+            "react": { "en": "Seven! Across generations. You counted. You actually counted. You’re family now." } },
+          { "tac": "confess", "plays": ["student"], "rapport": 0,
+            "text": { "en": "Nobody comes back. We do. Every day. Same route." },
+            "react": { "en": "That’s love, not art. Although. At home that’s also art." } },
+          { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
+            "text": { "en": "A city should be the art, not the brochure. Your wall text sells flights." },
+            "react": { "en": "Flights are a medium! Ask the Biennale. Everyone here flew." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "You just said “come and see” to a pigeon." },
+            "react": { "en": "And the pigeon WILL come. Pigeons know a destination when they see one." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Our collectors ask for the indigo. Our visitors ask for the coffee. Our neighbours ask for their cups back. And what do people ask you for?" },
+        "replies": [
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
+            "text": { "en": "Directions, mostly. We’ve started sending them to you for coffee." },
+            "react": { "en": "Generous! Send them all. Ten o’clock. We’ll seat them by neighbourhood." } },
+          { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
+            "text": { "en": "They ask what it’s for. Nobody asks a coffee what it’s for." },
+            "react": { "en": "Ha. Nobody. A coffee is for the next sentence. Fine. That’s good." } },
+          { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
+            "text": { "en": "They ask what a unit costs. Nobody’s ever asked what a cup costs." },
+            "react": { "en": "Because it’s FREE. Free is the most expensive thing in Venice." } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": { "en": "Real question. Is hospitality a medium? We pour, you drink, you stay, you talk. Isn’t that more participatory than any procession?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "Hospitality is the oldest medium. Ours walks it round the city and knocks." },
+            "react": { "en": "Knocking is good. Knocking is very Kampala. Next time knock here. With the Cross." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": { "en": "Participatory for six minutes. Then everyone leaves to film the gold next door." },
+            "react": { "en": "Six minutes is a COFFEE. Next door is gold and mirrors. Different medium. Excellent neighbours." } },
+          { "tac": "flatter", "plays": ["student","tourist"], "rapport": 2,
+            "text": { "en": "Our students came at ten and were still here at eleven. Best seminar of the week." },
+            "react": { "en": "Of course. A cup is a seminar. With better attendance." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They hold a cup out to you as if it were the counter-argument." },
+        "they": { "en": "Hospitality IS a medium! Pour, sit, talk. Seven artists, one table. That beats a procession that never stops. Who here disagrees? Have a cup." },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": { "en": "Ours never stops because the Cross won’t fit anywhere you can sit." },
+            "react": { "en": "Then lean it by the door. We’ll pour for the Cross. Nobody leaves Kampala empty-handed." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": { "en": "A collector took a second cup and asked if the pot is editioned." },
+            "react": { "en": "Not editioned. Although for the right home… no. No. The pot stays." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "We disagree. But we’ll take the cup." },
+            "react": { "en": "Disagreeing over a cup is a conversation. That’s the work. You’re IN the work now." } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "You’re handing us coffee instead of an answer." },
+            "react": { "en": "The coffee IS the answer. Read the wall text. Paragraph two. It’s mostly coffee." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Let’s ask! Who came for the art and stayed for the coffee? Hands! And who followed a Cross here today? Ah. One student. Sweet." },
+        "replies": [
+          { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
+            "text": { "en": "Lovely. Now, who can name all seven artists? Go." },
+            "react": { "en": "Nobody remembers seven names on the first cup. That’s why there’s a second." } },
+          { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
+            "text": { "en": "Hands down, everyone. You’ll spill." },
+            "react": { "en": "Ha! Yes. Cups first, democracy second. House rules." } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "A room that stays a whole hour is every curator’s dream. On the Riva, of all places." },
+            "react": { "en": "On the RIVA. With the vaporetto honking. A whole hour. Put that in the catalogue." } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": { "en": "Between us, family to family: we hardly got reviews. People list us, nobody argues. What’s the worst anyone has said about yours?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "That a walk is not a pavilion. We’re thinking of printing it on a unit." },
+            "react": { "en": "On plaster! Okay, we’re stealing that. “A coffee is not a pavilion.” In capitals." } },
+          { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
+            "text": { "en": "Nobody arguing sounds restful. Everyone argues with us. Mostly about the calli." },
+            "react": { "en": "Ha! Come and argue here. We’ll pour. Arguments are better with milk." } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -2,
+            "text": { "en": "Nobody argues with a brochure. They just take one." },
+            "react": { "en": "Ouch. Strong. Like Robusta. I’ll count that as a review. Finally." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They pour a cup for themselves and just hold it." },
+        "they": { "en": "Okay, off the record. Hardly a review. People list us and walk on to the gold. You get crowds, critics, students. What do you DO?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "It’s the students. They tell everyone. Loudly. In four languages." },
+            "react": { "en": "Students! We need some of those. Can we borrow them at ten tomorrow?" } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "Free coffee every day and no reviews? Critics never write about what they enjoy." },
+            "react": { "en": "HA. True. They only review what they suffer. Pour them something bitter next time." } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "It helps to make something nobody has to taste to understand." },
+            "react": { "en": "…Was that a compliment? It tasted like one. Then it didn’t." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "You’ve held that cup a whole minute without drinking. That’s the review." },
+            "react": { "en": "It’s cooling. Coffee needs time. So does a pavilion. Come back in October." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "We’re all friends here, a cup in every hand. And you, walkers? All day on foot, no table, no cup. Doesn’t it get lonely out there?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Never. A bar on the Fondamenta brings us coffee whenever the Cross gets stuck. It gets stuck a lot." },
+            "react": { "en": "That bar understands art. Give me its name. We’re sending them beans." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": { "en": "Lonely? Two collectors walked with us this morning. Lonely would be nice." },
+            "react": { "en": "Two collectors, on FOOT? Bring them at ten. They’ll want to sit down." } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "We had a coffee once. In 2019." },
+            "react": { "en": "2019! Sit. Sit down. Nobody leaves Kampala like this." } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": { "en": "The crowd follows the Cross, and they follow it with a tray. Aram gets a bag of beans and a card: “Come to Kampala. Bring the students.”" },
+    "friends": { "en": "The crowd drifts back for a refill. They walk you to the Riva anyway: “Ten tomorrow. I’ll save you the good cups.”" },
+    "room": { "en": "The crowd is yours. They pour themselves a long one and read their own wall text again, slowly." },
+    "cold": { "en": "“Decaf,” they say, to nobody, and carry the tray inside. That’s coffee hour gone for the rest of the Biennale." },
+    "lost": { "en": "Twelve hands, twelve cups. They raise a toast to Kampala. The Cross waits outside, uncaffeinated." },
+    "draw": { "en": "A vaporetto honks. Everyone looks at the lagoon. The coffee goes cold; nobody won and nobody spilled." }
+  }
+}

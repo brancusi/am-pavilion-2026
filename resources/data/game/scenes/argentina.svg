@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Monitor Yin Yang (Argentina, 2026), as a paper cutout. The long Sale d'Armi hall floored in white salt, grey
+     columns receding into the dark, charcoal mountains drawn on the drifts. A visitor walks across: footprints
+     appear behind and soften away, and the charcoal mountain under their shoe smears into a new line; the
+     spotlights dim and brighten with the Venice weather; the three monitors at the desk cut between floor views.
+     One 12 s loop. -->
+<defs>
+  <filter id="ar-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <linearGradient id="ar-salt" x1="0" y1="66" x2="0" y2="120" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3a3936"/><stop offset=".45" stop-color="#d9d4ca"/><stop offset="1" stop-color="#f4f2ee"/></linearGradient>
+  <style>
+    .ar-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .ar-walk { animation: ar-walk 12s linear infinite; }
+    .ar-lg { transform-origin: 0 0; animation: ar-leg .6s ease-in-out infinite alternate; }
+    .ar-fp ellipse { opacity: 0; animation: ar-fp 12s linear infinite; }
+    .ar-smear { transform-origin: 172px 124px; animation: ar-smear 12s ease-out infinite; }
+    .ar-dim { animation: ar-dim 12s ease-in-out infinite; }
+    .ar-spot { animation: ar-spot 12s ease-in-out infinite; }
+    .ar-m2 { animation: ar-cut 3s steps(1) infinite; }
+    @keyframes ar-walk { 0% { transform: translateX(0); opacity: 0; } 5%, 94% { opacity: 1; } 100% { transform: translateX(200px); opacity: 0; } }
+    @keyframes ar-leg { from { transform: rotate(-18deg); } to { transform: rotate(18deg); } }
+    @keyframes ar-fp { 0% { opacity: .75; } 42%, 100% { opacity: 0; } }
+    @keyframes ar-smear { 0%, 54% { transform: scaleX(0); opacity: 1; } 60%, 80% { transform: scaleX(1); opacity: 1; } 98%, 100% { transform: scaleX(1); opacity: 0; } }
+    @keyframes ar-dim { 0%, 100% { opacity: 0; } 50% { opacity: .2; } }
+    @keyframes ar-spot { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+    @keyframes ar-cut { 0% { opacity: 1; } 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .ar-walk, .ar-lg, .ar-fp ellipse, .ar-smear, .ar-dim, .ar-spot, .ar-m2 { animation: none; } }
+  </style>
+</defs>
+<!-- the hall: black walls, the brown beamed ceiling with its spots, the salt floor -->
+<rect width="320" height="180" fill="#0a0a0a"/>
+<path d="M67 0L160 66 253 0z" fill="#6b4a33"/>
+<path d="M78 8h164M92 18h136M106 28h108M120 38h80M132 47h56M142 54h36" stroke="#4e3524" stroke-width="2"/>
+<g fill="#fffcf5" class="ar-spot"><circle cx="110" cy="4" r="1.3"/><circle cx="210" cy="4" r="1.3"/><circle cx="122" cy="13" r="1.1"/><circle cx="198" cy="13" r="1.1"/><circle cx="132" cy="23" r="1"/><circle cx="188" cy="23" r=".9"/><circle cx="140" cy="33" r=".8"/><circle cx="180" cy="33" r=".8"/><circle cx="147" cy="42" r=".7"/><circle cx="173" cy="42" r=".7"/><circle cx="160" cy="8" r="1.2"/><circle cx="160" cy="28" r=".9"/></g>
+<path d="M0 155L160 66 320 155V180H0z" fill="url(#ar-salt)"/>
+<!-- the columns, two rows into the dark, salt drifting at their feet -->
+<g filter="url(#ar-p)" fill="#8c8c8c">
+  <path d="M141.8 54h2.7v21.3h-2.7zM175.5 54h2.7v21.3h-2.7zM134.6 49.2h3.8v29.8h-3.8zM181.6 49.2h3.8v29.8h-3.8z"/>
+  <path d="M123.7 42h5.4v42.6h-5.4zM190.9 42h5.4v42.6h-5.4z"/>
+  <path d="M109.2 32.4h7.6v59.6h-7.6zM203.3 32.4h7.6v59.6h-7.6z" class="ar-e"/>
+  <path d="M85 16.4h11.2v88h-11.2zM223.9 16.4h11.2v88h-11.2z" class="ar-e"/>
+  <path d="M39 0h18v128h-18zM263 0h18v128h-18z" class="ar-e"/>
+  <path d="M116.8 32.4h2v59.6h-2zM201.3 32.4h2v59.6h-2zM96.2 16.4h3v88h-3zM220.9 16.4h3v88h-3zM57 0h4.5v128h-4.5zM258.5 0h4.5v128h-4.5z" fill="#6e6e6e"/>
+</g>
+<g fill="#f4f2ee" class="ar-e">
+  <path d="M102 93q11-6 22 0z"/><path d="M196 93q11-6 22 0z"/><path d="M78 106q12-8 26 0z"/><path d="M216 106q12-8 26 0z"/><path d="M30 130q20-12 40 0z"/><path d="M250 130q20-12 40 0z"/>
+</g>
+<!-- charcoal on the salt: mountains, birds, paths, tracks -->
+<g stroke="#1c1c1c" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M120 112l6-7 4 5 5-8 6 10M200 104l5-6 4 4 4-6 5 8M134 96l3-3 3 3 3-4 3 4"/>
+  <path d="M160 124l5-8 4 5 5-9 4 7 5-4" stroke-width="1.3"/>
+  <path d="M98 118l2 1.5 2-1.5M104 115l1.5 1 1.5-1M230 116l2 1.5 2-1.5M236 112l1.5 1 1.5-1"/>
+  <path d="M150 100q10 4 22 1t26 3" stroke="#555" stroke-dasharray="2 2"/>
+  <path d="M70 140q40-8 80-2M182 146q40-10 76-2" stroke="#8c8c8c"/>
+</g>
+<!-- a near drift rising to a peak, charcoal streaking down -->
+<path d="M40 180q40-6 70-30 8-6 14 0 30 24 80 30z" fill="#e8e4dc" class="ar-e"/>
+<path d="M116 152l-8 14M118 154l-3 18M122 153l6 12" stroke="#1c1c1c" stroke-width="1" stroke-linecap="round"/>
+<path d="M172 124q10 1 22 5" stroke="#3a3a3a" stroke-width="2.2" fill="none" stroke-linecap="round" class="ar-smear"/>
+<!-- the monitor station in the dark corner -->
+<g filter="url(#ar-p)">
+  <rect x="62" y="100" width="34" height="3" fill="#2b2622" class="ar-e"/>
+  <path d="M65 103v8M93 103v8" stroke="#2b2622" stroke-width="1.6"/>
+  <g class="ar-e" fill="#d9d4ca"><rect x="63" y="91" width="9" height="7"/><rect x="74.5" y="90" width="9" height="8"/><rect x="86" y="91" width="9" height="7"/></g>
+  <g stroke="#1c1c1c" stroke-width=".8" fill="none"><path d="M64 96l2-3 2 2 3-3M76 96l3-4 3 4M87 94q3-2 7 1"/></g>
+  <g class="ar-m2" fill="#8c8c8c"><rect x="63" y="91" width="9" height="7"/><rect x="86" y="91" width="9" height="7"/><path d="M65 95h5M88 93l3 3 2-2" stroke="#1c1c1c" stroke-width=".8"/></g>
+  <path d="M76 112v-10q0-4 3-4t3 4v10z" fill="#1c1c1c"/><circle cx="79" cy="96" r="2.6" fill="#1c1c1c"/>
+</g>
+<!-- footprints and the walker -->
+<g class="ar-fp" fill="#4a4a4a"><ellipse cx="72" cy="126.5" rx="2.2" ry="1" style="animation-delay:-11.3s"/><ellipse cx="84" cy="124" rx="2.2" ry="1" style="animation-delay:-10.6s"/><ellipse cx="96" cy="126.5" rx="2.2" ry="1" style="animation-delay:-9.8s"/><ellipse cx="108" cy="124" rx="2.2" ry="1" style="animation-delay:-9.1s"/><ellipse cx="120" cy="126.5" rx="2.2" ry="1" style="animation-delay:-8.4s"/><ellipse cx="132" cy="124" rx="2.2" ry="1" style="animation-delay:-7.7s"/><ellipse cx="144" cy="126.5" rx="2.2" ry="1" style="animation-delay:-7.0s"/><ellipse cx="156" cy="124" rx="2.2" ry="1" style="animation-delay:-6.2s"/><ellipse cx="168" cy="126.5" rx="2.2" ry="1" style="animation-delay:-5.5s"/><ellipse cx="180" cy="124" rx="2.2" ry="1" style="animation-delay:-4.8s"/><ellipse cx="192" cy="126.5" rx="2.2" ry="1" style="animation-delay:-4.1s"/><ellipse cx="204" cy="124" rx="2.2" ry="1" style="animation-delay:-3.4s"/><ellipse cx="216" cy="126.5" rx="2.2" ry="1" style="animation-delay:-2.6s"/><ellipse cx="228" cy="124" rx="2.2" ry="1" style="animation-delay:-1.9s"/><ellipse cx="240" cy="126.5" rx="2.2" ry="1" style="animation-delay:-1.2s"/></g>
+<g class="ar-walk" filter="url(#ar-p)">
+  <g transform="translate(60 112)">
+    <g class="ar-lg"><path d="M0 0v12" stroke="#2b2b2b" stroke-width="2.6" stroke-linecap="round"/><path d="M-1 12h4" stroke="#fffcf5" stroke-width="2.2" stroke-linecap="round"/></g>
+    <g class="ar-lg" style="animation-direction:alternate-reverse"><path d="M0 0v12" stroke="#2b2b2b" stroke-width="2.6" stroke-linecap="round"/><path d="M-1 12h4" stroke="#fffcf5" stroke-width="2.2" stroke-linecap="round"/></g>
+    <path d="M-5 2l1-15q0-3 4-3t4 3l1 15z" fill="#2b2b2b" class="ar-e"/>
+    <circle cx="0.5" cy="-19" r="3.8" fill="#c99a76" class="ar-e"/><path d="M-3 -21q3-4 7 0z" fill="#3a2a1e"/>
+  </g>
+</g>
+<rect width="320" height="180" fill="#000" class="ar-dim" style="pointer-events:none"/>
+</svg>

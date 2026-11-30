@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- SEYCHELLES – Existence on an Island (Seychelles, 2026), as a paper cutout. Egbert Marday's carvings and paintings
+     in a white Palazzo Mora room (the room is a guess; the works follow the pavilion's flyer): a layered red painting,
+     a sepia 'Pompe Story' relief of upright figures carrying loads, a blue painting; a long carved form with a ridged
+     spine, a standing figure, and the embracing couple. A palm shadow sweeps the wall, the couple lean into their
+     embrace, the wood grain glints, and a tide-line shimmer crosses the terrazzo. One 8 s loop. -->
+<defs>
+  <filter id="sey-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <style>
+    .sey-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .sey-palm { animation: sey-palm 8s ease-in-out infinite; }
+    .sey-l { transform-origin: 172px 122px; animation: sey-l 8s ease-in-out infinite; }
+    .sey-r { transform-origin: 188px 122px; animation: sey-r 8s ease-in-out infinite; }
+    .sey-glint { opacity: 0; animation: sey-glint 8s ease-in-out infinite; }
+    .sey-tide { animation: sey-tide 4s linear infinite; }
+    @keyframes sey-palm { 0% { transform: translateX(-90px); } 100% { transform: translateX(330px); } }
+    @keyframes sey-l { 0%, 100% { transform: rotate(-2deg); } 45%, 60% { transform: rotate(4deg); } }
+    @keyframes sey-r { 0%, 100% { transform: rotate(2deg); } 45%, 60% { transform: rotate(-4deg); } }
+    @keyframes sey-glint { 0%, 30%, 70%, 100% { opacity: 0; } 50% { opacity: .9; } }
+    @keyframes sey-tide { from { transform: translateX(120px); opacity: 0; } 20% { opacity: .7; } 80% { opacity: .7; } to { transform: translateX(-140px); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .sey-palm, .sey-l, .sey-r, .sey-glint, .sey-tide { animation: none; } }
+  </style>
+</defs>
+<!-- back: the white palazzo room, dark beams -->
+<rect width="320" height="180" fill="#f3efe6"/>
+<rect width="320" height="16" fill="#4a3424"/>
+<path d="M0 8h320" stroke="#2e2016" stroke-width="2"/><path d="M40 0v16M120 0v16M200 0v16M280 0v16" stroke="#2e2016" stroke-width="3"/>
+<!-- the works on the wall -->
+<g filter="url(#sey-p)">
+  <rect x="62" y="34" width="40" height="38" fill="#E9D8A6" class="sey-e"/>
+  <path d="M65 37h34v10h-34zM65 50h20v9h-20zM88 50h11v19h-11zM65 62h20v7h-20z" fill="#D9482B"/><path d="M65 47h20v3h-20zM73 59h12v3h-12z" fill="#F2C14E"/><path d="M88 37h11v10h-11z" fill="#A0522D"/>
+  <rect x="132" y="28" width="56" height="48" fill="#b48a5a" class="sey-e"/>
+  <rect x="135" y="31" width="50" height="42" fill="#c9a476"/>
+  <!-- 'Pompe Story': upright figures walking with loads on their heads -->
+  <g fill="#7a5233"><path d="M140 70l2-16h4l2 16zM142 54c-2-4 0-6 2-6s4 2 2 6zM139 46h10v-3h-10z"/><path d="M152 70l2-16h4l2 16zM154 54c-2-4 0-6 2-6s4 2 2 6zM150 45c2-4 10-4 12 0z"/><path d="M164 70l2-16h4l2 16zM166 54c-2-4 0-6 2-6s4 2 2 6zM163 46h10v-4h-10z"/><path d="M176 70l2-16h4l2 16zM178 54c-2-4 0-6 2-6s4 2 2 6zM174 45c2-4 10-4 12 0z"/></g>
+  <path d="M135 70h50" stroke="#7a5233" stroke-width="1"/>
+  <rect x="218" y="34" width="40" height="38" fill="#1C3F5E" class="sey-e"/>
+  <g fill="#F2C14E"><circle cx="226" cy="42" r="2.4"/><circle cx="240" cy="48" r="2"/><circle cx="250" cy="40" r="2.6"/><circle cx="232" cy="60" r="2.2"/><circle cx="248" cy="62" r="2"/></g>
+  <g fill="#D9482B"><circle cx="234" cy="50" r="1.8"/><circle cx="244" cy="56" r="2.2"/><circle cx="224" cy="54" r="1.6"/></g><path d="M222 66c10-4 20 2 32-2" stroke="#2A8C82" stroke-width="3" fill="none"/>
+</g>
+<!-- the palm shadow, sweeping the wall -->
+<g class="sey-palm" fill="#1C3F5E" opacity=".13">
+  <path d="M0 20c10 30 14 60 6 96l-3-1c8-34 4-64-6-94z"/>
+  <path d="M2 30c-14 2-24 10-30 20 10-6 20-10 30-14zM4 44c14-4 26 0 34 8-10-2-22-4-34-2zM6 58c-14 2-22 12-26 22 8-8 16-14 26-16zM7 72c12-2 22 4 28 12-8-4-18-6-28-6zM6 88c-10 4-16 12-18 20 6-6 12-12 18-14z"/>
+</g>
+<!-- the Biennale sign at the left edge -->
+<g filter="url(#sey-p)">
+  <rect x="10" y="62" width="30" height="62" fill="#fbfaf6" class="sey-e"/><rect x="10" y="114" width="30" height="10" fill="#b8bcc2"/>
+  <rect x="31" y="66" width="6" height="6" fill="#D9482B"/>
+  <text x="13" y="82" font-family="sans-serif" font-size="4.6" font-weight="700" fill="#333">Egbert</text>
+  <text x="13" y="87.5" font-family="sans-serif" font-size="4.6" font-weight="700" fill="#333">Marday</text>
+  <text x="13" y="94" font-family="sans-serif" font-size="4" fill="#333">Seychelles</text>
+  <text x="13" y="99" font-family="sans-serif" font-size="4" fill="#333">Pavilion</text>
+</g>
+<!-- the carvings on their plinths -->
+<g filter="url(#sey-p)">
+  <rect x="56" y="110" width="72" height="16" fill="#e2ddd2" class="sey-e"/>
+  <path d="M60 108c6-6 14-8 22-8l6-4 4 3 5-4 4 3 5-3 4 3 5-2 4 3c4 0 8 2 10 6-8 3-18 4-28 4l-12 2c-10 0-20 0-29-3z" fill="#A0522D" class="sey-e"/>
+  <path d="M66 104c12-2 24-2 36-2M70 106c14-1 30 0 46-2" stroke="#6B4226" stroke-width=".8" fill="none"/>
+  <path d="M84 102c14-2 26-2 36 0" stroke="#F2C14E" stroke-width="1.2" fill="none" class="sey-glint"/>
+  <rect x="230" y="118" width="16" height="8" fill="#e2ddd2" class="sey-e"/>
+  <path d="M234 118l1-20c-2-2-2-6 0-8 1-3 5-3 6 0 2 2 2 6 0 8l1 20z" fill="#6B4226" class="sey-e"/>
+  <path d="M236 100v16M240 100v16" stroke="#4a2c18" stroke-width=".6"/>
+  <path d="M238 92v22" stroke="#F2C14E" stroke-width="1" class="sey-glint" style="animation-delay:-1s"/>
+  <!-- the embracing couple, dark reddish wood on a steel base -->
+  <rect x="166" y="120" width="28" height="6" fill="#9aa0a6" class="sey-e"/>
+</g>
+<g filter="url(#sey-p)">
+  <g class="sey-l"><path d="M167 120l1-22c0-5 2-8 6-9 4 0 6 3 6 7l1 24z" fill="#7a3b22" class="sey-e"/><ellipse cx="175" cy="83" rx="4.6" ry="5.6" fill="#7a3b22" class="sey-e"/><path d="M178 96c5 0 10 2 12 6" stroke="#5c2a17" stroke-width="3.4" fill="none" stroke-linecap="round"/><path d="M171 100v16M175 98v18" stroke="#5c2a17" stroke-width=".6"/></g>
+  <g class="sey-r"><path d="M193 120l-1-22c0-5-2-8-6-9-4 0-6 3-6 7l-1 24z" fill="#A0522D" class="sey-e"/><ellipse cx="185" cy="85" rx="4.4" ry="5.4" fill="#A0522D" class="sey-e"/><path d="M182 99c-5 0-9 2-11 5" stroke="#7a3b22" stroke-width="3.4" fill="none" stroke-linecap="round"/><path d="M186 102v14M189 100v16" stroke="#7a3b22" stroke-width=".6"/><path d="M190 94v22" stroke="#F2C14E" stroke-width="1" class="sey-glint" style="animation-delay:-.5s"/></g>
+</g>
+<!-- front: the terrazzo floor and a tide-line shimmer -->
+<rect y="126" width="320" height="54" fill="#d8d0c2"/>
+<g fill="#b9ad98"><circle cx="20" cy="140" r="1"/><circle cx="60" cy="150" r="1.4"/><circle cx="96" cy="136" r="1"/><circle cx="140" cy="160" r="1.2"/><circle cx="170" cy="142" r="1"/><circle cx="210" cy="156" r="1.4"/><circle cx="250" cy="138" r="1"/><circle cx="290" cy="150" r="1.2"/><circle cx="110" cy="172" r="1"/><circle cx="230" cy="174" r="1"/></g>
+<g fill="#A0522D" opacity=".5"><circle cx="40" cy="166" r="1"/><circle cx="120" cy="146" r="1"/><circle cx="196" cy="168" r="1"/><circle cx="270" cy="164" r="1"/><circle cx="80" cy="160" r="1"/></g>
+<path class="sey-tide" d="M150 134c10-3 20 3 30 0s20 3 30 0 20 3 30 0" stroke="#2A8C82" stroke-width="1.6" fill="none" opacity=".7"/>
+</svg>

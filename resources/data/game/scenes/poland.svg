@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Liquid Tongues (Poland, 2026), as a paper cutout. On the big screen, seen from below the water, the red-clad
+     choir turns in a ring, hands signing, bubbles rising; the room light swings from pool-blue to red and back;
+     the bass pulses out across the floor under a visitor lying flat on the wooden wave. One 12 s loop. -->
+<defs>
+  <filter id="pl-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#04121f" flood-opacity=".45"/></filter>
+  <radialGradient id="pl-w" cx=".5" cy=".45" r=".7"><stop offset="0" stop-color="#bfe9f2"/><stop offset=".45" stop-color="#5fb8d6"/><stop offset="1" stop-color="#1F6FB2"/></radialGradient>
+  <linearGradient id="pl-r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fb8d6" stop-opacity=".35"/><stop offset="1" stop-color="#5fb8d6" stop-opacity="0"/></linearGradient>
+  <!-- one singer, head outward from the ring's centre (160,60); hair takes the fill of each <use> -->
+  <g id="pl-f">
+    <path d="M160 46v5" stroke="#e0b394" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M156.4 31h7.2l2.6 15h-12.4z" fill="#D7262E" class="pl-e"/>
+    <g class="pl-sg"><path d="M157 33l-6-4M163 33l6-4" stroke="#e0b394" stroke-width="1.6" stroke-linecap="round"/><circle cx="150.6" cy="28.6" r="1.4" fill="#e0b394"/><circle cx="169.4" cy="28.6" r="1.4" fill="#e0b394"/></g>
+    <path d="M156 27c-2-4 0-9 2-8 0-3 3-3 4 0 2-1 4 4 2 8z"/>
+    <circle cx="160" cy="28" r="3.2" fill="#e0b394"/>
+    <path d="M157 27.4h6" stroke="#1b1b1b" stroke-width="1.6"/><circle cx="158.4" cy="27.4" r=".7" fill="#9FD8E8"/><circle cx="161.6" cy="27.4" r=".7" fill="#9FD8E8"/>
+  </g>
+  <style>
+    .pl-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .pl-ring { transform-origin: 160px 60px; animation: pl-turn 12s ease-in-out infinite; }
+    .pl-sg { transform-origin: 160px 33px; animation: pl-sign .5s steps(2) infinite alternate; }
+    .pl-bub { animation: pl-bub 2s ease-in infinite; }
+    .pl-red { mix-blend-mode: color; opacity: 0; animation: pl-red 12s ease-in-out infinite; }
+    .pl-bass { transform-origin: 196px 150px; animation: pl-bass 1.5s ease-out infinite; }
+    @keyframes pl-turn { 0% { transform: rotate(0); } 50% { transform: rotate(45deg); } 100% { transform: rotate(90deg); } }
+    @keyframes pl-sign { from { transform: scaleY(1); } to { transform: scaleY(.6) translateY(4px); } }
+    @keyframes pl-bub { 0% { transform: translateY(0); opacity: 0; } 20% { opacity: .9; } 100% { transform: translateY(-16px); opacity: 0; } }
+    @keyframes pl-red { 0%, 30%, 100% { opacity: 0; } 50%, 75% { opacity: .62; } }
+    @keyframes pl-bass { from { transform: scale(.2); opacity: .8; } to { transform: scale(1.6); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .pl-ring, .pl-sg, .pl-bub, .pl-red, .pl-bass { animation: none; } }
+  </style>
+</defs>
+<!-- the dark hall and the glossy floor -->
+<rect width="320" height="180" fill="#0A2A4A"/>
+<rect y="128" width="320" height="52" fill="#071d33"/>
+<rect x="0" y="128" width="320" height="40" fill="url(#pl-r)"/>
+<!-- the screen: the pool from below -->
+<g filter="url(#pl-p)">
+  <rect x="50" y="8" width="220" height="106" fill="url(#pl-w)" class="pl-e"/>
+</g>
+<g fill="none" stroke-linecap="round">
+  <path d="M54 30q14-6 28 0t28 0M196 22q14-6 28 0t28 0M64 96q14-6 28 0t28 0M206 88q14-6 28 0t28 0M118 106q14-6 28 0t28 0" stroke="#e8f8fb" stroke-width="1" opacity=".55"/>
+  <path d="M52 18L268 50M52 76L268 108" stroke="#D7262E" stroke-width="2.6" stroke-dasharray="3 3"/>
+  <path d="M52 18L268 50M52 76L268 108" stroke="#F2F7FA" stroke-width="2.6" stroke-dasharray="3 3" stroke-dashoffset="3"/>
+</g>
+<!-- the choir in its ring -->
+<g class="pl-ring">
+  <use href="#pl-f" fill="#5a3a22"/><use href="#pl-f" fill="#e8c86a" transform="rotate(45 160 60)"/>
+  <use href="#pl-f" fill="#5a3a22" transform="rotate(90 160 60)"/><use href="#pl-f" fill="#e8c86a" transform="rotate(135 160 60)"/>
+  <use href="#pl-f" fill="#5a3a22" transform="rotate(180 160 60)"/><use href="#pl-f" fill="#e8c86a" transform="rotate(225 160 60)"/>
+  <use href="#pl-f" fill="#5a3a22" transform="rotate(270 160 60)"/><use href="#pl-f" fill="#e8c86a" transform="rotate(315 160 60)"/>
+</g>
+<g fill="none" stroke="#F2F7FA" stroke-width=".8">
+  <circle cx="160" cy="34" r="1.4" class="pl-bub"/><circle cx="183" cy="46" r="1.2" class="pl-bub" style="animation-delay:-.5s"/><circle cx="186" cy="74" r="1.3" class="pl-bub" style="animation-delay:-1s"/>
+  <circle cx="160" cy="84" r="1.1" class="pl-bub" style="animation-delay:-1.5s"/><circle cx="135" cy="75" r="1.4" class="pl-bub" style="animation-delay:-.25s"/><circle cx="137" cy="44" r="1.2" class="pl-bub" style="animation-delay:-1.25s"/>
+</g>
+<!-- the pale-wood wave platform and a visitor lying on it -->
+<g filter="url(#pl-p)">
+  <path d="M16 140c40-4 64-22 104-20s72 14 112 6 50-8 72-2v16z" fill="#C9A97A" class="pl-e"/>
+  <path d="M30 136c30-4 56-12 90-12s70 12 110 5 48-6 66-2" stroke="#b08e5e" stroke-width=".8" fill="none"/>
+  <path d="M184 123.6c4-.6 22-1.2 30-.6v-4.8c-8-.8-24-.4-30 .2z" fill="#2B4FA8" class="pl-e"/>
+  <path d="M214 122.6h12v-3.6h-12z" fill="#2a2a32"/><path d="M226 123.4h4v-3h-4z" fill="#f2f2f2"/>
+  <circle cx="179.6" cy="120.4" r="4" fill="#c99a76" class="pl-e"/><path d="M176 118.6q1-3.6 4.6-3.8" stroke="#3b2a20" stroke-width="2" fill="none"/>
+  <path d="M190 124l6 1.6" stroke="#2B4FA8" stroke-width="3" stroke-linecap="round"/><ellipse cx="197.6" cy="125.8" rx="2.4" ry=".9" fill="#c99a76"/>
+</g>
+<path d="M178.4 120.6h2" stroke="#3b2a20" stroke-width=".6"/>
+<!-- the bass, felt in the floor -->
+<g fill="none" stroke="#9FD8E8" stroke-width="1">
+  <ellipse cx="196" cy="150" rx="40" ry="7" class="pl-bass"/><ellipse cx="196" cy="150" rx="40" ry="7" class="pl-bass" style="animation-delay:-.75s"/>
+</g>
+<!-- the room light swings to red -->
+<rect width="320" height="180" fill="#D7262E" class="pl-red"/>
+</svg>

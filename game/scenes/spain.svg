@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- The Remains / Los restos (Spain, 2026), as a paper cutout. Postcard walls in colour bands, doorway after doorway;
+     a silent stranger steps out of the doorway, holds one postcard up to the visitor and walks back; the visitor's
+     head tilts up the wall; a card in the red column flips to its handwritten back; light shimmers across the
+     bands. One 8 s loop. -->
+<defs>
+  <filter id="es-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <pattern id="es-r" width="16" height="12" patternUnits="userSpaceOnUse"><rect width="16" height="12" fill="#F6F4EF"/><path d="M.5 .5h7v5h-7z" fill="#C8402E"/><path d="M8.5 .5h7v5h-7z" fill="#e2683c"/><path d="M.5 6.5h7v5h-7z" fill="#a8322a"/><path d="M8.5 6.5h7v5h-7z" fill="#d9553a"/></pattern>
+  <pattern id="es-b" width="16" height="12" patternUnits="userSpaceOnUse"><rect width="16" height="12" fill="#F6F4EF"/><path d="M.5 .5h7v5h-7z" fill="#3B8FD0"/><path d="M8.5 .5h7v5h-7z" fill="#6aaee2"/><path d="M.5 6.5h7v5h-7z" fill="#2f75b5"/><path d="M8.5 6.5h7v5h-7z" fill="#9cc8ea"/></pattern>
+  <pattern id="es-g" width="16" height="12" patternUnits="userSpaceOnUse"><rect width="16" height="12" fill="#F6F4EF"/><path d="M.5 .5h7v5h-7z" fill="#2F7F8F"/><path d="M8.5 .5h7v5h-7z" fill="#46a0aa"/><path d="M.5 6.5h7v5h-7z" fill="#24626f"/><path d="M8.5 6.5h7v5h-7z" fill="#79b9bb"/></pattern>
+  <pattern id="es-s" width="16" height="12" patternUnits="userSpaceOnUse"><rect width="16" height="12" fill="#F6F4EF"/><path d="M.5 .5h7v5h-7z" fill="#8C8478"/><path d="M8.5 .5h7v5h-7z" fill="#E9D8B4"/><path d="M.5 6.5h7v5h-7z" fill="#5e584f"/><path d="M8.5 6.5h7v5h-7z" fill="#c9bfae"/><circle cx="4" cy="3" r="1.4" fill="#d8d0c2"/><circle cx="12" cy="9" r="1.4" fill="#7a7266"/></pattern>
+  <pattern id="es-m" width="16" height="12" patternUnits="userSpaceOnUse"><rect width="16" height="12" fill="#F6F4EF"/><path d="M.5 .5h7v5h-7z" fill="#C8402E"/><path d="M8.5 .5h7v5h-7z" fill="#3B8FD0"/><path d="M.5 6.5h7v5h-7z" fill="#E9D8B4"/><path d="M8.5 6.5h7v5h-7z" fill="#2F7F8F"/></pattern>
+  <pattern id="es-b2" href="#es-b" patternTransform="scale(.6)"/>
+  <pattern id="es-m2" href="#es-m" patternTransform="scale(.4)"/>
+  <clipPath id="es-c"><rect y="14" width="320" height="114"/></clipPath>
+  <style>
+    .es-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .es-ph { animation: es-ph 8s ease-in-out infinite; }
+    .es-arm { transform-origin: 180px 113px; animation: es-arm 8s ease-in-out infinite; }
+    .es-look { transform-origin: 206px 108px; animation: es-look 4s ease-in-out infinite; }
+    .es-ff { transform-origin: 83px 0; animation: es-ff 4s ease-in-out infinite; }
+    .es-fb { transform-origin: 83px 0; animation: es-fb 4s ease-in-out infinite; }
+    .es-shine { animation: es-shine 8s linear infinite; }
+    @keyframes es-ph { 0% { transform: translateX(-20px); opacity: 0; } 8% { opacity: 1; } 22%, 62% { transform: translateX(0); opacity: 1; } 84% { transform: translateX(-20px); opacity: 1; } 92%, 100% { transform: translateX(-20px); opacity: 0; } }
+    @keyframes es-arm { 0%, 24% { transform: scaleY(-.7); } 32%, 54% { transform: scaleY(1); } 62%, 100% { transform: scaleY(-.7); } }
+    @keyframes es-look { 0%, 100% { transform: rotate(0); } 40%, 60% { transform: rotate(-24deg); } }
+    @keyframes es-ff { 0%, 30%, 100% { transform: scaleX(1); } 36%, 84% { transform: scaleX(0); } 90% { transform: scaleX(1); } }
+    @keyframes es-fb { 0%, 36%, 84%, 100% { transform: scaleX(0); } 42%, 78% { transform: scaleX(1); } }
+    @keyframes es-shine { from { transform: translateX(-80px); } to { transform: translateX(400px); } }
+    @media (prefers-reduced-motion: reduce) { .es-ph, .es-arm, .es-look, .es-ff, .es-fb, .es-shine { animation: none; } }
+  </style>
+</defs>
+<!-- back: ceiling, postcard walls in colour bands -->
+<rect width="320" height="180" fill="#F6F4EF"/>
+<path d="M0 14h320" stroke="#dcd9d0" stroke-width="1.2"/><path d="M60 0l6 10h40l6-10M208 0l6 10h40l6-10" fill="#fdfdfb" stroke="#e3e0d8" stroke-width=".8"/>
+<g filter="url(#es-p)">
+  <rect x="2" y="16" width="56" height="110" fill="url(#es-m)"/>
+  <rect x="62" y="16" width="38" height="110" fill="url(#es-r)"/>
+  <rect x="102" y="16" width="22" height="110" fill="url(#es-b)"/>
+  <rect x="196" y="16" width="26" height="110" fill="url(#es-g)"/>
+  <rect x="226" y="16" width="92" height="110" fill="url(#es-s)"/>
+</g>
+<!-- the doorway: room behind room -->
+<g filter="url(#es-p)">
+  <rect x="124" y="36" width="72" height="92" fill="#fbfaf7" class="es-e"/>
+  <rect x="128" y="40" width="64" height="80" fill="url(#es-b2)"/><path d="M128 120h64l-4 8h-56z" fill="#d6d9da"/>
+  <rect x="148" y="66" width="24" height="54" fill="#fbfaf7" class="es-e"/>
+  <rect x="151" y="69" width="18" height="44" fill="url(#es-m2)"/><path d="M151 113h18v7h-18z" fill="#e4e6e6"/>
+  <rect x="156" y="84" width="8" height="29" fill="#fbfaf7"/>
+</g>
+<!-- one card flips to its handwritten back -->
+<g transform="translate(0 64)"><path class="es-ff" d="M75 0h16v11h-16z" fill="#C8402E" stroke="#fffcf5" stroke-width=".8"/><g class="es-fb"><path d="M75 0h16v11h-16z" fill="#fffcf5" stroke="#8C8478" stroke-width=".5"/><path d="M77 4c1.5-1.5 3 1.5 4.5 0s3 1.5 4.5 0M77 7.5c1.5-1.5 3 1.5 4.5 0s3 1.5 5 0M87 1.5h3v3h-3z" stroke="#2f4a7a" stroke-width=".6" fill="none"/></g></g>
+<!-- the shimmer passing over the bands -->
+<g clip-path="url(#es-c)"><path class="es-shine" d="M0 14h24l-40 114h-24z" fill="#fff" opacity=".35"/></g>
+<!-- front: polished floor with reflections -->
+<rect y="128" width="320" height="52" fill="#B9BDBF"/>
+<path d="M0 128h320" stroke="#9fa4a6" stroke-width="1"/>
+<path d="M128 129h64l14 51h-92z" fill="#cfd2d3"/><path d="M64 129h36l-6 40h-34zM230 129h70l4 30h-70z" fill="#c4c8c9" opacity=".7"/>
+<!-- the visitor, small against the wall, looking up -->
+<g filter="url(#es-p)">
+  <path d="M201 124h4v14h-4zM206 124h4v14h-4z" fill="#a8946a"/><path d="M200 137h5v2h-5zM206 137h5v2h-5z" fill="#2a2420"/>
+  <path d="M199 107h13l1 18h-15z" fill="#262b36" class="es-e"/>
+  <g class="es-look"><circle cx="205.5" cy="102" r="4.3" fill="#d2a37e" class="es-e"/><path d="M203 98c3-3 8-1 7 4-1 2-1 4-2 5-3 0-6-1-6-4z" fill="#2c221c"/></g>
+</g>
+<!-- the stranger with one postcard -->
+<g class="es-ph" filter="url(#es-p)">
+  <path d="M172 124h4v14h-4zM177 124h4v14h-4z" fill="#3b4a63"/><path d="M171 137h5v2h-5zM177 137h5v2h-5z" fill="#1f1f1f"/>
+  <path d="M170 107h12l1 18h-14z" fill="#8C8478" class="es-e"/>
+  <circle cx="176" cy="102" r="4.3" fill="#c48e6a" class="es-e"/><path d="M171.8 101c0-6 8.4-6 8.4 0-1.5-1.6-6.8-1.6-8.4 0z" fill="#3a2a1e"/>
+  <g class="es-arm"><path d="M181 112l6 -10" stroke="#8C8478" stroke-width="2.6" stroke-linecap="round"/><rect x="183" y="91" width="14" height="10" fill="#E9D8B4" class="es-e"/><path d="M184.5 96h11v4h-11z" fill="#3B8FD0"/><circle cx="193" cy="94" r="1.6" fill="#e2683c"/></g>
+</g>
+</svg>

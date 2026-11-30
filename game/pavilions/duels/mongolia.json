@@ -1,0 +1,280 @@
+{
+  "id": "mongolia",
+  "version": 2,
+  "note": "Calm, hospitable, long-view curators: routes, networks, exchange, entanglement; tea and a seven-century anecdote before the point; dry; never ‘remote’ or ‘exotic’, never hurried. Rattled, they go back to Marco Polo, recite the full title with its colon and overfill the tea. Jokes stay on the colon, the felt, a boat in a boatyard and the wall text; no steppe, nomad or yurt clichés.",
+  "where": { "en": "Outside the Mongolian Pavilion, at the old boatyard’s water door" },
+  "intro": { "en": "the Mongolian Pavilion’s curators" },
+  "crowd": ["tourist","tourist","tourist","influencer","critic","critic","student","student","collector","collector","curator","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": { "en": "Welcome. Sit, there’s tea. Before your question, a short story. In 1271 a Venetian set out east with his father and uncle. It took them years. You have time?" },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
+            "text": { "en": "All afternoon. Your felt wall alone is worth the trip." },
+            "react": { "en": "Five metres by six. It took less than three years. Slightly. Sugar?" } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "Years? Our Cross took forty minutes to cross one bridge." },
+            "react": { "en": "Forty minutes for one bridge. Marco would have understood. Every route has its bridge." } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": { "en": "We’ll have the short version." },
+            "react": { "en": "This is the short version. The long version has a colon in it." } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": { "en": "A beaded boat hung in a boatyard. Felt five metres by six. Zurag painting as dense as a market. Our work crossed a continent. Yours crossed… five bridges?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": { "en": "Five bridges a day, all summer. Distance is a material. We buy it by the metre." },
+            "react": { "en": "By the metre. Hm. Like felt. Yes. That’s a trade route. A short one. But a trade route." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "A boat in a boatyard. Very brave curating." },
+            "react": { "en": "Where else would you hang a boat? A boat in a boatyard is simply a boat at home." } },
+          { "tac": "deflect", "plays": ["student"], "rapport": 0,
+            "text": { "en": "Our students cross the Arsenale twice a day. They call it the Silk Road. Mostly for the snacks." },
+            "react": { "en": "The snacks ARE the route. Every trade route was mostly snacks. Historians won’t say so. I will." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They go back to Marco Polo, from the beginning, for the second time." },
+        "they": { "en": "As I was saying. Marco, Niccolò, Maffeo. Across a whole continent and back: twenty-four years. Things travel. They entangle. Your Cross leaves at nine and is home by six." },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
+            "text": { "en": "A collector asked if your felt comes in a smaller size. We said ask the curators." },
+            "react": { "en": "Smaller? Felt doesn’t shrink. Well. It does, in hot water. Tell them not to wash it." } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "Home by six. We have tea too." },
+            "react": { "en": "Then we are already entangled. Tea is the oldest network. Sit. Second cup." } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": { "en": "Twenty-four years. And the title still needed a colon." },
+            "react": { "en": "The colon is a border crossing. It lets the title travel. Entanglements: through. You see?" } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "That’s the second time Marco has left Venice this afternoon." },
+            "react": { "en": "He left many times. That’s the point. Routes repeat. Fine. He’s back. Tea?" } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Look at the crowd. They understand. A country is a crossing, not a map. A walk is a lovely line on a map. But only one line. And short." },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": { "en": "Very short. The Cross can’t do steps, so it’s mostly the long way round. Still short." },
+            "react": { "en": "The long way round is how every caravan travelled. You’re closer to the old routes than you think." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "One line people follow. Nobody follows a network. They get lost in it." },
+            "react": { "en": "Getting lost IS the network. Ask any merchant. Ask any visitor to Castello." } },
+          { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
+            "text": { "en": "If a country is a network, where does it end?" },
+            "react": { "en": "Where yours begins. Possibly in this boatyard. Possibly with the tea. It’s entangled." } }
+        ]
+      }
+    },
+    {
+      "move": "wall-text",
+      "even": {
+        "they": { "en": "Our full title, everyone, please: Entanglements, colon, Connectivities Across Borders. People say it sounds like a conference panel. What does that make you?" },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "It sounds like a conference we’d actually go to. For the tea." },
+            "react": { "en": "For the tea, yes. Every conference should open with tea and a seven-hundred-year anecdote." } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "A conference panel. Everyone described it; nobody argued. That’s a panel." },
+            "react": { "en": "Nobody argued. True. You’re the first. Thank you. It hurts like a good argument." } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "Ours doesn’t have a colon. It has a Cross." },
+            "react": { "en": "A Cross is a kind of colon. Vertical. It introduces what follows. Usually students." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They recite the full title again, colon and all, more slowly." },
+        "they": { "en": "Entanglements. Colon. Connectivities. Across. Borders. Every word is a route. And your wall text is… where is your wall text? Do you even have a wall?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "The calle is our wall text. Every shop sign is a footnote." },
+            "react": { "en": "A city of footnotes. Hm. Very Venetian. Very merchant. The merchants would have liked you." } },
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": { "en": "How do you write a title that travels? Our students are naming their first show." },
+            "react": { "en": "Long, with a colon. Then wait. People shorten it themselves. That’s how it travels. Students, take notes." } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": -1,
+            "text": { "en": "We had a wall. We carried it to the Riva. It’s a unit now." },
+            "react": { "en": "A wall that walks. That is a connectivity. Across borders. Fine. You’re in the title." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": { "en": "You said “colon” out loud. Twice." },
+            "react": { "en": "It must be said aloud. It is load-bearing. Without it the title falls into the canal." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Everyone has a wall text. Ours has Marco Polo, a Venetian merchant, old scripts and binary code. Yours would say: some people walked. True?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Honestly? Ours would say “we don’t know where the work is”. The students wrote it." },
+            "react": { "en": "That is a good wall text. It travels. People will repeat it. That’s a network." } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "Marco Polo, a merchant, scripts and code. You’ve left nobody out." },
+            "react": { "en": "We left out the weather. Deliberately. It was a very long journey." } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "Some people walked. Some people carried. One got lost. Accurate." },
+            "react": { "en": "Accurate is underrated. Most wall texts get lost. Did yours find the way back?" } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": { "en": "A real question. Is computer code just another script? We hang felt beside binary. Your units are cast plaster: very old. Can an old technique be contemporary?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "Plaster casting is ancient and we learn it new every night. That’s contemporary." },
+            "react": { "en": "Learning it new every night. Yes. That is what we mean. Every felt is the first felt." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": { "en": "Felt beside binary. Is that contemporary, or just a very good seating plan?" },
+            "react": { "en": "A seating plan IS a network. Who sits beside whom is the whole history of trade." } },
+          { "tac": "flatter", "plays": ["student"], "rapport": 2,
+            "text": { "en": "Our students stood at your felt wall for ten minutes, looking for the pattern in the holes." },
+            "react": { "en": "Ten minutes! The holes are a script too. They found it. Or it found them." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They pour more tea into a cup that is already full." },
+        "they": { "en": "Binary is ones and zeros. Felt is fibre and pressure. A unit is plaster and water. Everything is a script if you read slowly. Do you read slowly? Do you read at all?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": { "en": "We read the plaster every morning to see if it set. It’s a one-word text." },
+            "react": { "en": "One word: yes, or no. That’s binary. You’re coders. You just use buckets." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": { "en": "A collector said your Zurag painting reads faster than most novels." },
+            "react": { "en": "Faster? It is very dense. Tell them to read it slowly. Then buy the catalogue. Slowly." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "We read the vaporetto timetable. Slowly. It’s mostly fiction." },
+            "react": { "en": "Ha. Yes. Fiction with a colon. We respect it." } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "That cup was already full." },
+            "react": { "en": "Tea overflows. Routes overflow. That’s entanglement. Also, a napkin, please." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Let’s ask. Who here thinks felt is contemporary? Hands. And who thinks plaster is? One. Hmm. A small connectivity." },
+        "replies": [
+          { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
+            "text": { "en": "Lovely. And who can read the binary piece?" },
+            "react": { "en": "Nobody reads it. Everybody feels it. That’s why it hangs beside felt." } },
+          { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
+            "text": { "en": "Plaster’s very contemporary. It’s still wet." },
+            "react": { "en": "Ha. Wet is very contemporary. Everything at the Biennale is a little wet." } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "A room arguing about felt and code at once. That’s a curator’s whole career." },
+            "react": { "en": "Two careers. There are two of us. We argue about it constantly. Over tea." } }
+        ]
+      }
+    },
+    {
+      "move": "the-collector",
+      "even": {
+        "they": { "en": "Collectors keep asking about the boat: the beads, the textile, the rainbow tower. Where does it go after Venice? And where do your units go?" },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": { "en": "Two went to a museum. One went to a collector’s kitchen. All three are happy." },
+            "react": { "en": "A kitchen! That’s a trade route. The kitchen is the oldest museum. Tell them we have felt." } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "Home. Then out again tomorrow." },
+            "react": { "en": "Home, and out again. That’s a caravan. A small one. But a caravan." } },
+          { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
+            "text": { "en": "Where does the boat go? It can’t exactly sail." },
+            "react": { "en": "It sails in the mind. And in a crate. Mostly in a crate. The mind is cheaper." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They start telling you about a Venetian merchant’s will. Nobody asked." },
+        "they": { "en": "There was a Venetian merchant whose will listed everything carried on the road. An inventory is a poem, you know. So, what’s on yours?" },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "Yours is the only wall text in Venice that reads like an inventory and a poem." },
+            "react": { "en": "Thank you. Most people say ‘long’. You said ‘poem’. That’s an entanglement I accept." } },
+          { "tac": "confess", "plays": ["student"], "rapport": 0,
+            "text": { "en": "Twelve units, one flag, one Cross, too many students, no umbrella." },
+            "react": { "en": "No umbrella. Every inventory has one tragic gap. That’s yours." } },
+          { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
+            "text": { "en": "An inventory is a price list with a long view." },
+            "react": { "en": "Every price list is history. That merchant listed everything. Even the debts." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "Nobody asked about the merchant." },
+            "react": { "en": "Nobody ever does. That’s why the merchant is in the wall text. Now they’re in your afternoon too." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Our collectors ask for the boat, the felt, the lapis. Lapis travelled further than any of us. What do your collectors ask for? A smaller Cross?" },
+        "replies": [
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
+            "text": { "en": "Mostly a smaller Cross. We send them to you for lapis." },
+            "react": { "en": "Send them. Lapis is the original luxury. It crossed half the world to be blue on a wall." } },
+          { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
+            "text": { "en": "They ask for the walk. You can’t sell a walk, so they come along." },
+            "react": { "en": "You can’t sell a route, only travel it. Yes. That’s Marco. You’re very Marco today." } },
+          { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
+            "text": { "en": "They ask for the units. Nobody’s ever bought a connectivity." },
+            "react": { "en": "Connectivities are bought daily. They’re called flights. Collectors buy many." } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": { "en": "Between us. Everyone was kind. Warm write-ups, a lovely video walkthrough. Nobody argued. Not one. Do you know how lonely that is, for a network?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Everyone argues with us. Mostly about the calli. We’d trade you a few." },
+            "react": { "en": "A trade! Yes. Send us two arguments. We’ll send felt. That’s a fair route." } },
+          { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
+            "text": { "en": "Nobody arguing sounds like a holiday. We get argued with by bridges." },
+            "react": { "en": "Bridges are hard to persuade. They’ve been here longer. Come for tea. Argue with us." } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -2,
+            "text": { "en": "Nobody argued because the wall text answered everything first." },
+            "react": { "en": "…Hm. That’s an argument. At last. Thank you. It stings. Sugar?" } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "For the first time, they don’t offer tea." },
+        "they": { "en": "Off the record. Felt, Zurag, code, Marco Polo, a boat. And still people say: oh, felt. As if felt were the whole route. How do you get past the obvious?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "We don’t. People see the Cross and think they know. Then it turns down the wrong calle." },
+            "react": { "en": "Down the wrong calle. Yes. That’s how you leave the obvious. Turn wrong, on purpose." } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "Put the felt on the boat. Nobody expects felt to sail." },
+            "react": { "en": "Felt that sails. Ha. That would get a review. An argument, even. We’ll think about it." } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "The obvious is a fine place to start. Some pavilions never leave it." },
+            "react": { "en": "…A compliment to us and a jab at somebody else. Very diplomatic. Very trade route." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "You didn’t offer tea just now. Are we still friends?" },
+            "react": { "en": "Ah. The tea. Forgive me. A route without tea is a border. Here. Still friends. Entangled." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "We’re all one network now, aren’t we? And you two out walking: no tea, no felt, no boat, just a Cross and a route. Doesn’t it get cold out there?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Freezing. A shop in Castello hands the students hot chocolate when we pass." },
+            "react": { "en": "A shop on the route that feeds the caravan. That is how trade routes began. You’re history." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": { "en": "Cold? A collector lent us a scarf yesterday. We haven’t given it back." },
+            "react": { "en": "A scarf on loan. That’s exchange. That’s our whole show. Tell them felt is warmer." } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "We walk faster when it’s cold." },
+            "react": { "en": "Faster. Of course. Everyone in a hurry. We have tea. Tea is the opposite of a hurry." } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": { "en": "The crowd follows the Cross and they follow the crowd, starting the Marco Polo story again. Aram is handed a square of felt: “For the Cross. Tea any time.”" },
+    "friends": { "en": "The crowd goes in to see the boat. They stay at the water door with you, pouring: “Next time, the long version. With the colon.”" },
+    "room": { "en": "The crowd is yours. They go back inside and recite the full title to the felt, colon included." },
+    "cold": { "en": "They don’t offer tea. They close the boatyard’s water door. Entanglement, it seems, has limits." },
+    "lost": { "en": "Twelve cups of tea, twelve people under the boat. They start the Marco Polo story again. The Cross waits by the canal." },
+    "draw": { "en": "A boat slides past the water door. Everyone watches, half expecting the beaded one. Nobody won; the tea’s gone cold." }
+  }
+}

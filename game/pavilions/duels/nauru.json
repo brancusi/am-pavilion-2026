@@ -1,0 +1,280 @@
+{
+  "id": "nauru",
+  "version": 2,
+  "note": "Calm, worldly, always-plural conveners who never say ‘I’: archipelagic, diagnostic, precarity, asymmetry; they answer with a catalogue reference. Rattled, they defer to volume two, introduce yet another associate curator and announce a seminar. Jokes stay on the ten artists, three curators, the acronym and the two volumes; never the island, its size, water, mining or the hanging shell’s subject; no politics.",
+  "where": { "en": "Outside the Nauru Pavilion’s glass shopfront, in Calle Bosello" },
+  "intro": { "en": "the Nauru Pavilion’s curators" },
+  "crowd": ["tourist","tourist","influencer","critic","critic","critic","student","student","student","collector","curator","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": { "en": "Welcome. All of us welcome you: ten artists, three curators, one acronym. Entry is free. The catalogue is two volumes. We’ll begin with volume one." },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
+            "text": { "en": "Free entry and a two-volume catalogue. You’ve turned the whole Biennale inside out." },
+            "react": { "en": "Inside out. Yes. A useful phrase. It appears in volume two. Page forty, roughly." } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "We only have a tote bag. It’s one volume. Mostly plaster dust." },
+            "react": { "en": "A tote bag is a portable archive. Every archive starts as dust. Sign it, please. All of you." } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": { "en": "Can we skip to volume two?" },
+            "react": { "en": "Nobody skips to volume two. Volume two is earned. Even we haven’t finished it." } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": { "en": "Ten artists, three curators, one title. Painting, chains, a sail of fragments, video, sand, a poem. Archipelagic thinking. And you: one walk, one direction?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": { "en": "A walk is archipelagic too: campo, bridge, campo. Islands joined by feet." },
+            "react": { "en": "Islands joined by feet. Hm. That goes in the seminar. You’ll be credited. In a footnote." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Ten artists and one title. Who chose the acronym?" },
+            "react": { "en": "Collectively. It took… a while. The minutes are in volume two. Appendix C." } },
+          { "tac": "deflect", "plays": ["student"], "rapport": 0,
+            "text": { "en": "Our students are an archipelago too. They drift apart at lunch." },
+            "react": { "en": "Drifting apart at lunch is a classic archipelagic pattern. Very diagnostic. Feed them together." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They start listing all ten artists, with countries, from the left." },
+        "they": { "en": "Diagnosis, not spectacle. We read what’s happening from many places at once and hand you the map. Your Cross is one object, one voice. Where are the other nine?" },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
+            "text": { "en": "A collector asked which of your ten to start with. We said the sail." },
+            "react": { "en": "The sail is a fine start. Hundreds of fragments, one form. Then the chains. Then volume one." } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "The other nine are students. They’re at lunch." },
+            "react": { "en": "Nine at lunch, one at work. That’s an asymmetry. We study those. Sit." } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": { "en": "Ten voices is wonderful. It must be hard to hear any one of them." },
+            "react": { "en": "That is the precarity of the group show. We named it. In a seminar. You weren’t there." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "You’re on artist number six. Could we stop at six?" },
+            "react": { "en": "Six is a sampler. Ten is a statement. We’ll finish later. In writing. Volume two." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "See, they understand. A group show is a conversation, not a sampler. One walk is a monologue. Lovely, but a monologue. Who answers back?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": { "en": "Everyone. The bridges, the bakers, the students. Mostly the students." },
+            "react": { "en": "Students answering back. Good. That’s the archipelago at work. Pass them our reading list." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "A monologue three hundred people follow. Your conversation needs a moderator." },
+            "react": { "en": "We have a moderator. Three, actually. That is, perhaps, the issue." } },
+          { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
+            "text": { "en": "So is a group show a statement or a sampler?" },
+            "react": { "en": "A statement made of samples. That’s the archipelagic answer. Footnoted. Twice." } }
+        ]
+      }
+    },
+    {
+      "move": "wall-text",
+      "even": {
+        "they": { "en": "Our title is an acronym, then a colon, then a sentence. AIM. People ask what it stands for. We tell them: it stands for something. It’s in the catalogue." },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "An acronym nobody explains is the most confident thing in Castello." },
+            "react": { "en": "Confident. Thank you. Also collective. Thirteen people agreed not to explain it." } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "An acronym in a wall text is a password. You locked the door and put the key in volume two." },
+            "react": { "en": "Volume two is open access. Eventually. When it’s finished. Which it will be. Collectively." } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "Ours stands for nothing. It’s a Cross." },
+            "react": { "en": "Nothing is also a position. We have a seminar on that. Thursday." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They announce a seminar. Nobody can tell if it’s today." },
+        "they": { "en": "We don’t illustrate. We diagnose. Precarity, asymmetry, the archipelagic. Our wall text is a method. And yours is… do you have a wall text, or just a direction?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "Our wall text is the route. You read it with your feet." },
+            "react": { "en": "Read with the feet. That is a diagnostic method. Unfunded, but a method. We approve." } },
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": { "en": "How do thirteen people write one wall text? Our students can’t agree on a caption." },
+            "react": { "en": "Slowly. With minutes. In a shared document nobody closes. Students: never close the document." } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": -1,
+            "text": { "en": "A direction. Usually the wrong one. Very archipelagic." },
+            "react": { "en": "Wrong directions are data. Keep them. We’ll publish them. With your permission." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": { "en": "Is the seminar today, or is the seminar this?" },
+            "react": { "en": "This is a pre-seminar. The seminar is the formal part. You’re welcome to both. Free entry." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Everyone has read the wall text. You can tell; they nod at ‘archipelagic’. And your text, if you had one, would say… what? ‘We walked’?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Ours would say “please mind the Cross”. It’s the only sign we’ve ever needed." },
+            "react": { "en": "Please mind the Cross. A public notice. Public notices are the purest wall texts. Very diagnostic." } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "Archipelagic. Word of the year. Every pavilion has one." },
+            "react": { "en": "Every pavilion has one. Ours has the footnotes. That is the difference. Check the footnotes." } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "It would say “sorry” in four languages. We say it a lot." },
+            "react": { "en": "Sorry in four languages is an archipelago of apology. Very much our field." } }
+        ]
+      }
+    },
+    {
+      "move": "introduce",
+      "even": {
+        "they": { "en": "You must meet our associate curators. And our artists. All of them. One by one. It takes a while. And who would you introduce us to?" },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": { "en": "A museum curator walked with us this morning. They asked about your sail." },
+            "react": { "en": "The sail! Introduce us. All three of us. We’ll come together. We always do." } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "Our vaporetto driver. Knows every stop, says nothing." },
+            "react": { "en": "A networked agent with opacity. Many stops, one route. Bring them to the seminar." } },
+          { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
+            "text": { "en": "We’d introduce you to a critic, but they’d ask which artist the pavilion is about." },
+            "react": { "en": "It’s about ten. Plus three. That’s the answer. It doesn’t fit in a review. Which is the review." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They’re introducing a third associate curator. There may be a fourth." },
+        "they": { "en": "And this is our associate curator, and this is our other associate curator, and our curator is just inside. Ten artists. How many people are in your pavilion? Really?" },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "Three curators who still speak to each other. That’s the real achievement of this Biennale." },
+            "react": { "en": "Still speaking. Mostly. Through the catalogue. Thank you. That is generous and accurate." } },
+          { "tac": "confess", "plays": ["student"], "rapport": 0,
+            "text": { "en": "Two artists, some students and a Cross. The Cross does most of the talking." },
+            "react": { "en": "An object that speaks for the group. That is a curatorial strategy. Ours speaks in two volumes." } },
+          { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
+            "text": { "en": "Ten artists, three curators. That’s not a pavilion, it’s a committee." },
+            "react": { "en": "A committee is a pavilion with minutes. We have very good minutes. Volume two, appendix." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "That’s three introductions. We still haven’t met an artist." },
+            "react": { "en": "The artists are… elsewhere. Archipelagically. One is inside. Two are on a call. The rest are in volume one." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "People come for the hanging shell, the sail, the chains, the ice on the screens. And they stay for the catalogue. What do people stay for, with a walk?" },
+        "replies": [
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
+            "text": { "en": "A photo, mostly. Two volumes won’t fit in a selfie. A Cross does." },
+            "react": { "en": "Fair. The catalogue is not photogenic. It is thorough. Thoroughness rarely trends." } },
+          { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
+            "text": { "en": "They stay to carry something. Then they’re in the work." },
+            "react": { "en": "Participation by load. Hm. That is diagnostic. It belongs in a footnote. Yours." } },
+          { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
+            "text": { "en": "They stay for a unit. Nobody stays for a footnote." },
+            "react": { "en": "People stay for footnotes. Scholars. Quietly. For years. Ask any footnote." } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": { "en": "Our question. Can art diagnose rather than illustrate? Illustration shows you a thing. Diagnosis tells you what it means. Your walk shows. Does it diagnose?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "A walk diagnoses a city. Where the Cross gets stuck is where the city is narrowest." },
+            "react": { "en": "Where it gets stuck is the symptom. Yes. That’s diagnostic. We’ll cite you. Properly." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": { "en": "A diagnosis needs a cure. Does volume two have one?" },
+            "react": { "en": "Volume two has… an index. Which is a kind of cure. For confusion." } },
+          { "tac": "flatter", "plays": ["student"], "rapport": 2,
+            "text": { "en": "Our students read your volume one on the vaporetto and argued all the way to the Lido." },
+            "react": { "en": "All the way to the Lido! Good. Arguing is reading properly. Tell them volume two is denser." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They defer the question, politely, to volume two." },
+        "they": { "en": "That’s addressed in volume two. In depth. With footnotes. Volume one asks the questions; volume two… diagnoses them. Your walk has no volume two. Or does it?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": { "en": "Our volume two is tomorrow’s walk. Same Cross, new campo, more footnotes." },
+            "react": { "en": "Tomorrow’s walk as volume two. A serial publication. We respect serials." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": { "en": "A collector bought volume one and asked when volume two is out." },
+            "react": { "en": "When it is complete. Collectively. Tell them it will be worth the wait. And heavier." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Our volume two is a tote bag with a coffee stain." },
+            "react": { "en": "A stained tote is a document. Archive it. We would. We archive everything." } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "Everything’s in volume two. Is anything in volume one?" },
+            "react": { "en": "Volume one has the questions. That isn’t nothing. Questions are the expensive part." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Let’s ask. Who here has the catalogue? Hands. Both volumes? Fewer hands. And who has a souvenir from a walk? One hand. A plaster crumb, perhaps?" },
+        "replies": [
+          { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
+            "text": { "en": "Lovely. And who has read past page ten?" },
+            "react": { "en": "Fewer hands. Yes. That’s also data. The precarity of attention. Volume two, chapter one." } },
+          { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
+            "text": { "en": "Could someone minute the hands before they come down?" },
+            "react": { "en": "Already minuted. Appendix D. We minute everything. Even hands." } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "A crowd that buys both volumes. Every curator’s dream. And you have three curators to share it." },
+            "react": { "en": "Three curators, one dream. We take turns with it. It works. Mostly." } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": { "en": "Between us. The coverage was kind. Lists, mostly: ‘to discover’. Nobody argued. We wanted an argument. We even prepared a seminar for it. What do you want?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Someone to tell us where the work is. We ask every day. Every day it’s somewhere else." },
+            "react": { "en": "Somewhere else every day. That is archipelagic. You’ve been doing our seminar without signing up." } },
+          { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
+            "text": { "en": "Lists are lovely. They’re where reviews go to be polite." },
+            "react": { "en": "Polite. Yes. Precisely the issue. Come to the seminar. Be impolite. We’ll minute it." } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -2,
+            "text": { "en": "Nobody argued because there was nothing to argue with. Only ten things to describe." },
+            "react": { "en": "Ten things to describe. That’s… an argument. At last. Thank you. We’ll need a moment. Thirteen moments." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "For a moment, someone almost says “I”. Then it’s “we” again." },
+        "they": { "en": "We— honestly. We worry we became a list. Ten names, three curators, an acronym. Filed, politely. How do you keep from being filed?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "We keep moving. It’s hard to file something that’s halfway down a calle." },
+            "react": { "en": "Hard to file a moving thing. Yes. That’s the archipelago. Always between. Never on the shelf." } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "Be thirty-six feet long. No filing cabinet will take it." },
+            "react": { "en": "No cabinet takes it. Ha. That is a curatorial strategy. Oversize as resistance." } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "Being filed is still being kept. Plenty of shows never made a list." },
+            "react": { "en": "True. Kept, filed, catalogued. A kind of permanence. A polite kind." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "Somebody nearly said “I” just now." },
+            "react": { "en": "Nobody said it. We all heard nobody say it. Collectively. That’s the record." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "We’re all colleagues now. And you two, walking: just two names, no associate curators, no volume two. Doesn’t it feel exposed, so few of you?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Never. The students make it feel like thirty. Loudly." },
+            "react": { "en": "Thirty, loudly. That’s a group show. You’re a group show. Welcome to the problem." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": { "en": "Exposed? A collector has offered to join the walk as an associate. Unpaid." },
+            "react": { "en": "An associate, unpaid. That is very much how associate curators begin. Welcome them." } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Two names fit on a poster." },
+            "react": { "en": "…That was aimed at our poster. Ten names. Three curators. Small font. It landed." } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": { "en": "The crowd follows the Cross and they follow the crowd, introducing each other. Aram is handed both volumes: “From all of us. All of us. Read the footnotes.”" },
+    "friends": { "en": "The crowd drifts in for the catalogue. They stay at the shopfront with you: “Come to the seminar. Bring the Cross. We’ll minute it.”" },
+    "room": { "en": "The crowd is yours. They go back inside and take turns reading volume two to each other." },
+    "cold": { "en": "They confer. All thirteen. The verdict, unanimous, is a closed glass door." },
+    "lost": { "en": "The crowd files in for both volumes. Every artist is introduced, in order. The Cross waits in the calle, outside the minutes." },
+    "draw": { "en": "Someone inside announces a seminar. Everyone turns to see if it’s now. It isn’t. Nobody won; it has been minuted." }
+  }
+}

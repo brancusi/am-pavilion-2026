@@ -1,0 +1,820 @@
+{
+  "id": "great-britain",
+  "version": 2,
+  "note": "Warm, witty, steely under the courtesy; asks rather than claims, calls the show an opera, never answers directly. Rattled, they answer with a question, turn exquisitely polite, ask if you’re staying long. Stay on the paintings, the oars, the printed questions and the summer soundtrack; never identity, belonging, migration or empire.",
+  "where": {
+    "en": "Outside the British Pavilion, birdsong on a loop",
+    "it": "Davanti al Padiglione Gran Bretagna, canti d’uccelli in loop",
+    "hy": "Մեծ Բրիտանիայի տաղավարի դիմաց՝ թռչունների երգն անվերջ կրկնվում է"
+  },
+  "intro": {
+    "en": "the British Pavilion’s curator",
+    "it": "chi cura il Padiglione Gran Bretagna",
+    "hy": "Մեծ Բրիտանիայի տաղավարի համադրողը"
+  },
+  "crowd": ["tourist","tourist","influencer","critic","critic","critic","student","student","collector","collector","curator","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Oh, how lovely. Do come in. Are you staying long, or is this one of your walks? Mind the flies. They’re recorded. Mostly.",
+          "it": "Oh, che bello. Entrate, prego. Vi fermate a lungo, o è una delle vostre passeggiate? Attenti alle mosche. Sono registrate. Quasi tutte.",
+          "hy": "Օ՜, ինչ հաճելի է։ Ներս եկեք, խնդրեմ։ Երկա՞ր եք մնալու, թե՞ սա ձեր զբոսանքներից մեկն է։ Զգույշ ճանճերից։ Ձայնագրված են։ Հիմնականում։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
+            "text": {
+              "en": "We came to eavesdrop. Your paintings are the best conversation in the Giardini.",
+              "it": "Siamo venuti a origliare. I vostri quadri sono la conversazione migliore dei Giardini.",
+              "hy": "Եկել ենք գաղտնի լսելու։ Ձեր նկարները Ջարդինիի լավագույն զրույցն են։"
+            },
+            "react": {
+              "en": "Eavesdropping is the correct way to see them. They’d stop talking if you asked them directly.",
+              "it": "Origliare è il modo giusto di guardarli. Se li interpellaste direttamente, smetterebbero di parlare.",
+              "hy": "Գաղտնի լսելը նրանց նայելու ճիշտ ձևն է։ Եթե ուղիղ հարցնեք, կլռեն։"
+            } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": {
+              "en": "Staying long? We never stay anywhere long. The Cross won’t let us.",
+              "it": "Fermarci a lungo? Non ci fermiamo mai a lungo da nessuna parte. La Croce non vuole.",
+              "hy": "Երկա՞ր մնալ։ Մենք ոչ մի տեղ երկար չենք մնում։ Խաչը թույլ չի տալիս։"
+            },
+            "react": {
+              "en": "Then you’ll fit right in. Everyone in there is deciding whether to stay. Have a look at the chefs.",
+              "it": "Allora vi troverete benissimo. Là dentro stanno tutti decidendo se restare. Guardate i cuochi.",
+              "hy": "Ուրեմն լավ կտեղավորվեք։ Այնտեղ բոլորը որոշում են՝ մնա՞լ, թե ոչ։ Նայեք խոհարարներին։"
+            } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": {
+              "en": "We heard your birdsong from the canal. Venice has real birds, but fine.",
+              "it": "Abbiamo sentito i vostri uccellini dal canale. Venezia ha uccelli veri, ma va bene.",
+              "hy": "Ջրանցքից լսեցինք ձեր թռչունների երգը։ Վենետիկում իսկական թռչուններ կան, բայց լավ։"
+            },
+            "react": {
+              "en": "Real birds don’t keep time. Ours come in on cue. Is that a problem? I don’t think it’s a problem.",
+              "it": "Gli uccelli veri non vanno a tempo. I nostri entrano a comando. È un problema? Non credo sia un problema.",
+              "hy": "Իսկական թռչունները ռիթմ չեն պահում։ Մերոնք մտնում են ազդանշանով։ Դա խնդի՞ր է։ Չեմ կարծում, թե խնդիր է։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "I paint people at work, mid-conversation, deciding things. Chefs, tailors, gardeners. You carry things through a city. What do you think we’re both deciding?",
+          "it": "Dipingo persone al lavoro, a metà conversazione, mentre decidono. Cuochi, sarti, giardinieri. Voi portate cose per una città. Cosa stiamo decidendo, secondo voi?",
+          "hy": "Նկարում եմ աշխատող մարդկանց՝ զրույցի կեսին, որոշում կայացնելիս։ Խոհարարներ, դերձակներ, այգեպաններ։ Դուք իրեր եք տանում քաղաքով։ Ի՞նչ եք կարծում, ի՞նչ ենք երկուսս էլ որոշում։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": {
+              "en": "Whether to speak. Your chefs are all mid-sentence. So are our students, at every bridge.",
+              "it": "Se parlare. I vostri cuochi sono tutti a metà frase. Anche i nostri studenti, a ogni ponte.",
+              "hy": "Խոսե՞լ, թե ոչ։ Ձեր խոհարարները բոլորը նախադասության կեսին են։ Մեր ուսանողներն էլ՝ ամեն կամրջի մոտ։"
+            },
+            "react": {
+              "en": "Mid-sentence. Yes. That’s the opera. You’ve walked into the second act.",
+              "it": "A metà frase. Sì. È l’opera. Siete entrati nel secondo atto.",
+              "hy": "Նախադասության կեսին։ Այո։ Դա օպերան է։ Դուք մտել եք երկրորդ գործողության մեջ։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Your paintings stay put. Our decisions happen in the street, where they can go wrong.",
+              "it": "I vostri quadri stanno fermi. Le nostre decisioni accadono per strada, dove possono andare storte.",
+              "hy": "Ձեր նկարները տեղում են մնում։ Մեր որոշումները փողոցում են կայացվում, որտեղ կարող են սխալ գնալ։"
+            },
+            "react": {
+              "en": "And do they go wrong? Often? How marvellous. Paintings go wrong too, just more slowly.",
+              "it": "E vanno storte? Spesso? Che meraviglia. Anche i quadri vanno storti, solo più lentamente.",
+              "hy": "Եվ սխա՞լ են գնում։ Հաճա՞խ։ Ինչ հրաշալի է։ Նկարներն էլ են սխալ գնում, պարզապես ավելի դանդաղ։"
+            } },
+          { "tac": "deflect", "plays": ["student"], "rapport": 0,
+            "text": {
+              "en": "Mostly the students are deciding who carries the heavy end.",
+              "it": "Più che altro gli studenti decidono chi porta il lato pesante.",
+              "hy": "Հիմնականում ուսանողներն են որոշում, թե ով է տանում ծանր ծայրը։"
+            },
+            "react": {
+              "en": "Ah, labour. Who does carry the heavy end? Don’t answer. Paint it.",
+              "it": "Ah, il lavoro. Chi lo porta, il lato pesante? Non rispondete. Dipingetelo.",
+              "hy": "Ա՜, աշխատանքը։ Իսկ ո՞վ է տանում ծանր ծայրը։ Մի պատասխանեք։ Նկարեք։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They answer your silence with a question, beautifully phrased.",
+          "it": "Risponde al vostro silenzio con una domanda, formulata splendidamente.",
+          "hy": "Ձեր լռությանը պատասխանում է հարցով՝ գեղեցիկ ձևակերպված։"
+        },
+        "they": {
+          "en": "May I ask you something? If your walk is an artwork, where is it hung? On the city? On the students? Nowhere at all? I ask purely out of curiosity.",
+          "it": "Posso chiedervi una cosa? Se la vostra passeggiata è un’opera, dov’è appesa? Alla città? Agli studenti? Da nessuna parte? Lo chiedo per pura curiosità.",
+          "hy": "Կարո՞ղ եմ մի բան հարցնել։ Եթե ձեր զբոսանքն արվեստի գործ է, որտե՞ղ է կախված։ Քաղաքի՞ վրա։ Ուսանողների՞։ Ոչ մի տե՞ղ։ Հարցնում եմ զուտ հետաքրքրությունից։"
+        },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
+            "text": {
+              "en": "A collector asked to buy the route. We said it isn’t hung, it’s walked.",
+              "it": "Un collezionista voleva comprare il percorso. Gli abbiamo detto che non si appende, si cammina.",
+              "hy": "Մի կոլեկցիոներ ուզում էր գնել երթուղին։ Ասացինք՝ այն չեն կախում, այն քայլում են։"
+            },
+            "react": {
+              "en": "Did they? And what did they buy instead? A map? People do frame maps. Rather well, sometimes.",
+              "it": "Davvero? E cosa ha comprato invece? Una mappa? Le mappe si incorniciano. Anche bene, a volte.",
+              "hy": "Իրո՞ք։ Իսկ փոխարենն ի՞նչ գնեց։ Քարտե՞զ։ Քարտեզները շրջանակում են։ Երբեմն՝ բավական լավ։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
+            "text": {
+              "en": "It’s hung on Aram’s shoulder. Mostly the left one.",
+              "it": "È appesa alla spalla di Aram. Di solito la sinistra.",
+              "hy": "Կախված է Արամի ուսից։ Հիմնականում՝ ձախից։"
+            },
+            "react": {
+              "en": "The left shoulder. Wonderful. That’s a painting. Would you hold still? No? Pity.",
+              "it": "La spalla sinistra. Meraviglioso. Quello è un quadro. Stareste fermi? No? Peccato.",
+              "hy": "Ձախ ուսը։ Հրաշալի է։ Դա նկար է։ Անշարժ կմնա՞ք։ Ո՞չ։ Ափսոս։"
+            } },
+          { "tac": "backhand", "plays": ["critic","student"], "rapport": -1,
+            "text": {
+              "en": "What a gift, to have the walls already decided for you.",
+              "it": "Che fortuna, avere le pareti già decise per voi.",
+              "hy": "Ինչ նվեր է, երբ պատերն արդեն որոշված են ձեզ համար։"
+            },
+            "react": {
+              "en": "Already decided? Have you seen those walls? They were painted white for a reason. Everything else is negotiation.",
+              "it": "Già decise? Le avete viste, quelle pareti? Sono bianche per un motivo. Tutto il resto è trattativa.",
+              "hy": "Արդեն որոշվա՞ծ։ Տեսե՞լ եք այդ պատերը։ Պատահական չէ, որ սպիտակ են։ Մնացածը բանակցություն է։"
+            } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": {
+              "en": "That’s three questions. Do you ever answer one?",
+              "it": "Sono tre domande. Rispondete mai a qualcuna?",
+              "hy": "Արդեն երեք հարց։ Երբևէ գոնե մեկին պատասխանո՞ւմ եք։"
+            },
+            "react": {
+              "en": "Would it help if I did? Would you believe me? I’m asking sincerely. Mostly.",
+              "it": "Servirebbe, se lo facessi? Mi credereste? Lo chiedo sinceramente. Quasi.",
+              "hy": "Կօգնե՞ր, եթե պատասխանեի։ Կհավատայի՞ք ինձ։ Անկեղծորեն եմ հարցնում։ Հիմնականում։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Look how everyone’s listening. A painting holds still and lets you think. A walk goes past and you must keep up. Which would you rather, really?",
+          "it": "Guardate come ascoltano tutti. Un quadro sta fermo e ti lascia pensare. Una passeggiata passa e devi starle dietro. Cosa preferireste, davvero?",
+          "hy": "Նայեք, թե ինչպես են բոլորը լսում։ Նկարն անշարժ է ու թույլ է տալիս մտածել։ Զբոսանքն անցնում է, ու պետք է հետևից հասնես։ Իրականում ո՞րն եք նախընտրում։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": {
+              "en": "Honestly? Most days, the painting. The Cross is heavy, and paintings never need lifting.",
+              "it": "Sinceramente? Quasi sempre il quadro. La Croce pesa, e i quadri non vanno mai sollevati.",
+              "hy": "Անկեղծ ասա՞ծ։ Շատ օրեր՝ նկարը։ Խաչը ծանր է, իսկ նկարները երբեք բարձրացնել պետք չէ։"
+            },
+            "react": {
+              "en": "Oh, they do. Twenty-one oars came up those steps by hand. Ask the technicians. Actually, don’t.",
+              "it": "Oh, eccome se vanno sollevati. Ventuno remi su per quei gradini, a mano. Chiedete ai tecnici. Anzi, no.",
+              "hy": "Օ՜, պետք է։ Քսանմեկ թի այդ աստիճաններով ձեռքով բարձրացրին։ Հարցրեք տեխնիկներին։ Իրականում՝ մի հարցրեք։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Keep up? Your birdsong has looped three times since we got here.",
+              "it": "Starle dietro? Da quando siamo arrivati i vostri uccellini sono ripartiti tre volte.",
+              "hy": "Հետևից հասնե՞լ։ Մինչ այստեղ ենք, ձեր թռչունների երգը երեք անգամ սկզբից սկսվեց։"
+            },
+            "react": {
+              "en": "And has it got boring? Has it? Or has it got… familiar? That’s the question. That’s the show.",
+              "it": "E sono diventati noiosi? Davvero? O sono diventati… familiari? È questa la domanda. È questa la mostra.",
+              "hy": "Եվ ձանձրալի՞ դարձավ։ Իրո՞ք։ Թե՞… հարազատ դարձավ։ Ահա հարցը։ Ահա ցուցադրությունը։"
+            } },
+          { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
+            "text": {
+              "en": "When the paintings leave in November, does the conversation stop?",
+              "it": "Quando a novembre i quadri partono, la conversazione si ferma?",
+              "hy": "Երբ նոյեմբերին նկարները մեկնեն, զրույցը կդադարի՞։"
+            },
+            "react": {
+              "en": "Does any conversation stop? The show tours. The chefs will keep arguing. They never agree.",
+              "it": "Una conversazione si ferma mai? La mostra va in tour. I cuochi continueranno a litigare. Non vanno mai d’accordo.",
+              "hy": "Մի՞թե որևէ զրույց դադարում է։ Ցուցադրությունը շրջագայում է։ Խոհարարները կշարունակեն վիճել։ Երբեք չեն համաձայնում։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": {
+          "en": "I adore the walk. Truly. A moving scene in a city-wide opera. One small question for the wall: does art need a home, or just good shoes?",
+          "it": "Adoro la passeggiata. Davvero. Una scena mobile in un’opera grande quanto la città. Una piccola domanda da parete: l’arte ha bisogno di una casa, o solo di buone scarpe?",
+          "hy": "Պաշտում եմ զբոսանքը։ Իրոք։ Շարժվող տեսարան՝ ամբողջ քաղաքով մեկ օպերայում։ Մի փոքր հարց պատի համար՝ արվեստին տո՞ւն է պետք, թե՞ պարզապես լավ կոշիկներ։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "Good shoes. But we’d trade both for one of your oars.",
+              "it": "Buone scarpe. Ma daremmo tutte e due per uno dei vostri remi.",
+              "hy": "Լավ կոշիկներ։ Բայց երկուսն էլ կտայինք ձեր թիերից մեկի դիմաց։"
+            },
+            "react": {
+              "en": "Which one? Twenty-one, all different. Don’t say the one with the birds. Everyone says the birds.",
+              "it": "Quale? Ventuno, tutti diversi. Non dite quello con gli uccelli. Tutti dicono quello con gli uccelli.",
+              "hy": "Ո՞րը։ Քսանմեկ հատ, բոլորը տարբեր։ Մի ասեք՝ թռչուններովը։ Բոլորն ասում են՝ թռչուններովը։"
+            } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
+            "text": {
+              "en": "A question on a wall is easy. It doesn’t have to carry anything.",
+              "it": "Una domanda su una parete è facile. Non deve portare niente.",
+              "hy": "Պատի վրայի հարցը հեշտ է։ Ոչինչ տանել պետք չէ։"
+            },
+            "react": {
+              "en": "Doesn’t it? Have you read them? Some weigh more than your Cross. Politely.",
+              "it": "Ah no? Le avete lette? Alcune pesano più della vostra Croce. Educatamente.",
+              "hy": "Իրո՞ք։ Կարդացե՞լ եք։ Որոշներն ավելի ծանր են, քան ձեր Խաչը։ Քաղաքավարի կերպով։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
+            "text": {
+              "en": "Shoes. We’re on our third pair since May.",
+              "it": "Scarpe. Siamo al terzo paio da maggio.",
+              "hy": "Կոշիկներ։ Մայիսից երրորդ զույգն ենք մաշում։"
+            },
+            "react": {
+              "en": "Three pairs. Now that should be printed on a wall. “Are these shoes useful?”",
+              "it": "Tre paia. Ecco, questo andrebbe stampato su una parete. «Queste scarpe sono utili?»",
+              "hy": "Երեք զույգ։ Ահա սա պետք է պատին տպել՝ «Այս կոշիկներն օգտակա՞ր են»։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They become exquisitely, alarmingly polite.",
+          "it": "La cortesia diventa squisita. Allarmante.",
+          "hy": "Դառնում է նրբագեղորեն, տագնապալիորեն քաղաքավարի։"
+        },
+        "they": {
+          "en": "Oh, I do beg your pardon. I simply wondered. Would the walk survive a wall? Or would it, perhaps, stop being interesting? Only wondering.",
+          "it": "Oh, vi chiedo scusa. Mi domandavo soltanto. La passeggiata sopravvivrebbe a una parete? O magari smetterebbe di essere interessante? Me lo domandavo e basta.",
+          "hy": "Օ՜, հազար ներողություն։ Պարզապես մտածում էի։ Զբոսանքը պատին կդիմանա՞ր։ Թե՞, գուցե, կդադարեր հետաքրքիր լինել։ Պարզապես մտածում եմ։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": {
+              "en": "On a wall it becomes a painting of a walk. A different opera.",
+              "it": "Su una parete diventa il quadro di una passeggiata. Un’altra opera.",
+              "hy": "Պատին այն դառնում է զբոսանքի նկար։ Ուրիշ օպերա։"
+            },
+            "react": {
+              "en": "A different opera. Yes. Same singers, different costumes. I may borrow that.",
+              "it": "Un’altra opera. Sì. Stessi cantanti, costumi diversi. Potrei prenderla in prestito.",
+              "hy": "Ուրիշ օպերա։ Այո։ Նույն երգիչները, ուրիշ զգեստներ։ Գուցե փոխառեմ։"
+            } },
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "How do you paint a conversation? The students keep painting people who just stand there.",
+              "it": "Come si dipinge una conversazione? Gli studenti continuano a dipingere gente che sta lì e basta.",
+              "hy": "Ինչպե՞ս եք զրույց նկարում։ Ուսանողները շարունակ նկարում են մարդկանց, որ պարզապես կանգնած են։"
+            },
+            "react": {
+              "en": "Paint the second before someone answers. Never the answer. Students, the answer is always duller.",
+              "it": "Dipingete il secondo prima che qualcuno risponda. Mai la risposta. Studenti, la risposta è sempre più noiosa.",
+              "hy": "Նկարեք պատասխանից մի վայրկյան առաջ։ Երբեք՝ պատասխանը։ Ուսանողներ, պատասխանը միշտ ավելի ձանձրալի է։"
+            } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": -1,
+            "text": {
+              "en": "Survive a wall? We barely survive the bridge at San Barnaba.",
+              "it": "Sopravvivere a una parete? Sopravviviamo a malapena al ponte di San Barnaba.",
+              "hy": "Պատին դիմանա՞լ։ Մենք Սան Բառնաբայի կամրջին հազիվ ենք դիմանում։"
+            },
+            "react": {
+              "en": "And does the bridge survive you? I’d love to know. I may paint a bridge next. Possibly.",
+              "it": "E il ponte sopravvive a voi? Mi piacerebbe saperlo. Forse il prossimo che dipingo è un ponte. Forse.",
+              "hy": "Իսկ կամուրջը դիմանո՞ւմ է ձեզ։ Կուզեի իմանալ։ Գուցե հաջորդը կամուրջ նկարեմ։ Հնարավոր է։"
+            } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": {
+              "en": "You said “only wondering” in a voice that wasn’t wondering at all.",
+              "it": "Avete detto «me lo domandavo e basta» con una voce che non si domandava proprio niente.",
+              "hy": "«Պարզապես մտածում եմ» ասացիք մի ձայնով, որ ամենևին չէր մտածում։"
+            },
+            "react": {
+              "en": "Wasn’t it? How odd. I’m so sorry. Shall I wonder again, more softly?",
+              "it": "Davvero? Che strano. Chiedo scusa. Me lo ridomando, più piano?",
+              "hy": "Իրո՞ք։ Ինչ տարօրինակ է։ Շատ ներողություն։ Նորից մտածե՞մ՝ ավելի մեղմ։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See, everyone? A painting holds a whole argument in one glance. A walk is lovely, but it has to keep moving to keep meaning. Doesn’t it?",
+          "it": "Visto, tutti? Un quadro tiene un intero ragionamento in un solo sguardo. Una passeggiata è bella, ma deve muoversi per continuare a significare. No?",
+          "hy": "Տեսնո՞ւմ եք, բոլորդ։ Նկարը մի ամբողջ վեճ է պահում մեկ հայացքում։ Զբոսանքը սիրուն է, բայց պետք է շարժվի, որ իմաստ ունենա։ Այդպես չէ՞։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "It does. When we stop, people ask what it is. That’s our wall text.",
+              "it": "Sì. Quando ci fermiamo, la gente chiede cos’è. È il nostro testo in sala.",
+              "hy": "Այո։ Երբ կանգնում ենք, մարդիկ հարցնում են՝ ինչ է սա։ Դա է մեր պատի տեքստը։"
+            },
+            "react": {
+              "en": "Being asked what it is. That’s the only wall text worth having. We printed ours anyway.",
+              "it": "Sentirsi chiedere cos’è. L’unico testo in sala che valga la pena. Noi il nostro l’abbiamo stampato comunque.",
+              "hy": "Երբ հարցնում են՝ ինչ է սա։ Միակ պատի տեքստն է, որ արժե ունենալ։ Մենք մերը միևնույն է տպեցինք։"
+            } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": {
+              "en": "One glance. What a gift, given attention spans these days.",
+              "it": "Un solo sguardo. Che regalo, con le soglie d’attenzione di oggi.",
+              "hy": "Մեկ հայացք։ Ինչ նվեր է՝ այսօրվա ուշադրության տևողությամբ։"
+            },
+            "react": {
+              "en": "One glance, then a second, then you come back on Thursday. That’s painting. It’s slower than it looks.",
+              "it": "Uno sguardo, poi un secondo, poi torni giovedì. Questa è pittura. È più lenta di quel che sembra.",
+              "hy": "Մեկ հայացք, հետո երկրորդը, հետո հինգշաբթի վերադառնում ես։ Ահա գեղանկարչությունը։ Ավելի դանդաղ է, քան թվում է։"
+            } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": {
+              "en": "It keeps moving because the vaporetto won’t wait.",
+              "it": "Si muove perché il vaporetto non aspetta.",
+              "hy": "Շարժվում է, որովհետև վապորետտոն չի սպասում։"
+            },
+            "react": {
+              "en": "Nothing waits in Venice. Except paintings. They’re excellent at waiting. Ask the guards.",
+              "it": "A Venezia non aspetta niente. Tranne i quadri. Sono bravissimi ad aspettare. Chiedete ai custodi.",
+              "hy": "Վենետիկում ոչինչ չի սպասում։ Բացի նկարներից։ Նրանք սպասելու վարպետ են։ Հարցրեք պահակներին։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": {
+          "en": "After Venice the show tours. Several cities, a great many stairs. Where does a walk tour? Do you know anyone? Curators who don’t need walls?",
+          "it": "Dopo Venezia la mostra va in tour. Diverse città, moltissime scale. Una passeggiata dove va in tour? Conoscete qualcuno? Curatori che non hanno bisogno di pareti?",
+          "hy": "Վենետիկից հետո ցուցադրությունը շրջագայում է։ Մի քանի քաղաք, շատ-շատ աստիճաններ։ Իսկ զբոսանքն ո՞ւր է շրջագայում։ Ճանաչո՞ւմ եք մեկին։ Համադրողների, որոնց պատեր պետք չեն։"
+        },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": {
+              "en": "A museum director asked about you at dinner. Something about a room for the oars.",
+              "it": "A cena la direzione di un museo ha chiesto di voi. Qualcosa su una sala per i remi.",
+              "hy": "Ընթրիքին մի թանգարանի տնօրեն ձեր մասին հարցրեց։ Ինչ-որ բան՝ թիերի համար սրահի մասին։"
+            },
+            "react": {
+              "en": "Did they? Which museum? No, don’t. I’d only ask a question. Several.",
+              "it": "Davvero? Quale museo? No, non ditelo. Farei solo una domanda. Anzi, diverse.",
+              "hy": "Իրո՞ք։ Ո՞ր թանգարանը։ Ոչ, մի ասեք։ Միայն հարց կտայի։ Մի քանի։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": {
+              "en": "We know a curator with no walls. They’re a gondolier.",
+              "it": "Conosciamo un curatore senza pareti. Fa il gondoliere.",
+              "hy": "Ճանաչում ենք առանց պատերի համադրողի։ Գոնդոլավար է։"
+            },
+            "react": {
+              "en": "A gondolier is a curator. Who goes where, at what price. Have you asked them about the oars?",
+              "it": "Il gondoliere è un curatore. Chi va dove, a che prezzo. Gli avete chiesto dei remi?",
+              "hy": "Գոնդոլավարը համադրող է։ Ով ուր է գնում, ինչ գնով։ Թիերի մասին հարցրե՞լ եք նրան։"
+            } },
+          { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
+            "text": {
+              "en": "Several cities will love it. Paintings travel so well. In crates.",
+              "it": "Diverse città la adoreranno. I quadri viaggiano così bene. In cassa.",
+              "hy": "Մի քանի քաղաք կսիրի։ Նկարներն այնքան լավ են ճամփորդում։ Արկղերում։"
+            },
+            "react": {
+              "en": "Do they? Have you met a crate? It asks nothing. It answers nothing. My least favourite critic.",
+              "it": "Ah sì? Avete mai conosciuto una cassa? Non chiede niente. Non risponde niente. La mia critica meno preferita.",
+              "hy": "Իրո՞ք։ Արկղի հետ ծանո՞թ եք։ Ոչինչ չի հարցնում։ Ոչինչ չի պատասխանում։ Իմ ամենաքիչ սիրելի քննադատը։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They ask whether you’re staying long. For the second time.",
+          "it": "Vi chiede se vi fermate a lungo. Per la seconda volta.",
+          "hy": "Հարցնում է՝ երկա՞ր եք մնալու։ Երկրորդ անգամ։"
+        },
+        "they": {
+          "en": "Are you staying long in Venice? I only ask because the walk seems… seasonal. And the paintings, well, they’ll be around for a while. Won’t they?",
+          "it": "Vi fermate a lungo a Venezia? Lo chiedo solo perché la passeggiata sembra… stagionale. E i quadri, be’, resteranno in giro per un po’. No?",
+          "hy": "Վենետիկում երկա՞ր եք մնալու։ Հարցնում եմ միայն, որովհետև զբոսանքը կարծես… սեզոնային է։ Իսկ նկարները, դե, դեռ երկար կմնան։ Չէ՞։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "They will. Most enviable thing in the Giardini: work that will still be talking in ten years.",
+              "it": "Resteranno. La cosa più invidiabile dei Giardini: opere che parleranno ancora fra dieci anni.",
+              "hy": "Կմնան։ Ջարդինիի ամենանախանձելի բանը՝ գործեր, որ տասը տարի հետո էլ կխոսեն։"
+            },
+            "react": {
+              "en": "Still talking. I hope so. Or arguing. Arguing is better. It means they’re alive.",
+              "it": "Che parlano ancora. Lo spero. O che litigano. Litigare è meglio. Vuol dire che sono vivi.",
+              "hy": "Դեռ կխոսեն։ Հուսով եմ։ Կամ կվիճեն։ Վիճելն ավելի լավ է։ Նշանակում է՝ կենդանի են։"
+            } },
+          { "tac": "confess", "plays": ["student"], "rapport": 0,
+            "text": {
+              "en": "Till November. Then the units go back on the racks and we sleep.",
+              "it": "Fino a novembre. Poi gli elementi tornano sugli scaffali e noi dormiamo.",
+              "hy": "Մինչև նոյեմբեր։ Հետո միավորները վերադառնում են դարակներին, իսկ մենք քնում ենք։"
+            },
+            "react": {
+              "en": "Racks and sleep. How sensible. Does anyone sleep after Venice? I never have.",
+              "it": "Scaffali e sonno. Che saggezza. Qualcuno dorme mai, dopo Venezia? Io mai.",
+              "hy": "Դարակներ ու քուն։ Ինչ խելամիտ է։ Վենետիկից հետո որևէ մեկը քնո՞ւմ է։ Ես երբեք։"
+            } },
+          { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
+            "text": {
+              "en": "A painting stays around. So does a wall. Neither is interesting just for staying.",
+              "it": "Un quadro resta. Anche una parete. Nessuno dei due è interessante solo perché resta.",
+              "hy": "Նկարը մնում է։ Պատն էլ։ Ոչ մեկը հետաքրքիր չէ միայն մնալու համար։"
+            },
+            "react": {
+              "en": "Isn’t it? Staying is terribly interesting. Ask the guards. They’ve been here since May.",
+              "it": "Ah no? Restare è interessantissimo. Chiedete ai custodi. Sono qui da maggio.",
+              "hy": "Իրո՞ք։ Մնալը սարսափելի հետաքրքիր է։ Հարցրեք պահակներին։ Մայիսից այստեղ են։"
+            } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -1,
+            "text": {
+              "en": "Twice now you’ve asked if we’re staying long. Should we be going?",
+              "it": "È la seconda volta che chiedete se ci fermiamo a lungo. Dovremmo andare?",
+              "hy": "Երկրորդ անգամ եք հարցնում՝ երկա՞ր ենք մնալու։ Պե՞տք է գնանք։"
+            },
+            "react": {
+              "en": "Going? Heavens, no. Stay. I only ask. I always ask. It’s the show.",
+              "it": "Andare? Per carità, no. Restate. Chiedo soltanto. Chiedo sempre. È la mostra.",
+              "hy": "Գնա՞լ։ Աստված իմ, ոչ։ Մնացեք։ Պարզապես հարցնում եմ։ Միշտ։ Ցուցադրությունն է։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "A gallery asked for the oars. A museum asked for the chefs. A critic asked whether it’s my best. And what do people ask you, the walkers?",
+          "it": "Una galleria ha chiesto i remi. Un museo ha chiesto i cuochi. Un critico ha chiesto se è il mio lavoro migliore. E a voi, camminatori, cosa chiedono?",
+          "hy": "Մի պատկերասրահ թիերը խնդրեց։ Մի թանգարան՝ խոհարարներին։ Մի քննադատ հարցրեց՝ սա իմ լավագո՞ւյնն է։ Իսկ ձեզ, քայլողներիդ, ի՞նչ են հարցնում։"
+        },
+        "replies": [
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
+            "text": {
+              "en": "Where the nearest vaporetto is. We point at your oars.",
+              "it": "Dov’è il vaporetto più vicino. Noi indichiamo i vostri remi.",
+              "hy": "Որտե՞ղ է մոտակա վապորետտոն։ Մենք ձեր թիերն ենք ցույց տալիս։"
+            },
+            "react": {
+              "en": "Ha! The oars would be no help at all. Lovely, though. Twenty-one ways to go nowhere.",
+              "it": "Ah! I remi non servirebbero a niente. Belli, però. Ventuno modi per non andare da nessuna parte.",
+              "hy": "Հա՜։ Թիերը ոչնչով չէին օգնի։ Բայց սիրուն են։ Ոչ մի տեղ չգնալու քսանմեկ ձև։"
+            } },
+          { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
+            "text": {
+              "en": "Whether it’s art. Which we suspect is your walls’ favourite question too.",
+              "it": "Se è arte. Che, sospettiamo, è anche la domanda preferita delle vostre pareti.",
+              "hy": "Արվե՞ստ է արդյոք։ Կասկածում ենք, որ դա ձեր պատերի սիրելի հարցն էլ է։"
+            },
+            "react": {
+              "en": "Is it? Our walls ask a great deal. Never that one. Too easy? Too hard?",
+              "it": "Davvero? Le nostre pareti chiedono moltissimo. Mai quello. Troppo facile? Troppo difficile?",
+              "hy": "Իրո՞ք։ Մեր պատերը շատ բան են հարցնում։ Երբեք՝ դա։ Չափից հե՞շտ է։ Չափից դժվա՞ր։"
+            } },
+          { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
+            "text": {
+              "en": "What a unit costs. Only a critic asks a painter if it’s their best.",
+              "it": "Quanto costa un elemento. Solo la critica chiede a chi dipinge se è il capolavoro.",
+              "hy": "Միավորն ինչ արժե։ Միայն քննադատը կհարցնի նկարչին՝ սա իր լավագո՞ւյնն է։"
+            },
+            "react": {
+              "en": "And what did you think of my best? No. Don’t. I’ll print the question instead.",
+              "it": "E voi cosa pensate del mio lavoro migliore? No. Non ditelo. Stamperò la domanda, piuttosto.",
+              "hy": "Իսկ դուք ի՞նչ կարծեցիք իմ լավագույնի մասին։ Ոչ։ Մի ասեք։ Փոխարենը հարցը կտպեմ։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "A real question for the crowd. In a Biennale of mist, trees and copper pipes, is painting enough? Or must one also carry it through the streets?",
+          "it": "Una domanda vera per il pubblico. In una Biennale di nebbie, alberi e tubi di rame, la pittura basta? O bisogna anche portarla per le strade?",
+          "hy": "Իսկական հարց ամբոխին։ Մշուշի, ծառերի ու պղնձե խողովակների Բիենալեում գեղանկարչությունը բավակա՞ն է։ Թե՞ պետք է նաև փողոցներով տանել։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": {
+              "en": "Painting is enough when it makes you stay. Ours is enough when it makes people follow.",
+              "it": "La pittura basta quando ti fa restare. La nostra basta quando la gente la segue.",
+              "hy": "Գեղանկարչությունը բավական է, երբ ստիպում է մնալ։ Մերը բավական է, երբ մարդիկ հետևում են։"
+            },
+            "react": {
+              "en": "Stay or follow. Opera has both. The chorus stays, the tenor leaves. Which are you?",
+              "it": "Restare o seguire. L’opera ha entrambi. Il coro resta, il tenore se ne va. Voi chi siete?",
+              "hy": "Մնալ, թե հետևել։ Օպերան երկուսն էլ ունի։ Երգչախումբը մնում է, տենորը գնում է։ Դուք ո՞րն եք։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": {
+              "en": "If painting were enough, you wouldn’t need the birdsong.",
+              "it": "Se la pittura bastasse, non vi servirebbero gli uccellini.",
+              "hy": "Եթե գեղանկարչությունը բավական լիներ, թռչունների երգը պետք չէր լինի։"
+            },
+            "react": {
+              "en": "The birdsong isn’t need. It’s weather. Is a painting with weather cheating? Discuss. Not here.",
+              "it": "Gli uccellini non sono un bisogno. Sono il clima. Un quadro col clima è barare? Discutetene. Non qui.",
+              "hy": "Թռչունների երգը կարիք չէ։ Եղանակ է։ Եղանակով նկարը խաբեությո՞ւն է։ Քննարկեք։ Ոչ այստեղ։"
+            } },
+          { "tac": "flatter", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "Yours got the students painting again. They’d given it up for plaster.",
+              "it": "Il vostro ha fatto tornare gli studenti a dipingere. L’avevano mollata per il gesso.",
+              "hy": "Ձերի շնորհիվ ուսանողները նորից նկարում են։ Գիպսի համար թողել էին։"
+            },
+            "react": {
+              "en": "Good. Plaster is lovely. Paint argues back. Tell them to start with an oar.",
+              "it": "Bene. Il gesso è bello. La pittura risponde a tono. Dite loro di cominciare con un remo.",
+              "hy": "Լավ է։ Գիպսը սիրուն է։ Ներկը հակաճառում է։ Ասեք՝ թիից սկսեն։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "Every answer arrives as a question, each politer than the last.",
+          "it": "Ogni risposta arriva sotto forma di domanda, una più cortese dell’altra.",
+          "hy": "Ամեն պատասխան գալիս է հարցի տեսքով՝ մեկը մյուսից քաղաքավարի։"
+        },
+        "they": {
+          "en": "Is painting enough? Is anything? Isn’t “enough” rather an unfashionable word? Is that a fly? Can flies settle here? We printed that, you know. Did you read it?",
+          "it": "La pittura basta? Basta mai qualcosa? «Basta» non è una parola un po’ fuori moda? È una mosca? Possono posarsi qui, le mosche? L’abbiamo stampato, sapete. L’avete letto?",
+          "hy": "Գեղանկարչությունը բավակա՞ն է։ Որևէ բան բավակա՞ն է։ «Բավական»-⁠ը մի քիչ հնաոճ բառ չէ՞։ Դա ճա՞նճ է։ Ճանճերը կարո՞ղ են այստեղ նստել։ Դա տպել ենք, գիտե՞ք։ Կարդացե՞լ եք։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": {
+              "en": "We read it. A fly settled on the Cross at the Zattere. We took it as a yes.",
+              "it": "L’abbiamo letto. Una mosca si è posata sulla Croce alle Zattere. L’abbiamo preso per un sì.",
+              "hy": "Կարդացել ենք։ Ձատտերեում մի ճանճ նստեց Խաչին։ Ընդունեցինք որպես «այո»։"
+            },
+            "react": {
+              "en": "A yes from a fly. The highest form of review. Kinder than some. Don’t print that.",
+              "it": "Un sì da una mosca. La forma più alta di recensione. Più gentile di certe. Non stampatelo.",
+              "hy": "Ճանճի «այո»։ Գրախոսության բարձրագույն ձևը։ Որոշներից բարի է։ Մի տպեք։"
+            } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": {
+              "en": "A collector asked if the questions come with answers. For an extra fee.",
+              "it": "Un collezionista ha chiesto se le domande hanno anche le risposte. Con un supplemento.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ հարցերը պատասխաններով չե՞ն լինում։ Հավելավճարով։"
+            },
+            "react": {
+              "en": "They don’t. Answers are extra. Answers are your problem. Lovely to meet them, though.",
+              "it": "No. Le risposte sono a parte. Le risposte sono un problema vostro. Che piacere, però, l’incontro.",
+              "hy": "Չեն լինում։ Պատասխանները հավելյալ են։ Պատասխանները ձեր խնդիրն են։ Բայց հաճելի ծանոթություն է։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Can flies settle here? Not with the Cross going past.",
+              "it": "Le mosche possono posarsi qui? Non con la Croce che passa.",
+              "hy": "Ճանճերը կարո՞ղ են այստեղ նստել։ Ոչ, երբ Խաչն է անցնում։"
+            },
+            "react": {
+              "en": "Poor flies. They were promised an English summer. Recorded, but promised.",
+              "it": "Povere mosche. Gli era stata promessa un’estate inglese. Registrata, ma promessa.",
+              "hy": "Խեղճ ճանճեր։ Նրանց անգլիական ամառ էին խոստացել։ Ձայնագրված, բայց խոստացված։"
+            } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": {
+              "en": "Is that a question too? Everything you’ve said is a question.",
+              "it": "È una domanda anche questa? Tutto quello che avete detto è una domanda.",
+              "hy": "Սա էլ է հա՞րց։ Ձեր ասած ամեն ինչ հարց է։"
+            },
+            "react": {
+              "en": "Is it? Is that bad? Is a question an artwork? You see, I can’t stop. It’s the show.",
+              "it": "Davvero? È grave? Una domanda è un’opera? Vedete, non riesco a smettere. È la mostra.",
+              "hy": "Իրո՞ք։ Դա վա՞տ է։ Հարցն արվեստի գո՞րծ է։ Տեսնո՞ւմ եք, չեմ կարողանում կանգ առնել։ Ցուցադրությունն է։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Let’s ask. Who here thinks painting is enough? Look at that, hands. Even the collectors. And who thinks you must carry it about? Ah. The students. Sweet.",
+          "it": "Chiediamolo. Chi pensa che la pittura basti? Guardate, mani. Persino i collezionisti. E chi pensa che bisogna portarsela in giro? Ah. Gli studenti. Che teneri.",
+          "hy": "Հարցնենք։ Ո՞վ է կարծում, որ գեղանկարչությունը բավական է։ Տեսեք՝ ձեռքեր։ Անգամ կոլեկցիոներները։ Իսկ ո՞վ է կարծում, որ պետք է այն շրջել-տանել։ Ա՜։ Ուսանողները։ Սիրելի է։"
+        },
+        "replies": [
+          { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
+            "text": {
+              "en": "And who can name one painting from the last Biennale? Not the pavilion. The painting.",
+              "it": "E chi sa nominare un quadro dell’ultima Biennale? Non il padiglione. Il quadro.",
+              "hy": "Իսկ ո՞վ կարող է նախորդ Բիենալեից մեկ նկար անվանել։ Ոչ թե տաղավարը։ Նկարը։"
+            },
+            "react": {
+              "en": "…Silence. Is that a no? Is that a yes? Isn’t that exactly why we keep painting?",
+              "it": "…Silenzio. È un no? È un sì? Non è proprio per questo che continuiamo a dipingere?",
+              "hy": "…Լռություն։ Սա «ոչ»-⁠ն է, թե՞ «այո»-⁠ն։ Մի՞թե հենց դրա համար չենք շարունակում նկարել։"
+            } },
+          { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
+            "text": {
+              "en": "Hands down, everyone. The chefs are watching.",
+              "it": "Giù le mani, tutti. I cuochi guardano.",
+              "hy": "Ձեռքերն իջեցրեք, բոլորդ։ Խոհարարները նայում են։"
+            },
+            "react": {
+              "en": "They are. They always are. That sideways look is the whole show. You’ve all been painted now.",
+              "it": "È così. Guardano sempre. Quello sguardo di sbieco è tutta la mostra. Ora siete stati dipinti tutti.",
+              "hy": "Այո։ Միշտ նայում են։ Այդ շեղ հայացքն է ամբողջ ցուցադրությունը։ Հիմա բոլորդ նկարված եք։"
+            } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "A room voting for painting in 2026. That’s a curator’s triumph.",
+              "it": "Una sala che vota per la pittura nel 2026. Il trionfo di ogni curatore.",
+              "hy": "Սրահ, որ 2026-ին քվեարկում է գեղանկարչության օգտին։ Համադրողի հաղթանակ է։"
+            },
+            "react": {
+              "en": "Our curator would say the paintings did the voting. Our curator is usually right. Usually.",
+              "it": "La nostra curatela direbbe che hanno votato i quadri. Di solito ha ragione. Di solito.",
+              "hy": "Մեր համադրողը կասեր՝ նկարներն են քվեարկել։ Մեր համադրողը սովորաբար ճիշտ է։ Սովորաբար։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Off the record: the flies on the soundtrack drive the guards spare. I keep them in. What’s the bit of yours that drives everyone mad?",
+          "it": "Detto tra noi: le mosche della colonna sonora fanno impazzire i custodi. Io le tengo. Qual è la parte del vostro che fa impazzire tutti?",
+          "hy": "Մեր մեջ ասած՝ սաունդթրեքի ճանճերը խենթացնում են պահակներին։ Ես թողնում եմ։ Ձերի ո՞ր մասն է բոլորին խենթացնում։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "The units shed. Plaster dust on every step in Venice. The cleaners know us by name.",
+              "it": "Gli elementi perdono polvere. Gesso su ogni gradino di Venezia. Gli spazzini ci conoscono per nome.",
+              "hy": "Միավորները փոշի են թափում։ Գիպսի փոշի՝ Վենետիկի ամեն աստիճանին։ Մաքրողները մեզ անունով են ճանաչում։"
+            },
+            "react": {
+              "en": "Plaster dust as a signature. So you’re painting Venice. Very slowly. Very white.",
+              "it": "La polvere di gesso come firma. Quindi state dipingendo Venezia. Lentissimamente. In bianco.",
+              "hy": "Գիպսի փոշին՝ որպես ստորագրություն։ Ուրեմն Վենետիկն եք նկարում։ Շատ դանդաղ։ Շատ սպիտակ։"
+            } },
+          { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
+            "text": {
+              "en": "A fly soundtrack the guards hate. That’s the most honest thing in the building.",
+              "it": "Una colonna sonora di mosche odiata dai custodi. È la cosa più onesta dell’edificio.",
+              "hy": "Ճանճերի սաունդթրեք, որ պահակներն ատում են։ Շենքի ամենաազնիվ բանն է։"
+            },
+            "react": {
+              "en": "Isn’t it? Honesty is very annoying. That’s why I paint it in such nice colours.",
+              "it": "Vero? L’onestà è irritantissima. Per questo la dipingo con colori così belli.",
+              "hy": "Այդպես չէ՞։ Ազնվությունը շատ նյարդայնացնող է։ Դրա համար եմ այն այդքան գեղեցիկ գույներով նկարում։"
+            } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -2,
+            "text": {
+              "en": "Nothing. We don’t keep things in just to annoy people.",
+              "it": "Niente. Noi non teniamo le cose solo per irritare la gente.",
+              "hy": "Ոչինչ։ Մենք բաներ չենք պահում միայն մարդկանց նյարդայնացնելու համար։"
+            },
+            "react": {
+              "en": "Don’t you? Then why the Cross? Thirty-six feet of keeping something in. Hm?",
+              "it": "Ah no? E allora perché la Croce? Trentasei piedi di cose che tenete. Mm?",
+              "hy": "Իրո՞ք։ Իսկ ինչո՞ւ Խաչը։ Երեսունվեց ֆուտ՝ պահված մի բան։ Հը՞։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "“Are you staying long?” they ask. A third time. Exquisitely.",
+          "it": "«Vi fermate a lungo?», chiede. Per la terza volta. Squisitamente.",
+          "hy": "«Երկա՞ր եք մնալու»,— հարցնում է։ Երրորդ անգամ։ Նրբագեղորեն։"
+        },
+        "they": {
+          "en": "Between us. “Early One Morning” plays on the soundtrack, every day. I can’t get it out of my head. Is there a song you can’t get out of yours?",
+          "it": "Detto tra noi. Nella colonna sonora c’è «Early One Morning», ogni giorno. Non mi esce dalla testa. C’è una canzone che non esce dalla vostra?",
+          "hy": "Մեր մեջ ասած։ Սաունդթրեքում ամեն օր «Early One Morning»-⁠ն է հնչում։ Գլխիցս դուրս չի գալիս։ Իսկ ձեր գլխից դուրս չեկող երգ կա՞։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "Aram’s “one, two, three, lift”. Every bridge. We hear it in our sleep.",
+              "it": "Il «uno, due, tre, su» di Aram. A ogni ponte. Lo sentiamo nel sonno.",
+              "hy": "Արամի «մեկ, երկու, երեք, վեր»-⁠ը։ Ամեն կամրջի մոտ։ Քնած ժամանակ էլ ենք լսում։"
+            },
+            "react": {
+              "en": "One, two, three, lift. A work song. The oldest kind. Paint it. No. Sing it.",
+              "it": "Uno, due, tre, su. Un canto di lavoro. Il più antico. Dipingetelo. No. Cantatelo.",
+              "hy": "Մեկ, երկու, երեք, վեր։ Աշխատանքային երգ։ Ամենահին տեսակը։ Նկարեք։ Ոչ։ Երգեք։"
+            } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": 1,
+            "text": {
+              "en": "The vaporetto announcement. “Prossima fermata…” It’s our Early One Morning.",
+              "it": "L’annuncio del vaporetto. «Prossima fermata…» È il nostro Early One Morning.",
+              "hy": "Վապորետտոյի հայտարարությունը՝ «Prossima fermata…»։ Դա մեր Early One Morning-⁠ն է։"
+            },
+            "react": {
+              "en": "Lovely, isn’t it? A city that tells you where you are. Ours just plays birds and lets you guess.",
+              "it": "Bello, vero? Una città che ti dice dove sei. La nostra fa sentire gli uccelli e ti lascia indovinare.",
+              "hy": "Սիրուն է, չէ՞։ Քաղաք, որ ասում է՝ որտեղ ես։ Մերը թռչուններ է հնչեցնում ու թողնում, որ գուշակես։"
+            } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": {
+              "en": "One song on loop all summer. Your guards must be saints.",
+              "it": "Una canzone in loop tutta l’estate. I vostri custodi saranno dei santi.",
+              "hy": "Մեկ երգ՝ անվերջ, ամբողջ ամառ։ Ձեր պահակները երևի սրբեր են։"
+            },
+            "react": {
+              "en": "Saints? They’re critics. Every one has a review of the soundtrack. Ask them. Don’t.",
+              "it": "Santi? Sono critici. Ognuno ha la sua recensione della colonna sonora. Chiedetegliela. Anzi, no.",
+              "hy": "Սրբե՞ր։ Քննադատներ են։ Ամեն մեկն իր գրախոսությունն ունի սաունդթրեքի մասին։ Հարցրեք։ Մի՛ հարցրեք։"
+            } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": {
+              "en": "Three times you’ve asked if we’re staying long. Is that the song in your head?",
+              "it": "Tre volte ci avete chiesto se ci fermiamo a lungo. È quella la canzone che avete in testa?",
+              "hy": "Երեք անգամ հարցրիք՝ երկա՞ր ենք մնալու։ Դա՞ է ձեր գլխի երգը։"
+            },
+            "react": {
+              "en": "…Is it? Oh dear. Is it? Well. Are you? Staying? Long?",
+              "it": "…Lo è? Oddio. Lo è? Be’. E voi? Vi fermate? A lungo?",
+              "hy": "…Դա՞ է։ Վայ։ Դա՞ է։ Դե։ Մնալո՞ւ եք։ Երկա՞ր։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we’re all friends: the paintings are up, the birds are singing, the room is full. And you, out in the calli all day. Don’t you ever long for a wall?",
+          "it": "Visto che siamo tutti amici: i quadri sono appesi, gli uccelli cantano, la sala è piena. E voi, per calli tutto il giorno. Non vi manca mai una parete?",
+          "hy": "Քանի որ բոլորս ընկերներ ենք՝ նկարները կախված են, թռչունները երգում են, սրահը լիքն է։ Իսկ դուք ամբողջ օրը նրբանցքներում եք։ Երբեք պատ չե՞ք կարոտում։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "At every bridge. Then someone asks a question, and the street becomes the wall.",
+              "it": "A ogni ponte. Poi qualcuno fa una domanda, e la strada diventa la parete.",
+              "hy": "Ամեն կամրջի մոտ։ Հետո մեկը հարց է տալիս, ու փողոցը դառնում է պատ։"
+            },
+            "react": {
+              "en": "So you’ve printed nothing and still got questions. I’m almost jealous. Almost.",
+              "it": "Quindi non avete stampato niente e le domande le avete lo stesso. Quasi vi invidio. Quasi.",
+              "hy": "Ուրեմն ոչինչ չեք տպել, ու միևնույն է՝ հարցեր ունեք։ Համարյա նախանձում եմ։ Համարյա։"
+            } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": {
+              "en": "A collector offered us their hallway. Next to one of your chefs.",
+              "it": "Un collezionista ci ha offerto il suo corridoio. Accanto a uno dei vostri cuochi.",
+              "hy": "Մի կոլեկցիոներ մեզ իր միջանցքն առաջարկեց։ Ձեր խոհարարներից մեկի կողքին։"
+            },
+            "react": {
+              "en": "Did they? Which chef? The one with the knife, or the one with the look? It matters, you know.",
+              "it": "Davvero? Quale cuoco? Quello col coltello o quello con lo sguardo? Fa differenza, sapete.",
+              "hy": "Իրո՞ք։ Ո՞ր խոհարարի։ Դանակովի՞, թե՞ հայացքովի։ Դա կարևոր է, գիտե՞ք։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "A wall would only ask us questions all day.",
+              "it": "Una parete non farebbe che farci domande tutto il giorno.",
+              "hy": "Պատն ամբողջ օրը միայն հարցեր կտար մեզ։"
+            },
+            "react": {
+              "en": "Would that be so terrible? Would it? You see. It’s already started.",
+              "it": "Sarebbe così terribile? Davvero? Vedete. È già cominciato.",
+              "hy": "Դա այդքան սարսափելի՞ կլիներ։ Իրո՞ք։ Տեսնո՞ւմ եք։ Արդեն սկսվել է։"
+            } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross; they walk you to the corner, still asking. A card for Aram: “Our curator. Ask them anything. They won’t answer.”",
+      "it": "La folla segue la Croce; la Gran Bretagna vi accompagna all’angolo, sempre chiedendo. Un biglietto per Aram: «La nostra curatela. Chiedete pure. Non risponderà.»",
+      "hy": "Ամբոխը հետևում է Խաչին, իսկ նա ձեզ ուղեկցում է մինչև անկյուն՝ անընդհատ հարցնելով։ Մի այցեքարտ Արամի համար՝ «Մեր համադրողը։ Ինչ ուզեք, հարցրեք։ Չի պատասխանի»։"
+    },
+    "friends": {
+      "en": "The crowd drifts back to the chefs. They don’t. “Do come again. Are you staying long? Do.”",
+      "it": "La folla torna pian piano dai cuochi. La Gran Bretagna no. «Tornate, mi raccomando. Vi fermate a lungo? Fermatevi.»",
+      "hy": "Ամբոխը կամաց վերադառնում է խոհարարների մոտ։ Նա՝ ոչ։ «Անպայման նորից եկեք։ Երկա՞ր եք մնալու։ Մնացեք»։"
+    },
+    "room": {
+      "en": "The crowd is yours. They watch it go, then ask, very politely, where exactly you think it’s going.",
+      "it": "La folla è vostra. La Gran Bretagna la guarda andare, poi chiede, con grande cortesia, dove pensate esattamente che vada.",
+      "hy": "Ամբոխը ձերն է։ Նա նայում է, թե ինչպես է այն հեռանում, հետո շատ քաղաքավարի հարցնում՝ ձեր կարծիքով ո՞ւր է գնում։"
+    },
+    "cold": {
+      "en": "“How lovely,” they say, exquisitely, and go back inside. The birdsong loops. It sounds pointed.",
+      "it": "«Che bello», dice, squisitamente, e torna dentro. Gli uccellini ripartono. Suona come una frecciatina.",
+      "hy": "«Ինչ հաճելի է»,— ասում է նրբագեղորեն ու վերադառնում ներս։ Թռչունների երգը նորից է սկսվում։ Ակնարկի պես է հնչում։"
+    },
+    "lost": {
+      "en": "Twelve people drift in to eavesdrop on the chefs. The soundtrack swells into “Early One Morning”. Rather pointed.",
+      "it": "Dodici persone entrano a origliare i cuochi. La colonna sonora si gonfia in «Early One Morning». Una bella frecciatina.",
+      "hy": "Տասներկու մարդ ներս է մտնում խոհարարներին գաղտնի լսելու։ Սաունդթրեքն ուժգնանում է՝ «Early One Morning»։ Բավական ակնարկային։"
+    },
+    "draw": {
+      "en": "A recorded fly circles the steps. Everyone watches it. When it settles, nobody can remember the question.",
+      "it": "Una mosca registrata gira intorno ai gradini. La guardano tutti. Quando si posa, nessuno ricorda più la domanda.",
+      "hy": "Ձայնագրված մի ճանճ պտտվում է աստիճանների շուրջը։ Բոլորը նայում են նրան։ Երբ նստում է, ոչ ոք չի հիշում հարցը։"
+    }
+  }
+}

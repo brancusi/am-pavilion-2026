@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Aeolian Suite (Finland, 2026), as a paper cutout. Under Aalto's white zigzag trusses five silver-haired winds
+     on black tripods sway out of step, their fur shivering; the grey curtains billow; the hairstylist in the
+     striped jumper brushes one wind smooth; curly squiggles of wind-talk float up. One 6 s loop. -->
+<defs>
+  <filter id="fi-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <g id="fi-w">
+    <path d="M0 -8l-7 8M0 -8l7 8M0 -8v8" stroke="#2A2A2A" stroke-width="1.8"/><path d="M0 -8v-50" stroke="#2A2A2A" stroke-width="2"/>
+  </g>
+  <g id="fi-h">
+    <path d="M-14 0l2-5 2 4 2-6 2 5 2-6 2 5 2-6 2 5 2-6 2 5 2-6 2 5 2 1c2-12 0-28-14-36-14 8-16 24-14 36z" fill="#dadde1" class="fi-e"/>
+    <path d="M-7 -28c-3 8-3 16-2 24M0 -32v28M7 -28c3 8 3 16 2 24M-3 -30c-2 10-1 18 0 26M3 -30c2 10 1 18 0 26" stroke="#7c8288" stroke-width=".8" fill="none"/>
+    <path d="M-8 -26c2-4 5-7 8-8" stroke="#e6e8eb" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+  </g>
+  <g id="fi-horn"><path d="M-8 -30l-6-22 10 18zM2 -34l4-24 4 22zM8 -28l12-16-6 20z" fill="#dadde1" class="fi-e"/><path d="M-12 -48l4 14M6 -56l1 20M18 -42l-6 12" stroke="#8E949A" stroke-width=".6"/></g>
+  <g id="fi-q"><path d="M-2 -33c-6-8 0-16 8-14 6 2 4 10-2 9 3-3 0-6-3-4-3 2-2 6-1 9z" fill="#dadde1" class="fi-e"/></g>
+  <style>
+    .fi-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .fi-sway { transform-origin: 0 0; animation: fi-sway 3s ease-in-out infinite alternate; }
+    .fi-fur { transform-origin: 0 -58px; animation: fi-fur 2s ease-in-out infinite; }
+    .fi-cur { transform-origin: 0 36px; animation: fi-cur 3s ease-in-out infinite alternate; }
+    .fi-brush { transform-origin: 252px 102px; animation: fi-brush 1s ease-in-out infinite; }
+    .fi-sq { opacity: 0; animation: fi-sq 3s ease-out infinite; }
+    @keyframes fi-sway { from { transform: rotate(-6deg); } to { transform: rotate(6deg); } }
+    @keyframes fi-fur { 0%, 100% { transform: scale(1, 1); } 20% { transform: scale(1.06, .93); } 40% { transform: scale(.97, 1.04); } 60% { transform: scale(1, 1); } }
+    @keyframes fi-cur { from { transform: skewX(-2deg) scaleX(1); } to { transform: skewX(2.5deg) scaleX(1.02); } }
+    @keyframes fi-brush { 0% { transform: rotate(-14deg); } 70% { transform: rotate(12deg); } 100% { transform: rotate(-14deg); } }
+    @keyframes fi-sq { 0% { opacity: 0; transform: translateY(0); } 20% { opacity: 1; } 100% { opacity: 0; transform: translateY(-16px); } }
+    @media (prefers-reduced-motion: reduce) { .fi-sway, .fi-fur, .fi-cur, .fi-brush, .fi-sq { animation: none; } }
+  </style>
+</defs>
+<!-- back: zigzag truss ceiling, curtain walls, speakers -->
+<rect width="320" height="180" fill="#F3F1EC"/>
+<path d="M0 36V8l20 20 20-20 20 20 20-20 20 20 20-20 20 20 20-20 20 20 20-20 20 20 20-20 20 20 20-20 20 20 20-20 20 20v8z" fill="#e7e4dc"/>
+<path d="M0 8l20 20 20-20 20 20 20-20 20 20 20-20 20 20 20-20 20 20 20-20 20 20 20-20 20 20 20-20 20 20 20-20M0 36h320" stroke="#fffcf5" stroke-width="2.4" fill="none"/>
+<path d="M20 28v8M60 28v8M100 28v8M140 28v8M180 28v8M220 28v8M260 28v8M300 28v8" stroke="#d6d2c8" stroke-width="1"/>
+<g class="fi-cur">
+  <rect y="36" width="320" height="92" fill="#b9bec4"/>
+  <path d="M10 36v92M24 36v92M38 36v92M52 36v92M66 36v92M80 36v92M94 36v92M108 36v92M122 36v92M136 36v92M150 36v92M164 36v92M178 36v92M192 36v92M206 36v92M220 36v92M234 36v92M248 36v92M262 36v92M276 36v92M290 36v92M304 36v92" stroke="#a6acb2" stroke-width="2.2"/>
+  <path d="M17 36v92M45 36v92M73 36v92M101 36v92M129 36v92M157 36v92M185 36v92M213 36v92M241 36v92M269 36v92M297 36v92" stroke="#c9cdd1" stroke-width="1.2"/>
+</g>
+<g filter="url(#fi-p)" class="fi-e"><rect x="58" y="40" width="16" height="12" fill="#2A2A2A"/><rect x="58" y="52" width="16" height="12" fill="#2A2A2A"/><rect x="250" y="40" width="10" height="8" fill="#2A2A2A"/></g>
+<g fill="#5a5a5a"><circle cx="66" cy="46" r="3.4"/><circle cx="66" cy="58" r="3.4"/><circle cx="255" cy="44" r="2.2"/></g>
+<!-- the floor and the low benches -->
+<rect y="128" width="320" height="52" fill="#a9abad"/><path d="M0 128h320" stroke="#8e9194" stroke-width="1"/>
+<g filter="url(#fi-p)" class="fi-e" fill="#D9C7A6"><path d="M-4 114h46v6H-4zM278 114h46v6h-46z"/></g>
+<path d="M4 120v6M34 120v6M286 120v6M316 120v6" stroke="#b49f7a" stroke-width="2"/>
+<!-- the five winds in a ring -->
+<g filter="url(#fi-p)">
+  <g transform="translate(128 116) scale(.72)"><g class="fi-sway" style="animation-delay:-1.2s"><use href="#fi-w"/><g class="fi-fur" style="animation-delay:-.6s"><g transform="translate(0 -58) scale(1.4)"><use href="#fi-h"/><use href="#fi-q"/></g></g></g></g>
+  <g transform="translate(194 116) scale(.72)"><g class="fi-sway" style="animation-delay:-2.4s;animation-duration:3.6s"><use href="#fi-w"/><g class="fi-fur" style="animation-delay:-1.4s"><g transform="translate(0 -58) scale(1.4)"><use href="#fi-horn"/><use href="#fi-h"/></g></g></g></g>
+  <g transform="translate(96 124) scale(.86)"><g class="fi-sway" style="animation-duration:3.4s"><use href="#fi-w"/><g class="fi-fur"><g transform="translate(0 -58) scale(1.4)"><use href="#fi-horn"/><use href="#fi-h"/></g></g></g></g>
+  <g transform="translate(160 128) scale(.9)"><g class="fi-sway" style="animation-delay:-.6s;animation-duration:3.2s"><use href="#fi-w"/><g class="fi-fur" style="animation-delay:-1s"><g transform="translate(0 -58) scale(1.5 1.56)"><use href="#fi-h"/></g></g></g></g>
+  <g transform="translate(228 126) scale(.92)"><g class="fi-sway" style="animation-delay:-1.8s;animation-duration:4s"><use href="#fi-w"/><g class="fi-fur" style="animation-delay:-.3s"><g transform="translate(0 -58) scale(1.4)"><use href="#fi-h"/><use href="#fi-q"/></g></g></g></g>
+</g>
+<!-- the hairstylist with the pink paddle brush -->
+<g filter="url(#fi-p)">
+  <path d="M252 122h4v16h-4zM258 122h4v16h-4z" fill="#3b3b3b"/><path d="M251 137h5v2h-5zM258 137h5v2h-5z" fill="#1d1d1d"/>
+  <path d="M249 100h16l1 23h-18z" fill="#F2A6B8" class="fi-e"/><path d="M249 105h16M249 110h16.4M248.6 115h17M248.4 120h17.4" stroke="#d63a4a" stroke-width="2"/>
+  <circle cx="257" cy="95" r="4.6" fill="#d9a882" class="fi-e"/><path d="M252.4 95c0-7 9.2-7 9.2 0l-1-1.6h-7.2z" fill="#6a3f24"/>
+</g>
+<g class="fi-brush" filter="url(#fi-p)"><path d="M251 103l-11-24" stroke="#F2A6B8" stroke-width="3" stroke-linecap="round"/><path d="M240 79l-4-9" stroke="#e0809a" stroke-width="1.8" stroke-linecap="round"/><rect x="229" y="56" width="9" height="14" rx="4" fill="#F2A6B8" class="fi-e" transform="rotate(-24 233 63)"/></g>
+<!-- wind-talk squiggles -->
+<g fill="none" stroke="#6b7076" stroke-width=".9" stroke-linecap="round">
+  <path class="fi-sq" d="M110 40c2-3 5-1 3 2s-5 1-2-3 7-2 6 2"/>
+  <path class="fi-sq" style="animation-delay:-1s" d="M176 34c2-3 5-1 3 2s-5 1-2-3 7-2 6 2"/>
+  <path class="fi-sq" style="animation-delay:-2s" d="M212 42c2-3 5-1 3 2s-5 1-2-3 7-2 6 2"/>
+</g>
+</svg>

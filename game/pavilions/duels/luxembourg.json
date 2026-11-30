@@ -1,0 +1,1032 @@
+{
+  "id": "luxembourg",
+  "version": 2,
+  "note": "Aline Bouvy as the impeccably polite abject: calm, precise, funny on purpose, drops the title like a punchline; circulation, flow, blockage, ‘affirmative abjection’; never apologises for the title, never says ‘toilet humour’; rattled, ever more polite and French while ‘merde’ quietly vanishes. PG. Jokes stay on the title, the felt creature, the mirrors and E.T.; never the artist’s body, femininity or Lions.",
+  "where": {
+    "en": "Outside the Luxembourg Pavilion, at the top of the Sale d’Armi stairs",
+    "it": "Davanti al Padiglione Lussemburgo, in cima alle scale delle Sale d’Armi",
+    "hy": "Լյուքսեմբուրգի տաղավարի դիմաց՝ Սալե դ’Արմիի աստիճանների վերևում"
+  },
+  "intro": {
+    "en": "the Luxembourg Pavilion’s artist",
+    "it": "l’artista del Padiglione Lussemburgo",
+    "hy": "Լյուքսեմբուրգի տաղավարի արվեստագետը"
+  },
+  "crowd": ["tourist","tourist","tourist","influencer","influencer","influencer","critic","critic","critic","student","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Bonjour, welcome, do come up. You’ll have seen the title on the banner. Everyone has. The guards say it on the radio forty times a day. We are very proud.",
+          "it": "Bonjour, benvenuti, salite pure. Avrete visto il titolo sullo striscione. L’hanno visto tutti. I custodi lo dicono alla radio quaranta volte al giorno. È il nostro orgoglio.",
+          "hy": "Bonjour, բարի գալուստ, բարձրացեք։ Վերնագիրը պաստառին երևի տեսել եք։ Բոլորն են տեսել։ Պահակները ռադիոյով օրը քառասուն անգամ են այն ասում։ Շատ հպարտ ենք։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","critic"],
+            "rapport": 2,
+            "text": {
+              "en": "We came for the title and stayed for the film.",
+              "it": "Siamo venuti per il titolo e rimasti per il film.",
+              "hy": "Եկանք վերնագրի համար, մնացինք ֆիլմի համար։"
+            },
+            "react": {
+              "en": "How kind. Most people come for the title and stay for the tote bag. You were very well brought up.",
+              "it": "Che gentili. Quasi tutti vengono per il titolo e restano per la tote bag. Avete un’ottima educazione.",
+              "hy": "Ինչ բարի եք։ Մեծ մասը գալիս է վերնագրի համար, մնում՝ տոպրակի։ Ձեզ շատ լավ են դաստիարակել։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "We could read the banner from Tesa 41. Very legible.",
+              "it": "Lo striscione si leggeva da Tesa 41. Leggibilissimo.",
+              "hy": "Պաստառը Tesa 41-⁠ից էլ էր կարդացվում։ Շատ ընթեռնելի է։"
+            },
+            "react": {
+              "en": "Thank you. Clarity is a courtesy. We spent a long time on the font.",
+              "it": "Grazie. La chiarezza è una cortesia. Sul carattere ci abbiamo lavorato a lungo.",
+              "hy": "Շնորհակալություն։ Պարզությունը քաղաքավարություն է։ Տառատեսակի վրա երկար ենք աշխատել։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["influencer","tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "We assumed it was a review.",
+              "it": "Pensavamo fosse una recensione.",
+              "hy": "Կարծեցինք՝ գրախոսական է։"
+            },
+            "react": {
+              "en": "Ha. Many people assume that. Then they come in, and it is a mirror. So, in a way, yes.",
+              "it": "Ah. Lo pensano in tanti. Poi entrano, ed è uno specchio. Quindi, in un certo senso, sì.",
+              "hy": "Հա։ Շատերն են այդպես կարծում։ Հետո ներս են մտնում, ու դա հայելի է։ Այնպես որ, մի տեսակ, այո։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Our subject is humble and universal, something everyone does every day. Circulation. Flow. And what happens when it all gets blocked. Rather like your Cross in a calle.",
+          "it": "Il nostro tema è umile e universale, una cosa che tutti fanno ogni giorno. Circolazione. Flusso. E cosa succede quando tutto si blocca. Un po’ come la vostra Croce in una calle.",
+          "hy": "Մեր թեման համեստ է ու համընդհանուր, մի բան, որ բոլորն ամեն օր անում են։ Շրջանառություն։ Հոսք։ Եվ թե ինչ է լինում, երբ ամեն ինչ խցանվում է։ Մոտավորապես ինչպես ձեր Խաչը կալլեում։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "A Cross stuck in a calle is a blockage. We’ve been doing affirmative abjection all along.",
+              "it": "Una Croce incastrata in una calle è un’ostruzione. Facciamo abiezione affermativa da sempre.",
+              "hy": "Կալլեում խրված Խաչը խցան է։ Մենք ամբողջ ընթացքում հաստատող աբյեկցիա ենք արել։"
+            },
+            "react": {
+              "en": "You see? Everyone is. Mary Douglas would have adored your traffic jams.",
+              "it": "Visto? Lo fanno tutti. Mary Douglas avrebbe adorato i vostri ingorghi.",
+              "hy": "Տեսնո՞ւմ եք։ Բոլորն են անում։ Մերի Դուգլասը կպաշտեր ձեր խցանումները։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "We get stuck in calli. You got stuck on a title.",
+              "it": "Noi ci incastriamo nelle calli. Voi su un titolo.",
+              "hy": "Մենք խրվում ենք կալլեներում։ Դուք խրվել եք վերնագրի վրա։"
+            },
+            "react": {
+              "en": "Not stuck. Installed. The title is load-bearing. Remove it and the pavilion falls down.",
+              "it": "Non incastrati. Installati. Il titolo è portante. Toglietelo e il padiglione crolla.",
+              "hy": "Ոչ թե խրվել, այլ տեղադրվել։ Վերնագիրը կրող պատ է։ Հանեք, ու տաղավարը կփլվի։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "The students call the plaster offcuts ‘la petite merde’. Affectionately.",
+              "it": "Gli studenti chiamano gli scarti di gesso «la petite merde». Con affetto.",
+              "hy": "Ուսանողները գիպսի մնացորդներին «la petite merde» են ասում։ Սիրով։"
+            },
+            "react": {
+              "en": "Charming. Please don’t let them say it on the radio. That is reserved for the guards.",
+              "it": "Delizioso. Ma non lasciate che lo dicano alla radio. Quello spetta ai custodi.",
+              "hy": "Հմայիչ է։ Միայն թե ռադիոյով չասեն, խնդրում եմ։ Դա պահակների իրավունքն է։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They grow more polite; the title has quietly stopped coming up.",
+          "it": "Si fa sempre più cortese; il titolo, in silenzio, è sparito dal discorso.",
+          "hy": "Գնալով ավելի քաղաքավարի է դառնում, իսկ վերնագիրը կամացուկ անհետացել է խոսքից։"
+        },
+        "they": {
+          "en": "Mais oui: circulation of matter, of energy, of life. The sealed, clean subject is a fantasy. Kristeva, naturally. Douglas, of course. Pardon. Do continue.",
+          "it": "Mais oui: circolazione della materia, dell’energia, della vita. Il soggetto sigillato e pulito è una fantasia. Kristeva, naturalmente. Douglas, ovviamente. Pardon. Prego, continuate.",
+          "hy": "Mais oui։ Նյութի, էներգիայի, կյանքի շրջանառություն։ Փակ, մաքուր սուբյեկտը ֆանտազիա է։ Կրիստևա, բնականաբար։ Դուգլաս, իհարկե։ Pardon։ Շարունակեք, խնդրեմ։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector asked us if the film comes in a tin, like Manzoni’s.",
+              "it": "Un collezionista ci ha chiesto se il film esce in scatoletta, come quella di Manzoni.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ ֆիլմը տուփո՞վ է վաճառվում, Մանձոնիի պես։"
+            },
+            "react": {
+              "en": "Manzoni priced his by its weight in gold. A film weighs nothing. Please tell them that is not a discount.",
+              "it": "Manzoni la vendeva a peso d’oro. Un film non pesa niente. Ditegli, per favore, che non è uno sconto.",
+              "hy": "Մանձոնին իրենը գնահատում էր ոսկու կշռով։ Ֆիլմը ոչինչ չի կշռում։ Խնդրում եմ, ասեք նրան, որ դա զեղչ չէ։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "You’ve stopped saying the title.",
+              "it": "Avete smesso di dire il titolo.",
+              "hy": "Դադարել եք վերնագիրն ասել։"
+            },
+            "react": {
+              "en": "Have I? How rude of me. The… the work. Thank you for noticing.",
+              "it": "Davvero? Che maleducazione. L’… l’opera. Grazie di avermelo fatto notare.",
+              "hy": "Իսկապե՞ս։ Ինչ անքաղաքավարի է։ Գործը… գործը։ Շնորհակալ եմ, որ նկատեցիք։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "It’s wonderful how much theory a single word can carry.",
+              "it": "È splendido quanta teoria riesca a portare una sola parola.",
+              "hy": "Հիասքանչ է, թե որքան տեսություն կարող է կրել մեկ բառը։"
+            },
+            "react": {
+              "en": "Thank you. One word, three philosophers. Very efficient circulation.",
+              "it": "Grazie. Una parola, tre filosofi. Circolazione molto efficiente.",
+              "hy": "Շնորհակալություն։ Մեկ բառ, երեք փիլիսոփա։ Շատ արդյունավետ շրջանառություն։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "Say the title. Go on. The guards manage it forty times a day.",
+              "it": "Dite il titolo. Su. I custodi ce la fanno quaranta volte al giorno.",
+              "hy": "Ասեք վերնագիրը։ Դե՜։ Պահակները օրը քառասուն անգամ կարողանում են։"
+            },
+            "react": {
+              "en": "…La Merde. There. Merci. Nobody needed to film that.",
+              "it": "…La Merde. Ecco. Merci. Non c’era bisogno di filmarlo.",
+              "hy": "…La Merde։ Ահա։ Merci։ Դա նկարելու կարիք չկար։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "You see? Everyone smiles at the title, then goes very quiet in the film. That is the work. Your walk, I think, people smile at, and then… they walk on?",
+          "it": "Visto? Tutti sorridono al titolo, poi nel film calano nel silenzio. L’opera è quella. Alla vostra passeggiata, credo, la gente sorride, e poi… tira dritto?",
+          "hy": "Տեսնո՞ւմ եք։ Բոլորը ժպտում են վերնագրին, հետո ֆիլմի ժամանակ լրիվ լռում։ Գործը դա է։ Ձեր զբոսանքին, կարծում եմ, ժպտում են, հետո… անցնում գնո՞ւմ են։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 1,
+            "text": {
+              "en": "Most do. Some help carry. One got plaster on their good shoes and never forgave us.",
+              "it": "Quasi tutti. Qualcuno aiuta. A qualcuno abbiamo sporcato di gesso le scarpe buone: rancore eterno.",
+              "hy": "Մեծ մասը՝ այո։ Ոմանք օգնում են տանել։ Մեկի լավ կոշիկներին գիպս թափվեց, ու մեզ երբեք չներեց։"
+            },
+            "react": {
+              "en": "Shame and plaster dust. You are closer to us than you think.",
+              "it": "Vergogna e polvere di gesso. Ci somigliate più di quanto pensiate.",
+              "hy": "Ամոթ ու գիպսի փոշի։ Մեզ ավելի մոտ եք, քան կարծում եք։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "They walk on to you. We send them up the stairs.",
+              "it": "Tirano dritto fino a voi. Siamo noi a mandarli su per le scale.",
+              "hy": "Գալիս են ձեզ մոտ։ Մենք ենք նրանց վեր ուղարկում։"
+            },
+            "react": {
+              "en": "Very generous. They arrive slightly out of breath, which is the correct state for abjection.",
+              "it": "Che generosità. Arrivano un po’ col fiatone, che è lo stato giusto per l’abiezione.",
+              "hy": "Շատ առատաձեռն է։ Գալիս են մի քիչ շնչակտուր, ինչն աբյեկցիայի համար ճիշտ վիճակ է։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["critic","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "Can a title be the artwork? Or is it the tote bag?",
+              "it": "Un titolo può essere l’opera? O l’opera è la tote bag?",
+              "hy": "Վերնագիրը կարո՞ղ է գործը լինել։ Թե՞ գործը տոպրակն է։"
+            },
+            "react": {
+              "en": "The title is the door. The tote bag is the receipt. The work is what you feel in between.",
+              "it": "Il titolo è la porta. La tote bag è lo scontrino. L’opera è ciò che senti in mezzo.",
+              "hy": "Վերնագիրը դուռն է։ Տոպրակը՝ անդորրագիրը։ Գործն այն է, ինչ զգում եք արանքում։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "A serious question. Can humour be a serious strategy? One critic found ours abrasive, but not gratuitous. I keep that on the fridge. Is yours funny on purpose?",
+          "it": "Una domanda seria. L’umorismo può essere una strategia seria? Un critico ha trovato il nostro abrasivo, ma non gratuito. Lo tengo sul frigo. Il vostro fa ridere apposta?",
+          "hy": "Լուրջ հարց։ Հումորը կարո՞ղ է լուրջ ռազմավարություն լինել։ Մի քննադատ մերը համարեց կծու, բայց ոչ անտեղի։ Սառնարանին եմ փակցրել։ Ձերը դիտմա՞մբ է ծիծաղելի։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "Ours is funny by accident. A 36-foot Cross in a city of bridges is slapstick with a theory.",
+              "it": "Il nostro fa ridere per caso. Una Croce di 36 piedi in una città di ponti è slapstick con teoria.",
+              "hy": "Մերը պատահաբար է ծիծաղելի։ 36 ֆուտանոց Խաչը կամուրջների քաղաքում տեսությամբ ֆարս է։"
+            },
+            "react": {
+              "en": "Slapstick with a theory. That is the best description of the Biennale I have heard all year.",
+              "it": "Slapstick con teoria. La miglior descrizione della Biennale che abbia sentito quest’anno.",
+              "hy": "Տեսությամբ ֆարս։ Բիենալեի լավագույն նկարագրությունն է, որ լսել եմ այս տարի։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "Abrasive but not gratuitous. That’s the review of every pavilion with a cheeky title.",
+              "it": "Abrasivo ma non gratuito. È la recensione di ogni padiglione dal titolo sfacciato.",
+              "hy": "Կծու, բայց ոչ անտեղի։ Լկտի վերնագրով ամեն տաղավարի գրախոսականն է դա։"
+            },
+            "react": {
+              "en": "There is only one pavilion with this title. We checked. Twice. Thoroughly.",
+              "it": "C’è un solo padiglione con questo titolo. Abbiamo controllato. Due volte. A fondo.",
+              "hy": "Այս վերնագրով միայն մեկ տաղավար կա։ Ստուգել ենք։ Երկու անգամ։ Մանրակրկիտ։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "The students laughed at the film, then went very quiet on the bus home.",
+              "it": "Gli studenti hanno riso al film, poi sull’autobus del ritorno non hanno detto una parola.",
+              "hy": "Ուսանողները ծիծաղեցին ֆիլմի վրա, հետո տուն գնացող ավտոբուսում լրիվ լռեցին։"
+            },
+            "react": {
+              "en": "Then it worked. The bus is where it hits. Our creature takes the bus too.",
+              "it": "Allora ha funzionato. È sull’autobus che colpisce. Anche la nostra creatura prende l’autobus.",
+              "hy": "Ուրեմն ստացվեց։ Ավտոբուսում է հասնում։ Մեր արարածն էլ է ավտոբուսով գնում։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They have begun to sound like an etiquette manual.",
+          "it": "Comincia a sembrare un manuale di galateo.",
+          "hy": "Սկսել է վարվելակարգի ձեռնարկի պես խոսել։"
+        },
+        "they": {
+          "en": "One does not apologise for a title. One does not explain a joke. One simply sits in a mirrored room and lets the joke look back at you. Do forgive me.",
+          "it": "Non ci si scusa per un titolo. Non si spiega una battuta. Ci si siede in una stanza di specchi e si lascia che la battuta ti guardi. Vogliate perdonarmi.",
+          "hy": "Վերնագրի համար ներողություն չեն խնդրում։ Կատակը չեն բացատրում։ Պարզապես նստում են հայելապատ սենյակում ու թողնում, որ կատակը քեզ նայի։ Ներեցեք ինձ։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "We explain ours all the time. Mostly to vaporetto crews, about the Cross.",
+              "it": "Noi il nostro lo spieghiamo di continuo. Soprattutto ai marinai del vaporetto, sulla Croce.",
+              "hy": "Մենք մերը անընդհատ ենք բացատրում։ Հիմնականում վապորետտոյի անձնակազմին՝ Խաչի մասին։"
+            },
+            "react": {
+              "en": "Vaporetto crews are the hardest critics in Venice. Our creature failed with them too.",
+              "it": "I marinai del vaporetto sono i critici più duri di Venezia. Anche la nostra creatura con loro ha fallito.",
+              "hy": "Վապորետտոյի անձնակազմը Վենետիկի ամենախիստ քննադատն է։ Մեր արարածն էլ նրանց մոտ ձախողվեց։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector told us your mirrors were the best portrait they’ve ever had done.",
+              "it": "Un collezionista ci ha detto che i vostri specchi sono il miglior ritratto che gli abbiano mai fatto.",
+              "hy": "Մի կոլեկցիոներ ասաց, որ ձեր հայելիները իր երբևէ ունեցած լավագույն դիմանկարն են։"
+            },
+            "react": {
+              "en": "And it was free. Please do not tell the collector it was free.",
+              "it": "Ed era gratis. Per favore, non dite al collezionista che era gratis.",
+              "hy": "Ու անվճար էր։ Խնդրում եմ, կոլեկցիոներին չասեք, որ անվճար էր։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Your mirrors are two-way. Who’s on the other side, the press office?",
+              "it": "I vostri specchi sono spia. Chi c’è dall’altra parte, l’ufficio stampa?",
+              "hy": "Ձեր հայելիները միակողմանի են։ Մյուս կողմում ով է՝ մամուլի գրասենյա՞կը։"
+            },
+            "react": {
+              "en": "Nobody. That is the horror. Kristeva wrote a whole book about it. Roughly.",
+              "it": "Nessuno. È questo l’orrore. Kristeva ci ha scritto un libro intero. Più o meno.",
+              "hy": "Ոչ ոք։ Սարսափն էլ դա է։ Կրիստևան դրա մասին մի ամբողջ գիրք է գրել։ Մոտավորապես։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "That’s the third ‘forgive me’. You never say the title any more.",
+              "it": "È il terzo «perdonatemi». Il titolo non lo dite più.",
+              "hy": "Երրորդ անգամ եք «ներեցեք» ասում։ Վերնագիրն այլևս չեք ասում։"
+            },
+            "react": {
+              "en": "The title is implied. Everyone in this crowd is thinking it. That is participation.",
+              "it": "Il titolo è sottinteso. Qui lo stanno pensando tutti. Questa è partecipazione.",
+              "hy": "Վերնագիրը ենթադրվում է։ Այս ամբոխում բոլորն են դա մտածում։ Սա մասնակցություն է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Hands up who laughed at the title! Everyone. Who went quiet in the film? Some. And who laughed at the walk? Oh dear. Laughing with, I’m sure.",
+          "it": "Alzi la mano chi ha riso del titolo! Tutti. Chi ha taciuto durante il film? Alcuni. E chi ha riso della passeggiata? Oh, cielo. Ridevano con voi, di sicuro.",
+          "hy": "Ով ծիծաղեց վերնագրի վրա, ձեռք բարձրացնի՜։ Բոլորը։ Ո՞վ լռեց ֆիլմի ժամանակ։ Ոմանք։ Իսկ ո՞վ ծիծաղեց զբոսանքի վրա։ Վա՜յ։ Ձեզ հետ էին ծիծաղում, վստահ եմ։"
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": ["critic","student"],
+            "rapport": -1,
+            "text": {
+              "en": "Hands up who looked in your mirrors and found themselves instead of the art.",
+              "it": "Alzi la mano chi nei vostri specchi cercava l’opera e ha trovato la propria faccia.",
+              "hy": "Ձեռք բարձրացնի, ով նայեց ձեր հայելիներին ու արվեստի փոխարեն ինքն իրեն գտավ։"
+            },
+            "react": {
+              "en": "All of them. That IS the art. You have just given the tour for me.",
+              "it": "Tutti. L’opera È quella. Mi avete appena fatto la visita guidata.",
+              "hy": "Բոլորը։ Արվեստը ՀԵՆՑ դա է։ Դուք հենց նոր իմ փոխարեն էքսկուրսիա անցկացրիք։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["influencer","tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "Laughing at a walk is still exercise.",
+              "it": "Ridere di una passeggiata è già sport.",
+              "hy": "Զբոսանքի վրա ծիծաղելն էլ է մարզանք։"
+            },
+            "react": {
+              "en": "Ha. Very healthy. Circulation, you see. Everything comes back to circulation.",
+              "it": "Ah. Molto sano. Circolazione, vedete. Tutto torna alla circolazione.",
+              "hy": "Հա։ Շատ առողջարար է։ Շրջանառություն, տեսնո՞ւմ եք։ Ամեն ինչ վերադառնում է շրջանառությանը։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Laughter, then silence, in one room. Most pavilions can’t manage either.",
+              "it": "Risate, poi silenzio, nella stessa sala. Molti padiglioni non ottengono né l’uno né l’altro.",
+              "hy": "Ծիծաղ, հետո լռություն՝ նույն սրահում։ Տաղավարների մեծ մասը ոչ մեկին էլ չի հասնում։"
+            },
+            "react": {
+              "en": "You are too kind. Truly. We will put that in the next publication, uncredited.",
+              "it": "Troppo gentili. Davvero. Lo metteremo nella prossima pubblicazione, senza citarvi.",
+              "hy": "Չափազանց բարի եք։ Իսկապես։ Կդնենք հաջորդ հրապարակման մեջ՝ առանց ձեզ նշելու։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": {
+          "en": "The film should travel. Festivals, museums, a classroom or two. Our creature loves public transport. And your walk? Does it travel, or is it, how to say, local?",
+          "it": "Il film dovrebbe viaggiare. Festival, musei, un’aula o due. La nostra creatura adora i mezzi pubblici. E la vostra passeggiata? Viaggia o è, come dire, locale?",
+          "hy": "Ֆիլմը պիտի ճանապարհորդի։ Փառատոներ, թանգարաններ, մի երկու լսարան։ Մեր արարածը սիրում է հասարակական տրանսպորտ։ Իսկ ձեր զբոսանքը ճանապարհորդո՞ւմ է, թե, ինչպես ասել, տեղական է։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "A museum director asked about your film at dinner. They were too shy to say the title.",
+              "it": "A cena, chi dirige un museo ci ha chiesto del vostro film. Troppa timidezza per dire il titolo.",
+              "hy": "Ընթրիքին մի թանգարանի տնօրեն հարցրեց ձեր ֆիլմի մասին։ Վերնագիրն ասել չհամարձակվեց։"
+            },
+            "react": {
+              "en": "They all are. It is our secret weapon. Shyness is how we know it works.",
+              "it": "Succede a tutti. È la nostra arma segreta. Dalla timidezza capiamo che funziona.",
+              "hy": "Բոլորն էլ այդպես են։ Մեր գաղտնի զենքն է։ Ամաչկոտությունից ենք հասկանում, որ աշխատում է։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "It travels about four kilometres a day. On foot.",
+              "it": "Viaggia per circa quattro chilometri al giorno. A piedi.",
+              "hy": "Օրական մոտ չորս կիլոմետր է ճանապարհորդում։ Ոտքով։"
+            },
+            "react": {
+              "en": "Very local. Very sustainable. Very… wholesome. We mean it kindly.",
+              "it": "Molto locale. Molto sostenibile. Molto… genuina. In senso buono.",
+              "hy": "Շատ տեղական։ Շատ կայուն։ Շատ… առողջ։ Բարի մտքով ենք ասում։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "Your hero takes the bus. Ours walks. We know who the hero is.",
+              "it": "Il vostro eroe prende l’autobus. Il nostro cammina. Sappiamo chi è l’eroe.",
+              "hy": "Ձեր հերոսը ավտոբուսով է գնում։ Մերը՝ ոտքով։ Գիտենք, թե ով է հերոսը։"
+            },
+            "react": {
+              "en": "Our hero has googly eyes and a seat on the number 2. Yours has blisters.",
+              "it": "Il nostro eroe ha gli occhi ballerini e un posto a sedere sul 2. Il vostro ha le vesciche.",
+              "hy": "Մեր հերոսն ունի խաղալիք աչքեր ու նստատեղ 2 համարի ավտոբուսում։ Ձերը՝ կոշտուկներ։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They are now apologising for things nobody has mentioned.",
+          "it": "Ora chiede scusa per cose che nessuno ha nominato.",
+          "hy": "Հիմա ներողություն է խնդրում բաների համար, որոնք ոչ ոք չի հիշատակել։"
+        },
+        "they": {
+          "en": "Pardon, the creature is, how to say, not for sale; it is a character; well, perhaps a small edition; excuse me; one does not discuss these things on the stairs.",
+          "it": "Pardon, la creatura non è, come dire, in vendita; è un personaggio; be’, forse una piccola tiratura; scusate; di queste cose non si parla sulle scale.",
+          "hy": "Pardon, արարածը, ինչպես ասել, վաճառքի չէ, կերպար է… դե, գուցե փոքր տպաքանակ… ներեցեք, այսպիսի բաներ աստիճաններին չեն քննարկում։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "A character with a career. That film deserves a cinema, not a staircase.",
+              "it": "Un personaggio con una carriera. Quel film merita un cinema, non una scala.",
+              "hy": "Կարիերա ունեցող կերպար։ Այդ ֆիլմին կինոթատրոն է պետք, ոչ թե աստիճանավանդակ։"
+            },
+            "react": {
+              "en": "Merci. A cinema. With a box office, where everyone must say the title to buy a ticket.",
+              "it": "Merci. Un cinema. Con una cassa dove, per avere il biglietto, bisogna dire il titolo.",
+              "hy": "Merci։ Կինոթատրոն։ Տոմսարկղով, որտեղ տոմս գնելու համար պիտի վերնագիրն ասես։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "Our units are for sale. The students would rather they weren’t.",
+              "it": "I nostri elementi sono in vendita. Gli studenti preferirebbero di no.",
+              "hy": "Մեր միավորները վաճառվում են։ Ուսանողները կնախընտրեին, որ չվաճառվեին։"
+            },
+            "react": {
+              "en": "Then the students understand art. Shame is loving a thing and pricing it anyway.",
+              "it": "Allora gli studenti capiscono l’arte. La vergogna è amare una cosa e darle un prezzo lo stesso.",
+              "hy": "Ուրեմն ուսանողներն արվեստից հասկանում են։ Ամոթը սիրելն է ու միևնույն է գին դնելը։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "A small edition of a waste creature. Manzoni did that in tins sixty-five years ago.",
+              "it": "Una piccola tiratura di una creatura di scarto. Manzoni l’ha fatto in scatoletta sessantacinque anni fa.",
+              "hy": "Թափոնային արարածի փոքր տպաքանակ։ Մանձոնին դա տուփերով արեց վաթսունհինգ տարի առաջ։"
+            },
+            "react": {
+              "en": "Manzoni did it in TINS. We did it in felt, with eyes. Progress is slow, but it blinks.",
+              "it": "Manzoni l’ha fatto in SCATOLETTA. Noi in feltro, con gli occhi. Il progresso è lento, ma sbatte le palpebre.",
+              "hy": "Մանձոնին արեց ՏՈՒՓԵՐՈՎ։ Մենք՝ թաղիքով, աչքերով։ Առաջընթացը դանդաղ է, բայց թարթում է։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "You’ve apologised four times. Nobody here is shocked. Say the word.",
+              "it": "Avete chiesto scusa quattro volte. Qui nessuno si scandalizza. Dite la parola.",
+              "hy": "Չորս անգամ ներողություն խնդրեցիք։ Այստեղ ոչ ոք ցնցված չէ։ Ասեք բառը։"
+            },
+            "react": {
+              "en": "…Merde. Fine. There. It is only a word. It only bites when you whisper it.",
+              "it": "…Merde. E va bene. Ecco. È solo una parola. Morde solo se la sussurri.",
+              "hy": "…Merde։ Լավ։ Ահա։ Ընդամենը բառ է։ Կծում է միայն, երբ շշնջում ես։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Everyone wants the tote bag. It just says the title. People wear it to dinner. And the walk? Is there a tote bag, or do people carry the units home?",
+          "it": "Tutti vogliono la tote bag. C’è scritto solo il titolo. La gente ci va a cena. E la passeggiata? C’è una tote bag, o la gente si porta a casa gli elementi?",
+          "hy": "Բոլորն ուզում են տոպրակը։ Վրան միայն վերնագիրն է։ Մարդիկ դրանով ընթրիքի են գնում։ Իսկ զբոսանքի համար տոպրակ կա՞, թե մարդիկ միավորներն են տուն տանում։"
+        },
+        "replies": [
+          {
+            "tac": "deflect",
+            "plays": ["tourist"],
+            "rapport": 2,
+            "text": {
+              "en": "No tote bag. We asked you for six. For the walk.",
+              "it": "Niente tote bag. Ve ne abbiamo chieste sei. Per la passeggiata.",
+              "hy": "Տոպրակ չկա։ Ձեզնից վեց հատ խնդրեցինք։ Զբոսանքի համար։"
+            },
+            "react": {
+              "en": "Of course. Six. We noticed. Wear them proudly; they are the most honest bags in Venice.",
+              "it": "Certo. Sei. L’abbiamo notato. Portatele con orgoglio: sono le borse più oneste di Venezia.",
+              "hy": "Իհարկե։ Վեց։ Նկատեցինք։ Հպարտությամբ կրեք, Վենետիկի ամենաազնիվ տոպրակներն են։"
+            }
+          },
+          {
+            "tac": "elevate",
+            "plays": ["curator","critic"],
+            "rapport": 0,
+            "text": {
+              "en": "The units are the tote bag. You carry them, they carry you, nobody knows who’s the bag.",
+              "it": "Gli elementi sono la tote bag. Voi li portate, loro portano voi, nessuno sa più chi è la borsa.",
+              "hy": "Միավորներն են տոպրակը։ Դուք եք դրանց տանում, դրանք՝ ձեզ, ու ոչ ոք չգիտի՝ ով է տոպրակը։"
+            },
+            "react": {
+              "en": "Ugh. That is good. Who is the bag. I am taking that for the publication.",
+              "it": "Uff. Questa è buona. Chi è la borsa. Me la prendo per la pubblicazione.",
+              "hy": "Ուֆ։ Լավն է։ Ով է տոպրակը։ Վերցնում եմ հրապարակման համար։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["collector","tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "People carry the units home. Nobody carries a film home.",
+              "it": "La gente si porta a casa gli elementi. Nessuno si porta a casa un film.",
+              "hy": "Մարդիկ միավորները տուն են տանում։ Ֆիլմը ոչ ոք տուն չի տանում։"
+            },
+            "react": {
+              "en": "Everyone carries the film home. On the bus. In the stomach. That is the point.",
+              "it": "Tutti si portano a casa il film. In autobus. Nello stomaco. È proprio questo il punto.",
+              "hy": "Բոլորն են ֆիլմը տուն տանում։ Ավտոբուսում։ Ստամոքսում։ Իմաստն էլ դա է։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Off the record, a question I can’t stop asking. When your walk has gone, what does it leave in the calli? Plaster dust? Crumbs? Who sweeps it up?",
+          "it": "In confidenza, una domanda che non riesco a non fare. Passata la vostra passeggiata, cosa resta nelle calli? Polvere di gesso? Briciole? Chi spazza?",
+          "hy": "Մեր մեջ ասած՝ մի հարց, որ չեմ կարողանում չտալ։ Երբ ձեր զբոսանքն անցնում է, ի՞նչ է մնում կալլեներում։ Գիպսի փոշի՞։ Փշրանքնե՞ր։ Ո՞վ է ավլում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "The students. With a broom they made at Tesa 41. It’s our best sculpture.",
+              "it": "Gli studenti. Con una scopa fatta da loro a Tesa 41. È la nostra scultura migliore.",
+              "hy": "Ուսանողները։ Tesa 41-⁠ում իրենց սարքած ավելով։ Մեր լավագույն քանդակն է։"
+            },
+            "react": {
+              "en": "A handmade broom. The most honest object in Venice. I adore it.",
+              "it": "Una scopa fatta a mano. L’oggetto più onesto di Venezia. La adoro.",
+              "hy": "Ձեռքով սարքած ավել։ Վենետիկի ամենաազնիվ առարկան։ Պաշտում եմ։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["tourist","influencer"],
+            "rapport": 1,
+            "text": {
+              "en": "Nothing. Our walk is very clean. We were well brought up too.",
+              "it": "Niente. Passeggiata pulitissima. Anche noi abbiamo buone maniere.",
+              "hy": "Ոչինչ։ Մեր զբոսանքը շատ մաքուր է։ Մենք էլ ենք լավ դաստիարակված։"
+            },
+            "react": {
+              "en": "Too clean. Suspiciously clean. That is how you know something is being hidden.",
+              "it": "Troppo pulita. Sospettosamente pulita. È così che capisci che si nasconde qualcosa.",
+              "hy": "Չափազանց մաքուր։ Կասկածելի մաքուր։ Հենց դրանից ես հասկանում, որ ինչ-որ բան թաքցնում են։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -2,
+            "text": {
+              "en": "Not everything has to leave a mess to mean something.",
+              "it": "Non tutto deve lasciare sporco per voler dire qualcosa.",
+              "hy": "Պարտադիր չէ ամեն ինչ աղբ թողնի, որ իմաստ ունենա։"
+            },
+            "react": {
+              "en": "Everything leaves a mess. The only question is who pretends not to see it.",
+              "it": "Tutto lascia sporco. L’unica domanda è chi fa finta di non vederlo.",
+              "hy": "Ամեն ինչ էլ աղբ է թողնում։ Հարցը միայն այն է, թե ով է ձևացնում, որ չի տեսնում։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "A ‘pardonnez-moi’ for every sentence, and still no title.",
+          "it": "Un «pardonnez-moi» a ogni frase, e del titolo ancora niente.",
+          "hy": "Ամեն նախադասության՝ մեկ «pardonnez-moi», իսկ վերնագիրը դեռ չկա։"
+        },
+        "they": {
+          "en": "Forgive me: the plaster, the dust, the drips; one does wonder where it all goes. Douglas says dirt is matter out of place. Pardonnez-moi. Is your Cross out of place?",
+          "it": "Perdonatemi: il gesso, la polvere, le gocce; viene da chiedersi dove finisca tutto. Douglas dice che lo sporco è materia fuori posto. Pardonnez-moi. La vostra Croce è fuori posto?",
+          "hy": "Ներեցեք՝ գիպսը, փոշին, կաթիլները… հարց է ծագում՝ ո՞ւր է այդ ամենը գնում։ Դուգլասն ասում է՝ կեղտը տեղից դուրս նյութ է։ Pardonnez-moi։ Ձեր Խաչը տեղից դո՞ւրս է։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Always. Thirty-six feet of matter out of place. Douglas would have had us swept.",
+              "it": "Sempre. Trentasei piedi di materia fuori posto. Douglas ci avrebbe fatto spazzare via.",
+              "hy": "Միշտ։ Երեսունվեց ֆուտ տեղից դուրս նյութ։ Դուգլասը մեզ կավլել կտար։"
+            },
+            "react": {
+              "en": "Swept, and then framed. That is the circulation. You understand perfectly.",
+              "it": "Spazzare, e poi incorniciare. Questa è la circolazione. Avete capito perfettamente.",
+              "hy": "Ավլել, հետո շրջանակել։ Ահա շրջանառությունը։ Դուք հիանալի եք հասկանում։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "Matter out of place? That’s every tourist in August.",
+              "it": "Materia fuori posto? Cioè ogni turista ad agosto.",
+              "hy": "Տեղից դուրս նյո՞ւթ։ Դա օգոստոսի ամեն զբոսաշրջիկն է։"
+            },
+            "react": {
+              "en": "Ha! Yes. And they all end up on our floor, looking at themselves.",
+              "it": "Ah! Sì. E finiscono tutti sul nostro pavimento, a guardarsi.",
+              "hy": "Հա՜։ Այո։ Ու բոլորն էլ հայտնվում են մեր հատակին՝ իրենց նայելով։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "Your E.T. is very clean, for something called Excremential.",
+              "it": "Il vostro E.T. è molto pulito, per uno che si chiama Excremential.",
+              "hy": "Ձեր E.T.-⁠ն շատ մաքուր է՝ Excremential կոչվողի համար։"
+            },
+            "react": {
+              "en": "Clean is the disguise. Shame always wears its best clothes. Pardon.",
+              "it": "La pulizia è il travestimento. La vergogna mette sempre il vestito buono. Pardon.",
+              "hy": "Մաքրությունը քողարկում է։ Ամոթը միշտ իր լավագույն շորերն է հագնում։ Pardon։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "That’s the fifth pardon. The word you’re avoiding is on the banner behind you.",
+              "it": "È il quinto pardon. La parola che evitate è sullo striscione alle vostre spalle.",
+              "hy": "Հինգերորդ pardon-⁠ն է։ Բառը, որից խուսափում եք, ձեր թիկունքի պաստառին է։"
+            },
+            "react": {
+              "en": "…Oui. It is. It is very big. I don’t need to say it. The banner says it for me.",
+              "it": "…Oui. C’è. È molto grande. Non serve che lo dica io. Lo dice lo striscione per me.",
+              "hy": "…Oui։ Այո։ Շատ մեծ է։ Ես ասելու կարիք չունեմ։ Պաստառն է ասում իմ փոխարեն։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Between friends: I love saying the title in very grand rooms. Press previews. Gala dinners. And you? What do you love saying where you shouldn’t?",
+          "it": "Detto tra amici: adoro dire il titolo nelle sale più solenni. Anteprime stampa. Cene di gala. E voi? Cosa adorate dire dove non si dovrebbe?",
+          "hy": "Մեր մեջ ասած՝ սիրում եմ վերնագիրն ասել շատ շքեղ սրահներում։ Մամուլի նախադիտումներ։ Գալա ընթրիքներ։ Իսկ դո՞ւք։ Ի՞նչ եք սիրում ասել այնտեղ, որտեղ չի կարելի։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "‘Mind the Cross.’ In museums, on bridges, once at a wedding.",
+              "it": "«Attenti alla Croce.» Nei musei, sui ponti, una volta a un matrimonio.",
+              "hy": "«Զգույշ, Խաչը»։ Թանգարաններում, կամուրջներին, մի անգամ էլ՝ հարսանիքում։"
+            },
+            "react": {
+              "en": "At a wedding! That is affirmative abjection. You are one of us now.",
+              "it": "A un matrimonio! Questa è abiezione affermativa. Ormai siete dei nostri.",
+              "hy": "Հարսանիքու՜մ։ Ահա սա է հաստատող աբյեկցիան։ Հիմա դուք մերոնցից եք։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 1,
+            "text": {
+              "en": "‘It’s plaster.’ To collectors who thought it was marble. Right up to the invoice.",
+              "it": "«È gesso.» A collezionisti convinti che fosse marmo. Fino alla fattura.",
+              "hy": "«Սա գիպս է»։ Կոլեկցիոներներին, որ կարծում էին՝ մարմար է։ Ընդհուպ մինչև հաշիվը։"
+            },
+            "react": {
+              "en": "Before the invoice is the best time for shame. After is just accounting.",
+              "it": "Prima della fattura è il momento migliore per la vergogna. Dopo è solo contabilità.",
+              "hy": "Ամոթի լավագույն պահը հաշվից առաջ է։ Հետո արդեն հաշվապահություն է։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "We don’t say much. We walk.",
+              "it": "Noi non parliamo molto. Camminiamo.",
+              "hy": "Մենք շատ չենք խոսում։ Քայլում ենք։"
+            },
+            "react": {
+              "en": "Silence is also a title. A very polite one. We prefer ours.",
+              "it": "Anche il silenzio è un titolo. Molto educato. Preferiamo il nostro.",
+              "hy": "Լռությունն էլ է վերնագիր։ Շատ քաղաքավարի։ Մենք մերն ենք նախընտրում։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "recruit",
+      "even": {
+        "they": {
+          "en": "A proposal. Next walk, stop in front of our mirrors. Ten minutes. You see the Cross, the Cross sees you, everyone sees everything. Very uncomfortable.",
+          "it": "Una proposta. Alla prossima passeggiata, fermatevi davanti ai nostri specchi. Dieci minuti. Voi vedete la Croce, la Croce vede voi, tutti vedono tutto. Molto scomodo.",
+          "hy": "Առաջարկ։ Հաջորդ զբոսանքին կանգ առեք մեր հայելիների առաջ։ Տասը րոպե։ Դուք տեսնում եք Խաչը, Խաչը՝ ձեզ, բոլորը՝ ամեն ինչ։ Շատ անհարմար է։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","student"],
+            "rapport": 2,
+            "text": {
+              "en": "Only if E.T. leads. It already knows how to stare down a crowd.",
+              "it": "Solo se apre la fila E.T. Sa già come fissare una folla finché abbassa gli occhi.",
+              "hy": "Միայն եթե E.T.-⁠ն առաջնորդի։ Նա արդեն գիտի՝ ինչպես հայացքով ընկճել ամբոխին։"
+            },
+            "react": {
+              "en": "E.T. phoned home. Home said: go with the walkers. It is decided.",
+              "it": "E.T. ha telefonato a casa. Casa ha detto: va’ con quelli della passeggiata. È deciso.",
+              "hy": "E.T.-⁠ն տուն զանգեց։ Տունն ասաց՝ գնա քայլողների հետ։ Որոշված է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": 0,
+            "text": {
+              "en": "Ten minutes of seeing ourselves with a Cross? We get that free in every shop window.",
+              "it": "Dieci minuti a guardarci con una Croce? Lo facciamo gratis in ogni vetrina.",
+              "hy": "Տասը րոպե մեզ Խաչով տեսնե՞լ։ Դա ամեն ցուցափեղկում անվճար է։"
+            },
+            "react": {
+              "en": "Then you are already in the work. You simply never paid for the mirrors.",
+              "it": "Allora siete già dentro l’opera. Solo che gli specchi non li avete mai pagati.",
+              "hy": "Ուրեմն արդեն գործի մեջ եք։ Պարզապես հայելիների համար երբեք չեք վճարել։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -2,
+            "text": {
+              "en": "We’re not the ones who need a mirror.",
+              "it": "Non siamo noi ad aver bisogno di uno specchio.",
+              "hy": "Հայելու կարիքը մենք չունենք։"
+            },
+            "react": {
+              "en": "Everyone needs a mirror. Especially the ones who say that. Pardon. Very accurate, though.",
+              "it": "Tutti hanno bisogno di uno specchio. Soprattutto chi lo dice. Pardon. Però molto preciso.",
+              "hy": "Բոլորին է հայելի պետք։ Հատկապես նրանց, ովքեր այդպես են ասում։ Pardon։ Բայց շատ դիպուկ է։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They are holding the door with exquisite, almost painful manners.",
+          "it": "Tiene la porta aperta con maniere squisite, quasi dolorose.",
+          "hy": "Դուռը բռնած է նրբին, համարյա ցավոտ քաղաքավարությամբ։"
+        },
+        "they": {
+          "en": "Après vous. No, après vous. Please. The Cross first, then the flag, then you. The mirrors will do the rest. We insist; we always insist; it is a condition.",
+          "it": "Après vous. No, après vous. Prego. Prima la Croce, poi la bandiera, poi voi. Al resto pensano gli specchi. Insistiamo; insistiamo sempre; è una condizione.",
+          "hy": "Après vous։ Ոչ, après vous։ Խնդրում եմ։ Նախ Խաչը, հետո դրոշը, հետո դուք։ Մնացածը հայելիները կանեն։ Պնդում ենք, միշտ պնդում ենք, դա պայման է։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "We’ll come. The students want to see what the Cross looks like from behind.",
+              "it": "Veniamo. Gli studenti vogliono vedere com’è la Croce da dietro.",
+              "hy": "Կգանք։ Ուսանողներն ուզում են տեսնել՝ Խաչն ինչ տեսք ունի հետևից։"
+            },
+            "react": {
+              "en": "It looks like everyone else from behind. That is the whole lesson. Bienvenue.",
+              "it": "Da dietro è come tutti gli altri. Tutta la lezione è qui. Bienvenue.",
+              "hy": "Հետևից բոլորի նման է։ Ամբողջ դասն էլ դա է։ Bienvenue։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "Après vous. We’ve been saying it to the Cross all season.",
+              "it": "Après vous. È tutta la stagione che lo diciamo alla Croce.",
+              "hy": "Après vous։ Ամբողջ սեզոն Խաչին ենք դա ասում։"
+            },
+            "react": {
+              "en": "Ha! And does it go first? No? Then it is very well brought up.",
+              "it": "Ah! E lei passa per prima? No? Allora ha un’ottima educazione.",
+              "hy": "Հա՜։ Ու նա առաջ անցնո՞ւմ է։ Ո՞չ։ Ուրեմն շատ լավ դաստիարակված է։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "Such beautiful manners, for a pavilion with that title.",
+              "it": "Che belle maniere, per un padiglione con quel titolo.",
+              "hy": "Ինչ գեղեցիկ վարքագիծ՝ այդպիսի վերնագրով տաղավարի համար։"
+            },
+            "react": {
+              "en": "The title is rude so the manners don’t have to be. A division of labour.",
+              "it": "Il titolo è maleducato così le maniere non devono esserlo. Divisione del lavoro.",
+              "hy": "Վերնագիրն է կոպիտ, որ վարքը կոպիտ չլինի։ Աշխատանքի բաժանում։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "You’ll hold the door all day, but you still won’t say it.",
+              "it": "Tenete la porta tutto il giorno, ma ancora non lo dite.",
+              "hy": "Ամբողջ օրը դուռը կբռնեք, բայց դարձյալ չեք ասի։"
+            },
+            "react": {
+              "en": "…La Merde. Après vous. There, both. I hope everyone is satisfied.",
+              "it": "…La Merde. Après vous. Ecco, tutti e due. Spero che basti a tutti.",
+              "hy": "…La Merde։ Après vous։ Ահա, երկուսն էլ։ Հուսով եմ՝ բոլորը գոհ են։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Who wants to see the walk in our mirrors? All of you! You see, everyone loves to watch someone else being looked at. That’s the whole Biennale, isn’t it?",
+          "it": "Chi vuole vedere la passeggiata nei nostri specchi? Tutti! Vedete, a tutti piace guardare qualcun altro che viene guardato. È tutta la Biennale, no?",
+          "hy": "Ո՞վ է ուզում զբոսանքը մեր հայելիներում տեսնել։ Բոլո՜րը։ Տեսնո՞ւմ եք, բոլորը սիրում են նայել, թե ինչպես են ուրիշին նայում։ Ամբողջ Բիենալեն էլ դա է, չէ՞։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "It is. We came to be looked at and got looked at by a title. Fair.",
+              "it": "Proprio così. Siamo venuti per farci guardare e ci ha guardato un titolo. Giusto.",
+              "hy": "Այո։ Եկել էինք, որ մեզ նայեն, ու մեզ նայեց մի վերնագիր։ Արդար է։"
+            },
+            "react": {
+              "en": "Very fair. You take it well. Most people blush. You only went a little pink.",
+              "it": "Giustissimo. La prendete bene. Quasi tutti arrossiscono. Voi avete preso appena un po’ di colore.",
+              "hy": "Շատ արդար։ Լավ եք տանում։ Մեծ մասը կարմրում է։ Դուք միայն մի քիչ վարդագունեցիք։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 1,
+            "text": {
+              "en": "A collector wants a photo of the Cross in your mirrors, for their holiday card.",
+              "it": "Un collezionista vuole una foto della Croce nei vostri specchi, per il biglietto d’auguri.",
+              "hy": "Մի կոլեկցիոներ ուզում է Խաչի լուսանկարը ձեր հայելիներում՝ տոնական բացիկի համար։"
+            },
+            "react": {
+              "en": "Then it will be the most honest holiday card in Europe. Send us one.",
+              "it": "Allora sarà il biglietto d’auguri più onesto d’Europa. Mandatecene uno.",
+              "hy": "Ուրեմն դա Եվրոպայի ամենաազնիվ տոնական բացիկը կլինի։ Մեզ էլ ուղարկեք։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "We’ve seen ourselves. We’ll pass.",
+              "it": "La nostra faccia la conosciamo. Passiamo.",
+              "hy": "Մեզ արդեն տեսել ենք։ Հրաժարվում ենք։"
+            },
+            "react": {
+              "en": "That is what everyone says before they look. Then they look for twenty minutes.",
+              "it": "Lo dicono tutti prima di guardare. Poi guardano per venti minuti.",
+              "hy": "Բոլորն այդպես են ասում, մինչև նայելը։ Հետո քսան րոպե նայում են։"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross; they walk you to the stairs. A tote bag in Aram’s hand: just the title, in very polite letters.",
+      "it": "La folla segue la Croce; l’artista vi accompagna alle scale. Una tote bag in mano ad Aram: solo il titolo, in lettere molto educate.",
+      "hy": "Ամբոխը հետևում է Խաչին, իսկ նա ձեզ ուղեկցում է մինչև աստիճանները։ Արամի ձեռքին տոպրակ է՝ միայն վերնագիրը, շատ քաղաքավարի տառերով։"
+    },
+    "friends": {
+      "en": "The crowd goes up to the mirrors. They stay with you: “Come back. Say the title to the guard. It opens every door.”",
+      "it": "La folla sale verso gli specchi. L’artista resta con voi: «Tornate. Dite il titolo al custode. Apre tutte le porte.»",
+      "hy": "Ամբոխը բարձրանում է հայելիների մոտ։ Նա մնում է ձեզ հետ՝ «Վերադարձեք։ Վերնագիրն ասեք պահակին։ Բոլոր դռները բացում է»։"
+    },
+    "room": {
+      "en": "The crowd is yours. They watch from the top of the stairs, saying nothing, extremely politely.",
+      "it": "La folla è vostra. L’artista guarda dall’alto delle scale, senza dire niente, con estrema cortesia.",
+      "hy": "Ամբոխը ձերն է։ Նա նայում է աստիճանների վերևից՝ առանց բառ ասելու, չափազանց քաղաքավարի։"
+    },
+    "cold": {
+      "en": "“Pardon,” they say, and go back in. In the mirrors: twelve people, a flag and a Cross, all looking slightly ashamed.",
+      "it": "«Pardon», dice, e rientra. Negli specchi: dodici persone, una bandiera e una Croce, tutte con un filo di vergogna.",
+      "hy": "«Pardon», ասում է նա ու ներս գնում։ Հայելիներում՝ տասներկու մարդ, մի դրոշ ու մի Խաչ, բոլորը մի քիչ ամաչած։"
+    },
+    "lost": {
+      "en": "All twelve go up to see the title for themselves, and find themselves instead. On the big screen, the felt creature blinks.",
+      "it": "Salgono tutti e dodici a vedere il titolo con i loro occhi, e trovano invece sé stessi. Sul grande schermo, la creatura di feltro sbatte le palpebre.",
+      "hy": "Տասներկուսն էլ բարձրանում են վերնագիրն իրենց աչքով տեսնելու ու փոխարենը գտնում են իրենց։ Մեծ էկրանին թաղիքե արարածը թարթում է։"
+    },
+    "draw": {
+      "en": "E.T. raises a hand to its reflection. Everyone does the same. Nobody won; everyone is a little embarrassed. Très bien.",
+      "it": "E.T. alza una mano verso il suo riflesso. Tutti fanno lo stesso. Non ha vinto nessuno; tutti sono un po’ in imbarazzo. Très bien.",
+      "hy": "E.T.-⁠ն ձեռքը բարձրացնում է իր արտացոլանքին։ Բոլորն անում են նույնը։ Ոչ ոք չհաղթեց, բոլորը մի քիչ շփոթված են։ Très bien։"
+    }
+  }
+}

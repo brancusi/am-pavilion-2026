@@ -1,0 +1,280 @@
+{
+  "id": "panama",
+  "version": 2,
+  "note": "Our next-door neighbours at Tesa 42 (Messengers of the Sun): generous, layered, a little cosmic, call us ‘neighbour’, love ‘hyperstition’, ‘ritual’, ‘repair’; rattled, they say hyperstition twice, cite the DNA in the fabrics and offer a performance instead of an answer. Jokes stay on the hammock, the colour and the shared wall, queue and tools, warm throughout; never the displaced towns, the Canal’s politics, the US or indigo’s history.",
+  "where": { "en": "Outside the Panama Pavilion, Tesa 42, one wall from ours", "it": "Davanti al Padiglione Panama, Tesa 42, a un muro dal nostro", "hy": "Պանամայի տաղավարի դիմաց՝ Tesa 42, մերից ընդամենը մի պատ այն կողմ" },
+  "intro": { "en": "the Panama Pavilion’s artists, from next door", "it": "il collettivo del Padiglione Panama, qui accanto", "hy": "Պանամայի տաղավարի արվեստագետները՝ կողքի դռնից" },
+  "crowd": ["tourist","tourist","tourist","tourist","influencer","influencer","influencer","critic","critic","student","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": { "en": "Neighbour! You’re back. We heard you leave at dawn. The whole wall heard. The hammock swung. We’re calling it a collaboration.", "it": "Vicini! Siete tornati. Vi abbiamo sentiti uscire all’alba. Vi ha sentiti tutto il muro. L’amaca ha oscillato. La chiamiamo collaborazione.", "hy": "Հարևա՜ն։ Վերադարձաք։ Լսեցինք, թե ինչպես լուսաբացին դուրս եկաք։ Ամբողջ պատը լսեց։ Ճոճանցը օրորվեց։ Դա համագործակցություն ենք անվանում։" },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
+            "text": { "en": "We lay under your net for ten minutes yesterday. We heard the whole tesa breathe.", "it": "Ieri siamo stati dieci minuti sdraiati sotto la vostra rete. Abbiamo sentito respirare tutta la tesa.", "hy": "Երեկ տասը րոպե պառկեցինք ձեր ցանցի տակ։ Լսեցինք, թե ինչպես է շնչում ամբողջ սրահը։" },
+            "react": { "en": "Ten minutes is the minimum dose. Twenty is a ritual. Come back tomorrow, bring a pillow.", "it": "Dieci minuti è la dose minima. Venti è un rito. Tornate domani, portate un cuscino.", "hy": "Տասը րոպեն նվազագույն չափաբաժինն է։ Քսանը՝ ծես։ Վաղը նորից եկեք, բարձ բերեք։" } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "A collaboration. Lovely. Who gets the wall text?", "it": "Una collaborazione. Bello. A chi va il testo in sala?", "hy": "Համագործակցությո՞ւն։ Հրաշալի է։ Իսկ պատի տեքստն ո՞ւմն է լինելու։" },
+            "react": { "en": "The wall. Obviously. It’s doing most of the work between us.", "it": "Al muro. Ovvio. Tra noi due, il lavoro lo fa quasi tutto lui.", "hy": "Պատինը։ Իհարկե։ Մեր միջև աշխատանքի մեծ մասը նա է անում։" } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": { "en": "We left at dawn. Your drummer started at ten. We’re even.", "it": "Noi all’alba. Il vostro batterista alle dieci. Siamo pari.", "hy": "Մենք լուսաբացին դուրս եկանք։ Ձեր թմբկահարը սկսեց ժամը տասին։ Հավասար ենք։" },
+            "react": { "en": "Ten was the gentle rhythm, neighbour. Wait for Saturday.", "it": "Alle dieci era il ritmo delicato, vicini. Aspettate sabato.", "hy": "Տասին մեղմ ռիթմն էր, հարևան։ Սպասեք շաբաթին։" } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": { "en": "Our hammock: knotted by hand, indigo, seven metres. Or twenty, depending who you read. Either way it holds a whole room. What does your Cross hold?", "it": "La nostra amaca: annodata a mano, indaco, sette metri. O venti, dipende da chi leggete. In ogni caso regge una sala intera. La vostra Croce cosa regge?", "hy": "Մեր ճոճանցը՝ ձեռքով հանգուցված, ինդիգո, յոթ մետր։ Կամ քսան՝ նայած ում եք կարդում։ Ամեն դեպքում մի ամբողջ սրահ է պահում։ Իսկ ձեր Խաչն ի՞նչ է պահում։" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": { "en": "Our Cross holds up the traffic. Your hammock holds the people who stopped.", "it": "La nostra Croce trattiene il traffico. La vostra amaca trattiene chi si ferma.", "hy": "Մեր Խաչը խցան է սարքում։ Ձեր ճոճանցը պահում է նրանց, ովքեր կանգ առան։" },
+            "react": { "en": "Holds the people who stopped. That’s a refuge. You just wrote our wall text, neighbour.", "it": "Trattiene chi si ferma. È un rifugio. Ci avete appena scritto il testo in sala, vicini.", "hy": "Պահում է կանգ առածներին։ Դա ապաստան է։ Դուք հենց նոր գրեցիք մեր պատի տեքստը, հարևան։" } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "It holds up a calle for ten minutes. Yours can’t agree on its own length.", "it": "Blocca una calle per dieci minuti. La vostra non sa nemmeno quanto è lunga.", "hy": "Տասը րոպեով փակում է մի նրբանցք։ Ձերը նույնիսկ իր երկարությունը չգիտի։" },
+            "react": { "en": "Length is a fiction that makes itself true. That’s hyperstition. Look it up. Then lie down.", "it": "La lunghezza è una finzione che si avvera da sola. Si chiama iperstizione. Cercatela. Poi sdraiatevi.", "hy": "Երկարությունը հորինվածք է, որ ինքն իրեն իրական է դարձնում։ Դա հիպերսթիշն է։ Փնտրեք։ Հետո պառկեք։" } },
+          { "tac": "deflect", "plays": ["student"], "rapport": 0,
+            "text": { "en": "It holds the students’ attention. Mostly when it’s about to fall.", "it": "Tiene viva l’attenzione degli studenti. Soprattutto quando sta per cadere.", "hy": "Պահում է ուսանողների ուշադրությունը։ Հատկապես, երբ քիչ է մնում ընկնի։" },
+            "react": { "en": "Falling is a ritual too. Ask the hammock. It’s been falling, very slowly, since May.", "it": "Anche cadere è un rito. Chiedete all’amaca. Sta cadendo, molto lentamente, da maggio.", "hy": "Ընկնելն էլ է ծես։ Հարցրեք ճոճանցին։ Մայիսից ընկնում է՝ շատ դանդաղ։" } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They’ve said ‘hyperstition’ twice in one sentence.", "it": "Hanno detto «iperstizione» due volte nella stessa frase.", "hy": "Մեկ նախադասության մեջ երկու անգամ «հիպերսթիշն» ասացին։" },
+        "they": { "en": "Seven metres is the Biennale’s number. Twenty is the press. Say it’s twenty and it becomes twenty. That’s hyperstition, neighbour. HYPERSTITION.", "it": "Sette metri è il numero della Biennale. Venti è quello della stampa. Dite venti e diventa venti. Questa è iperstizione, vicini. IPERSTIZIONE.", "hy": "Յոթ մետրը Բիենալեի թիվն է։ Քսանը՝ մամուլինը։ Ասեք քսան, ու քսան կդառնա։ Դա հիպերսթիշն է, հարևան։ ՀԻՊԵՐՍԹԻՇՆ։" },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
+            "text": { "en": "A collector asked if they could have the seven-metre one. For the terrace.", "it": "Un collezionista ha chiesto se può avere quella da sette metri. Per la terrazza.", "hy": "Մի կոլեկցիոներ հարցրեց՝ կարո՞ղ է յոթմետրանոցը վերցնել։ Տեռասի համար։" },
+            "react": { "en": "The seven IS the twenty. It’s one hammock. Tell them it doesn’t travel without the drums.", "it": "Il sette È il venti. È un’amaca sola. Ditegli che non viaggia senza i tamburi.", "hy": "Յոթը ՀԵՆՑ քսանն է։ Մեկ ճոճանց է։ Ասեք, որ առանց թմբուկների չի ճամփորդում։" } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "Our Cross is thirty-six feet. Unless we’re tired.", "it": "La nostra Croce è di trentasei piedi. Se non siamo stanchi.", "hy": "Մեր Խաչը տասնմեկ մետր է։ Եթե հոգնած չենք։" },
+            "react": { "en": "Ha! See? You’re doing it. Hyperstition by fatigue. Welcome, neighbour.", "it": "Ah! Visto? Lo state facendo. Iperstizione da stanchezza. Benvenuti, vicini.", "hy": "Հա՜։ Տեսա՞ք։ Դուք էլ եք անում։ Հիպերսթիշն՝ հոգնածությունից։ Բարի գալուստ, հարևան։" } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": { "en": "Lovely, how much of the measuring a fiction can do for you.", "it": "Che bello, quanta parte del misurare può fare una finzione al posto vostro.", "hy": "Հրաշալի է, թե չափելու որքան մասը կարող է հորինվածքն անել ձեր փոխարեն։" },
+            "react": { "en": "Every measurement is a fiction with a tape. Ours just has better rhythm.", "it": "Ogni misura è una finzione col metro. La nostra ha solo più ritmo.", "hy": "Ամեն չափում հորինվածք է՝ մետրով։ Մերը պարզապես ավելի լավ ռիթմ ունի։" } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "Say it once more and the hammock will reach our tesa.", "it": "Ditelo un’altra volta e l’amaca arriva fino alla nostra tesa.", "hy": "Մեկ անգամ էլ ասեք, ու ճոճանցը կհասնի Tesa 41-⁠ին։" },
+            "react": { "en": "It already does. Check your side of the wall. There’s a fringe coming through.", "it": "Ci arriva già. Controllate il vostro lato del muro. Sta passando una frangia.", "hy": "Արդեն հասնում է։ Ստուգեք պատի ձեր կողմը։ Մի ծոպ է ներս սողոսկում։" } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Look at them, neighbour. Everyone under the net, looking up. Nobody looks up at a unit. They step around it.", "it": "Guardateli, vicini. Tutti sotto la rete, col naso all’insù. Nessuno guarda in su un elemento. Ci girano intorno.", "hy": "Նայեք նրանց, հարևան։ Բոլորը ցանցի տակ են՝ վեր նայելով։ Միավորին ոչ ոք ներքևից վեր չի նայում։ Շրջանցում են։" },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": { "en": "True. Mostly they step over it. We’re working on height.", "it": "Vero. Perlopiù lo scavalcano. Stiamo lavorando sull’altezza.", "hy": "Ճիշտ է։ Հիմնականում վրայով են անցնում։ Բարձրության վրա ենք աշխատում։" },
+            "react": { "en": "Hang them! Borrow our hooks. We have far too many hooks.", "it": "Appendeteli! Prendete i nostri ganci. Ne abbiamo fin troppi.", "hy": "Կախե՛ք դրանք։ Մեր կեռիկները վերցրեք։ Չափազանց շատ կեռիկ ունենք։" } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "They look up because they’ve dropped their phones in your fringes.", "it": "Guardano in su perché gli è caduto il telefono tra le vostre frange.", "hy": "Վեր են նայում, որովհետև հեռախոսները ձեր ծոպերի մեջ են գցել։" },
+            "react": { "en": "The fringes keep everything. Phones, sunglasses, one curator. It’s an archive.", "it": "Le frange trattengono tutto. Telefoni, occhiali da sole, un curatore. È un archivio.", "hy": "Ծոպերն ամեն ինչ պահում են։ Հեռախոսներ, արևային ակնոցներ, մեկ համադրող։ Արխիվ է։" } },
+          { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
+            "text": { "en": "Is lying down participation, or just a very good nap?", "it": "Stare sdraiati è partecipazione, o solo un ottimo pisolino?", "hy": "Պառկելը մասնակցությո՞ւն է, թե՞ պարզապես շատ լավ ցերեկային քուն։" },
+            "react": { "en": "A nap you remember is participation. Everything else is just sleep.", "it": "Un pisolino che ricordi è partecipazione. Il resto è solo sonno.", "hy": "Քունը, որ հիշում ես, մասնակցություն է։ Մնացածը պարզապես քուն է։" } }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": { "en": "Neighbour, a small thing. Your plaster dust. It comes under the wall. Our indigo is now… a little bit dusty blue. The hammock sneezed.", "it": "Vicini, una piccolezza. La vostra polvere di gesso. Passa sotto il muro. Il nostro indaco ora è… un po’ azzurro polvere. L’amaca ha starnutito.", "hy": "Հարևան, մի մանրուք։ Ձեր գիպսի փոշին։ Պատի տակով անցնում է։ Մեր ինդիգոն հիմա… մի քիչ փոշոտ կապույտ է։ Ճոճանցը փռշտաց։" },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "Dusty blue is gorgeous. Someone will call it a new pigment.", "it": "L’azzurro polvere è splendido. Qualcuno lo chiamerà un nuovo pigmento.", "hy": "Փոշոտ կապույտը հրաշալի է։ Ինչ-որ մեկը այն նոր պիգմենտ կանվանի։" },
+            "react": { "en": "Tesa Blue. Forty-one and forty-two. We split the credit. You split the sweeping.", "it": "Blu Tesa. Quarantuno e quarantadue. Il merito lo dividiamo. La scopa la tenete voi.", "hy": "«Tesa կապույտ»։ Քառասունմեկ ու քառասուներկու։ Համբավը կիսում ենք։ Ավլելը՝ ձեզ։" } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "Your drums come through the wall. Our plaster sets in time to them now.", "it": "I vostri tamburi passano il muro. Ormai il nostro gesso fa presa a tempo.", "hy": "Ձեր թմբուկները պատի միջով են անցնում։ Մեր գիպսն հիմա նրանց տակտով է պնդանում։" },
+            "react": { "en": "Then your plaster finally has rhythm. You’re welcome. Invoice in the post.", "it": "Allora finalmente il vostro gesso ha ritmo. Prego. La fattura arriva per posta.", "hy": "Ուրեմն ձեր գիպսը վերջապես ռիթմ ունի։ Խնդրեմ։ Հաշիվը փոստով կուղարկենք։" } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "We’ll tell the plaster.", "it": "Lo diremo al gesso.", "hy": "Գիպսին կասենք։" },
+            "react": { "en": "Tell it gently. It’s sensitive. We heard it crack on Tuesday.", "it": "Ditelo con dolcezza. È sensibile. Martedì l’abbiamo sentito creparsi.", "hy": "Մեղմ ասեք։ Զգայուն է։ Երեքշաբթի լսեցինք, թե ինչպես ճաքեց։" } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They hum a rhythm and tap it out on the shared wall.", "it": "Canticchiano un ritmo e lo battono sul muro in comune.", "hy": "Մի ռիթմ են մրմնջում ու թխկթխկացնում ընդհանուր պատին։" },
+        "they": { "en": "And the queue! Your queue, our queue, it’s ONE queue. People wait an hour, then ask us which one is Armenia. We point at the dust.", "it": "E la coda! La vostra, la nostra, è UNA coda sola. La gente aspetta un’ora, poi ci chiede quale sia l’Armenia. Indichiamo la polvere.", "hy": "Իսկ հերթը՜։ Ձեր հերթը, մեր հերթը՝ ՄԵԿ հերթ է։ Մարդիկ մեկ ժամ սպասում են, հետո մեզ հարցնում՝ որն է Հայաստանը։ Ցույց ենք տալիս փոշին։" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "One queue for two pavilions. The first joint show nobody planned.", "it": "Una coda per due padiglioni. La prima mostra congiunta che nessuno ha pianificato.", "hy": "Մեկ հերթ՝ երկու տաղավարի համար։ Առաջին համատեղ ցուցադրությունը, որ ոչ ոք չէր ծրագրել։" },
+            "react": { "en": "Unplanned! Like every good ritual. Let’s put up one sign. Two arrows.", "it": "Non pianificata! Come ogni buon rito. Mettiamo un cartello solo. Due frecce.", "hy": "Չծրագրվա՜ծ։ Ինչպես ամեն լավ ծես։ Մեկ ցուցանակ դնենք։ Երկու սլաք։" } },
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": { "en": "While we’re here, could we borrow your ladder again? The Cross needs a hinge.", "it": "Già che ci siamo, ci prestate di nuovo la scala? La Croce ha bisogno di un cardine.", "hy": "Քանի այստեղ ենք՝ ձեր սանդուղքը նորից փոխ կտա՞ք։ Խաչին ծխնի է պետք։" },
+            "react": { "en": "Take it. It was yours last week too. We keep returning it to ourselves.", "it": "Prendetela. Era vostra anche la settimana scorsa. Continuiamo a restituirla a noi stessi.", "hy": "Վերցրեք։ Անցյալ շաբաթ էլ ձերն էր։ Մենք անընդհատ այն վերադարձնում ենք ինքներս մեզ։" } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": -1,
+            "text": { "en": "They ask because ours has something at eye level.", "it": "Lo chiedono perché il nostro ha qualcosa all’altezza degli occhi.", "hy": "Հարցնում են, որովհետև մերում աչքի բարձրությանը բան կա։" },
+            "react": { "en": "Eye level is so vertical, neighbour. Lie down. Everything is up.", "it": "L’altezza degli occhi è così verticale, vicini. Sdraiatevi. È tutto in alto.", "hy": "Աչքի բարձրությունն այնքա՜ն ուղղահայաց է, հարևան։ Պառկեք։ Ամեն ինչ վերևում է։" } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": { "en": "You’re drumming on our wall. Half that wall is ours.", "it": "State suonando sul nostro muro. Metà di quel muro è nostra.", "hy": "Մեր պատին եք թմբկահարում։ Այդ պատի կեսը մերն է։" },
+            "react": { "en": "And now it’s a drum. The wall is a drum. Congratulations, you’re in the band.", "it": "E ora è un tamburo. Il muro è un tamburo. Complimenti, siete nella band.", "hy": "Ու հիմա այն թմբուկ է։ Պատը թմբուկ է։ Շնորհավորում ենք, դուք խմբում եք։" } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Everyone who queued for us came out asking the same thing: why are the Armenians always out? Neighbour, you’re never home. We worry.", "it": "Chi ha fatto la coda da noi è uscito con la stessa domanda: perché gli armeni sono sempre fuori? Vicini, non siete mai a casa. Ci preoccupiamo.", "hy": "Մեզ մոտ հերթ կանգնած բոլորը դուրս եկան նույն հարցով՝ ինչո՞ւ են հայերը միշտ դրսում։ Հարևան, դուք երբեք տանը չեք։ Անհանգստանում ենք։" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "We’re out because the Cross doesn’t fit back in after lunch.", "it": "Siamo fuori perché dopo pranzo la Croce non rientra più.", "hy": "Դրսում ենք, որովհետև ճաշից հետո Խաչը ներս չի տեղավորվում։" },
+            "react": { "en": "Then leave it with us. It can lie under the net. Everyone else does.", "it": "Allora lasciatela da noi. Può sdraiarsi sotto la rete. Lo fanno tutti.", "hy": "Ուրեմն թողեք մեզ մոտ։ Կարող է պառկել ցանցի տակ։ Բոլորն այդպես են անում։" } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": { "en": "Sweet of you to worry. It must be restful, having nothing to carry.", "it": "Che carini a preoccuparvi. Dev’essere riposante, non avere niente da portare.", "hy": "Անուշ է, որ անհանգստանում եք։ Երևի հանգստացնող է, երբ տանելու ոչինչ չունես։" },
+            "react": { "en": "We carry plenty, neighbour. It just hangs better than yours.", "it": "Ne portiamo parecchio, vicini. Solo che pende meglio del vostro.", "hy": "Շատ բան ենք կրում, հարևան։ Պարզապես մերն ավելի լավ է կախված։" } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "We’re home. We just come home very slowly, through Castello.", "it": "Siamo a casa. Solo che ci torniamo molto lentamente, passando per Castello.", "hy": "Տանն ենք։ Պարզապես շատ դանդաղ ենք տուն գալիս՝ Կաստելլոյով։" },
+            "react": { "en": "Home slowly. That’s a ritual. Everything is a ritual if you’re slow enough.", "it": "A casa, lentamente. È un rito. Tutto è un rito, se si va abbastanza piano.", "hy": "Տուն՝ դանդաղ։ Դա ծես է։ Ամեն ինչ ծես է, եթե բավական դանդաղ ես։" } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": { "en": "Real question, neighbour. Our performers moved through the fringes on opening day. Is the ritual the work, or the hammock it left behind?", "it": "Domanda seria, vicini. All’inaugurazione i nostri performer sono passati tra le frange. L’opera è il rito o l’amaca che ha lasciato?", "hy": "Լուրջ հարց, հարևան։ Բացման օրը մեր պերֆորմերներն անցան ծոպերի միջով։ Գործը ծե՞սն է, թե՞ նրա թողած ճոճանցը։" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "The ritual left. The hammock remembers it. That’s the work.", "it": "Il rito se n’è andato. L’amaca se lo ricorda. L’opera è questa.", "hy": "Ծեսը գնաց։ Ճոճանցը հիշում է այն։ Գործը դա է։" },
+            "react": { "en": "The hammock remembers. Yes. You can still hear the drum in it, if you lie very still.", "it": "L’amaca ricorda. Sì. Ci si sente ancora il tamburo, se si sta immobili.", "hy": "Ճոճանցը հիշում է։ Այո։ Նրա մեջ դեռ կարելի է թմբուկը լսել, եթե շատ անշարժ պառկես։" } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": { "en": "One performance in May, then six months of a very large hammock. Classic.", "it": "Una performance a maggio, poi sei mesi di un’amaca molto grande. Un classico.", "hy": "Մեկ պերֆորմանս մայիսին, հետո վեց ամիս շատ մեծ ճոճանց։ Դասական է։" },
+            "react": { "en": "Classic? It’s CYCLICAL. The ritual is still going. Just slower. Lie down and you’ll see.", "it": "Un classico? È CICLICO. Il rito continua. Solo più lento. Sdraiatevi e vedrete.", "hy": "Դասակա՞ն։ ՑԻԿԼԱՅԻՆ է։ Ծեսը դեռ շարունակվում է։ Պարզապես ավելի դանդաղ։ Պառկեք ու կտեսնեք։" } },
+          { "tac": "flatter", "plays": ["student"], "rapport": 2,
+            "text": { "en": "Our students talked about that morning for a week. They still part curtains slowly.", "it": "I nostri studenti ne hanno parlato per una settimana. Ancora oggi scostano le tende lentamente.", "hy": "Մեր ուսանողները մի շաբաթ խոսում էին այդ առավոտի մասին։ Մինչև հիմա վարագույրները դանդաղ են բացում։" },
+            "react": { "en": "Then it worked. A ritual you carry home. Better than a tote bag.", "it": "Allora ha funzionato. Un rito da portarsi a casa. Meglio di una tote bag.", "hy": "Ուրեմն ստացվեց։ Ծես, որ տուն ես տանում։ Տոպրակից լավ է։" } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "Instead of answering, they offer to perform the answer.", "it": "Invece di rispondere, propongono di mettere in scena la risposta.", "hy": "Պատասխանելու փոխարեն առաջարկում են պատասխանը խաղալ։" },
+        "they": { "en": "Let me not answer that. Let me SHOW you. We bring the drum out, five minutes, the ritual says it better than any sentence. Hyperstition, live.", "it": "Non rispondiamo. Facciamovelo VEDERE. Fuori il tamburo, cinque minuti: il rito lo dice meglio di qualsiasi frase. Iperstizione, dal vivo.", "hy": "Չպատասխանենք։ Ավելի լավ է՝ ՑՈՒՅՑ ՏԱՆՔ։ Թմբուկը դուրս ենք բերում, հինգ րոպե, ծեսն ամեն նախադասությունից լավ կասի։ Հիպերսթիշն՝ ուղիղ եթերում։" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": { "en": "Our walk is a ritual too, honestly. We just never had a drummer.", "it": "Anche la nostra passeggiata è un rito, a dire il vero. Ci è sempre mancato il batterista.", "hy": "Անկեղծ ասած՝ մեր զբոսանքն էլ է ծես։ Պարզապես երբեք թմբկահար չենք ունեցել։" },
+            "react": { "en": "Then borrow ours. Bring the units. They’d make a lovely floor tom.", "it": "Allora prendete il nostro. Portate gli elementi. Farebbero un bellissimo timpano.", "hy": "Ուրեմն մերը փոխ վերցրեք։ Միավորները բերեք։ Հրաշալի բաս թմբուկ կստացվի։" } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": { "en": "A collector asked if the ritual comes with the hammock. Like batteries.", "it": "Un collezionista ha chiesto se il rito è incluso con l’amaca. Come le pile.", "hy": "Մի կոլեկցիոներ հարցրեց՝ ծեսը ճոճանցի հետ գալի՞ս է։ Մարտկոցների պես։" },
+            "react": { "en": "Ritual not included. Ritual is never included. Tell them that’s the whole point.", "it": "Rito non incluso. Il rito non è mai incluso. Ditegli che il punto è proprio questo.", "hy": "Ծեսը ներառված չէ։ Ծեսը երբեք ներառված չէ։ Ասեք, որ ամբողջ իմաստը դա է։" } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Five minutes? There’s a Cross on a bridge. Is there a short ritual?", "it": "Cinque minuti? C’è una Croce su un ponte. Esiste un rito breve?", "hy": "Հինգ րոպե՞։ Կամրջի վրա Խաչ կա։ Կարճ ծես կա՞։" },
+            "react": { "en": "There’s no short ritual. There’s only a ritual you leave early.", "it": "Non esiste un rito breve. Esiste solo un rito da cui si va via prima.", "hy": "Կարճ ծես չկա։ Կա միայն ծես, որից շուտ ես հեռանում։" } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "That’s a performance instead of an answer. Third one this week.", "it": "È una performance al posto di una risposta. La terza questa settimana.", "hy": "Դա պատասխանի փոխարեն պերֆորմանս է։ Այս շաբաթ՝ երրորդը։" },
+            "react": { "en": "Because the performance IS the answer. Sentences are so… vertical.", "it": "Perché la performance È la risposta. Le frasi sono così… verticali.", "hy": "Որովհետև պերֆորմանսը ՀԵՆՑ պատասխանն է։ Նախադասություններն այնքան… ուղղահայաց են։" } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "See how everyone’s swaying a little? That’s our drum through the wall. You can’t un-hear a ritual, neighbour. Not even carrying a Cross.", "it": "Vedete come ondeggiano tutti un po’? È il nostro tamburo attraverso il muro. Un rito non si può dis-sentire, vicini. Nemmeno portando una Croce.", "hy": "Տեսնո՞ւմ եք՝ բոլորը մի քիչ օրորվում են։ Դա մեր թմբուկն է՝ պատի միջով։ Լսած ծեսը չես մոռանա, հարևան։ Նույնիսկ Խաչ տանելիս։" },
+        "replies": [
+          { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
+            "text": { "en": "Are they swaying from the ritual, or the Aperol?", "it": "Ondeggiano per il rito o per l’Aperol?", "hy": "Ծեսի՞ց են օրորվում, թե՞ Ապերոլից։" },
+            "react": { "en": "In Venice those are the same tradition. Both start at six.", "it": "A Venezia è la stessa tradizione. Tutti e due cominciano alle sei.", "hy": "Վենետիկում դրանք նույն ավանդույթն են։ Երկուսն էլ սկսվում են ժամը վեցին։" } },
+          { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
+            "text": { "en": "We’re swaying too. We’ve been holding a Cross since nine.", "it": "Ondeggiamo anche noi. Reggiamo una Croce dalle nove.", "hy": "Մենք էլ ենք օրորվում։ Առավոտյան ինից Խաչ ենք պահում։" },
+            "react": { "en": "Ha! Then you’re in the ritual. Welcome. The fringe is on the left.", "it": "Ah! Allora siete nel rito. Benvenuti. La frangia è a sinistra.", "hy": "Հա՜։ Ուրեմն ծեսի մեջ եք։ Բարի գալուստ։ Ծոպը ձախ կողմում է։" } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "That drum has done more for the Arsenale Nord than any signage.", "it": "Quel tamburo ha fatto per l’Arsenale Nord più di qualsiasi segnaletica.", "hy": "Այդ թմբուկն Արսենալե Նորդի համար ավելին է արել, քան ցանկացած ցուցանակ։" },
+            "react": { "en": "Nobody reads signs, neighbour. Everybody follows a drum.", "it": "Nessuno legge i cartelli, vicini. Tutti seguono un tamburo.", "hy": "Ցուցանակներ ոչ ոք չի կարդում, հարևան։ Բոլորը թմբուկի հետևից են գնում։" } }
+        ]
+      }
+    },
+    {
+      "move": "recruit",
+      "even": {
+        "they": { "en": "Bring the Cross under the net. One afternoon. Thirty-six feet of crimson under twenty metres of indigo. Or seven. The photos would be unbelievable.", "it": "Portate la Croce sotto la rete. Un pomeriggio. Trentasei piedi di cremisi sotto venti metri d’indaco. O sette. Le foto sarebbero incredibili.", "hy": "Խաչը բերեք ցանցի տակ։ Մեկ կեսօր։ Տասնմեկ մետր բոսոր՝ քսան մետր ինդիգոյի տակ։ Կամ յոթ։ Լուսանկարներն անհավանական կլինեն։" },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": { "en": "A curator from Paris told us that photo would be the poster of the Arsenale.", "it": "Un curatore di Parigi ci ha detto che quella foto sarebbe il manifesto dell’Arsenale.", "hy": "Փարիզից մի համադրող ասաց, որ այդ լուսանկարը կդառնա Արսենալեի պաստառը։" },
+            "react": { "en": "Which curator? No, don’t tell me. Just make sure the hammock is on the left.", "it": "Quale curatore? No, non ditecelo. Basta che l’amaca stia a sinistra.", "hy": "Ո՞ր համադրողը։ Ոչ, մի ասեք։ Միայն թե ճոճանցը ձախ կողմում լինի։" } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "It won’t fit through your gate.", "it": "Non passa dal vostro cancello.", "hy": "Ձեր դարպասով չի անցնի։" },
+            "react": { "en": "Nothing fits through our gate. That’s why it’s always open.", "it": "Dal nostro cancello non passa niente. Per questo è sempre aperto.", "hy": "Մեր դարպասով ոչինչ չի անցնում։ Դրա համար էլ միշտ բաց է։" } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "Under the net, the Cross might finally get some rest. Your visitors certainly do.", "it": "Sotto la rete, la Croce potrebbe finalmente riposarsi. I vostri visitatori di sicuro lo fanno.", "hy": "Ցանցի տակ Խաչը գուցե վերջապես հանգստանա։ Ձեր այցելուները հաստատ հանգստանում են։" },
+            "react": { "en": "Rest is a practice, neighbour. Look it up. Then lie down and look it up again.", "it": "Il riposo è una pratica, vicini. Cercatelo. Poi sdraiatevi e cercatelo di nuovo.", "hy": "Հանգիստը պրակտիկա է, հարևան։ Փնտրեք։ Հետո պառկեք ու նորից փնտրեք։" } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They mention the DNA sequence in the fabrics, unprompted.", "it": "Citano la sequenza di DNA nei tessuti, senza che nessuno lo chieda.", "hy": "Առանց որևէ մեկի հարցնելու՝ հիշում են գործվածքների ԴՆԹ-ն։" },
+        "they": { "en": "Our fabrics carry a real DNA sequence, you know. Printed in. Under the net your Cross would join a living archive. It would be… sequenced.", "it": "Sapete che i nostri tessuti portano una vera sequenza di DNA? Stampata dentro. Sotto la rete la vostra Croce entrerebbe in un archivio vivente. Sarebbe… sequenziata.", "hy": "Գիտե՞ք, որ մեր գործվածքներում իսկական ԴՆԹ հաջորդականություն կա։ Տպված։ Ցանցի տակ ձեր Խաչը կմիանար կենդանի արխիվի։ Կլիներ… սեքվենավորված։" },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "A sequenced Cross. We’d put the printout on our wall text.", "it": "Una Croce sequenziata. Metteremmo il tracciato nel testo in sala.", "hy": "Սեքվենավորված Խաչ։ Տպվածքը կդնեինք մեր պատի տեքստում։" },
+            "react": { "en": "Bottom corner. Small type. Very scientific. You’re learning, neighbour.", "it": "In basso nell’angolo. In piccolo. Molto scientifico. State imparando, vicini.", "hy": "Ներքևի անկյունում։ Մանր տառերով։ Շատ գիտական։ Սովորում եք, հարևան։" } },
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": { "en": "We don’t know the Cross’s DNA. Mostly paint and hope.", "it": "Il DNA della Croce non lo conosciamo. Più che altro vernice e speranza.", "hy": "Խաչի ԴՆԹ-ն չգիտենք։ Հիմնականում ներկ ու հույս։" },
+            "react": { "en": "Paint and hope. Strong sequence. Hope is very dominant.", "it": "Vernice e speranza. Sequenza forte. La speranza è molto dominante.", "hy": "Ներկ ու հույս։ Ուժեղ հաջորդականություն։ Հույսը շատ դոմինանտ է։" } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Our plaster’s DNA is a bag of plaster and a bucket.", "it": "Il DNA del nostro gesso è un sacco di gesso e un secchio.", "hy": "Մեր գիպսի ԴՆԹ-ն մի պարկ գիպս է ու մի դույլ։" },
+            "react": { "en": "A bucket! Vessels are ancestral. You don’t even know what you have.", "it": "Un secchio! I recipienti sono ancestrali. Non sapete nemmeno cosa avete.", "hy": "Դո՜ւյլ։ Անոթները նախնիներից են գալիս։ Դուք նույնիսկ չգիտեք՝ ինչ ունեք։" } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "That’s the DNA again. Everyone here has heard about the DNA. Twice.", "it": "Di nuovo il DNA. Qui tutti hanno già sentito del DNA. Due volte.", "hy": "Էլի ԴՆԹ-ն։ Այստեղ բոլորն արդեն լսել են ԴՆԹ-ի մասին։ Երկու անգամ։" },
+            "react": { "en": "Because it’s THERE. In the fabric. It’s the most interesting thing in the Arsenale.", "it": "Perché C’È. Nel tessuto. È la cosa più interessante dell’Arsenale.", "hy": "Որովհետև այն ԿԱ։ Գործվածքի մեջ։ Արսենալեի ամենահետաքրքիր բանն է։" } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Everyone, picture it: their Cross, our net, two tesas, one queue. Neighbour, say yes. Look at them. They want it.", "it": "Immaginate, tutti: la loro Croce, la nostra rete, due tese, una coda. Vicini, dite di sì. Guardateli. Lo vogliono.", "hy": "Բոլորդ պատկերացրեք՝ նրանց Խաչը, մեր ցանցը, երկու սրահ, մեկ հերթ։ Հարևան, ասեք՝ այո։ Նայեք նրանց։ Ուզում են։" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Yes. But you carry the Cross back. We’ve done it every day since May.", "it": "Sì. Ma la Croce la riportate voi. Noi lo facciamo ogni giorno da maggio.", "hy": "Այո։ Բայց Խաչը հետ դուք եք տանում։ Մենք մայիսից ամեն օր ենք դա անում։" },
+            "react": { "en": "Deal. We’ll carry it lying down. We’re trying something.", "it": "Affare fatto. La portiamo da sdraiati. Stiamo sperimentando.", "hy": "Համաձայն ենք։ Պառկած կտանենք։ Մի բան ենք փորձում։" } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": { "en": "Yes, if the collector at the back stops trying to buy a fringe.", "it": "Sì, se il collezionista in fondo smette di provare a comprare una frangia.", "hy": "Այո, եթե հետևի կոլեկցիոները դադարի ծոպ գնելու փորձերը։" },
+            "react": { "en": "The fringe is not for sale. The fringe is a curtain. Fine, ask the gallery.", "it": "La frangia non è in vendita. La frangia è una tenda. Va bene, chiedete alla galleria.", "hy": "Ծոպը վաճառքի չէ։ Ծոպը վարագույր է։ Լավ, պատկերասրահին հարցրեք։" } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "We’ll think about it. Lying down.", "it": "Ci pensiamo. Da sdraiati.", "hy": "Կմտածենք։ Պառկած։" },
+            "react": { "en": "Lying down is how we think. You’re closer than you look.", "it": "Sdraiati è come pensiamo noi. Siete più vicini di quanto sembri.", "hy": "Մենք պառկած ենք մտածում։ Դուք ավելի մոտ եք, քան թվում է։" } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": { "en": "Between neighbours: the hammock is beautiful and nobody agrees how long it is. Every review, a different number. What do they get wrong about you?", "it": "Tra vicini: l’amaca è bellissima e nessuno è d’accordo su quanto sia lunga. Ogni recensione, un numero diverso. Su di voi cosa sbagliano?", "hy": "Հարևանաբար՝ ճոճանցը գեղեցիկ է, ու ոչ ոք համաձայն չէ, թե որքան երկար է։ Ամեն գրախոսություն՝ նոր թիվ։ Իսկ ձեր մասին ի՞նչն են սխալ գրում։" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "That we’re a pavilion. Half of them think we’re a delivery.", "it": "Che siamo un padiglione. Metà di loro pensa che siamo una consegna.", "hy": "Որ տաղավար ենք։ Կեսը կարծում է, թե առաքում ենք։" },
+            "react": { "en": "A delivery! Something always arriving. That’s hyperstition, neighbour. You’re one of us.", "it": "Una consegna! Qualcosa che arriva sempre. È iperstizione, vicini. Siete dei nostri.", "hy": "Առաքո՜ւմ։ Մի բան, որ միշտ ճանապարհին է։ Դա հիպերսթիշն է, հարևան։ Դուք մերոնցից եք։" } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": 1,
+            "text": { "en": "They write Tesa 42 when they mean us. Your invitations come to our door.", "it": "Scrivono Tesa 42 quando intendono noi. I vostri inviti arrivano alla nostra porta.", "hy": "Մեզ նկատի ունենալով՝ Tesa 42 են գրում։ Ձեր հրավերները մեր դուռն են գալիս։" },
+            "react": { "en": "So THAT’s where the dinners went. Keep the dinners. Send back the drumsticks.", "it": "Ecco DOVE finivano le cene. Tenetevi le cene. Rimandateci le bacchette.", "hy": "Ուրեմն ԱՀԱ թե ուր էին գնում ընթրիքները։ Ընթրիքները պահեք։ Թմբկափայտերը հետ ուղարկեք։" } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -2,
+            "text": { "en": "Maybe measure it. Just once.", "it": "Magari misuratela. Una volta sola.", "hy": "Գուցե չափե՞ք։ Ընդամենը մեկ անգամ։" },
+            "react": { "en": "We could. We won’t. A measured hammock is just furniture.", "it": "Potremmo. Non lo faremo. Un’amaca misurata è solo un mobile.", "hy": "Կարող ենք։ Չենք անի։ Չափված ճոճանցը պարզապես կահույք է։" } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They start explaining the soundscape over the actual soundscape.", "it": "Cominciano a spiegare il paesaggio sonoro sopra il paesaggio sonoro vero.", "hy": "Սկսում են բացատրել ձայնային բնանկարը՝ բուն ձայնային բնանկարի վրայից։" },
+        "they": { "en": "Off the record: the drums are loud. Even for us. Some days we can’t hear ourselves talk about the drums. Is carrying a Cross like that?", "it": "Detto tra noi: i tamburi fanno rumore. Anche per noi. Certi giorni non ci sentiamo parlare dei tamburi. Portare una Croce è così?", "hy": "Մեր մեջ ասած՝ թմբուկները բարձր են։ Նույնիսկ մեզ համար։ Որոշ օրեր չենք լսում, թե ինչպես ենք խոսում թմբուկների մասին։ Խաչ տանելն էլ է այդպե՞ս։" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Yes. Some days the Cross is so loud we can’t hear the city. That’s why we keep walking.", "it": "Sì. Certi giorni la Croce fa così rumore che non sentiamo la città. Per questo continuiamo a camminare.", "hy": "Այո։ Որոշ օրեր Խաչն այնքան բարձր է, որ քաղաքը չենք լսում։ Դրա համար էլ շարունակում ենք քայլել։" },
+            "react": { "en": "So we’re both listening for something under the noise. Neighbours. Kin, really.", "it": "Quindi tutti e due cerchiamo di sentire qualcosa sotto il rumore. Vicini. Anzi, parenti.", "hy": "Ուրեմն երկուսս էլ աղմուկի տակ ինչ-որ բան ենք փորձում լսել։ Հարևաններ։ Իրականում՝ ազգականներ։" } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "Through the wall, your drums are the only thing that gets our students in on time.", "it": "Attraverso il muro, i vostri tamburi sono l’unica cosa che fa arrivare puntuali i nostri studenti.", "hy": "Պատի միջով ձեր թմբուկները միակ բանն են, որ մեր ուսանողներին ժամանակին բերում է։" },
+            "react": { "en": "Then we’re your clock. Pay us in plaster. We’ll patch the wall.", "it": "Allora siamo il vostro orologio. Pagateci in gesso. Ci ripariamo il muro.", "hy": "Ուրեմն մենք ձեր ժամացույցն ենք։ Վճարեք գիպսով։ Պատը կնորոգենք։" } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "It must be hard, being that loud and that horizontal at once.", "it": "Dev’essere dura, fare tanto rumore restando così orizzontali.", "hy": "Երևի դժվար է՝ միաժամանակ այդքան բարձրաձայն ու այդքան հորիզոնական լինել։" },
+            "react": { "en": "It’s a balance. Literally. You try sounding big lying down.", "it": "È un equilibrio. Letteralmente. Provateci voi, a sembrare grandi da sdraiati.", "hy": "Հավասարակշռություն է։ Բառացիորեն։ Դուք փորձեք պառկած մեծ հնչել։" } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "You’re explaining the soundscape over the soundscape. We can’t hear either.", "it": "Spiegate il paesaggio sonoro sopra il paesaggio sonoro. Non sentiamo né l’uno né l’altro.", "hy": "Ձայնային բնանկարն եք բացատրում ձայնային բնանկարի վրայից։ Ոչ մեկն ենք լսում, ոչ մյուսը։" },
+            "react": { "en": "THAT is the soundscape. Water, drums, voices, us. You’re in it now. Shh.", "it": "QUESTO è il paesaggio sonoro. Acqua, tamburi, voci, noi. Ora ci siete dentro anche voi. Sss.", "hy": "ՍԱ է ձայնային բնանկարը։ Ջուր, թմբուկներ, ձայներ, մենք։ Հիմա դուք էլ նրա մեջ եք։ Սսս։" } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Since everyone’s listening: we love you, neighbour. We do. But admit it, our side of the wall is cooler. Literally. It’s indigo.", "it": "Visto che ascoltano tutti: vi vogliamo bene, vicini. Davvero. Ma ammettetelo, il nostro lato del muro è più fresco. In tutti i sensi. È indaco.", "hy": "Քանի որ բոլորը լսում են՝ սիրում ենք ձեզ, հարևան։ Իրոք։ Բայց խոստովանեք՝ պատի մեր կողմն ավելի զով է։ Բառացիորեն։ Ինդիգո է։" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "We admit it. Our side is forty degrees and smells of wet plaster.", "it": "Lo ammettiamo. Dal nostro lato ci sono quaranta gradi e odore di gesso bagnato.", "hy": "Խոստովանում ենք։ Մեր կողմում քառասուն աստիճան է, ու թաց գիպսի հոտ է գալիս։" },
+            "react": { "en": "Come over at three. The net makes shade. We’ll pretend not to notice.", "it": "Venite alle tre. La rete fa ombra. Faremo finta di non accorgercene.", "hy": "Եկեք ժամը երեքին։ Ցանցը ստվեր է տալիս։ Կձևացնենք, թե չենք նկատում։" } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": { "en": "Cooler, yes. But collectors keep coming to our side to ask about your hammock.", "it": "Più fresco, sì. Ma i collezionisti continuano a venire da noi a chiedere della vostra amaca.", "hy": "Զով է, այո։ Բայց կոլեկցիոներները շարունակ մեր կողմն են գալիս՝ ձեր ճոճանցի մասին հարցնելու։" },
+            "react": { "en": "Send them through the gate. Not through the wall. Mostly not through the wall.", "it": "Mandateli dal cancello. Non attraverso il muro. Possibilmente non attraverso il muro.", "hy": "Ուղարկեք դարպասով։ Ոչ թե պատի միջով։ Հիմնականում՝ ոչ պատի միջով։" } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Cooler. Ours has the Cross.", "it": "Più fresco. Il nostro ha la Croce.", "hy": "Զով է։ Բայց մերն ունի Խաչը։" },
+            "react": { "en": "The Cross is red. Red is warm. We rest our case. We rest everything.", "it": "La Croce è rossa. Il rosso è caldo. Abbiamo finito. Ora ci si riposa. Ci si riposa sempre.", "hy": "Խաչը կարմիր է։ Կարմիրը տաք է։ Ապացուցված է։ Հիմա հանգստանում ենք։ Մենք միշտ հանգստանում ենք։" } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": { "en": "The crowd follows the Cross and so do they, drumming on the gate. A card for Aram: “Our curators. Use the shared wall. Knock twice.”", "it": "La folla segue la Croce, e Panama pure, tamburellando sul cancello. Un biglietto per Aram: «La nostra curatela. Usate il muro in comune. Bussate due volte.»", "hy": "Ամբոխը գնում է Խաչի հետևից, նրանք էլ՝ թմբկահարելով դարպասին։ Մի այցեքարտ Արամին՝ «Մեր համադրողները։ Օգտվեք ընդհանուր պատից։ Երկու անգամ թակեք»։" },
+    "friends": { "en": "The crowd drifts back under the net. They don’t. “Keep the ladder, neighbour. Come by at six. We’ll lie down and argue.”", "it": "La folla torna pian piano sotto la rete. Panama no. «Tenetevi la scala, vicini. Passate alle sei. Ci sdraiamo e litighiamo.»", "hy": "Ամբոխը կամաց վերադառնում է ցանցի տակ։ Նրանք՝ ոչ։ «Սանդուղքը պահեք, հարևան։ Եկեք ժամը վեցին։ Կպառկենք ու կվիճենք»։" },
+    "room": { "en": "The crowd is yours. Through the wall, the drum plays something that sounds a lot like a sulk.", "it": "La folla è vostra. Attraverso il muro, il tamburo di Panama suona qualcosa che somiglia molto a un broncio.", "hy": "Ամբոխը ձերն է։ Պատի միջով թմբուկը մի բան է նվագում, որ շատ նման է խռովքի։" },
+    "cold": { "en": "“Goodnight, neighbour,” they say, and close the green gate. It doesn’t close. It never closes. The drum starts. Loudly.", "it": "«Buonanotte, vicini», dice Panama, e chiude il cancello verde. Non si chiude. Non si chiude mai. Parte il tamburo. Forte.", "hy": "«Բարի գիշեր, հարևան»,— ասում են ու փակում կանաչ դարպասը։ Չի փակվում։ Երբեք չի փակվում։ Թմբուկը սկսում է։ Բարձր։" },
+    "lost": { "en": "All twelve lie down under the net. The drum plays on. Your Cross waits outside, propped against the shared wall.", "it": "Tutti e dodici si sdraiano sotto la rete. Il tamburo continua. La vostra Croce aspetta fuori, appoggiata al muro in comune.", "hy": "Տասներկուսն էլ պառկում են ցանցի տակ։ Թմբուկը շարունակում է։ Ձեր Խաչը սպասում է դրսում՝ հենված ընդհանուր պատին։" },
+    "draw": { "en": "The hammock sways, the drum stops, and everyone forgets the question. Nobody won. Next door, the units are still drying.", "it": "L’amaca oscilla, il tamburo si ferma e tutti dimenticano la domanda. Non ha vinto nessuno. Qui accanto, gli elementi stanno ancora asciugando.", "hy": "Ճոճանցը օրորվում է, թմբուկը լռում է, ու բոլորը մոռանում են հարցը։ Ոչ ոք չհաղթեց։ Կողքի դռան հետևում միավորները դեռ չորանում են։" }
+  }
+}

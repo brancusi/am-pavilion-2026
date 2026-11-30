@@ -1,0 +1,904 @@
+{
+  "id": "haiti",
+  "version": 2,
+  "note": "The spacetime sunset painter (Enock Placide): courtly and earnest, a scientist’s precision with a romantic’s adjectives; spacetime, manifold, ‘as Einstein would say’; never ‘just a pretty sunset’. Rattled, they cite 1915, get technical and offer the movable panel. Jokes stay on sunsets, the hexagon, the sphere and physics; never Haiti’s crisis, the artist’s age or past career, or who Yelena is.",
+  "where": {
+    "en": "Outside the Haiti Pavilion, just off the Strada Nova"
+  },
+  "intro": {
+    "en": "the Haiti Pavilion’s curator"
+  },
+  "crowd": ["tourist","tourist","tourist","tourist","influencer","influencer","critic","critic","student","student","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Welcome, friends, welcome! You arrive at sunset, which in a curved universe is only a point of view. Come in. The hexagon is open. It is always open. Six sides."
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator",
+              "critic"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Your sunsets finally made us understand curved spacetime. Well. Nearly."
+            },
+            "react": {
+              "en": "Nearly is the honest measure. Einstein needed ten years, 1905 to 1915. You needed one room."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "We’d come in, but the Cross is linear. It doesn’t do hexagons."
+            },
+            "react": {
+              "en": "Everything does hexagons, given time. Bees. Basalt. Saturn’s north pole. Your Cross will learn."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "We saw the sunset already. Outside. For free."
+            },
+            "react": {
+              "en": "Outside, the viewpoint is fixed. Inside, the sphere turns it upside down. Also, ours is dry."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "An open hexagon, no fixed viewpoint. Sunsets for the everyday, round canvases for the cosmos, a glass sphere to make it all relative. And yours, friends? A… line?"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "A walk is a worldline. Ours just happens to pass the fish market."
+            },
+            "react": {
+              "en": "A worldline past the fish market! Oh, that is beautiful. Minkowski would have walked it. Twice."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "A line people can follow. Nobody follows a hexagon. They go round it and leave."
+            },
+            "react": {
+              "en": "Going round is following, in curved space. You simply haven’t noticed the curve. Yet."
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A line of students, bent at every bridge. So a curve, really."
+            },
+            "react": {
+              "en": "A curve! Then you are in our geometry already. Welcome, students. Welcome to the manifold."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "Consider: General Relativity, 1915. Spacetime bends. Light bends. A sunset is starlight bent by the air, arriving late. And your units, friends… do they bend?"
+        },
+        "tell": {
+          "en": "They have started drawing the curvature of spacetime in the air with one finger."
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector",
+              "curator"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A physicist stood at your black-hole canvas for twenty minutes. Didn’t say a word."
+            },
+            "react": {
+              "en": "Twenty minutes! Did they frown or smile? It matters enormously. …Which physicist?"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "They bend. Then they snap. Then we cast another."
+            },
+            "react": {
+              "en": "Snapping is a singularity too. Small. Domestic. I respect a domestic singularity."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "It’s wonderful how much physics fits in a sunset. Proof pending, of course."
+            },
+            "react": {
+              "en": "Half of physics is pending, my friend. The other half is pending in Geneva. Excellent company."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You’re drawing spacetime in the air. Somebody film it, it’s the real show."
+            },
+            "react": {
+              "en": "It IS the real show. Every gesture curves. Film the finger. Then come in and film the sphere."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "You see, friends? A hexagon, a cosmos, the light of a thousand sunsets. And out there, plaster on a stroll. So Newtonian. Straight lines, fixed speeds. Classical."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Very Newtonian. Things fall off our trolley every time, at exactly 9.8 metres per second squared."
+            },
+            "react": {
+              "en": "Exactly! Gravity, faithful as a dog. Newton is not wrong, my friend. Only local. Like you."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Newtonian? Our Cross has more mass than your whole hexagon."
+            },
+            "react": {
+              "en": "Mass curves spacetime! So your Cross bends Venice a little. Very little. Measurably little."
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Who decided on six sides? Why not five? Why not a walk?"
+            },
+            "react": {
+              "en": "Six is the most efficient way to tile a plane. The bees decided. We merely agreed."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": {
+          "en": "I adore a walk. A worldline! But yours is so straight. Studio, campo, studio. Spacetime loops, my friends. Have you considered… a hexagon?"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Honestly? We’d love a hexagon. We’ve only got a rectangle and some very long ropes."
+            },
+            "react": {
+              "en": "A rectangle is a hexagon two sides short. You are two thirds of the way there. I mean it kindly."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "A hexagon you can rearrange is still a room. A walk rearranges the city."
+            },
+            "react": {
+              "en": "The city? My friend, we rearrange the observer. That is the whole universe. Relatively."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "We loop. We just call it going home."
+            },
+            "react": {
+              "en": "Going home is a closed loop in spacetime. Beautiful. And you’re back for dinner."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "Someone wrote that our ideas still await rigorous proof. Of course they do! So did Einstein’s, until 1919, until the eclipse. We are simply… awaiting our eclipse."
+        },
+        "tell": {
+          "en": "They cite 1915 again, then 1919, then reach back for 1915."
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Every good painting is a hypothesis. The viewers are the experiment."
+            },
+            "react": {
+              "en": "The viewers are the experiment! Yes. And the results are very encouraging. Mostly."
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": [
+              "student"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "How does the glass sphere work? Our students want one for the studio."
+            },
+            "react": {
+              "en": "It inverts the room. Everything you know, upside down, in one glance. Excellent for students. Terrible for sleep."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Awaiting your eclipse? There’s one every time a vaporetto blocks the sun."
+            },
+            "react": {
+              "en": "Ha! A vaporetto eclipse. Totality on the Grand Canal. Nine seconds. I have timed it."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You’ve said 1915 three times. Is that the work or a password?"
+            },
+            "react": {
+              "en": "It is a date. The best date. …It is also my wifi password. Please forget that."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "You see? Everyone feels it. A walk is lovely. A walk is how you reach the hexagon. Then you stand in it. Then the sphere turns. Then the universe makes sense. Briefly."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "We stood in it once. A student looked into the sphere and said the Cross looks better upside down."
+            },
+            "react": {
+              "en": "Upside down! The student is right. Everything looks better from a second frame of reference."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Walk, stand, enlightenment. Very efficient, for the cosmos."
+            },
+            "react": {
+              "en": "The cosmos is efficient. Thirteen point eight billion years, and not one wasted sunset."
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "We’d stand in it, but the units have a vaporetto at four."
+            },
+            "react": {
+              "en": "Four! The golden hour approaches. Go. The sunset waits for nobody. Except, in theory, us."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": {
+          "en": "After Venice, the hexagon must travel. A science museum, an observatory, a gallery with a high ceiling. You walk everywhere. Have you met any astronomers?"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "A planetarium director asked about you at dinner. They want the black-hole canvas for the dome."
+            },
+            "react": {
+              "en": "For the dome! A black hole under a dome. Beautiful. That is… which planetarium?"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Mostly gondoliers. They know a lot about curves."
+            },
+            "react": {
+              "en": "Gondoliers! The finest practical geometers in Europe. Every turn a geodesic. Introduce me."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "A science museum would love it. They’d hang it by the gift shop."
+            },
+            "react": {
+              "en": "The gift shop is the end of every worldline, my friend. Even yours. Especially yours."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "A science museum! An observatory! Physicists and painters, side by side. And your units? After Venice, where do they go? Do they have an orbit, or just a… cupboard?"
+        },
+        "tell": {
+          "en": "They get more technical by the sentence. Somebody has said “Riemann tensor”."
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Any museum that takes it must put physicists and painters in one room. That’s real institutional change."
+            },
+            "react": {
+              "en": "One room! The two cultures, sharing a coffee machine at last. That is my whole ambition. Thank you."
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Some go home with the people who carried them. That’s our orbit. Very elliptical."
+            },
+            "react": {
+              "en": "Elliptical! Kepler would be delighted. Your units have a perihelion. Probably a kitchen."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "A cupboard is fine. Not everything needs an orbit. Some things can just sit there."
+            },
+            "react": {
+              "en": "Nothing just sits there, my friend. Everything is falling. Even your cupboard. Slowly."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "You just said “Riemann tensor” to a tourist."
+            },
+            "react": {
+              "en": "And they understood perfectly, in their own frame. Look how they nod. That is relativity."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "People ask us about black holes. They ask about the sphere, the flowers, the sunsets. And people ask the walkers? What? Where the sunset is?"
+        },
+        "replies": [
+          {
+            "tac": "deflect",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Where the Strada Nova is, mostly. We point here and say: go in, it’s cooler."
+            },
+            "react": {
+              "en": "Cooler! Thermodynamically true. Aesthetically, also true. Thank you, friends."
+            }
+          },
+          {
+            "tac": "elevate",
+            "plays": [
+              "curator",
+              "critic"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "They ask where the work is. We say: wherever you’re standing. It’s relative."
+            },
+            "react": {
+              "en": "Wherever you are standing! You’ve stolen our sphere. Very elegantly. I forgive you, relatively."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "collector",
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "They ask what a unit costs. Nobody asks what a sunset costs."
+            },
+            "react": {
+              "en": "A sunset is free. A painted sunset is… relative. Please speak to the frame of reference at the door."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "A question, friends. Should visitors be allowed to rearrange an artwork? We let them move one panel. One. And yours? Can a visitor rearrange a walk?"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "They rearrange it every time. They stop, they follow, they wander off. The walk is the panel."
+            },
+            "react": {
+              "en": "The walk is the panel! The city is the hexagon! We are the same work, at different scales."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "One panel? We let people carry the whole thing. And drop it."
+            },
+            "react": {
+              "en": "Dropping is a rearrangement. A very confident one. We prefer… one panel. Gently."
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": [
+              "student"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Our students moved your panel for an hour. They said the room changed every time."
+            },
+            "react": {
+              "en": "Every time! That is the point. Relativity, in a room. Your students are physicists now."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "One panel moves and the whole hexagon changes meaning. No fixed viewpoint! Every observer equal! As Einstein would say… Please. Come in. Rearrange the panel. Now."
+        },
+        "tell": {
+          "en": "They are inviting everyone to move the panel, to change the subject."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Honestly? We don’t know what a walk means until somebody rearranges it."
+            },
+            "react": {
+              "en": "Exactly. Meaning is measured, not given. You are doing physics and calling it walking."
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A collector moved your panel and asked if they could take that arrangement home."
+            },
+            "react": {
+              "en": "That arrangement exists only in that moment, in that frame. …Which collector? We can discuss frames."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "We’d move the panel, but the last thing we rearranged was a bridge."
+            },
+            "react": {
+              "en": "A bridge! You bent Venice slightly. We will have to notify the observatory."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Every time we ask a question, you offer us the panel."
+            },
+            "react": {
+              "en": "The panel IS the answer. Move it. You see? A different question. A much better question."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Let’s ask them! Who here moved the panel today? Hands. Wonderful. Observers, every one! And who followed a walk today? Ah. A fixed frame. Sweet."
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": [
+              "critic",
+              "student"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Lovely. And who here could explain loop quantum gravity? Without the wall text."
+            },
+            "react": {
+              "en": "Nobody. Including several physicists. That is why we painted it. Paint is an explanation too."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Hands down, everyone. The sphere has you all upside down and you’ll want to hold on."
+            },
+            "react": {
+              "en": "Hold on! In the sphere, gravity is only a suggestion. A strong one. Mind your phones."
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "A crowd that rearranges the work is every curator’s dream. Ask the one by the fresco."
+            },
+            "react": {
+              "en": "The one by the fresco has moved the panel six times. Hello! Six! Very fitting!"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Between us. The sphere fogs. The panel squeaks. The salon is pink, which no theory predicted. And I have never been happier. What is the worst part of yours?"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Rain. Plaster in the rain is chaos theory."
+            },
+            "react": {
+              "en": "Chaos theory! Small causes, enormous effects. One drop, one ruined unit. You are doing physics."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Going home to a studio with only four walls. It feels so unambitious."
+            },
+            "react": {
+              "en": "Ha! Add two. Become hexagonal. You will never look back. Or you will, upside down."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "There’s no worst part. It’s art, not a physics exam."
+            },
+            "react": {
+              "en": "Everything is a physics exam. You simply passed this one without noticing. Barely."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "Off the record. The sphere fogs, the panel squeaks, the salon is pink, which no theory predicted. And I have never been happier. Never. Your turn. The worst part?"
+        },
+        "tell": {
+          "en": "“Off the record,” they say, and note the time, to the second."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Not knowing if a unit will hold until we lift it. Schrödinger’s unit."
+            },
+            "react": {
+              "en": "Schrödinger’s unit! Cracked and whole until observed. Never open the mould. No. Do. Do."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "The worst part? Plaster is so Newtonian. It always falls down."
+            },
+            "react": {
+              "en": "Always down. Yes. A loyal material. Loyal to the Earth. We forgive it."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "We’ll never know how it feels to need a whole essay for a sunset. Must be thorough."
+            },
+            "react": {
+              "en": "It IS thorough. A sunset deserves an essay. Several. With footnotes."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You noted the time to the second. For an off-the-record remark."
+            },
+            "react": {
+              "en": "Time is the fourth dimension, friend. Off the record is still somewhere in spacetime. I like to know where."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we are among friends: the sphere fogs, the panel squeaks, and everyone is HERE, in the hexagon. And you, walkers, on your straight line? Isn’t it lonely?"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Never. On every bridge the students count the units out loud. Like a countdown."
+            },
+            "react": {
+              "en": "A countdown! Every walk a launch. Beautiful. And you always have lift-off."
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Lonely? A collector walked the whole route with us yesterday. They asked about your black hole."
+            },
+            "react": {
+              "en": "Our black hole! Tell them it is very welcoming. Like a good salon: everyone comes in, nobody leaves."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Lonely’s fine. Nobody has to stand in a sphere to see us."
+            },
+            "react": {
+              "en": "That is… not the boast you think. Is it? Every viewpoint is relative. Even that one. Hm."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross and they follow the crowd, plotting its worldline. A card for Aram: “Our curator. Tell them the hexagon sent you.”"
+    },
+    "friends": {
+      "en": "The crowd drifts back into the hexagon. They don’t. “Come back at sunset. I’ll let you move the panel. Twice.”"
+    },
+    "room": {
+      "en": "The crowd is yours. They watch it go, then check the sphere: from in there, you lost. Relatively."
+    },
+    "cold": {
+      "en": "“Very Newtonian,” they say, and close the palazzo door. In their frame of reference, you were never here."
+    },
+    "lost": {
+      "en": "The sun sets in every canvas at once. All twelve go in to move the panel. The hexagon, briefly, holds them all."
+    },
+    "draw": {
+      "en": "The sphere flips the room upside down. Everyone stares. Nobody won; in some frame of reference, everybody did."
+    }
+  }
+}

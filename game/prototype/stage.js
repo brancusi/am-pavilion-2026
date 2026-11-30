@@ -207,7 +207,29 @@ export const CSS = ".tsg {\n  --paper: #f5f0e4; --paper-raised: #fffcf5; --paper
 .tsg .duel[hidden] { display: none; }
 .tsg .duel-card { position: relative; width: min(640px, 100%); max-height: 100%; overflow: auto; display: flex; flex-direction: column; gap: 10px; background: var(--paper-raised); color: var(--ink); border-top: 6px solid var(--them, var(--red)); box-shadow: 0 18px 50px rgba(0,0,0,.35); padding: 0 16px 16px; }
 .tsg .duel-card > * { flex-shrink: 0; }
-.tsg .duel-scene { position: relative; margin: 0 -16px; aspect-ratio: 320 / 180; background: var(--paper-sunk); overflow: hidden; }
+.tsg .duel-scene { position: relative; margin: 0 -16px; aspect-ratio: 320 / 180; background: var(--paper-sunk); overflow: hidden; container-type: inline-size; }
+.tsg .duel-crowd { position: absolute; inset: 0; pointer-events: none; }
+.tsg .vis { position: absolute; font-size: clamp(12px, 2.6cqw, 24px); width: 1.6em; height: 2.9em; transform: translateX(-50%); pointer-events: auto; transition: opacity .7s ease, transform .7s ease; }
+.tsg .vis.back { transform: translateX(-50%) scale(.86); transform-origin: 50% 100%; }
+.tsg .vis i { position: absolute; left: 0; bottom: 0; width: 1.6em; height: 1.75em; border-radius: .8em .8em .3em .3em; background: #d9d0bf; border: .12em solid #fffcf5; box-shadow: 0 .1em .2em rgba(27,26,23,.35); box-sizing: border-box; transition: background .5s ease; }
+.tsg .vis i::before { content: ""; position: absolute; left: 50%; top: -1.05em; width: 1.05em; height: 1.05em; margin-left: -.525em; border-radius: 50%; background: var(--skin, #e9c6a2); border: .12em solid #fffcf5; box-sizing: border-box; }
+.tsg .vis[data-lean="ours"] i { background: var(--red); }
+.tsg .vis[data-lean="theirs"] i { background: var(--them, var(--blue)); }
+.tsg .vis[data-lean="gone"] { opacity: 0; transform: translate(-50%, .6em); }
+.tsg .vis::after { content: ""; position: absolute; z-index: 1; box-sizing: border-box; }
+.tsg .vis[data-type="tourist"]::after { left: 50%; bottom: 2.5em; width: 1.75em; height: .42em; margin-left: -.875em; border-radius: 50%; background: #eac54f; border: .08em solid #fffcf5; }
+.tsg .vis[data-type="influencer"]::after { left: 1.3em; bottom: 2.3em; width: .42em; height: .66em; border-radius: .08em; background: #1b1a17; border: .08em solid #fffcf5; }
+.tsg .vis[data-type="critic"]::after { left: 1.15em; bottom: .45em; width: .6em; height: .75em; background: #fffcf5; border: .08em solid #1b1a17; }
+.tsg .vis[data-type="student"]::after { left: -.32em; bottom: .5em; width: .58em; height: .95em; border-radius: .15em; background: #4aaab0; border: .08em solid #fffcf5; }
+.tsg .vis[data-type="collector"]::after { left: 50%; bottom: 2.2em; width: .9em; height: .24em; margin-left: -.45em; border-radius: .1em; background: #1b1a17; }
+.tsg .vis[data-type="curator"]::after { left: 50%; bottom: .55em; width: .46em; height: .56em; margin-left: -.23em; background: #fffcf5; border: .07em solid #1b1a17; box-shadow: 0 -.5em 0 -.17em #1b1a17; }
+.tsg .vis .bub { position: absolute; left: 50%; bottom: 3.05em; z-index: 3; display: grid; place-items: center; min-width: 1.55em; height: 1.55em; padding: 0 .25em; border-radius: .8em; background: #fffcf5; color: var(--red); font: 600 1em/1 var(--font-mono); font-style: normal; box-shadow: 0 .1em .25em rgba(27,26,23,.35); opacity: 0; transform: translate(-50%, .3em) scale(.6); pointer-events: none; }
+.tsg .vis .bub::after { content: ""; position: absolute; left: 30%; bottom: -.32em; width: .38em; height: .38em; border-radius: 50%; background: #fffcf5; }
+.tsg .vis .bub[data-tone="theirs"] { color: var(--them, var(--blue)); }
+.tsg .vis .bub[data-tone="gone"] { color: #5a544a; }
+.tsg .vis.pop .bub { animation: tsg-bub 1.7s ease forwards; }
+@keyframes tsg-bub { 0% { opacity: 0; transform: translate(-50%, .3em) scale(.6); } 14% { opacity: 1; transform: translate(-50%, 0) scale(1.12); } 24% { transform: translate(-50%, 0) scale(1); } 78% { opacity: 1; } 100% { opacity: 0; transform: translate(-50%, -.4em) scale(1); } }
+.tsg .duel-tell[data-kind="hint"], .tsg .duel-tell[data-kind="restless"] { font-style: normal; border-left-color: var(--rule); }
 .tsg .duel-art, .tsg .duel-art svg { display: block; width: 100%; height: 100%; }
 .tsg .duel-figs { position: absolute; inset: auto 0 0 0; height: 0; }
 .tsg .duel-fig { position: absolute; bottom: 8px; display: grid; justify-items: center; gap: 3px; }
@@ -233,8 +255,10 @@ export const CSS = ".tsg {\n  --paper: #f5f0e4; --paper-raised: #fffcf5; --paper
 .tsg .duel-m.rapport i::after { content: ""; position: absolute; left: 50%; top: -3px; bottom: -3px; width: 1.5px; background: var(--ink); }
 .tsg .duel-m.rapport b { background: var(--blue); }
 .tsg .duel-m.rapport[data-v="warm"] b { background: #e0a33a; }
-.tsg .duel-m.room i { background: var(--them, var(--blue)); }
-.tsg .duel-m.room b { background: var(--red); }
+.tsg .duel-m.room i { display: flex; overflow: hidden; }
+.tsg .duel-m.room b { position: static; flex: none; height: 100%; transition: width .6s cubic-bezier(.2,.9,.1,1); }
+.tsg .duel-m.room b.us { background: var(--red); } .tsg .duel-m.room b.open { background: var(--paper-sunk); } .tsg .duel-m.room b.them { background: var(--them, var(--blue)); margin-left: auto; }
+.tsg .duel-m.room .r { color: var(--ink); }
 .tsg .duel-m.room .l { color: var(--red); font-weight: 600; }
 .tsg .duel.now .duel-m b { transition: none; }
 .tsg .duel-talk { display: grid; gap: 8px; min-height: 6.5em; }
@@ -251,12 +275,6 @@ export const CSS = ".tsg {\n  --paper: #f5f0e4; --paper-raised: #fffcf5; --paper
 .tsg .duel-r:not(:disabled):hover, .tsg .duel-r:focus-visible { background: var(--ink); color: var(--paper-raised); }
 .tsg .duel-r:not(:disabled):hover small, .tsg .duel-r:focus-visible small { color: inherit; opacity: .75; }
 .tsg .duel-r:disabled { opacity: .3; cursor: default; }
-.tsg .duel-r[data-quick] { border-color: var(--red); }
-.tsg .duel-r[data-quick] small { color: var(--red); }
-.tsg .duel-r .fuse { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--red); transform-origin: left; }
-.tsg .duel-r.burning .fuse { animation: tsg-fuse var(--fuse, 5s) linear forwards; }
-.tsg .duel-r.gone { text-decoration: line-through; }
-@keyframes tsg-fuse { from { transform: scaleX(1); } to { transform: scaleX(0); } }
 .tsg .duel-r.press { grid-column: 1 / -1; border: 1.5px dashed #e0a33a; background: rgba(224,163,58,.12); }
 .tsg .duel-r.press small { color: #b07818; }
 .tsg .duel-go { grid-column: 1 / -1; min-height: 44px; border: 0; background: var(--ink); color: var(--paper-raised); font-family: var(--font-mono); font-size: 12px; cursor: pointer; }
@@ -269,8 +287,7 @@ export const CSS = ".tsg {\n  --paper: #f5f0e4; --paper-raised: #fffcf5; --paper
   .tsg .duel-head { padding-top: 18px; } .tsg .duel-hand { padding-bottom: 20px; }
 }
 @media (max-width: 720px) { .tsg .duel { padding: 0; align-items: end; } .tsg .duel-card { max-height: 100%; padding: 0 12px 12px; gap: 8px; } .tsg .duel-scene { margin: 0 -12px; } .tsg .duel-they { font-size: 16px; } .tsg .duel-react { font-size: 15px; } .tsg .duel-hand { grid-template-columns: 1fr; } .tsg .duel-r { min-height: 44px; } }
-@media (prefers-reduced-motion: reduce) { .tsg .duel-fig.speaking i { animation: none; } .tsg .duel-r.burning .fuse { animation-duration: calc(var(--fuse, 5s) * 1); } }
-@media (max-width: 720px) { .tsg .splash[data-state="ready"] { background: radial-gradient(ellipse 90% 60% at 50% 46%, rgba(27,26,23,.9), rgba(27,26,23,.7) 60%, rgba(27,26,23,.35)); } .tsg .howto-dots { width: 100%; margin-bottom: 4px; } .tsg .howto-nav { flex-wrap: wrap; justify-content: flex-end; } .tsg .splash-sub { font-size: 15px; } .tsg .howto-body { font-size: 15px; } .tsg .howto-text { padding: 14px 16px 2px; } .tsg .howto-nav { padding: 12px 16px 16px; } }
+@media (prefers-reduced-motion: reduce) { .tsg .duel-fig.speaking i { animation: none; } @media (max-width: 720px) { .tsg .splash[data-state="ready"] { background: radial-gradient(ellipse 90% 60% at 50% 46%, rgba(27,26,23,.9), rgba(27,26,23,.7) 60%, rgba(27,26,23,.35)); } .tsg .howto-dots { width: 100%; margin-bottom: 4px; } .tsg .howto-nav { flex-wrap: wrap; justify-content: flex-end; } .tsg .splash-sub { font-size: 15px; } .tsg .howto-body { font-size: 15px; } .tsg .howto-text { padding: 14px 16px 2px; } .tsg .howto-nav { padding: 12px 16px 16px; } }
 @media (prefers-reduced-motion: reduce) { .tsg .splash-mark i { animation: none !important; } .tsg .splash, .tsg .hud, .tsg .ticker, .tsg .chips { transition: none; } }
 `;
 
@@ -327,6 +344,7 @@ export const MARKUP = `
         <dt data-t="hud.rank"></dt><dd id="hud-rank"></dd>
         <dt data-t="hud.rival"></dt><dd id="hud-rival"></dd>
         <dt data-t="hud.heard"></dt><dd id="hud-heard">0</dd>
+        <dt data-t="hud.followers"></dt><dd id="hud-followers">0</dd>
         <dt data-t="hud.tony"></dt><dd><span class="meter"><i id="hud-tony" style="width:54%"></i></span><span id="hud-tony-n">54</span></dd>
         <dt data-t="hud.weather"></dt><dd id="hud-weather"></dd>
       </dl>

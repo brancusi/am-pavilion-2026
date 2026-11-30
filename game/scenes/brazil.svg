@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Comigo ninguém pode (Brazil, 2026), as a paper cutout. Under the tile-painted beam, the swarm of terracotta
+     figures with white cocoon tails ripples across the white wall like a flock settling; the flesh-red seams at the
+     corners pulse; the dumb-cane at the door tilts its leaves; sunlight from the glass wall slides over the floor.
+     One 12 s loop. -->
+<defs>
+  <filter id="br-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <pattern id="br-t" width="20" height="20" patternUnits="userSpaceOnUse">
+    <rect width="20" height="20" fill="#f4f1ea"/>
+    <path d="M0 10c5-8 15-8 20 0s-15 8-20 0" fill="none" stroke="#2b5da8" stroke-width="2.2"/>
+    <path d="M10 0c-4 3-4 6 0 7M10 20c4-3 4-6 0-7" stroke="#6b3fa0" stroke-width="1.5" fill="none"/>
+    <circle cx="10" cy="10" r="2.8" fill="#b0302a"/>
+  </pattern>
+  <g id="br-f">
+    <path d="M-1.4 4c-1.6 4 1 8-.6 13 2.4-3 3.6-8 2.4-13z" fill="#fffcf5" stroke="#c7bfb0" stroke-width=".5"/>
+    <path d="M-2.2 1c0 2.4.6 3.6 1 5h2.4c.6-1.4 1-2.6 1-5z" fill="#d9844e"/>
+    <path d="M-2 2l-2.6 2.4M2 2l2.6 2.4" stroke="#d9844e" stroke-width="1" stroke-linecap="round"/>
+    <circle cy="-.6" r="1.9" fill="#d9844e"/>
+  </g>
+  <g id="br-g" transform="scale(-1 1)"><use href="#br-f"/></g>
+  <style>
+    .br-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .br-w { animation: br-w 4s ease-in-out infinite; }
+    .br-sm { animation: br-sm 3s ease-in-out infinite; }
+    .br-cane { transform-origin: 240px 116px; animation: br-cane 6s ease-in-out infinite; }
+    .br-sun { animation: br-sun 12s ease-in-out infinite; }
+    @keyframes br-w { 0%, 60%, 100% { transform: translate(0, 0) skewX(0); } 20% { transform: translate(1px, -3px) skewX(-6deg); } 40% { transform: translate(0, 1px) skewX(4deg); } }
+    @keyframes br-sm { 0%, 100% { stroke: #b0302a; stroke-width: 3.2; } 50% { stroke: #e0574a; stroke-width: 4.4; } }
+    @keyframes br-cane { 0%, 100% { transform: rotate(-4deg); } 45% { transform: rotate(7deg); } 60% { transform: rotate(5deg); } }
+    @keyframes br-sun { 0%, 100% { transform: translateX(0); opacity: .26; } 50% { transform: translateX(-70px); opacity: .4; } }
+    @media (prefers-reduced-motion: reduce) { .br-w, .br-sm, .br-cane, .br-sun { animation: none; } }
+  </style>
+</defs>
+<!-- back: the glass wall onto the garden -->
+<rect width="320" height="180" fill="#d8ecd9"/>
+<g filter="url(#br-p)" class="br-e">
+  <path d="M194 70c4-16 20-22 30-12 6-14 26-16 34-2 8-10 26-8 30 6 10-6 26 0 34 8v50h-128z" fill="#2f6b3a"/>
+  <path d="M204 96c6-10 18-12 26-4 8-8 22-6 26 4 6-6 18-4 22 4v20h-74z" fill="#5c9a4e"/>
+</g>
+<rect x="194" y="114" width="128" height="6" fill="#a8b59a"/>
+<path d="M226 22v98M258 22v98M290 22v98M194 64h128" stroke="#4b4a47" stroke-width="2.4"/>
+<!-- the white wall, the swarm, the seams -->
+<g filter="url(#br-p)">
+  <rect x="-2" y="22" width="194" height="98" fill="#ece8df" class="br-e"/>
+  <rect x="188" y="22" width="9" height="98" fill="#a19e97" class="br-e"/>
+  <path d="M189 30h7M189 46h7M189 62h7M189 78h7M189 94h7M189 110h7" stroke="#8c8a85" stroke-width=".7"/>
+</g>
+<g filter="url(#br-p)">
+  <g class="br-w" style="animation-delay:0.00s"><use href="#br-g" x="13" y="32"/><use href="#br-f" x="18" y="41"/><use href="#br-f" x="12" y="55"/><use href="#br-g" x="14" y="95"/></g>
+  <g class="br-w" style="animation-delay:0.25s"><use href="#br-f" x="27" y="33"/><use href="#br-f" x="33" y="44"/><use href="#br-f" x="25" y="99"/></g>
+  <g class="br-w" style="animation-delay:0.50s"><use href="#br-g" x="40" y="31"/><use href="#br-f" x="43" y="66"/><use href="#br-g" x="37" y="74"/><use href="#br-f" x="35" y="98"/></g>
+  <g class="br-w" style="animation-delay:0.75s"><use href="#br-f" x="51" y="29"/><use href="#br-f" x="53" y="41"/><use href="#br-g" x="48" y="54"/><use href="#br-f" x="56" y="65"/><use href="#br-g" x="49" y="75"/><use href="#br-f" x="51" y="95"/></g>
+  <g class="br-w" style="animation-delay:1.00s"><use href="#br-f" x="61" y="29"/><use href="#br-f" x="69" y="41"/><use href="#br-g" x="62" y="52"/><use href="#br-g" x="66" y="65"/><use href="#br-g" x="61" y="75"/><use href="#br-f" x="66" y="85"/><use href="#br-f" x="67" y="99"/></g>
+  <g class="br-w" style="animation-delay:1.25s"><use href="#br-g" x="74" y="55"/><use href="#br-f" x="82" y="62"/><use href="#br-g" x="80" y="84"/><use href="#br-g" x="77" y="96"/></g>
+  <g class="br-w" style="animation-delay:1.50s"><use href="#br-f" x="88" y="32"/><use href="#br-f" x="94" y="41"/><use href="#br-f" x="88" y="55"/><use href="#br-f" x="95" y="65"/><use href="#br-f" x="87" y="73"/><use href="#br-g" x="94" y="85"/><use href="#br-g" x="93" y="99"/></g>
+  <g class="br-w" style="animation-delay:1.75s"><use href="#br-f" x="101" y="29"/><use href="#br-f" x="109" y="44"/><use href="#br-f" x="101" y="51"/><use href="#br-f" x="108" y="63"/><use href="#br-f" x="109" y="88"/></g>
+  <g class="br-w" style="animation-delay:2.00s"><use href="#br-f" x="120" y="44"/><use href="#br-g" x="113" y="54"/><use href="#br-f" x="118" y="62"/><use href="#br-g" x="118" y="75"/></g>
+  <g class="br-w" style="animation-delay:2.25s"><use href="#br-f" x="128" y="29"/><use href="#br-f" x="133" y="42"/><use href="#br-f" x="126" y="54"/><use href="#br-g" x="135" y="62"/><use href="#br-f" x="126" y="77"/><use href="#br-g" x="128" y="98"/></g>
+  <g class="br-w" style="animation-delay:2.50s"><use href="#br-g" x="144" y="33"/><use href="#br-f" x="150" y="44"/><use href="#br-g" x="143" y="51"/><use href="#br-f" x="147" y="62"/><use href="#br-g" x="139" y="76"/><use href="#br-g" x="144" y="86"/></g>
+  <g class="br-w" style="animation-delay:2.75s"><use href="#br-g" x="156" y="30"/><use href="#br-f" x="160" y="43"/><use href="#br-f" x="157" y="53"/><use href="#br-f" x="163" y="63"/><use href="#br-f" x="156" y="75"/><use href="#br-f" x="158" y="95"/></g>
+  <g class="br-w" style="animation-delay:3.00s"><use href="#br-f" x="167" y="30"/><use href="#br-g" x="172" y="41"/><use href="#br-g" x="175" y="64"/><use href="#br-f" x="172" y="88"/><use href="#br-g" x="167" y="99"/></g>
+  <g class="br-w" style="animation-delay:3.25s"><use href="#br-g" x="183" y="41"/><use href="#br-f" x="178" y="53"/><use href="#br-f" x="189" y="62"/><use href="#br-g" x="183" y="77"/><use href="#br-f" x="188" y="85"/><use href="#br-f" x="180" y="96"/></g>
+</g>
+<!-- overhead: the tile-painted underside of the concrete beam -->
+<g filter="url(#br-p)">
+  <path d="M-2 -2h324v16l-10 8h-304l-10-8z" fill="url(#br-t)" class="br-e"/>
+  <path d="M-2 14h324" stroke="#8c8a85" stroke-width="1.6"/>
+</g>
+<g class="br-sm" fill="none" stroke="#b0302a" stroke-width="3.2" stroke-dasharray="3 1.6" stroke-linecap="round">
+  <path d="M188 24v95"/><path d="M8 24h178"/><path d="M0 119h188"/>
+</g>
+<!-- floor and the sun from the glass wall -->
+<rect x="0" y="120" width="320" height="60" fill="#9b9993"/>
+<path d="M0 120h320" stroke="#7d7b76" stroke-width="1.2"/>
+<path d="M0 150h320M0 166h320" stroke="#a9a7a1" stroke-width=".8"/>
+<path class="br-sun" d="M214 122h80l26 40h-80z" fill="#fffcf5"/>
+<!-- mid: the nests and hives under the swarm, the jug, the rebar planter, the dumb-cane -->
+<g filter="url(#br-p)" class="br-e">
+  <path d="M14 126c0-10 7-14 12-14s12 4 12 14z" fill="#c9733f"/>
+  <path d="M40 126c0-16 6-24 11-24s11 8 11 24z" fill="#d9844e"/>
+  <path d="M64 126c0-8 6-11 10-11s10 3 10 11z" fill="#7a3b2a"/>
+  <path d="M88 126c0-12 7-18 13-18s13 6 13 18z" fill="#d9844e"/>
+  <path d="M118 126c0-7 5-10 8-10s8 3 8 10z" fill="#c9733f"/>
+  <path d="M138 126c0-14 6-20 11-20s11 6 11 20z" fill="#7a3b2a"/>
+  <path d="M162 126c0-8 5-11 9-11s9 3 9 11z" fill="#d9844e"/>
+</g>
+<path d="M44 110h14M42 116h18M92 114h18M90 120h22M141 112h16M140 118h18" stroke="#a65a33" stroke-width="1"/>
+<circle cx="51" cy="120" r="2" fill="#3a2016"/><circle cx="101" cy="121" r="2" fill="#3a2016"/><circle cx="149" cy="121" r="2" fill="#3a2016"/>
+<g filter="url(#br-p)">
+  <rect x="174" y="110" width="18" height="17" fill="#a19e97" class="br-e"/>
+  <path d="M178 110c-3-8 0-14 2-18l-1-6h6l-1 6c2 4 5 10 2 18z" fill="#1d1c1b" class="br-e"/>
+  <path d="M180 98l1.6 4 1.6-4M183 102l1 3" stroke="#d9844e" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="181.6" cy="96" r="1.2" fill="#d9844e"/>
+  <rect x="198" y="114" width="30" height="13" fill="#b4b1aa" class="br-e"/>
+  <path d="M202 114v-12c0-4 5-4 5 0M210 114v-14c0-4 5-4 5 0M218 114v-12c0-4 5-4 5 0" stroke="#7a3b2a" stroke-width="1.4" fill="none"/>
+  <rect x="203" y="104" width="5" height="6" fill="#e9dcc4"/><rect x="211" y="102" width="5" height="6" fill="#d6c3a2"/><rect x="219" y="104" width="5" height="6" fill="#e9dcc4"/>
+  <path d="M234 116h12l-2 12h-8z" fill="#c9733f" class="br-e"/>
+</g>
+<g class="br-cane" filter="url(#br-p)">
+  <path d="M240 116v-14M240 112l-8-8M240 108l8-10" stroke="#5c9a4e" stroke-width="1.4"/>
+  <g transform="translate(240 106) scale(1.35) translate(-240 -106)">
+  <g fill="#4e9a3c" class="br-e">
+    <path d="M240 104c-6-4-10-12-8-20 6 4 9 12 8 20z"/>
+    <path d="M232 106c-8 0-14-6-15-12 7 0 13 5 15 12z"/>
+    <path d="M248 98c2-8 9-12 14-12-1 7-7 12-14 12z"/>
+    <path d="M241 102c2-9 0-17-4-22-3 6-1 15 4 22z"/>
+  </g>
+  <path d="M235 92l1 2M236 98l.6 1M225 98l1 .6M228 101l1 .4M253 92l1-.6M256 89l.6-.4M238 86l.6 1.4" stroke="#e8f2bc" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+</g>
+</svg>

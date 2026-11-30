@@ -1,0 +1,317 @@
+{
+  "tourist": {
+    "selfie": [
+      { "en": "Wait, my good side is the canal side", "it": "Aspetta, il mio lato buono è quello sul canale", "hy": "Սպասիր, իմ լավ կողմը ջրանցքի կողմն է" },
+      { "en": "Mind the stick!", "it": "Attenti al bastone!", "hy": "Զգո՛ւյշ, սելֆի-փայտիկը" },
+      { "en": "Just one more. Okay, forty more.", "it": "Solo un’altra. Va bene, altre quaranta.", "hy": "Միայն մեկ հատ էլ։ Լավ, էլի քառասուն։" },
+      { "en": "Can you get all of Venice in?", "it": "Riesci a farci stare tutta Venezia?", "hy": "Ամբողջ Վենետիկը կտեղավորե՞ս" },
+      { "en": "Look natural. More natural. Less you.", "it": "Sii naturale. Più naturale. Meno te.", "hy": "Բնական եղիր։ Ավելի բնական։ Քեզնից պակաս։" },
+      { "en": "The light was better ten minutes ago", "it": "La luce era migliore dieci minuti fa", "hy": "Տասը րոպե առաջ լույսն ավելի լավն էր" },
+      { "en": "Front camera, back camera, drone?", "it": "Fotocamera davanti, dietro, drone?", "hy": "Առջևի տեսախցիկ, հետևի, դրո՞ն" },
+      { "en": "My arm is in every photo", "it": "Il mio braccio è in tutte le foto", "hy": "Ձեռքս բոլոր լուսանկարներում է" },
+      { "en": "A pigeon photobombed me!", "it": "Un piccione mi ha rovinato la foto!", "hy": "Աղավնին փչացրեց նկարս" }
+    ],
+    "bridge": [
+      { "en": "Everyone stop, it’s the perfect angle", "it": "Fermi tutti, è l’angolo perfetto", "hy": "Բոլորդ կանգնե՛ք, կատարյալ տեսանկյուն է" },
+      { "en": "We’ll only be a minute. Or six.", "it": "Solo un minuto. O sei.", "hy": "Ընդամենը մեկ րոպե։ Կամ վեց։" },
+      { "en": "Why is everyone pushing? It’s a bridge.", "it": "Perché spingono tutti? È un ponte.", "hy": "Ինչո՞ւ են բոլորը հրում։ Կամուրջ է, էլի։" },
+      { "en": "Top of the bridge, dead centre. Nobody move.", "it": "In cima al ponte, al centro. Nessuno si muova.", "hy": "Կամրջի գագաթին, ուղիղ մեջտեղում։ Ոչ ոք չշարժվի։" },
+      { "en": "Is this the Rialto? Doesn’t matter, pose!", "it": "È il Rialto? Non importa, in posa!", "hy": "Ռիալտո՞ն է։ Միևնույն է, դիրք ընդունե՛ք" },
+      { "en": "Group photo! All twenty of us!", "it": "Foto di gruppo! Tutti e venti!", "hy": "Խմբային լուսանկա՜ր։ Մեր քսանն էլ" },
+      { "en": "Excuse me, you’re in my sunset", "it": "Scusi, è dentro il mio tramonto", "hy": "Ներեցեք, դուք իմ մայրամուտի մեջ եք" },
+      { "en": "This bridge has a queue? For what?", "it": "Questo ponte ha la coda? Per cosa?", "hy": "Այս կամուրջն էլ հե՞րթ ունի։ Ինչի՞ համար" }
+    ],
+    "suitcase": [
+      { "en": "It said “five minutes from the station”", "it": "Diceva «a cinque minuti dalla stazione»", "hy": "Գրված էր՝ «կայարանից հինգ րոպե»" },
+      { "en": "Bump. Bump. Bump. Bump.", "it": "Bum. Bum. Bum. Bum.", "hy": "Թըխկ։ Թըխկ։ Թըխկ։ Թըխկ։" },
+      { "en": "Wheels: two. Bridges: four hundred.", "it": "Ruote: due. Ponti: quattrocento.", "hy": "Անիվներ՝ երկու։ Կամուրջներ՝ չորս հարյուր։" },
+      { "en": "Why didn’t we bring backpacks?", "it": "Perché non abbiamo preso gli zaini?", "hy": "Ինչո՞ւ ուսապարկեր չվերցրինք" },
+      { "en": "Is the hotel even on this island?", "it": "Ma l’hotel è almeno su quest’isola?", "hy": "Հյուրանոցը գոնե այս կղզո՞ւ վրա է" },
+      { "en": "Sorry! Sorry! Sorry! Sorry!", "it": "Scusi! Scusi! Scusi! Scusi!", "hy": "Ներեցե՛ք։ Ներեցե՛ք։ Ներեցե՛ք։" },
+      { "en": "I think a wheel just fell in the canal", "it": "Mi sa che una ruota è caduta nel canale", "hy": "Կարծես մի անիվն ընկավ ջրանցքը" },
+      { "en": "The water taxi was €120. I walked.", "it": "Il taxi acqueo costava 120 €. A piedi.", "hy": "Ջրային տաքսին 120 € էր։ Ոտքով եկա։" }
+    ],
+    "lost": [
+      { "en": "The blue dot is in the canal", "it": "Il pallino blu è nel canale", "hy": "Կապույտ կետը ջրանցքում է" },
+      { "en": "Turn the map. No, the other way.", "it": "Gira la mappa. No, dall’altra parte.", "hy": "Քարտեզը շրջի՛ր։ Ո՛չ, մյուս կողմ։" },
+      { "en": "This calle ends in water. Again.", "it": "Anche questa calle finisce in acqua.", "hy": "Այս փողոցն էլ ջրով է վերջանում։ Նորից։" },
+      { "en": "We’re lost. Isn’t it wonderful?", "it": "Ci siamo persi. Non è meraviglioso?", "hy": "Մոլորվել ենք։ Հիանալի չէ՞" },
+      { "en": "Same pharmacy. Third time.", "it": "Stessa farmacia. Terza volta.", "hy": "Նույն դեղատունը։ Երրորդ անգամ։" },
+      { "en": "Which way is north in Venice?", "it": "Dov’è il nord, a Venezia?", "hy": "Վենետիկում հյուսիսը ո՞ր կողմն է" },
+      { "en": "The arrow points at a wall", "it": "La freccia indica un muro", "hy": "Սլաքը պատին է ցույց տալիս" },
+      { "en": "Follow the crowd. The crowd is lost too.", "it": "Segui la folla. Anche la folla è persa.", "hy": "Հետևի՛ր ամբոխին։ Ամբոխն էլ է մոլորվել։" },
+      { "en": "Ask that man. He looks local.", "it": "Chiedi a quel signore. Sembra del posto.", "hy": "Հարցրու այն պարոնին։ Տեղացու տեսք ունի։" },
+      { "en": "Sotoportego? Is that a pasta?", "it": "Sotoportego? È un tipo di pasta?", "hy": "Սոտոպորտեգո՞։ Մակարոնի տեսա՞կ է" }
+    ],
+    "cruise": [
+      { "en": "Follow the yellow umbrella!", "it": "Seguite l’ombrello giallo!", "hy": "Հետևե՛ք դեղին անձրևանոցին" },
+      { "en": "Which yellow umbrella?", "it": "Quale ombrello giallo?", "hy": "Ո՞ր դեղին անձրևանոցին" },
+      { "en": "I followed an umbrella. The wrong one.", "it": "Ho seguito un ombrello. Quello sbagliato.", "hy": "Անձրևանոցի հետևից գնացի։ Սխալ անձրևանոցի։" },
+      { "en": "Back on the ship at four!", "it": "Tutti a bordo alle quattro!", "hy": "Ժամը չորսին բոլորը նավում" },
+      { "en": "Ninety minutes, three churches, one gelato", "it": "Novanta minuti, tre chiese, un gelato", "hy": "Իննսուն րոպե, երեք եկեղեցի, մեկ պաղպաղակ" },
+      { "en": "The ship has a Venice too. With lifts.", "it": "Anche la nave ha una Venezia. Con gli ascensori.", "hy": "Նավն էլ իր Վենետիկն ունի։ Վերելակներով։" },
+      { "en": "Headsets on, please. Channel three.", "it": "Cuffie, prego. Canale tre.", "hy": "Ականջակալները դրեք, խնդրեմ։ Երրորդ ալիք։" },
+      { "en": "Did we do the Doge’s Palace or just see it?", "it": "Il Palazzo Ducale l’abbiamo fatto o visto?", "hy": "Դոժերի պալատն այցելեցի՞նք, թե՞ միայն տեսանք" },
+      { "en": "Stay close, it’s a labyrinth!", "it": "State vicini, è un labirinto!", "hy": "Մոտ մնացե՛ք, լաբիրինթոս է" },
+      { "en": "Lunch is the place with photos on the menu", "it": "Si pranza dove il menù ha le foto", "hy": "Ճաշը այնտեղ է, որտեղ ճաշացանկին նկարներ կան" }
+    ],
+    "gondola": [
+      { "en": "How much?! For one boat?!", "it": "Quanto?! Per una barca?!", "hy": "Ինչքա՞ն։ Մեկ նավակի՞ համար" },
+      { "en": "€90 and he doesn’t sing?", "it": "90 € e non canta?", "hy": "90 €, ու նա չի՞ երգում" },
+      { "en": "Can we share? There are only eleven of us.", "it": "Possiamo dividerla? Siamo solo in undici.", "hy": "Կարո՞ղ ենք կիսել։ Ընդամենը տասնմեկ հոգի ենք։" },
+      { "en": "Does he do “O sole mio”?", "it": "Fa «’O sole mio»?", "hy": "«Օ սոլե միո» կերգի՞" },
+      { "en": "Is the striped shirt included?", "it": "La maglia a righe è compresa?", "hy": "Գծավոր շապիկը ներառվա՞ծ է" },
+      { "en": "Thirty minutes. I’ll remember every euro.", "it": "Trenta minuti. Ricorderò ogni euro.", "hy": "Երեսուն րոպե։ Ամեն եվրոն կհիշեմ։" },
+      { "en": "Do gondolas have seatbelts?", "it": "Le gondole hanno le cinture?", "hy": "Գոնդոլաներն ամրագոտի ունե՞ն" },
+      { "en": "It wobbles! Is it meant to wobble?", "it": "Dondola! Deve dondolare?", "hy": "Օրորվո՜ւմ է։ Այդպե՞ս պետք է" }
+    ],
+    "spritz": [
+      { "en": "Aperol or Select? Which is the orange one?", "it": "Aperol o Select? Qual è quello arancione?", "hy": "Aperol, թե՞ Select։ Ո՞րն է նարնջագույնը" },
+      { "en": "It’s five o’clock somewhere. Here.", "it": "Da qualche parte sono le cinque. Qui.", "hy": "Ինչ-որ տեղ ժամը հինգն է։ Այստեղ։" },
+      { "en": "Third spritz. Venice is spinning.", "it": "Terzo spritz. Venezia gira.", "hy": "Երրորդ սպրիցը։ Վենետիկը պտտվում է։" },
+      { "en": "Why is my drink glowing?", "it": "Perché il mio drink brilla?", "hy": "Ինչո՞ւ է խմիչքս փայլում" },
+      { "en": "Spritz at breakfast counts, right?", "it": "Lo spritz a colazione vale, no?", "hy": "Նախաճաշին սպրիցը հաշվվո՞ւմ է" },
+      { "en": "Cicchetti! That’s Italian for tapas.", "it": "Cicchetti! Tipo tapas, no?", "hy": "Չիկետի՜։ Իտալական տապաս է, չէ՞" }
+    ],
+    "mask": [
+      { "en": "Is it Carnival? No? Wearing it anyway.", "it": "È Carnevale? No? La metto lo stesso.", "hy": "Կառնավա՞լ է։ Ո՛չ։ Միևնույն է, կդնեմ։" },
+      { "en": "I can’t see out of this mask", "it": "Con questa maschera non vedo niente", "hy": "Այս դիմակով ոչինչ չեմ տեսնում" },
+      { "en": "“Handmade”, it says. Whose hand?", "it": "«Fatta a mano», dice. Di chi, la mano?", "hy": "Գրված է՝ «ձեռագործ»։ Ո՞ւմ ձեռքով" },
+      { "en": "Plague doctor! In August!", "it": "Medico della peste! Ad agosto!", "hy": "Ժանտախտի բժի՜շկ։ Օգոստոսի՜ն։" },
+      { "en": "Do I look mysterious or just sweaty?", "it": "Sembro misteriosa o solo sudata?", "hy": "Խորհրդավո՞ր տեսք ունեմ, թե՞ պարզապես քրտնած" }
+    ],
+    "steps": [
+      { "en": "Can’t sit here? It’s a step!", "it": "Non posso sedermi? È un gradino!", "hy": "Չի՞ կարելի նստել։ Աստիճան է, էլի։" },
+      { "en": "A fine for a sandwich?!", "it": "Una multa per un panino?!", "hy": "Տուգա՞նք՝ սենդվիչի համար" },
+      { "en": "Picnic on the church steps, how romantic", "it": "Picnic sui gradini della chiesa, che romantico", "hy": "Պիկնիկ եկեղեցու աստիճաններին, ի՜նչ ռոմանտիկ է" },
+      { "en": "Where are we meant to eat? Standing?", "it": "E dove dovremmo mangiare? In piedi?", "hy": "Բա որտե՞ղ ուտենք։ Կանգնա՞ծ" },
+      { "en": "The policeman wants my pizza", "it": "Il vigile vuole la mia pizza", "hy": "Ոստիկանն իմ պիցցան է ուզում" },
+      { "en": "Shoes off, feet in the canal…", "it": "Via le scarpe, piedi nel canale…", "hy": "Կոշիկները հանած, ոտքերը ջրանցքում…" },
+      { "en": "No sitting, no eating, no swimming. Breathing?", "it": "Vietato sedersi, mangiare, nuotare. Respirare?", "hy": "Չնստել, չուտել, չլողալ։ Իսկ շնչե՞լ" }
+    ],
+    "pigeons": [
+      { "en": "Just one crumb. For the little one.", "it": "Solo una briciola. Per il piccolino.", "hy": "Միայն մի փշրանք։ Փոքրիկի համար։" },
+      { "en": "Why is that seagull staring at my sandwich?", "it": "Perché quel gabbiano fissa il mio panino?", "hy": "Ինչո՞ւ է այն ճայն իմ սենդվիչին նայում" },
+      { "en": "The seagull took my whole tramezzino!", "it": "Il gabbiano si è preso tutto il tramezzino!", "hy": "Ճայը ամբողջ տրամեցինոս տարա՜վ" },
+      { "en": "I wasn’t feeding it. It was robbing me.", "it": "Non gli davo da mangiare. Mi stava rapinando.", "hy": "Ես չէի կերակրում։ Ինքն էր ինձ թալանում։" },
+      { "en": "Pigeons on both arms! For art!", "it": "Piccioni su tutte e due le braccia! Per l’arte!", "hy": "Աղավնիներ երկու ձեռքիս։ Արվեստի համար" },
+      { "en": "How many pigeons make one fine?", "it": "Quanti piccioni fanno una multa?", "hy": "Քանի՞ աղավնին է մեկ տուգանք" }
+    ],
+    "biennale": [
+      { "en": "Is the whole city the Biennale?", "it": "Tutta la città è la Biennale?", "hy": "Ամբողջ քաղաքը Բիենալե՞ է" },
+      { "en": "Is that a sculpture or a bin?", "it": "Quella è una scultura o un cestino?", "hy": "Դա քանդա՞կ է, թե՞ աղբաման" },
+      { "en": "The ticket says Giardini. Where’s that?", "it": "Il biglietto dice Giardini. Dove sono?", "hy": "Տոմսին գրված է Ջարդինի։ Դա ո՞ւր է" },
+      { "en": "Biennale means twice a year, right?", "it": "Biennale vuol dire due volte l’anno, no?", "hy": "Բիենալե՝ այսինքն տարին երկու անգամ, չէ՞" },
+      { "en": "Is that queue for art or the toilets?", "it": "Quella coda è per l’arte o per il bagno?", "hy": "Այդ հերթն արվեստի՞ համար է, թե՞ զուգարանի" },
+      { "en": "I touched it. Was I not supposed to?", "it": "L’ho toccato. Non si poteva?", "hy": "Ձեռք տվեցի։ Չէ՞ր կարելի" },
+      { "en": "Ninety countries. Two feet.", "it": "Novanta paesi. Due piedi.", "hy": "Իննսուն երկիր։ Երկու ոտք։" },
+      { "en": "Which country is this one?", "it": "Questo di che paese è?", "hy": "Սա ո՞ր երկրինն է" }
+    ],
+    "san_marco": [
+      { "en": "San Marco? Just follow everyone.", "it": "San Marco? Basta seguire tutti.", "hy": "Սան Մարկո՞։ Բոլորի հետևից գնա։" },
+      { "en": "Is San Marco a saint or a square?", "it": "San Marco è un santo o una piazza?", "hy": "Սան Մարկոն սո՞ւրբ է, թե՞ հրապարակ" },
+      { "en": "Every calle leads to San Marco. Not this one.", "it": "Tutte le calli portano a San Marco. Non questa.", "hy": "Բոլոր փողոցները տանում են Սան Մարկո։ Բացի սրանից։" },
+      { "en": "The lion has wings? Since when?", "it": "Il leone ha le ali? Da quando?", "hy": "Առյուծը թևե՞ր ունի։ Ե՞րբվանից" },
+      { "en": "€14 for a coffee. Plus €7 for the violins.", "it": "14 € il caffè. Più 7 € per i violini.", "hy": "Սուրճը՝ 14 €։ Գումարած 7 €՝ ջութակների համար։" },
+      { "en": "The bell tower fell down? And they rebuilt it?", "it": "Il campanile è crollato? E l’hanno rifatto?", "hy": "Զանգակատո՞ւնն է փլվել։ Ու նորից կառուցե՞լ են" }
+    ],
+    "phone": [
+      { "en": "No signal in the calli", "it": "Niente campo nelle calli", "hy": "Այս փողոցներում ազդանշան չկա" },
+      { "en": "5% battery and no idea where we are", "it": "Batteria al 5% e non so dove siamo", "hy": "Լիցքը՝ 5%, ու չգիտեմ՝ որտեղ ենք" },
+      { "en": "Mum, I’m on a bridge. Which one? A bridge.", "it": "Mamma, sono su un ponte. Quale? Un ponte.", "hy": "Մա՛մ, կամրջի վրա եմ։ Որի՞։ Մի կամրջի։" },
+      { "en": "Video call! Look, Grandma, water!", "it": "Videochiamata! Guarda, nonna, l’acqua!", "hy": "Տեսազանգ։ Տատի՛կ, նայի՛ր, ջու՜ր" },
+      { "en": "The app says I’m swimming", "it": "L’app dice che sto nuotando", "hy": "Հավելվածն ասում է, որ լողում եմ" },
+      { "en": "Hang on, posting this", "it": "Aspetta, lo sto postando", "hy": "Սպասի՛ր, հրապարակում եմ" }
+    ],
+    "influencer": [
+      { "en": "Hey guys, welcome back to Venice!", "it": "Ciao ragazzi, bentornati a Venezia!", "hy": "Ողջո՜ւյն, ընկերներ, նորից Վենետիկից ենք" },
+      { "en": "Link in bio for this canal", "it": "Link in bio per questo canale", "hy": "Այս ջրանցքի հղումը՝ բիոյում" },
+      { "en": "Can you walk past again, but slower?", "it": "Puoi ripassare, ma più piano?", "hy": "Կարո՞ղ եք նորից անցնել, բայց ավելի դանդաղ" },
+      { "en": "Hidden gem! Only nine thousand people here.", "it": "Gemma nascosta! Solo novemila persone.", "hy": "Թաքնված գոհա՜ր։ Ընդամենը ինը հազար մարդ։" },
+      { "en": "Ring light, yes. Gondola, yes. Rain, no.", "it": "Ring light, sì. Gondola, sì. Pioggia, no.", "hy": "Լույսի օղակ՝ կա։ Գոնդոլա՝ կա։ Անձրև՝ չէ։" },
+      { "en": "Authentic Venice, sponsored by a sunscreen", "it": "Venezia autentica, offerta da una crema solare", "hy": "Իսկական Վենետիկ՝ արևապաշտպան քսուքի հովանավորությամբ" },
+      { "en": "Pretend you don’t see the camera", "it": "Fai finta di non vedere la telecamera", "hy": "Ձևացրու, թե տեսախցիկը չես տեսնում" },
+      { "en": "This bridge is so underrated", "it": "Questo ponte è così sottovalutato", "hy": "Այս կամուրջն այնքա՜ն թերագնահատված է" }
+    ],
+    "insider": [
+      { "en": "My gallerist says it’s the moment", "it": "Il mio gallerista dice che è il momento", "hy": "Իմ գալերիստն ասում է՝ հիմա դրա պահն է" },
+      { "en": "I prefer the collateral events", "it": "Preferisco gli eventi collaterali", "hy": "Ես զուգահեռ միջոցառումներն եմ նախընտրում" },
+      { "en": "We dined with the curator. Well, near.", "it": "Abbiamo cenato col curatore. Beh, vicino.", "hy": "Համադրողի հետ ենք ընթրել։ Դե, մոտակայքում։" },
+      { "en": "Very Arte Povera, but with a budget", "it": "Molto Arte Povera, ma con un budget", "hy": "Շատ Arte Povera է, բայց բյուջեով" },
+      { "en": "I saw this in Kassel. Better.", "it": "L’ho vista a Kassel. Meglio.", "hy": "Կասելում եմ տեսել։ Ավելի լավն էր։" },
+      { "en": "Is it post-colonial or just heavy?", "it": "È postcoloniale o solo pesante?", "hy": "Հետգաղութայի՞ն է, թե՞ ուղղակի ծանր" },
+      { "en": "Basel was more… Basel.", "it": "Basilea era più… Basilea.", "hy": "Բազելն ավելի… Բազել էր։" },
+      { "en": "My tote bag is from 2019. Vintage.", "it": "La mia tote bag è del 2019. Vintage.", "hy": "Իմ պայուսակը 2019-ից է։ Վինտաժ։" },
+      { "en": "I don’t do pavilions. I do parties.", "it": "Io non faccio padiglioni. Faccio feste.", "hy": "Ես տաղավարներ չեմ գնում։ Խնջույքներ եմ գնում։" },
+      { "en": "The press preview was the real show", "it": "La vera mostra era la preview stampa", "hy": "Իսկական ցուցադրությունը մամուլի նախադիտումն էր" }
+    ]
+  },
+
+  "local": {
+    "passerby": [
+      { "ven": "Ocio! Xe un ponte, no un studio fotografico.", "en": "Watch out! It’s a bridge, not a photo studio.", "it": "Attenzione! È un ponte, non uno studio fotografico.", "hy": "Զգո՛ւյշ։ Սա կամուրջ է, ոչ թե լուսանկարչական ստուդիա։" },
+      { "ven": "Permesso, permesso, permesso… gnente.", "en": "Excuse me, excuse me, excuse me… nothing.", "it": "Permesso, permesso, permesso… niente.", "hy": "Թույլ տվեք, թույլ տվեք, թույլ տվեք… ոչինչ։" },
+      { "ven": "Varda: i se ferma in cima al ponte. Sempre.", "en": "Look: they stop at the top of the bridge. Always.", "it": "Guarda: si fermano in cima al ponte. Sempre.", "hy": "Նայի՛ր՝ կանգնում են կամրջի գագաթին։ Միշտ։" },
+      { "ven": "Tuti a Rialto, e mi go solo da comprar el pan.", "en": "Everyone to Rialto, and I only need bread.", "it": "Tutti a Rialto, e io devo solo comprare il pane.", "hy": "Բոլորը Ռիալտո, իսկ ես ընդամենը հաց պիտի գնեմ։" },
+      { "ven": "La calle xe streta, e lori i camina in quatro.", "en": "The calle is narrow, and they walk four abreast.", "it": "La calle è stretta, e loro camminano in quattro.", "hy": "Փողոցը նեղ է, իսկ նրանք չորսով կողք կողքի են քայլում։" },
+      { "ven": "Dove xe la Biennale? Dapartuto, purtropo.", "en": "Where’s the Biennale? Everywhere, sadly.", "it": "Dov’è la Biennale? Dappertutto, purtroppo.", "hy": "Որտե՞ղ է Բիենալեն։ Ամենուր, ցավոք։" },
+      { "ven": "El ponte ga sie secoli: el pol spetar. Mi no.", "en": "The bridge is six centuries old: it can wait. I can’t.", "it": "Il ponte ha sei secoli: può aspettare. Io no.", "hy": "Կամուրջը վեց դարեկան է՝ կարող է սպասել։ Ես՝ ոչ։" }
+    ],
+    "porter": [
+      { "ven": "Ocio ai pie!", "en": "Mind your feet!", "it": "Attenti ai piedi!", "hy": "Զգո՛ւյշ, ոտքերդ" },
+      { "ven": "Ocio, ocio! Careto!", "en": "Watch out, watch out! Cart coming!", "it": "Attenzione, attenzione! Carretto!", "hy": "Ուշադի՜ր, ուշադի՜ր։ Սայլա՜կ" },
+      { "ven": "Largo, largo! Ghe xe chi laora!", "en": "Make way! Some of us work here!", "it": "Fate largo! C’è chi lavora!", "hy": "Տե՛ղ տվեք։ Ոմանք այստեղ աշխատում են։" },
+      { "ven": "Sior, el ponte no xe un salòto.", "en": "Sir, the bridge isn’t a living room.", "it": "Signore, il ponte non è un salotto.", "hy": "Պարոն, կամուրջը հյուրասենյակ չէ։" },
+      { "ven": "Trolley contro careto: go vinto mi.", "en": "Suitcase versus cart: I won.", "it": "Trolley contro carretto: ho vinto io.", "hy": "Ճամպրուկն ընդդեմ սայլակի՝ ես հաղթեցի։" },
+      { "ven": "A ogni ponte sto careto pesa el dopio.", "en": "Every bridge, this cart weighs double.", "it": "A ogni ponte questo carretto pesa il doppio.", "hy": "Ամեն կամրջի վրա այս սայլակը կրկնակի է ծանրանում։" },
+      { "ven": "Fé la foto? Mi intanto go da passar.", "en": "Taking a photo? Meanwhile, I need to get by.", "it": "Fate la foto? Intanto io devo passare.", "hy": "Լուսանկարո՞ւմ եք։ Իսկ ես պետք է անցնեմ։" },
+      { "ven": "Amazon no ga le ali. Ghe semo nualtri.", "en": "Amazon has no wings. It has us.", "it": "Amazon non ha le ali. Ci siamo noi.", "hy": "Amazon-ը թևեր չունի։ Մենք ենք։" }
+    ],
+    "gondolier": [
+      { "ven": "Otanta euro? No, sior: novanta. E no canto.", "en": "Eighty euros? No, sir: ninety. And I don’t sing.", "it": "Ottanta euro? No, signore: novanta. E non canto.", "hy": "Ութսուն եվրո՞։ Ո՛չ, պարոն՝ իննսուն։ Ու չեմ երգում։" },
+      { "ven": "Gondola! Gondola! … Nissun. Tuti col telefono.", "en": "Gondola! Gondola! … Nobody. All on their phones.", "it": "Gondola! Gondola! … Nessuno. Tutti al telefono.", "hy": "Գոնդոլա՜։ Գոնդոլա՜։ … Ոչ ոք։ Բոլորը հեռախոսի մեջ են։" },
+      { "ven": "’O sole mio xe napoletana, cara.", "en": "“O sole mio” is from Naples, dear.", "it": "«’O sole mio» è napoletana, cara.", "hy": "«Օ սոլե միո»-ն նեապոլիտանական է, սիրելիս։" },
+      { "ven": "No se sta in pie in gondola!", "en": "You don’t stand up in a gondola!", "it": "In gondola non si sta in piedi!", "hy": "Գոնդոլայում ոտքի չե՛ն կանգնում" },
+      { "ven": "Sì, la maglia xe vera. El sorriso, manco.", "en": "Yes, the shirt is real. The smile, less so.", "it": "Sì, la maglia è vera. Il sorriso, meno.", "hy": "Այո, շապիկն իսկական է։ Ժպիտը՝ ավելի քիչ։" },
+      { "ven": "Vogo da trent’ani. I selfie, da diese.", "en": "Thirty years rowing. Ten years of selfies.", "it": "Remo da trent’anni. I selfie, da dieci.", "hy": "Երեսուն տարի է՝ թիավարում եմ։ Սելֆիները՝ տասը տարի։" },
+      { "ven": "Ponte dei Sospiri? Sospiro mi, ogni volta.", "en": "Bridge of Sighs? I’m the one sighing, every time.", "it": "Ponte dei Sospiri? Sospiro io, ogni volta.", "hy": "Հառաչանքների կամո՞ւրջ։ Ես եմ հառաչում, ամեն անգամ։" },
+      { "ven": "Sì, la gondola xe storta. Aposta.", "en": "Yes, the gondola is crooked. On purpose.", "it": "Sì, la gondola è storta. Apposta.", "hy": "Այո, գոնդոլան ծուռ է։ Դիտմամբ։" }
+    ],
+    "vaporetto": [
+      { "ven": "Avanti, in fondo! Ghe xe posto!", "en": "Move right down! There’s room!", "it": "Avanti, in fondo! C’è posto!", "hy": "Առա՛ջ, խորքը։ Տեղ կա՜" },
+      { "ven": "I zaini davanti, par piaser!", "en": "Backpacks in front, please!", "it": "Gli zaini davanti, per favore!", "hy": "Ուսապարկերը՝ առջևում, խնդրում եմ" },
+      { "ven": "Lido? No, sto qua va a Muran.", "en": "Lido? No, this one goes to Murano.", "it": "Lido? No, questo va a Murano.", "hy": "Լիդո՞։ Ո՛չ, սա Մուրանո է գնում։" },
+      { "ven": "Sior, el biglieto se timbra.", "en": "Sir, the ticket has to be validated.", "it": "Signore, il biglietto va convalidato.", "hy": "Պարոն, տոմսը պետք է վավերացնել։" },
+      { "ven": "Nove e cinquanta par do fermade. Benvegnùi.", "en": "Nine fifty for two stops. Welcome.", "it": "Nove e cinquanta per due fermate. Benvenuti.", "hy": "Ինը հիսուն՝ երկու կանգառի համար։ Բարի գալուստ։" },
+      { "ven": "Xe pien. El prossimo, fra diese minuti. Forse.", "en": "It’s full. Next one in ten minutes. Maybe.", "it": "È pieno. Il prossimo fra dieci minuti. Forse.", "hy": "Լիքն է։ Հաջորդը՝ տասը րոպեից։ Գուցե։" },
+      { "ven": "Prima i venessiani! … Ah, no ghe ne xe.", "en": "Venetians first! … Ah, there aren’t any.", "it": "Prima i veneziani! … Ah, non ce ne sono.", "hy": "Նախ վենետիկցիները… Ա՜, չկան։" },
+      { "ven": "Xe un vaporeto, no na crociera.", "en": "It’s a vaporetto, not a cruise.", "it": "È un vaporetto, non una crociera.", "hy": "Սա վապորետտո է, ոչ թե կրուիզ։" }
+    ],
+    "nonna": [
+      { "ven": "Ciò, fioi! No se magna sui scalini!", "en": "Hey, you lot! No eating on the steps!", "it": "Ehi, ragazzi! Non si mangia sui gradini!", "hy": "Է՜յ, տղե՛րք։ Աստիճաններին չե՛ն ուտում" },
+      { "ven": "Ai me tempi, qua zogava i putei.", "en": "In my day, children played here.", "it": "Ai miei tempi, qui giocavano i bambini.", "hy": "Մեր ժամանակներում այստեղ երեխաներ էին խաղում։" },
+      { "ven": "La me roba stesa no xe un monumento!", "en": "My washing is not a monument!", "it": "Il mio bucato non è un monumento!", "hy": "Իմ փռած լվացքը հուշարձան չէ՜" },
+      { "ven": "Do ore che i fa foto al me balcon.", "en": "Two hours they’ve been photographing my balcony.", "it": "Sono due ore che fotografano il mio balcone.", "hy": "Երկու ժամ է՝ իմ պատշգամբն են նկարում։" },
+      { "ven": "Sto geranio xe in pì foto del Doge.", "en": "This geranium is in more photos than the Doge.", "it": "Questo geranio è in più foto del Doge.", "hy": "Այս խորդենին դոժից ավելի շատ լուսանկարներում կա։" },
+      { "ven": "Pian coi trolley! Qua se dorme!", "en": "Easy with the suitcases! People sleep here!", "it": "Piano coi trolley! Qui si dorme!", "hy": "Կամա՛ց ճամպրուկներով։ Այստեղ քնում են։" },
+      { "ven": "Mi resto. I altri xe ’ndai tuti a Mestre.", "en": "I’m staying. Everyone else has gone to Mestre.", "it": "Io resto. Gli altri sono andati tutti a Mestre.", "hy": "Ես մնում եմ։ Մյուսները բոլորը Մեստրե են գնացել։" },
+      { "ven": "Ostrega, n’altro grupo co l’ombrela!", "en": "Good heavens, another group with an umbrella!", "it": "Accidenti, un altro gruppo con l’ombrello!", "hy": "Վա՜յ, էլի մի խումբ՝ անձրևանոցով" }
+    ],
+    "waiter": [
+      { "ven": "Coperto, servizio e la vista: xe tuto in conto.", "en": "Cover, service and the view: it’s all on the bill.", "it": "Coperto, servizio e la vista: è tutto nel conto.", "hy": "Սպասք, սպասարկում ու տեսարան՝ ամենը հաշվում է։" },
+      { "ven": "Capucino dopo pranso? Ostrega.", "en": "Cappuccino after lunch? Good heavens.", "it": "Cappuccino dopo pranzo? Accidenti.", "hy": "Կապուչինո՝ ճաշից հետո՞։ Աստվա՜ծ իմ։" },
+      { "ven": "Ketchup? Su la pasta? Sior, no.", "en": "Ketchup? On the pasta? Sir, no.", "it": "Ketchup? Sulla pasta? Signore, no.", "hy": "Կետչո՞ւպ։ Մակարոնի՞ վրա։ Պարոն, ո՛չ։" },
+      { "ven": "Spritz, spritz, spritz… un’ombra, mai.", "en": "Spritz, spritz, spritz… a glass of wine, never.", "it": "Spritz, spritz, spritz… un bicchiere di vino, mai.", "hy": "Սպրից, սպրից, սպրից… մի բաժակ գինի՝ երբեք։" },
+      { "ven": "Sì, el menù ga le foto. No, no xe un bon segno.", "en": "Yes, the menu has photos. No, that’s not a good sign.", "it": "Sì, il menù ha le foto. No, non è un buon segno.", "hy": "Այո, ճաշացանկը նկարներ ունի։ Ո՛չ, դա լավ նշան չէ։" },
+      { "ven": "Tola fora? Vinti euro de pì, par el sol.", "en": "Table outside? Twenty euros more, for the sun.", "it": "Tavolo fuori? Venti euro in più, per il sole.", "hy": "Դրսի՞ սեղան։ Քսան եվրո ավել՝ արևի համար։" },
+      { "ven": "Mancia? In Italia no se usa. Ma a Venessia…", "en": "A tip? It’s not done in Italy. But in Venice…", "it": "La mancia? In Italia non si usa. Ma a Venezia…", "hy": "Թեյավճա՞ր։ Իտալիայում ընդունված չէ։ Բայց Վենետիկում…" }
+    ],
+    "old_timer": [
+      { "ven": "Otant’ani qua, e mai visto Rialto vodo.", "en": "Eighty years here, and never seen Rialto empty.", "it": "Ottant’anni qui, e mai visto Rialto vuoto.", "hy": "Ութսուն տարի այստեղ եմ, ու Ռիալտոն դատարկ չեմ տեսել։" },
+      { "ven": "Venessia va soto? No: xe i trolley che la schiacia.", "en": "Venice sinking? No: the suitcases are squashing it.", "it": "Venezia affonda? No: sono i trolley che la schiacciano.", "hy": "Վենետիկը սուզվո՞ւմ է։ Ո՛չ՝ ճամպրուկներն են ճզմում։" },
+      { "ven": "Ai me tempi, un’ombra costava sento lire.", "en": "In my day, a glass of wine cost a hundred lire.", "it": "Ai miei tempi un bicchiere di vino costava cento lire.", "hy": "Մեր ժամանակներում մի բաժակ գինին հարյուր լիրա արժեր։" },
+      { "ven": "Sinque euro par entrar. Mi gratis: son nato qua.", "en": "Five euros to get in. Me, free: I was born here.", "it": "Cinque euro per entrare. Io gratis: sono nato qui.", "hy": "Մուտքը՝ հինգ եվրո։ Ինձ համար՝ անվճար, այստեղ եմ ծնվել։" },
+      { "ven": "El leon ga le ali. Anca lu el vol scampar.", "en": "The lion has wings. He wants out too.", "it": "Il leone ha le ali. Anche lui vuole scappare.", "hy": "Առյուծը թևեր ունի։ Նա էլ է ուզում փախչել։" },
+      { "ven": "Pì turisti che colombi. Almanco i colombi tase.", "en": "More tourists than pigeons. At least pigeons are quiet.", "it": "Più turisti che piccioni. Almeno i piccioni tacciono.", "hy": "Զբոսաշրջիկներն աղավնիներից շատ են։ Գոնե աղավնիները լուռ են։" },
+      { "ven": "San Marco? Sempre drito, sior.", "en": "San Marco? Straight on, sir. Always straight on.", "it": "San Marco? Sempre dritto, signore.", "hy": "Սան Մարկո՞։ Միշտ ուղիղ, պարոն։" },
+      { "ven": "Go visto l’aqua granda del ’66. Sti qua xe pezo.", "en": "I saw the great flood of ’66. This lot is worse.", "it": "Ho visto l’acqua granda del ’66. Questi sono peggio.", "hy": "Ես տեսել եմ 66-ի մեծ ջրհեղեղը։ Սրանք ավելի վատն են։" }
+    ]
+  },
+
+  "vendor": [
+    {
+      "aside": { "ven": "Ancora sti qua. Varda, i toca tuto.", "en": "These again. Look, they touch everything.", "it": "Ancora questi. Guarda, toccano tutto.", "hy": "Էլի սրանք։ Նայիր, ամեն ինչի ձեռք են տալիս։" },
+      "pitch": { "en": "Hello my friend! Real Murano! Special price!", "it": "Ciao amico! Vero Murano! Prezzo speciale!", "hy": "Բարև, ընկեր ջան։ Իսկական Մուրանո՜։ Հատուկ գին" }
+    },
+    {
+      "aside": { "ven": "El Muran vero xe a Muran. Ma no ghe lo digo.", "en": "Real Murano glass is on Murano. I won’t tell them.", "it": "Il vero Murano è a Murano. Ma non glielo dico.", "hy": "Իսկական Մուրանոն Մուրանոյում է։ Բայց չեմ ասի նրանց։" },
+      "pitch": { "en": "Murano glass! Blown this morning! By me!", "it": "Vetro di Murano! Soffiato stamattina! Da me!", "hy": "Մուրանոյի ապակի՜։ Այսօր առավոտյան եմ փչել։ Ես" }
+    },
+    {
+      "aside": { "ven": "Carneval xe a febraio. Par lori, sempre.", "en": "Carnival is in February. For them, always.", "it": "Il Carnevale è a febbraio. Per loro, sempre.", "hy": "Կառնավալը փետրվարին է։ Նրանց համար՝ միշտ։" },
+      "pitch": { "en": "Mask! Handmade! Hand… made! Ten euro!", "it": "Maschera! Fatta a mano! A mano… fatta! Dieci euro!", "hy": "Դիմա՜կ։ Ձեռագործ։ Ձեռ… գործ։ Տասը եվրո՜" }
+    },
+    {
+      "aside": { "ven": "Calamite. Trent’ani che vendo calamite.", "en": "Magnets. Thirty years I’ve been selling magnets.", "it": "Calamite. Sono trent’anni che vendo calamite.", "hy": "Մագնիսներ։ Երեսուն տարի է՝ մագնիս եմ վաճառում։" },
+      "pitch": { "en": "Three magnet, ten euro! Fridge love Venice!", "it": "Tre calamite, dieci euro! Il frigo ama Venezia!", "hy": "Երեք մագնիս՝ տասը եվրո։ Սառնարանը սիրում է Վենետիկ" }
+    },
+    {
+      "aside": { "ven": "Maglie a righe. I gondolieri veri i ride.", "en": "Striped shirts. The real gondoliers laugh.", "it": "Magliette a righe. I veri gondolieri ridono.", "hy": "Գծավոր շապիկներ։ Իսկական գոնդոլավարները ծիծաղում են։" },
+      "pitch": { "en": "Gondolier shirt! You look very gondolier!", "it": "Maglia da gondoliere! Sembri un vero gondoliere!", "hy": "Գոնդոլավարի շապի՜կ։ Իսկական գոնդոլավար ես" }
+    },
+    {
+      "aside": { "ven": "Leoni dela Biennale. D’oro. Quasi.", "en": "Biennale lions. Golden. Nearly.", "it": "Leoni della Biennale. D’oro. Quasi.", "hy": "Բիենալեի առյուծներ։ Ոսկե։ Գրեթե։" },
+      "pitch": { "en": "Golden Lion! You win Biennale! Five euro!", "it": "Leone d’Oro! Hai vinto la Biennale! Cinque euro!", "hy": "Ոսկե առյո՜ւծ։ Դու հաղթեցիր Բիենալեում։ Հինգ եվրո" }
+    },
+    {
+      "aside": { "ven": "Le me suche: tuti fa foto, nissun compra.", "en": "My pumpkins: everyone photographs, nobody buys.", "it": "Le mie zucche: tutti fotografano, nessuno compra.", "hy": "Իմ դդումները՝ բոլորը նկարում են, ոչ ոք չի գնում։" },
+      "pitch": { "en": "Photo of pumpkin: one euro. Pumpkin: three!", "it": "Foto della zucca: un euro. Zucca: tre!", "hy": "Դդմի լուսանկարը՝ մեկ եվրո։ Դդումը՝ երեք" }
+    },
+    {
+      "aside": { "ven": "Ocio: el pesse no se toca col telefonin.", "en": "Careful: you don’t touch the fish with your phone.", "it": "Attenzione: il pesce non si tocca col telefonino.", "hy": "Զգո՛ւյշ՝ ձկանը հեռախոսով ձեռք չեն տալիս։" },
+      "pitch": { "en": "Fresh fish! For hotel? No? Photo then!", "it": "Pesce fresco! Per l’hotel? No? Allora una foto!", "hy": "Թա՜րմ ձուկ։ Հյուրանոցի՞ համար։ Ո՞չ։ Դե՝ նկարիր" }
+    },
+    {
+      "aside": { "ven": "I va in giro col capel de paja. In novembre.", "en": "They walk around in straw hats. In November.", "it": "Girano col cappello di paglia. A novembre.", "hy": "Ծղոտե գլխարկով են ման գալիս։ Նոյեմբերին։" },
+      "pitch": { "en": "Sun hat! Rain hat! Gondolier hat! Same hat!", "it": "Cappello da sole! Da pioggia! Da gondoliere! Stesso!", "hy": "Արևի գլխարկ։ Անձրևի գլխարկ։ Գոնդոլավարի։ Նույն գլխարկը" }
+    },
+    {
+      "aside": { "ven": "Piove? Benon. Par mi xe Nadal.", "en": "Raining? Lovely. It’s Christmas for me.", "it": "Piove? Benissimo. Per me è Natale.", "hy": "Անձրև է գալի՞ս։ Հրաշալի է։ Ինձ համար Սուրբ Ծնունդ է։" },
+      "pitch": { "en": "Poncho! Boots! Umbrella! All the weather!", "it": "Poncho! Stivali! Ombrello! Tutto il meteo!", "hy": "Պոնչո՜։ Երկարաճիտք։ Անձրևանոց։ Ամեն եղանակի" }
+    },
+    {
+      "aside": { "ven": "Aqua a sie euro. Me vergogno. Un fià.", "en": "Water at six euros. I’m ashamed. A little.", "it": "Acqua a sei euro. Mi vergogno. Un po’.", "hy": "Ջուրը՝ վեց եվրո։ Ամաչում եմ։ Մի քիչ։" },
+      "pitch": { "en": "Cold water! Very cold! Like the Alps!", "it": "Acqua fresca! Freschissima! Come le Alpi!", "hy": "Սառը ջո՜ւր։ Շատ սառը։ Ալպերի պես" }
+    },
+    {
+      "aside": { "ven": "Cartoline: le compra solo i noni.", "en": "Postcards: only grandparents buy them.", "it": "Cartoline: le comprano solo i nonni.", "hy": "Բացիկներ՝ միայն տատիկ-պապիկներն են գնում։" },
+      "pitch": { "en": "Postcard with stamp! Very old style! Very cool!", "it": "Cartolina col francobollo! Stile antico! Fighissima!", "hy": "Բացիկ՝ նամականիշով։ Հին ոճ։ Շա՜տ մոդայիկ" }
+    },
+    {
+      "aside": { "ven": "Merleto de Buran? Sì, Buran… da qualche parte.", "en": "Burano lace? Yes, Burano… somewhere.", "it": "Merletto di Burano? Sì, Burano… da qualche parte.", "hy": "Բուրանոյի ժանյա՞կ։ Այո, Բուրանո… ինչ-որ տեղ։" },
+      "pitch": { "en": "Burano lace! Grandma made! My grandma!", "it": "Merletto di Burano! L’ha fatto la nonna! La mia!", "hy": "Բուրանոյի ժանյա՜կ։ Տատիկն է գործել։ Իմ տատիկը" }
+    },
+    {
+      "aside": { "ven": "El calendario dei gondolieri. Mi so febraio.", "en": "The gondolier calendar. I’m February.", "it": "Il calendario dei gondolieri. Io sono febbraio.", "hy": "Գոնդոլավարների օրացույցը։ Ես փետրվարն եմ։" },
+      "pitch": { "en": "Gondolier calendar! Twelve month, twelve muscle!", "it": "Calendario dei gondolieri! Dodici mesi, dodici muscoli!", "hy": "Գոնդոլավարների օրացույց։ Տասներկու ամիս, տասներկու մկան" }
+    },
+    {
+      "aside": { "ven": "I artisti fa la Biennale. Mi fasso le borse.", "en": "Artists make the Biennale. I make the bags.", "it": "Gli artisti fanno la Biennale. Io faccio le borse.", "hy": "Արվեստագետները Բիենալե են անում։ Ես՝ պայուսակներ։" },
+      "pitch": { "en": "Biennale bag! You look like curator! Ten euro!", "it": "Borsa Biennale! Sembri un curatore! Dieci euro!", "hy": "Բիենալեի պայուսա՜կ։ Համադրողի տեսք կունենաս։ Տասը եվրո" }
+    }
+  ],
+
+  "about_us": {
+    "tourist": [
+      { "en": "Will that Cross fit under there?", "it": "Quella croce passa lì sotto?", "hy": "Այդ խաչն այնտեղով կանցնի՞" },
+      { "en": "Thirty people, one cross. Teamwork!", "it": "Trenta persone, una croce. Lavoro di squadra!", "hy": "Երեսուն մարդ, մեկ խաչ։ Թիմային աշխատա՜նք" },
+      { "en": "Is it heavy? It looks heavy.", "it": "È pesante? Sembra pesante.", "hy": "Ծա՞նր է։ Ծանր տեսք ունի։" },
+      { "en": "They’re blocking the bridge! … Oh, it’s art.", "it": "Bloccano il ponte! … Ah, è arte.", "hy": "Կամուրջը փակել են… Ա՜, արվեստ է։" },
+      { "en": "Lego for giants!", "it": "Lego per giganti!", "hy": "Լեգո՝ հսկաների համար" },
+      { "en": "Can I carry one? Just for the photo?", "it": "Posso portarne uno? Solo per la foto?", "hy": "Կարո՞ղ եմ մեկը տանել։ Միայն լուսանկարի համար" },
+      { "en": "Which pavilion? I’m following the Cross.", "it": "Quale padiglione? Io seguo la croce.", "hy": "Ո՞ր տաղավարը։ Ես խաչի հետևից եմ գնում։" },
+      { "en": "Is it for sale? Does it fold?", "it": "È in vendita? Si piega?", "hy": "Վաճառվո՞ւմ է։ Ծալվո՞ւմ է" },
+      { "en": "Red, yellow, green… like a box of crayons", "it": "Rosso, giallo, verde… come una scatola di pastelli", "hy": "Կարմիր, դեղին, կանաչ… մատիտների տուփի պես" },
+      { "en": "I saw them on Instagram! It’s REAL!", "it": "Li ho visti su Instagram! È VERO!", "hy": "Instagram-ում եմ տեսել։ ԻՍԿԱԿԱՆ է" },
+      { "en": "How do you get that round a corner?", "it": "Come si gira l’angolo con quella?", "hy": "Դրանով ինչպե՞ս են անկյունը թեքվում" },
+      { "en": "Armenian Pavilion? Is that past Rialto?", "it": "Padiglione Armenia? È dopo Rialto?", "hy": "Հայաստանի տաղավա՞րը։ Ռիալտոյից հետո՞ է" },
+      { "en": "Is that real plaster? Can I knock?", "it": "È gesso vero? Posso bussare?", "hy": "Իսկական գի՞պս է։ Կարո՞ղ եմ թակել" },
+      { "en": "The kids want to follow the coloured blocks", "it": "I bambini vogliono seguire i blocchi colorati", "hy": "Երեխաներն ուզում են գունավոր բլոկների հետևից գնալ" },
+      { "en": "Finally, someone slower than us on a bridge", "it": "Finalmente qualcuno più lento di noi sul ponte", "hy": "Վերջապես կամրջի վրա մեզնից դանդաղ մեկը կա" }
+    ],
+    "local": [
+      { "ven": "Ciò, varda: finalmente qualchedun che laora sui ponti.", "en": "Look at that: finally someone working on the bridges.", "it": "Guarda: finalmente qualcuno che lavora sui ponti.", "hy": "Նայի՛ր՝ վերջապես մեկը կամուրջների վրա աշխատում է։" },
+      { "ven": "Na crose cussì longa? Gnanca a la Salute.", "en": "A cross that long? Not even at the Salute.", "it": "Una croce così lunga? Neanche alla Salute.", "hy": "Այդքան երկար խա՞չ։ Նույնիսկ Սալուտեի տոնին չկա։" },
+      { "ven": "Largo, largo: passa la crose!", "en": "Make way, make way: the Cross is coming through!", "it": "Fate largo: passa la croce!", "hy": "Տե՛ղ տվեք, խաչն է անցնում" },
+      { "ven": "Questi almanco i porta qualcosa, no trolley.", "en": "At least these carry something real, not suitcases.", "it": "Almeno questi portano qualcosa, non trolley.", "hy": "Սրանք գոնե մի բան են տանում, ոչ թե ճամպրուկ։" },
+      { "ven": "Armeni? I ga San Lazaro da tresento ani. Benvegnùi.", "en": "Armenians? They’ve had San Lazzaro for 300 years. Welcome.", "it": "Armeni? Hanno San Lazzaro da trecento anni. Benvenuti.", "hy": "Հայե՞ր։ Երեք հարյուր տարի է՝ Սուրբ Ղազարն ունեն։ Բարի գալուստ։" },
+      { "ven": "El vigile? Davanti a na crose, el se fa el segno.", "en": "The traffic warden? Faced with a cross, he crosses himself.", "it": "Il vigile? Davanti a una croce si fa il segno.", "hy": "Ոստիկա՞նը։ Խաչի առաջ ինքն էլ է խաչակնքվում։" },
+      { "ven": "Rosso, zalo, verde… el me ponte xe un arcobaleno.", "en": "Red, yellow, green… my bridge is a rainbow.", "it": "Rosso, giallo, verde… il mio ponte è un arcobaleno.", "hy": "Կարմիր, դեղին, կանաչ… իմ կամուրջը ծիածան է։" },
+      { "ven": "Ostrega, i porta i blochi a man. Come na volta.", "en": "Goodness, they carry the blocks by hand. Like the old days.", "it": "Accidenti, portano i blocchi a mano. Come una volta.", "hy": "Վա՜յ, բլոկները ձեռքով են տանում։ Ինչպես առաջ։" },
+      { "ven": "Mi porto turisti. Lori na crose. Chi xe pì mato?", "en": "I carry tourists. They carry a cross. Who’s madder?", "it": "Io porto turisti. Loro una croce. Chi è più matto?", "hy": "Ես զբոսաշրջիկ եմ տանում, նրանք՝ խաչ։ Ո՞վ է ավելի խենթ" },
+      { "ven": "Fioi, sta crose passa par la me calle? Pian!", "en": "Kids, that cross is coming down my calle? Gently!", "it": "Ragazzi, quella croce passa per la mia calle? Piano!", "hy": "Տղե՛րք, այդ խաչն իմ փողոցո՞վ է անցնում։ Կամա՛ց" },
+      { "ven": "I xe pì lenti dei turisti, ma almanco i xe bei.", "en": "Slower than the tourists, but at least they’re beautiful.", "it": "Più lenti dei turisti, ma almeno sono belli.", "hy": "Զբոսաշրջիկներից էլ դանդաղ են, բայց գոնե գեղեցիկ են։" },
+      { "ven": "Arte? Mi go portà roba pì pesante sul careto.", "en": "Art? I’ve carried heavier things on my cart.", "it": "Arte? Io ho portato roba più pesante sul carretto.", "hy": "Արվե՞ստ։ Ես սայլակով ավելի ծանր բաներ եմ տարել։" }
+    ]
+  }
+}

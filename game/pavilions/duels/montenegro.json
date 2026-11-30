@@ -1,0 +1,280 @@
+{
+  "id": "montenegro",
+  "version": 2,
+  "note": "A hushed, drifting dreamer whose sentences fade mid-thought, then return precise as an architect (module, grid, clone, threshold, glass, pink noise); suddenly lyrical about the cherry branch; never raises the voice, so no capitals. Rattled, they trail off, mention the pink noise and study the floor. Jokes stay on the grid, the glass floor, the pink noise and the enlarger; the drifting hand stays soft; no politics.",
+  "where": { "en": "Outside the Montenegrin Pavilion’s glass door, Campo San Lorenzo" },
+  "intro": { "en": "the Montenegrin Pavilion’s artist" },
+  "crowd": ["tourist","tourist","tourist","influencer","influencer","critic","critic","student","student","collector","curator","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": { "en": "Oh… hello. Mind the… sorry. You’re standing exactly where the grid would continue, if it continued. It doesn’t. Welcome. Please look down." },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
+            "text": { "en": "We looked down through your glass and forgot to look up for ten minutes." },
+            "react": { "en": "Ten minutes… that’s the module. A minute a cell. You did a whole street. Thank you." } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "We always look down. It’s how you survive a calle." },
+            "react": { "en": "Yes… the calle is a grid too. Badly drawn. Lovely. Badly drawn." } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": { "en": "We’re looking down. It’s pavement." },
+            "react": { "en": "Pavement is a floor plan nobody… finished. Look again. There’s a hand above you. No. Not there." } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": { "en": "My own flat… multiplied. Hundreds of identical rooms under glass, lit from below. People walk across it. Above, a hand drifts by. And you carry… one unit at a time?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": { "en": "You built a city out of one home. We carry one home through a whole city. Same grid, other direction." },
+            "react": { "en": "Other direction… yes. A grid has two directions. At least. Sometimes four. I hadn’t… yes." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Hundreds of identical rooms. Sounds like Venice in August, only tidier." },
+            "react": { "en": "Tidier, yes… and quieter. Only pink noise. Venice in August has… other noise." } },
+          { "tac": "deflect", "plays": ["student"], "rapport": 0,
+            "text": { "en": "Our students cast units that are never identical. They try. They just aren’t." },
+            "react": { "en": "Never identical… that’s what survives. The unique slips past the grid. They’re doing it right by failing." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They stop mid-sentence and study the paving stones for a while." },
+        "they": { "en": "A module… repeated until it… until it is a city. The cell is the home, the home is the cell. Your units are all different colours. Isn’t that… a little loud?" },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
+            "text": { "en": "A collector asked if they could buy just one of your cells. The one with the light." },
+            "react": { "en": "Just one… every cell has the light. That’s the… well. Tell them the glass plates are unique. Each one." } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "Loud? They’re plaster. They don’t say anything." },
+            "react": { "en": "Plaster that doesn’t speak… I like that. A quiet module. We could be… neighbours." } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": { "en": "Identical rooms under glass. It must be peaceful, never choosing a colour." },
+            "react": { "en": "Peaceful… yes. Also suffocating. Someone wrote that. They were right. It’s… both." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "You’ve been staring at the paving for half a minute. Is it a grid?" },
+            "react": { "en": "It’s almost a grid… which is worse. Almost is the hardest… sorry. Yes. That one’s yours." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Everyone is looking down now. Good. That’s… that’s the work. A walk makes people look ahead. Looking ahead is… so tiring, don’t you think?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": { "en": "Exhausting. The students mostly look at their phones, which is also down." },
+            "react": { "en": "Phones are glass… lit from below. They’re already inside the work. They don’t know. Don’t tell them." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Looking down is how you end up in a canal." },
+            "react": { "en": "That’s also a threshold… a wet one. I wouldn’t recommend it. It isn’t part of the… route." } },
+          { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
+            "text": { "en": "If every cell is your home, where do you actually live?" },
+            "react": { "en": "In the gaps… between the cells. Where the light comes up. It’s… draughty. But bright." } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": { "en": "Should visitors… walk on the artwork? I let them. They step on my home a hundred times a day. You carry yours. Which is more… generous?" },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "Letting strangers walk across your home is the most generous thing in Castello." },
+            "react": { "en": "Generous… people usually say brave. Or strange. Generous is… nicer. I’ll keep it." } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "Walking on glass isn’t generosity. It’s a very good floor finish." },
+            "react": { "en": "A floor finish… that’s cruel. And partly… true. The glass is very good. Thank you. Ouch." } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "People step on ours too. By accident. Mostly on toes." },
+            "react": { "en": "Toes are also… modules. Ten. Nearly identical. I hadn’t thought about toes." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They mention the pink noise, for no reason, then again." },
+        "they": { "en": "And the pink noise… you hear it? Under everything. Not white, pink. Softer. It fills the cells so nothing else can. Your walk is very… unfiltered." },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "Our noise is the city’s: bells, boats, shouting. The unfiltered grid." },
+            "react": { "en": "The unfiltered grid… oh. That’s beautiful. And unbearable. My favourite combination." } },
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": { "en": "What’s the difference between white noise and pink? Our students really want to know." },
+            "react": { "en": "Pink is… gentler at the top. Like the light at six. Students… listen at six. You’ll hear it." } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": -1,
+            "text": { "en": "Our noise is mostly us saying “sorry” and “permesso”." },
+            "react": { "en": "Permesso… that’s a very good noise. Pinkish. I’d record it. I won’t." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": { "en": "That’s the third time you’ve mentioned pink noise." },
+            "react": { "en": "It’s… always on. So I always… notice. Sorry. It’s in my head now. And yours." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "They’re all standing on glass, quietly. That’s what a city of clones does: it makes everyone… calm. A walk makes everyone step aside. Which is calmer?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Yours. Our crowd is only calm when the Cross is stuck and there’s nothing to do." },
+            "react": { "en": "Nothing to do… yes. That’s the basement of the mind. You found it. In a calle." } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "Calm, yes. Someone called it almost dystopian. A very calm dystopia." },
+            "react": { "en": "Almost dystopian… they did. In a list of shows not to miss. So… a beautiful dystopia. Maybe." } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "Stepping aside is very calm in Venice. Everyone’s an expert." },
+            "react": { "en": "Experts in thresholds… yes. Venice perfected the threshold. Probably." } }
+        ]
+      }
+    },
+    {
+      "move": "wall-text",
+      "even": {
+        "they": { "en": "The text says the lower grid is a… basement of the mind. Cloned figures, inert. Then glass as threshold, mirror, connector. Too much? People say… too much." },
+        "replies": [
+          { "tac": "flatter", "plays": ["collector","curator"], "rapport": 2,
+            "text": { "en": "A basement of the mind, with lighting this good? Every collector we know wants one." },
+            "react": { "en": "A basement… with lighting. Yes. Tell them the plates are unique. The basement is… standard." } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "Our wall text is a unit. It says nothing. It’s blue." },
+            "react": { "en": "A blue wall text that says nothing… that’s very… pure. Glass would do the same. Quieter." } },
+          { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
+            "text": { "en": "Not too much. It explains the hand very thoroughly." },
+            "react": { "en": "The hand… doesn’t need explaining. It drifts. The text… does go on. I know. I… know." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They trail off mid-word. The word never comes back." },
+        "they": { "en": "The fragments… a hand, a lock of hair, in pale yellow light, drifting over the grid. What escapes the standard. Your units are all standard, aren’t they? All one…" },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "Your drifting hand is the only thing in Venice that has escaped a queue." },
+            "react": { "en": "Escaped the queue… yes. That’s exactly what it’s doing. Drifting past. Thank you. I’ll tell the hand." } },
+          { "tac": "confess", "plays": ["student"], "rapport": 0,
+            "text": { "en": "One mould, many units. They come out different anyway. Plaster has opinions." },
+            "react": { "en": "Plaster has opinions… that’s the fragment escaping. In every unit. You don’t even need glass." } },
+          { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
+            "text": { "en": "Standard? Every one is different. Your cells are the ones that match." },
+            "react": { "en": "Mine match… yes. That’s the… point. The match is the trap. The grid. Yes." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "You stopped mid-sentence. All one what?" },
+            "react": { "en": "…module. All one module. I was… somewhere else. Above the grid. Drifting. Sorry." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "People ask about the cherry branch. Always the cherry branch. It’s an enlarger, swinging. Nobody believes me. What do people refuse to believe about yours?" },
+        "replies": [
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
+            "text": { "en": "That we carry it all ourselves. We send the doubters to you for the cherry branch." },
+            "react": { "en": "Send them… the branch is the most believed thing I’ve made. It’s an enlarger. Nobody minds." } },
+          { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
+            "text": { "en": "That the walk is the work. Like your enlarger: they want a tree, they get a machine." },
+            "react": { "en": "They want a tree, it’s a machine… yes. And the machine makes a tree. Fine. Same." } },
+          { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
+            "text": { "en": "That it isn’t for sale. Your cells, though, look very… available." },
+            "react": { "en": "Available… only one floor plan. Mine. Not for sale. The plates, maybe. One of each." } }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": { "en": "Someone said… a museum show, maybe. Afterwards. If the floor fits. Do you know… people? People with floors?" },
+        "replies": [
+          { "tac": "namedrop", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "A museum curator walked across your floor yesterday and asked how deep it goes." },
+            "react": { "en": "How deep… about a hand’s width. The basement of the mind… deeper. Bring them back." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": { "en": "People with floors want floors that don’t look like an office plan." },
+            "react": { "en": "An office plan… that’s the cruellest… and it’s a home. My home. Repeated. Like an office. Yes." } },
+          { "tac": "flatter", "plays": ["student"], "rapport": 2,
+            "text": { "en": "Our students lay on your glass to photograph the cells. The guard let them." },
+            "react": { "en": "The guard let them… good. Lying on it is the right way. Nobody tells you. Now you know." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They study the floor of the campo instead of you." },
+        "they": { "en": "Wet collodion… every plate unrepeatable. One exposure, one chance. That’s what a museum wants, isn’t it? Something that can’t be… repeated. Can your units?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": { "en": "Every night. Same mould. They still come out different. We’ve stopped apologising." },
+            "react": { "en": "Same mould, different… that’s the plate too. Same process, different every time. We’re… cousins." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": { "en": "A collector asked if your glass plates come as a set." },
+            "react": { "en": "A set… no. Each one alone. Tell them alone is… the price. Gently." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Repeated? Ask our backs." },
+            "react": { "en": "Your backs… are an archive. Unrepeatable. Each ache, unique. Very… collodion." } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "You’re talking to the paving again." },
+            "react": { "en": "The paving listens… better than most. Sorry. Up. Here. I’m here." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Everyone wants to stand on the glass. It’s… popular. That surprised me. People love standing on a grid. Do people love standing near a… Cross?" },
+        "replies": [
+          { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
+            "text": { "en": "They love standing on anything that glows. Is that the art, or the light?" },
+            "react": { "en": "The light… is part of it. A big part. Everyone’s a moth. I knew that. I used it. Yes." } },
+          { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
+            "text": { "en": "They love standing behind it. Out of the wind." },
+            "react": { "en": "Shelter… a module of shelter. That’s a home. You carry a home. That’s… my show, walking." } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "A crowd queuing to stand on someone’s floor plan. Every curator’s strangest dream." },
+            "react": { "en": "The strangest dream… yes. I dreamt it. Then it happened. I didn’t dream the queue." } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": { "en": "Someone called it suffocating. Complex and… suffocating. Sometimes I agree. At six, when the light changes. Do you ever find your own work… unbearable?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "At five in the morning, when the units haven’t set and the Cross won’t fit through the door." },
+            "react": { "en": "Five in the morning… yes. That’s when the grid is worst. And best. Same hour. Same… yes." } },
+          { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
+            "text": { "en": "Suffocating, yes, but beautifully lit. That’s more than most homes manage." },
+            "react": { "en": "Beautifully lit… ha. That’s my whole… defence. Thank you. I’ll use it." } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -2,
+            "text": { "en": "That critic was right. It’s the most beautiful room I never wanted to stay in." },
+            "react": { "en": "Never wanted to… stay. That was… the intention. Mostly. It still… stings. Softly." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They look up from the floor at last, and seem surprised by the sky." },
+        "they": { "en": "I spend so long looking down. Grids, cells, the basement of the mind. Then the cherry branch, and I’m swept… away. Out of the blue. Does anything sweep you away?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Every evening, when a student sets down the last unit and the campo claps." },
+            "react": { "en": "The campo claps… and you’re swept. Out of the blue. That’s the title. You have it too." } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "The wind on the Riva, with the Cross. Literally swept away." },
+            "react": { "en": "Literally… ha. Hold on to it. Being swept is lovely. Being swept into the lagoon is… less." } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "Being swept away is easier with a title that does it for you." },
+            "react": { "en": "The title does… a lot of work. More than me, some days. It’s fine. It’s a good title." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "You looked up. That’s the first time." },
+            "react": { "en": "Oh… I did. The sky is… not a grid. That’s upsetting. Wonderful. Upsetting." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "We’re all… on the same floor now, aren’t we? Identical, almost. Comfortable. And you two, always out, always different. Doesn’t it feel… exposed?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Very. Then someone at a window above the calle waves at the Cross, and we feel at home." },
+            "react": { "en": "A window above the calle… a lit cell, a hand waving. That’s my show. In real life. Oh." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": { "en": "Exposed? A collector asked to photograph us like a glass plate. We stood very still." },
+            "react": { "en": "Very still… that’s collodion. Several seconds. You’re a plate now. Unrepeatable." } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "We’re used to it. We’re very tall." },
+            "react": { "en": "Tall is… exposed. Yes. Lie down sometimes. On glass. Lit from below. It helps." } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": { "en": "The crowd follows the Cross and they drift after it, looking up for once. Aram is handed a small glass plate: “For the studio. Look down, then up.”" },
+    "friends": { "en": "The crowd goes in to stand on the glass. They stay at the door with you, trailing off: “Come back at six… when the light…”" },
+    "room": { "en": "The crowd is yours. They go back in and stand alone in the middle of the grid, studying the floor." },
+    "cold": { "en": "They trail off mid-sentence and simply go back inside. The pink noise gets the last word." },
+    "lost": { "en": "The crowd files in and stands on the glass, looking down, very quiet. A hand drifts over them. The Cross waits in the campo." },
+    "draw": { "en": "Singing drifts across the campo from the Lithuanian Pavilion. Everyone turns to listen. The argument fades out, mid-…" }
+  }
+}

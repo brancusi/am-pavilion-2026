@@ -1,0 +1,1032 @@
+{
+  "id": "mexico",
+  "version": 2,
+  "note": "RojoNegro (María Sosa and Noé Martínez) as breathing ritualists who speak as ‘we’, slowly, in breaths, closing on short aphorisms; never ‘I’, never hurry, never brag; rattled, the pauses shorten and the footnotes arrive. Never joke about the ritual, the cosmologies, the communities, mourning or prizes: humour stays on the salt, the clay birds, the comma, the title, the tobacco plant and our hurry.",
+  "where": {
+    "en": "Outside the Mexican Pavilion, by the tobacco plant at the door",
+    "it": "Davanti al Padiglione Messico, vicino alla pianta di tabacco sulla porta",
+    "hy": "Մեքսիկայի տաղավարի դիմաց՝ դռան մոտի ծխախոտի բույսի կողքին"
+  },
+  "intro": {
+    "en": "the Mexican Pavilion’s artists",
+    "it": "il duo del Padiglione Messico",
+    "hy": "Մեքսիկայի տաղավարի արվեստագետները"
+  },
+  "crowd": ["tourist","tourist","tourist","influencer","critic","critic","critic","student","student","collector","curator","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Welcome… (a breath)… you have come a long way. Not far. But fast. Stand here a moment, by the tobacco. Let the walk catch up with you.",
+          "it": "Salve… (respiro)… avete fatto tanta strada. Non lunga. Ma veloce. Restate qui un momento, accanto al tabacco. Lasciate che la passeggiata vi raggiunga.",
+          "hy": "Բարի գալուստ… (շունչ)… երկար ճանապարհ եք եկել։ Ոչ հեռու։ Բայց արագ։ Մի պահ կանգնեք այստեղ՝ ծխախոտի մոտ։ Թող զբոսանքը ձեզ հասնի։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","critic"],
+            "rapport": 2,
+            "text": {
+              "en": "We stood by your salt for ten minutes and forgot to check our phones.",
+              "it": "Dieci minuti davanti al vostro sale, e nessuno ha guardato il telefono.",
+              "hy": "Տասը րոպե կանգնեցինք ձեր աղի մոտ ու մոռացանք հեռախոսներին նայել։"
+            },
+            "react": {
+              "en": "Ten minutes… (a breath)… that is an offering. Thank you. The salt noticed.",
+              "it": "Dieci minuti… (respiro)… è un’offerta. Grazie. Il sale se n’è accorto.",
+              "hy": "Տասը րոպե… (շունչ)… դա ընծա է։ Շնորհակալություն։ Աղը նկատեց։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "We’d stand still, but the Cross keeps going without us.",
+              "it": "Ci fermeremmo, ma la Croce va avanti senza di noi.",
+              "hy": "Կկանգնեինք, բայց Խաչն առանց մեզ շարունակում է գնալ։"
+            },
+            "react": {
+              "en": "Then the Cross is in a hurry. We understand. Everything in Venice is, except the water.",
+              "it": "Allora la Croce ha fretta. Capiamo. A Venezia tutto ha fretta, tranne l’acqua.",
+              "hy": "Ուրեմն Խաչը շտապում է։ Հասկանում ենք։ Վենետիկում ամեն ինչ շտապում է, բացի ջրից։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["influencer","tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "We stood for a moment. Was that it?",
+              "it": "Abbiamo fatto una sosta. Tutto qui?",
+              "hy": "Մի պահ կանգնեցինք։ Վե՞րջ։"
+            },
+            "react": {
+              "en": "That was the first moment. There are many more. You may leave after… (a breath)… any of them.",
+              "it": "Era il primo momento. Ce ne sono molti altri. Potete andare dopo… (respiro)… uno qualsiasi.",
+              "hy": "Դա առաջին պահն էր։ Դեռ շատ կան։ Կարող եք գնալ… (շունչ)… դրանցից ցանկացածից հետո։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Our salt drinks the damp of Venice. It shines, like sweat. Slowly it wears the clay birds away. The work makes itself. And yours? Does the plaster do anything?",
+          "it": "Il nostro sale beve l’umidità di Venezia. Luccica, come sudore. Piano piano consuma gli uccelli d’argilla. L’opera si fa da sé. E la vostra? Il gesso fa qualcosa?",
+          "hy": "Մեր աղը խմում է Վենետիկի խոնավությունը։ Փայլում է, քրտինքի պես։ Կամաց-կամաց մաշում է կավե թռչուններին։ Գործն ինքն իրեն է ստեղծում։ Իսկ ձե՞րը։ Գիպսը որևէ բան անո՞ւմ է։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Plaster is clay in a hurry. It sets in twenty minutes and spends the rest of its life apologising.",
+              "it": "Il gesso è argilla che ha fretta. Fa presa in venti minuti e passa il resto della vita a scusarsi.",
+              "hy": "Գիպսը շտապող կավ է։ Քսան րոպեում պնդանում է ու մնացած կյանքում ներողություն խնդրում։"
+            },
+            "react": {
+              "en": "Clay in a hurry… (a breath)… yes. And clay is plaster that took its time. We could be friends.",
+              "it": "Argilla che ha fretta… (respiro)… sì. E l’argilla è gesso che se l’è presa comoda. Potremmo andare d’accordo.",
+              "hy": "Շտապող կավ… (շունչ)… այո։ Իսկ կավն էլ գիպս է, որ չի շտապել։ Կարող ենք ընկերներ լինել։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Your salt does the work. We carry ours. Somebody has to.",
+              "it": "Da voi lavora il sale. Noi portiamo il nostro. Qualcuno deve farlo.",
+              "hy": "Ձեր գործը աղն է անում։ Մերը մենք ենք տանում։ Ինչ-որ մեկը պետք է տանի։"
+            },
+            "react": {
+              "en": "Somebody always carries. In our work it is the salt. It never complains. You do, a little.",
+              "it": "Qualcuno porta sempre. Nel nostro lavoro è il sale. Non si lamenta mai. Voi un pochino sì.",
+              "hy": "Միշտ էլ ինչ-որ մեկը տանում է։ Մեր գործում՝ աղը։ Երբեք չի բողոքում։ Դուք՝ մի քիչ բողոքում եք։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "It dries. The students watch it dry. It’s the closest we come to stillness.",
+              "it": "Si asciuga. Gli studenti lo guardano asciugarsi. È quanto di più vicino abbiamo all’immobilità.",
+              "hy": "Չորանում է։ Ուսանողները նայում են։ Անշարժությանը դրանից ավելի չենք մոտենում։"
+            },
+            "react": {
+              "en": "Watching something dry is a practice. Breathe while you watch. It goes faster. It doesn’t.",
+              "it": "Guardare qualcosa che si asciuga è una pratica. Respirate mentre guardate. Si fa prima. Non è vero.",
+              "hy": "Չորացող բանին նայելը պրակտիկա է։ Շնչեք, մինչ նայում եք։ Ավելի արագ է անցնում։ Չէ, չի անցնում։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "The pauses are getting shorter. A footnote is coming.",
+          "it": "Le pause si accorciano. Sta per arrivare una nota a piè di pagina.",
+          "hy": "Դադարները կարճանում են։ Մոտենում է տողատակի ծանոթությունը։"
+        },
+        "they": {
+          "en": "The salt— footnote one— comes from long traditions of salt-making, by hand, on many coasts; the birds— footnote two— are vessels; the comma— footnote three—",
+          "it": "Il sale— nota uno— viene da lunghe tradizioni di salinatura a mano, su molte coste; gli uccelli— nota due— sono vasi; la virgola— nota tre—",
+          "hy": "Աղը— ծանոթություն մեկ— գալիս է ձեռքով աղ հանելու երկար ավանդույթներից՝ շատ ափերին, թռչունները— ծանոթություն երկու— անոթներ են, ստորակետը— ծանոթություն երեք—"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector asked us if the birds come without the salt. We said: ask the salt.",
+              "it": "Un collezionista ha chiesto se gli uccelli si vendono senza sale. Risposta: chiedete al sale.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ թռչուններն առանց աղի չե՞ք վաճառում։ Ասացինք՝ աղին հարցրեք։"
+            },
+            "react": {
+              "en": "Without the salt, the birds would last forever. That is… (a breath)… a very lonely bird.",
+              "it": "Senza il sale gli uccelli durerebbero per sempre. Sarebbe… (respiro)… un uccello molto solo.",
+              "hy": "Առանց աղի թռչունները հավերժ կմնային։ Դա… (շունչ)… շատ միայնակ թռչուն կլիներ։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "Footnote four: breathe.",
+              "it": "Nota quattro: respirate.",
+              "hy": "Ծանոթություն չորս՝ շնչեք։"
+            },
+            "react": {
+              "en": "Yes. Thank you. (A long breath.) The salt is patient. We forgot to be.",
+              "it": "Sì. Grazie. (Un lungo respiro.) Il sale è paziente. Noi ce n’eravamo scordati.",
+              "hy": "Այո։ Շնորհակալություն։ (Երկար շունչ։) Աղը համբերատար է։ Մենք մոռացել էինք համբերել։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "It’s wonderful how much explaining a quiet room can hold.",
+              "it": "È splendido quante spiegazioni possa contenere una stanza silenziosa.",
+              "hy": "Հիասքանչ է, թե որքան բացատրություն կարող է տեղավորել լուռ սենյակը։"
+            },
+            "react": {
+              "en": "The room is quiet. We are not. That is our failing, not the salt’s.",
+              "it": "La stanza è silenziosa. Noi no. È colpa nostra, non del sale.",
+              "hy": "Սենյակը լուռ է։ Մենք՝ ոչ։ Դա մեր մեղքն է, ոչ թե աղինը։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -2,
+            "text": {
+              "en": "Three footnotes and no breath. The salt is waiting for you.",
+              "it": "Tre note e nemmeno un respiro. Il sale vi aspetta.",
+              "hy": "Երեք ծանոթություն ու ոչ մի շունչ։ Աղը ձեզ է սպասում։"
+            },
+            "react": {
+              "en": "…Yes. It is. (A breath.) The salt has all season. We had three minutes.",
+              "it": "…Sì. È vero. (Respiro.) Il sale ha tutta la stagione. Noi avevamo tre minuti.",
+              "hy": "…Այո։ Սպասում է։ (Շունչ։) Աղն ամբողջ սեզոն ունի։ Մենք երեք րոպե ունեինք։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See? Everyone has slowed down. Even the tourists. A room can do that. A walk, we think, can only take people somewhere. Is somewhere better than here?",
+          "it": "Visto? Hanno rallentato tutti. Perfino i turisti. Una stanza può farlo. Una passeggiata, crediamo, può solo portare la gente da qualche parte. Da qualche parte è meglio di qui?",
+          "hy": "Տեսնո՞ւմ եք։ Բոլորը դանդաղեցին։ Նույնիսկ զբոսաշրջիկները։ Սենյակը դա կարող է։ Զբոսանքը, կարծում ենք, կարող է միայն մարդկանց ինչ-որ տեղ տանել։ Իսկ ինչ-որ տեղը լա՞վ է այստեղից։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 1,
+            "text": {
+              "en": "Not better. Just further. Our feet would agree with you.",
+              "it": "Non meglio. Solo più lontano. I nostri piedi vi darebbero ragione.",
+              "hy": "Ոչ լավ։ Պարզապես ավելի հեռու։ Մեր ոտքերը ձեզ հետ համաձայն կլինեին։"
+            },
+            "react": {
+              "en": "Your feet are wise. Even the longest walks have a place to sit down.",
+              "it": "I vostri piedi sono saggi. Anche le passeggiate più lunghe hanno un posto per sedersi.",
+              "hy": "Ձեր ոտքերն իմաստուն են։ Ամենաերկար զբոսանքն էլ նստելու տեղ ունի։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Somewhere has gelato. Here has salt. Tough choice.",
+              "it": "Da qualche parte c’è il gelato. Qui c’è il sale. Scelta difficile.",
+              "hy": "Ինչ-որ տեղում պաղպաղակ կա։ Այստեղ՝ աղ։ Դժվար ընտրություն է։"
+            },
+            "react": {
+              "en": "Salt is older. Gelato melts. We are patient. We will win this slowly.",
+              "it": "Il sale è più antico. Il gelato si scioglie. Abbiamo pazienza. Vinceremo piano.",
+              "hy": "Աղն ավելի հին է։ Պաղպաղակը հալվում է։ Մենք համբերատար ենք։ Կհաղթենք դանդաղ։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["critic","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "Can a room stay slow with the whole Arsenale rushing past its door?",
+              "it": "Può una stanza restare lenta con tutto l’Arsenale che le corre davanti alla porta?",
+              "hy": "Կարո՞ղ է սենյակը դանդաղ մնալ, երբ ամբողջ Արսենալեն վազում է դռան առջևով։"
+            },
+            "react": {
+              "en": "Yes. The door is ours. The rush stops at the tobacco. Mostly.",
+              "it": "Sì. La porta è nostra. La corsa si ferma al tabacco. Quasi sempre.",
+              "hy": "Այո։ Դուռը մերն է։ Վազքը կանգ է առնում ծխախոտի մոտ։ Հիմնականում։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "A question for you. Should a work be allowed to slowly undo itself? Our salt is eating our birds, a little every day. By November… less bird.",
+          "it": "Una domanda per voi. Si può lasciare che un’opera si disfi piano da sola? Il nostro sale si mangia i nostri uccelli, un po’ ogni giorno. A novembre… meno uccello.",
+          "hy": "Մի հարց ձեզ։ Կարելի՞ է թույլ տալ, որ գործը դանդաղ քայքայի ինքն իրեն։ Մեր աղն ուտում է մեր թռչուններին՝ ամեն օր մի քիչ։ Նոյեմբերին… ավելի քիչ թռչուն։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "Every work undoes itself. Yours just admits it. Ours hides it in a crate.",
+              "it": "Ogni opera si disfa. La vostra almeno lo ammette. La nostra lo nasconde in una cassa.",
+              "hy": "Ամեն գործ էլ քայքայվում է։ Ձերը պարզապես խոստովանում է։ Մերը թաքցնում է արկղում։"
+            },
+            "react": {
+              "en": "Admitting is the first act of care. The crate is the last. Both are a kind of offering.",
+              "it": "Ammettere è il primo gesto di cura. La cassa è l’ultimo. Tutti e due sono una specie di offerta.",
+              "hy": "Խոստովանելը հոգածության առաջին քայլն է։ Արկղը՝ վերջինը։ Երկուսն էլ մի տեսակ ընծա են։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "A work that’s smaller by November. The shipping company must love you.",
+              "it": "Un’opera che a novembre è più piccola. Lo spedizioniere vi adorerà.",
+              "hy": "Գործ, որ նոյեմբերին ավելի փոքր է։ Բեռնափոխադրողները ձեզ երևի պաշտում են։"
+            },
+            "react": {
+              "en": "The shipping company does not love us. That is one more small, invisible act.",
+              "it": "Lo spedizioniere non ci adora. È un altro piccolo gesto invisibile.",
+              "hy": "Բեռնափոխադրողները մեզ չեն պաշտում։ Սա ևս մեկ փոքր, անտեսանելի գործողություն է։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "The students keep visiting the same bird, to see if it has changed.",
+              "it": "Gli studenti tornano a trovare sempre lo stesso uccello, per vedere se è cambiato.",
+              "hy": "Ուսանողները նորից ու նորից այցելում են նույն թռչունին՝ տեսնելու՝ փոխվել է, թե ոչ։"
+            },
+            "react": {
+              "en": "It has. A little. Tell them to keep coming. Slowness needs witnesses.",
+              "it": "È cambiato. Un po’. Che continuino a venire. La lentezza vuole testimoni.",
+              "hy": "Փոխվել է։ Մի քիչ։ Ասեք՝ թող շարունակեն գալ։ Դանդաղությանը վկաներ են պետք։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They are talking faster than they have all season.",
+          "it": "Parlano più in fretta che in tutta la stagione.",
+          "hy": "Ամբողջ սեզոնում այսքան արագ չէին խոսել։"
+        },
+        "they": {
+          "en": "Of course it should. Matter is alive; the salt acts, the birds act, the damp acts, we act— forgive us— everything here is acting on everything, and it is happening now.",
+          "it": "Certo che sì. La materia è viva; il sale agisce, gli uccelli agiscono, l’umidità agisce, noi agiamo— scusate— qui tutto agisce su tutto, e succede adesso.",
+          "hy": "Իհարկե։ Նյութը կենդանի է՝ աղը գործում է, թռչունները գործում են, խոնավությունը գործում է, մենք ենք գործում— ներեցեք— այստեղ ամեն ինչ ազդում է ամեն ինչի վրա, ու դա հիմա է կատարվում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "Ours undo themselves too. A unit lost an edge on a bridge yesterday. We kept the edge.",
+              "it": "Anche i nostri si disfano. Ieri un elemento ha perso uno spigolo su un ponte. Lo spigolo l’abbiamo tenuto.",
+              "hy": "Մերոնք էլ են քայքայվում։ Երեկ կամրջի վրա մի միավոր անկյուն կորցրեց։ Անկյունը պահեցինք։"
+            },
+            "react": {
+              "en": "You kept the edge. That is care. That is the whole work, in one piece of plaster.",
+              "it": "Avete tenuto lo spigolo. Questa è cura. È tutta l’opera, in un pezzo di gesso.",
+              "hy": "Անկյունը պահեցիք։ Դա հոգածություն է։ Ամբողջ գործը՝ գիպսի մի կտորում։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector wants to buy a bird before the salt finishes it. Rescue, or theft?",
+              "it": "Un collezionista vuole comprare un uccello prima che il sale lo finisca. Salvataggio o furto?",
+              "hy": "Մի կոլեկցիոներ ուզում է թռչուն գնել, քանի դեռ աղը չի վերջացրել։ Փրկությո՞ւն է, թե գողություն։"
+            },
+            "react": {
+              "en": "That is… a question for the salt. The salt does not sell. It only drinks.",
+              "it": "Questa è… una domanda per il sale. Il sale non vende. Beve e basta.",
+              "hy": "Դա… աղի համար հարց է։ Աղը չի վաճառում։ Միայն խմում է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "If the damp is an artist, Venice is a very busy studio.",
+              "it": "Se l’umidità è un’artista, Venezia è uno studio molto affollato.",
+              "hy": "Եթե խոնավությունն արվեստագետ է, Վենետիկը շատ զբաղված արվեստանոց է։"
+            },
+            "react": {
+              "en": "Ha… (a breath)… yes. The busiest. Every wall in this city is a collaboration with the damp.",
+              "it": "Ah… (respiro)… sì. Il più affollato. Ogni muro di questa città è una collaborazione con l’umidità.",
+              "hy": "Հա… (շունչ)… այո։ Ամենազբաղվածը։ Այս քաղաքի ամեն պատ համագործակցություն է խոնավության հետ։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "That was the fastest sentence in your pavilion all season.",
+              "it": "Questa è stata la frase più veloce del vostro padiglione in tutta la stagione.",
+              "hy": "Սա ձեր տաղավարի ամենաարագ նախադասությունն էր ամբողջ սեզոնում։"
+            },
+            "react": {
+              "en": "…It was. (A long breath.) We apologise to the birds. Slowly.",
+              "it": "…Lo è stata. (Un lungo respiro.) Chiediamo scusa agli uccelli. Lentamente.",
+              "hy": "…Այո։ (Երկար շունչ։) Ներողություն ենք խնդրում թռչուններից։ Դանդաղ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Hands up who thinks a work should last forever. A few. And who thinks a walk lasts longer than an afternoon? Ah. Fewer. Forgive the arithmetic.",
+          "it": "Alzi la mano chi pensa che un’opera debba durare per sempre. Qualcuno. E chi pensa che una passeggiata duri più di un pomeriggio? Ah. Meno. Perdonate l’aritmetica.",
+          "hy": "Ձեռք բարձրացրեք, ով կարծում է, որ գործը պետք է հավերժ մնա։ Մի քանիսը։ Իսկ ո՞վ է կարծում, որ զբոսանքը մի ցերեկից ավելի է տևում։ Ա՜հ։ Ավելի քիչ։ Ներեցեք թվաբանության համար։"
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": ["critic","student"],
+            "rapport": -1,
+            "text": {
+              "en": "And who thinks a room that tells you to slow down is still telling you something?",
+              "it": "E chi pensa che una stanza che ti dice di rallentare ti stia comunque dicendo cosa fare?",
+              "hy": "Իսկ ո՞վ է կարծում, որ դանդաղել պատվիրող սենյակն էլ է հրամաններ տալիս։"
+            },
+            "react": {
+              "en": "It is. We know. We only whisper it. That is the difference between telling and asking.",
+              "it": "È vero. Lo sappiamo. Noi lo sussurriamo soltanto. È la differenza tra dire e chiedere.",
+              "hy": "Տալիս է։ Գիտենք։ Մենք միայն շշնջում ենք։ Դա է տարբերությունը հրամայելու և խնդրելու միջև։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["influencer","tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "A walk lasts as long as the blisters. Usually a week.",
+              "it": "Una passeggiata dura quanto le vesciche. Di solito una settimana.",
+              "hy": "Զբոսանքը տևում է այնքան, որքան ոտքի բշտիկները։ Սովորաբար՝ մեկ շաբաթ։"
+            },
+            "react": {
+              "en": "Then your walk leaves a mark. On you. That is also an offering, of a sort.",
+              "it": "Allora la passeggiata lascia un segno. Su di voi. Anche questa è un’offerta, a modo suo.",
+              "hy": "Ուրեմն ձեր զբոսանքը հետք է թողնում։ Ձեզ վրա։ Դա էլ է մի տեսակ ընծա։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "A work that lasts exactly one season and means it. That’s rare in the Arsenale.",
+              "it": "Un’opera che dura esattamente una stagione, e sul serio. All’Arsenale è raro.",
+              "hy": "Գործ, որ տևում է ճիշտ մեկ սեզոն, ու դա լուրջ է։ Արսենալեում հազվադեպ բան է։"
+            },
+            "react": {
+              "en": "Thank you… (a breath)… for meaning it. Most people say rare and mean small.",
+              "it": "Grazie… (respiro)… di averlo detto sul serio. Quasi tutti dicono «raro» e intendono «piccolo».",
+              "hy": "Շնորհակալություն… (շունչ)… որ լուրջ եք ասում։ Շատերն ասում են «հազվադեպ», բայց նկատի ունեն «փոքր»։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "wall-text",
+      "even": {
+        "they": {
+          "en": "Our title says invisible acts sustain the universe. A breath. A line. A movement of the spine. Small things that hold everything up. Is anything of yours invisible?",
+          "it": "Il nostro titolo dice che atti invisibili sostengono l’universo. Un respiro. Una linea. Un movimento della schiena. Piccole cose che reggono tutto. C’è qualcosa di invisibile, da voi?",
+          "hy": "Մեր վերնագիրն ասում է՝ անտեսանելի գործողությունները պահում են տիեզերքը։ Մի շունչ։ Մի գիծ։ Ողնաշարի մի շարժում։ Մանր բաներ, որ ամեն ինչ պահում են։ Ձեր մոտ անտեսանելի բան կա՞։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "A museum curator asked who casts our units. We said: the invisible ones. The students.",
+              "it": "Un museo ci ha chiesto chi cola i nostri elementi. Abbiamo detto: gli invisibili. Gli studenti.",
+              "hy": "Թանգարանի մի համադրող հարցրեց, թե ով է ձուլում մեր միավորները։ Ասացինք՝ անտեսանելիները։ Ուսանողները։"
+            },
+            "react": {
+              "en": "A good answer. Invisible is not the same as absent. Tell the curator to come and stand by the salt.",
+              "it": "Bella risposta. Invisibile non vuol dire assente. Dite al museo di venire a stare accanto al sale.",
+              "hy": "Լավ պատասխան է։ Անտեսանելին բացակա չի նշանակում։ Ասեք համադրողին՝ թող գա, կանգնի աղի մոտ։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "The Cross is invisible from two calli away. Then very visible.",
+              "it": "La Croce è invisibile a due calli di distanza. Poi visibilissima.",
+              "hy": "Երկու նրբանցք այն կողմից Խաչն անտեսանելի է։ Հետո՝ շատ տեսանելի։"
+            },
+            "react": {
+              "en": "Then it has learned something. To arrive slowly, and then all at once.",
+              "it": "Allora ha imparato qualcosa. Ad arrivare piano, e poi tutta in una volta.",
+              "hy": "Ուրեմն ինչ-որ բան է սովորել։ Գալ դանդաղ, հետո՝ միանգամից։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "Sustaining the universe is quite a brief. Ours is getting to the Giardini by noon.",
+              "it": "Sostenere l’universo è un bell’incarico. Il nostro è arrivare ai Giardini per mezzogiorno.",
+              "hy": "Տիեզերքը պահելը լուրջ առաջադրանք է։ Մերը կեսօրին Ջարդինի հասնելն է։"
+            },
+            "react": {
+              "en": "Both are urgent. Only one of them has a deadline. We will not say which.",
+              "it": "Sono urgenti entrambi. Solo uno ha una scadenza. Non diremo quale.",
+              "hy": "Երկուսն էլ հրատապ են։ Միայն մեկն ունի վերջնաժամկետ։ Չենք ասի՝ որը։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "A second citation arrives before the first has landed.",
+          "it": "Arriva una seconda citazione prima che la prima sia atterrata.",
+          "hy": "Երկրորդ մեջբերումը գալիս է, մինչ առաջինը դեռ տեղ չի հասել։"
+        },
+        "they": {
+          "en": "Invisible acts— as the scholars of these cosmologies write, and as the salt-makers know without writing— citation— are what hold— citation— the sky in place.",
+          "it": "Gli atti invisibili— come scrivono gli studiosi di queste cosmologie, e come i salinai sanno senza scriverlo— citazione— sono ciò che tiene— citazione— il cielo al suo posto.",
+          "hy": "Անտեսանելի գործողությունները— ինչպես գրում են այս կոսմոլոգիաների հետազոտողները, և ինչպես աղագործներն առանց գրելու գիտեն— մեջբերում— պահում են— մեջբերում— երկինքն իր տեղում։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "The salt-makers don’t need a citation. Neither do you. The room says it.",
+              "it": "I salinai non hanno bisogno di citazioni. Neanche voi. Lo dice la stanza.",
+              "hy": "Աղագործներին մեջբերում պետք չէ։ Ձեզ էլ։ Սենյակն ինքն է ասում։"
+            },
+            "react": {
+              "en": "(A long breath.) Thank you. The room does say it. We should let it.",
+              "it": "(Un lungo respiro.) Grazie. La stanza lo dice davvero. Dovremmo lasciarla parlare.",
+              "hy": "(Երկար շունչ։) Շնորհակալություն։ Սենյակն իսկապես ասում է։ Պետք է թողնենք, որ խոսի։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "Our invisible act is carrying the Cross the long way round, so it fits. Nobody sees the detours.",
+              "it": "Il nostro atto invisibile è portare la Croce per il giro lungo, perché ci passi. Le deviazioni non le vede nessuno.",
+              "hy": "Մեր անտեսանելի գործողությունը Խաչը երկար ճամփով տանելն է, որ տեղավորվի։ Շրջանցումները ոչ ոք չի տեսնում։"
+            },
+            "react": {
+              "en": "The detour is the work. Nobody sees the spine bend, either. Both hold something up.",
+              "it": "La deviazione è l’opera. Nemmeno la schiena che si piega la vede nessuno. Tutte e due reggono qualcosa.",
+              "hy": "Շրջանցումն է գործը։ Ողնաշարի ծռվելն էլ ոչ ոք չի տեսնում։ Երկուսն էլ ինչ-որ բան են պահում։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "Such a quiet room, and so many references.",
+              "it": "Una stanza così silenziosa, e così tanti riferimenti.",
+              "hy": "Այսքան լուռ սենյակ ու այսքան հղումներ։"
+            },
+            "react": {
+              "en": "We know. The references are for the critics. The salt is for everyone else.",
+              "it": "Lo sappiamo. I riferimenti sono per i critici. Il sale è per tutti gli altri.",
+              "hy": "Գիտենք։ Հղումները քննադատների համար են։ Աղը՝ մնացած բոլորի։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "Two citations, no breath. The tobacco plant is staring.",
+              "it": "Due citazioni, nemmeno un respiro. La pianta di tabacco vi fissa.",
+              "hy": "Երկու մեջբերում, ոչ մի շունչ։ Ծխախոտի բույսը ձեզ է նայում։"
+            },
+            "react": {
+              "en": "…The tobacco is right to stare. (A breath.) We will stop.",
+              "it": "…Il tabacco fa bene a fissarci. (Respiro.) Smettiamo.",
+              "hy": "…Ծխախոտը ճիշտ է անում, որ նայում է։ (Շունչ։) Կդադարենք։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Everyone read the title. Everyone slowed down. Even the helicopter overhead, one day, seemed slower. When people read your walk, what do they read? Hurry?",
+          "it": "Tutti hanno letto il titolo. Tutti hanno rallentato. Perfino l’elicottero lassù, un giorno, sembrava più lento. Quando la gente legge la vostra passeggiata, cosa legge? Fretta?",
+          "hy": "Բոլորը կարդացին վերնագիրը։ Բոլորը դանդաղեցին։ Մի օր նույնիսկ վերևի ուղղաթիռն էր կարծես դանդաղ։ Իսկ երբ մարդիկ ձեր զբոսանքն են կարդում, ի՞նչ են կարդում։ Շտապողականությո՞ւն։"
+        },
+        "replies": [
+          {
+            "tac": "deflect",
+            "plays": ["tourist"],
+            "rapport": 2,
+            "text": {
+              "en": "They read the back of the Cross. It says ‘Tesa 41. This way up.’",
+              "it": "Leggono il retro della Croce. C’è scritto «Tesa 41. Questo lato in alto».",
+              "hy": "Կարդում են Խաչի հետևի կողմը։ Գրված է՝ «Tesa 41։ Այս կողմը՝ վերև»։"
+            },
+            "react": {
+              "en": "(A breath.) That is a good title. Small. Useful. We approve.",
+              "it": "(Respiro.) Bel titolo. Piccolo. Utile. Approviamo.",
+              "hy": "(Շունչ։) Լավ վերնագիր է։ Փոքր։ Օգտակար։ Հավանություն ենք տալիս։"
+            }
+          },
+          {
+            "tac": "elevate",
+            "plays": ["curator","critic"],
+            "rapport": 0,
+            "text": {
+              "en": "They read a sentence that keeps moving. Yours is a comma. Ours is a run-on.",
+              "it": "Leggono una frase che non si ferma mai. La vostra è una virgola. La nostra, una frase senza punti.",
+              "hy": "Կարդում են մի նախադասություն, որ անընդհատ շարժվում է։ Ձերը ստորակետ է։ Մերը՝ անվերջ նախադասություն։"
+            },
+            "react": {
+              "en": "A run-on, yes. Every sentence needs one comma. Come and borrow ours. Don’t step on it.",
+              "it": "Senza punti, sì. Ogni frase ha bisogno di una virgola. Venite a prendere in prestito la nostra. Non calpestatela.",
+              "hy": "Անվերջ, այո։ Ամեն նախադասության մեկ ստորակետ է պետք։ Եկեք, մերը փոխ վերցրեք։ Միայն վրան չքայլեք։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["collector","tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "They read what’s for sale. Nobody asks the price of a breath.",
+              "it": "Leggono cosa è in vendita. Nessuno chiede il prezzo di un respiro.",
+              "hy": "Կարդում են, թե ինչն է վաճառվում։ Ոչ ոք շնչի գինը չի հարցնում։"
+            },
+            "react": {
+              "en": "A breath has no price. That is why it holds the universe up. Markets fall over.",
+              "it": "Un respiro non ha prezzo. Per questo regge l’universo. I mercati crollano.",
+              "hy": "Շունչը գին չունի։ Դրա համար էլ պահում է տիեզերքը։ Շուկաները փլվում են։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Honestly… (a breath)… the hardest part is the visitors who rush through in thirty seconds. They miss the comma. What is hardest for you?",
+          "it": "Sinceramente… (respiro)… la parte più dura sono i visitatori che passano di corsa in trenta secondi. Si perdono la virgola. Per voi cos’è la più dura?",
+          "hy": "Անկեղծ ասած… (շունչ)… ամենադժվարը երեսուն վայրկյանում վազելով անցնող այցելուներն են։ Ստորակետը բաց են թողնում։ Ձեզ համար ի՞նչն է ամենադժվարը։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Stopping. We don’t know how. Every walk we promise to stop once, and then a bridge happens.",
+              "it": "Fermarci. Non sappiamo come. A ogni passeggiata promettiamo di fermarci una volta, e poi arriva un ponte.",
+              "hy": "Կանգ առնելը։ Չգիտենք՝ ինչպես։ Ամեն զբոսանքի խոստանում ենք մեկ անգամ կանգնել, հետո կամուրջ է պատահում։"
+            },
+            "react": {
+              "en": "Then let us teach you. Stop here. Breathe. Bridge later.",
+              "it": "Allora vi insegniamo noi. Fermatevi qui. Respirate. Il ponte dopo.",
+              "hy": "Ուրեմն մենք կսովորեցնենք։ Կանգնեք այստեղ։ Շնչեք։ Կամուրջը՝ հետո։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["tourist","influencer"],
+            "rapport": 1,
+            "text": {
+              "en": "The thirty-second ones come to us after. We’re much quicker to see.",
+              "it": "Quelli dei trenta secondi poi vengono da noi. Ci si mette molto meno a vederci.",
+              "hy": "Երեսուն վայրկյանանոցները հետո մեզ մոտ են գալիս։ Մեզ տեսնելը շատ ավելի արագ է։"
+            },
+            "react": {
+              "en": "Then we share them. You take their thirty seconds. We keep their next ten minutes.",
+              "it": "Allora facciamo a metà. Voi vi prendete i loro trenta secondi. Noi teniamo i dieci minuti dopo.",
+              "hy": "Ուրեմն կիսենք։ Դուք վերցրեք նրանց երեսուն վայրկյանը։ Մենք կպահենք հաջորդ տասը րոպեն։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -2,
+            "text": {
+              "en": "Maybe thirty seconds is all a comma needs.",
+              "it": "Forse a una virgola bastano trenta secondi.",
+              "hy": "Գուցե ստորակետին երեսուն վայրկյանն էլ է բավական։"
+            },
+            "react": {
+              "en": "A comma asks for a breath. Thirty seconds is a breath taken by someone in a hurry.",
+              "it": "Una virgola chiede un respiro. Trenta secondi sono il respiro di chi ha fretta.",
+              "hy": "Ստորակետը շունչ է խնդրում։ Երեսուն վայրկյանը շտապող մարդու շունչն է։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "Their breaths have gone quick and shallow. Like ours.",
+          "it": "Il loro respiro si è fatto corto e veloce. Come il nostro.",
+          "hy": "Նրանց շնչառությունն արագ ու կարճ է դարձել։ Մերի պես։"
+        },
+        "they": {
+          "en": "Off the record, the damp is fast this year, the birds are going faster than we planned, we… (no breath)… we planned for slow, and Venice is not slow, is it?",
+          "it": "Detto tra noi, l’umidità è veloce quest’anno, gli uccelli se ne vanno più in fretta del previsto, noi… (senza respiro)… avevamo previsto la lentezza, e Venezia non è lenta, vero?",
+          "hy": "Մեր մեջ ասած՝ այս տարի խոնավությունն արագ է, թռչունները սպասվածից արագ են մաշվում, մենք… (առանց շնչի)… դանդաղության վրա էինք հաշվել, իսկ Վենետիկը դանդաղ չէ, չէ՞։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Venice is never slow. It only looks slow from a vaporetto. We’ve been late every day since May.",
+              "it": "Venezia non è mai lenta. Sembra lenta solo dal vaporetto. Noi siamo in ritardo ogni giorno da maggio.",
+              "hy": "Վենետիկը երբեք դանդաղ չէ։ Միայն վապորետտոյից է դանդաղ թվում։ Մենք մայիսից ամեն օր ուշանում ենք։"
+            },
+            "react": {
+              "en": "(A long breath.) Then we are both late. That is a kind of company.",
+              "it": "(Un lungo respiro.) Allora siamo in ritardo in due. È una specie di compagnia.",
+              "hy": "(Երկար շունչ։) Ուրեմն երկուսս էլ ուշանում ենք։ Դա էլ մի տեսակ ընկերակցություն է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "The damp at Tesa 41 is fast too. Our units take two days to dry, not one.",
+              "it": "Anche a Tesa 41 l’umidità corre. I nostri elementi ci mettono due giorni ad asciugarsi, non uno.",
+              "hy": "Tesa 41-⁠ում էլ խոնավությունն արագ է։ Մեր միավորները չորանում են երկու օրում, ոչ թե մեկ։"
+            },
+            "react": {
+              "en": "Then your plaster is learning. Slowly. Like clay. Welcome to the slow side.",
+              "it": "Allora il vostro gesso sta imparando. Piano. Come l’argilla. Benvenuti dalla parte lenta.",
+              "hy": "Ուրեմն ձեր գիպսը սովորում է։ Դանդաղ։ Կավի պես։ Բարի գալուստ դանդաղների կողմ։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "It must be hard to stay calm with the salt working overtime.",
+              "it": "Dev’essere dura mantenere la calma con il sale che fa gli straordinari.",
+              "hy": "Երևի դժվար է հանգիստ մնալ, երբ աղն արտաժամյա է աշխատում։"
+            },
+            "react": {
+              "en": "The salt does not work overtime. It works. We are the ones who count the hours.",
+              "it": "Il sale non fa gli straordinari. Lavora. Siamo noi a contare le ore.",
+              "hy": "Աղն արտաժամյա չի աշխատում։ Աշխատում է։ Ժամերը մենք ենք հաշվում։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "You’ve stopped breathing between sentences. Shall we wait?",
+              "it": "Non respirate più tra una frase e l’altra. Aspettiamo?",
+              "hy": "Նախադասությունների արանքում այլևս չեք շնչում։ Սպասե՞նք։"
+            },
+            "react": {
+              "en": "…Yes. Please. Wait. (A long breath.) Thank you. That was generous of you.",
+              "it": "…Sì. Per favore. Aspettate. (Un lungo respiro.) Grazie. È stato generoso da parte vostra.",
+              "hy": "…Այո։ Խնդրում ենք։ Սպասեք։ (Երկար շունչ։) Շնորհակալություն։ Մեծահոգի էր ձեր կողմից։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we are among friends: some days we sit by the salt for an hour and nobody comes. Those are good days. Does a walk ever have a day with nobody?",
+          "it": "Visto che siamo tra amici: certi giorni stiamo un’ora accanto al sale e non viene nessuno. Sono giorni belli. A una passeggiata capita mai un giorno senza nessuno?",
+          "hy": "Քանի որ ընկերների մեջ ենք՝ որոշ օրեր մի ժամ նստում ենք աղի մոտ, ու ոչ ոք չի գալիս։ Դրանք լավ օրեր են։ Զբոսանքն ունենո՞ւմ է օր՝ առանց ոչ մեկի։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Rainy Mondays. Just us, the Cross and one puzzled pigeon.",
+              "it": "I lunedì di pioggia. Solo noi, la Croce e un piccione perplesso.",
+              "hy": "Անձրևոտ երկուշաբթիները։ Միայն մենք, Խաչը և մի շփոթված աղավնի։"
+            },
+            "react": {
+              "en": "The pigeon is the audience. The pigeon always stays. Respect the pigeon.",
+              "it": "Il piccione è il pubblico. Il piccione resta sempre. Rispettate il piccione.",
+              "hy": "Աղավնին հանդիսատեսն է։ Աղավնին միշտ մնում է։ Հարգեք աղավնուն։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 1,
+            "text": {
+              "en": "Once. Then a collector turned up and walked with us for an hour without a word.",
+              "it": "Una volta. Poi un collezionista ha camminato con noi un’ora senza dire una parola.",
+              "hy": "Մի անգամ։ Հետո մի կոլեկցիոներ հայտնվեց ու մի ժամ մեզ հետ քայլեց՝ առանց մի բառ ասելու։"
+            },
+            "react": {
+              "en": "A silent, walking collector. Rare. Tell them to come and sit with the salt.",
+              "it": "Un collezionista che cammina e tace. Raro. Ditegli di venire a sedersi col sale.",
+              "hy": "Լուռ, քայլող կոլեկցիոներ։ Հազվագյուտ է։ Ասեք՝ թող գա, աղի մոտ նստի։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Never. Somebody always wants a selfie with the Cross.",
+              "it": "Mai. C’è sempre qualcuno che vuole un selfie con la Croce.",
+              "hy": "Երբեք։ Միշտ մեկը սելֆի է ուզում Խաչի հետ։"
+            },
+            "react": {
+              "en": "Then the Cross is generous. It gives people what they want. The salt is stricter.",
+              "it": "Allora la Croce è generosa. Dà alla gente quello che vuole. Il sale è più severo.",
+              "hy": "Ուրեմն Խաչը մեծահոգի է։ Մարդկանց տալիս է այն, ինչ ուզում են։ Աղն ավելի խիստ է։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "recruit",
+      "even": {
+        "they": {
+          "en": "A proposal. Next walk, stop here. Set the Cross down. Ten breaths at the salt. Then go. A walk with one comma in it.",
+          "it": "Una proposta. Alla prossima passeggiata, fermatevi qui. Posate la Croce. Dieci respiri al sale. Poi andate. Una passeggiata con dentro una virgola.",
+          "hy": "Մի առաջարկ։ Հաջորդ զբոսանքին կանգ առեք այստեղ։ Իջեցրեք Խաչը։ Տասը շունչ աղի մոտ։ Հետո գնացեք։ Զբոսանք՝ մեկ ստորակետով։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","student"],
+            "rapport": 2,
+            "text": {
+              "en": "Only if you walk the next stretch with us. Slowly. You set the pace.",
+              "it": "Solo se il tratto dopo lo fate con noi. Piano. Il passo lo decidete voi.",
+              "hy": "Միայն եթե հաջորդ հատվածը մեզ հետ քայլեք։ Դանդաղ։ Տեմպը դուք եք որոշում։"
+            },
+            "react": {
+              "en": "We will. It will take all afternoon. You will arrive changed, and late.",
+              "it": "Ci stiamo. Ci vorrà tutto il pomeriggio. Vi cambierà, e arriverete tardi.",
+              "hy": "Կքայլենք։ Ամբողջ ցերեկը կտևի։ Կհասնեք փոխված ու ուշացած։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": 0,
+            "text": {
+              "en": "Ten breaths. The students will count them out loud.",
+              "it": "Dieci respiri. Gli studenti li conteranno ad alta voce.",
+              "hy": "Տասը շունչ։ Ուսանողները բարձրաձայն կհաշվեն։"
+            },
+            "react": {
+              "en": "Out loud is fine. Breath is not shy. Counting is the only hurry we allow.",
+              "it": "Ad alta voce va bene. Il respiro non è timido. Contare è l’unica fretta che concediamo.",
+              "hy": "Բարձրաձայն՝ լավ է։ Շունչն ամաչկոտ չէ։ Հաշվելը միակ շտապելն է, որ թույլ ենք տալիս։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -2,
+            "text": {
+              "en": "A comma? Our walk doesn’t do punctuation.",
+              "it": "Virgola? Noi camminiamo senza punteggiatura.",
+              "hy": "Ստորակե՞տ։ Մեր զբոսանքը կետադրություն չունի։"
+            },
+            "react": {
+              "en": "Everything does punctuation. Even a walk. Especially one that long.",
+              "it": "Tutto fa punteggiatura. Anche una passeggiata. Soprattutto una così lunga.",
+              "hy": "Ամեն ինչ էլ կետադրություն ունի։ Զբոսանքն էլ։ Հատկապես այդքան երկարը։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They have started counting breaths out loud, quickly.",
+          "it": "Hanno cominciato a contare i respiri ad alta voce, in fretta.",
+          "hy": "Սկսել են բարձրաձայն հաշվել շնչառությունները՝ արագ-արագ։"
+        },
+        "they": {
+          "en": "One… two… three… you see, it is easy, four, five… the Cross can rest by the tobacco… six… the students can sit at the salt… seven… it is decided.",
+          "it": "Uno… due… tre… visto, è facile, quattro, cinque… la Croce può riposare accanto al tabacco… sei… gli studenti possono sedersi al sale… sette… è deciso.",
+          "hy": "Մեկ… երկու… երեք… տեսնո՞ւմ եք, հեշտ է, չորս, հինգ… Խաչը կհանգստանա ծխախոտի մոտ… վեց… ուսանողները կնստեն աղի մոտ… յոթ… որոշված է։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Eight. Nine. Ten. We did it. That’s the longest we’ve stood still since May.",
+              "it": "Otto. Nove. Dieci. Fatto. È la sosta più lunga che abbiamo fatto da maggio.",
+              "hy": "Ութ։ Ինը։ Տասը։ Ստացվեց։ Մայիսից ի վեր այսքան երկար տեղում չէինք կանգնել։"
+            },
+            "react": {
+              "en": "And look: the walk is still here. Nothing fell. That is the lesson.",
+              "it": "E guardate: la passeggiata è ancora qui. Non è caduto niente. Questa è la lezione.",
+              "hy": "Ու նայեք՝ զբոսանքը դեռ այստեղ է։ Ոչինչ չընկավ։ Ահա դասը։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "You’re counting faster than we walk.",
+              "it": "Contate più in fretta di come camminiamo noi.",
+              "hy": "Ավելի արագ եք հաշվում, քան մենք ենք քայլում։"
+            },
+            "react": {
+              "en": "(A breath.) Yes. We caught your hurry. It is very catching.",
+              "it": "(Respiro.) Sì. Ci avete attaccato la fretta. È molto contagiosa.",
+              "hy": "(Շունչ։) Այո։ Ձեր շտապելը մեզ անցավ։ Շատ վարակիչ է։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "Ten breaths in five seconds. That’s our pace, not yours.",
+              "it": "Dieci respiri in cinque secondi. È il nostro passo, non il vostro.",
+              "hy": "Տասը շունչ՝ հինգ վայրկյանում։ Սա մեր տեմպն է, ոչ թե ձերը։"
+            },
+            "react": {
+              "en": "It is. We borrowed it. We give it back now. Slowly.",
+              "it": "È vero. Ce l’eravamo fatto prestare. Ora ve lo restituiamo. Piano.",
+              "hy": "Ճիշտ է։ Փոխ էինք վերցրել։ Հիմա վերադարձնում ենք։ Դանդաղ։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "You counted to seven in four seconds. The salt heard.",
+              "it": "Avete contato fino a sette in quattro secondi. Il sale ha sentito.",
+              "hy": "Չորս վայրկյանում հաշվեցիք մինչև յոթ։ Աղը լսեց։"
+            },
+            "react": {
+              "en": "The salt hears everything. (A long breath.) Eight. Properly, this time.",
+              "it": "Il sale sente tutto. (Un lungo respiro.) Otto. Come si deve, stavolta.",
+              "hy": "Աղն ամեն ինչ լսում է։ (Երկար շունչ։) Ութ։ Այս անգամ՝ ինչպես պետք է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Who here would wait ten breaths for a walk to rest? All of you. You see? The crowd knows. Only the walk doesn’t. Will you stop?",
+          "it": "Chi di voi aspetterebbe dieci respiri perché una passeggiata riposi? Tutti. Visto? Il pubblico lo sa. Solo la passeggiata no. Vi fermerete?",
+          "hy": "Ձեզնից ո՞վ կսպասեր տասը շունչ, որ զբոսանքը հանգստանա։ Բոլորդ։ Տեսնո՞ւմ եք։ Ամբոխը գիտի։ Միայն զբոսանքը չգիտի։ Կկանգնե՞ք։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "We’ll stop. The students have been begging to sit down since the Rialto.",
+              "it": "Ci fermiamo. Gli studenti implorano di sedersi da Rialto.",
+              "hy": "Կկանգնենք։ Ուսանողները Ռիալտոյից ի վեր աղաչում են՝ նստենք։"
+            },
+            "react": {
+              "en": "Then sit. The salt is a good neighbour. It asks nothing. It takes a little.",
+              "it": "Allora sedetevi. Il sale è un buon vicino. Non chiede niente. Prende un pochino.",
+              "hy": "Ուրեմն նստեք։ Աղը լավ հարևան է։ Ոչինչ չի խնդրում։ Մի քիչ է վերցնում։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 1,
+            "text": {
+              "en": "A collector told us yours was the only place they felt rested all week.",
+              "it": "Un collezionista ci ha detto che solo da voi ha trovato riposo in tutta la settimana.",
+              "hy": "Մի կոլեկցիոներ ասաց, որ ամբողջ շաբաթվա մեջ միայն ձեզ մոտ է հանգստացել։"
+            },
+            "react": {
+              "en": "Rest is not a luxury. Tell them it is a practice. Tell them to bring friends. Slowly.",
+              "it": "Il riposo non è un lusso. Ditegli che è una pratica. Che porti gli amici. Piano.",
+              "hy": "Հանգիստը շքեղություն չէ։ Ասեք՝ դա պրակտիկա է։ Թող ընկերներին էլ բերի։ Դանդաղ։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "We stopped once. A tour group walked into the Cross.",
+              "it": "Una sosta, una volta. Un gruppo turistico ha tamponato la Croce.",
+              "hy": "Մի անգամ կանգնեցինք։ Զբոսաշրջիկների խումբը բախվեց Խաչին։"
+            },
+            "react": {
+              "en": "Then the tour group learned to slow down. Your Cross is doing our work.",
+              "it": "Allora quel gruppo ha imparato a rallentare. La vostra Croce fa il nostro lavoro.",
+              "hy": "Ուրեմն խումբը սովորեց դանդաղել։ Ձեր Խաչը մեր գործն է անում։"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the walk, slower than before. They walk the first stretch beside you, breathing. At the corner: “Come back. Stop longer.”",
+      "it": "La folla segue la passeggiata, più lenta di prima. Il Messico fa il primo tratto accanto a voi, respirando. All’angolo: «Tornate. Fermatevi di più.»",
+      "hy": "Ամբոխը հետևում է զբոսանքին՝ առաջվանից դանդաղ։ Առաջին հատվածը նրանք քայլում են ձեր կողքին՝ շնչելով։ Անկյունում՝ «Վերադարձեք։ Ավելի երկար մնացեք»։"
+    },
+    "friends": {
+      "en": "The crowd goes in to the salt. They stay out with you, by the tobacco: “Next time, ten breaths. We’ll count.”",
+      "it": "La folla entra, verso il sale. Il Messico resta fuori con voi, accanto al tabacco: «La prossima volta, dieci respiri. Contiamo noi.»",
+      "hy": "Ամբոխը ներս է գնում՝ աղի մոտ։ Նրանք մնում են դրսում՝ ձեզ հետ, ծխախոտի կողքին՝ «Հաջորդ անգամ՝ տասը շունչ։ Մենք կհաշվենք»։"
+    },
+    "room": {
+      "en": "The crowd follows the Cross. They watch from the doorway, very still, as if you were weather.",
+      "it": "La folla segue la Croce. Il Messico guarda dalla soglia, immobile, come si guarda passare un temporale.",
+      "hy": "Ամբոխը հետևում է Խաչին։ Նրանք նայում են դռան շեմից, անշարժ, ինչպես եղանակին են նայում։"
+    },
+    "cold": {
+      "en": "They say nothing; a long breath, and they go back in. The salt carries on without you.",
+      "it": "Non dicono niente; un lungo respiro, e rientrano. Il sale continua senza di voi.",
+      "hy": "Ոչինչ չեն ասում։ Մի երկար շունչ, ու ներս են գնում։ Աղը շարունակում է առանց ձեզ։"
+    },
+    "lost": {
+      "en": "All twelve go in and stand at the salt, very still. You can hear them breathing from the calle. You leave quietly.",
+      "it": "Entrano tutti e dodici e restano al sale, immobili. Dalla calle li si sente respirare. Ve ne andate in silenzio.",
+      "hy": "Տասներկուսն էլ ներս են մտնում ու կանգնում աղի մոտ՝ անշարժ։ Նրանց շնչառությունը լսվում է նրբանցքից։ Դուք լուռ հեռանում եք։"
+    },
+    "draw": {
+      "en": "A shimmer runs along the salt. Everyone breathes. Nobody won. A clay bird is very slightly smaller.",
+      "it": "Un luccichio corre lungo il sale. Tutti respirano. Nessuno ha vinto. Un uccello d’argilla è appena un po’ più piccolo.",
+      "hy": "Աղի երկայնքով մի փայլ է անցնում։ Բոլորը շնչում են։ Ոչ ոք չհաղթեց։ Կավե թռչուններից մեկը մի փոքր փոքրացել է։"
+    }
+  }
+}

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Punj•AB – A Sublime Terrain (Pakistan, 2026), as a paper cutout. The old Farmacia Solveni: brick walls, orange
+     columns with white capitals, the iron gallery above. Faiza Butt's three great pile carpets (pink, saffron, indigo)
+     sway one after another in a draught; a white thread-line runs down the tall indigo textile like a river; the iron
+     chandelier swings; a peacock in the painting above the rail fans its tail; on the small screen the loom shuttle
+     passes. One 8 s loop. -->
+<defs>
+  <filter id="pak-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <pattern id="pak-fl" width="12" height="8" patternUnits="userSpaceOnUse"><rect width="12" height="8" fill="#f2ead8"/><path d="M6 0l6 4-6 4-6-4z" fill="#a8483a"/></pattern>
+  <style>
+    .pak-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .pak-rug { transform-box: fill-box; transform-origin: 50% 0; animation: pak-rug 4s ease-in-out infinite; }
+    .pak-river { stroke-dasharray: 14 86; animation: pak-river 4s linear infinite; }
+    .pak-chand { transform-origin: 41px 0; animation: pak-chand 4s ease-in-out infinite; }
+    .pak-tail { transform-origin: 226px 22px; animation: pak-tail 8s ease-in-out infinite; }
+    .pak-shut { animation: pak-shut 1s ease-in-out infinite alternate; }
+    @keyframes pak-rug { 0%, 40%, 100% { transform: skewX(0); } 15% { transform: skewX(3deg); } 28% { transform: skewX(-2deg); } }
+    @keyframes pak-river { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+    @keyframes pak-chand { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg); } }
+    @keyframes pak-tail { 0%, 30%, 80%, 100% { transform: scale(.25); } 45%, 65% { transform: scale(1); } }
+    @keyframes pak-shut { from { transform: translateX(0); } to { transform: translateX(14px); } }
+    @media (prefers-reduced-motion: reduce) { .pak-rug, .pak-river, .pak-chand, .pak-tail, .pak-shut { animation: none; } }
+  </style>
+</defs>
+<!-- brick hall -->
+<rect width="320" height="180" fill="#b5654a"/>
+<path d="M0 40h320M0 52h320M0 64h320M0 76h320M0 88h320M0 100h320M0 112h320" stroke="#9a4e36" stroke-width=".7"/>
+<path d="M10 40v12M40 52v12M24 64v12M50 76v12M16 88v12M44 100v12M276 40v12M300 52v12M286 64v12M310 76v12M280 88v12M304 100v12" stroke="#9a4e36" stroke-width=".7"/>
+<!-- the upper gallery: a painting behind the iron balustrade, a peacock fanning its tail -->
+<rect width="320" height="34" fill="#e8dcc6"/>
+<g filter="url(#pak-p)">
+  <rect x="196" y="0" width="60" height="30" fill="#bfd8e0" class="pak-e"/>
+  <path d="M196 20c14-4 24 2 36-2s16 2 24 0v12h-60z" fill="#8fae7a"/>
+  <path d="M206 30v-10h6v10z" fill="#d8d0c0"/>
+</g>
+<g class="pak-tail">
+  <path d="M226 22l-16-12M226 22l-8-16M226 22v-18M226 22l8-16M226 22l16-12" stroke="#1f5e5b" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#e7b53a"><circle cx="210" cy="10" r="1.6"/><circle cx="218" cy="6" r="1.6"/><circle cx="226" cy="4" r="1.6"/><circle cx="234" cy="6" r="1.6"/><circle cx="242" cy="10" r="1.6"/></g>
+  <g fill="#1f3a6b"><circle cx="210" cy="10" r=".7"/><circle cx="218" cy="6" r=".7"/><circle cx="226" cy="4" r=".7"/><circle cx="234" cy="6" r=".7"/><circle cx="242" cy="10" r=".7"/></g>
+</g>
+<path d="M224 28c0-6 2-10 3-12l2 1c0 3-2 6-1 11z" fill="#1f3a6b"/><circle cx="228.6" cy="15.6" r="1.6" fill="#1f3a6b"/>
+<rect x="0" y="30" width="320" height="5" fill="#5a3a22"/>
+<path d="M0 18h320M0 30h320" stroke="#1a1a1a" stroke-width="1.2"/>
+<path d="M6 30c0-8 8-8 8-4s-6 4-4 0M22 30c0-8 8-8 8-4s-6 4-4 0M38 30c0-8 8-8 8-4s-6 4-4 0M54 30c0-8 8-8 8-4s-6 4-4 0M70 30c0-8 8-8 8-4s-6 4-4 0M86 30c0-8 8-8 8-4s-6 4-4 0M102 30c0-8 8-8 8-4s-6 4-4 0M118 30c0-8 8-8 8-4s-6 4-4 0M134 30c0-8 8-8 8-4s-6 4-4 0M150 30c0-8 8-8 8-4s-6 4-4 0M166 30c0-8 8-8 8-4s-6 4-4 0M182 30c0-8 8-8 8-4s-6 4-4 0M198 30c0-8 8-8 8-4s-6 4-4 0M214 30c0-8 8-8 8-4s-6 4-4 0M230 30c0-8 8-8 8-4s-6 4-4 0M246 30c0-8 8-8 8-4s-6 4-4 0M262 30c0-8 8-8 8-4s-6 4-4 0M278 30c0-8 8-8 8-4s-6 4-4 0M294 30c0-8 8-8 8-4s-6 4-4 0M310 30c0-8 8-8 8-4s-6 4-4 0" stroke="#1a1a1a" stroke-width=".9" fill="none"/>
+<!-- orange wooden columns with white Ionic capitals -->
+<g filter="url(#pak-p)">
+  <rect x="16" y="40" width="9" height="86" fill="#c8742e" class="pak-e"/><rect x="58" y="40" width="9" height="86" fill="#c8742e" class="pak-e"/>
+  <path d="M12 36h17v5h-17zM54 36h17v5h-17z" fill="#f2ead8" class="pak-e"/>
+  <circle cx="13" cy="39" r="2" fill="#f2ead8"/><circle cx="28" cy="39" r="2" fill="#f2ead8"/><circle cx="55" cy="39" r="2" fill="#f2ead8"/><circle cx="70" cy="39" r="2" fill="#f2ead8"/>
+  <rect x="28" y="64" width="26" height="16" fill="#1a1a1a" class="pak-e"/>
+</g>
+<path d="M30 68h22M30 70h22M30 72h22M30 74h22M30 76h22" stroke="#f2ead8" stroke-width=".5"/>
+<path d="M30 66v12M36 66v12M42 66v12M48 66v12" stroke="#1f3a6b" stroke-width=".8"/>
+<rect class="pak-shut" x="30" y="71" width="6" height="2" fill="#c8742e"/>
+<!-- the checker floor -->
+<rect x="0" y="124" width="320" height="56" fill="url(#pak-fl)"/>
+<rect x="0" y="124" width="320" height="2" fill="#5a3a22"/>
+<!-- the tall indigo textile hanging from the gallery -->
+<g filter="url(#pak-p)">
+  <rect x="80" y="34" width="46" height="94" fill="#1f3a6b" class="pak-e"/>
+  <rect x="86" y="38" width="34" height="24" fill="#f2ead8"/>
+  <path d="M86 44h34M86 50h34M86 56h34M92 38v24M98 38v24M104 38v24M110 38v24M116 38v24" stroke="#cfc6b2" stroke-width=".6"/>
+  <path d="M86 76c8-4 12 4 20 0s10 4 14 2M84 96c10-6 16 4 24-2s12 2 14 0M88 112c6 4 14-2 20 2s10-2 14 0" stroke="#f2ead8" stroke-width="1" fill="none"/>
+  <path d="M92 86l4-3 4 3-4 1zM108 104l4-3 4 3-4 1z" fill="#f2ead8"/>
+</g>
+<path class="pak-river" d="M103 62c-6 12 8 20 0 32s8 20 0 34" stroke="#fffcf5" stroke-width="1.6" fill="none" pathLength="100"/>
+<!-- the three great carpets, pooling on the floor -->
+<g filter="url(#pak-p)">
+  <g class="pak-rug">
+    <path d="M138 36h40v86l4 12h-48l4-12z" fill="#e79aa0" class="pak-e"/>
+    <path d="M144 56h28v4h-28z" fill="#5a3a22"/>
+    <path d="M146 100V74h4v-6h4v6h8v-8h4v8h4v26z" fill="#b5352c"/>
+    <path d="M150 90h4v10h-4zM162 90h4v10h-4z" fill="#f2ead8"/>
+    <circle cx="146" cy="110" r="2" fill="#1f3a6b"/><circle cx="168" cy="112" r="2" fill="#1f3a6b"/>
+  </g>
+  <g class="pak-rug" style="animation-delay:-.4s">
+    <path d="M180 36h40v86l4 12h-48l4-12z" fill="#e7b53a" class="pak-e"/>
+    <path d="M186 44h28v6h-28z" fill="#5a3a22"/>
+    <path d="M186 104V70l14-8 14 8v34z" fill="#f2ead8"/>
+    <path d="M190 104v-8a3 3 0 0 1 6 0v8M204 104v-8a3 3 0 0 1 6 0v8M190 84v-6a3 3 0 0 1 6 0v6M204 84v-6a3 3 0 0 1 6 0v6" stroke="#5a3a22" stroke-width="1" fill="none"/>
+    <circle cx="200" cy="116" r="2.4" fill="#b5352c"/>
+  </g>
+  <g class="pak-rug" style="animation-delay:-.8s">
+    <path d="M222 36h48v86l4 12h-56l4-12z" fill="#1f3a6b" class="pak-e"/>
+    <path d="M228 42c4-2 6 2 10 0s6 2 10 0 6 2 10 0 4 2 6 0" stroke="#f2ead8" stroke-width="1.6" fill="none"/>
+    <path d="M232 102V80h28v22z" fill="#d8d0c0"/>
+    <path d="M236 80a10 10 0 0 1 20 0z" fill="#9aa0a4"/>
+    <path d="M246 70v-4" stroke="#9aa0a4" stroke-width="1.4"/>
+    <path d="M236 102v-12M242 102v-12M250 102v-12M256 102v-12" stroke="#5a5a5a" stroke-width="1.2"/>
+    <g fill="#f2ead8"><circle cx="232" cy="112" r="2.2"/><circle cx="240" cy="114" r="2.2"/><circle cx="252" cy="114" r="2.2"/><circle cx="260" cy="112" r="2.2"/></g>
+  </g>
+</g>
+<!-- the black iron chandelier -->
+<g class="pak-chand" filter="url(#pak-p)">
+  <path d="M41 0v46" stroke="#1a1a1a" stroke-width="1"/>
+  <ellipse cx="41" cy="52" rx="12" ry="3" fill="none" stroke="#1a1a1a" stroke-width="1.6"/>
+  <path d="M29 52l12-6 12 6M41 46v12" stroke="#1a1a1a" stroke-width="1"/>
+  <path d="M30 49v-4M36 51v-4M46 51v-4M52 49v-4" stroke="#f2ead8" stroke-width="1.6"/>
+  <circle cx="41" cy="59" r="1.6" fill="#1a1a1a"/>
+</g>
+</svg>

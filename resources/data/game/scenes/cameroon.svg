@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- NZƎNDA – The Path Home (Cameroon, 2026), as a paper cutout. A bare brick room off Calle Lunga Santa Caterina: the
+     hooded guardian with its blue-beaded face on a stack of pale bricks, rolled straw mats, a hanging map cloth, a tiny
+     white village on broken bricks, a small beaded entity on a basket stool, banana plants. The light dims and returns
+     (the beaded face glows as it does), sound rings ripple across the wall, the leaves sway, a lizard darts over the
+     bricks, and the processional figure with the petal tray crosses the doorway. One 12 s loop. -->
+<defs>
+  <filter id="cmr-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#000" flood-opacity=".4"/></filter>
+  <clipPath id="cmr-d"><rect x="64" y="42" width="26" height="62"/></clipPath>
+  <radialGradient id="cmr-g"><stop offset="0" stop-color="#5a78ff" stop-opacity=".7"/><stop offset="1" stop-color="#5a78ff" stop-opacity="0"/></radialGradient>
+  <style>
+    .cmr-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .cmr-dim { opacity: 0; animation: cmr-dim 12s ease-in-out infinite; }
+    .cmr-glow { opacity: 0; animation: cmr-glow 12s ease-in-out infinite; }
+    .cmr-ring { transform-origin: 300px 30px; opacity: 0; animation: cmr-ring 4s ease-out infinite; }
+    .cmr-leaf { transform-box: fill-box; transform-origin: bottom center; animation: cmr-leaf 6s ease-in-out infinite alternate; }
+    .cmr-liz { animation: cmr-liz 12s ease-out infinite; }
+    .cmr-walk { animation: cmr-walk 12s linear infinite; }
+    .cmr-bob { animation: cmr-bob .8s ease-in-out infinite alternate; }
+    @keyframes cmr-dim { 0%, 22%, 72%, 100% { opacity: 0; } 38%, 50% { opacity: .62; } }
+    @keyframes cmr-glow { 0%, 46%, 100% { opacity: 0; } 58% { opacity: 1; } 74% { opacity: 0; } }
+    @keyframes cmr-ring { 0% { transform: scale(.3); opacity: 0; } 10% { opacity: .7; } 100% { transform: scale(2.2); opacity: 0; } }
+    @keyframes cmr-leaf { from { transform: rotate(-4deg); } to { transform: rotate(4deg); } }
+    @keyframes cmr-liz { 0%, 10% { transform: translateX(0); } 16%, 60% { transform: translateX(-22px); } 66%, 100% { transform: translateX(0); } }
+    @keyframes cmr-walk { 0% { transform: translateX(-26px); } 55%, 100% { transform: translateX(34px); } }
+    @keyframes cmr-bob { from { transform: translateY(0); } to { transform: translateY(-1px); } }
+    @media (prefers-reduced-motion: reduce) { .cmr-dim, .cmr-glow, .cmr-ring, .cmr-leaf, .cmr-liz, .cmr-walk, .cmr-bob { animation: none; } }
+  </style>
+</defs>
+<!-- back: brick and flaking plaster, dark beams, the alarm light -->
+<rect width="320" height="180" fill="#8B3A1E"/>
+<path d="M0 22h320M0 30h320M0 38h320M0 46h320M0 54h320M0 62h320M0 70h320M0 78h320M0 86h320M0 94h320M0 102h320M0 110h320M0 118h320" stroke="#6e2c15" stroke-width="1"/>
+<path d="M10 22v8M30 30v8M50 22v8M110 30v8M130 22v8M150 30v8M170 22v8M190 30v8M210 22v8M250 30v8M270 22v8M290 30v8M110 62v8M130 70v8M190 62v8M250 70v8M270 78v8M290 86v8M150 94v8M110 102v8M200 110v8" stroke="#6e2c15" stroke-width="1"/>
+<g fill="#b9b2a4" opacity=".85"><path d="M0 40c14-4 26 6 40 2l6 18c-14 6-30 2-46 8z"/><path d="M118 20c20 4 40-2 56 4l-4 22c-18-6-34 2-52-4z"/><path d="M250 90c12-4 30 4 44 0l6 20c-16 4-34-2-50 2z"/></g>
+<g fill="#C9B07E" opacity=".7"><path d="M200 40c8-2 14 4 20 2v14c-8 2-14-2-20 0z"/><path d="M40 90c10-2 16 4 24 2l-2 14c-8 2-14-2-22 0z"/></g>
+<rect width="320" height="16" fill="#1C1A19"/><path d="M0 14h320" stroke="#3a2a1e" stroke-width="3"/><path d="M60 0v16M140 0v16M220 0v16M300 0v16" stroke="#3a2a1e" stroke-width="5"/>
+<g filter="url(#cmr-p)"><rect x="150" y="20" width="6" height="6" fill="#C23B22" class="cmr-e"/></g>
+<!-- sound rings from a hidden speaker, high on the right -->
+<g fill="none" stroke="#E8DCC2" stroke-width="1.2"><circle cx="300" cy="30" r="20" class="cmr-ring"/><circle cx="300" cy="30" r="20" class="cmr-ring" style="animation-delay:-1.3s"/></g>
+<!-- the doorway (green frame) and the processional figure crossing it -->
+<g filter="url(#cmr-p)"><rect x="61" y="39" width="32" height="66" fill="#4F7A3A" class="cmr-e"/></g>
+<rect x="64" y="42" width="26" height="62" fill="#1C1A19"/>
+<g clip-path="url(#cmr-d)"><g class="cmr-walk">
+  <path d="M70 104l2-36h14l2 36z" fill="#1F2C8F"/><path d="M76 70h6v34h-6z" fill="#C23B22"/><path d="M77 74h4M77 80h4M77 86h4M77 92h4M77 98h4" stroke="#E8DCC2" stroke-width="1"/>
+  <rect x="71" y="56" width="16" height="12" fill="#fffcf5"/><rect x="73" y="58" width="12" height="8" fill="#C9B07E"/>
+  <circle cx="71" cy="66" r="2" fill="#fffcf5"/><circle cx="87" cy="66" r="2" fill="#fffcf5"/>
+  <g class="cmr-bob"><path d="M68 54h22l-3-3h-16z" fill="#C9B07E"/><path d="M71 51c2-3 14-3 16 0z" fill="#C23B22"/></g>
+</g></g>
+<!-- right: the map cloth -->
+<g filter="url(#cmr-p)">
+  <path d="M214 20h28" stroke="#3a2a1e" stroke-width="1.6"/>
+  <rect x="216" y="22" width="24" height="84" fill="#E8DCC2" class="cmr-e"/>
+  <path d="M220 28h16v72h-16zM220 40h16M220 52h16M220 64h16M220 76h16M220 88h16M228 28v72" stroke="#1C1A19" stroke-width=".8" fill="none"/>
+  <path d="M222 32h4v4h-4zM230 44l3 4h-6zM223 58l3-3 3 3-3 3zM231 68h3v5h-3zM222 80l4 4M226 80l-4 4M230 92h4v4h-4z" fill="#1C1A19"/>
+  <path d="M216 106v4M219 106v4M222 106v4M225 106v4M228 106v4M231 106v4M234 106v4M237 106v4M240 106v4" stroke="#E8DCC2" stroke-width="1"/>
+</g>
+<!-- rolled straw mats leaning on the wall -->
+<g filter="url(#cmr-p)">
+  <path d="M184 124l4-56h10l-2 56z" fill="#C9B07E" class="cmr-e"/><path d="M196 124l4-52h10l-2 52z" fill="#d8c28f" class="cmr-e"/>
+  <path d="M186 80h10M185 100h10M198 84h10M197 104h10" stroke="#4F7A3A" stroke-width="2"/>
+</g>
+<!-- centre: the guardian on its stack of pale bricks -->
+<g filter="url(#cmr-p)">
+  <path d="M140 124v-6h40v6zM142 118v-6h36v6zM140 112v-6h40v6z" fill="#e6d48e" class="cmr-e"/>
+  <path d="M150 124v-6M162 124v-6M172 124v-6M152 118v-6M166 118v-6M148 112v-6M160 112v-6M172 112v-6" stroke="#b89d58" stroke-width="1"/>
+  <path d="M146 106c0-20 4-40 8-52 2-6 6-10 6-10s4 4 6 10c4 12 8 32 8 52z" fill="#E8DCC2" class="cmr-e"/>
+  <path d="M150 70l4 6 4-6 4 6 4-6 4 6M150 86l4 6 4-6 4 6 4-6 4 6M152 98h4M156 96v4M164 98h4M168 96v4M154 60l4 4-4 4M166 60l-4 4 4 4" stroke="#C23B22" stroke-width="1" fill="none"/>
+  <ellipse cx="160" cy="56" rx="4.6" ry="6.4" fill="#1F2C8F"/>
+  <path d="M157 52h1M160 51h1M163 52h1M156 55h1M159 55h1M162 55h1M157 58h1M160 59h1M163 58h1M158 61h1M161 61h1" stroke="#6f86e0" stroke-width="1"/>
+  <path d="M154 48c2-4 4-6 6-6s4 2 6 6" stroke="#E8DCC2" stroke-width="2.4" fill="none"/>
+  <!-- the lizard -->
+  <g class="cmr-liz"><path d="M174 107c3-2 7-2 9 0-2 1-6 2-9 0zM183 107l5-1M176 106l-1-2M176 108l-1 2M181 106l1-2M181 108l1 2M174 107c-2 0-3 1-4 0" stroke="#5a6a2a" stroke-width="1" fill="#7a8a3a"/></g>
+</g>
+<!-- far right: a small beaded entity on a basket stool -->
+<g filter="url(#cmr-p)">
+  <path d="M252 124l2-14h18l2 14z" fill="#a8823e" class="cmr-e"/><path d="M253 114h20M253 119h20" stroke="#6e5326" stroke-width="1"/>
+  <path d="M256 110c0-8 2-16 4-20 1-3 3-4 3-4s2 1 3 4c2 4 4 12 4 20z" fill="#E8DCC2" class="cmr-e"/>
+  <ellipse cx="263" cy="93" rx="2.4" ry="3.2" fill="#1F2C8F"/>
+</g>
+<!-- left: the tiny white village on a heap of broken bricks -->
+<g filter="url(#cmr-p)">
+  <path d="M50 124c4-8 10-12 20-14 14-2 30-2 40 2 8 4 12 8 14 12z" fill="#e2c9a0" class="cmr-e"/>
+  <path d="M58 118h10M74 114h12M92 116h10M104 120h10" stroke="#c4a777" stroke-width="2"/>
+  <g fill="#fffcf5" class="cmr-e"><path d="M64 114v-6h6v6z"/><path d="M80 110v-6h7v6z"/><path d="M96 112v-5h6v5z"/><path d="M108 118v-5h5v5z"/></g>
+  <g fill="#fffcf5"><path d="M63 108l4-6 4 6zM79 104l4.5-7 4.5 7zM95 107l4-5 4 5zM107 113l3.5-5 3.5 5z"/></g>
+  <path d="M72 112v-12M90 108v-12M104 112v-10" stroke="#1C1A19" stroke-width="1"/>
+  <path d="M72 100l-4 1M72 100l4 1M72 100l-3-2M72 100l3-2M90 96l-4 1M90 96l4 1M90 96l-3-2M90 96l3-2M104 102l-4 1M104 102l4 1M104 102l-3-2M104 102l3-2" stroke="#1C1A19" stroke-width="1.2"/>
+</g>
+<!-- floor: dark wood, volcanic sand, woven mats -->
+<rect y="124" width="320" height="56" fill="#4a3426"/>
+<path d="M0 134h320M0 148h320M0 164h320" stroke="#3a281c" stroke-width="1"/>
+<path d="M90 130c20-4 50-4 70 0s40 6 60 2 30 0 40 4c-30 6-70 6-100 4s-50 0-70-4z" fill="#1C1A19" opacity=".7"/>
+<g opacity=".9"><path d="M120 150h50l6 14h-62z" fill="#C9B07E"/><path d="M120 154h52M118 158h56M117 162h58" stroke="#a8823e" stroke-width="1"/></g>
+<!-- banana-leaf plants in the corners -->
+<g filter="url(#cmr-p)">
+  <path d="M10 126h22l-2-14h-18z" fill="#8B3A1E" class="cmr-e"/>
+  <path d="M21 112c-10-10-18-30-14-46 8 10 14 28 14 46z" fill="#4F7A3A" class="cmr-e cmr-leaf"/>
+  <path d="M21 112c6-14 18-24 30-26-4 12-16 22-30 26z" fill="#5f8f46" class="cmr-e cmr-leaf" style="animation-delay:-2s"/>
+  <path d="M288 126h22l-2-14h-18z" fill="#8B3A1E" class="cmr-e"/>
+  <path d="M299 112c8-12 12-30 6-46-8 12-10 30-6 46z" fill="#4F7A3A" class="cmr-e cmr-leaf" style="animation-delay:-1s"/>
+  <path d="M299 112c-6-12-18-22-30-22 4 10 16 20 30 22z" fill="#5f8f46" class="cmr-e cmr-leaf" style="animation-delay:-3s"/>
+</g>
+<!-- the light breathing: the room dims and returns -->
+<rect width="320" height="180" fill="#0d0b0a" class="cmr-dim"/>
+<g class="cmr-glow"><ellipse cx="160" cy="56" rx="11" ry="13" fill="url(#cmr-g)"/><ellipse cx="160" cy="56" rx="4.6" ry="6.4" fill="#2a3ab0"/><path d="M157 52h1M160 51h1M163 52h1M156 55h1M159 55h1M162 55h1M157 58h1M160 59h1M163 58h1M158 61h1M161 61h1" stroke="#9fb0ff" stroke-width="1"/></g>
+</svg>

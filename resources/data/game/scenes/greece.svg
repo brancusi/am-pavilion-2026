@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Escape Room (Greece, 2026), as a paper cutout. In the blacked-out pavilion the red LED floor pulses in waves on the
+     beat, the plush marble-print columns sway on their chains, the surveillance wall zooms into its endless tunnel, the
+     pink neon arches blink, and the napper on the fallen drum taps a sneaker. One 12 s loop. -->
+<defs>
+  <filter id="gr-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#000" flood-opacity=".5"/></filter>
+  <clipPath id="gr-v"><path d="M26 30q134-14 268 0v66q-134 12-268 0z"/></clipPath>
+  <style>
+    .gr-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .gr-f { animation: gr-f 2s ease-out infinite; }
+    .gr-z { opacity: 0; transform-origin: 160px 63px; animation: gr-z 3s linear infinite; }
+    .gr-c1 { transform-origin: 86px 0; animation: gr-sw 4s ease-in-out infinite; }
+    .gr-c2 { transform-origin: 209px 0; animation: gr-sw 4s ease-in-out -1.6s infinite; }
+    .gr-n { animation: gr-n 1.5s steps(1) infinite; }
+    .gr-ft { transform-box: fill-box; transform-origin: 0 100%; animation: gr-ft 1s ease-in-out infinite; }
+    @keyframes gr-f { 0% { opacity: .4; } 12% { opacity: 1; } 60%, 100% { opacity: .4; } }
+    @keyframes gr-z { 0% { transform: scale(.12); opacity: 0; } 20% { opacity: 1; } 80% { opacity: 1; } 100% { transform: scale(1.5); opacity: 0; } }
+    @keyframes gr-sw { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
+    @keyframes gr-n { 0% { opacity: 1; } 55% { opacity: .12; } }
+    @keyframes gr-ft { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(-16deg); } }
+    @media (prefers-reduced-motion: reduce) { .gr-f, .gr-z, .gr-c1, .gr-c2, .gr-n, .gr-ft { animation: none; } }
+  </style>
+</defs>
+<!-- back: black room, trusses, spotlights -->
+<rect width="320" height="180" fill="#111"/>
+<path d="M0 18h320M0 4h320M0 18l14-14 14 14 14-14 14 14 14-14 14 14 14-14 14 14 14-14 14 14 14-14 14 14 14-14 14 14 14-14 14 14 14-14 14 14 14-14 14 14 14-14 14 14 14-14 14 14" stroke="#2c2b2e" stroke-width="2" fill="none"/>
+<path d="M42 20l-22 100h44zM128 20l-20 100h40zM250 20l-24 100h48z" fill="#e0102f" opacity=".13"/>
+<path d="M196 20l-16 100h32z" fill="#fffcf5" opacity=".06"/>
+<g filter="url(#gr-p)"><circle cx="42" cy="20" r="3" fill="#e0102f"/><circle cx="128" cy="20" r="3" fill="#e0102f"/><circle cx="196" cy="20" r="3" fill="#fffcf5"/><circle cx="250" cy="20" r="3" fill="#e0102f"/>
+  <path d="M152 18h10v5h-10zM154 23l-3 3" fill="#e8e4e0" stroke="#e8e4e0" stroke-width="1"/></g>
+<!-- the curved surveillance wall, zooming into its tunnel -->
+<g filter="url(#gr-p)"><path d="M26 30q134-14 268 0v66q-134 12-268 0z" fill="#4a484d" class="gr-e"/></g>
+<g clip-path="url(#gr-v)" fill="none" stroke="#bdb8c0" stroke-width="2">
+  <g class="gr-z"><rect x="40" y="22" width="240" height="82"/><path d="M60 40h40v28h-40zM220 40h40v28h-40z" fill="#77737b" stroke="none"/></g>
+  <g class="gr-z" style="animation-delay:-.75s"><rect x="40" y="22" width="240" height="82"/><path d="M60 40h40v28h-40zM220 40h40v28h-40z" fill="#77737b" stroke="none"/></g>
+  <g class="gr-z" style="animation-delay:-1.5s"><rect x="40" y="22" width="240" height="82"/><path d="M60 40h40v28h-40zM220 40h40v28h-40z" fill="#77737b" stroke="none"/></g>
+  <g class="gr-z" style="animation-delay:-2.25s"><rect x="40" y="22" width="240" height="82"/><path d="M60 40h40v28h-40zM220 40h40v28h-40z" fill="#77737b" stroke="none"/></g>
+  <circle cx="160" cy="63" r="9" fill="#fffcf5" stroke="none" opacity=".5"/><circle cx="160" cy="63" r="4.5" fill="#fffcf5" stroke="none"/>
+</g>
+<!-- the red LED floor, pulsing front to back -->
+<g fill="#e0102f">
+  <rect class="gr-f" style="animation-delay:-1.5s" x="0" y="106" width="320" height="8"/>
+  <rect class="gr-f" style="animation-delay:-1.6s" x="0" y="114" width="320" height="9"/>
+  <rect class="gr-f" style="animation-delay:-1.7s" x="0" y="123" width="320" height="11"/>
+  <rect class="gr-f" style="animation-delay:-1.8s" x="0" y="134" width="320" height="13"/>
+  <rect class="gr-f" style="animation-delay:-1.9s" x="0" y="147" width="320" height="15"/>
+  <rect class="gr-f" x="0" y="162" width="320" height="18"/>
+</g>
+<path d="M0 106h320M0 114h320M0 123h320M0 134h320M0 147h320M0 162h320M-20 106l-420 74M16 106l-304 74M52 106l-188 74M88 106l-72 74M124 106l44 74M160 106v74M196 106l-44 74M232 106l72 74M268 106l188 74M304 106l304 74M340 106l420 74" stroke="#111" stroke-width="1.4"/>
+<!-- the pink neon arches (the pavilion's own facade) -->
+<g class="gr-n" fill="none" stroke-linecap="round">
+  <path d="M236 116V82a12 12 0 0 1 24 0v34" stroke="#f07ab8" stroke-width="5" opacity=".35"/>
+  <path d="M236 116V82a12 12 0 0 1 24 0v34" stroke="#ffc2e0" stroke-width="1.6"/>
+</g>
+<g class="gr-n" style="animation-delay:-.75s" fill="none" stroke-linecap="round">
+  <path d="M264 116V78a13 13 0 0 1 26 0v38" stroke="#f07ab8" stroke-width="5" opacity=".35"/>
+  <path d="M264 116V78a13 13 0 0 1 26 0v38" stroke="#ffc2e0" stroke-width="1.6"/>
+</g>
+<!-- the soft columns on their chains -->
+<g class="gr-c1" filter="url(#gr-p)">
+  <path d="M86 0v28" stroke="#d8d4dc" stroke-width="2.6" stroke-dasharray="3 1.4"/>
+  <path d="M74 36c0-4 24-4 24 0l1 64c2 8-4 14-13 14s-14-6-12-14z" fill="#8e8a90" class="gr-e"/>
+  <path d="M78 44c6 8 0 16 8 24s2 18 8 26M90 40c-4 10 4 12 2 22" stroke="#ede8e0" stroke-width=".9" fill="none"/>
+  <path d="M77 40v60M83 40v66M89 40v66M95 40v60" stroke="#6f6b72" stroke-width=".7"/>
+  <rect x="70" y="28" width="32" height="8" rx="3" fill="#a8a4aa" class="gr-e"/>
+  <path d="M74 60h25M74 88h25" stroke="#111" stroke-width="3.4"/>
+</g>
+<g class="gr-c2" filter="url(#gr-p)">
+  <path d="M209 0v34" stroke="#d8d4dc" stroke-width="2.6" stroke-dasharray="3 1.4"/>
+  <path d="M198 42c0-4 22-4 22 0l1 44c1 7-4 12-12 12s-12-5-11-12z" fill="#8e8a90" class="gr-e"/>
+  <path d="M202 50c6 6-2 14 6 20s2 12 6 20M214 46c-4 8 3 10 1 18" stroke="#ede8e0" stroke-width=".9" fill="none"/>
+  <path d="M203 46v46M209 46v50M215 46v46" stroke="#6f6b72" stroke-width=".7"/>
+  <rect x="194" y="34" width="30" height="8" rx="3" fill="#a8a4aa" class="gr-e"/>
+  <path d="M198 64h23" stroke="#111" stroke-width="3.4"/>
+</g>
+<!-- mid-left: the fallen drum, a napper on it -->
+<g filter="url(#gr-p)">
+  <rect x="46" y="116" width="48" height="22" rx="6" fill="#8e8a90" class="gr-e"/>
+  <ellipse cx="94" cy="127" rx="5" ry="11" fill="#a8a4aa" class="gr-e"/>
+  <path d="M52 120c8 4 14-2 22 4s10 2 16 0M50 132c10-2 16 2 26 0" stroke="#ede8e0" stroke-width=".9" fill="none"/>
+  <path d="M60 116v22M74 116v22" stroke="#111" stroke-width="3"/>
+  <rect x="48" y="110" width="10" height="6" rx="1.5" fill="#d9cdb6" class="gr-e"/>
+  <circle cx="55" cy="108" r="3.6" fill="#c99a76" class="gr-e"/>
+  <path d="M58 108h20l2 7h-22z" fill="#6b2b8c" class="gr-e"/>
+  <path d="M78 110l9-6 7 9" stroke="#2b2b30" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="gr-ft" d="M92 109h5c1 0 1.6 3 0 3.4h-6z" fill="#fffcf5" stroke="#bbb" stroke-width=".5"/>
+</g>
+</svg>

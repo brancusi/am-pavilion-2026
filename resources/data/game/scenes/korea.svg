@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Liberation Space: Fortress/Nest (Korea, 2026), as a paper cutout. Long copper pipes pierce the white drum like
+     needles, glints of light running along them; one snakes low over the gravel into the hedge, its tip feeling
+     for the neighbour; a ripple runs over the organza scales behind the glass; a visitor bows over a station in
+     the glass box. One 6 s loop. -->
+<defs>
+  <filter id="kr-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <linearGradient id="kr-d"><stop offset="0" stop-color="#d9d4ca"/><stop offset=".35" stop-color="#F2EEE6"/><stop offset=".7" stop-color="#ebe6dc"/><stop offset="1" stop-color="#c9c3b8"/></linearGradient>
+  <pattern id="kr-o" width="10" height="8" patternUnits="userSpaceOnUse"><rect width="10" height="8" fill="#EFE1D6"/><circle cx="3" cy="3" r="3.2" fill="#f7efe8" stroke="#e2cfc4" stroke-width=".5"/><circle cx="8" cy="7" r="3.2" fill="#E9B8C0" stroke="#dba7af" stroke-width=".5"/></pattern>
+  <pattern id="kr-g" width="7" height="5" patternUnits="userSpaceOnUse"><rect width="7" height="5" fill="#d3cdc1"/><circle cx="2" cy="1.5" r=".7" fill="#a59d90"/><circle cx="5.5" cy="3.8" r=".6" fill="#efebe3"/></pattern>
+  <clipPath id="kr-c"><rect x="74" y="96" width="82" height="28"/></clipPath>
+  <style>
+    .kr-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .kr-gl { stroke-dasharray: 14 120; stroke-dashoffset: 14; animation: kr-gl 3s linear infinite; }
+    .kr-rip { animation: kr-rip 6s ease-in-out infinite; }
+    .kr-tip { transform-origin: 260px 134px; animation: kr-tip 3s ease-in-out infinite; }
+    .kr-bow { transform-origin: 222px 112px; animation: kr-bow 6s ease-in-out infinite; }
+    @keyframes kr-gl { to { stroke-dashoffset: -120; } }
+    @keyframes kr-rip { from { transform: translateX(-30px); } to { transform: translateX(120px); } }
+    @keyframes kr-tip { 0%, 100% { transform: rotate(0); } 20% { transform: rotate(-10deg); } 30% { transform: rotate(4deg); } 40% { transform: rotate(-6deg); } 55% { transform: rotate(0); } }
+    @keyframes kr-bow { 0%, 15%, 85%, 100% { transform: rotate(0); } 40%, 60% { transform: rotate(32deg); } }
+    @media (prefers-reduced-motion: reduce) { .kr-gl, .kr-rip, .kr-tip, .kr-bow { animation: none; } }
+  </style>
+</defs>
+<!-- back: sky through tall trees -->
+<rect width="320" height="180" fill="#cfe3c4"/>
+<g filter="url(#kr-p)" class="kr-e" fill="#3F6B3A">
+  <path d="M-4 80c-2-22 10-34 22-30-2-18 14-30 28-22 6-16 26-18 34-4 10-10 28-6 30 8 14-8 30 2 28 18 14-6 28 6 24 20z"/>
+  <path d="M168 60c-4-18 10-30 24-24 4-16 24-20 34-8 10-12 30-8 34 6 14-6 30 4 28 18 14 0 22 12 18 26l-138-2z" fill="#4f7f45"/>
+</g>
+<path d="M30 48v80M290 40v90" stroke="#5a4a3a" stroke-width="4"/>
+<!-- the gravel -->
+<rect y="126" width="320" height="54" fill="url(#kr-g)"/>
+<!-- mid: the glass-and-steel box -->
+<g filter="url(#kr-p)">
+  <path d="M158 50h104v4H158z" fill="#a8acb0" class="kr-e"/><path d="M162 46h96M162 46v4M190 46v4M220 46v4M258 46v4" stroke="#a8acb0" stroke-width="1"/>
+  <rect x="158" y="54" width="104" height="74" fill="#c9d6d8" class="kr-e"/>
+  <rect x="160" y="100" width="100" height="26" fill="#A9744A"/>
+  <path d="M160 64h100M184 54v74M210 54v74M236 54v74" stroke="#9aa0a5" stroke-width="2"/>
+  <path d="M162 58l18 30M190 58l14 22M240 58l16 26" stroke="#fff" stroke-width="2" opacity=".5"/>
+  <!-- inside: a station, a visitor bowing over it -->
+  <path d="M206 112h26v3h-26zM208 115v11M230 115v11" stroke="#6b4a2c" stroke-width="1.6" fill="#c9e0e3"/>
+  <path d="M215 120h4v6h-4zM221 120h4v6h-4z" fill="#1d1d1f"/>
+  <g class="kr-bow"><path d="M216 121l1-15h10l1 15z" fill="#2a2d33"/><circle cx="222" cy="102" r="3.8" fill="#c99a76"/><path d="M218.4 101c0-5 7.2-5 7.2 0z" fill="#1d1d1f"/></g>
+</g>
+<!-- the white drum, organza scales behind its glass band -->
+<g filter="url(#kr-p)">
+  <path d="M70 34c0-6 92-6 92 0v94H70z" fill="url(#kr-d)" class="kr-e"/>
+  <rect x="74" y="96" width="82" height="28" fill="url(#kr-o)"/>
+</g>
+<g clip-path="url(#kr-c)"><path class="kr-rip" d="M74 96h14l-8 28h-14z" fill="#fff" opacity=".55"/></g>
+<path d="M74 96h82M74 124h82M100 96v28M128 96v28" stroke="#9aa0a5" stroke-width="1.4"/>
+<path d="M70 92h92" stroke="#cfc9bd" stroke-width="1"/>
+<!-- the ivy-wrapped trunk in front -->
+<g filter="url(#kr-p)"><path d="M146 0h12v128h-12z" fill="#2f5a2c" class="kr-e"/></g>
+<path d="M148 6l8 4-6 4 8 6-8 4 6 6-8 4 8 6-6 6 8 4-8 6 6 6-8 6 8 4-6 6 8 6-8 4 8 6-6 6 6 4" stroke="#6aa25a" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<!-- the copper pipes: needles through the drum, and one low over the gravel into the hedge -->
+<g fill="none" stroke-linecap="round">
+  <g stroke="#fffcf5" stroke-width="3.8"><path d="M82 8L110 128"/><path d="M126 2L136 74"/><path d="M60 46L170 104"/><path d="M98 20L90 110"/><path d="M118 122c16 10 40 10 70 10s56-4 74 2"/></g>
+  <g stroke="#B5532E" stroke-width="2.2" filter="url(#kr-p)"><path d="M82 8L110 128"/><path d="M126 2L136 74"/><path d="M60 46L170 104"/><path d="M98 20L90 110"/><path d="M118 122c16 10 40 10 70 10s56-4 74 2"/></g>
+  <g stroke="#fff1dc" stroke-width="1.8"><path class="kr-gl" pathLength="100" d="M82 8L110 128"/><path class="kr-gl" pathLength="100" d="M126 2L136 74" style="animation-delay:-1s"/><path class="kr-gl" pathLength="100" d="M60 46L170 104" style="animation-delay:-2s"/><path class="kr-gl" pathLength="100" d="M98 20L90 110" style="animation-delay:-1.5s"/><path class="kr-gl" pathLength="100" d="M118 122c16 10 40 10 70 10s56-4 74 2" style="animation-delay:-.5s"/></g>
+</g>
+<!-- the hedge, the pipe's tip poking through toward the neighbour -->
+<g filter="url(#kr-p)" class="kr-e" fill="#3F6B3A"><path d="M266 140c-4-12 4-22 14-20 2-10 16-12 22-4 8-6 22-2 22 8v16z"/></g>
+<path d="M276 128l4-4M290 126l3-4M304 128l4-3M284 136l3-3" stroke="#6aa25a" stroke-width="1.4"/>
+<g class="kr-tip" fill="none" stroke-linecap="round"><path d="M260 134c12-2 22-12 38-16" stroke="#fffcf5" stroke-width="3.8"/><path d="M260 134c12-2 22-12 38-16" stroke="#B5532E" stroke-width="2.2" filter="url(#kr-p)"/></g>
+</svg>

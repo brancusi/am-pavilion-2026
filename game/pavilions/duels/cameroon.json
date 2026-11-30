@@ -1,0 +1,280 @@
+{
+  "id": "cameroon",
+  "version": 2,
+  "note": "Soft, unhurried healers who always say ‘we’: frequencies, thresholds, the body as the first archive; a journey, never an exhibition; rattled, they whisper, ask everyone to breathe and change the subject to the lizards. Jokes stay on mats, sand, lizards, the venue change and the hand-drawn map; nothing about prisons or politics, and Koyo Kouoh only warmly.",
+  "where": { "en": "Outside the Cameroon Pavilion, in Calle Lunga Santa Caterina" },
+  "intro": { "en": "the Cameroon Pavilion’s artist-curator" },
+  "crowd": ["tourist","tourist","tourist","influencer","influencer","critic","critic","student","student","student","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": { "en": "Welcome. You found us. Most people are still at the address in the guide. Please, put the Cross down. Take your shoes off. We’ll begin with a breath." },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
+            "text": { "en": "We followed your hand-drawn map. Best wayfinding at the whole Biennale." },
+            "react": { "en": "The map knows the way home. The guide only knows the old address. Trust the hand." } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "The Cross doesn’t put down. It’s thirty-six feet. It mostly leans." },
+            "react": { "en": "Then let it lean. Leaning is a kind of rest. We see you, Cross. Breathe." } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": { "en": "We’ll keep our shoes on. We have three more campi." },
+            "react": { "en": "Three campi, and the body hasn’t arrived yet. Your body is still in the Arsenale, friend." } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": { "en": "Twelve rooms. Two days. Volunteers, plaster, paint, then sand, plants, mats. People call it the miracle pavilion. We call it opening a door." },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": { "en": "Two days is a ritual, not a deadline. Our units take a night to set. Same suspense, slower door." },
+            "react": { "en": "Yes. The waiting is the work. Everything that sets, sets in the dark. Like our rooms." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "A miracle in two days. Imagine what a week would have done." },
+            "react": { "en": "A week would have made it an exhibition. Two days made it a journey. Speed is a frequency too." } },
+          { "tac": "deflect", "plays": ["student"], "rapport": 0,
+            "text": { "en": "Our students once cast twelve units in two days. Nobody called it a miracle. They called it Tuesday." },
+            "react": { "en": "Tuesday is a miracle, if you breathe through it. Tell them we said so." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "Their voice drops to almost nothing. The whole crowd leans in." },
+        "they": { "en": "Shh. Listen. Twelve rooms, made ready by many hands. Then lizards moved in by themselves. No press release. Has anything moved into your pavilion?" },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
+            "text": { "en": "A collector moved into our studio for an afternoon. Left with plaster on their shoes." },
+            "react": { "en": "Plaster on the shoes is a passage. They will remember the floor. Tell them we have sand." } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "Pigeons. They don’t pay rent either." },
+            "react": { "en": "Pigeons are welcome here. Everything that arrives is a guest. Even critics." } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": { "en": "Lizards are a better review than most. They stayed longer." },
+            "react": { "en": "They DID stay longer. They’re still here. The critics stayed four minutes. The lizards stayed." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "You’re whispering so softly the lizards are doing the talking." },
+            "react": { "en": "The lizards are good speakers. Listen to them. They are saying: sit down." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "See how everyone is breathing together now? You can feel it. A walk is beautiful. But a walk never arrives. Here, you arrive. Then you sit." },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": { "en": "Some days we never arrive. The Cross gets stuck and we all sit on the bridge. The students love it." },
+            "react": { "en": "Then the bridge is your mat. You already know this. You just call it stuck." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "We arrive every day. At the same bar." },
+            "react": { "en": "A bar is also a threshold. But the sand is free, and nobody asks you to stand." } },
+          { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
+            "text": { "en": "If the sound is a frequency and not a soundtrack, are we allowed to hum along?" },
+            "react": { "en": "Hum. Please. A frequency answered is a frequency doubled. That is the whole method." } }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": { "en": "We say the body is the first archive. Yours is full of plaster. Your shoulders are speaking. They are saying: why?" },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "Your mats are the only seats in Venice nobody charges for." },
+            "react": { "en": "Then sit. The mat doesn’t ask what you carried. It just holds." } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "Our shoulders say: take it out to the city. Your mats say: wait for the city to come in." },
+            "react": { "en": "And the city comes. Barefoot. Slowly. To the wrong address first. But it comes." } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "Our shoulders filed a complaint. We’re ignoring it." },
+            "react": { "en": "Shoulders remember everything. They’ll bring it up again. At night. On a mat." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They suggest, very softly, that everyone take one breath together." },
+        "they": { "en": "Breathe in. And out. You carry art to people. We let people carry nothing. Open a door and they find themselves. Which of us is doing the work?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "The door and the walk are one gesture. One opens. One passes through." },
+            "react": { "en": "One opens, one passes. Yes. NZƎNDA is the door. You are the passing. One journey, maybe." } },
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": { "en": "How do you get people to sit for an hour? Our students can’t sit through a vaporetto." },
+            "react": { "en": "Take away the chairs, give them the floor. Bodies remember how to sit. Students, try it tonight." } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": -1,
+            "text": { "en": "We do the work. You do the breathing." },
+            "react": { "en": "Breathing IS the work. Ask anyone who has carried something thirty-six feet long." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": { "en": "That’s the third group breath. The crowd is getting dizzy." },
+            "react": { "en": "Dizzy is a threshold. Lean on the wall. The bricks are old. They have held more than you." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Everyone feels it. A carried thing is never at rest. You walk, you lift, you sweat. Here the work rests, and so do you. Who needs a procession?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "We rest too. On church steps, mostly, while the students argue about the route." },
+            "react": { "en": "The steps are a mat. The argument is a frequency. You’re closer to home than you think." } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "Rest is lovely. It photographs beautifully, too." },
+            "react": { "en": "We don’t photograph it. People do. With their shoes off. Even the influencers took off their shoes." } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "Ours needs a procession. They won’t let it on the vaporetto." },
+            "react": { "en": "Then walk it here. We’ll find a mat long enough. We have many mats." } }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": { "en": "The guide still sends people to the wrong palazzo. We live on word of mouth. Whose mouth do you know? Gently. Whose mouth?" },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": { "en": "A museum curator who walked with us asked for your map. We gave them our copy." },
+            "react": { "en": "Our map! Hand-drawn. It has travelled further than any wall text. Thank you." } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "Ours is the hardest pavilion to find. It moves." },
+            "react": { "en": "A door that moves. Beautiful. Hard on the postman." } },
+          { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
+            "text": { "en": "We know critics. They prefer a pavilion that’s where it says it is." },
+            "react": { "en": "Then they’re at the old address, reviewing an empty palazzo. Let them. It suits some critics." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They change the subject to the lizards. Nobody had mentioned lizards." },
+        "they": { "en": "There’s a lizard on the sand right now. It came in by itself. No invitation, no map. That’s the audience we hope for. Who comes to you without a map?" },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "Anyone who finds you without the guide deserves a residency." },
+            "react": { "en": "A residency on the mat. Twelve rooms. One lizard as director. Yes." } },
+          { "tac": "confess", "plays": ["student"], "rapport": 0,
+            "text": { "en": "Ours come because they’re in the way. The Cross is very long." },
+            "react": { "en": "Then they are part of the passage. Being in the way is how many of us found the way." } },
+          { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
+            "text": { "en": "A lizard is a lovely audience. It never writes anything down." },
+            "react": { "en": "It writes on the sand. With its tail. Read it before the sweeping." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "That’s the second time the lizard has answered for you." },
+            "react": { "en": "The lizard speaks better than we do. It never says ‘exhibition’. It just arrives." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Our visitors stay an hour. Some come back with friends. One came back with a grandmother. What do people bring back to you?" },
+        "replies": [
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
+            "text": { "en": "Aching arms, mostly. We send them to you to lie down." },
+            "react": { "en": "Send them. Arms first, then shoulders, then the rest arrives. That is the order." } },
+          { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
+            "text": { "en": "They bring back the route, then walk it without us. That’s our archive." },
+            "react": { "en": "An archive in the feet. Yes. The body remembers. We say it. You just did it." } },
+          { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
+            "text": { "en": "They bring back a collector. Nobody’s ever bought a mat." },
+            "react": { "en": "The mats aren’t for sale. The mats are for sitting. That is the only economy in here." } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": { "en": "Here’s our question. Can an exhibition heal? Not illustrate healing: heal. People leave our rooms lighter. Does anyone leave your walk lighter?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "Everyone leaves lighter. They put a unit down at the end." },
+            "react": { "en": "Ha. Literally lighter. We meant inside. But the body is the first archive, so. Yes. Fair." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": { "en": "Heal? It’s a beautiful room. Calling it medicine is a lot to ask of a mat." },
+            "react": { "en": "We don’t ask the mat. The mat asks you. Most people answer by staying." } },
+          { "tac": "flatter", "plays": ["student"], "rapport": 2,
+            "text": { "en": "Our students sat on your mats for an hour and came back calmer than the plaster." },
+            "react": { "en": "Calmer than plaster. That is a very high bar. Bring them back. Bring the plaster." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They speak so slowly now that each word arrives on its own." },
+        "they": { "en": "Sound is not a soundtrack. It is frequency. It enters the body. Your walk is noisy: footsteps, wheels, a Cross scraping. What frequency is that?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": { "en": "The scraping is the worst part. The students call it the Cross singing." },
+            "react": { "en": "Then it sings. Everything that touches stone sings. You have a choir. You only thought it was noise." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": { "en": "A collector called your rooms the quietest place on the Biennale map. The wrong map, admittedly." },
+            "react": { "en": "The wrong map, yes. Quiet is easier at the wrong address. Tell them the right one." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "B-flat, mostly. With a squeak on the bridges." },
+            "react": { "en": "A squeak is a frequency. The bridges are answering. Listen to them, not us." } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "You’ve gone so quiet your speaker is louder than you." },
+            "react": { "en": "That is correct. The sound is the speaker. We are only the door. Hear it?" } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Ask them. Who sat on a mat today? See. Hands. Shoes off, too. And who followed a Cross through the rain? Ah. The brave ones." },
+        "replies": [
+          { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
+            "text": { "en": "Lovely. Who stayed an hour, and who stayed for a photo of their own bare feet?" },
+            "react": { "en": "Both are a passage. The feet are honest even when the photo isn’t." } },
+          { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
+            "text": { "en": "Hands down, everyone. Some of you are still holding your shoes." },
+            "react": { "en": "Ha. Yes. Shoes in hand. We know that posture. Half arrived." } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "A room nobody wants to leave is every curator’s dream. Twelve of them is greedy." },
+            "react": { "en": "Twelve rooms, two days, many hands. Greedy, yes. Greedy for people to stay." } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": { "en": "We’ll tell you something. The night before, the walls were wet and nothing was ready. We sat on the floor and laughed. What is your night before?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "The units. We cast them at night and wait to see if they hold. Sometimes we laugh too." },
+            "react": { "en": "Laughing in the waiting. Yes. That is the same door. You have been through it." } },
+          { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
+            "text": { "en": "Our night before lasts the whole Biennale. You only needed one." },
+            "react": { "en": "Ha. Then you need a mat more than anyone. Come. Lie down. Nobody will film you." } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -2,
+            "text": { "en": "Laughing on a wet floor. Wall texts love a miracle." },
+            "react": { "en": "It isn’t a wall text. It happened. Ask the volunteers. Ask the lizards. They were there." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They’ve started breathing in time with the speaker, eyes half closed." },
+        "they": { "en": "Honestly. The big papers didn’t come. The guide sends people to the wrong palazzo. We opened the door anyway. Does it bother you, being overlooked?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Every day. Then a child follows the Cross for a whole calle and it stops bothering us." },
+            "react": { "en": "One child, one calle. That is the frequency. The papers can’t hear it. You can." } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "Overlooked? We’re thirty-six feet tall. We get looked over." },
+            "react": { "en": "Ha. Looked over. Good. You’re very visible. We’re very findable. Eventually." } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "The papers will come. They always arrive just after the lizards leave." },
+            "react": { "en": "Then the lizards will be the archive. They saw the opening. They saw everything." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "You’re breathing in time with your own speaker. That’s very committed." },
+            "react": { "en": "We breathe with everything. The speaker. The bricks. You too, if you’d slow down." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "We are all friends now, sitting here. And you walk every day, carrying, never sitting. Doesn’t it get heavy? In the heart, not only the arms?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Sometimes. Then a stranger takes the other end of the Cross for a calle, and it lifts." },
+            "react": { "en": "A stranger takes the other end. That is a frequency. That is healing. You didn’t need us at all." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": { "en": "Heavy? A collector carried a unit for us this morning. We felt very light." },
+            "react": { "en": "A collector who carries. Rare. Bring them here. They have earned a mat." } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Heavy in the arms. The heart’s fine." },
+            "react": { "en": "The heart says it’s fine. The body is the first archive. Ask your shoulders tonight." } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": { "en": "The crowd follows the Cross; they walk beside it, barefoot, to the end of the calle. Aram gets a hand-drawn map: “The right address. Come and sit.”" },
+    "friends": { "en": "The crowd goes in to sit. They stay at the door with you: “Leave the Cross outside next time. The mats are long enough.”" },
+    "room": { "en": "The crowd is yours. They go back in and sit on a mat alone, breathing very deliberately." },
+    "cold": { "en": "They close the door very gently, which is somehow worse. A lizard watches you leave." },
+    "lost": { "en": "Twelve pairs of shoes at the door. The crowd sits down inside. The Cross leans in the calle, waiting." },
+    "draw": { "en": "A lizard runs across the threshold. Everyone watches it go. By the time it’s gone, so is the argument." }
+  }
+}

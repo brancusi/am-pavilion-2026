@@ -1,0 +1,904 @@
+{
+  "id": "equatorial-guinea",
+  "version": 2,
+  "note": "The mystical forest committee (23 artists, curated by Joan Abelló’s team): many voices, one retreat brochure, ‘inhabit the work’, ‘the unconscious’, ‘sacred’; never says ‘market’ or ‘list’. Rattled, they answer with the wall text and a different artist finishes the sentence. Jokes stay on the committee, the meetings, the forest, the wall text, the quay; never the government, where artists come from, or the cassava paste.",
+  "where": {
+    "en": "Outside the Equatorial Guinea Pavilion, on the Fondamente Nove"
+  },
+  "intro": {
+    "en": "the Equatorial Guinea Pavilion’s curator"
+  },
+  "crowd": ["tourist","tourist","tourist","influencer","influencer","collector","collector","critic","critic","student","student","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Welcome to the undergrowth. We would shake hands, but there are twenty-three of us. Please, don’t look at the work. Inhabit it."
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator",
+              "collector"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Walking through your rooms, we forgot we were in Venice. We were somewhere deeper."
+            },
+            "react": {
+              "en": "Deeper. Yes. That is the unconscious. It has no vaporetto stop. You found it anyway."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "We’d inhabit it, but the Cross is double-parked on the quay."
+            },
+            "react": {
+              "en": "The Cross may inhabit the quay. The quay is also sacred. Most of it."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "We looked at it. Sorry. Force of habit."
+            },
+            "react": {
+              "en": "Looking is the visible side. We are the invisible side. You will get there."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Inside: hardwood, marble, terracotta, a tall paper creature, all by hand. A first pavilion, and a whole forest. And you? A walk is a path. A forest has no path."
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "A path is a forest that agreed on a direction. We’re a very small forest."
+            },
+            "react": {
+              "en": "A forest that agreed. Ah. The hardest kind. We are still agreeing. Since March."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "A forest with no path is why we walked round your building three times."
+            },
+            "react": {
+              "en": "That was the threshold. You were inhabiting it. Three times is the archetype."
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "We have a path. The students made it. It’s mostly bridges."
+            },
+            "react": {
+              "en": "Bridges are roots, seen from above. The students are very wise. Tell them so."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "The forest is the unconscious, a sacred place. We reveal the invisible bond between humanity and nature. That is… from the wall text. It is also true."
+        },
+        "tell": {
+          "en": "A different artist steps in mid-sentence to finish the thought."
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector",
+              "curator"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A collector stood under your marble tree for twenty minutes. They asked who to speak to."
+            },
+            "react": {
+              "en": "To the forest. The forest will answer. In turns. It may take a while. …Where is the collector now?"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Our wall text is one line. It says “Please don’t touch”."
+            },
+            "react": {
+              "en": "That is also sacred. We have it too. In the undergrowth it is mostly ignored."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "It’s wonderful how much a wall text can do in a room this big."
+            },
+            "react": {
+              "en": "The room is big because the forest is big. The wall text is big because… we are many."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Three of you have now finished that sentence. Who started it?"
+            },
+            "react": {
+              "en": "The forest started it. Nobody remembers who. That is the unconscious. Please inhabit the question."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "You see? Everyone feels it. Hardwood, marble, terracotta, twenty-three pairs of hands. And out there, plaster on a little walk. A path. A very… direct path."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Very direct. We get lost anyway. Venice is an undergrowth with house numbers."
+            },
+            "react": {
+              "en": "An undergrowth with house numbers. Yes. Venice is a forest that learned to file."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "A direct path people follow for three kilometres. Nobody follows a forest. They get lost in it."
+            },
+            "react": {
+              "en": "Getting lost is the point. Following is a habit. You will unlearn it. Inside. Slowly."
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Twenty-three artists. Who decided which room got the marble tree?"
+            },
+            "react": {
+              "en": "The tree chose. Then we discussed it, for some weeks. Then the tree chose again."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": {
+          "en": "A walk is lovely. But so… outside. The unconscious lives indoors. Warm. Quiet. Why carry art through the streets when you could grow it, in silence?"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Because we can’t grow anything. You did it with twenty-three gardeners and no weeds."
+            },
+            "react": {
+              "en": "No weeds. You are kind. There were some weeds. We inhabited them."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Silence is easy indoors. Try being sacred on the Fondamente Nove at rush hour."
+            },
+            "react": {
+              "en": "The vaporetto is sacred too. Loud, but sacred. The Murano boat especially."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "We tried growing. The units came up square."
+            },
+            "react": {
+              "en": "Square is also nature. Crystals. Salt. Some very determined trees."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "Some critics only listed us. Listed! As if a forest were a list. We are not a list. We are an undergrowth. An undergrowth cannot be listed. They… listed us."
+        },
+        "tell": {
+          "en": "They are answering with the wall text again, word for word."
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "A list is a forest seen from a plane. You just need a critic who walks."
+            },
+            "react": {
+              "en": "A critic who walks. Yes. Send us one. We will inhabit them. Gently."
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": [
+              "student"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "How do twenty-three artists agree on a hang? Our students can’t agree on a playlist."
+            },
+            "react": {
+              "en": "Slowly. In turns. With tea. And in the end the forest decides. The forest has good taste."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Listed is good. We’re not even on the map. We’re on foot."
+            },
+            "react": {
+              "en": "On foot is honest. Lists are also honest. Just less leafy."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You said “inhabit” three times in one answer. Is that the wall text or you?"
+            },
+            "react": {
+              "en": "We are the wall text. We are twenty-three wall texts. Please… inhabit that."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "You see? Everyone is nodding. A walk is what you do BEFORE the forest. Then you enter. Then you sit. Then the invisible side shows itself. Then you understand."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "We sat in your marble room for ten minutes. A student started crying. In a good way."
+            },
+            "react": {
+              "en": "In a good way. Yes. That is the archetype working. It usually happens on the second floor."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Walk, sit, understand. Very efficient, for a forest."
+            },
+            "react": {
+              "en": "A forest is the most efficient thing there is. Nothing wasted. Except time. We waste time beautifully."
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "We sit too. On the Murano boat. Twice a day. Very sacred."
+            },
+            "react": {
+              "en": "It leaves from right there. The forest watches it go. Glass people. Very different energy."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": {
+          "en": "After Venice, the forest must travel. A museum, a foundation, collectors for our guest artists. You walk everywhere. Whom have you met? Whom should we meet?"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "A foundation director asked about your paper creature at dinner. They want it for a garden."
+            },
+            "react": {
+              "en": "A garden! The creature would love a garden. Which foundation? We will discuss it. In turn."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Mostly the vaporetto crews. They know everyone."
+            },
+            "react": {
+              "en": "The vaporetto crews are the roots of Venice. Invisible. Essential. We should meet them."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "A foundation would love it. Somewhere big and quiet, with a café and a nice long list of names."
+            },
+            "react": {
+              "en": "Not a list. Please. A forest. Put it on a wall if you must, but call it a forest."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "Collectors must come. For our guests, for the sculptors, for the forest. Do you know any? Will they come to the Fondamente Nove? It’s sacred. But it’s far."
+        },
+        "tell": {
+          "en": "Two artists are now speaking at once, politely, about the same collector."
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Anyone who makes it out here deserves to find a forest. That’s a real reward."
+            },
+            "react": {
+              "en": "A reward. Yes. The walk to us is part of the work. We should have put that in the wall text."
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "We don’t know collectors. We know people who carry things. They go everywhere."
+            },
+            "react": {
+              "en": "People who carry things. Ah. The roots. Collectors are the canopy. A forest needs both."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "collector",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Collectors don’t walk this far. They send someone. Usually us."
+            },
+            "react": {
+              "en": "Then you will be their someone. You are very good at carrying things. Please carry one here."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Two of you are describing the same collector. Is it the same collector?"
+            },
+            "react": {
+              "en": "It is a collector. The forest does not distinguish. …It is the same one. We both met them."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "People ask us about the paper creature, the marble trees, which of us made what. And you? What do people ask the walkers? Where the forest is?"
+        },
+        "replies": [
+          {
+            "tac": "deflect",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Where the Murano boat goes, mostly. We point at you."
+            },
+            "react": {
+              "en": "Generous. They come in. They miss the boat. They don’t mind. The forest is like that."
+            }
+          },
+          {
+            "tac": "elevate",
+            "plays": [
+              "curator",
+              "critic"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "They ask who made the units. We say: everyone who carried them."
+            },
+            "react": {
+              "en": "Everyone who carried them. Ah. Suddenly twenty-three feels small. We are humbled."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "collector",
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "They ask what a unit costs. Nobody asks what a forest costs."
+            },
+            "react": {
+              "en": "A forest has no price. A forest has guests. Please speak to the guests. Discreetly."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "A question for everyone. Must a work surround you to be felt? A forest surrounds. Your walk passes by. Can something that passes by be felt?"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Rain passes by. Everyone feels rain."
+            },
+            "react": {
+              "en": "Rain. Ah. Rain is the undergrowth falling from above. We… yes. We will allow rain."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "A forest that stays indoors is a greenhouse. Ours gets weather."
+            },
+            "react": {
+              "en": "A greenhouse is a forest with manners. We are polite. We are not ashamed."
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": [
+              "student"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Our students sat in your forest for an hour. They said it was the first time Venice went quiet."
+            },
+            "react": {
+              "en": "Quiet. Yes. That is the sacred. The students found it. Students always find it first."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "Immersion. Inhabitation. You must be INSIDE the work. Inside the forest, inside the unconscious, inside… Please. Come in. Inhabit it. Now. Gently."
+        },
+        "tell": {
+          "en": "“Inhabit” again. A fourth artist has stepped in to say it."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Honestly? We’ve never been inside our own work. We’re always underneath it, carrying."
+            },
+            "react": {
+              "en": "Never inside. Always underneath. Ah. You are the roots. We misjudged you."
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A collector inhabited your marble room so long the guard had to ask them to leave."
+            },
+            "react": {
+              "en": "The guard is the forest’s clock. They decide when the dream ends. …Did the collector ask about the sculptors?"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "We’d come in, but the Cross doesn’t inhabit doors."
+            },
+            "react": {
+              "en": "Then the forest will come out to the Cross. Slowly. As a forest does. Next season."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "That’s four of you who’ve said “inhabit”. Is anyone counting?"
+            },
+            "react": {
+              "en": "We do not count. Counting is a list. We… it is five. Someone at the back just said it."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Let’s ask them. Who here has been inside the forest? Hands. So many hands. And who followed a walk today? Ah. A few. Sweet. A path."
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": [
+              "critic",
+              "student"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Lovely. And who can name one artist from inside? Just one."
+            },
+            "react": {
+              "en": "One? There are twenty-three. Naming one would be unfair to twenty-two. We prefer the forest."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Hands down, everyone. The Murano boat’s coming and you’ll need them for the rail."
+            },
+            "react": {
+              "en": "Yes. Hold on. The lagoon is an undergrowth too. Upside down. Wet."
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "A crowd that stays inside for an hour is every curator’s dream. Ask the one by the portal."
+            },
+            "react": {
+              "en": "The one by the portal has asked for the wall text twice. Hello! It is long! Bring a chair!"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Between us. Twenty-three artists. One palazzo. One kettle. The meetings were very long. And we have never been happier. What is the worst part of yours?"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Choosing which unit goes out first. It takes us an hour, and there are only a few of us."
+            },
+            "react": {
+              "en": "Only an hour! For twenty-three of us it took a season. Some of us are still deciding."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Going home to a studio where only a few people have to agree. It feels so unambitious."
+            },
+            "react": {
+              "en": "Ha! Come to one meeting. Just one. Bring tea. Bring snacks. Bring a week."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "There’s no worst part. It’s art, not a committee."
+            },
+            "react": {
+              "en": "Everything is a committee. A forest is a committee of trees. They are slower than us. Barely."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "Off the record. Twenty-three artists, one kettle, very long meetings, and two of us still disagree about the tree. And we have never been happier. Your turn?"
+        },
+        "tell": {
+          "en": "“Off the record,” they say, and three colleagues nod, on the record."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Bridges. The Cross sticks on every one, and everybody has an opinion."
+            },
+            "react": {
+              "en": "Everybody has an opinion. Yes. That is a forest. On bridges, you are a forest too."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "The worst part? We have one kettle too. It’s for plaster."
+            },
+            "react": {
+              "en": "A plaster kettle! Ha. That is a sacred object. Do not drink from it."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "We’ll never know how it feels to need twenty-three signatures on a press release. Must be lovely."
+            },
+            "react": {
+              "en": "It IS lovely. It took four months. The press release is beautiful. Nobody has read it."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Three of you just nodded at “off the record”. That’s a quorum."
+            },
+            "react": {
+              "en": "A quorum. Yes. Off the record is… approved. By the forest. Minutes to follow."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we’re among friends: twenty-three artists, one kettle, and everyone is HERE, inside, in the forest. And you, walkers? Out on the quay? Isn’t it lonely?"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Never. On every walk someone joins halfway and carries to the end. We never get their names."
+            },
+            "react": {
+              "en": "No names. That is the undergrowth. Nobody signs a root. We understand you completely."
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Lonely? A collector followed us from the Rialto asking about your marble trees."
+            },
+            "react": {
+              "en": "Our trees! Did they ask who made them? Tell them all of us. In turn. Slowly."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Lonely’s fine. We’ve never needed a meeting to cross a bridge."
+            },
+            "react": {
+              "en": "That is… not the boast you think. Is it? We will discuss it. All twenty-three. At length."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross and they follow the crowd, all twenty-three, in turn. A card for Aram: “Our curator. Tell them the forest sent you.”"
+    },
+    "friends": {
+      "en": "The crowd drifts back into the palazzo. They don’t. “Come and sit among the trees one morning. We’ll put the kettle on.”"
+    },
+    "room": {
+      "en": "The crowd is yours. Behind you, the forest calls a meeting to discuss how that happened."
+    },
+    "cold": {
+      "en": "“You did not inhabit it,” they say, together, and go back in. A forest can hold a grudge. It has rings."
+    },
+    "lost": {
+      "en": "The Murano boat docks and nobody gets on. All twelve go in to inhabit the forest. The undergrowth grows by twelve."
+    },
+    "draw": {
+      "en": "A vaporetto hoots across the lagoon. Everyone turns. Nobody won; the forest will discuss it at the next meeting."
+    }
+  }
+}

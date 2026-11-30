@@ -1,0 +1,917 @@
+{
+  "id": "moldova",
+  "version": 2,
+  "note": "A dry, wry, slightly tired carpet pilot (Pavel Brăila) who jokes sideways about machines and fairy tales; rattled, they check the battery readout, mention the Grand Canal test flight and let the propellers answer. Jokes stay on carpets, batteries, breezes, propellers and the dark chapel; never drones in war or the border, and no prize jokes (they withdrew from the Visitors’ Lion).",
+  "where": {
+    "en": "Outside the Moldovan Pavilion, a low hum through the church door"
+  },
+  "intro": {
+    "en": "the Moldovan Pavilion’s artist"
+  },
+  "crowd": [
+    "tourist",
+    "tourist",
+    "tourist",
+    "influencer",
+    "influencer",
+    "influencer",
+    "critic",
+    "critic",
+    "student",
+    "student",
+    "collector",
+    "curator"
+  ],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Ah, the walkers. Come in, but quickly, the batteries are at sixty percent. Mind your hair, the carpets make a breeze. Only air-conditioning in Cannaregio."
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator",
+              "influencer"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "We heard you before we saw you. Best entrance in Venice."
+            },
+            "react": {
+              "en": "Thank you. The propellers do the introductions. I stand at the side and look tired."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Air-conditioning? Our studio would trade the Cross for that."
+            },
+            "react": {
+              "en": "Don’t. A carpet can cool a chapel. It cannot carry a Cross. I asked."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Sixty percent. So we have time for about one argument."
+            },
+            "react": {
+              "en": "Half an argument. Make it short. The carpets don’t do encores."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Moldova’s first pavilion. Carpets that actually fly. Fifty thousand visitors with their heads tipped back. And yours? The flying is done by… students? Lifting?"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Ours is the opposite fairy tale: the carpet that refuses to fly, so people carry it."
+            },
+            "react": {
+              "en": "The carpet that refuses. Hm. That’s night one thousand and three. You can have it."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Our students don’t need charging. Mostly. Coffee, sometimes."
+            },
+            "react": {
+              "en": "Coffee is a battery. A worse one. It runs out at four and complains."
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Our students fly too. Mostly over puddles, holding units."
+            },
+            "react": {
+              "en": "Short flights. Low altitude. I respect the test phase."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They glance at a battery readout on a tablet, then glance again."
+        },
+        "they": {
+          "en": "Do you know how hard it is to keep a rug FLAT in the air? Four motors, perfect sync, a low vault. One gust and it’s a very expensive blanket."
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector",
+              "curator"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A collector asked us if the rugs come without the motors. For the floor."
+            },
+            "react": {
+              "en": "For the floor. A carpet on a floor. How… traditional. Tell them it’s possible. Boring, but possible."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "We know the feeling. Most days the Cross is a very expensive pole."
+            },
+            "react": {
+              "en": "A grounded Cross, a grounded carpet. We should start a support group. On the ground."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Amazing how much engineering it takes to make a rug look relaxed."
+            },
+            "react": {
+              "en": "That IS the work. Effortless is very hard. Ask any carpet."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You’ve checked that battery twice. Should we start filming the landing?"
+            },
+            "react": {
+              "en": "No landing. Never a landing. … Thirty-eight percent. We’re fine. Keep talking. Faster."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See how they look up? Everyone in there looks up. Out here everyone looks… at your feet. Feet are fine. Feet are very folk. We had feet before motors."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "We do look at our feet. The bridges in Venice have opinions."
+            },
+            "react": {
+              "en": "Bridges have opinions. Carpets have none. That’s why carpets are better company."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Looking up is lovely. Until someone walks into the Cross."
+            },
+            "react": {
+              "en": "In our chapel nobody walks into anything. It’s too dark. They just drift. Gently."
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "When a rug is in the air, is it still a rug? Or is it a ceiling?"
+            },
+            "react": {
+              "en": "A ceiling that breathes. A rug that forgot the floor. I’ll let the critics choose."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": {
+          "en": "Honestly, a walk is lovely. Very honest. But why use people? Four small motors could lift your Cross. … Fine. Eight. Maybe twelve. Maybe a crane."
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator",
+              "influencer"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Only you could make it look effortless. We’d fly it straight into San Geremia’s bell tower."
+            },
+            "react": {
+              "en": "Everyone thinks that at first. Then they hear about the Grand Canal test flight and feel better."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "With motors it’s a delivery. With people it’s a procession."
+            },
+            "react": {
+              "en": "A procession. Yes. I knew you’d say that. It’s a good answer. I hate good answers."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "We tried. A pigeon sat on it."
+            },
+            "react": {
+              "en": "Pigeons. The original flying objects. No battery, terrible manners."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They hold up a hand for silence and let the propellers answer."
+        },
+        "they": {
+          "en": "Hear that? Low, steady. Our curator calls it a murmur. A whole show in a minor key. … Your walk, I think, is in… a major hurry."
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Funny. Our pavilion is called In Minor Keys. You’ve been humming our title all summer."
+            },
+            "react": {
+              "en": "Have I? Then sorry. Or you’re welcome. With propellers, it’s hard to tell."
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": [
+              "student"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "How do you tune a propeller? Our students want to know if the units could hum."
+            },
+            "react": {
+              "en": "You don’t tune it. You listen until it tunes you. Very slow. Very tiring. Good for students."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "A major hurry. The vaporetto leaves at ten past."
+            },
+            "react": {
+              "en": "The carpets don’t catch the vaporetto. They ARE the vaporetto. Low budget."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You held up your hand for the hum. The hum is a fan."
+            },
+            "react": {
+              "en": "It is FOUR fans. In formation. … Fine. It’s a fan. A very poetic fan."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Look. They love the carpets. Nobody has ever said: I love that person carrying a pole. … No offence. Carrying is old. Flying is older. Ask Scheherazade."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "None taken. Some days we carry the Cross and nobody looks up. So we look up for them."
+            },
+            "react": {
+              "en": "Looking up for others. That’s… what I wanted the show to do. You stole it. Kindly."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Flying is older. Charging is newer. Lovely combination."
+            },
+            "react": {
+              "en": "Old dream, new plug. That IS the work. You read the wall text without reading it."
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Scheherazade never took eleven metres of Cross over a bridge."
+            },
+            "react": {
+              "en": "Scheherazade never flew a rug under a low vault. We all have our limits."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "Something I wonder. Is a thing that moves too easy? Carpets fly, everyone films. You walk, everyone films. Are we both cheating?"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Moving isn’t cheating. It’s the oldest way to get attention. Ask any parade."
+            },
+            "react": {
+              "en": "Parades. Yes. Mine is a parade that never leaves the room. A very lazy parade."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You’re cheating. Ours has no battery. Our only special effect is sweat."
+            },
+            "react": {
+              "en": "Sweat is a special effect. Very old. Not very photogenic. But old."
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": [
+              "student"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "If it’s cheating, our students want lessons. They spent the whole visit with their mouths open."
+            },
+            "react": {
+              "en": "Mouths open is the review I wanted. Close them on the way out. The breeze is dusty."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They mention the Grand Canal test flight, softly, as if it might still be listening."
+        },
+        "they": {
+          "en": "We tested over the Grand Canal once. A rug, four motors, water underneath, the whole bank watching. Then we brought it inside. Was that cowardly?"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "No. We tested outdoors too. The Cross is still outdoors. We never found a door big enough."
+            },
+            "react": {
+              "en": "Never found a door. That’s a fairy tale too. A very practical one."
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A collector saw it from their balcony. They’ve talked about nothing else since."
+            },
+            "react": {
+              "en": "From a balcony. Of course. Collectors always have the best balcony. Ask them for a photo."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Cowardly? The Grand Canal has seen worse things fly over it. Mostly selfie sticks."
+            },
+            "react": {
+              "en": "Selfie sticks don’t hover. They wobble. There’s a difference. I’ve measured it."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You whispered ‘Grand Canal’ as if the carpet could hear you."
+            },
+            "react": {
+              "en": "It can. They all can. … I don’t know if that’s true. I don’t want to find out."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Friends, a vote. Who filmed the carpets? Every hand. Who filmed the walk? Some hands. It’s fine. Walking is a slower medium. Like letters."
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": [
+              "critic",
+              "student"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "And who remembers the carpets’ patterns? Not the motors. The roses."
+            },
+            "react": {
+              "en": "…Fair. Everyone films the motors. The weavers did the hard part. I’ll tell them."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Slower medium, longer battery. We’re still going at six o’clock."
+            },
+            "react": {
+              "en": "Six o’clock. Showing off. Mine are asleep by then, on the floor, like normal rugs."
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Every hand filmed the carpets. Every curator in Venice will ask where they fly next."
+            },
+            "react": {
+              "en": "Somewhere with a high ceiling and a generous plug. Tell them that."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "the-dinner",
+      "even": {
+        "they": {
+          "en": "We had dinner last night, the whole team, on a rug, on the floor. It wouldn’t stay down. Joke. … Who do you have dinner with, walkers?"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "A collector who asked us to fly a unit across their garden. We said we know someone."
+            },
+            "react": {
+              "en": "You know someone. Yes. I charge for gardens. In batteries."
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "The students. Pasta, on the studio floor, around the units. Very glamorous."
+            },
+            "react": {
+              "en": "On a floor. A real floor, with a real dinner. I envy you. My floor is for flight cases."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "With people who sit on chairs. Rugs are for walking on."
+            },
+            "react": {
+              "en": "For walking on. Of course. You walk on everything. Rugs, bridges, conversations."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They check the battery readout again, mid-sentence, without stopping."
+        },
+        "they": {
+          "en": "Truth: the dinner list is long this year. The flying carpets get invited everywhere. People think we’ll bring one. We don’t. We bring a charger."
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator",
+              "tourist"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "We’d invite you without the carpet. The charger, maybe. For the students’ phones."
+            },
+            "react": {
+              "en": "That’s the nicest invitation I’ve had. Most only want the carpet. Or the charger."
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Nobody invites us. They invite the Cross. It never comes. It doesn’t fit."
+            },
+            "react": {
+              "en": "The Cross and the carpet. Both too big for dinner. We should eat together. Outside."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Bring a carpet next time. We’ll float the dessert."
+            },
+            "react": {
+              "en": "Floating dessert. Every host asks. Nobody wants to clean the ceiling."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "collector"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You checked the battery in the middle of that story. Is dinner running out?"
+            },
+            "react": {
+              "en": "Everything runs out. Dinners, batteries, stories. Only the guest list is renewable."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See? Everybody wants the carpet dinner. You’re all invited. Even you, walkers. Bring the units. They can be the table."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "We’d love that. We’ve never been to a dinner where the art doesn’t need lifting."
+            },
+            "react": {
+              "en": "Oh, it needs lifting. Just not by you. That’s the luxury. Someone else’s battery."
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "A collector offered us their palazzo for dinner. We’d rather eat under a carpet."
+            },
+            "react": {
+              "en": "Under a carpet! Smart. The breeze keeps the wine cool. And the guests honest."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Units as a table. They’ve been used for worse. Mostly as seats."
+            },
+            "react": {
+              "en": "Seats. Of course. Practical plaster. Very good. Very low."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Off the record: I’d like the next work to be quieter. No motors. A rug on a floor, being a rug. Do you ever want to put the Cross down?"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Every evening. And every morning we pick it up again. That’s the work, we think."
+            },
+            "react": {
+              "en": "Down in the evening, up in the morning. That’s a carpet’s whole life too. Without me."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "A rug on a floor? Your fans would riot."
+            },
+            "react": {
+              "en": "Let them riot. Quietly. On the rug. That’s the next work."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Never. If we put it down, it’s just a sculpture."
+            },
+            "react": {
+              "en": "Just a sculpture. Ouch. Some of us would love to be just a sculpture. For a day."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "Inside, a propeller changes pitch. They wince, very slightly."
+        },
+        "they": {
+          "en": "Off the record. Some days I think it’s a gadget, a one-liner with motors. Then a child stands under the roses, hair flying up, and I forget. What’s yours?"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Some days ours is just a heavy thing in a narrow street. Then a stranger grabs the other end."
+            },
+            "react": {
+              "en": "A stranger grabs the other end. Yes. That’s the line. That’s the whole line."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "A gadget? Our Cross can’t even send a notification."
+            },
+            "react": {
+              "en": "Lucky Cross. Mine sends notifications all night. Mostly: low battery."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "A one-liner that takes four motors to say. Very generous of it."
+            },
+            "react": {
+              "en": "Four motors, one line. Most pavilions need forty pages for one line. I’m efficient."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Something inside just changed pitch. Should you go?"
+            },
+            "react": {
+              "en": "It’s fine. It’s fine. … It’s probably fine. Keep talking. Louder than the propellers."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we’re friends: in there, people stand still and their hair flies. Out here, your hair stays down and you keep moving. Doesn’t it get… heavy?"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Very. But at every bridge a stranger takes a corner. That’s our propeller."
+            },
+            "react": {
+              "en": "A stranger as a propeller. Better than mine. No charging. Some complaining."
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "A collector offered to hire porters. We said no. Porters would make it logistics."
+            },
+            "react": {
+              "en": "Motors make it logistics too. Don’t tell anyone. Especially the curator."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Our hair stays down. That’s the plaster dust."
+            },
+            "react": {
+              "en": "Plaster hairspray. That’s a product. Don’t sell it to Venice."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross and they follow the crowd, battery pack in hand. To Aram: “If the Cross ever needs a lift, call me. I’ll say no. Kindly.”"
+    },
+    "friends": {
+      "en": "The crowd drifts back into the hum. They don’t. “Come at closing. The carpets land. Nobody sees that part. You can.”"
+    },
+    "room": {
+      "en": "The crowd is yours. They watch it go, then check the battery. Even the carpets seem to lean your way."
+    },
+    "cold": {
+      "en": "They go back inside without a word, and the hum goes up a key. You’ve made a rival with four propellers."
+    },
+    "lost": {
+      "en": "The door opens on the dark and the roses. All twelve go in, heads back, hair lifting. They let the hum say goodbye."
+    },
+    "draw": {
+      "en": "A propeller changes pitch inside. Everyone turns. The conversation is over; nobody won, and the battery is at twelve percent."
+    }
+  }
+}

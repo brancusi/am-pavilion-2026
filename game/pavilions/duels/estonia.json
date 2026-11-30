@@ -1,0 +1,904 @@
+{
+  "id": "estonia",
+  "version": 2,
+  "note": "The durational painter-in-residence (Merike Estna): calm, always mid-task, trails off to finish a stroke; says living, becoming, care, maintenance; never ‘finished’, ‘masterpiece’ or ‘genius’. Rattled, they pick up a brush, recite the opening days and remind you it isn’t done. Jokes stay on the painting, ladder, buckets, tiles, hoop and ceiling; never family or motherhood, never politics.",
+  "where": {
+    "en": "Outside the Estonian Pavilion, a church door off Via Garibaldi"
+  },
+  "intro": {
+    "en": "the Estonian Pavilion’s curator"
+  },
+  "crowd": ["tourist","tourist","tourist","influencer","influencer","critic","critic","student","student","student","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Oh, hello. Come in, come in, mind the buckets. We’re mid-stroke. We’re always mid-stroke. Is that plaster? Still wet? Lovely. So are we."
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator",
+              "critic"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "We came in May and again in October. It had changed. So had we."
+            },
+            "react": {
+              "en": "So had you. Yes. That’s the work. Not the wall. The coming back."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "We’d come in, but the Cross won’t fit through a church door. It’s tried."
+            },
+            "react": {
+              "en": "Churches are used to crosses. This one’s a gym now. It might let you in for a layup."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Still wet? Our plaster dries. That’s the point of plaster."
+            },
+            "react": {
+              "en": "Drying is becoming, with a deadline. We don’t do deadlines. We do Wednesday to Sunday."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Twenty-two metres. Twenty-five thousand tiles, every one by hand. Five days a week, all season, in public. And yours? How long does a unit take? An… afternoon?"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "A unit takes an afternoon. A walk takes a city. The making just moved outside."
+            },
+            "react": {
+              "en": "The making moved outside. Yes. Maintenance in the street. Ukeles would have carried a unit."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "An afternoon, and then it’s done. We recommend it. You get to go home."
+            },
+            "react": {
+              "en": "Done. Hm. We don’t use that word in here. It upsets the wall."
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Twelve students, a bucket and a radio. It goes faster with the radio."
+            },
+            "react": {
+              "en": "A radio. Yes. We have a basketball hoop. It doesn’t help, but it watches."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "You see, a painting is most alive while it’s being born. Not on a wall, not in a crate. Here. Now. Wet. Your units… set. And then? They’re just… there."
+        },
+        "tell": {
+          "en": "They pick up a brush mid-sentence and add a stroke to make the point."
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector",
+              "curator"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A museum director asked us if the whole wall could travel. Twenty-two metres. They went pale."
+            },
+            "react": {
+              "en": "The whole wall. Yes. That’s the dream. Which museum? No, don’t. Let it dry first. It won’t."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "They’re just there. It’s their best quality."
+            },
+            "react": {
+              "en": "Just there. Hm. Very calm. We could learn from your units. We won’t. But we could."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "It’s wonderful you’ve found a way never to have to finish."
+            },
+            "react": {
+              "en": "Never finishing is the hard part. Ask anyone who ever finished. They stopped."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You added a stroke to win the point. Is that the work or the argument?"
+            },
+            "react": {
+              "en": "Both. Everything in here is the work. This too. Especially this. Mind the bucket."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See, everyone? A painting, alive, growing a metre a week. And there, plaster on a walk. Lovely. Very portable. A sketch, really. Before the real thing."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "It is a sketch. We redo it every week. We never get it right."
+            },
+            "react": {
+              "en": "Never getting it right. That’s painting. Welcome. You’re painters now. Sorry."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "A sketch people follow for three kilometres. Nobody follows a wall."
+            },
+            "react": {
+              "en": "People come back to a wall. Every week. Following is just coming back, faster."
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "And when you leave in November, who looks after the painting?"
+            },
+            "react": {
+              "en": "It goes to sleep, rolled. Someone checks on it. Maintenance never ends. It just changes address."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": {
+          "en": "We love a walk. Labour, made visible. But so quick! There and gone. A critic called our painting a racket. Imagine what they’d call a walk."
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "A racket? It’s the one place in Venice we watched paint dry, and stayed."
+            },
+            "react": {
+              "en": "Watched paint dry and stayed. Put that over the hoop. Best review we’ve had."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "They called it a racket because you took a basketball court. We just take the street."
+            },
+            "react": {
+              "en": "The court is still here. The hoop is still here. Nobody plays. It’s a little sad. And very beautiful."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A walk is a racket too. Ask anyone on the Riva."
+            },
+            "react": {
+              "en": "The Riva is loud. Painting is quiet. Mostly. Except the ladder."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "Duration IS the work. Every day the same: climb, mix, stroke, step back. Since May. You walk for an afternoon and call it a practice? Process, please."
+        },
+        "tell": {
+          "en": "They keep glancing back at the wall, to check it hasn’t changed without them."
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "An afternoon a week since May is duration too. Ours just has bridges in it."
+            },
+            "react": {
+              "en": "Bridges in it. Hm. Duration with stairs. Fine. We have a ladder. It’s similar."
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": [
+              "student"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "How do you keep going every day? Our students run out of steam by Thursday."
+            },
+            "react": {
+              "en": "Coffee. Routine. Never step back too far: if you see all of it, you stop. Write that down."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Since May? That’s not duration, that’s a lease."
+            },
+            "react": {
+              "en": "A lease with a frescoed sky. Excellent light. Very good lease."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You keep looking back at the wall. Is it going to get done without you?"
+            },
+            "react": {
+              "en": "It can’t. It… mustn’t. We don’t say that word. Excuse us one second. One stroke."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "You see? Everyone nodding. A walk is lovely. A walk is how you get HERE. Then you sit on the bench. Then you watch. Then you come back next week."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "We came back three times. A student cried the second time. The wall had a new blue."
+            },
+            "react": {
+              "en": "A new blue. Yes. That was June. Hard week. Good blue. We cried too, honestly."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Walk, watch, come back. A subscription model. Very now."
+            },
+            "react": {
+              "en": "It’s free. Wednesday to Sunday. The one subscription in Venice nobody cancels."
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "We came on a Tuesday. Twice."
+            },
+            "react": {
+              "en": "Twice! That’s devotion. And a calendar problem. Closed Tuesdays. The wall needs its sleep."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": {
+          "en": "When it’s at rest, the wall will need a home. Twenty-two metres. A museum with a long wall. You walk everywhere. Seen any long walls?"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "A museum director stood at your wall and counted the panels. Twice. We saw their lips move."
+            },
+            "react": {
+              "en": "Twice! That’s interest. Once is manners. Which museum? No. Don’t. We’ll keep painting till they’re back."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "The Arsenale. Very long walls. Lots of rope."
+            },
+            "react": {
+              "en": "Rope. Hm. We could hang it from rope. No. It needs care. Rope is not care."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Any museum would love it. They could finally roll it up."
+            },
+            "react": {
+              "en": "Rolled is sleeping. It wakes up when it’s unrolled. Nothing here is over. Nothing."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "After Venice it wakes again somewhere. A long wall, more days of becoming. And yours? Where do the units go after? A shelf? A drawer? A… cupboard?"
+        },
+        "tell": {
+          "en": "They have started reciting the opening days, unprompted."
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Whoever takes the wall will need someone just to look after it. That’s real institutional care."
+            },
+            "react": {
+              "en": "A carer for a painting. On a salary. That’s the whole manifesto, as a job advert."
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Some go home with the people who carried them. Most go back on the rack. Waiting."
+            },
+            "react": {
+              "en": "Waiting is maintenance too. The rack is a little museum. We like your rack."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "A cupboard is fine. Not everything has to keep becoming. Some things can just be."
+            },
+            "react": {
+              "en": "Just be. Hm. Very restful. Very… done. We find it hard to look at."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Wednesday to Sunday. We know. You’ve said it twice."
+            },
+            "react": {
+              "en": "Three times. It matters. People come on Tuesdays and stand outside. Very loyal. Very sad."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "People ask us what colour comes next. They ask about the hoop. They ask when it will be… you know. That word. And people ask the walkers… directions?"
+        },
+        "replies": [
+          {
+            "tac": "deflect",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Whether they can help carry. We always say yes. Can they help paint?"
+            },
+            "react": {
+              "en": "No. Well. The tiles, maybe. Twenty-five thousand. Ask us in November."
+            }
+          },
+          {
+            "tac": "elevate",
+            "plays": [
+              "curator",
+              "critic"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "They ask what the walk means. We say: ask next week, it’ll have changed."
+            },
+            "react": {
+              "en": "Ask next week. Hm. You took that from us. We’re flattered. Slightly."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "collector",
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "They ask if they can buy a unit. Nobody can buy a wall that’s still wet."
+            },
+            "react": {
+              "en": "Exactly. That’s the beauty. It can’t be bought while it’s alive. After… we’ll talk."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "A question for everyone. Is the artwork the making, or the thing made? We say the making. And you? You make in a studio and show in the street. Which is it?"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Neither. It’s the carrying. The bit between the making and the made."
+            },
+            "react": {
+              "en": "The in-between. Yes. We live there too. On the ladder. Between two strokes."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "The thing made. Otherwise you could film yourself painting and stay home."
+            },
+            "react": {
+              "en": "Some do. We don’t. The wall needs us here. It’s very needy. Like every good work."
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": [
+              "student"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Our students watched you paint for an hour, then went back and recast a whole unit."
+            },
+            "react": {
+              "en": "They recast it! That’s it. That’s the work. Not ours. Theirs. Tell them we said so."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "The MAKING. Always. A painting is most alive at its birth. Once it’s… we don’t say it. Once it’s resting, it’s something else. A souvenir of itself."
+        },
+        "tell": {
+          "en": "They are holding a brush again and haven’t noticed."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Honestly? We like our units best before they set. After that, we just carry them."
+            },
+            "react": {
+              "en": "Before they set. Yes. The living part. We knew you’d understand. Walkers understand."
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A collector said they’d happily buy the souvenir. They asked us to tell you."
+            },
+            "react": {
+              "en": "The souvenir. Hm. Tell them it isn’t resting yet. Tell them November. Tell them… which collector?"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "A souvenir of itself. A fridge magnet, twenty-two metres long."
+            },
+            "react": {
+              "en": "A very big fridge. Ha. Don’t tell the museum. They’ll want the magnet."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You’re holding a brush. You weren’t a second ago."
+            },
+            "react": {
+              "en": "It… We pick one up when we think. It helps. Please don’t write that down. It’s process."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Let’s ask them. Who here has come back more than once? Hands. Look! Regulars. And who followed a walk today? Ah. Once. Sweet. Once is a start."
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": [
+              "critic",
+              "student"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Lovely. And who’s seen the wall change since last time? Not the label. The wall."
+            },
+            "react": {
+              "en": "Everyone. Well. Some. It changes slowly, like a season. You have to stand very still."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Hands down, everyone. There’s wet paint and you’ll need them on the ladder."
+            },
+            "react": {
+              "en": "Ha. Yes. Mind the ladder. Mind the buckets. Mind the sky. It leaks."
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "A crowd that keeps coming back is every curator’s dream. Ask the one by the hoop."
+            },
+            "react": {
+              "en": "The one by the hoop comes every Friday. Hello! You’re in the painting now. Top left."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Between us. The ladder wobbles. The tiles are cold. Nobody ever washes the buckets. And we’ve never been happier. What’s the worst part of yours?"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Washing the buckets. Nobody wants to. The students draw lots."
+            },
+            "react": {
+              "en": "Washing the buckets! That’s maintenance art. That’s Ukeles. You do the manifesto every night."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Going home to a studio where nothing’s still wet. It feels so unambitious."
+            },
+            "react": {
+              "en": "Ha! Come and wet it. Bring the students. We have spare buckets. Unwashed, but spare."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "There’s no worst part. It’s art, not housework."
+            },
+            "react": {
+              "en": "Art IS housework. That’s the whole point. Somebody has to mop the sky."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "Off the record. The ladder wobbles, the tiles are cold, the buckets never get washed. And we have never been happier. Ever. Your turn. The worst part?"
+        },
+        "tell": {
+          "en": "“Off the record,” they say, while somebody films the stroke."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Waiting. The units sit drying and nobody can touch them. The longest hour of the day."
+            },
+            "react": {
+              "en": "The longest hour. Yes. For us it’s the paint at three o’clock. Same hour. Same itch."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "The worst part? Plaster doesn’t leak. We wanted a leaky sky too."
+            },
+            "react": {
+              "en": "Leave a unit out tonight. Venice will provide. Venice always provides a leak."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "We’ll never know what it’s like to be watched while we work. Must be so relaxing."
+            },
+            "react": {
+              "en": "It IS relaxing. Once you forget them. After a month. Or two."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "“Off the record”, while someone films you."
+            },
+            "react": {
+              "en": "Filming is fine. Filming is maintenance. Of memory. Keep going. Get the ceiling in."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we’re all friends: the ladder wobbles, the tiles are cold, and everyone keeps coming BACK. And you, walkers? Gone every evening. Isn’t it lonely?"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Never. The same people turn up every week to carry. We know their coffee orders."
+            },
+            "react": {
+              "en": "Their coffee orders. Yes. Regulars. That’s the work. Ours take theirs with a view of the hoop."
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Lonely? A collector walked the whole route with us yesterday. They asked about you."
+            },
+            "react": {
+              "en": "About us? Tell them Wednesday. Any Wednesday. We’ll be up the ladder. Waving."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Lonely’s fine. Nobody has ever had to come back twice to see us."
+            },
+            "react": {
+              "en": "That’s… not the boast you think. Is it? Coming back is the whole point. Come back."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross and they follow the crowd, brush still in hand. A card for Aram: “Our curator. Tell them the painter sent you.”"
+    },
+    "friends": {
+      "en": "The crowd drifts back to the ladder. They don’t. “Come on a Wednesday. We’ll paint you in, somewhere near the hoop.”"
+    },
+    "room": {
+      "en": "The crowd is yours. They watch it go, then climb back up and add one long, slightly cross stroke."
+    },
+    "cold": {
+      "en": "“Come back in November,” they say. “It might be dry by then.” The church door shuts, and the sky leaks a little."
+    },
+    "lost": {
+      "en": "A long blue stroke goes up the wall. All twelve go in to watch it dry. They’ll be back next week. They always are."
+    },
+    "draw": {
+      "en": "Somebody knocks a bucket over on the tiles. Everyone turns. Nobody won; the painting, as usual, isn’t done."
+    }
+  }
+}

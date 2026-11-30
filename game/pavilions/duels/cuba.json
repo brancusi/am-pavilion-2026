@@ -1,0 +1,1174 @@
+{
+  "id": "cuba",
+  "version": 2,
+  "note": "The mender who shows scars (Juan Roberto Diago): slow, weighty, a preacher’s cadence, one rivet of a line; says seam, dignity, resilience, never polish or finish. Rattled, they list materials and count rivets. Jokes stay on seams, rivets, scrap, size and the staring; never slavery, the Maroons, survival, the island’s crisis, emigration, the selection or money.",
+  "where": {
+    "en": "Outside the Cuban Pavilion, just off Via Garibaldi",
+    "it": "Davanti al Padiglione Cuba, appena fuori da Via Garibaldi",
+    "hy": "Կուբայի տաղավարի դիմաց՝ Վիա Գարիբալդիից մի քայլ այն կողմ"
+  },
+  "intro": {
+    "en": "the Cuban Pavilion’s curator",
+    "it": "chi cura il Padiglione Cuba",
+    "hy": "Կուբայի տաղավարի համադրողը"
+  },
+  "crowd": ["tourist","tourist","tourist","tourist","influencer","influencer","critic","critic","student","student","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Armenia. Come in out of the street. My heads have been watching you since the corner. They don’t blink. They saw everything.",
+          "it": "Armenia. Entrate, via dalla strada. Le mie teste vi guardano dall’angolo. Non battono ciglio. Hanno visto tutto.",
+          "hy": "Հայաստան։ Փողոցից ներս եկեք։ Իմ գլուխները անկյունից ձեզ են նայում։ Չեն թարթում։ Ամեն ինչ տեսան։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator",
+              "critic"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Most artists would hide their joins. You made them scripture.",
+              "it": "Quasi tutti nascondono le giunture. Voi ne avete fatto Scrittura.",
+              "hy": "Շատերը կթաքցնեին միացումները։ Դուք դրանք սուրբ գիրք դարձրիք։"
+            },
+            "react": {
+              "en": "Scripture. Yes. A seam is a sentence. Every rivet is a full stop.",
+              "it": "Scrittura. Sì. Una cucitura è una frase. Ogni rivetto è un punto fermo.",
+              "hy": "Սուրբ գիրք։ Այո։ Կարը նախադասություն է։ Ամեն գամ՝ վերջակետ։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "We noticed. We walked taller for a whole block.",
+              "it": "Notato. Per un isolato abbiamo camminato più dritti.",
+              "hy": "Նկատեցինք։ Մի ամբողջ թաղամաս ավելի շիտակ քայլեցինք։"
+            },
+            "react": {
+              "en": "Good. That is what they are for. Posture. And witness.",
+              "it": "Bene. Servono a questo. Postura. E testimonianza.",
+              "hy": "Լավ է։ Դրա համար են։ Կեցվածք։ Եվ վկայություն։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "We saw them. Well. We saw forty phones see them.",
+              "it": "Viste. Cioè: abbiamo visto quaranta telefoni vederle.",
+              "hy": "Տեսանք։ Ավելի ճիշտ՝ տեսանք, թե ինչպես քառասուն հեռախոս տեսավ։"
+            },
+            "react": {
+              "en": "Let the phones look. The heads look back. Phones do not impress them.",
+              "it": "Lasciate guardare i telefoni. Le teste ricambiano. I telefoni non le impressionano.",
+              "hy": "Թող հեռախոսները նայեն։ Գլուխները ետ են նայում։ Հեռախոսները նրանց չեն զարմացնում։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Look at them. Tin, timber, a door, half a sign, scrap from a hundred streets, every seam left showing. And your units? Smooth. New. Not one scar.",
+          "it": "Guardatele. Latta, legno, una porta, mezza insegna, scarti di cento strade, ogni cucitura in vista. E i vostri elementi? Lisci. Nuovi. Neanche una cicatrice.",
+          "hy": "Նայեք նրանց։ Թիթեղ, փայտ, մի դուռ, ցուցանակի կեսը, հարյուր փողոցի մնացորդներ, ամեն կարը՝ երևացող։ Իսկ ձեր միավորնե՞րը։ Հարթ։ Նոր։ Ոչ մի սպի։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Ours scar on the way. Every bridge leaves a chip. The walk is the rivet.",
+              "it": "I nostri si sfregiano per strada: ogni ponte, una scheggia. La passeggiata è il rivetto.",
+              "hy": "Մերոնք ճանապարհին են սպիանում։ Ամեն կամուրջ մի բեկոր է թողնում։ Զբոսանքն է գամը։"
+            },
+            "react": {
+              "en": "The walk is the rivet. Hm. A heavy line. I will carry it home.",
+              "it": "La passeggiata è il rivetto. Mm. Una frase pesante. Me la porto a casa.",
+              "hy": "Զբոսանքն է գամը։ Հմ։ Ծանր տող է։ Տուն կտանեմ։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Ours are new every week. Yours have been staring since May. Give them a day off.",
+              "it": "I nostri sono nuovi ogni settimana. Le vostre fissano da maggio. Date loro un giorno libero.",
+              "hy": "Մերոնք ամեն շաբաթ նոր են։ Ձերոնք մայիսից աչք չեն կտրում։ Մի հանգստյան օր տվեք նրանց։"
+            },
+            "react": {
+              "en": "Witnesses don’t take days off. That is the job. The whole job.",
+              "it": "I testimoni non prendono giorni liberi. È il loro lavoro. Tutto il lavoro.",
+              "hy": "Վկաները հանգստյան օր չեն վերցնում։ Դա է աշխատանքը։ Ամբողջ աշխատանքը։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "The students cast them fresh each morning. The scars arrive by lunch.",
+              "it": "Gli studenti li gettano freschi ogni mattina. Le cicatrici arrivano per pranzo.",
+              "hy": "Ուսանողներն ամեն առավոտ թարմ են ձուլում։ Սպիները ճաշին են հասնում։"
+            },
+            "react": {
+              "en": "By lunch. Good. Bring me one at dinner. Then we will talk.",
+              "it": "Per pranzo. Bene. Portatemene uno a cena. Poi ne parliamo.",
+              "hy": "Ճաշին։ Լավ է։ Ընթրիքին մեկը բերեք ինձ։ Հետո կխոսենք։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "Tin. Rivet. Timber. Wire. A door. Half a sign. Paint, old paint, older paint. Every piece was something first. What was your plaster before? A bag?",
+          "it": "Latta. Rivetto. Legno. Filo. Una porta. Mezza insegna. Vernice, vernice vecchia, più vecchia. Ogni pezzo era qualcosa prima. Il vostro gesso cos’era? Un sacco?",
+          "hy": "Թիթեղ։ Գամ։ Փայտ։ Լար։ Դուռ։ Ցուցանակի կես։ Ներկ, հին ներկ, ավելի հին ներկ։ Ամեն կտոր նախ մի բան էր։ Իսկ ձեր գիպսն ի՞նչ էր առաջ։ Պա՞րկ։"
+        },
+        "tell": {
+          "en": "They are listing materials now, one at a time, slowly, like a roll call.",
+          "it": "Ora elenca i materiali, uno alla volta, lentamente, come un appello.",
+          "hy": "Հիմա նյութերն է թվարկում՝ մեկ-մեկ, դանդաղ, ինչպես անվանակոչ։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector",
+              "curator"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A museum director stood at your tallest head for ten minutes. Didn’t say a word.",
+              "it": "Un direttore di museo è rimasto dieci minuti davanti alla testa più alta. Senza dire una parola.",
+              "hy": "Թանգարանի մի տնօրեն տասը րոպե կանգնած էր ձեր ամենաբարձր գլխի առաջ։ Ոչ մի բառ չասաց։"
+            },
+            "react": {
+              "en": "Ten minutes. Good. Slow, like the heads. Which museum? …No. Don’t tell me. Let it come.",
+              "it": "Dieci minuti. Bene. Lento, come le teste. Quale museo? …No. Non ditemelo. Lasciate che arrivi.",
+              "hy": "Տասը րոպե։ Լավ է։ Դանդաղ, գլուխների պես։ Ո՞ր թանգարանը։ …Ոչ։ Մի ասեք։ Թող ինքը գա։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "It was a bag. Now it’s a unit. That’s our whole biography.",
+              "it": "Era un sacco. Ora è un elemento. È tutta la nostra biografia.",
+              "hy": "Պարկ էր։ Հիմա միավոր է։ Մեր ամբողջ կենսագրությունը դա է։"
+            },
+            "react": {
+              "en": "A short biography. Honest. I respect a short biography.",
+              "it": "Una biografia breve. Onesta. Rispetto le biografie brevi.",
+              "hy": "Կարճ կենսագրություն։ Ազնիվ։ Հարգում եմ կարճ կենսագրությունները։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "It’s wonderful how beautiful rust can look. Almost too beautiful.",
+              "it": "È splendido quanto possa essere bella la ruggine. Quasi troppo bella.",
+              "hy": "Հիասքանչ է, թե որքան գեղեցիկ կարող է լինել ժանգը։ Գրեթե չափազանց գեղեցիկ։"
+            },
+            "react": {
+              "en": "I have heard that one. Rust does not try to be beautiful. It just stays. That is all it does.",
+              "it": "Questa l’ho già sentita. La ruggine non cerca di essere bella. Resta. Non fa altro.",
+              "hy": "Լսել եմ սա։ Ժանգը չի ջանում գեղեցիկ լինել։ Պարզապես մնում է։ Ուրիշ ոչինչ չի անում։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You’re reading the materials aloud. Somebody film it. Best wall text in Venice.",
+              "it": "State leggendo i materiali ad alta voce. Qualcuno filmi. Miglior testo di sala di Venezia.",
+              "hy": "Նյութերը բարձրաձայն եք կարդում։ Թող մեկը տեսագրի։ Վենետիկի լավագույն պատի տեքստն է։"
+            },
+            "react": {
+              "en": "It IS the wall text. Tin. Rivet. Timber. You see? It reads itself. I am only the voice.",
+              "it": "È IL testo di sala. Latta. Rivetto. Legno. Visto? Si legge da sé. Io sono solo la voce.",
+              "hy": "Դա ՀԵՆՑ պատի տեքստն է։ Թիթեղ։ Գամ։ Փայտ։ Տեսա՞ք։ Ինքն իրեն է կարդում։ Ես միայն ձայնն եմ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See them, everyone? Giants made from what the street threw away. And here, plaster. Fresh plaster. Like a bakery. Lovely. Warm. No history yet.",
+          "it": "Le vedete, tutti? Giganti fatti di ciò che la strada ha buttato. E qui, gesso. Gesso fresco. Come un forno. Bello. Caldo. Ancora senza storia.",
+          "hy": "Տեսնո՞ւմ եք, բոլորդ։ Հսկաներ՝ փողոցի դեն նետածից։ Իսկ այստեղ՝ գիպս։ Թարմ գիպս։ Ինչպես փռում։ Սիրուն։ Տաք։ Դեռ առանց պատմության։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "True. Our oldest unit is three weeks old. It has one chip and we’re very proud of it.",
+              "it": "Vero. Il nostro elemento più vecchio ha tre settimane. Ha una scheggia e ne siamo fierissimi.",
+              "hy": "Ճիշտ է։ Մեր ամենահին միավորը երեք շաբաթական է։ Մի բեկոր ունի, ու մենք շատ հպարտ ենք։"
+            },
+            "react": {
+              "en": "A chip! Good. Do not sand it. That is where its history begins.",
+              "it": "Una scheggia! Bene. Non carteggiatela. Lì comincia la sua storia.",
+              "hy": "Բեկո՜ր։ Լավ է։ Մի հղկեք։ Նրա պատմությունն այնտեղից է սկսվում։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "A bakery that walks three kilometres. Your heads have never left the building.",
+              "it": "Un forno che cammina tre chilometri. Le vostre teste non sono mai uscite dall’edificio.",
+              "hy": "Փուռ, որ երեք կիլոմետր քայլում է։ Ձեր գլուխները երբեք շենքից դուրս չեն եկել։"
+            },
+            "react": {
+              "en": "They don’t need to. People come to them. That is what giants do.",
+              "it": "Non serve. La gente viene da loro. È quello che fanno i giganti.",
+              "hy": "Կարիք չկա։ Մարդիկ են գալիս նրանց մոտ։ Հսկաներն այդպես են անում։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "When a seam opens in November, do you mend it, or let it show?",
+              "it": "Quando a novembre si apre una cucitura, la riparate o la lasciate vedere?",
+              "hy": "Երբ նոյեմբերին մի կար բացվի, կնորոգե՞ք, թե՞ կթողնեք, որ երևա։"
+            },
+            "react": {
+              "en": "Both. You mend it so it shows. That is my whole practice, in one sentence.",
+              "it": "Tutte e due. La ripari perché si veda. È tutta la mia pratica, in una frase.",
+              "hy": "Երկուսն էլ։ Նորոգում ես այնպես, որ երևա։ Իմ ամբողջ պրակտիկան է՝ մեկ նախադասությամբ։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": {
+          "en": "I love a walk. Labour, the street, the body carrying. But you carry new things and bring them home clean. Where is the wear? The world should leave a mark.",
+          "it": "Amo le passeggiate. Lavoro, strada, il corpo che porta. Ma voi portate cose nuove e le riportate a casa pulite. Dov’è l’usura? Il mondo dovrebbe lasciare un segno.",
+          "hy": "Զբոսանք սիրում եմ։ Աշխատանք, փողոց, տանող մարմին։ Բայց դուք նոր բաներ եք տանում ու մաքուր ետ բերում։ Ո՞ւր է մաշվածությունը։ Աշխարհը պետք է հետք թողնի։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Your heads have the authority of witnesses. Ours just have the authority of being in the way.",
+              "it": "Le vostre teste hanno l’autorità dei testimoni. Le nostre, solo quella di chi sta in mezzo.",
+              "hy": "Ձեր գլուխներն ունեն վկաների հեղինակություն։ Մերոնք՝ միայն ճանապարհը փակողների։"
+            },
+            "react": {
+              "en": "Ha. In the way is a beginning. Every witness starts in the way.",
+              "it": "Ah. Stare in mezzo è un inizio. Ogni testimone comincia stando in mezzo.",
+              "hy": "Հա։ Ճանապարհը փակելը սկիզբ է։ Ամեն վկա սկսում է ճանապարհը փակելով։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Wear is easy. Venice does it for free. We’re trying to stay ahead of it.",
+              "it": "L’usura è facile. Venezia la fa gratis. Noi cerchiamo di starle davanti.",
+              "hy": "Մաշվածությունը հեշտ է։ Վենետիկն անվճար է անում։ Մենք փորձում ենք նրանից առաջ ընկնել։"
+            },
+            "react": {
+              "en": "Ahead of the wear. You will lose. Everybody does. The good ones lose with the seams showing.",
+              "it": "Davanti all’usura. Perderete. Perdono tutti. I migliori perdono con le cuciture in vista.",
+              "hy": "Մաշվածությունից առա՞ջ։ Կպարտվեք։ Բոլորն են պարտվում։ Լավերը պարտվում են կարերը բաց։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "The world leaves a mark. We scrub it off for the photos.",
+              "it": "Il mondo lascia un segno. Noi lo strofiniamo via per le foto.",
+              "hy": "Աշխարհը հետք է թողնում։ Մենք լուսանկարների համար մաքրում ենք։"
+            },
+            "react": {
+              "en": "For the photos. Hm. Next time, leave it. The photos will thank you.",
+              "it": "Per le foto. Mm. La prossima volta lasciatelo. Le foto vi ringrazieranno.",
+              "hy": "Լուսանկարների համար։ Հմ։ Հաջորդ անգամ թողեք։ Լուսանկարները շնորհակալ կլինեն։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "A thing carried is admired. A thing mended is believed. Show me one repair. One. A crack you filled and left showing. Then I believe.",
+          "it": "Una cosa portata si ammira. Una cosa riparata si crede. Mostratemi una riparazione. Una. Una crepa riempita e lasciata in vista. Allora ci credo.",
+          "hy": "Տարված բանին հիանում են։ Նորոգված բանին հավատում են։ Ցույց տվեք մեկ նորոգում։ Մեկ։ Լցված ու բաց թողնված մի ճաք։ Այդ ժամանակ կհավատամ։"
+        },
+        "tell": {
+          "en": "Their voice drops. Each sentence lands like a rivet.",
+          "it": "La voce si abbassa. Ogni frase cade come un rivetto.",
+          "hy": "Ձայնը իջնում է։ Ամեն նախադասություն գամի պես է նստում։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Every walk is a repair. The city closes behind us like a seam.",
+              "it": "Ogni passeggiata ripara. La città ci si richiude dietro come una cucitura.",
+              "hy": "Ամեն զբոսանք նորոգում է։ Քաղաքը մեր ետևից փակվում է կարի պես։"
+            },
+            "react": {
+              "en": "The city as the seam. Hm. That is a good rivet. I am annoyed by how good.",
+              "it": "La città come cucitura. Mm. È un buon rivetto. Mi irrita quanto è buono.",
+              "hy": "Քաղաքը՝ որպես կար։ Հմ։ Լավ գամ է։ Նյարդայնացնում է, թե որքան լավն է։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": [
+              "student"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "How do you join tin to timber so it holds? Our students would love to know.",
+              "it": "Come si unisce la latta al legno perché tenga? I nostri studenti vorrebbero saperlo.",
+              "hy": "Ինչպե՞ս եք թիթեղը փայտին միացնում, որ պահի։ Մեր ուսանողները շատ կուզենային իմանալ։"
+            },
+            "react": {
+              "en": "Rivets, wire, patience. And you leave the hammer marks. Write that down, students. Leave the marks.",
+              "it": "Rivetti, filo, pazienza. E i colpi di martello si lasciano. Segnatevelo, studenti. Lasciate i segni.",
+              "hy": "Գամեր, լար, համբերություն։ Ու մուրճի հետքերը թողնում ես։ Գրի առեք, ուսանողներ։ Թողեք հետքերը։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "We mended one. Then it went on a walk and broke somewhere better.",
+              "it": "Uno l’abbiamo riparato. Poi è uscito e si è rotto in un posto migliore.",
+              "hy": "Մեկը նորոգեցինք։ Հետո զբոսանքի գնաց ու ավելի լավ տեղում կոտրվեց։"
+            },
+            "react": {
+              "en": "Somewhere better. Ha. That is not a repair. That is an itinerary.",
+              "it": "Un posto migliore. Ah. Questa non è una riparazione. È un itinerario.",
+              "hy": "Ավելի լավ տեղում։ Հա։ Դա նորոգում չէ։ Դա երթուղի է։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Every sentence you say has a seam in it. We can hear the rivets going in.",
+              "it": "Ogni vostra frase ha una cucitura. Si sentono entrare i rivetti.",
+              "hy": "Ձեր ամեն նախադասության մեջ կար կա։ Լսում ենք, թե ինչպես են գամերը մտնում։"
+            },
+            "react": {
+              "en": "Good. Let them show. I never hide a join. Not in metal. Not in a sentence.",
+              "it": "Bene. Che si vedano. Non nascondo mai una giuntura. Né nel metallo. Né in una frase.",
+              "hy": "Լավ է։ Թող երևան։ Ես երբեք միացում չեմ թաքցնում։ Ո՛չ մետաղում, ո՛չ նախադասության մեջ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "You see? They nod. A walk is lovely. A walk goes past. But a head made of a hundred old things stays, and stares. Look at the seams, everyone. Not the walkers.",
+          "it": "Visto? Annuiscono. Una passeggiata è bella. Passa. Ma una testa fatta di cento cose vecchie resta, e fissa. Guardate le cuciture, tutti. Non chi cammina.",
+          "hy": "Տեսա՞ք։ Գլխով են անում։ Զբոսանքը սիրուն է։ Զբոսանքն անցնում է։ Իսկ հարյուր հին բանից սարքած գլուխը մնում է ու նայում։ Նայեք կարերին, բոլորդ։ Ոչ թե քայլողներին։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "We dropped a unit on a bridge once. The students glued it back. It’s the one everyone asks about.",
+              "it": "Una volta ci è caduto un elemento su un ponte. Gli studenti l’hanno incollato. È quello di cui chiedono tutti.",
+              "hy": "Մի անգամ կամրջի վրա միավորը գցեցինք։ Ուսանողները սոսնձեցին։ Բոլորը հենց դրա մասին են հարցնում։"
+            },
+            "react": {
+              "en": "There. You see? The one with the scar. That is the only one I want to meet.",
+              "it": "Ecco. Visto? Quello con la cicatrice. È l’unico che voglio conoscere.",
+              "hy": "Ահա։ Տեսա՞ք։ Սպիով միավորը։ Միայն նրա հետ եմ ուզում ծանոթանալ։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Stays and stares. Like the guards. They’re very good at it too.",
+              "it": "Resta e fissa. Come i custodi. Anche loro sono bravissimi.",
+              "hy": "Մնում է ու նայում։ Հսկիչների պես։ Նրանք էլ են դրանում շատ լավը։"
+            },
+            "react": {
+              "en": "The guards are good witnesses. Better than critics. They stay all day.",
+              "it": "I custodi sono buoni testimoni. Meglio dei critici. Restano tutto il giorno.",
+              "hy": "Հսկիչները լավ վկաներ են։ Քննադատներից լավը։ Ամբողջ օրը մնում են։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "We’d stay and stare too, but the units have a vaporetto at four.",
+              "it": "Resteremmo a fissare anche noi, ma gli elementi hanno il vaporetto alle quattro.",
+              "hy": "Մենք էլ կմնայինք ու կնայեինք, բայց միավորները ժամը չորսին վապորետտո ունեն։"
+            },
+            "react": {
+              "en": "Go. Go. Even witnesses let people catch the boat.",
+              "it": "Andate. Anche i testimoni vi lasciano prendere il battello.",
+              "hy": "Գնացեք։ Գնացեք։ Վկաներն էլ են թույլ տալիս նավակին հասնել։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": {
+          "en": "These giants should go to a museum after Venice. A big one. Quiet floors, tall ceilings. You walk everywhere. Which museums do you walk past?",
+          "it": "Dopo Venezia questi giganti dovrebbero andare in un museo. Uno grande. Pavimenti silenziosi, soffitti alti. Voi camminate ovunque. Davanti a quali musei passate?",
+          "hy": "Վենետիկից հետո այս հսկաները պետք է թանգարան գնան։ Մեծ թանգարան։ Լուռ հատակներ, բարձր առաստաղներ։ Դուք ամենուր քայլում եք։ Ո՞ր թանգարանների կողքով եք անցնում։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "A curator from Paris asked about your heads at dinner. They want the tallest one.",
+              "it": "Chi cura un museo di Parigi ha chiesto delle vostre teste a cena. Vuole la più alta.",
+              "hy": "Ընթրիքին փարիզցի մի համադրող ձեր գլուխների մասին էր հարցնում։ Ամենաբարձրն է ուզում։"
+            },
+            "react": {
+              "en": "The tallest does not travel alone. They are a crowd. They go as a crowd. …Which museum?",
+              "it": "La più alta non viaggia da sola. Sono una folla. Viaggiano in folla. …Quale museo?",
+              "hy": "Ամենաբարձրը մենակ չի ճամփորդում։ Նրանք ամբոխ են։ Ամբոխով են գնում։ …Ո՞ր թանգարանը։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Mostly churches. They never let the Cross in.",
+              "it": "Soprattutto chiese. La Croce non la fanno mai entrare.",
+              "hy": "Հիմնականում եկեղեցիների։ Խաչին երբեք ներս չեն թողնում։"
+            },
+            "react": {
+              "en": "Churches are good. High ceilings. Patient walls. Keep knocking.",
+              "it": "Le chiese vanno bene. Soffitti alti. Muri pazienti. Continuate a bussare.",
+              "hy": "Եկեղեցիները լավ են։ Բարձր առաստաղներ։ Համբերատար պատեր։ Շարունակեք թակել։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "A museum would light them so well. You’d hardly notice the rust.",
+              "it": "In un museo sarebbero illuminate benissimo. La ruggine quasi non si noterebbe.",
+              "hy": "Թանգարանում այնքան լավ կլուսավորեին։ Ժանգը գրեթե չէր երևա։"
+            },
+            "react": {
+              "en": "Light them well, they still rust. Rust does not care about lighting. That is its dignity.",
+              "it": "Illuminale bene, arrugginiscono lo stesso. Alla ruggine non importa la luce. È la sua dignità.",
+              "hy": "Լավ լուսավորես էլ, կժանգոտեն։ Ժանգին լույսը չի հետաքրքրում։ Դա է նրա արժանապատվությունը։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "A museum, yes. One big room, all of them together, every seam lit. And yours? Where do the units go afterwards? Back in the bag?",
+          "it": "Un museo, sì. Una grande sala, tutte insieme, ogni cucitura illuminata. E i vostri? Dove vanno gli elementi dopo? Di nuovo nel sacco?",
+          "hy": "Թանգարան, այո։ Մի մեծ սրահ, բոլորը միասին, ամեն կարը լուսավորված։ Իսկ ձերո՞նք։ Հետո ո՞ւր են գնում միավորները։ Նորից պարկի՞ մեջ։"
+        },
+        "tell": {
+          "en": "They stare at us without blinking, exactly like the heads.",
+          "it": "Ci fissa senza battere ciglio, proprio come le teste.",
+          "hy": "Մեզ նայում է առանց թարթելու՝ ճիշտ գլուխների պես։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Whoever takes the heads will have to raise a ceiling. That’s what museums are for.",
+              "it": "Chi prenderà le teste dovrà alzare un soffitto. I musei servono a questo.",
+              "hy": "Ով գլուխները վերցնի, ստիպված կլինի առաստաղը բարձրացնել։ Թանգարաններն այդ համար են։"
+            },
+            "react": {
+              "en": "Raise the ceiling. Yes. Museums are always too short. For giants, and for ideas.",
+              "it": "Alzare il soffitto. Sì. I musei sono sempre troppo bassi. Per i giganti, e per le idee.",
+              "hy": "Առաստաղը բարձրացնել։ Այո։ Թանգարանները միշտ ցածր են։ Հսկաների համար էլ, գաղափարների համար էլ։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Some go home with the people who carried them. That’s our museum. A lot of kitchens.",
+              "it": "Alcuni vanno a casa con chi li ha portati. È il nostro museo. Un sacco di cucine.",
+              "hy": "Որոշները տուն են գնում իրենց տանողների հետ։ Դա է մեր թանգարանը։ Շատ-շատ խոհանոցներ։"
+            },
+            "react": {
+              "en": "Kitchens. Good. A kitchen is a museum that gets used. I like that more than I want to.",
+              "it": "Cucine. Bene. Una cucina è un museo che si usa. Mi piace più di quanto vorrei.",
+              "hy": "Խոհանոցներ։ Լավ է։ Խոհանոցը թանգարան է, որն օգտագործում են։ Դուր է գալիս, որքան չէի ուզենա։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "They’ll stare just the same in a small room. Staring doesn’t need a ceiling.",
+              "it": "In una stanza piccola fisseranno lo stesso. Per fissare non serve un soffitto.",
+              "hy": "Փոքր սենյակում էլ նույն կերպ կնայեն։ Նայելու համար առաստաղ պետք չէ։"
+            },
+            "react": {
+              "en": "Staring needs distance. A big room gives it. You do not understand giants. Not yet.",
+              "it": "Per fissare serve distanza. Una grande sala la dà. Non capite i giganti. Non ancora.",
+              "hy": "Նայելու համար հեռավորություն է պետք։ Մեծ սրահը տալիս է։ Դուք հսկաներին չեք հասկանում։ Դեռ ոչ։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "You haven’t blinked since we arrived. Is that the work, or you?",
+              "it": "Non avete battuto ciglio da quando siamo arrivati. È l’opera, o siete voi?",
+              "hy": "Մեր գալուց ի վեր չեք թարթել։ Դա գո՞րծն է, թե՞ դուք։"
+            },
+            "react": {
+              "en": "Both. After a month with them you stop blinking. Try it. It wins arguments.",
+              "it": "Tutte e due. Dopo un mese con loro smetti di battere ciglio. Provate. Vince le discussioni.",
+              "hy": "Երկուսն էլ։ Նրանց հետ մեկ ամսից հետո դադարում ես թարթել։ Փորձեք։ Վեճերում հաղթում է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "People ask my heads what they are looking at. They ask about the seams, the rivets, who made them. And what do people ask the walkers? Directions?",
+          "it": "La gente chiede alle mie teste cosa stanno guardando. Chiede delle cuciture, dei rivetti, di chi le ha fatte. E a chi cammina cosa chiede? Indicazioni?",
+          "hy": "Մարդիկ իմ գլուխներին հարցնում են՝ ինչի՞ն են նայում։ Հարցնում են կարերի, գամերի մասին, թե ով է սարքել։ Իսկ քայլողներին ի՞նչ են հարցնում։ Ճանապա՞րհը։"
+        },
+        "replies": [
+          {
+            "tac": "deflect",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Directions, mostly. We send them to you. The heads keep them company.",
+              "it": "Indicazioni, soprattutto. Li mandiamo da voi. Le teste gli fanno compagnia.",
+              "hy": "Հիմնականում՝ ճանապարհը։ Ձեզ մոտ ենք ուղարկում։ Գլուխները նրանց ընկերակցում են։"
+            },
+            "react": {
+              "en": "Good. Send them. Let them be looked at for a minute. Everybody should be, once.",
+              "it": "Bene. Mandateli. Che vengano guardati per un minuto. Tutti dovrebbero, una volta.",
+              "hy": "Լավ է։ Ուղարկեք։ Թող մի րոպե իրենց նայեն։ Բոլորը պետք է գոնե մեկ անգամ դա զգան։"
+            }
+          },
+          {
+            "tac": "elevate",
+            "plays": [
+              "curator",
+              "critic"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "They ask if they can help carry. That’s the only question we want.",
+              "it": "Chiedono se possono aiutare a portare. È l’unica domanda che vogliamo.",
+              "hy": "Հարցնում են՝ կարո՞ղ են օգնել տանել։ Միակ հարցն է, որ ուզում ենք։"
+            },
+            "react": {
+              "en": "Help carry. Hm. A better question than mine. I will not say that twice.",
+              "it": "Aiutare a portare. Mm. Una domanda migliore della mia. Non lo ripeterò.",
+              "hy": "Օգնել տանել։ Հմ։ Իմից լավ հարց է։ Երկրորդ անգամ չեմ ասի։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "collector",
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "They ask why plaster. Nobody asks why tin. Tin explains itself.",
+              "it": "Chiedono perché il gesso. Mai perché la latta. La latta si spiega da sé.",
+              "hy": "Հարցնում են՝ ինչո՞ւ գիպս։ Ինչու թիթեղ՝ երբեք։ Թիթեղն ինքն իրեն է բացատրում։"
+            },
+            "react": {
+              "en": "Tin does explain itself. That is why I love it. Plaster needs you to talk. A lot.",
+              "it": "La latta si spiega da sé. Per questo la amo. Il gesso ha bisogno che parliate. Molto.",
+              "hy": "Թիթեղն իսկապես ինքն իրեն է բացատրում։ Դրա համար եմ սիրում։ Գիպսը պահանջում է, որ խոսեք։ Շատ։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "A question for everyone here. When you mend a thing, do you hide the repair or show it? Your units come back from every walk… how? Patched in secret?",
+          "it": "Una domanda per tutti. Quando riparate una cosa, nascondete la riparazione o la mostrate? I vostri elementi tornano da ogni passeggiata… come? Rattoppati in segreto?",
+          "hy": "Մի հարց բոլորին։ Երբ ինչ-որ բան եք նորոգում, թաքցնո՞ւմ եք նորոգումը, թե՞ ցույց տալիս։ Ձեր միավորներն ամեն զբոսանքից վերադառնում են… ինչպե՞ս։ Գաղտնի կարկատա՞ծ։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "We don’t patch. We recast. The chipped one stays in the corner. The repair is the next unit.",
+              "it": "Non rattoppiamo. Rifondiamo. Quello scheggiato resta in un angolo. La riparazione è l’elemento successivo.",
+              "hy": "Չենք կարկատում։ Նորից ենք ձուլում։ Բեկորովը մնում է անկյունում։ Նորոգումը հաջորդ միավորն է։"
+            },
+            "react": {
+              "en": "The next one as the repair. Hm. You recast, I rivet. We both refuse to throw anything away.",
+              "it": "Il successivo come riparazione. Mm. Voi rifondete, io rivetto. Nessuno dei due butta niente.",
+              "hy": "Հաջորդը՝ որպես նորոգում։ Հմ։ Դուք ձուլում եք, ես գամում եմ։ Երկուսս էլ ոչինչ չենք նետում։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Showing every seam is also a look. Some repairs are there to be photographed.",
+              "it": "Mostrare ogni cucitura è anche uno stile. Certe riparazioni esistono per essere fotografate.",
+              "hy": "Ամեն կար ցույց տալն էլ է ոճ։ Որոշ նորոգումներ կան, որ լուսանկարվեն։"
+            },
+            "react": {
+              "en": "A seam is not a look. A seam is a fact. Photograph it if you like. It stays a fact.",
+              "it": "Una cucitura non è uno stile. È un fatto. Fotografatela, se volete. Resta un fatto.",
+              "hy": "Կարը ոճ չէ։ Կարը փաստ է։ Լուսանկարեք, եթե ուզում եք։ Փաստ է մնում։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": [
+              "student"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Our students spent an hour on your seams. Now they want to rivet everything.",
+              "it": "I nostri studenti hanno passato un’ora sulle vostre cuciture. Ora vogliono rivettare tutto.",
+              "hy": "Մեր ուսանողները մի ժամ ձեր կարերի մոտ անցկացրին։ Հիմա ամեն ինչ գամել են ուզում։"
+            },
+            "react": {
+              "en": "Good. Let them. Start small. A chair. Then a head.",
+              "it": "Bene. Si comincia in piccolo. Una sedia. Poi una testa.",
+              "hy": "Լավ է։ Թող անեն։ Սկսեք փոքրից։ Աթոռից։ Հետո՝ գլուխ։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "Show it. ALWAYS show it. The seam is the proof. Hide the repair and you hide the history. Your units come back smooth. Who sands them? Who decided?",
+          "it": "Mostratela. SEMPRE. La cucitura è la prova. Nascondi la riparazione e nascondi la storia. I vostri elementi tornano lisci. Chi li carteggia? Chi l’ha deciso?",
+          "hy": "Ցույց տվեք։ ՄԻՇՏ ցույց տվեք։ Կարը ապացույց է։ Թաքցնես նորոգումը՝ կթաքցնես պատմությունը։ Ձեր միավորները հարթ են վերադառնում։ Ո՞վ է հղկում։ Ո՞վ որոշեց։"
+        },
+        "tell": {
+          "en": "They are counting the rivets on the nearest head under their breath.",
+          "it": "Conta sottovoce i rivetti della testa più vicina.",
+          "hy": "Կամացուկ հաշվում է ամենամոտ գլխի գամերը։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Honestly? The students sand them. Nobody decided. It just happened. We should have a meeting.",
+              "it": "Sinceramente? Li carteggiano gli studenti. Nessuno l’ha deciso. È successo. Ci vuole una riunione.",
+              "hy": "Ուզո՞ւմ եք անկեղծ։ Ուսանողներն են հղկում։ Ոչ ոք չի որոշել։ Ուղղակի եղավ։ Ժողով է պետք։"
+            },
+            "react": {
+              "en": "Have the meeting. Tell them the rough edge is where the truth gets in. Then bring me a rough one.",
+              "it": "Fate la riunione. Dite loro che dal bordo ruvido entra la verità. Poi portatemene uno ruvido.",
+              "hy": "Արեք ժողովը։ Ասեք՝ ճշմարտությունը կոպիտ եզրից է ներս մտնում։ Հետո մի կոպիտը բերեք ինձ։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A collector asked us to leave a chip on theirs. Said it reminded them of your heads.",
+              "it": "Un collezionista ci ha chiesto di lasciare una scheggia sul suo. Gli ricordava le vostre teste.",
+              "hy": "Մի կոլեկցիոներ խնդրեց իր միավորի բեկորը թողնել։ Ասաց՝ ձեր գլուխներն է հիշեցնում։"
+            },
+            "react": {
+              "en": "Good. They are learning. Tell them a chip is not a style. It is a moment. Leave it.",
+              "it": "Bene. Sta imparando. Ditegli che una scheggia non è uno stile. È un momento. Lasciatela.",
+              "hy": "Լավ է։ Սովորում է։ Ասեք նրան՝ բեկորը ոճ չէ։ Պահ է։ Թողեք։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Who sands them? Venice. Every bridge is sandpaper.",
+              "it": "Chi li carteggia? Venezia. Ogni ponte è carta vetrata.",
+              "hy": "Ո՞վ է հղկում։ Վենետիկը։ Ամեն կամուրջ հղկաթուղթ է։"
+            },
+            "react": {
+              "en": "Venice sands everything. Stone, wood, people. That is why I keep my seams loud.",
+              "it": "Venezia carteggia tutto. Pietra, legno, persone. Per questo tengo le mie cuciture ad alta voce.",
+              "hy": "Վենետիկն ամեն ինչ հղկում է։ Քար, փայտ, մարդիկ։ Դրա համար իմ կարերը բարձրաձայն եմ պահում։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You’ve been counting rivets this whole time. Did the number change?",
+              "it": "Avete contato rivetti tutto il tempo. Il numero è cambiato?",
+              "hy": "Ամբողջ ընթացքում գամեր եք հաշվում։ Թիվը փոխվե՞ց։"
+            },
+            "react": {
+              "en": "…Four hundred and twelve. It never changes. That is why I count. Rivets stay put. Arguments don’t.",
+              "it": "…Quattrocentododici. Non cambia mai. Per questo li conto. I rivetti restano. Le discussioni no.",
+              "hy": "…Չորս հարյուր տասներկու։ Երբեք չի փոխվում։ Դրա համար եմ հաշվում։ Գամերը մնում են։ Վեճերը՝ ոչ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Let’s ask them. Who here has mended something and left the crack showing? Hands up. Good. Many hands. And who sands everything smooth? Ah.",
+          "it": "Chiediamolo a loro. Chi qui ha riparato qualcosa lasciando la crepa in vista? Mani in alto. Bene. Tante mani. E chi carteggia tutto liscio? Ah.",
+          "hy": "Հարցնենք իրենց։ Ո՞վ է ինչ-որ բան նորոգել ու ճաքը բաց թողել։ Ձեռքերը վեր։ Լավ է։ Շատ ձեռքեր։ Իսկ ո՞վ է ամեն ինչ հարթ հղկում։ Ա՜։"
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": [
+              "critic",
+              "student"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Lovely. And who looked at the seams, thought “gorgeous”, and felt slightly guilty?",
+              "it": "Bello. E chi ha guardato le cuciture, pensato «stupende», e si è sentito un po’ in colpa?",
+              "hy": "Սիրուն է։ Իսկ ո՞վ նայեց կարերին, մտածեց «հրաշք է» ու մի քիչ մեղավոր զգաց։"
+            },
+            "react": {
+              "en": "Guilt is a seam too. Leave it showing. It is honest. More honest than a review.",
+              "it": "Anche la colpa è una cucitura. Lasciatela in vista. È onesta. Più onesta di una recensione.",
+              "hy": "Մեղքն էլ է կար։ Թողեք, որ երևա։ Ազնիվ է։ Ավելի ազնիվ, քան գրախոսականը։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Hands down, everyone. The heads are taking attendance.",
+              "it": "Giù le mani, tutti. Le teste stanno facendo l’appello.",
+              "hy": "Ձեռքերն իջեցրեք, բոլորդ։ Գլուխները ներկա-բացակա են անում։"
+            },
+            "react": {
+              "en": "Ha. They are. Every face. They never forget one. Behave, everyone.",
+              "it": "Ah. È vero. Ogni volto. Non ne dimenticano uno. Comportatevi bene, tutti.",
+              "hy": "Հա։ Իսկապես։ Ամեն դեմք։ Ոչ մեկին չեն մոռանում։ Բոլորդ՝ խելոք մնացեք։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "A crowd that stays for the joins is every curator’s dream. Ask the one at the back.",
+              "it": "Un pubblico che resta per le giunture: il sogno di ogni curatela. Chiedete lì in fondo.",
+              "hy": "Միացումների համար մնացող ամբոխը ամեն համադրողի երազանքն է։ Հարցրեք վերջում կանգնածին։"
+            },
+            "react": {
+              "en": "The one at the back has looked at one rivet for twenty minutes. Good. That is the work.",
+              "it": "Lì in fondo fissano un rivetto da venti minuti. Bene. Questa è l’opera.",
+              "hy": "Վերջում կանգնածը քսան րոպե է՝ մի գամի է նայում։ Լավ է։ Դա է գործը։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Between us. The tin bites. The forklift is always late. The skylight cooks us at noon. And I have never been happier. The worst part of yours?",
+          "it": "Tra noi. La latta morde. Il muletto è sempre in ritardo. Il lucernario ci cuoce a mezzogiorno. E non ho mai avuto un anno così felice. Il peggio del vostro?",
+          "hy": "Մեր մեջ ասած։ Թիթեղը կծում է։ Բեռնիչը միշտ ուշանում է։ Կեսօրին լուսամուտը մեզ եփում է։ Ու երբեք այսքան երջանիկ չեմ եղել։ Իսկ ձեր ամենավատ մա՞սը։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "The moment a unit leaves the mould. Will it crack? Everyone holds their breath.",
+              "it": "Quando un elemento esce dallo stampo. Si creperà? Tutti trattengono il fiato.",
+              "hy": "Երբ միավորը կաղապարից դուրս է գալիս։ Կճաքի՞։ Բոլորը շունչները պահում են։"
+            },
+            "react": {
+              "en": "Holding the breath. Yes. Every time the forklift lifts a head. The same breath.",
+              "it": "Trattenere il fiato. Sì. Ogni volta che il muletto solleva una testa. Lo stesso fiato.",
+              "hy": "Շունչը պահել։ Այո։ Ամեն անգամ, երբ բեռնիչը գլուխ է բարձրացնում։ Նույն շունչը։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Coming home to a studio where nothing rusts. It feels so unambitious.",
+              "it": "Tornare in uno studio dove niente arrugginisce. Sembra così poco ambizioso.",
+              "hy": "Վերադառնալ արվեստանոց, որտեղ ոչինչ չի ժանգոտում։ Այնքան անհավակնոտ է թվում։"
+            },
+            "react": {
+              "en": "Ha! Leave the units out in the rain for a week. Bring them to me. Then we talk ambition.",
+              "it": "Ah! Lasciate gli elementi una settimana sotto la pioggia. Portatemeli. Poi parliamo di ambizione.",
+              "hy": "Հա՜։ Միավորները մեկ շաբաթ անձրևի տակ թողեք։ Բերեք ինձ։ Հետո կխոսենք հավակնության մասին։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "There’s no worst part. It’s art, not a scrapyard.",
+              "it": "Non c’è una parte peggiore. È arte, non uno sfasciacarrozze.",
+              "hy": "Ամենավատ մաս չկա։ Արվեստ է, ոչ թե ջարդոնանոց։"
+            },
+            "react": {
+              "en": "Every studio is a scrapyard. Some just sweep more. I don’t sweep.",
+              "it": "Ogni studio è uno sfasciacarrozze. Alcuni spazzano di più. Io non spazzo.",
+              "hy": "Ամեն արվեստանոց ջարդոնանոց է։ Ոմանք ուղղակի ավելի շատ են ավլում։ Ես չեմ ավլում։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "Off the record. The tin bites, the forklift is late, the skylight cooks us. And I have never been happier. Never. Your turn. The worst part?",
+          "it": "Fuori verbale. La latta morde, il muletto è in ritardo, il lucernario ci cuoce. E non ho mai avuto un anno così felice. Mai. Tocca a voi. Il peggio?",
+          "hy": "Մեր մեջ ասած։ Թիթեղը կծում է, բեռնիչը ուշանում է, լուսամուտը մեզ եփում է։ Ու երբեք այսքան երջանիկ չեմ եղել։ Երբեք։ Ձեր հերթն է։ Ամենավա՞տը։"
+        },
+        "tell": {
+          "en": "They say “off the record” at full sermon volume.",
+          "it": "Dice «fuori verbale» col volume di una predica.",
+          "hy": "«Մեր մեջ ասած» է ասում՝ քարոզի ամբողջ ձայնով։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Bridges. On every bridge we count the units twice. Once we counted eleven.",
+              "it": "I ponti. Su ogni ponte contiamo gli elementi due volte. Una volta erano undici.",
+              "hy": "Կամուրջները։ Ամեն կամրջի վրա միավորները երկու անգամ ենք հաշվում։ Մի անգամ տասնմեկ էին։"
+            },
+            "react": {
+              "en": "Eleven. And the twelfth? …Found? Good. Never lose one. Every piece was something.",
+              "it": "Undici. E il dodicesimo? …Trovato? Bene. Mai perderne uno. Ogni pezzo era qualcosa.",
+              "hy": "Տասնմեկ։ Իսկ տասներկուերո՞րդը։ …Գտա՞ք։ Լավ է։ Երբեք մեկը չկորցնեք։ Ամեն կտոր մի բան էր։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "The worst part? Plaster doesn’t rust. We’ve tried.",
+              "it": "Il peggio? Il gesso non arrugginisce. Ci abbiamo provato.",
+              "hy": "Ամենավա՞տը։ Գիպսը չի ժանգոտում։ Փորձել ենք։"
+            },
+            "react": {
+              "en": "Ha. Don’t try. Plaster gets its own scars. Wait for them.",
+              "it": "Ah. Non provateci. Il gesso si fa le sue cicatrici. Aspettatele.",
+              "hy": "Հա։ Մի փորձեք։ Գիպսն իր սպիներն է ունենում։ Սպասեք դրանց։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "We’ll never know how it feels to be stared at by giants all day. Must be restful.",
+              "it": "Non sapremo mai cosa vuol dire essere fissati da giganti tutto il giorno. Dev’essere riposante.",
+              "hy": "Երբեք չենք իմանա, թե ինչ է ամբողջ օրը հսկաների հայացքի տակ լինելը։ Երևի հանգստացնող է։"
+            },
+            "react": {
+              "en": "Restful, no. Honest, yes. Nobody lies in front of them. Try it.",
+              "it": "Riposante, no. Onesto, sì. Davanti a loro nessuno mente. Provateci.",
+              "hy": "Հանգստացնող՝ ոչ։ Ազնիվ՝ այո։ Նրանց առաջ ոչ ոք չի ստում։ Փորձեք։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Off the record? They heard that in the Giardini.",
+              "it": "Fuori verbale? L’hanno sentito fino ai Giardini.",
+              "hy": "Մեր մե՞ջ ասած։ Ջարդինիում էլ լսեցին։"
+            },
+            "react": {
+              "en": "Good. Let the Giardini hear. Some things should be said loudly. Even off the record.",
+              "it": "Bene. Che sentano i Giardini. Certe cose vanno dette forte. Anche fuori verbale.",
+              "hy": "Լավ է։ Թող Ջարդինին լսի։ Որոշ բաներ պետք է բարձր ասել։ Նույնիսկ մեր մեջ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we are among friends: the tin bites, the forklift is late, and everyone is HERE. And you, out there with your clean plaster? Doesn’t it get lonely?",
+          "it": "Visto che siamo tra amici: la latta morde, il muletto è in ritardo e sono tutti QUI. E voi, là fuori col vostro gesso pulito? Non vi sentite soli?",
+          "hy": "Քանի որ ընկերների մեջ ենք՝ թիթեղը կծում է, բեռնիչը ուշանում է, ու բոլորը ԱՅՍՏԵՂ են։ Իսկ դուք՝ դրսում, ձեր մաքուր գիպսով։ Միայնակ չե՞ք։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Never. The students talk to the units on the bridges. Like heavy friends.",
+              "it": "Mai. Sui ponti gli studenti parlano con gli elementi. Come amici pesanti.",
+              "hy": "Երբեք։ Կամուրջների վրա ուսանողները խոսում են միավորների հետ։ Ծանր ընկերների պես։"
+            },
+            "react": {
+              "en": "Heavy friends. Yes. That is what my heads are. Very heavy. Very good friends.",
+              "it": "Amici pesanti. Sì. È quello che sono le mie teste. Pesantissime. Ottime amiche.",
+              "hy": "Ծանր ընկերներ։ Այո։ Իմ գլուխներն էլ այդպիսին են։ Շատ ծանր։ Շատ լավ ընկերներ։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Lonely? A collector walked the whole route with us yesterday. In loafers.",
+              "it": "Soli? Ieri un collezionista ha fatto tutto il percorso con noi. In mocassini.",
+              "hy": "Միայնա՞կ։ Երեկ մի կոլեկցիոներ ամբողջ երթուղին մեզ հետ քայլեց։ Մոկասիններով։"
+            },
+            "react": {
+              "en": "In loafers! The whole way? Then that collector has a seam now. A good one.",
+              "it": "In mocassini! Tutto il percorso? Ecco chi ha una cucitura nuova. Bella.",
+              "hy": "Մոկասիննե՜րով։ Ամբողջ ճանապարհը։ Ուրեմն հիմա նա էլ կար ունի։ Լավ կար։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Lonely’s fine. Nobody has to stare at us all day.",
+              "it": "La solitudine va bene. Nessuno deve fissarci tutto il giorno.",
+              "hy": "Միայնակ լինելը լավ է։ Ոչ ոք ստիպված չէ ամբողջ օրը մեզ նայել։"
+            },
+            "react": {
+              "en": "That is not the boast you think. To be looked at is a gift. Ask my heads.",
+              "it": "Non è il vanto che credete. Essere guardati è un dono. Chiedete alle mie teste.",
+              "hy": "Դա այն պարծանքը չէ, ինչ կարծում եք։ Երբ քեզ նայում են, դա նվեր է։ Հարցրեք իմ գլուխներին։"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross and they follow the crowd. A card for Aram: “Our curator. Tell them the heads sent you.”",
+      "it": "La folla segue la Croce e Cuba segue la folla. Un biglietto per Aram: «La nostra curatela. Dite che vi mandano le teste.»",
+      "hy": "Ամբոխը հետևում է Խաչին, իսկ նա՝ ամբոխին։ Մի այցեքարտ Արամի համար՝ «Մեր համադրողը։ Ասեք, որ գլուխներն են ձեզ ուղարկել»։"
+    },
+    "friends": {
+      "en": "The crowd drifts back in to the heads. They don’t. “Bring me a broken unit one day. I’ll show you how to keep it.”",
+      "it": "La folla rientra pian piano dalle teste. Cuba no. «Un giorno portatemi un elemento rotto. Vi insegno a tenerlo.»",
+      "hy": "Ամբոխը կամաց վերադառնում է գլուխների մոտ։ Նա՝ ոչ։ «Մի օր կոտրված միավոր բերեք ինձ։ Ցույց կտամ՝ ինչպես պահել»։"
+    },
+    "room": {
+      "en": "The crowd is yours. They stand in the doorway, arms folded, staring after you, exactly like the heads.",
+      "it": "La folla è vostra. Cuba resta sulla soglia, braccia conserte, a fissarvi, proprio come le teste.",
+      "hy": "Ամբոխը ձերն է։ Նա կանգնած է դռան մեջ՝ ձեռքերը կրծքին, ու նայում է ձեր ետևից՝ ճիշտ գլուխների պես։"
+    },
+    "cold": {
+      "en": "“Too smooth,” they say, and go back inside. Every head watches you leave. Not one of them blinks.",
+      "it": "«Troppo lisci», dice, e torna dentro. Ogni testa vi guarda andare via. Nessuna batte ciglio.",
+      "hy": "«Չափազանց հարթ է»,— ասում է ու ներս գնում։ Բոլոր գլուխները նայում են, թե ինչպես եք հեռանում։ Ոչ մեկը չի թարթում։"
+    },
+    "lost": {
+      "en": "The skylight catches the rivets. All twelve go in to look, slowly. Every head stares back. The room is theirs.",
+      "it": "Il lucernario accende i rivetti. Tutti e dodici entrano a guardare, piano. Ogni testa ricambia lo sguardo. La sala è di Cuba.",
+      "hy": "Լուսամուտի լույսը ընկնում է գամերին։ Տասներկուսն էլ դանդաղ ներս են մտնում նայելու։ Բոլոր գլուխները ետ են նայում։ Սրահը նրանցն է։"
+    },
+    "draw": {
+      "en": "A forklift beeps somewhere off Via Garibaldi. Everyone turns. Nobody won; the heads saw all of it.",
+      "it": "Un muletto suona oltre Via Garibaldi. Tutti si voltano. Non ha vinto nessuno; le teste hanno visto tutto.",
+      "hy": "Վիա Գարիբալդիի կողմերում ինչ-որ տեղ բեռնիչն է ազդանշան տալիս։ Բոլորը շրջվում են։ Ոչ ոք չհաղթեց՝ գլուխներն ամեն ինչ տեսան։"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Grass Babies, Moon Babies (Japan, 2026), as a paper cutout. In the white hall dolls in loud onesies and gold
+     sunglasses sit on the scaffold tower; one climbs a rope hand over hand and slides back; a visitor in black
+     rocks a doll in her arms; the hanging baby bottles sway; a doll rocks in the rocking chair. One 6 s loop. -->
+<defs>
+  <filter id="jp-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <pattern id="jp-m" width="10" height="8" patternUnits="userSpaceOnUse"><rect width="10" height="8" fill="#b4b5b2"/><circle cx="2" cy="2" r=".7" fill="#ecece8"/><circle cx="7" cy="5.5" r=".6" fill="#7d7e7b"/><circle cx="5" cy="1" r=".4" fill="#ecece8"/></pattern>
+  <g id="jp-d"><ellipse cx="-2" cy="-.6" rx="1.8" ry="1.3" fill="currentColor"/><ellipse cx="2" cy="-.6" rx="1.8" ry="1.3" fill="currentColor"/><ellipse cy="-4.5" rx="3.3" ry="4" fill="currentColor" class="jp-e"/><path d="M-3 -6l-2 3M3 -6l2 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cy="-10.6" r="3" class="jp-sk jp-e"/><rect x="-2.8" y="-11.6" width="5.6" height="1.7" rx=".6" fill="#C9A227"/></g>
+  <style>
+    .jp-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .jp-sk { fill: var(--jp-s, #e2b894); }
+    .jp-climb { animation: jp-climb 3s ease-in infinite; }
+    .jp-rock { transform-origin: 170px 100px; animation: jp-rock 1s ease-in-out infinite alternate; }
+    .jp-chair { transform-origin: 242px 134px; animation: jp-chair 2s ease-in-out infinite alternate; }
+    .jp-bot { transform-box: fill-box; transform-origin: 50% 0; animation: jp-bot 3s ease-in-out infinite alternate; }
+    @keyframes jp-climb { 0% { transform: translateY(0); } 25% { transform: translateY(-4px); } 50% { transform: translateY(-8px); } 75% { transform: translateY(-12px); } 82% { transform: translateY(-12px); } 100% { transform: translateY(0); } }
+    @keyframes jp-rock { from { transform: rotate(-12deg); } to { transform: rotate(12deg); } }
+    @keyframes jp-chair { from { transform: rotate(-6deg); } to { transform: rotate(6deg); } }
+    @keyframes jp-bot { from { transform: rotate(-7deg); } to { transform: rotate(7deg); } }
+    @media (prefers-reduced-motion: reduce) { .jp-climb, .jp-rock, .jp-chair, .jp-bot { animation: none; } }
+  </style>
+</defs>
+<!-- back: white hall, beams and skylights, projection screen -->
+<rect width="320" height="180" fill="#F7F6F2"/>
+<rect width="320" height="20" fill="#eeede8"/>
+<path d="M20 4h40v10H20zM100 4h40v10h-40zM180 4h40v10h-40zM260 4h40v10h-40z" fill="#fffef9" stroke="#dcdbd5" stroke-width=".8"/>
+<path d="M0 20h320M80 0v20M160 0v20M240 0v20" stroke="#d6d5cf" stroke-width="2"/>
+<rect x="276" y="28" width="34" height="22" fill="#dfe6ea" stroke="#c8cfd3" stroke-width=".8"/>
+<!-- floor: speckled marble chips -->
+<rect y="128" width="320" height="52" fill="url(#jp-m)"/><path d="M0 128h320" stroke="#8d8e8c" stroke-width="1"/>
+<path d="M0 150h320" stroke="#d4d4d0" stroke-width="4" opacity=".7"/>
+<!-- mid: the scaffold tower with dolls -->
+<g filter="url(#jp-p)">
+  <path d="M68 24h4v104h-4zM114 24h4v104h-4zM91 24h3v104h-3z" fill="#b9bcbf" class="jp-e"/>
+  <path d="M66 52h54v4H66zM66 80h54v4H66zM66 106h54v4H66zM66 24h54v3H66z" fill="#D9B98A" class="jp-e"/>
+  <path d="M72 30l42 22M72 58l42 22M114 84l-42 22" stroke="#b9bcbf" stroke-width="1"/>
+</g>
+<g filter="url(#jp-p)">
+  <use href="#jp-d" x="78" y="52" style="color:#F28C28;--jp-s:#8d5a3b"/><use href="#jp-d" x="104" y="52" style="color:#2FA3A0;--jp-s:#f0c8a0"/>
+  <use href="#jp-d" x="84" y="80" style="color:#9b59b6;--jp-s:#c58c62"/><use href="#jp-d" x="108" y="106" style="color:#F2A7C3;--jp-s:#5e3a26"/>
+  <use href="#jp-d" x="76" y="106" style="color:#7DB36B;--jp-s:#e2b894"/>
+</g>
+<!-- the hanging baby bottles -->
+<g filter="url(#jp-p)" stroke="#8a8a86" stroke-width=".6">
+  <g class="jp-bot"><path d="M136 20v16"/><path d="M134 36h4v2l2 2v10h-8V40l2-2z" fill="#F2A7C3" class="jp-e"/></g>
+  <g class="jp-bot" style="animation-delay:-1s"><path d="M146 20v22"/><path d="M144 42h4v2l2 2v10h-8V46l2-2z" fill="#fffcf5" class="jp-e"/></g>
+  <g class="jp-bot" style="animation-delay:-2s"><path d="M156 20v12"/><path d="M154 32h4v2l2 2v10h-8V36l2-2z" fill="#F2A7C3" class="jp-e"/></g>
+  <g class="jp-bot" style="animation-delay:-.5s"><path d="M166 20v19"/><path d="M164 39h4v2l2 2v10h-8V43l2-2z" fill="#fffcf5" class="jp-e"/></g>
+</g>
+<!-- ropes from the ceiling, dolls climbing -->
+<path d="M206 20v104M228 20v96M258 20v80" stroke="#cdb894" stroke-width="1.6"/>
+<g filter="url(#jp-p)">
+  <use href="#jp-d" x="258" y="64" style="color:#F28C28;--jp-s:#f0c8a0"/>
+  <g class="jp-climb"><g transform="translate(228 74)" style="color:#2FA3A0;--jp-s:#8d5a3b">
+    <path d="M-2 -1v4M2 -1v4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><ellipse cy="-5" rx="3.3" ry="4.4" fill="currentColor" class="jp-e"/>
+    <path d="M-2.6 -8l2 -5M2.6 -8l-2 -5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cy="-11.4" r="3" class="jp-sk jp-e"/><rect x="-2.8" y="-12.4" width="5.6" height="1.7" rx=".6" fill="#C9A227"/>
+  </g></g>
+  <use href="#jp-d" x="206" y="104" style="color:#F2A7C3;--jp-s:#c58c62"/>
+</g>
+<!-- the rocking chair with its doll -->
+<g class="jp-chair" filter="url(#jp-p)">
+  <path d="M230 134c8 2 18 2 26-2" stroke="#3a3a3a" stroke-width="2" fill="none"/>
+  <path d="M234 133v-12h16v12M250 121l4-22h-3l-4 22" stroke="#3a3a3a" stroke-width="2" fill="none" stroke-linejoin="round"/>
+  <path d="M233 119h18v3h-18z" fill="#5a5a5a"/>
+  <use href="#jp-d" x="242" y="119" style="color:#7DB36B;--jp-s:#5e3a26"/>
+</g>
+<!-- navy mats with lying dolls -->
+<g filter="url(#jp-p)"><path d="M100 128h46l4 8h-54z" fill="#1F2A44" class="jp-e"/></g>
+<path d="M106 131h1M114 133h1M128 130h1M140 133h1M120 134h1" stroke="#fff" stroke-width="1" stroke-linecap="round"/>
+<g filter="url(#jp-p)"><use href="#jp-d" transform="translate(112 132) rotate(-80)" style="color:#F28C28;--jp-s:#f0c8a0"/><use href="#jp-d" transform="translate(132 132) rotate(84)" style="color:#2FA3A0;--jp-s:#8d5a3b"/></g>
+<!-- the visitor in black, rocking a doll -->
+<g filter="url(#jp-p)">
+  <path d="M164 136l1-16h4l-1 16zM172 136l-1-16h4l1 16z" fill="#141414"/><path d="M162 136h7v2h-7zM171 136h7v2h-7z" fill="#2a2a2a"/>
+  <path d="M162 96h16l3 26h-22z" fill="#1b1b1b" class="jp-e"/><path d="M166 98l-1 23M170 98v23M174 98l1 23" stroke="#3a3a3a" stroke-width=".8"/>
+  <circle cx="170" cy="90" r="4.8" fill="#e8c4a0" class="jp-e"/><path d="M165 90c0-7 10-7 10 0l-1-2h-8z" fill="#141414"/>
+</g>
+<g class="jp-rock" filter="url(#jp-p)">
+  <use href="#jp-d" transform="translate(177 105) rotate(-90) scale(1.2)" style="color:#F2A7C3;--jp-s:#c58c62"/>
+  <path d="M162 100c-1 6 1 10 6 10s10-1 12-6" stroke="#1b1b1b" stroke-width="3" fill="none" stroke-linecap="round"/>
+</g>
+</svg>

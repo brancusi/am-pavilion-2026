@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- WURUS* – What the Earth provides us with... (Senegal, 2026), as a paper cutout. Caroline Guèye's black maze in
+     Palazzo Navagero under the timber beams: through a slit, a gold brass lattice; in the mirrored column, a starburst
+     of rods; through a window, a tangle of gold wire cubes. The gold lines slide and split in their mirror copies, a
+     small light orbits behind the lattice and drags its shadows, highlights run down the rods and the starburst
+     twinkles in turn. One 6 s loop. -->
+<defs>
+  <filter id="sen-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#000" flood-opacity=".5"/></filter>
+  <linearGradient id="sen-m" x1="0" x2="1"><stop offset="0" stop-color="#5d6166"/><stop offset=".5" stop-color="#B8BCC2"/><stop offset="1" stop-color="#4a4d52"/></linearGradient>
+  <clipPath id="sen-c1"><rect x="68" y="30" width="22" height="88"/></clipPath>
+  <clipPath id="sen-c3"><rect x="214" y="44" width="48" height="48"/></clipPath>
+  <g id="sen-lat" fill="none"><circle cx="74" cy="38" r="6"/><circle cx="85" cy="44" r="7"/><circle cx="72" cy="52" r="5"/><circle cx="80" cy="60" r="6"/><circle cx="91" cy="64" r="5"/><circle cx="70" cy="68" r="7"/><circle cx="84" cy="76" r="7"/><circle cx="73" cy="84" r="5"/><circle cx="90" cy="88" r="6"/><circle cx="78" cy="96" r="6"/><circle cx="68" cy="102" r="5"/><circle cx="88" cy="106" r="7"/><circle cx="76" cy="114" r="5"/><circle cx="64" cy="58" r="5"/><circle cx="96" cy="78" r="6"/></g>
+  <path id="sen-cube" d="M0 0h12v12h-12zM5-5h12v12h-12zM0 0l5-5M12 0l5-5M12 12l5-5M0 12l5-5" fill="none"/>
+  <style>
+    .sen-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .sen-sl { animation: sen-sl 6s ease-in-out infinite; }
+    .sen-sr { animation: sen-sl 6s ease-in-out infinite reverse; }
+    .sen-orb { transform-origin: 79px 74px; animation: sen-orb 6s linear infinite; }
+    .sen-sh { animation: sen-sh 6s linear infinite; }
+    .sen-run { stroke-dasharray: 6 60; animation: sen-run 2s linear infinite; }
+    .sen-tw { opacity: .2; animation: sen-tw 1.5s ease-in-out infinite; }
+    @keyframes sen-sl { 0%, 100% { transform: translateX(-5px); } 50% { transform: translateX(5px); } }
+    @keyframes sen-orb { from { transform: rotate(0); } to { transform: rotate(360deg); } }
+    @keyframes sen-sh { 0%, 100% { transform: translate(-3px, 2px); } 25% { transform: translate(0, -3px); } 50% { transform: translate(3px, -2px); } 75% { transform: translate(0, 3px); } }
+    @keyframes sen-run { from { stroke-dashoffset: 66; } to { stroke-dashoffset: 0; } }
+    @keyframes sen-tw { 0%, 100% { opacity: .15; } 30% { opacity: 1; } 60% { opacity: .15; } }
+    @media (prefers-reduced-motion: reduce) { .sen-sl, .sen-sr, .sen-orb, .sen-sh, .sen-run, .sen-tw { animation: none; } }
+  </style>
+</defs>
+<!-- back: black walls, dark timber beams -->
+<rect width="320" height="180" fill="#111111"/>
+<rect width="320" height="22" fill="#3a2717"/>
+<path d="M0 4h320M0 12h320M0 20h320" stroke="#6b4a2e" stroke-width="4"/>
+<path d="M30 0v22M90 0v22M150 0v22M210 0v22M270 0v22" stroke="#1d140c" stroke-width="2"/>
+<rect y="22" width="320" height="104" fill="#161616"/>
+<!-- left: the slit and the honeycomb lattice on a white wall -->
+<g filter="url(#sen-p)"><rect x="66" y="28" width="26" height="92" fill="#0a0a0a" class="sen-e"/></g>
+<rect x="68" y="30" width="22" height="88" fill="#F4ECD8"/>
+<g clip-path="url(#sen-c1)">
+  <circle cx="79" cy="58" r="4" fill="#fff6d0" class="sen-orb"/>
+  <g class="sen-sh"><use href="#sen-lat" stroke="#b5ab95" stroke-width="2.2" transform="translate(4 3)"/></g>
+  <g class="sen-sl"><use href="#sen-lat" stroke="#C9A227" stroke-width="2"/><use href="#sen-lat" stroke="#8C6D1F" stroke-width=".8"/></g>
+  <g class="sen-sr" opacity=".45"><use href="#sen-lat" stroke="#C9A227" stroke-width="1.4" transform="translate(9 -6)"/></g>
+</g>
+<!-- centre: the mirrored column with the starburst of rods -->
+<g filter="url(#sen-p)">
+  <path d="M130 24h60l-4 100h-52z" fill="url(#sen-m)" class="sen-e"/>
+  <rect x="138" y="30" width="44" height="88" fill="#0d0d0d"/>
+  <path d="M144 38h32v72h-32zM150 48h20v52h-20z" stroke="#3a3c40" stroke-width=".8" fill="none"/>
+  <g class="sen-sl" style="animation-duration:3s">
+    <path d="M166 76L183 88M163 77L178 107M163 81L169 120M160 80L159 124M158 78L149 118M154 79L141 103M154 75L136 83M156 73L137 60M154 69L142 41M158 68L151 28M160 70L161 24M164 67L171 30M165 70L179 45M164 73L184 65" stroke="#d9d6cf" stroke-width=".8"/>
+    <path d="M164 74L178 76M167 78L176 92M164 79L171 104M161 78L163 111M158 82L155 110M156 78L148 102M156 76L143 89M152 74L142 72M155 71L144 56M158 71L149 44M159 66L157 37M162 68L165 38M163 71L172 46M167 71L177 59" stroke="#C9A227" stroke-width="1"/>
+  </g>
+  <path d="M160 70L161 24M158 82L155 110M154 75L136 83M164 73L184 65" stroke="#fffcf5" stroke-width="1.2" class="sen-run"/>
+  <g fill="#fffcf5"><circle cx="150" cy="44" r="1.4" class="sen-tw"/><circle cx="174" cy="52" r="1.2" class="sen-tw" style="animation-delay:-.3s"/><circle cx="178" cy="96" r="1.4" class="sen-tw" style="animation-delay:-.6s"/><circle cx="146" cy="104" r="1.2" class="sen-tw" style="animation-delay:-.9s"/><circle cx="160" cy="74" r="2" class="sen-tw" style="animation-delay:-1.2s"/></g>
+  <rect x="130" y="24" width="60" height="100" fill="none" class="sen-e"/>
+</g>
+<!-- right: the window onto the gold wire cubes, and the small amber window -->
+<g filter="url(#sen-p)"><rect x="212" y="42" width="52" height="52" fill="#0a0a0a" class="sen-e"/></g>
+<rect x="214" y="44" width="48" height="48" fill="#ebe4d2"/>
+<g clip-path="url(#sen-c3)" stroke-linejoin="round">
+  <g class="sen-sr" opacity=".45" stroke="#C9A227" stroke-width="1.2"><use href="#sen-cube" transform="translate(222 70) rotate(-20)"/><use href="#sen-cube" transform="translate(246 52) rotate(15)"/></g>
+  <g class="sen-sl" stroke="#C9A227" stroke-width="1.8">
+    <use href="#sen-cube" transform="translate(218 54) rotate(10)"/><use href="#sen-cube" transform="translate(234 62) rotate(-25) scale(1.3)"/><use href="#sen-cube" transform="translate(246 76) rotate(30)"/><use href="#sen-cube" transform="translate(226 80) rotate(-5) scale(.8)"/><use href="#sen-cube" transform="translate(250 48) rotate(-40) scale(.9)"/>
+  </g>
+  <path d="M232 60l14 14" stroke="#fffcf5" stroke-width="1.2" class="sen-run" style="animation-delay:-1s"/>
+</g>
+<g filter="url(#sen-p)"><rect x="236" y="104" width="20" height="10" fill="#E8A33A" class="sen-e"/><path d="M240 112l4-5 3 3 4-5 3 7z" fill="#8C6D1F"/></g>
+<!-- edge mirrors -->
+<g filter="url(#sen-p)"><path d="M16 24l26 8v94l-26 10z" fill="url(#sen-m)" class="sen-e"/><path d="M304 24l-26 8v94l26 10z" fill="url(#sen-m)" class="sen-e"/></g>
+<path d="M22 40l14 4M22 46l14 4" stroke="#e8e8e8" stroke-width="1" opacity=".6"/>
+<!-- front: the pale resin floor, small round floor lights -->
+<path d="M0 126h320v54h-320z" fill="#D9D6CF"/>
+<path d="M60 126l-60 30M260 126l60 30" stroke="#c4c0b8" stroke-width="1"/>
+<g fill="#e7f59a"><circle cx="64" cy="128" r="2"/><circle cx="128" cy="128" r="2"/><circle cx="196" cy="128" r="2"/><circle cx="266" cy="128" r="2"/></g>
+<g fill="#e7f59a" opacity=".35"><ellipse cx="64" cy="130" rx="8" ry="2"/><ellipse cx="128" cy="130" rx="8" ry="2"/><ellipse cx="196" cy="130" rx="8" ry="2"/><ellipse cx="266" cy="130" rx="8" ry="2"/></g>
+</svg>

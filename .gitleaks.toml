@@ -16,6 +16,7 @@ regexes = [
   '''shadow\.cljs\.devtools[^"]*":"[0-9a-f]+''',     # shadow-cljs build hashes
   '''pk\.eyJ[A-Za-z0-9_.-]+''',                      # the Mapbox public token (pk.*), browser-only by design
   '''invKeySchedule|keyRotateSpeed|this\.key=this\.subtle''',  # minified libraries
+  '''",\s*"[a-z][a-zA-Z0-9-]*(\.[a-zA-Z0-9-]+){2,}"?$''',   # an i18n catalog key after a line with “api” in it (rapinando, capite)
 ]
 
 # Keys the default rules don't know.

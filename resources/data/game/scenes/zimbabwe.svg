@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Second Nature | Manyonga (Zimbabwe, 2026), as a paper cutout. A bright room by the Pietà on the Riva: Eva Raath's
+     scarlet and hot-pink cloth banners hang from the ceiling and pool on the herringbone parquet, a pink face banner on
+     the back wall, and Franklyn Dzingai's orange-and-blue portrait on the right. The banners sway out of step in the
+     draught from the window, the red tail ripples across the floor, the painted disc rings turn, the pink face opens its
+     eyes once, and the visitor at the window turns. One 12 s loop. -->
+<defs>
+  <filter id="zim-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <style>
+    .zim-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .zim-b1 { transform-origin: 121px 10px; animation: zim-sw 4s ease-in-out infinite; }
+    .zim-b2 { transform-origin: 149px 10px; animation: zim-sw 6s ease-in-out -1s infinite; }
+    .zim-b3 { transform-origin: 182px 32px; animation: zim-sw2 3s ease-in-out infinite; }
+    .zim-t { animation: zim-t 3s ease-in-out infinite; }
+    .zim-ring { transform-box: fill-box; transform-origin: center; animation: zim-r 12s linear infinite; }
+    .zim-open { opacity: 0; animation: zim-open 12s steps(1) infinite; }
+    .zim-shut { animation: zim-shut 12s steps(1) infinite; }
+    .zim-head { transform-box: fill-box; transform-origin: center; animation: zim-head 12s ease-in-out infinite; }
+    @keyframes zim-sw { 0%, 100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+    @keyframes zim-sw2 { 0%, 100% { transform: rotate(-1deg); } 50% { transform: rotate(1deg); } }
+    @keyframes zim-t { 0%, 100% { transform: translateY(-1.2px); } 50% { transform: translateY(1.2px); } }
+    @keyframes zim-r { from { transform: rotate(0); } to { transform: rotate(360deg); } }
+    @keyframes zim-open { 0%, 100% { opacity: 0; } 60% { opacity: 1; } 68% { opacity: 0; } }
+    @keyframes zim-shut { 0%, 100% { opacity: 1; } 60% { opacity: 0; } 68% { opacity: 1; } }
+    @keyframes zim-head { 0%, 30%, 80%, 100% { transform: scaleX(1); } 36%, 74% { transform: scaleX(-1); } }
+    @media (prefers-reduced-motion: reduce) { .zim-b1, .zim-b2, .zim-b3, .zim-t, .zim-ring, .zim-open, .zim-shut, .zim-head { animation: none; } .zim-open { opacity: 0; } }
+  </style>
+</defs>
+<!-- back: the bright white room, ceiling and track lights -->
+<rect width="320" height="180" fill="#f6f3ee"/>
+<rect width="320" height="10" fill="#e9e5de"/>
+<path d="M30 8h60" stroke="#151515" stroke-width="1.4"/><path d="M40 8l-2 5h4zM62 8l-2 5h4zM82 8l-2 5h4z" fill="#151515"/>
+<!-- the tall window with arched panes -->
+<g filter="url(#zim-p)">
+  <path d="M62 100v-62a18 14 0 0 1 36 0v62z" fill="#3a2a1e" class="zim-e"/>
+  <path d="M66 98v-60a14 11 0 0 1 28 0v60z" fill="#a9d39a"/>
+  <path d="M66 52c8-4 20-2 28 2v44h-28z" fill="#6fae64"/>
+  <path d="M80 27v71M66 46h28M66 72h28" stroke="#3a2a1e" stroke-width="2"/>
+</g>
+<!-- the pink face banner on the back wall -->
+<g class="zim-b3" filter="url(#zim-p)">
+  <path d="M170 32h26v58l-6-2-7 3-6-2-7 3z" fill="#FF2E7E" class="zim-e"/>
+  <path d="M175 46c0-6 4-9 8-9s8 3 8 9v12c0 6-4 10-8 10s-8-4-8-10z" fill="none" stroke="#151515" stroke-width="1.4"/>
+  <g class="zim-shut" stroke="#151515" stroke-width="1.2" fill="none"><path d="M177 49c1 1.4 3 1.4 4 0M185 49c1 1.4 3 1.4 4 0"/></g>
+  <g class="zim-open" fill="#fffcf5" stroke="#151515" stroke-width=".9"><ellipse cx="179" cy="49" rx="2" ry="1.4"/><ellipse cx="187" cy="49" rx="2" ry="1.4"/></g>
+  <path d="M179 60c2-2 6-2 8 0-2 3-6 3-8 0z" fill="#151515"/><path d="M183 52v4" stroke="#151515" stroke-width="1"/>
+  <path d="M173 74v12M178 72v14M188 72v14M193 74v12" stroke="#fffcf5" stroke-width=".8"/>
+</g>
+<!-- the white column -->
+<g filter="url(#zim-p)"><rect x="161" y="10" width="7" height="116" fill="#fbfaf7" class="zim-e"/></g>
+<!-- the painting: a young man before orange and blue disc rings -->
+<g filter="url(#zim-p)">
+  <rect x="204" y="16" width="60" height="108" fill="#F57C1F" class="zim-e"/>
+  <rect x="206" y="104" width="56" height="18" fill="#2EC4B6"/>
+  <g fill="none" stroke-width="2.6">
+    <g class="zim-ring"><circle cx="216" cy="30" r="8" stroke="#2F7FC1" stroke-dasharray="6 3"/><circle cx="216" cy="30" r="4" stroke="#E5261F"/></g>
+    <g class="zim-ring" style="animation-direction:reverse"><circle cx="250" cy="34" r="9" stroke="#2F7FC1" stroke-dasharray="7 3"/><circle cx="250" cy="34" r="4.6" stroke="#fdd06a"/></g>
+    <g class="zim-ring"><circle cx="214" cy="70" r="7" stroke="#2F7FC1" stroke-dasharray="5 3"/><circle cx="214" cy="70" r="3" stroke="#E5261F"/></g>
+    <g class="zim-ring" style="animation-direction:reverse"><circle cx="254" cy="78" r="8" stroke="#2F7FC1" stroke-dasharray="6 3"/><circle cx="254" cy="78" r="3.6" stroke="#E5261F"/></g>
+  </g>
+  <path d="M208 50h8M248 56h12M208 92h10M250 98h10" stroke="#E5261F" stroke-width="2"/>
+  <circle cx="233" cy="44" r="6" fill="#4a2a1a"/>
+  <path d="M225 52h16l2 34h-20z" fill="#f2a03a"/><path d="M225 58h17M224 64h18M224 70h18M224 76h19M223 82h20" stroke="#E5261F" stroke-width="1.4"/>
+  <path d="M227 86v26M239 86v26" stroke="#1d2a4a" stroke-width="5"/>
+  <rect x="242" y="108" width="12" height="8" rx="1.5" fill="#9aa0a6"/><circle cx="245" cy="112" r="1.8" fill="#555"/><circle cx="251" cy="112" r="1.8" fill="#555"/>
+</g>
+<!-- the parquet -->
+<rect y="124" width="320" height="56" fill="#C98A4B"/>
+<path d="M0 136l8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6M0 152l8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6M0 168l8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6 8-6 8 6" stroke="#b37540" stroke-width="1" fill="none"/>
+<path d="M0 124h320" stroke="#e9e5de" stroke-width="1.2"/>
+<!-- the visitor at the window: a striped paper figure who turns back to the banners -->
+<g filter="url(#zim-p)">
+  <path d="M74 96h12l2 22h-16z" fill="#fffcf5" class="zim-e"/><path d="M73 100h14M73 105h14M73 110h15M72 115h16" stroke="#1d2a5a" stroke-width="1.8"/>
+  <path d="M76 118v8M84 118v8" stroke="#151515" stroke-width="2"/>
+  <g class="zim-head"><circle cx="80" cy="90" r="5" fill="#8a5a3a" class="zim-e"/><path d="M75 88c1-4 9-4 10 0h3v2h-13z" fill="#1d2a5a"/></g>
+</g>
+<!-- the red tail snaking over the parquet (rippling segments) -->
+<g filter="url(#zim-p)" fill="#E5261F">
+  <path class="zim-t" d="M116 124h14l-2 8h-16z"/>
+  <path class="zim-t" style="animation-delay:-.6s" d="M112 131h16l-10 7h-18z"/>
+  <path class="zim-t" style="animation-delay:-1.2s" d="M100 137h18l-14 6h-20z"/>
+  <path class="zim-t" style="animation-delay:-1.8s" d="M84 142h20l-18 5h-22z"/>
+</g>
+<!-- the scarlet banner and the hot-pink banner, hanging from the ceiling -->
+<g class="zim-b1" filter="url(#zim-p)">
+  <path d="M112 10h18v116h-18z" fill="#E5261F" class="zim-e"/>
+  <path d="M116 20l5 8 5-8M115 36l6 10 6-10M121 28v40M116 56l5 6 5-6" stroke="#151515" stroke-width="1.2" fill="none"/>
+  <circle cx="121" cy="84" r="5" fill="none" stroke="#151515" stroke-width="1.2"/><path d="M119 83h1M122 83h1M119 86h4" stroke="#151515" stroke-width="1"/>
+  <circle cx="121" cy="104" r="4" fill="none" stroke="#151515" stroke-width="1.2"/>
+</g>
+<g class="zim-b2" filter="url(#zim-p)">
+  <path d="M140 10h18v112c4 2 6 4 4 6h-26c-2-2 0-4 4-6z" fill="#FF2E7E" class="zim-e"/>
+  <path d="M144 14v80M149 14v86M154 14v80" stroke="#fffcf5" stroke-width=".8"/>
+  <path d="M143 102c0-5 3-7 6-7s6 2 6 7v8c0 4-3 6-6 6s-6-2-6-6z" fill="#FF2E7E" stroke="#151515" stroke-width="1.4"/>
+  <path d="M146 104h2M150 104h2M147 111h4" stroke="#151515" stroke-width="1.2"/>
+</g>
+</svg>

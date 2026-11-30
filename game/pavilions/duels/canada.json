@@ -1,0 +1,820 @@
+{
+  "id": "canada",
+  "version": 2,
+  "note": "Gentle, unhurried, botanically exact; long pauses, Latin names, credits the lily, never says ‘save the world’. Rattled, they hand the question to the plant, give a Latin name or apologise for the humidity. Tease the steam, the fogged glasses, the grow lights and the lily’s strict schedule; never the colonial history, the lily’s namesake or the artist’s origins.",
+  "where": {
+    "en": "Outside the Canada Pavilion, its glass fogged, towards dusk",
+    "it": "Davanti al Padiglione Canada, vetri appannati, verso il crepuscolo",
+    "hy": "Կանադայի տաղավարի դիմաց՝ ապակիները քրտնած, մթնշաղին մոտ"
+  },
+  "intro": {
+    "en": "the Canada Pavilion’s curator",
+    "it": "chi cura il Padiglione Canada",
+    "hy": "Կանադայի տաղավարի համադրողը"
+  },
+  "crowd": ["tourist","tourist","tourist","tourist","influencer","influencer","critic","critic","student","student","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Oh. Hello. Come in, but quickly, mind the door. We keep it like the Amazon in here, for the lily. Sorry about your glasses. Everyone’s glasses.",
+          "it": "Oh. Ciao. Entrate, ma in fretta, attenti alla porta. Qui dentro teniamo un clima da Amazzonia, per la ninfea. Scusate per gli occhiali. Gli occhiali di tutti.",
+          "hy": "Օ՜։ Բարև։ Ներս եկեք, բայց արագ, դռանը զգույշ։ Ներսում Ամազոնիա ենք պահում՝ ջրաշուշանի համար։ Ներողություն ձեր ակնոցների համար։ Բոլորի ակնոցների։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
+            "text": {
+              "en": "It’s the calmest room in Venice. It hasn’t let go of me since May.",
+              "it": "È la stanza più calma di Venezia. Non mi lascia andare da maggio.",
+              "hy": "Վենետիկի ամենահանդարտ սենյակն է։ Մայիսից ինձ բաց չի թողնում։"
+            },
+            "react": {
+              "en": "That’s partly the humidity. But thank you. The lily heard you. It won’t say so.",
+              "it": "In parte è l’umidità. Ma grazie. La ninfea vi ha sentiti. Non lo dirà.",
+              "hy": "Մասամբ խոնավությունն է։ Բայց շնորհակալություն։ Ջրաշուշանը լսեց ձեզ։ Չի ասի։"
+            } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": {
+              "en": "Our glasses fogged on the vaporetto. Your pavilion just made it official.",
+              "it": "Gli occhiali ci si sono appannati sul vaporetto. Il vostro padiglione l’ha reso ufficiale.",
+              "hy": "Ակնոցներս վապորետտոյում էին քրտնել։ Ձեր տաղավարը պարզապես պաշտոնականացրեց։"
+            },
+            "react": {
+              "en": "Then you’re acclimatised. Some visitors take a week. Some never come out.",
+              "it": "Allora siete acclimatati. Ad alcuni serve una settimana. Alcuni non escono più.",
+              "hy": "Ուրեմն կլիմայավարժվել եք։ Ոմանց մեկ շաբաթ է պետք։ Ոմանք այդպես էլ դուրս չեն գալիս։"
+            } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": {
+              "en": "We saw it through the glass. It looks like a very calm aquarium.",
+              "it": "L’abbiamo visto attraverso il vetro. Sembra un acquario molto tranquillo.",
+              "hy": "Ապակու միջից տեսանք։ Շատ հանդարտ ակվարիումի է նման։"
+            },
+            "react": {
+              "en": "An aquarium is for fish. This is a Wardian case. A very large one. The difference matters. A little.",
+              "it": "L’acquario è per i pesci. Questa è una teca di Ward. Molto grande. La differenza conta. Un po’.",
+              "hy": "Ակվարիումը ձկների համար է։ Սա Ուորդի արկղ է։ Շատ մեծ։ Տարբերությունը կարևոր է։ Մի քիչ։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "We turned the whole pavilion into one glass case. One climate, one pool, one lily that does nothing all day. And still, the queue. What does your Cross do all day?",
+          "it": "Abbiamo fatto di tutto il padiglione un’unica teca. Un clima, una vasca, una ninfea che non fa niente tutto il giorno. Eppure, la coda. La vostra Croce cosa fa tutto il giorno?",
+          "hy": "Ամբողջ տաղավարը մի ապակե արկղ դարձրինք։ Մեկ կլիմա, մեկ ավազան, մեկ ջրաշուշան, որ ամբողջ օրը ոչինչ չի անում։ Ու միևնույն է՝ հերթ։ Իսկ ձեր Խաչն ամբողջ օրն ի՞նչ է անում։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": {
+              "en": "It changes the climate. Every calle it enters gets a little warmer and a lot louder.",
+              "it": "Cambia il clima. Ogni calle in cui entra diventa un po’ più calda e molto più rumorosa.",
+              "hy": "Կլիման է փոխում։ Ամեն նրբանցք, ուր մտնում է, մի քիչ տաքանում է ու շատ ավելի աղմկոտ դառնում։"
+            },
+            "react": {
+              "en": "A portable climate. Ward would have liked that. He moved ferns. You move streets.",
+              "it": "Un clima portatile. A Ward sarebbe piaciuto. Lui spostava felci. Voi spostate strade.",
+              "hy": "Դյուրակիր կլիմա։ Ուորդին դուր կգար։ Նա պտերներ էր տեղափոխում։ Դուք՝ փողոցներ։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "It moves. Your lily would need a crane and a permit.",
+              "it": "Si muove. Alla vostra ninfea servirebbero una gru e un permesso.",
+              "hy": "Շարժվում է։ Ձեր ջրաշուշանին ամբարձիչ ու թույլտվություն պետք կլիներ։"
+            },
+            "react": {
+              "en": "It came from Padua in a crate, very carefully. Plants travel too. They just don’t brag.",
+              "it": "È arrivata da Padova in una cassa, con mille cure. Anche le piante viaggiano. Solo che non se ne vantano.",
+              "hy": "Պադուայից արկղով է եկել, շատ զգուշորեն։ Բույսերն էլ են ճամփորդում։ Պարզապես չեն պարծենում։"
+            } },
+          { "tac": "deflect", "plays": ["student"], "rapport": 0,
+            "text": {
+              "en": "It gets carried by six students. Who also do nothing all day, until they lift.",
+              "it": "La portano sei studenti. Che anche loro non fanno niente tutto il giorno, finché non sollevano.",
+              "hy": "Վեց ուսանող է տանում։ Որոնք նույնպես ամբողջ օրը ոչինչ չեն անում, մինչև բարձրացնելը։"
+            },
+            "react": {
+              "en": "Students and lilies. Both need warmth and patience. Both open late.",
+              "it": "Studenti e ninfee. Vogliono calore e pazienza. Si aprono tardi.",
+              "hy": "Ուսանողներ ու ջրաշուշաններ։ Ջերմություն ու համբերություն են ուզում։ Ուշ են բացվում։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They pause, for a long time, then give the lily’s Latin name.",
+          "it": "Fa una lunga pausa, poi dice il nome latino della ninfea.",
+          "hy": "Երկար դադար է տալիս, հետո ասում ջրաշուշանի լատիներեն անունը։"
+        },
+        "they": {
+          "en": "…Victoria. The genus Victoria. A specimen. I show it the way you’d show a bronze, on a plinth of water. Your units are lovely. But are they specimens? Or samples?",
+          "it": "…Victoria. Il genere Victoria. Un esemplare. La espongo come si espone un bronzo, su un piedistallo d’acqua. I vostri elementi sono belli. Ma sono esemplari? O campioni?",
+          "hy": "…Victoria։ Victoria ցեղ։ Նմուշօրինակ։ Ցուցադրում եմ այնպես, ինչպես բրոնզն են ցուցադրում՝ ջրե պատվանդանի վրա։ Ձեր միավորները սիրուն են։ Բայց նմուշօրինակնե՞ր են, թե՞ նմուշներ։"
+        },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
+            "text": {
+              "en": "A collector asked if a cutting is available. With a certificate.",
+              "it": "Un collezionista ha chiesto se c’è una talea disponibile. Con certificato.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ կտրոն չկա՞։ Վկայագրով։"
+            },
+            "react": {
+              "en": "The seeds go back to Padua. All of them. The collector can visit. In Padua. In spring.",
+              "it": "I semi tornano a Padova. Tutti. Il collezionista può andarli a trovare. A Padova. In primavera.",
+              "hy": "Սերմերը վերադառնում են Պադուա։ Բոլորը։ Կոլեկցիոները կարող է այցելել։ Պադուայում։ Գարնանը։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
+            "text": {
+              "en": "Samples. Of plaster. They don’t bloom. They chip.",
+              "it": "Campioni. Di gesso. Non fioriscono. Si scheggiano.",
+              "hy": "Նմուշներ։ Գիպսից։ Չեն ծաղկում։ Կոտրտվում են։"
+            },
+            "react": {
+              "en": "Chipping is a kind of flowering, if you squint. I squint a lot. The glasses.",
+              "it": "Scheggiarsi è una specie di fioritura, se strizzi gli occhi. Io li strizzo spesso. Gli occhiali.",
+              "hy": "Կոտրտվելն էլ ծաղկելու տեսակ է, եթե աչքերդ կկոցես։ Ես շատ եմ կկոցում։ Ակնոցն է։"
+            } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": {
+              "en": "A specimen on a plinth of water. So, a very wet bronze.",
+              "it": "Un esemplare su un piedistallo d’acqua. Quindi, un bronzo molto bagnato.",
+              "hy": "Նմուշօրինակ՝ ջրե պատվանդանի վրա։ Այսինքն՝ շատ թաց բրոնզ։"
+            },
+            "react": {
+              "en": "A bronze that grows. A bronze that needs feeding. Bronzes are easier. Lilies are better.",
+              "it": "Un bronzo che cresce. Un bronzo da nutrire. I bronzi sono più facili. Le ninfee sono meglio.",
+              "hy": "Բրոնզ, որ աճում է։ Բրոնզ, որին պետք է կերակրել։ Բրոնզներն ավելի հեշտ են։ Ջրաշուշաններն՝ ավելի լավ։"
+            } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": {
+              "en": "You paused so long the lily opened a little.",
+              "it": "Pausa così lunga che la ninfea si è un po’ aperta.",
+              "hy": "Այնքան երկար դադար տվեցիք, որ ջրաշուշանը մի քիչ բացվեց։"
+            },
+            "react": {
+              "en": "It… does that at dusk. It isn’t about you. It might be about you. Sorry. The humidity.",
+              "it": "Lo… fa al crepuscolo. Non è per voi. Forse è per voi. Scusate. L’umidità.",
+              "hy": "Դա… մթնշաղին է անում։ Ձեր պատճառով չէ։ Գուցե ձեր պատճառով է։ Ներողություն։ Խոնավությունն է։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See? Everyone came inside. A whole climate built for one plant, or some units out in the drizzle. Both about weather, really. Ours is warmer.",
+          "it": "Visto? Sono entrati tutti. Un clima intero per una pianta, o degli elementi fuori sotto la pioggerella. Parlano entrambi di meteo, in fondo. Il nostro è più caldo.",
+          "hy": "Տեսնո՞ւմ եք։ Բոլորը ներս եկան։ Մի ամբողջ կլիմա՝ մեկ բույսի համար, թե՞ մի քանի միավոր՝ դրսում, մաղող անձրևի տակ։ Երկուսն էլ եղանակի մասին են։ Մերը տաք է։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": {
+              "en": "We have no climate control. Our studio basically is the drizzle.",
+              "it": "Noi non abbiamo il controllo del clima. Il nostro studio, in pratica, è la pioggerella.",
+              "hy": "Մենք կլիմայի կառավարում չունենք։ Մեր արվեստանոցը, ըստ էության, հենց անձրևն է։"
+            },
+            "react": {
+              "en": "Then you’re outdoor horticulture. Hardy perennials. I mean it kindly. I mean it botanically.",
+              "it": "Allora siete orticoltura da esterno. Perenni rustiche. Lo dico con affetto. Botanicamente.",
+              "hy": "Ուրեմն դուք բացօթյա այգեգործություն եք։ Դիմացկուն բազմամյաներ։ Բարի մտքով եմ ասում։ Բուսաբանորեն։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "A whole climate for one plant. Our studio has one fan for six students.",
+              "it": "Un clima intero per una pianta. Il nostro studio ha un ventilatore per sei studenti.",
+              "hy": "Մի ամբողջ կլիմա՝ մեկ բույսի համար։ Մեր արվեստանոցում մեկ օդափոխիչ կա վեց ուսանողի համար։"
+            },
+            "react": {
+              "en": "Then the students are the specimens. Under glass. No, under plaster. Hm. Sorry.",
+              "it": "Allora gli esemplari sono gli studenti. Sotto vetro. No, sotto gesso. Mm. Scusate.",
+              "hy": "Ուրեմն ուսանողներն են նմուշօրինակները։ Ապակու տակ։ Չէ, գիպսի տակ։ Հըմ։ Ներողություն։"
+            } },
+          { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
+            "text": {
+              "en": "When the grow lights go off in November, where does the climate go?",
+              "it": "Quando a novembre spengono le lampade per le piante, il clima dove va?",
+              "hy": "Երբ նոյեմբերին աճեցման լամպերն անջատեն, կլիման ո՞ւր է գնալու։"
+            },
+            "react": {
+              "en": "Home. Or it becomes Venice in November. Which is, honestly, also a climate.",
+              "it": "A casa. O diventa Venezia a novembre. Che, sinceramente, è anche lei un clima.",
+              "hy": "Տուն։ Կամ դառնում է նոյեմբերյան Վենետիկ։ Որն, անկեղծ ասած, նույնպես կլիմա է։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": {
+          "en": "I admire it, the walking. The endurance. The weather. But which climate does the work prefer? Not, I think, a Venetian August.",
+          "it": "La ammiro, la camminata. La resistenza. Il meteo. Ma l’opera che clima preferisce? Non, credo, un agosto veneziano.",
+          "hy": "Հիանում եմ քայլելով։ Տոկունությամբ։ Եղանակով։ Բայց գործն ո՞ր կլիման է նախընտրում։ Չեմ կարծում, թե վենետիկյան օգոստոսը։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "Honestly? Yours. We’d move the units into your pond if we could.",
+              "it": "Sinceramente? Il vostro. Metteremmo gli elementi nella vostra vasca, se potessimo.",
+              "hy": "Անկեղծ ասա՞ծ։ Ձերը։ Միավորները կտեղափոխեինք ձեր ավազան, եթե կարողանայինք։"
+            },
+            "react": {
+              "en": "They’d sink, lovingly. A pad could take one, maybe. Thank you. Don’t tell the lily.",
+              "it": "Affonderebbero, con amore. Una foglia forse ne regge uno. Grazie. Non ditelo alla ninfea.",
+              "hy": "Կսուզվեին՝ սիրով։ Մի տերևը գուցե մեկը պահեր։ Շնորհակալություն։ Ջրաշուշանին չասեք։"
+            } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
+            "text": {
+              "en": "The work prefers the street. Not everything needs grow lights to feel alive.",
+              "it": "L’opera preferisce la strada. Non tutto ha bisogno di lampade per sentirsi vivo.",
+              "hy": "Գործը փողոցն է նախընտրում։ Ամեն ինչին չէ, որ լամպ է պետք՝ կենդանի զգալու համար։"
+            },
+            "react": {
+              "en": "…The lily doesn’t need them to feel. It needs them to live. Small difference. Important.",
+              "it": "…Alla ninfea non servono per sentirsi. Servono per vivere. Piccola differenza. Importante.",
+              "hy": "…Ջրաշուշանին դրանք պետք չեն՝ զգալու համար։ Պետք են՝ ապրելու համար։ Փոքր տարբերություն։ Կարևոր։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
+            "text": {
+              "en": "The work loves August. It’s the students who don’t.",
+              "it": "L’opera adora agosto. Sono gli studenti a non adorarlo.",
+              "hy": "Գործը սիրում է օգոստոսը։ Ուսանողներն են, որ չեն սիրում։"
+            },
+            "react": {
+              "en": "Fair. The lily would prefer the Amazon. We all make compromises.",
+              "it": "Giusto. La ninfea preferirebbe l’Amazzonia. Tutti scendiamo a compromessi.",
+              "hy": "Արդար է։ Ջրաշուշանը Ամազոնիան կնախընտրեր։ Բոլորս զիջումների ենք գնում։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They apologise for the humidity, though you are both standing outside.",
+          "it": "Si scusa per l’umidità, benché siate tutti all’aperto.",
+          "hy": "Ներողություն է խնդրում խոնավության համար, թեև երկուսդ էլ դրսում եք կանգնած։"
+        },
+        "they": {
+          "en": "Sorry, the humidity. Even out here. The lily keeps a rhythm: it opens at dusk, white, then pink the second night. Your walk has a rhythm too? Or a timetable?",
+          "it": "Scusate, l’umidità. Anche qui fuori. La ninfea ha un ritmo: si apre al crepuscolo, bianca, poi rosa la seconda notte. E la vostra passeggiata? Ha un ritmo? O un orario?",
+          "hy": "Ներողություն, խոնավությունը։ Նույնիսկ այստեղ՝ դրսում։ Ջրաշուշանը ռիթմ ունի՝ բացվում է մթնշաղին՝ սպիտակ, երկրորդ գիշերը՝ վարդագույն։ Ձեր զբոսանքն էլ ռիթմ ունի՞։ Թե՞ չվացուցակ։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": {
+              "en": "A rhythm. Out at noon, home at dusk. Between dog and wolf, like you.",
+              "it": "Un ritmo. Fuori a mezzogiorno, a casa al crepuscolo. Tra cane e lupo, come voi.",
+              "hy": "Ռիթմ։ Կեսօրին՝ դուրս, մթնշաղին՝ տուն։ Շան ու գայլի միջև, ձեզ պես։"
+            },
+            "react": {
+              "en": "Entre chien et loup. You read the title. People don’t. Thank you. The lily thanks you too. Quietly.",
+              "it": "Entre chien et loup. Avete letto il titolo. Di solito non lo fa nessuno. Grazie. Anche la ninfea. Sottovoce.",
+              "hy": "Entre chien et loup։ Վերնագիրը կարդացել եք։ Մարդիկ չեն կարդում։ Շնորհակալություն։ Ջրաշուշանն էլ է շնորհակալ։ Լուռ։"
+            } },
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "How do you get it to bloom on schedule? The students want to know before Thursday.",
+              "it": "Come la fate fiorire in orario? Gli studenti vogliono saperlo entro giovedì.",
+              "hy": "Ինչպե՞ս եք անում, որ ժամանակին ծաղկի։ Ուսանողներն ուզում են իմանալ մինչև հինգշաբթի։"
+            },
+            "react": {
+              "en": "You don’t. You give it warmth, darkness and time, and you wait. Students, try it with the units.",
+              "it": "Non si fa. Le dai calore, buio e tempo, e aspetti. Studenti, provate con gli elementi.",
+              "hy": "Չեք անում։ Տալիս եք ջերմություն, մթություն ու ժամանակ և սպասում։ Ուսանողներ, փորձեք միավորների հետ։"
+            } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": -1,
+            "text": {
+              "en": "Ours is white the first day and grey by the third. It’s called Venice.",
+              "it": "Il nostro è bianco il primo giorno e grigio al terzo. Si chiama Venezia.",
+              "hy": "Մերն առաջին օրը սպիտակ է, երրորդ օրը՝ մոխրագույն։ Կոչվում է Վենետիկ։"
+            },
+            "react": {
+              "en": "Grey is a colour too. Lichens love it. You’d make an excellent substrate.",
+              "it": "Anche il grigio è un colore. I licheni lo adorano. Sareste un ottimo substrato.",
+              "hy": "Մոխրագույնն էլ է գույն։ Քարաքոսերը սիրում են։ Հիանալի ենթաշերտ կլինեիք։"
+            } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": {
+              "en": "You’re apologising for humidity outdoors. That’s just Venice.",
+              "it": "Vi scusate per l’umidità all’aperto. Quella è solo Venezia.",
+              "hy": "Բացօթյա խոնավության համար եք ներողություն խնդրում։ Դա պարզապես Վենետիկն է։"
+            },
+            "react": {
+              "en": "…Then I apologise for Venice. Someone should. It’s very humid. Sorry. Again.",
+              "it": "…Allora mi scuso per Venezia. Qualcuno deve farlo. È molto umida. Scusate. Di nuovo.",
+              "hy": "…Ուրեմն ներողություն Վենետիկի համար։ Ինչ-որ մեկը պետք է խնդրի։ Շատ խոնավ է։ Ներեցեք։ Կրկին։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Look, everyone’s at the glass. A lily that does nothing but open, slowly. A walk that does everything, quickly. Which one are they watching?",
+          "it": "Guardate, sono tutti al vetro. Una ninfea che non fa che aprirsi, piano. Una passeggiata che fa tutto, in fretta. Quale stanno guardando?",
+          "hy": "Նայեք, բոլորն ապակու մոտ են։ Ջրաշուշան, որ միայն բացվում է՝ դանդաղ։ Զբոսանք, որ ամեն ինչ անում է՝ արագ։ Ո՞րն են նայում։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "The lily. We stood here an hour last week, waiting for a pad to move. It didn’t. We loved it.",
+              "it": "La ninfea. La settimana scorsa siamo rimasti qui un’ora ad aspettare che una foglia si muovesse. Niente. Bellissimo.",
+              "hy": "Ջրաշուշանը։ Անցյալ շաբաթ մի ժամ կանգնեցինք այստեղ՝ սպասելով, որ տերևը շարժվի։ Չշարժվեց։ Սքանչելի էր։"
+            },
+            "react": {
+              "en": "That’s the whole show. Waiting for nothing to move. You were a very good audience.",
+              "it": "È tutta la mostra. Aspettare che niente si muova. Siete stati un ottimo pubblico.",
+              "hy": "Ամբողջ ցուցադրությունը դա է։ Սպասել, որ ոչինչ չշարժվի։ Դուք շատ լավ հանդիսատես էիք։"
+            } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": {
+              "en": "A plant doing nothing, beautifully lit. Very relatable in opening week.",
+              "it": "Una pianta inerte, illuminata benissimo. Ci si immedesima, nella settimana d’apertura.",
+              "hy": "Բույս, որ ոչինչ չի անում՝ գեղեցիկ լուսավորված։ Բացման շաբաթին շատ հասկանալի է։"
+            },
+            "react": {
+              "en": "That’s exactly why. Everyone needed somewhere to stand still. Damp, but still.",
+              "it": "È proprio per questo. Tutti avevano bisogno di un posto dove stare fermi. Umido, ma fermo.",
+              "hy": "Հենց դրա համար։ Բոլորին մի տեղ էր պետք՝ անշարժ կանգնելու։ Խոնավ, բայց անշարժ։"
+            } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": {
+              "en": "We also do nothing slowly. At every bridge.",
+              "it": "Anche noi non facciamo niente, lentamente. A ogni ponte.",
+              "hy": "Մենք էլ ենք դանդաղ ոչինչ չանում։ Ամեն կամրջի մոտ։"
+            },
+            "react": {
+              "en": "Then you’re half lily. The slow half. That’s the good half.",
+              "it": "Allora siete mezzi ninfea. La metà lenta. Quella buona.",
+              "hy": "Ուրեմն կիսով չափ ջրաշուշան եք։ Դանդաղ կեսը։ Լավ կեսը։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": {
+          "en": "In November the seeds go back to Padua. The lily has a very strict contract. Where does a walk go after the Biennale? Is there a garden for walks?",
+          "it": "A novembre i semi tornano a Padova. La ninfea ha un contratto rigidissimo. Una passeggiata, dopo la Biennale, dove va? Esiste un giardino per le passeggiate?",
+          "hy": "Նոյեմբերին սերմերը վերադառնում են Պադուա։ Ջրաշուշանը շատ խիստ պայմանագիր ունի։ Իսկ Բիենալեից հետո զբոսանքն ո՞ւր է գնում։ Զբոսանքների համար այգի կա՞։"
+        },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": {
+              "en": "We met the Padua botanical garden people at a dinner. They asked after your seeds.",
+              "it": "A una cena abbiamo conosciuto quelli dell’Orto botanico di Padova. Hanno chiesto dei vostri semi.",
+              "hy": "Ընթրիքին ծանոթացանք Պադուայի բուսաբանական այգուց մարդկանց։ Ձեր սերմերի մասին հարցրին։"
+            },
+            "react": {
+              "en": "Did they? Oh, that’s nice. They worry. We send photos every week. Like a nanny.",
+              "it": "Davvero? Oh, che carini. Si preoccupano. Mandiamo foto ogni settimana. Come una tata.",
+              "hy": "Իրո՞ք։ Օ՜, ինչ լավ է։ Անհանգստանում են։ Ամեն շաբաթ լուսանկարներ ենք ուղարկում։ Դայակի պես։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": {
+              "en": "Back to Tesa 41. Also a strict contract. With the Arsenale.",
+              "it": "Di nuovo alla Tesa 41. Anche lì un contratto rigido. Con l’Arsenale.",
+              "hy": "Վերադառնում ենք Tesa 41։ Նույնպես խիստ պայմանագիր։ Արսենալեի հետ։"
+            },
+            "react": {
+              "en": "Then we both rent. Lilies and walks. Nobody owns anything. That’s… actually the point.",
+              "it": "Allora siamo in affitto tutti e due. Ninfee e passeggiate. Nessuno possiede niente. È… proprio questo il punto.",
+              "hy": "Ուրեմն երկուսս էլ վարձով ենք։ Ջրաշուշաններ ու զբոսանքներ։ Ոչ ոք ոչինչ չունի։ Դա… իրականում էությունն է։"
+            } },
+          { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
+            "text": {
+              "en": "A strict contract. So the lily is the only artist in Venice with a return ticket.",
+              "it": "Un contratto rigido. Quindi la ninfea è l’unica artista a Venezia col biglietto di ritorno.",
+              "hy": "Խիստ պայմանագիր։ Ուրեմն ջրաշուշանը Վենետիկի միակ արվեստագետն է՝ վերադարձի տոմսով։"
+            },
+            "react": {
+              "en": "…That was sharp. True, though. The lily has the best paperwork. Don’t tell the other artists.",
+              "it": "…Pungente. Vero, però. La ninfea ha le carte migliori. Non ditelo agli altri artisti.",
+              "hy": "…Սուր էր։ Բայց ճիշտ։ Ջրաշուշանը լավագույն փաստաթղթերն ունի։ Մյուս արվեստագետներին չասեք։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They begin to answer, stop, and look at the lily, as if it might answer instead.",
+          "it": "Comincia a rispondere, si ferma, e guarda la ninfea, come se potesse rispondere lei.",
+          "hy": "Սկսում է պատասխանել, կանգ է առնում ու նայում ջրաշուշանին, կարծես նա կպատասխանի։"
+        },
+        "they": {
+          "en": "Kew’s waterlily house is closed for repairs, so we’re the satellite. Padua raised the seeds. The lily has three institutions. How many does the Cross have?",
+          "it": "La serra delle ninfee di Kew è chiusa per lavori, quindi il satellite siamo noi. Padova ha cresciuto i semi. La ninfea ha tre istituzioni. La Croce quante ne ha?",
+          "hy": "Քյուի ջրաշուշանների ջերմոցը փակ է վերանորոգման, ուստի արբանյակը մենք ենք։ Սերմերը Պադուան է աճեցրել։ Ջրաշուշանը երեք հաստատություն ունի։ Իսկ Խաչը քանի՞սն ունի։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "Three institutions for one plant. Best-connected artist in the Giardini.",
+              "it": "Tre istituzioni per una pianta. L’artista con più agganci dei Giardini.",
+              "hy": "Երեք հաստատություն՝ մեկ բույսի համար։ Ջարդինիում ամենալավ կապերն ունեցող արվեստագետը։"
+            },
+            "react": {
+              "en": "It is. It doesn’t do dinners, though. It just opens. Maybe that’s the trick.",
+              "it": "Lo è. Però non va alle cene. Si apre e basta. Forse il trucco è quello.",
+              "hy": "Այո։ Բայց ընթրիքների չի գնում։ Պարզապես բացվում է։ Գուցե գաղտնիքը դա է։"
+            } },
+          { "tac": "confess", "plays": ["student"], "rapport": 0,
+            "text": {
+              "en": "One. Tesa 41. And a very patient landlord.",
+              "it": "Una. La Tesa 41. E un padrone di casa molto paziente.",
+              "hy": "Մեկ։ Tesa 41-⁠ը։ Եվ շատ համբերատար տանտեր։"
+            },
+            "react": {
+              "en": "One is enough, if it’s warm. Is it warm? It isn’t warm. Sorry.",
+              "it": "Una basta, se è calda. È calda? Non è calda. Scusate.",
+              "hy": "Մեկը բավական է, եթե տաք է։ Տա՞ք է։ Տաք չէ։ Ներողություն։"
+            } },
+          { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
+            "text": {
+              "en": "Three institutions, and the lily still can’t leave the pond.",
+              "it": "Tre istituzioni, e la ninfea non può ancora uscire dalla vasca.",
+              "hy": "Երեք հաստատություն, բայց ջրաշուշանը դեռ չի կարող ավազանից դուրս գալ։"
+            },
+            "react": {
+              "en": "Neither can I, most days. It’s very humid. We keep each other company.",
+              "it": "Neanch’io, quasi sempre. È molto umido. Ci facciamo compagnia.",
+              "hy": "Ես էլ չեմ կարող՝ շատ օրեր։ Շատ խոնավ է։ Իրար ընկերակցում ենք։"
+            } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
+            "text": {
+              "en": "You were waiting for the lily to answer. It didn’t.",
+              "it": "Aspettavate che rispondesse la ninfea. Non l’ha fatto.",
+              "hy": "Սպասում էիք, որ ջրաշուշանը պատասխանի։ Չպատասխանեց։"
+            },
+            "react": {
+              "en": "It did. You weren’t listening. It said: give it till dusk.",
+              "it": "L’ha fatto. Non stavate ascoltando. Ha detto: aspettate il crepuscolo.",
+              "hy": "Պատասխանեց։ Դուք չէիք լսում։ Ասաց՝ սպասեք մինչև մթնշաղ։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Kew asked after the lily this morning. Padua asked last night. Everyone asks after the lily. And who asks after the units? Ah. The weather.",
+          "it": "Kew ha chiesto della ninfea stamattina. Padova ieri sera. Tutti chiedono della ninfea. E chi chiede degli elementi? Ah. Il meteo.",
+          "hy": "Քյուն այս առավոտ ջրաշուշանի մասին հարցրեց։ Պադուան՝ երեկ երեկոյան։ Բոլորը ջրաշուշանի մասին են հարցնում։ Իսկ միավորների մասին ո՞վ է հարցնում։ Ա՜։ Եղանակը։"
+        },
+        "replies": [
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
+            "text": {
+              "en": "The pigeons. Daily.",
+              "it": "I piccioni. Ogni giorno.",
+              "hy": "Աղավնիները։ Ամեն օր։"
+            },
+            "react": {
+              "en": "Pigeons! Our only pollinators are visitors. Pigeons would be an upgrade.",
+              "it": "Piccioni! Da noi impollinano solo i visitatori. I piccioni sarebbero un salto di qualità.",
+              "hy": "Աղավնինե՜ր։ Մեր միակ փոշոտողներն այցելուներն են։ Աղավնիներն առաջընթաց կլինեին։"
+            } },
+          { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
+            "text": {
+              "en": "Everyone asks where they’re going. That’s the work. The destination is optional.",
+              "it": "Tutti chiedono dove vanno. È quella l’opera. La destinazione è facoltativa.",
+              "hy": "Բոլորը հարցնում են՝ ուր են գնում։ Գործը դա է։ Նպատակակետը պարտադիր չէ։"
+            },
+            "react": {
+              "en": "An optional destination. Like a seed in the wind. Okay. That’s better than my label.",
+              "it": "Una destinazione facoltativa. Come un seme nel vento. Va bene. È meglio della mia didascalia.",
+              "hy": "Ոչ պարտադիր նպատակակետ։ Քամու մեջ սերմի պես։ Լավ։ Իմ պիտակից լավն է։"
+            } },
+          { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
+            "text": {
+              "en": "Collectors ask after the units. Nobody can buy a lily. Your contract won’t let them.",
+              "it": "I collezionisti chiedono degli elementi. Una ninfea non la compra nessuno. Il contratto non lo permette.",
+              "hy": "Կոլեկցիոներները միավորների մասին են հարցնում։ Ջրաշուշան ոչ ոք չի կարող գնել։ Ձեր պայմանագիրը թույլ չի տալիս։"
+            },
+            "react": {
+              "en": "Nobody should buy a lily. That’s… the question. Who gets to have one. You found it. Sideways.",
+              "it": "Nessuno dovrebbe comprare una ninfea. È… la domanda. Chi può averne una. L’avete trovata. Di sbieco.",
+              "hy": "Ոչ ոք չպետք է ջրաշուշան գնի։ Դա է… հարցը։ Ով կարող է ունենալ։ Գտաք։ Շեղակի։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "A real question. Can a living plant be a sculpture? I say yes: a specimen, like a bronze. Yours is cast plaster. Is it alive in any way at all?",
+          "it": "Una domanda vera. Una pianta viva può essere una scultura? Io dico di sì: un esemplare, come un bronzo. Il vostro è gesso colato. È vivo, in qualche modo?",
+          "hy": "Իսկական հարց։ Կարո՞ղ է կենդանի բույսը քանդակ լինել։ Ես ասում եմ՝ այո՝ նմուշօրինակ, բրոնզի պես։ Ձերը ձուլված գիպս է։ Գոնե ինչ-որ կերպ կենդանի՞ է։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": {
+              "en": "It’s alive while it’s carried. Put it down and it’s a specimen. Like yours, under glass.",
+              "it": "È vivo finché lo portiamo. Posalo ed è un esemplare. Come il vostro, sotto vetro.",
+              "hy": "Կենդանի է, քանի դեռ տանում ենք։ Դիր ցած՝ ու նմուշօրինակ է։ Ձերի պես՝ ապակու տակ։"
+            },
+            "react": {
+              "en": "Under glass. Yes. Everything under glass is half asleep. Including some visitors.",
+              "it": "Sotto vetro. Sì. Sotto vetro tutto è mezzo addormentato. Compresi alcuni visitatori.",
+              "hy": "Ապակու տակ։ Այո։ Ապակու տակ ամեն ինչ կիսաքուն է։ Որոշ այցելուներ էլ։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": {
+              "en": "If a plant is the sculpture, your gardener is the artist.",
+              "it": "Se la pianta è la scultura, l’artista è il vostro giardiniere.",
+              "hy": "Եթե բույսը քանդակն է, ուրեմն արվեստագետը ձեր այգեպանն է։"
+            },
+            "react": {
+              "en": "The gardener IS an artist. I’ve said so, in print. You’re agreeing with me, loudly. Thank you?",
+              "it": "Il giardiniere È un artista. L’ho scritto, nero su bianco. Mi state dando ragione, a voce alta. Grazie?",
+              "hy": "Այգեպանը ՀԵՆՑ արվեստագետ է։ Գրավոր ասել եմ։ Դուք բարձրաձայն համաձայնում եք ինձ հետ։ Շնորհակալությո՞ւն։"
+            } },
+          { "tac": "flatter", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "Yours taught the students care is a medium. They watered the studio plant for the first time.",
+              "it": "Il vostro ha insegnato agli studenti che la cura è un medium. Per la prima volta hanno annaffiato la pianta dello studio.",
+              "hy": "Ձերը ուսանողներին սովորեցրեց, որ հոգատարությունը միջոց է։ Առաջին անգամ ջրեցին արվեստանոցի բույսը։"
+            },
+            "react": {
+              "en": "Care is a medium. A slow one. Tell them to keep watering. And to apologise to it.",
+              "it": "La cura è un medium. Lento. Dite loro di continuare ad annaffiarla. E di chiederle scusa.",
+              "hy": "Հոգատարությունը միջոց է։ Դանդաղ միջոց։ Ասեք՝ շարունակեն ջրել։ Եվ ներողություն խնդրեն նրանից։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "A long pause. They wipe their glasses. Then wipe them again.",
+          "it": "Una lunga pausa. Si pulisce gli occhiali. Poi li ripulisce.",
+          "hy": "Երկար դադար։ Սրբում է ակնոցը։ Հետո նորից է սրբում։"
+        },
+        "they": {
+          "en": "…It’s a question of access, really. Who gets to sit with a lily for an hour? Who gets to carry a Cross down a street? Not everyone.",
+          "it": "…È una questione di accesso, in fondo. Chi può stare un’ora con una ninfea? Chi può portare una Croce per strada? Non tutti.",
+          "hy": "…Իրականում մատչելիության հարց է։ Ո՞վ կարող է մի ժամ նստել ջրաշուշանի հետ։ Ո՞վ կարող է Խաչը փողոցով տանել։ Ոչ բոլորը։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": {
+              "en": "Anyone who turns up and lifts. We had a gondolier once.",
+              "it": "Chiunque si presenti e sollevi. Una volta abbiamo avuto un gondoliere.",
+              "hy": "Ամեն ոք, ով գալիս է ու բարձրացնում։ Մի անգամ գոնդոլավար ունեցանք։"
+            },
+            "react": {
+              "en": "A gondolier! That’s access. That’s also, probably, a union matter.",
+              "it": "Un gondoliere! Questo è accesso. Ed è anche, probabilmente, una questione sindacale.",
+              "hy": "Գոնդոլավա՜ր։ Ահա մատչելիությունը։ Ու երևի նաև արհմիության հարց է։"
+            } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": {
+              "en": "A collector offered to buy an afternoon alone with the lily.",
+              "it": "Un collezionista ha offerto di comprare un pomeriggio a tu per tu con la ninfea.",
+              "hy": "Մի կոլեկցիոներ առաջարկեց գնել մի ցերեկ՝ ջրաշուշանի հետ մենակ։"
+            },
+            "react": {
+              "en": "No. The lily sees everyone, in order. Like a doctor. They can queue.",
+              "it": "No. La ninfea riceve tutti, in ordine. Come un medico. Può fare la coda.",
+              "hy": "Ոչ։ Ջրաշուշանը բոլորին է ընդունում՝ հերթով։ Բժշկի պես։ Թող հերթ կանգնի։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Who gets to sit with a lily? Whoever survives the humidity.",
+              "it": "Chi può stare con una ninfea? Chi sopravvive all’umidità.",
+              "hy": "Ո՞վ կարող է նստել ջրաշուշանի հետ։ Նա, ով կդիմանա խոնավությանը։"
+            },
+            "react": {
+              "en": "That’s… not wrong. The humidity is a filter. I hadn’t thought of it as curatorial.",
+              "it": "Non è… sbagliato. L’umidità è un filtro. Non l’avevo mai vista come curatoriale.",
+              "hy": "Դա… սխալ չէ։ Խոնավությունը զտիչ է։ Չէի մտածել այն որպես համադրողական։"
+            } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": {
+              "en": "You’ve wiped your glasses twice. Can you see the answer yet?",
+              "it": "Avete pulito gli occhiali due volte. Vedete già la risposta?",
+              "hy": "Երկու անգամ սրբեցիք ակնոցը։ Պատասխանն արդեն տեսնո՞ւմ եք։"
+            },
+            "react": {
+              "en": "Not yet. It’s foggy. That’s the honest answer. It’s always foggy in here.",
+              "it": "Non ancora. È appannato. È la risposta onesta. Qui dentro è sempre appannato.",
+              "hy": "Դեռ ոչ։ Մշուշոտ է։ Դա է ազնիվ պատասխանը։ Այստեղ միշտ մշուշոտ է։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Let’s ask. Who here sat with the lily today? Look: lots of damp sleeves. And who carried a Cross today? Ah. Two. And some students.",
+          "it": "Chiediamolo. Chi è stato con la ninfea oggi? Guardate: tante maniche umide. E chi ha portato una Croce oggi? Ah. Due. E qualche studente.",
+          "hy": "Հարցնենք։ Ո՞վ է այսօր նստել ջրաշուշանի հետ։ Տեսեք՝ շատ թաց թևքեր։ Իսկ ո՞վ է այսօր Խաչ տարել։ Ա՜։ Երկուսը։ Եվ մի քանի ուսանող։"
+        },
+        "replies": [
+          { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
+            "text": {
+              "en": "And who could tell me the lily’s Latin name? Without the label.",
+              "it": "E chi mi sa dire il nome latino della ninfea? Senza didascalia.",
+              "hy": "Իսկ ո՞վ կասի ջրաշուշանի լատիներեն անունը։ Առանց պիտակի։"
+            },
+            "react": {
+              "en": "…The label is right there. That’s access too. Labels are generous. Sometimes.",
+              "it": "…La didascalia è proprio lì. Anche quello è accesso. Le didascalie sono generose. A volte.",
+              "hy": "…Պիտակը հենց այնտեղ է։ Դա էլ է մատչելիություն։ Պիտակներն առատաձեռն են։ Երբեմն։"
+            } },
+          { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
+            "text": {
+              "en": "Damp sleeves up, everyone. The humidity wants a selfie.",
+              "it": "Maniche umide in alto, tutti. L’umidità vuole un selfie.",
+              "hy": "Թաց թևքերը վեր, բոլորդ։ Խոնավությունը սելֆի է ուզում։"
+            },
+            "react": {
+              "en": "Ha. Yes. Steam is a very soft filter. Everyone looks kinder in here.",
+              "it": "Ah. Sì. Il vapore è un filtro morbidissimo. Qui dentro sembrano tutti più gentili.",
+              "hy": "Հա։ Այո։ Գոլորշին շատ մեղմ ֆիլտր է։ Այստեղ բոլորն ավելի բարի են երևում։"
+            } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "A pavilion where everyone stays long enough to get damp. That’s a curator’s dream.",
+              "it": "Un padiglione dove tutti restano abbastanza da inumidirsi. Il sogno di ogni curatore.",
+              "hy": "Տաղավար, որտեղ բոլորը մնում են այնքան, որ խոնավանան։ Համադրողի երազանք է։"
+            },
+            "react": {
+              "en": "Our curator would say the lily did it. Our curator would be right.",
+              "it": "La nostra curatela direbbe che è merito della ninfea. E avrebbe ragione.",
+              "hy": "Մեր համադրողը կասեր՝ ջրաշուշանն է արել։ Եվ ճիշտ կլիներ։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Between us: I talk to it. Every morning. Not much. “Good morning.” Sometimes in Latin. It doesn’t answer. It just grows. What do you never tell the press?",
+          "it": "Detto tra noi: ci parlo. Ogni mattina. Non molto. «Buongiorno.» A volte in latino. Non risponde. Cresce e basta. Voi cosa non dite mai alla stampa?",
+          "hy": "Մեր մեջ ասած՝ խոսում եմ նրա հետ։ Ամեն առավոտ։ Ոչ շատ։ «Բարի լույս»։ Երբեմն՝ լատիներեն։ Չի պատասխանում։ Պարզապես աճում է։ Իսկ դուք ի՞նչ եք երբեք չասում մամուլին։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "We talk to the units while they set. They don’t answer either.",
+              "it": "Noi parliamo agli elementi mentre fanno presa. Non rispondono neanche loro.",
+              "hy": "Մենք խոսում ենք միավորների հետ, քանի դեռ պնդանում են։ Նրանք էլ չեն պատասխանում։"
+            },
+            "react": {
+              "en": "Plaster and lilies. The quiet collaborators. They do the work while we talk.",
+              "it": "Gesso e ninfee. I collaboratori silenziosi. Lavorano loro, mentre noi parliamo.",
+              "hy": "Գիպս ու ջրաշուշաններ։ Լուռ համագործակիցները։ Նրանք են աշխատում, մինչ մենք խոսում ենք։"
+            } },
+          { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
+            "text": {
+              "en": "Going back to a studio with no steam. It all looks so… legible.",
+              "it": "Tornare in uno studio senza vapore. Sembra tutto così… nitido.",
+              "hy": "Վերադառնալ արվեստանոց, որտեղ գոլորշի չկա։ Ամեն ինչ այնքան… հստակ է երևում։"
+            },
+            "react": {
+              "en": "Legible. Ha. You can always come and get blurry. Glasses optional.",
+              "it": "Nitido. Ah. Potete sempre venire a sfocarvi un po’. Occhiali facoltativi.",
+              "hy": "Հստակ։ Հա։ Միշտ կարող եք գալ ու մշուշվել։ Ակնոցը՝ ըստ ցանկության։"
+            } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -2,
+            "text": {
+              "en": "We don’t talk to the work. We carry it.",
+              "it": "Noi con l’opera non parliamo. La portiamo.",
+              "hy": "Մենք գործի հետ չենք խոսում։ Տանում ենք։"
+            },
+            "react": {
+              "en": "…That sounds tiring. For you and for it. Sorry. That was the humidity.",
+              "it": "…Sembra faticoso. Per voi e per lei. Scusate. Era l’umidità.",
+              "hy": "…Հոգնեցուցիչ է հնչում։ Թե՛ ձեզ համար, թե՛ նրա։ Ներողություն։ Խոնավությունն էր։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "“Between us,” they say, lowering their voice, as if the lily might hear.",
+          "it": "«Detto tra noi», dice, abbassando la voce, come se la ninfea potesse sentire.",
+          "hy": "«Մեր մեջ ասած»,— ասում է ձայնն իջեցնելով, կարծես ջրաշուշանը կարող է լսել։"
+        },
+        "they": {
+          "en": "Between us. The mist machine coughs at four. Every day. The lily doesn’t mind. I mind. What coughs in yours?",
+          "it": "Detto tra noi. La macchina della nebbia tossisce alle quattro. Ogni giorno. Alla ninfea non importa. A me sì. Da voi cosa tossisce?",
+          "hy": "Մեր մեջ ասած։ Մշուշի մեքենան ժամը չորսին հազում է։ Ամեն օր։ Ջրաշուշանին չի խանգարում։ Ինձ խանգարում է։ Ձեզ մոտ ի՞նչն է հազում։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "The trolley. It squeaks on the fourth bridge, every walk. We’ve named the squeak.",
+              "it": "Il carrello. Cigola al quarto ponte, a ogni passeggiata. Al cigolio abbiamo dato un nome.",
+              "hy": "Սայլակը։ Չորրորդ կամրջի վրա ճռռում է, ամեն զբոսանքի ժամանակ։ Ճռռոցին անուն ենք տվել։"
+            },
+            "react": {
+              "en": "Naming it is good. Taxonomy is a kind of love. Genus: Squeak.",
+              "it": "Dargli un nome è giusto. La tassonomia è una forma d’amore. Genere: Cigolio.",
+              "hy": "Անուն տալը լավ է։ Կարգաբանությունը սիրո տեսակ է։ Ցեղ՝ Ճռռոց։"
+            } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": 1,
+            "text": {
+              "en": "The vaporetto engine, every time we load the Cross.",
+              "it": "Il motore del vaporetto, ogni volta che carichiamo la Croce.",
+              "hy": "Վապորետտոյի շարժիչը՝ ամեն անգամ, երբ Խաչը բարձում ենք։"
+            },
+            "react": {
+              "en": "The vaporetto has opinions. So does the mist machine. Venice is all opinionated machines.",
+              "it": "Il vaporetto ha le sue opinioni. Anche la macchina della nebbia. Venezia è tutta macchine con opinioni.",
+              "hy": "Վապորետտոն կարծիք ունի։ Մշուշի մեքենան էլ։ Վենետիկը կարծիք ունեցող մեքենաների քաղաք է։"
+            } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": {
+              "en": "We’ll never know how it feels to make a best-of list with a mist machine.",
+              "it": "Non sapremo mai cosa si prova a finire in classifica grazie a una macchina della nebbia.",
+              "hy": "Երբեք չենք իմանա, թե ինչ է մշուշի մեքենայով լավագույնների ցուցակ ընկնելը։"
+            },
+            "react": {
+              "en": "It helps. Mist is very photogenic. I didn’t plan that. I mean, I did. A bit.",
+              "it": "Aiuta. La nebbia è molto fotogenica. Non era previsto. Cioè, sì. Un po’.",
+              "hy": "Օգնում է։ Մշուշը շատ ֆոտոգենիկ է։ Չէի ծրագրել։ Այսինքն՝ ծրագրել էի։ Մի քիչ։"
+            } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": {
+              "en": "You whispered so the lily wouldn’t hear. The influencers heard.",
+              "it": "Avete bisbigliato perché la ninfea non sentisse. Gli influencer hanno sentito.",
+              "hy": "Շշնջացիք, որ ջրաշուշանը չլսի։ Ինֆլյուենսերները լսեցին։"
+            },
+            "react": {
+              "en": "Then it’s on the record. The lily is fine with it. The lily is fine with everything.",
+              "it": "Allora è agli atti. Alla ninfea va bene. Alla ninfea va bene tutto.",
+              "hy": "Ուրեմն արձանագրված է։ Ջրաշուշանը դեմ չէ։ Ջրաշուշանը ոչ մի բանի դեմ չէ։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we’re friends: the room is warm, the lily is open, everyone is inside. And you, out in the drizzle with a red Cross. Don’t you ever want glass around it?",
+          "it": "Visto che siamo amici: la sala è calda, la ninfea è aperta, sono tutti dentro. E voi, fuori sotto la pioggerella con una Croce cremisi. Non vorreste mai un vetro intorno?",
+          "hy": "Քանի որ ընկերներ ենք՝ սրահը տաք է, ջրաշուշանը բաց է, բոլորը ներսում են։ Իսկ դուք դրսում եք՝ մաղող անձրևի տակ, կարմիր Խաչով։ Երբեք չե՞ք ուզում, որ շուրջը ապակի լինի։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "In acqua alta, the Cross floats a little and we feel very botanical.",
+              "it": "Con l’acqua alta la Croce galleggia un po’ e ci sentiamo molto botanici.",
+              "hy": "Մակընթացության ժամանակ Խաչը մի քիչ լողում է, ու մենք շատ բուսաբանական ենք զգում։"
+            },
+            "react": {
+              "en": "A floating Cross. Like a pad. You’re a water garden. You just haven’t applied.",
+              "it": "Una Croce che galleggia. Come una foglia di ninfea. Siete un giardino acquatico. Non avete fatto domanda.",
+              "hy": "Լողացող Խաչ։ Ջրաշուշանի տերևի պես։ Դուք ջրային այգի եք։ Պարզապես դիմում չեք տվել։"
+            } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": {
+              "en": "Glass? A collector offered us a vitrine. For one unit. We said it needs air.",
+              "it": "Un vetro? Un collezionista ci ha offerto una vetrina per un elemento. Ma vuole aria.",
+              "hy": "Ապակի՞։ Մի կոլեկցիոներ մեզ ցուցափեղկ առաջարկեց։ Մեկ միավորի համար։ Ասացինք՝ օդ է պետք։"
+            },
+            "react": {
+              "en": "It does. Everything needs air. Except, briefly, the visitors in here.",
+              "it": "È vero. Tutto ha bisogno d’aria. Tranne, per poco, i visitatori qui dentro.",
+              "hy": "Ճիշտ է։ Ամեն ինչին օդ է պետք։ Բացի, կարճ ժամանակով, այստեղի այցելուներից։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Glass is fine. We just like people to see the work without wiping anything.",
+              "it": "Il vetro va bene. Ci piace solo che la gente veda l’opera senza dover pulire niente.",
+              "hy": "Ապակին լավ է։ Ուղղակի սիրում ենք, որ մարդիկ գործը տեսնեն՝ առանց որևէ բան սրբելու։"
+            },
+            "react": {
+              "en": "…That’s fair. Unkind. Fair. Here, borrow a cloth.",
+              "it": "…Giusto. Crudele. Giusto. Tenete, un panno.",
+              "hy": "…Արդար է։ Անբարի։ Արդար։ Ահա, մի լաթ վերցրեք։"
+            } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross; so do they, wiping their glasses. A card for Aram, slightly damp: “Our curator. Come at dusk.”",
+      "it": "La folla segue la Croce; il Canada pure, pulendosi gli occhiali. Un biglietto per Aram, un po’ umido: «La nostra curatela. Venite al crepuscolo.»",
+      "hy": "Ամբոխը հետևում է Խաչին, նա էլ՝ ակնոցը սրբելով։ Մի այցեքարտ Արամի համար, մի քիչ խոնավ՝ «Մեր համադրողը։ Եկեք մթնշաղին»։"
+    },
+    "friends": {
+      "en": "The crowd drifts back to the glass. They don’t. “Come on the second night. The flower turns pink. Bring a towel.”",
+      "it": "La folla torna pian piano al vetro. Il Canada no. «Venite la seconda notte. Il fiore diventa rosa. Portate un asciugamano.»",
+      "hy": "Ամբոխը կամաց վերադառնում է ապակու մոտ։ Նա՝ ոչ։ «Եկեք երկրորդ գիշերը։ Ծաղիկը վարդագույն է դառնում։ Սրբիչ բերեք»։"
+    },
+    "room": {
+      "en": "The crowd is yours. They look at the lily for a long while, as if it might explain what just happened.",
+      "it": "La folla è vostra. Il Canada guarda a lungo la ninfea, come se potesse spiegare cos’è appena successo.",
+      "hy": "Ամբոխը ձերն է։ Նա երկար նայում է ջրաշուշանին, կարծես նա կբացատրի, թե ինչ պատահեց։"
+    },
+    "cold": {
+      "en": "“Sorry,” they say, “the humidity,” and close the door. The glass fogs over. You can’t see in.",
+      "it": "«Scusate», dice, «l’umidità», e chiude la porta. Il vetro si appanna. Dentro non si vede più.",
+      "hy": "«Ներողություն,— ասում է,— խոնավությունը», ու փակում դուռը։ Ապակին քրտնում է։ Ներսը չի երևում։"
+    },
+    "lost": {
+      "en": "Twelve people slip inside to watch a flower open. The glass fogs. From out here, it’s just a pink glow.",
+      "it": "Dodici persone scivolano dentro a guardare un fiore che si apre. Il vetro si appanna. Da qui fuori, è solo un bagliore rosa.",
+      "hy": "Տասներկու մարդ ներս է սահում՝ ծաղկի բացվելը դիտելու։ Ապակին քրտնում է։ Դրսից միայն վարդագույն փայլ է երևում։"
+    },
+    "draw": {
+      "en": "A puff of mist escapes the door. Everyone’s glasses fog at once. By the time they clear, the moment has gone.",
+      "it": "Uno sbuffo di nebbia esce dalla porta. Gli occhiali di tutti si appannano insieme. Quando tornano limpidi, il momento è passato.",
+      "hy": "Դռնից մշուշի մի քուլա է դուրս թռչում։ Բոլորի ակնոցները միանգամից քրտնում են։ Երբ մաքրվում են, պահն արդեն անցել է։"
+    }
+  }
+}

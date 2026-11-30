@@ -1,0 +1,280 @@
+{
+  "id": "guinea",
+  "version": 2,
+  "note": "A warm, courtly conductor introducing a big ensemble: rhythm, resonance, echo, matter, silence as structure; never says ‘crowded’, never apologises for the boat. Rattled, they recite the vaporetto timetable and call every awkward pause ‘structure’. Jokes stay on the boat, the light poem, the tapestries and the silences; nothing about the island’s past, the line-up, or politics.",
+  "where": { "en": "On the San Servolo landing, outside the Guinea Pavilion" },
+  "intro": { "en": "the Guinea Pavilion’s curator" },
+  "crowd": ["tourist","tourist","tourist","influencer","critic","critic","critic","student","student","collector","curator","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": { "en": "Welcome to the island! You made the crossing. Good. The crossing is the overture: first water, then music. Every visit here begins with a rest." },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
+            "text": { "en": "We read the poem in light on your facade from the water. Best surtitles in Venice." },
+            "react": { "en": "Surtitles! Yes. The building sings and the light translates. You understand opera. Welcome." } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "We brought the Cross on the vaporetto. It took up the whole boat." },
+            "react": { "en": "Then the Cross made the crossing! It’s a chosen listener now. Welcome, Cross." } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": { "en": "The boat was late. We timed it." },
+            "react": { "en": "Late? The boat keeps tempo. Rubato. A little late is expressive." } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": { "en": "Our first pavilion, a whole island, tapestries hung in silence so they sing, and Pasolini’s poem written in light on the walls. And yours? Under a roof?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": { "en": "You hang tapestries in silence. We carry a Cross through noise. Same score, different dynamics." },
+            "react": { "en": "Pianissimo and fortissimo. Yes. Together, a symphony. Apart, two very good movements." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "A whole island. Lovely. Does anyone come, or just the gulls?" },
+            "react": { "en": "The gulls come AND the people. The people who come are the ones who mean it. A boat is a filter." } },
+          { "tac": "deflect", "plays": ["student"], "rapport": 0,
+            "text": { "en": "Ours is a tesa in the Arsenale. The students call it a studio. The pigeons call it home." },
+            "react": { "en": "Pigeons are percussion. Every studio needs a percussion section." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They begin to recite the vaporetto timetable, with feeling." },
+        "they": { "en": "Listen. Line twenty from San Zaccaria, then the island. A crossing! A pause on the water before the music. You skip the pause. You just arrive. Where is your rest?" },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
+            "text": { "en": "A collector said your tapestries were worth the boat. Then asked if the boat was worth the tapestries." },
+            "react": { "en": "Tell them both are worth it. And the boat comes with a ticket. Well. With a ticket." } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "Our rest is the bar on the corner. Very structural." },
+            "react": { "en": "Ha! A bar is a fermata. You hold it as long as you like. I accept this." } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": { "en": "It’s brave to put a pavilion where the audience has to really want it." },
+            "react": { "en": "Brave, yes. Wanting is the first movement. The boat is the second. The tapestries are the third." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "You know the timetable by heart. Is that the work?" },
+            "react": { "en": "The timetable IS a score. Departures, arrivals, rests. Very regular. Mostly." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Look around. Everyone here crossed the water. They chose to listen. Your audience just happened to be standing in your way. A listener, or an obstacle?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": { "en": "Sometimes both. The students apologise as we pass. In rhythm." },
+            "react": { "en": "In rhythm! Then it’s a chorus. Apology in four-four time. Beautiful." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "An obstacle who follows you for three kilometres is a fan." },
+            "react": { "en": "A fan who never crosses water is a passer-by. Ours have sea legs." } },
+          { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
+            "text": { "en": "If the works follow a sonic logic, what’s the key signature?" },
+            "react": { "en": "A minor key. Always. That’s the narrative. The rooms hum it and the tapestries answer." } }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": { "en": "Your walk is very percussive. Footsteps, wheels, a Cross knocking on corners. I like it. But where is the silence? Music without silence is just noise." },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "Your rooms are the quietest at the Biennale. We stood in one and forgot to talk." },
+            "react": { "en": "Forgot to talk! The highest praise. Silence is the structure. You heard the structure." } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "Silence is easy with a lagoon round it. Try the Strada Nova at noon." },
+            "react": { "en": "Easy? Silence is the hardest material there is. You have to bring it in by boat. Daily." } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "We have silence. It’s when the Cross gets stuck." },
+            "react": { "en": "Ha. A grand pause. Every symphony has one. Yours lasts until somebody lifts." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "A long pause. They call it “structure”." },
+        "they": { "en": "…That pause was structure. Did you hear it? Our tapestries hang free so they can breathe between the walls. Your units sit in rows. Where do they breathe?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "Between campi. Every stop is a bar line." },
+            "react": { "en": "A bar line. Hm. The city as a stave. Yes. That’s a score. I would conduct it." } },
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": { "en": "How do you hang a tapestry so it moves with sound? Our students are desperate to know." },
+            "react": { "en": "Fine wire, open space, patience. And a little air off the lagoon. Students: the lagoon is the secret." } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": -1,
+            "text": { "en": "They breathe when we put them down. Usually because our arms gave up." },
+            "react": { "en": "Arms giving up is a rest. The body writes rests too. Mark it in the score." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": { "en": "That pause lasted eleven seconds. Is everything structure?" },
+            "react": { "en": "Everything is structure. Including that. Especially that. Eleven seconds is a good bar." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "See how still they are, listening? That’s what a pavilion should do. Yours makes people move aside. Ours makes them stay. Which one is music?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Ours makes people move aside, then follow. The students call it a canon." },
+            "react": { "en": "A canon! Voices following voices. Yes. That’s music. Late, but music." } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "Staying is easy when you’re waiting for the next boat." },
+            "react": { "en": "The boat comes. The boat ALWAYS comes. Eventually is also a tempo." } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "We make people move aside. It’s a dance. Venetians are very good at it." },
+            "react": { "en": "Ha. Venice is a ballet of stepping aside. Your Cross is the choreographer." } }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": { "en": "We want people to make the crossing. Tell me, who do you know who doesn’t mind a boat? Collectors? Critics with sea legs?" },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": { "en": "A curator who walked with us said yours is the one pavilion they’d take a boat to twice." },
+            "react": { "en": "Twice! By boat! That’s the review. The only review. Send them." } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "Everyone we know gets seasick on the Grand Canal." },
+            "react": { "en": "The Grand Canal is turbulent. The lagoon is calm. Come by line twenty. Andante." } },
+          { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
+            "text": { "en": "We know critics who reviewed you without making the crossing." },
+            "react": { "en": "Then they reviewed the timetable. Fine. The timetable also has a sonic logic." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They hum the vaporetto’s engine note, then do the horn." },
+        "they": { "en": "Our island asks something of you: a crossing, a commitment. Every visitor is a chosen listener. Your walk asks nothing. Who would chase a walk?" },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "Asking something of an audience is the bravest curatorial move there is." },
+            "react": { "en": "Thank you. Most people say ‘inconvenient’. You said ‘brave’. You may come to the dinner. It’s on the island." } },
+          { "tac": "confess", "plays": ["student"], "rapport": 0,
+            "text": { "en": "Nobody chases it. It’s too slow to need chasing." },
+            "react": { "en": "Slow is a tempo marking. Lento. You’re practically a nocturne." } },
+          { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
+            "text": { "en": "A boat isn’t a commitment. It’s a ticket." },
+            "react": { "en": "A ticket IS a commitment. Have you seen what a ticket costs? Commitment." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "That was the horn. You just did the horn." },
+            "react": { "en": "The horn is the downbeat. Every crossing starts with it. You’re welcome." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "People ask us about the tapestries, the light, the music. People ask you… where to stand? How to get past? Is that a dialogue?" },
+        "replies": [
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
+            "text": { "en": "They ask where the boat is. We send them to you." },
+            "react": { "en": "Send them! Line twenty. Come at dusk, when the light poem shows. Best seat on the water." } },
+          { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
+            "text": { "en": "They ask what it means. Then they walk with us until they stop asking." },
+            "react": { "en": "They stop asking. That’s a resolution. A cadence, even. Fine. That’s good." } },
+          { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
+            "text": { "en": "They ask what a unit costs. Nobody asks what an echo costs." },
+            "react": { "en": "An echo is free. The boat costs. A small price for an echo." } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": { "en": "My question. Does a far-off venue filter its audience, or exclude it? We say filter. The listeners who arrive are the ones who wanted to hear." },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "Both. We go to the audience so nobody gets filtered. You wait. We knock." },
+            "react": { "en": "Knock, yes. And we open the door, across the water. Two methods. One music." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": { "en": "Filter is a kind word. Most people looked at the map and gave up." },
+            "react": { "en": "Then they missed a poem written in light. That’s their loss. Not ours. Mostly." } },
+          { "tac": "flatter", "plays": ["student"], "rapport": 2,
+            "text": { "en": "Our students made the crossing on their day off. They said it felt like an expedition." },
+            "react": { "en": "An expedition! Yes. Students understand. The young always take the boat." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They raise a hand for silence. Then hold it. Then hold it." },
+        "they": { "en": "Silence. Listen. …There. That was material. Silence is our first artist. You never stop moving. When does your walk fall silent? Does it ever?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": { "en": "When we set the Cross down in a campo. For one second, everyone goes quiet." },
+            "react": { "en": "That second. Yes. That’s the material. You make it with thirty-six feet of Cross. We make it with water." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": { "en": "A collector called your silence the most expensive thing on the island." },
+            "react": { "en": "It IS. It cost a boat, a light poem and a year of work. Silence is never cheap." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "When the Cross hits a bridge. Everyone falls silent. Then everyone shouts." },
+            "react": { "en": "Fortissimo after silence. That’s Beethoven. Fine. Your walk is Beethoven. Loud and late." } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "You’ve held that silence long enough for the vaporetto to arrive." },
+            "react": { "en": "And it ARRIVED. That is structure. The silence brought the boat." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Let’s ask. Who crossed the water to be here? Hands. And who waited for a walk to pass? Ah. One. Very patient. Very… terrestrial." },
+        "replies": [
+          { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
+            "text": { "en": "Lovely. Now, who could hum the show’s key signature?" },
+            "react": { "en": "Nobody hums it. It hums you. Wait for the boat home. You’ll find yourself humming." } },
+          { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
+            "text": { "en": "Hands down, everyone. The boat’s coming. You’ll need them for the rail." },
+            "react": { "en": "Ha! Yes. Hold the rail. Safety is also rhythm. Steady. Steady." } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "A crowd that crossed water to listen. Every curator’s dream, and you got it on an island." },
+            "react": { "en": "On an island! With a light poem! It IS a dream. A long one. With a timetable." } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": { "en": "Between us. A critic wrote that nobody will take the boat. I read it once. Then again, slowly, at dusk. Which line about you did you read twice?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "“A walk is not a pavilion.” We read it every morning before we go out." },
+            "react": { "en": "Every morning! Then it’s your refrain. Good music always has a refrain that hurts." } },
+          { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
+            "text": { "en": "Only one critic said it? Lucky. We hear ours from every tourist on every bridge." },
+            "react": { "en": "Ha! Tourists are the toughest audience. Come take the boat with us. My treat." } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -2,
+            "text": { "en": "That critic took the boat just to say it. That’s commitment." },
+            "react": { "en": "Ha. Ouch. Yes. They came, they saw, they doubted. Still counts as a visitor." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "The pause is longer this time. They don’t call it structure." },
+        "they": { "en": "Off the record. Some days the boat brings ten people. Ten. The tapestries move for ten. The light poem plays for ten. How do you draw a crowd like this one?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "We stop wherever the Cross gets stuck. A crowd is mostly an accident with good timing." },
+            "react": { "en": "An accident with good timing. That’s music. That’s all music. Let me borrow it for the island." } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "Ten people on an island is a crowd. Ten in a calle is a queue." },
+            "react": { "en": "Ha. A queue. In Venice. True. Ten on an island is an orchestra." } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "Ten who chose to come. Most pavilions can’t say one chose." },
+            "react": { "en": "That’s… kind. With a sting at the end. Like a good cadence." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "That pause was longer. You didn’t call it structure." },
+            "react": { "en": "…It was structure. I forgot to say. Very structural. Thank you for listening to it." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "We’re all friends here on the landing, aren’t we? And you two, on foot every day, no boat, no island. Doesn’t it ever sound a little… thin?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Never. The Cross scrapes, the wheels squeak, the students argue. That’s a whole orchestra." },
+            "react": { "en": "Strings, winds and brass. Yes. That’s how every ensemble begins. Then it finds the rhythm." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": { "en": "Thin? A collector hummed your tapestries all the way down the Riva." },
+            "react": { "en": "Hummed them! Then they heard them. Bring them by water next. Collectors look wonderful on a boat." } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "It sounds like footsteps. We like footsteps." },
+            "react": { "en": "Footsteps are percussion. Fine. Fine. Percussion is underrated. Even by me." } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": { "en": "The crowd follows the Cross back to the landing, and they come too, conducting. Aram gets a card: “Our curator. Come back at dusk, for the light.”" },
+    "friends": { "en": "The boat takes the crowd back. They stay on the landing with you, humming: “Next crossing’s on me. Come at dusk.”" },
+    "room": { "en": "The crowd is yours. They go inside alone and stand very still under a tapestry. It’s structure." },
+    "cold": { "en": "A long pause. They don’t call it structure. They go inside, and the light poem carries on without you." },
+    "lost": { "en": "Twelve listeners go in to the tapestries. A long rest. The Cross waits on the landing for the boat." },
+    "draw": { "en": "The vaporetto horn sounds. Everyone turns to the water. When they turn back, the argument has sailed." }
+  }
+}

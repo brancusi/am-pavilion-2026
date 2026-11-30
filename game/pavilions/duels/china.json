@@ -1,0 +1,820 @@
+{
+  "id": "china",
+  "version": 2,
+  "note": "A collective ‘we’ that speaks in balanced pairs (ancient and contemporary, art and science), quotes Zhuangzi and Shen Kuo, then a lab spec, and ends every answer with a demonstration; never admits a single author. Rattled, they cite crowds and admirers of the robot’s ink. Jokes stay on the robot, the calligraphy wall, the game and the length of the artist list; never politics, the state, officials or visiting politicians.",
+  "where": {
+    "en": "Outside the China Pavilion, by the mirrored sunflowers",
+    "it": "Davanti al Padiglione Cina, accanto ai girasoli a specchio",
+    "hy": "Չինաստանի տաղավարի դիմաց՝ հայելապատ արևածաղիկների մոտ"
+  },
+  "intro": {
+    "en": "the China Pavilion’s curator",
+    "it": "chi cura il Padiglione Cina",
+    "hy": "Չինաստանի տաղավարի համադրողը"
+  },
+  "crowd": ["tourist","tourist","tourist","tourist","influencer","influencer","influencer","critic","critic","student","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Welcome, walkers. Heaven above, humanity below, and in between, our robot, writing. Have you met it? Everyone has met it. It has met more people than we have.",
+          "it": "Benvenuti, camminatori. Il cielo sopra, l’umanità sotto, e in mezzo il nostro robot, che scrive. L’avete conosciuto? Lo conoscono tutti. Ha conosciuto più gente di noi.",
+          "hy": "Բարի գալուստ, քայլողներ։ Վերևում՝ երկինք, ներքևում՝ մարդկություն, մեջտեղում՝ մեր ռոբոտը, որ գրում է։ Ծանոթացե՞լ եք։ Բոլորն են ծանոթացել։ Նա մեզնից շատ մարդու է ճանաչում։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
+            "text": {
+              "en": "Honestly, the calligraphy wall stopped us before the robot did.",
+              "it": "Sinceramente, ci ha fermati il muro di calligrafia, prima ancora del robot.",
+              "hy": "Անկեղծ ասած, գեղագրության պատը մեզ ռոբոտից շուտ կանգնեցրեց։"
+            },
+            "react": {
+              "en": "Ah. Then you saw the source before the stream. Very few do. The robot would be jealous, if it could be.",
+              "it": "Ah. Allora avete visto la sorgente prima del flusso. Pochissimi ci riescono. Il robot sarebbe geloso, se potesse.",
+              "hy": "Ա՜։ Ուրեմն հոսքից առաջ աղբյուրը տեսաք։ Քչերն են տեսնում։ Ռոբոտը կխանդեր, եթե կարողանար։"
+            } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": {
+              "en": "We’ve met it. Its handwriting is better than Zadik’s.",
+              "it": "L’abbiamo conosciuto. Ha una calligrafia migliore di Zadik.",
+              "hy": "Ծանոթացել ենք։ Ձեռագիրը Զադիկինից լավն է։"
+            },
+            "react": {
+              "en": "Better than everyone’s. That is not pride; it is calibration. Zadik’s hand has other virtues.",
+              "it": "Migliore di tutti. Non è orgoglio, è calibrazione. La mano di Zadik ha altre virtù.",
+              "hy": "Բոլորինից լավն է։ Դա հպարտություն չէ, չափաճշտում է։ Զադիկի ձեռքն ուրիշ արժանիքներ ունի։"
+            } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": {
+              "en": "We met its fans. About four hundred phones.",
+              "it": "Conosciuti i fan. Circa quattrocento telefoni.",
+              "hy": "Ծանոթացանք նրա երկրպագուներին։ Մոտ չորս հարյուր հեռախոս։"
+            },
+            "react": {
+              "en": "Four hundred phones, one brush. That is a ratio. Ratios are beautiful. Hello, phones.",
+              "it": "Quattrocento telefoni, un pennello. È una proporzione. Le proporzioni sono belle. Ciao, telefoni.",
+              "hy": "Չորս հարյուր հեռախոս, մեկ վրձին։ Սա հարաբերակցություն է։ Հարաբերակցությունները գեղեցիկ են։ Բարև՜, հեռախոսներ։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Twenty-two artists and teams, a lab, a games studio and a robot. Ancient and contemporary, art and science, one stream. And yours? Plaster and… shoes?",
+          "it": "Ventidue artisti e collettivi, un laboratorio, uno studio di videogiochi e un robot. Antico e contemporaneo, arte e scienza, un unico flusso. E il vostro? Gesso e… scarpe?",
+          "hy": "Քսաներկու արվեստագետ ու թիմ, լաբորատորիա, խաղային ստուդիա ու ռոբոտ։ Հին ու ժամանակակից, արվեստ ու գիտություն՝ մեկ հոսք։ Իսկ ձե՞րը։ Գիպս ու… կոշիկնե՞ր։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": {
+              "en": "Plaster and shoes is a stream too. It just flows uphill, over bridges.",
+              "it": "Anche gesso e scarpe è un flusso. Solo che scorre in salita, sopra i ponti.",
+              "hy": "Գիպսն ու կոշիկներն էլ են հոսք։ Պարզապես դեպի վեր են հոսում՝ կամուրջների վրայով։"
+            },
+            "react": {
+              "en": "Uphill. Hm. Shen Kuo would have measured that. Shen Kuo measured everything. You would have got on.",
+              "it": "In salita. Mm. Shen Kuo l’avrebbe misurato. Shen Kuo misurava tutto. Sareste andati d’accordo.",
+              "hy": "Դեպի վեր։ Հմ։ Շեն Կուոն կչափեր։ Շեն Կուոն ամեն ինչ չափում էր։ Լեզու կգտնեիք։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Twenty-two artists, and the robot still gets all the photos.",
+              "it": "Ventidue artisti, e le foto se le prende tutte il robot.",
+              "hy": "Քսաներկու արվեստագետ, իսկ բոլոր լուսանկարները ռոբոտինն են։"
+            },
+            "react": {
+              "en": "The robot is a door, not a thief. Through the robot, people find the ink.",
+              "it": "Il robot è una porta, non un ladro. Attraverso il robot, la gente trova l’inchiostro.",
+              "hy": "Ռոբոտը դուռ է, ոչ թե գող։ Ռոբոտի միջով մարդիկ թանաքին են հասնում։"
+            } },
+          { "tac": "deflect", "plays": ["student"], "rapport": 0,
+            "text": {
+              "en": "Plaster, shoes and students. Our lab is a sink.",
+              "it": "Gesso, scarpe e studenti. Il nostro laboratorio è un lavandino.",
+              "hy": "Գիպս, կոշիկներ ու ուսանողներ։ Մեր լաբորատորիան լվացարան է։"
+            },
+            "react": {
+              "en": "A sink is a lab with honesty. Science began with washing up. It’s in the essays. Nearly.",
+              "it": "Un lavandino è un laboratorio onesto. La scienza è nata lavando i piatti. Sta nei saggi. Quasi.",
+              "hy": "Լվացարանն ազնիվ լաբորատորիա է։ Գիտությունը սկսվեց աման լվանալուց։ Էսսեներում գրված է։ Գրեթե։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They begin quoting the robot’s visitor numbers, to the nearest thousand.",
+          "it": "Comincia a citare i visitatori del robot, arrotondati al migliaio.",
+          "hy": "Սկսում է թվարկել ռոբոտի այցելուներին՝ հազարի ճշտությամբ։"
+        },
+        "they": {
+          "en": "We observe phenomena to find principles. Principle one: people film the robot. Many. Every day. Principle two: the robot never tires. Does your walk tire?",
+          "it": "Osserviamo i fenomeni per trovarne i principi. Principio uno: la gente filma il robot. Tanta. Ogni giorno. Principio due: il robot non si stanca mai. La vostra passeggiata si stanca?",
+          "hy": "Դիտարկում ենք երևույթները՝ սկզբունքներ գտնելու համար։ Սկզբունք առաջին՝ մարդիկ տեսագրում են ռոբոտին։ Շատերը։ Ամեն օր։ Սկզբունք երկրորդ՝ ռոբոտը չի հոգնում։ Ձեր զբոսանքը հոգնո՞ւմ է։"
+        },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
+            "text": {
+              "en": "A collector asked if the robot takes commissions. They want their name in one stroke.",
+              "it": "Un collezionista ha chiesto se il robot accetta commissioni. Vuole il suo nome in un tratto solo.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ ռոբոտը պատվերներ ընդունո՞ւմ է։ Ուզում է իր անունը՝ մեկ վրձնահարվածով։"
+            },
+            "react": {
+              "en": "One stroke, one name, one fee. The robot is not for sale. The scroll, perhaps. Ask the Academy.",
+              "it": "Un tratto, un nome, un compenso. Il robot non è in vendita. Il rotolo, forse. Chiedete all’Accademia.",
+              "hy": "Մեկ վրձնահարված, մեկ անուն, մեկ վճար։ Ռոբոտը վաճառքի չէ։ Գալարը՝ գուցե։ Հարցրեք Ակադեմիային։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
+            "text": {
+              "en": "Every day. Around four. Then gelato.",
+              "it": "Ogni giorno. Verso le quattro. Poi gelato.",
+              "hy": "Ամեն օր։ Մոտ չորսին։ Հետո՝ պաղպաղակ։"
+            },
+            "react": {
+              "en": "Gelato. A biological recharge. The robot recharges too. Less flavour. More watts.",
+              "it": "Il gelato. Una ricarica biologica. Anche il robot si ricarica. Meno gusto. Più watt.",
+              "hy": "Պաղպաղակ։ Կենսաբանական լիցքավորում։ Ռոբոտն էլ է լիցքավորվում։ Ավելի քիչ համ։ Ավելի շատ վատտ։"
+            } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": {
+              "en": "Never tiring is impressive. It’s also how you’d describe a printer.",
+              "it": "Non stancarsi mai è notevole. È anche come si descrive una stampante.",
+              "hy": "Երբեք չհոգնելը տպավորիչ է։ Տպիչին էլ են այդպես նկարագրում։"
+            },
+            "react": {
+              "en": "A printer copies. The robot wanders. Free and easy. A very small difference. A very important one.",
+              "it": "Una stampante copia. Il robot vaga. Libero e senza meta. Una differenza piccolissima. Importantissima.",
+              "hy": "Տպիչը պատճենում է։ Ռոբոտը թափառում է՝ ազատ ու անհոգ։ Շատ փոքր տարբերություն։ Շատ կարևոր։"
+            } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": {
+              "en": "You’re quoting visitor numbers. The robot never does.",
+              "it": "State citando i numeri dei visitatori. Il robot non lo fa mai.",
+              "hy": "Այցելուների թվեր եք ասում։ Ռոբոտը երբեք չի ասում։"
+            },
+            "react": {
+              "en": "The robot is humble. So we count for it. Someone must. Phones up. It is about to write.",
+              "it": "Il robot è umile. Quindi contiamo noi per lui. Qualcuno deve farlo. Telefoni in alto. Sta per scrivere.",
+              "hy": "Ռոբոտը համեստ է։ Դրա համար մենք ենք հաշվում նրա փոխարեն։ Մեկը պիտի հաշվի։ Հեռախոսները վեր։ Գրելու է։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See? This is the conversation. Twenty-two voices in one stream, or a few friends on a stroll. Lovely! Friends. Very human. Very… few.",
+          "it": "Visto? È questa la conversazione. Ventidue voci in un unico flusso, o qualche amico a passeggio. Che bello! Amici. Molto umano. Molto… pochi.",
+          "hy": "Տեսնո՞ւմ եք։ Սա է զրույցը։ Քսաներկու ձայն՝ մեկ հոսքում, թե՞ մի քանի ընկեր՝ զբոսանքի։ Սիրու՜ն է։ Ընկերներ։ Շատ մարդկային։ Շատ… քիչ։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": {
+              "en": "True. We’re few. Some days the students outnumber the art.",
+              "it": "Vero. Siamo pochi. Certi giorni gli studenti sono più delle opere.",
+              "hy": "Ճիշտ է։ Քիչ ենք։ Որոշ օրեր ուսանողներն ավելի շատ են, քան գործերը։"
+            },
+            "react": {
+              "en": "Students are seeds. We put real seeds in a scroll; you put them in a procession. Same idea.",
+              "it": "Gli studenti sono semi. Noi i semi veri li mettiamo in un rotolo; voi in una processione. Stessa idea.",
+              "hy": "Ուսանողները սերմեր են։ Մենք իսկական սերմերը գալարի մեջ ենք դնում, դուք՝ թափորի։ Նույն միտքն է։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Few, but all of us can lift. Can the robot carry a Cross?",
+              "it": "Pochi, ma tutti sappiamo sollevare. Il robot sa portare una Croce?",
+              "hy": "Քիչ, բայց բոլորս էլ բարձրացնել գիտենք։ Ռոբոտը Խաչ կտանի՞։"
+            },
+            "react": {
+              "en": "It could. Nobody would film it. You see? That is your point. We concede the point. Not the crowd.",
+              "it": "Potrebbe. Nessuno lo filmerebbe. Visto? È questo il vostro punto. Vi concediamo il punto. Non la folla.",
+              "hy": "Կտանի։ Ոչ ոք չէր տեսագրի։ Տեսնո՞ւմ եք։ Ահա ձեր փաստարկը։ Փաստարկը զիջում ենք։ Ամբոխը՝ ոչ։"
+            } },
+          { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
+            "text": {
+              "en": "Twenty-two voices, one stream. Who decides where it flows?",
+              "it": "Ventidue voci, un unico flusso. Chi decide dove scorre?",
+              "hy": "Քսաներկու ձայն, մեկ հոսք։ Ո՞վ է որոշում՝ ուր հոսի։"
+            },
+            "react": {
+              "en": "The stream decides. And the curator. Mostly the stream. Ask the curator; they will say the stream.",
+              "it": "Decide il flusso. E la curatela. Soprattutto il flusso. Chiedete alla curatela: risponderà il flusso.",
+              "hy": "Հոսքն է որոշում։ Ու համադրողը։ Հիմնականում՝ հոսքը։ Համադրողին հարցրեք, կասի՝ հոսքը։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": {
+          "en": "We admire handwork, truly. Our master writes with the whole body, sixteen metres wide. But the hand is slow. Your units are cast by hand? All of them? Every day?",
+          "it": "Ammiriamo il lavoro manuale, davvero. Il nostro maestro scrive con tutto il corpo, su sedici metri. Ma la mano è lenta. I vostri elementi sono colati a mano? Tutti? Ogni giorno?",
+          "hy": "Ձեռքի աշխատանքին իսկապես հիանում ենք։ Մեր վարպետը գրում է ամբողջ մարմնով՝ տասնվեց մետր լայնությամբ։ Բայց ձեռքը դանդաղ է։ Ձեր միավորները ձեռքո՞վ են ձուլվում։ Բոլո՞րը։ Ամեն օ՞ր։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "Honestly? That sixteen-metre wall is the best thing in the Arsenale. The robot is its frame.",
+              "it": "Sinceramente? Quel muro di sedici metri è la cosa più bella dell’Arsenale. Il robot è la sua cornice.",
+              "hy": "Ուզո՞ւմ եք անկեղծ։ Այդ տասնվեց մետրանոց պատն Արսենալեի ամենալավ բանն է։ Ռոբոտը նրա շրջանակն է։"
+            },
+            "react": {
+              "en": "The robot is the frame. Yes. We will tell the master. We will not tell the robot.",
+              "it": "Il robot è la cornice. Sì. Lo diremo al maestro. Non lo diremo al robot.",
+              "hy": "Ռոբոտը շրջանակն է։ Այո։ Վարպետին կասենք։ Ռոբոտին՝ ոչ։"
+            } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
+            "text": {
+              "en": "Slow is the point. Fast is what everyone’s phone already does.",
+              "it": "La lentezza è il punto. La velocità la dà già il telefono di tutti.",
+              "hy": "Դանդաղությունն է իմաստը։ Արագությունն արդեն բոլորի հեռախոսներում է։"
+            },
+            "react": {
+              "en": "Fast is not the point. Fluent is the point. The robot is fluent. Your students are… sincere.",
+              "it": "Il punto non è la velocità. È la scioltezza. Il robot è sciolto. I vostri studenti sono… sinceri.",
+              "hy": "Իմաստն արագությունը չէ։ Սահունությունն է։ Ռոբոտը սահուն է։ Ձեր ուսանողները… անկեղծ են։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
+            "text": {
+              "en": "Every day. By hand. With a radio.",
+              "it": "Ogni giorno. A mano. Con la radio accesa.",
+              "hy": "Ամեն օր։ Ձեռքով։ Ռադիոյի տակ։"
+            },
+            "react": {
+              "en": "A radio. Analogue sound for analogue labour. We had a lab design that once. Twice.",
+              "it": "La radio. Suono analogico per lavoro analogico. Un laboratorio ce l’ha progettato, una volta. Due.",
+              "hy": "Ռադիո։ Անալոգային ձայն՝ անալոգային աշխատանքի համար։ Մի անգամ լաբորատորիան մեզ համար այդպիսին նախագծեց։ Երկու։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They demonstrate a brushstroke in the air, then the robot arm’s version of it.",
+          "it": "Mima nell’aria una pennellata, poi la versione del braccio robotico.",
+          "hy": "Օդում ցույց է տալիս վրձնահարվածը, հետո՝ ռոբոտի թևի տարբերակը։"
+        },
+        "they": {
+          "en": "Slowness is beautiful, of course. Zhuangzi’s cook never dulled the knife: it followed the grain. The robot follows the grain. Of the master. Precisely.",
+          "it": "La lentezza è bellissima, certo. Il cuoco di Zhuangzi non smussò mai il coltello: seguiva la venatura. Il robot segue la venatura. Del maestro. Con precisione.",
+          "hy": "Դանդաղությունը գեղեցիկ է, իհարկե։ Չժուան Ցզիի խոհարարի դանակը երբեք չբթացավ՝ նա հետևում էր մսի թելերին։ Ռոբոտն էլ է հետևում թելերին։ Վարպետի։ Ճշգրիտ։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": {
+              "en": "And the cook never needed a copy. That’s the part Zhuangzi left out.",
+              "it": "E il cuoco non ha mai avuto bisogno di una copia. Questo Zhuangzi l’ha omesso.",
+              "hy": "Իսկ խոհարարին պատճեն երբեք պետք չեղավ։ Այդ մասը Չժուան Ցզին բաց է թողել։"
+            },
+            "react": {
+              "en": "The cook had no robot. The cook had a dinner to make. Fine. Two cooks. One knife.",
+              "it": "Il cuoco non aveva un robot. Aveva una cena da preparare. Va bene. Due cuochi. Un coltello.",
+              "hy": "Խոհարարը ռոբոտ չուներ։ Ընթրիք ուներ պատրաստելու։ Լավ։ Երկու խոհարար։ Մեկ դանակ։"
+            } },
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "How does it learn a master’s stroke? Our student wants to train a hand like that.",
+              "it": "Come impara il tratto di un maestro? I nostri studenti vogliono allenare così la mano.",
+              "hy": "Ինչպե՞ս է սովորում վարպետի վրձնահարվածը։ Մեր ուսանողն ուզում է ձեռքն այդպես մարզել։"
+            },
+            "react": {
+              "en": "Slowly, then all at once. Thousands of strokes. Same for the hand. Tell the student: the robot started badly too.",
+              "it": "Piano, poi tutto d’un colpo. Migliaia di tratti. Vale anche per la mano. Ditelo agli studenti: anche il robot all’inizio era un disastro.",
+              "hy": "Դանդաղ, հետո՝ միանգամից։ Հազարավոր վրձնահարվածներ։ Ձեռքի համար էլ է այդպես։ Ասեք ուսանողին՝ ռոբոտն էլ սկզբում վատ էր գրում։"
+            } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": -1,
+            "text": {
+              "en": "Our cook dulls a knife a week on plaster. The grain isn’t cooperating.",
+              "it": "Il nostro cuoco smussa un coltello a settimana sul gesso. La venatura non collabora.",
+              "hy": "Մեր խոհարարը գիպսի վրա շաբաթը մեկ դանակ է բթացնում։ Թելերը չեն համագործակցում։"
+            },
+            "react": {
+              "en": "Then change the grain. Or the knife. Science, you see. Every problem is a material.",
+              "it": "Allora cambiate venatura. O coltello. Scienza, vedete. Ogni problema è un materiale.",
+              "hy": "Ուրեմն փոխեք թելերը։ Կամ դանակը։ Գիտություն է, տեսնո՞ւմ եք։ Ամեն խնդիր նյութ է։"
+            } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": {
+              "en": "You’re doing the robot’s arm with your arm. Somebody film that.",
+              "it": "State facendo il braccio del robot con il vostro braccio. Qualcuno filmi.",
+              "hy": "Ռոբոտի թևն եք անում ձեր թևով։ Թող մեկը տեսագրի։"
+            },
+            "react": {
+              "en": "Film it. The hand imitating the machine imitating the hand. That is the exhibition. Full circle.",
+              "it": "Filmate. La mano che imita la macchina che imita la mano. È questa la mostra. Il cerchio si chiude.",
+              "hy": "Տեսագրեք։ Ձեռքը նմանակում է մեքենային, որը նմանակում է ձեռքին։ Սա է ցուցահանդեսը։ Շրջանը փակվեց։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See, everyone? The hand is lovely. The hand is where it begins. Then the lab. Then the robot. Then the whole world films it. That is a stream.",
+          "it": "Visto, tutti? La mano è bellissima. È lì che comincia. Poi il laboratorio. Poi il robot. Poi il mondo intero lo filma. Questo è un flusso.",
+          "hy": "Տեսնո՞ւմ եք, բոլորդ։ Ձեռքը հրաշալի է։ Ձեռքից է սկսվում։ Հետո՝ լաբորատորիան։ Հետո՝ ռոբոտը։ Հետո ամբողջ աշխարհը տեսագրում է։ Ահա հոսքը։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "We do have a machine. A plaster mixer. Very temperamental. The students named it.",
+              "it": "Una macchina ce l’abbiamo. Un’impastatrice per il gesso. Molto lunatica. Gli studenti le hanno dato un nome.",
+              "hy": "Մենք էլ մեքենա ունենք։ Գիպսի խառնիչ։ Շատ քմահաճ։ Ուսանողներն անուն են տվել։"
+            },
+            "react": {
+              "en": "Named it! Then it is a collaborator. Twenty-three artists now. Welcome, mixer.",
+              "it": "Un nome! Allora è una collaboratrice. Ora gli artisti sono ventitré. Benvenuta, impastatrice.",
+              "hy": "Անո՜ւն։ Ուրեմն համահեղինակ է։ Հիմա քսաներեք արվեստագետ ենք։ Բարի գալուստ, խառնիչ։"
+            } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": {
+              "en": "Hand, lab, robot, phone. That’s not a stream. That’s a supply chain.",
+              "it": "Mano, laboratorio, robot, telefono. Non è un flusso. È una filiera.",
+              "hy": "Ձեռք, լաբորատորիա, ռոբոտ, հեռախոս։ Սա հոսք չէ։ Մատակարարման շղթա է։"
+            },
+            "react": {
+              "en": "A supply chain of ink. The ancients had those too. Brushes came from somewhere.",
+              "it": "Una filiera dell’inchiostro. Ce l’avevano anche gli antichi. I pennelli arrivavano pure da qualche parte.",
+              "hy": "Թանաքի մատակարարման շղթա։ Հներն էլ ունեին։ Վրձիններն ինչ-որ տեղից էին գալիս։"
+            } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": {
+              "en": "The world films us too. Mostly by accident. The Cross gets into every photo.",
+              "it": "Il mondo filma anche noi. Per lo più per sbaglio. La Croce finisce in ogni foto.",
+              "hy": "Աշխարհը մեզ էլ է տեսագրում։ Հիմնականում պատահաբար։ Խաչն ամեն լուսանկարում է։"
+            },
+            "react": {
+              "en": "Into every photo. Ha. Then you are a stream too. A very wide one.",
+              "it": "In ogni foto. Ah. Allora anche voi siete un flusso. Molto largo.",
+              "hy": "Ամեն լուսանկարում։ Հա։ Ուրեմն դուք էլ եք հոսք։ Շատ լայն հոսք։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": {
+          "en": "And Black Myth: Wukong is here! A game, on an art stage. The Monkey King at the Biennale. Millions have played it. How many people play your walk?",
+          "it": "E c’è Black Myth: Wukong! Un videogioco, su un palcoscenico d’arte. Il Re Scimmia alla Biennale. Ci hanno giocato in milioni. Quanti giocano alla vostra passeggiata?",
+          "hy": "Իսկ այստեղ Black Myth: Wukong-⁠ն է։ Խաղ՝ արվեստի բեմում։ Կապիկների արքան՝ Բիենալեում։ Միլիոններն են խաղացել։ Քանի՞սն են խաղում ձեր զբոսանքը։"
+        },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": {
+              "en": "A curator from Rotterdam asked if the Monkey King does studio visits. They were serious.",
+              "it": "Un curatore di Rotterdam ha chiesto se il Re Scimmia fa visite in studio. Sul serio.",
+              "hy": "Ռոտերդամից մի համադրող հարցրեց՝ Կապիկների արքան արվեստանոցներ այցելո՞ւմ է։ Լուրջ էր ասում։"
+            },
+            "react": {
+              "en": "The Monkey King visits everyone. Seventy-two transformations. One of them is a curator.",
+              "it": "Il Re Scimmia va da tutti. Settantadue trasformazioni. Una è un curatore.",
+              "hy": "Կապիկների արքան բոլորին է այցելում։ Յոթանասուներկու կերպարանափոխություն։ Մեկը համադրող է։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": {
+              "en": "Twelve, on a good day. No save points.",
+              "it": "Dodici, nei giorni buoni. Senza salvataggi.",
+              "hy": "Տասներկու հոգի՝ լավ օրերին։ Առանց պահպանման կետերի։"
+            },
+            "react": {
+              "en": "No save points! Hard mode. Respect. The Monkey King would approve.",
+              "it": "Senza salvataggi! Modalità difficile. Rispetto. Il Re Scimmia approverebbe.",
+              "hy": "Առանց պահպանմա՜ն։ Բարդ մակարդակ։ Հարգանք։ Կապիկների արքան կհավաներ։"
+            } },
+          { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
+            "text": {
+              "en": "A game in a pavilion. At last the queue makes sense: it’s a loading screen.",
+              "it": "Un videogioco in un padiglione. Finalmente la coda ha senso: è una schermata di caricamento.",
+              "hy": "Խաղ՝ տաղավարում։ Վերջապես հերթն իմաստ ունի՝ բեռնման էկրան է։"
+            },
+            "react": {
+              "en": "A loading screen with calligraphy. Most queues have only a wall. Ours has a master.",
+              "it": "Una schermata di caricamento con calligrafia. Quasi tutte le code hanno solo un muro. La nostra ha un maestro.",
+              "hy": "Բեռնման էկրան՝ գեղագրությամբ։ Հերթերի մեծ մասն ընդամենը պատ ունի։ Մերը՝ վարպետ։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They mention an admirer of the robot’s ink, then another, without names.",
+          "it": "Cita un estimatore dell’inchiostro del robot, poi un altro, senza nomi.",
+          "hy": "Հիշում է ռոբոտի թանաքի մի երկրպագուի, հետո՝ մեկ ուրիշի, առանց անունների։"
+        },
+        "they": {
+          "en": "Black Myth: Wukong, on an art stage! People who never enter a museum come for the Monkey King. That is reach. And your walk reaches… whoever is on that bridge?",
+          "it": "Black Myth: Wukong, su un palcoscenico d’arte! Chi non entra mai in un museo viene per il Re Scimmia. Questo è arrivare lontano. E la vostra passeggiata arriva… a chi passa su quel ponte?",
+          "hy": "Black Myth: Wukong-⁠ը՝ արվեստի բեմում։ Թանգարան երբեք չմտնողները գալիս են Կապիկների արքայի համար։ Սա է ընդգրկումը։ Իսկ ձեր զբոսանքը հասնում է… այդ կամրջին պատահած մարդո՞ւն։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "Reach, and the calligraphy wall still holds the room. That’s a curator’s dream.",
+              "it": "Arrivare lontano, e il muro di calligrafia regge comunque la sala. Il sogno di ogni curatela.",
+              "hy": "Ընդգրկում, ու գեղագրության պատը միևնույն է պահում է սրահը։ Համադրողի երազանք։"
+            },
+            "react": {
+              "en": "Our curator dreams very large. Twenty-two artists. Ask about the twenty-third. Every show has one.",
+              "it": "La nostra curatela sogna in grande. Ventidue artisti. Chiedete del ventitreesimo. Ogni mostra ne ha uno.",
+              "hy": "Մեր համադրողը մեծ է երազում։ Քսաներկու արվեստագետ։ Հարցրեք քսաներեքերորդի մասին։ Ամեն ցուցահանդես մեկն ունի։"
+            } },
+          { "tac": "confess", "plays": ["student"], "rapport": 0,
+            "text": {
+              "en": "Whoever’s on that bridge. Sometimes it’s a wedding. Then we’re in the photos forever.",
+              "it": "Chi passa su quel ponte. A volte è un matrimonio. Allora restiamo nelle foto per sempre.",
+              "hy": "Այդ կամրջին պատահածին։ Երբեմն հարսանիք է։ Այդ դեպքում ընդմիշտ լուսանկարներում ենք։"
+            },
+            "react": {
+              "en": "Forever. That is reach, through time. Shen Kuo would call it a phenomenon.",
+              "it": "Per sempre. Questo è arrivare lontano, nel tempo. Shen Kuo lo chiamerebbe un fenomeno.",
+              "hy": "Ընդմիշտ։ Սա ընդգրկում է՝ ժամանակի մեջ։ Շեն Կուոն դա երևույթ կանվաներ։"
+            } },
+          { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
+            "text": {
+              "en": "Reach is lovely. Advertising has reach.",
+              "it": "Arrivare lontano è bello. Anche gli spot ci arrivano.",
+              "hy": "Ընդգրկումը հրաշալի է։ Գովազդն էլ ընդգրկում ունի։"
+            },
+            "react": {
+              "en": "Advertising has no Monkey King. Ours has seventy-two transformations. Advertising has one: buy.",
+              "it": "La pubblicità non ha un Re Scimmia. Il nostro ha settantadue trasformazioni. La pubblicità una sola: compra.",
+              "hy": "Գովազդը Կապիկների արքա չունի։ Մերն ունի յոթանասուներկու կերպարանափոխություն։ Գովազդինը մեկն է՝ գնի՛ր։"
+            } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
+            "text": {
+              "en": "Who were those admirers? You haven’t named one.",
+              "it": "Chi erano questi estimatori? Non ne avete nominato nessuno.",
+              "hy": "Ովքե՞ր էին այդ երկրպագուները։ Ոչ մեկի անունը չտվեցիք։"
+            },
+            "react": {
+              "en": "They were… admirers. Of ink. Many people admire ink. That is the point. Phones up.",
+              "it": "Erano… estimatori. Dell’inchiostro. Tanta gente ammira l’inchiostro. È questo il punto. Telefoni in alto.",
+              "hy": "Նրանք… երկրպագուներ էին։ Թանաքի։ Շատերն են թանաքով հիանում։ Իմաստն էլ դա է։ Հեռախոսները վեր։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Everyone? Who here has played Wukong? Hands! See. And who has carried a unit? Ah. The students. Art for the many, art for the… students.",
+          "it": "Tutti? Chi ha giocato a Wukong? Mani in alto! Visto. E chi ha portato un elemento? Ah. Gli studenti. Arte per tanti, arte per… gli studenti.",
+          "hy": "Բոլորդ։ Ո՞վ է խաղացել Wukong։ Ձեռքե՜րը։ Տեսնո՞ւմ եք։ Իսկ ո՞վ է միավոր տարել։ Ա՜։ Ուսանողները։ Արվեստ՝ շատերի համար, արվեստ՝… ուսանողների համար։"
+        },
+        "replies": [
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
+            "text": {
+              "en": "We’ve all played it. Zadik is stuck in chapter two.",
+              "it": "Ci abbiamo giocato tutti. Zadik è bloccato al capitolo due.",
+              "hy": "Բոլորս ենք խաղացել։ Զադիկը երկրորդ գլխում խրվել է։"
+            },
+            "react": {
+              "en": "Chapter two! Everyone is stuck in chapter two. That is the human condition. Keep playing.",
+              "it": "Capitolo due! Sono tutti bloccati al capitolo due. È la condizione umana. Continuate a giocare.",
+              "hy": "Երկրորդ գլո՜ւխ։ Բոլորն են խրվում երկրորդ գլխում։ Դա մարդկային վիճակն է։ Շարունակեք խաղալ։"
+            } },
+          { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
+            "text": {
+              "en": "A game and a walk are both journeys you can’t skip. That’s why they work.",
+              "it": "Un videogioco e una passeggiata sono viaggi che non si possono saltare. Per questo funzionano.",
+              "hy": "Խաղն ու զբոսանքը ճամփորդություններ են, որոնք չես կարող բաց թողնել։ Դրա համար են աշխատում։"
+            },
+            "react": {
+              "en": "No skipping. Yes. Free and easy wandering, with checkpoints. We agree.",
+              "it": "Niente salti. Sì. Vagare liberi e senza meta, con i checkpoint. Siamo d’accordo.",
+              "hy": "Առանց բաց թողնելու։ Այո։ Ազատ ու անհոգ թափառում՝ ստուգակետերով։ Համաձայն ենք։"
+            } },
+          { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
+            "text": {
+              "en": "Art for the many. Collectors are the few. Which of them buys the robot?",
+              "it": "Arte per tanti. I collezionisti sono pochi. Chi di loro compra il robot?",
+              "hy": "Արվեստ՝ շատերի համար։ Կոլեկցիոներները քիչ են։ Նրանցից ո՞վ է ռոբոտը գնում։"
+            },
+            "react": {
+              "en": "Nobody buys the robot. The robot is a colleague. Colleagues are not for sale. Usually.",
+              "it": "Nessuno compra il robot. Il robot è un collega. I colleghi non sono in vendita. Di solito.",
+              "hy": "Ռոբոտին ոչ ոք չի գնում։ Ռոբոտը գործընկեր է։ Գործընկերները վաճառքի չեն։ Սովորաբար։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "The real question. Can a machine have a brushstroke? We say yes, if it learned from a master. Your units have no brushstroke at all. Who learned from whom?",
+          "it": "La vera domanda. Una macchina può avere un tratto? Noi diciamo sì, se ha imparato da un maestro. I vostri elementi non hanno nessun tratto. Chi ha imparato da chi?",
+          "hy": "Իսկական հարցը։ Մեքենան կարո՞ղ է վրձնահարված ունենալ։ Մենք ասում ենք՝ այո, եթե վարպետից է սովորել։ Ձեր միավորները ոչ մի վրձնահարված չունեն։ Ո՞վ ումից է սովորել։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": {
+              "en": "A stroke is where the hand hesitates. Does your robot ever hesitate?",
+              "it": "Il tratto è dove la mano esita. Il vostro robot esita mai?",
+              "hy": "Վրձնահարվածն այնտեղ է, որտեղ ձեռքը տատանվում է։ Ձեր ռոբոտը երբևէ տատանվո՞ւմ է։"
+            },
+            "react": {
+              "en": "It hesitates beautifully. At the start of every stroke. We built that in. Hesitation, version three.",
+              "it": "Esita magnificamente. All’inizio di ogni tratto. L’abbiamo programmato noi. Esitazione, versione tre.",
+              "hy": "Հիասքանչ է տատանվում։ Ամեն վրձնահարվածի սկզբում։ Մենք ենք ներդրել։ Տատանում, տարբերակ երրորդ։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": {
+              "en": "If it learned from a master, it’s a very good student. Students don’t sign the work.",
+              "it": "Se ha imparato da un maestro, è un ottimo allievo. Gli allievi non firmano l’opera.",
+              "hy": "Եթե վարպետից է սովորել, շատ լավ աշակերտ է։ Աշակերտները գործը չեն ստորագրում։"
+            },
+            "react": {
+              "en": "Here, the student signs nothing. The master signs. The robot bows. Very traditional.",
+              "it": "Qui l’allievo non firma niente. Firma il maestro. Il robot si inchina. Molto tradizionale.",
+              "hy": "Այստեղ աշակերտը ոչինչ չի ստորագրում։ Վարպետն է ստորագրում։ Ռոբոտը խոնարհվում է։ Շատ ավանդական։"
+            } },
+          { "tac": "flatter", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "Our student watched it for an hour, then went home and practised. That’s a brushstroke.",
+              "it": "I nostri studenti l’hanno guardato per un’ora, poi sono corsi a casa a esercitarsi. Quello è un tratto.",
+              "hy": "Մեր ուսանողը մեկ ժամ նայեց, հետո տուն գնաց ու վարժվեց։ Ահա վրձնահարվածը։"
+            },
+            "react": {
+              "en": "Then the robot has a student. It has never had a student. Tell it; it will like this.",
+              "it": "Allora il robot ha degli allievi. Non ne ha mai avuti. Diteglielo: gli farà piacere.",
+              "hy": "Ուրեմն ռոբոտն աշակերտ ունի։ Երբեք աշակերտ չի ունեցել։ Ասեք իրեն, կուրախանա։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "Every sentence now ends in ‘watch’ and a small demonstration.",
+          "it": "Ormai ogni frase finisce con «guardate» e una piccola dimostrazione.",
+          "hy": "Հիմա ամեն նախադասության վերջում «նայե՛ք» է ու փոքրիկ ցուցադրություն։"
+        },
+        "they": {
+          "en": "Watch. The robot lifts, presses, turns, releases. Master, machine, ink, one breath. Can plaster breathe? Watch it. It doesn’t. Watch.",
+          "it": "Guardate. Il robot solleva, preme, gira, rilascia. Maestro, macchina, inchiostro, un respiro. Il gesso respira? Guardate. No. Guardate.",
+          "hy": "Նայեք։ Ռոբոտը բարձրացնում է, սեղմում, պտտում, բաց թողնում։ Վարպետ, մեքենա, թանաք, մեկ շունչ։ Գիպսը շնչո՞ւմ է։ Նայեք։ Չի շնչում։ Նայեք։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": {
+              "en": "It breathes while it sets. Overnight. Nobody films that. We sit with it.",
+              "it": "Respira mentre fa presa. Di notte. Nessuno lo filma. Noi gli stiamo accanto.",
+              "hy": "Շնչում է, երբ պնդանում է։ Գիշերը։ Ոչ ոք չի տեսագրում։ Մենք նստում ենք կողքին։"
+            },
+            "react": {
+              "en": "Nobody films it. Hm. That is something the robot cannot do: be unfilmed. You win that one.",
+              "it": "Nessuno lo filma. Mm. Ecco una cosa che il robot non sa fare: non essere filmato. Questa è vostra.",
+              "hy": "Ոչ ոք չի տեսագրում։ Հմ։ Ահա մի բան, որ ռոբոտը չի կարող՝ չտեսագրվել։ Այս մեկը ձերն է։"
+            } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": {
+              "en": "A collector asked for a unit signed by your robot. You could share the fee.",
+              "it": "Un collezionista vuole un elemento firmato dal vostro robot. Potreste dividere il compenso.",
+              "hy": "Մի կոլեկցիոներ ձեր ռոբոտի ստորագրած միավոր է ուզում։ Վճարը կարող եք կիսել։"
+            },
+            "react": {
+              "en": "Share! The robot takes no fee. The Academy does. Very fair. We will sign together.",
+              "it": "Dividere! Il robot non prende compensi. L’Accademia sì. Molto equo. Firmeremo insieme.",
+              "hy": "Կիսե՜լ։ Ռոբոտը վճար չի վերցնում։ Ակադեմիան՝ վերցնում է։ Շատ արդար է։ Միասին կստորագրենք։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Plaster breathes. It just doesn’t perform.",
+              "it": "Il gesso respira. Solo che non si esibisce.",
+              "hy": "Գիպսը շնչում է։ Պարզապես շոու չի անում։"
+            },
+            "react": {
+              "en": "Everything performs here. The droplets perform. The sunflowers perform. Plaster, try harder.",
+              "it": "Qui tutto si esibisce. Le gocce si esibiscono. I girasoli si esibiscono. Gesso, impegnati di più.",
+              "hy": "Այստեղ ամեն ինչ շոու է անում։ Կաթիլները՝ շոու։ Արևածաղիկները՝ շոու։ Գիպս, ավելի շատ ջանք։"
+            } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": {
+              "en": "That’s ‘watch’ four times. We’re watching.",
+              "it": "Sono quattro «guardate». Stiamo guardando.",
+              "hy": "Չորս անգամ «նայեք» ասացիք։ Նայում ենք։"
+            },
+            "react": {
+              "en": "Good. Watching is the work. The robot is also watching. You. Smile.",
+              "it": "Bene. Guardare è il lavoro. Anche il robot sta guardando. Voi. Sorridete.",
+              "hy": "Լավ է։ Նայելն է աշխատանքը։ Ռոբոտն էլ է նայում։ Ձեզ։ Ժպտացեք։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Let’s ask. Who filmed the robot today? So many hands! And who filmed the plaster? Ah. One person. Lovely. Probably a student.",
+          "it": "Chiediamolo. Chi ha filmato il robot oggi? Quante mani! E chi ha filmato il gesso? Ah. Una persona. Che carino. Sarà dei vostri studenti.",
+          "hy": "Հարցնենք։ Այսօր ո՞վ տեսագրեց ռոբոտին։ Որքա՜ն ձեռք։ Իսկ ո՞վ տեսագրեց գիպսը։ Ա՜։ Մեկ հոգի։ Սիրելի է։ Երևի ուսանող։"
+        },
+        "replies": [
+          { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
+            "text": {
+              "en": "Lovely. And who stood at the master’s wall without a phone?",
+              "it": "Che carino. E chi è rimasto davanti al muro del maestro senza telefono?",
+              "hy": "Սիրելի է։ Իսկ ո՞վ կանգնեց վարպետի պատի առաջ՝ առանց հեռախոսի։"
+            },
+            "react": {
+              "en": "Ah. The few. The critic. The student. They are the stream underneath. We know. We know.",
+              "it": "Ah. I pochi. La critica. Gli studenti. Sono il flusso sotterraneo. Lo sappiamo. Lo sappiamo.",
+              "hy": "Ա՜։ Քչերը։ Քննադատը։ Ուսանողը։ Նրանք ստորգետնյա հոսքն են։ Գիտենք։ Գիտենք։"
+            } },
+          { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
+            "text": {
+              "en": "Phones down. The robot’s about to blot.",
+              "it": "Giù i telefoni. Il robot sta per fare una macchia.",
+              "hy": "Հեռախոսներն իջեցրեք։ Ռոբոտը հիմա բիծ կթողնի։"
+            },
+            "react": {
+              "en": "Blot! It never blots! …Phones up, everyone. Just in case.",
+              "it": "Una macchia! Non fa mai macchie! …Telefoni in alto, tutti. Non si sa mai.",
+              "hy": "Բի՜ծ։ Երբեք բիծ չի թողնում։ …Հեռախոսները վեր, բոլորդ։ Ամեն դեպքում։"
+            } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "So many hands. Your curator must have the best numbers in the Arsenale.",
+              "it": "Quante mani. La vostra curatela avrà i numeri migliori dell’Arsenale.",
+              "hy": "Որքա՜ն ձեռք։ Ձեր համադրողը երևի Արսենալեի լավագույն թվերն ունի։"
+            },
+            "react": {
+              "en": "Our curator never mentions numbers. We mention them for the curator. Constantly.",
+              "it": "La nostra curatela non parla mai di numeri. Ne parliamo noi al suo posto. Di continuo.",
+              "hy": "Մեր համադրողը երբեք թվերի մասին չի խոսում։ Մենք ենք խոսում նրա փոխարեն։ Անդադար։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Off the record: the robot is perfect, the wall is enormous, and sometimes we miss mistakes. A wobble. A blot. Which mistake in yours do you love most?",
+          "it": "In confidenza: il robot è perfetto, il muro è enorme, e a volte ci mancano gli errori. Un tremolio. Una macchia. Quale errore del vostro amate di più?",
+          "hy": "Մեր մեջ ասած՝ ռոբոտը կատարյալ է, պատը՝ հսկայական, ու երբեմն սխալները կարոտում ենք։ Մի դող։ Մի բիծ։ Ձերի ո՞ր սխալն եք ամենաշատը սիրում։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "The unit that cracked in the summer. We kept it. It walks at the front now.",
+              "it": "L’elemento che si è crepato d’estate. L’abbiamo tenuto. Ora cammina in testa.",
+              "hy": "Այն միավորը, որ ամռանը ճաքեց։ Պահեցինք։ Հիմա առջևից է քայլում։"
+            },
+            "react": {
+              "en": "The cracked one leads. Of course. Zhuangzi’s useless tree lives longest. Your crack is a sage.",
+              "it": "Quello crepato guida. Ovvio. L’albero inutile di Zhuangzi è quello che vive più a lungo. La vostra crepa è un saggio.",
+              "hy": "Ճաքածն է առաջնորդում։ Իհարկե։ Չժուան Ցզիի անպետք ծառն ամենաերկարն է ապրում։ Ձեր ճաքն իմաստուն է։"
+            } },
+          { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
+            "text": {
+              "en": "We love all our mistakes. We have so many. The robot would find us fascinating.",
+              "it": "Amiamo tutti i nostri errori. Ne abbiamo tantissimi. Il robot ci troverebbe affascinanti.",
+              "hy": "Մեր բոլոր սխալները սիրում ենք։ Այնքա՜ն շատ ունենք։ Ռոբոտը մեզ հմայիչ կգտներ։"
+            },
+            "react": {
+              "en": "It would. It has never seen a mistake. Bring them. It will take notes.",
+              "it": "Eccome. Non ha mai visto un errore. Portateli. Prenderà appunti.",
+              "hy": "Այո։ Նա երբեք սխալ չի տեսել։ Բերեք։ Նշումներ կանի։"
+            } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -2,
+            "text": {
+              "en": "We don’t need to miss mistakes. We make them in public.",
+              "it": "Gli errori non ci mancano mai. Li facciamo in pubblico.",
+              "hy": "Մենք սխալները կարոտելու կարիք չունենք։ Հրապարակավ ենք անում։"
+            },
+            "react": {
+              "en": "In public. Hm. Very brave. Very… unoptimised.",
+              "it": "In pubblico. Mm. Molto coraggioso. Molto… non ottimizzato.",
+              "hy": "Հրապարակավ։ Հմ։ Շատ համարձակ է։ Շատ… չօպտիմալացված։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "“Off the record,” they say, glancing at the robot as if it might be listening.",
+          "it": "«In confidenza», dice, lanciando un’occhiata al robot, come se potesse sentire.",
+          "hy": "«Մեր մեջ ասած»,— ասում է՝ աչքի պոչով նայելով ռոբոտին, կարծես նա կարող է լսել։"
+        },
+        "they": {
+          "en": "Off the record. Between us, not the robot. Sometimes, late, when the hall empties, the master’s wall looks lonely. It was all hand. Is that silly?",
+          "it": "In confidenza. Tra noi, non col robot. A volte, tardi, quando la sala si svuota, il muro del maestro sembra solo. Era tutto a mano. È sciocco?",
+          "hy": "Մեր մեջ ասած։ Մեր, ոչ թե ռոբոտի։ Երբեմն, ուշ, երբ սրահը դատարկվում է, վարպետի պատը միայնակ է թվում։ Ամբողջը ձեռքով էր։ Հիմարությո՞ւն է։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "Not silly. Our studio looks like that at midnight. All hand, and nobody to see it.",
+              "it": "Non è sciocco. Il nostro studio è così a mezzanotte. Tutto a mano, e nessuno a guardarlo.",
+              "hy": "Հիմարություն չէ։ Մեր արվեստանոցը կեսգիշերին այդպիսին է։ Ամբողջը ձեռքով, ու ոչ ոք չի տեսնում։"
+            },
+            "react": {
+              "en": "Then we are the same. Hand at midnight. Don’t tell the robot. It thinks it is the only one.",
+              "it": "Allora siamo uguali. Mano a mezzanotte. Non ditelo al robot. Crede di essere l’unico.",
+              "hy": "Ուրեմն նույնն ենք։ Ձեռք՝ կեսգիշերին։ Ռոբոտին չասեք։ Կարծում է՝ միակն է։"
+            } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": 1,
+            "text": {
+              "en": "Not silly. Lend it to us. We have walls at Tesa 41. Long ones.",
+              "it": "Non è sciocco. Prestatecelo. Alla Tesa 41 abbiamo pareti. Lunghe.",
+              "hy": "Հիմարություն չէ։ Մեզ պարտքով տվեք։ Tesa 41-⁠ում պատեր ունենք։ Երկար։"
+            },
+            "react": {
+              "en": "Sixteen metres? Through the calli? Ha. You would manage it. You manage everything the hard way.",
+              "it": "Sedici metri? Per le calli? Ah. Ce la fareste. Voi fate tutto nel modo più difficile.",
+              "hy": "Տասնվեց մետր՝ նրբանցքներո՞վ։ Հա։ Կհաջողեիք։ Դուք ամեն ինչ դժվար ճանապարհով եք անում։"
+            } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": {
+              "en": "Lonely? With four hundred phones a day pointed just next to it?",
+              "it": "Solo? Con quattrocento telefoni al giorno puntati lì accanto?",
+              "hy": "Միայնա՞կ։ Երբ օրական չորս հարյուր հեռախոս ուղղված է հենց կողքին։"
+            },
+            "react": {
+              "en": "Next to it. Not at it. That is exactly what lonely is. You understand perfectly. Annoying.",
+              "it": "Accanto. Non verso. È esattamente questo, la solitudine. Avete capito benissimo. Che fastidio.",
+              "hy": "Կողքին։ Ոչ թե իրեն։ Միայնությունը հենց դա է։ Լրիվ ճիշտ հասկացաք։ Նյարդայնացնող է։"
+            } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": {
+              "en": "You checked the robot before you said that.",
+              "it": "Prima di dirlo avete controllato il robot.",
+              "hy": "Դա ասելուց առաջ ռոբոտին նայեցիք։"
+            },
+            "react": {
+              "en": "It is… an attentive robot. We are… attentive people. Fine. Off the record is over.",
+              "it": "È un robot… attento. Noi siamo persone… attente. Va bene. Fine della confidenza.",
+              "hy": "Նա… ուշադիր ռոբոտ է։ Մենք… ուշադիր մարդիկ ենք։ Լավ։ Մեր մեջ ասածն ավարտվեց։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we are all friends here: the robot never tires, the stream never stops, and everyone is HERE. And you, by hand, every single day? Isn’t it exhausting?",
+          "it": "Visto che siamo tutti amici: il robot non si stanca, il flusso non si ferma, e ci sono tutti QUI. E voi, a mano, ogni santo giorno? Non è sfiancante?",
+          "hy": "Քանի որ այստեղ բոլորս ընկերներ ենք՝ ռոբոտը չի հոգնում, հոսքը չի կանգնում, ու բոլորը ԱՅՍՏԵՂ են։ Իսկ դուք՝ ձեռքով, ամեն աստծո օր։ Հոգնեցուցիչ չէ՞։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "Every evening. Then the students sing while they cast. That’s when it gets good.",
+              "it": "Ogni sera. Poi gli studenti cantano mentre colano. È lì che diventa bello.",
+              "hy": "Ամեն երեկո։ Հետո ուսանողները ձուլելիս երգում են։ Հենց այդ ժամանակ է լավ դառնում։"
+            },
+            "react": {
+              "en": "Singing while casting. That is a ritual. We have a lab for rituals. Yours is better.",
+              "it": "Cantare colando. È un rito. Noi abbiamo un laboratorio per i riti. Il vostro è meglio.",
+              "hy": "Ձուլելիս երգել։ Դա ծես է։ Մենք ծեսերի համար լաբորատորիա ունենք։ Ձերն ավելի լավն է։"
+            } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": {
+              "en": "Exhausting? We dined last night with a collector who owns one of your master’s scrolls. We were wide awake.",
+              "it": "Sfiancante? Ieri sera abbiamo cenato da un collezionista che ha un rotolo del vostro maestro. Eravamo più svegli che mai.",
+              "hy": "Հոգնեցուցի՞չ։ Երեկ ընթրեցինք մի կոլեկցիոների հետ, որն ունի ձեր վարպետի գալարներից մեկը։ Լրիվ արթուն էինք։"
+            },
+            "react": {
+              "en": "That ink in a dining room! Better than any robot. Truly. Tell them to hang it lower.",
+              "it": "Quell’inchiostro in una sala da pranzo! Meglio di qualsiasi robot. Davvero. Ditegli di appenderlo più in basso.",
+              "hy": "Այդ թանաքը՝ ճաշասենյակում։ Ցանկացած ռոբոտից լավ է։ Իսկապես։ Ասեք՝ մի քիչ ցածր կախի։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "We get tired. It’s our best feature.",
+              "it": "Ci stanchiamo. È la funzione migliore.",
+              "hy": "Մենք հոգնում ենք։ Դա մեր լավագույն ֆունկցիան է։"
+            },
+            "react": {
+              "en": "A feature. Hm. The robot has no such feature. We could add one. Version four.",
+              "it": "Una funzione. Mm. Il robot non ce l’ha. Potremmo aggiungerla. Versione quattro.",
+              "hy": "Ֆունկցիա։ Հմ։ Ռոբոտը նման ֆունկցիա չունի։ Կարող ենք ավելացնել։ Տարբերակ չորրորդ։"
+            } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross. So do they, filming. A card in perfect brush script: “Our curator. The robot wrote this. We signed.”",
+      "it": "La folla segue la Croce. Anche la Cina, filmando. Un biglietto in calligrafia perfetta: «La nostra curatela. L’ha scritto il robot. Noi abbiamo firmato.»",
+      "hy": "Ամբոխը հետևում է Խաչին։ Նա նույնպես՝ տեսագրելով։ Այցեքարտ՝ անթերի գեղագրությամբ՝ «Մեր համադրողը։ Ռոբոտն է գրել։ Մենք ստորագրել ենք»։"
+    },
+    "friends": {
+      "en": "The crowd drifts back to the robot. They stay with you. “Come at closing. The wall is quieter then.”",
+      "it": "La folla torna dal robot. La Cina resta con voi. «Venite all’ora di chiusura. Il muro è più quieto.»",
+      "hy": "Ամբոխը վերադառնում է ռոբոտի մոտ։ Նա մնում է ձեզ հետ։ «Եկեք փակվելուն մոտ։ Այդ ժամին պատն ավելի հանգիստ է»։"
+    },
+    "room": {
+      "en": "The crowd is yours. They go back in to recalibrate the robot, which hasn’t done anything wrong.",
+      "it": "La folla è vostra. La Cina rientra a ricalibrare il robot, che non ha fatto niente di male.",
+      "hy": "Ամբոխը ձերն է։ Նա ներս է գնում ռոբոտին վերակարգավորելու, թեև ռոբոտը ոչ մի սխալ չի արել։"
+    },
+    "cold": {
+      "en": "“Water drips, stone wears,” they say, and turn back to the robot. You’ve made a very patient rival.",
+      "it": "«La goccia scava la pietra», dice, e torna dal robot. Ora avete una rivalità molto paziente.",
+      "hy": "«Կաթիլը քարը մաշում է»,— ասում է ու վերադառնում ռոբոտի մոտ։ Դուք շատ համբերատար մրցակից ձեռք բերեցիք։"
+    },
+    "lost": {
+      "en": "The robot lifts its brush. All twelve turn, phones up. Two characters, one stroke. The crowd was always theirs.",
+      "it": "Il robot solleva il pennello. Tutti e dodici si voltano, telefoni in alto. Due caratteri, un tratto. La folla è sempre stata della Cina.",
+      "hy": "Ռոբոտը բարձրացնում է վրձինը։ Տասներկուսն էլ շրջվում են՝ հեռախոսները վեր։ Երկու հիերոգլիֆ, մեկ վրձնահարված։ Ամբոխը միշտ իրենն էր։"
+    },
+    "draw": {
+      "en": "The robot finishes a stroke. Everyone looks. Nobody won; four hundred phones have it from every angle.",
+      "it": "Il robot finisce un tratto. Tutti guardano. Non ha vinto nessuno; quattrocento telefoni l’hanno ripreso da ogni angolo.",
+      "hy": "Ռոբոտն ավարտում է վրձնահարվածը։ Բոլորը նայում են։ Ոչ ոք չհաղթեց, իսկ չորս հարյուր հեռախոս ամեն անկյունից նկարեց։"
+    }
+  }
+}

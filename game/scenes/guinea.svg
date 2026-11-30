@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- The Sound of Art: The Echo of Matter (Guinea, 2026), as a paper cutout. San Servolo at dusk from the water: the
+     long ochre-pink range with its white-framed windows, the campanile, palms; Rotelli's light writes Pasolini's
+     'La Guinea' across the facade, and a cutaway shows the whitewashed room where the tapestries hang in mid-air beside
+     King Emmanuel's cubist faces. Lines of glowing words drift right to left, the tapestries sway, kora-and-balafon
+     rings pulse from the windows, and the vaporetto rocks at the landing. One 12 s loop. -->
+<defs>
+  <filter id="gin-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <linearGradient id="gin-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F6F8F"/><stop offset=".55" stop-color="#c98f86"/><stop offset="1" stop-color="#f3c08e"/></linearGradient>
+  <clipPath id="gin-f"><rect x="30" y="38" width="236" height="72"/></clipPath>
+  <style>
+    .gin-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .gin-w { opacity: 0; animation: gin-w 12s linear infinite; }
+    .gin-t1 { transform-origin: 145px 66px; animation: gin-sw 6s ease-in-out infinite; }
+    .gin-t2 { transform-origin: 166px 66px; animation: gin-sw 6s ease-in-out -3s infinite; }
+    .gin-ring { transform-box: fill-box; transform-origin: center; opacity: 0; animation: gin-ring 2s ease-out infinite; }
+    .gin-boat { transform-origin: 80px 124px; animation: gin-rock 3s ease-in-out infinite; }
+    .gin-rip { animation: gin-rip 3s ease-in-out infinite alternate; }
+    @keyframes gin-w { 0% { transform: translateX(110px); opacity: 0; } 6% { opacity: 1; } 28% { opacity: 1; } 34%, 100% { transform: translateX(-110px); opacity: 0; } }
+    @keyframes gin-sw { 0%, 100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+    @keyframes gin-ring { 0% { transform: scale(.4); opacity: 0; } 15% { opacity: .9; } 100% { transform: scale(1.6); opacity: 0; } }
+    @keyframes gin-rock { 0%, 100% { transform: rotate(-1.4deg); } 50% { transform: rotate(1.4deg) translateY(1px); } }
+    @keyframes gin-rip { from { transform: translateX(-3px); } to { transform: translateX(3px); } }
+    @media (prefers-reduced-motion: reduce) { .gin-w, .gin-t1, .gin-t2, .gin-ring, .gin-boat, .gin-rip { animation: none; } .gin-w { opacity: 1; } }
+  </style>
+</defs>
+<!-- back: dusk sky, campanile, palms -->
+<rect width="320" height="180" fill="url(#gin-sky)"/>
+<g filter="url(#gin-p)">
+  <path d="M258 40V18l8-12 8 12v22z" fill="#a65a3a" class="gin-e"/><path d="M262 20h8v6h-8z" fill="#5a2e1e"/>
+  <path d="M18 112c2-20 4-40 2-60M38 112c-1-16 0-32 4-48" stroke="#6B4E31" stroke-width="2.4" fill="none"/>
+  <path d="M20 52c-8-4-16-2-20 4 6-2 12-2 20-4zM20 52c6-6 14-8 22-4-8 0-14 2-22 4zM20 52c-2-8-8-12-14-12 6 4 10 8 14 12zM20 52c4-6 6-12 4-18-4 6-4 12-4 18zM42 64c-8-4-16-2-20 4 6-2 12-2 20-4zM42 64c6-6 14-8 22-4-8 0-14 2-22 4zM42 64c2-8 0-14-4-18 0 6 2 12 4 18z" fill="#2f5a3a"/>
+</g>
+<!-- the island range: three storeys of white-framed windows -->
+<g filter="url(#gin-p)">
+  <rect x="30" y="38" width="236" height="74" fill="#E3B48C" class="gin-e"/>
+  <rect x="30" y="34" width="236" height="5" fill="#a8574a"/>
+  <path d="M30 62h236M30 86h236" stroke="#F5EBDD" stroke-width="1.6"/>
+  <g fill="#6a5a6e" stroke="#F5EBDD" stroke-width="1.4">
+    <path d="M42 44h7v12h-7zM62 44h7v12h-7zM82 44h7v12h-7zM102 44h7v12h-7zM122 44h7v12h-7zM142 44h7v12h-7zM162 44h7v12h-7zM182 44h7v12h-7zM202 44h7v12h-7zM222 44h7v12h-7zM242 44h7v12h-7z"/>
+    <path d="M42 68h7v12h-7zM62 68h7v12h-7zM82 68h7v12h-7zM102 68h7v12h-7zM202 68h7v12h-7zM222 68h7v12h-7zM242 68h7v12h-7z"/>
+    <path d="M42 92h7v14h-7zM62 92h7v14h-7zM82 92h7v14h-7zM102 92h7v14h-7zM202 92h7v14h-7zM222 92h7v14h-7zM242 92h7v14h-7z"/>
+  </g>
+</g>
+<!-- cutaway: the whitewashed room with tapestries hung in mid-air -->
+<g filter="url(#gin-p)">
+  <rect x="124" y="64" width="72" height="48" fill="#F5EBDD" class="gin-e"/>
+  <rect x="178" y="70" width="14" height="14" fill="#7a4ea0"/><path d="M178 70l14 14M185 70v14M178 78h14" stroke="#009460" stroke-width="1.4"/><circle cx="182" cy="74" r="2.4" fill="#e89ab8"/><circle cx="188" cy="80" r="2" fill="#3a7ad0"/>
+  <circle cx="186" cy="98" r="6" fill="#6B4E31"/><g fill="#FCD116"><circle cx="184" cy="96" r=".8"/><circle cx="188" cy="99" r=".8"/></g><g fill="#CE1126"><circle cx="186" cy="94" r=".8"/><circle cx="183" cy="100" r=".8"/></g><g fill="#2F6F8F"><circle cx="189" cy="95" r=".8"/><circle cx="186" cy="102" r=".8"/></g>
+  <path d="M124 112h72" stroke="#c9bba5" stroke-width="2"/>
+</g>
+<path d="M145 64v4M166 64v4" stroke="#6B4E31" stroke-width=".6"/>
+<g class="gin-t1" filter="url(#gin-p)"><rect x="136" y="68" width="18" height="36" fill="#CE1126" class="gin-e"/><path d="M136 78h18M136 90h18" stroke="#FCD116" stroke-width="5"/><path d="M136 98h18" stroke="#009460" stroke-width="4"/><path d="M140 72h10" stroke="#6B4E31" stroke-width="2"/></g>
+<g class="gin-t2" filter="url(#gin-p)"><rect x="158" y="70" width="16" height="32" fill="#009460" class="gin-e"/><path d="M158 80h16" stroke="#6B4E31" stroke-width="4"/><path d="M158 90h16" stroke="#FCD116" stroke-width="4"/><path d="M158 97h16" stroke="#CE1126" stroke-width="3"/></g>
+<!-- kora and balafon rings from the windows -->
+<g fill="none" stroke="#FCD116" stroke-width="1.2">
+  <circle cx="65.5" cy="74" r="6" class="gin-ring"/><circle cx="225.5" cy="50" r="6" class="gin-ring" style="animation-delay:-.5s"/><circle cx="105.5" cy="50" r="6" class="gin-ring" style="animation-delay:-1s"/><circle cx="245.5" cy="98" r="6" class="gin-ring" style="animation-delay:-1.5s"/>
+</g>
+<!-- the poem in moving light, line after line -->
+<g clip-path="url(#gin-f)" fill="none" stroke-linecap="round">
+  <g class="gin-w"><text x="118" y="60" font-family="Georgia, serif" font-style="italic" font-size="10" fill="#fff6d6" stroke="none">La Guinea</text><path d="M168 57c3-4 5 3 8 0s5-4 8 0 5 2 8-1 4 2 7 1" stroke="#fff6d6" stroke-width="1.2"/></g>
+  <g class="gin-w" style="animation-delay:4s"><path d="M110 58c3-4 5 3 8 0s5-4 8 0 5 2 8-1 4 2 7 1m6 0c3-4 5 3 8 0s5-4 8 0m6 1c3-4 5 3 8 0s5-4 8 0 5 2 8-1" stroke="#FCD116" stroke-width="1.3"/></g>
+  <g class="gin-w" style="animation-delay:8s"><path d="M112 59c3-4 5 3 8 0s5-4 8 0m6 1c3-4 5 3 8 0s5-4 8 0 5 2 8-1 4 2 7 1m6 0c3-4 5 3 8 0s5-4 8 0" stroke="#fff6d6" stroke-width="1.2"/></g>
+</g>
+<!-- the quay and the lagoon -->
+<rect x="0" y="112" width="320" height="6" fill="#cdbfa6"/>
+<rect y="118" width="320" height="62" fill="#2F6F8F"/>
+<path d="M0 128h320" stroke="#3f8aa6" stroke-width="5"/><path d="M0 146h320" stroke="#2a6280" stroke-width="7"/>
+<g class="gin-rip" stroke="#8cc0d8" stroke-width="1" fill="none"><path d="M120 124h20M170 132h26M230 124h18M60 138h22M140 152h30M210 160h24"/></g>
+<!-- the landing stage, bricole, and the vaporetto -->
+<g filter="url(#gin-p)">
+  <path d="M106 112h30v8h-30z" fill="#6B4E31" class="gin-e"/><path d="M110 120v10M132 120v10" stroke="#6B4E31" stroke-width="2"/>
+  <path d="M214 104v22M218 104v22M222 106v20" stroke="#6B4E31" stroke-width="2.4"/><path d="M213 110h10" stroke="#3a2a1e" stroke-width="1.4"/>
+</g>
+<g class="gin-boat" filter="url(#gin-p)">
+  <path d="M48 116h58l-4 8h-52z" fill="#F5EBDD" class="gin-e"/><path d="M48 120h56" stroke="#2F6F8F" stroke-width="2"/>
+  <rect x="58" y="106" width="38" height="10" fill="#F5EBDD" class="gin-e"/><path d="M62 109h6v4h-6zM72 109h6v4h-6zM82 109h6v4h-6z" fill="#2F6F8F"/>
+  <rect x="62" y="102" width="20" height="4" fill="#F5EBDD" class="gin-e"/>
+</g>
+</svg>

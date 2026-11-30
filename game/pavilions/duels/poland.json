@@ -1,0 +1,1032 @@
+{
+  "id": "poland",
+  "version": 2,
+  "note": "The artists as a calm, precise, firmly collective ‘we’, fluent in listening, access, whale song and bass, quietly amused by how loud dry land is; rattled, they go technical about pool and frequency and say ‘we’ even harder. Deafness, signing and the performers are never a joke; tease the pool, the whales, the bass, the seagull and Austria next door. Polish cultural policy stays out.",
+  "where": {
+    "en": "Outside the Polish Pavilion, in a wash of pool-blue light",
+    "it": "Davanti al Padiglione Polonia, in una luce azzurro piscina",
+    "hy": "Լեհաստանի տաղավարի դիմաց՝ լողավազանի կապույտ լույսի մեջ"
+  },
+  "intro": {
+    "en": "the Polish Pavilion’s artists",
+    "it": "il duo del Padiglione Polonia",
+    "hy": "Լեհաստանի տաղավարի արվեստագետները"
+  },
+  "crowd": ["tourist","tourist","tourist","influencer","influencer","influencer","critic","critic","critic","student","curator","collector"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Welcome! Come in, stand under the screen, let the bass find you. We’ll wait. … Felt that? A right whale. Well. A composer being one.",
+          "it": "Benvenuti! Entrate, mettetevi sotto lo schermo, lasciate che il basso vi trovi. Aspettiamo. … Sentito? Una balena. Be’. Un compositore che fa la balena.",
+          "hy": "Բարի գալո՜ւստ։ Ներս եկեք, կանգնեք էկրանի տակ, թողեք բասը ձեզ գտնի։ Կսպասենք։ … Զգացի՞ք։ Կետ էր։ Դե։ Կետ ձևացող կոմպոզիտոր։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","critic"],
+            "rapport": 2,
+            "text": {
+              "en": "We felt the whale song in our ribs before we heard it.",
+              "it": "Il canto della balena l’abbiamo sentito nelle costole, prima che nelle orecchie.",
+              "hy": "Կետի երգը կողոսկրերով զգացինք՝ դեռ չլսած։"
+            },
+            "react": {
+              "en": "That’s the order we hoped for. Body first, then the rest. You’ve been listening properly.",
+              "it": "È l’ordine che speravamo. Prima il corpo, poi il resto. Avete ascoltato come si deve.",
+              "hy": "Հենց այդ հերթականությանն էինք հույս դնում։ Նախ մարմինը, հետո մնացածը։ Ճիշտ եք լսել։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "We felt it. We thought it was Austria’s pump next door.",
+              "it": "L’abbiamo sentito. Pensavamo fosse la pompa dell’Austria qui accanto.",
+              "hy": "Զգացինք։ Կարծեցինք՝ կողքի Ավստրիայի պոմպն է։"
+            },
+            "react": {
+              "en": "Austria’s pump is anxious and very loud. Our whale is calm. You’ll learn the difference.",
+              "it": "La pompa dell’Austria è ansiosa e rumorosissima. La nostra balena è calma. Imparerete la differenza.",
+              "hy": "Ավստրիայի պոմպը նյարդային է ու շատ բարձր։ Մեր կետը հանգիստ է։ Տարբերությունը կսովորեք։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["influencer","tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "Lovely. Is there a version without the ribs?",
+              "it": "Bellissimo. C’è una versione senza costole?",
+              "hy": "Հրաշալի է։ Առանց կողոսկրերի տարբերակ կա՞։"
+            },
+            "react": {
+              "en": "There’s the seagull outside. Very treble. Very popular. No ribs involved.",
+              "it": "C’è il gabbiano qui fuori. Molto acuto. Molto popolare. Niente costole.",
+              "hy": "Դրսում ճայն է։ Շատ բարձր նոտաներ։ Շատ սիրված։ Առանց կողոսկրերի։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "We shot it underwater, in a Warsaw pool. A whole choir, moving like a school of fish. And you carry your work over bridges. Above water. Bravely.",
+          "it": "L’abbiamo girato sott’acqua, in una piscina di Varsavia. Un coro intero, che si muove come un banco di pesci. E voi portate l’opera sui ponti. Sopra l’acqua. Con coraggio.",
+          "hy": "Ջրի տակ ենք նկարել, Վարշավայի լողավազանում։ Մի ամբողջ երգչախումբ, որ շարժվում է ձկների երամի պես։ Իսկ դուք ձեր գործը կամուրջներով եք տանում։ Ջրից վեր։ Համարձակ է։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Underwater, everything weighs the same. On a bridge, the Cross outweighs us all. Same idea, worse buoyancy.",
+              "it": "Sott’acqua tutto pesa uguale. Sul ponte, la Croce pesa più di tutti noi. Stessa idea, galleggiamento peggiore.",
+              "hy": "Ջրի տակ ամեն ինչ նույնն է կշռում։ Կամրջի վրա Խաչը մեզնից ծանր է։ Նույն միտքը, ավելի վատ լողունակություն։"
+            },
+            "react": {
+              "en": "Buoyancy as ethics. Yes. We’ve said that on three panels. You said it in one breath. Annoying.",
+              "it": "Il galleggiamento come etica. Sì. Noi l’abbiamo detto in tre pannelli. Voi in un respiro. Irritante.",
+              "hy": "Լողունակությունը՝ որպես էթիկա։ Այո։ Մենք դա երեք վահանակով ենք ասել։ Դուք՝ մեկ շնչով։ Նյարդայնացնող է։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "You went to Warsaw to find water. We just stepped outside.",
+              "it": "Siete andati a Varsavia a cercare l’acqua. Noi siamo usciti di casa.",
+              "hy": "Ջուր գտնելու համար մինչև Վարշավա գնացիք։ Մենք պարզապես դուրս եկանք։"
+            },
+            "react": {
+              "en": "Venice water is for gondolas. Ours had lanes, a lifeguard and a booking system. Art needs a lifeguard.",
+              "it": "L’acqua di Venezia è per le gondole. La nostra aveva le corsie, un bagnino e le prenotazioni. L’arte ha bisogno di un bagnino.",
+              "hy": "Վենետիկի ջուրը գոնդոլների համար է։ Մերն ուներ ուղիներ, փրկարար ու ամրագրման համակարգ։ Արվեստին փրկարար է պետք։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "Over bridges, yes. Under a few at acqua alta. The students are still drying.",
+              "it": "Sui ponti, sì. Sotto qualcuno, con l’acqua alta. Gli studenti si stanno ancora asciugando.",
+              "hy": "Կամուրջներով՝ այո։ Մակընթացության ժամանակ՝ մի քանիսի տակով։ Ուսանողները դեռ չորանում են։"
+            },
+            "react": {
+              "en": "Then they’re halfway to a choir. Wet, in formation, moving together. Send them. Lane two.",
+              "it": "Allora sono a metà strada da un coro. Bagnati, in formazione, si muovono insieme. Mandateceli. Corsia due.",
+              "hy": "Ուրեմն կես ճանապարհին են դեպի երգչախումբ։ Թաց, շարքով, միասին են շարժվում։ Ուղարկեք։ Երկրորդ ուղի։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They start quoting the pool’s depth, then its frequencies.",
+          "it": "Cominciano a citare la profondità della piscina, poi le frequenze.",
+          "hy": "Սկսում են թվարկել լողավազանի խորությունը, հետո՝ հաճախականությունները։"
+        },
+        "they": {
+          "en": "The deep end, you understand. Frequencies so low they’re mostly a rumour in the ribs. We built for the whole body. Your walk is built for… the knees?",
+          "it": "La vasca profonda, capite. Frequenze così basse che nelle costole sono quasi una voce che gira. Abbiamo costruito per tutto il corpo. La vostra passeggiata è costruita per… le ginocchia?",
+          "hy": "Խոր հատվածը, հասկանո՞ւմ եք։ Այնքան ցածր հաճախականություններ, որ կողոսկրերում գրեթե լուրի պես են շրջում։ Մենք ամբողջ մարմնի համար ենք կառուցել։ Ձեր զբոսանքը կառուցված է… ծնկների՞ համար։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "A museum curator at dinner wants the choir on tour. Without the pool, sadly.",
+              "it": "A cena un curatore di museo voleva il coro in tournée. Senza piscina, purtroppo.",
+              "hy": "Ընթրիքին թանգարանի մի համադրող ուզում էր երգչախումբը հյուրախաղերի տանել։ Առանց լողավազանի, ցավոք։"
+            },
+            "react": {
+              "en": "Without the pool. We can do that. We’ll bring the bass. And a chlorine candle, for the mood.",
+              "it": "Senza piscina. Si può fare. Portiamo il basso. E una candela al cloro, per l’atmosfera.",
+              "hy": "Առանց լողավազանի։ Կարող ենք։ Բասը կբերենք։ Եվ քլորի բույրով մոմ՝ տրամադրության համար։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "The knees, yes. They hum too. Lower than yours.",
+              "it": "Le ginocchia, sì. Fanno il basso anche loro. Più grave.",
+              "hy": "Ծնկները՝ այո։ Դրանք էլ են բզզում։ Ձերից ավելի ցածր։"
+            },
+            "react": {
+              "en": "Ha. Knees at a very low frequency. We’d record them. Send us the knees.",
+              "it": "Ah. Ginocchia a frequenza bassissima. Le registreremmo. Mandateci le ginocchia.",
+              "hy": "Հա։ Շատ ցածր հաճախականությամբ ծնկներ։ Կձայնագրեինք։ Ծնկներն ուղարկեք։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "So much technical detail. It’s lovely. Most pavilions just have feelings.",
+              "it": "Quanti dettagli tecnici. Bellissimo. Quasi tutti i padiglioni hanno solo sentimenti.",
+              "hy": "Որքա՜ն տեխնիկական մանրամասներ։ Հրաշալի է։ Տաղավարների մեծ մասն ունի միայն զգացմունքներ։"
+            },
+            "react": {
+              "en": "We have feelings too. Very low ones. You have to lie down to catch them.",
+              "it": "Anche noi abbiamo sentimenti. Molto bassi. Per coglierli bisogna sdraiarsi.",
+              "hy": "Մենք էլ զգացմունքներ ունենք։ Շատ ցածր։ Դրանք որսալու համար պետք է պառկել։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "You’ve gone very technical. Is that the deep end, or are you treading water?",
+              "it": "Siete diventati molto tecnici. È la vasca profonda, o state facendo il morto?",
+              "hy": "Շատ տեխնիկական դարձաք։ Խոր հատվա՞ծն է, թե՞ տեղում եք լողում։"
+            },
+            "react": {
+              "en": "We are treading water. That is a skill. It is literally a lifeguard qualification. We have it.",
+              "it": "Stiamo facendo il morto. È una tecnica. È letteralmente un brevetto da bagnino. Ce l’abbiamo.",
+              "hy": "Տեղում ենք լողում։ Դա հմտություն է։ Բառացիորեն փրկարարի որակավորում է։ Ունենք։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See how everyone’s swaying? That’s the bass. Nobody sways at a walk, do they? At a walk you… step aside. For the Cross.",
+          "it": "Vedete come ondeggiano tutti? È il basso. A una passeggiata nessuno ondeggia, no? A una passeggiata ci si… scansa. Per la Croce.",
+          "hy": "Տեսնո՞ւմ եք՝ ինչպես են բոլորը օրորվում։ Բասն է։ Զբոսանքի ժամանակ ոչ ոք չի օրորվում, չէ՞։ Զբոսանքի ժամանակ… մի կողմ ես քաշվում։ Խաչի համար։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 1,
+            "text": {
+              "en": "They step aside, yes. Then a few follow. Then a few carry. It’s slow.",
+              "it": "Si scansano, sì. Poi qualcuno segue. Poi qualcuno porta. È lento.",
+              "hy": "Մի կողմ են քաշվում՝ այո։ Հետո մի քանիսը հետևում են։ Հետո մի քանիսը տանում են։ Դանդաղ է։"
+            },
+            "react": {
+              "en": "Slow is how a choir forms. One, then four, then everyone. We know. Many cold mornings in the pool.",
+              "it": "Lento è il modo in cui nasce un coro. Uno, poi quattro, poi tutti. Lo sappiamo. Tante mattine fredde in piscina.",
+              "hy": "Երգչախումբն այդպես է ծնվում՝ դանդաղ։ Մեկ, հետո չորս, հետո բոլորը։ Գիտենք։ Լողավազանում շատ ցուրտ առավոտներ ենք անցկացրել։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Swaying in the Giardini? I thought that was the Aperol.",
+              "it": "Ondeggiare ai Giardini? Pensavo fosse lo spritz.",
+              "hy": "Օրորվե՞լ Ջարդինիում։ Կարծում էի՝ Ապերոլից է։"
+            },
+            "react": {
+              "en": "Aperol is in the high mids. Our bass goes lower. Much lower. Below Aperol.",
+              "it": "Lo spritz sta sui medio-alti. Il nostro basso va più giù. Molto più giù. Sotto lo spritz.",
+              "hy": "Ապերոլը միջին-բարձր հաճախականություններում է։ Մեր բասն ավելի ցածր է։ Շատ ավելի։ Ապերոլից ցածր։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["critic","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "Is it still sound if you feel it more than hear it?",
+              "it": "È ancora suono, se lo si sente più di quanto lo si oda?",
+              "hy": "Դա դեռ ձա՞յն է, եթե ավելի շատ զգում ես, քան լսում։"
+            },
+            "react": {
+              "en": "That’s our whole question. We think it’s more sound, not less. Stand here. Now tell us.",
+              "it": "È tutta la nostra domanda. Pensiamo che sia più suono, non meno. Mettetevi qui. Ora diteci.",
+              "hy": "Դա է մեր ամբողջ հարցը։ Կարծում ենք՝ ավելի շատ է ձայն, ոչ թե պակաս։ Կանգնեք այստեղ։ Հիմա ասեք։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "A real question. Is access an aesthetic? We say yes. Not a ramp added afterwards: the way the work knows. Is your walk accessible? To anyone not carrying a Cross?",
+          "it": "Una domanda vera. L’accessibilità è un’estetica? Noi diciamo sì. Non una rampa aggiunta dopo: il modo in cui l’opera conosce. La vostra passeggiata è accessibile? A chi non porta una Croce?",
+          "hy": "Իրական հարց։ Մատչելիությունը գեղագիտությո՞ւն է։ Մենք ասում ենք՝ այո։ Ոչ թե հետո ավելացված թեքահարթակ, այլ գործի իմացության եղանակը։ Ձեր զբոսանքը մատչելի՞ է։ Նրանց համար, ովքեր Խաչ չեն տանում։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "It is, and ours is still learning. Venice has four hundred bridges and every one has steps.",
+              "it": "Lo è, e la nostra sta ancora imparando. Venezia ha quattrocento ponti e ognuno ha i gradini.",
+              "hy": "Այո, և մերը դեռ սովորում է։ Վենետիկն ունի չորս հարյուր կամուրջ, ու ամեն մեկն աստիճաններ ունի։"
+            },
+            "react": {
+              "en": "Steps everywhere. A whole city with one grammar. You walk straight into the question. Good.",
+              "it": "Gradini ovunque. Una città intera con una sola grammatica. Entrate dritti nella domanda. Bene.",
+              "hy": "Ամենուր աստիճաններ։ Մի ամբողջ քաղաք՝ մեկ քերականությամբ։ Ուղիղ հարցի մեջ եք քայլում։ Լավ է։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "A critic called it a happy dream that asks nothing hard. Is comfort an aesthetic too?",
+              "it": "Un critico l’ha definito un sogno felice che non chiede niente di difficile. Anche il comfort è un’estetica?",
+              "hy": "Մի քննադատ այն անվանեց երջանիկ երազ, որ ոչ մի դժվար բան չի պահանջում։ Հարմարավետությունն էլ գեղագիտությո՞ւն է։"
+            },
+            "react": {
+              "en": "Comfort is radical if you’re usually left out of the room. Austria has the sewage. We have the welcome.",
+              "it": "Il comfort è radicale se di solito ti lasciano fuori dalla stanza. L’Austria ha le fogne. Noi l’accoglienza.",
+              "hy": "Հարմարավետությունն արմատական է, եթե սովորաբար քեզ սենյակից դուրս են թողնում։ Ավստրիան կոյուղի ունի։ Մենք՝ ջերմ ընդունելություն։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "Our students said it was the first pavilion where the wall text wasn’t the way in.",
+              "it": "I nostri studenti hanno detto che è il primo padiglione dove non si entra dal pannello.",
+              "hy": "Մեր ուսանողներն ասացին, որ սա առաջին տաղավարն է, որտեղ մուտքը պատի տեքստը չէ։"
+            },
+            "react": {
+              "en": "Because the text is also in the water, in the bass, in sign. Access is plural. Tell them: plural.",
+              "it": "Perché il testo è anche nell’acqua, nel basso, nella lingua dei segni. L’accesso è plurale. Diteglielo: plurale.",
+              "hy": "Որովհետև տեքստը նաև ջրի մեջ է, բասի մեջ, ժեստերի լեզվի մեջ։ Մատչելիությունը բազմակի է։ Ասեք՝ բազմակի։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They say “we” three times in a sentence with one subject.",
+          "it": "Dicono «noi» tre volte in una frase con un solo soggetto.",
+          "hy": "Մեկ ենթակայով նախադասության մեջ երեք անգամ «մենք» են ասում։"
+        },
+        "they": {
+          "en": "We, the choir, we as a collective, we think access is the art. Not a feature. We. All of us. We don’t do soloists. We’re very clear on that.",
+          "it": "Noi, il coro, noi come collettivo, noi pensiamo che l’accesso sia l’arte. Non una funzione. Noi. Tutti noi. Niente solisti. Su questo siamo chiarissimi.",
+          "hy": "Մենք՝ երգչախումբը, մենք՝ որպես կոլեկտիվ, մենք կարծում ենք, որ մատչելիությունն է արվեստը։ Ոչ թե հավելում։ Մենք։ Բոլորս։ Մենակատարներ չունենք։ Դրանում շատ հստակ ենք։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "No soloists. The most honest choir at the Biennale. Even the whale doesn’t get top billing.",
+              "it": "Niente solisti. Il coro più onesto della Biennale. Neanche la balena ha il nome in cartellone.",
+              "hy": "Առանց մենակատարների։ Բիենալեի ամենաազնիվ երգչախումբը։ Նույնիսկ կետն աֆիշի վրա առաջինը չէ։"
+            },
+            "react": {
+              "en": "The whale is an inspiration, not a member. We are firm with the whale.",
+              "it": "La balena è un’ispirazione, non un membro. Con la balena siamo fermi.",
+              "hy": "Կետը ոգեշնչում է, ոչ թե անդամ։ Կետի հետ խիստ ենք։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "How do you rehearse a choir underwater? The students want the method.",
+              "it": "Come si prova un coro sott’acqua? Gli studenti vogliono il metodo.",
+              "hy": "Ինչպե՞ս են ջրի տակ երգչախմբի փորձ անում։ Ուսանողները մեթոդն են ուզում։"
+            },
+            "react": {
+              "en": "Breath, signal, trust. A lot of surfacing. Students, everything is choreography. Even breathing.",
+              "it": "Respiro, segnale, fiducia. Tante risalite. Studenti, tutto è coreografia. Anche respirare.",
+              "hy": "Շունչ, ազդանշան, վստահություն։ Շատ անգամ ջրի երես ելնել։ Ուսանողներ, ամեն ինչ խորեոգրաֆիա է։ Նույնիսկ շնչելը։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "No soloists. Except the seagull nesting by your door.",
+              "it": "Niente solisti. A parte il gabbiano che fa il nido alla vostra porta.",
+              "hy": "Առանց մենակատարների։ Բացի ձեր դռան մոտ բույն դրած ճայից։"
+            },
+            "react": {
+              "en": "The seagull is not part of the work. The seagull is fenced off. The seagull has more followers than us.",
+              "it": "Il gabbiano non fa parte dell’opera. Il gabbiano è recintato. Il gabbiano ha più follower di noi.",
+              "hy": "Ճայը գործի մաս չէ։ Ճայը ցանկապատված է։ Ճայն ավելի շատ հետևորդ ունի, քան մենք։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -2,
+            "text": {
+              "en": "That was a lot of ‘we’. Who wrote the press release? Also we?",
+              "it": "Quanti «noi». Chi ha scritto il comunicato stampa? Sempre noi?",
+              "hy": "Որքա՜ն «մենք»։ Մամուլի հաղորդագրությունն ո՞վ է գրել։ Էլի՞ մենք։"
+            },
+            "react": {
+              "en": "Yes. Also we. Many of us, one document. It took a while. It is very, very collective.",
+              "it": "Sì. Sempre noi. Tanti di noi, un documento. Ci è voluto un po’. È molto, molto collettivo.",
+              "hy": "Այո։ Էլի մենք։ Մեզնից շատերը, մեկ փաստաթուղթ։ Երկար տևեց։ Շատ, շատ կոլեկտիվ է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Let’s see who felt it. Hands up if the bass got you. … Look. Ribs everywhere. Ask a walk to do that. It can’t. It’s too… overground.",
+          "it": "Vediamo chi l’ha sentito. Mano alzata se il basso vi ha preso. … Guardate. Costole ovunque. Chiedetelo a una passeggiata. Non può. È troppo… in superficie.",
+          "hy": "Տեսնենք՝ ով զգաց։ Ձեռք բարձրացրեք, եթե բասը ձեզ բռնեց։ … Նայեք։ Ամենուր կողոսկրեր։ Զբոսանքից խնդրեք։ Չի կարող։ Չափազանց… ցամաքային է։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "It can’t. Our bass is a wheelbarrow on cobbles. Ribs, yes. Pleasure, no.",
+              "it": "Non può. Il nostro basso è una carriola sui masegni. Costole, sì. Piacere, no.",
+              "hy": "Չի կարող։ Մեր բասը սալաքարերի վրայով ձեռնասայլակն է։ Կողոսկրեր՝ այո։ Հաճույք՝ ոչ։"
+            },
+            "react": {
+              "en": "Ha. Wheelbarrow bass. Low, honest, unpleasant. We’d sample it. We sample everything.",
+              "it": "Ah. Basso da carriola. Grave, onesto, sgradevole. Lo campioneremmo. Campioniamo tutto.",
+              "hy": "Հա։ Ձեռնասայլակի բաս։ Ցածր, ազնիվ, տհաճ։ Կսեմպլավորեինք։ Ամեն ինչ սեմպլավորում ենք։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "A pavilion that massages its audience. What a generous way to win a crowd.",
+              "it": "Un padiglione che massaggia il pubblico. Che modo generoso di conquistare la folla.",
+              "hy": "Տաղավար, որ հանդիսատեսին մերսում է։ Ամբոխին նվաճելու ինչ առատաձեռն եղանակ։"
+            },
+            "react": {
+              "en": "It’s not a massage. It’s a frequency. Well. It’s a little bit a massage. Don’t tell the press.",
+              "it": "Non è un massaggio. È una frequenza. Be’. È un pochino un massaggio. Non ditelo alla stampa.",
+              "hy": "Մերսում չէ։ Հաճախականություն է։ Դե։ Մի քիչ մերսում է։ Մամուլին մի ասեք։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": ["tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "Overground, yes. Venice won’t let us go under. We asked.",
+              "it": "In superficie, sì. Venezia non ci fa andare sotto. Abbiamo chiesto.",
+              "hy": "Ցամաքային՝ այո։ Վենետիկը մեզ ջրի տակ չի թողնում։ Խնդրել ենք։"
+            },
+            "react": {
+              "en": "Venice is all under. You just haven’t looked. Stand by any canal. Wait for the vaporetto. Bass.",
+              "it": "Venezia è tutta sotto. Solo che non avete guardato. Mettetevi su un rio. Aspettate il vaporetto. Basso.",
+              "hy": "Վենետիկն ամբողջովին ջրի տակ է։ Պարզապես չեք նայել։ Կանգնեք որևէ ջրանցքի մոտ։ Սպասեք վապորետտոյին։ Բաս։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": {
+          "en": "The choir wants to tour. Museums, concert halls, anything with a pool. You walk everywhere. Do you pass any… pools? With curators in them?",
+          "it": "Il coro vuole andare in tournée. Musei, sale da concerto, qualsiasi posto con una piscina. Voi camminate ovunque. Passate davanti a qualche… piscina? Con dentro dei curatori?",
+          "hy": "Երգչախումբն ուզում է հյուրախաղերի գնալ։ Թանգարաններ, համերգասրահներ, ցանկացած տեղ՝ լողավազանով։ Դուք ամենուր քայլում եք։ Լողավազանների մոտով… անցնո՞ւմ եք։ Ներսում՝ համադրողներով։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "We know a museum director whose basement floods every spring. They’d love you.",
+              "it": "Conosciamo un direttore di museo che ha il seminterrato allagato ogni primavera. Vi adorerebbe.",
+              "hy": "Մի թանգարանի տնօրեն գիտենք, որի նկուղն ամեն գարուն ջրով է լցվում։ Ձեզ կպաշտի։"
+            },
+            "react": {
+              "en": "A flooding basement. That’s a venue. That’s a residency. Give them our number. Underwater, ideally.",
+              "it": "Un seminterrato allagato. È una sede. È una residenza. Dategli il nostro numero. Possibilmente sott’acqua.",
+              "hy": "Ջրով լցված նկուղ։ Դա ցուցասրահ է։ Դա ռեզիդենցիա է։ Մեր համարը տվեք։ Ցանկալի է՝ ջրի տակ։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "The Lido has a pool. And a beach. And a sea. We could walk you there.",
+              "it": "Al Lido c’è una piscina. E una spiaggia. E un mare. Potremmo accompagnarvi a piedi.",
+              "hy": "Լիդոյում լողավազան կա։ Եվ լողափ։ Եվ ծով։ Կարող ենք ձեզ ոտքով տանել։"
+            },
+            "react": {
+              "en": "Walk us into the sea. A procession into water. Hmm. We’re writing that down. With a waterproof pen.",
+              "it": "Accompagnarci a piedi nel mare. Una processione nell’acqua. Mmm. Ce lo segniamo. Con una penna impermeabile.",
+              "hy": "Մեզ ոտքով ծովը տանել։ Թափոր դեպի ջուրը։ Հըմ։ Գրի ենք առնում։ Անջրանցիկ գրիչով։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "Any museum would buy it. A choir in a pool is very easy to love.",
+              "it": "Qualsiasi museo lo comprerebbe. Un coro in piscina è facilissimo da amare.",
+              "hy": "Ցանկացած թանգարան կգներ։ Լողավազանում երգչախումբը շատ հեշտ է սիրել։"
+            },
+            "react": {
+              "en": "Easy to love is not easy to make. Try directing a whole choir holding its breath.",
+              "it": "Facile da amare non vuol dire facile da fare. Provate a dirigere un coro intero in apnea.",
+              "hy": "Հեշտ սիրելը հեշտ ստեղծել չի նշանակում։ Փորձեք ղեկավարել շունչը պահած մի ամբողջ երգչախումբ։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They mention the pool’s water temperature, apropos of nothing.",
+          "it": "Menzionano la temperatura dell’acqua, a proposito di niente.",
+          "hy": "Առանց առիթի նշում են ջրի ջերմաստիճանը։"
+        },
+        "they": {
+          "en": "The pool was warm. Very warm. Ideal for a choir. Sorry. Touring. You didn’t ask. We did. Do you know anyone? Anyone with a pool?",
+          "it": "L’acqua era calda. Molto calda. Ideale per un coro. Scusate. La tournée. Non l’avete chiesto. L’abbiamo chiesto noi. Conoscete qualcuno? Qualcuno con una piscina?",
+          "hy": "Ջուրը տաք էր։ Շատ տաք։ Իդեալական՝ երգչախմբի համար։ Ներեցեք։ Հյուրախաղերը։ Դուք չհարցրիք։ Մենք հարցրինք։ Ճանաչո՞ւմ եք որևէ մեկին։ Լողավազանով որևէ մեկի՞ն։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Our curator says yours should be the template for every access plan in Venice.",
+              "it": "La nostra curatela dice che il vostro dovrebbe fare da modello per l’accessibilità a Venezia.",
+              "hy": "Մեր համադրողն ասում է՝ ձերը պետք է Վենետիկի մատչելիության բոլոր ծրագրերի օրինակը լինի։"
+            },
+            "react": {
+              "en": "A template! That’s all we want. Tell them to copy it. Badly, at first. Then well.",
+              "it": "Un modello! È tutto quello che vogliamo. Ditegli di copiarlo. Male, all’inizio. Poi bene.",
+              "hy": "Օրինա՜կ։ Միայն դա ենք ուզում։ Ասեք՝ թող արտագրեն։ Սկզբում՝ վատ։ Հետո՝ լավ։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "We know nobody with a pool. We know someone with a boat. It leaks. Slowly.",
+              "it": "Non conosciamo nessuno con una piscina. Conosciamo uno con una barca. Imbarca acqua. Piano.",
+              "hy": "Լողավազանով ոչ ոքի չենք ճանաչում։ Նավակով մեկին ճանաչում ենք։ Ջուր է առնում։ Դանդաղ։"
+            },
+            "react": {
+              "en": "A slow leak is the beginning of a pool. Introduce us. We’re patient.",
+              "it": "Una falla lenta è l’inizio di una piscina. Presentatecelo. Siamo pazienti.",
+              "hy": "Դանդաղ արտահոսքը լողավազանի սկիզբն է։ Ծանոթացրեք։ Համբերատար ենք։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "Anyone with a pool already has a pavilion. Austria brought their own.",
+              "it": "Chi ha una piscina ha già un padiglione. L’Austria se l’è portata da casa.",
+              "hy": "Լողավազան ունեցողն արդեն տաղավար ունի։ Ավստրիան իրենն իր հետ է բերել։"
+            },
+            "react": {
+              "en": "Austria brought sewage and a crane. We brought a choir. Choose your neighbours carefully, Armenia.",
+              "it": "L’Austria ha portato fogne e una gru. Noi un coro. Scegli bene i vicini, Armenia.",
+              "hy": "Ավստրիան կոյուղի ու ամբարձիչ բերեց։ Մենք՝ երգչախումբ։ Հարևաններիդ ուշադիր ընտրիր, Հայաստան։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "Nobody asked about the water temperature. Is it nerves?",
+              "it": "Nessuno ha chiesto la temperatura dell’acqua. È nervosismo?",
+              "hy": "Ջրի ջերմաստիճանի մասին ոչ ոք չէր հարցրել։ Նյարդե՞րն են։"
+            },
+            "react": {
+              "en": "It is not nerves. It is DATA. Warm water carries sound beautifully. Fine. A little nerves.",
+              "it": "Non è nervosismo. Sono DATI. L’acqua calda porta il suono benissimo. Va bene. Un po’ di nervosismo.",
+              "hy": "Նյարդերը չեն։ ՏՎՅԱԼՆԵՐ են։ Տաք ջուրը ձայնը հիանալի է փոխանցում։ Լավ։ Մի քիչ էլ նյարդեր։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Museums write to us. Festivals. A swimming federation, oddly. Everyone wants the choir. And who writes to a walk? The vaporetto company?",
+          "it": "Ci scrivono i musei. I festival. Una federazione di nuoto, stranamente. Tutti vogliono il coro. E a una passeggiata chi scrive? L’ACTV?",
+          "hy": "Մեզ թանգարաններ են գրում։ Փառատոններ։ Տարօրինակ է, բայց՝ լողի ֆեդերացիա։ Բոլորը երգչախումբն են ուզում։ Իսկ զբոսանքին ո՞վ է գրում։ Վապորետտոյի ընկերությո՞ւնը։"
+        },
+        "replies": [
+          {
+            "tac": "deflect",
+            "plays": ["tourist"],
+            "rapport": 2,
+            "text": {
+              "en": "The vaporetto company, yes. They’d like their gangway back.",
+              "it": "L’ACTV, sì. Rivuole il suo pontile.",
+              "hy": "Այո, վապորետտոյի ընկերությունը։ Իրենց նավամատույցն են հետ ուզում։"
+            },
+            "react": {
+              "en": "Ha. Give it back, we need it. We’re thinking of filming the choir at a stop. From below.",
+              "it": "Ah. Ridateglielo, ci serve. Pensiamo di filmare il coro a una fermata. Da sotto.",
+              "hy": "Հա։ Հետ տվեք, մեզ պետք է։ Մտածում ենք երգչախումբը կանգառում նկարել։ Ներքևից։"
+            }
+          },
+          {
+            "tac": "elevate",
+            "plays": ["curator","critic"],
+            "rapport": 0,
+            "text": {
+              "en": "Nobody writes to a walk. It writes itself on the city, one route a day.",
+              "it": "Nessuno scrive a una passeggiata. Si scrive da sola sulla città, un percorso al giorno.",
+              "hy": "Զբոսանքին ոչ ոք չի գրում։ Այն ինքն իրեն է գրում քաղաքի վրա՝ օրը մեկ երթուղի։"
+            },
+            "react": {
+              "en": "Writing on the city. Yes. We write on water. Ours evaporates. Yours just gets swept.",
+              "it": "Scrivere sulla città. Sì. Noi scriviamo sull’acqua. La nostra evapora. La vostra la spazzano via.",
+              "hy": "Գրել քաղաքի վրա։ Այո։ Մենք գրում ենք ջրի վրա։ Մերը գոլորշիանում է։ Ձերը պարզապես ավլում են։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["collector","tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "A swimming federation. At last, a patron who brings their own towel.",
+              "it": "Una federazione di nuoto. Finalmente un mecenate che si porta l’asciugamano.",
+              "hy": "Լողի ֆեդերացիա։ Վերջապես մի հովանավոր, որ իր սրբիչն է բերում։"
+            },
+            "react": {
+              "en": "They don’t collect. They advise on lane etiquette. Which, honestly, the Giardini needs.",
+              "it": "Non collezionano. Danno consigli sul galateo di corsia. Che, sinceramente, ai Giardini serve.",
+              "hy": "Չեն հավաքում։ Ուղու վարվելակարգի խորհուրդներ են տալիս։ Ինչը, անկեղծ ասած, Ջարդինիին պետք է։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "the-Lion",
+      "even": {
+        "they": {
+          "en": "The Art Newspaper put us on its best-pavilions list. We don’t care about lists. We care about the choir. But the Lion… would the choir like a Lion? Hypothetically?",
+          "it": "The Art Newspaper ci ha messo tra i padiglioni migliori. Le liste non ci interessano. Ci interessa il coro. Però il Leone… al coro piacerebbe un Leone? In ipotesi?",
+          "hy": "The Art Newspaper-⁠ը մեզ լավագույն տաղավարների ցանկում դրեց։ Ցանկերը մեզ չեն հետաքրքրում։ Մեզ երգչախումբն է հետաքրքրում։ Բայց Առյուծը… երգչախումբը Առյուծ կուզե՞ր։ Ենթադրաբար։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "Give the Lion to a choir and you’ve finally given it to everyone at once.",
+              "it": "Date il Leone a un coro e l’avrete finalmente dato a tutti in una volta.",
+              "hy": "Առյուծը երգչախմբին տվեք, ու վերջապես այն բոլորին միանգամից տված կլինեք։"
+            },
+            "react": {
+              "en": "Everyone at once. Yes. We’d pass it round. Underwater, a Lion weighs almost nothing.",
+              "it": "A tutti in una volta. Sì. Ce lo passeremmo. Sott’acqua un Leone non pesa quasi niente.",
+              "hy": "Բոլորին միանգամից։ Այո։ Ձեռքից ձեռք կտայինք։ Ջրի տակ Առյուծը գրեթե ոչինչ չի կշռում։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "The Lion goes to whoever makes the jury uncomfortable. You made them float.",
+              "it": "Il Leone va a chi mette a disagio la giuria. Voi l’avete fatta galleggiare.",
+              "hy": "Առյուծը ստանում է նա, ով ժյուրիին անհարմար է զգացնում։ Դուք նրանց ստիպեցիք լողալ։"
+            },
+            "react": {
+              "en": "Floating is uncomfortable if you’ve never done it. Ask any juror. Most of them won’t.",
+              "it": "Galleggiare mette a disagio se non l’hai mai fatto. Chiedete a qualsiasi giurato. Quasi nessuno lo farà.",
+              "hy": "Լողալն անհարմար է, եթե երբեք չես արել։ Հարցրեք ժյուրիի ցանկացած անդամի։ Մեծ մասը չի համարձակվի։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "The students already gave you theirs. A paper lion, laminated. Waterproof.",
+              "it": "Gli studenti vi hanno già dato il loro. Un leone di carta, plastificato. Impermeabile.",
+              "hy": "Ուսանողներն արդեն տվել են իրենցը։ Թղթե առյուծ՝ լամինացված։ Անջրանցիկ։"
+            },
+            "react": {
+              "en": "Laminated! The only waterproof prize in Venice. We’ll hang it overhead, by the screen.",
+              "it": "Plastificato! L’unico premio impermeabile di Venezia. Lo appendiamo in alto, accanto allo schermo.",
+              "hy": "Լամինացվա՜ծ։ Վենետիկի միակ անջրանցիկ մրցանակը։ Վերևում կկախենք՝ էկրանի մոտ։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They talk about acoustics, firmly, in the first person plural.",
+          "it": "Parlano di acustica, con fermezza, alla prima persona plurale.",
+          "hy": "Խոսում են ակուստիկայի մասին՝ հաստատակամ, առաջին դեմքի հոգնակիով։"
+        },
+        "they": {
+          "en": "We don’t think about the Lion. We think about frequencies. We think about the choir. We think about the Lion slightly. We, as a collective. Slightly.",
+          "it": "Non pensiamo al Leone. Pensiamo alle frequenze. Pensiamo al coro. Pensiamo al Leone un pochino. Noi, come collettivo. Un pochino.",
+          "hy": "Առյուծի մասին չենք մտածում։ Հաճախականությունների մասին ենք մտածում։ Երգչախմբի մասին ենք մտածում։ Առյուծի մասին՝ մի փոքր։ Մենք՝ որպես կոլեկտիվ։ Մի փոքր։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "We think about it constantly. We’ve planned a walk to the ceremony. With the Cross.",
+              "it": "Noi ci pensiamo di continuo. Abbiamo pianificato una passeggiata fino alla cerimonia. Con la Croce.",
+              "hy": "Մենք անընդհատ ենք մտածում։ Արարողությանը զբոսանքով ենք գնալու։ Խաչով։"
+            },
+            "react": {
+              "en": "With the Cross? Then nobody else gets in. Clever. We’ll come underwater. Different entrance.",
+              "it": "Con la Croce? Così non entra nessun altro. Che furbata. Noi arriviamo sott’acqua. Altro ingresso.",
+              "hy": "Խաչո՞վ։ Էլ ոչ ոք ներս չի մտնի։ Խորամանկ է։ Մենք ջրի տակով կգանք։ Ուրիշ մուտք։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector bet on you at dinner. Said the bass gave them chills.",
+              "it": "A cena un collezionista ha scommesso su di voi. Il basso, dice, gli ha dato i brividi.",
+              "hy": "Ընթրիքին մի կոլեկցիոներ ձեզ վրա խաղադրույք արեց։ Ասաց՝ բասից փշաքաղվել է։"
+            },
+            "react": {
+              "en": "Chills are a frequency. Tell them it’s not a sale, it’s a feeling. A collectible feeling.",
+              "it": "I brividi sono una frequenza. Ditegli che non è una vendita, è una sensazione. Una sensazione da collezione.",
+              "hy": "Փշաքաղվելը հաճախականություն է։ Ասեք՝ վաճառք չէ, զգացողություն է։ Հավաքելու արժանի զգացողություն։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "If you win, does the seagull give a speech?",
+              "it": "Se vincete, il gabbiano fa il discorso?",
+              "hy": "Եթե հաղթեք, ճա՞յն է ճառ ասելու։"
+            },
+            "react": {
+              "en": "The seagull has an agent now. And three eggs. We’ll have to negotiate. Through the fence.",
+              "it": "Il gabbiano ora ha un agente. E tre uova. Dovremo trattare. Attraverso la recinzione.",
+              "hy": "Ճայն արդեն գործակալ ունի։ Եվ երեք ձու։ Պետք է բանակցենք։ Ցանկապատի միջով։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "‘Slightly’? You’ve said it three times. That’s a chorus.",
+              "it": "«Un pochino»? L’avete detto tre volte. È un ritornello.",
+              "hy": "«Մի փո՞քր»։ Երեք անգամ ասացիք։ Դա կրկներգ է։"
+            },
+            "react": {
+              "en": "…That’s the method. Repetition as refrain. Fine. We want the Lion. Collectively. A lot.",
+              "it": "…È il metodo. La ripetizione come ritornello. Va bene. Vogliamo il Leone. Collettivamente. Tantissimo.",
+              "hy": "…Դա է մեթոդը։ Կրկնությունը՝ որպես կրկներգ։ Լավ։ Առյուծն ենք ուզում։ Կոլեկտիվորեն։ Շատ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Let’s be honest, everyone. A best-pavilions list, a full room, ribs vibrating. And the walk? Which list is the walk on? Traffic?",
+          "it": "Siamo onesti, tutti. Una lista dei migliori padiglioni, una sala piena, costole che vibrano. E la passeggiata? In che lista sta? Quella del traffico?",
+          "hy": "Եկեք անկեղծ լինենք, բոլորս։ Լավագույն տաղավարների ցանկ, լիքը սենյակ, թրթռացող կողոսկրեր։ Իսկ զբոսա՞նքը։ Ո՞ր ցանկում է։ Խցանումների՞։"
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": ["critic","student"],
+            "rapport": -1,
+            "text": {
+              "en": "Lists are lovely. But what does the work ask of us? Apart from lying down?",
+              "it": "Le liste sono belle. Ma cosa ci chiede l’opera? A parte sdraiarci?",
+              "hy": "Ցանկերը լավ են։ Բայց գործն ի՞նչ է մեզնից պահանջում։ Բացի պառկելուց։"
+            },
+            "react": {
+              "en": "To lie down, yes. To be with others differently. That’s a lot to ask. Ask Austria what they ask. Sewage.",
+              "it": "Di sdraiarci, sì. Di stare con gli altri in modo diverso. È tanto da chiedere. Chiedete all’Austria cosa chiede. Fogne.",
+              "hy": "Պառկել՝ այո։ Ուրիշների հետ այլ կերպ լինել։ Դա շատ է։ Ավստրիային հարցրեք՝ ինքն ինչ է պահանջում։ Կոյուղի։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["influencer","tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "Traffic, yes. Top of it. The Cross is very visible.",
+              "it": "Del traffico, sì. In cima. La Croce si vede benissimo.",
+              "hy": "Խցանումների՝ այո։ Առաջին տեղում։ Խաչը շատ աչքի է ընկնում։"
+            },
+            "react": {
+              "en": "Visible. Above water. Quaint. We’ll watch from the deep end. In goggles.",
+              "it": "Si vede. Sopra l’acqua. Pittoresco. Vi guarderemo dalla vasca profonda. Con gli occhialini.",
+              "hy": "Աչքի է ընկնում։ Ջրից վեր։ Գրավիչ է։ Խոր հատվածից կնայենք։ Լողի ակնոցներով։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "A list is nothing next to a room that sways together. Our curator teared up a little.",
+              "it": "Una lista non è niente accanto a una sala che ondeggia insieme. La nostra curatela si è un po’ commossa.",
+              "hy": "Ցանկը ոչինչ է միասին օրորվող սենյակի կողքին։ Մեր համադրողի աչքերը մի քիչ թացացան։"
+            },
+            "react": {
+              "en": "Teared up? Underwater nobody would know. That’s why we shot it there. Hello, curator.",
+              "it": "Commossa? Sott’acqua nessuno se ne accorgerebbe. Per questo l’abbiamo girato lì. Un saluto a chi cura.",
+              "hy": "Թացացա՞ն։ Ջրի տակ ոչ ոք չէր նկատի։ Դրա համար էլ այնտեղ նկարեցինք։ Բարև, համադրող։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Between us: the hardest part of the whole project was finding a pool that would say yes. Pools are very conservative. And yours? What says no?",
+          "it": "Tra noi: la parte più difficile di tutto il progetto è stata trovare una piscina che dicesse sì. Le piscine sono molto conservatrici. E a voi? Chi dice no?",
+          "hy": "Մեր մեջ ասած՝ ամբողջ նախագծի ամենադժվարը համաձայնող լողավազան գտնելն էր։ Լողավազանները շատ պահպանողական են։ Իսկ ձեզ ո՞վ է «ոչ» ասում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Every bridge says no. The Cross says yes. The students negotiate.",
+              "it": "Ogni ponte dice no. La Croce dice sì. Gli studenti trattano.",
+              "hy": "Ամեն կամուրջ «ոչ» է ասում։ Խաչը՝ «այո»։ Ուսանողները բանակցում են։"
+            },
+            "react": {
+              "en": "Negotiating with bridges. That’s choreography. We had a lifeguard for that. You have students. Same thing.",
+              "it": "Trattare con i ponti. È coreografia. Noi avevamo un bagnino per questo. Voi gli studenti. Stessa cosa.",
+              "hy": "Բանակցել կամուրջների հետ։ Դա խորեոգրաֆիա է։ Մենք դրա համար փրկարար ունեինք։ Դուք՝ ուսանողներ։ Նույն բանն է։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["tourist","influencer"],
+            "rapport": 1,
+            "text": {
+              "en": "Nothing says no to us. We never had to ask anyone for a pool.",
+              "it": "A noi niente dice no. Non abbiamo mai dovuto chiedere una piscina a nessuno.",
+              "hy": "Մեզ ոչինչ «ոչ» չի ասում։ Երբեք ոչ ոքից լողավազան չենք խնդրել։"
+            },
+            "react": {
+              "en": "Ha! Lucky. Ask once. It changes you. You learn the word ‘insurance’ very fast.",
+              "it": "Ah! Beati voi. Chiedete una volta. Vi cambia. Imparate la parola «assicurazione» molto in fretta.",
+              "hy": "Հա՜։ Բախտավոր եք։ Մեկ անգամ խնդրեք։ Կփոխվեք։ «Ապահովագրություն» բառը շատ արագ կսովորեք։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -2,
+            "text": {
+              "en": "Nothing. We don’t need permission to walk. You needed it to swim.",
+              "it": "Niente. Non ci serve un permesso per camminare. A voi serviva per nuotare.",
+              "hy": "Ոչինչ։ Քայլելու համար թույլտվություն պետք չէ։ Ձեզ լողալու համար էր պետք։"
+            },
+            "react": {
+              "en": "Everyone needs permission for something. You just haven’t met the permit for a thirty-six-foot Cross yet.",
+              "it": "Tutti hanno bisogno di un permesso per qualcosa. Solo che non avete ancora visto il permesso per una Croce di undici metri.",
+              "hy": "Բոլորին ինչ-որ բանի համար թույլտվություն է պետք։ Պարզապես դեռ չեք տեսել տասնմեկ մետրանոց Խաչի թույլտվությունը։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They lower their voice, remember the bass, and give up.",
+          "it": "Abbassano la voce, si ricordano del basso, e lasciano perdere.",
+          "hy": "Ձայնն իջեցնում են, հիշում բասի մասին ու հանձնվում։"
+        },
+        "they": {
+          "en": "Off the record. The seagull outside gets more photographs than our choir. Three eggs, a fence, a crowd. We’re happy for it. Mostly. What stings in yours?",
+          "it": "In confidenza. Il gabbiano qui fuori ha più foto del nostro coro. Tre uova, una recinzione, una folla. Ne siamo felici. Quasi. E a voi cosa brucia?",
+          "hy": "Մեր մեջ։ Դրսի ճայն ավելի շատ լուսանկար ունի, քան մեր երգչախումբը։ Երեք ձու, ցանկապատ, ամբոխ։ Ուրախ ենք նրա համար։ Գրեթե։ Իսկ ձեզ մոտ ի՞նչն է ցավեցնում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "The units crack sometimes. The students mend them and nobody can tell. We can.",
+              "it": "A volte gli elementi si crepano. Gli studenti li aggiustano e nessuno se ne accorge. Noi sì.",
+              "hy": "Միավորները երբեմն ճաքում են։ Ուսանողները վերանորոգում են, ու ոչ ոք չի նկատում։ Մենք՝ նկատում ենք։"
+            },
+            "react": {
+              "en": "Repair inside the work. Yes. A goggle strap snapped mid-take once. We kept the take. You can’t tell. We can.",
+              "it": "La riparazione dentro l’opera. Sì. A metà ripresa si è rotto un elastico degli occhialini. Ripresa tenuta. Non si vede. Noi sì.",
+              "hy": "Վերանորոգումը՝ գործի ներսում։ Այո։ Մի անգամ նկարահանման կեսին ակնոցի կապը կտրվեց։ Կադրը թողեցինք։ Չի երևում։ Մենք տեսնում ենք։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "What stings? A seagull with better reach than all of us.",
+              "it": "Cosa brucia? Un gabbiano con più reach di tutti noi.",
+              "hy": "Ի՞նչն է ցավեցնում։ Մի ճայ, որ բոլորիցս շատ դիտում ունի։"
+            },
+            "react": {
+              "en": "Everyone has a seagull. Ours just nested in public. Bring the Cross by. Give it a rival.",
+              "it": "Tutti hanno un gabbiano. Il nostro ha solo fatto il nido in pubblico. Portate qui la Croce. Dategli un rivale.",
+              "hy": "Բոլորն էլ իրենց ճայն ունեն։ Մերը պարզապես հրապարակավ բույն դրեց։ Խաչը բերեք այստեղ։ Մրցակից տվեք նրան։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "A bird out-drawing a pavilion. The most honest review in the Giardini.",
+              "it": "Un uccello che attira più di un padiglione. La recensione più onesta dei Giardini.",
+              "hy": "Թռչուն, որ տաղավարից շատ մարդ է հավաքում։ Ջարդինիի ամենաազնիվ գրախոսությունը։"
+            },
+            "react": {
+              "en": "It is honest. It is also nesting on our review. We’ve asked it to move. Through the fence. Politely.",
+              "it": "È onesta. E ci sta anche covando sopra. Gli abbiamo chiesto di spostarsi. Attraverso la recinzione. Con garbo.",
+              "hy": "Ազնիվ է։ Նաև թուխս է նստած մեր գրախոսության վրա։ Խնդրել ենք տեղափոխվել։ Ցանկապատի միջով։ Քաղաքավարի։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "Off the record? You said it right under the subwoofer. The whole room felt it.",
+              "it": "In confidenza? L’avete detto proprio sotto il subwoofer. L’ha sentito tutta la sala.",
+              "hy": "Մեր մե՞ջ։ Հենց սաբվուֆերի տակ ասացիք։ Ամբողջ սենյակը զգաց։"
+            },
+            "react": {
+              "en": "Then it’s on the record of their ribs. Fine. We stand by it. The seagull is very popular.",
+              "it": "Allora è agli atti delle loro costole. Va bene. Lo confermiamo. Il gabbiano è popolarissimo.",
+              "hy": "Ուրեմն արձանագրված է նրանց կողոսկրերում։ Լավ։ Պնդում ենք։ Ճայը շատ սիրված է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since everyone’s here, swaying: we’re happy. The room is full, the bass is kind. And you, walkers? Don’t you ever want to just… float?",
+          "it": "Visto che ci siete tutti, a ondeggiare: siamo felici. La sala è piena, il basso è gentile. E voi, camminatori? Non vi viene mai voglia di… galleggiare?",
+          "hy": "Քանի որ բոլորդ այստեղ եք ու օրորվում եք՝ երջանիկ ենք։ Սենյակը լիքն է, բասը բարի է։ Իսկ դուք, քայլողներ։ Երբեք չե՞ք ուզում պարզապես… լողալ ջրի երեսին։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Every afternoon on the Rialto steps. Then someone says ‘one more campo’ and on we go.",
+              "it": "Ogni pomeriggio sui gradini di Rialto. Poi qualcuno dice «ancora un campo» e si riparte.",
+              "hy": "Ամեն կեսօր՝ Ռիալտոյի աստիճաններին։ Հետո մեկն ասում է՝ «Մի հրապարակ էլ», ու շարունակում ենք։"
+            },
+            "react": {
+              "en": "One more campo. Like one more take. That’s how all work gets made. Come float later. We’ll save a lane.",
+              "it": "Ancora un campo. Come ancora una ripresa. Così si fa ogni opera. Venite a galleggiare più tardi. Vi teniamo una corsia.",
+              "hy": "Մի հրապարակ էլ։ Ինչպես՝ մի կադր էլ։ Ամեն գործ այդպես է ստեղծվում։ Ավելի ուշ եկեք լողալու։ Ձեզ համար ուղի կպահենք։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 1,
+            "text": {
+              "en": "We float after dinner. The collectors pour, we float.",
+              "it": "Galleggiamo dopo cena. I collezionisti versano, noi galleggiamo.",
+              "hy": "Ընթրիքից հետո ենք լողում։ Կոլեկցիոներները լցնում են, մենք լողում ենք։"
+            },
+            "react": {
+              "en": "Collectors pour? Ours ask about editions. Tell yours: we come in a pool-sized edition.",
+              "it": "I collezionisti versano? I nostri chiedono delle edizioni. Dite ai vostri: usciamo in edizione formato piscina.",
+              "hy": "Կոլեկցիոներները լցնո՞ւմ են։ Մերոնք տպաքանակներ են հարցնում։ Ձերոնց ասեք՝ մենք լողավազանի չափի տպաքանակով ենք։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Float? In a Venetian canal? Nobody wants to see that.",
+              "it": "Galleggiare? In un rio veneziano? Nessuno vuole vederlo.",
+              "hy": "Լողա՞լ։ Վենետիկյան ջրանցքո՞ւմ։ Ոչ ոք չի ուզի դա տեսնել։"
+            },
+            "react": {
+              "en": "That’s… actually a very fair point about the canals. Fine. You stay dry. We’ll stay deep.",
+              "it": "Questa… è un’osservazione molto giusta sui rii. Va bene. Voi restate all’asciutto. Noi restiamo nel profondo.",
+              "hy": "Դա… իրականում շատ արդարացի դիտողություն է ջրանցքների մասին։ Լավ։ Դուք չոր մնացեք։ Մենք՝ խորքում։"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross and they follow the crowd. A card for Aram, pool-blue: “Lane two is yours. Any time.”",
+      "it": "La folla segue la Croce e il duo segue la folla. Un biglietto per Aram, azzurro piscina: «La corsia due è vostra. Quando volete.»",
+      "hy": "Ամբոխը հետևում է Խաչին, իսկ նրանք՝ ամբոխին։ Արամին՝ լողավազանի կապույտ քարտ՝ «Երկրորդ ուղին ձերն է։ Երբ ուզեք»։"
+    },
+    "friends": {
+      "en": "The crowd sways back into the blue. They stay at the door. “Come and lie under the screen sometime. Bring the knees.”",
+      "it": "La folla torna ondeggiando nel blu. Il duo resta alla porta. «Venite a sdraiarvi sotto lo schermo, una volta. Portate le ginocchia.»",
+      "hy": "Ամբոխը օրորվելով վերադառնում է կապույտի մեջ։ Նրանք մնում են դռան մոտ։ «Մի օր եկեք, պառկեք էկրանի տակ։ Ծնկներն էլ բերեք»։"
+    },
+    "room": {
+      "en": "The crowd is yours. They watch it go, very calmly, and say something technical about displacement.",
+      "it": "La folla è vostra. Il duo la guarda andare, con grande calma, e dice qualcosa di tecnico sullo spostamento d’acqua.",
+      "hy": "Ամբոխը ձերն է։ Նրանք շատ հանգիստ նայում են նրա հետևից ու ջրի տեղաշարժի մասին ինչ-որ տեխնիկական բան ասում։"
+    },
+    "cold": {
+      "en": "“Overground,” they say, and step back into the blue. The bass drops. You feel it in your ribs, and not kindly.",
+      "it": "«In superficie», dicono, e rientrano nel blu. Il basso scende. Lo sentite nelle costole, e non con gentilezza.",
+      "hy": "«Ցամաքային»,— ասում են ու վերադառնում կապույտի մեջ։ Բասն իջնում է։ Զգում եք կողոսկրերում, և ոչ բարյացակամ։"
+    },
+    "lost": {
+      "en": "All twelve drift in under the screen and lie down. The bass rolls over them. Even the seagull looks smug.",
+      "it": "Tutti e dodici scivolano sotto lo schermo e si sdraiano. Il basso li sommerge. Perfino il gabbiano ha l’aria compiaciuta.",
+      "hy": "Տասներկուսն էլ սահում են էկրանի տակ ու պառկում։ Բասը գլորվում է նրանց վրայով։ Նույնիսկ ճայն է ինքնագոհ տեսք ունենում։"
+    },
+    "draw": {
+      "en": "The bass drops; the seagull shrieks; everyone looks round. By the time they look back, nobody is winning.",
+      "it": "Il basso scende; il gabbiano strilla; tutti si voltano. Quando si rigirano, non vince nessuno.",
+      "hy": "Բասն իջնում է, ճայը ճչում է, բոլորը շրջվում են։ Երբ հետ են նայում, ոչ ոք չի հաղթում։"
+    }
+  }
+}

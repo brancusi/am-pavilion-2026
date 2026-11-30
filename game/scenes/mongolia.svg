@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Entanglements: Connectivities Across Borders (Mongolia, 2026), as a paper cutout. Squero Castello, the old
+     boatyard: the textile boat 'Transporter' hangs on fine cables with its rainbow-beaded tower and blue-faced crew,
+     the grey felt stele 'Finite' rises up the wall with its lamp and rows of holes, Mongol Zurag paintings on the left,
+     the smuggler's video on the right, a strip of canal. The boat sways and its beads swing after it, the lamp's halo
+     breathes, light winks through the felt holes in a wave, the green figure lifts the bundle, the water glints.
+     One 12 s loop. -->
+<defs>
+  <filter id="mng-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <radialGradient id="mng-h"><stop offset="0" stop-color="#fff6dc"/><stop offset=".3" stop-color="#f3ead6" stop-opacity=".8"/><stop offset="1" stop-color="#f3ead6" stop-opacity="0"/></radialGradient>
+  <style>
+    .mng-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .mng-boat { transform-origin: 110px 0; animation: mng-sw 6s ease-in-out infinite; }
+    .mng-bead { transform-box: fill-box; transform-origin: top center; animation: mng-sw 6s ease-in-out -.6s infinite reverse; }
+    .mng-halo { transform-origin: 206px 38px; animation: mng-halo 6s ease-in-out infinite; }
+    .mng-pt { opacity: 0; animation: mng-pt 12s ease-in-out infinite; }
+    .mng-lift { animation: mng-lift 4s ease-in-out infinite; }
+    .mng-gl { animation: mng-gl 3s ease-in-out infinite alternate; }
+    @keyframes mng-sw { 0%, 100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+    @keyframes mng-halo { 0%, 100% { transform: scale(.8); opacity: .8; } 50% { transform: scale(1.15); opacity: 1; } }
+    @keyframes mng-pt { 0%, 100% { opacity: 0; } 4% { opacity: 1; } 10% { opacity: 0; } }
+    @keyframes mng-lift { 0%, 100% { transform: translateY(4px); } 40%, 60% { transform: translateY(-3px); } }
+    @keyframes mng-gl { from { transform: translateX(-4px); opacity: .4; } to { transform: translateX(4px); opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .mng-boat, .mng-bead, .mng-halo, .mng-pt, .mng-lift, .mng-gl { animation: none; } .mng-pt { opacity: 0; } }
+  </style>
+</defs>
+<!-- back: whitewashed wall under timber trusses -->
+<rect width="320" height="180" fill="#E8E0CF"/>
+<rect width="320" height="20" fill="#4a3424"/>
+<path d="M0 18h320M0 18l20-14 20 14 20-14 20 14 20-14 20 14 20-14 20 14 20-14 20 14 20-14 20 14 20-14 20 14 20-14 20 14" stroke="#2b1e14" stroke-width="2" fill="none"/>
+<!-- left: a row of dense Zurag paintings -->
+<g filter="url(#mng-p)">
+  <rect x="34" y="30" width="20" height="16" fill="#1F4E9C" class="mng-e"/><rect x="58" y="28" width="16" height="20" fill="#1F4E9C" class="mng-e"/><rect x="34" y="50" width="16" height="14" fill="#1F4E9C" class="mng-e"/>
+  <path d="M37 34h4v3h-4zM45 38h5v4h-5zM62 32h3v4h-3zM68 40h3v5h-3zM38 55h4v3h-4z" fill="#C9A24A"/><path d="M42 40h2M48 34h2M64 44h3M70 34h2M44 58h3" stroke="#7A2E2A" stroke-width="1.6"/><path d="M36 44h16M60 46h12M36 62h12" stroke="#fffcf5" stroke-width=".8"/>
+</g>
+<!-- centre-right: the felt stele, its lamp, rows of holes -->
+<g filter="url(#mng-p)">
+  <path d="M190 26h32v22h30v62c0 6 4 10 12 14h-120c8-4 12-8 12-14v-62h34z" fill="#8A8780" class="mng-e"/>
+  <path d="M166 54h.01M166 62h.01M166 70h.01M166 78h.01M166 86h.01M166 94h.01M166 102h.01M166 110h.01M177 54h.01M177 62h.01M177 70h.01M177 78h.01M177 86h.01M177 94h.01M177 102h.01M177 110h.01M188 54h.01M188 62h.01M188 70h.01M188 78h.01M188 86h.01M188 94h.01M188 102h.01M188 110h.01M199 54h.01M199 62h.01M199 70h.01M199 78h.01M199 86h.01M199 94h.01M199 102h.01M199 110h.01M210 54h.01M210 62h.01M210 70h.01M210 78h.01M210 86h.01M210 94h.01M210 102h.01M210 110h.01M221 54h.01M221 62h.01M221 70h.01M221 78h.01M221 86h.01M221 94h.01M221 102h.01M221 110h.01M232 54h.01M232 62h.01M232 70h.01M232 78h.01M232 86h.01M232 94h.01M232 102h.01M232 110h.01M243 54h.01M243 62h.01M243 70h.01M243 78h.01M243 86h.01M243 94h.01M243 102h.01M243 110h.01M196 48h.01M216 48h.01" stroke="#4a4844" stroke-width="2.2" stroke-linecap="round"/>
+</g>
+<circle cx="206" cy="38" r="12" fill="url(#mng-h)" class="mng-halo"/><circle cx="206" cy="38" r="2.2" fill="#fffcf5"/>
+<g stroke="#fff3c0" stroke-width="2.2" stroke-linecap="round">
+  <path class="mng-pt" d="M166 54h.01M166 62h.01M166 70h.01M166 78h.01M166 86h.01M166 94h.01M166 102h.01M166 110h.01"/>
+  <path class="mng-pt" style="animation-delay:.5s" d="M177 54h.01M177 62h.01M177 70h.01M177 78h.01M177 86h.01M177 94h.01M177 102h.01M177 110h.01"/>
+  <path class="mng-pt" style="animation-delay:1s" d="M188 54h.01M188 62h.01M188 70h.01M188 78h.01M188 86h.01M188 94h.01M188 102h.01M188 110h.01"/>
+  <path class="mng-pt" style="animation-delay:1.5s" d="M199 54h.01M199 62h.01M199 70h.01M199 78h.01M199 86h.01M199 94h.01M199 102h.01M199 110h.01"/>
+  <path class="mng-pt" style="animation-delay:2s" d="M210 54h.01M210 62h.01M210 70h.01M210 78h.01M210 86h.01M210 94h.01M210 102h.01M210 110h.01"/>
+  <path class="mng-pt" style="animation-delay:2.5s" d="M221 54h.01M221 62h.01M221 70h.01M221 78h.01M221 86h.01M221 94h.01M221 102h.01M221 110h.01"/>
+  <path class="mng-pt" style="animation-delay:3s" d="M232 54h.01M232 62h.01M232 70h.01M232 78h.01M232 86h.01M232 94h.01M232 102h.01M232 110h.01"/>
+  <path class="mng-pt" style="animation-delay:3.5s" d="M243 54h.01M243 62h.01M243 70h.01M243 78h.01M243 86h.01M243 94h.01M243 102h.01M243 110h.01"/>
+</g>
+<!-- right: the smuggler video on a stand -->
+<g filter="url(#mng-p)">
+  <path d="M276 102v22M268 124h16" stroke="#2B2B2E" stroke-width="2"/>
+  <rect x="258" y="70" width="36" height="32" fill="#2B2B2E" class="mng-e"/>
+  <rect x="261" y="73" width="30" height="26" fill="#c9ccd0"/>
+  <path d="M261 92l7-9 5 4 6-8 6 5 6-3v18h-30z" fill="#5a5f68"/><path d="M276 79l3 4-2 0z" fill="#fffcf5"/>
+  <path d="M270 99c0-5 2-8 6-8s6 3 6 8z" fill="#3FA34D"/><circle cx="276" cy="88" r="3" fill="#3FA34D"/><path d="M274 88h4" stroke="#1b1b1b" stroke-width="1"/>
+  <g class="mng-lift"><path d="M273 92l-2-8M279 92l2-8" stroke="#3FA34D" stroke-width="1.8"/><path d="M270 80h12l-2 4h-8z" fill="#3FA34D"/></g>
+</g>
+<!-- the pale stone floor and a strip of canal -->
+<rect y="124" width="320" height="56" fill="#d6d0c2"/>
+<path d="M0 140h320M0 158h320M60 124v16M140 124v16M220 124v16M100 140v18M180 140v18M260 140v18" stroke="#c4bdae" stroke-width="1"/>
+<path d="M0 162h62l-8 18h-54z" fill="#2f5f6e"/>
+<path d="M6 168h16M30 174h14" stroke="#9fd0dc" stroke-width="1.2" class="mng-gl"/>
+<g filter="url(#mng-p)"><rect x="44" y="104" width="5" height="22" fill="#4a3424" class="mng-e"/><path d="M44 110h5M44 116h5" stroke="#7A2E2A" stroke-width="2"/></g>
+<!-- 'Transporter': the hanging textile boat -->
+<path d="M84 20l-8 56M136 20l8 56M102 20l-4 18M118 20l4 18" stroke="#6a665e" stroke-width=".5"/>
+<g class="mng-boat" filter="url(#mng-p)">
+  <g fill="#2B2B2E" class="mng-e"><path d="M72 76l-14-12 4 10-8 2 8 6-4 6 14-4z"/><path d="M148 76l14-12-4 10 8 2-8 6 4 6-14-4z"/></g>
+  <path d="M72 74h76l-8 16h-60z" fill="#2B2B2E" class="mng-e"/>
+  <path d="M92 74v-8h36v8z" fill="#3FA34D"/><path d="M94 66v-7h32v7z" fill="#1F4E9C"/><path d="M96 59v-7h28v7z" fill="#7a4ea0"/><path d="M98 52v-6h24v6z" fill="#e9c23a"/><path d="M100 46v-6h20v6z" fill="#e07a2a"/><path d="M103 40v-6h14v6z" fill="#c8362e"/><path d="M106 34l4-6 4 6z" fill="#1F4E9C"/>
+  <path d="M94 70h32M96 63h28M98 56h24M100 49h20M102 43h16M105 37h10" stroke="#fffcf5" stroke-width=".7" stroke-dasharray="1 2"/>
+  <g fill="#3a6ad0"><circle cx="80" cy="73" r="2.2"/><circle cx="87" cy="73" r="2.2"/><circle cx="133" cy="73" r="2.2"/><circle cx="140" cy="73" r="2.2"/></g>
+  <path d="M74 78h72" stroke="#C9A24A" stroke-width="1.4"/>
+  <g class="mng-bead" stroke="#E8E0CF" stroke-width="1"><path d="M84 90v8M92 90v11M100 90v7M110 90v10M120 90v8M128 90v11M136 90v7"/><g fill="#fffcf5"><circle cx="84" cy="99" r="1.4"/><circle cx="92" cy="102" r="1.4"/><circle cx="100" cy="98" r="1.4"/><circle cx="110" cy="101" r="1.6"/><circle cx="120" cy="99" r="1.4"/><circle cx="128" cy="102" r="1.4"/><circle cx="136" cy="98" r="1.4"/></g></g>
+</g>
+</svg>

@@ -1,0 +1,1032 @@
+{
+  "id": "romania",
+  "version": 2,
+  "note": "The two artists as tidal archivists: slow, lyrical-scientific, crediting the sea as composer, pausing to ‘listen’, never saying beautiful without ‘also extractive’; rattled, they cite the core depth again and finish each other’s footnotes. Jokes stay on buoys, mud, the blue room and the annex in Cannaregio; never the war, the rivers’ geopolitics or anyone’s person.",
+  "where": {
+    "en": "Outside the Romanian Pavilion, in the blue dark of the door",
+    "it": "Davanti al Padiglione Romania, nel buio blu della porta",
+    "hy": "Ռումինիայի տաղավարի դիմաց՝ դռան կապույտ մթության մեջ"
+  },
+  "intro": {
+    "en": "the Romanian Pavilion’s two artists",
+    "it": "la coppia di artisti del Padiglione Romania",
+    "hy": "Ռումինիայի տաղավարի երկու արվեստագետները"
+  },
+  "crowd": ["critic","critic","critic","tourist","tourist","tourist","influencer","influencer","student","student","curator","collector"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Shh. Wait. … There. Did you hear it? A buoy, settling. Welcome, Armenia. We were listening to the sea. It composes. We only transcribe.",
+          "it": "Sst. Aspettate. … Ecco. L’avete sentita? Una boa che si assesta. Benvenuta, Armenia. Ascoltavamo il mare. Lui compone. Noi trascriviamo.",
+          "hy": "Սսս։ Սպասեք։ … Ահա։ Լսեցի՞ք։ Բոյն է տեղավորվում։ Բարի գալուստ, Հայաստան։ Ծովին էինք ականջ դնում։ Նա է հորինում։ Մենք միայն գրի ենք առնում։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","critic"],
+            "rapport": 2,
+            "text": {
+              "en": "We closed our eyes and could tell which sea each buoy came from.",
+              "it": "Abbiamo chiuso gli occhi e sapevamo da quale mare veniva ogni boa.",
+              "hy": "Փակ աչքերով կռահեցինք, թե ամեն բոյն որ ծովից է եկել։"
+            },
+            "react": {
+              "en": "…Which one is the Baltic? No, don’t say. Saying it ruins it. You knew. We watched you know.",
+              "it": "…Qual è il Baltico? No, non ditelo. A dirlo si rovina. Lo sapevate. Vi abbiamo visto saperlo.",
+              "hy": "…Ո՞րն է Բալթիկը։ Ոչ, մի ասեք։ Ասելը փչացնում է։ Գիտեիք։ Տեսանք, թե ինչպես գիտեիք։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "A composer who never answers emails. Every curator’s dream collaborator.",
+              "it": "Un compositore che non risponde mai alle mail. Il collaboratore dei sogni di ogni curatore.",
+              "hy": "Կոմպոզիտոր, որ երբեք նամակների չի պատասխանում։ Ամեն համադրողի երազած գործընկերը։"
+            },
+            "react": {
+              "en": "The sea did reply. In mud. We have it here: two thousand one hundred and twenty-three metres of reply.",
+              "it": "Il mare ha risposto. Col fango. Ce l’abbiamo qui: duemilacentoventitré metri di risposta.",
+              "hy": "Ծովը պատասխանեց։ Տիղմով։ Այստեղ է՝ երկու հազար հարյուր քսաներեք մետր պատասխան։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["influencer","tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "We heard it. We thought it was the vaporetto.",
+              "it": "L’abbiamo sentita. Pensavamo fosse il vaporetto.",
+              "hy": "Լսեցինք։ Կարծեցինք՝ վապորետտոն է։"
+            },
+            "react": {
+              "en": "It may have been. The vaporetto is also a buoy, in a sense. Everything floats, until it doesn’t.",
+              "it": "Può darsi. Anche il vaporetto è una boa, in un certo senso. Tutto galleggia, finché non affonda.",
+              "hy": "Գուցե։ Վապորետտոն էլ մի իմաստով բոյ է։ Ամեն ինչ լողում է, մինչև չի լողում։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Buoys from five seas. A core of mud from 2,123 metres down: millennia in one tube. And your plaster? How deep does it go? Since… Tuesday?",
+          "it": "Boe da cinque mari. Una carota di fango da 2.123 metri: millenni in un tubo. E il vostro gesso? Quanto è profondo? Risale a… martedì?",
+          "hy": "Բոյեր՝ հինգ ծովից։ Տիղմի միջուկ՝ 2123 մետրից՝ հազարամյակներ մեկ խողովակում։ Իսկ ձեր գի՞պսը։ Որքա՞ն է խորը։ Մինչև… երեքշաբթի՞։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Our units are sediment too. Every colour is a layer the students poured that week.",
+              "it": "Anche i nostri elementi sono sedimento. Ogni colore è uno strato colato dagli studenti quella settimana.",
+              "hy": "Մեր միավորներն էլ են նստվածք։ Ամեն գույն մի շերտ է, որ ուսանողներն այդ շաբաթ են լցրել։"
+            },
+            "react": {
+              "en": "Sediment by the week. A shallow core. But a core. We would like to drill one. Gently.",
+              "it": "Sedimento settimanale. Una carota poco profonda. Ma una carota. Ne vorremmo estrarre una. Con delicatezza.",
+              "hy": "Շաբաթական նստվածք։ Ծանծաղ միջուկ։ Բայց միջուկ։ Կուզեինք մեկը հորատել։ Նրբորեն։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Five seas, shipped to a city that’s mostly sea. Was the freight also extractive?",
+              "it": "Cinque mari, spediti in una città che è quasi tutta mare. Anche il trasporto era estrattivo?",
+              "hy": "Հինգ ծով՝ ուղարկված մի քաղաք, որը հիմնականում ծով է։ Փոխադրումն էլ շահագործո՞ղ էր։"
+            },
+            "react": {
+              "en": "…Yes. We say so in the catalogue. Page forty. Saying it first is the method.",
+              "it": "…Sì. Lo diciamo nel catalogo. Pagina quaranta. Dirlo per primi è il metodo.",
+              "hy": "…Այո։ Կատալոգում գրել ենք։ Քառասուներորդ էջ։ Առաջինն ասելը մեթոդն է։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "Since Tuesday, yes. The students cast them at night. The oldest is nine days.",
+              "it": "Da martedì, sì. Gli studenti li colano di notte. Il più vecchio ha nove giorni.",
+              "hy": "Այո, երեքշաբթիից։ Ուսանողները գիշերով են ձուլում։ Ամենահինն ինը օրական է։"
+            },
+            "react": {
+              "en": "Nine days. In geological time you are not yet born. Lovely. Do keep pouring.",
+              "it": "Nove giorni. In tempo geologico non siete ancora nati. Che bello. Continuate a colare.",
+              "hy": "Ինը օր։ Երկրաբանական ժամանակով դեռ չեք էլ ծնվել։ Հրաշալի է։ Շարունակեք լցնել։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They cite the core depth again. Nobody asked.",
+          "it": "Citano di nuovo la profondità. Nessuno l’ha chiesto.",
+          "hy": "Նորից նշում են միջուկի խորությունը։ Ոչ ոք չէր հարցրել։"
+        },
+        "they": {
+          "en": "Two thousand one hundred and twenty-three metres. Down there: no oxygen, no light, perfect memory. Up here: a walk. What does a walk remember? Gelato?",
+          "it": "Duemilacentoventitré metri. Laggiù: niente ossigeno, niente luce, memoria perfetta. Quassù: una passeggiata. Cosa ricorda una passeggiata? Il gelato?",
+          "hy": "Երկու հազար հարյուր քսաներեք մետր։ Այնտեղ՝ ոչ թթվածին, ոչ լույս, կատարյալ հիշողություն։ Այստեղ՝ զբոսանք։ Ի՞նչ է հիշում զբոսանքը։ Պաղպաղա՞կը։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "A science museum asked about you at lunch. They want the mud more than the buoys.",
+              "it": "A pranzo un museo della scienza ha chiesto di voi. Vogliono il fango più delle boe.",
+              "hy": "Ճաշին գիտության մի թանգարան ձեր մասին էր հարցնում։ Տիղմն ավելի են ուզում, քան բոյերը։"
+            },
+            "react": {
+              "en": "The mud. Of course. Everyone wants the mud. Tell them the buoys come with it. As a set.",
+              "it": "Il fango. Certo. Tutti vogliono il fango. Ditegli che le boe vengono insieme. In set.",
+              "hy": "Տիղմը։ Իհարկե։ Բոլորը տիղմն են ուզում։ Ասեք, որ բոյերը հետը կգան։ Որպես հավաքածու։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "The walk remembers every bridge. In the shoulders.",
+              "it": "La passeggiata ricorda ogni ponte. Nelle spalle.",
+              "hy": "Զբոսանքը հիշում է ամեն կամուրջ։ Ուսերով։"
+            },
+            "react": {
+              "en": "Ha. Muscle as sediment. We may cite you. In a footnote. A long one.",
+              "it": "Ah. Il muscolo come sedimento. Potremmo citarvi. In nota. Una nota lunga.",
+              "hy": "Հա։ Մկանը՝ որպես նստվածք։ Գուցե մեջբերենք ձեզ։ Ծանոթագրությամբ։ Երկարով։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "It’s wonderful that the mud got a wall text. Most of us have to earn one.",
+              "it": "Che bello che il fango abbia avuto il suo pannello. Quasi tutti dobbiamo guadagnarcelo.",
+              "hy": "Հրաշալի է, որ տիղմը պատի տեքստ ստացավ։ Մեզնից շատերը պետք է վաստակեն։"
+            },
+            "react": {
+              "en": "The mud earned it. Two thousand metres down, for millennia. What did you do this morning?",
+              "it": "Il fango se l’è guadagnato. Duemila metri sotto, per millenni. Voi stamattina cosa avete fatto?",
+              "hy": "Տիղմը վաստակել է՝ երկու հազար մետր խորքում, հազարամյակներով։ Իսկ դուք այս առավոտ ի՞նչ արեցիք։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -2,
+            "text": {
+              "en": "That’s the third time you’ve said the depth. Is the number the work?",
+              "it": "È la terza volta che dite la profondità. Il numero è l’opera?",
+              "hy": "Երրորդ անգամ եք խորությունն ասում։ Թի՞վն է գործը։"
+            },
+            "react": {
+              "en": "The number is a… threshold. Measuring is listening. We’ll stop saying it. Two thousand one hundred— sorry.",
+              "it": "Il numero è una… soglia. Misurare è ascoltare. Smettiamo di dirlo. Duemilacento— scusate.",
+              "hy": "Թիվը… շեմ է։ Չափելը լսել է։ Այլևս չենք ասի։ Երկու հազար հարյուր— ներեցեք։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "You see? They follow you for a walk. They stay with us for the deep. Everyone, the buoys from five seas are on your left. Mind the puddles: they are part of the work.",
+          "it": "Visto? Vi seguono per una passeggiata. Restano con noi per il profondo. Gente, le boe dei cinque mari sono alla vostra sinistra. Occhio alle pozzanghere: fanno parte dell’opera.",
+          "hy": "Տեսնո՞ւմ եք։ Ձեզ հետևում են զբոսանքի համար։ Մեզ մոտ մնում են խորության համար։ Բոլորդ, հինգ ծովերի բոյերը ձեր ձախ կողմում են։ Զգույշ ջրափոսերից՝ դրանք գործի մասն են։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 1,
+            "text": {
+              "en": "We have no sea, no core, no sonar. A Cross, and some students who can’t swim.",
+              "it": "Noi non abbiamo mare, né carota, né sonar. Una Croce, e qualche studente che non sa nuotare.",
+              "hy": "Մենք ոչ ծով ունենք, ոչ միջուկ, ոչ սոնար։ Մի Խաչ ու մի քանի ուսանող, որ լողալ չգիտեն։"
+            },
+            "react": {
+              "en": "Then you are a buoy. You float on whatever carries you. Students, that is a lovely thing to be.",
+              "it": "Allora siete una boa. Galleggiate su qualunque cosa vi porti. Studenti, è una cosa bellissima da essere.",
+              "hy": "Ուրեմն դուք բոյ եք։ Լողում եք այն ամենի վրա, ինչ ձեզ տանում է։ Ուսանողներ, դա հրաշալի բան է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Puddles as part of the work. In Venice, so is every pavement.",
+              "it": "Le pozzanghere come parte dell’opera. A Venezia lo è ogni selciato.",
+              "hy": "Ջրափոսերը՝ գործի մաս։ Վենետիկում ամեն մայթ էլ է այդպես։"
+            },
+            "react": {
+              "en": "Every pavement is a score. Ours just has a wall text, a soundscape and an annex in Cannaregio.",
+              "it": "Ogni selciato è una partitura. Il nostro ha solo un pannello, un paesaggio sonoro e una sede distaccata a Cannaregio.",
+              "hy": "Ամեն մայթ պարտիտուր է։ Մերը պարզապես պատի տեքստ, ձայնապատկեր ու մասնաճյուղ ունի Կաննարեջոյում։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["critic","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "When the buoys go home, what’s left? Asking for whoever does the shipping.",
+              "it": "Quando le boe tornano a casa, cosa resta? Lo chiediamo per chi fa le spedizioni.",
+              "hy": "Երբ բոյերը տուն գնան, ի՞նչ կմնա։ Հարցնում ենք նրա համար, ով բեռներն է ուղարկում։"
+            },
+            "react": {
+              "en": "The listening is left. And the freight invoice. We are… also holding that.",
+              "it": "Resta l’ascolto. E la fattura del trasporto. Teniamo… anche quella.",
+              "hy": "Մնում է լսելը։ Եվ փոխադրման հաշիվը։ Դա էլ… մենք ենք պահում։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "wall-text",
+      "even": {
+        "they": {
+          "en": "Our text says the sea is a living archive. A field of listening. Futures held in latency. And yours says… what does yours say? Do you have one?",
+          "it": "Il nostro testo dice che il mare è un archivio vivente. Un campo d’ascolto. Futuri custoditi nella latenza. E il vostro dice… cosa dice il vostro? Ce l’avete?",
+          "hy": "Մեր տեքստն ասում է՝ ծովը կենդանի արխիվ է։ Լսելու դաշտ։ Լատենտության մեջ պահված ապագաներ։ Իսկ ձերն ասում է… ի՞նչ է ասում ձերը։ Ունե՞ք այդպիսին։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Futures held in latency. We wrote that down. Our curator will want it back.",
+              "it": "Futuri custoditi nella latenza. Ce lo siamo segnato. La nostra curatela lo rivorrà.",
+              "hy": "Լատենտության մեջ պահված ապագաներ։ Գրի առանք։ Մեր համադրողը հետ կուզի։"
+            },
+            "react": {
+              "en": "Take it. Latency is shared. Everything is shared, slowly, through sediment.",
+              "it": "Prendetevelo. La latenza è condivisa. Tutto è condiviso, piano, attraverso il sedimento.",
+              "hy": "Վերցրեք։ Լատենտությունն ընդհանուր է։ Ամեն ինչ ընդհանուր է՝ դանդաղ, նստվածքի միջով։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "Ours says ‘walk’. One word. It’s much cheaper to translate.",
+              "it": "Il nostro dice «camminare». Una parola. Costa molto meno tradurla.",
+              "hy": "Մերն ասում է՝ «քայլել»։ Մեկ բառ։ Թարգմանելը շատ ավելի էժան է։"
+            },
+            "react": {
+              "en": "One word. Bold. Also shallow. We hold our texts to two thousand metres.",
+              "it": "Una parola. Audace. Anche poco profonda. I nostri testi li teniamo a duemila metri.",
+              "hy": "Մեկ բառ։ Համարձակ է։ Նաև ծանծաղ։ Մեր տեքստերը երկու հազար մետր խորքում ենք պահում։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "Ours is on the back of the Cross. You have to walk behind to read it.",
+              "it": "Il nostro è sul retro della Croce. Per leggerlo bisogna camminarle dietro.",
+              "hy": "Մերը Խաչի հետևի կողմին է։ Կարդալու համար պետք է հետևից քայլել։"
+            },
+            "react": {
+              "en": "A text that recedes as you approach. That is the sea. That is exactly the sea.",
+              "it": "Un testo che si ritira mentre ti avvicini. È il mare. È esattamente il mare.",
+              "hy": "Տեքստ, որ նահանջում է, երբ մոտենում ես։ Դա ծովն է։ Հենց ծովը։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "One starts a footnote; the other finishes it. Neither looks up.",
+          "it": "Si passano una nota a piè di pagina a metà frase. Occhi bassi.",
+          "hy": "Մեկը ծանոթագրություն է սկսում, մյուսն ավարտում։ Ոչ մեկը գլուխը չի բարձրացնում։"
+        },
+        "they": {
+          "en": "Latency, sediment, fossil time. No, we weren’t reviewed much, it’s true. We were covered in our own words. Which are, frankly, the most accurate ones.",
+          "it": "Latenza, sedimento, tempo fossile. No, di recensioni poche, è vero. Ci hanno raccontato con le nostre parole. Che sono, francamente, le più esatte.",
+          "hy": "Լատենտություն, նստվածք, բրածո ժամանակ։ Ոչ, մեր մասին քիչ են գրախոսել, ճիշտ է։ Մեզ լուսաբանեցին մեր իսկ խոսքերով։ Որոնք, անկեղծ ասած, ամենաճշգրիտն են։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "The artists’ own words are the last unedited archive. Critics just add silt.",
+              "it": "Le parole degli artisti sono l’ultimo archivio non editato. I critici aggiungono solo limo.",
+              "hy": "Արվեստագետների իսկ խոսքը վերջին չխմբագրված արխիվն է։ Քննադատները միայն տիղմ են ավելացնում։"
+            },
+            "react": {
+              "en": "Yes. Critics are silt. Lovely silt. We would love some, actually. Any silt at all.",
+              "it": "Sì. I critici sono limo. Limo delizioso. Ne vorremmo un po’, a dire il vero. Un limo qualsiasi.",
+              "hy": "Այո։ Քննադատները տիղմ են։ Սիրուն տիղմ։ Իրականում մի քիչ կուզեինք։ Գոնե մի բուռ տիղմ։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "How do you write a score for something that never repeats? The students want the method.",
+              "it": "Come si scrive una partitura per qualcosa che non si ripete mai? Gli studenti vogliono il metodo.",
+              "hy": "Ինչպե՞ս պարտիտուր գրել մի բանի համար, որ երբեք չի կրկնվում։ Ուսանողները մեթոդն են ուզում։"
+            },
+            "react": {
+              "en": "You listen until you stop wanting to. Then you write that down. Students, it takes years. Start now.",
+              "it": "Si ascolta finché non se ne ha più voglia. Poi lo si scrive. Studenti, ci vogliono anni. Cominciate ora.",
+              "hy": "Լսում ես, մինչև այլևս չես ուզում։ Հետո դա ես գրի առնում։ Ուսանողներ, տարիներ է պետք։ Սկսեք հիմա։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "Your own words are lovely. Long, though. The sea says it in one wave.",
+              "it": "Le vostre parole sono bellissime. Lunghe, però. Il mare lo dice in un’onda.",
+              "hy": "Ձեր խոսքերը սիրուն են։ Բայց երկար։ Ծովը նույնը մեկ ալիքով է ասում։"
+            },
+            "react": {
+              "en": "The sea had four billion years to edit. We had a deadline in March.",
+              "it": "Il mare ha avuto quattro miliardi di anni per l’editing. Noi una scadenza a marzo.",
+              "hy": "Ծովը խմբագրելու համար չորս միլիարդ տարի ուներ։ Մենք՝ մարտի վերջնաժամկետ։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "So no critic came? Not one? Three followed the Cross this morning.",
+              "it": "Quindi nessun critico è venuto? Neanche uno? Stamattina tre seguivano la Croce.",
+              "hy": "Ուրեմն ոչ մի քննադատ չեկա՞վ։ Ոչ մե՞կը։ Այս առավոտ երեքը Խաչի հետևից էին գալիս։"
+            },
+            "react": {
+              "en": "Three critics, outdoors, in daylight? They were lost. Critics surface, then dive straight back into their phones.",
+              "it": "Tre critici, all’aperto, alla luce del giorno? Si erano persi. I critici riemergono, poi si rituffano dritti nel telefono.",
+              "hy": "Երեք քննադատ՝ բացօթյա, ցերեկո՞վ։ Մոլորվել էին։ Քննադատները ջրի երես են ելնում, հետո նորից սուզվում հեռախոսների մեջ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Listen, everyone. … … That pause was the work. You can’t do that on a walk. On a walk, a pause is just someone tying a shoe.",
+          "it": "Ascoltate, tutti. … … Quella pausa era l’opera. In una passeggiata non si può. In una passeggiata, una pausa è solo qualcuno che si allaccia una scarpa.",
+          "hy": "Լսեք, բոլորդ։ … … Այդ դադարը գործն էր։ Զբոսանքի ժամանակ դա չի ստացվի։ Զբոսանքի ժամանակ դադարը պարզապես մեկն է, որ կոշիկի կապն է կապում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Our pauses are mostly the Cross stuck in a calle. The students hum until it frees.",
+              "it": "Le nostre pause: la Croce incastrata in una calle. Gli studenti canticchiano finché non passa.",
+              "hy": "Մեր դադարները հիմնականում Խաչն է՝ խրված ինչ-որ նրբանցքում։ Ուսանողները մռմռում են, մինչև ազատվի։"
+            },
+            "react": {
+              "en": "Humming as a score for being stuck. We have recorded worse. We have recorded buoys in fog.",
+              "it": "Canticchiare come partitura dell’incastro. Abbiamo registrato di peggio. Abbiamo registrato boe nella nebbia.",
+              "hy": "Մռմռոցը՝ որպես խրվելու պարտիտուր։ Ավելի վատն էլ ենք ձայնագրել։ Մառախուղի մեջ բոյեր ենք ձայնագրել։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "What a gift, a pause nobody can film. You must get so little reach.",
+              "it": "Che dono, una pausa che nessuno può filmare. Chissà che reach misera avrete.",
+              "hy": "Ինչ նվեր է՝ դադար, որ ոչ ոք չի կարող տեսագրել։ Ձեր դիտումները երևի շատ քիչ են։"
+            },
+            "react": {
+              "en": "Reach is a surface metric. We go down. The algorithm doesn’t.",
+              "it": "La reach è una metrica di superficie. Noi andiamo a fondo. L’algoritmo no.",
+              "hy": "Դիտումները մակերեսային չափանիշ են։ Մենք խորքն ենք գնում։ Ալգորիթմը՝ ոչ։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": ["tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "Tying a shoe is a pause. Ask any procession.",
+              "it": "Allacciarsi le scarpe è una pausa. Chiedete a ogni processione.",
+              "hy": "Կոշիկ կապելն էլ է դադար։ Հարցրեք ցանկացած թափորի։"
+            },
+            "react": {
+              "en": "Ha. Fine. A shoe is a small buoy for the foot. We take your point. We’ll take it to Cannaregio.",
+              "it": "Ah. Va bene. Una scarpa è una piccola boa per il piede. Punto vostro. Ce lo portiamo a Cannaregio.",
+              "hy": "Հա։ Լավ։ Կոշիկը ոտքի փոքրիկ բոյ է։ Համոզեցիք։ Այդ միտքը կտանենք Կաննարեջո։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": {
+          "en": "You walk everywhere. Do you pass Cannaregio? Our second venue is there, in a palazzo. Nobody goes. Do you know a critic who… walks?",
+          "it": "Voi camminate ovunque. Passate da Cannaregio? La nostra seconda sede è lì, in un palazzo. Non ci va nessuno. Conoscete un critico che… cammini?",
+          "hy": "Դուք ամենուր քայլում եք։ Կաննարեջոյով անցնո՞ւմ եք։ Մեր երկրորդ ցուցասրահն այնտեղ է՝ մի պալացցոյում։ Ոչ ոք չի գնում։ Ճանաչո՞ւմ եք մի քննադատի, որ… քայլում է։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "We had dinner with a critic who only reviews things off the vaporetto map. We’ll send them.",
+              "it": "Abbiamo cenato con un critico che recensisce solo ciò che sta fuori dalla mappa del vaporetto. Ve lo mandiamo.",
+              "hy": "Ընթրել ենք մի քննադատի հետ, որ գրում է միայն վապորետտոյի քարտեզից դուրս եղածի մասին։ Կուղարկենք։"
+            },
+            "react": {
+              "en": "Off the map. Yes. That is precisely the depth we want. Tell them the puddles are intentional.",
+              "it": "Fuori mappa. Sì. È esattamente la profondità che cerchiamo. Ditegli che le pozzanghere sono volute.",
+              "hy": "Քարտեզից դուրս։ Այո։ Հենց այդ խորությունն ենք ուզում։ Ասեք, որ ջրափոսերը դիտավորյալ են։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "We could carry the Cross past it. It’ll look like a buoy.",
+              "it": "Potremmo passarci davanti con la Croce. Sembrerà una boa.",
+              "hy": "Կարող ենք Խաչը նրա կողքով տանել։ Բոյի նման կերևա։"
+            },
+            "react": {
+              "en": "A red buoy, thirty-six feet. Visible from the seabed. We accept.",
+              "it": "Una boa rossa, undici metri. Visibile dal fondale. Accettiamo.",
+              "hy": "Կարմիր բոյ՝ տասնմեկ մետր։ Երևում է ծովի հատակից։ Համաձայն ենք։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "A second venue nobody visits. Very fossil time.",
+              "it": "Una seconda sede che nessuno visita. Molto tempo fossile.",
+              "hy": "Երկրորդ ցուցասրահ, որ ոչ ոք չի այցելում։ Շատ բրածո ժամանակ է։"
+            },
+            "react": {
+              "en": "It is called latency. The visitors are held in latency. They will arrive. Eventually. Geologically.",
+              "it": "Si chiama latenza. I visitatori sono custoditi nella latenza. Arriveranno. Prima o poi. Geologicamente.",
+              "hy": "Դա կոչվում է լատենտություն։ Այցելուները պահված են լատենտության մեջ։ Կգան։ Վաղ թե ուշ։ Երկրաբանորեն։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "A long ‘listening’ pause. Then a slightly longer one.",
+          "it": "Una lunga pausa d’«ascolto». Poi una un po’ più lunga.",
+          "hy": "Երկար «լսողական» դադար։ Հետո՝ մի քիչ ավելի երկարը։"
+        },
+        "they": {
+          "en": "… … Sorry. We were listening. Tell us honestly. The critics who follow you: would they come to Cannaregio? We have a sediment core. It’s very… unwalkable.",
+          "it": "… … Scusate. Stavamo ascoltando. Diteci la verità. I critici che vi seguono: verrebbero a Cannaregio? Abbiamo una carota di sedimenti. È molto… poco camminabile.",
+          "hy": "… … Ներեցեք։ Լսում էինք։ Անկեղծ ասեք։ Ձեզ հետևող քննադատները Կաննարեջո կգա՞ն։ Նստվածքային միջուկ ունենք։ Շատ… անքայլելի է։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Your annex is the best-kept secret of the Biennale. Our curator wants it kept, then told.",
+              "it": "Il vostro annesso è il segreto meglio custodito della Biennale. La curatela vuole tenerlo, poi svelarlo.",
+              "hy": "Ձեր մասնաճյուղը բիենալեի ամենալավ պահված գաղտնիքն է։ Մեր համադրողն ուզում է պահել, հետո պատմել։"
+            },
+            "react": {
+              "en": "A secret, held in latency. Yes. Tell them in a whisper. Tell them Santa Fosca. Tell them to bring a map.",
+              "it": "Un segreto, custodito nella latenza. Sì. Ditelo sottovoce. Dite Santa Fosca. Dite di portarsi una mappa.",
+              "hy": "Գաղտնիք՝ պահված լատենտության մեջ։ Այո։ Շշուկով ասեք։ Ասեք՝ Սանտա Ֆոսկա։ Ասեք՝ քարտեզ վերցնեն։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "Honestly? We’ve never made it to Cannaregio. The Cross won’t go over the Rialto.",
+              "it": "Sinceramente? A Cannaregio non ci siamo mai arrivati. La Croce non passa il Ponte di Rialto.",
+              "hy": "Ուզո՞ւմ եք անկեղծ։ Կաննարեջո երբեք չենք հասել։ Խաչը Ռիալտոյի կամրջով չի անցնում։"
+            },
+            "react": {
+              "en": "Nobody makes it. That is the work’s honesty. Even the sea goes the long way round.",
+              "it": "Non ci arriva nessuno. È l’onestà dell’opera. Anche il mare fa il giro lungo.",
+              "hy": "Ոչ ոք չի հասնում։ Դա է գործի ազնվությունը։ Նույնիսկ ծովն է երկար ճանապարհով գնում։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "Critics follow us because we’re outdoors. Nobody follows a core.",
+              "it": "I critici ci seguono perché siamo all’aperto. Nessuno segue una carota.",
+              "hy": "Քննադատները մեզ հետևում են, որովհետև բացօթյա ենք։ Միջուկի հետևից ոչ ոք չի գնում։"
+            },
+            "react": {
+              "en": "The core followed US. Two thousand metres up. Through customs. You have no idea.",
+              "it": "È la carota che ha seguito NOI. Duemila metri in su. Passando per la dogana. Non avete idea.",
+              "hy": "Միջուկն է ՄԵԶ հետևել։ Երկու հազար մետր դեպի վեր։ Մաքսատան միջով։ Պատկերացում չունեք։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "That pause was lovely. Also eleven seconds. We timed it for the reel.",
+              "it": "Bellissima quella pausa. Anche undici secondi. L’abbiamo cronometrata per il reel.",
+              "hy": "Սիրուն դադար էր։ Նաև՝ տասնմեկ վայրկյան։ Ռիլսի համար չափեցինք։"
+            },
+            "react": {
+              "en": "…Eleven seconds is a phrase. The sea’s phrases are longer. Delete the reel. No, post it. Tag Cannaregio.",
+              "it": "…Undici secondi sono una frase. Le frasi del mare sono più lunghe. Cancellate il reel. No, pubblicatelo. Taggate Cannaregio.",
+              "hy": "…Տասնմեկ վայրկյանը ֆրազ է։ Ծովի ֆրազներն ավելի երկար են։ Ջնջեք ռիլսը։ Ոչ, հրապարակեք։ Նշեք Կաննարեջոն։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Oceanographers write to us, you know. Real ones, with boats. And who writes to you, walkers? The bridges?",
+          "it": "Ci scrivono gli oceanografi, sapete. Quelli veri, con le barche. E a voi chi scrive, camminatori? I ponti?",
+          "hy": "Գիտե՞ք, մեզ օվկիանոսագետներ են գրում։ Իսկականները՝ նավերով։ Իսկ ձեզ ո՞վ է գրում, քայլողներ։ Կամուրջնե՞րը։"
+        },
+        "replies": [
+          {
+            "tac": "deflect",
+            "plays": ["tourist"],
+            "rapport": 2,
+            "text": {
+              "en": "The bridges do. Mostly to complain. We forward them to you, as acoustic data.",
+              "it": "I ponti, sì. Soprattutto per lamentarsi. Ve li inoltriamo, come dati acustici.",
+              "hy": "Այո, կամուրջները։ Հիմնականում՝ բողոքելու։ Ձեզ ենք փոխանցում՝ որպես ակուստիկ տվյալներ։"
+            },
+            "react": {
+              "en": "Please do. Complaints are a frequency. We have a folder. The folder is a score.",
+              "it": "Prego. Le lamentele sono una frequenza. Abbiamo una cartella. La cartella è una partitura.",
+              "hy": "Խնդրում ենք։ Բողոքները հաճախականություն են։ Թղթապանակ ունենք։ Թղթապանակը պարտիտուր է։"
+            }
+          },
+          {
+            "tac": "elevate",
+            "plays": ["curator","critic"],
+            "rapport": 0,
+            "text": {
+              "en": "Oceanographers measure the sea. We let a city measure a Cross. Same method, drier boat.",
+              "it": "Gli oceanografi misurano il mare. Noi lasciamo che una città misuri una Croce. Stesso metodo, barca più asciutta.",
+              "hy": "Օվկիանոսագետները ծովն են չափում։ Մենք թողնում ենք, որ քաղաքը Խաչը չափի։ Նույն մեթոդը, ավելի չոր նավ։"
+            },
+            "react": {
+              "en": "Drier boat. Hm. We’ve written ‘the vessel’ in our text eleven times. You may borrow one.",
+              "it": "Barca più asciutta. Mm. Nel nostro testo abbiamo scritto «il vascello» undici volte. Ve ne prestiamo uno.",
+              "hy": "Ավելի չոր նավ։ Հըմ։ Մեր տեքստում «նավ» բառը տասնմեկ անգամ ենք գրել։ Մեկը կարող եք փոխ առնել։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["collector","tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "Oceanographers don’t buy art. People who follow walks sometimes do.",
+              "it": "Gli oceanografi non comprano arte. Chi segue le passeggiate, a volte sì.",
+              "hy": "Օվկիանոսագետները արվեստ չեն գնում։ Զբոսանքներին հետևողները երբեմն գնում են։"
+            },
+            "react": {
+              "en": "We don’t sell. We… place. Long-term. Ideally with an institution. Ideally with a boat.",
+              "it": "Non vendiamo. Noi… collochiamo. A lungo termine. Meglio in un’istituzione. Meglio con una barca.",
+              "hy": "Մենք չենք վաճառում։ Մենք… տեղավորում ենք։ Երկարաժամկետ։ Ցանկալի է՝ հաստատությունում։ Ցանկալի է՝ նավով։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "Here is the question. Is research an artwork? We say yes. Our critics, if we had any, would say… also yes, we hope. And a walk? Is a walk research?",
+          "it": "Ecco la domanda. La ricerca è un’opera d’arte? Noi diciamo sì. I nostri critici, se ne avessimo, direbbero… sì anche loro, speriamo. E una passeggiata? È ricerca?",
+          "hy": "Ահա հարցը։ Հետազոտությունն արվեստի գո՞րծ է։ Մենք ասում ենք՝ այո։ Մեր քննադատները, եթե ունենայինք, կասեին… նույնպես այո, հուսով ենք։ Իսկ զբոսա՞նքը։ Հետազոտությո՞ւն է։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "A walk is fieldwork with no conclusion. You just publish the blisters.",
+              "it": "Una passeggiata è lavoro sul campo senza conclusioni. Si pubblicano solo le vesciche.",
+              "hy": "Զբոսանքը դաշտային աշխատանք է՝ առանց եզրակացության։ Միայն բշտիկներն ես հրապարակում։"
+            },
+            "react": {
+              "en": "Fieldwork without findings. The most honest research there is. We are jealous. Slightly.",
+              "it": "Lavoro sul campo senza risultati. La ricerca più onesta che ci sia. Siamo gelosi. Un po’.",
+              "hy": "Դաշտային աշխատանք՝ առանց արդյունքների։ Ամենաազնիվ հետազոտությունը։ Նախանձում ենք։ Մի քիչ։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "Research is an artwork when the footnotes are longer than the queue. Congratulations.",
+              "it": "La ricerca è un’opera quando le note sono più lunghe della coda. Complimenti.",
+              "hy": "Հետազոտությունը գործ է դառնում, երբ ծանոթագրություններն ավելի երկար են, քան հերթը։ Շնորհավորում ենք։"
+            },
+            "react": {
+              "en": "The queue is short because the depth is long. That is physics. Ask any buoy.",
+              "it": "La coda è corta perché la profondità è lunga. È fisica. Chiedete a una boa qualsiasi.",
+              "hy": "Հերթը կարճ է, որովհետև խորությունը երկար է։ Ֆիզիկա է։ Հարցրեք ցանկացած բոյի։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "Your room taught our students more than our studio did. They want to work in mud now.",
+              "it": "La vostra sala ha insegnato ai nostri studenti più del nostro studio. Ora vogliono lavorare nel fango.",
+              "hy": "Ձեր սենյակը մեր ուսանողներին ավելին սովորեցրեց, քան մեր արվեստանոցը։ Հիմա ուզում են տիղմով աշխատել։"
+            },
+            "react": {
+              "en": "Mud is generous. It keeps everything and judges nothing. Students, it does not pay. Do it anyway.",
+              "it": "Il fango è generoso. Conserva tutto e non giudica niente. Studenti, non paga. Fatelo lo stesso.",
+              "hy": "Տիղմն առատաձեռն է։ Ամեն ինչ պահում է ու ոչինչ չի դատում։ Ուսանողներ, փող չի բերում։ Միևնույն է՝ արեք։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They finish each other’s sentence, then correct the finish.",
+          "it": "Si finiscono le frasi a vicenda, poi correggono il finale.",
+          "hy": "Իրար նախադասություն են ավարտում, հետո ուղղում ավարտը։"
+        },
+        "they": {
+          "en": "Research IS the artwork. The core, the sonar, a voice following the waves. The sea composed it. We are not the authors. Please quote us as not the authors.",
+          "it": "La ricerca È l’opera. La carota, il sonar, una voce che segue le onde. L’ha composta il mare. Non siamo gli autori. Citateci come non-autori, per favore.",
+          "hy": "Հետազոտությունը ՀԵՆՑ գործն է։ Միջուկը, սոնարը, ալիքներին հետևող ձայնը։ Ծովն է հորինել։ Մենք հեղինակ չենք։ Խնդրում ենք մեջբերել մեզ որպես ոչ հեղինակներ։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "We’re not the authors either. The students cast it; the calli choose the route.",
+              "it": "Neanche noi siamo gli autori. La colano gli studenti; il percorso lo scelgono le calli.",
+              "hy": "Մենք էլ հեղինակ չենք։ Ուսանողներն են ձուլում, երթուղին նրբանցքներն են ընտրում։"
+            },
+            "react": {
+              "en": "So you are a sea, too. A small one. A sea of students. We would like to record it.",
+              "it": "Allora anche voi siete un mare. Piccolo. Un mare di studenti. Vorremmo registrarlo.",
+              "hy": "Ուրեմն դուք էլ ծով եք։ Փոքրիկ։ Ուսանողների ծով։ Կուզեինք ձայնագրել։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector at our studio asked whether the sea signs certificates.",
+              "it": "Un collezionista nel nostro studio ha chiesto se il mare firma i certificati.",
+              "hy": "Մեր արվեստանոցում մի կոլեկցիոներ հարցրեց՝ ծովը սերտիֆիկատներ ստորագրո՞ւմ է։"
+            },
+            "react": {
+              "en": "The sea signs nothing. We sign on its behalf. With a heavy heart. And a pen.",
+              "it": "Il mare non firma niente. Firmiamo noi per conto suo. Col cuore pesante. E una penna.",
+              "hy": "Ծովը ոչինչ չի ստորագրում։ Մենք ենք ստորագրում նրա անունից։ Ծանր սրտով։ Եվ գրիչով։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "If the sea’s the composer, who collects the Lion? The Adriatic?",
+              "it": "Se il compositore è il mare, chi ritira il Leone? L’Adriatico?",
+              "hy": "Եթե կոմպոզիտորը ծովն է, ո՞վ կստանա Առյուծը։ Ադրիատիկ ծո՞վը։"
+            },
+            "react": {
+              "en": "The Adriatic is already very decorated. It doesn’t need a Lion. It has Venice.",
+              "it": "L’Adriatico è già pluridecorato. Non gli serve un Leone. Ha Venezia.",
+              "hy": "Ադրիատիկն առանց այն էլ պարգևներով լի է։ Առյուծ պետք չէ։ Վենետիկ ունի։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "Not the authors, yet your names are on the door. Both of them.",
+              "it": "Non siete gli autori, eppure i vostri nomi sono sulla porta. Tutti e due.",
+              "hy": "Հեղինակ չեք, բայց ձեր անուններն են դռան վրա։ Երկուսն էլ։"
+            },
+            "react": {
+              "en": "Credits are… sediment. They accumulate. We didn’t choose the font.",
+              "it": "I crediti sono… sedimento. Si accumulano. Il font non l’abbiamo scelto noi.",
+              "hy": "Անունները… նստվածք են։ Կուտակվում են։ Տառատեսակը մենք չենք ընտրել։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Ask them. Who here thinks a landscape can compose? Hands. … The sea, everyone. And who thinks a walk can? … Ah. The ones carrying it.",
+          "it": "Chiedetelo a loro. Chi qui pensa che un paesaggio possa comporre? Mani. … Il mare, tutti. E chi pensa che possa farlo una passeggiata? … Ah. Quelli che la portano.",
+          "hy": "Հարցրեք նրանց։ Ո՞վ է կարծում, որ բնապատկերը կարող է հորինել։ Ձեռքերը։ … Ծովը՝ բոլորը։ Իսկ ո՞վ է կարծում, որ զբոսանքը կարող է։ … Ա՜հ։ Նրանք, ովքեր այն տանում են։"
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": ["critic","student"],
+            "rapport": -1,
+            "text": {
+              "en": "And who here has heard the sea’s other work? No? A one-hit composer, then.",
+              "it": "E chi ha mai sentito un’altra opera del mare? Nessuno? Un compositore da un solo successo.",
+              "hy": "Իսկ ո՞վ է լսել ծովի մյուս գործերը։ Ոչ ո՞ք։ Ուրեմն մեկ հիթի կոմպոզիտոր է։"
+            },
+            "react": {
+              "en": "One piece for four billion years. That is not one hit. That is a residency.",
+              "it": "Un brano in quattro miliardi di anni. Non è un solo successo. È una residenza.",
+              "hy": "Մեկ գործ՝ չորս միլիարդ տարում։ Դա մեկ հիթ չէ։ Դա ռեզիդենցիա է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["influencer","tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "The Cross composes too. Mainly percussion, on bridges.",
+              "it": "Anche la Croce compone. Soprattutto percussioni, sui ponti.",
+              "hy": "Խաչն էլ է հորինում։ Հիմնականում՝ հարվածայիններ, կամուրջների վրա։"
+            },
+            "react": {
+              "en": "Percussion on stone. We would record that. Bring it back at low tide. We need the reverb.",
+              "it": "Percussioni sulla pietra. Le registreremmo. Riportatela con la bassa marea. Ci serve il riverbero.",
+              "hy": "Հարվածայիններ՝ քարի վրա։ Կձայնագրեինք։ Տեղատվության ժամին բերեք։ Արձագանք է պետք։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Crediting the sea is the most generous gesture at this Biennale. Our curator agrees.",
+              "it": "Dare credito al mare è il gesto più generoso di questa Biennale. La nostra curatela è d’accordo.",
+              "hy": "Ծովին հեղինակ ճանաչելն այս բիենալեի ամենաառատաձեռն ժեստն է։ Մեր համադրողը համաձայն է։"
+            },
+            "react": {
+              "en": "Generous, yes. And also extractive. We say both. Hello, curator. Cannaregio, later?",
+              "it": "Generoso, sì. E anche estrattivo. Diciamo tutte e due le cose. Un saluto a chi cura. Cannaregio, più tardi?",
+              "hy": "Առատաձեռն՝ այո։ Եվ նաև շահագործող։ Երկուսն էլ ասում ենք։ Բարև, համադրող։ Ավելի ուշ՝ Կաննարեջո՞։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Off the record: we gathered buoys from five seas, and the hardest part was the paperwork. What’s the hardest part of yours?",
+          "it": "In confidenza: abbiamo raccolto boe da cinque mari, e la parte più dura sono state le scartoffie. E la parte più dura della vostra?",
+          "hy": "Մեր մեջ ասած՝ հինգ ծովից բոյեր հավաքեցինք, և ամենադժվարը թղթաբանությունն էր։ Իսկ ձեզ մոտ ո՞րն է ամենադժվարը։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "The Cross is thirty-six feet. The calli are not. Every corner is a negotiation.",
+              "it": "La Croce è lunga undici metri. Le calli no. Ogni angolo è una trattativa.",
+              "hy": "Խաչը տասնմեկ մետր է։ Նրբանցքները՝ ոչ։ Ամեն անկյուն բանակցություն է։"
+            },
+            "react": {
+              "en": "A negotiation with the floor plan of a city. That is a score. We would notate it. Badly.",
+              "it": "Una trattativa con la pianta di una città. Questa è una partitura. La noteremmo. Male.",
+              "hy": "Բանակցություն քաղաքի հատակագծի հետ։ Դա պարտիտուր է։ Կնոտագրեինք։ Վատ։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["tourist","influencer"],
+            "rapport": 1,
+            "text": {
+              "en": "Knowing nobody will ever pull us up from two thousand metres. It keeps us humble.",
+              "it": "Sapere che nessuno ci tirerà mai su da duemila metri. Ci tiene umili.",
+              "hy": "Գիտենք, որ մեզ երբեք ոչ ոք երկու հազար մետրից չի հանի։ Համեստ է պահում։"
+            },
+            "react": {
+              "en": "Ha. Humility is a depth. You are at about four metres. It suits you.",
+              "it": "Ah. L’umiltà è una profondità. Voi state sui quattro metri. Vi dona.",
+              "hy": "Հա։ Համեստությունը խորություն է։ Դուք մոտ չորս մետրի վրա եք։ Ձեզ սազում է։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -2,
+            "text": {
+              "en": "There isn’t one. We don’t ship anything. We just walk.",
+              "it": "Non c’è. Non spediamo niente. Camminiamo e basta.",
+              "hy": "Չկա։ Մենք ոչինչ չենք ուղարկում։ Պարզապես քայլում ենք։"
+            },
+            "react": {
+              "en": "Everybody ships something. You shipped yourselves. In shoes.",
+              "it": "Tutti spediscono qualcosa. Voi avete spedito voi stessi. In scarpe.",
+              "hy": "Բոլորն էլ ինչ-որ բան ուղարկում են։ Դուք ինքներդ ձեզ ուղարկեցիք։ Կոշիկներով։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "One whispers a sediment age to the other, who nods, gravely.",
+          "it": "Si sussurrano l’età di un sedimento e annuiscono, gravi.",
+          "hy": "Մեկը մյուսին շշնջում է նստվածքի տարիքը, մյուսը լրջորեն գլխով է անում։"
+        },
+        "they": {
+          "en": "Off the record. Truly. The buoys smell of the sea, the room is very blue, and some days only the guard listens. What’s the worst part of yours?",
+          "it": "In confidenza. Davvero. Le boe sanno di mare, la sala è molto blu, e certi giorni ascolta solo la sorveglianza. E la parte peggiore della vostra?",
+          "hy": "Մեր մեջ ասած։ Իրոք։ Բոյերից ծովի հոտ է գալիս, սենյակը շատ կապույտ է, և որոշ օրեր միայն պահակն է լսում։ Իսկ ձեզ մոտ ո՞րն է ամենավատը։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "The night before a walk. We wait for the units to set, like waiting for a buoy to surface.",
+              "it": "La notte prima di una passeggiata. Aspettiamo che gli elementi facciano presa, come si aspetta che riaffiori una boa.",
+              "hy": "Զբոսանքից առաջ գիշերը։ Սպասում ենք, որ միավորները պնդանան, ինչպես սպասում ես, որ բոյը ջրի երես ելնի։"
+            },
+            "react": {
+              "en": "Waiting for something to surface. Yes. That is the whole practice. It may take years. It took ours.",
+              "it": "Aspettare che qualcosa riaffiori. Sì. È tutta la pratica. Possono volerci anni. A noi ce ne sono voluti.",
+              "hy": "Սպասել, որ ինչ-որ բան երևան գա։ Այո։ Ամբողջ պրակտիկան դա է։ Կարող է տարիներ տևել։ Մեզ մոտ տևեց։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "Worst part? The guard doesn’t listen to us either.",
+              "it": "La peggiore? Neanche la sorveglianza ascolta noi.",
+              "hy": "Ամենավա՞տը։ Պահակն էլ մեզ չի լսում։"
+            },
+            "react": {
+              "en": "The guard is a better listener than any of us. Six months of a sea. Give the guard the Lion.",
+              "it": "La sorveglianza ascolta meglio di tutti noi. Sei mesi di mare. Date il Leone alla sorveglianza.",
+              "hy": "Պահակը մեզնից ամեն մեկից լավ է լսում։ Վեց ամիս ծով։ Առյուծը պահակին տվեք։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "A room only the guard listens to. The purest audience. Lucky you.",
+              "it": "Una sala che ascolta solo la sorveglianza. Il pubblico più puro. Beati voi.",
+              "hy": "Սենյակ, որին միայն պահակն է լսում։ Ամենամաքուր հանդիսատեսը։ Բախտավոր եք։"
+            },
+            "react": {
+              "en": "Pure, yes. Small. Pure things are small. Like plankton. Like our press coverage.",
+              "it": "Puro, sì. Piccolo. Le cose pure sono piccole. Come il plancton. Come la nostra rassegna stampa.",
+              "hy": "Մաքուր՝ այո։ Փոքր։ Մաքուր բաները փոքր են։ Պլանկտոնի պես։ Մեր մամուլի պես։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "Off the record? There’s a hydrophone on the table. It’s on.",
+              "it": "In confidenza? C’è un idrofono sul tavolo. È acceso.",
+              "hy": "Մեր մե՞ջ ասած։ Սեղանին հիդրոֆոն կա։ Միացված է։"
+            },
+            "react": {
+              "en": "It is always on. Everything here is on the record. The sea insists.",
+              "it": "È sempre acceso. Qui niente è in confidenza. Il mare insiste.",
+              "hy": "Միշտ միացված է։ Այստեղ ամեն ինչ արձանագրվում է։ Ծովը պնդում է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we’re all listening now: the sea is patient, and so are we. And you? Doesn’t a walk feel short, next to a few million years?",
+          "it": "Visto che ora ascoltiamo tutti: il mare è paziente, e anche noi. E voi? Una passeggiata non vi sembra corta, accanto a qualche milione di anni?",
+          "hy": "Քանի որ հիմա բոլորս լսում ենք՝ ծովը համբերատար է, մենք էլ։ Իսկ դո՞ւք։ Զբոսանքը կարճ չի՞ թվում՝ մի քանի միլիոն տարվա կողքին։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Very short. That’s why we do it every day. It adds up, like silt.",
+              "it": "Cortissima. Per questo la facciamo ogni giorno. Si accumula, come il limo.",
+              "hy": "Շատ կարճ։ Դրա համար ամեն օր ենք անում։ Կուտակվում է, տիղմի պես։"
+            },
+            "react": {
+              "en": "Silt. Every day. You understand. Come in, both of you. Stand in the puddles. They’re warm.",
+              "it": "Il limo. Ogni giorno. Avete capito. Entrate, voi due. Mettetevi nelle pozzanghere. Sono tiepide.",
+              "hy": "Տիղմ։ Ամեն օր։ Հասկանում եք։ Ներս եկեք, երկուսդ էլ։ Կանգնեք ջրափոսերում։ Տաք են։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 1,
+            "text": {
+              "en": "Short, yes. Short enough for dinner with two collectors after.",
+              "it": "Corta, sì. Abbastanza da cenare poi con due collezionisti.",
+              "hy": "Կարճ՝ այո։ Այնքան, որ հետո երկու կոլեկցիոների հետ ընթրենք։"
+            },
+            "react": {
+              "en": "Two collectors in one evening. That is a tidal event. We had one. A marine biologist. It went well.",
+              "it": "Due collezionisti in una sera. È un evento di marea. Noi ne abbiamo avuto uno. Biologo marino. È andata bene.",
+              "hy": "Երկու կոլեկցիոներ մեկ երեկոյում։ Դա մակընթացություն է։ Մենք մեկն ենք ունեցել։ Ծովային կենսաբան։ Լավ անցավ։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Short is fine. Nobody’s ever had to drill to find us.",
+              "it": "Corta va bene. Nessuno ha mai dovuto trivellare per trovarci.",
+              "hy": "Կարճը լավ է։ Մեզ գտնելու համար ոչ ոք հորատել չի ստիպված եղել։"
+            },
+            "react": {
+              "en": "That’s… not the brag you think it is. Shallow things are easy to find. And to forget.",
+              "it": "Questo… non è il vanto che credete. Le cose poco profonde si trovano facilmente. E si dimenticano.",
+              "hy": "Դա… այն պարծանքը չէ, ինչ կարծում եք։ Ծանծաղ բաները հեշտ է գտնել։ Եվ մոռանալ։"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross; they follow the crowd, humming. A note in Aram’s hand: “Cannaregio, Santa Fosca. Bring the critics.”",
+      "it": "La folla segue la Croce; la coppia segue la folla, canticchiando. Un biglietto in mano ad Aram: «Cannaregio, Santa Fosca. Portate i critici.»",
+      "hy": "Ամբոխը հետևում է Խաչին, իսկ նրանք՝ ամբոխին՝ մռմռալով։ Արամի ձեռքում մի գրություն է՝ «Կաննարեջո, Սանտա Ֆոսկա։ Քննադատներին բերեք»։"
+    },
+    "friends": {
+      "en": "The crowd drifts back into the blue. They stay a moment. “Come at closing. The buoys sound different when nobody’s there.”",
+      "it": "La folla torna pian piano nel blu. La coppia resta un momento. «Venite alla chiusura. Le boe suonano diverse quando non c’è nessuno.»",
+      "hy": "Ամբոխը կամաց վերադառնում է կապույտի մեջ։ Նրանք մի պահ մնում են։ «Եկեք փակվելու ժամին։ Երբ ոչ ոք չկա, բոյերն այլ կերպ են հնչում»։"
+    },
+    "room": {
+      "en": "The crowd is yours. They stay in the doorway, listening hard, and note it down as low tide.",
+      "it": "La folla è vostra. Restano sulla soglia, in ascolto teso, e lo annotano come bassa marea.",
+      "hy": "Ամբոխը ձերն է։ Նրանք մնում են շեմին, լարված լսում ու գրի առնում որպես տեղատվություն։"
+    },
+    "cold": {
+      "en": "“Also extractive,” they say, and go back into the blue. The buoys say nothing. Buoys rarely do.",
+      "it": "«Anche estrattivo», dicono, e tornano nel blu. Le boe non dicono niente. Le boe parlano di rado.",
+      "hy": "«Նաև շահագործող»,— ասում են ու վերադառնում կապույտի մեջ։ Բոյերը ոչինչ չեն ասում։ Բոյերը հազվադեպ են խոսում։"
+    },
+    "lost": {
+      "en": "All twelve step into the blue, phones down, ears open. They hold a pause nobody dares interrupt. The sea wins again.",
+      "it": "Tutti e dodici entrano nel blu, telefoni giù, orecchie aperte. La coppia tiene una pausa che nessuno osa interrompere. Il mare vince ancora.",
+      "hy": "Տասներկուսն էլ մտնում են կապույտի մեջ՝ հեռախոսները ցած, ականջները բաց։ Նրանք դադար են պահում, որ ոչ ոք չի համարձակվում ընդհատել։ Ծովը նորից հաղթում է։"
+    },
+    "draw": {
+      "en": "A buoy rings somewhere inside. Everyone listens. By the time it stops, nobody remembers who was winning.",
+      "it": "Da qualche parte, dentro, suona una boa. Tutti ascoltano. Quando smette, nessuno ricorda più chi stava vincendo.",
+      "hy": "Ինչ-որ տեղ ներսում բոյ է զնգում։ Բոլորը լսում են։ Երբ լռում է, ոչ ոք չի հիշում, թե ով էր հաղթում։"
+    }
+  }
+}

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Tropical Hyperstition (Panama, 2026), as a paper cutout. Tesa 42, next door to the Armenian Pavilion: the enormous
+     indigo net hammock slung in swags under the roof trusses, its long fringes hanging to the floor like rain. The net
+     breathes in a slow wave left to right and the fringes swing after it; its dappled light drifts on the boards; the
+     drummer at the red kit beats and sound rings pulse; a ripple of water light runs along the brick. One 6 s loop. -->
+<defs>
+  <filter id="pan-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#000" flood-opacity=".45"/></filter>
+  <pattern id="pan-net" width="7" height="5" patternUnits="userSpaceOnUse"><path d="M0 0l7 5M7 0l-7 5" stroke="#3c5aa6" stroke-width="1.5"/></pattern>
+  <style>
+    .pan-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .pan-swag { animation: pan-wave 6s ease-in-out infinite; }
+    .pan-fr { transform-box: fill-box; transform-origin: 50% 0; animation: pan-swing 6s ease-in-out infinite; }
+    .pan-dap { animation: pan-dap 6s ease-in-out infinite alternate; }
+    .pan-ring { transform-box: fill-box; transform-origin: 50% 50%; opacity: 0; animation: pan-ring .5s ease-out infinite; }
+    .pan-stick { transform-origin: 160px 100px; animation: pan-hit .5s ease-in-out infinite; }
+    .pan-water { animation: pan-water 6s linear infinite; }
+    @keyframes pan-wave { 0%, 100% { transform: translateY(0); } 25% { transform: translateY(5px); } 50% { transform: translateY(0); } }
+    @keyframes pan-swing { 0%, 100% { transform: skewX(0); } 30% { transform: skewX(6deg); } 55% { transform: skewX(-4deg); } }
+    @keyframes pan-dap { from { transform: translateX(-6px); } to { transform: translateX(6px); } }
+    @keyframes pan-ring { 0% { transform: scale(.5); opacity: 0; } 15% { opacity: .9; } 100% { transform: scale(1.4); opacity: 0; } }
+    @keyframes pan-hit { 0%, 100% { transform: rotate(0); } 30% { transform: rotate(-14deg); } }
+    @keyframes pan-water { from { transform: translateX(-80px); } to { transform: translateX(340px); } }
+    @media (prefers-reduced-motion: reduce) { .pan-swag, .pan-fr, .pan-dap, .pan-ring, .pan-stick, .pan-water { animation: none; } }
+  </style>
+</defs>
+<!-- the dark brick hall: timber trusses, pale arched windows -->
+<rect width="320" height="180" fill="#3a2a22"/>
+<path d="M0 30h320M0 44h320M0 58h320M0 72h320M0 86h320M0 100h320M0 114h320" stroke="#2c1f19" stroke-width=".8"/>
+<rect width="320" height="16" fill="#241812"/>
+<path d="M0 16h320M10 16l30-14 30 14M90 16l30-14 30 14M170 16l30-14 30 14M250 16l30-14 30 14M40 2v14M120 2v14M200 2v14M280 2v14" stroke="#8c6a4a" stroke-width="2" fill="none"/>
+<g fill="#d8c9a8" opacity=".85"><path d="M96 70V50a7 7 0 0 1 14 0v20zM146 70V50a7 7 0 0 1 14 0v20zM196 70V50a7 7 0 0 1 14 0v20zM250 70V50a7 7 0 0 1 14 0v20z"/></g>
+<path d="M103 44v26M153 44v26M203 44v26M257 44v26M96 60h14M146 60h14M196 60h14M250 60h14" stroke="#3a2a22" stroke-width="1"/>
+<!-- the ripple of water light along the brick -->
+<g class="pan-water"><path d="M0 92c8-4 14 4 22 0s14 4 22 0 14 4 22 0" stroke="#9ec3d6" stroke-width="2" fill="none" opacity=".45"/></g>
+<!-- the mezzanine: sepia printed fabrics, the blue-grey X-braced railing -->
+<g filter="url(#pan-p)">
+  <rect x="2" y="22" width="56" height="44" fill="#b8996a" class="pan-e"/>
+  <path d="M6 30h48M6 40h48M6 50h48M6 60h48M16 24v40M30 24v40M44 24v40" stroke="#f2ead8" stroke-width=".7" opacity=".7"/>
+  <circle cx="24" cy="44" r="7" fill="none" stroke="#f2ead8" stroke-width="1"/>
+  <path d="M38 30v8M40 30v8M43 30v8M45 30v8" stroke="#5a3a22" stroke-width="1"/>
+  <rect x="-4" y="78" width="80" height="4" fill="#8c6a4a" class="pan-e"/>
+</g>
+<path d="M0 66h76M0 78h76M0 66l12 12 12-12 12 12 12-12 12 12 12-12" stroke="#7d93a6" stroke-width="1.6" fill="none"/>
+<!-- the worn floorboards and the net's dappled light -->
+<rect x="0" y="126" width="320" height="54" fill="#5a4636"/>
+<path d="M0 136h320M0 150h320M0 166h320" stroke="#4a382a" stroke-width="1"/>
+<g class="pan-dap" fill="#d8ccf0" opacity=".3">
+  <path d="M30 140l6-3 6 3-6 3zM60 156l6-3 6 3-6 3zM96 144l6-3 6 3-6 3zM200 150l6-3 6 3-6 3zM236 140l6-3 6 3-6 3zM270 160l6-3 6 3-6 3zM120 168l6-3 6 3-6 3zM176 164l6-3 6 3-6 3zM292 142l6-3 6 3-6 3z"/>
+</g>
+<!-- the patterned rug and the red drum kit, the drummer behind -->
+<g filter="url(#pan-p)">
+  <path d="M128 120h64l8 12h-80z" fill="#6a7486" class="pan-e"/>
+  <path d="M134 126h52" stroke="#d8c9a8" stroke-width="1" stroke-dasharray="3 2"/>
+  <rect x="154" y="94" width="12" height="14" rx="4" fill="#1e1e24" class="pan-e"/>
+  <circle cx="160" cy="88" r="4.4" fill="#6b4a3a" class="pan-e"/>
+  <path d="M136 102h12M172 100h14" stroke="#c9a227" stroke-width="1.6"/>
+  <path d="M142 102v22M179 100v24" stroke="#9aa0a6" stroke-width=".9"/>
+  <circle cx="160" cy="116" r="9" fill="#b23a3a" class="pan-e"/>
+  <circle cx="160" cy="116" r="5.4" fill="#e9e2d0"/>
+  <ellipse cx="150" cy="106" rx="5" ry="3.4" fill="#b23a3a" class="pan-e"/>
+  <ellipse cx="170" cy="106" rx="5" ry="3.4" fill="#b23a3a" class="pan-e"/>
+</g>
+<g class="pan-stick"><path d="M156 100l-8 4" stroke="#d8c9a8" stroke-width="1.4" stroke-linecap="round"/></g>
+<g class="pan-stick" style="animation-delay:-.25s"><path d="M164 100l8 4" stroke="#d8c9a8" stroke-width="1.4" stroke-linecap="round"/></g>
+<g fill="none" stroke="#e58a7a" stroke-width="1.2">
+  <circle class="pan-ring" cx="160" cy="108" r="14"/>
+  <circle class="pan-ring" cx="160" cy="108" r="20" style="animation-delay:-.25s"/>
+</g>
+<!-- the indigo net in swags, with fringes like rain -->
+<g filter="url(#pan-p)">
+  <g class="pan-swag">
+    <path d="M-10 18c20 52 60 52 82 4z" fill="#1b2a6b"/><path d="M-10 18c20 52 60 52 82 4z" fill="url(#pan-net)"/>
+    <g class="pan-fr" stroke="#1b2a6b" stroke-width="1.6"><path d="M6 47v77M14 51v59M22 53v73M32 55v53M40 55v71M50 53v63M58 49v73"/></g>
+  </g>
+  <g class="pan-swag" style="animation-delay:.6s">
+    <path d="M66 20c24 56 68 56 92 2z" fill="#1b2a6b"/><path d="M66 20c24 56 68 56 92 2z" fill="url(#pan-net)"/>
+    <g class="pan-fr" stroke="#3c5aa6" stroke-width="1.4" style="animation-delay:.6s"><path d="M78 51v73M88 57v51M98 61v63M108 61v33M120 61v31M132 57v67M144 51v53"/></g>
+  </g>
+  <g class="pan-swag" style="animation-delay:1.2s">
+    <path d="M150 22c24 56 70 56 94 0z" fill="#1b2a6b"/><path d="M150 22c24 56 70 56 94 0z" fill="url(#pan-net)"/>
+    <g class="pan-fr" stroke="#1b2a6b" stroke-width="1.4" style="animation-delay:1.2s"><path d="M164 53v37M176 59v29M190 63v61M202 63v51M214 61v65M226 55v55M236 47v77"/></g>
+  </g>
+  <g class="pan-swag" style="animation-delay:1.8s">
+    <path d="M238 20c22 54 64 54 90 4z" fill="#1b2a6b"/><path d="M238 20c22 54 64 54 90 4z" fill="url(#pan-net)"/>
+    <g class="pan-fr" stroke="#3c5aa6" stroke-width="1.6" style="animation-delay:1.8s"><path d="M250 49v75M260 55v55M272 59v67M284 59v59M296 57v69M308 51v51"/></g>
+  </g>
+</g>
+</svg>

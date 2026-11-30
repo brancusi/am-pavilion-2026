@@ -1,0 +1,820 @@
+{
+  "id": "finland",
+  "version": 2,
+  "note": "Soft, curious, a little uncanny; talks in gusts and half-sentences, credits the winds and the data, never says ‘I made it’. Rattled, they trail into grammelot, fluff a wig, cite a wind speed. Jokes stay on the winds, wigs, curtains, recorders and Aalto’s hall; never the May strike or the Lions withdrawal.",
+  "where": {
+    "en": "Outside the Finnish Pavilion, in a light Bora",
+    "it": "Davanti al Padiglione Finlandia, con una Bora leggera",
+    "hy": "Ֆինլանդիայի տաղավարի դիմաց, թեթև Բորա է փչում"
+  },
+  "intro": {
+    "en": "the Finnish Pavilion’s curator",
+    "it": "chi cura il Padiglione Finlandia",
+    "hy": "Ֆինլանդիայի տաղավարի համադրողը"
+  },
+  "crowd": ["tourist","tourist","tourist","influencer","influencer","influencer","critic","critic","student","student","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Oh! Hello. The Bora said you were coming. Well, it said “frrsh-ta-ta”, but in context… Come in out of the wind. Or into it. The wind is inside.",
+          "it": "Oh! Ciao. La Bora mi aveva detto che arrivavate. Be’, ha detto «frrsh-ta-ta», ma dal contesto… Entrate, via dal vento. O dentro il vento. Il vento è dentro.",
+          "hy": "Օ՜։ Բարև։ Բորան ասաց, որ գալու եք։ Դե, ասաց «ֆռռշ-թա-թա», բայց համատեքստից… Ներս եկեք, քամուց հեռու։ Կամ քամու մեջ։ Քամին ներսում է։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
+            "text": {
+              "en": "We heard the Scirocco sulking from the gate. We didn’t know weather had moods.",
+              "it": "Dal cancello abbiamo sentito lo Scirocco tenere il broncio. Non sapevamo che il meteo avesse le lune.",
+              "hy": "Դարպասից լսեցինք Սիրոկկոյի փնթփնթոցը։ Չգիտեինք, որ եղանակն էլ քմահաճույքներ ունի։"
+            },
+            "react": {
+              "en": "Oh, it has nothing BUT moods. The Scirocco has sulked since 1956. We only gave it a wig.",
+              "it": "Oh, non ha ALTRO che lune. Lo Scirocco tiene il broncio dal 1956. Noi gli abbiamo solo dato una parrucca.",
+              "hy": "Օ՜, բացի քմահաճույքներից ՈՉԻՆՉ չունի։ Սիրոկկոն 1956-ից փնթփնթում է։ Մենք ընդամենը կեղծամ տվեցինք նրան։"
+            } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": {
+              "en": "The wind is inside? We keep ours outside. It’s where the Cross catches it.",
+              "it": "Il vento è dentro? Noi il nostro lo teniamo fuori. È lì che lo prende la Croce.",
+              "hy": "Քամին ներսու՞մ է։ Մերը դրսում ենք պահում։ Այնտեղ է Խաչը բռնում այն։"
+            },
+            "react": {
+              "en": "Inside, outside. Aalto built this hall to be taken apart and carried. The wind took him literally.",
+              "it": "Dentro, fuori. Aalto ha fatto questa sala per essere smontata e trasportata. Il vento l’ha preso alla lettera.",
+              "hy": "Ներսում, դրսում։ Աալտոն այս սրահը կառուցել է, որ քանդեն ու տեղափոխեն։ Քամին բառացի հասկացավ։"
+            } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": {
+              "en": "The Bora said nothing to us. It just took Aram’s hat.",
+              "it": "A noi la Bora non ha detto niente. Si è solo presa il cappello di Aram.",
+              "hy": "Բորան մեզ ոչինչ չասաց։ Պարզապես տարավ Արամի գլխարկը։"
+            },
+            "react": {
+              "en": "That IS a statement. Very Bora. Very… fsst. Did anyone record it?",
+              "it": "Quella È una dichiarazione. Molto Bora. Molto… fsst. Qualcuno l’ha registrata?",
+              "hy": "Դա ՀԵՆՑ հայտարարություն է։ Շատ Բորայական։ Շատ… ֆսստ։ Որևէ մեկը ձայնագրե՞ց։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "We have five winds: Tramontana, two Boras, Scirocco, Garbin. Each with a character, a voice, a hairstylist. And yours is… mostly one Cross?",
+          "it": "Abbiamo cinque venti: Tramontana, due Bore, Scirocco, Garbin. Ognuno con un carattere, una voce, un parrucchiere. E il vostro è… più che altro una Croce?",
+          "hy": "Մենք հինգ քամի ունենք՝ Տրամոնտանա, երկու Բորա, Սիրոկկո, Գարբին։ Ամեն մեկն իր բնավորությամբ, ձայնով, վարսահարդարով։ Իսկ ձերը… հիմնականում մեկ Խա՞չ է։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": {
+              "en": "One Cross, but it’s a weathervane. Venice turns it at every corner.",
+              "it": "Una Croce, ma è una banderuola. Venezia la gira a ogni angolo.",
+              "hy": "Մեկ Խաչ, բայց հողմացույց է։ Վենետիկն այն պտտում է ամեն անկյունում։"
+            },
+            "react": {
+              "en": "A weathervane that walks. Ohh. The Tramontana would like a word with it. A long, cold word.",
+              "it": "Una banderuola che cammina. Ohh. La Tramontana vorrebbe dirle due parole. Due parole lunghe e fredde.",
+              "hy": "Քայլող հողմացույց։ Օ՜հ։ Տրամոնտանան կուզեր մի երկու խոսք ասել նրան։ Երկար ու սառը խոսք։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Winds with a hairstylist. We can’t afford an umbrella stand.",
+              "it": "Venti col parrucchiere. Noi non possiamo permetterci un portaombrelli.",
+              "hy": "Վարսահարդար ունեցող քամիներ։ Մենք անձրևանոցի կախիչ անգամ չենք կարող թույլ տալ։"
+            },
+            "react": {
+              "en": "An umbrella would block the work. The work IS the weather. The stylist is… also the work. Mostly.",
+              "it": "Un ombrello bloccherebbe l’opera. L’opera È il meteo. Il parrucchiere è… anche lui l’opera. Più o meno.",
+              "hy": "Անձրևանոցը կխանգարեր գործին։ Գործը ՀԵՆՑ եղանակն է։ Վարսահարդարն էլ… գործի մասն է։ Հիմնականում։"
+            } },
+          { "tac": "deflect", "plays": ["student"], "rapport": 0,
+            "text": {
+              "en": "Five winds, six students. We’d win a relay.",
+              "it": "Cinque venti, sei studenti. A staffetta vinciamo noi.",
+              "hy": "Հինգ քամի, վեց ուսանող։ Փոխանցումավազքում մենք կհաղթեինք։"
+            },
+            "react": {
+              "en": "Students are wind too, you know. Warm, unpredictable, mostly about lunch.",
+              "it": "Anche gli studenti sono vento, sapete. Caldi, imprevedibili, fissati col pranzo.",
+              "hy": "Ուսանողներն էլ են քամի, գիտեք։ Տաք, անկանխատեսելի, հիմնականում ճաշի մասին։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They fluff the nearest wig. Then fluff it again, the other way.",
+          "it": "Arruffa la parrucca più vicina. Poi la riarruffa, nell’altro verso.",
+          "hy": "Փափկացնում է մոտակա կեղծամը։ Հետո նորից, հակառակ ուղղությամբ։"
+        },
+        "they": {
+          "en": "Each wind is a commedia type: the sulky one, the boaster, the one who won’t stop talking. Fsshh-ta. And your units are… what, the silent type?",
+          "it": "Ogni vento è un tipo della commedia: il permaloso, lo spaccone, quello che non sta mai zitto. Fsshh-ta. E i vostri elementi sono… cosa, il tipo silenzioso?",
+          "hy": "Ամեն քամի կոմեդիա դել արտեի տիպար է՝ թթվածը, պարծենկոտը, անդադար խոսողը։ Ֆշշշ-թա։ Իսկ ձեր միավորները… ի՞նչ, լուռ տիպարնե՞ր են։"
+        },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
+            "text": {
+              "en": "A collector asked if the Garbin comes in a smaller wig. For a bathroom.",
+              "it": "Un collezionista ha chiesto se il Garbin esiste con una parrucca più piccola. Per il bagno.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ Գարբինը ավելի փոքր կեղծամով չկա՞։ Լոգարանի համար։"
+            },
+            "react": {
+              "en": "The Garbin does not do bathrooms. Tell them you can’t own weather. You can sponsor it.",
+              "it": "Il Garbin non fa bagni. Ditegli che il meteo non si possiede. Si sponsorizza.",
+              "hy": "Գարբինը լոգարաններ չի անում։ Ասեք՝ եղանակը չի կարելի ունենալ։ Կարելի է հովանավորել։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
+            "text": {
+              "en": "Ours are the type who stay where you put them. Rare, in Venice.",
+              "it": "I nostri sono il tipo che resta dove li metti. Una rarità, a Venezia.",
+              "hy": "Մերոնք այն տիպն են, որ մնում են, որտեղ դնես։ Վենետիկում՝ հազվագյուտ բան։"
+            },
+            "react": {
+              "en": "Ha. Yes. Nothing else here stays. Not the water, not the wind, not the critics.",
+              "it": "Ah. Sì. Qui non resta nient’altro. Né l’acqua, né il vento, né i critici.",
+              "hy": "Հա։ Այո։ Այստեղ ուրիշ ոչինչ չի մնում։ Ո՛չ ջուրը, ո՛չ քամին, ո՛չ քննադատները։"
+            } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": {
+              "en": "It’s wonderful how much hair it takes to make a point about air.",
+              "it": "È splendido quanti capelli ci vogliano per dire qualcosa sull’aria.",
+              "hy": "Հիասքանչ է, թե որքան մազ է պետք օդի մասին մի բան ասելու համար։"
+            },
+            "react": {
+              "en": "Air needs hair. Otherwise you can’t SEE it. That’s the whole… frrr… thesis.",
+              "it": "L’aria vuole la messa in piega. Sennò non la VEDI. È tutta… frrr… la tesi.",
+              "hy": "Օդին մազ է պետք։ Թե չէ այն չես ՏԵՍՆԻ։ Ամբողջ… ֆռռռ… թեզը դա է։"
+            } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": {
+              "en": "You’ve fluffed that wig twice. Is that the stylist’s job, or yours?",
+              "it": "Avete arruffato quella parrucca due volte. È il lavoro del parrucchiere o il vostro?",
+              "hy": "Այդ կեղծամը երկու անգամ փափկացրիք։ Դա վարսահարդարի՞ գործն է, թե՞ ձերը։"
+            },
+            "react": {
+              "en": "It’s… co-authorship. The wig and me. Pfff. Don’t film the wig. Okay, film the wig.",
+              "it": "È… coautorialità. La parrucca e io. Pfff. Non filmate la parrucca. Va bene, filmate la parrucca.",
+              "hy": "Դա… համահեղինակություն է։ Կեղծամն ու ես։ Փֆֆ։ Կեղծամը մի՛ նկարեք։ Լավ, նկարեք կեղծամը։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See? Everyone is listening. Five winds singing the weather, or one red Cross being carried through it. Both about wind, really. One just has to lift.",
+          "it": "Visto? Ascoltano tutti. Cinque venti che cantano il meteo, o una Croce cremisi portata in mezzo. Parlano entrambi di vento, in fondo. Uno va solo sollevato.",
+          "hy": "Տեսնո՞ւմ եք։ Բոլորը լսում են։ Հինգ քամի, որ երգում են եղանակը, թե՞ մեկ կարմիր Խաչ, որ տանում են եղանակի միջով։ Երկուսն էլ քամու մասին են։ Մեկը պարզապես պետք է բարձրացնել։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": {
+              "en": "True. On a Bora day the Cross is a sail and we’re the anchor.",
+              "it": "Vero. Nei giorni di Bora la Croce è una vela e noi l’ancora.",
+              "hy": "Ճիշտ է։ Բորայի օրերին Խաչն առագաստ է, իսկ մենք՝ խարիսխ։"
+            },
+            "react": {
+              "en": "A sail! I said that once, at a dinner. I KNEW it. You’re a weather instrument and you didn’t know.",
+              "it": "Una vela! L’ho detto una volta, a una cena. Lo SAPEVO. Siete uno strumento meteorologico e non lo sapevate.",
+              "hy": "Առագա՜ստ։ Մի անգամ ընթրիքին ասել եմ։ ԳԻՏԵԻ։ Դուք եղանակային գործիք եք ու չգիտեիք։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Your winds get wigs and a soundtrack. Ours just have opinions about Aram’s hat.",
+              "it": "I vostri venti hanno parrucche e colonna sonora. I nostri solo opinioni sul cappello di Aram.",
+              "hy": "Ձեր քամիները կեղծամ ու սաունդթրեք ունեն։ Մերոնք միայն կարծիք ունեն Արամի գլխարկի մասին։"
+            },
+            "react": {
+              "en": "Opinions are a kind of weather. The hat is data. I’ll need to see the hat.",
+              "it": "Le opinioni sono una specie di meteo. Il cappello è un dato. Devo vedere il cappello.",
+              "hy": "Կարծիքներն էլ եղանակի տեսակ են։ Գլխարկը տվյալ է։ Պետք է տեսնեմ գլխարկը։"
+            } },
+          { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
+            "text": {
+              "en": "If the wind is the co-author, who signs the certificate?",
+              "it": "Se il vento è coautore, chi firma il certificato?",
+              "hy": "Եթե քամին համահեղինակ է, ո՞վ է ստորագրում վկայագիրը։"
+            },
+            "react": {
+              "en": "The wind, ideally. In practice, the commissioner. The wind has no bank account. Yet.",
+              "it": "Il vento, idealmente. In pratica, il commissario. Il vento non ha un conto in banca. Per ora.",
+              "hy": "Իդեալում՝ քամին։ Գործնականում՝ կոմիսարը։ Քամին բանկային հաշիվ չունի։ Առայժմ։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": {
+          "en": "I love the walk. Truly. Bodies against weather. But it’s so… legible. Everyone knows what a Cross means. Have you tried gibberish? It’s very freeing.",
+          "it": "Adoro la passeggiata. Davvero. Corpi contro il meteo. Ma è così… leggibile. Tutti sanno cosa vuol dire una Croce. Avete provato la supercazzola? Libera tantissimo.",
+          "hy": "Սիրում եմ զբոսանքը։ Իրոք։ Մարմիններ՝ եղանակի դեմ։ Բայց այնքան… ընթեռնելի է։ Բոլորը գիտեն՝ Խաչն ինչ է նշանակում։ Աբրակադաբրա փորձե՞լ եք։ Շատ ազատագրող է։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "We should. Your room made me understand a language I’ve never heard.",
+              "it": "Dovremmo. La vostra sala mi ha fatto capire una lingua mai sentita prima.",
+              "hy": "Պետք է։ Ձեր սրահն ինձ ստիպեց հասկանալ մի լեզու, որ երբեք չէի լսել։"
+            },
+            "react": {
+              "en": "That’s grammelot. Meaning at the edge of comprehensibility. Ffft. You’re fluent now. Welcome.",
+              "it": "È il grammelot. Il senso al limite del comprensibile. Ffft. Ora lo parlate fluentemente. Benvenuti.",
+              "hy": "Դա գրամելոն է։ Իմաստ՝ հասկանալիի եզրին։ Ֆֆֆթ։ Հիմա սահուն խոսում եք։ Բարի գալուստ։"
+            } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
+            "text": {
+              "en": "Gibberish with a wall text isn’t gibberish. It’s a translation with extra steps.",
+              "it": "Una supercazzola col testo in sala non è una supercazzola. È una traduzione con passaggi in più.",
+              "hy": "Պատի տեքստով աբրակադաբրան աբրակադաբրա չէ։ Թարգմանություն է՝ լրացուցիչ քայլերով։"
+            },
+            "react": {
+              "en": "Rude. Accurate. Rude. The wall text is the only part the winds didn’t write.",
+              "it": "Scortese. Giusto. Scortese. Il testo in sala è l’unica cosa che i venti non hanno scritto.",
+              "hy": "Կոպիտ է։ Ճշգրիտ է։ Կոպիտ է։ Պատի տեքստը միակ մասն է, որ քամիները չեն գրել։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
+            "text": {
+              "en": "Zadik speaks gibberish. Mostly at bridges, when the Cross gets stuck.",
+              "it": "Zadik la supercazzola la parla già. Soprattutto ai ponti, quando la Croce si incastra.",
+              "hy": "Զադիկն աբրակադաբրա է խոսում։ Հիմնականում կամուրջների մոտ, երբ Խաչը խրվում է։"
+            },
+            "react": {
+              "en": "Then he’s already in the suite. Bridge, stuck, gibberish. That’s a movement.",
+              "it": "Allora è già nella suite. Ponte, incastro, supercazzola. Quello è un movimento.",
+              "hy": "Ուրեմն արդեն սյուիտի մեջ է։ Կամուրջ, խրվել, աբրակադաբրա։ Դա մի ամբողջ մաս է։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They trail off into “fffssh-ka-ta”, then cite a wind speed.",
+          "it": "La frase sfuma in «fffssh-ka-ta», poi cita una velocità del vento.",
+          "hy": "Խոսքը մարում է «ֆֆֆշշ-կա-թա»-ի մեջ, հետո քամու արագություն է նշում։"
+        },
+        "they": {
+          "en": "Illegible is good! Noise is information we haven’t… fsss-ka… met yet. Twelve knots from the northeast this morning. Your walk was perfectly legible. Sad.",
+          "it": "Illeggibile è bello! Il rumore è informazione che non abbiamo ancora… fsss-ka… conosciuto. Dodici nodi da nord-est stamattina. La vostra passeggiata era leggibilissima. Peccato.",
+          "hy": "Անընթեռնելին լավ է։ Աղմուկը տեղեկություն է, որին դեռ… ֆսսս-կա… չենք ծանոթացել։ Առավոտյան՝ տասներկու հանգույց հյուսիս-արևելքից։ Ձեր զբոսանքը կատարյալ ընթեռնելի էր։ Ափսոս։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": {
+              "en": "A walk is noise to the city. At every bridge, Venice hears something it can’t parse.",
+              "it": "Per la città una passeggiata è rumore. A ogni ponte Venezia sente qualcosa che non sa decifrare.",
+              "hy": "Քաղաքի համար զբոսանքն աղմուկ է։ Ամեն կամրջի մոտ Վենետիկը մի բան է լսում, որ չի կարող վերծանել։"
+            },
+            "react": {
+              "en": "Ohh. Unparsed Venice. Yes. We should record you. With the big fuzzy microphones.",
+              "it": "Ohh. Venezia indecifrata. Sì. Dovremmo registrarvi. Con i microfoni grossi e pelosi.",
+              "hy": "Օ՜հ։ Չվերծանված Վենետիկ։ Այո։ Պետք է ձայնագրենք ձեզ։ Մեծ, փափլիկ խոսափողներով։"
+            } },
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "How do you teach a wind to speak? The students want to try it on the units.",
+              "it": "Come si insegna a parlare a un vento? Gli studenti vogliono provarci con gli elementi.",
+              "hy": "Ինչպե՞ս եք քամուն խոսել սովորեցնում։ Ուսանողներն ուզում են միավորների վրա փորձել։"
+            },
+            "react": {
+              "en": "Listen first. For weeks. Then give it a voice it won’t agree with. Start with the Scirocco. It’s easy to upset.",
+              "it": "Prima si ascolta. Per settimane. Poi gli si dà una voce che non gli piace. Partite dallo Scirocco. Si offende facilmente.",
+              "hy": "Նախ լսեք։ Շաբաթներ շարունակ։ Հետո մի ձայն տվեք, որը նրան դուր չի գա։ Սկսեք Սիրոկկոյից։ Հեշտ է նեղանում։"
+            } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": -1,
+            "text": {
+              "en": "Twelve knots? We felt it. Aram lost a hat. Very legible.",
+              "it": "Dodici nodi? Li abbiamo sentiti. Aram ha perso un cappello. Leggibilissimo.",
+              "hy": "Տասներկու հանգո՞ւյց։ Զգացինք։ Արամը գլխարկ կորցրեց։ Շատ ընթեռնելի։"
+            },
+            "react": {
+              "en": "The hat went northwest. I checked. Very Bora. The Bora never gives things back.",
+              "it": "Il cappello è andato a nord-ovest. Ho controllato. Molto Bora. La Bora non restituisce mai niente.",
+              "hy": "Գլխարկը գնաց հյուսիս-արևմուտք։ Ստուգել եմ։ Շատ Բորայական։ Բորան երբեք ոչինչ հետ չի տալիս։"
+            } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": {
+              "en": "You finished your sentence with a wind speed. That IS gibberish.",
+              "it": "Avete chiuso la frase con una velocità del vento. Quella È una supercazzola.",
+              "hy": "Նախադասությունն ավարտեցիք քամու արագությամբ։ ՀԵՆՑ դա է աբրակադաբրան։"
+            },
+            "react": {
+              "en": "It’s… data. Data is the opposite of gibberish. Mostly. Pfft. Next question.",
+              "it": "Sono… dati. I dati sono il contrario della supercazzola. Più o meno. Pfft. Prossima domanda.",
+              "hy": "Դա… տվյալ է։ Տվյալն աբրակադաբրայի հակառակն է։ Հիմնականում։ Փֆֆթ։ Հաջորդ հարցը։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Ask them! Who here understood the winds today? Nobody, and everyone loved it. And who understood the Cross? Everyone. Lovely. Very… clear.",
+          "it": "Chiedetelo a loro! Chi ha capito i venti, oggi? Nessuno, ed è piaciuto a tutti. E chi ha capito la Croce? Tutti. Bello. Molto… chiaro.",
+          "hy": "Հարցրեք նրանց։ Այսօր ո՞վ հասկացավ քամիներին։ Ոչ ոք, և բոլորին դուր եկավ։ Իսկ ո՞վ հասկացավ Խաչը։ Բոլորը։ Սիրուն է։ Շատ… պարզ։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "Honestly? We don’t understand the Cross either. We just carry it.",
+              "it": "Sinceramente? Neanche noi capiamo la Croce. La portiamo e basta.",
+              "hy": "Անկեղծ ասա՞ծ։ Մենք էլ Խաչը չենք հասկանում։ Պարզապես տանում ենք։"
+            },
+            "react": {
+              "en": "Ohh. Carrying without understanding. That’s deep listening, with your arms. You’re in the suite.",
+              "it": "Ohh. Portare senza capire. È ascolto profondo, con le braccia. Siete nella suite.",
+              "hy": "Օ՜հ։ Տանել առանց հասկանալու։ Դա խորը լսողություն է՝ ձեռքերով։ Դուք սյուիտի մեջ եք։"
+            } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": {
+              "en": "Nobody understood and everyone loved it. Your press office must be thrilled.",
+              "it": "Nessuno ha capito ed è piaciuto a tutti. Il vostro ufficio stampa sarà entusiasta.",
+              "hy": "Ոչ ոք չհասկացավ, և բոլորին դուր եկավ։ Ձեր մամուլի ծառայությունը երևի հիացած է։"
+            },
+            "react": {
+              "en": "We don’t have a press office. We have a hairstylist. Honestly, it’s the same job.",
+              "it": "Non abbiamo un ufficio stampa. Abbiamo un parrucchiere. Sinceramente, è lo stesso lavoro.",
+              "hy": "Մամուլի ծառայություն չունենք։ Վարսահարդար ունենք։ Անկեղծ ասած՝ նույն աշխատանքն է։"
+            } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": {
+              "en": "Clear is easy. Try being clear over a recorder orchestra.",
+              "it": "Essere chiari è facile. Provateci sopra un’orchestra di flauti dolci.",
+              "hy": "Պարզ լինելը հեշտ է։ Փորձեք պարզ լինել բլոկֆլեյտաների նվագախմբի տակ։"
+            },
+            "react": {
+              "en": "The recorders are children. Clarity is not their department. Joy is.",
+              "it": "I flauti sono bambini. La chiarezza non è il loro reparto. La gioia sì.",
+              "hy": "Բլոկֆլեյտաները երեխաներ են։ Պարզությունը նրանց գործը չէ։ Ուրախությունն է։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": {
+          "en": "After Venice the winds go north. Oulu, next spring. Very cold, very honest winds up there. Where does a walk go after November? Does it… blow away?",
+          "it": "Dopo Venezia i venti vanno a nord. Oulu, la prossima primavera. Lassù i venti sono freddissimi e sincerissimi. Una passeggiata, dopo novembre, dove va? Vola… via?",
+          "hy": "Վենետիկից հետո քամիները գնում են հյուսիս։ Օուլու, գալիք գարնանը։ Այնտեղ շատ սառը, շատ անկեղծ քամիներ են։ Իսկ նոյեմբերից հետո զբոսանքն ո՞ւր է գնում։ Քամին… տանո՞ւմ է։"
+        },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": {
+              "en": "We had dinner with someone from Oulu. They asked if your winds pack flat.",
+              "it": "Abbiamo cenato con una persona di Oulu. Ha chiesto se i vostri venti sono in kit di montaggio.",
+              "hy": "Ընթրել ենք Օուլուից մեկի հետ։ Հարցրեց՝ ձեր քամիները ծալովի՞ են։"
+            },
+            "react": {
+              "en": "They do! Mostly. The wigs need their own crate. And their own stylist. Who told them?",
+              "it": "Sì! Più o meno. Le parrucche vogliono una cassa a parte. E un parrucchiere a parte. Chi gliel’ha detto?",
+              "hy": "Այո՜։ Հիմնականում։ Կեղծամներին առանձին արկղ է պետք։ Եվ առանձին վարսահարդար։ Ո՞վ է ասել նրան։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": {
+              "en": "We’ll walk to Oulu. Following the wind. It may take a while.",
+              "it": "Andremo a Oulu a piedi. Seguendo il vento. Ci vorrà un po’.",
+              "hy": "Ոտքով կգնանք Օուլու։ Քամու հետևից։ Կարող է մի քիչ երկար տևել։"
+            },
+            "react": {
+              "en": "Against the wind, actually. It comes from the north. You’ll be very fit and very late.",
+              "it": "Controvento, a dire il vero. Viene da nord. Arriverete in formissima e in ritardissimo.",
+              "hy": "Իրականում՝ քամուն հակառակ։ Հյուսիսից է փչում։ Շատ մարզված ու շատ ուշացած կհասնեք։"
+            } },
+          { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
+            "text": {
+              "en": "Oulu will love it. Nothing like weather nobody asked for.",
+              "it": "A Oulu piacerà. Non c’è niente come il meteo che nessuno ha chiesto.",
+              "hy": "Օուլուն կսիրի։ Ոչինչ չի համեմատվի եղանակի հետ, որ ոչ ոք չի խնդրել։"
+            },
+            "react": {
+              "en": "Oulu loves weather. Oulu IS weather. You’ve just never been… frsssh.",
+              "it": "Oulu ama il meteo. Oulu È il meteo. Solo che voi non ci siete mai stati… frsssh.",
+              "hy": "Օուլուն սիրում է եղանակը։ Օուլուն ՀԵՆՑ եղանակն է։ Ուղղակի դուք երբեք չեք եղել… ֆռսսշ։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They start naming the winds again, in order, to nobody.",
+          "it": "Ricomincia a elencare i venti, in ordine, a nessuno.",
+          "hy": "Նորից սկսում է թվարկել քամիները՝ հերթով, ոչ մեկին։"
+        },
+        "they": {
+          "en": "Tramontana, Bora, Bora, Scirocco, Garbin. Oulu wants all five. A museum tour, with crates. What tours with you? Besides the rain?",
+          "it": "Tramontana, Bora, Bora, Scirocco, Garbin. Oulu li vuole tutti e cinque. Un tour nei musei, con le casse. Voi cosa portate in tour? A parte la pioggia?",
+          "hy": "Տրամոնտանա, Բորա, Բորա, Սիրոկկո, Գարբին։ Օուլուն ուզում է հինգն էլ։ Թանգարանային շրջագայություն՝ արկղերով։ Իսկ ձեզ հետ ի՞նչ է շրջագայում։ Բացի անձրևից։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "Five crated winds. Most ambitious freight in the Giardini.",
+              "it": "Cinque venti in cassa. La spedizione più ambiziosa dei Giardini.",
+              "hy": "Արկղերում փակված հինգ քամի։ Ջարդինիի ամենահավակնոտ բեռը։"
+            },
+            "react": {
+              "en": "The customs form is a poem. ‘Contents: Scirocco, sulky, one wig.’ We should show the paperwork.",
+              "it": "La bolla doganale è una poesia. «Contenuto: Scirocco, permaloso, una parrucca.» Dovremmo esporre le carte.",
+              "hy": "Մաքսային հայտարարագիրը պոեմ է՝ «Պարունակություն՝ Սիրոկկո, թթված, մեկ կեղծամ»։ Պետք է ցուցադրենք թղթերը։"
+            } },
+          { "tac": "confess", "plays": ["student"], "rapport": 0,
+            "text": {
+              "en": "Nothing tours. Venice is the tour. The units stay at Tesa 41.",
+              "it": "Niente va in tour. Il tour è Venezia. Gli elementi restano alla Tesa 41.",
+              "hy": "Ոչինչ չի շրջագայում։ Վենետիկն է շրջագայությունը։ Միավորները մնում են Tesa 41-⁠ում։"
+            },
+            "react": {
+              "en": "Ah. A microclimate. Very modest. Very… damp.",
+              "it": "Ah. Un microclima. Molto modesto. Molto… umido.",
+              "hy": "Ա՜։ Միկրոկլիմա։ Շատ համեստ։ Շատ… խոնավ։"
+            } },
+          { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
+            "text": {
+              "en": "A wind in a crate isn’t a wind. It’s a costume in storage.",
+              "it": "Un vento in cassa non è un vento. È un costume in magazzino.",
+              "hy": "Արկղում փակված քամին քամի չէ։ Պահեստում դրված զգեստ է։"
+            },
+            "react": {
+              "en": "A costume in storage is a wind, waiting. Everything waits. Pff. You’re very gusty today.",
+              "it": "Un costume in magazzino è un vento che aspetta. Tutto aspetta. Pff. Oggi siete parecchio burrascosi.",
+              "hy": "Պահեստի զգեստը սպասող քամի է։ Ամեն ինչ սպասում է։ Փֆֆ։ Այսօր շատ փոթորկոտ եք։"
+            } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
+            "text": {
+              "en": "You named all five again. Is that the tour, or the press list?",
+              "it": "Li avete nominati di nuovo tutti e cinque. È il tour o la lista stampa?",
+              "hy": "Նորից թվարկեցիք հինգն էլ։ Դա շրջագայությո՞ւնն է, թե՞ մամուլի ցուցակը։"
+            },
+            "react": {
+              "en": "It’s a wind rose. You say it in a circle. Fsss. Please stop writing that down.",
+              "it": "È una rosa dei venti. Si recita in cerchio. Fsss. Per favore, smettete di scriverlo.",
+              "hy": "Դա քամիների վարդ է։ Շրջանով են ասում։ Ֆսսս։ Խնդրում եմ, դադարեք գրի առնել։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "The Tramontana is booked into 2027. The Scirocco has an agent. Even the recorders tour schools. And you? Who books the Cross?",
+          "it": "La Tramontana è prenotata fino al 2027. Lo Scirocco ha un agente. Perfino i flauti girano le scuole. E voi? Chi prenota la Croce?",
+          "hy": "Տրամոնտանան զբաղված է մինչև 2027-ը։ Սիրոկկոն գործակալ ունի։ Նույնիսկ բլոկֆլեյտաներն են դպրոցներով շրջում։ Իսկ դո՞ւք։ Ո՞վ է Խաչը պատվիրում։"
+        },
+        "replies": [
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
+            "text": {
+              "en": "The gondoliers. They book us to move it.",
+              "it": "I gondolieri. Ci prenotano perché la spostiamo.",
+              "hy": "Գոնդոլավարները։ Կանչում են, որ տեղափոխենք այն։"
+            },
+            "react": {
+              "en": "Gondoliers! A sonic class of their own. We recorded one once. Pure Scirocco.",
+              "it": "I gondolieri! Una categoria sonora a sé. Una volta ne abbiamo registrato uno. Scirocco puro.",
+              "hy": "Գոնդոլավարնե՜ր։ Առանձին ձայնային դաս։ Մի անգամ մեկին ձայնագրել ենք։ Մաքուր Սիրոկկո։"
+            } },
+          { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
+            "text": {
+              "en": "Nobody books it. It just arrives, like weather. That’s the point.",
+              "it": "Nessuno la prenota. Arriva e basta, come il meteo. È questo il punto.",
+              "hy": "Ոչ ոք չի պատվիրում։ Պարզապես գալիս է, եղանակի պես։ Էությունը դա է։"
+            },
+            "react": {
+              "en": "Unscheduled. Unforecast. Okay. That’s good. That’s annoyingly good.",
+              "it": "Fuori programma. Fuori previsione. Ok. È bello. È irritantemente bello.",
+              "hy": "Անժամանակացույց։ Անկանխատեսելի։ Լավ։ Լավն է։ Նյարդայնացնող լավն է։"
+            } },
+          { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
+            "text": {
+              "en": "Collectors ask for a unit. Nobody can collect a breeze.",
+              "it": "I collezionisti chiedono un elemento. Una brezza non la colleziona nessuno.",
+              "hy": "Կոլեկցիոներները միավոր են խնդրում։ Զեփյուռ ոչ ոք չի կարող հավաքել։"
+            },
+            "react": {
+              "en": "You CAN collect a breeze. You buy the wig, the motor and the data. The breeze is free.",
+              "it": "Una brezza SI PUÒ collezionare. Compri la parrucca, il motore e i dati. La brezza è gratis.",
+              "hy": "Զեփյուռ ԿԱՐԵԼԻ է հավաքել։ Գնում ես կեղծամը, շարժիչը և տվյալները։ Զեփյուռն անվճար է։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "Here’s the question. Can a non-human be a co-author? The wind wrote half our score. Who wrote your walk? You? The calli? The Cross?",
+          "it": "Ecco la domanda. Un non umano può essere coautore? Il vento ha scritto metà della nostra partitura. Chi ha scritto la vostra passeggiata? Voi? Le calli? La Croce?",
+          "hy": "Ահա հարցը։ Կարո՞ղ է ոչ մարդը համահեղինակ լինել։ Մեր պարտիտուրի կեսը քամին է գրել։ Ո՞վ է գրել ձեր զբոսանքը։ Դո՞ւք։ Նրբանցքնե՞րը։ Խա՞չը։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": {
+              "en": "The calli wrote it. We just take their edits. Mostly the dead ends.",
+              "it": "L’hanno scritta le calli. Noi accettiamo le correzioni. Soprattutto i vicoli ciechi.",
+              "hy": "Նրբանցքներն են գրել։ Մենք միայն ընդունում ենք խմբագրումները։ Մեծ մասամբ՝ փակուղիները։"
+            },
+            "react": {
+              "en": "The city as editor, the dead ends as footnotes. Ohh. Can I quote you in the catalogue?",
+              "it": "La città come editor, i vicoli ciechi come note a piè di pagina. Ohh. Posso citarvi nel catalogo?",
+              "hy": "Քաղաքը՝ խմբագիր, փակուղիները՝ ծանոթագրություններ։ Օ՜հ։ Կարո՞ղ եմ ձեզ մեջբերել կատալոգում։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": {
+              "en": "The wind wrote half your score. Who gets the other half of the fee?",
+              "it": "Il vento ha scritto metà della partitura. L’altra metà del compenso a chi va?",
+              "hy": "Քամին գրել է պարտիտուրի կեսը։ Իսկ հոնորարի մյուս կեսն ո՞ւմ է հասնում։"
+            },
+            "react": {
+              "en": "The fee is… fssh. The fee is a conversation. With the wind. It’s ongoing.",
+              "it": "Il compenso è… fssh. Il compenso è una conversazione. Col vento. È in corso.",
+              "hy": "Հոնորարը… ֆսշշ։ Հոնորարը զրույց է։ Քամու հետ։ Դեռ շարունակվում է։"
+            } },
+          { "tac": "flatter", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "Yours taught the students that listening is a skill. They’re still whispering.",
+              "it": "Il vostro ha insegnato agli studenti che ascoltare è un’abilità. Bisbigliano ancora.",
+              "hy": "Ձերը ուսանողներին սովորեցրեց, որ լսելը հմտություն է։ Դեռ շշնջում են։"
+            },
+            "react": {
+              "en": "Whispering is the gateway. Next they’ll start hearing the Garbin. Then it’s too late.",
+              "it": "Il bisbiglio è la porta d’ingresso. Poi cominceranno a sentire il Garbin. E a quel punto è tardi.",
+              "hy": "Շշունջը սկիզբն է։ Հետո կսկսեն Գարբինը լսել։ Այդ ժամանակ արդեն ուշ կլինի։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "Mid-sentence, they turn to check which way the curtains are blowing.",
+          "it": "A metà frase si gira a controllare da che parte vanno le tende.",
+          "hy": "Նախադասության կեսին շրջվում է՝ նայելու, թե վարագույրները որ կողմ են ծածանվում։"
+        },
+        "they": {
+          "en": "Co-author! The wind isn’t a metaphor. It’s a, fsss, a collaborator with a temper. Your Cross, though. Has it ever disagreed with you?",
+          "it": "Coautore! Il vento non è una metafora. È un, fsss, un collaboratore col caratteraccio. Ma la vostra Croce? Vi ha mai dato torto?",
+          "hy": "Համահեղինա՜կ։ Քամին փոխաբերություն չէ։ Դա, ֆսսս, բնավորությամբ համագործակից է։ Իսկ ձեր Խաչը։ Երբևէ ձեզ հակաճառե՞լ է։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": {
+              "en": "At every bridge. It disagrees, we argue, it wins, we go round.",
+              "it": "A ogni ponte. Lei non è d’accordo, discutiamo, vince lei, facciamo il giro.",
+              "hy": "Ամեն կամրջի մոտ։ Հակաճառում է, վիճում ենք, նա է հաղթում, շրջանցում ենք։"
+            },
+            "react": {
+              "en": "Then it IS a co-author. Credit it. In the wall text. With a wig.",
+              "it": "Allora È coautrice. Mettetela nei crediti. Nel testo in sala. Con parrucca.",
+              "hy": "Ուրեմն ՀԵՆՑ համահեղինակ է։ Նշեք անունը։ Պատի տեքստում։ Կեղծամով։"
+            } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": {
+              "en": "A collector asked if the Cross signs its own certificate. We said it’s shy.",
+              "it": "Un collezionista ha chiesto se la Croce firma da sé il certificato. Gli abbiamo detto che è timida.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ Խաչը վկայագիրն ինքն է ստորագրո՞ւմ։ Ասացինք՝ ամաչկոտ է։"
+            },
+            "react": {
+              "en": "Shy is a type. The commedia has a shy type. Tell them it comes with a stylist.",
+              "it": "La timida è un tipo. La commedia ha il tipo timido. Ditegli che viene con parrucchiere incluso.",
+              "hy": "Ամաչկոտը տիպար է։ Կոմեդիա դել արտեն ամաչկոտ տիպար ունի։ Ասեք՝ վարսահարդարով է գալիս։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Your curtains just agreed with the Bora. Very loyal curtains.",
+              "it": "Le vostre tende hanno appena dato ragione alla Bora. Tende molto fedeli.",
+              "hy": "Ձեր վարագույրները հենց նոր համաձայնեցին Բորայի հետ։ Շատ հավատարիմ վարագույրներ են։"
+            },
+            "react": {
+              "en": "They rehearsed for months. The curtains are the chorus. The chorus doesn’t get a wig.",
+              "it": "Hanno provato per mesi. Le tende sono il coro. Il coro non ha la parrucca.",
+              "hy": "Ամիսներով փորձ են արել։ Վարագույրները երգչախումբն են։ Երգչախմբին կեղծամ չի հասնում։"
+            } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": {
+              "en": "You checked the curtains before answering. Who’s the co-author now?",
+              "it": "Avete controllato le tende prima di rispondere. Chi è il coautore, adesso?",
+              "hy": "Պատասխանելուց առաջ նայեցիք վարագույրներին։ Հիմա ո՞վ է համահեղինակը։"
+            },
+            "react": {
+              "en": "The curtains. Obviously. I’m just the… hrrsh… the translator.",
+              "it": "Le tende. Ovvio. Io faccio solo da… hrrsh… traduzione.",
+              "hy": "Վարագույրները։ Իհարկե։ Ես ընդամենը… հռռշ… թարգմանիչն եմ։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Let’s ask them. Who here thinks the wind is an artist? Look, hands, blowing a bit. And who thinks a Cross is? Oh. One. Sweet. A student?",
+          "it": "Chiediamolo a loro. Chi pensa che il vento sia un artista? Guardate, mani, che ondeggiano un po’. E chi pensa che lo sia una Croce? Oh. Una mano. Che tenerezza. Dagli studenti?",
+          "hy": "Հարցնենք նրանց։ Ո՞վ է կարծում, որ քամին արվեստագետ է։ Տեսեք՝ ձեռքեր, մի քիչ ծածանվում են։ Իսկ ո՞վ է կարծում, որ Խաչն է։ Օ՜։ Մեկը։ Քաղցր է։ Ուսանո՞ղ է։"
+        },
+        "replies": [
+          { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
+            "text": {
+              "en": "And who thinks the hairstylist is the artist? Be honest.",
+              "it": "E chi pensa che l’artista sia il parrucchiere? Siate sinceri.",
+              "hy": "Իսկ ո՞վ է կարծում, որ արվեստագետը վարսահարդարն է։ Անկեղծ եղեք։"
+            },
+            "react": {
+              "en": "…More hands. Okay. The stylist wins. The stylist always wins. Don’t tell the winds.",
+              "it": "…Più mani. Va bene. Vince il parrucchiere. Vince sempre il parrucchiere. Non ditelo ai venti.",
+              "hy": "…Ավելի շատ ձեռքեր։ Լավ։ Վարսահարդարը հաղթում է։ Վարսահարդարը միշտ է հաղթում։ Քամիներին չասեք։"
+            } },
+          { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
+            "text": {
+              "en": "Keep your hands up. The Bora wants a selfie.",
+              "it": "Tenete le mani alzate. La Bora vuole un selfie.",
+              "hy": "Ձեռքերը վեր պահեք։ Բորան սելֆի է ուզում։"
+            },
+            "react": {
+              "en": "Ha. Hands up, everyone. The Bora is a generous photographer. Slightly blurry.",
+              "it": "Ah. Mani in alto, tutti. La Bora è una fotografa generosa. Un po’ mossa.",
+              "hy": "Հա։ Բոլորդ՝ ձեռքերը վեր։ Բորան առատաձեռն լուսանկարիչ է։ Մի քիչ լղոզված։"
+            } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "A whole room agreeing with the weather. Every curator’s dream. Ask yours.",
+              "it": "Una sala intera d’accordo col meteo. Il sogno di ogni curatore. Chiedete a chi vi cura.",
+              "hy": "Ամբողջ սրահը համաձայն է եղանակի հետ։ Ամեն համադրողի երազանքը։ Հարցրեք ձերին։"
+            },
+            "react": {
+              "en": "Ours is in the corner holding a recorder. They agree with everything the weather says. Professionally.",
+              "it": "Chi ci cura è in un angolo con un flauto dolce. È d’accordo con tutto quello che dice il meteo. Per mestiere.",
+              "hy": "Մերը անկյունում է՝ բլոկֆլեյտան ձեռքին։ Եղանակի ասած ամեն ինչի հետ համաձայն է։ Մասնագիտորեն։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Between us? The wigs need brushing every morning. The recorders are, ffft, enthusiastic. I love them all. What’s the part of yours nobody sees?",
+          "it": "Detto tra noi? Le parrucche vanno spazzolate ogni mattina. I flauti sono, ffft, entusiasti. Li adoro tutti. Qual è la parte del vostro che nessuno vede?",
+          "hy": "Մեր մեջ ասա՞ծ։ Կեղծամներն ամեն առավոտ պետք է սանրել։ Բլոկֆլեյտաները, ֆֆֆթ, խանդավառ են։ Բոլորին սիրում եմ։ Ձերի ո՞ր մասն է, որ ոչ ոք չի տեսնում։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "The night before. The students cast units and we listen for cracks.",
+              "it": "La notte prima. Gli studenti colano gli elementi e noi restiamo in ascolto delle crepe.",
+              "hy": "Նախորդ գիշերը։ Ուսանողները միավորներ են ձուլում, իսկ մենք ականջ ենք դնում ճաքերին։"
+            },
+            "react": {
+              "en": "Listening for cracks! That’s deep listening. You’re in the suite. You were always in the suite.",
+              "it": "In ascolto delle crepe! È ascolto profondo. Siete nella suite. Ci siete sempre stati.",
+              "hy": "Ականջ դնել ճաքերի՜ն։ Դա խորը լսողություն է։ Դուք սյուիտի մեջ եք։ Միշտ էլ եղել եք։"
+            } },
+          { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
+            "text": {
+              "en": "Brushing wigs every morning. Sounds like the most relaxing job in Venice.",
+              "it": "Spazzolare parrucche ogni mattina. Sembra il lavoro più rilassante di Venezia.",
+              "hy": "Ամեն առավոտ կեղծամներ սանրել։ Վենետիկի ամենահանգստացնող աշխատանքն է թվում։"
+            },
+            "react": {
+              "en": "It isn’t! The Bora fights back. Come and try. Bring a comb. Bring patience.",
+              "it": "Per niente! La Bora reagisce. Venite a provare. Portate un pettine. Portate pazienza.",
+              "hy": "Բնա՛վ։ Բորան դիմադրում է։ Եկեք փորձեք։ Սանր բերեք։ Համբերություն բերեք։"
+            } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -2,
+            "text": {
+              "en": "There’s no part nobody sees. It’s all outdoors.",
+              "it": "Non c’è una parte che nessuno vede. È tutto all’aperto.",
+              "hy": "Չտեսնված մաս չկա։ Ամեն ինչ բացօթյա է։"
+            },
+            "react": {
+              "en": "Outdoors is also unseen. Ask any wind. Fffsh. That one stung. A little.",
+              "it": "Anche all’aperto nessuno ti vede. Chiedete ai venti. Fffsh. Questa ha punto. Un po’.",
+              "hy": "Բացօթյան էլ է անտեսանելի։ Հարցրեք ցանկացած քամու։ Ֆֆֆշ։ Սա ցավեցրեց։ Մի քիչ։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "“Between us,” they say, then repeat it in grammelot, louder.",
+          "it": "«Detto tra noi», dice, poi lo ripete in grammelot, più forte.",
+          "hy": "«Մեր մեջ ասած»,— ասում է, հետո կրկնում գրամելոյով, ավելի բարձր։"
+        },
+        "they": {
+          "en": "Between us. Frrsh-ka-ta-between-us. The Scirocco’s motor sticks on humid days. We call it method. And yours? What sticks?",
+          "it": "Detto tra noi. Frrsh-ka-ta-tra-noi. Il motore dello Scirocco si impunta nei giorni umidi. Lo chiamiamo metodo. E il vostro? Cosa si impunta?",
+          "hy": "Մեր մեջ ասած։ Ֆռռշ-կա-թա-մեր-մեջ։ Խոնավ օրերին Սիրոկկոյի շարժիչը կպչում է։ Մենք դա մեթոդ ենք անվանում։ Իսկ ձե՞րը։ Ի՞նչն է կպչում։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "The units, on humid days. We call it method too.",
+              "it": "Gli elementi, nei giorni umidi. Anche noi lo chiamiamo metodo.",
+              "hy": "Միավորները՝ խոնավ օրերին։ Մենք էլ ենք դա մեթոդ անվանում։"
+            },
+            "react": {
+              "en": "Ha! Method. Humidity is the true author of everything in Venice. We should co-sign something.",
+              "it": "Ah! Metodo. A Venezia la vera autrice di tutto è l’umidità. Dovremmo firmare qualcosa insieme.",
+              "hy": "Հա՜։ Մեթոդ։ Վենետիկում ամեն ինչի իսկական հեղինակը խոնավությունն է։ Պետք է միասին մի բան ստորագրենք։"
+            } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": 1,
+            "text": {
+              "en": "What sticks? Aram, to anyone wearing a lanyard.",
+              "it": "Cosa si impunta? Aram, appena vede un badge al collo.",
+              "hy": "Ի՞նչն է կպչում։ Արամը՝ բեյջով ամեն մեկին։"
+            },
+            "react": {
+              "en": "Ffft. Everyone sticks to lanyards. They’re very… adhesive. It’s a Biennale condition.",
+              "it": "Ffft. Davanti ai badge si impuntano tutti. Sono molto… magnetici. È una sindrome da Biennale.",
+              "hy": "Ֆֆֆթ։ Բոլորն են բեյջերին կպչում։ Դրանք շատ… կպչուն են։ Բիենալեի ախտանիշ է։"
+            } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": {
+              "en": "We’ll never know how it feels when a stuck motor gets called a mood.",
+              "it": "Non sapremo mai cosa si prova quando un motore inceppato viene chiamato stato d’animo.",
+              "hy": "Երբեք չենք իմանա, թե ինչ է, երբ կպած շարժիչը տրամադրություն են անվանում։"
+            },
+            "react": {
+              "en": "It IS a mood. The motor is the Scirocco. The Scirocco is moody. That’s… fsss. That’s accuracy.",
+              "it": "È uno stato d’animo. Il motore è lo Scirocco. Lo Scirocco è lunatico. È… fsss. È precisione.",
+              "hy": "Դա ՀԵՆՑ տրամադրություն է։ Շարժիչը Սիրոկկոն է։ Սիրոկկոն քմահաճ է։ Դա… ֆսսս։ Դա ճշգրտություն է։"
+            } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": {
+              "en": "You said “between us” in two languages. One was for the phones.",
+              "it": "Avete detto «tra noi» in due lingue. Una era per i telefoni.",
+              "hy": "«Մեր մեջ ասած»-ը երկու լեզվով ասացիք։ Մեկը հեռախոսների համար էր։"
+            },
+            "react": {
+              "en": "Grammelot is for everyone. The phones are listening too. Everything is listening. Pfff.",
+              "it": "Il grammelot è per tutti. Anche i telefoni ascoltano. Tutto ascolta. Pfff.",
+              "hy": "Գրամելոն բոլորի համար է։ Հեռախոսներն էլ են լսում։ Ամեն ինչ լսում է։ Փֆֆ։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we’re friends: the winds are booked, the room is full, Oulu is waiting. And you, out on the calli every day. Don’t you miss a roof?",
+          "it": "Visto che siamo amici: i venti sono prenotati, la sala è piena, Oulu aspetta. E voi, per calli tutti i giorni. Non vi manca un tetto?",
+          "hy": "Քանի որ ընկերներ ենք՝ քամիները զբաղված են, սրահը լիքն է, Օուլուն սպասում է։ Իսկ դուք ամեն օր նրբանցքներում եք։ Տանիքը չե՞ք կարոտում։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "Sometimes. Then the Bora catches the Cross and it feels like flying.",
+              "it": "A volte. Poi la Bora prende la Croce e sembra di volare.",
+              "hy": "Երբեմն։ Հետո Բորան բռնում է Խաչը, ու կարծես թռչում ենք։"
+            },
+            "react": {
+              "en": "Flying! A crimson sail. I KNEW it. That’s the Tramontana talking. Listen to it.",
+              "it": "Volare! Una vela cremisi. Lo SAPEVO. È la Tramontana che parla. Ascoltatela.",
+              "hy": "Թռչե՜լ։ Բոսորագույն առագաստ։ ԳԻՏԵԻ։ Տրամոնտանան է խոսում։ Լսեք նրան։"
+            } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": {
+              "en": "A roof? A collector offered us their palazzo. We said we’d walk past it.",
+              "it": "Un tetto? Un collezionista ci ha offerto il suo palazzo. Abbiamo detto che ci passeremo davanti.",
+              "hy": "Տանի՞ք։ Մի կոլեկցիոներ մեզ իր պալացցոն առաջարկեց։ Ասացինք՝ կողքով կանցնենք։"
+            },
+            "react": {
+              "en": "Walk past a palazzo? That’s very Bora of you. Brutal. Correct.",
+              "it": "Passare davanti a un palazzo? Molto Bora da parte vostra. Brutale. Giusto.",
+              "hy": "Պալացցոյի կողքով անցնե՞լ։ Շատ Բորայական է։ Դաժան։ Ճիշտ։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "We have a roof. It’s grey and it leaks. Venice calls it sky.",
+              "it": "Un tetto ce l’abbiamo. È grigio e perde. Venezia lo chiama cielo.",
+              "hy": "Տանիք ունենք։ Մոխրագույն է ու կաթում է։ Վենետիկը դրան երկինք է ասում։"
+            },
+            "react": {
+              "en": "Grey and leaking is a mood. The Scirocco would love to meet your sky.",
+              "it": "Grigio e gocciolante è un umore. Lo Scirocco vorrà conoscere il vostro cielo.",
+              "hy": "Մոխրագույն ու կաթող՝ դա տրամադրություն է։ Սիրոկկոն շատ կուզեր ծանոթանալ ձեր երկնքին։"
+            } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross, and so do they, humming in grammelot. A card for Aram: “Our curator. Say the Bora sent you.”",
+      "it": "La folla segue la Croce, e la Finlandia pure, canticchiando in grammelot. Un biglietto per Aram: «La nostra curatela. Dite che vi manda la Bora.»",
+      "hy": "Ամբոխը հետևում է Խաչին, նա էլ՝ գրամելոյով մռմռալով։ Մի այցեքարտ Արամի համար՝ «Մեր համադրողը։ Ասեք, որ Բորան է ձեզ ուղարկել»։"
+    },
+    "friends": {
+      "en": "The crowd drifts back to the curtains. They don’t. “Come on a Scirocco day. The wig is at its best.”",
+      "it": "La folla torna pian piano verso le tende. La Finlandia no. «Venite in un giorno di Scirocco. La parrucca dà il meglio.»",
+      "hy": "Ամբոխը կամաց վերադառնում է վարագույրների մոտ։ Նա՝ ոչ։ «Եկեք Սիրոկկոյի օրը։ Կեղծամն այդ ժամանակ ամենալավն է»։"
+    },
+    "room": {
+      "en": "The crowd is yours. They stand very still, murmur “frrsh-ka-ta”, then something about wind speeds.",
+      "it": "La folla è vostra. La Finlandia resta immobile, mormora «frrsh-ka-ta», poi qualcosa sulla velocità del vento.",
+      "hy": "Ամբոխը ձերն է։ Նա կանգնած է բոլորովին անշարժ, մրմնջում է «ֆռռշ-կա-թա», հետո ինչ-որ բան՝ քամու արագության մասին։"
+    },
+    "cold": {
+      "en": "“Becalmed,” they say, and draw the curtains behind them. The recorders start up again, pointedly.",
+      "it": "«Bonaccia», dice, e chiude le tende alle spalle. I flauti ripartono, con intenzione.",
+      "hy": "«Լիակատար անհողմություն»,— ասում է ու ետևից քաշում վարագույրները։ Բլոկֆլեյտաները նորից սկսում են՝ ցուցադրաբար։"
+    },
+    "lost": {
+      "en": "Twelve people drift inside after them like leaves. The Bora, you notice, has taken Aram’s hat again.",
+      "it": "Dodici persone entrano dietro alla Finlandia come foglie. La Bora, notate, si è ripresa il cappello di Aram.",
+      "hy": "Տասներկու մարդ տերևների պես ներս են քշվում նրա ետևից։ Բորան, նկատում եք, նորից տարել է Արամի գլխարկը։"
+    },
+    "draw": {
+      "en": "A gust lifts the curtains. Everyone turns to look. When it drops, the conversation has gone with it.",
+      "it": "Una raffica solleva le tende. Tutti si voltano a guardare. Quando si posa, la conversazione è volata via con lei.",
+      "hy": "Քամու պոռթկումը բարձրացնում է վարագույրները։ Բոլորը շրջվում են։ Երբ հանդարտվում է, զրույցն էլ է նրա հետ գնացել։"
+    }
+  }
+}

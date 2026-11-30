@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Modern Argonauts – Georgian Crossroads (Georgia, 2026), as a paper cutout. A white room of Palazzo Querini under dark
+     beams: the 'Typewriters II' paintings on the left, a freestanding wall with a black horizon painting and three
+     hanging hulls (two gold, one red) in the middle, translucent banners of scrambled Georgian letters and a big '47'
+     on the right, a terrazzo floor with a faded compass star. The hulls sway like the Argo at anchor, projected
+     letters slide and scramble across the partition, the banners ripple, and sound curls pop up from a different
+     corner each time. One 12 s loop. -->
+<defs>
+  <filter id="geo-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <path id="geo-w1" d="M0 6c0-3 4-3 4 0s-4 4-2 6M7 4c2-2 4 0 3 3s-3 4 0 5M13 12V5c0-2 4-2 4 1M20 6c0 4 4 4 4 0s-4-5-1-6M27 12c0-4 4-4 4-1M34 6c0-3 4-3 4 0v6M41 4c3 0 3 4 0 4s0 4 3 4M48 6c0-2 4-3 4 0s-4 3-4 6h4M55 12V6c0-3 4-3 4 0M62 5c2-2 5 0 3 3l-3 4"/>
+  <path id="geo-w2" d="M0 12V6c0-3 4-3 4 0M7 6c0 4 4 4 4 0s-4-5-1-6M14 4c3 0 3 4 0 4s0 4 3 4M21 6c0-3 4-3 4 0s-4 4-2 6M28 6c0-3 4-3 4 0v6M35 5c2-2 5 0 3 3l-3 4M42 4c2-2 4 0 3 3s-3 4 0 5M49 12c0-4 4-4 4-1M56 6c0-2 4-3 4 0s-4 3-4 6h4M63 12V5c0-2 4-2 4 1"/>
+  <style>
+    .geo-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .geo-h1 { transform-origin: 172px 20px; animation: geo-sw 6s ease-in-out infinite; }
+    .geo-h2 { transform-origin: 150px 20px; animation: geo-sw 6s ease-in-out -2s infinite; }
+    .geo-h3 { transform-origin: 160px 20px; animation: geo-sw 6s ease-in-out -4s infinite reverse; }
+    .geo-l1 { animation: geo-l1 3s ease-in-out infinite; }
+    .geo-l2 { animation: geo-l2 3s ease-in-out infinite; }
+    .geo-ban { transform-box: fill-box; transform-origin: top center; animation: geo-ban 6s ease-in-out infinite; }
+    .geo-snd { opacity: 0; animation: geo-snd 12s ease-out infinite; }
+    @keyframes geo-sw { 0%, 100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+    @keyframes geo-l1 { 0% { transform: translateX(-8px); opacity: 0; } 15%, 45% { opacity: 1; } 55%, 100% { transform: translateX(8px); opacity: 0; } }
+    @keyframes geo-l2 { 0%, 45% { transform: translateX(-8px); opacity: 0; } 60%, 90% { opacity: 1; } 100% { transform: translateX(8px); opacity: 0; } }
+    @keyframes geo-ban { 0%, 100% { transform: skewX(0) scaleX(1); } 25% { transform: skewX(2deg) scaleX(.97); } 75% { transform: skewX(-2deg) scaleX(1.02); } }
+    @keyframes geo-snd { 0% { opacity: 0; transform: scale(.6); } 4% { opacity: 1; } 22% { opacity: 0; transform: scale(1.2); } 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .geo-h1, .geo-h2, .geo-h3, .geo-l1, .geo-l2, .geo-ban, .geo-snd { animation: none; } .geo-l2 { opacity: 0; } }
+  </style>
+</defs>
+<!-- back: white wall under the dark beamed ceiling -->
+<rect width="320" height="180" fill="#f2efe8"/>
+<rect width="320" height="22" fill="#5A3A24"/>
+<path d="M0 4h320M0 9h320M0 14h320M0 19h320" stroke="#3a2416" stroke-width="2"/>
+<path d="M0 22h320" stroke="#2b1a10" stroke-width="2"/>
+<!-- left: 'Typewriters II', three typewriters seen from above -->
+<g filter="url(#geo-p)">
+  <rect x="38" y="36" width="24" height="46" fill="#2a2a2c" class="geo-e"/><rect x="66" y="34" width="24" height="48" fill="#2a2a2c" class="geo-e"/><rect x="94" y="36" width="24" height="46" fill="#2a2a2c" class="geo-e"/>
+  <path d="M41 44c4-6 14-6 18 0M69 42c4-6 14-6 18 0M97 44c4-6 14-6 18 0" stroke="#b9c2c8" stroke-width="2.4" fill="none"/>
+  <path d="M44 44h2M48 43h2M52 43h2M56 44h2M72 42h2M76 41h2M80 41h2M84 42h2M100 44h2M104 43h2M108 43h2M112 44h2" stroke="#1F2A44" stroke-width="1.6"/>
+  <g fill="#B5602F"><circle cx="43" cy="52" r="1.6"/><circle cx="48" cy="52" r="1.6"/><circle cx="53" cy="52" r="1.6"/><circle cx="58" cy="52" r="1.6"/><circle cx="45" cy="58" r="1.6"/><circle cx="50" cy="58" r="1.6"/><circle cx="55" cy="58" r="1.6"/><circle cx="43" cy="64" r="1.6"/><circle cx="48" cy="64" r="1.6"/><circle cx="53" cy="64" r="1.6"/><circle cx="58" cy="64" r="1.6"/><circle cx="99" cy="52" r="1.6"/><circle cx="104" cy="52" r="1.6"/><circle cx="109" cy="52" r="1.6"/><circle cx="114" cy="52" r="1.6"/><circle cx="101" cy="58" r="1.6"/><circle cx="106" cy="58" r="1.6"/><circle cx="111" cy="58" r="1.6"/><circle cx="99" cy="64" r="1.6"/><circle cx="104" cy="64" r="1.6"/><circle cx="109" cy="64" r="1.6"/><circle cx="114" cy="64" r="1.6"/></g>
+  <g fill="#C9A227"><circle cx="71" cy="50" r="1.6"/><circle cx="76" cy="50" r="1.6"/><circle cx="81" cy="50" r="1.6"/><circle cx="86" cy="50" r="1.6"/><circle cx="73" cy="56" r="1.6"/><circle cx="78" cy="56" r="1.6"/><circle cx="83" cy="56" r="1.6"/><circle cx="71" cy="62" r="1.6"/><circle cx="76" cy="62" r="1.6"/><circle cx="81" cy="62" r="1.6"/><circle cx="86" cy="62" r="1.6"/></g>
+  <path d="M43 72h16M71 70h16M99 72h16" stroke="#8a8a8a" stroke-width="2.4"/>
+</g>
+<!-- centre: the freestanding wall, the black horizon painting, projected letters -->
+<g filter="url(#geo-p)">
+  <rect x="124" y="28" width="84" height="98" fill="#fbfaf7" class="geo-e"/>
+  <rect x="132" y="46" width="68" height="30" fill="#151515"/>
+  <path d="M138 62c10-3 30-4 46-1 6 1 10 2 14 1" stroke="#b9b9b9" stroke-width="2" fill="none"/>
+</g>
+<g fill="none" stroke="#1F2A44" stroke-width="1" stroke-linecap="round">
+  <use href="#geo-w1" x="133" y="31" class="geo-l1"/>
+  <use href="#geo-w2" x="131" y="31" class="geo-l2"/>
+</g>
+<!-- the three hulls on fine wires -->
+<path d="M158 22v58M192 22v56M134 22v68M168 22v68M146 22v82M180 22v82" stroke="#b5b5b5" stroke-width=".4"/>
+<g class="geo-h1" filter="url(#geo-p)"><path d="M146 76c16 5 40 5 56-2-3 7-14 12-28 12s-24-4-28-10z" fill="#C9A227" class="geo-e"/><path d="M152 80c14 3 32 3 44-1" stroke="#8a6d14" stroke-width="1" fill="none"/></g>
+<g class="geo-h2" filter="url(#geo-p)"><path d="M122 88c16 6 42 6 58-2-3 8-16 13-30 13s-24-5-28-11z" fill="#d9b43a" class="geo-e"/><path d="M128 92c14 4 34 4 46-1" stroke="#8a6d14" stroke-width="1" fill="none"/></g>
+<g class="geo-h3" filter="url(#geo-p)"><path d="M132 102c18 5 44 5 60-2-3 8-16 13-31 13s-25-5-29-11z" fill="#7A1E1E" class="geo-e"/><path d="M138 106c14 3 34 3 48-1" stroke="#4a1010" stroke-width="1" fill="none"/></g>
+<!-- right: translucent banners of scrambled letters, a big '47' -->
+<g filter="url(#geo-p)">
+  <g class="geo-ban"><rect x="216" y="22" width="24" height="96" fill="#e8e6e0" opacity=".92" class="geo-e"/>
+    <text x="219" y="50" font-family="sans-serif" font-size="13" font-weight="700" fill="#151515">47</text>
+    <g fill="none" stroke="#151515" stroke-width="1"><use href="#geo-w1" transform="translate(219 60) scale(.28)"/><use href="#geo-w2" transform="translate(219 70) scale(.28)"/><use href="#geo-w1" transform="translate(219 88) scale(.28)"/></g>
+    <path d="M220 30h16M220 34h10M220 80h14M222 100h12M218 108h18" stroke="#151515" stroke-width="1.4"/></g>
+  <g class="geo-ban" style="animation-delay:-2s"><rect x="244" y="22" width="22" height="92" fill="#dcdad4" opacity=".92" class="geo-e"/>
+    <path d="M248 30l6 6m0-6l-6 6M258 30h4M248 46h14M250 52h8M248 70h14M248 92h10" stroke="#151515" stroke-width="1.4"/>
+    <g fill="none" stroke="#151515" stroke-width="1"><use href="#geo-w2" transform="translate(247 58) scale(.26)"/><use href="#geo-w1" transform="translate(247 78) scale(.26)"/><use href="#geo-w2" transform="translate(247 100) scale(.26)"/></g></g>
+</g>
+<!-- sound with no source: curls pop up in turn -->
+<g fill="none" stroke="#5A3A24" stroke-width="1.2" stroke-linecap="round">
+  <path class="geo-snd" style="transform-origin:34px 98px" d="M34 94c2 2 2 6 0 8M38 92c3 3 3 9 0 12"/>
+  <path class="geo-snd" style="transform-origin:286px 40px;animation-delay:4s" d="M286 36c-2 2-2 6 0 8M282 34c-3 3-3 9 0 12"/>
+  <path class="geo-snd" style="transform-origin:212px 30px;animation-delay:8s" d="M212 26c2 2 2 6 0 8M216 24c3 3 3 9 0 12"/>
+</g>
+<!-- front: speckled terrazzo, a faded compass star, the black cube seats -->
+<rect y="124" width="320" height="56" fill="#d9cdb8"/>
+<path d="M160 136l6 10 18 4-18 4-6 10-6-10-18-4 18-4z" fill="#c6b79c" opacity=".7"/>
+<g fill="#a89a82"><circle cx="20" cy="134" r=".9"/><circle cx="52" cy="160" r="1.1"/><circle cx="88" cy="140" r=".9"/><circle cx="120" cy="170" r="1"/><circle cx="200" cy="138" r="1"/><circle cx="232" cy="166" r="1.1"/><circle cx="268" cy="146" r=".9"/><circle cx="300" cy="170" r="1"/><circle cx="140" cy="132" r=".8"/><circle cx="180" cy="174" r="1"/></g>
+<g filter="url(#geo-p)">
+  <rect x="222" y="112" width="16" height="14" fill="#1b1b1b" class="geo-e"/><path d="M225 116h10v6h-10z" fill="#6c6c6c"/>
+  <rect x="244" y="114" width="14" height="12" fill="#1b1b1b" class="geo-e"/><path d="M247 117h8v5h-8z" fill="#8c8c8c"/>
+</g>
+</svg>

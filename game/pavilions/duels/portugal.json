@@ -1,0 +1,280 @@
+{
+  "id": "portugal",
+  "version": 2,
+  "note": "A precise, playful, slightly spooky sentinel-engineer (Alexandre Estrela) who talks signals, feeds and nodes and defers to the catfish; rattled, they check the seismic feed mid-sentence and claim to have sensed your argument yesterday. Jokes stay on the twitching, the desktop mountain, the catfish and the five-city network; never real earthquakes or their victims (1755 included), no gross-out about the animal parts, no prize talk (they withdrew from the Visitors’ Lions), and the opening-day strike is left alone.",
+  "where": { "en": "Outside the Portugal Pavilion, on the Grand Canal by the traghetto" },
+  "intro": { "en": "the Portugal Pavilion’s artist" },
+  "crowd": ["tourist","tourist","tourist","influencer","influencer","influencer","critic","critic","student","student","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": { "en": "There you are. The Réplicas twitched twenty minutes ago, three calli away. A whisker, then a wing. We knew it was you. The catfish knows first." },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
+            "text": { "en": "We swear the fly’s wing moved before we turned the corner." },
+            "react": { "en": "It did. It does. It senses intention. Yours was very… crimson." } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "The catfish could have warned us about the bridge." },
+            "react": { "en": "It did. You weren’t listening. Nobody listens to the catfish." } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": { "en": "Or it was the vaporetto." },
+            "react": { "en": "The vaporetto has a different signature. Lower. Sadder. We know the vaporetto." } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": { "en": "Our pavilion is wired to the whole planet. Every tremor, anywhere, reaches this room in real time. Yours is wired to… Aram’s phone?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": { "en": "Yours listens to the planet. Ours makes a city listen to us. Same system, other direction." },
+            "react": { "en": "Input, output. Hm. You’re a transmitter. Low bandwidth. But I’ll allow it." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Wired to the planet, and the biggest thing on the wall is a screensaver." },
+            "react": { "en": "A desktop landscape. From 2017. It has more history than most mountains in this Biennale." } },
+          { "tac": "deflect", "plays": ["student"], "rapport": 0,
+            "text": { "en": "Ours is wired to the students. They also twitch before anything happens." },
+            "react": { "en": "Then they’re sentinels. Feed them. Sentinels run on snacks." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They check a seismic feed on their phone, mid-sentence." },
+        "they": { "en": "Right now, somewhere, a tiny tremor, and in there a whisker answers. A live system, five cities, no off switch. What does a unit sense? Weather?" },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
+            "text": { "en": "A collector asked us if your mountain comes as a print. We said check your settings." },
+            "react": { "en": "It’s not a print. It’s a SIGNAL. Tell them it’s not in their settings. Not that version." } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "A unit senses when it’s about to be lifted. Then it gets heavier." },
+            "react": { "en": "Ha. Anticipation. That’s my whole thesis. Your plaster has read my thesis." } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": { "en": "So generous of the planet to do your editing for you." },
+            "react": { "en": "The planet is the best editor I’ve ever had. It never asks for a wall text." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "You checked your phone mid-sentence. Was that a tremor or a text?" },
+            "react": { "en": "Both are signals. That one was a text. From Lima. Their Réplica is fine. Thank you for asking." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "See how they all lean in, waiting for the next twitch? That’s attention. A procession gets looked at. A sentinel gets watched." },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": { "en": "Fair. Mostly we get looked at by people trying to get past." },
+            "react": { "en": "Still a signal. Weak, but persistent. Like a whisker." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Waiting for a twitch is also how people watch a fishing float." },
+            "react": { "en": "A float! That’s the catfish’s point of view entirely. You understood more than you meant to." } },
+          { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
+            "text": { "en": "When nothing twitches, is the work still on?" },
+            "react": { "en": "Always. Waiting is the work. The twitch is just the receipt." } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": { "en": "The real question. My creatures seem to twitch BEFORE the alert arrives. Do they sense what’s coming, or do they cause it? I honestly don’t know." },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "Every good work arrives a little before its explanation. Yours just has the data." },
+            "react": { "en": "Before its explanation. Yes. The wall text always arrives late. Like the alert." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": { "en": "Or the alert’s just slow. Have you tried the Wi-Fi in Venice?" },
+            "react": { "en": "Latency is accounted for. Twice. The catfish is faster than the Wi-Fi." } },
+          { "tac": "flatter", "plays": ["student"], "rapport": 2,
+            "text": { "en": "Our students have argued about that since they saw it. Nobody’s won." },
+            "react": { "en": "Good. Don’t let anyone win. An open argument is a sentinel too." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They say they sensed this argument coming yesterday." },
+        "they": { "en": "I knew you’d say that. I felt it yesterday, a little spike at four o’clock. Your argument arrived before you did. Cause and effect, slipping." },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": { "en": "Then you know how this ends. Tell us. We have a Cross to get home." },
+            "react": { "en": "It ends with you walking away. That’s not a prophecy. That’s your practice." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": { "en": "A collector told us they felt the same spike. At dinner. After the third glass." },
+            "react": { "en": "The third glass is a well-known sensor. Not peer-reviewed. Very sensitive." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "If you felt it yesterday, why did you let us talk?" },
+            "react": { "en": "Data has to be confirmed. You confirmed it. Very slowly. Thank you." } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "So you predicted this conversation. Can you predict who wins it?" },
+            "react": { "en": "The catfish has not commented. The catfish rarely comments. Next question." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Ask them. Who heard the green call in there this morning? Every hand. Who felt the Armenian walk go past? Ah. Some feet. Maybe." },
+        "replies": [
+          { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
+            "text": { "en": "And who understood what the call was saying?" },
+            "react": { "en": "Nobody. That’s why it’s a call and not a caption." } },
+          { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
+            "text": { "en": "Feet are sensors too. Ask anyone who crossed the Rialto in sandals." },
+            "react": { "en": "Ha. Sole sensitivity. That’s a real field. I’ll send you a paper." } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "That green call is the best sound in the Biennale. Better than any bell." },
+            "react": { "en": "Don’t tell Austria. Actually, do tell Austria." } }
+        ]
+      }
+    },
+    {
+      "move": "wall-text",
+      "even": {
+        "they": { "en": "My curators call it a cybernetic system with animal sensitivity. I call it a very nervous room. What does your wall text say? Mine says ‘slip’ a lot." },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Ours says ‘durational’. Our feet use other words." },
+            "react": { "en": "Feet are honest. Wall texts are anticipatory. They describe the work you’ll see once you’ve read them." } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "Animal sensitivity. In front of a desktop mountain. Bold." },
+            "react": { "en": "The mountain is the habitat. The creatures are the sensitivity. Read it again. Slower." } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "Ours is still drying." },
+            "react": { "en": "A wet wall text. Honestly? The most alive one in Venice." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They glance at the feed. Then at you. Then at the feed." },
+        "they": { "en": "Ours calls the Réplicas digital sentinels. SENTINELS. They keep watch for the planet. Your units keep… wherever you put them, mostly." },
+        "replies": [
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": { "en": "How do you keep a sentinel interested for six months? Ours drift off by noon." },
+            "react": { "en": "Feed them signals. Small, constant, unpredictable. Like students. Write that down." } },
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "Standing where you’re put is what sentinels do. Ours get put somewhere new every day." },
+            "react": { "en": "…Mobile sentinels. That’s a network. That is annoyingly a network." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Your sentinels stand on poles. Ours ride on students. Ours complain more." },
+            "react": { "en": "Complaint is a signal. Mine don’t complain. Mine twitch. It’s more dignified." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": { "en": "That’s the third look at the feed. Waiting for a better argument to come in?" },
+            "react": { "en": "Waiting for a signal. Arguments are signals. Yours just came in. Faint." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Everyone reads our wall text. People stand in the dark reading every word, waiting for a twitch. When did anyone last read yours to the end?" },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "Yours is the only wall text people read hoping it will move." },
+            "react": { "en": "It won’t. But now everyone will watch it to make sure. Thank you." } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": { "en": "They read it to the end because it’s too dark to find the exit." },
+            "react": { "en": "The exit is on the left. It doesn’t twitch either. Small mercies." } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "Ours you can only read while walking. Very fast." },
+            "react": { "en": "A walking wall text. The latency must be terrible." } }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": { "en": "We have Réplicas in San Francisco, Los Angeles, Lima, Mexico City and Lisbon, all twitching together. Where else does your walk walk? Asking for the network." },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": { "en": "A museum in Yerevan has asked for a walk. We said only if the Réplicas come." },
+            "react": { "en": "Yerevan. A node. I’ll ask the catfish. The catfish loves a new node." } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "We have one city. It’s mostly water. We’re still on the first node." },
+            "react": { "en": "One node, known deeply. Fine. Very analogue. Very Venetian." } },
+          { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
+            "text": { "en": "Five cities. You’re the only pavilion with franchises." },
+            "react": { "en": "Not franchises. NODES. A franchise sells sandwiches. A node senses things." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They name the five cities again, a little faster each time." },
+        "they": { "en": "San Francisco, Los Angeles, Lima, Mexico City, Lisbon: one nervous system. And yours? One city, one Cross, one very tired student?" },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "Five museums, one nervous system. That’s real institutional choreography." },
+            "react": { "en": "Choreography. Yes. Mostly emails. Beautiful, synchronised emails." } },
+          { "tac": "confess", "plays": ["student"], "rapport": 0,
+            "text": { "en": "Several tired students. We rotate them." },
+            "react": { "en": "A rota! That’s a network. A small one. With blisters." } },
+          { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
+            "text": { "en": "Five cities, and the same screensaver in all of them." },
+            "react": { "en": "Not a screensaver. A habitat. It just happens to be on everyone’s laptop." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "Faster every time. Does the list twitch too?" },
+            "react": { "en": "…The list is stable. The list is fine. San Francisco, Los Angeles, Lima…" } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Look, everyone: five cities, one system, live. And the Armenians have a very nice campo. Which campo is it? It keeps changing." },
+        "replies": [
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
+            "text": { "en": "It changes daily. People ask us for directions, and we send them to you." },
+            "react": { "en": "Send them! The dark helps. They come out calmer than they went in." } },
+          { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
+            "text": { "en": "It keeps changing. That’s our network. Every campo is a node for an afternoon." },
+            "react": { "en": "A node for an afternoon. Ugh. That’s good. A temporary node. I’m writing it down." } },
+          { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
+            "text": { "en": "Ours fits in a campo. Yours needs five museums and a satellite." },
+            "react": { "en": "No satellite. Fibre. The satellite is a rumour. Everybody loves a rumour." } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": { "en": "Between us: the hard part is the quiet. Long minutes in the dark, everyone waiting, nothing twitching. What’s your quiet part?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Mornings. The Cross against the wall, nobody sure who’s carrying it today." },
+            "react": { "en": "Waiting for the signal to move. Yes. Every sentinel knows that morning." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": 1,
+            "text": { "en": "When the gelato place by the bridge is closed." },
+            "react": { "en": "Then come here. It’s dark, it’s cool, nothing is for sale. Very restful." } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -2,
+            "text": { "en": "Ours has no quiet part. The city never stops moving." },
+            "react": { "en": "Then you never hear anything. The quiet is where the signal is. Ask the catfish." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They mention that the catfish saw this conversation coming." },
+        "they": { "en": "Off the record: I don’t know if they sense it or cause it. Some days I think they’re just very good at being nervous. Do you ever not know what yours does?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Every day. We carry it, people follow, and we don’t know why. That’s the work." },
+            "react": { "en": "Not knowing, out loud, in public. That’s the most honest system in Venice." } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "We know what ours does. It gets stuck on bridges." },
+            "react": { "en": "That’s a signal too. The bridge is talking. You’re not listening." } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "Being very good at being nervous is a real talent. Most artists only manage it at openings." },
+            "react": { "en": "Openings are the worst. Everyone twitches, nobody senses anything." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "The catfish knew. Does the catfish know you’re losing?" },
+            "react": { "en": "The catfish knows everything first. The catfish is not available for comment." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Since everyone’s listening: one day the network will run without me. Five cities, twitching on their own. And yours? Does the walk walk without you?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Not yet. But the students know the way. Some days they lead." },
+            "react": { "en": "Then it already does. That’s a system. You just haven’t noticed you built one." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": { "en": "A collector offered to carry it for us next year. We’re considering it." },
+            "react": { "en": "A collector carrying the work. That’s a signal. Accept. Film it." } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "It walks. We just go with it." },
+            "react": { "en": "That’s not a system, that’s a dog. Dogs are sentinels too. Good dog." } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": { "en": "The crowd follows the Cross and they follow the crowd, watching the feed. A card for Aram: “Our curators. Don’t worry, they’ll know you’re coming.”" },
+    "friends": { "en": "The crowd drifts back into the dark. They don’t. “Come at closing. The Réplicas are calmer then. So am I.”" },
+    "room": { "en": "The crowd is yours. Inside, a single whisker twitches. They insist it’s unrelated." },
+    "cold": { "en": "“I sensed this,” they say, and go back into the dark. You’ve made a rival who will always know you’re coming." },
+    "lost": { "en": "A green call from inside. All twelve file into the dark to wait for the next one. The Cross waits by the traghetto." },
+    "draw": { "en": "Somewhere, a whisker twitches. Everyone looks inside. Nobody won. The catfish, presumably, knew." }
+  }
+}

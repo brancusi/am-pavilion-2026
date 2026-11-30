@@ -1,0 +1,820 @@
+{
+  "id": "philippines",
+  "version": 2,
+  "note": "A soft, lyrical mussel philosopher who thinks in sea verbs (filter, cling, settle) and signs off like a postcard; rattled, they recite container dimensions and shipping logistics. Humour on mussels, panels, stools and the one-container packing only; never the film characters, the seafarers or the Visitors’ Lions.",
+  "where": {
+    "en": "Outside the Philippine Pavilion, in the Artiglierie",
+    "it": "Davanti al Padiglione Filippine, nelle Artiglierie",
+    "hy": "Ֆիլիպինների տաղավարի դիմաց՝ Արտիլյերիեում"
+  },
+  "intro": {
+    "en": "the Philippine Pavilion’s artist",
+    "it": "l’artista del Padiglione Filippine",
+    "hy": "Ֆիլիպինների տաղավարի արվեստագետը"
+  },
+  "crowd": ["tourist","tourist","tourist","influencer","influencer","critic","critic","critic","student","collector","curator","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Dear Armenia, wish you were here. Oh, you are. Welcome. Sit on a stool, stay a while. Everything in here settles eventually. Even visitors.",
+          "it": "Cara Armenia, vorrei che foste qui. Ah, ci siete. Benvenuti. Sedetevi su uno sgabello, restate un po’. Qui dentro tutto si deposita, prima o poi. Anche i visitatori.",
+          "hy": "Սիրելի Հայաստան, երանի այստեղ լինեիք։ Օ՜, այստեղ եք։ Բարի գալուստ։ Նստեք աթոռակին, մի քիչ մնացեք։ Այստեղ ամեն ինչ վերջիվերջո նստվածք է դառնում։ Այցելուներն էլ։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["critic","curator"], "rapport": 2,
+            "text": {
+              "en": "We came in for a minute and stayed for all four films. That never happens to us.",
+              "it": "Siamo entrati per un minuto e siamo rimasti per tutti e quattro i film. A noi non succede mai.",
+              "hy": "Մի րոպեով մտանք ու մնացինք չորս ֆիլմն էլ։ Մեզ հետ այդպես երբեք չի լինում։"
+            },
+            "react": {
+              "en": "That’s the sea working. Slowly, by accumulation. You’ve been accumulated.",
+              "it": "È il mare che lavora. Piano, per accumulo. Siete stati accumulati.",
+              "hy": "Ծովն է աշխատում։ Դանդաղ, կուտակվելով։ Ձեզ կուտակեցին։"
+            } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": {
+              "en": "We can’t stay. The Cross is double-parked in the calle.",
+              "it": "Non possiamo restare. La Croce è in doppia fila nella calle.",
+              "hy": "Չենք կարող մնալ։ Խաչը կալլեում երկրորդ շարքով է կայանված։"
+            },
+            "react": {
+              "en": "Double-parked. You see? Everyone has logistics. Some of us just make it the art.",
+              "it": "In doppia fila. Visto? Tutti hanno la loro logistica. Alcuni ne fanno arte, e basta.",
+              "hy": "Երկրորդ շարքով։ Տեսնո՞ւմ եք։ Բոլորն ունեն լոգիստիկա։ Ուղղակի ոմանք դրանից արվեստ են սարքում։"
+            } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": {
+              "en": "Concrete stools. Very settling.",
+              "it": "Sgabelli di cemento. Molto stabili.",
+              "hy": "Բետոնե աթոռակներ։ Շատ հանդարտեցնող։"
+            },
+            "react": {
+              "en": "Concrete settles everything. That’s what it’s for. Ask any harbour.",
+              "it": "Il cemento sistema tutto. Serve a quello. Chiedete a un porto.",
+              "hy": "Բետոնն ամեն ինչ տեղը դնում է։ Դրա համար է։ Հարցրեք ցանկացած նավահանգստի։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "The whole pavilion fits in one forty-foot container. Twenty panels, each the size of a container door. Logistics as poetry. Does your Cross fit in anything?",
+          "it": "L’intero padiglione sta in un container da quaranta piedi. Venti pannelli, ognuno grande quanto la porta di un container. Logistica come poesia. La vostra Croce entra da qualche parte?",
+          "hy": "Ամբողջ տաղավարը տեղավորվում է մեկ քառասունֆուտանոց բեռնարկղում։ Քսան վահանակ, ամեն մեկը՝ բեռնարկղի դռան չափ։ Լոգիստիկան՝ որպես պոեզիա։ Ձեր Խաչը որևէ բանի մեջ տեղավորվո՞ւմ է։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "One container. The most elegant packing list in Venice.",
+              "it": "Un container. La lista di imballaggio più elegante di Venezia.",
+              "hy": "Մեկ բեռնարկղ։ Վենետիկի ամենանրբագեղ փաթեթավորման ցուցակը։"
+            },
+            "react": {
+              "en": "It’s the most elegant thing I’ve ever written. The wall text came second.",
+              "it": "È la cosa più elegante che abbia mai scritto. Il testo di sala è arrivato secondo.",
+              "hy": "Դա իմ գրած ամենանրբագեղ բանն է։ Պատի տեքստը երկրորդն է։"
+            } },
+          { "tac": "confess", "plays": ["student","tourist"], "rapport": 0,
+            "text": {
+              "en": "It fits in a calle, diagonally, if three students hold their breath.",
+              "it": "Entra in una calle, in diagonale, se tre studenti trattengono il fiato.",
+              "hy": "Կալլեի մեջ տեղավորվում է՝ անկյունագծով, եթե երեք ուսանող շունչները պահեն։"
+            },
+            "react": {
+              "en": "Holding your breath is a kind of container. Very temporary. Very brave.",
+              "it": "Trattenere il fiato è una specie di container. Molto temporaneo. Molto coraggioso.",
+              "hy": "Շունչը պահելն էլ մի տեսակ բեռնարկղ է։ Շատ ժամանակավոր։ Շատ խիզախ։"
+            } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
+            "text": {
+              "en": "Logistics as poetry. So every courier in the Arsenale is now an artist.",
+              "it": "Logistica come poesia. Quindi ogni corriere dell’Arsenale ora è un artista.",
+              "hy": "Լոգիստիկան՝ որպես պոեզիա։ Ուրեմն Արսենալեի ամեն առաքիչ հիմա արվեստագետ է։"
+            },
+            "react": {
+              "en": "They should be. Couriers move more art than curators do. Put them in the credits.",
+              "it": "Dovrebbero esserlo. I corrieri spostano più arte dei curatori. Metteteli nei crediti.",
+              "hy": "Պետք է որ լինեին։ Առաքիչներն ավելի շատ արվեստ են տեղափոխում, քան համադրողները։ Գրեք նրանց տիտրերում։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They start quoting container dimensions, in feet and then in metres.",
+          "it": "Comincia a citare le misure del container, in piedi e poi in metri.",
+          "hy": "Սկսում է թվարկել բեռնարկղի չափերը՝ ֆուտերով, հետո մետրերով։"
+        },
+        "they": {
+          "en": "Forty feet long, eight wide, eight and a half high. Twenty panels at seven by seven feet. It fits exactly. We measured twice. Have you measured the Cross?",
+          "it": "Quaranta piedi di lunghezza, otto di larghezza, otto e mezzo d’altezza. Venti pannelli da sette per sette. Entrano precisi. Misurato due volte. Voi la Croce l’avete misurata?",
+          "hy": "Երկարությունը՝ քառասուն ֆուտ, լայնությունը՝ ութ, բարձրությունը՝ ութուկես։ Քսան վահանակ՝ յոթը յոթի վրա։ Ճիշտ տեղավորվում են։ Երկու անգամ չափել ենք։ Իսկ Խաչը չափե՞լ եք։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "Thirty-six feet. Your container would take it, with room for a mussel.",
+              "it": "Trentasei piedi. Il vostro container la prenderebbe, con spazio per una cozza.",
+              "hy": "Երեսունվեց ֆուտ։ Ձեր բեռնարկղը կտեղավորեր, ու մի միդիայի տեղ էլ կմնար։"
+            },
+            "react": {
+              "en": "Room for many mussels. That’s the kindest measurement anyone has offered me.",
+              "it": "Spazio per tante cozze. La misura più gentile che qualcuno mi abbia mai offerto.",
+              "hy": "Շատ միդիաների տեղ։ Ինձ երբևէ առաջարկված ամենաբարի չափումը։"
+            } },
+          { "tac": "ask", "plays": ["student"], "rapport": 1,
+            "text": {
+              "en": "How do you load twenty panels without a single scratch?",
+              "it": "Come si caricano venti pannelli senza un graffio?",
+              "hy": "Ինչպե՞ս եք քսան վահանակ բեռնում՝ առանց մի քերծվածքի։"
+            },
+            "react": {
+              "en": "Blankets. Patience. A forklift driver who belongs in the catalogue. Write that down.",
+              "it": "Coperte. Pazienza. Un carrellista che merita il catalogo. Segnatevelo.",
+              "hy": "Ծածկոցներ։ Համբերություն։ Ամբարձիչի վարորդ, որի տեղը կատալոգում է։ Գրի առեք։"
+            } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": -1,
+            "text": {
+              "en": "Measured twice, packed once. Our motto is carried once, apologised twice.",
+              "it": "Misurare due volte, imballare una. Il nostro motto: portare una volta, scusarsi due.",
+              "hy": "Երկու անգամ չափիր, մեկ անգամ փաթեթավորիր։ Մերը՝ մեկ անգամ տանել, երկու անգամ ներողություն։"
+            },
+            "react": {
+              "en": "Apologising is very good logistics. Low cost. High return.",
+              "it": "Scusarsi è ottima logistica. Costo basso. Resa alta.",
+              "hy": "Ներողություն խնդրելը շատ լավ լոգիստիկա է։ Ցածր ծախս։ Բարձր եկամուտ։"
+            } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": {
+              "en": "You’ve switched to feet. We’ve lost the sea entirely.",
+              "it": "Siete passati ai piedi. Il mare l’abbiamo perso del tutto.",
+              "hy": "Անցաք ֆուտերի։ Ծովը լրիվ կորցրինք։"
+            },
+            "react": {
+              "en": "The sea is measured in feet too. Fathoms. It was always logistics.",
+              "it": "Anche il mare si misura in piedi. Le braccia marine. È sempre stata logistica.",
+              "hy": "Ծովն էլ է չափվում ֆուտերով։ Ծովային սաժեններով։ Միշտ էլ լոգիստիկա է եղել։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See how everyone sits? “A refuge”, someone wrote. From the crowds, the queues. From walks too, maybe. No offence. Walks are lovely. From a stool.",
+          "it": "Vedete come stanno tutti seduti? «Un rifugio», ha scritto qualcuno. Dalla folla, dalle code. Forse anche dalle passeggiate. Senza offesa. Le passeggiate sono belle. Da uno sgabello.",
+          "hy": "Տեսնո՞ւմ եք, ինչպես են բոլորը նստած։ «Ապաստան»,— գրել է մեկը։ Ամբոխից, հերթերից։ Գուցե նաև զբոսանքներից։ Չնեղանաք։ Զբոսանքները հրաշալի են։ Աթոռակից։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "None taken. We’d sit too, if the Cross let us.",
+              "it": "Nessuna offesa. Ci siederemmo, se la Croce lo permettesse.",
+              "hy": "Չենք նեղանում։ Մենք էլ կնստեինք, եթե Խաչը թույլ տար։"
+            },
+            "react": {
+              "en": "Then leave it outside. It can wait like a ship at anchor. Very dignified.",
+              "it": "Allora lasciatela fuori. Può aspettare come una nave alla fonda. Molto dignitosa.",
+              "hy": "Ուրեմն դրսում թողեք։ Թող խարիսխ գցած նավի պես սպասի։ Շատ արժանապատիվ է։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "A refuge from walks is a waiting room with good lighting.",
+              "it": "Un rifugio dalle passeggiate è una sala d’attesa con una bella luce.",
+              "hy": "Զբոսանքներից ապաստանը լավ լուսավորությամբ սպասասրահ է։"
+            },
+            "react": {
+              "en": "A waiting room with mussels, four films and a horizon. The best waiting room in Venice.",
+              "it": "Una sala d’attesa con cozze, quattro film e un orizzonte. La migliore sala d’attesa di Venezia.",
+              "hy": "Սպասասրահ՝ միդիաներով, չորս ֆիլմով ու հորիզոնով։ Վենետիկի լավագույն սպասասրահը։"
+            } },
+          { "tac": "elevate", "plays": ["critic"], "rapport": 0,
+            "text": {
+              "en": "A refuge needs someone outside it. We’re the weather you shelter from.",
+              "it": "Un rifugio ha bisogno di qualcuno fuori. Noi siamo il maltempo da cui ripararsi.",
+              "hy": "Ապաստանին պետք է մեկը, ով դրսում է։ Մենք այն եղանակն ենք, որից թաքնվում են։"
+            },
+            "react": {
+              "en": "The weather. Yes. You’ll be in the next film. Narrated by a cloud.",
+              "it": "Il maltempo. Sì. Sarete nel prossimo film. Narrato da una nuvola.",
+              "hy": "Եղանակը։ Այո։ Հաջորդ ֆիլմում կլինեք։ Պատմողը՝ ամպ։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "Our new film is narrated by mussels, on a farm in the bay. A real question: can a mollusc be a narrator? Or is that just a voice-over with a shell?",
+          "it": "Il nostro nuovo film è narrato dalle cozze, in un allevamento nella baia. Domanda seria: un mollusco può essere un narratore? O è solo una voce fuori campo col guscio?",
+          "hy": "Մեր նոր ֆիլմը պատմում են միդիաները՝ ծովածոցի մի ֆերմայում։ Լուրջ հարց՝ փափկամարմինը կարո՞ղ է պատմող լինել։ Թե՞ դա պարզապես խեցիով կադրային ձայն է։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": {
+              "en": "Mussels filter everything. That’s more than most narrators manage.",
+              "it": "Le cozze filtrano tutto. È più di quanto riesca alla maggior parte dei narratori.",
+              "hy": "Միդիաներն ամեն ինչ զտում են։ Պատմողների մեծ մասն այդքան չի կարողանում։"
+            },
+            "react": {
+              "en": "They filter, they cling, they gather. Three verbs every curator should learn.",
+              "it": "Filtrano, si aggrappano, si raccolgono. Tre verbi che ogni curatore dovrebbe imparare.",
+              "hy": "Զտում են, կառչում, հավաքվում։ Երեք բայ, որ ամեն համադրող պիտի սովորի։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": 0,
+            "text": {
+              "en": "Finally, a voice-over that doesn’t over-explain.",
+              "it": "Finalmente una voce fuori campo che non spiega troppo.",
+              "hy": "Վերջապես կադրային ձայն, որ ավելորդ չի բացատրում։"
+            },
+            "react": {
+              "en": "They’re very discreet. They never give away the ending. They’ve seen too many.",
+              "it": "Sono molto discrete. Non svelano mai il finale. Ne hanno visti troppi.",
+              "hy": "Շատ զուսպ են։ Երբեք ավարտը չեն բացում։ Չափից շատ են տեսել։"
+            } },
+          { "tac": "counter", "plays": ["influencer","student"], "rapport": -1,
+            "text": {
+              "en": "A mussel narrator. Does the mussel get a fee, or just exposure?",
+              "it": "Una cozza narratrice. La cozza prende un compenso, o solo visibilità?",
+              "hy": "Միդիա-պատմող։ Միդիան հոնորար ստանո՞ւմ է, թե միայն ճանաչում։"
+            },
+            "react": {
+              "en": "Paid in plankton. A fair rate. Better than most artist fees.",
+              "it": "Pagata in plancton. Tariffa onesta. Meglio di tanti compensi d’artista.",
+              "hy": "Պլանկտոնով են վճարում։ Արդար գին։ Արվեստագետների հոնորարների մեծ մասից լավ։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They describe the mussel farm’s harvest schedule, unprompted.",
+          "it": "Recita il calendario di raccolta delle cozze, senza che nessuno chieda.",
+          "hy": "Առանց հարցնելու պատմում է միդիաների բերքահավաքի ժամանակացույցը։"
+        },
+        "they": {
+          "en": "The mussels speak slowly. Like the sea. Like care. Not like… a Cross being shouted down a calle. But I’m sure yours narrates too. In its way.",
+          "it": "Le cozze parlano piano. Come il mare. Come la cura. Non come… una Croce gridata giù per una calle. Ma di sicuro anche la vostra racconta. A modo suo.",
+          "hy": "Միդիաները դանդաղ են խոսում։ Ծովի պես։ Հոգատարության պես։ Ոչ թե… կալլեով գոռգոռոցով տարվող Խաչի պես։ Բայց վստահ եմ՝ ձերն էլ է պատմում։ Յուրովի։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "Ours is mute. After your film we’re thinking of hiring a mussel.",
+              "it": "La nostra è muta. Dopo il vostro film pensiamo di assumere una cozza.",
+              "hy": "Մերը համր է։ Ձեր ֆիլմից հետո մտածում ենք մի միդիա վարձել։"
+            },
+            "react": {
+              "en": "They don’t freelance. They’re very attached. But I can ask.",
+              "it": "Non fanno le freelance. Sono molto attaccate. Ma posso chiedere.",
+              "hy": "Ֆրիլանս չեն անում։ Շատ կառչած են։ Բայց կարող եմ հարցնել։"
+            } },
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": {
+              "en": "Ours narrates by bumping into doorframes. Every bump is a chapter.",
+              "it": "La nostra racconta sbattendo contro gli stipiti. Ogni botta è un capitolo.",
+              "hy": "Մերը պատմում է դռների շրջանակներին բախվելով։ Ամեն բախում մի գլուխ է։"
+            },
+            "react": {
+              "en": "A very physical book. The mussels would approve. They’re very physical too.",
+              "it": "Un libro molto fisico. Le cozze approverebbero. Anche loro sono molto fisiche.",
+              "hy": "Շատ ֆիզիկական գիրք։ Միդիաները հավանություն կտային։ Իրենք էլ են շատ ֆիզիկական։"
+            } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": {
+              "en": "Brave, giving all the best lines to a shellfish.",
+              "it": "Coraggioso, dare tutte le battute migliori a un mollusco.",
+              "hy": "Համարձակ է՝ բոլոր լավագույն տողերը փափկամարմնին տալ։"
+            },
+            "react": {
+              "en": "Brave? It was the only casting choice. The humans kept asking for close-ups.",
+              "it": "Coraggioso? Era l’unica scelta di casting. Gli umani continuavano a chiedere primi piani.",
+              "hy": "Համարձա՞կ։ Դերաբաշխման միակ տարբերակն էր։ Մարդիկ անընդհատ խոշոր պլան էին ուզում։"
+            } },
+          { "tac": "press", "plays": ["critic","tourist"], "rapport": -2,
+            "text": {
+              "en": "You just recited a harvest schedule for a mussel farm. Are you all right?",
+              "it": "Avete appena recitato il calendario di raccolta di un allevamento di cozze. Tutto bene?",
+              "hy": "Հենց նոր անգիր ասացիք միդիաների ֆերմայի բերքահավաքի ժամանակացույցը։ Լա՞վ եք։"
+            },
+            "react": {
+              "en": "The schedule is the story. Everything arrives, eventually. Even me. I’m fine.",
+              "it": "Il calendario è la storia. Tutto arriva, prima o poi. Anche io. Tutto bene.",
+              "hy": "Ժամանակացույցը հենց պատմությունն է։ Ամեն ինչ վերջիվերջո տեղ է հասնում։ Ես էլ։ Լավ եմ։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Look, everyone wants to hear the mussels. Nobody has ever asked to hear a unit. What would a unit say, I wonder? “Please put me down”?",
+          "it": "Guardate, tutti vogliono sentire le cozze. Nessuno ha mai chiesto di sentire un elemento. Cosa direbbe un elemento, mi chiedo? «Per favore, mettimi giù»?",
+          "hy": "Նայեք, բոլորն ուզում են միդիաներին լսել։ Ոչ ոք երբեք չի խնդրել միավոր լսել։ Հետաքրքիր է՝ միավորն ի՞նչ կասեր։ «Խնդրում եմ, իջեցրեք ինձ»։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "Mostly “Wait, I’m still wet.” The students hear it every morning.",
+              "it": "Perlopiù «Aspetta, sono ancora bagnato». Gli studenti lo sentono ogni mattina.",
+              "hy": "Հիմնականում՝ «Սպասեք, դեռ թաց եմ»։ Ուսանողներն ամեն առավոտ լսում են։"
+            },
+            "react": {
+              "en": "Still wet. Like a mussel. You see? We’re the same, you and I. Damp, and patient.",
+              "it": "Ancora bagnato. Come una cozza. Visto? Siamo uguali, noi due. Umidi, e pazienti.",
+              "hy": "Դեռ թաց։ Միդիայի պես։ Տեսնո՞ւմ եք։ Նույնն ենք, դուք ու ես։ Խոնավ ու համբերատար։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "It would say: “At least I’m not on a plate.”",
+              "it": "Direbbe: «Almeno non sono in un piatto».",
+              "hy": "Կասեր՝ «Գոնե ափսեի մեջ չեմ»։"
+            },
+            "react": {
+              "en": "Ha. The mussels heard that. They’re filtering it. Slowly.",
+              "it": "Ah. Le cozze l’hanno sentito. Lo stanno filtrando. Piano.",
+              "hy": "Հա։ Միդիաները լսեցին։ Զտում են։ Դանդաղ։"
+            } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": {
+              "en": "A collector asked a unit that once. The unit said: “Make an offer.”",
+              "it": "Un collezionista l’ha chiesto a un elemento. Risposta: «Fate un’offerta».",
+              "hy": "Մի անգամ մի կոլեկցիոներ հարցրեց միավորին։ Միավորը պատասխանեց՝ «Գին առաջարկեք»։"
+            },
+            "react": {
+              "en": "And the mussels said: “Not for sale.” Very principled, mussels.",
+              "it": "E le cozze hanno detto: «Non siamo in vendita». Molto integre, le cozze.",
+              "hy": "Իսկ միդիաներն ասացին՝ «Վաճառքի չենք»։ Շատ սկզբունքային են միդիաները։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "wall-text",
+      "even": {
+        "they": {
+          "en": "Our text says the minor isn’t about scale but about attention. That’s why the horizon sits at eye level. And yours? Thirty-six feet. Very… major key.",
+          "it": "Il nostro testo dice che il minore non è questione di scala ma di attenzione. Per questo l’orizzonte è ad altezza d’occhi. E il vostro? Trentasei piedi. Molto… tonalità maggiore.",
+          "hy": "Մեր տեքստում ասվում է, որ մինորը ոչ թե մասշտաբի, այլ ուշադրության մասին է։ Դրա համար է հորիզոնն աչքի մակարդակին։ Իսկ ձե՞րը։ Երեսունվեց ֆուտ։ Շատ… մաժոր։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["critic"], "rapport": 2,
+            "text": {
+              "en": "Your horizon is the first thing in Venice that looked us in the eye.",
+              "it": "Il vostro orizzonte è la prima cosa a Venezia che ci ha guardati negli occhi.",
+              "hy": "Ձեր հորիզոնը Վենետիկում առաջին բանն է, որ մեզ աչքերի մեջ նայեց։"
+            },
+            "react": {
+              "en": "The nicest thing anyone has said to a painting all week. It’s blushing. In silver, mostly.",
+              "it": "La cosa più gentile detta a un dipinto in tutta la settimana. Sta arrossendo. In argento, perlopiù.",
+              "hy": "Ամբողջ շաբաթում կտավին ասված ամենաբարի խոսքը։ Կարմրում է։ Հիմնականում՝ արծաթագույն։"
+            } },
+          { "tac": "confess", "plays": ["student","tourist"], "rapport": 0,
+            "text": {
+              "en": "We know. The Cross is in a major key. The units hum along in a minor one.",
+              "it": "Lo sappiamo. La Croce è in maggiore. Gli elementi la accompagnano in minore.",
+              "hy": "Գիտենք։ Խաչը մաժոր է։ Միավորները մինորով են ձայնակցում։"
+            },
+            "react": {
+              "en": "Then you’re a chord. Not bad. A little loud in the middle.",
+              "it": "Allora siete un accordo. Niente male. Un po’ forte nel mezzo.",
+              "hy": "Ուրեմն ակորդ եք։ Վատ չէ։ Մեջտեղում մի քիչ բարձր է։"
+            } },
+          { "tac": "counter", "plays": ["curator","influencer"], "rapport": -1,
+            "text": {
+              "en": "Thirty-six feet carried by hand is attention. Ask the hands.",
+              "it": "Trentasei piedi portati a mano sono attenzione. Chiedete alle mani.",
+              "hy": "Ձեռքով տարվող երեսունվեց ֆուտը ուշադրություն է։ Հարցրեք ձեռքերին։"
+            },
+            "react": {
+              "en": "Fair. The hands are paying attention. The calli are paying for it.",
+              "it": "Giusto. Le mani fanno attenzione. Le calli ne pagano il prezzo.",
+              "hy": "Ճիշտ է։ Ձեռքերն ուշադիր են։ Կալլեներն են վճարում դրա համար։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They estimate, out loud, how many units would fit in their container.",
+          "it": "Stima ad alta voce quanti elementi entrerebbero nel suo container.",
+          "hy": "Բարձրաձայն հաշվում է, թե քանի միավոր կտեղավորվեր իր բեռնարկղում։"
+        },
+        "they": {
+          "en": "Attention, not scale. Though technically, at seven feet by seven, our panels outsize all your units put together. Roughly. I did the maths. Twice.",
+          "it": "Attenzione, non scala. Anche se, tecnicamente, a sette piedi per sette, i nostri pannelli superano tutti i vostri elementi messi insieme. Più o meno. Ho fatto i conti. Due volte.",
+          "hy": "Ուշադրություն, ոչ թե մասշտաբ։ Թեև, տեխնիկապես, յոթը յոթի վրա մեր վահանակները ձեր բոլոր միավորներից միասին մեծ են։ Մոտավորապես։ Հաշվել եմ։ Երկու անգամ։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "Maths checked twice. The most attentive thing we’ve seen this Biennale.",
+              "it": "Conti fatti due volte. La cosa più attenta vista a questa Biennale.",
+              "hy": "Երկու անգամ ստուգված հաշիվ։ Այս Բիենալեում տեսած ամենաուշադիր բանը։"
+            },
+            "react": {
+              "en": "Attention is just maths done lovingly. I’m quoting myself. Don’t tell.",
+              "it": "L’attenzione è matematica fatta con amore. Mi sto citando. Non ditelo a nessuno.",
+              "hy": "Ուշադրությունը սիրով արված մաթեմատիկա է։ Ինքս ինձ եմ մեջբերում։ Ոչ մեկին մի ասեք։"
+            } },
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": {
+              "en": "The students did that maths too. They wanted to know if they could sleep in your container.",
+              "it": "Anche gli studenti hanno fatto quei conti. Volevano sapere se potevano dormire nel vostro container.",
+              "hy": "Ուսանողներն էլ են հաշվել։ Ուզում էին իմանալ՝ կարո՞ղ են ձեր բեռնարկղում քնել։"
+            },
+            "react": {
+              "en": "They could. It’s very calm in there. Smells a little of mussels.",
+              "it": "Potrebbero. Lì dentro c’è molta calma. Sa un po’ di cozze.",
+              "hy": "Կարող են։ Ներսում շատ հանգիստ է։ Մի քիչ միդիայի հոտ է գալիս։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Bigger, yes. But ours doesn’t need a forklift to say hello.",
+              "it": "Più grandi, sì. Ma il nostro non ha bisogno di un muletto per salutare.",
+              "hy": "Ավելի մեծ, այո։ Բայց մերին բարևելու համար ամբարձիչ պետք չէ։"
+            },
+            "react": {
+              "en": "The forklift is how we say hello. Very warmly. Very slowly.",
+              "it": "Il muletto è il nostro modo di salutare. Molto caloroso. Molto lento.",
+              "hy": "Ամբարձիչն է մեր բարևելու ձևը։ Շատ ջերմ։ Շատ դանդաղ։"
+            } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": {
+              "en": "So it IS about scale. You did the maths twice.",
+              "it": "Quindi È questione di scala. Conti fatti due volte.",
+              "hy": "Ուրեմն ՀԵՆՑ մասշտաբի մասին է։ Երկու անգամ եք հաշվել։"
+            },
+            "react": {
+              "en": "…It’s about attention to scale. That’s different. That’s a footnote.",
+              "it": "…È questione di attenzione alla scala. È diverso. È una nota a piè di pagina.",
+              "hy": "…Մասշտաբի նկատմամբ ուշադրության մասին է։ Դա տարբեր է։ Դա ծանոթագրություն է։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "They’re nodding. Attention. A horizon you can sit with. A walk, I think, you mostly just… watch go by?",
+          "it": "Annuiscono. Attenzione. Un orizzonte con cui stare seduti. Una passeggiata, credo, la si guarda soprattutto… passare?",
+          "hy": "Գլխով են անում։ Ուշադրություն։ Հորիզոն, որի հետ կարելի է նստել։ Իսկ զբոսանքին, կարծում եմ, հիմնականում… նայում են անցնելիս։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "Mostly. Unless you pick something up. Then you’re in it till the Rialto.",
+              "it": "Perlopiù. A meno che non prendiate qualcosa in mano. Allora ci siete dentro fino a Rialto.",
+              "hy": "Հիմնականում։ Եթե միայն մի բան ձեռք չվերցնեք։ Այդ դեպքում մեջն եք մինչև Ռիալտո։"
+            },
+            "react": {
+              "en": "Till the Rialto. A long voyage. Do you send postcards from the bridges?",
+              "it": "Fino a Rialto. Un lungo viaggio. Mandate cartoline dai ponti?",
+              "hy": "Մինչև Ռիալտո։ Երկար ճանապարհորդություն։ Կամուրջներից բացիկներ ուղարկո՞ւմ եք։"
+            } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -1,
+            "text": {
+              "en": "A horizon goes by too. You just built one that waits for you.",
+              "it": "Anche un orizzonte passa. Voi ne avete costruito uno che vi aspetta.",
+              "hy": "Հորիզոնն էլ է անցնում։ Դուք պարզապես մեկը կառուցեցիք, որ ձեզ սպասում է։"
+            },
+            "react": {
+              "en": "A horizon that waits. Yes. The most hospitable kind. I’ll take that.",
+              "it": "Un orizzonte che aspetta. Sì. Il tipo più ospitale. Lo prendo.",
+              "hy": "Սպասող հորիզոն։ Այո։ Ամենահյուրընկալ տեսակը։ Վերցնում եմ։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
+            "text": {
+              "en": "Watch it go by. Then watch it come back. It forgot the flag.",
+              "it": "Guardatela passare. Poi guardatela tornare. Ha dimenticato la bandiera.",
+              "hy": "Նայեք՝ անցնում է։ Հետո նայեք՝ վերադառնում է։ Դրոշը մոռացել է։"
+            },
+            "react": {
+              "en": "That happens at sea too. Someone always goes back for the flag.",
+              "it": "Succede anche in mare. Qualcuno torna sempre indietro per la bandiera.",
+              "hy": "Ծովում էլ է պատահում։ Միշտ մեկը հետ է գնում դրոշի համար։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "the-collector",
+      "even": {
+        "they": {
+          "en": "There’s a collector who keeps coming back. Same stool, all four films, never says a word. Do you have one of those? A quiet one?",
+          "it": "C’è un collezionista che continua a tornare. Stesso sgabello, tutti e quattro i film, mai una parola. Ne avete uno anche voi? Uno silenzioso?",
+          "hy": "Մի կոլեկցիոներ կա, որ անընդհատ վերադառնում է։ Նույն աթոռակը, չորս ֆիլմն էլ, ոչ մի բառ։ Դուք էլ ունե՞ք այդպիսին։ Լռակյա՞ց։"
+        },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 2,
+            "text": {
+              "en": "One walked the whole route with us, then asked for the smallest unit. They always want the small one.",
+              "it": "Uno ha fatto tutto il percorso con noi, poi ha chiesto l’elemento più piccolo. Vogliono sempre quello piccolo.",
+              "hy": "Մեկն ամբողջ երթուղին մեզ հետ քայլեց, հետո ամենափոքր միավորն ուզեց։ Միշտ փոքրն են ուզում։"
+            },
+            "react": {
+              "en": "The small one. Of course. Small is how love travels. In a container.",
+              "it": "Il piccolo. Certo. Il piccolo è come viaggia l’amore. In un container.",
+              "hy": "Փոքրը։ Իհարկե։ Սերը փոքրով է ճամփորդում։ Բեռնարկղով։"
+            } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": {
+              "en": "Ours are loud. They ask the price on the bridge, mid-carry.",
+              "it": "I nostri sono rumorosi. Chiedono il prezzo sul ponte, in pieno trasporto.",
+              "hy": "Մերոնք աղմկոտ են։ Գինը կամրջի վրա են հարցնում՝ տանելու կեսին։"
+            },
+            "react": {
+              "en": "Mid-carry! A very bad moment to negotiate. Or a very good one.",
+              "it": "In pieno trasporto! Pessimo momento per trattare. O ottimo.",
+              "hy": "Տանելու կեսի՜ն։ Սակարկելու շատ վատ պահ է։ Կամ շատ լավ։"
+            } },
+          { "tac": "backhand", "plays": ["critic"], "rapport": -1,
+            "text": {
+              "en": "A silent collector on a concrete stool. That’s a very long negotiation.",
+              "it": "Un collezionista silenzioso su uno sgabello di cemento. È una trattativa molto lunga.",
+              "hy": "Լռակյաց կոլեկցիոներ՝ բետոնե աթոռակին։ Շատ երկար սակարկություն է։"
+            },
+            "react": {
+              "en": "We don’t negotiate. We filter. The right offer settles at the bottom, eventually.",
+              "it": "Noi non trattiamo. Filtriamo. L’offerta giusta si deposita sul fondo, prima o poi.",
+              "hy": "Մենք չենք սակարկում։ Զտում ենք։ Ճիշտ առաջարկը վերջիվերջո նստում է հատակին։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They lower their voice and glance, twice, at the same stool.",
+          "it": "Abbassa la voce e lancia un’occhiata, due volte, allo stesso sgabello.",
+          "hy": "Ձայնն իջեցնում է ու երկու անգամ նայում նույն աթոռակին։"
+        },
+        "they": {
+          "en": "The collector asked if the panels can be sold separately. Twenty panels, one horizon. You can’t buy one door of a container. Can you? You can’t.",
+          "it": "Il collezionista ha chiesto se i pannelli si possono vendere separati. Venti pannelli, un orizzonte. Non si compra una porta sola di un container. O sì? No.",
+          "hy": "Կոլեկցիոները հարցրեց՝ վահանակները կարո՞ղ են առանձին վաճառվել։ Քսան վահանակ, մեկ հորիզոն։ Բեռնարկղի մեկ դուռ չես գնի։ Կգնե՞ս։ Չես գնի։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "Selling one panel would be selling one wave. The whole horizon has to go.",
+              "it": "Vendere un pannello sarebbe vendere un’onda. Deve andare via tutto l’orizzonte.",
+              "hy": "Մեկ վահանակ վաճառելը մեկ ալիք վաճառել է։ Պետք է ամբողջ հորիզոնը գնա։"
+            },
+            "react": {
+              "en": "One wave. Yes. That goes in my reply. Very politely.",
+              "it": "Un’onda. Sì. Questo va nella mia risposta. Molto educatamente.",
+              "hy": "Մեկ ալիք։ Այո։ Սա իմ պատասխանի մեջ կգրեմ։ Շատ քաղաքավարի։"
+            } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": {
+              "en": "Our collector asked the same about the units. Then bought the whole rack.",
+              "it": "Il nostro ha chiesto lo stesso degli elementi. Poi ha preso tutta la rastrelliera.",
+              "hy": "Մեր կոլեկցիոներն էլ նույնը հարցրեց միավորների մասին։ Հետո ամբողջ դարակաշարը գնեց։"
+            },
+            "react": {
+              "en": "The whole rack. Was it hard? Saying yes? Asking for a friend. A horizon friend.",
+              "it": "Tutta la rastrelliera. È stato difficile? Dire di sì? Chiedo per un amico. Un amico orizzonte.",
+              "hy": "Ամբողջ դարակաշարը։ Դժվա՞ր էր։ «Այո» ասե՞լը։ Ընկերոջս համար եմ հարցնում։ Հորիզոն ընկերոջ։"
+            } },
+          { "tac": "counter", "plays": ["tourist","critic"], "rapport": -1,
+            "text": {
+              "en": "You can. Shipping companies sell doors all the time.",
+              "it": "Si può. Le compagnie di navigazione vendono porte di continuo.",
+              "hy": "Կարելի է։ Բեռնափոխադրողները անընդհատ դռներ են վաճառում։"
+            },
+            "react": {
+              "en": "They sell containers. The door comes with it. That’s the poetry.",
+              "it": "Vendono container. La porta è compresa. È questa la poesia.",
+              "hy": "Բեռնարկղեր են վաճառում։ Դուռը հետն է գալիս։ Պոեզիան դա է։"
+            } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": {
+              "en": "You keep looking at that stool. Is the collector here now?",
+              "it": "Continuate a guardare quello sgabello. Il collezionista è qui adesso?",
+              "hy": "Անընդհատ նայում եք այդ աթոռակին։ Կոլեկցիոներն այստե՞ղ է հիմա։"
+            },
+            "react": {
+              "en": "…The collector is always here. That’s what makes them a collector. Hello. Later.",
+              "it": "…Il collezionista è sempre qui. È questo che lo rende un collezionista. Ciao. Dopo.",
+              "hy": "…Կոլեկցիոները միշտ այստեղ է։ Դա է նրան կոլեկցիոներ դարձնում։ Բարև։ Հետո։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Three people asked about acquiring the films today. Films travel so easily. A file, a hard drive. And yours, I think, need a van?",
+          "it": "Oggi tre persone hanno chiesto di acquisire i film. I film viaggiano così facilmente. Un file, un hard disk. E i vostri, credo, hanno bisogno di un furgone?",
+          "hy": "Այսօր երեք հոգի հարցրեց ֆիլմերը ձեռք բերելու մասին։ Ֆիլմերն այնքան հեշտ են ճամփորդում։ Մի ֆայլ, մի կոշտ սկավառակ։ Իսկ ձերը, կարծում եմ, ֆուրգոն են ուզո՞ւմ։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "A van, three students and a lot of bungee cord. Honestly, we envy the hard drive.",
+              "it": "Un furgone, tre studenti e tanti elastici. Sinceramente, invidiamo l’hard disk.",
+              "hy": "Ֆուրգոն, երեք ուսանող ու շատ ռետինե պարան։ Անկեղծ ասած՝ կոշտ սկավառակին նախանձում ենք։"
+            },
+            "react": {
+              "en": "Don’t. Hard drives don’t sing on bridges. Your students do, I hear.",
+              "it": "Non fatelo. Gli hard disk non cantano sui ponti. I vostri studenti sì, mi dicono.",
+              "hy": "Մի նախանձեք։ Կոշտ սկավառակները կամրջին չեն երգում։ Ձեր ուսանողները երգում են, լսել եմ։"
+            } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -1,
+            "text": {
+              "en": "A van has more stories in it than any hard drive. Ask a driver.",
+              "it": "Un furgone ha più storie di qualsiasi hard disk. Chiedete a un autista.",
+              "hy": "Ֆուրգոնում ավելի շատ պատմություն կա, քան կոշտ սկավառակում։ Հարցրեք վարորդին։"
+            },
+            "react": {
+              "en": "True. Ask the van. The van goes in the next film. Narrated by the van.",
+              "it": "Vero. Chiedete al furgone. Il furgone sarà nel prossimo film. Narrato dal furgone.",
+              "hy": "Ճիշտ է։ Հարցրեք ֆուրգոնին։ Ֆուրգոնը հաջորդ ֆիլմում կլինի։ Պատմողը՝ ֆուրգոնը։"
+            } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": {
+              "en": "Our units take the vaporetto. They have a monthly pass.",
+              "it": "I nostri elementi prendono il vaporetto. Hanno l’abbonamento.",
+              "hy": "Մեր միավորները վապորետտո են նստում։ Ամսական տոմս ունեն։"
+            },
+            "react": {
+              "en": "A monthly pass. That’s more commitment than most acquisitions.",
+              "it": "Un abbonamento mensile. È più impegno di quasi tutte le acquisizioni.",
+              "hy": "Ամսական տոմս։ Դա ավելի մեծ պարտավորություն է, քան ձեռքբերումների մեծ մասը։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "the-dinner",
+      "even": {
+        "they": {
+          "en": "Dinner tonight, after the screenings. A small table. Mussels, obviously. Will you come? The mussels in the film won’t mind. They’re very forgiving.",
+          "it": "Cena stasera, dopo le proiezioni. Un tavolo piccolo. Cozze, ovviamente. Venite? Le cozze del film non se la prenderanno. Perdonano tutto.",
+          "hy": "Այսօր ընթրիք՝ ցուցադրություններից հետո։ Փոքր սեղան։ Միդիաներ, իհարկե։ Կգա՞ք։ Ֆիլմի միդիաները չեն նեղանա։ Շատ ներողամիտ են։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "We’d love to. We’ll bring the students, if the mussels can share.",
+              "it": "Volentieri. Portiamo gli studenti, se le cozze sono disposte a dividere.",
+              "hy": "Սիրով։ Ուսանողներին էլ կբերենք, եթե միդիաները կիսվեն։"
+            },
+            "react": {
+              "en": "They always share. That’s what they do. Clusters. Come and cluster.",
+              "it": "Dividono sempre. È quello che fanno. A grappoli. Venite a fare grappolo.",
+              "hy": "Միշտ կիսվում են։ Դա է նրանց գործը։ Ողկույզներով։ Եկեք ողկույզ կազմենք։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": 0,
+            "text": {
+              "en": "Mussels, at the mussel pavilion’s dinner? Isn’t that a bit… awkward?",
+              "it": "Cozze, alla cena del padiglione delle cozze? Non è un po’… imbarazzante?",
+              "hy": "Միդիանե՞ր՝ միդիաների տաղավարի ընթրիքին։ Մի քիչ… անհարմար չէ՞։"
+            },
+            "react": {
+              "en": "Very awkward. That’s why we talk about the films. Never the menu.",
+              "it": "Molto imbarazzante. Per questo parliamo dei film. Mai del menù.",
+              "hy": "Շատ անհարմար է։ Դրա համար ֆիլմերից ենք խոսում։ Երբեք՝ ճաշացանկից։"
+            } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -1,
+            "text": {
+              "en": "We’ll come for the films. We’ll order the pasta.",
+              "it": "Veniamo per i film. Ordineremo la pasta.",
+              "hy": "Ֆիլմերի համար կգանք։ Մակարոնեղեն կպատվիրենք։"
+            },
+            "react": {
+              "en": "Pasta. Diplomatic. The narrators thank you.",
+              "it": "La pasta. Diplomatici. I narratori ringraziano.",
+              "hy": "Մակարոնեղեն։ Դիվանագիտական է։ Պատմողները շնորհակալ են։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They have begun planning the dinner like a shipping manifest.",
+          "it": "Ha cominciato a organizzare la cena come una polizza di carico.",
+          "hy": "Սկսել է ընթրիքը պլանավորել բեռնային մանիֆեստի պես։"
+        },
+        "they": {
+          "en": "Eight-thirty, twelve seats. If you bring the Cross it goes in the hall, lengthways, and you sit at the far end. I measured the hall. Of course I did.",
+          "it": "Otto e mezza, dodici posti. Se portate la Croce va nell’ingresso, per lungo, e voi vi sedete in fondo. Ho misurato l’ingresso. Ovvio.",
+          "hy": "Ութն անց կես, տասներկու տեղ։ Եթե Խաչը բերեք, նախասրահում կդնենք՝ երկայնքով, իսկ դուք կնստեք հեռավոր ծայրում։ Նախասրահը չափել եմ։ Իհարկե։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "We’ll leave the Cross outside. It’s used to waiting for us.",
+              "it": "Lasciamo la Croce fuori. È abituata ad aspettarci.",
+              "hy": "Խաչը դրսում կթողնենք։ Սովոր է մեզ սպասել։"
+            },
+            "react": {
+              "en": "Like a ship at anchor. Every good ship waits outside dinner.",
+              "it": "Come una nave alla fonda. Ogni buona nave aspetta fuori dalla cena.",
+              "hy": "Խարիսխ գցած նավի պես։ Ամեն լավ նավ ընթրիքի ժամին դրսում է սպասում։"
+            } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 1,
+            "text": {
+              "en": "Twelve seats, measured. The most caring seating plan in Venice.",
+              "it": "Dodici posti, misurati. La disposizione dei tavoli più premurosa di Venezia.",
+              "hy": "Տասներկու տեղ՝ չափված։ Վենետիկի ամենահոգատար նստեցման պլանը։"
+            },
+            "react": {
+              "en": "Care is measuring for other people. Sit next to me. I measured that too.",
+              "it": "La cura è misurare per gli altri. Sedetevi accanto a me. Ho misurato anche quello.",
+              "hy": "Հոգատարությունն ուրիշների համար չափելն է։ Նստեք կողքիս։ Դա էլ եմ չափել։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": -1,
+            "text": {
+              "en": "We’ll be there by eleven. The calli are tidal.",
+              "it": "Saremo lì per le undici. Le calli vanno a maree.",
+              "hy": "Տասնմեկին այնտեղ կլինենք։ Կալլեներում մակընթացություն է։"
+            },
+            "react": {
+              "en": "Eleven. Fine. We’ll save you the shells.",
+              "it": "Le undici. Va bene. Vi teniamo da parte i gusci.",
+              "hy": "Տասնմեկին։ Լավ։ Խեցիները ձեզ համար կպահենք։"
+            } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": {
+              "en": "A dinner as a manifest. Do we need a customs form?",
+              "it": "Una cena come una polizza di carico. Serve un modulo doganale?",
+              "hy": "Ընթրիք՝ մանիֆեստի պես։ Մաքսային հայտարարագիր պե՞տք է։"
+            },
+            "react": {
+              "en": "…Only for the Cross. Everyone else is cleared. Mostly.",
+              "it": "…Solo per la Croce. Tutti gli altri sono sdoganati. Più o meno.",
+              "hy": "…Միայն Խաչի համար։ Մնացած բոլորը մաքսազերծված են։ Մոտավորապես։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Everyone’s coming: the curators, the press, three collectors, the mussel farmer on a video call. And you? Will you walk? It’s quite far, for a Cross.",
+          "it": "Vengono tutti: i curatori, la stampa, tre collezionisti, l’allevatore di cozze in videochiamata. E voi? Venite a piedi? È lontanuccio, per una Croce.",
+          "hy": "Բոլորը գալիս են՝ համադրողները, մամուլը, երեք կոլեկցիոներ, միդիաների ֆերմերը՝ տեսազանգով։ Իսկ դո՞ւք։ Ոտքո՞վ կգաք։ Խաչի համար բավական հեռու է։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "We’ll walk. We always walk. We’ll be late and very hungry.",
+              "it": "Veniamo a piedi. Sempre a piedi. Arriveremo tardi e affamatissimi.",
+              "hy": "Ոտքով կգանք։ Միշտ ոտքով ենք գալիս։ Ուշ կհասնենք ու շատ սոված։"
+            },
+            "react": {
+              "en": "Late and hungry is the best kind of guest. We’ll keep a plate warm. Pasta, I promise.",
+              "it": "Tardi e affamati: gli ospiti migliori. Vi teniamo un piatto in caldo. Pasta, promesso.",
+              "hy": "Ուշացած ու սոված՝ լավագույն հյուրերը։ Մի ափսե տաք կպահենք։ Մակարոնեղեն, խոստանում եմ։"
+            } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": {
+              "en": "Three collectors? We’ll bring a fourth. They don’t eat mussels either.",
+              "it": "Tre collezionisti? Ne portiamo un quarto. Neanche lui mangia cozze.",
+              "hy": "Երեք կոլեկցիոնե՞ր։ Չորրորդն էլ մենք կբերենք։ Նա էլ միդիա չի ուտում։"
+            },
+            "react": {
+              "en": "A fourth. Generous. The table is full. We’ll pull up a stool.",
+              "it": "Un quarto. Generosi. Il tavolo è pieno. Aggiungiamo uno sgabello.",
+              "hy": "Չորրորդը։ Առատաձեռն է։ Սեղանը լիքն է։ Մի աթոռակ կավելացնենք։"
+            } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": {
+              "en": "A mussel farmer on a video call. The real star of the evening.",
+              "it": "Un allevatore di cozze in videochiamata. La vera star della serata.",
+              "hy": "Միդիաների ֆերմեր՝ տեսազանգով։ Երեկոյի իսկական աստղը։"
+            },
+            "react": {
+              "en": "Yes. Always. The farmer is the star. We’re just the container.",
+              "it": "Sì. Sempre. La star è l’allevatore. Noi siamo solo il container.",
+              "hy": "Այո։ Միշտ։ Աստղը ֆերմերն է։ Մենք ընդամենը բեռնարկղն ենք։"
+            } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the walk, and they follow it to the quay. A postcard for Aram: “Our curator. Wish you were here. You will be. Love, us.”",
+      "it": "La folla segue la passeggiata, e l’artista la segue fino alla riva. Una cartolina per Aram: «La nostra curatela. Vorrei che foste qui. Ci sarete. Con affetto, noi.»",
+      "hy": "Ամբոխը գնում է զբոսանքի հետևից, իսկ նա՝ ամբոխի, մինչև ափ։ Մի բացիկ Արամին՝ «Մեր համադրողը։ Երանի այստեղ լինեիք։ Կլինեք։ Սիրով՝ մենք»։"
+    },
+    "friends": {
+      "en": "The crowd settles back onto the stools. They walk you out. “Come for a film. Sit. Stay. Cling a little. It’s allowed.”",
+      "it": "La folla torna sugli sgabelli. L’artista vi accompagna fuori. «Venite a vedere un film. Sedetevi. Restate. Aggrappatevi un po’. Si può.»",
+      "hy": "Ամբոխը նորից տեղավորվում է աթոռակներին։ Նա ձեզ ճանապարհում է։ «Եկեք ֆիլմ դիտելու։ Նստեք։ Մնացեք։ Մի քիչ կառչեք։ Թույլատրվում է»։"
+    },
+    "room": {
+      "en": "The crowd is yours. Behind you they’re reciting container dimensions to the mussels. The mussels say nothing.",
+      "it": "La folla è vostra. Alle vostre spalle, l’artista recita alle cozze le misure del container. Le cozze non dicono niente.",
+      "hy": "Ամբոխը ձերն է։ Ձեր թիկունքում նա բեռնարկղի չափերն է թվարկում միդիաներին։ Միդիաները ոչինչ չեն ասում։"
+    },
+    "cold": {
+      "en": "“Lovely to see you,” they say, softly, and go back inside. The horizon has never looked further away.",
+      "it": "«Che bello vedervi», dice, piano, e torna dentro. L’orizzonte non è mai sembrato così lontano.",
+      "hy": "«Ուրախ եմ ձեզ տեսնել»,— ասում է մեղմ ու վերադառնում ներս։ Հորիզոնը երբեք այսքան հեռու չէր թվացել։"
+    },
+    "lost": {
+      "en": "All twelve sit down on the stools at once, and stay. They give you a small wave, like a postcard. Wish you were here.",
+      "it": "Tutti e dodici si siedono sugli sgabelli insieme, e restano. Vi fanno un piccolo saluto, come una cartolina. Vorrei che foste qui.",
+      "hy": "Տասներկուսն էլ միանգամից նստում են աթոռակներին ու մնում։ Փոքրիկ ձեռքով են անում ձեզ՝ բացիկի պես։ Երանի այստեղ լինեիք։"
+    },
+    "draw": {
+      "en": "The screens in the horizon light up one by one, like portholes. Everyone turns to watch. Nobody notices who won.",
+      "it": "Gli schermi nell’orizzonte si accendono uno alla volta, come oblò. Tutti si voltano a guardare. Nessuno nota chi ha vinto.",
+      "hy": "Հորիզոնի էկրանները մեկ առ մեկ վառվում են՝ իլյումինատորների պես։ Բոլորը շրջվում են նայելու։ Ոչ ոք չի նկատում, թե ով հաղթեց։"
+    }
+  }
+}

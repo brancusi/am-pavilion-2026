@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- The Silence of the Mole (Czech and Slovak Republics, 2026), as a paper cutout. In the long charcoal gallery the
+     film plays at the far end: Mr M. in his shaggy coat and pink snout sits by a big molehill, nodding, snout
+     twitching, soil trickling down; the steel discs on their poles tremble as if something hums underground; a
+     visitor tiptoes between the silent instruments and freezes to listen. One 12 s loop. -->
+<defs>
+  <filter id="cz-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#000" flood-opacity=".4"/></filter>
+  <clipPath id="cz-s"><rect x="92" y="30" width="136" height="76"/></clipPath>
+  <style>
+    .cz-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .cz-nod { transform-origin: 152px 78px; animation: cz-nod 4s ease-in-out infinite; }
+    .cz-sn { transform-origin: 159px 70px; animation: cz-sn 4s linear infinite; }
+    .cz-soil { animation: cz-soil 3s ease-in infinite; }
+    .cz-hum { transform-box: fill-box; transform-origin: 50% 100%; animation: cz-hum .3s linear infinite alternate; }
+    .cz-tip { animation: cz-tip 12s ease-in-out infinite; }
+    .cz-hd { transform-origin: 220px 103px; animation: cz-hd 12s ease-in-out infinite; }
+    @keyframes cz-nod { 0%, 30%, 100% { transform: rotate(0); } 45% { transform: rotate(10deg); } 60% { transform: rotate(0); } }
+    @keyframes cz-sn { 0%, 70%, 100% { transform: rotate(0); } 74% { transform: rotate(-8deg); } 78% { transform: rotate(5deg); } 82% { transform: rotate(-6deg); } 86% { transform: rotate(0); } }
+    @keyframes cz-soil { 0% { transform: translate(0, 0); opacity: 1; } 100% { transform: translate(5px, 16px); opacity: 0; } }
+    @keyframes cz-hum { from { transform: rotate(-1.5deg); } to { transform: rotate(1.5deg); } }
+    @keyframes cz-tip { 0% { transform: translate(-18px, 0); } 8% { transform: translate(-14px, -2px); } 16% { transform: translate(-10px, 0); } 24% { transform: translate(-6px, -2px); } 32% { transform: translate(-2px, 0); } 40% { transform: translate(2px, -2px); } 44%, 80% { transform: translate(2px, -2px); } 100% { transform: translate(-18px, 0); } }
+    @keyframes cz-hd { 0%, 46%, 80%, 100% { transform: rotate(0); } 52%, 74% { transform: rotate(-14deg); } }
+    @media (prefers-reduced-motion: reduce) { .cz-nod, .cz-sn, .cz-soil, .cz-hum, .cz-tip, .cz-hd { animation: none; } }
+  </style>
+</defs>
+<!-- back: white upper wall and roof trusses, the charcoal textile band -->
+<rect width="320" height="180" fill="#EDEBE6"/>
+<path d="M0 4h320M0 20h320M0 4l20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16" stroke="#cfccc5" stroke-width="1.4" fill="none"/>
+<rect y="58" width="320" height="70" fill="#2B2826"/>
+<path d="M0 58h320" stroke="#4a4642" stroke-width="1"/>
+<!-- the screen at the far end: meadow, lake, molehill, Mr M. -->
+<g filter="url(#cz-p)"><rect x="88" y="26" width="144" height="84" fill="#141312" class="cz-e"/></g>
+<g clip-path="url(#cz-s)">
+  <rect x="92" y="30" width="136" height="76" fill="#cfe0e6"/>
+  <path d="M92 52c20-6 40-2 60-4s40-6 76-2v12H92z" fill="#7d9a5a"/>
+  <path d="M92 56h136v8H92z" fill="#5f8fae"/>
+  <rect x="92" y="64" width="136" height="42" fill="#6E8F3A"/>
+  <path d="M100 84l3-4M112 92l2-5M206 90l3-4M218 82l2-4M124 100l2-4" stroke="#557030" stroke-width="1"/>
+  <path d="M174 98c2-14 12-22 20-22s18 8 20 22z" fill="#4a3020"/>
+  <g fill="#6b4a30"><circle class="cz-soil" cx="192" cy="78" r="1.2"/><circle class="cz-soil" cx="196" cy="78" r="1" style="animation-delay:-1s"/><circle class="cz-soil" cx="189" cy="79" r="1.1" style="animation-delay:-2s"/></g>
+  <path d="M138 98c0-8 2-18 8-22h12c6 4 8 14 8 22z" fill="#5a3a22"/>
+  <path d="M139 98l2-4 2 4 2-4 2 4 2-4 2 4 2-4 2 4 2-4 2 4 2-4 2 4M141 86l2 3M161 84l-2 3M150 80v4" stroke="#3e2716" stroke-width="1" fill="none"/>
+  <g class="cz-nod">
+    <circle cx="152" cy="70" r="6" fill="#e0b898"/><path d="M146 69c0-6 3-8 6-8s6 2 6 6l-2-2-4 1-3-1z" fill="#c6c4c0"/>
+    <g class="cz-sn"><path d="M157 68.4l6.6 2.2c1.2.5 1.2 1.5 0 2l-6.6 1.6z" fill="#f0a0a8"/><circle cx="164" cy="71.6" r=".9" fill="#b0606a"/></g><path d="M149.6 69.6c-1.4-1-2.4 1-1 2.4" stroke="#c99a78" stroke-width="1" fill="none"/>
+    <circle cx="155.4" cy="68.4" r=".8" fill="#1b1a17"/>
+  </g>
+  <rect x="92" y="98" width="136" height="8" fill="#141312" opacity=".55"/>
+  <text x="160" y="104" font-family="Arial, sans-serif" font-size="5" text-anchor="middle" fill="#fffcf5">He is known as Mr. M.</text>
+</g>
+<!-- left: the steel discs on poles, the blue box and the ear -->
+<g filter="url(#cz-p)">
+  <g class="cz-hum"><path d="M52 128V82" stroke="#8A8F94" stroke-width="1.4"/><ellipse cx="52" cy="81" rx="6" ry="2" fill="#b9bdc1" class="cz-e"/></g>
+  <g class="cz-hum" style="animation-delay:-.15s"><path d="M66 128V68" stroke="#8A8F94" stroke-width="1.4"/><ellipse cx="66" cy="67" rx="7" ry="2.2" fill="#b9bdc1" class="cz-e"/></g>
+  <g class="cz-hum" style="animation-delay:-.1s"><path d="M79 128V92" stroke="#8A8F94" stroke-width="1.4"/><ellipse cx="79" cy="91" rx="5" ry="1.8" fill="#b9bdc1" class="cz-e"/></g>
+  <path d="M46 128h12M60 128h12M74 128h10" stroke="#8A8F94" stroke-width="2"/>
+  <rect x="12" y="76" width="16" height="16" fill="#2f4f9a" class="cz-e"/>
+  <path d="M34 76c6 0 8 5 8 9s-2 6-4 8c-1 2-2 3-4 3" stroke="#c9ccd0" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+</g>
+<!-- right: the bundle of tall wooden pipes, empty black shelves -->
+<g filter="url(#cz-p)">
+  <path d="M236 128l3-96h3l3 96zM244 128l2-108h3l2 108zM252 128l2-90h3l2 90zM240 128l2-80h2l2 80zM248 128l1-70h3l1 70z" fill="#B07A4F" class="cz-e"/>
+  <rect x="232" y="124" width="30" height="6" fill="#141312"/>
+  <path d="M270 40h46v88h-46zM270 62h46M270 84h46M270 106h46M292 40v88" stroke="#141312" stroke-width="2.6" fill="none"/>
+</g>
+<!-- front: grey carpet -->
+<rect y="128" width="320" height="52" fill="#6f7175"/><path d="M0 128h320" stroke="#4f5155" stroke-width="1"/>
+<!-- the visitor tiptoeing, then freezing to listen -->
+<g transform="translate(-128 0)"><g class="cz-tip" filter="url(#cz-p)">
+  <path d="M216 120l-2 14h3l2-14zM222 120l5 12-2 2-5-12z" fill="#2a2a2e"/>
+  <path d="M214 104h12l1 17h-14z" fill="#1d1d21" class="cz-e"/><path d="M226 108l4 6-2 6" stroke="#1d1d21" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  <path d="M212 110l-6 6h8z" fill="#b9a27a"/>
+  <g class="cz-hd"><circle cx="220" cy="99" r="4.4" fill="#d6aa86" class="cz-e"/><path d="M215.6 99c0-6 8.8-6 8.8 0-2-1.6-6.8-1.6-8.8 0z" fill="#3a2a1e"/></g>
+</g></g>
+</svg>

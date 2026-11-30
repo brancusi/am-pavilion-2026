@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Entre chien et loup (Canada, 2026), as a paper cutout. Inside the glass pavilion turned Wardian case, lit
+     pink-violet: a white Victoria lily opens on its red-rimmed pad and blushes pink; the pads bob on the dark
+     pond; warm mist puffs from the tubes; droplets run down the glass. One 12 s loop. -->
+<defs>
+  <filter id="ca-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <filter id="ca-b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2"/></filter>
+  <linearGradient id="ca-g" x2="0" y2="1"><stop offset="0" stop-color="#d7a6ea"/><stop offset="1" stop-color="#B77FD6"/></linearGradient>
+  <style>
+    .ca-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .ca-fl { transform-origin: 160px 110px; animation: ca-fl 12s ease-in-out infinite; }
+    .ca-pet { animation: ca-blush 12s ease-in-out infinite; }
+    .ca-bob { animation: ca-bob 3s ease-in-out infinite alternate; }
+    .ca-mist { opacity: 0; transform-box: fill-box; transform-origin: 50% 100%; animation: ca-mist 3s ease-out infinite; }
+    .ca-drop { animation: ca-drop 6s ease-in infinite; }
+    @keyframes ca-fl { 0%, 4% { transform: scale(.25, .35); } 40%, 85% { transform: scale(1, 1); } 100% { transform: scale(.25, .35); } }
+    @keyframes ca-blush { 0%, 45% { fill: #F7F5EE; } 75%, 88% { fill: #ee9fc0; } 100% { fill: #F7F5EE; } }
+    @keyframes ca-bob { from { transform: translateY(-.8px); } to { transform: translateY(.8px); } }
+    @keyframes ca-mist { 0% { opacity: 0; transform: translateY(0) scale(.4); } 20% { opacity: .85; } 100% { opacity: 0; transform: translateY(-26px) scale(1.6); } }
+    @keyframes ca-drop { 0%, 30% { transform: translateY(0); } 100% { transform: translateY(46px); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .ca-fl, .ca-pet, .ca-bob, .ca-mist, .ca-drop { animation: none; } }
+  </style>
+</defs>
+<!-- back: the glowing glass wall, trees dim behind, the brick CANADA wall -->
+<rect width="320" height="180" fill="url(#ca-g)"/>
+<path d="M60 70c4-16 20-22 30-14 6-14 24-16 32-4 10-10 28-8 34 4 10-8 26-4 30 8 10-6 26 0 28 12 12-4 26 4 28 14 10-2 20 4 22 10v14H60z" fill="#a46cc6"/>
+<g fill="#fff" opacity=".22"><path d="M72 0h6l-14 100h-6zM152 0h4l-12 100h-4zM236 0h6l-14 100h-6z"/></g>
+<g filter="url(#ca-p)"><path d="M56 0h4v100h-4zM100 0h3v100h-3zM144 0h3v100h-3zM188 0h3v100h-3zM232 0h3v100h-3zM276 0h3v100h-3zM56 0h264v4H56z" fill="#1e1c26" class="ca-e"/></g>
+<g fill="#eef6ff" opacity=".85"><circle class="ca-drop" cx="82" cy="18" r="1.2"/><circle class="ca-drop" cx="126" cy="30" r="1" style="animation-delay:-2s"/><circle class="ca-drop" cx="210" cy="14" r="1.2" style="animation-delay:-4s"/><circle class="ca-drop" cx="256" cy="34" r="1" style="animation-delay:-1s"/><circle class="ca-drop" cx="170" cy="22" r="1" style="animation-delay:-3s"/></g>
+<g filter="url(#ca-p)">
+  <rect x="-4" y="20" width="60" height="110" fill="#9c4a34" class="ca-e"/>
+  <path d="M-4 30h60M-4 40h60M-4 50h60M-4 60h60M-4 70h60M-4 80h60M-4 90h60M-4 100h60M-4 110h60M-4 120h60M10 20v10M30 20v10M50 20v10M20 30v10M40 30v10M10 40v10M30 40v10M50 40v10M20 50v10M40 50v10M10 60v10M30 60v10M50 60v10M20 70v10M40 70v10M10 80v10M30 80v10M50 80v10M20 90v10M40 90v10M10 100v10M30 100v10M50 100v10M20 110v10M40 110v10" stroke="#b86a50" stroke-width=".8"/>
+  <text x="27" y="46" font-family="Arial, sans-serif" font-weight="700" font-size="7" letter-spacing="1.2" text-anchor="middle" fill="#f3e3c9">CANADA</text>
+</g>
+<!-- the floor -->
+<rect y="128" width="320" height="52" fill="#5c4b66"/>
+<!-- the raised pond -->
+<g filter="url(#ca-p)">
+  <path d="M38 104c20-8 224-8 244 0l4 32H34z" fill="#1E3B3A" class="ca-e"/>
+  <path d="M34 128h252v10H34z" fill="#2b2a30" class="ca-e"/>
+</g>
+<path d="M60 116h40M200 120h50M120 130h60" stroke="#2f5b58" stroke-width="1.2" stroke-linecap="round"/>
+<!-- mist tubes and puffs -->
+<path d="M64 128v-22M256 128v-24" stroke="#d9dde0" stroke-width="1.4"/>
+<g fill="#F7F5EE" filter="url(#ca-b)"><circle class="ca-mist" cx="64" cy="100" r="9"/><circle class="ca-mist" cx="256" cy="98" r="10" style="animation-delay:-1.5s"/><circle class="ca-mist" cx="160" cy="96" r="12" style="animation-delay:-.8s"/><circle class="ca-mist" cx="110" cy="100" r="8" style="animation-delay:-2.2s"/></g>
+<!-- lily pads with their upturned crimson rims -->
+<g filter="url(#ca-p)">
+  <g class="ca-bob"><ellipse cx="90" cy="108" rx="24" ry="5.6" fill="#8E2B3A"/><ellipse cx="90" cy="109" rx="22" ry="4.4" fill="#3E7D3A"/></g>
+  <g class="ca-bob" style="animation-delay:-1s"><ellipse cx="230" cy="110" rx="27" ry="6" fill="#8E2B3A"/><ellipse cx="230" cy="111" rx="25" ry="4.8" fill="#3E7D3A"/></g>
+  <g class="ca-bob" style="animation-delay:-2s"><ellipse cx="118" cy="124" rx="18" ry="4" fill="#8E2B3A"/><ellipse cx="118" cy="124.8" rx="16.4" ry="3.1" fill="#3E7D3A"/></g>
+  <g class="ca-bob" style="animation-delay:-.5s"><ellipse cx="206" cy="125" rx="20" ry="4.2" fill="#8E2B3A"/><ellipse cx="206" cy="125.8" rx="18.4" ry="3.3" fill="#3E7D3A"/></g>
+  <g class="ca-bob" style="animation-delay:-1.5s"><ellipse cx="160" cy="113" rx="40" ry="8.4" fill="#8E2B3A"/><ellipse cx="160" cy="114.4" rx="37" ry="6.6" fill="#3E7D3A"/><path d="M160 114l-30-3M160 114l30-3M160 114l-24 4M160 114l24 4M160 114v6" stroke="#2f6a2c" stroke-width=".7"/></g>
+</g>
+<!-- the Victoria lily opening and blushing -->
+<g class="ca-fl" filter="url(#ca-p)">
+  <g class="ca-pet" fill="#F7F5EE" stroke="#e6d6e0" stroke-width=".6">
+    <path d="M160 110c-14-2-22-8-22-12 8 0 16 6 22 12zM160 110c14-2 22-8 22-12-8 0-16 6-22 12z"/>
+    <path d="M160 110c-10-6-14-16-12-20 6 2 10 12 12 20zM160 110c10-6 14-16 12-20-6 2-10 12-12 20z"/>
+    <path d="M160 110c-4-8-4-18 0-22 4 4 4 14 0 22z"/>
+    <path d="M160 110c-12 0-20-3-24-6 8-2 18 2 24 6zM160 110c12 0 20-3 24-6-8-2-18 2-24 6z"/>
+  </g>
+  <circle cx="160" cy="105" r="3" fill="#f2d56b"/>
+</g>
+</svg>

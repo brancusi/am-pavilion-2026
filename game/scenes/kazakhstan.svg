@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Qoñyr: The Archive of Silence (Kazakhstan, 2026), as a paper cutout. The tall white light-well of the naval museum
+     complex, with its orange shutters and rust-red stair tower: Smail Bayaliyev's felt horse heads stand on end in a herd
+     as a four-beat gallop of sound rings out of the wall speakers, high left to low right (ADYR-ASPAN's Dübir); loose
+     fibres flutter on each beat; the big felt eye opens and closes once; grass sways and dust drifts down. One 8 s loop. -->
+<defs>
+  <filter id="kaz-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <style>
+    .kaz-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .kaz-ring { transform-box: fill-box; transform-origin: 0 50%; opacity: 0; animation: kaz-ring 2s ease-out infinite; }
+    .kaz-fib { transform-box: fill-box; transform-origin: 50% 0; animation: kaz-fib .5s ease-out infinite; }
+    .kaz-lid { transform-box: fill-box; transform-origin: 50% 50%; animation: kaz-eye 8s ease-in-out infinite; }
+    .kaz-grass { transform-box: fill-box; transform-origin: 50% 100%; animation: kaz-grass 2s ease-in-out infinite alternate; }
+    .kaz-dust { opacity: 0; animation: kaz-dust 8s linear infinite; }
+    @keyframes kaz-ring { 0% { transform: scale(.4); opacity: 0; } 10% { opacity: 1; } 45%, 100% { transform: scale(1.5); opacity: 0; } }
+    @keyframes kaz-fib { 0%, 100% { transform: rotate(0); } 20% { transform: rotate(14deg); } 50% { transform: rotate(-6deg); } }
+    @keyframes kaz-eye { 0%, 40%, 60%, 100% { transform: scaleY(1); } 48%, 52% { transform: scaleY(.08); } }
+    @keyframes kaz-grass { from { transform: skewX(-8deg); } to { transform: skewX(8deg); } }
+    @keyframes kaz-dust { 0% { transform: translate(0, 0); opacity: 0; } 15% { opacity: .9; } 85% { opacity: .9; } 100% { transform: translate(10px, 80px); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .kaz-ring, .kaz-fib, .kaz-lid, .kaz-grass, .kaz-dust { animation: none; } }
+  </style>
+</defs>
+<!-- the light-well: white walls, orange shutters, iron balconies, damp at the foot -->
+<rect width="320" height="180" fill="#f2efe8"/>
+<path d="M0 98c20-4 30 6 50 0s30-10 50-2 40 8 60 0 40-8 60 0 30 4 40 0v28h-260z" fill="#c9c4b8"/>
+<path d="M14 104c8-2 14 4 22 0M120 108c10-4 18 2 26 0M200 102c8 2 14-2 20 0" stroke="#aaa598" stroke-width="2" fill="none"/>
+<g filter="url(#kaz-p)">
+  <g fill="#e07b2e" class="kaz-e"><rect x="24" y="14" width="14" height="22"/><rect x="70" y="10" width="14" height="22"/><rect x="200" y="12" width="14" height="22"/><rect x="236" y="16" width="14" height="22"/></g>
+  <path d="M31 14v22M77 10v22M207 12v22M243 16v22" stroke="#b25a1e" stroke-width="1"/>
+  <path d="M22 36h18M68 32h18M198 34h18M234 38h18M22 32v4M40 32v4M68 28v4M86 28v4M198 30v4M216 30v4M234 34v4M252 34v4M26 32v4M30 32v4M34 32v4M72 28v4M76 28v4M80 28v4M202 30v4M206 30v4M210 30v4M238 34v4M242 34v4M246 34v4" stroke="#1e1e1e" stroke-width="1"/>
+  <rect x="198" y="52" width="26" height="16" fill="#fbfaf7" stroke="#c9c4b8" stroke-width=".8"/>
+</g>
+<path d="M202 56h18M202 59h18M202 62h14" stroke="#9a9488" stroke-width=".7"/>
+<!-- lighting truss overhead -->
+<path d="M-4 4h328M-4 9h328" stroke="#5a5a5a" stroke-width="1.2"/>
+<path d="M0 4l5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5" stroke="#5a5a5a" stroke-width=".7" fill="none"/>
+<!-- the rust-red Corten stair tower -->
+<g filter="url(#kaz-p)">
+  <rect x="262" y="10" width="62" height="114" fill="#9c4a2a" class="kaz-e"/>
+  <path d="M262 40l58-26M262 70l58-26M262 100l58-26M262 124l58-24" stroke="#c46a3e" stroke-width="3"/>
+  <path d="M262 36h58M262 66h58M262 96h58" stroke="#6e3018" stroke-width="1.2"/>
+</g>
+<!-- the black loudspeakers and the gallop of sound rings -->
+<g fill="#1e1e1e" class="kaz-e" filter="url(#kaz-p)"><rect x="44" y="44" width="7" height="10" rx="1"/><rect x="92" y="60" width="7" height="10" rx="1"/><rect x="214" y="78" width="7" height="10" rx="1"/><rect x="246" y="98" width="7" height="10" rx="1"/></g>
+<g stroke="#1e2a5a" stroke-width="1.4" fill="none" stroke-linecap="round">
+  <path class="kaz-ring" d="M53 43a8 8 0 0 1 0 12M57 40a12 12 0 0 1 0 18"/>
+  <path class="kaz-ring" d="M101 59a8 8 0 0 1 0 12M105 56a12 12 0 0 1 0 18" style="animation-delay:.2s"/>
+  <path class="kaz-ring" d="M223 77a8 8 0 0 1 0 12M227 74a12 12 0 0 1 0 18" style="animation-delay:.4s"/>
+  <path class="kaz-ring" d="M255 97a8 8 0 0 1 0 12M259 94a12 12 0 0 1 0 18" style="animation-delay:.6s"/>
+</g>
+<!-- pale stone floor -->
+<rect x="0" y="124" width="320" height="56" fill="#d8d2c4"/>
+<rect x="0" y="124" width="320" height="2" fill="#b8b0a0"/>
+<path d="M0 144h320M60 126l-6 54M140 126l-2 54M220 126l4 54M300 126l8 54" stroke="#c9c2b2" stroke-width=".8"/>
+<!-- the felt horse heads, stood on end -->
+<g filter="url(#kaz-p)">
+  <!-- a foal at the back -->
+  <path d="M190 124l-2-30c0-8 4-12 8-12s8 4 8 12l-2 30z" fill="#7d6b58" class="kaz-e"/>
+  <path d="M189 104h14" stroke="#9a8a76" stroke-width="1"/>
+  <!-- the tallest, with the big eye -->
+  <path d="M118 124l-2-70c0-10 2-24 4-32 3-8 12-12 18-8 6 4 8 14 8 24l-2 86z" fill="#6e5e4e" class="kaz-e"/>
+  <path d="M117 52h29M117 80h28M118 104h27M131 24v100" stroke="#8a7a68" stroke-width="1.1" stroke-dasharray="3 2"/>
+  <path d="M126 22c2-4 6-5 9-3" stroke="#4a3e32" stroke-width="1.4" fill="none"/>
+  <!-- the one with the muzzle and nostrils -->
+  <path d="M148 124l-1-60c0-10 1-20 4-26 3-4 10-4 13 0 2 6 3 16 3 26l-1 60z" fill="#7a6855" class="kaz-e"/>
+  <path d="M150 46c0-8 3-12 7-12s7 4 7 12z" fill="#857260"/><ellipse cx="153.5" cy="40" rx="1.2" ry="2.6" fill="#2b241e" transform="rotate(-18 153.5 40)"/><ellipse cx="160.5" cy="40" rx="1.2" ry="2.6" fill="#2b241e" transform="rotate(18 160.5 40)"/>
+  <path d="M147 66h20M148 94h18M157 36v88" stroke="#9a8a76" stroke-width="1.1" stroke-dasharray="3 2"/>
+  <!-- a small foal at the front left -->
+  <path d="M98 124l-1-26c0-6 3-10 7-10s7 4 7 10l-1 26z" fill="#857260" class="kaz-e"/>
+  <path d="M100 98h8M99 110h10" stroke="#a08c76" stroke-width="1" stroke-dasharray="2 1.6"/>
+  <!-- the long head lying low on the floor -->
+  <path d="M164 126c0-10 4-18 12-20l26-4c8 0 14 4 14 12s-4 12-12 12z" fill="#6e5e4e" class="kaz-e"/>
+  <ellipse cx="210" cy="113" rx="1.8" ry="1.4" fill="#2b241e"/><ellipse cx="210" cy="119" rx="1.8" ry="1.4" fill="#2b241e"/>
+  <path d="M182 106v20M196 104v22" stroke="#8a7a68" stroke-width="1.1" stroke-dasharray="3 2"/>
+</g>
+<!-- the big almond eye in relief -->
+<path d="M124 46c4-6 14-6 18 0-4 6-14 6-18 0z" fill="#5a4c3e" stroke="#8a7a68" stroke-width=".8"/>
+<g class="kaz-lid"><ellipse cx="133" cy="46" rx="6" ry="3.6" fill="#2b241e"/><circle cx="131.4" cy="44.8" r="1" fill="#c9b28a"/></g>
+<!-- loose fibres that flutter on each hoofbeat -->
+<g stroke="#a8977e" stroke-width=".8" fill="none" stroke-linecap="round">
+  <path class="kaz-fib" d="M117 60c-3 2-4 5-3 8M116 88c-3 1-4 4-3 7"/>
+  <path class="kaz-fib" d="M146 70c3 2 4 5 3 8M167 50c3 2 4 5 2 8" style="animation-delay:-.25s"/>
+  <path class="kaz-fib" d="M176 106c-2-3-1-6 1-8M202 102c1-3 3-5 6-5" style="animation-delay:-.1s"/>
+</g>
+<!-- tufts of dry steppe grass round the bases -->
+<g fill="#c9b28a">
+  <path class="kaz-grass" d="M110 126l-3-8 2 1 0-6 2 6 1-8 1 8 2-5-1 12z"/>
+  <path class="kaz-grass" d="M142 127l-3-7 2 1 0-6 2 5 1-7 1 7 2-4-1 11z" style="animation-delay:-.7s"/>
+  <path class="kaz-grass" d="M220 127l-3-7 2 1 0-6 2 5 1-7 1 7 2-4-1 11z" style="animation-delay:-1.3s"/>
+  <path class="kaz-grass" d="M88 127l-2-6 2 1 0-5 2 5 1-6 1 6 2-4-1 9z" style="animation-delay:-.4s"/>
+</g>
+<!-- the museum's old iron anchor -->
+<g filter="url(#kaz-p)" stroke="#3a3a3a" stroke-width="2.6" fill="none" stroke-linecap="round">
+  <path d="M64 96v28M58 100h12M52 116c2 8 8 10 12 10s10-2 12-10"/>
+  <circle cx="64" cy="93" r="3"/>
+</g>
+<!-- dust motes drifting down the light-well -->
+<g fill="#fffcf5">
+  <circle class="kaz-dust" cx="90" cy="20" r="1"/><circle class="kaz-dust" cx="180" cy="14" r="1" style="animation-delay:-3s"/><circle class="kaz-dust" cx="236" cy="30" r=".9" style="animation-delay:-5.5s"/>
+</g>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- The Fortress (Netherlands, 2026), as a paper cutout. Inside Rietveld's white box the grey steel shutters clank
+     down step by step and the golden strip of sun on the wall shrinks and climbs, with a performer on a stool
+     reaching after it; another growls slogans at a stone book; two seconds of dark, then the shutters lift and a
+     wedge of daylight falls across the floor. One 10 s loop. -->
+<defs>
+  <filter id="nl-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <pattern id="nl-r" width="8" height="4" patternUnits="userSpaceOnUse"><rect width="8" height="4" fill="#8A8D90"/><path d="M0 3.4h8" stroke="#6b6e71" stroke-width="1"/><path d="M0 .6h8" stroke="#a7aaad" stroke-width=".6"/></pattern>
+  <pattern id="nl-s" width="7" height="30" patternUnits="userSpaceOnUse"><rect width="7" height="30" fill="#f7f5ee"/><path d="M6 0v30" stroke="#d9d4c8" stroke-width="1.6"/></pattern>
+  <pattern id="nl-t" width="9" height="7" patternUnits="userSpaceOnUse"><rect width="9" height="7" fill="#B8B2A7"/><circle cx="2" cy="2" r=".6" fill="#8f897e"/><circle cx="6.5" cy="5" r=".5" fill="#f1eee6"/></pattern>
+  <clipPath id="nl-c"><rect x="40" y="40" width="54" height="88"/><rect x="226" y="40" width="54" height="88"/></clipPath>
+  <style>
+    .nl-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .nl-sh { animation: nl-sh 10s linear infinite; }
+    .nl-sun { transform-origin: 160px 84px; animation: nl-sun 10s ease-in-out infinite; }
+    .nl-dark { opacity: 0; animation: nl-dark 10s linear infinite; }
+    .nl-wedge { opacity: 0; animation: nl-wedge 10s ease-out infinite; }
+    .nl-head { transform-origin: 204px 110px; animation: nl-jerk 2.5s ease-out infinite; }
+    .nl-grr { opacity: 0; animation: nl-grr 2.5s linear infinite; }
+    .nl-reach { transform-origin: 140px 128px; animation: nl-reach 10s ease-in-out infinite; }
+    @keyframes nl-sh { 0%, 6% { transform: translateY(-88px); } 8%, 14% { transform: translateY(-74px); } 16%, 22% { transform: translateY(-60px); } 24%, 30% { transform: translateY(-46px); } 32%, 38% { transform: translateY(-32px); } 40%, 46% { transform: translateY(-16px); } 48%, 82% { transform: translateY(0); } 92%, 100% { transform: translateY(-88px); } }
+    @keyframes nl-sun { 0% { transform: translate(0, 0) scale(1, 1); opacity: 1; } 48% { transform: translate(-20px, -12px) scale(.3, .12); opacity: 1; } 56%, 86% { transform: translate(-20px, -14px) scale(0, .1); opacity: 0; } 100% { transform: translate(0, 0) scale(1, 1); opacity: 1; } }
+    @keyframes nl-dark { 0%, 52% { opacity: 0; } 62%, 80% { opacity: .9; } 90%, 100% { opacity: 0; } }
+    @keyframes nl-wedge { 0%, 82% { opacity: 0; } 90% { opacity: .75; } 100% { opacity: 0; } }
+    @keyframes nl-jerk { 0%, 100% { transform: rotate(0); } 4% { transform: rotate(-12deg); } 10% { transform: rotate(4deg); } 16% { transform: rotate(0); } }
+    @keyframes nl-grr { 0%, 3% { opacity: 0; } 5%, 30% { opacity: 1; } 34%, 100% { opacity: 0; } }
+    @keyframes nl-reach { 0%, 100% { transform: rotate(0); } 48%, 60% { transform: rotate(-5deg); } }
+    @media (prefers-reduced-motion: reduce) { .nl-sh, .nl-sun, .nl-dark, .nl-wedge, .nl-head, .nl-grr, .nl-reach { animation: none; } }
+  </style>
+</defs>
+<!-- back: slatted skylight, white walls, terrazzo -->
+<rect width="320" height="180" fill="#EDEAE3"/>
+<rect width="320" height="30" fill="url(#nl-s)"/><path d="M0 30h320" stroke="#cfc9bc" stroke-width="1.4"/>
+<rect y="128" width="320" height="52" fill="url(#nl-t)"/><path d="M0 128h320" stroke="#a39d91" stroke-width="1"/>
+<!-- the openings: daylight, trees and the rust buttress outside -->
+<g filter="url(#nl-p)">
+  <rect x="38" y="38" width="58" height="92" fill="#d9d4c8" class="nl-e"/><rect x="224" y="38" width="58" height="92" fill="#d9d4c8" class="nl-e"/>
+  <rect x="40" y="40" width="54" height="88" fill="#f5edc9"/><rect x="226" y="40" width="54" height="88" fill="#f5edc9"/>
+  <path d="M40 72c6-10 16-12 22-4 6-8 18-6 22 2 4-2 8 0 10 2v-4H40zM226 70c6-8 16-10 22-2 6-8 18-6 22 2 4-2 8 0 10 2v-4h-54z" fill="#6c8f4e"/>
+  <rect x="40" y="110" width="54" height="18" fill="#d8cfb9"/><rect x="226" y="110" width="54" height="18" fill="#d8cfb9"/>
+  <path d="M46 128L74 40M86 128L74 40M234 128L262 40M274 128L262 40" stroke="#9C3B26" stroke-width="4.5"/>
+  <path d="M58 92h26M246 92h26" stroke="#9C3B26" stroke-width="3"/>
+</g>
+<!-- the sun strip on the back wall -->
+<path class="nl-sun" d="M108 62h108l-6 46H102z" fill="#E8C77A" opacity=".95"/>
+<!-- the shutters rolling down, and their housings -->
+<g clip-path="url(#nl-c)"><g class="nl-sh"><rect x="40" y="40" width="54" height="88" fill="url(#nl-r)"/><rect x="226" y="40" width="54" height="88" fill="url(#nl-r)"/><path d="M40 127h54M226 127h54" stroke="#4d5053" stroke-width="2"/></g></g>
+<g filter="url(#nl-p)" class="nl-e" fill="#8A8D90"><rect x="36" y="32" width="62" height="8"/><rect x="222" y="32" width="62" height="8"/></g>
+<!-- mid: the stool and the moth performer reaching for the light -->
+<g filter="url(#nl-p)">
+  <path d="M128 128h24v12h-24z" fill="#fbfaf6" class="nl-e"/><path d="M152 128l4-3v12l-4 3z" fill="#dedad0"/>
+  <g class="nl-reach">
+    <path d="M135.5 112h4v16h-4zM140.5 112h4v16h-4z" fill="#0B0B0B"/>
+    <path d="M134.5 96h11l.5 17h-12z" fill="#d4a52a" class="nl-e"/>
+    <path d="M136 98l-5 -20M144 98l3 -21" stroke="#d4a52a" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="131" cy="77" r="1.6" fill="#e3b892"/><circle cx="147.2" cy="76" r="1.6" fill="#e3b892"/>
+    <circle cx="140" cy="91" r="4.4" fill="#e3b892" class="nl-e"/><path d="M135.6 91c0-6 8.8-6 8.8 0-2-2-6.8-2-8.8 0z" fill="#3a2a1e"/>
+  </g>
+  <!-- the growler on the floor with the stone book -->
+  <path d="M196 138h20v-6h-16c-4 0-4 6-4 6z" fill="#0B0B0B" class="nl-e"/>
+  <path d="M197 132l2-20h10l2 20z" fill="#fbfaf6" class="nl-e"/>
+  <rect x="197" y="114" width="12" height="10" rx="1" fill="#8A8D90" class="nl-e" transform="rotate(-8 203 119)"/>
+  <path d="M199.5 117h7M199.5 120h6" stroke="#6b6e71" stroke-width=".7"/>
+  <g class="nl-head"><circle cx="204" cy="106" r="4.4" fill="#c79a74" class="nl-e"/><path d="M199.6 105c0-6 8.8-6 8.8 0z" fill="#1d1a17"/><path d="M206 108.6h2.6" stroke="#3a1e14" stroke-width="1.2"/></g>
+</g>
+<g class="nl-grr" fill="none" stroke="#0B0B0B" stroke-width="1.3" stroke-linejoin="bevel"><path d="M212 104l4-4 1 4 4-4 1 4"/><path d="M213 110l5-1-1 3 5-1"/><path d="M211 98l3-5 2 3 2-5"/></g>
+<!-- the dark, then the wedge of daylight from the opened doors -->
+<rect class="nl-dark" width="320" height="180" fill="#0B0B0B"/>
+<path class="nl-wedge" d="M226 128h54L320 180H170z" fill="#E8C77A"/>
+</svg>

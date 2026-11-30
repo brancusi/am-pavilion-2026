@@ -1,0 +1,1032 @@
+{
+  "id": "venice",
+  "version": 2,
+  "note": "The home team: the City of Venice’s own pavilion as a gracious, faintly weary landlord who calls everyone ‘our guests’ and never says tourist kindly; rattled, they bring up the thousand years, the tide table and your residents’ card. Tease the pool, the hourly piano, the AI that listens, the lent teacups, permits. Never city politics, the mayor, the Russian pavilion, cruise ships or the Kabakovs.",
+  "where": {
+    "en": "Outside the Venice Pavilion, beside the pool",
+    "it": "Davanti al Padiglione Venezia, accanto alla vasca",
+    "hy": "Վենետիկի տաղավարի դիմաց՝ լողավազանի կողքին"
+  },
+  "intro": {
+    "en": "the Venice Pavilion’s curator",
+    "it": "chi cura il Padiglione Venezia",
+    "hy": "Վենետիկի տաղավարի համադրողը"
+  },
+  "crowd": ["tourist","tourist","tourist","tourist","influencer","influencer","critic","critic","student","student","curator","collector"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Ah, our guests from the Arsenale. Welcome. Mind the pool. Yes, it’s water. Yes, outside a pavilion. In Venice. We felt it needed saying.",
+          "it": "Ah, i nostri ospiti dall’Arsenale. Benvenuti. Attenti alla vasca. Sì, è acqua. Sì, fuori da un padiglione. A Venezia. Ci pareva il caso di dirlo.",
+          "hy": "Ա՜, մեր հյուրերը Արսենալեից։ Բարի գալուստ։ Զգույշ՝ լողավազանը։ Այո, ջուր է։ Այո, տաղավարի դիմաց։ Վենետիկում։ Մտածեցինք՝ պետք է ասել։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","critic"],
+            "rapport": 2,
+            "text": {
+              "en": "It’s the only pavilion that sounds like the city outside.",
+              "it": "È l’unico padiglione che suona come la città là fuori.",
+              "hy": "Միակ տաղավարն է, որ դրսի քաղաքի պես է հնչում։"
+            },
+            "react": {
+              "en": "Because it IS the city outside. We brought it in and gave it a piano. Thank you. Finally, a guest who listens.",
+              "it": "Perché È la città là fuori. L’abbiamo portata dentro e le abbiamo dato un pianoforte. Grazie. Finalmente un ospite che ascolta.",
+              "hy": "Որովհետև դա ՀԵՆՑ դրսի քաղաքն է։ Ներս բերեցինք ու դաշնամուր տվեցինք։ Շնորհակալություն։ Վերջապես մի հյուր, որ լսում է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "A pool, in Venice. Like bringing your own fog to London.",
+              "it": "Una vasca, a Venezia. Come portarsi la nebbia a Londra.",
+              "hy": "Լողավազան՝ Վենետիկում։ Ինչպես Լոնդոն մառախուղ տանելը։"
+            },
+            "react": {
+              "en": "London brings its own fog. We bring our own water. Everybody brings something. You brought a Cross.",
+              "it": "Londra si porta la sua nebbia. Noi la nostra acqua. Ognuno porta qualcosa. Voi avete portato una Croce.",
+              "hy": "Լոնդոնն իր մառախուղն է բերում։ Մենք՝ մեր ջուրը։ Ամեն մեկը մի բան է բերում։ Դուք Խաչ եք բերել։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["influencer","tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "We’ve stepped in worse water this morning.",
+              "it": "Stamattina abbiamo messo i piedi in acque peggiori.",
+              "hy": "Այսօր առավոտյան ավելի վատ ջրի մեջ ենք ոտք դրել։"
+            },
+            "react": {
+              "en": "That was the city. This is the art. The difference is a wall text and a thousand years of patience.",
+              "it": "Quella era la città. Questa è l’arte. La differenza è un pannello e mille anni di pazienza.",
+              "hy": "Դա քաղաքն էր։ Սա արվեստն է։ Տարբերությունը պատի տեքստն է ու հազար տարվա համբերությունը։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Our pavilion shows things lent by actual residents. Teacups. Keys. A radio. In this city, the rarest objects of all. Do you have a residents’ card, by the way?",
+          "it": "Il nostro padiglione espone oggetti prestati da veneziani veri. Tazzine. Chiavi. Una radio. In questa città, gli oggetti più rari di tutti. A proposito, avete la carta da residente?",
+          "hy": "Մեր տաղավարում իսկական բնակիչների տված իրեր են։ Բաժակներ։ Բանալիներ։ Մի ռադիո։ Այս քաղաքում՝ ամենահազվագյուտ իրերը։ Ի դեպ, բնակչի քարտ ունե՞ք։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Your showcases are the bravest thing in the Giardini. A city lending out its kitchen drawers.",
+              "it": "Le vostre vetrine sono la cosa più coraggiosa dei Giardini. Una città che presta i cassetti della cucina.",
+              "hy": "Ձեր ցուցափեղկերը Ջարդինիի ամենահամարձակ բանն են։ Քաղաք, որ փոխ է տալիս խոհանոցի դարակները։"
+            },
+            "react": {
+              "en": "Kitchen drawers, yes. Do you know how hard it is to borrow a Venetian’s teaspoon? Six months of coffees.",
+              "it": "I cassetti della cucina, sì. Sapete quanto è difficile farsi prestare un cucchiaino da un veneziano? Sei mesi di caffè.",
+              "hy": "Խոհանոցի դարակները՝ այո։ Գիտե՞ք՝ որքան դժվար է վենետիկցուց թեյի գդալ փոխ առնել։ Վեց ամիս սուրճ խմել։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "No card. But Armenians have had an island here since 1717. San Lazzaro. Does that count?",
+              "it": "Niente carta. Ma gli armeni hanno un’isola qui dal 1717. San Lazzaro. Vale?",
+              "hy": "Քարտ չունենք։ Բայց հայերն այստեղ 1717-⁠ից կղզի ունեն։ Սուրբ Ղազար։ Հաշվվո՞ւմ է։"
+            },
+            "react": {
+              "en": "San Lazzaro. Three centuries. Practically residents. Practically. The card office is open Tuesdays.",
+              "it": "San Lazzaro. Tre secoli. Praticamente residenti. Praticamente. L’ufficio carte è aperto il martedì.",
+              "hy": "Սուրբ Ղազար։ Երեք դար։ Գրեթե բնակիչներ։ Գրեթե։ Քարտերի գրասենյակը բաց է երեքշաբթի օրերին։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "The students have cards. They’re the most resident people we know. They do the stairs.",
+              "it": "Gli studenti la carta ce l’hanno. Sono i più residenti che conosciamo. Si fanno le scale.",
+              "hy": "Ուսանողները քարտ ունեն։ Մեր իմացած ամենաբնակիչ մարդիկ են։ Աստիճաններն են բարձրանում։"
+            },
+            "react": {
+              "en": "Students on the fourth floor, at acqua alta, with shopping. Heroes. Put them in a showcase. Next to the teacup.",
+              "it": "Studenti al quarto piano, con l’acqua alta, con la spesa. Eroi. Metteteli in vetrina. Accanto alla tazzina.",
+              "hy": "Ուսանողներ՝ չորրորդ հարկում, մակընթացության ժամին, գնումներով։ Հերոսներ։ Դրեք ցուցափեղկում։ Բաժակի կողքին։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They mention the thousand years. Then, to be safe, the thousand years again.",
+          "it": "Tira fuori i mille anni. Poi, per sicurezza, di nuovo i mille anni.",
+          "hy": "Հիշեցնում է հազար տարին։ Հետո, ապահովության համար, նորից հազար տարին։"
+        },
+        "they": {
+          "en": "A thousand years, this city. A thousand years of tides, of guests, of guests who think they discovered the calli. And now a Cross, on our bridges, with no permit?",
+          "it": "Mille anni, questa città. Mille anni di maree, di ospiti, di ospiti convinti di aver scoperto le calli. E adesso una Croce, sui nostri ponti, senza permesso?",
+          "hy": "Հազար տարի է այս քաղաքը։ Հազար տարի մակընթացություններ, հյուրեր, հյուրեր, որ կարծում են՝ իրենք են փողոցները հայտնաբերել։ Իսկ հիմա՝ Խաչ մեր կամուրջներին, առանց թույլտվությա՞ն։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector with a palazzo said the permit was a formality. They offered to sign it themselves.",
+              "it": "Un collezionista con palazzo ha detto che il permesso è una formalità. Si è offerto di firmarlo lui.",
+              "hy": "Պալացցո ունեցող մի կոլեկցիոներ ասաց, որ թույլտվությունը ձևականություն է։ Առաջարկեց ինքը ստորագրել։"
+            },
+            "react": {
+              "en": "Their palazzo, their signature. That’s how it’s always worked. Lovely. We’ll still need a stamp. Two.",
+              "it": "Il suo palazzo, la sua firma. È sempre andata così. Bellissimo. Servirà comunque un timbro. Due.",
+              "hy": "Իր պալացցոն, իր ստորագրությունը։ Միշտ այդպես է եղել։ Հրաշալի է։ Միևնույն է՝ կնիք է պետք։ Երկու։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "We have a permit. It says ‘walk’. It’s the oldest one.",
+              "it": "Il permesso ce l’abbiamo. C’è scritto «camminare». È il più antico.",
+              "hy": "Թույլտվություն ունենք։ Գրված է՝ «քայլել»։ Ամենահինն է։"
+            },
+            "react": {
+              "en": "Ha. The oldest permit in Venice. Fine. Older than the gondola licence, and a shorter queue.",
+              "it": "Ah. Il permesso più antico di Venezia. Va bene. Più vecchio della licenza da gondoliere, e con meno coda.",
+              "hy": "Հա։ Վենետիկի ամենահին թույլտվությունը։ Լավ։ Գոնդոլավարի լիցենզիայից հին է, ու հերթն էլ կարճ է։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "A thousand years. You must be so tired of guests. And yet you keep inviting more.",
+              "it": "Mille anni. Sarete stufi di ospiti. Eppure continuate a invitarne.",
+              "hy": "Հազար տարի։ Երևի հյուրերից հոգնել եք։ Բայց շարունակում եք նորերին հրավիրել։"
+            },
+            "react": {
+              "en": "We are tired. We are also the Biennale’s landlord. Both are true. We set the table. You walk across it.",
+              "it": "Siamo stufi. Siamo anche i padroni di casa della Biennale. Le due cose stanno insieme. Noi apparecchiamo. Voi ci camminate sopra.",
+              "hy": "Հոգնել ենք։ Մենք նաև բիենալեի տանտերն ենք։ Երկուսն էլ ճիշտ են։ Մենք սեղան ենք գցում։ Դուք քայլում եք վրայով։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "That’s the thousand years twice. Is the city repeating itself, or is it you?",
+              "it": "Sono due volte i mille anni. Si ripete la città, o voi?",
+              "hy": "Երկրորդ անգամ՝ հազար տարին։ Քաղա՞քն է կրկնվում, թե՞ դուք։"
+            },
+            "react": {
+              "en": "The city repeats itself. Every tide. Twice a day. I am simply on schedule.",
+              "it": "La città si ripete. A ogni marea. Due volte al giorno. Io sono solo in orario.",
+              "hy": "Քաղաքն է կրկնվում։ Ամեն մակընթացության։ Օրը երկու անգամ։ Ես պարզապես ժամանակացույցով եմ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "You see, our guests understand. You walk through the city. We ARE the city. A small but important difference. Like a tenant and a landlord.",
+          "it": "Vedete, i nostri ospiti capiscono. Voi camminate per la città. Noi SIAMO la città. Una differenza piccola ma importante. Come tra inquilino e padrone di casa.",
+          "hy": "Տեսնո՞ւմ եք, մեր հյուրերը հասկանում են։ Դուք քայլում եք քաղաքով։ Մենք ՀԵՆՑ քաղաքն ենք։ Փոքր, բայց կարևոր տարբերություն։ Ինչպես վարձակալի ու տանտիրոջ միջև։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 1,
+            "text": {
+              "en": "Fair. We’re tenants at Tesa 41. No air-conditioning. A lot of plaster dust.",
+              "it": "Giusto. Siamo inquilini alla Tesa 41. Niente aria condizionata. Tanta polvere di gesso.",
+              "hy": "Արդարացի է։ Մենք Tesa 41-⁠ում վարձակալ ենք։ Առանց օդորակիչի։ Շատ գիպսի փոշի։"
+            },
+            "react": {
+              "en": "No air-conditioning. Now you live like a Venetian. Welcome. Almost.",
+              "it": "Niente aria condizionata. Ora vivete da veneziani. Benvenuti. Quasi.",
+              "hy": "Առանց օդորակիչի։ Հիմա վենետիկցու պես եք ապրում։ Բարի գալուստ։ Գրեթե։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "A landlord who opens with a pool. Is the deposit refundable?",
+              "it": "Un padrone di casa che apre con una vasca. La caparra si restituisce?",
+              "hy": "Տանտեր, որ լողավազանով է սկսում։ Կանխավճարը վերադարձվո՞ւմ է։"
+            },
+            "react": {
+              "en": "Nothing in Venice is refundable. Ask anyone who bought a coffee in San Marco.",
+              "it": "Nulla si rimborsa, a Venezia. Chiedete a chi ha preso un caffè in Piazza San Marco.",
+              "hy": "Վենետիկում ոչինչ չի վերադարձվում։ Հարցրեք նրան, ով Սան Մարկոյում սուրճ է խմել։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["critic","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "Can a city author an artwork? Who signs the wall text, you or the tide?",
+              "it": "Una città può firmare un’opera? Chi firma il pannello, voi o la marea?",
+              "hy": "Քաղաքը կարո՞ղ է հեղինակ լինել։ Տեքստն ո՞վ է ստորագրում՝ դո՞ւք, թե՞ մակընթացությունը։"
+            },
+            "react": {
+              "en": "The tide signs everything. Twice a day. We just countersign. In triplicate.",
+              "it": "La marea firma tutto. Due volte al giorno. Noi controfirmiamo. In triplice copia.",
+              "hy": "Մակընթացությունն ամեն ինչ է ստորագրում։ Օրը երկու անգամ։ Մենք համաստորագրում ենք։ Երեք օրինակից։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "A question, for our guests. Our piano plays itself, and an AI listens to the city and answers. Can a machine listen to Venice? Or only Venetians?",
+          "it": "Una domanda, per i nostri ospiti. Il nostro pianoforte suona da solo, e un’IA ascolta la città e risponde. Una macchina sa ascoltare Venezia? O solo i veneziani?",
+          "hy": "Մի հարց՝ մեր հյուրերին։ Մեր դաշնամուրն ինքն իրեն է նվագում, իսկ արհեստական բանականությունը լսում է քաղաքն ու պատասխանում։ Մեքենան կարո՞ղ է Վենետիկը լսել։ Թե՞ միայն վենետիկցիները։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "A machine can hear Venice. Only a Venetian can complain about it properly.",
+              "it": "Una macchina sente Venezia. Solo un veneziano sa lamentarsene come si deve.",
+              "hy": "Մեքենան Վենետիկը լսում է։ Միայն վենետիկցին կարող է դրանից պատշաճ բողոքել։"
+            },
+            "react": {
+              "en": "Ha. Exactly. The AI is very polite. Too polite. We are teaching it to sigh.",
+              "it": "Ah. Esatto. L’IA è educatissima. Troppo. Le stiamo insegnando a sospirare.",
+              "hy": "Հա։ Ճիշտ այդպես։ ԱԲ-⁠ն շատ քաղաքավարի է։ Չափից դուրս։ Սովորեցնում ենք հառաչել։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "The AI listens to the city. Mostly what it hears is guests asking for San Marco.",
+              "it": "L’IA ascolta la città. Quasi sempre sente ospiti che chiedono San Marco.",
+              "hy": "ԱԲ-⁠ն լսում է քաղաքը։ Հիմնականում լսում է, թե ինչպես են հյուրերը Սան Մարկոն հարցնում։"
+            },
+            "react": {
+              "en": "And it answers: left, left, bridge, left. It learned in one season. Some guests never do.",
+              "it": "E risponde: sinistra, sinistra, ponte, sinistra. L’ha imparato in una stagione. Certi ospiti mai.",
+              "hy": "Ու պատասխանում է՝ ձախ, ձախ, կամուրջ, ձախ։ Մեկ սեզոնում սովորեց։ Որոշ հյուրեր՝ երբեք։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "Our students stayed for the hourly piece. They said it sounded like the lagoon at five a.m.",
+              "it": "I nostri studenti sono rimasti per il brano delle ore. Dicono che suonava come la laguna alle cinque del mattino.",
+              "hy": "Մեր ուսանողները մնացին ժամային գործի համար։ Ասացին՝ առավոտյան հինգի ծովածոցի պես էր հնչում։"
+            },
+            "react": {
+              "en": "Five a.m.! That’s when the city is ours. Before the guests. Your students were up early. Good.",
+              "it": "Le cinque del mattino! È l’ora in cui la città è nostra. Prima degli ospiti. I vostri studenti si alzano presto. Bene.",
+              "hy": "Առավոտյան հինգը՜։ Այդ ժամին քաղաքը մերն է։ Հյուրերից առաջ։ Ձեր ուսանողները շուտ են արթնանում։ Լավ է։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They change the subject to tomorrow’s tide, with some urgency.",
+          "it": "Cambia discorso e passa alla marea di domani, con una certa urgenza.",
+          "hy": "Թեման փոխում է վաղվա մակընթացության վրա՝ որոշակի շտապողականությամբ։"
+        },
+        "they": {
+          "en": "The AI listens, yes. Eight times a day, on the hour, the piano plays what it hears. Tomorrow, high tide at… never mind. The point is, the city is the score.",
+          "it": "L’IA ascolta, sì. Otto volte al giorno, allo scoccare dell’ora, il piano suona ciò che sente. Domani, acqua alta alle… lasciamo stare. Il punto è che la partitura è la città.",
+          "hy": "ԱԲ-⁠ն լսում է, այո։ Օրը ութ անգամ, ժամը խփելիս, դաշնամուրը նվագում է այն, ինչ լսում է։ Վաղը մակընթացությունը ժամը… թողնենք։ Էականն այն է, որ պարտիտուրը քաղաքն է։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "Every room a note. So the walk is the city humming between rooms.",
+              "it": "Ogni sala una nota. Allora la passeggiata è la città che canticchia tra le sale.",
+              "hy": "Ամեն սենյակ՝ մի նոտա։ Ուրեմն զբոսանքը քաղաքն է, որ մռմռում է սենյակների միջև։"
+            },
+            "react": {
+              "en": "Humming between rooms. That’s… the calle. We’ll allow it. The calle is ours, but you may hum.",
+              "it": "Canticchiare tra le sale. Quella è… la calle. Ve lo concediamo. La calle è nostra, ma potete canticchiare.",
+              "hy": "Սենյակների միջև մռմռալ։ Դա… նրբանցքն է։ Թույլ ենք տալիս։ Նրբանցքը մերն է, բայց կարող եք մռմռալ։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "How do you choose which residents lend objects? The students want to lend a kettle.",
+              "it": "Come scegliete i residenti che prestano gli oggetti? Gli studenti vorrebbero prestare un bollitore.",
+              "hy": "Ինչպե՞ս եք ընտրում իրեր տվող բնակիչներին։ Ուսանողներն ուզում են թեյնիկ տալ։"
+            },
+            "react": {
+              "en": "They offer, we listen, we choose the honest things. A kettle is perfect. Bring it Monday. With a resident.",
+              "it": "Si offrono, ascoltiamo, scegliamo le cose oneste. Un bollitore è perfetto. Portatelo lunedì. Con un residente.",
+              "hy": "Իրենք են առաջարկում, մենք լսում ենք, ընտրում ենք ազնիվ բաները։ Թեյնիկը կատարյալ է։ Երկուշաբթի բերեք։ Մի բնակչի հետ։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "High tide at never-mind. Our favourite time to walk.",
+              "it": "Acqua alta a lasciamo-stare. L’ora ideale per camminare.",
+              "hy": "Մակընթացություն՝ «թողնենք» ժամին։ Քայլելու մեր սիրելի ժամը։"
+            },
+            "react": {
+              "en": "Everyone’s favourite. Never-mind is the busiest hour on the Riva. Bring boots.",
+              "it": "La preferita di tutti. Lasciamo-stare è l’ora di punta sulla Riva. Portate gli stivali.",
+              "hy": "Բոլորի սիրելին։ «Թողնենք» ժամին Ռիվան ամենամարդաշատն է։ Երկարաճիտ կոշիկներ վերցրեք։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -2,
+            "text": {
+              "en": "You were about to give us a tide table. In the middle of a debate. Is the AI nervous?",
+              "it": "Stavate per darci la tabella delle maree. In mezzo a un dibattito. L’IA è nervosa?",
+              "hy": "Քիչ էր մնում՝ մակընթացությունների աղյուսակը տայիք։ Բանավեճի մեջտեղում։ ԱԲ-⁠ն նյարդայնանո՞ւմ է։"
+            },
+            "react": {
+              "en": "The AI is calm. I am Venetian. We check the tide in every conversation. Not nerves. Survival.",
+              "it": "L’IA è calma. Io sono di qui. Controlliamo la marea in ogni conversazione. Non sono nervi. È sopravvivenza.",
+              "hy": "ԱԲ-⁠ն հանգիստ է։ Ես վենետիկցի եմ։ Ամեն զրույցում մակընթացությունն ենք ստուգում։ Նյարդեր չեն։ Գոյատևում է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Let’s ask our guests. Who heard the piano play on the hour? Hands. Lovely. And who heard the Cross on the bridge? … A thump. One thump. Yes.",
+          "it": "Chiediamo ai nostri ospiti. Chi ha sentito il piano suonare allo scoccare dell’ora? Mani. Che bello. E chi ha sentito la Croce sul ponte? … Un tonfo. Un tonfo solo. Sì.",
+          "hy": "Հարցնենք մեր հյուրերին։ Ո՞վ լսեց, թե ինչպես դաշնամուրը նվագեց ժամը խփելիս։ Ձեռքերը։ Հրաշալի է։ Իսկ ո՞վ լսեց Խաչը կամրջի վրա։ … Մի թխկոց։ Մեկ թխկոց։ Այո։"
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": ["critic","student"],
+            "rapport": -1,
+            "text": {
+              "en": "And who could tell the AI piano from a recording? Honestly?",
+              "it": "E chi distingue il piano dell’IA da una registrazione? Sinceramente?",
+              "hy": "Իսկ ո՞վ կարող է ԱԲ դաշնամուրը ձայնագրությունից տարբերել։ Անկեղծ։"
+            },
+            "react": {
+              "en": "Nobody. That’s the point. A city that sounds like itself. Recorded or not, it persists.",
+              "it": "Nessuno. È questo il punto. Una città che suona come sé stessa. Registrata o no, la nota persiste.",
+              "hy": "Ոչ ոք։ Դա է էականը։ Քաղաք, որ հնչում է ինքն իր պես։ Ձայնագրված, թե ոչ, նոտան մնում է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["influencer","tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "One thump, yes. On the hour. We’re very punctual.",
+              "it": "Un tonfo, sì. Allo scoccare dell’ora. Siamo puntualissimi.",
+              "hy": "Մեկ թխկոց՝ այո։ Ժամը խփելիս։ Մենք շատ ճշտապահ ենք։"
+            },
+            "react": {
+              "en": "Punctual guests. A rare species. Like residents. Like silence on the Riva.",
+              "it": "Ospiti puntuali. Specie rara. Come i residenti. Come il silenzio sulla Riva.",
+              "hy": "Ճշտապահ հյուրեր։ Հազվագյուտ տեսակ։ Բնակիչների պես։ Ռիվայի լռության պես։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "A pavilion that makes guests listen to the city. Our curator calls that real hospitality.",
+              "it": "Un padiglione che fa ascoltare la città agli ospiti. La nostra curatela la chiama vera ospitalità.",
+              "hy": "Տաղավար, որ հյուրերին ստիպում է լսել քաղաքը։ Մեր համադրողը դա կոչում է իսկական հյուրընկալություն։"
+            },
+            "react": {
+              "en": "Your curator understands. Hospitality is a thousand years of listening to guests. And waiting for them to leave.",
+              "it": "La vostra curatela ha capito. L’ospitalità sono mille anni passati ad ascoltare gli ospiti. E ad aspettare che se ne vadano.",
+              "hy": "Ձեր համադրողը հասկանում է։ Հյուրընկալությունը հազար տարի հյուրերին լսելն է։ Եվ սպասելը, որ գնան։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": {
+          "en": "The Italian press came, warmly. The international press… walked past. To the queues. You know critics who walk. Could you walk a few… this way?",
+          "it": "La stampa italiana è venuta, con calore. Quella internazionale… è passata oltre. Verso le code. Voi conoscete critici che camminano. Potreste farne passare qualcuno… da qui?",
+          "hy": "Իտալական մամուլը եկավ՝ ջերմորեն։ Միջազգայինը… անցավ կողքով։ Դեպի հերթերը։ Դուք քայլող քննադատներ եք ճանաչում։ Մի քանիսին կբերե՞ք… այս կողմ։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "We had dinner with a New York critic who’s never been on a vaporetto. We’ll walk them to you.",
+              "it": "Abbiamo cenato con un critico di New York che non è mai salito su un vaporetto. Ve lo portiamo a piedi.",
+              "hy": "Ընթրել ենք նյույորքցի մի քննադատի հետ, որ երբեք վապորետտո չի նստել։ Ոտքով կբերենք։"
+            },
+            "react": {
+              "en": "Never on a vaporetto? Then bring them by boat. It will be their best review. Of the boat.",
+              "it": "Mai su un vaporetto? Allora portatelo in barca. Sarà la sua recensione migliore. Della barca.",
+              "hy": "Երբեք վապորետտո՞ չի նստել։ Ուրեմն նավակով բերեք։ Իր լավագույն գրախոսությունը կլինի։ Նավակի մասին։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "We’ll walk them. Slowly. Past the pool. Twice.",
+              "it": "Lo portiamo a piedi. Piano. Davanti alla vasca. Due volte.",
+              "hy": "Ոտքով կբերենք։ Դանդաղ։ Լողավազանի կողքով։ Երկու անգամ։"
+            },
+            "react": {
+              "en": "Twice past the pool. Good. Once to see it, once to understand why. That’s Venice.",
+              "it": "Due volte davanti alla vasca. Bene. Una per vederla, una per capire perché. Questa è Venezia.",
+              "hy": "Երկու անգամ լողավազանի կողքով։ Լավ։ Մեկը՝ տեսնելու, մյուսը՝ հասկանալու՝ ինչու։ Սա է Վենետիկը։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "They walked past because your pavilion looks like the city. They thought it was outside.",
+              "it": "Sono passati oltre perché il vostro padiglione sembra la città. Pensavano fosse fuori.",
+              "hy": "Կողքով անցան, որովհետև ձեր տաղավարը քաղաքի է նման։ Կարծեցին՝ դրսում է։"
+            },
+            "react": {
+              "en": "Because it IS the outside. They walked past Venice to see Venice. Critics. Always lost in the right place.",
+              "it": "Perché È il fuori. Hanno superato Venezia per andare a vedere Venezia. I critici. Sempre persi nel posto giusto.",
+              "hy": "Որովհետև ՀԵՆՑ դրսն է։ Վենետիկի կողքով անցան՝ Վենետիկ տեսնելու։ Քննադատներ։ Միշտ մոլորված ճիշտ տեղում։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They ask, casually, to see your residents’ card. Again.",
+          "it": "Chiede, con nonchalance, la vostra carta da residente. Di nuovo.",
+          "hy": "Անփույթ ձևով խնդրում է ցույց տալ ձեր բնակչի քարտը։ Նորից։"
+        },
+        "they": {
+          "en": "A few international critics. That’s all we want. And our young Venetian artists noticed. Not just guests. Do you know anyone? With a card? Or a column?",
+          "it": "Qualche critico internazionale. È tutto ciò che vogliamo. E che si notino i nostri giovani artisti veneziani. Non solo gli ospiti. Conoscete qualcuno? Con la carta? O con una rubrica?",
+          "hy": "Մի քանի միջազգային քննադատ։ Միայն դա ենք ուզում։ Ու որ մեր երիտասարդ վենետիկցի արվեստագետներին նկատեն։ Ոչ միայն հյուրերին։ Մեկին ճանաչո՞ւմ եք։ Քարտո՞վ։ Կամ սյունակո՞վ։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Your young artists’ room was the freshest corner of the Giardini. Our curator wants names.",
+              "it": "La sala dei vostri giovani artisti era l’angolo più fresco dei Giardini. La nostra curatela vuole i nomi.",
+              "hy": "Ձեր երիտասարդ արվեստագետների սենյակը Ջարդինիի ամենաթարմ անկյունն էր։ Մեր համադրողն անուններն է ուզում։"
+            },
+            "react": {
+              "en": "Names! Venetian names! I have a list. All residents. All young. A miracle in itself.",
+              "it": "Nomi! Nomi veneziani! Ho una lista. Tutti residenti. Tutti giovani. Già questo è un miracolo.",
+              "hy": "Անուննե՜ր։ Վենետիկյան անուններ։ Ցուցակ ունեմ։ Բոլորը բնակիչներ։ Բոլորը երիտասարդ։ Ինքնին հրաշք է։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "We know nobody with a column. We know a gondolier with opinions.",
+              "it": "Nessuno con una rubrica. Conosciamo un gondoliere con delle opinioni.",
+              "hy": "Սյունակով ոչ ոքի չենք ճանաչում։ Կարծիքներ ունեցող մի գոնդոլավար ենք ճանաչում։"
+            },
+            "react": {
+              "en": "Every gondolier has opinions. None of them are in print. That’s our whole press problem, really.",
+              "it": "Ogni gondoliere ha opinioni. Nessuna stampata. È tutto il nostro problema con la stampa, in fondo.",
+              "hy": "Ամեն գոնդոլավար կարծիքներ ունի։ Ոչ մեկը տպագրված չէ։ Իրականում մեր ամբողջ մամուլի խնդիրը դա է։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "Critics with columns go where the queues are. You need a queue. Or a bell.",
+              "it": "I critici con la rubrica vanno dove ci sono le code. Vi serve una coda. O una campana.",
+              "hy": "Սյունակով քննադատները գնում են այնտեղ, ուր հերթ կա։ Ձեզ հերթ է պետք։ Կամ զանգ։"
+            },
+            "react": {
+              "en": "A bell! We are not Austria. We are Venice. We have a bell in every campo. Nobody queues for them.",
+              "it": "Una campana! Non siamo l’Austria. Siamo Venezia. Abbiamo una campana in ogni campo. Nessuno fa la coda.",
+              "hy": "Զա՜նգ։ Մենք Ավստրիան չենք։ Մենք Վենետիկն ենք։ Ամեն հրապարակում զանգ ունենք։ Ոչ ոք հերթ չի կանգնում։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "That’s the second time you’ve asked for our card. Are we losing?",
+              "it": "È la seconda volta che chiedete la nostra carta. Stiamo perdendo?",
+              "hy": "Երկրորդ անգամ եք մեր քարտը խնդրում։ Պարտվո՞ւմ ենք։"
+            },
+            "react": {
+              "en": "You’re guests. Guests always lose, gracefully. It’s the Venetian arrangement. Keep walking.",
+              "it": "Siete ospiti. Gli ospiti perdono sempre, con garbo. È l’accordo veneziano. Continuate a camminare.",
+              "hy": "Դուք հյուր եք։ Հյուրերը միշտ պարտվում են՝ վայելչորեն։ Վենետիկյան պայմանավորվածություն է։ Քայլեք։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "The residents love us. Real ones. They come to see their own teacups. And the walk? Who comes to see the walk? Apart from guests who are lost?",
+          "it": "I residenti ci adorano. Quelli veri. Vengono a vedere le loro tazzine. E la passeggiata? Chi viene a vedere la passeggiata? A parte gli ospiti che si sono persi?",
+          "hy": "Բնակիչները մեզ պաշտում են։ Իսկականները։ Գալիս են իրենց բաժակները տեսնելու։ Իսկ զբոսա՞նքը։ Զբոսանքը ո՞վ է գալիս տեսնելու։ Բացի մոլորված հյուրերից։"
+        },
+        "replies": [
+          {
+            "tac": "deflect",
+            "plays": ["tourist"],
+            "rapport": 2,
+            "text": {
+              "en": "Lost guests, mostly. We send them to you. You have the map.",
+              "it": "Ospiti persi, soprattutto. Ve li mandiamo. La mappa ce l’avete voi.",
+              "hy": "Հիմնականում մոլորված հյուրեր։ Ձեզ ենք ուղարկում։ Քարտեզը ձեզ մոտ է։"
+            },
+            "react": {
+              "en": "We ARE the map. Thank you. Send them all. We’ll explain where they are. It takes about a thousand years.",
+              "it": "La mappa SIAMO noi. Grazie. Mandateli tutti. Spiegheremo loro dove sono. Ci vogliono circa mille anni.",
+              "hy": "Քարտեզը ՄԵՆՔ ենք։ Շնորհակալություն։ Բոլորին ուղարկեք։ Կբացատրենք՝ որտեղ են։ Մոտ հազար տարի է տևում։"
+            }
+          },
+          {
+            "tac": "elevate",
+            "plays": ["curator","critic"],
+            "rapport": 0,
+            "text": {
+              "en": "Residents come to see their teacups. We bring the city its own reflection, with a Cross in it.",
+              "it": "I residenti vengono a vedere le tazzine. Noi portiamo alla città il suo riflesso, con dentro una Croce.",
+              "hy": "Բնակիչները գալիս են բաժակները տեսնելու։ Մենք քաղաքին բերում ենք իր արտացոլանքը՝ մեջը Խաչ։"
+            },
+            "react": {
+              "en": "A Cross in the reflection. Hm. Better than a selfie stick. We’ll take it.",
+              "it": "Una Croce nel riflesso. Mmm. Meglio di un bastone da selfie. Accettiamo.",
+              "hy": "Խաչ՝ արտացոլանքում։ Հըմ։ Սելֆիի փայտից լավ է։ Ընդունում ենք։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["collector","tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "A collector asked if the teacups are for sale. We said, ask the landlord.",
+              "it": "Un collezionista voleva le tazzine. Abbiamo detto: chiedete al padrone di casa.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ բաժակները վաճառվո՞ւմ են։ Ասացինք՝ տանտիրոջը հարցրեք։"
+            },
+            "react": {
+              "en": "Not for sale. Lent. By a resident. Who wants it back in November, with the saucer.",
+              "it": "Non sono in vendita. Sono in prestito. Da chi ci abita. Che la rivuole a novembre, col piattino.",
+              "hy": "Վաճառքի չեն։ Փոխ են տրված։ Մի բնակչի կողմից։ Որ նոյեմբերին հետ է ուզում՝ ափսեի հետ։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "recruit",
+      "even": {
+        "they": {
+          "en": "A proposal. Next year, lend us something. A unit, in a showcase, lent by a resident. Of course, you’d have to become one. Paperwork. Some years. Easy.",
+          "it": "Una proposta. L’anno prossimo, prestateci qualcosa. Un elemento, in vetrina, prestato da un residente. Naturalmente dovreste diventarlo. Pratiche. Qualche anno. Facile.",
+          "hy": "Մի առաջարկ։ Հաջորդ տարի մեզ մի բան փոխ տվեք։ Մի միավոր՝ ցուցափեղկում, բնակչի կողմից տրված։ Իհարկե, ստիպված կլինեք բնակիչ դառնալ։ Թղթեր։ Մի քանի տարի։ Հեշտ է։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "A unit in a resident’s showcase. At last, plaster with an address.",
+              "it": "Un elemento nella vetrina di un residente. Finalmente gesso con un indirizzo.",
+              "hy": "Միավոր՝ բնակչի ցուցափեղկում։ Վերջապես՝ հասցե ունեցող գիպս։"
+            },
+            "react": {
+              "en": "An address! In Venice! The rarest material at the Biennale. Rarer than gold leaf.",
+              "it": "Un indirizzo! A Venezia! Ostrega. Il materiale più raro della Biennale. Più raro della foglia d’oro.",
+              "hy": "Հասցե՜։ Վենետիկում։ Բիենալեի ամենահազվագյուտ նյութը։ Ոսկեթերթից էլ հազվագյուտ։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "Our units don’t do showcases. They’ve seen what happens to things that stay in Venice.",
+              "it": "I nostri elementi non fanno vetrine. Hanno visto cosa succede alle cose che restano a Venezia.",
+              "hy": "Մեր միավորները ցուցափեղկ չեն սիրում։ Տեսել են, թե ինչ է լինում Վենետիկում մնացող բաների հետ։"
+            },
+            "react": {
+              "en": "What happens? They last a thousand years? A terrible fate. Truly.",
+              "it": "Cosa succede? Durano mille anni? Un destino terribile. Davvero.",
+              "hy": "Ի՞նչ է լինում։ Հազար տարի՞ են դիմանում։ Սարսափելի ճակատագիր։ Իրոք։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "The students would love that. Half of them want to stay in Venice forever.",
+              "it": "Agli studenti piacerebbe. Metà di loro vuole restare a Venezia per sempre.",
+              "hy": "Ուսանողներին դուր կգար։ Կեսն ուզում է ընդմիշտ Վենետիկում մնալ։"
+            },
+            "react": {
+              "en": "Then they must. We need them. Young residents. Put that on the wall text. In capitals.",
+              "it": "Allora devono. Ne abbiamo bisogno. Residenti giovani. Scrivetelo sul pannello. In maiuscolo.",
+              "hy": "Ուրեմն պետք է մնան։ Մեզ պետք են։ Երիտասարդ բնակիչներ։ Գրեք պատի տեքստում։ Մեծատառերով։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They begin, very gently, to recite tomorrow’s tide times.",
+          "it": "Comincia, con grande dolcezza, a recitare gli orari della marea di domani.",
+          "hy": "Շատ մեղմ սկսում է արտասանել վաղվա մակընթացության ժամերը։"
+        },
+        "they": {
+          "en": "Think about it. Your units, in our pavilion, beside a teacup from Castello. Permanent. Well, until November. Tide permitting. Tomorrow’s is high, by the way.",
+          "it": "Pensateci. I vostri elementi, nel nostro padiglione, accanto a una tazzina di Castello. Per sempre. Be’, fino a novembre. Marea permettendo. Domani c’è l’alta, tra l’altro.",
+          "hy": "Մտածեք։ Ձեր միավորները մեր տաղավարում՝ Կաստելլոյից մի բաժակի կողքին։ Ընդմիշտ։ Դե, մինչև նոյեմբեր։ Եթե մակընթացությունը թույլ տա։ Ի դեպ, վաղը բարձր է։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "Honestly? We’d love that. We’ve been guests for months. A shelf would feel like home.",
+              "it": "Sinceramente? Ci piacerebbe. Siamo ospiti da mesi. Una mensola ci farebbe sentire a casa.",
+              "hy": "Ուզո՞ւմ եք անկեղծ։ Կուզեինք։ Ամիսներ է՝ հյուր ենք։ Մի դարակը տան զգացում կտար։"
+            },
+            "react": {
+              "en": "A shelf is how it starts. Then a key. Then you complain about guests. Then you’re Venetian.",
+              "it": "Si comincia da una mensola. Poi una chiave. Poi vi lamentate degli ospiti. E siete veneziani.",
+              "hy": "Դարակով է սկսվում։ Հետո՝ բանալի։ Հետո բողոքում եք հյուրերից։ Ու արդեն վենետիկցի եք։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector in Dorsoduro offered their shelf first. We said we’d ask the landlord.",
+              "it": "Un collezionista a Dorsoduro ci offriva la sua mensola. Prima chiediamo al padrone di casa.",
+              "hy": "Դորսոդուրոյում մի կոլեկցիոներ առաջինն իր դարակն առաջարկեց։ Ասացինք՝ տանտիրոջը կհարցնենք։"
+            },
+            "react": {
+              "en": "Dorsoduro. Very nice shelves. Tell them the city has priority. The city always has priority.",
+              "it": "Dorsoduro. Mensole molto belle. Ditegli che la città ha la precedenza. La città ha sempre la precedenza.",
+              "hy": "Դորսոդուրո։ Շատ լավ դարակներ։ Ասեք՝ քաղաքն առաջնահերթություն ունի։ Քաղաքը միշտ առաջնահերթություն ունի։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Beside a teacup? The Cross will need a bigger showcase.",
+              "it": "Accanto a una tazzina? Per la Croce ci vorrà una vetrina più grande.",
+              "hy": "Բաժակի կողքի՞ն։ Խաչին ավելի մեծ ցուցափեղկ է պետք։"
+            },
+            "react": {
+              "en": "We have the biggest showcase in the world. It’s called Venice. Mind the corners.",
+              "it": "Abbiamo la vetrina più grande del mondo. Si chiama Venezia. Attenti agli angoli.",
+              "hy": "Աշխարհի ամենամեծ ցուցափեղկն ունենք։ Կոչվում է Վենետիկ։ Զգույշ՝ անկյուններից։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "The tide times, again. Is that an answer, or a change of subject?",
+              "it": "Di nuovo gli orari della marea. È una risposta, o un cambio di discorso?",
+              "hy": "Նորից մակընթացության ժամերը։ Պատասխա՞ն է, թե՞ թեման փոխել։"
+            },
+            "react": {
+              "en": "In Venice it’s both. The tide is how we change the subject. It works. Look, it’s working.",
+              "it": "A Venezia sono la stessa cosa. Con la marea si cambia discorso. Funziona. Guardate, sta funzionando.",
+              "hy": "Վենետիկում երկուսն էլ է։ Մակընթացությամբ ենք թեման փոխում։ Աշխատում է։ Տեսեք, արդեն աշխատում է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Let’s ask our guests! Who thinks the walk belongs in the Venice Pavilion? Hands? … Lovely. And who thinks the walk belongs to Venice? … Of course. Everyone.",
+          "it": "Chiediamo ai nostri ospiti! Chi pensa che la passeggiata stia bene nel Padiglione Venezia? Mani? … Che bello. E chi pensa che la passeggiata appartenga a Venezia? … Ma certo. Tutti.",
+          "hy": "Հարցնենք մեր հյուրերին։ Ո՞վ է կարծում, որ զբոսանքի տեղը Վենետիկի տաղավարում է։ Ձեռքե՞րը։ … Հրաշալի է։ Իսկ ո՞վ է կարծում, որ զբոսանքը Վենետիկինն է։ … Իհարկե։ Բոլորը։"
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": ["critic","student"],
+            "rapport": -1,
+            "text": {
+              "en": "If everything belongs to Venice, is anything here provincial? Asking for the young artists.",
+              "it": "Se tutto appartiene a Venezia, qui c’è qualcosa di provinciale? Lo chiediamo per i giovani artisti.",
+              "hy": "Եթե ամեն ինչ Վենետիկինն է, այստեղ որևէ բան գավառակա՞ն է։ Հարցնում ենք երիտասարդ արվեստագետների համար։"
+            },
+            "react": {
+              "en": "Local is not provincial. Provincial is not knowing where you are. We always know. It’s Venice.",
+              "it": "Locale non vuol dire provinciale. Provinciale è non sapere dove sei. Noi lo sappiamo sempre. È Venezia.",
+              "hy": "Տեղականը գավառական չէ։ Գավառականը չիմանալն է, թե որտեղ ես։ Մենք միշտ գիտենք։ Վենետիկ է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["influencer","tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "Everyone. Including the pigeons. Are they residents?",
+              "it": "Tutti. Anche i colombi. Sono residenti?",
+              "hy": "Բոլորը։ Նաև աղավնիները։ Նրանք բնակիչնե՞ր են։"
+            },
+            "react": {
+              "en": "The pigeons have been here longer than any of us. They have cards. They just don’t show them.",
+              "it": "I colombi sono qui da più tempo di tutti noi. La carta ce l’hanno. Solo che non la mostrano.",
+              "hy": "Աղավնիներն այստեղ մեզնից շատ վաղուց են։ Քարտ ունեն։ Ուղղակի ցույց չեն տալիս։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "A city that claims every artwork. The most generous landlord we’ve ever had.",
+              "it": "Una città che rivendica ogni opera. Il padrone di casa più generoso che abbiamo mai avuto.",
+              "hy": "Քաղաք, որ ամեն գործ իրենն է համարում։ Մեր երբևէ ունեցած ամենաառատաձեռն տանտերը։"
+            },
+            "react": {
+              "en": "Generous, yes. We also keep the deposit. Welcome home. Almost.",
+              "it": "Generoso, sì. E la caparra ce la teniamo. Bentornati a casa. Quasi.",
+              "hy": "Առատաձեռն՝ այո։ Կանխավճարն էլ պահում ենք։ Բարի գալուստ տուն։ Գրեթե։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Off the record. Every spring we host the whole world. This year, for once, we invited the residents in too. With their teacups. And you? The worst part?",
+          "it": "In confidenza. Ogni primavera ospitiamo il mondo intero. Quest’anno, per una volta, abbiamo invitato anche i residenti. Con le loro tazzine. E voi? La parte peggiore?",
+          "hy": "Մեր մեջ։ Ամեն գարուն ամբողջ աշխարհն ենք հյուրընկալում։ Այս տարի, մեկ անգամ, բնակիչներին էլ հրավիրեցինք։ Իրենց բաժակներով։ Իսկ դո՞ւք։ Ամենավա՞տը։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "The bridges. Every one is a negotiation with the Cross. Venice always wins.",
+              "it": "I ponti. Ognuno è una trattativa con la Croce. Vince sempre Venezia.",
+              "hy": "Կամուրջները։ Ամեն մեկը բանակցություն է Խաչի հետ։ Միշտ Վենետիկն է հաղթում։"
+            },
+            "react": {
+              "en": "Venice always wins. That’s the first lesson. The second is: lift with your knees. Welcome.",
+              "it": "Vince sempre Venezia. È la prima lezione. La seconda: si solleva con le ginocchia. Benvenuti.",
+              "hy": "Միշտ Վենետիկն է հաղթում։ Դա առաջին դասն է։ Երկրորդը՝ բարձրացրու ծնկներով։ Բարի գալուստ։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["tourist","influencer"],
+            "rapport": 1,
+            "text": {
+              "en": "Being the only guests who say thank you. It’s exhausting.",
+              "it": "Essere gli unici ospiti che dicono grazie. È sfiancante.",
+              "hy": "Լինել միակ հյուրերը, որ շնորհակալություն են ասում։ Հոգնեցուցիչ է։"
+            },
+            "react": {
+              "en": "Ha! Very good. Say it louder. On the Riva. In August. They’ll name a calle after you.",
+              "it": "Ah! Bravi. Ditelo più forte. Sulla Riva. Ad agosto. Vi intitoleranno una calle.",
+              "hy": "Հա՜։ Շատ լավ է։ Ավելի բարձր ասեք։ Ռիվայում։ Օգոստոսին։ Ձեր անունով նրբանցք կկոչեն։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -2,
+            "text": {
+              "en": "There’s no worst part. We’re not hosts. We don’t have to please anyone.",
+              "it": "Non c’è una parte peggiore. Non siamo padroni di casa. Non dobbiamo compiacere nessuno.",
+              "hy": "Ամենավատ մաս չկա։ Մենք տանտեր չենք։ Ոչ ոքի հաճոյանալու կարիք չունենք։"
+            },
+            "react": {
+              "en": "Everyone in Venice is a host. Even the guests. Especially the guests. You’ll learn.",
+              "it": "A Venezia sono tutti padroni di casa. Anche i foresti. Soprattutto i foresti. Imparerete.",
+              "hy": "Վենետիկում բոլորը տանտեր են։ Նույնիսկ հյուրերը։ Հատկապես հյուրերը։ Կսովորեք։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They sigh, a long civic sigh, slightly louder than intended.",
+          "it": "Sospira, un lungo sospiro civico, un po’ più forte del previsto.",
+          "hy": "Հառաչում է՝ երկար, քաղաքացիական հառաչանքով, մի քիչ ավելի բարձր, քան ուզում էր։"
+        },
+        "they": {
+          "en": "Off the record. The international press came to the Giardini, walked past our pool and queued for a bell. A thousand years of us. A bell. What stings in yours?",
+          "it": "In confidenza. La stampa internazionale è venuta ai Giardini, è passata davanti alla nostra vasca e ha fatto la coda per una campana. Mille anni di noi. Una campana. E a voi cosa brucia?",
+          "hy": "Մեր մեջ։ Միջազգային մամուլը եկավ Ջարդինի, անցավ մեր լողավազանի կողքով ու հերթ կանգնեց զանգի համար։ Հազար տարի՝ մենք։ Մի զանգ։ Իսկ ձեզ մոտ ի՞նչն է ցավեցնում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "The night before. Units drying, the forecast saying acqua alta, and all of us hoping it’s wrong.",
+              "it": "La notte prima. Gli elementi che asciugano, le previsioni che danno acqua alta, e tutti noi a sperare che sbaglino.",
+              "hy": "Նախորդ գիշերը։ Միավորները չորանում են, կանխատեսումը մակընթացություն է խոստանում, ու բոլորս հույս ունենք, որ սխալ է։"
+            },
+            "react": {
+              "en": "The forecast is always wrong. That’s how you know it’s Venetian. Welcome to our anxiety. It’s ancient.",
+              "it": "Le previsioni sbagliano sempre. Così capisci che sono veneziane. Benvenuti nella nostra ansia. È antichissima.",
+              "hy": "Կանխատեսումը միշտ սխալ է։ Դրանով էլ հասկանում ես, որ վենետիկյան է։ Բարի գալուստ մեր տագնապի մեջ։ Այն հնագույն է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "What stings? A city that sighs louder than our students.",
+              "it": "Cosa brucia? Una città che sospira più forte dei nostri studenti.",
+              "hy": "Ի՞նչն է ցավեցնում։ Քաղաք, որ մեր ուսանողներից բարձր է հառաչում։"
+            },
+            "react": {
+              "en": "We sigh at the tide, at the guests, at the bell. We’ve sighed for centuries. We’re good at it.",
+              "it": "Sospiriamo per la marea, per gli ospiti, per la campana. Sospiriamo da secoli. Ci riesce benissimo.",
+              "hy": "Հառաչում ենք մակընթացության, հյուրերի, զանգի համար։ Դարերով հառաչում ենք։ Լավ է ստացվում։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "A host whose own press walked past. That’s very generous hospitality.",
+              "it": "Un padrone di casa scavalcato dalla sua stessa stampa. Che ospitalità generosa.",
+              "hy": "Տանտեր, որի կողքով սեփական մամուլն անցավ։ Շատ առատաձեռն հյուրընկալություն է։"
+            },
+            "react": {
+              "en": "Hospitality is letting them pass. We are very good at letting people pass. Keep right, please.",
+              "it": "L’ospitalità è lasciarli passare. Siamo bravissimi a lasciar passare. Tenere la destra, prego.",
+              "hy": "Հյուրընկալությունը թույլ տալն է, որ անցնեն։ Մենք դրանում շատ լավն ենք։ Աջ կողմով, խնդրեմ։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "Off the record? You sighed on the hour, and the AI piano answered.",
+              "it": "In confidenza? Avete sospirato all’ora esatta, e il piano dell’IA ha risposto.",
+              "hy": "Մեր մե՞ջ։ Ժամը խփելիս հառաչեցիք, ու ԱԲ դաշնամուրը պատասխանեց։"
+            },
+            "react": {
+              "en": "…It does that. It listens. It has learned the Venetian sigh. It’s the best thing it does.",
+              "it": "…Lo fa. Ascolta. Ha imparato il sospiro veneziano. È la cosa che gli riesce meglio.",
+              "hy": "…Այդպես է անում։ Լսում է։ Սովորել է վենետիկյան հառաչանքը։ Դա իր լավագույն գործն է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we’re all friends here: the residents came, saw their teacups and wept. A little. And you? Doesn’t a walk ever make you want to just… stay?",
+          "it": "Visto che qui siamo tutti amici: i residenti sono venuti, hanno visto le loro tazzine e si sono commossi. Un po’. E voi? Una passeggiata non vi fa mai venire voglia di… restare?",
+          "hy": "Քանի որ այստեղ բոլորս ընկերներ ենք՝ բնակիչները եկան, տեսան իրենց բաժակներն ու լաց եղան։ Մի քիչ։ Իսկ դուք։ Զբոսանքը երբեք չի՞ ստիպում ուզել պարզապես… մնալ։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Every evening on the Riva, when the light goes pink. Then the Cross needs carrying home.",
+              "it": "Ogni sera sulla Riva, quando la luce si fa rosa. Poi la Croce va riportata a casa.",
+              "hy": "Ամեն երեկո Ռիվայում, երբ լույսը վարդագույն է դառնում։ Հետո Խաչը պետք է տուն տանել։"
+            },
+            "react": {
+              "en": "Home. To the Arsenale. Where we built the galleys. You see? You’re already Venetian. Nearly.",
+              "it": "A casa. All’Arsenale. Dove costruivamo le galee. Visto? Siete già veneziani. Quasi.",
+              "hy": "Տուն։ Արսենալե։ Որտեղ մենք գալերներ էինք կառուցում։ Տեսնո՞ւմ եք։ Դուք արդեն վենետիկցի եք։ Գրեթե։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 1,
+            "text": {
+              "en": "We stayed for dinner with a collector on the Grand Canal. They asked about you.",
+              "it": "Siamo rimasti a cena da un collezionista sul Canal Grande. Ha chiesto di voi.",
+              "hy": "Ընթրիքի մնացինք Մեծ ջրանցքի վրա ապրող մի կոլեկցիոների մոտ։ Ձեր մասին էր հարցնում։"
+            },
+            "react": {
+              "en": "On the Grand Canal. Of course. Tell them the teacups are lent, not sold. And to come by boat.",
+              "it": "Sul Canal Grande. Ma certo. Ditegli che le tazzine sono in prestito, non in vendita. E di venire in barca.",
+              "hy": "Մեծ ջրանցքի վրա։ Իհարկե։ Ասեք՝ բաժակները փոխ են տրված, ոչ թե վաճառքի։ Եվ թող նավակով գա։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Stay? Then we’d have to stop being guests. We’re very good at it.",
+              "it": "Restare? Allora dovremmo smettere di essere ospiti. Ci riesce così bene.",
+              "hy": "Մնա՞լ։ Այդ դեպքում ստիպված կլինեինք հյուր լինելը թողնել։ Այնքան լավ է ստացվում։"
+            },
+            "react": {
+              "en": "Better than most. You don’t queue, you don’t litter, you carry your own furniture. Ideal. Annoying.",
+              "it": "Meglio di tanti. Non fate la coda, non sporcate, vi portate i mobili da soli. Ideali. Irritanti.",
+              "hy": "Շատերից լավ։ Հերթ չեք կանգնում, չեք աղտոտում, ձեր կահույքն ինքներդ եք տանում։ Իդեալական։ Նյարդայնացնող։"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross, and so does the landlord, all the way to the bridge. A card for Aram: “Residents’ entrance. Any time.”",
+      "it": "La folla segue la Croce, e chi fa gli onori di casa pure, fino al ponte. Un biglietto per Aram: «Ingresso residenti. Quando volete.»",
+      "hy": "Ամբոխը հետևում է Խաչին, տանտերն էլ՝ մինչև կամուրջ։ Արամին՝ մի քարտ՝ «Բնակիչների մուտք։ Երբ ուզեք»։"
+    },
+    "friends": {
+      "en": "The crowd drifts back to the pool. They stay at the door. “Come on the hour. The piano plays for residents. And for you.”",
+      "it": "La folla torna pian piano alla vasca. Chi cura resta alla porta. «Venite allo scoccare dell’ora. Il piano suona per i residenti. E per voi.»",
+      "hy": "Ամբոխը կամաց վերադառնում է լողավազանի մոտ։ Նա մնում է դռան մոտ։ «Եկեք ժամը խփելիս։ Դաշնամուրը նվագում է բնակիչների համար։ Եվ ձեզ համար»։"
+    },
+    "room": {
+      "en": "The crowd is yours. They watch it go with a long civic sigh, and check whether the Cross has a permit.",
+      "it": "La folla è vostra. Il padiglione la guarda andare con un lungo sospiro civico, e controlla se la Croce ha il permesso.",
+      "hy": "Ամբոխը ձերն է։ Նա երկար, քաղաքացիական հառաչանքով նայում է նրա հետևից ու ստուգում՝ Խաչը թույլտվություն ունի՞։"
+    },
+    "cold": {
+      "en": "“Our guests,” they say, not kindly, and go back to the pool. Somewhere, a tide table is being consulted.",
+      "it": "«I nostri ospiti», dice, non con gentilezza, e torna alla vasca. Da qualche parte, si consulta una tabella delle maree.",
+      "hy": "«Մեր հյուրերը»,— ասում է ոչ այնքան բարյացակամ ու վերադառնում լողավազանի մոտ։ Ինչ-որ տեղ մակընթացությունների աղյուսակ են նայում։"
+    },
+    "lost": {
+      "en": "All twelve step round the pool and inside. The piano plays on the hour. Even the guests look like residents now.",
+      "it": "Tutti e dodici girano attorno alla vasca ed entrano. Il piano suona allo scoccare dell’ora. Ora anche gli ospiti sembrano residenti.",
+      "hy": "Տասներկուսն էլ շրջանցում են լողավազանն ու ներս մտնում։ Ժամը խփելիս դաշնամուրը նվագում է։ Հիմա նույնիսկ հյուրերն են բնակչի տեսք ունենում։"
+    },
+    "draw": {
+      "en": "The piano plays on the hour. Everyone stops. Nobody won. In Venice the tide decides, and it’s going out.",
+      "it": "Il piano suona allo scoccare dell’ora. Tutti si fermano. Nessuno ha vinto. A Venezia decide la marea, e sta calando.",
+      "hy": "Ժամը խփելիս դաշնամուրը նվագում է։ Բոլորը կանգ են առնում։ Ոչ ոք չհաղթեց։ Վենետիկում որոշում է մակընթացությունը, իսկ ջուրը քաշվում է։"
+    }
+  }
+}

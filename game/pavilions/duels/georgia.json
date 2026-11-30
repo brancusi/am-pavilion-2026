@@ -1,0 +1,280 @@
+{
+  "id": "georgia",
+  "version": 2,
+  "note": "Mythic, courteous ship’s captains reading a cipher aloud: crew, never group show; vessel, palimpsest, fleece; fond of lists. Rattled, they retell the Argonauts from Iolcus, list the seventeen and say ‘palimpsest’ twice. Jokes stay on the Argo, the three scripts, the crew of seventeen and the sourceless sound; never government, politics or neighbours.",
+  "where": { "en": "Outside the Georgian Pavilion, in Calle Lunga San Barnaba" },
+  "intro": { "en": "the Georgian Pavilion’s curators" },
+  "crowd": ["tourist","tourist","influencer","influencer","critic","critic","critic","student","student","collector","curator","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": { "en": "Ahoy, walkers! Welcome aboard. This palazzo is the Argo: a vessel, a caravanserai, a museum in motion. And you came on foot. Charming. A shore party." },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
+            "text": { "en": "We heard your sound from the calle and couldn’t find the speaker. We’re still looking." },
+            "react": { "en": "Nobody finds it. It has no fixed source. Like every good myth, it comes from everywhere at once." } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "Shore party, yes. Our ship is a Cross. It doesn’t float, but it does list." },
+            "react": { "en": "A listing vessel! Very Argo. Ours listed for weeks before the opening. Seventeen crew, one hull." } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": { "en": "We’re not aboard. We’re in a calle." },
+            "react": { "en": "Everything is aboard, friend. The calle too. You just haven’t noticed the swell." } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": { "en": "Seventeen artists, six countries, one ship. Three scripts turned into a living code. The oldest story there is. And your crew? Two artists and some students?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": { "en": "A crew of two is still a voyage. The Argo began as one idea and a plank." },
+            "react": { "en": "One idea and a plank. Ha. Apollonius would weep. That’s good. That goes in the logbook." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Seventeen artists in one ship. Who’s steering?" },
+            "react": { "en": "Everyone steers! That’s the crossroads! The ship just goes a little… in circles. Beautifully." } },
+          { "tac": "deflect", "plays": ["student"], "rapport": 0,
+            "text": { "en": "Our students are crew too. They row with their shoulders." },
+            "react": { "en": "Rowing with shoulders. That’s an Argonaut. Every Argonaut was mostly shoulders and a song." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They begin the myth again, from Iolcus, and get as far as the ship." },
+        "they": { "en": "Listen. From Iolcus they sailed, past the clashing rocks, to the land of the Fleece. A voyage, not a return. That’s us. And what myth is a walk? A stroll to the bakery?" },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
+            "text": { "en": "A collector asked which of your seventeen is the Fleece. We didn’t know. Do you?" },
+            "react": { "en": "The Fleece is the crossing itself. Tell them that. Then tell them which artist. Privately." } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "The bakery is very good. Left at the bridge." },
+            "react": { "en": "Left at the bridge. Ha. Every epic begins with a direction. Even that one." } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": { "en": "It’s a wonderful myth. Imagine what it could do with one proposition." },
+            "react": { "en": "One proposition? We have SEVENTEEN propositions in one hull. That IS the proposition." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "You’ve started the myth again. We’re still in Iolcus." },
+            "react": { "en": "Iolcus is where it STARTS. You can’t skip Iolcus. Fine. Skip. Clashing rocks. Done." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "See, they understand. A ship crosses seas, gathers a crew, comes home changed. A walk crosses… a campo. Lovely. A very short odyssey." },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": { "en": "Very short. The Cross can’t take bridges with steps, so we go the long way round." },
+            "react": { "en": "The long way round! That is the Argo’s whole route. You’re more Argonaut than you know." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Short. But we’re home for dinner. Odysseus wasn’t." },
+            "react": { "en": "Wrong myth! Same sea, wrong myth. But yes. Dinner is a perfectly good Fleece." } },
+          { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
+            "text": { "en": "If your walls fail to divide, where does one work end and the next begin?" },
+            "react": { "en": "In the next one. A palimpsest. Everything overwrites everything. Kindly." } }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": { "en": "We admire your Cross. A mast with no ship! Very bold. But where is your Fleece? Every voyage needs something golden at the end." },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "Your golden hulls are the Fleece. We saw them and forgot the rest of the calle." },
+            "react": { "en": "The hulls! They sway, gently, like boats at anchor waiting for a crew. You, perhaps." } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "Our Fleece is a crowd. Yours is a myth that needs a wall text to sail." },
+            "react": { "en": "Every myth needs a wall text. Homer had one. Very long. People still read it." } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "Our Fleece is plaster. It just hasn’t been painted gold yet." },
+            "react": { "en": "Ha. A plaster Fleece. Gild it tonight and sail at dawn." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They say “palimpsest”, then, after a pause, “palimpsest” again." },
+        "they": { "en": "Three scripts layered, letter over letter: a palimpsest. A living code! Your units are one colour each. Where’s the layering? Where is the palimpsest?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "Every walk overwrites the last. Same calli, new crowd. That’s a palimpsest in shoes." },
+            "react": { "en": "A palimpsest in shoes. Hm. Irritatingly good. Write it in all three scripts." } },
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": { "en": "Could you read us one line of the projected letters? Our students have tried for ten minutes." },
+            "react": { "en": "It scrambles as you read it. That is the point. Students, keep trying. The trying is the reading." } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": -1,
+            "text": { "en": "We have layers. Plaster, sweat, rain, plaster again." },
+            "react": { "en": "That’s… a palimpsest. A damp one. But a palimpsest. Fine." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": { "en": "You’ve said palimpsest twice. Is that a palimpsest?" },
+            "react": { "en": "Saying it twice overwrites the first. That IS a palimpsest. Thank you for proving it." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Everyone’s nodding. A ship is a world: cabins, crew, cargo, a destination. A walk is a nice afternoon with a long thing. And then home for tea." },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Some afternoons the students forget the route and we follow them. That’s our navigation." },
+            "react": { "en": "Navigation by crew! That’s the Argo. Nobody on that ship knew the route either. They just sang." } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "Seventeen cabins. Very comfortable. Hardly any sea." },
+            "react": { "en": "Hardly any sea? This is VENICE. The sea is in the cellar. Check the cellar." } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "We do go home for tea. It’s our longest voyage." },
+            "react": { "en": "Tea is a fine harbour. Every crew needs one. Bring the Cross. We have a long table." } }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": { "en": "We want reviews beyond the home press. A crew needs a chronicler. Who writes about you? Is there an Apollonius among your friends?" },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": { "en": "A curator from a big museum walked with us yesterday. They asked about your letters." },
+            "react": { "en": "Our letters travel. That’s their nature. Which museum? Send them aboard. There’s room." } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "Our chronicler is a pigeon. Very loyal. Terrible spelling." },
+            "react": { "en": "Spelling is overrated. Our letters scramble on purpose. Your pigeon may be one of us." } },
+          { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
+            "text": { "en": "A critic we know asked if seventeen artists make one show or one theme." },
+            "react": { "en": "That critic wrote a LONG essay about us. We read every word. Some twice. Painfully." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They start listing all seventeen artists. They’re on the sixth." },
+        "they": { "en": "Seventeen crew, six countries! Painting, sound, light, sculpture, code! Each one a cabin on one ship. And who in your crew could be our chronicler? Anyone?" },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "Seventeen cabins that feel like one ship. That’s the hardest thing to curate." },
+            "react": { "en": "One ship. Not seventeen cabins. Thank you. You saw it. Nobody sees it. You saw it." } },
+          { "tac": "confess", "plays": ["student"], "rapport": 0,
+            "text": { "en": "Our students keep a diary. It’s mostly about which calle floods." },
+            "react": { "en": "A logbook of floods! That is a chronicle. Every voyage has one. Publish it." } },
+          { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
+            "text": { "en": "Seventeen names is a crew. Is it a voyage?" },
+            "react": { "en": "It is a VOYAGE. We are CROSSING. It says so on every wall. In three scripts." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "You stopped at six. We’ll take the other eleven on trust." },
+            "react": { "en": "Trust is the crew’s first law. Seven, eight… no. Trust. Yes. Fine." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Collectors ask about the hulls, critics about the scripts, students about the sound. And people who meet a walk? What do they ask you?" },
+        "replies": [
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
+            "text": { "en": "Whether we’re lost. We always say no. We’re always lost." },
+            "react": { "en": "Always lost, never admitting it. That’s a sailor. That’s an Argonaut. Welcome aboard." } },
+          { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
+            "text": { "en": "They ask where the ship is. We say: you’re standing on it." },
+            "react": { "en": "Ha. Standing on it. The city as the vessel. That’s ours. But fine." } },
+          { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
+            "text": { "en": "They ask what a unit costs. Nobody asks what a myth costs." },
+            "react": { "en": "A myth is priceless. And unsellable. The hulls, though… speak to the gallery." } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": { "en": "A real question. Is a crossroads automatically a place of openness? People cross, yes. But do they meet? Your walk crosses everyone. Who stops?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "A crossroads opens when someone stops in it. We stop in campi on purpose. That’s the work." },
+            "react": { "en": "Stopping on purpose. Yes. A crossroads needs a pause. Into the logbook it goes. Grudgingly." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": { "en": "Seventeen artists in one palazzo. Do they meet, or just pass in the corridors?" },
+            "react": { "en": "They MEET. In the corridors. That’s what corridors are for. Ask any caravanserai." } },
+          { "tac": "flatter", "plays": ["student"], "rapport": 2,
+            "text": { "en": "Our students spent an hour in your rooms trying to read the walls. That’s a meeting." },
+            "react": { "en": "An hour! With the letters! That’s the voyage. Bring them back. The letters will have moved." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They demonstrate the walls that don’t divide, with their arms, dividing the air." },
+        "they": { "en": "Our walls fail to divide! On purpose! Rooms bleed into rooms, sound has no source. That is openness. Your Cross divides every calle it enters. Discuss." },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": { "en": "True. People flatten themselves against the walls. We apologise in four languages." },
+            "react": { "en": "Four languages! A palimpsest of apology. That’s almost Argonaut. Almost." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": { "en": "A collector said your walls are the best thing in Dorsoduro. The ones that don’t work." },
+            "react": { "en": "The ones that don’t work ARE the work. Tell them. Also that they’re not for sale. Yet." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Your walls fail to divide. Our Cross fails to fit. Same research." },
+            "react": { "en": "Ha! Failure as method. Two crews, one shipwreck. We’ll call it a conference." } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "Your arms just divided the air into three rooms." },
+            "react": { "en": "Three rooms! Three scripts! It’s structural. The body is a palimpsest too. Arms down." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Let’s ask the crowd. Who felt at sea in our rooms? Hands! Lost in the best way. And who got lost following a Cross? Ah. One. Lost the usual way." },
+        "replies": [
+          { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
+            "text": { "en": "Lovely. Who can say what the show proposes, in one sentence?" },
+            "react": { "en": "One sentence? We are seventeen sentences in three scripts. That’s the proposal. Next." } },
+          { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
+            "text": { "en": "All hands on deck, then. Somebody has to row." },
+            "react": { "en": "Ha! Very good. All hands on deck. Phones up. The hulls are swaying. That’s the shot." } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "A whole calle lost at sea in Dorsoduro. You two must be very proud." },
+            "react": { "en": "Ha. Both of us. Yes. We dreamed it. Now it sails. Most days." } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": { "en": "Between crew: one critic asked if we’re a voyage or just a theme. It kept us up a night. What’s the question that keeps you up?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Whether a walk is a pavilion. We’re still walking to find out." },
+            "react": { "en": "Walking to find out. That’s the voyage, not the return. Same myth as ours. The right one." } },
+          { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
+            "text": { "en": "Only one critic? Lucky ship. We get asked that daily, by tourists." },
+            "react": { "en": "Ha! Tourists are the harshest critics. They paid for the vaporetto. Come and be lost with us." } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -2,
+            "text": { "en": "That critic had a point. A crossroads is just a place people pass through." },
+            "react": { "en": "Ouch. Clashing rocks. Fine. A crossroads is where every myth starts. Even the harsh ones." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They lower their voices, as if the ship might overhear." },
+        "they": { "en": "Off the record, then. The home press loved us. Abroad, hardly a word. Seventeen artists, and the world says nothing. How do you get them to look?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "We carry something too big to ignore down a street too narrow for it." },
+            "react": { "en": "Too big for the street. That’s the Argo through the clashing rocks. That’s the whole trick. Yes." } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "Hire a Harpy. They’re very loud." },
+            "react": { "en": "Ha! A Harpy for press. Wrong side of the myth. Excellent idea." } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "Seventeen is a lot to look at. The world likes one name." },
+            "react": { "en": "The world likes one hero. We’re a crew. Crews get remembered later. Ask the Argonauts." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "You’re whispering so the ship won’t hear. It’s a palazzo." },
+            "react": { "en": "The palazzo IS the ship. It hears everything. Sound has no source here. Neither does gossip." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "We’re all crew here now. And you two, out at sea every day, no hull, no cabins, no crew of seventeen. Doesn’t it get lonely on deck?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Never. The students sing shanties when the Cross gets stuck. They know exactly one." },
+            "react": { "en": "One shanty is plenty. The Argonauts had Orpheus. You have students. Similar repertoire." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": { "en": "Lonely? Three collectors on deck this morning. Lonely would be restful." },
+            "react": { "en": "Three collectors on deck? You’re a ship after all. Bring them aboard. The hulls want to meet them." } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "There are two of us. Much quicker to list." },
+            "react": { "en": "…That was aimed at our list. It landed. It landed in all three scripts." } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": { "en": "The crowd follows the Cross and they follow the crowd, narrating. Aram is handed a card in three scripts: “Our curators. Come aboard.”" },
+    "friends": { "en": "The crowd drifts in to hunt for the speaker. They stay on deck with you: “Come back. The letters will have moved.”" },
+    "room": { "en": "The crowd is yours. They go back inside and recite the crew list to the golden hulls, from the start." },
+    "cold": { "en": "“A stroll,” they say, and go back aboard. The gangway, metaphorically, goes up." },
+    "lost": { "en": "The crowd files aboard to look for the sound. They wave from the doorway like a departing ship. The Cross stays ashore." },
+    "draw": { "en": "Voices drift out of the palazzo from nowhere. Everyone looks for the source. Nobody finds it; nobody wins." }
+  }
+}

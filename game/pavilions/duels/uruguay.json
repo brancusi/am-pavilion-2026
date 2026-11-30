@@ -1,0 +1,1032 @@
+{
+  "id": "uruguay",
+  "version": 2,
+  "note": "A warm, unhurried, unbothered assembler who treats chaos, error and silence as old friends and every knock as a gift; rattled, they thank you for criticism too warmly and say “that only makes it stronger” twice. Jokes stay on the cloth, helmets, old machines, the Taleb title and being overlooked, gently; never the artist’s age.",
+  "where": {
+    "en": "Outside the Uruguay Pavilion, in a quiet corner",
+    "it": "Davanti al Padiglione Uruguay, in un angolo tranquillo",
+    "hy": "Ուրուգվայի տաղավարի դիմաց՝ մի հանգիստ անկյունում"
+  },
+  "intro": {
+    "en": "the Uruguay Pavilion’s curator",
+    "it": "chi cura il Padiglione Uruguay",
+    "hy": "Ուրուգվայի տաղավարի համադրողը"
+  },
+  "crowd": ["student","student","student","tourist","tourist","tourist","critic","critic","collector","collector","curator","influencer"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Armenia! Come in, come in. Bump into anything you like. Truly. Everything in here has been knocked about for years, and it only got better.",
+          "it": "Armenia! Entrate, entrate. Urtate quello che volete. Davvero. Qui dentro tutto ha preso colpi per anni, ed è solo migliorato.",
+          "hy": "Հայաստա՜ն։ Ներս եկեք, ներս եկեք։ Բախվեք ինչին ուզում եք։ Իրոք։ Այստեղ ամեն ինչ տարիներով հարվածներ է կերել ու միայն լավացել է։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","critic"],
+            "rapport": 2,
+            "text": {
+              "en": "It looks like it has survived something, and come out brighter.",
+              "it": "Sembra sopravvissuto a qualcosa, e ne è uscito più luminoso.",
+              "hy": "Կարծես ինչ-որ բան է վերապրել ու ավելի պայծառ դուրս եկել։"
+            },
+            "react": {
+              "en": "It has. Many somethings. Thank you. Now say something cruel. It’s good for it.",
+              "it": "Infatti. Tanti qualcosa. Grazie. Ora dite qualcosa di crudele. Gli fa bene.",
+              "hy": "Վերապրել է։ Շատ ինչ-որ բաներ։ Շնորհակալություն։ Հիմա մի դաժան բան ասեք։ Նրան օգուտ է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "Bump into anything? You should meet our Cross. It bumps into everything.",
+              "it": "Urtare qualsiasi cosa? Dovreste conoscere la nostra Croce. Urta tutto.",
+              "hy": "Բախվե՞լ ինչին ուզենք։ Ծանոթացեք մեր Խաչին։ Ամեն ինչի է բախվում։"
+            },
+            "react": {
+              "en": "Then it’s antifragile already. Every corner in Venice is making it stronger.",
+              "it": "Allora è già antifragile. Ogni angolo di Venezia la rende più forte.",
+              "hy": "Ուրեմն արդեն հակափխրուն է։ Վենետիկի ամեն անկյուն այն ուժեղացնում է։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "We won’t bump. We came on foot. Very carefully.",
+              "it": "Niente urti. Siamo venuti a piedi. Con molta cura.",
+              "hy": "Չենք բախվի։ Ոտքով ենք եկել։ Շատ զգույշ։"
+            },
+            "react": {
+              "en": "Careful is fragile. You’ll learn. The calli will teach you.",
+              "it": "La prudenza è fragile. Imparerete. Ve lo insegneranno le calli.",
+              "hy": "Զգուշությունը փխրուն է։ Կսովորեք։ Նրբանցքները կսովորեցնեն։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Old machines, helmets, worn cloth, all bound together. Each one broken somewhere else, each one stronger here. And your units? Brand new, every morning?",
+          "it": "Vecchie macchine, caschi, stoffa consunta, tutto legato insieme. Ognuno rotto altrove, ognuno più forte qui. E i vostri elementi? Nuovi di zecca, ogni mattina?",
+          "hy": "Հին մեքենաներ, սաղավարտներ, մաշված կտոր՝ իրար կապված։ Ամեն մեկը մի ուրիշ տեղ է կոտրվել, ամեն մեկն այստեղ է ուժեղացել։ Իսկ ձեր միավորնե՞րը։ Ամեն առավոտ՝ նորանո՞ր։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "New every morning, chipped by night. Ours are antifragile on a twenty-four-hour cycle.",
+              "it": "Nuovi ogni mattina, scheggiati a sera. I nostri sono antifragili a ciclo di ventiquattro ore.",
+              "hy": "Առավոտյան՝ նոր, գիշերը՝ կոտրտված։ Մերոնք հակափխրուն են քսանչորսժամյա ցիկլով։"
+            },
+            "react": {
+              "en": "A daily practice of damage. Yes. Very good. That only makes them stronger.",
+              "it": "Una pratica quotidiana del danno. Sì. Molto bene. Questo li rende solo più forti.",
+              "hy": "Վնասի ամենօրյա պրակտիկա։ Այո։ Շատ լավ։ Դա նրանց միայն ուժեղացնում է։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","collector"],
+            "rapport": -1,
+            "text": {
+              "en": "Helmets wrapped in cloth. At last, somebody made safety equipment cosy.",
+              "it": "Caschi avvolti nella stoffa. Finalmente la sicurezza è diventata accogliente.",
+              "hy": "Կտորով փաթաթված սաղավարտներ։ Վերջապես մեկն անվտանգության պարագաները հարմարավետ դարձրեց։"
+            },
+            "react": {
+              "en": "Cosy is a strength. Ask anyone who’s been wrapped up after a fall.",
+              "it": "Il calore è una forza. Chiedete a chi è stato avvolto dopo una caduta.",
+              "hy": "Ջերմությունն ուժ է։ Հարցրեք ցանկացածին, ում ընկնելուց հետո փաթաթել են։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "New every morning. Students cast them at Tesa 41. They break a few, learning.",
+              "it": "Nuovi ogni mattina. Li colano gli studenti alla Tesa 41. Qualcuno lo rompono, imparando.",
+              "hy": "Ամեն առավոտ՝ նոր։ Ուսանողները ձուլում են Tesa 41-⁠ում։ Սովորելով՝ մի քանիսը կոտրում են։"
+            },
+            "react": {
+              "en": "Then the students are the antifragile part. Every mistake, a little stronger.",
+              "it": "Allora la parte antifragile sono gli studenti. A ogni errore, un po’ più forti.",
+              "hy": "Ուրեմն ուսանողներն են հակափխրուն մասը։ Ամեն սխալից՝ մի քիչ ավելի ուժեղ։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They thank Aram for the criticism, warmly, twice. Nobody has criticised anything.",
+          "it": "Ringrazia Aram per la critica, con calore, due volte. Nessuno ha criticato niente.",
+          "hy": "Ջերմորեն, երկու անգամ շնորհակալ է Արամին քննադատության համար։ Ոչ ոք չի քննադատել։"
+        },
+        "they": {
+          "en": "Thank you! Thank you. I mean it. Every knock helps. Your units, though. They look so… protected. Wrapped up, carried gently. Are they ever allowed to fail?",
+          "it": "Grazie! Grazie. Davvero. Ogni colpo aiuta. I vostri elementi, però. Sembrano così… protetti. Avvolti, portati con delicatezza. Hanno mai il permesso di fallire?",
+          "hy": "Շնորհակալությո՜ւն։ Շնորհակալություն։ Լուրջ եմ։ Ամեն հարված օգնում է։ Բայց ձեր միավորները… այնքան պաշտպանված են։ Փաթաթված, նրբորեն տարվող։ Երբևէ թույլ տալի՞ս եք, որ ձախողվեն։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector asked if your piece could take a knock in shipping. We said it would love one.",
+              "it": "Un collezionista chiedeva se la vostra opera regge un colpo in spedizione. Ne sarebbe felice, gli abbiamo detto.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ ձեր գործը փոխադրելիս հարվածի կդիմանա՞։ Ասացինք՝ շատ կուրախանա։"
+            },
+            "react": {
+              "en": "It would! Tell them to ship it badly. The insurers hate me. The work loves it.",
+              "it": "Altroché! Ditegli di spedirla male. Gli assicuratori mi odiano. L’opera adora.",
+              "hy": "Կուրախանա՜։ Ասեք՝ վատ ուղարկի։ Ապահովագրողներն ինձ ատում են։ Գործը՝ սիրում։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "They fail every day. On the bridges. Loudly.",
+              "it": "Falliscono ogni giorno. Sui ponti. Rumorosamente.",
+              "hy": "Ամեն օր են ձախողվում։ Կամուրջների վրա։ Աղմկոտ։"
+            },
+            "react": {
+              "en": "Ha. Good. Loud failure is the best kind. The quiet ones never teach anything.",
+              "it": "Ah. Bene. Il fallimento rumoroso è il migliore. Quelli silenziosi non insegnano mai niente.",
+              "hy": "Հա։ Լավ է։ Աղմկոտ ձախողումը լավագույնն է։ Լուռ ձախողումները ոչինչ չեն սովորեցնում։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "It’s generous of you to build a whole show on a business book.",
+              "it": "Che generosità, costruire un’intera mostra su un libro di economia.",
+              "hy": "Առատաձեռն է՝ մի ամբողջ ցուցահանդես կառուցել բիզնես գրքի վրա։"
+            },
+            "react": {
+              "en": "A business book about chaos. And chaos doesn’t read. That only makes it stronger.",
+              "it": "Un libro di economia sul caos. E il caos non legge. Questo la rende solo più forte.",
+              "hy": "Բիզնես գիրք՝ քաոսի մասին։ Իսկ քաոսը չի կարդում։ Դա միայն ուժեղացնում է։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","student"],
+            "rapport": -2,
+            "text": {
+              "en": "You’ve thanked us twice, and we haven’t said anything yet.",
+              "it": "Ci avete ringraziato due volte, e non abbiamo ancora detto niente.",
+              "hy": "Երկու անգամ շնորհակալություն հայտնեցիք, իսկ մենք դեռ ոչինչ չենք ասել։"
+            },
+            "react": {
+              "en": "Then thank you for the silence. Silence also makes it stronger. Truly. I’ll stop.",
+              "it": "Allora grazie per il silenzio. Anche il silenzio la rende più forte. Davvero. Smetto.",
+              "hy": "Ուրեմն շնորհակալություն լռության համար։ Լռությունն էլ է ուժեղացնում։ Իրոք։ Դադարում եմ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "You see, everyone? They protect their work. We let ours get hurt, and grow. Which would you rather be, friends? The bubble wrap, or the helmet?",
+          "it": "Visto, tutti? Loro proteggono la loro opera. Noi lasciamo che la nostra si faccia male, e cresca. Cosa preferite essere, amici? Il pluriball o il casco?",
+          "hy": "Տեսնո՞ւմ եք, բոլորդ։ Նրանք պաշտպանում են իրենց գործը։ Մենք թողնում ենք, որ մերը վնասվի ու աճի։ Ի՞նչ կուզեիք լինել, ընկերներ։ Պղպջակավոր թաղանթը, թե՞ սաղավարտը։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 1,
+            "text": {
+              "en": "We do wrap them. In blankets, on the cart. Some days they still come back chipped.",
+              "it": "Li avvolgiamo, sì. Nelle coperte, sul carretto. Certi giorni tornano scheggiati lo stesso.",
+              "hy": "Փաթաթում ենք, այո։ Վերմակներով, սայլակի վրա։ Որոշ օրեր միևնույն է կոտրտված են վերադառնում։"
+            },
+            "react": {
+              "en": "Chipped is beautiful. Chipped is a story. Bring me a chipped one. I’ll stitch it in.",
+              "it": "Scheggiato è bello. Scheggiato è una storia. Portatemene uno scheggiato. Lo cucio dentro.",
+              "hy": "Կոտրտվածը գեղեցիկ է։ Կոտրտվածը պատմություն է։ Մի կոտրտված բերեք։ Կկարեմ ներս։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Bubble wrap. It’s the only thing in Venice people pop for fun.",
+              "it": "Il pluriball. L’unica cosa a Venezia che la gente scoppia per divertimento.",
+              "hy": "Պղպջակավոր թաղանթ։ Վենետիկում միակ բանն է, որ զվարճանքի համար են պայթեցնում։"
+            },
+            "react": {
+              "en": "Popping is a small failure. Very satisfying. That only makes it stronger.",
+              "it": "Scoppiare è un piccolo fallimento. Molto appagante. Questo la rende solo più forte.",
+              "hy": "Պայթեցնելը փոքրիկ ձախողում է։ Շատ հաճելի։ Դա միայն ուժեղացնում է։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["curator"],
+            "rapport": 0,
+            "text": {
+              "en": "If every knock makes it stronger, what would finally break it?",
+              "it": "Se ogni colpo la rende più forte, cosa potrebbe davvero romperla?",
+              "hy": "Եթե ամեն հարված ուժեղացնում է, ի՞նչը վերջապես կկոտրի այն։"
+            },
+            "react": {
+              "en": "Indifference. Being ignored. The only stress that doesn’t help. So: thank you for coming.",
+              "it": "L’indifferenza. Essere ignorati. L’unico stress che non aiuta. Quindi: grazie di essere venuti.",
+              "hy": "Անտարբերությունը։ Անտեսված լինելը։ Միակ սթրեսը, որ չի օգնում։ Ուրեմն՝ շնորհակալություն, որ եկաք։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": {
+          "en": "I love your walk. Truly. But it’s so tidy. Colourful units, all in a row. Life isn’t tidy. Where are your mistakes? Do you hide them under the Cross?",
+          "it": "Adoro la vostra passeggiata. Davvero. Ma è così ordinata. Elementi colorati, tutti in fila. La vita non è ordinata. Dove sono i vostri errori? Li nascondete sotto la Croce?",
+          "hy": "Ձեր զբոսանքը սիրում եմ։ Իրոք։ Բայց այնքա՜ն կոկիկ է։ Գունավոր միավորներ՝ շարքով։ Կյանքը կոկիկ չէ։ Ո՞ւր են ձեր սխալները։ Խաչի տա՞կ եք թաքցնում։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","student"],
+            "rapport": 2,
+            "text": {
+              "en": "Honestly, next to your cloth, our colours look like they came out of a catalogue.",
+              "it": "Sinceramente, accanto alla vostra stoffa, i nostri colori sembrano usciti da un catalogo.",
+              "hy": "Անկեղծ ասած, ձեր կտորի կողքին մեր գույները կարծես կատալոգից դուրս եկած լինեն։"
+            },
+            "react": {
+              "en": "Catalogues are beautiful too. Then somebody spills coffee on them. Then they’re art.",
+              "it": "Anche i cataloghi sono belli. Poi qualcuno ci rovescia il caffè. E diventano arte.",
+              "hy": "Կատալոգներն էլ են գեղեցիկ։ Հետո մեկը վրան սուրճ է թափում։ Եվ դառնում են արվեստ։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","collector"],
+            "rapport": -2,
+            "text": {
+              "en": "Our mistakes go home at night. Yours got a pavilion.",
+              "it": "I nostri errori la sera vanno a casa. I vostri hanno un padiglione.",
+              "hy": "Մեր սխալները գիշերը տուն են գնում։ Ձերոնք տաղավար ստացան։"
+            },
+            "react": {
+              "en": "That’s… true. They earned it. Years of being wrong, finally rewarded.",
+              "it": "Questo… è vero. Se lo sono meritato. Anni di sbagli, finalmente premiati.",
+              "hy": "Դա… ճիշտ է։ Վաստակել են։ Տարիներով սխալվել, ու վերջապես՝ պարգև։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "We ARE the mistake. Thirty-six feet of it, in a city built for gondolas.",
+              "it": "Noi SIAMO l’errore. Trentasei piedi di errore, in una città fatta per le gondole.",
+              "hy": "Մենք ԻՆՔՆ ենք սխալը։ Տասնմեկ մետր սխալ՝ գոնդոլների համար կառուցված քաղաքում։"
+            },
+            "react": {
+              "en": "Then you’re very antifragile. Or very lost. In my experience, the same thing.",
+              "it": "Allora siete molto antifragili. O molto persi. Per esperienza, è la stessa cosa.",
+              "hy": "Ուրեմն շատ հակափխրուն եք։ Կամ շատ մոլորված։ Իմ փորձով՝ նույն բանն է։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "“That only makes it stronger,” they say. Then, again: “That only makes it stronger.”",
+          "it": "«Questo la rende solo più forte», dice. Poi, di nuovo: «Questo la rende solo più forte.»",
+          "hy": "«Դա միայն ուժեղացնում է»,— ասում է։ Հետո նորից՝ «Դա միայն ուժեղացնում է»։"
+        },
+        "they": {
+          "en": "Mistakes are the method. An error makes a path flexible. Your walk follows a route. A ROUTE! Have you ever once got lost on purpose?",
+          "it": "Gli errori sono il metodo. Un errore rende flessibile un percorso. La vostra passeggiata segue un itinerario. Un ITINERARIO! Vi siete mai persi apposta, almeno una volta?",
+          "hy": "Սխալները մեթոդ են։ Սխալը ճանապարհը ճկուն է դարձնում։ Ձեր զբոսանքը երթուղի ունի։ ԵՐԹՈՒՂԻ՜։ Գոնե մեկ անգամ դիտմամբ մոլորվե՞լ եք։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "Every walk is lost on purpose. The route is just what we put on the paperwork.",
+              "it": "Ogni passeggiata si perde apposta. L’itinerario è solo quello che scriviamo sui moduli.",
+              "hy": "Ամեն զբոսանք դիտմամբ է մոլորվում։ Երթուղին պարզապես այն է, ինչ գրում ենք թղթերում։"
+            },
+            "react": {
+              "en": "Ha. The paperwork. Yes. Paperwork is fragile. Art is not.",
+              "it": "Ah. I moduli. Sì. La burocrazia è fragile. L’arte no.",
+              "hy": "Հա։ Թղթերը։ Այո։ Թղթաբանությունը փխրուն է։ Արվեստը՝ ոչ։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "How do you know a good error from a bad one? Our students throw them all away.",
+              "it": "Come si distingue un errore buono da uno cattivo? I nostri studenti li buttano via tutti.",
+              "hy": "Ինչպե՞ս տարբերել լավ սխալը վատից։ Մեր ուսանողները բոլորը դեն են նետում։"
+            },
+            "react": {
+              "en": "Keep them a year. The good ones get stronger. The bad ones get funny. Both are useful.",
+              "it": "Teneteli un anno. Quelli buoni diventano più forti. Quelli cattivi, divertenti. Servono entrambi.",
+              "hy": "Մի տարի պահեք։ Լավերն ուժեղանում են։ Վատերը ծիծաղելի են դառնում։ Երկուսն էլ պետք են։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "Lost on purpose? In Venice that’s just called going out for dinner.",
+              "it": "Perdersi apposta? A Venezia si chiama uscire a cena.",
+              "hy": "Դիտմամբ մոլորվե՞լ։ Վենետիկում դա կոչվում է ընթրելու դուրս գալ։"
+            },
+            "react": {
+              "en": "Yes! Venice is antifragile. Everyone gets lost and the city only gets more beautiful.",
+              "it": "Sì! Venezia è antifragile. Tutti si perdono e la città diventa solo più bella.",
+              "hy": "Այո՜։ Վենետիկը հակափխրուն է։ Բոլորը մոլորվում են, իսկ քաղաքը միայն գեղեցկանում է։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -2,
+            "text": {
+              "en": "You said it twice. Does it get stronger the third time?",
+              "it": "L’avete detto due volte. Alla terza diventa ancora più forte?",
+              "hy": "Երկու անգամ ասացիք։ Երրորդ անգամից ավելի՞ ուժեղ է դառնում։"
+            },
+            "react": {
+              "en": "It does. That only makes it… All right. You win that one. Which makes me stronger.",
+              "it": "Sì. Questo la rende solo… Va bene. Questa l’avete vinta voi. Il che mi rende più forte.",
+              "hy": "Այո։ Դա միայն ուժեղաց… Լավ։ Այս մեկը դուք տարաք։ Ինչը ինձ ուժեղացնում է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Look, they agree. A walk with a plan is a parade. A pile of broken machines with a heart is a life. Friends, which would you rather be?",
+          "it": "Guardate, sono d’accordo. Una passeggiata con un piano è una parata. Un mucchio di macchine rotte con un cuore è una vita. Amici, voi cosa preferite essere?",
+          "hy": "Նայեք, համաձայն են։ Պլանով զբոսանքը շքերթ է։ Սիրտ ունեցող կոտրված մեքենաների կույտը կյանք է։ Ընկերներ, ի՞նչ կուզեիք լինել։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "We broke a unit on the first walk and nearly cried. The students glued it. It’s still out.",
+              "it": "Alla prima passeggiata si è rotto un elemento, quasi piangevamo. Gli studenti l’hanno incollato. Gira ancora.",
+              "hy": "Առաջին զբոսանքին մի միավոր կոտրեցինք ու քիչ էր մնում լացեինք։ Ուսանողները սոսնձեցին։ Դեռ շրջում է։"
+            },
+            "react": {
+              "en": "And it’s the best one. Yes? Of course it is. The glued one always is.",
+              "it": "Ed è il migliore. Vero? Certo che lo è. Quello incollato lo è sempre.",
+              "hy": "Եվ լավագույնն է։ Այդպես չէ՞։ Իհարկե։ Սոսնձվածը միշտ է լավագույնը։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "Broken machines with a heart. The machines must be thrilled to be employed again.",
+              "it": "Macchine rotte con un cuore. Le macchine saranno felicissime di avere di nuovo un lavoro.",
+              "hy": "Սիրտ ունեցող կոտրված մեքենաներ։ Մեքենաները երևի երջանիկ են, որ նորից աշխատանք ունեն։"
+            },
+            "react": {
+              "en": "They are! Retired, then hired again. The best career path in the Biennale.",
+              "it": "Lo sono! In pensione, poi riassunte. La carriera migliore di tutta la Biennale.",
+              "hy": "Երջանի՜կ են։ Թոշակի անցան, հետո նորից գործի ընդունվեցին։ Բիենալեի լավագույն կարիերան։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": ["tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "A parade? Lovely. Nobody’s ever called us organised.",
+              "it": "Una parata? Che bello. Nessuno ci aveva mai dato degli organizzati.",
+              "hy": "Շքե՞րթ։ Հրաշալի է։ Մեզ երբեք կազմակերպված չեն անվանել։"
+            },
+            "react": {
+              "en": "Organised is fragile. Disorganised is strong. You’re safer than you think.",
+              "it": "L’ordine è fragile. Il disordine è forte. Siete più al sicuro di quanto pensiate.",
+              "hy": "Կազմակերպվածը փխրուն է։ Անկազմակերպը ուժեղ է։ Ավելի ապահով եք, քան կարծում եք։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "the-Lion",
+      "even": {
+        "they": {
+          "en": "People ask me about the Lion. I say: what would a Lion do to this work? Make it fragile. Prizes make things fragile. Would a Lion make your walk stronger?",
+          "it": "Mi chiedono del Leone. Rispondo: cosa farebbe un Leone a quest’opera? La renderebbe fragile. I premi rendono fragili. Un Leone renderebbe più forte la vostra passeggiata?",
+          "hy": "Ինձ Առյուծի մասին են հարցնում։ Ասում եմ՝ Առյուծն ի՞նչ կաներ այս գործին։ Փխրուն կդարձներ։ Մրցանակները փխրուն են դարձնում։ Առյուծը ձեր զբոսանքը կուժեղացնե՞ր։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "A Lion would just be one more thing to carry. We’d have to build it a cart.",
+              "it": "Un Leone sarebbe solo un’altra cosa da portare. Dovremmo costruirgli un carretto.",
+              "hy": "Առյուծը պարզապես ևս մի բեռ կլիներ։ Ստիպված կլինեինք նրա համար սայլակ սարքել։"
+            },
+            "react": {
+              "en": "A Lion on a cart. Very antifragile. It would get chipped. It would improve.",
+              "it": "Un Leone sul carretto. Molto antifragile. Si scheggerebbe. Migliorerebbe.",
+              "hy": "Առյուծը սայլակի վրա։ Շատ հակափխրուն։ Կկոտրտվեր։ Կլավանար։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","collector"],
+            "rapport": -2,
+            "text": {
+              "en": "Prizes make things fragile? Everyone says that the week before the jury.",
+              "it": "I premi rendono fragili? Lo dicono tutti, la settimana prima della giuria.",
+              "hy": "Մրցանակները փխրո՞ւն են դարձնում։ Բոլորն են այդպես ասում ժյուրիից մեկ շաբաթ առաջ։"
+            },
+            "react": {
+              "en": "And the week after, louder. Yes. Fine. I’d take one. It would make me stronger.",
+              "it": "E la settimana dopo, più forte. Sì. Va bene. Uno lo prenderei. Mi renderebbe più forte.",
+              "hy": "Իսկ մեկ շաբաթ հետո՝ ավելի բարձր։ Այո։ Լավ։ Մեկը կվերցնեի։ Ինձ կուժեղացներ։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "Our students voted you the best pavilion nobody’s talking about. A Lion with better taste.",
+              "it": "I nostri studenti vi hanno votato miglior padiglione di cui nessuno parla. Un Leone con più gusto.",
+              "hy": "Մեր ուսանողները ձեզ ընտրեցին լավագույն տաղավար, որի մասին ոչ ոք չի խոսում։ Ավելի նրբաճաշակ Առյուծ։"
+            },
+            "react": {
+              "en": "Nobody’s talking about. Ha. That only makes it… yes, all right. Thank them. Warmly.",
+              "it": "Di cui nessuno parla. Ah. Questo la rende solo… sì, va bene. Ringraziateli. Con calore.",
+              "hy": "Որի մասին ոչ ոք չի խոսում։ Հա։ Դա միայն ուժեղաց… այո, լավ։ Շնորհակալություն հայտնեք նրանց։ Ջերմորեն։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They thank the crowd for being so small. Warmly. Twice.",
+          "it": "Ringrazia la folla per essere così piccola. Con calore. Due volte.",
+          "hy": "Շնորհակալ է ամբոխին, որ այդքան փոքր է։ Ջերմորեն։ Երկու անգամ։"
+        },
+        "they": {
+          "en": "Prizes, reviews, lists, the big magazines. None of them came. Thank you, big magazines! It only makes it stronger. Did the magazines come to your walk?",
+          "it": "Premi, recensioni, classifiche, le grandi riviste. Non è venuto nessuno. Grazie, grandi riviste! La rende solo più forte. Alla vostra passeggiata le riviste sono venute?",
+          "hy": "Մրցանակներ, գրախոսություններ, ցուցակներ, մեծ ամսագրեր։ Ոչ մեկը չեկավ։ Շնորհակալություն, մեծ ամսագրե՜ր։ Դա միայն ուժեղացնում է։ Ձեր զբոսանքին ամսագրերը եկա՞ն։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "One did. They photographed the Italian flag and captioned it as us.",
+              "it": "Una sì. Ha fotografato la bandiera italiana e l’ha attribuita a noi.",
+              "hy": "Մեկը եկավ։ Իտալական դրոշը լուսանկարեց ու տակը մեր անունը գրեց։"
+            },
+            "react": {
+              "en": "Ha! That only makes it stronger. A wrong caption is a second life.",
+              "it": "Ah! Questo la rende solo più forte. Una didascalia sbagliata è una seconda vita.",
+              "hy": "Հա՜։ Դա միայն ուժեղացնում է։ Սխալ մակագրությունը երկրորդ կյանք է։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 0,
+            "text": {
+              "en": "No magazines. But a collector told us they came to you twice.",
+              "it": "Niente riviste. Ma un collezionista ci ha detto che da voi è venuto due volte.",
+              "hy": "Ամսագրեր չեկան։ Բայց մի կոլեկցիոներ ասաց, որ ձեզ մոտ երկու անգամ է եկել։"
+            },
+            "react": {
+              "en": "Twice! A collector who comes twice is worth ten magazines. Who? No. Stronger not knowing.",
+              "it": "Due volte! Un collezionista che torna vale dieci riviste. Chi? No. Più forte non saperlo.",
+              "hy": "Երկու անգա՜մ։ Երկու անգամ եկող կոլեկցիոները տասը ամսագիր արժե։ Ո՞վ։ Ոչ։ Չիմանալն ավելի ուժեղ է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "The magazines walk slower than we do. They’ll get here in November.",
+              "it": "Le riviste camminano più piano di noi. Arriveranno a novembre.",
+              "hy": "Ամսագրերը մեզնից դանդաղ են քայլում։ Նոյեմբերին կհասնեն։"
+            },
+            "react": {
+              "en": "November! Perfect. The work will be even stronger by then. More dust, more knocks.",
+              "it": "Novembre! Perfetto. Per allora l’opera sarà ancora più forte. Più polvere, più colpi.",
+              "hy": "Նոյեմբե՜ր։ Հիանալի է։ Մինչ այդ գործն ավելի կուժեղանա։ Ավելի շատ փոշի, ավելի շատ հարվածներ։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "You keep thanking people who didn’t come.",
+              "it": "Continuate a ringraziare gente che non è venuta.",
+              "hy": "Անընդհատ շնորհակալություն եք հայտնում չեկածներին։"
+            },
+            "react": {
+              "en": "Gratitude is antifragile. You’d be amazed what it survives. Even you.",
+              "it": "La gratitudine è antifragile. Non immaginate a cosa sopravvive. Persino a voi.",
+              "hy": "Երախտագիտությունը հակափխրուն է։ Չեք պատկերացնի՝ ինչերի է դիմանում։ Նույնիսկ ձեզ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Ask them! Who here came because of a review? Nobody. Who came because they got lost? Everyone! You see? Getting lost is the best curator in Venice.",
+          "it": "Chiedetelo a loro! Chi è venuto per una recensione? Nessuno. Chi è venuto perché si è perso? Tutti! Visto? Perdersi è il miglior curatore di Venezia.",
+          "hy": "Հարցրե՛ք իրենց։ Ո՞վ է եկել գրախոսության պատճառով։ Ոչ ոք։ Ո՞վ է եկել, որովհետև մոլորվել է։ Բոլո՜րը։ Տեսա՞ք։ Մոլորվելը Վենետիկի լավագույն համադրողն է։"
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": ["critic","student"],
+            "rapport": -1,
+            "text": {
+              "en": "And who’s going to write the review, now that they’re here?",
+              "it": "E chi scriverà la recensione, adesso che sono qui?",
+              "hy": "Իսկ հիմա, որ եկել են, ո՞վ է գրախոսությունը գրելու։"
+            },
+            "react": {
+              "en": "Nobody. Wonderful. The work will survive that too. It has survived worse than critics.",
+              "it": "Nessuno. Meraviglioso. L’opera sopravvivrà anche a questo. È sopravvissuta a peggio dei critici.",
+              "hy": "Ոչ ոք։ Հրաշալի է։ Գործը դրան էլ կդիմանա։ Քննադատներից վատթարին է դիմացել։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["influencer","tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "Getting lost is the best curator? Then we’ve been curated eleven times today.",
+              "it": "Perdersi è il miglior curatore? Allora oggi siamo stati curati undici volte.",
+              "hy": "Մոլորվելը լավագույն համադրո՞ղն է։ Ուրեմն այսօր մեզ տասնմեկ անգամ համադրել են։"
+            },
+            "react": {
+              "en": "Eleven! Then you’re very strong now. Hardly fragile at all. Have some water.",
+              "it": "Undici! Allora ormai siete fortissimi. Quasi per niente fragili. Bevete un po’ d’acqua.",
+              "hy": "Տասնմե՜կ։ Ուրեմն հիմա շատ ուժեղ եք։ Համարյա բոլորովին փխրուն չեք։ Մի քիչ ջուր խմեք։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Your jury found you by open call. That’s the best kind of getting lost.",
+              "it": "La vostra giuria vi ha trovato con un open call. È il modo migliore di perdersi.",
+              "hy": "Ձեր ժյուրին ձեզ բաց մրցույթով գտավ։ Դա մոլորվելու լավագույն ձևն է։"
+            },
+            "react": {
+              "en": "Yes! A jury got lost in my portfolio. Best mistake they ever made.",
+              "it": "Sì! Una giuria si è persa nel mio portfolio. Il miglior errore della sua vita.",
+              "hy": "Այո՜։ Ժյուրին մոլորվեց իմ պորտֆոլիոյում։ Նրանց կյանքի լավագույն սխալը։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "wall-text",
+      "even": {
+        "they": {
+          "en": "My curator writes that weaving is a technology of protest and belonging. I just say I tie old things together. Which sounds better on a wall?",
+          "it": "La mia curatela scrive che la tessitura è una tecnologia di protesta e di appartenenza. Io dico solo che lego insieme cose vecchie. Cosa suona meglio su un muro?",
+          "hy": "Իմ համադրողը գրում է, որ գործվածքը բողոքի ու պատկանելության տեխնոլոգիա է։ Ես պարզապես ասում եմ՝ հին բաներ եմ իրար կապում։ Պատին ո՞րն է ավելի լավ հնչում։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "Both. Tying things together IS a technology. So is carrying them across a city.",
+              "it": "Entrambe. Legare le cose insieme È una tecnologia. Anche portarle attraverso una città.",
+              "hy": "Երկուսն էլ։ Բաներ իրար կապելը ՀԵՆՑ տեխնոլոգիա է։ Դրանք քաղաքով տանելն էլ։"
+            },
+            "react": {
+              "en": "Carrying as technology. Yes. Your arms are the machine. My machines are the arms.",
+              "it": "Portare come tecnologia. Sì. Le vostre braccia sono la macchina. Le mie macchine sono le braccia.",
+              "hy": "Կրելը՝ որպես տեխնոլոգիա։ Այո։ Ձեր ձեռքերը մեքենան են։ Իմ մեքենաները՝ ձեռքերը։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "Ours says “mind the step”. It isn’t a metaphor. There are a lot of steps.",
+              "it": "Il nostro dice «attenti al gradino». Non è una metafora. I gradini sono tanti.",
+              "hy": "Մերը գրում է՝ «զգույշ, աստիճան»։ Փոխաբերություն չէ։ Աստիճանները շատ են։"
+            },
+            "react": {
+              "en": "Steps are good. You trip, you learn, you get stronger. Or you get a plaster.",
+              "it": "I gradini fanno bene. Inciampi, impari, diventi più forte. O ti ingessano.",
+              "hy": "Աստիճանները լավ են։ Սայթաքում ես, սովորում, ուժեղանում։ Կամ գիպս են դնում։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "Tying things together is the most honest wall text in Venice. Shame it needed a business book.",
+              "it": "«Lego insieme le cose» è il testo in sala più onesto di Venezia. Peccato che servisse un libro di economia.",
+              "hy": "Իրար կապելը Վենետիկի ամենաազնիվ պատի տեքստն է։ Ափսոս, որ բիզնես գրքի կարիք ունեցավ։"
+            },
+            "react": {
+              "en": "The business book was a gift. Chaos doesn’t mind where it’s quoted.",
+              "it": "Il libro di economia è stato un regalo. Al caos non importa dove lo si cita.",
+              "hy": "Բիզնես գիրքը նվեր էր։ Քաոսին չի հետաքրքրում, թե որտեղ են իրեն մեջբերում։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They start winding a loose thread round one finger, tighter and tighter.",
+          "it": "Comincia ad avvolgersi un filo sciolto attorno a un dito, sempre più stretto.",
+          "hy": "Սկսում է մի ազատ թել փաթաթել մատին՝ ավելի ու ավելի ամուր։"
+        },
+        "they": {
+          "en": "Fragments interlacing as a model for thinking! Beyond singular genealogies! Lovely words. I just do the knots. And yours? Who writes your wall text? The units?",
+          "it": "Frammenti che si intrecciano come modello di pensiero! Oltre le genealogie singolari! Belle parole. Io faccio solo i nodi. E voi? Chi vi scrive il testo in sala? Gli elementi?",
+          "hy": "Միահյուսվող բեկորներ՝ որպես մտածողության մոդել։ Եզակի ծագումնաբանություններից անդի՜ն։ Գեղեցիկ բառեր։ Ես պարզապես հանգույցներ եմ անում։ Իսկ ձե՞րը։ Ո՞վ է գրում ձեր պատի տեքստը։ Միավորնե՞րը։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Yours is the only wall text that sounds like the work: knotted, and warm.",
+              "it": "Il vostro è l’unico testo in sala che somiglia all’opera: annodato, e caldo.",
+              "hy": "Ձերը միակ պատի տեքստն է, որ նման է գործին՝ հանգուցված ու ջերմ։"
+            },
+            "react": {
+              "en": "Knotted and warm! Thank you. My curator will be very pleased. Or stronger. Same thing.",
+              "it": "Annodato e caldo! Grazie. La mia curatela ne sarà felicissima. O più forte. È uguale.",
+              "hy": "Հանգուցված ու ջերմ։ Շնորհակալություն։ Իմ համադրողը շատ կուրախանա։ Կամ կուժեղանա։ Նույն բանն է։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "We do. Badly. It’s been rewritten more times than the units have been recast.",
+              "it": "Noi. Male. È stato riscritto più volte di quante siano stati rigettati gli elementi.",
+              "hy": "Մենք ենք գրում։ Վատ։ Ավելի շատ է վերաշարադրվել, քան միավորները վերաձուլվել են։"
+            },
+            "react": {
+              "en": "Good! Every rewrite is a knock. Your wall text is antifragile. Frame the drafts.",
+              "it": "Bene! Ogni riscrittura è un colpo. Il vostro testo è antifragile. Incorniciate le bozze.",
+              "hy": "Լավ է։ Ամեն վերաշարադրում հարված է։ Ձեր պատի տեքստը հակափխրուն է։ Սևագրերը շրջանակի մեջ դրեք։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "Interlacing fragments. Lovely model. It also describes every press release in Venice.",
+              "it": "Frammenti che si intrecciano. Bel modello. Descrive anche ogni comunicato stampa di Venezia.",
+              "hy": "Միահյուսվող բեկորներ։ Գեղեցիկ մոդել է։ Վենետիկի ամեն մամուլի հաղորդագրությունն էլ է նկարագրում։"
+            },
+            "react": {
+              "en": "And look how strong the press releases are. Nothing kills them. Antifragile.",
+              "it": "E guardate quanto sono forti i comunicati stampa. Niente li uccide. Antifragili.",
+              "hy": "Ու նայեք՝ որքան ուժեղ են մամուլի հաղորդագրությունները։ Ոչինչ չի սպանում։ Հակափխրուն են։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "Careful with that thread. You’re making it stronger.",
+              "it": "Attenti a quel filo. Lo state rendendo più forte.",
+              "hy": "Զգույշ այդ թելի հետ։ Ուժեղացնում եք։"
+            },
+            "react": {
+              "en": "I am. Look at it. Much stronger. Nearly a rope. …Fine. I’ll stop.",
+              "it": "È vero. Guardatelo. Molto più forte. Quasi una corda. …Va bene. Smetto.",
+              "hy": "Այո։ Նայեք։ Շատ ավելի ուժեղ է։ Համարյա պարան։ …Լավ։ Դադարում եմ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Hear that, everyone? Interlacing, belonging, plural stories. And theirs is just one walk, one route, one Cross. Very… singular, no?",
+          "it": "Sentito, tutti? Intreccio, appartenenza, storie plurali. E la loro è solo una passeggiata, un itinerario, una Croce. Molto… singolare, no?",
+          "hy": "Լսեցի՞ք, բոլորդ։ Միահյուսում, պատկանելություն, բազմաձայն պատմություններ։ Իսկ իրենցը մեկ զբոսանք է, մեկ երթուղի, մեկ Խաչ։ Շատ… եզակի է, չէ՞։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "It is singular. But a dozen students hold it up. That’s our interlacing.",
+              "it": "È singolare. Ma la reggono una dozzina di studenti. È il nostro intreccio.",
+              "hy": "Եզակի է։ Բայց մի տասնյակ ուսանող է այն պահում։ Դա է մեր միահյուսումը։"
+            },
+            "react": {
+              "en": "A dozen hands, one Cross. Yes. That’s a knot. You’re a knot. I knew it.",
+              "it": "Una dozzina di mani, una Croce. Sì. È un nodo. Siete un nodo. Lo sapevo.",
+              "hy": "Տասնյակ ձեռք, մեկ Խաչ։ Այո։ Դա հանգույց է։ Դուք հանգույց եք։ Գիտեի։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": 0,
+            "text": {
+              "en": "Singular? Every bridge, we pick up three more people. It’s a snowball.",
+              "it": "Singolare? A ogni ponte raccogliamo altre tre persone. È una palla di neve.",
+              "hy": "Եզակի՞։ Ամեն կամրջի վրա ևս երեք հոգի է միանում։ Ձնագունդ է։"
+            },
+            "react": {
+              "en": "A snowball is antifragile until July. Then, well. Venice.",
+              "it": "Una palla di neve è antifragile fino a luglio. Poi, be’. Venezia.",
+              "hy": "Ձնագունդը հակափխրուն է մինչև հուլիս։ Հետո, դե։ Վենետիկ։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["collector"],
+            "rapport": -1,
+            "text": {
+              "en": "Plural stories, singular sculpture. Funny how that always works out at the sale.",
+              "it": "Storie plurali, scultura singola. Buffo come alla vendita i conti tornino sempre.",
+              "hy": "Բազմաձայն պատմություններ, մեկ քանդակ։ Զարմանալի է, թե վաճառքի պահին ինչպես է միշտ ստացվում։"
+            },
+            "react": {
+              "en": "Ha. Fair. One knot, many threads. I won’t untangle that. It’s stronger tangled.",
+              "it": "Ah. Giusto. Un nodo, tanti fili. Non lo sbroglio. Ingarbugliato è più forte.",
+              "hy": "Հա։ Արդարացի է։ Մեկ հանգույց, շատ թելեր։ Չեմ քանդի։ Խճճված ավելի ուժեղ է։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Between us. I like silence. Everyone shouts at the Biennale. The work only speaks when people stop. What does your walk say, when nobody’s talking?",
+          "it": "Detto tra noi. Mi piace il silenzio. Alla Biennale urlano tutti. L’opera parla solo quando la gente si ferma. Cosa dice la vostra passeggiata, quando nessuno parla?",
+          "hy": "Մեր մեջ ասած։ Լռություն եմ սիրում։ Բիենալեում բոլորը գոռում են։ Գործը խոսում է միայն, երբ մարդիկ լռում են։ Իսկ ձեր զբոսանքն ի՞նչ է ասում, երբ ոչ ոք չի խոսում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Footsteps, mostly. And a unit creaking on the cart. That’s our silence.",
+              "it": "Passi, soprattutto. E un elemento che scricchiola sul carretto. È il nostro silenzio.",
+              "hy": "Հիմնականում՝ քայլերի ձայն։ Եվ սայլակի վրա ճռռացող մի միավոր։ Դա է մեր լռությունը։"
+            },
+            "react": {
+              "en": "Footsteps and creaking. Yes. A beautiful silence. It has bones.",
+              "it": "Passi e scricchiolii. Sì. Un bel silenzio. Ha le ossa.",
+              "hy": "Քայլեր ու ճռռոց։ Այո։ Գեղեցիկ լռություն է։ Ոսկորներ ունի։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["tourist","influencer"],
+            "rapport": 1,
+            "text": {
+              "en": "Silence? We walk through Venice in July. We’d settle for a pause.",
+              "it": "Silenzio? Camminiamo per Venezia a luglio. Ci accontenteremmo di una pausa.",
+              "hy": "Լռությո՞ւն։ Հուլիսին Վենետիկով ենք քայլում։ Մի դադարի էլ համաձայն կլինեինք։"
+            },
+            "react": {
+              "en": "A pause is a small silence. Collect enough of them and you have a work.",
+              "it": "Una pausa è un piccolo silenzio. Raccoglietene abbastanza e avete un’opera.",
+              "hy": "Դադարը փոքրիկ լռություն է։ Բավականաչափ հավաքեք, ու գործ կունենաք։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -2,
+            "text": {
+              "en": "Silence is easy when nobody’s reviewing you.",
+              "it": "Il silenzio è facile quando nessuno vi recensisce.",
+              "hy": "Լռությունը հեշտ է, երբ ոչ ոք ձեր մասին չի գրում։"
+            },
+            "react": {
+              "en": "Ouch. Thank you. Truly. That only makes it stronger. …It does sting a little.",
+              "it": "Ahi. Grazie. Davvero. Questo la rende solo più forte. …Un pochino brucia, però.",
+              "hy": "Վա՜յ։ Շնորհակալություն։ Իրոք։ Դա միայն ուժեղացնում է։ …Մի քիչ ցավեցնում է, իհարկե։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "“Off the record,” they say, then thank the record for listening.",
+          "it": "«A microfoni spenti», dice, poi ringrazia i microfoni per l’ascolto.",
+          "hy": "«Միկրոֆոններն անջատած»,— ասում է, հետո շնորհակալ է նրանց՝ լսելու համար։"
+        },
+        "they": {
+          "en": "Off the record: some days nobody comes. A few lost tourists, a guard, the light. And I’m glad. Truly. What’s your quietest day been?",
+          "it": "A microfoni spenti: certi giorni non viene nessuno. Qualche turista perso, un custode, la luce. E mi va bene così. Davvero. Il vostro giorno più tranquillo?",
+          "hy": "Միկրոֆոններն անջատած՝ որոշ օրեր ոչ ոք չի գալիս։ Մի քանի մոլորված զբոսաշրջիկ, պահակը, լույսը։ Ու ես ուրախ եմ։ Իրոք։ Ձեր ամենահանգիստ օրը ո՞րն է եղել։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "A rainy Tuesday. Nobody followed. We walked the units home and it still felt like a show.",
+              "it": "Un martedì di pioggia. Nessuno ci ha seguiti. Abbiamo riportato a casa gli elementi: era uno spettacolo lo stesso.",
+              "hy": "Անձրևոտ երեքշաբթի։ Ոչ ոք չհետևեց։ Միավորները տուն տարանք, ու միևնույն է՝ ներկայացման պես էր։"
+            },
+            "react": {
+              "en": "That’s the day it was strongest. Nobody watching. Only the work, and the rain.",
+              "it": "È stato il giorno in cui era più forte. Nessuno a guardare. Solo l’opera, e la pioggia.",
+              "hy": "Հենց այդ օրն էր ամենաուժեղը։ Ոչ ոք չէր նայում։ Միայն գործն ու անձրևը։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "Quiet? The Cross can’t be quiet. It’s red and thirty-six feet long.",
+              "it": "Tranquillo? La Croce non può essere tranquilla. È rossa e lunga trentasei piedi.",
+              "hy": "Հանգի՞ստ։ Խաչը հանգիստ լինել չի կարող։ Կարմիր է ու տասնմեկ մետր երկար։"
+            },
+            "react": {
+              "en": "Ha. True. Some works are loud just standing there. Mine whispers. Lucky me.",
+              "it": "Ah. Vero. Certe opere fanno rumore solo a stare lì. La mia sussurra. Che fortuna.",
+              "hy": "Հա։ Ճիշտ է։ Որոշ գործեր աղմկում են՝ պարզապես կանգնած։ Իմը շշնջում է։ Բախտս բերել է։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "We’ll never know how restful it is to have a room in Venice to yourself.",
+              "it": "Non sapremo mai quanto sia riposante avere una sala a Venezia tutta per sé.",
+              "hy": "Երբեք չենք իմանա, թե որքան հանգստացնող է Վենետիկում մի ամբողջ սրահ միայն քեզ համար ունենալը։"
+            },
+            "react": {
+              "en": "It IS restful. I recommend obscurity. Very strengthening. Not great for the catalogue.",
+              "it": "È DAVVERO riposante. Consiglio l’anonimato. Molto fortificante. Non il massimo per il catalogo.",
+              "hy": "ԻՐՈՔ հանգստացնող է։ Անհայտությունը խորհուրդ եմ տալիս։ Շատ է ուժեղացնում։ Կատալոգի համար՝ ոչ այնքան։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["collector","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "You thanked the record. The record didn’t say anything.",
+              "it": "Avete ringraziato i microfoni. I microfoni sono spenti.",
+              "hy": "Միկրոֆոններին շնորհակալություն հայտնեցիք։ Նրանք անջատված են։"
+            },
+            "react": {
+              "en": "And yet it listened. More than most critics this year. Thank you, record.",
+              "it": "Eppure hanno ascoltato. Più di quasi tutta la critica quest’anno. Grazie, microfoni.",
+              "hy": "Եվ այնուամենայնիվ լսեցին։ Այս տարի քննադատների մեծ մասից ավելի։ Շնորհակալ եմ, միկրոֆոններ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we’re all friends: the work survived the shipping, the install, the rain, opening week. And yours? Does anything survive a walk? Or is it all a little chipped?",
+          "it": "Visto che siamo tutti amici: l’opera è sopravvissuta a spedizione, allestimento, pioggia, settimana d’apertura. E la vostra? Sopravvive qualcosa a una passeggiata? O è tutto scheggiato?",
+          "hy": "Քանի որ բոլորս ընկերներ ենք՝ գործը դիմացավ փոխադրմանը, տեղադրմանը, անձրևին, բացման շաբաթին։ Իսկ ձե՞րը։ Զբոսանքից բան ողջ մնո՞ւմ է, թե՞ ամեն ինչ մի քիչ կոտրտված է։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "All chipped. Every unit. We stopped counting. Now we count the ones that aren’t.",
+              "it": "Tutto scheggiato. Ogni elemento. Abbiamo smesso di contare. Ora contiamo quelli interi.",
+              "hy": "Ամեն ինչ կոտրտված է։ Ամեն միավոր։ Դադարեցինք հաշվել։ Հիմա անվնասներն ենք հաշվում։"
+            },
+            "react": {
+              "en": "Then the whole walk is antifragile. Chips are medals. Wear them.",
+              "it": "Allora tutta la passeggiata è antifragile. Le schegge sono medaglie. Indossatele.",
+              "hy": "Ուրեմն ամբողջ զբոսանքը հակափխրուն է։ Ճաքերը մեդալներ են։ Կրեք դրանք։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 1,
+            "text": {
+              "en": "One collector only wants the chipped ones. They say the clean ones look like a catalogue.",
+              "it": "Un collezionista vuole solo quelli scheggiati. Dice che quelli intatti sembrano da catalogo.",
+              "hy": "Մի կոլեկցիոներ միայն կոտրտվածներն է ուզում։ Ասում է՝ անվնասները կատալոգի տեսք ունեն։"
+            },
+            "react": {
+              "en": "Ha! A collector with taste. Antifragile taste. Send them over. I have knots.",
+              "it": "Ah! Un collezionista di gusto. Gusto antifragile. Mandatelo da me. Ho dei nodi.",
+              "hy": "Հա՜։ Ճաշակով կոլեկցիոներ։ Հակափխրուն ճաշակ։ Ուղարկեք ինձ մոտ։ Հանգույցներ ունեմ։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "We survive. The calli are less sure.",
+              "it": "Noi sopravviviamo. Le calli ne sono meno sicure.",
+              "hy": "Մենք դիմանում ենք։ Նրբանցքներն՝ ոչ այնքան։"
+            },
+            "react": {
+              "en": "The calli have survived worse than you. That only makes them stronger. Ask any wall.",
+              "it": "Le calli sono sopravvissute a peggio di voi. Questo le rende solo più forti. Chiedete a un muro.",
+              "hy": "Նրբանցքները ձեզնից վատթարին են դիմացել։ Դա միայն ուժեղացնում է։ Հարցրեք ցանկացած պատի։"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the units and they follow the crowd, thanking everyone. A card in Aram’s hand: “Our curator. Knock first. It helps.”",
+      "it": "La folla segue gli elementi e l’Uruguay segue la folla, ringraziando tutti. Un biglietto in mano ad Aram: «La nostra curatela. Bussate forte. Aiuta.»",
+      "hy": "Ամբոխը հետևում է միավորներին, իսկ նա՝ ամբոխին՝ բոլորին շնորհակալություն հայտնելով։ Արամի ձեռքում մի այցեքարտ է՝ «Մեր համադրողը։ Ուժեղ թակեք։ Օգնում է»։"
+    },
+    "friends": {
+      "en": "The crowd drifts off. They stay at the door. “Come back and bump into it. It needs the practice.”",
+      "it": "La folla si disperde. L’Uruguay resta sulla porta. «Tornate a urtarla. Le serve allenamento.»",
+      "hy": "Ամբոխը ցրվում է։ Նա մնում է դռան մոտ։ «Վերադարձեք ու բախվեք նրան։ Մարզվելու կարիք ունի»։"
+    },
+    "room": {
+      "en": "The crowd is yours. They thank you for it, warmly, twice. They’ll be much stronger tomorrow.",
+      "it": "La folla è vostra. L’Uruguay vi ringrazia, con calore, due volte. Domani sarà molto più forte.",
+      "hy": "Ամբոխը ձերն է։ Նա ջերմորեն շնորհակալ է ձեզ դրա համար՝ երկու անգամ։ Վաղը շատ ավելի ուժեղ կլինի։"
+    },
+    "cold": {
+      "en": "“That only makes it stronger,” they say, and close the door gently. You’ve made a rival who thrives on it.",
+      "it": "«Questo la rende solo più forte», dice l’Uruguay, e chiude piano la porta. Ora avete una rivalità che se ne nutre.",
+      "hy": "«Դա միայն ուժեղացնում է»,— ասում է ու կամաց փակում դուռը։ Դուք մրցակից ձեռք բերեցիք, որ դրանով է սնվում։"
+    },
+    "lost": {
+      "en": "The crowd files in to see the cloth. Somebody bumps a helmet. Everyone can hear it getting stronger.",
+      "it": "La folla entra in fila a vedere la stoffa. Qualcuno urta un casco. Tutti lo sentono diventare più forte.",
+      "hy": "Ամբոխը շարքով ներս է մտնում կտորը տեսնելու։ Մեկը դիպչում է սաղավարտին։ Բոլորը լսում են, թե ինչպես է այն ուժեղանում։"
+    },
+    "draw": {
+      "en": "A helmet rolls off something inside. Everyone turns. The conversation is over; nobody won, and it’s all fine.",
+      "it": "Dentro, un casco rotola giù da qualcosa. Tutti si voltano. La conversazione è finita: non ha vinto nessuno, e va bene così.",
+      "hy": "Ներսում մի սաղավարտ գլորվում է ինչ-որ բանի վրայից։ Բոլորը շրջվում են։ Զրույցն ավարտվեց՝ ոչ ոք չհաղթեց, և ամեն ինչ կարգին է։"
+    }
+  }
+}

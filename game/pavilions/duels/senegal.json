@@ -1,0 +1,280 @@
+{
+  "id": "senegal",
+  "version": 2,
+  "note": "An exact, calm astrophysicist-artist (Caroline Gueye) who answers questions with measurements, asks you to take a step to the side and never calls gold ‘precious’ without ‘constructed’; rattled, they correct your angle, recalculate out loud and say ‘it depends where you stand’. Jokes stay on angles, mirrors, slits, the asterisk and measuring the Cross; never mining, never wealth or Kankan Musa ‘richest man’ jokes, and Uganda next door stays out of it.",
+  "where": { "en": "Outside the Senegal Pavilion, on the Riva degli Schiavoni" },
+  "intro": { "en": "the Senegal Pavilion’s artist" },
+  "crowd": ["tourist","tourist","tourist","tourist","influencer","influencer","influencer","critic","critic","student","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": { "en": "Welcome. Please, one step to your left. There. Now the light on the Cross is correct. You were standing in the wrong place. Most people are." },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
+            "text": { "en": "We moved twenty centimetres inside and saw a different show." },
+            "react": { "en": "Twenty-two, probably. But yes. That’s the work. You were paying attention with your feet." } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 1,
+            "text": { "en": "One more step left is the lagoon. Is that correct too?" },
+            "react": { "en": "From the lagoon the angle is excellent. The swimming is not my department." } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": { "en": "We walk for a living. We know where to stand." },
+            "react": { "en": "You know where to walk. Standing is a separate discipline. Few master it." } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": { "en": "Inside: brass lines, mirrors, controlled light. Gold, precious, which is to say constructed. Nothing is seen the same way twice. And your Cross? The same everywhere?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": { "en": "The Cross stays the same. The city around it changes. Same experiment, flipped." },
+            "react": { "en": "Fixed object, moving frame. You built the inverse of my apparatus. Inconvenient." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Nothing seen the same way twice. Or seen at all, through those slits." },
+            "react": { "en": "A slit is an aperture. Every telescope starts with one. You saw enough." } },
+          { "tac": "deflect", "plays": ["student"], "rapport": 0,
+            "text": { "en": "The students see it differently. Mostly from underneath." },
+            "react": { "en": "Underneath is a valid frame. Low angle. Heavy, I imagine." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They begin recalculating your position, out loud." },
+        "they": { "en": "Every step inside changes the image. Every step out here changes your Cross too: it’s two degrees off vertical. I measured it from the bridge." },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
+            "text": { "en": "A collector said your mirrors showed them six versions of their own collection." },
+            "react": { "en": "Six versions, one collection. Value is constructed. Tell them it depends where they stood." } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "It leans. So do we, by four o’clock." },
+            "react": { "en": "Fatigue is a variable. I’ll add it. The Cross leans at four. Noted." } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": { "en": "How lucky, that mirrors make everything look like more." },
+            "react": { "en": "They don’t make more. They show you all the places you weren’t standing." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "You measured our Cross from a bridge? You brought a protractor to Venice?" },
+            "react": { "en": "Two. One is a backup. Every serious viewer travels with a protractor." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "See how they all step sideways, then back? Finding the angle. A walk asks nothing of them. Mine asks them to move one step." },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": { "en": "Ours asks them to move three kilometres. Most decline." },
+            "react": { "en": "Three kilometres is too large a step. One is enough. You’re over-specifying." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "They step sideways because the Riva is full of rolling suitcases." },
+            "react": { "en": "Suitcases are moving viewpoints too. Badly calibrated." } },
+          { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
+            "text": { "en": "If every step changes the work, which one is the real work?" },
+            "react": { "en": "The one between the steps. That’s where perception happens. You won’t catch it." } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": { "en": "A question. My pavilion makes you bend, sidle, peer through a slit. Should art make you work to see it? Yours walks up to the viewer. Very generous." },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "Yours makes people move to see. Ours makes them move to follow. Both cost a step." },
+            "react": { "en": "A step is the unit of attention. Plaster and brass agree on something. Note the date." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": { "en": "Making people bend to look through a slit. Also very generous." },
+            "react": { "en": "The slit is generous. It gives you exactly what you need. Not one centimetre more." } },
+          { "tac": "flatter", "plays": ["student"], "rapport": 2,
+            "text": { "en": "Our students came out of your rooms walking sideways. They still are." },
+            "react": { "en": "Then the work is still running, in them. Excellent. Please don’t cure it." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They correct someone’s angle of view, mid-sentence." },
+        "they": { "en": "It depends where you stand. Literally. Here, a lattice. One step left, a starburst. Right, nothing. Your Cross is the same from every side. That’s a statement." },
+        "replies": [
+          { "tac": "confess", "plays": ["tourist","student"], "rapport": 1,
+            "text": { "en": "From the back it looks like four people and a problem." },
+            "react": { "en": "Four people and a problem. That’s a perspective. So you have more than one. Good." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": { "en": "A collector told us they stood still in your corridor for an hour and saw everything." },
+            "react": { "en": "Then they found the right place. Rare for a collector. They usually stand by the door." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Where we stand right now is in the way of a tour group." },
+            "react": { "en": "The tour group is in MY way. I measured. The tour group is wrong." } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "You just moved that critic’s head two centimetres. Without asking." },
+            "react": { "en": "Three. And they thanked me. Perception is a service. You’re welcome too." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Look: everyone here is peering, leaning, adjusting. That’s attention. Your crowd mostly walks after you. That’s… gravity." },
+        "replies": [
+          { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
+            "text": { "en": "And when they leave, which angle do they remember?" },
+            "react": { "en": "The last one. Always the last one. That’s why the exit is designed so carefully." } },
+          { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
+            "text": { "en": "Gravity is very underrated. Ask anyone carrying a Cross." },
+            "react": { "en": "Gravity is the only force that never needs a wall text. I envy it." } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "Your corridors are the most precise thing in Castello. Including the clocks." },
+            "react": { "en": "The clocks are two minutes slow. I checked. Thank you." } }
+        ]
+      }
+    },
+    {
+      "move": "wall-text",
+      "even": {
+        "they": { "en": "Our wall text speaks of thresholds you cannot always cross. Correct. Some openings you only look through. On purpose. Does yours admit that much?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Ours admits nothing. But the Cross can’t get through most doors either." },
+            "react": { "en": "Then we share a condition. The threshold decides. Not the artist." } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "A door you can’t go through. In a palazzo. That’s just a palazzo." },
+            "react": { "en": "A palazzo door is locked by accident. Mine is closed by design. The difference is the work." } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "Ours is on a sandwich board. The wind takes it." },
+            "react": { "en": "Then the wall text is a moving viewpoint. I approve. Weigh it down, though." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "“It depends where you stand,” they say, standing very still." },
+        "they": { "en": "A review said the light catches before the form does. Precisely. Light first, object later. Yours is the other way round. Object first, light whenever." },
+        "replies": [
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": { "en": "How do you make the light arrive first? Our students want to know." },
+            "react": { "en": "Hide the object a little. Not much. Enough that the eye arrives early. Students, write that down." } },
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "Ours is object first, light whenever, city always. That’s three variables." },
+            "react": { "en": "Three uncontrolled variables. That’s not an experiment. That’s weather. Very good weather." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Our light arrives when the sun does. Usually after the vaporetto." },
+            "react": { "en": "The sun is unreliable. That’s why I built my own." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": { "en": "You haven’t moved in a minute. Is this the right place to stand?" },
+            "react": { "en": "Yes. I calculated it before you arrived. Everyone else here is slightly wrong." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Everyone who read our wall text went in and found exactly what it promised: almost nothing, from many angles. And what did yours promise?" },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "‘Almost nothing, from many angles’ is the most honest promise on the Riva." },
+            "react": { "en": "It is. Most promise everything from one angle. I prefer the reverse." } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": { "en": "It must be restful, promising almost nothing and delivering exactly that." },
+            "react": { "en": "Almost nothing is very hard to deliver. Ask any physicist." } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "Ours promised a walk. Then it walked off." },
+            "react": { "en": "A wall text that leaves. I’d have to measure it in motion." } }
+        ]
+      }
+    },
+    {
+      "move": "introduce",
+      "even": {
+        "they": { "en": "You must meet our curator. And yourselves: inside, the mirrors will introduce you to at least six of you. Most people prefer the fourth." },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": { "en": "We’d love to meet your curator. Ours has asked about the mirrors since May." },
+            "react": { "en": "Bring them. Two curators, six reflections each. Twelve opinions. A normal afternoon." } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "We met ourselves on the vaporetto. Once was enough." },
+            "react": { "en": "Once is a sample. Six is data. Come in." } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "Six of us and the Cross. Your corridors may not be wide enough." },
+            "react": { "en": "My corridors are exactly as wide as needed. Your Cross is too wide for everything. Including the Riva." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They’ve started measuring the Cross with their hands." },
+        "they": { "en": "Then meet the asterisk in our title. It leads to a footnote, the footnote to the room, the room back to you. Very elegant. You don’t have one." },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "That asterisk is the best-designed thing in the Biennale." },
+            "react": { "en": "It is. It took a long time. Most of it was deciding where it stands." } },
+          { "tac": "confess", "plays": ["student","tourist"], "rapport": 1,
+            "text": { "en": "We don’t have an asterisk. We have a Cross. An asterisk that won’t fit." },
+            "react": { "en": "A Cross is an asterisk with ambitions. Fine. I’ll footnote you." } },
+          { "tac": "counter", "plays": ["critic","tourist"], "rapport": -1,
+            "text": { "en": "An asterisk and an ellipsis. Your title is mostly punctuation." },
+            "react": { "en": "Punctuation is precise. Words drift. Every great equation is mostly punctuation." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": { "en": "You’re measuring the Cross with your hands. What’s the verdict?" },
+            "react": { "en": "Thirty-six feet. Two degrees off. Moving. Exactly as I said. Please stop moving." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Everyone, meet the Armenians. They walk. And these are my mirrors. They multiply. You can guess which ones get more followers." },
+        "replies": [
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
+            "text": { "en": "The mirrors, obviously. We send all our followers to you." },
+            "react": { "en": "Generous. They see themselves six times and leave with better posture." } },
+          { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
+            "text": { "en": "A walk multiplies too. Every street is a mirror for an afternoon." },
+            "react": { "en": "Every street a mirror. Not precise. But correct. Irritating." } },
+          { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
+            "text": { "en": "Mirrors multiply. They don’t follow you home." },
+            "react": { "en": "They do. Every time you look in one at home, you’ll think of this. That’s the work." } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": { "en": "Between us: the reviews are lovely, and vague. ‘Glimmer’, ‘shimmer’, ‘intensity’. Nobody measured anything. What do your reviews get wrong?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "They call us ‘poetic’. We think they mean ‘slow’." },
+            "react": { "en": "Poetic is what critics write when they couldn’t find a ruler." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": 1,
+            "text": { "en": "They write ‘a walk is not a pavilion’. Then they follow it home." },
+            "react": { "en": "So the review is a hypothesis and the walk is the experiment. You win that one." } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -2,
+            "text": { "en": "Nobody measured anything because nobody could see anything." },
+            "react": { "en": "They saw. They just couldn’t say. Seeing is easier than saying. Ask a physicist." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They recalculate something on their fingers, then start again." },
+        "they": { "en": "Off the record: in physics you prove it. Here, I build the conditions and hope someone stands in the right place. Do you ever just… hope?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Every walk. We carry it out and hope someone stops. Usually someone does." },
+            "react": { "en": "Then we run the same experiment. Hope as a method. Don’t tell my old colleagues." } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "We hope the bridge is wide enough. Science says no." },
+            "react": { "en": "Science is usually right about bridges. I’d listen to science." } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "It must be hard, needing everyone to stand exactly where you calculated." },
+            "react": { "en": "Not hard. Precise. Everyone else is just standing in the wrong place, happily." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": { "en": "That’s twice on your fingers. What’s the answer?" },
+            "react": { "en": "That you’re too close. One step back. There. Now I can concede nothing." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Since everyone’s listening: I want people to leave knowing that what they value depends on where they stood. And yours? What should they leave knowing?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "That something heavy can be carried, if enough people take a corner." },
+            "react": { "en": "Distributed load. Elegant. You’re structural engineers and you didn’t tell me." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": { "en": "A collector told us they rehung their whole house after your show. New angles." },
+            "react": { "en": "Then the work went home with them. The only kind of collecting I care about." } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Where the vaporetto stop is." },
+            "react": { "en": "That also depends where you stand. On the Riva: everywhere. Unhelpfully." } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": { "en": "The crowd follows the Cross and they follow the crowd, one step to the left. A card for Aram: “Our curator. Stand exactly here when you call.”" },
+    "friends": { "en": "The crowd drifts back along the Riva. They don’t. “Come at dusk. The angle is better. I’ve calculated it.”" },
+    "room": { "en": "The crowd is yours. They stay on the Riva, recalculating, and conclude they were standing in the wrong place." },
+    "cold": { "en": "“It depends where you stand,” they say, and step out of view. You’ve made a rival who knows your angle." },
+    "lost": { "en": "All twelve go in to meet themselves, six times each. Nobody comes out for a while. The Cross leans on the Riva, two degrees off." },
+    "draw": { "en": "A cloud crosses the sun and every angle changes at once. Nobody won. Somewhere in the mirrors, one version of you did." }
+  }
+}

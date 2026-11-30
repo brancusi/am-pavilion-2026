@@ -1,0 +1,1032 @@
+{
+  "id": "lebanon",
+  "version": 2,
+  "note": "Nabil Nahas as an urbane raconteur with firm views on hanging height: opens with ‘Don’t get me wrong’, nature and geometry in one breath, starfish to stars; never says ‘minimal’; rattled, they list ancient friezes. Strictly no war, conflict, country, politics or religion (no cedar, no symbols): jokes stay on the frieze, the height, spirals, starfish, gold and necks.",
+  "where": {
+    "en": "Outside the Lebanese Pavilion, everyone rubbing their necks",
+    "it": "Davanti al Padiglione Libano, tutti a massaggiarsi il collo",
+    "hy": "Լիբանանի տաղավարի դիմաց՝ բոլորը պարանոցներն են շփում"
+  },
+  "intro": {
+    "en": "the Lebanese Pavilion’s artist",
+    "it": "l’artista del Padiglione Libano",
+    "hy": "Լիբանանի տաղավարի արվեստագետը"
+  },
+  "crowd": ["tourist","tourist","tourist","tourist","influencer","influencer","critic","critic","student","collector","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Don’t get me wrong, I love a walk. But you carry everything at eye level. Eye level! Where everybody’s head gets in the way. Come in. Look up.",
+          "it": "Non fraintendetemi, adoro le passeggiate. Ma voi portate tutto ad altezza d’occhi. D’occhi! Dove ogni testa si mette in mezzo. Entrate. Guardate su.",
+          "hy": "Սխալ չհասկանաք, զբոսանք սիրում եմ։ Բայց դուք ամեն ինչ աչքի մակարդակով եք տանում։ Աչքի՜։ Որտեղ ամեն գլուխ խանգարում է։ Ներս եկեք։ Վերև նայեք։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","critic"],
+            "rapport": 2,
+            "text": {
+              "en": "It’s the only pavilion that made us look up, all the way round.",
+              "it": "È l’unico padiglione che ci ha fatto guardare in su, per tutto il giro.",
+              "hy": "Միակ տաղավարն է, որ մեզ ստիպեց վերև նայել՝ ամբողջ շրջանով։"
+            },
+            "react": {
+              "en": "All the way round! Forty-five metres. Most people stop at the starfish. You have excellent stamina.",
+              "it": "Tutto il giro! Quarantacinque metri. I più si fermano alle stelle marine. Che resistenza.",
+              "hy": "Ամբողջ շրջանո՜վ։ Քառասունհինգ մետր։ Շատերը կանգ են առնում ծովաստղերի մոտ։ Լավ դիմացկունություն ունեք։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "Eye level is all we can manage. We’re carrying it.",
+              "it": "Più su dell’altezza d’occhi non ce la facciamo. La portiamo noi.",
+              "hy": "Աչքի մակարդակից բարձր չենք կարող։ Մենք ենք այն տանում։"
+            },
+            "react": {
+              "en": "Then lift with your legs and think with the cosmos. Roughly the same muscle.",
+              "it": "Allora sollevate con le gambe e pensate col cosmo. Più o meno è lo stesso muscolo.",
+              "hy": "Ուրեմն բարձրացրեք ոտքերով, մտածեք տիեզերքով։ Մոտավորապես նույն մկանն է։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["influencer","tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "We looked up. Then we looked for a chiropractor.",
+              "it": "Abbiamo guardato in su. Poi abbiamo cercato un osteopata.",
+              "hy": "Վերև նայեցինք։ Հետո ողնաշարի բժիշկ փնտրեցինք։"
+            },
+            "react": {
+              "en": "Don’t get me wrong, the neck is part of the experience. Art should cost you something.",
+              "it": "Non fraintendetemi, il collo fa parte dell’esperienza. L’arte deve costarvi qualcosa.",
+              "hy": "Սխալ չհասկանաք, պարանոցը փորձառության մասն է։ Արվեստը պիտի ինչ-որ բան արժենա։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Don’t get me wrong, I’m not precious. But hang a painting two metres up and nobody blocks it. No heads, no phones, no tote bags. Just the sky.",
+          "it": "Non fraintendetemi, non me la tiro. Ma appendete un quadro a due metri e nessuno lo copre. Niente teste, niente telefoni, niente tote bag. Solo cielo.",
+          "hy": "Սխալ չհասկանաք, քմահաճ չեմ։ Բայց նկարը երկու մետր բարձր կախեք, ու ոչ ոք չի փակի։ Ոչ գլուխ, ոչ հեռախոս, ոչ տոպրակ։ Միայն երկինք։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "A frieze is a walk for the eyes. Ours is a frieze for the feet.",
+              "it": "Un fregio è una passeggiata per gli occhi. La nostra è un fregio per i piedi.",
+              "hy": "Ֆրիզը զբոսանք է աչքերի համար։ Մերը ֆրիզ է ոտքերի համար։"
+            },
+            "react": {
+              "en": "A frieze for the feet. Hm. Don’t get me wrong, I’d hang that. High.",
+              "it": "Un fregio per i piedi. Mm. Non fraintendetemi, la appenderei. In alto.",
+              "hy": "Ֆրիզ ոտքերի համար։ Հըմ։ Սխալ չհասկանաք, կկախեի։ Բարձր։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "No phones? Everyone in there is filming the ceiling.",
+              "it": "Niente telefoni? Là dentro filmano tutti il soffitto.",
+              "hy": "Առանց հեռախոսների՞։ Ներսում բոլորն առաստաղն են նկարում։"
+            },
+            "react": {
+              "en": "Filming UP. That’s progress. Usually they film themselves.",
+              "it": "Filmano IN SU. È un progresso. Di solito filmano sé stessi.",
+              "hy": "ՎԵՐԵՎ են նկարում։ Առաջընթաց է։ Սովորաբար իրենց են նկարում։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "We tried it once. The students held the units over their heads for a whole calle.",
+              "it": "Ci abbiamo provato una volta. Gli studenti hanno tenuto gli elementi sopra la testa per un’intera calle.",
+              "hy": "Մի անգամ փորձել ենք։ Ուսանողները միավորները գլխավերևում պահեցին մի ամբողջ փողոց։"
+            },
+            "react": {
+              "en": "And? Did the city look up? It always does, eventually. Then it needs a bench.",
+              "it": "E? La città ha guardato in su? Lo fa sempre, prima o poi. Poi le serve una panchina.",
+              "hy": "Հետո՞։ Քաղաքը վերև նայե՞ց։ Միշտ նայում է, վերջիվերջո։ Հետո նստարան է պետք լինում։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They begin listing friezes: Baalbek, the Parthenon, a palace you’ve never heard of.",
+          "it": "Comincia a elencare fregi: Baalbek, il Partenone, un palazzo mai sentito.",
+          "hy": "Սկսում է ֆրիզներ թվարկել՝ Բաալբեկ, Պարթենոն, մի պալատ, որի մասին երբեք չեք լսել։"
+        },
+        "they": {
+          "en": "It isn’t vanity, it’s tradition. Baalbek, the Parthenon, the miniaturists: every great frieze is out of reach. You can’t have the cosmos at elbow height.",
+          "it": "Non è vanità, è tradizione. Baalbek, il Partenone, i miniaturisti: ogni grande fregio è fuori portata. Il cosmo non si tiene all’altezza del gomito.",
+          "hy": "Սնապարծություն չէ, ավանդույթ է։ Բաալբեկ, Պարթենոն, մանրանկարիչներ՝ ամեն մեծ ֆրիզ անհասանելի է։ Տիեզերքը արմունկի բարձրությամբ չի լինում։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector told us they’d hang your starfish panel in their stairwell. A very high stairwell.",
+              "it": "Un collezionista vuole il vostro pannello delle stelle marine nella sua tromba delle scale. Altissima.",
+              "hy": "Մի կոլեկցիոներ ասաց, որ ձեր ծովաստղերով վահանակը կկախեր իր աստիճանավանդակում։ Շատ բարձր աստիճանավանդակում։"
+            },
+            "react": {
+              "en": "Good. Stairwells are the last honest galleries. Tell them the starfish face DOWN.",
+              "it": "Bene. Le trombe delle scale sono le ultime gallerie oneste. Ditegli che le stelle marine guardano GIÙ.",
+              "hy": "Լավ է։ Աստիճանավանդակները վերջին ազնիվ պատկերասրահներն են։ Ասեք՝ ծովաստղերը ՆԵՐՔԵՎ են նայում։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "Elbow height is where we keep the Cross. It hits everything.",
+              "it": "All’altezza del gomito ci teniamo la Croce. Urta tutto.",
+              "hy": "Արմունկի բարձրությամբ մենք Խաչն ենք պահում։ Ամեն ինչի դիպչում է։"
+            },
+            "react": {
+              "en": "Don’t get me wrong, that is a strong argument for my side.",
+              "it": "Non fraintendetemi, ma questo è un ottimo argomento a mio favore.",
+              "hy": "Սխալ չհասկանաք, բայց սա ուժեղ փաստարկ է հօգուտ ինձ։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Lovely that you could fit five decades up there without anyone reaching them.",
+              "it": "Che bello: cinque decenni lassù, e nessuno che ci arrivi.",
+              "hy": "Հրաշալի է, որ հինգ տասնամյակ տեղավորել եք այնտեղ, ուր ոչ ոք չի հասնում։"
+            },
+            "react": {
+              "en": "Fifty years, forty-five metres. Roughly a metre a year. I’ve done the maths. Fractals help.",
+              "it": "Cinquant’anni, quarantacinque metri. Circa un metro l’anno. Ho fatto i conti. I frattali aiutano.",
+              "hy": "Հիսուն տարի, քառասունհինգ մետր։ Մոտ մեկ մետր՝ տարին։ Հաշվել եմ։ Ֆրակտալներն օգնում են։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "That’s the third frieze you’ve named. Ours moves. Does yours?",
+              "it": "È il terzo fregio che nominate. Il nostro si muove. Il vostro?",
+              "hy": "Սա երրորդ ֆրիզն է, որ նշում եք։ Մերը շարժվում է։ Իսկ ձե՞րը։"
+            },
+            "react": {
+              "en": "Mine moves when you do. Walk underneath it. Don’t get me wrong: it’s faster than yours.",
+              "it": "Il mio si muove quando vi muovete voi. Passateci sotto. Non fraintendetemi: è più veloce del vostro.",
+              "hy": "Իմը շարժվում է, երբ դուք եք շարժվում։ Տակով անցեք։ Սխալ չհասկանաք՝ ձերից արագ է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See, everyone’s looking up. That’s the whole idea. You lot keep your eyes on the paving. Don’t get me wrong, the paving is very nice. Old. Flat.",
+          "it": "Visto? Tutti guardano in su. È tutta qui l’idea. Voi tenete gli occhi sul selciato. Non fraintendetemi, il selciato è bellissimo. Antico. Piatto.",
+          "hy": "Տեսնո՞ւմ եք, բոլորը վերև են նայում։ Ամբողջ իմաստը դա է։ Դուք աչքներդ սալահատակին եք պահում։ Սխալ չհասկանաք, սալահատակը շատ լավն է։ Հին։ Հարթ։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 1,
+            "text": {
+              "en": "We do look down. If we don’t, the Cross meets a bridge.",
+              "it": "Guardiamo giù, sì. Se no la Croce incontra un ponte.",
+              "hy": "Այո, ներքև ենք նայում։ Թե չէ Խաչը կամրջի հետ կհանդիպի։"
+            },
+            "react": {
+              "en": "Fair. Bridges are the real critics in this city. Very low. Very harsh.",
+              "it": "Giusto. In questa città i veri critici sono i ponti. Molto bassi. Molto severi.",
+              "hy": "Արդարացի է։ Այս քաղաքի իսկական քննադատները կամուրջներն են։ Շատ ցածր։ Շատ խիստ։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Looking up is easy in a dark room. Try it with a vaporetto coming.",
+              "it": "Guardare in su è facile in una sala buia. Provateci con un vaporetto in arrivo.",
+              "hy": "Մութ սրահում վերև նայելը հեշտ է։ Փորձեք, երբ վապորետտո է գալիս։"
+            },
+            "react": {
+              "en": "Don’t get me wrong, I’d never look up on a vaporetto. That’s how you lose a hat.",
+              "it": "Non fraintendetemi, sul vaporetto non guarderei mai in su. È così che si perde il cappello.",
+              "hy": "Սխալ չհասկանաք, վապորետտոյում երբեք վերև չէի նայի։ Այդպես են գլխարկ կորցնում։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["critic","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "When it comes down in November, where does the sky go?",
+              "it": "Quando a novembre lo smontano, dove va il cielo?",
+              "hy": "Երբ նոյեմբերին ապամոնտաժեն, ո՞ւր է գնում երկինքը։"
+            },
+            "react": {
+              "en": "Into crates, each one marked THIS WAY UP. The shippers think it’s very funny.",
+              "it": "Nelle casse, ognuna con la scritta QUESTO LATO IN ALTO. Gli spedizionieri la trovano spassosissima.",
+              "hy": "Արկղերի մեջ, ամեն մեկի վրա՝ «ՎԵՐԵՎԸ ԱՅՍՏԵՂ»։ Բեռնափոխադրողները շատ զվարճալի են համարում։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "Loos said ornament is a crime. Don’t get me wrong, Loos was an architect; they’re always in a hurry. I say ornament is a cosmology. Starfish to stars. Discuss.",
+          "it": "Loos diceva che l’ornamento è delitto. Non fraintendetemi, Loos era un architetto; gli architetti hanno sempre fretta. Io dico che l’ornamento è una cosmologia. Dalle stelle marine alle stelle. Discutiamone.",
+          "hy": "Լոոսն ասում էր՝ զարդը հանցագործություն է։ Սխալ չհասկանաք, Լոոսը ճարտարապետ էր, նրանք միշտ շտապում են։ Ես ասում եմ՝ զարդը տիեզերաբանություն է։ Ծովաստղից մինչև աստղեր։ Քննարկենք։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "If the same spiral fits a shell and a galaxy, it isn’t decoration. It’s grammar.",
+              "it": "Se la stessa spirale va bene per una conchiglia e una galassia, non è decorazione. È grammatica.",
+              "hy": "Եթե նույն պարույրը սազում է և՛ խեցուն, և՛ գալակտիկային, դա զարդարանք չէ։ Քերականություն է։"
+            },
+            "react": {
+              "en": "Grammar! Yes. Mandelbrot would have shaken your hand. Twice. At different scales.",
+              "it": "Grammatica! Sì. Mandelbrot vi avrebbe stretto la mano. Due volte. A scale diverse.",
+              "hy": "Քերականությո՜ւն։ Այո։ Մանդելբրոտը ձեր ձեռքը կսեղմեր։ Երկու անգամ։ Տարբեր մասշտաբներով։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "Some would call it very handsome wallpaper.",
+              "it": "Qualcuno la chiamerebbe carta da parati molto elegante.",
+              "hy": "Ոմանք սա շատ գեղեցիկ պաստառ կանվանեին։"
+            },
+            "react": {
+              "en": "Don’t get me wrong, wallpaper is fine. Wallpaper doesn’t make you look up for forty-five metres.",
+              "it": "Non fraintendetemi, la carta da parati va benissimo. Ma non vi fa guardare in su per quarantacinque metri.",
+              "hy": "Սխալ չհասկանաք, պաստառն էլ է լավ։ Բայց պաստառը ձեզ քառասունհինգ մետր վերև նայել չի տալիս։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "The students counted the starfish. They got a different number every time.",
+              "it": "Gli studenti hanno contato le stelle marine. Ogni volta un numero diverso.",
+              "hy": "Ուսանողները ծովաստղերը հաշվեցին։ Ամեն անգամ տարբեր թիվ ստացան։"
+            },
+            "react": {
+              "en": "Good. That’s a fractal. If you get the same number twice, I’ve failed.",
+              "it": "Bene. È un frattale. Se vi esce due volte lo stesso numero, ho fallito.",
+              "hy": "Լավ է։ Ֆրակտալ է։ Եթե երկու անգամ նույն թիվը ստանաք, ես ձախողվել եմ։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "Now it’s fossils, then the garden, then a galaxy, all in one sentence.",
+          "it": "Ora sono fossili, poi il giardino, poi una galassia, tutto in una frase.",
+          "hy": "Հիմա բրածոներ են, հետո այգին, հետո գալակտիկա՝ մեկ նախադասությամբ։"
+        },
+        "they": {
+          "en": "A fossil in my garden, the same spiral as a nebula, the same as a seashell, the same— don’t get me wrong— as your Cross, if you squint. Do you squint?",
+          "it": "Un fossile nel mio giardino, la stessa spirale di una nebulosa, la stessa di una conchiglia, la stessa— non fraintendetemi— della vostra Croce, a occhi socchiusi. Li socchiudete?",
+          "hy": "Բրածո իմ այգում, նույն պարույրը, ինչ միգամածությունում, ինչ խեցում, նույնը— սխալ չհասկանաք— ինչ ձեր Խաչում, եթե աչքերը կկոցեք։ Կկոցո՞ւմ եք։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","collector"],
+            "rapport": 1,
+            "text": {
+              "en": "We squint all day. It’s the plaster dust.",
+              "it": "Strizziamo gli occhi tutto il giorno. Il gesso.",
+              "hy": "Ամբողջ օրը կկոցում ենք։ Գիպսի փոշին է։"
+            },
+            "react": {
+              "en": "Then you’ve seen it. Everything’s a spiral at the right squint.",
+              "it": "Allora l’avete visto. Con lo sguardo giusto, tutto è una spirale.",
+              "hy": "Ուրեմն տեսել եք։ Ճիշտ կկոցելու դեպքում ամեն ինչ պարույր է։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector called your gold panels the best thing in the Arsenale. Then asked if they come smaller.",
+              "it": "Un collezionista: i vostri pannelli d’oro, il meglio dell’Arsenale. Poi: ci sono più piccoli?",
+              "hy": "Մի կոլեկցիոներ ձեր ոսկե վահանակներն Արսենալեի լավագույն բանն անվանեց։ Հետո հարցրեց՝ ավելի փոքր չկա՞ն։"
+            },
+            "react": {
+              "en": "Smaller! Don’t get me wrong. Everything comes smaller. It just stops being the sky.",
+              "it": "Più piccoli! Non fraintendetemi. Tutto esiste in piccolo. Solo che smette di essere cielo.",
+              "hy": "Ավելի փո՜քր։ Սխալ չհասկանաք։ Ամեն ինչ էլ փոքր է լինում։ Պարզապես դադարում է երկինք լինել։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Our Cross has no spirals. It does go round corners, eventually.",
+              "it": "La nostra Croce non ha spirali. Però gira gli angoli, prima o poi.",
+              "hy": "Մեր Խաչը պարույրներ չունի։ Բայց անկյուններից թեքվում է, վերջիվերջո։"
+            },
+            "react": {
+              "en": "Round corners, slowly, is a spiral. You’re closer to the cosmos than you think.",
+              "it": "Girare gli angoli, piano, è una spirale. Siete più vicini al cosmo di quanto pensiate.",
+              "hy": "Դանդաղ անկյուններից թեքվելը պարույր է։ Տիեզերքին ավելի մոտ եք, քան կարծում եք։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "Fossil, garden, nebula. You still haven’t answered: ornament or idea?",
+              "it": "Fossile, giardino, nebulosa. Non ci avete ancora risposto: ornamento o idea?",
+              "hy": "Բրածո, այգի, միգամածություն։ Դեռ չպատասխանեցիք՝ զա՞րդ, թե գաղափար։"
+            },
+            "react": {
+              "en": "Both! Fine. Ornament IS the idea. Write it down before I take it back.",
+              "it": "Tutt’e due! Va bene. L’ornamento È l’idea. Scrivetelo prima che me lo rimangi.",
+              "hy": "Երկո՜ւսն էլ։ Լավ։ Զարդը ՀԵՆՑ գաղափարն է։ Գրեք, քանի դեռ հետ չեմ վերցրել։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Hands up who thinks starfish are decorative! Nobody. Thank you. And who thinks your walk could use a little gold leaf? Ah. Don’t get me wrong.",
+          "it": "Alzi la mano chi trova le stelle marine decorative! Nessuno. Grazie. E chi pensa che alla vostra passeggiata servirebbe un po’ di foglia d’oro? Ah. Non fraintendetemi.",
+          "hy": "Ձեռքե՜ր վեր, ով կարծում է, թե ծովաստղերը դեկորատիվ են։ Ոչ ոք։ Շնորհակալություն։ Իսկ ո՞վ է կարծում, որ ձեր զբոսանքին մի քիչ ոսկեթերթ չէր խանգարի։ Ա՜։ Սխալ չհասկանաք։"
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": ["critic","student"],
+            "rapport": -1,
+            "text": {
+              "en": "Lovely. Now, who can say what the starfish mean?",
+              "it": "Bello. E ora, chi sa dirci cosa vogliono dire le stelle marine?",
+              "hy": "Հրաշալի է։ Իսկ հիմա ո՞վ կասի, թե ինչ են նշանակում ծովաստղերը։"
+            },
+            "react": {
+              "en": "They mean starfish. And stars. And look up. Don’t get me wrong, that is a lot of meaning.",
+              "it": "Significano stelle marine. E stelle. E guarda in su. Non fraintendetemi, è un sacco di significato.",
+              "hy": "Նշանակում են ծովաստղեր։ Եվ աստղեր։ Եվ՝ վերև նայիր։ Սխալ չհասկանաք, դա շատ իմաստ է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["influencer","tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "Gold leaf in the rain? It’d be a puddle by the Rialto.",
+              "it": "Foglia d’oro sotto la pioggia? Al Rialto sarebbe una pozzanghera.",
+              "hy": "Ոսկեթերթ անձրևի տա՞կ։ Ռիալտոյին հասնելիս ջրափոս կլիներ։"
+            },
+            "react": {
+              "en": "Gold in a puddle is still gold. It’s just looking up at you, for a change.",
+              "it": "L’oro in una pozzanghera è sempre oro. Solo che, per una volta, è lui a guardare in su.",
+              "hy": "Ջրափոսի ոսկին էլ է ոսկի։ Պարզապես այս անգամ ինքն է ներքևից ձեզ նայում։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Gold leaf would ruin the walk. Your frieze has already ruined us for any other gold.",
+              "it": "La foglia d’oro rovinerebbe la passeggiata. Il vostro fregio ci ha già rovinato ogni altro oro.",
+              "hy": "Ոսկեթերթը կփչացներ զբոսանքը։ Ձեր ֆրիզից հետո ուրիշ ոսկի մեզ արդեն չի հետաքրքրում։"
+            },
+            "react": {
+              "en": "Charming. Don’t get me wrong, I see what you did there. I’m letting you.",
+              "it": "Delizioso. Non fraintendetemi, ho capito il giochetto. Ve lo lascio fare.",
+              "hy": "Սիրուն էր։ Սխալ չհասկանաք, հասկացա, թե ինչ արեցիք։ Թույլ եմ տալիս։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "wall-text",
+      "even": {
+        "they": {
+          "en": "The press at home were wonderful. Wonderful. The international critics, don’t get me wrong, they came. Some of them even looked up. Did yours?",
+          "it": "La stampa di casa è stata meravigliosa. Meravigliosa. I critici internazionali, non fraintendetemi, sono venuti. Qualcuno ha persino guardato in su. I vostri?",
+          "hy": "Տեղի մամուլը հրաշալի էր։ Հրաշալի։ Միջազգային քննադատները, սխալ չհասկանաք, եկան։ Ոմանք նույնիսկ վերև նայեցին։ Իսկ ձերոնք նայեցի՞ն։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "A critic from London stood under your gold panel for ten minutes. We timed it.",
+              "it": "Una firma di Londra è rimasta dieci minuti sotto il vostro pannello d’oro. Abbiamo cronometrato.",
+              "hy": "Լոնդոնից մի քննադատ տասը րոպե կանգնեց ձեր ոսկե վահանակի տակ։ Ժամանակը չափել ենք։"
+            },
+            "react": {
+              "en": "Ten minutes! Under the gold? Which critic? No. Don’t tell me. I’ll look it up.",
+              "it": "Dieci minuti! Sotto l’oro? Quale firma? No. Non ditemelo. Lo cercherò. In alto.",
+              "hy": "Տասը րոպե՜։ Ոսկու տա՞կ։ Ո՞ր քննադատը։ Չէ։ Մի ասեք։ Ինքս կգտնեմ։ Վերևում։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "Our critics walk behind us. Mostly to complain about the pace.",
+              "it": "I nostri critici camminano dietro di noi. Soprattutto per lamentarsi del passo.",
+              "hy": "Մեր քննադատները մեր հետևից են քայլում։ Հիմնականում՝ քայլքից բողոքելու համար։"
+            },
+            "react": {
+              "en": "Don’t get me wrong, critics should walk more. It helps the circulation. And the prose.",
+              "it": "Non fraintendetemi, i critici dovrebbero camminare di più. Fa bene alla circolazione. E alla prosa.",
+              "hy": "Սխալ չհասկանաք, քննադատները պիտի ավելի շատ քայլեն։ Արյան շրջանառությանն է օգնում։ Եվ արձակին։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "The ones who looked up wrote lovely reviews. The others wrote about their necks.",
+              "it": "Chi ha guardato in su ha scritto recensioni bellissime. Gli altri, del proprio collo.",
+              "hy": "Ովքեր վերև նայեցին, հրաշալի գրախոսություններ գրեցին։ Մյուսները գրեցին իրենց պարանոցի մասին։"
+            },
+            "react": {
+              "en": "Necks recover. Reviews don’t. Don’t get me wrong, I read them all. Twice.",
+              "it": "Il collo guarisce. Le recensioni no. Non fraintendetemi, le ho lette tutte. Due volte.",
+              "hy": "Պարանոցը լավանում է։ Գրախոսությունը՝ ոչ։ Սխալ չհասկանաք, բոլորը կարդացել եմ։ Երկու անգամ։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "Now it’s Roman reliefs, the miniaturists and a Mandelbrot set, in that order.",
+          "it": "Ora sono rilievi romani, i miniaturisti e un insieme di Mandelbrot, in quest’ordine.",
+          "hy": "Հիմա հռոմեական ռելիեֆներ են, մանրանկարիչներ ու Մանդելբրոտի բազմություն՝ այդ հերթականությամբ։"
+        },
+        "they": {
+          "en": "International critics look straight ahead; it’s a habit; laptops. Don’t get me wrong, I adore them. But the Romans looked up. The miniaturists looked up. Mandelbrot—",
+          "it": "I critici internazionali guardano dritto davanti; è un’abitudine; i portatili. Non fraintendetemi, li adoro. Ma i Romani guardavano in su. I miniaturisti guardavano in su. Mandelbrot—",
+          "hy": "Միջազգային քննադատներն ուղիղ առաջ են նայում՝ սովորություն է, նոութբուքեր։ Սխալ չհասկանաք, պաշտում եմ նրանց։ Բայց հռոմեացիները վերև էին նայում։ Մանրանկարիչները վերև էին նայում։ Մանդելբրոտը—"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Your frieze doesn’t need a review. It needs a ladder and a long afternoon.",
+              "it": "Al vostro fregio non serve una recensione. Servono una scala e un lungo pomeriggio.",
+              "hy": "Ձեր ֆրիզին գրախոսություն պետք չէ։ Սանդուղք է պետք ու մի երկար ցերեկ։"
+            },
+            "react": {
+              "en": "A ladder! Don’t get me wrong, that IS a review. The best I’ve had.",
+              "it": "Una scala! Non fraintendetemi, QUESTA è una recensione. La migliore che abbia avuto.",
+              "hy": "Սանդո՜ւղք։ Սխալ չհասկանաք, ՀԵՆՑ սա է գրախոսությունը։ Իմ ստացածներից լավագույնը։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "Our international critics are tourists who got lost. They’re very kind.",
+              "it": "I nostri critici internazionali sono turisti che si sono persi. Gentilissimi.",
+              "hy": "Մեր միջազգային քննադատները մոլորված զբոսաշրջիկներ են։ Շատ բարի են։"
+            },
+            "react": {
+              "en": "The lost ones are the best. They look everywhere. Up included.",
+              "it": "Chi si perde è il pubblico migliore. Guarda dappertutto. Anche in su.",
+              "hy": "Մոլորվածները լավագույններն են։ Ամեն տեղ են նայում։ Վերևն էլ։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "Maybe they did look up. Then they looked at their watch.",
+              "it": "Forse hanno guardato in su. Poi hanno guardato l’orologio.",
+              "hy": "Գուցե վերև նայեցին։ Հետո նայեցին ժամացույցին։"
+            },
+            "react": {
+              "en": "Forty-five metres at a stroll is four minutes. Don’t get me wrong, I’ve timed it too.",
+              "it": "Quarantacinque metri a passeggio sono quattro minuti. Non fraintendetemi, ho cronometrato anch’io.",
+              "hy": "Քառասունհինգ մետրը զբոսնելով չորս րոպե է։ Սխալ չհասկանաք, ես էլ եմ չափել։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "That’s the fourth great civilisation. The critics are right here. Ask them.",
+              "it": "È la quarta grande civiltà. I critici sono qui. Chiedete a loro.",
+              "hy": "Սա չորրորդ մեծ քաղաքակրթությունն է։ Քննադատները հենց այստեղ են։ Նրանց հարցրեք։"
+            },
+            "react": {
+              "en": "Fine. Critics: up. Look up. There. Don’t get me wrong, that’s all I’ve ever asked.",
+              "it": "Va bene. Critici: su. Guardate in su. Ecco. Non fraintendetemi, è tutto quello che ho sempre chiesto.",
+              "hy": "Լավ։ Քննադատներ՝ վերև։ Վերև նայեք։ Ահա։ Սխալ չհասկանաք, միշտ միայն սա եմ խնդրել։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "The press called it one of the most striking of the edition. Striking! Not ‘nice’. And yours, walkers? What does the press call a walk?",
+          "it": "La stampa l’ha definito tra i più sorprendenti dell’edizione. Sorprendente! Non «carino». E voi, camminatori? Come chiama la stampa una passeggiata?",
+          "hy": "Մամուլն այն անվանեց այս բիենալեի ամենատպավորիչներից մեկը։ Տպավորի՜չ։ Ոչ թե «սիրուն»։ Իսկ դուք, քայլողնե՞ր։ Ինչպե՞ս է մամուլը զբոսանքն անվանում։"
+        },
+        "replies": [
+          {
+            "tac": "deflect",
+            "plays": ["tourist"],
+            "rapport": 2,
+            "text": {
+              "en": "Mostly ‘an obstruction’. Once ‘that long red thing near the Arsenale’.",
+              "it": "Perlopiù «un intralcio». Una volta «quella lunga cosa rossa vicino all’Arsenale».",
+              "hy": "Հիմնականում՝ «խոչընդոտ»։ Մի անգամ՝ «Արսենալեի մոտի այն երկար կարմիր բանը»։"
+            },
+            "react": {
+              "en": "Don’t get me wrong, ‘long red thing’ is a review. I’ve had worse, in ink.",
+              "it": "Non fraintendetemi, «lunga cosa rossa» è una recensione. Ne ho avute di peggiori, a stampa.",
+              "hy": "Սխալ չհասկանաք, «երկար կարմիր բանը» գրախոսություն է։ Ավելի վատերն եմ ունեցել՝ տպագիր։"
+            }
+          },
+          {
+            "tac": "elevate",
+            "plays": ["curator","critic"],
+            "rapport": 0,
+            "text": {
+              "en": "They call it an intervention. We call it Tuesday.",
+              "it": "La chiamano intervento. Noi la chiamiamo martedì.",
+              "hy": "Այն անվանում են ինտերվենցիա։ Մենք այն անվանում ենք երեքշաբթի։"
+            },
+            "react": {
+              "en": "Tuesday is a fine title. Hang it two metres up and it’s a manifesto.",
+              "it": "Martedì è un bel titolo. Appendetelo a due metri ed è un manifesto.",
+              "hy": "Երեքշաբթին լավ վերնագիր է։ Կախեք երկու մետր բարձր, ու մանիֆեստ կդառնա։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["collector","tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "They call it moving. Literally. Yours stays where it’s put.",
+              "it": "La definiscono commovente. Infatti si muove. Il vostro resta dove lo mettete.",
+              "hy": "Ասում են՝ հուզիչ է։ Բառացի՝ տեղից շարժվում է։ Ձերը մնում է, որտեղ դրել են։"
+            },
+            "react": {
+              "en": "Mine stays put so the visitor can move. Don’t get me wrong, it’s a very generous arrangement.",
+              "it": "Il mio resta fermo perché si muova chi guarda. Non fraintendetemi, è un accordo molto generoso.",
+              "hy": "Իմը տեղում է մնում, որ այցելուն շարժվի։ Սխալ չհասկանաք, շատ առատաձեռն պայմանավորվածություն է։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Off the record: the hang felt longer than the painting. Twenty-six panels, a hundred opinions about two metres. What nearly broke you?",
+          "it": "Detto tra noi: l’allestimento è durato più della pittura. Ventisei pannelli, cento opinioni su due metri. E voi, cosa vi ha quasi stroncato?",
+          "hy": "Մեր մեջ ասած՝ կախելն ավելի երկար տևեց, քան նկարելը։ Քսանվեց վահանակ, հարյուր կարծիք երկու մետրի մասին։ Իսկ ձեզ ի՞նչը քիչ մնաց կոտրեր։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Getting the Cross round the corner at the Arsenale gate. It took nine people and a song.",
+              "it": "Far girare la Croce all’angolo del portale dell’Arsenale. Ci sono volute nove persone e una canzone.",
+              "hy": "Խաչը Արսենալեի դարպասի անկյունից թեքելը։ Ինը մարդ ու մի երգ պահանջվեց։"
+            },
+            "react": {
+              "en": "A song! Don’t get me wrong, I’d pay for the song. Hang the singers two metres up.",
+              "it": "Una canzone! Non fraintendetemi, pagherei per quella canzone. Appendete i cantanti a due metri.",
+              "hy": "Ե՜րգ։ Սխալ չհասկանաք, այդ երգի համար կվճարեի։ Երգողներին երկու մետր բարձր կախեք։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["tourist","influencer"],
+            "rapport": 1,
+            "text": {
+              "en": "Nothing. We never hang anything. We just hold it until our arms give up.",
+              "it": "Niente. Noi non appendiamo mai niente. Lo teniamo finché le braccia non cedono.",
+              "hy": "Ոչինչ։ Մենք երբեք ոչինչ չենք կախում։ Պարզապես բռնում ենք, մինչև ձեռքերը հանձնվեն։"
+            },
+            "react": {
+              "en": "A frieze with feelings. Don’t get me wrong, I envy you. Slightly.",
+              "it": "Un fregio con i sentimenti. Non fraintendetemi, vi invidio. Un pochino.",
+              "hy": "Ֆրիզ՝ զգացմունքներով։ Սխալ չհասկանաք, նախանձում եմ ձեզ։ Մի քիչ։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -2,
+            "text": {
+              "en": "Two metres? We’d have hung it at eye level and skipped the fuss.",
+              "it": "Due metri? Noi l’avremmo appeso ad altezza d’occhi, e niente storie.",
+              "hy": "Երկու մե՞տր։ Մենք աչքի մակարդակին կկախեինք ու գլուխ չէինք ցավեցնի։"
+            },
+            "react": {
+              "en": "Eye level! Don’t get me wrong. Eye level is for menus.",
+              "it": "Altezza d’occhi! Non fraintendetemi. L’altezza d’occhi è per i menù.",
+              "hy": "Աչքի մակարդա՜կ։ Սխալ չհասկանաք։ Աչքի մակարդակը ճաշացանկերի համար է։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They keep pointing at the ceiling, though out here there isn’t one.",
+          "it": "Continua a indicare il soffitto, anche se qui fuori non c’è.",
+          "hy": "Անընդհատ առաստաղն է ցույց տալիս, թեև դրսում առաստաղ չկա։"
+        },
+        "they": {
+          "en": "Off the record, it was two metres or nothing. Two metres TEN, somebody suggested. Two ten! I nearly left. Don’t get me wrong. Any near-disasters of yours?",
+          "it": "Detto tra noi, era due metri o niente. Due metri e DIECI, ha proposto qualcuno. Due e dieci! Stavo per andarmene. Non fraintendetemi. E voi, disastri sfiorati?",
+          "hy": "Մեր մեջ ասած՝ կամ երկու մետր, կամ ոչինչ։ Երկու մետր ՏԱՍԸ, առաջարկեց մեկը։ Երկու տա՜սը։ Քիչ էր մնում գնայի։ Սխալ չհասկանաք։ Իսկ ձեզ մոտ աղետ քիչ էր մնում լինե՞ր։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "The Italian flag once wrapped itself round a lamppost in the wind. We left it there an hour.",
+              "it": "Una volta, col vento, la bandiera italiana si è avvolta a un lampione. L’abbiamo lasciata lì un’ora.",
+              "hy": "Մի անգամ քամուց իտալական դրոշը փաթաթվեց լապտերասյանը։ Մի ժամ թողեցինք այդպես։"
+            },
+            "react": {
+              "en": "An hour! Don’t get me wrong, that’s a frieze. A flag at three metres. I approve of the lamppost.",
+              "it": "Un’ora! Non fraintendetemi, quello è un fregio. Una bandiera a tre metri. Approvo il lampione.",
+              "hy": "Մի ժա՜մ։ Սխալ չհասկանաք, դա ֆրիզ է։ Դրոշ՝ երեք մետր բարձրությամբ։ Լապտերասյանը հավանում եմ։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "Two ten would have been fine. Our Cross is eleven.",
+              "it": "Due e dieci andava benissimo. La nostra Croce ne misura undici.",
+              "hy": "Երկու տասն էլ լավ կլիներ։ Մեր Խաչը տասնմեկ մետր է։"
+            },
+            "react": {
+              "en": "Eleven metres! Don’t get me wrong, I’ve always said: go higher.",
+              "it": "Undici metri! Non fraintendetemi, l’ho sempre detto: più in alto.",
+              "hy": "Տասնմեկ մե՜տր։ Սխալ չհասկանաք, միշտ ասել եմ՝ ավելի բարձր։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "Ten centimetres. You must have had a very patient installer.",
+              "it": "Dieci centimetri. Che pazienza deve aver avuto chi ha allestito.",
+              "hy": "Տասը սանտիմետր։ Հավանաբար շատ համբերատար տեղադրող եք ունեցել։"
+            },
+            "react": {
+              "en": "Very patient. A laser level, a long lunch, and nobody spoke of two ten again.",
+              "it": "Tanta. Una livella laser, un pranzo lungo, e di due e dieci non s’è più parlato.",
+              "hy": "Շատ համբերատար։ Լազերային հարթաչափ, երկար ճաշ, ու այլևս ոչ ոք երկու տասի մասին չխոսեց։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "You’re pointing at a ceiling that isn’t there. We’re outside.",
+              "it": "State indicando un soffitto che non c’è. Siamo all’aperto.",
+              "hy": "Առաստաղ եք ցույց տալիս, որ չկա։ Մենք դրսում ենք։"
+            },
+            "react": {
+              "en": "The sky is a ceiling. Don’t get me wrong, it’s badly hung. Far too high.",
+              "it": "Il cielo è un soffitto. Non fraintendetemi, è appeso male. Troppo in alto.",
+              "hy": "Երկինքն էլ առաստաղ է։ Սխալ չհասկանաք, վատ է կախված։ Չափազանց բարձր։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we’re among friends: I’ve looked up so much this year I’ve forgotten what my shoes look like. And you, walkers? Ever look up from the paving?",
+          "it": "Visto che siamo tra amici: quest’anno ho guardato in su così tanto che ho scordato com’erano le mie scarpe. E voi, camminatori? Mai alzato gli occhi dal selciato?",
+          "hy": "Քանի որ ընկերների մեջ ենք՝ այս տարի այնքան եմ վերև նայել, որ մոռացել եմ՝ կոշիկներս ինչ տեսք ունեն։ Իսկ դուք, քայլողնե՞ր։ Երբևէ սալահատակից աչք կտրե՞լ եք։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Only at night, on the way home. Venice hangs its stars very high.",
+              "it": "Solo di notte, tornando a casa. Venezia appende le sue stelle molto in alto.",
+              "hy": "Միայն գիշերը՝ տուն գնալիս։ Վենետիկն իր աստղերը շատ բարձր է կախում։"
+            },
+            "react": {
+              "en": "Exactly the right height. Don’t get me wrong, I’d have added starfish.",
+              "it": "Esattamente all’altezza giusta. Non fraintendetemi, io ci avrei messo le stelle marine.",
+              "hy": "Հենց ճիշտ բարձրությամբ։ Սխալ չհասկանաք, ես ծովաստղեր էլ կավելացնեի։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 1,
+            "text": {
+              "en": "A collector walked with us and looked up the whole way. They found three ceilings they want to buy.",
+              "it": "Un collezionista ha camminato con noi guardando in su tutto il tempo. Ha trovato tre soffitti da comprare.",
+              "hy": "Մի կոլեկցիոներ մեզ հետ քայլեց ու ամբողջ ճանապարհին վերև նայեց։ Երեք առաստաղ գտավ, որ ուզում է գնել։"
+            },
+            "react": {
+              "en": "Buying ceilings! Finally, somebody in this city with the right priorities.",
+              "it": "Comprare soffitti! Finalmente qualcuno in questa città con le priorità giuste.",
+              "hy": "Առաստաղներ գնե՜լ։ Վերջապես այս քաղաքում մեկը, որ ճիշտ առաջնահերթություններ ունի։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "We look up when the Cross hits a balcony.",
+              "it": "Guardiamo in su se la Croce urta un balcone.",
+              "hy": "Մենք վերև նայում ենք, երբ Խաչը պատշգամբի է դիպչում։"
+            },
+            "react": {
+              "en": "Then the Cross is teaching you. Don’t get me wrong, it’s a strict teacher.",
+              "it": "Allora la Croce vi sta insegnando qualcosa. Non fraintendetemi, è un’insegnante severa.",
+              "hy": "Ուրեմն Խաչը ձեզ սովորեցնում է։ Սխալ չհասկանաք, խիստ ուսուցիչ է։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "recruit",
+      "even": {
+        "they": {
+          "en": "A proposal. Next walk, lift everything two metres. Units on poles, the Cross on shoulders, the flag from a balcony. A frieze that walks.",
+          "it": "Una proposta. Alla prossima passeggiata, alzate tutto di due metri. Elementi sulle aste, la Croce in spalla, la bandiera da un balcone. Un fregio che cammina.",
+          "hy": "Առաջարկ։ Հաջորդ զբոսանքին ամեն ինչ երկու մետր բարձրացրեք։ Միավորները՝ ձողերի վրա, Խաչը՝ ուսերին, դրոշը՝ պատշգամբից։ Քայլող ֆրիզ։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","student"],
+            "rapport": 2,
+            "text": {
+              "en": "Only if you hang the route. Nobody else knows where up is.",
+              "it": "Solo se il percorso lo appendete voi. Nessun altro sa dov’è l’alto.",
+              "hy": "Միայն եթե երթուղին դուք կախեք։ Ուրիշ ոչ ոք չգիտի, թե որտեղ է վերևը։"
+            },
+            "react": {
+              "en": "Up is that way. Don’t get me wrong, it always has been.",
+              "it": "L’alto è di là. Non fraintendetemi, lo è sempre stato.",
+              "hy": "Վերևն այն կողմում է։ Սխալ չհասկանաք, միշտ էլ այնտեղ է եղել։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": 0,
+            "text": {
+              "en": "Two metres up, the Cross takes out every washing line in Castello.",
+              "it": "A due metri, la Croce si porta via tutti i panni stesi di Castello.",
+              "hy": "Երկու մետր բարձրությամբ Խաչը Կաստելլոյի բոլոր լվացքի պարանները կպոկի։"
+            },
+            "react": {
+              "en": "Then it’s a frieze with laundry. Don’t get me wrong, very Venetian ornament.",
+              "it": "Allora è un fregio col bucato. Non fraintendetemi, ornamento venezianissimo.",
+              "hy": "Ուրեմն ֆրիզ է՝ լվացքով։ Սխալ չհասկանաք, շատ վենետիկյան զարդ է։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -2,
+            "text": {
+              "en": "A walk at two metres is a parade. We’re not a parade.",
+              "it": "Una passeggiata a due metri è una parata. Noi non siamo una parata.",
+              "hy": "Երկու մետր բարձրությամբ զբոսանքը շքերթ է։ Մենք շքերթ չենք։"
+            },
+            "react": {
+              "en": "Don’t get me wrong, a parade is just a frieze in a hurry. You’re closer than you think.",
+              "it": "Non fraintendetemi, una parata è solo un fregio che ha fretta. Vi manca meno di quanto pensiate.",
+              "hy": "Սխալ չհասկանաք, շքերթը պարզապես շտապող ֆրիզ է։ Ավելի մոտ եք, քան կարծում եք։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "One hand is up at exactly two metres, holding the height in the air.",
+          "it": "Una mano è alzata a due metri esatti, a tenere l’altezza nell’aria.",
+          "hy": "Մի ձեռքը բարձրացված է ուղիղ երկու մետրի վրա՝ օդում պահելով բարձրությունը։"
+        },
+        "they": {
+          "en": "Here. This high. Exactly this. Not two ten. Units here, starfish here— don’t get me wrong, the starfish are optional— and the crowd underneath, looking up. Yes?",
+          "it": "Qui. Così in alto. Esattamente così. Non due e dieci. Elementi qui, stelle marine qui— non fraintendetemi, le stelle marine sono facoltative— e la folla sotto, a guardare in su. Sì?",
+          "hy": "Այստեղ։ Այսքան բարձր։ Ճիշտ այսքան։ Ոչ երկու տասը։ Միավորները՝ այստեղ, ծովաստղերը՝ այստեղ— սխալ չհասկանաք, ծովաստղերը պարտադիր չեն— ու ամբոխը տակը՝ վերև նայելիս։ Հա՞։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Yes. Honestly, the students have wanted to look up all season.",
+              "it": "Sì. A dire il vero, gli studenti vogliono guardare in su da tutta la stagione.",
+              "hy": "Հա։ Ազնիվ ասած, ուսանողներն ամբողջ սեզոն ուզում էին վերև նայել։"
+            },
+            "react": {
+              "en": "Then they shall. Don’t get me wrong: chins up, units up, everybody up.",
+              "it": "E allora lo faranno. Non fraintendetemi: mento su, elementi su, tutti su.",
+              "hy": "Ուրեմն կնայեն։ Սխալ չհասկանաք՝ կզակները վեր, միավորները վեր, բոլորը վեր։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "Your arm’s at two metres. Ours would be, for about ninety seconds.",
+              "it": "Il vostro braccio è a due metri. Il nostro ci starebbe per novanta secondi, circa.",
+              "hy": "Ձեր ձեռքը երկու մետրի վրա է։ Մերը կլիներ՝ մոտ իննսուն վայրկյան։"
+            },
+            "react": {
+              "en": "Ninety seconds is plenty. Most people give a painting eleven.",
+              "it": "Novanta secondi bastano e avanzano. Ai quadri i più ne concedono undici.",
+              "hy": "Իննսուն վայրկյանը շատ է։ Մարդկանց մեծ մասը նկարին տասնմեկ է տալիս։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "You’ve held that height for a minute. Very consistent hang.",
+              "it": "Tenete quell’altezza da un minuto. Allestimento molto coerente.",
+              "hy": "Մեկ րոպե է՝ այդ բարձրությունը պահում եք։ Շատ հետևողական կախում է։"
+            },
+            "react": {
+              "en": "Fifty years of practice. Don’t get me wrong, my arm is enjoying this.",
+              "it": "Cinquant’anni di pratica. Non fraintendetemi, il mio braccio si sta divertendo.",
+              "hy": "Հիսուն տարվա փորձ։ Սխալ չհասկանաք, ձեռքս վայելում է։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "Your hand’s been up a full minute. Everyone’s looking at the hand, not the frieze.",
+              "it": "La vostra mano è su da un minuto buono. Guardano tutti la mano, non il fregio.",
+              "hy": "Ձեր ձեռքը մի ամբողջ րոպե վերև է։ Բոլորը ձեռքին են նայում, ոչ թե ֆրիզին։"
+            },
+            "react": {
+              "en": "Then it’s working. Everyone is looking UP. Don’t get me wrong; I’ll take it.",
+              "it": "Allora funziona. Guardano tutti IN SU. Non fraintendetemi; mi va benissimo.",
+              "hy": "Ուրեմն աշխատում է։ Բոլորը ՎԵՐԵՎ են նայում։ Սխալ չհասկանաք՝ ընդունում եմ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Who would follow a walk two metres up? Look at those hands. Don’t get me wrong, I’m not saying I’m right. The hands are saying it.",
+          "it": "Chi seguirebbe una passeggiata a due metri d’altezza? Guardate quelle mani. Non fraintendetemi, non dico di avere ragione. Lo dicono le mani.",
+          "hy": "Ո՞վ կհետևի երկու մետր բարձրությամբ զբոսանքին։ Նայեք այդ ձեռքերին։ Սխալ չհասկանաք, չեմ ասում, որ ճիշտ եմ։ Ձեռքերն են ասում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "The students would. They’re tired of seeing only the back of the Cross.",
+              "it": "Gli studenti. Sono stufi di vedere solo il retro della Croce.",
+              "hy": "Ուսանողները։ Հոգնել են միայն Խաչի հետևի կողմը տեսնելուց։"
+            },
+            "react": {
+              "en": "Everyone deserves a better view. Don’t get me wrong, it’s a fine back.",
+              "it": "Tutti meritano una vista migliore. Non fraintendetemi, è un bel retro.",
+              "hy": "Բոլորն արժանի են ավելի լավ տեսարանի։ Սխալ չհասկանաք, լավ հետևի կողմ է։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 1,
+            "text": {
+              "en": "A collector has offered us a balcony on the Grand Canal for exactly that.",
+              "it": "Un collezionista ci ha offerto un balcone sul Canal Grande proprio per questo.",
+              "hy": "Մի կոլեկցիոներ հենց դրա համար մեզ պատշգամբ է առաջարկել Մեծ ջրանցքի վրա։"
+            },
+            "react": {
+              "en": "Take it! A balcony is a frieze with a view. I’ll come and stand underneath.",
+              "it": "Accettate! Un balcone è un fregio con vista. Verrò a mettermi sotto.",
+              "hy": "Ընդունե՜ք։ Պատշգամբը տեսարանով ֆրիզ է։ Կգամ ու տակը կկանգնեմ։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "The hands are at eye level, by the way.",
+              "it": "Le mani sono ad altezza d’occhi, tra l’altro.",
+              "hy": "Ի դեպ, ձեռքերն աչքի մակարդակին են։"
+            },
+            "react": {
+              "en": "Don’t get me wrong. That is very good. I hate it.",
+              "it": "Non fraintendetemi. È ottima. La odio.",
+              "hy": "Սխալ չհասկանաք։ Շատ լավն էր։ Ատում եմ։"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross, chins up. They walk with you to the corner: “Next time, two metres. Don’t get me wrong: come back.”",
+      "it": "La folla segue la Croce, mento in su. Il Libano vi accompagna fino all’angolo: «La prossima volta, due metri. Non fraintendetemi: tornate.»",
+      "hy": "Ամբոխը հետևում է Խաչին՝ կզակները վեր։ Նա ձեզ ուղեկցում է մինչև անկյուն՝ «Հաջորդ անգամ՝ երկու մետր։ Սխալ չհասկանաք՝ նորից եկեք»։"
+    },
+    "friends": {
+      "en": "The crowd drifts in, heads tilted back. They stay out with you: “Don’t get me wrong, I liked you. Come and look up, any time.”",
+      "it": "La folla entra piano, testa all’indietro. Il Libano resta fuori con voi: «Non fraintendetemi, mi siete piaciuti. Venite a guardare in su quando volete.»",
+      "hy": "Ամբոխը կամաց ներս է մտնում՝ գլուխները հետ գցած։ Նա ձեզ հետ դրսում է մնում՝ «Սխալ չհասկանաք, դուր եկաք ինձ։ Եկեք վերև նայելու՝ երբ ուզեք»։"
+    },
+    "room": {
+      "en": "The crowd follows the walk. They watch from the door, one hand still held at exactly two metres.",
+      "it": "La folla segue la passeggiata. Il Libano guarda dalla porta, una mano ancora alzata a due metri esatti.",
+      "hy": "Ամբոխը հետևում է զբոսանքին։ Նա նայում է դռնից՝ մի ձեռքը դեռ ուղիղ երկու մետրի վրա պահած։"
+    },
+    "cold": {
+      "en": "“Don’t get me wrong,” they say, and leave it there. They go back inside, under the gold, out of reach.",
+      "it": "«Non fraintendetemi», dice, e lascia lì la frase. Torna dentro, sotto l’oro, fuori portata.",
+      "hy": "«Սխալ չհասկանաք», — ասում է ու այդտեղ կանգ առնում։ Վերադառնում է ներս՝ ոսկու տակ, անհասանելի։"
+    },
+    "lost": {
+      "en": "All twelve go in and look up. Not one looks back. Forty-five metres of frieze, and you at eye level.",
+      "it": "Entrano tutti e dodici e guardano in su. Nessuno si volta. Quarantacinque metri di fregio, e voi ad altezza d’occhi.",
+      "hy": "Տասներկուսն էլ ներս են մտնում ու վերև նայում։ Ոչ մեկը հետ չի նայում։ Քառասունհինգ մետր ֆրիզ, իսկ դուք՝ աչքի մակարդակին։"
+    },
+    "draw": {
+      "en": "A spiral turns, gold light sweeps the frieze and everybody’s neck needs a rest. Nobody won. Everybody looked up.",
+      "it": "Una spirale gira, la luce dorata scorre sul fregio e tutti hanno bisogno di riposare il collo. Nessuno ha vinto. Tutti hanno guardato in su.",
+      "hy": "Պարույրը պտտվում է, ոսկե լույսը սահում է ֆրիզի վրայով, ու բոլորի պարանոցը հանգիստ է ուզում։ Ոչ ոք չհաղթեց։ Բոլորը վերև նայեցին։"
+    }
+  }
+}

@@ -16,6 +16,7 @@
 // or in a canal; pavilions sharing one address are fanned out around it.
 import fs from 'node:fs';
 import path from 'node:path';
+import { shapeOf, textsOf } from './duel-shape.mjs';
 
 const repo = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
 const rd = f => JSON.parse(fs.readFileSync(path.join(repo, f), 'utf8'));
@@ -29,9 +30,14 @@ const dossiers = rd('game/pavilions/dossiers.json');
 const LOCALES = ['en', 'it', 'hy'];
 const copy = Object.fromEntries(LOCALES.map(l => [l, Object.fromEntries(rd(`game/pavilions/copy.${l}.json`).map(c => [c.id, c]))]));
 const rdOpt = f => fs.existsSync(path.join(repo, f)) ? rd(f) : [];
-// Duels (the battle of wits): one file per pavilion, its words in every language beside the numbers.
+// Duels (the battle of wits, version 2): one file per pavilion, its words in every language beside the shape.
+// The shape goes to game/data/duels/<id>.json (fetched when a duel opens); the words into the catalogue.
 const duelDir = path.join(repo, 'game/pavilions/duels');
-const duels = Object.fromEntries((fs.existsSync(duelDir) ? fs.readdirSync(duelDir) : []).filter(f => f.endsWith('.json')).map(f => { const d = rd('game/pavilions/duels/' + f); return [d.id, d]; }));
+const duels = Object.fromEntries((fs.existsSync(duelDir) ? fs.readdirSync(duelDir) : []).filter(f => f.endsWith('.json')).map(f => rd('game/pavilions/duels/' + f)).filter(d => d.version === 2).map(d => [d.id, d]));
+// A duel goes into the game only once it is written in all three languages; the rest wait (and are listed).
+const waiting = Object.keys(duels).filter(id => !textsOf(duels[id]).every(([, o]) => o && o.en && o.it && o.hy));
+for (const id of waiting) delete duels[id];
+if (waiting.length) console.log(`duels waiting for it/hy: ${waiting.join(' ')}`);
 const rivalry = Object.fromEntries(LOCALES.map(l => [l, Object.fromEntries(rdOpt(`game/pavilions/rivalry.${l}.json`).map(c => [c.id, c]))]));
 // Who keeps an eye on whom: the first other pavilion a pavilion's gossip names.
 const names = Object.values(copy.en).map(c => [c.id, c.name]).filter(([, n]) => n).sort((a, b) => b[1].length - a[1].length);
@@ -91,43 +97,36 @@ for (const d of [...dossiers].sort((a, b) => (a.coordConfidence === 'venue') - (
     weak: c.weak || 'generous', q: !!c.quiet || undefined,
     s: (r => r ? ['spectacle', 'theory', 'craft', 'charm'].map(k => Math.max(c.quiet ? 3 : 1, Math.min(5, Math.round(r[k] || 3)))) : undefined)(rivalry.en[d.id]?.stats),   // the quiet ones are never scored low
     eye: c.quiet ? undefined : eyeOf(d.id),
-    // A duel's shape (the words are in game-pavilions): per beat [move, has a tell, replies [tactic, rapport, room, quick], press [rapport, room]].
-    d: duels[d.id] && !c.quiet ? duels[d.id].beats.map(b => [b.move, b.tell ? 1 : 0, b.replies.map(r => [r.tac, r.fx[0], r.fx[1], r.quick ? 1 : 0]), b.press ? b.press.fx : 0]) : undefined,
+    d: duels[d.id] && !c.quiet ? 1 : undefined,      // has a duel (its shape: data/duels/<id>.json)
     score: OUT_OF_RACE.has(d.id) ? null : acclaim(d),
   });
 }
 index.filter(e => e.score != null).sort((a, b) => b.score - a.score).forEach((e, k) => { e.r = k; });
 for (const e of index) delete e.score;
 fs.writeFileSync(path.join(repo, 'game/data/pavilions.json'), JSON.stringify(index));
+fs.rmSync(path.join(repo, 'game/data/duels'), { recursive: true, force: true }); fs.mkdirSync(path.join(repo, 'game/data/duels'));
+for (const e of index) if (e.d) fs.writeFileSync(path.join(repo, `game/data/duels/${e.id}.json`), JSON.stringify(shapeOf(duels[e.id])));
 
 // The words.
-const FIELDS = ['who', 'title', 'what', 'press', 'crit', 'win', 'lose', 'ours'];
+const FIELDS = ['who', 'title', 'what', 'said', 'aside', 'press', 'crit', 'win', 'lose', 'ours'];
 const RIVAL_FIELDS = ['school', 'concede', 'sniff', 'visit', 'thanks', 'counter', 'toast', 'carry', 'walk', 'standoff'], QUIET_OK = new Set(['school', 'visit', 'thanks', 'toast']);
 for (const l of LOCALES) {
   const out = {};
   for (const e of index) {
     const c = copy[l][e.id]; if (!c) continue;
-    for (const f of FIELDS) if (c[f] && !(e.q && ['crit', 'win', 'lose'].includes(f))) out[`${e.id}.${f}`] = c[f];
+    for (const f of FIELDS) if (c[f] && !(e.q && ['crit', 'win', 'lose', 'aside'].includes(f))) out[`${e.id}.${f}`] = c[f];
     (c.gossip || []).slice(0, e.q ? 1 : 3).forEach((g, k) => { out[`${e.id}.gossip.${k}`] = g; });
     const r = rivalry[l][e.id] || {};
     for (const f of RIVAL_FIELDS) if (r[f] && !(e.q && !QUIET_OK.has(f))) out[`${e.id}.${f}`] = r[f];
     if (!e.q) (r.claims || []).slice(0, 3).forEach((g, k) => { out[`${e.id}.claims.${k}`] = g; });
-    const du = e.d && duels[e.id];
-    if (du) {
-      const w = o => o && (o[l] || o.en), put = (k, o) => { if (w(o)) out[`${e.id}.duel.${k}`] = w(o); };
-      put('where', du.where); put('intro', du.intro);
-      for (const [k, o] of Object.entries(du.end)) put('end.' + k, o);
-      du.beats.forEach((b, i) => {
-        put(i + '.they', b.they); put(i + '.tell', b.tell);
-        b.replies.forEach((r, j) => { put(`${i}.r${j}.text`, r.text); put(`${i}.r${j}.react`, r.react); });
-        if (b.press) { put(i + '.press.text', b.press.text); put(i + '.press.react', b.press.react); }
-      });
-    }
+    if (e.d) for (const [k, o] of textsOf(duels[e.id])) { const v = o && (o[l] || o.en); if (v) out[`${e.id}.duel.${k}`] = v; }
   }
   fs.writeFileSync(path.join(repo, `resources/i18n/${l}/game-pavilions.json`), JSON.stringify(out, null, 2) + '\n');
   // Names, in game.json (the old OpenStreetMap-keyed pav.* names give way to these).
   const gf = path.join(repo, `resources/i18n/${l}/game.json`), g = JSON.parse(fs.readFileSync(gf, 'utf8'));
   for (const k of Object.keys(g)) if (k.startsWith('pav.')) delete g[k];
+  const ours = JSON.parse(fs.readFileSync(path.join(repo, 'game/pavilions/ours.json'), 'utf8'));   // our own wall text
+  for (const f of ['said', 'aside']) g['ours.' + f] = ours[f][l] || ours[f].en;
   for (const e of index) { const n = copy[l][e.id]?.name || (l === 'en' ? dossiers.find(d => d.id === e.id).country : null); if (n) g['pav.' + e.id] = n; }
   fs.writeFileSync(gf, JSON.stringify(g, null, 2) + '\n');
 }

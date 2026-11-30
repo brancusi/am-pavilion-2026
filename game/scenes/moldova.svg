@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- On the Thousand and Second Night (Moldova, 2026), as a paper cutout. The Santa Veneranda chapel in San Geremia, dark
+     and washed green from below: four carpets fly near the vault, each bobbing out of step with the others, small red and
+     green lights blinking at their corners and a breeze falling from them; the black rose scoarță turns a little and
+     back; two visitors below look up as their hair lifts. One 8 s loop. -->
+<defs>
+  <filter id="mda-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#000" flood-opacity=".5"/></filter>
+  <pattern id="mda-geo" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#e9e2d0"/><path d="M4 1l3 3-3 3-3-3z" fill="#a8583a"/></pattern>
+  <pattern id="mda-lat" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#d8c9a8"/><path d="M0 0l6 6M6 0l-6 6" stroke="#8e6b4a" stroke-width=".7"/></pattern>
+  <style>
+    .mda-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .mda-bob { animation: mda-bob 2s ease-in-out infinite alternate; }
+    .mda-turn { transform-origin: 160px 26px; animation: mda-turn 8s ease-in-out infinite; }
+    .mda-led { animation: mda-led 1s steps(1) infinite; }
+    .mda-air { opacity: 0; animation: mda-air 1s linear infinite; }
+    .mda-hair { transform-box: fill-box; transform-origin: 100% 100%; animation: mda-hair 2s ease-in-out infinite; }
+    .mda-blur { animation: mda-blur .25s linear infinite alternate; }
+    @keyframes mda-bob { from { transform: translateY(-2px); } to { transform: translateY(2px); } }
+    @keyframes mda-turn { 0%, 100% { transform: rotate(-5deg); } 50% { transform: rotate(5deg); } }
+    @keyframes mda-led { 0% { opacity: 1; } 50% { opacity: .15; } }
+    @keyframes mda-air { 0% { transform: translateY(0); opacity: 0; } 30% { opacity: .6; } 100% { transform: translateY(10px); opacity: 0; } }
+    @keyframes mda-hair { 0%, 100% { transform: skewX(0); } 40%, 60% { transform: skewX(-22deg); } }
+    @keyframes mda-blur { from { opacity: .35; } to { opacity: .7; } }
+    @media (prefers-reduced-motion: reduce) { .mda-bob, .mda-turn, .mda-led, .mda-air, .mda-hair, .mda-blur { animation: none; } }
+  </style>
+</defs>
+<!-- the dark chapel: green-washed vault, dark panelling, arched windows -->
+<rect width="320" height="180" fill="#0f1a14"/>
+<path d="M-4 0h328v74c-40-14-100-22-164-22s-124 8-164 22z" fill="#1e7a5a"/>
+<path d="M-4 0h328v40c-40-10-100-16-164-16s-124 6-164 16z" fill="#15563f"/>
+<path d="M-4 0h328v14c-50-6-110-8-164-8s-114 2-164 8z" fill="#0f3a2b"/>
+<g fill="#0b1410"><path d="M30 104V82a10 10 0 0 1 20 0v22zM270 104V82a10 10 0 0 1 20 0v22z"/></g>
+<rect x="-4" y="104" width="328" height="24" fill="#1a2a22"/>
+<path d="M0 104h320M20 104v24M60 104v24M100 104v24M220 104v24M260 104v24M300 104v24" stroke="#2f4b3a" stroke-width="1"/>
+<!-- the white altar at the back, lit by one spotlight -->
+<g filter="url(#mda-p)">
+  <path d="M136 72l24-10 24 10z" fill="#e9e2d0" class="mda-e"/>
+  <rect x="138" y="72" width="44" height="40" fill="#e9e2d0" class="mda-e"/>
+  <path d="M150 110V88a10 10 0 0 1 20 0v22z" fill="#d8b56a"/>
+  <path d="M157 108V94l3-4 3 4v14z" fill="#8e1b1b"/>
+  <rect x="142" y="74" width="4" height="38" fill="#f4efe4"/><rect x="174" y="74" width="4" height="38" fill="#f4efe4"/>
+  <rect x="132" y="112" width="56" height="16" fill="#f4efe4" class="mda-e"/>
+  <path d="M154 112v-6h2v6M164 112v-6h2v6" stroke="#d8b56a" stroke-width="1"/>
+</g>
+<!-- dark floor -->
+<rect x="0" y="128" width="320" height="52" fill="#141a16"/>
+<path d="M0 140h320M0 156h320M40 128l-10 52M120 128l-4 52M200 128l4 52M280 128l10 52" stroke="#1f2a24" stroke-width="1"/>
+<path d="M120 128h80l16 18h-112z" fill="#2a3a30" opacity=".6"/>
+<!-- the flying carpets -->
+<g class="mda-bob" style="animation-delay:-1s">
+  <g filter="url(#mda-p)"><path d="M14 20l50-4 4 14-52 4z" fill="url(#mda-lat)" class="mda-e"/></g>
+  <path d="M16 22l46-4M18 32l48-4" stroke="#6b4a2b" stroke-width="1"/>
+  <g class="mda-led"><circle cx="14" cy="20" r="1.4" fill="#ff3b3b"/><circle cx="68" cy="30" r="1.4" fill="#3bff7a"/></g>
+  <g class="mda-led" style="animation-delay:-.5s"><circle cx="64" cy="16" r="1.4" fill="#3bff7a"/><circle cx="16" cy="34" r="1.4" fill="#ff3b3b"/></g>
+</g>
+<g class="mda-bob" style="animation-delay:-.4s;animation-duration:4s">
+  <g filter="url(#mda-p)"><path d="M30 46l58-2 2 18-62 2z" fill="#e9e2d0" class="mda-e"/></g>
+  <path d="M34 49h50v10h-52z" fill="url(#mda-geo)"/>
+  <path d="M34 49h50v10h-52z" fill="none" stroke="#8e1b1b" stroke-width="1.2"/>
+  <ellipse class="mda-blur" cx="34" cy="66" rx="5" ry="1.2" fill="#9fbfb0"/><ellipse class="mda-blur" cx="86" cy="64" rx="5" ry="1.2" fill="#9fbfb0"/>
+  <g class="mda-led"><circle cx="30" cy="46" r="1.4" fill="#ff3b3b"/><circle cx="90" cy="62" r="1.4" fill="#3bff7a"/></g>
+  <g class="mda-led" style="animation-delay:-.5s"><circle cx="88" cy="44" r="1.4" fill="#3bff7a"/><circle cx="28" cy="64" r="1.4" fill="#ff3b3b"/></g>
+  <path class="mda-air" d="M44 70v5M58 70v5M72 70v5" stroke="#9fbfb0" stroke-width=".8"/>
+</g>
+<g class="mda-bob" style="animation-delay:-1.6s;animation-duration:4s">
+  <g filter="url(#mda-p)"><path d="M226 50l60 6-2 20-62-4z" fill="url(#mda-lat)" class="mda-e"/></g>
+  <path d="M230 55l50 5-1 12-52-3z" fill="none" stroke="#2f4b3a" stroke-width="1.6"/>
+  <ellipse class="mda-blur" cx="226" cy="76" rx="5" ry="1.2" fill="#9fbfb0"/><ellipse class="mda-blur" cx="282" cy="80" rx="5" ry="1.2" fill="#9fbfb0"/>
+  <g class="mda-led"><circle cx="226" cy="50" r="1.4" fill="#3bff7a"/><circle cx="284" cy="76" r="1.4" fill="#ff3b3b"/></g>
+  <g class="mda-led" style="animation-delay:-.5s"><circle cx="286" cy="56" r="1.4" fill="#ff3b3b"/><circle cx="222" cy="72" r="1.4" fill="#3bff7a"/></g>
+  <path class="mda-air" d="M240 80v5M256 82v5M270 83v5" stroke="#9fbfb0" stroke-width=".8" style="animation-delay:-.5s"/>
+</g>
+<!-- the big black rose scoarță -->
+<g class="mda-bob">
+  <g class="mda-turn">
+    <g filter="url(#mda-p)"><path d="M100 10l120 2-6 34-110-4z" fill="#141414" class="mda-e"/></g>
+    <ellipse cx="160" cy="27" rx="38" ry="11" fill="none" stroke="#d8b56a" stroke-width="1.2"/>
+    <g fill="#3f8a4a"><path d="M118 22c4-4 8-2 8 2-4 2-6 0-8-2zM196 32c-4 4-8 2-8-2 4-2 6 0 8 2zM146 34c2-4 6-4 8 0-4 2-6 2-8 0zM170 18c2 4 6 4 8 0-4-2-6-2-8 0z"/></g>
+    <g fill="#8e1b1b"><circle cx="160" cy="26" r="6"/><circle cx="128" cy="26" r="4"/><circle cx="192" cy="24" r="4"/><circle cx="110" cy="16" r="3"/><circle cx="208" cy="38" r="3"/></g>
+    <g fill="#e0487a"><circle cx="146" cy="22" r="4"/><circle cx="174" cy="30" r="4"/><circle cx="118" cy="36" r="3"/><circle cx="204" cy="18" r="3"/></g>
+    <g fill="#d8b56a"><circle cx="136" cy="30" r="2.4"/><circle cx="184" cy="20" r="2.4"/></g>
+    <g fill="#c0304a"><circle cx="140" cy="16" r="2.6"/><circle cx="180" cy="36" r="2.6"/><circle cx="114" cy="26" r="2.4"/><circle cx="204" cy="28" r="2.6"/><circle cx="152" cy="38" r="2.2"/><circle cx="168" cy="15" r="2.2"/></g>
+    <g fill="#e86a2c"><circle cx="124" cy="14" r="2"/><circle cx="198" cy="40" r="2"/><circle cx="162" cy="37" r="1.8"/></g>
+    <path d="M157 24c2-2 5-1 6 1M144 21c1-1 3-1 4 1M172 29c1-1 3-1 4 1" stroke="#ffb0c8" stroke-width=".8" fill="none"/>
+    <ellipse class="mda-blur" cx="106" cy="46" rx="6" ry="1.4" fill="#9fbfb0"/><ellipse class="mda-blur" cx="212" cy="50" rx="6" ry="1.4" fill="#9fbfb0"/>
+    <g class="mda-led"><circle cx="100" cy="10" r="1.6" fill="#ff3b3b"/><circle cx="214" cy="46" r="1.6" fill="#3bff7a"/></g>
+    <g class="mda-led" style="animation-delay:-.5s"><circle cx="220" cy="12" r="1.6" fill="#3bff7a"/><circle cx="104" cy="42" r="1.6" fill="#ff3b3b"/></g>
+  </g>
+  <path class="mda-air" d="M130 50v6M150 51v6M170 51v6M190 50v6" stroke="#9fbfb0" stroke-width=".8"/>
+</g>
+<!-- two visitors below, looking up, hair lifting, a phone raised -->
+<g filter="url(#mda-p)">
+  <path d="M96 128v-16c0-4 2-6 6-6s6 2 6 6v16z" fill="#0a0f0c" class="mda-e"/>
+  <circle cx="102" cy="101" r="4.4" fill="#0a0f0c" class="mda-e"/>
+  <path class="mda-hair" d="M98 100c-1-4 0-6 4-7 3 0 5 2 5 4-3-1-6-1-9 3z" fill="#0a0f0c"/>
+  <path d="M216 128v-16c0-4 2-6 6-6s6 2 6 6v16z" fill="#0a0f0c" class="mda-e"/>
+  <circle cx="222" cy="101" r="4.4" fill="#0a0f0c" class="mda-e"/>
+  <path class="mda-hair" d="M217 101c-2-6 2-9 6-9s6 3 5 7c-2-3-7-3-11 2z" fill="#0a0f0c" style="animation-delay:-1s"/>
+  <path d="M227 108l4-8" stroke="#0a0f0c" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="229" y="94" width="4" height="6" rx="1" fill="#bfe3f0"/>
+</g>
+</svg>
