@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Sea of Love / Dagat ng Pag-ibig (Philippines, 2026), as a paper cutout. Under the peeling brick and violet fan
+     windows of the Artiglierie, Jon Cuyson's painted horizon: a zigzag of square panels (brushed silver, ocean blue
+     with drips, rust, grey, a slotted panel), a white container-door frame, porthole screens, concrete stools and
+     black resin mussels at their feet. The porthole films light up one after another; a highlight sweeps the silver
+     panels; a mussel opens and closes. One 10 s loop. -->
+<defs>
+  <filter id="ph-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <clipPath id="ph-cs"><path d="M44 62L70 54V130L44 134zM174 54L200 62V134L174 130z"/></clipPath>
+  <style>
+    .ph-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .ph-on { opacity: 0; animation: ph-on 10s ease-in-out infinite; }
+    .ph-sw { animation: ph-sweep 5s ease-in-out infinite; }
+    .ph-mu { transform-origin: 120px 136px; animation: ph-mu 5s ease-in-out infinite; }
+    @keyframes ph-on { 0% { opacity: 0; } 3%, 22% { opacity: 1; } 27%, 100% { opacity: 0; } }
+    @keyframes ph-sweep { 0% { transform: translateX(0); } 70%, 100% { transform: translateX(250px); } }
+    @keyframes ph-mu { 0%, 30%, 80%, 100% { transform: rotate(0); } 45%, 65% { transform: rotate(-28deg); } }
+    @media (prefers-reduced-motion: reduce) { .ph-on, .ph-sw, .ph-mu { animation: none; } }
+  </style>
+</defs>
+<!-- back: peeling brick and plaster, the violet fan windows, the high monitor -->
+<rect width="320" height="180" fill="#7B5A47"/>
+<path d="M0 18h320M0 32h320M0 46h320" stroke="#6c4e3d" stroke-width="1.2"/>
+<path d="M110 10c20-4 40 2 60-2l6 14c-20 6-46 0-62 4zM196 24c14-2 26 4 40 0l-2 16c-12 2-26-2-36 0zM0 40c10-2 20 2 30 0v16H0z" fill="#a8907c"/>
+<rect width="320" height="7" fill="#3a2d26"/><rect x="146" y="0" width="28" height="5" fill="#f4f1ea"/>
+<g filter="url(#ph-p)">
+  <path d="M28 46V26a14 14 0 0 1 28 0v20zM64 46V26a14 14 0 0 1 28 0v20z" fill="#6C5FA8" class="ph-e"/>
+  <path d="M42 46V12M28 26l14 0 10-10M42 26l-10-10M78 46V12M64 26h28M78 26l-10-10M78 26l10-10" fill="none" stroke="#3e3570" stroke-width="1"/>
+  <rect x="244" y="12" width="40" height="24" fill="#1E1F24" class="ph-e"/>
+  <rect x="246" y="14" width="36" height="20" fill="#9a9a9a"/><path d="M246 26c6-3 12 3 18 0s12 3 18 0v8h-36z" fill="#4a4a4a"/>
+</g>
+<!-- floor -->
+<rect x="0" y="122" width="320" height="58" fill="#BDB8B0"/>
+<path d="M0 122h320" stroke="#a9a49b"/>
+<!-- the painted horizon: zigzag panels -->
+<g filter="url(#ph-p)">
+  <path d="M44 62L70 54V130L44 134z" fill="#C3C7CB" class="ph-e"/>
+  <path d="M70 54L96 62V134L70 130z" fill="#3F6E95" class="ph-e"/>
+  <path d="M96 62L122 54V130L96 134z" fill="#8C6A4E" class="ph-e"/>
+  <path d="M122 54L148 62V134L122 130z" fill="#BDB8B0" class="ph-e"/>
+  <path d="M148 62L174 54V130L148 134z" fill="#1E1F24" class="ph-e"/>
+  <path d="M174 54L200 62V134L174 130z" fill="#C3C7CB" class="ph-e"/>
+  <path d="M200 62L226 54V130L200 134z" fill="#3F6E95" class="ph-e"/>
+  <path d="M226 54L252 62V134L226 130z" fill="#BDB8B0" class="ph-e"/>
+  <path d="M252 62L278 54V130L252 134z" fill="#8C6A4E" class="ph-e"/>
+</g>
+<path d="M76 64v20M84 66v30M90 68v14M206 62v26M214 60v18M220 60v34" stroke="#8fb2cf" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M50 70l14-4M50 90l14-4M50 110l14-4M180 72l14 4M180 92l14 4M180 112l14 4" stroke="#e1e4e7" stroke-width="1"/>
+<path d="M100 74l18-6M102 104l16-4M128 70l14 4" stroke="#6e523b" stroke-width="2" opacity=".7"/>
+<!-- the silver highlight -->
+<g clip-path="url(#ph-cs)"><path class="ph-sw" d="M24 50h8l-14 90h-8z" fill="#fff" opacity=".7"/></g>
+<!-- the screens: two portholes, the slots, a third porthole -->
+<g filter="url(#ph-p)">
+  <circle cx="57" cy="82" r="7" fill="#2a3340" class="ph-e"/>
+  <circle cx="109" cy="96" r="7" fill="#2a3340" class="ph-e"/>
+  <path d="M152 74h18v4h-18zM152 84h18v4h-18zM152 94h18v4h-18zM152 104h18v4h-18zM152 114h18v4h-18z" fill="#2a3340"/>
+  <circle cx="187" cy="80" r="7" fill="#2a3340" class="ph-e"/>
+</g>
+<g fill="#a9dcf5">
+  <g class="ph-on"><circle cx="57" cy="82" r="5.6"/><circle cx="57" cy="82" r="10" opacity=".25"/></g>
+  <g class="ph-on" style="animation-delay:-7.5s"><circle cx="109" cy="96" r="5.6"/><circle cx="109" cy="96" r="10" opacity=".25"/></g>
+  <g class="ph-on" style="animation-delay:-5s"><path d="M152 74h18v4h-18zM152 84h18v4h-18zM152 94h18v4h-18zM152 104h18v4h-18zM152 114h18v4h-18z"/><path d="M148 70h26v52h-26z" opacity=".12"/></g>
+  <g class="ph-on" style="animation-delay:-2.5s"><circle cx="187" cy="80" r="5.6"/><circle cx="187" cy="80" r="10" opacity=".25"/></g>
+</g>
+<!-- the white container-door frame -->
+<g filter="url(#ph-p)"><path d="M232 134V60h30v74" fill="none" stroke="#fffcf5" stroke-width="4"/><path d="M232 134V60h30v74" fill="none" stroke="#ECE6E6" stroke-width="2.4"/></g>
+<!-- concrete stools and mussels at the panels' feet -->
+<g filter="url(#ph-p)">
+  <g class="ph-e" fill="#a7a39b"><rect x="80" y="126" width="14" height="12"/><ellipse cx="87" cy="126" rx="7" ry="2.2" fill="#cfcbc3"/><rect x="270" y="124" width="14" height="12"/><ellipse cx="277" cy="124" rx="7" ry="2.2" fill="#cfcbc3"/></g>
+  <g fill="#1E1F24"><ellipse cx="112" cy="136" rx="3.4" ry="1.6"/><ellipse cx="117" cy="137" rx="3" ry="1.4"/><ellipse cx="190" cy="134" rx="3.4" ry="1.6"/><ellipse cx="196" cy="135" rx="3" ry="1.4"/><ellipse cx="201" cy="133" rx="2.6" ry="1.3"/></g>
+  <path d="M120 136h10c0 2-2 3-5 3s-5-1-5-3z" fill="#1E1F24"/>
+  <path class="ph-mu" d="M120 136h10c0-2-2-3-5-3s-5 1-5 3z" fill="#2e2f36"/>
+</g>
+</svg>

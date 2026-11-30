@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Out of the Blue, I'm Swept Away (Montenegro, 2026), as a paper cutout. Spazio Artenova: a walk-on floor of lit
+     glass panels over tiny identical white flats with still grey figures, a square dark column, walls washed in
+     projected dusk light; at the right, the dark room where a hanging enlarger throws a cherry branch onto the floor.
+     A giant soft hand drifts across the walls, the wall light cycles peach, amber, rose and lilac, the cells under
+     the glass light up in a ripple from the column outward, the cherry branch sways, and static sparkles over the
+     glass. One 12 s loop. -->
+<defs>
+  <filter id="mne-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#000" flood-opacity=".4"/></filter>
+  <clipPath id="mne-w"><path d="M0 0L40 22H280L320 0V130L280 92H40L0 130z"/></clipPath>
+  <style>
+    .mne-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .mne-wall { animation: mne-wall 12s linear infinite; }
+    .mne-side { animation: mne-wall 12s linear -1s infinite; }
+    .mne-hand { animation: mne-hand 12s linear infinite; }
+    .mne-cell { fill: #fffcf5; opacity: 0; animation: mne-cell 6s ease-in-out infinite; }
+    .mne-br { transform-origin: 253px 96px; animation: mne-br 4s ease-in-out infinite; }
+    .mne-spark { animation: mne-spark .6s steps(2) infinite; }
+    @keyframes mne-wall { 0%, 100% { fill: #F2C6A8; } 25% { fill: #E8A06A; } 50% { fill: #D98BA6; } 75% { fill: #b9a2cf; } }
+    @keyframes mne-hand { 0% { transform: translateX(150px); opacity: 0; } 15% { opacity: .6; } 85% { opacity: .6; } 100% { transform: translateX(-170px); opacity: 0; } }
+    @keyframes mne-cell { 0%, 30%, 100% { opacity: 0; } 10% { opacity: .75; } }
+    @keyframes mne-br { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg); } }
+    @keyframes mne-spark { 0% { opacity: .2; } 100% { opacity: .8; } }
+    @media (prefers-reduced-motion: reduce) { .mne-wall, .mne-side, .mne-hand, .mne-cell, .mne-br, .mne-spark { animation: none; } }
+  </style>
+</defs>
+<rect width="320" height="180" fill="#1E1E22"/>
+<!-- the walls of projected light, with bokeh and the drifting hand -->
+<path d="M40 22H280V92H40z" fill="#F2C6A8" class="mne-wall"/>
+<path d="M0 0L40 22V92L0 130zM320 0L280 22V92L320 130z" fill="#E8A06A" class="mne-side"/>
+<g clip-path="url(#mne-w)">
+  <g fill="#fff3e6" opacity=".45"><circle cx="60" cy="40" r="5"/><circle cx="96" cy="70" r="3"/><circle cx="130" cy="34" r="4"/><circle cx="200" cy="44" r="6"/><circle cx="230" cy="76" r="3"/><circle cx="266" cy="36" r="4"/><circle cx="20" cy="60" r="4"/><circle cx="300" cy="80" r="5"/></g>
+  <g class="mne-hand" fill="#f7dcc6"><path d="M150 84c-2-10 4-18 14-20l30-6c4-1 6 4 2 6l-20 6 34-4c4 0 5 5 1 6l-30 5 32 0c4 0 4 5 0 6l-32 2 28 3c4 1 3 6-1 6l-30-3c-8 2-20 4-28-6z"/></g>
+</g>
+<path d="M0 0L40 22H280L320 0z" fill="#1E1E22"/>
+<path d="M40 22V92M280 22V92" stroke="#3B3F44" stroke-width=".8"/>
+<!-- the dark room with the hanging enlarger and its square of light -->
+<g filter="url(#mne-p)">
+  <rect x="232" y="30" width="42" height="62" fill="#1E1E22" class="mne-e"/>
+  <path d="M253 30v12" stroke="#CFD8DC" stroke-width=".6"/>
+  <path d="M249 42h8v10l2 3h-12l2-3z" fill="#efe6d2"/><circle cx="253" cy="57" r="2" fill="#3B3F44"/>
+  <path d="M240 90l4-8h18l4 8z" fill="#CFD8DC" opacity=".85"/>
+</g>
+<g class="mne-br" stroke="#5a5f66" fill="none" stroke-linecap="round"><path d="M246 89c4-2 6-4 8-6M250 86l3 2M253 83l4-1" stroke-width="1"/><g fill="#9aa0a6" stroke="none"><circle cx="257" cy="82" r="1"/><circle cx="253" cy="88" r="1"/><circle cx="250" cy="84" r="1"/></g></g>
+<!-- the glass floor: a city of identical cells -->
+<path d="M40 92H280L470 190H-150z" fill="#CFD8DC"/>
+<path d="M48 92L43 94M48 94H56M68 92L64 94M68 94H77M88 92L85 94M89 94H98M108 92L106 94M110 94H118M128 92L127 94M131 94H139M148 92L148 94M152 94H160M168 92L168 94M172 94H181M188 92L189 94M193 94H202M208 92L210 94M214 94H222M228 92L231 94M235 94H243M248 92L252 94M256 94H264M268 92L272 94M277 94H285M39 97L33 100M37 100H46M61 97L55 100M60 100H69M82 97L78 100M83 100H92M104 97L101 100M105 100H115M125 97L124 100M128 100H137M147 97L146 100M151 100H160M169 97L169 100M174 100H183M190 97L192 100M196 100H205M212 97L215 100M219 100H228M233 97L237 100M242 100H251M255 97L260 100M265 100H274M277 97L283 100M287 100H296M26 104L18 108M23 108H33M50 104L44 108M49 108H59M74 104L69 108M74 108H84M98 104L94 108M99 108H109M122 104L119 108M125 108H135M146 104L145 108M150 108H160M170 104L170 108M175 108H185M193 104L195 108M201 108H211M217 104L221 108M226 108H236M241 104L246 108M251 108H261M265 104L271 108M276 108H287M289 104L297 108M302 108H312M10 113L-1 119M5 119H16M37 113L28 119M34 119H45M64 113L57 119M62 119H74M90 113L85 119M91 119H103M117 113L114 119M120 119H131M144 113L143 119M149 119H160M171 113L171 119M177 119H189M197 113L200 119M206 119H217M224 113L229 119M235 119H246M251 113L258 119M263 119H275M278 113L286 119M292 119H304M305 113L315 119M321 119H332M-12 125L-26 133M-19 133H-6M19 125L7 133M14 133H27M50 125L40 133M47 133H60M80 125L74 133M80 133H94M111 125L107 133M113 133H127M142 125L140 133M147 133H160M172 125L173 133M180 133H193M203 125L207 133M213 133H226M234 125L240 133M246 133H260M264 125L273 133M280 133H293M295 125L306 133M313 133H326M325 125L339 133M346 133H359" stroke="#9aa7ae" stroke-width=".8"/>
+<path d="M49 96h.01M70 96h.01M91 96h.01M112 96h.01M134 96h.01M155 96h.01M176 96h.01M197 96h.01M218 96h.01M239 96h.01M260 96h.01M281 96h.01M38 102h.01M61 102h.01M85 102h.01M108 102h.01M131 102h.01M154 102h.01M177 102h.01M201 102h.01M224 102h.01M247 102h.01M270 102h.01M293 102h.01M24 110h.01M50 110h.01M76 110h.01M102 110h.01M128 110h.01M154 110h.01M179 110h.01M205 110h.01M231 110h.01M257 110h.01M283 110h.01M309 110h.01M5 121h.01M35 121h.01M64 121h.01M94 121h.01M123 121h.01M153 121h.01M182 121h.01M212 121h.01M241 121h.01M271 121h.01M300 121h.01M330 121h.01M-20 136h.01M14 136h.01M49 136h.01M83 136h.01M117 136h.01M151 136h.01M186 136h.01M220 136h.01M254 136h.01M288 136h.01M323 136h.01M357 136h.01" stroke="#6a7076" stroke-width="2" stroke-linecap="round"/>
+<g>
+  <path class="mne-cell" style="animation-delay:0.0s" d="M140 92L160 92L160 97L138 97zM160 92L180 92L182 97L160 97z"/>
+  <path class="mne-cell" style="animation-delay:0.6s" d="M120 92L140 92L138 97L117 97zM180 92L200 92L203 97L182 97zM138 97L160 97L160 104L136 104zM160 97L182 97L184 104L160 104z"/>
+  <path class="mne-cell" style="animation-delay:1.2s" d="M100 92L120 92L117 97L95 97zM200 92L220 92L225 97L203 97zM117 97L138 97L136 104L112 104zM182 97L203 97L208 104L184 104zM136 104L160 104L160 113L133 113zM160 104L184 104L187 113L160 113z"/>
+  <path class="mne-cell" style="animation-delay:1.8s" d="M80 92L100 92L95 97L74 97zM220 92L240 92L246 97L225 97zM95 97L117 97L112 104L88 104zM203 97L225 97L232 104L208 104zM112 104L136 104L133 113L106 113zM184 104L208 104L214 113L187 113zM133 113L160 113L160 125L129 125zM160 113L187 113L191 125L160 125z"/>
+  <path class="mne-cell" style="animation-delay:2.4s" d="M60 92L80 92L74 97L52 97zM240 92L260 92L268 97L246 97zM74 97L95 97L88 104L65 104zM225 97L246 97L255 104L232 104zM88 104L112 104L106 113L80 113zM208 104L232 104L240 113L214 113zM106 113L133 113L129 125L99 125zM187 113L214 113L221 125L191 125zM129 125L160 125L160 141L124 141zM160 125L191 125L196 141L160 141z"/>
+  <path class="mne-cell" style="animation-delay:3.0s" d="M40 92L60 92L52 97L30 97zM260 92L280 92L290 97L268 97zM52 97L74 97L65 104L41 104zM246 97L268 97L279 104L255 104zM65 104L88 104L80 113L53 113zM232 104L255 104L267 113L240 113zM80 113L106 113L99 125L68 125zM214 113L240 113L252 125L221 125zM99 125L129 125L124 141L88 141zM191 125L221 125L232 141L196 141zM124 141L160 141L160 162L117 162zM160 141L196 141L203 162L160 162z"/>
+</g>
+<path d="M40 92H280M30 97H290M17 104H303M-1 113H321M-24 125H344M-55 141H375M-95 162H415M-150 190H470M40 92L-150 190M60 92L-98 190M80 92L-46 190M100 92L5 190M120 92L57 190M140 92L108 190M160 92L160 190M180 92L212 190M200 92L263 190M220 92L315 190M240 92L366 190M260 92L418 190M280 92L470 190" stroke="#f4fbff" stroke-width="1.2"/>
+<g fill="#7FA7C9" opacity=".25"><path d="M40 92H280L300 104H20z"/></g>
+<g fill="#fffcf5" class="mne-spark"><circle cx="70" cy="150" r=".7"/><circle cx="120" cy="170" r=".7"/><circle cx="210" cy="148" r=".7"/><circle cx="250" cy="172" r=".7"/><circle cx="180" cy="160" r=".7"/></g>
+<g fill="#E8A3C0" class="mne-spark" style="animation-delay:-.3s"><circle cx="96" cy="158" r=".7"/><circle cx="150" cy="176" r=".7"/><circle cx="230" cy="156" r=".7"/><circle cx="60" cy="172" r=".7"/></g>
+<!-- the square charcoal column -->
+<g filter="url(#mne-p)"><path d="M152 22h16v104h-16z" fill="#3B3F44" class="mne-e"/><path d="M164 22v104" stroke="#2a2d31" stroke-width="4"/></g>
+</svg>

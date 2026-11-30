@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Untamed Assembly: Backstage of Utopia (Latvia, 2026), as a paper cutout. A tower of chrome garment racks whose
+     rails wriggle into loops and S-curves, silver birds perched on top, a trench, a slip dress, a glowing gold
+     backpack and kicked-off platforms, in front of the grey velvet curtain; sticker mirrors at left, the violet
+     archive corridor at right. A silver bird bobs and flaps; the racks roll back and forth; the empty hangers swing;
+     the archive screen flickers violet and pink. One 12 s loop. -->
+<defs>
+  <filter id="lv-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <g id="lv-bd"><path d="M-6 0c2-4 8-5 12-2l4-2-2 4c-2 3-8 4-14 0z" fill="#C0C6CC" class="lv-e"/><circle cx="5" cy="-3" r=".7" fill="#1A1A1A"/></g>
+  <g id="lv-hg"><path d="M0 0c0-3 3-3 3-1M0 2l-8 6h16z" fill="none" stroke="#eef1f4" stroke-width="1.5"/></g>
+  <style>
+    .lv-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .lv-cw { fill: none; stroke: #fffcf5; stroke-width: 4.4; stroke-linecap: round; stroke-linejoin: round; }
+    .lv-cr { fill: none; stroke: #b4bcc4; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+    .lv-ra { animation: lv-roll 4s ease-in-out infinite; }
+    .lv-rb { animation: lv-roll 4s ease-in-out -1.6s infinite reverse; }
+    .lv-hg { animation: lv-hang 2s ease-in-out infinite alternate; }
+    .lv-bob { animation: lv-bob 3s ease-in-out infinite; }
+    .lv-wg { transform-origin: 0 -2px; animation: lv-flap 3s ease-in-out infinite; }
+    .lv-scr { animation: lv-fl 1s steps(1) infinite; }
+    @keyframes lv-roll { 0%, 100% { transform: translateX(-3px); } 50% { transform: translateX(3px); } }
+    @keyframes lv-hang { from { transform: rotate(-13deg); } to { transform: rotate(13deg); } }
+    @keyframes lv-bob { 0%, 30%, 60%, 100% { transform: translateY(0); } 40% { transform: translateY(-4px); } 50% { transform: translateY(-1px); } }
+    @keyframes lv-flap { 0%, 32%, 58%, 100% { transform: rotate(0); } 40% { transform: rotate(-60deg); } 48% { transform: rotate(10deg); } }
+    @keyframes lv-fl { 0% { fill: #7B5CFF; } 35% { fill: #e25bc0; } 60% { fill: #5a3fd6; } 80% { fill: #c88bff; } }
+    @media (prefers-reduced-motion: reduce) { .lv-ra, .lv-rb, .lv-hg, .lv-bob, .lv-wg, .lv-scr { animation: none; } }
+  </style>
+</defs>
+<!-- back: white wall, grey velvet curtain, violet corridor -->
+<rect width="320" height="180" fill="#F2F2F2"/>
+<rect x="70" y="0" width="200" height="128" fill="#5B6470"/>
+<path d="M78 0v128M90 0v128M104 0v128M116 0v128M130 0v128M144 0v128M156 0v128M170 0v128M184 0v128M196 0v128M210 0v128M224 0v128M236 0v128M250 0v128M262 0v128" stroke="#6f7884" stroke-width="5"/>
+<path d="M84 0v128M110 0v128M138 0v128M164 0v128M190 0v128M218 0v128M244 0v128" stroke="#4b535e" stroke-width="1.4"/>
+<rect x="0" y="0" width="320" height="6" fill="#e3e3e3"/><path d="M20 3h60M120 3h60M220 3h60" stroke="#fffcf5" stroke-width="2"/>
+<rect x="270" y="0" width="50" height="128" fill="#3a2a6e"/>
+<g filter="url(#lv-p)">
+  <rect class="lv-scr lv-e" x="276" y="28" width="38" height="28" fill="#7B5CFF"/>
+  <path d="M292 52l2-10-3-6 3-3h4l2 4-2 5 3 10M295 32l-1-3h4l-1 3" fill="none" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round"/>
+  <path d="M276 104h36M280 104v16M308 104v16M276 112h36" stroke="#1A1A1A" stroke-width="2"/>
+  <!-- sticker mirrors -->
+  <path d="M14 126l8-74h24l-4 74z" fill="#d3dbe3" class="lv-e"/><path d="M48 126l6-64h20l-2 64z" fill="#d3dbe3" class="lv-e"/>
+  <path d="M26 64l12 30M56 74l10 26" stroke="#fffcf5" stroke-width="2" opacity=".8"/>
+  <g class="lv-e"><rect x="18" y="54" width="7" height="5" fill="#e25bc0"/><rect x="36" y="52" width="6" height="6" fill="#D4AF37"/><rect x="40" y="84" width="6" height="8" fill="#7B5CFF"/><rect x="14" y="104" width="7" height="6" fill="#4fb3a5"/><rect x="34" y="118" width="7" height="6" fill="#e25bc0"/><rect x="52" y="64" width="6" height="5" fill="#4fb3a5"/><rect x="66" y="92" width="6" height="7" fill="#e25bc0"/><rect x="48" y="112" width="6" height="6" fill="#D4AF37"/></g>
+</g>
+<!-- floor -->
+<rect x="0" y="128" width="320" height="52" fill="#d9d9d6"/>
+<path d="M0 128h320" stroke="#c5c5c1"/>
+<!-- the folding chair with the 90s magazine -->
+<g filter="url(#lv-p)"><path d="M76 138l10-22M90 138l-10-22M76 118h16" stroke="#1A1A1A" stroke-width="2"/><path d="M74 114l12-2 8 4-12 2z" fill="#e25bc0" class="lv-e"/></g>
+<!-- rack A: wriggling rails, the trench, the backpack -->
+<g class="lv-ra" filter="url(#lv-p)">
+  <path class="lv-cw" d="M98 132V62c0-14 18-14 18-2s16 14 16-4 14-18 22-6M154 50v82M98 132h56M108 60c-4-14 8-24 16-16s-4 18 4 22"/>
+  <path class="lv-cr" d="M98 132V62c0-14 18-14 18-2s16 14 16-4 14-18 22-6M154 50v82M98 132h56M108 60c-4-14 8-24 16-16s-4 18 4 22"/>
+  <path d="M108 66h14l4 46h-22z" fill="#c8b48c" class="lv-e"/><path d="M115 66v46M106 84h18" stroke="#9c8862" stroke-width="1"/>
+  <ellipse cx="140" cy="120" rx="16" ry="12" fill="#ffe27a" opacity=".45"/><path d="M132 112h16l2 16h-20z" fill="#D4AF37" class="lv-e"/><path d="M134 112c0-6 12-6 12 0" fill="none" stroke="#D4AF37" stroke-width="2"/>
+  <circle cx="98" cy="134" r="2.6" fill="#1A1A1A" class="lv-e"/><circle cx="154" cy="134" r="2.6" fill="#1A1A1A" class="lv-e"/>
+</g>
+<!-- rack B: loops, the slip dress, the swinging hangers -->
+<g class="lv-rb" filter="url(#lv-p)">
+  <path class="lv-cw" d="M164 132V58c0-10 12-10 12 0s12 10 12-2c0-16 22-16 22 0 0 10 12 10 12-4v80M164 132h58M184 58c8-26 30-30 34-12"/>
+  <path class="lv-cr" d="M164 132V58c0-10 12-10 12 0s12 10 12-2c0-16 22-16 22 0 0 10 12 10 12-4v80M164 132h58M184 58c8-26 30-30 34-12"/>
+  <path d="M170 64h10l4 50h-18z" fill="#1A1A1A" class="lv-e"/><path d="M171 64l-1-6M179 64l1-6" stroke="#1A1A1A"/>
+  <path d="M192 70h14l2 40h-18z" fill="#e25bc0" class="lv-e"/><path d="M192 80h16M192 90h16M192 100h16" stroke="#7B5CFF" stroke-width="2"/>
+  <circle cx="164" cy="134" r="2.6" fill="#1A1A1A" class="lv-e"/><circle cx="222" cy="134" r="2.6" fill="#1A1A1A" class="lv-e"/>
+</g>
+<g class="lv-rb"><g transform="translate(212 64)"><use href="#lv-hg" class="lv-hg"/></g><g transform="translate(217 64)"><use href="#lv-hg" class="lv-hg" style="animation-delay:-.7s"/></g></g>
+<g class="lv-ra"><g transform="translate(146 60)"><use href="#lv-hg" class="lv-hg" style="animation-delay:-1.3s"/></g></g>
+<!-- the silver birds on the rail tops -->
+<g filter="url(#lv-p)">
+  <g class="lv-ra"><g transform="translate(118 47)"><use href="#lv-bd"/></g></g>
+  <g class="lv-rb"><g transform="translate(212 33)"><g class="lv-bob"><use href="#lv-bd"/><path d="M-2 -2l-4 -8 8 4z" fill="#9aa3ad" class="lv-wg lv-e"/><path d="M9 -3l5 3-5 1" fill="#e25bc0"/></g></g></g>
+  <g class="lv-ra"><g transform="translate(150 42) scale(-1 1)"><use href="#lv-bd"/></g></g>
+</g>
+<!-- kicked-off platform shoes -->
+<g filter="url(#lv-p)" class="lv-e"><path d="M232 128h16l2 4v6h-20v-6z" fill="#1A1A1A"/><path d="M230 132h20" stroke="#C0C6CC" stroke-width="2"/><path d="M250 130l14-6 4 4v8h-16z" fill="#D4AF37"/></g>
+</svg>

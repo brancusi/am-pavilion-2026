@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Through Golgotha to Resurrection (Serbia, 2026), as a paper cutout. Under the skylight, walls quilted edge to edge
+     with old photographs, maps and papers, and the end wall of stacked suitcases and trunks; on the black-framed
+     screen the hands play the nocturne's arpeggio, again; the skylight's light slides across the room and dust motes
+     drift down through it. One 12 s loop. -->
+<defs>
+  <filter id="sr-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <pattern id="sr-q" x="66" y="30" width="44" height="22" patternUnits="userSpaceOnUse">
+    <rect width="9" height="10" fill="#c9b48a"/><rect x="10" width="13" height="10" fill="#9aa0a6"/><rect x="24" width="8" height="10" fill="#1a1a1a"/><rect x="33" width="10" height="10" fill="#e6dcc0"/>
+    <rect y="11" width="13" height="10" fill="#8a6e4b"/><rect x="14" y="11" width="9" height="10" fill="#e6dcc0"/><rect x="24" y="11" width="11" height="10" fill="#b8b0a0"/><rect x="36" y="11" width="7" height="10" fill="#5c3a21"/>
+    <path d="M26 3h4M26 5h3M2 14h8M2 16h6M35 3h6M35 5h5" stroke="#6e6252" stroke-width=".6"/>
+  </pattern>
+  <style>
+    .sr-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .sr-fg { animation: sr-fg 4s ease-in-out infinite; }
+    .sr-sun { animation: sr-sun 12s ease-in-out infinite; }
+    .sr-mo { opacity: 0; animation: sr-mo 6s linear infinite; }
+    @keyframes sr-fg { 0%, 16%, 100% { transform: translateY(0); } 6% { transform: translateY(-3.2px); } }
+    @keyframes sr-sun { 0%, 100% { transform: translateX(-18px); } 50% { transform: translateX(22px); } }
+    @keyframes sr-mo { 0% { opacity: 0; transform: translateY(0); } 20% { opacity: .9; } 80% { opacity: .7; } 100% { opacity: 0; transform: translateY(46px); } }
+    @media (prefers-reduced-motion: reduce) { .sr-fg, .sr-sun, .sr-mo { animation: none; } }
+  </style>
+</defs>
+<!-- the room: skylit ceiling, white walls quilted with photographs, the travertine floor -->
+<rect width="320" height="180" fill="#f5f2ea"/>
+<path d="M0 0h320l-64 26h-192z" fill="#e3ebee"/>
+<path d="M96 26L60 0M128 26L112 0M160 26V0M192 26L208 0M224 26L260 0M32 13h256" stroke="#c4cdd1" stroke-width="1.4"/>
+<path d="M0 -10L64 26V130L0 163zM320 -10L256 26V130L320 163z" fill="#efebe2"/>
+<g filter="url(#sr-p)">
+  <path d="M1 3L16 10L16 41L1 37z" fill="#c9b48a"/><path d="M1 41L16 45L16 69L1 68z" fill="#d9c9a0"/><path d="M1 72L16 73L16 103L1 106z" fill="#1a1a1a"/><path d="M1 110L16 107L16 131L1 137z" fill="#c9b48a"/><path d="M18 11L30 17L30 33L18 29z" fill="#8a6e4b"/><path d="M18 33L30 37L30 53L18 51z" fill="#1a1a1a"/><path d="M18 54L30 56L30 78L18 78z" fill="#c9b48a"/><path d="M18 82L30 82L30 104L18 106z" fill="#1a1a1a"/><path d="M18 110L30 107L30 123L18 128z" fill="#b8b0a0"/><path d="M32 18L42 23L42 43L32 40z" fill="#d9c9a0"/><path d="M32 43L42 46L42 61L32 59z" fill="#9aa0a6"/><path d="M32 62L42 64L42 84L32 84z" fill="#9aa0a6"/><path d="M32 87L42 87L42 102L32 103z" fill="#c9b48a"/><path d="M32 107L42 105L42 119L32 123z" fill="#c9b48a"/><path d="M44 24L52 28L52 41L44 38z" fill="#1a1a1a"/><path d="M44 41L52 44L52 58L44 56z" fill="#1a1a1a"/><path d="M44 59L52 60L52 74L44 74z" fill="#9aa0a6"/><path d="M44 77L52 77L52 90L44 91z" fill="#1a1a1a"/><path d="M44 94L52 93L52 111L44 114z" fill="#b8b0a0"/><path d="M44 117L52 114L52 123L44 126z" fill="#e6dcc0"/><path d="M54 29L60 32L60 44L54 42z" fill="#8a6e4b"/><path d="M54 45L60 47L60 64L54 63z" fill="#5c3a21"/><path d="M54 65L60 66L60 83L54 83z" fill="#e6dcc0"/><path d="M54 86L60 86L60 98L54 99z" fill="#c9b48a"/><path d="M54 102L60 101L60 113L54 116z" fill="#5c3a21"/>
+  <path d="M304 10L319 3L319 23L304 28z" fill="#5c3a21"/><path d="M304 32L319 27L319 54L304 56z" fill="#9aa0a6"/><path d="M304 60L319 58L319 85L304 84z" fill="#d9c9a0"/><path d="M304 88L319 89L319 116L304 113z" fill="#d9c9a0"/><path d="M304 116L319 120L319 144L304 137z" fill="#9aa0a6"/><path d="M290 17L302 11L302 29L290 33z" fill="#b8b0a0"/><path d="M290 37L302 33L302 57L290 59z" fill="#c9b48a"/><path d="M290 62L302 60L302 78L290 78z" fill="#b8b0a0"/><path d="M290 82L302 82L302 112L290 109z" fill="#5c3a21"/><path d="M290 113L302 116L302 137L290 132z" fill="#b8b0a0"/><path d="M278 23L288 18L288 45L278 48z" fill="#9aa0a6"/><path d="M278 51L288 48L288 65L278 66z" fill="#1a1a1a"/><path d="M278 69L288 68L288 90L278 89z" fill="#8a6e4b"/><path d="M278 92L288 93L288 109L278 107z" fill="#1a1a1a"/><path d="M278 110L288 112L288 131L278 127z" fill="#d9c9a0"/><path d="M268 28L276 24L276 43L268 46z" fill="#d9c9a0"/><path d="M268 49L276 46L276 71L268 72z" fill="#8a6e4b"/><path d="M268 74L276 74L276 94L268 93z" fill="#5c3a21"/><path d="M268 96L276 97L276 121L268 118z" fill="#e6dcc0"/><path d="M260 32L266 29L266 42L260 44z" fill="#5c3a21"/><path d="M260 47L266 45L266 63L260 64z" fill="#9aa0a6"/><path d="M260 66L266 65L266 79L260 79z" fill="#5c3a21"/><path d="M260 81L266 81L266 95L260 94z" fill="#e6dcc0"/><path d="M260 97L266 98L266 116L260 113z" fill="#8a6e4b"/>
+</g>
+<rect x="66" y="30" width="188" height="52" fill="url(#sr-q)"/>
+<path d="M0 163L64 130H256L320 163V180H0z" fill="#e6dcc6"/>
+<path d="M64 130L-40 180M112 130L86 180M160 130V180M208 130L234 180M256 130L360 180M22 152h276M0 168h320" stroke="#d3c7ad" stroke-width=".8"/>
+<!-- the end wall of suitcases and trunks -->
+<g filter="url(#sr-p)" class="sr-e">
+  <rect x="64.5" y="117.5" width="29" height="12" rx="1.4" fill="#1a1a1a"/><rect x="94.5" y="117.5" width="25" height="12" rx="1.4" fill="#8a6e4b"/><rect x="120.5" y="117.5" width="25" height="12" rx="1.4" fill="#a0794f"/><rect x="146.5" y="117.5" width="29" height="12" rx="1.4" fill="#6b2420"/><rect x="176.5" y="117.5" width="25" height="12" rx="1.4" fill="#a0794f"/><rect x="202.5" y="117.5" width="21" height="12" rx="1.4" fill="#8a6e4b"/><rect x="224.5" y="117.5" width="33" height="12" rx="1.4" fill="#8a6e4b"/><rect x="63.5" y="105.5" width="29" height="11" rx="1.4" fill="#1a1a1a"/><rect x="93.5" y="105.5" width="33" height="11" rx="1.4" fill="#a0794f"/><rect x="127.5" y="105.5" width="33" height="11" rx="1.4" fill="#c9b48a"/><rect x="161.5" y="105.5" width="21" height="11" rx="1.4" fill="#a0794f"/><rect x="183.5" y="105.5" width="21" height="11" rx="1.4" fill="#6b2420"/><rect x="205.5" y="105.5" width="29" height="11" rx="1.4" fill="#c9b48a"/><rect x="235.5" y="105.5" width="22" height="11" rx="1.4" fill="#a0794f"/><rect x="62.5" y="94.5" width="33" height="10" rx="1.4" fill="#8a6e4b"/><rect x="96.5" y="94.5" width="25" height="10" rx="1.4" fill="#6b2420"/><rect x="122.5" y="94.5" width="29" height="10" rx="1.4" fill="#c9b48a"/><rect x="152.5" y="94.5" width="21" height="10" rx="1.4" fill="#6b2420"/><rect x="174.5" y="94.5" width="29" height="10" rx="1.4" fill="#c9b48a"/><rect x="204.5" y="94.5" width="33" height="10" rx="1.4" fill="#5c3a21"/><rect x="238.5" y="94.5" width="19" height="10" rx="1.4" fill="#5c3a21"/><rect x="67.5" y="84.5" width="33" height="9" rx="1.4" fill="#a0794f"/><rect x="101.5" y="84.5" width="29" height="9" rx="1.4" fill="#6b2420"/><rect x="131.5" y="84.5" width="29" height="9" rx="1.4" fill="#1a1a1a"/><rect x="161.5" y="84.5" width="33" height="9" rx="1.4" fill="#6b2420"/><rect x="195.5" y="84.5" width="25" height="9" rx="1.4" fill="#8a6e4b"/><rect x="221.5" y="84.5" width="33" height="9" rx="1.4" fill="#5c3a21"/>
+</g>
+<path d="M75.5 122.54h7M103.5 122.54h7M129.5 122.54h7M157.5 122.54h7M185.5 122.54h7M209.5 122.54h7M237.5 122.54h7M74.5 110.12h7M106.5 110.12h7M140.5 110.12h7M168.5 110.12h7M190.5 110.12h7M216.5 110.12h7M243 110.12h7M75.5 98.7h7M105.5 98.7h7M133.5 98.7h7M159.5 98.7h7M185.5 98.7h7M217.5 98.7h7M244.5 98.7h7M80.5 88.28h7M112.5 88.28h7M142.5 88.28h7M174.5 88.28h7M204.5 88.28h7M234.5 88.28h7" stroke="#2a1a0e" stroke-width="1.8" stroke-linecap="round" opacity=".7"/>
+<path d="M70 122.54h2M86 122.54h2M98 122.54h2M114 122.54h2M124 122.54h2M140 122.54h2M152 122.54h2M168 122.54h2M180 122.54h2M196 122.54h2M204 122.54h2M220 122.54h2M232 122.54h2M248 122.54h2M69 110.12h2M85 110.12h2M101 110.12h2M117 110.12h2M135 110.12h2M151 110.12h2M163 110.12h2M179 110.12h2M185 110.12h2M201 110.12h2M211 110.12h2M227 110.12h2M237.5 110.12h2M253.5 110.12h2M70 98.7h2M86 98.7h2M100 98.7h2M116 98.7h2M128 98.7h2M144 98.7h2M154 98.7h2M170 98.7h2M180 98.7h2M196 98.7h2M212 98.7h2M228 98.7h2M239 98.7h2M255 98.7h2M75 88.28h2M91 88.28h2M107 88.28h2M123 88.28h2M137 88.28h2M153 88.28h2M169 88.28h2M185 88.28h2M199 88.28h2M215 88.28h2M229 88.28h2M245 88.28h2" stroke="#d4a24c" stroke-width="2.2"/>
+<!-- the screen: hands at the piano; the speaker on its stand -->
+<g filter="url(#sr-p)">
+  <rect x="172" y="33" width="64" height="40" fill="#111" class="sr-e"/>
+  <rect x="176" y="37" width="56" height="32" fill="#3c3c3c"/>
+  <rect x="176" y="58" width="56" height="11" fill="#eee"/>
+  <path d="M181 58v6M186 58v6M194 58v6M199 58v6M204 58v6M212 58v6M217 58v6M225 58v6M229 58v6" stroke="#111" stroke-width="2.4"/>
+  <path d="M182 46c4-4 14-4 18 0v8h-18zM208 46c4-4 14-4 18 0v8h-18z" fill="#b5b5b5"/>
+  <g fill="#cfcfcf">
+    <rect class="sr-fg" x="182.5" y="52" width="3" height="7" rx="1.4"/><rect class="sr-fg" style="animation-delay:.25s" x="187" y="52" width="3" height="8" rx="1.4"/><rect class="sr-fg" style="animation-delay:.5s" x="191.5" y="52" width="3" height="8" rx="1.4"/><rect class="sr-fg" style="animation-delay:.75s" x="196" y="52" width="3" height="7" rx="1.4"/>
+    <rect class="sr-fg" style="animation-delay:1s" x="208.5" y="52" width="3" height="7" rx="1.4"/><rect class="sr-fg" style="animation-delay:1.25s" x="213" y="52" width="3" height="8" rx="1.4"/><rect class="sr-fg" style="animation-delay:1.5s" x="217.5" y="52" width="3" height="8" rx="1.4"/><rect class="sr-fg" style="animation-delay:1.75s" x="222" y="52" width="3" height="7" rx="1.4"/>
+  </g>
+  <path d="M246 132l4-28 4 28M250 104v28" stroke="#1a1a1a" stroke-width="1.4" fill="none"/>
+  <rect x="244" y="84" width="12" height="20" rx="1" fill="#1a1a1a" class="sr-e"/><circle cx="250" cy="90" r="2.4" fill="#4a4a4a"/><circle cx="250" cy="98" r="3.6" fill="#4a4a4a"/>
+</g>
+<!-- skylight: a beam of light sliding across, dust drifting in it -->
+<g class="sr-sun">
+  <path d="M112 0h44l36 180h-72z" fill="#fffcf5" opacity=".28"/>
+  <path d="M120 140h66l12 26h-74z" fill="#fffcf5" opacity=".35"/>
+  <g fill="#fffcf5"><circle class="sr-mo" cx="134" cy="40" r="1"/><circle class="sr-mo" style="animation-delay:-1.5s" cx="146" cy="56" r=".8"/><circle class="sr-mo" style="animation-delay:-3s" cx="140" cy="70" r="1"/><circle class="sr-mo" style="animation-delay:-4.5s" cx="156" cy="44" r=".8"/><circle class="sr-mo" style="animation-delay:-2.2s" cx="164" cy="66" r=".9"/></g>
+</g>
+</svg>
