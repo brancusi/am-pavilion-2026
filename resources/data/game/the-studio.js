@@ -1,4 +1,4 @@
-import{a as d,h as l}from"./chunk-2Z2OATW5.js";import"./chunk-WOT6VMZA.js";var b=`.tsg {
+import{b as v,d as h,i as y}from"./chunk-SNIO3VPO.js";import"./chunk-WOT6VMZA.js";var q=`.tsg {
   --paper: #f5f0e4; --paper-raised: #fffcf5; --paper-sunk: #ebe4d4;
   --ink: #1b1a17; --ink-muted: #5a544a; --rule: #d8cfbd;
   --red: #bf3b2f; --blue: #2d5287; --blue-text: #2d5287; --yellow: #eac54f;
@@ -266,11 +266,158 @@ import{a as d,h as l}from"./chunk-2Z2OATW5.js";import"./chunk-WOT6VMZA.js";var b
   .tsg .stage[data-debate="on"] .hud--bl, .tsg .stage[data-debate="on"] .tasks { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .tsg .debate { animation: none; } .tsg .debate-meter i b { transition: none; } }
-`,h=`
+
+/* \u2500\u2500 Splash, loading and How to play \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 */
+.tsg .splash { position: absolute; inset: 0; z-index: 30; display: grid; place-items: center; padding: 24px 16px; background: #1b1a17; color: #f5f0e4; transition: background .9s ease, opacity .6s ease; }
+.tsg .splash[data-state="ready"] { background: radial-gradient(ellipse 62% 58% at 50% 48%, rgba(27,26,23,.86), rgba(27,26,23,.62) 55%, rgba(27,26,23,.18)); }
+.tsg .splash[data-state="gone"] { opacity: 0; pointer-events: none; }
+.tsg .splash-in { display: grid; justify-items: center; gap: 14px; text-align: center; max-width: 440px; }
+.tsg .splash-mark { display: grid; grid-template-columns: repeat(3, 22px); gap: 3px; margin-bottom: 6px; }
+.tsg .splash-mark i { width: 22px; height: 22px; box-shadow: 0 2px 0 rgba(0,0,0,.35); animation: tsg-drop .5s cubic-bezier(.3,1.5,.5,1) both; }
+.tsg .splash[data-state="loading"] .splash-mark i { animation: tsg-drop .5s cubic-bezier(.3,1.5,.5,1) both, tsg-breathe 2.4s ease-in-out 1s infinite; }
+@keyframes tsg-drop { from { transform: translateY(-26px) rotate(-8deg); opacity: 0; } }
+@keyframes tsg-breathe { 50% { transform: translateY(-3px); } }
+.tsg .splash-title { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: clamp(30px, 6vw, 44px); letter-spacing: .22em; text-transform: uppercase; line-height: 1; padding-left: .22em; }
+.tsg .splash-sub { margin: 0; font-family: var(--font-text); font-size: 17px; line-height: 1.4; color: rgba(245,240,228,.86); text-wrap: balance; }
+.tsg .splash-load { display: grid; justify-items: center; gap: 8px; height: 52px; align-content: center; }
+.tsg .splash-bar { width: 220px; height: 3px; background: rgba(245,240,228,.16); overflow: hidden; }
+.tsg .splash-bar i { display: block; height: 100%; width: 100%; background: #eac54f; transform-origin: left; transform: scaleX(0); transition: transform .35s ease-out; }
+.tsg .splash-step { margin: 0; font-family: var(--font-mono); font-size: 12px; letter-spacing: .06em; color: rgba(245,240,228,.7); min-height: 1.4em; }
+.tsg .splash-acts { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; height: 52px; align-items: center; }
+.tsg .splash-acts[hidden] { display: none; }
+.tsg .splash-load[hidden] { display: none; }
+.tsg .splash-acts button, .tsg .howto-nav button { font-family: var(--font-mono); font-size: 13px; letter-spacing: .04em; padding: 11px 20px; border: 1px solid #f5f0e4; background: transparent; color: #f5f0e4; cursor: pointer; }
+.tsg .splash-acts button.primary { background: #f5f0e4; color: #1b1a17; min-width: 150px; font-weight: 600; }
+.tsg .splash-acts button:hover { background: rgba(245,240,228,.14); }
+.tsg .splash-acts button.primary:hover { background: #eac54f; border-color: #eac54f; }
+.tsg .splash-acts button:focus-visible, .tsg .howto button:focus-visible, .tsg .home-pin:focus-visible { outline: 2px solid #eac54f; outline-offset: 3px; }
+.tsg .splash-foot { position: absolute; left: 0; right: 0; bottom: 14px; margin: 0; font-family: var(--font-mono); font-size: 11px; letter-spacing: .06em; color: rgba(245,240,228,.5); text-align: center; }
+.tsg .howto { position: absolute; inset: 0; z-index: 40; display: grid; place-items: center; padding: 16px; background: rgba(27,26,23,.6); }
+.tsg .howto[hidden] { display: none; }
+.tsg .howto-card { width: min(560px, 100%); max-height: 100%; overflow: auto; background: var(--paper-raised); color: var(--ink); border-top: 6px solid var(--red); box-shadow: 0 18px 50px rgba(0,0,0,.4); }
+.tsg .howto-art { display: block; width: 100%; height: auto; aspect-ratio: 280 / 120; background: var(--paper-sunk); }
+.tsg .howto-art svg { display: block; width: 100%; height: 100%; }
+.tsg .howto-text { padding: 16px 22px 4px; }
+.tsg .howto-kicker { margin: 0 0 4px; font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-muted); }
+.tsg .howto-title { margin: 0 0 8px; font-family: var(--font-display); font-weight: 600; font-size: 22px; line-height: 1.15; }
+.tsg .howto-body { margin: 0; font-family: var(--font-text); font-size: 16px; line-height: 1.45; min-height: 4.4em; }
+.tsg .howto-nav { display: flex; align-items: center; gap: 10px; padding: 14px 22px 18px; }
+.tsg .howto-dots { display: flex; gap: 6px; }
+.tsg .howto-dots i { width: 8px; height: 8px; border-radius: 50%; background: var(--rule); }
+.tsg .howto-dots i[aria-current="true"] { background: var(--ink); }
+.tsg .howto-nav button { border-color: var(--ink); color: var(--ink); padding: 9px 16px; }
+.tsg .howto-nav button.primary { background: var(--ink); color: var(--paper-raised); }
+.tsg .howto-nav button[hidden] { display: none; }
+.tsg .howto-skip { border: 0 !important; text-decoration: underline; padding: 9px 4px !important; white-space: nowrap; margin-right: auto; }
+/* Until Play: the city drifts behind the splash; the HUD waits. */
+.tsg[data-phase="splash"] .hud, .tsg[data-phase="splash"] .ticker, .tsg[data-phase="splash"] .unlock,
+.tsg[data-phase="splash"] .chips, .tsg[data-phase="splash"] .home-pin, .tsg[data-phase="splash"] .atlas { visibility: hidden; opacity: 0; }
+.tsg .hud, .tsg .ticker, .tsg .chips { transition: opacity .6s ease .2s; }
+.tsg[data-phase="intro"] .unlock { visibility: hidden; opacity: 0; }
+.tsg .unlock { transition: opacity .35s ease; }
+/* The way home: a pill at the edge of the view when the Armenian Pavilion is off screen. */
+.tsg .home-pin { position: absolute; left: 0; top: 0; z-index: 4; display: flex; align-items: center; gap: 6px; padding: 6px 10px 6px 6px; border: 0; border-radius: 999px; background: #1b1a17; color: #f5f0e4; font-family: var(--font-display); font-weight: 500; font-size: 13px; white-space: nowrap; cursor: pointer; box-shadow: 0 3px 10px rgba(0,0,0,.3); will-change: transform; }
+.tsg .home-pin[hidden] { display: none; }
+.tsg .home-pin b { display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: #bf3b2f; font-size: 13px; line-height: 1; }
+.tsg .home-pin:hover { background: #2d2b26; }
+/* The battle of wits: a conversation in front of a paper-cutout scene of their work. */
+.tsg .duel { position: absolute; inset: 0; z-index: 30; display: grid; place-items: center; padding: 16px; background: rgba(27,26,23,.5); }
+.tsg .duel[hidden] { display: none; }
+.tsg .duel-card { position: relative; width: min(640px, 100%); max-height: 100%; overflow: auto; display: flex; flex-direction: column; gap: 10px; background: var(--paper-raised); color: var(--ink); border-top: 6px solid var(--them, var(--red)); box-shadow: 0 18px 50px rgba(0,0,0,.35); padding: 0 16px 16px; }
+.tsg .duel-card > * { flex-shrink: 0; }
+.tsg .duel-scene { position: relative; margin: 0 -16px; aspect-ratio: 320 / 180; background: var(--paper-sunk); overflow: hidden; }
+.tsg .duel-art, .tsg .duel-art svg { display: block; width: 100%; height: 100%; }
+.tsg .duel-figs { position: absolute; inset: auto 0 0 0; height: 0; }
+.tsg .duel-fig { position: absolute; bottom: 8px; display: grid; justify-items: center; gap: 3px; }
+.tsg .duel-fig.us { left: 14px; } .tsg .duel-fig.them { right: 14px; }
+.tsg .duel-fig i { width: 22px; height: 34px; border-radius: 11px 11px 4px 4px; background: var(--red); border: 2px solid #fffcf5; box-shadow: 0 2px 3px rgba(27,26,23,.35); position: relative; transform-origin: 50% 100%; transition: transform .2s ease; }
+.tsg .duel-fig i::before { content: ""; position: absolute; left: 50%; top: -17px; width: 15px; height: 15px; margin-left: -9.5px; border-radius: 50%; background: #e9c6a2; border: 2px solid #fffcf5; }
+.tsg .duel-fig.them i { background: var(--them, var(--blue)); }
+.tsg .duel-fig b { font-family: var(--font-mono); font-size: 10px; font-weight: 500; padding: 2px 6px; background: #fffcf5; color: #1b1a17; box-shadow: 0 1px 2px rgba(27,26,23,.3); white-space: nowrap; max-width: 40vw; overflow: hidden; text-overflow: ellipsis; }
+.tsg .duel-fig.speaking i { animation: tsg-talk .36s ease-in-out infinite alternate; }
+@keyframes tsg-talk { from { transform: translateY(0) scaleY(1); } to { transform: translateY(-3px) scaleY(1.04); } }
+.tsg .duel-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.tsg .duel-head small { display: block; font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-muted); }
+.tsg .duel-head b { font-family: var(--font-display); font-weight: 500; font-size: 20px; line-height: 1.15; }
+.tsg .duel-beats { display: flex; gap: 4px; list-style: none; margin: 4px 0 0; padding: 0; }
+.tsg .duel-beats li { width: 10px; height: 10px; border: 1.5px solid var(--ink); border-radius: 50%; }
+.tsg .duel-beats li[data-s="now"] { background: var(--rule); }
+.tsg .duel-beats li[data-s="done"] { background: var(--ink); }
+.tsg .duel-meters { display: grid; gap: 6px; }
+.tsg .duel-m { display: grid; grid-template-columns: 5.5em 1fr 5.5em; gap: 8px; align-items: center; font-family: var(--font-mono); font-size: 10px; color: var(--ink-muted); }
+.tsg .duel-m .r { text-align: right; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tsg .duel-m i { position: relative; height: 8px; background: var(--paper-sunk); box-shadow: inset 0 0 0 1px var(--rule); }
+.tsg .duel-m b { position: absolute; top: 0; bottom: 0; left: 0; transition: left .9s cubic-bezier(.2,.9,.1,1), width .9s cubic-bezier(.2,.9,.1,1); }
+.tsg .duel-m.rapport i::after { content: ""; position: absolute; left: 50%; top: -3px; bottom: -3px; width: 1.5px; background: var(--ink); }
+.tsg .duel-m.rapport b { background: var(--blue); }
+.tsg .duel-m.rapport[data-v="warm"] b { background: #e0a33a; }
+.tsg .duel-m.room i { background: var(--them, var(--blue)); }
+.tsg .duel-m.room b { background: var(--red); }
+.tsg .duel-m.room .l { color: var(--red); font-weight: 600; }
+.tsg .duel.now .duel-m b { transition: none; }
+.tsg .duel-talk { display: grid; gap: 8px; min-height: 6.5em; }
+.tsg .duel-talk p { margin: 0; }
+.tsg .duel-talk p[hidden] { display: none; }
+.tsg .duel-they { font-family: var(--font-text); font-size: 18px; line-height: 1.3; }
+.tsg .duel-tell { font-size: 13px; font-style: italic; color: var(--ink-muted); padding-left: 10px; border-left: 3px solid #e0a33a; }
+.tsg .duel-us { justify-self: end; max-width: 88%; font-size: 15px; line-height: 1.35; padding: 7px 10px; background: var(--red); color: #fffcf5; }
+.tsg .duel-react { font-family: var(--font-text); font-size: 16px; line-height: 1.3; padding-left: 10px; border-left: 3px solid var(--them, var(--blue)); }
+.tsg .duel-react[data-fx~="room"] { border-left-color: var(--red); }
+.tsg .duel-hand { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; min-height: 44px; }
+.tsg .duel-r { position: relative; overflow: hidden; display: grid; gap: 3px; align-content: start; text-align: left; border: 1px solid var(--ink); background: transparent; color: var(--ink); padding: 8px 10px 10px; min-height: 52px; cursor: pointer; font: inherit; font-size: 14px; line-height: 1.3; }
+.tsg .duel-r small { font-family: var(--font-mono); font-size: 10px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-muted); }
+.tsg .duel-r:not(:disabled):hover, .tsg .duel-r:focus-visible { background: var(--ink); color: var(--paper-raised); }
+.tsg .duel-r:not(:disabled):hover small, .tsg .duel-r:focus-visible small { color: inherit; opacity: .75; }
+.tsg .duel-r:disabled { opacity: .3; cursor: default; }
+.tsg .duel-r[data-quick] { border-color: var(--red); }
+.tsg .duel-r[data-quick] small { color: var(--red); }
+.tsg .duel-r .fuse { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--red); transform-origin: left; }
+.tsg .duel-r.burning .fuse { animation: tsg-fuse var(--fuse, 5s) linear forwards; }
+.tsg .duel-r.gone { text-decoration: line-through; }
+@keyframes tsg-fuse { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+.tsg .duel-r.press { grid-column: 1 / -1; border: 1.5px dashed #e0a33a; background: rgba(224,163,58,.12); }
+.tsg .duel-r.press small { color: #b07818; }
+.tsg .duel-go { grid-column: 1 / -1; min-height: 44px; border: 0; background: var(--ink); color: var(--paper-raised); font-family: var(--font-mono); font-size: 12px; cursor: pointer; }
+.tsg .duel-fx { grid-column: 1 / -1; list-style: none; margin: 0 0 4px; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.tsg .duel-fx li { font-family: var(--font-mono); font-size: 11px; padding: 3px 8px; background: var(--paper-sunk); }
+.tsg:lang(hy) .duel-head small, .tsg:lang(hy) .duel-r small { text-transform: none; letter-spacing: .02em; }
+@media (min-width: 900px) {
+  .tsg .duel-card { width: min(1080px, 100%); display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); grid-template-rows: auto auto 1fr auto; column-gap: 22px; row-gap: 10px; padding: 0 22px 0 0; }
+  .tsg .duel-scene { grid-row: 1 / -1; margin: 0; aspect-ratio: auto; height: 100%; min-height: 400px; }
+  .tsg .duel-head { padding-top: 18px; } .tsg .duel-hand { padding-bottom: 20px; }
+}
+@media (max-width: 720px) { .tsg .duel { padding: 0; align-items: end; } .tsg .duel-card { max-height: 100%; padding: 0 12px 12px; gap: 8px; } .tsg .duel-scene { margin: 0 -12px; } .tsg .duel-they { font-size: 16px; } .tsg .duel-react { font-size: 15px; } .tsg .duel-hand { grid-template-columns: 1fr; } .tsg .duel-r { min-height: 44px; } }
+@media (prefers-reduced-motion: reduce) { .tsg .duel-fig.speaking i { animation: none; } .tsg .duel-r.burning .fuse { animation-duration: calc(var(--fuse, 5s) * 1); } }
+@media (max-width: 720px) { .tsg .splash[data-state="ready"] { background: radial-gradient(ellipse 90% 60% at 50% 46%, rgba(27,26,23,.9), rgba(27,26,23,.7) 60%, rgba(27,26,23,.35)); } .tsg .howto-dots { width: 100%; margin-bottom: 4px; } .tsg .howto-nav { flex-wrap: wrap; justify-content: flex-end; } .tsg .splash-sub { font-size: 15px; } .tsg .howto-body { font-size: 15px; } .tsg .howto-text { padding: 14px 16px 2px; } .tsg .howto-nav { padding: 12px 16px 16px; } }
+@media (prefers-reduced-motion: reduce) { .tsg .splash-mark i { animation: none !important; } .tsg .splash, .tsg .hud, .tsg .ticker, .tsg .chips { transition: none; } }
+`,_=["#bf3b2f","#2d5287","#eac54f","#4aaab0","#bf3b2f","#ec8e9a","#a28670","#2d5287","#f5f0e4"],N=`
   <div class="stage" id="stage">
     <canvas id="gl" tabindex="0" data-t-label="stage.gl"></canvas>
     <canvas id="ui" aria-hidden="true"></canvas>
-    <div class="loading" id="loading" data-t="stage.loading"></div>
+    <div class="splash" id="splash" data-state="loading">
+      <div class="splash-in">
+        <span class="splash-mark" aria-hidden="true">${_.map((t,e)=>`<i style="background:${t};animation-delay:${(e*.07).toFixed(2)}s"></i>`).join("")}</span>
+        <h2 class="splash-title">The Studio</h2>
+        <p class="splash-sub" data-t="splash.sub"></p>
+        <div class="splash-load" id="splash-load"><div class="splash-bar"><i id="splash-bar"></i></div><p class="splash-step" id="splash-step" aria-live="polite"></p></div>
+        <div class="splash-acts" id="splash-acts" hidden>
+          <button type="button" class="primary" id="splash-play" data-t="splash.play"></button>
+          <button type="button" id="splash-how" data-t="splash.how"></button>
+        </div>
+      </div>
+      <p class="splash-foot" data-t="splash.foot"></p>
+    </div>
+    <div class="howto" id="howto" role="dialog" aria-modal="true" aria-labelledby="howto-title" hidden>
+      <div class="howto-card">
+        <div class="howto-art" id="howto-art" aria-hidden="true"></div>
+        <div class="howto-text"><p class="howto-kicker" id="howto-kicker"></p><h3 class="howto-title" id="howto-title"></h3><p class="howto-body" id="howto-body"></p></div>
+        <div class="howto-nav"><span class="howto-dots" id="howto-dots"></span>
+          <button type="button" class="howto-skip" id="howto-skip" data-t="howto.skip"></button>
+          <button type="button" id="howto-back" data-t="howto.back"></button>
+          <button type="button" class="primary" id="howto-next"></button></div>
+      </div>
+    </div>
+    <button type="button" class="home-pin" id="home-pin" hidden><b aria-hidden="true" id="home-pin-arrow">\u2191</b><span data-t="map.us"></span></button>
     <div class="hud hud--tl">
       <div class="card date"><b class="num" id="hud-date"></b><span class="num" id="hud-clock"></span></div>
       <div class="speeds" role="group" data-t-label="stage.speeds">
@@ -331,9 +478,34 @@ import{a as d,h as l}from"./chunk-2Z2OATW5.js";import"./chunk-WOT6VMZA.js";var b
     <button type="button" id="cam-island" aria-pressed="false" data-t="stage.island"></button>
     <span class="sep" aria-hidden="true"></span>
     <button type="button" id="atlas-toggle" aria-pressed="false" data-t="stage.atlas"></button>
+    <button type="button" id="howto-open" data-t="stage.howto"></button>
     <span class="credit" data-t-html="stage.credit"></span>
   </div>
-  <p class="caption stage-note" data-t="stage.note"></p>`,n=null,p=null;function c(a,{host:s,locale:e}={}){if(n)return n;if(p=a,!document.getElementById("tsg-style")){let r=document.createElement("style");r.id="tsg-style",r.textContent=b,document.head.append(r)}return a.classList.add("tsg"),s&&(a.dataset.host=s),a.innerHTML=h,n=d(e).then(()=>(l(a),import("./proto-DQSHETXL.js")))}async function u(a){await n,await d(a),p&&l(p)}var i=Object.assign({title:"The Studio",close:"Close the game"},window.theStudioLabels),m=`
+  <p class="caption stage-note" data-t="stage.note"></p>`,j="tsg:howto",o='stroke="#fffcf5" stroke-width="2" stroke-linejoin="round"',H='<filter id="hs" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="1.2" flood-opacity=".25"/></filter>',f=(t,e,a,p=12,n=16)=>a.map((s,r)=>`<rect x="${t+r*(p+3)}" y="${e}" width="${p}" height="${n}" fill="${s}" ${o}/>`).join(""),g=(t,e,a)=>`<ellipse cx="${t}" cy="${e+9}" rx="5" ry="7" fill="${a}" ${o}/><circle cx="${t}" cy="${e}" r="4" fill="#f1c9a5" ${o}/>`,k=[`<rect width="280" height="120" fill="#4aaab0"/><rect y="78" width="280" height="42" fill="#e8dcc4"/>
+   <g filter="url(#hs)"><path d="M58 78V44l42-18 42 18v34z" fill="#a8553a" ${o}/><path d="M50 46l50-24 50 24" fill="none" stroke="#7a3826" stroke-width="7" stroke-linecap="round"/>
+   ${[0,1,2,3].map(t=>`<path d="M${68+t*18} 78v-14a6 6 0 0 1 12 0v14z" fill="#3b2a22"/>`).join("")}
+   ${f(64,32,["#bf3b2f","#2d5287","#eac54f","#4aaab0","#ec8e9a"],10,6)}
+   <circle cx="214" cy="52" r="26" fill="#eac54f" ${o}/><path d="M200 62c2-10 6-16 14-18 2-6 8-8 12-4-2 2-1 5 2 6-3 4-8 4-10 2 0 6 2 10 0 14z" fill="#b8860b"/>
+   ${g(112,84,"#bf3b2f")}${g(126,86,"#2d5287")}</g>`,`<rect width="280" height="120" fill="#e8dcc4"/><rect y="96" width="280" height="24" fill="#d2c3a6"/>
+   <g filter="url(#hs)"><rect x="20" y="30" width="96" height="66" fill="#c9b58f" ${o}/>
+   ${[0,1,2].map(t=>f(26,36+t*20,["#bf3b2f","#2d5287","#eac54f","#4aaab0","#ec8e9a","#a28670"].slice(t,t+5),13,14)).join("")}
+   <rect x="150" y="70" width="70" height="26" fill="#fffcf5" ${o}/><rect x="158" y="56" width="16" height="20" fill="#bf3b2f" ${o}/><rect x="190" y="60" width="16" height="16" fill="#eac54f" ${o}/>
+   <path d="M232 96l10-34h18l6 34z" fill="#f5f0e4" ${o}/>${g(146,52,"#2d5287")}${g(222,50,"#4aaab0")}</g>`,`<rect width="280" height="120" fill="#e8dcc4"/><path d="M0 52h280v22H0z" fill="#4aaab0"/><path d="M118 48h44v30h-44z" fill="#d2c3a6" ${o}/>
+   <path d="M14 100 C70 100 90 64 140 64 S220 30 268 26" fill="none" stroke="#bf3b2f" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
+   <g filter="url(#hs)">${f(122,40,["#CD212A","#f5f0e4","#008C45"],11,18)}${g(116,62,"#2d5287")}${g(168,60,"#bf3b2f")}
+   ${[[220,30],[236,38],[250,28],[228,18],[256,44]].map(([t,e],a)=>g(t,e,["#ec8e9a","#eac54f","#a28670","#4aaab0","#2d5287"][a])).join("")}
+   <path d="M196 8h56a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6h-40l-8 7v-7h-8a6 6 0 0 1-6-6V14a6 6 0 0 1 6-6z" fill="#fffcf5"/><circle cx="214" cy="19" r="2.5" fill="#1b1a17"/><circle cx="224" cy="19" r="2.5" fill="#1b1a17"/><circle cx="234" cy="19" r="2.5" fill="#1b1a17"/></g>`,`<rect width="280" height="120" fill="#d9e6c9"/><g filter="url(#hs)">
+   ${[[30,30,"#2d5287"],[64,78,"#eac54f"],[214,26,"#ec8e9a"],[244,76,"#4aaab0"],[186,92,"#a28670"],[96,22,"#bf3b2f"],[150,100,"#2d5287"]].map(([t,e,a])=>`<rect x="${t-12}" y="${e-9}" width="24" height="18" fill="${a}" ${o}/><path d="M${t-14} ${e-9}l14-9 14 9z" fill="#fffcf5" opacity=".85"/>`).join("")}
+   <rect x="122" y="44" width="36" height="28" fill="#a8553a" ${o}/>${f(126,48,["#bf3b2f","#2d5287","#eac54f"],8,6)}
+   ${g(104,58,"#bf3b2f")}${g(176,58,"#4aaab0")}
+   <path d="M66 36h34a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5h-6l-4 6-2-6H66a5 5 0 0 1-5-5v-8a5 5 0 0 1 5-5z" fill="#fffcf5"/><path d="M180 36h34a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5h-22l-2 6-4-6h-6a5 5 0 0 1-5-5v-8a5 5 0 0 1 5-5z" fill="#1b1a17"/>
+   <path d="M76 45h14M190 45h14" stroke="#bf3b2f" stroke-width="3" stroke-linecap="round"/></g>`,`<rect width="280" height="120" fill="#e8dcc4"/><g filter="url(#hs)">
+   <rect x="16" y="20" width="108" height="80" rx="4" fill="#4aaab0" ${o}/><path d="M28 74c14-20 34-6 46-22s30-8 40-26" fill="none" stroke="#fffcf5" stroke-width="10" stroke-linecap="round"/>
+   <path d="M62 66v-18a5 5 0 0 1 10 0v12-16a5 5 0 0 1 10 0v16-12a5 5 0 0 1 10 0v20c0 10-6 18-16 18h-2c-8 0-12-4-16-10l-8-12a5 5 0 0 1 8-6z" fill="#fffcf5" stroke="#1b1a17" stroke-width="2"/>
+   <rect x="142" y="22" width="34" height="34" rx="4" fill="#fffcf5" ${o}/><path d="M152 39h14M159 32v14" stroke="#1b1a17" stroke-width="3"/>
+   <rect x="142" y="64" width="34" height="34" rx="4" fill="#fffcf5" ${o}/><path d="M152 81h14" stroke="#1b1a17" stroke-width="3"/>
+   <rect x="190" y="22" width="34" height="34" rx="4" fill="#1b1a17"/><path d="M201 48V30h8a6 6 0 0 1 0 12h-8" fill="none" stroke="#f5f0e4" stroke-width="3"/>
+   <rect x="190" y="70" width="76" height="22" rx="11" fill="#1b1a17"/><circle cx="202" cy="81" r="8" fill="#bf3b2f"/><path d="M202 85v-8m-3 3l3-3 3 3" stroke="#f5f0e4" stroke-width="2" fill="none"/><rect x="214" y="78" width="44" height="6" rx="3" fill="#f5f0e4" opacity=".8"/></g>`];function P(t){let e=l=>t.querySelector("#"+l),a=e("splash"),p=e("splash-bar"),n=e("splash-step");t.dataset.phase="splash";let s=0,r=.04,c=l=>{let E=h(l);return E===l?"":E},d=l=>{s=l,p.style.transform=`scaleX(${l.toFixed(3)})`},u=()=>r<.3?.22:.07,S=setInterval(()=>{s<r+u()&&d(Math.min(r+u(),s+.003))},90);t.addEventListener("tsg:progress",l=>{l.detail.p<r||(r=l.detail.p,s<r&&d(r),n.textContent=c("splash.step."+l.detail.k))}),t.addEventListener("tsg:error",l=>{clearInterval(S),n.textContent=c("stage.mapFailed")}),t.addEventListener("tsg:ready",()=>{clearInterval(S),d(1),n.textContent="",setTimeout(()=>{a.dataset.state="ready",e("splash-load").hidden=!0,e("splash-acts").hidden=!1,e("splash-play").focus({preventScroll:!0})},250)},{once:!0});let M=()=>{a.dataset.state="gone",t.dataset.phase="intro",setTimeout(()=>{t.dataset.phase="play"},matchMedia("(prefers-reduced-motion: reduce)").matches?0:1300),t.dispatchEvent(new Event("tsg:play")),setTimeout(()=>{a.hidden=!0,t.querySelector("#gl")?.focus({preventScroll:!0})},650)},T=()=>{try{return localStorage.getItem(j)==="1"}catch{return!1}};e("splash-play").onclick=()=>T()?M():w(t,M),e("splash-how").onclick=()=>w(t,()=>e("splash-play").focus({preventScroll:!0})),t.querySelector("#howto-open")?.addEventListener("click",()=>w(t,()=>t.querySelector("#gl")?.focus({preventScroll:!0})))}function w(t,e){let a=d=>t.querySelector("#"+d),p=a("howto"),n=k.length,s=0,r=()=>{a("howto-art").innerHTML=`<svg viewBox="0 0 280 120" preserveAspectRatio="xMidYMid slice"><defs>${H}</defs>${k[s]}</svg>`,a("howto-kicker").textContent=h("howto.count",{n:s+1,total:n}),a("howto-title").textContent=h(`howto.${s+1}.title`),a("howto-body").textContent=h(`howto.${s+1}.body`),a("howto-dots").innerHTML=k.map((d,u)=>`<i aria-current="${u===s}"></i>`).join(""),a("howto-back").hidden=s===0,a("howto-skip").hidden=s===n-1,a("howto-next").textContent=h(s===n-1?"howto.go":"howto.next")},c=()=>{p.hidden=!0,p.onkeydown=null;try{localStorage.setItem(j,"1")}catch{}e?.()};a("howto-next").onclick=()=>{s<n-1?(s++,r(),a("howto-next").focus({preventScroll:!0})):c()},a("howto-back").onclick=()=>{s>0&&(s--,r())},a("howto-skip").onclick=c,p.onkeydown=d=>{d.key==="ArrowRight"?a("howto-next").click():d.key==="ArrowLeft"?a("howto-back").click():d.key==="Escape"&&(d.preventDefault(),d.stopPropagation(),c())},r(),p.hidden=!1,a("howto-next").focus({preventScroll:!0})}var b=null,z=null;function C(t,{host:e,locale:a}={}){if(b)return b;if(z=t,!document.getElementById("tsg-style")){let n=document.createElement("style");n.id="tsg-style",n.textContent=q,document.head.append(n)}t.classList.add("tsg"),e&&(t.dataset.host=e),t.innerHTML=N,P(t);let p=v(a).then(()=>{y(t),t.dispatchEvent(new CustomEvent("tsg:progress",{detail:{p:.06,k:"engine"}}))});return b=Promise.all([p,import("./proto-UGTXWYEN.js")])}async function A(t){await b,await v(t),z&&y(z)}var x=Object.assign({title:"The Studio",close:"Close the game"},window.theStudioLabels),I=`
 .tsg-overlay { position: fixed; inset: 0; z-index: 1000; display: flex; flex-direction: column; background: #1b1a17;
   overscroll-behavior: contain; padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px); }
 .tsg-overlay[hidden] { display: none; }
@@ -345,4 +517,4 @@ import{a as d,h as l}from"./chunk-2Z2OATW5.js";import"./chunk-WOT6VMZA.js";var b
 .tsg-close:hover { background: rgba(245, 240, 228, .12); }
 .tsg-close:focus-visible { outline: 2px solid #eac54f; outline-offset: -4px; }
 .tsg-body { flex: 1; min-height: 0; }
-`,x=["#bf3b2f","#2d5287","#eac54f","#4aaab0","#bf3b2f","#ec8e9a","#a28670","#2d5287","#f5f0e4"],t=null,o=null;function v(){let a=document.createElement("style");a.textContent=m,document.head.append(a),t=document.createElement("div"),t.className="tsg-overlay",t.setAttribute("role","dialog"),t.setAttribute("aria-modal","true"),t.setAttribute("aria-label",i.title),t.innerHTML=`<div class="tsg-bar"><span class="tsg-bar__mark" aria-hidden="true">${x.map(e=>`<i style="background:${e}"></i>`).join("")}</span><span class="tsg-bar__title"></span><button type="button" class="tsg-close"><span aria-hidden="true">\xD7</span></button></div><div class="tsg-body"></div>`,t.querySelector(".tsg-bar__title").textContent=i.title;let s=t.querySelector(".tsg-close");s.setAttribute("aria-label",i.close),s.addEventListener("click",g),t.addEventListener("keydown",e=>{e.key==="Escape"&&(e.preventDefault(),g())}),document.body.append(t),c(t.querySelector(".tsg-body"),{host:"site",locale:document.documentElement.lang})}function f(){o=document.activeElement,t?u(document.documentElement.lang):v();let a=Object.assign({},i,window.theStudioLabels);t.setAttribute("aria-label",a.title),t.querySelector(".tsg-close").setAttribute("aria-label",a.close),t.hidden=!1,requestAnimationFrame(()=>(t.querySelector("#gl")||t.querySelector(".tsg-close")).focus({preventScroll:!0})),window.dispatchEvent(new Event("thestudio:open"))}function g(){t.hidden=!0,o&&o.isConnected&&o.focus({preventScroll:!0})}window.theStudio={open:f,close:g};f();
+`,Y=["#bf3b2f","#2d5287","#eac54f","#4aaab0","#bf3b2f","#ec8e9a","#a28670","#2d5287","#f5f0e4"],i=null,m=null;function X(){let t=document.createElement("style");t.textContent=I,document.head.append(t),i=document.createElement("div"),i.className="tsg-overlay",i.setAttribute("role","dialog"),i.setAttribute("aria-modal","true"),i.setAttribute("aria-label",x.title),i.innerHTML=`<div class="tsg-bar"><span class="tsg-bar__mark" aria-hidden="true">${Y.map(a=>`<i style="background:${a}"></i>`).join("")}</span><span class="tsg-bar__title"></span><button type="button" class="tsg-close"><span aria-hidden="true">\xD7</span></button></div><div class="tsg-body"></div>`,i.querySelector(".tsg-bar__title").textContent=x.title;let e=i.querySelector(".tsg-close");e.setAttribute("aria-label",x.close),e.addEventListener("click",$),i.addEventListener("keydown",a=>{a.key==="Escape"&&(a.preventDefault(),$())}),document.body.append(i),C(i.querySelector(".tsg-body"),{host:"site",locale:document.documentElement.lang})}function L(){m=document.activeElement,i?A(document.documentElement.lang):X();let t=Object.assign({},x,window.theStudioLabels);i.setAttribute("aria-label",t.title),i.querySelector(".tsg-close").setAttribute("aria-label",t.close),i.hidden=!1,requestAnimationFrame(()=>(i.querySelector("#gl")||i.querySelector(".tsg-close")).focus({preventScroll:!0})),window.dispatchEvent(new Event("thestudio:open"))}function $(){i.hidden=!0,m&&m.isConnected&&m.focus({preventScroll:!0})}window.theStudio={open:L,close:$};L();

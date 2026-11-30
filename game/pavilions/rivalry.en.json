@@ -561,7 +561,7 @@
   "visit": "So much noise. Plaster, students, buckets. And yet the units are very calm.",
   "thanks": "Thank you for the tote. We have placed it in the third room and asked it to be quiet.",
   "counter": "Egyptian Pavilion Issues Press Release Containing No Words Whatsoever",
-  "toast": "To our friends at Tesa 41. Let us drink in silence. You first. Longer.",
+  "toast": "To our friends at the Armenian Pavilion. Let us drink in silence. You first. Longer.",
   "carry": "Gently… gently… the granite taught us this. Every step is a dot.",
   "walk": "Shh. Monolith passing. Phones away, Venice. Thank you.",
   "standoff": "We will stand here in silence. The first to speak steps aside."
@@ -722,7 +722,7 @@
   "claims": [
    "Welcome! Wipe your feet on the way out, please, not on the way in. You’re part of it.",
    "You carry art over the city. We let the city walk over the art. Fewer sore shoulders.",
-   "We named our pavilion Monitor and installed no screen. Confidence is the medium."
+   "We named it Monitor: three screens, one desk. Watching is labour too. Do you ever sit down?"
   ],
   "concede": "The sensors registered that. Venice’s air quality just improved, slightly.",
   "sniff": "Our sensors picked up a sigh. It was yours. Very musical.",
@@ -776,7 +776,7 @@
   "sniff": "Water drips, stone wears. The robot will paint this moment for the crowd.",
   "visit": "Everything made by hand? Bold. Our robot would like a tour. It’s taking notes.",
   "thanks": "Thank you for the tote bag. Our robot wrote the thank-you note, in perfect brushstrokes. We merely signed it.",
-  "counter": "Robot Arm Rewrites Armenian Press Release: Faster, Neater, Better Ink",
+  "counter": "Calligraphy Robot Rewrites Armenian Press Release: Faster, Neater, Better Ink",
   "toast": "To friendship between hand and machine. Your hands are very impressive. For hands.",
   "carry": "Interesting. Heavy. The robot would have finished by now, and been filmed doing it.",
   "walk": "Make way! Twenty-two artists, one robot and a monkey! Single file, please!",
@@ -1914,13 +1914,13 @@
   ],
   "concede": "Fine, you win. We’re lying down about it, but you win.",
   "sniff": "Don’t take it hard. Come next door and lie down. It helps.",
-  "visit": "Oh, so this is what Tesa 41 looks like vertical.",
+  "visit": "Oh, so this is what the Armenian Pavilion looks like vertical.",
   "thanks": "Thank you for the tote, neighbour. We’re using it as a pillow. It’s a bit flat.",
   "counter": "Tesa 42 Confirms It Is Still Lying Down, Has No Further Comment",
-  "toast": "To our neighbours at Tesa 41: may you one day sit down. Even just once.",
+  "toast": "To our Armenian neighbours: may you one day sit down. Even just once.",
   "carry": "Could we carry it lying down? We’re trying something. Okay, standing. Fine.",
   "walk": "Hammock coming through! Seven metres! Or twenty! Somebody grab the other end!",
-  "standoff": "Neighbours meet in a calle. Whoever lives at Tesa 41 steps aside. House rules."
+  "standoff": "Neighbours meet in a calle. The Armenian Pavilion steps aside. House rules."
  },
  {
   "id": "portugal",

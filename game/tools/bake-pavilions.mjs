@@ -29,6 +29,9 @@ const dossiers = rd('game/pavilions/dossiers.json');
 const LOCALES = ['en', 'it', 'hy'];
 const copy = Object.fromEntries(LOCALES.map(l => [l, Object.fromEntries(rd(`game/pavilions/copy.${l}.json`).map(c => [c.id, c]))]));
 const rdOpt = f => fs.existsSync(path.join(repo, f)) ? rd(f) : [];
+// Duels (the battle of wits): one file per pavilion, its words in every language beside the numbers.
+const duelDir = path.join(repo, 'game/pavilions/duels');
+const duels = Object.fromEntries((fs.existsSync(duelDir) ? fs.readdirSync(duelDir) : []).filter(f => f.endsWith('.json')).map(f => { const d = rd('game/pavilions/duels/' + f); return [d.id, d]; }));
 const rivalry = Object.fromEntries(LOCALES.map(l => [l, Object.fromEntries(rdOpt(`game/pavilions/rivalry.${l}.json`).map(c => [c.id, c]))]));
 // Who keeps an eye on whom: the first other pavilion a pavilion's gossip names.
 const names = Object.values(copy.en).map(c => [c.id, c.name]).filter(([, n]) => n).sort((a, b) => b[1].length - a[1].length);
@@ -88,6 +91,8 @@ for (const d of [...dossiers].sort((a, b) => (a.coordConfidence === 'venue') - (
     weak: c.weak || 'generous', q: !!c.quiet || undefined,
     s: (r => r ? ['spectacle', 'theory', 'craft', 'charm'].map(k => Math.max(c.quiet ? 3 : 1, Math.min(5, Math.round(r[k] || 3)))) : undefined)(rivalry.en[d.id]?.stats),   // the quiet ones are never scored low
     eye: c.quiet ? undefined : eyeOf(d.id),
+    // A duel's shape (the words are in game-pavilions): per beat [move, has a tell, replies [tactic, rapport, room, quick], press [rapport, room]].
+    d: duels[d.id] && !c.quiet ? duels[d.id].beats.map(b => [b.move, b.tell ? 1 : 0, b.replies.map(r => [r.tac, r.fx[0], r.fx[1], r.quick ? 1 : 0]), b.press ? b.press.fx : 0]) : undefined,
     score: OUT_OF_RACE.has(d.id) ? null : acclaim(d),
   });
 }
@@ -107,6 +112,17 @@ for (const l of LOCALES) {
     const r = rivalry[l][e.id] || {};
     for (const f of RIVAL_FIELDS) if (r[f] && !(e.q && !QUIET_OK.has(f))) out[`${e.id}.${f}`] = r[f];
     if (!e.q) (r.claims || []).slice(0, 3).forEach((g, k) => { out[`${e.id}.claims.${k}`] = g; });
+    const du = e.d && duels[e.id];
+    if (du) {
+      const w = o => o && (o[l] || o.en), put = (k, o) => { if (w(o)) out[`${e.id}.duel.${k}`] = w(o); };
+      put('where', du.where); put('intro', du.intro);
+      for (const [k, o] of Object.entries(du.end)) put('end.' + k, o);
+      du.beats.forEach((b, i) => {
+        put(i + '.they', b.they); put(i + '.tell', b.tell);
+        b.replies.forEach((r, j) => { put(`${i}.r${j}.text`, r.text); put(`${i}.r${j}.react`, r.react); });
+        if (b.press) { put(i + '.press.text', b.press.text); put(i + '.press.react', b.press.react); }
+      });
+    }
   }
   fs.writeFileSync(path.join(repo, `resources/i18n/${l}/game-pavilions.json`), JSON.stringify(out, null, 2) + '\n');
   // Names, in game.json (the old OpenStreetMap-keyed pav.* names give way to these).

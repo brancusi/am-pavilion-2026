@@ -289,6 +289,65 @@ Never openly hostile: witty, passive-aggressive one-upmanship. The words are in
   we've met). Beside a host: honoured (+1). Same strongest stat: shop talk (+1 both). Rivals, or
   spectacle or craft opposite theory: sparks (−1 both, +70 score). The two hosts together: rude.
 
+### Next: the battle of wits (proposal, 2026-11-30)
+Aram wants the competition between artists to become the main mechanic: the old cliché that artists don't
+get along, played as a long, witty, underhanded contest of minds, and a commentary on the Biennale's race
+for the Lion. Less clicking, more reading people and reacting.
+- **Personas.** Each pavilion's artist becomes a character built from the work and the press (research
+  in Dropbox, `personas-*.json`): archetype, voice, creed, seven positions (spectacle, object, research,
+  body, politics, participation, place, each −2…+2), ego, sore spot, wants, the compliment that lands,
+  their tells, the art debates they take sides in, and what they think of carrying sculpture on foot.
+- **Their work, drawn.** Each pavilion gets an animated paper-cutout scene of its artwork (flat paper
+  layers, blocky shapes, simple loops: Austria's bell swinging on its crane), drawn in SVG from a scene
+  breakdown, a few KB each and loaded only when shown. PG: nudity becomes a stylized, covered figure.
+- **The duel** replaces the three-round debate. Six to eight exchanges; two meters that pull against each
+  other: **Rapport** (do they like you) and **the Room** (who's winning the crowd). A cutting line wins
+  the room and costs rapport; flattery buys rapport and gives up the room; the backhanded compliment does
+  both, if it's aimed right. Each of their lines carries a hidden move (a theory flex, a jab at our work,
+  a name-drop, fishing for our collector, a confession); our replies are tactics (agree and elevate,
+  counter with a reference, backhanded compliment, deflect with a joke, ask about their work, offer an
+  introduction). What lands depends on the persona, so the spec card (and the wall text, the gossip) is
+  the homework. **The quip window:** the sharpest reply is only on offer for a few seconds after their
+  line. **Tells:** when they're rattled a stage direction says so; press for the room or let them off
+  for rapport.
+- **Introductions are the currency.** Rapport earns "let me introduce you to…": a curator, a critic, now
+  and then a collector. Giving away our own contacts buys rapport but weakens our hold on them.
+- **Collectors: red alert.** Fictional archetypes, never real people (the Lugano foundation, the
+  museum-builder from Seoul, the Texan with a ranch of Serras…), each with a taste (the same seven
+  positions) and a schedule. On key days (vernissage week, the Lion ceremony, closing week) one arrives:
+  an alert, their launch on the map, every pavilion racing. We get to them by intercepting on the map,
+  by an introduction from a friend, or at the dinner; nemeses spread wrong sightings and poach mid-
+  conversation. The meeting is a duel of its own (they want exclusivity, and to feel clever). A win is a
+  sale or a commission, Tony's mood, and the Lion jury's notice.
+- Order of work: personas (Giardini, Arsenale) → one full prototype (Austria: scene, persona, a written
+  duel) → the duel engine → writers for the rest → collectors.
+
+### The battle of wits, first pavilion (built 2026-11-30: Austria)
+- **Talk shop** is the first button on a pavilion's card once it has a duel (not the quiet ones; once a day).
+  It opens `prototype/duel.js` (its own chunk): their work as a paper-cutout scene (`scenes/<id>.svg`, inline SVG
+  with CSS loops, PG, stopped under reduced motion), six exchanges, two meters.
+- **Rapport** (−5…5, do they like us) and **the Room** (0…100, who the crowd is with) pull against each other:
+  the cutting reply wins the crowd and costs their regard. The result has two halves: the room gives buzz and a
+  win or loss on the record; their regard moves their standing one step; rapport 3+ earns an introduction
+  (kept in `S.rv.intros` for the collector and curator chapters). Their weakness is known afterwards.
+- Replies are shuffled. A **quick** reply burns out in a few seconds. When they're losing the room (60+), a
+  **tell** shows and a **press the point** reply appears. Keys 1–5 answer; Escape walks away with nothing.
+- Writing one: `pavilions/duels/<id>.json` (beats: move, they, tell, replies {tac, fx [rapport, room], quick,
+  text, react}, press; end texts; intro; every text in en/it/hy). `bake-pavilions.mjs` puts the shape in
+  `pavilions.json` (`d`) and the words in `game-pavilions.json` (`<id>.duel.*`). Personas to write from are in
+  Dropbox (research_notes, `personas-*.json`).
+
+### The start (2026-11-30)
+A splash opens the instant Play is pressed on the site: the Studio's mark, a line on what the game is and
+a progress bar with named steps (`tsg:progress` events from proto.js, which yields a frame between the
+heavy parts of building the city; the bar creeps between steps so it never stands still). The words and the
+engine download side by side (`i18n.ready`). The first frames compile the shaders behind the opaque splash;
+then the city drifts slowly behind it and Play appears. The first Play shows **How to play** (five slides,
+paper-cutout SVGs in stage.js, remembered in localStorage; also the "How to play" chip). Play flies the
+camera down to the pavilion before the first card. **The way home:** rings pulse out of the Armenian
+Pavilion (stronger as the camera pulls back, with its name as a red pill far out); off screen, a pill at
+the edge of the view points to it and flies back on a tap.
+
 ## Tony Shafrazi
 
 - Mood 0–100.
