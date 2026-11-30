@@ -2,279 +2,279 @@
   "id": "viet-nam",
   "version": 2,
   "note": "A slow, courteous, exacting lacquer master: coats, sanding, curing, time; living material, labour, transformation; gently corrects ‘varnish’ to ‘lacquer’ and never says ‘quick’. Rattled, they count coats, say ‘one more layer’ and steer to the workshops. Jokes stay on coats, curing, the restored palazzo and the (living) silkworms; never government, history or war, and the work named after the patriotic poem stays out.",
-  "where": { "en": "Outside the Viet Nam Pavilion, in Calle delle Acque near Rialto" },
-  "intro": { "en": "the Viet Nam Pavilion’s curator" },
+  "where": { "en": "Outside the Viet Nam Pavilion, in Calle delle Acque near Rialto", "it": "Davanti al Padiglione Vietnam, in Calle delle Acque vicino a Rialto", "hy": "Վիետնամի տաղավարի մոտ՝ Կալլե դելլե Աքքուեում, Ռիալտոյի մոտ" },
+  "intro": { "en": "the Viet Nam Pavilion’s curator", "it": "chi cura il Padiglione Vietnam", "hy": "Վիետնամի տաղավարի համադրողը" },
   "crowd": ["tourist","tourist","tourist","influencer","influencer","critic","critic","student","student","collector","collector","curator"],
   "stages": [
     {
       "move": "welcome",
       "even": {
-        "they": { "en": "Welcome. Please, don’t lean on the door; the last coat is still curing. Ah, you came on foot, in the rain, with plaster. How… brave. Come in slowly." },
+        "they": { "en": "Welcome. Please, don’t lean on the door; the last coat is still curing. Ah, you came on foot, in the rain, with plaster. How… brave. Come in slowly.", "it": "Benvenuti. Per favore, non appoggiatevi alla porta: l’ultima mano sta ancora asciugando. Ah, siete venuti a piedi, sotto la pioggia, col gesso. Che… coraggio. Entrate piano.", "hy": "Բարի գալուստ։ Խնդրում եմ, դռանը մի հենվեք, վերջին շերտը դեռ չորանում է։ Ա՜, ոտքով եք եկել, անձրևի տակ, գիպսով։ Ինչ… համարձակ է։ Կամաց ներս եկեք։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
-            "text": { "en": "We looked into your black lacquer and it looked back. Nine layers deep." },
-            "react": { "en": "More than nine. But you saw depth. Most people only see the shine. Thank you." } },
+            "text": { "en": "We looked into your black lacquer and it looked back. Nine layers deep.", "it": "Abbiamo guardato nella vostra lacca nera e lei ha guardato noi. Nove strati più giù.", "hy": "Նայեցինք ձեր սև լաքի մեջ, ու այն էլ մեզ նայեց։ Ինը շերտ խորությամբ։" },
+            "react": { "en": "More than nine. But you saw depth. Most people only see the shine. Thank you.", "it": "Più di nove. Ma avete visto la profondità. Quasi tutti vedono solo il lucido. Grazie.", "hy": "Իննից ավելի։ Բայց խորությունը տեսաք։ Մեծ մասը միայն փայլն է տեսնում։ Շնորհակալություն։" } },
           { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
-            "text": { "en": "We’re slow too. The Cross takes a whole afternoon to get round Rialto." },
-            "react": { "en": "An afternoon is not slow. An afternoon is one coat. Come back in three months." } },
+            "text": { "en": "We’re slow too. The Cross takes a whole afternoon to get round Rialto.", "it": "Anche noi siamo lenti. La Croce ci mette un pomeriggio a girare intorno a Rialto.", "hy": "Մենք էլ ենք դանդաղ։ Խաչին մի ամբողջ կեսօր է պետք Ռիալտոն շրջանցելու համար։" },
+            "react": { "en": "An afternoon is not slow. An afternoon is one coat. Come back in three months.", "it": "Un pomeriggio non è lento. Un pomeriggio è una mano. Tornate fra tre mesi.", "hy": "Կեսօրը դանդաղ չէ։ Կեսօրը մեկ շերտ է։ Վերադարձեք երեք ամսից։" } },
           { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
-            "text": { "en": "We varnished a unit once. It was fine." },
-            "react": { "en": "Lacquer. Not varnish. Varnish is… a different conversation. A shorter one." } }
+            "text": { "en": "We varnished a unit once. It was fine.", "it": "Una volta abbiamo verniciato un elemento. Bene.", "hy": "Մի անգամ մի միավոր ալիֆով պատեցինք։ Լավ էր։" },
+            "react": { "en": "Lacquer. Not varnish. Varnish is… a different conversation. A shorter one.", "it": "Lacca. Non vernice. La vernice è… un’altra conversazione. Più breve.", "hy": "Լաք։ Ոչ թե ալիֆ։ Ալիֆը… այլ զրույց է։ Ավելի կարճ։" } }
         ]
       }
     },
     {
       "move": "flex",
       "even": {
-        "they": { "en": "Lacquer: a living material. Cinnabar, gold leaf, mother-of-pearl, eggshell. Layer, wait, sand, reveal. For months. And your units? Cast in an afternoon?" },
+        "they": { "en": "Lacquer: a living material. Cinnabar, gold leaf, mother-of-pearl, eggshell. Layer, wait, sand, reveal. For months. And your units? Cast in an afternoon?", "it": "La lacca: un materiale vivo. Cinabro, foglia d’oro, madreperla, guscio d’uovo. Stendi, aspetta, carteggia, rivela. Per mesi. E i vostri elementi? Colati in un pomeriggio?", "hy": "Լաքը կենդանի նյութ է։ Կինովար, ոսկե թերթ, մարգարտամոր, ձվի կճեպ։ Քսիր, սպասիր, հղկիր, բացահայտիր։ Ամիսներով։ Իսկ ձեր միավորնե՞րը։ Մի կեսօրում ձուլվա՞ծ։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
-            "text": { "en": "Cast in an afternoon, carried for months. Our layers are the walks." },
-            "react": { "en": "Layers as walks. Hm. Each walk a coat, then the city sands it. Yes. That is acceptable." } },
+            "text": { "en": "Cast in an afternoon, carried for months. Our layers are the walks.", "it": "Colati in un pomeriggio, portati per mesi. I nostri strati sono le passeggiate.", "hy": "Մի կեսօրում ձուլված, ամիսներով տարված։ Մեր շերտերը զբոսանքներն են։" },
+            "react": { "en": "Layers as walks. Hm. Each walk a coat, then the city sands it. Yes. That is acceptable.", "it": "Strati come passeggiate. Mm. Ogni passeggiata una mano, poi la città carteggia. Sì. È accettabile.", "hy": "Շերտերը՝ որպես զբոսանքներ։ Հըմ։ Ամեն զբոսանք մի շերտ, հետո քաղաքը հղկում է։ Այո։ Ընդունելի է։" } },
           { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "Months for a surface. We just let the rain finish ours." },
-            "react": { "en": "Rain is not a finish. Rain is a… review. A harsh one." } },
+            "text": { "en": "Months for a surface. We just let the rain finish ours.", "it": "Mesi per una superficie. Noi la nostra la lasciamo finire alla pioggia.", "hy": "Ամիսներ՝ մեկ մակերեսի համար։ Մենք թողնում ենք, որ մերն անձրևն ավարտի։" },
+            "react": { "en": "Rain is not a finish. Rain is a… review. A harsh one.", "it": "La pioggia non è una finitura. La pioggia è una… recensione. Severa.", "hy": "Անձրևը վերջնամշակում չէ։ Անձրևը… գրախոսություն է։ Խիստ։" } },
           { "tac": "deflect", "plays": ["student"], "rapport": 0,
-            "text": { "en": "Our students would love to try lacquer. They have no patience. That’s the appeal." },
-            "react": { "en": "No patience is where every lacquer artist begins. The workshops run all day. Bring them. Slowly." } }
+            "text": { "en": "Our students would love to try lacquer. They have no patience. That’s the appeal.", "it": "I nostri studenti adorerebbero provare la lacca. Non hanno pazienza. È questo il bello.", "hy": "Մեր ուսանողները շատ կուզեին լաք փորձել։ Համբերություն չունեն։ Դա է գրավիչը։" },
+            "react": { "en": "No patience is where every lacquer artist begins. The workshops run all day. Bring them. Slowly.", "it": "Senza pazienza comincia ogni artista della lacca. I laboratori sono aperti tutto il giorno. Portateli. Piano.", "hy": "Ամեն լաքագործ սկսում է անհամբերությունից։ Արհեստանոցները բաց են ամբողջ օրը։ Բերեք։ Դանդաղ։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They start counting coats under their breath." },
-        "they": { "en": "First coat, sand. Second coat, wait. Cure it in the damp, sand again. Fifteen, twenty coats. Then the gold. And what happens to your unit after it dries?" },
+        "tell": { "en": "They start counting coats under their breath.", "it": "Comincia a contare le mani sottovoce.", "hy": "Կամացուկ սկսում է շերտերը հաշվել։" },
+        "they": { "en": "First coat, sand. Second coat, wait. Cure it in the damp, sand again. Fifteen, twenty coats. Then the gold. And what happens to your unit after it dries?", "it": "Prima mano, carteggia. Seconda mano, aspetta. Fai asciugare nell’umido, carteggia ancora. Quindici, venti mani. Poi l’oro. E al vostro elemento, quando asciuga, cosa succede?", "hy": "Առաջին շերտ՝ հղկիր։ Երկրորդ շերտ՝ սպասիր։ Չորացրու խոնավության մեջ, նորից հղկիր։ Տասնհինգ, քսան շերտ։ Հետո՝ ոսկին։ Իսկ ի՞նչ է լինում ձեր միավորի հետ, երբ չորանում է։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
-            "text": { "en": "A collector asked if your big panel would fit their hallway. We said measure twice." },
-            "react": { "en": "Measure twice, hang once. And never in direct sun. Tell them. Lacquer has opinions about windows." } },
+            "text": { "en": "A collector asked if your big panel would fit their hallway. We said measure twice.", "it": "Un collezionista chiede se il vostro pannello grande sta nel suo ingresso. Noi: misuri due volte.", "hy": "Մի կոլեկցիոներ հարցրեց՝ ձեր մեծ վահանակը իր նախասենյակում կտեղավորվի՞։ Ասացինք՝ երկու անգամ չափեք։" },
+            "react": { "en": "Measure twice, hang once. And never in direct sun. Tell them. Lacquer has opinions about windows.", "it": "Misura due volte, appendi una. E mai al sole diretto. Diteglielo. La lacca ha le sue idee sulle finestre.", "hy": "Երկու անգամ չափիր, մեկ անգամ կախիր։ Ու երբեք ուղիղ արևի տակ։ Ասեք նրան։ Լաքը պատուհանների մասին իր կարծիքն ունի։" } },
           { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
-            "text": { "en": "It goes for a walk." },
-            "react": { "en": "A walk. Ha. That’s honest. Lacquer goes nowhere for months. Perhaps it envies you. Slightly." } },
+            "text": { "en": "It goes for a walk.", "it": "Va a fare una passeggiata.", "hy": "Զբոսանքի է գնում։" },
+            "react": { "en": "A walk. Ha. That’s honest. Lacquer goes nowhere for months. Perhaps it envies you. Slightly.", "it": "Una passeggiata. Ah. È onesto. La lacca non va da nessuna parte per mesi. Forse vi invidia. Un poco.", "hy": "Զբոսանք։ Հա։ Անկեղծ է։ Լաքը ամիսներով ոչ մի տեղ չի գնում։ Գուցե նախանձում է ձեզ։ Մի քիչ։" } },
           { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
-            "text": { "en": "Twenty coats. It must be lovely never having to decide when it’s done." },
-            "react": { "en": "We decide. With the hand. You feel when it’s done. You… probably decide with a bell." } },
+            "text": { "en": "Twenty coats. It must be lovely never having to decide when it’s done.", "it": "Venti mani. Dev’essere bello non dover mai decidere quando è finito.", "hy": "Քսան շերտ։ Երևի հաճելի է՝ երբեք չորոշել, թե երբ է ավարտված։" },
+            "react": { "en": "We decide. With the hand. You feel when it’s done. You… probably decide with a bell.", "it": "Decidiamo. Con la mano. Si sente quando è finito. Voi… probabilmente decidete con una campanella.", "hy": "Որոշում ենք։ Ձեռքով։ Զգում ես, երբ ավարտված է։ Դուք… երևի զանգով եք որոշում։" } },
           { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
-            "text": { "en": "You’ve counted to fourteen under your breath." },
-            "react": { "en": "Fifteen. I lost one. Now I must start again. This is why we never rush. You see?" } }
+            "text": { "en": "You’ve counted to fourteen under your breath.", "it": "Avete contato fino a quattordici sottovoce.", "hy": "Կամացուկ հաշվեցիք մինչև տասնչորս։" },
+            "react": { "en": "Fifteen. I lost one. Now I must start again. This is why we never rush. You see?", "it": "Quindici. Ne ho persa una. Ora devo ricominciare. Ecco perché non si corre mai. Vedete?", "hy": "Տասնհինգ։ Մեկը կորցրի։ Հիմա պետք է նորից սկսեմ։ Դրա համար երբեք չենք շտապում։ Տեսնո՞ւմ եք։" } }
         ]
       },
       "behind": {
-        "they": { "en": "You see, the crowd understands. Time, labour, transformation: a surface that holds a year of work. A walk holds… an afternoon. A lovely afternoon." },
+        "they": { "en": "You see, the crowd understands. Time, labour, transformation: a surface that holds a year of work. A walk holds… an afternoon. A lovely afternoon.", "it": "Vedete, la folla capisce. Tempo, lavoro, trasformazione: una superficie che contiene un anno di lavoro. Una passeggiata contiene… un pomeriggio. Un bel pomeriggio.", "hy": "Տեսնո՞ւմ եք, ամբոխը հասկանում է։ Ժամանակ, աշխատանք, փոխակերպում՝ մակերես, որ մի տարվա աշխատանք է պահում։ Զբոսանքը պահում է… մի կեսօր։ Հաճելի կեսօր։" },
         "replies": [
           { "tac": "confess", "plays": ["student"], "rapport": 1,
-            "text": { "en": "An afternoon, a hundred times. The students have started counting walks like coats." },
-            "react": { "en": "Counting walks like coats. Good. That is the beginning of lacquer thinking. Keep counting." } },
+            "text": { "en": "An afternoon, a hundred times. The students have started counting walks like coats.", "it": "Un pomeriggio, cento volte. Gli studenti hanno cominciato a contare le passeggiate come mani.", "hy": "Մի կեսօր՝ հարյուր անգամ։ Ուսանողները սկսել են զբոսանքները շերտերի պես հաշվել։" },
+            "react": { "en": "Counting walks like coats. Good. That is the beginning of lacquer thinking. Keep counting.", "it": "Contare le passeggiate come mani. Bene. È l’inizio del pensiero della lacca. Continuate a contare.", "hy": "Զբոսանքները շերտերի պես հաշվել։ Լավ է։ Դա լաքային մտածողության սկիզբն է։ Շարունակեք հաշվել։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "A year in one surface. Ours holds a year of rain. Same idea." },
-            "react": { "en": "Not the same idea. Rain does not sand. Rain does not reveal. Rain just… arrives." } },
+            "text": { "en": "A year in one surface. Ours holds a year of rain. Same idea.", "it": "Un anno in una superficie. La nostra tiene un anno di pioggia. Uguale.", "hy": "Մի տարի՝ մեկ մակերեսում։ Մերը մի տարվա անձրև է պահում։ Նույն գաղափարն է։" },
+            "react": { "en": "Not the same idea. Rain does not sand. Rain does not reveal. Rain just… arrives.", "it": "Non è la stessa idea. La pioggia non carteggia. La pioggia non rivela. La pioggia… arriva e basta.", "hy": "Նույն գաղափարը չէ։ Անձրևը չի հղկում։ Անձրևը չի բացահայտում։ Անձրևը պարզապես… գալիս է։" } },
           { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
-            "text": { "en": "Is a traditional craft a contemporary medium? Or does it need a wall text to become one?" },
-            "react": { "en": "It needs time, not a wall text. But yes. The wall text helps the critics. The time helps the lacquer." } }
+            "text": { "en": "Is a traditional craft a contemporary medium? Or does it need a wall text to become one?", "it": "Un mestiere tradizionale è un mezzo contemporaneo? O ha bisogno di un testo di sala per diventarlo?", "hy": "Ավանդական արհեստը ժամանակակից արտահայտչամիջո՞ց է։ Թե՞ պատի տեքստ է պետք, որ դառնա։" },
+            "react": { "en": "It needs time, not a wall text. But yes. The wall text helps the critics. The time helps the lacquer.", "it": "Ha bisogno di tempo, non di un testo di sala. Ma sì. Il testo aiuta i critici. Il tempo aiuta la lacca.", "hy": "Ժամանակ է պետք, ոչ թե պատի տեքստ։ Բայց այո։ Պատի տեքստն օգնում է քննադատներին։ Ժամանակը՝ լաքին։" } }
         ]
       }
     },
     {
       "move": "jab",
       "even": {
-        "they": { "en": "Your crimson Cross is very beautiful. But it is painted, yes? One coat? In cinnabar lacquer it would gleam like a mirror. Just saying. Gently." },
+        "they": { "en": "Your crimson Cross is very beautiful. But it is painted, yes? One coat? In cinnabar lacquer it would gleam like a mirror. Just saying. Gently.", "it": "La vostra Croce cremisi è bellissima. Ma è dipinta, vero? Una mano? In lacca al cinabro brillerebbe come uno specchio. Lo dico e basta. Con garbo.", "hy": "Ձեր բոսորագույն Խաչը շատ գեղեցիկ է։ Բայց ներկված է, չէ՞։ Մեկ շերտո՞վ։ Կինովարե լաքով հայելու պես կփայլեր։ Ուղղակի ասում եմ։ Նրբորեն։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "Your cinnabar makes our crimson look like a first draft." },
-            "react": { "en": "A first draft is honest. Cinnabar is the twentieth draft. Thank you. That was precise." } },
+            "text": { "en": "Your cinnabar makes our crimson look like a first draft.", "it": "Il vostro cinabro fa sembrare il nostro cremisi una brutta copia.", "hy": "Ձեր կինովարի կողքին մեր բոսորագույնը սևագիր է թվում։" },
+            "react": { "en": "A first draft is honest. Cinnabar is the twentieth draft. Thank you. That was precise.", "it": "Una brutta copia è onesta. Il cinabro è la ventesima copia. Grazie. Era preciso.", "hy": "Սևագիրն անկեղծ է։ Կինովարը քսաներորդ սևագիրն է։ Շնորհակալություն։ Ճշգրիտ էր։" } },
           { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "A mirror-gloss Cross would just show everyone their own selfie." },
-            "react": { "en": "…That is the risk of all lacquer. People see themselves. Then they look deeper. Sometimes." } },
+            "text": { "en": "A mirror-gloss Cross would just show everyone their own selfie.", "it": "Una Croce lucidata a specchio mostrerebbe a tutti solo il proprio selfie.", "hy": "Հայելափայլ Խաչը բոլորին միայն իրենց սելֆին ցույց կտար։" },
+            "react": { "en": "…That is the risk of all lacquer. People see themselves. Then they look deeper. Sometimes.", "it": "…È il rischio di ogni lacca. La gente vede se stessa. Poi guarda più a fondo. A volte.", "hy": "…Դա ամեն լաքի ռիսկն է։ Մարդիկ իրենց են տեսնում։ Հետո ավելի խորն են նայում։ Երբեմն։" } },
           { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
-            "text": { "en": "It would also weigh twice as much." },
-            "react": { "en": "Ha. True. Beauty is heavy. That is why we don’t carry ours anywhere." } }
+            "text": { "en": "It would also weigh twice as much.", "it": "Peserebbe anche il doppio.", "hy": "Նաև կրկնակի ծանր կլիներ։" },
+            "react": { "en": "Ha. True. Beauty is heavy. That is why we don’t carry ours anywhere.", "it": "Ah. Vero. La bellezza pesa. Per questo la nostra non la portiamo da nessuna parte.", "hy": "Հա։ Ճիշտ է։ Գեղեցկությունը ծանր է։ Դրա համար մերը ոչ մի տեղ չենք տանում։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They say “one more layer”, about nothing in particular." },
-        "they": { "en": "One more layer. That is the answer to everything. A thin argument? One more layer. A hurried walk? One more layer. How many layers does your walk have?" },
+        "tell": { "en": "They say “one more layer”, about nothing in particular.", "it": "Dice «un’altra mano», a proposito di niente.", "hy": "Ասում է՝ «ևս մեկ շերտ», ոչ մի բանի մասին։" },
+        "they": { "en": "One more layer. That is the answer to everything. A thin argument? One more layer. A hurried walk? One more layer. How many layers does your walk have?", "it": "Un’altra mano. È la risposta a tutto. Un argomento sottile? Un’altra mano. Una passeggiata frettolosa? Un’altra mano. Quante mani ha la vostra passeggiata?", "hy": "Եվս մեկ շերտ։ Դա ամեն ինչի պատասխանն է։ Բարակ փաստա՞րկ։ Եվս մեկ շերտ։ Շտապ զբոսա՞նք։ Եվս մեկ շերտ։ Քանի՞ շերտ ունի ձեր զբոսանքը։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
-            "text": { "en": "Every walk lays down another. The city sands us back each night. Then we start again." },
-            "react": { "en": "The city sands you. Yes. Venice is a very fine sandpaper. That is… actually right." } },
+            "text": { "en": "Every walk lays down another. The city sands us back each night. Then we start again.", "it": "Ogni passeggiata ne stende un’altra. Ogni notte la città ci carteggia. Poi si ricomincia.", "hy": "Ամեն զբոսանք մեկ շերտ է ավելացնում։ Ամեն գիշեր քաղաքը մեզ հղկում է։ Հետո նորից ենք սկսում։" },
+            "react": { "en": "The city sands you. Yes. Venice is a very fine sandpaper. That is… actually right.", "it": "La città vi carteggia. Sì. Venezia è una carta vetrata finissima. È… proprio così.", "hy": "Քաղաքը ձեզ հղկում է։ Այո։ Վենետիկը շատ նուրբ հղկաթուղթ է։ Դա… իրականում ճիշտ է։" } },
           { "tac": "ask", "plays": ["student"], "rapport": 2,
-            "text": { "en": "How do you know when to stop sanding? Our students sand everything to dust." },
-            "react": { "en": "You stop when the layer below shows through. Not before. Students: you’ll ruin many. That’s the lesson." } },
+            "text": { "en": "How do you know when to stop sanding? Our students sand everything to dust.", "it": "Come si capisce quando smettere di carteggiare? I nostri studenti riducono tutto in polvere.", "hy": "Ինչպե՞ս իմանալ, երբ դադարել հղկելը։ Մեր ուսանողներն ամեն ինչ փոշի են դարձնում։" },
+            "react": { "en": "You stop when the layer below shows through. Not before. Students: you’ll ruin many. That’s the lesson.", "it": "Si smette quando traspare lo strato sotto. Non prima. Studenti: ne rovinerete tanti. È questa la lezione.", "hy": "Դադարում ես, երբ ներքևի շերտն է երևում։ Ոչ ավելի շուտ։ Ուսանողներ, շատ բան կփչացնեք։ Դա է դասը։" } },
           { "tac": "quip", "plays": ["tourist"], "rapport": -1,
-            "text": { "en": "Two. Plaster and sunscreen." },
-            "react": { "en": "Plaster and sunscreen. Hm. A very thin lacquer. A Venetian summer lacquer." } },
+            "text": { "en": "Two. Plaster and sunscreen.", "it": "Due. Gesso e crema solare.", "hy": "Երկու։ Գիպս ու արևապաշտպան քսուք։" },
+            "react": { "en": "Plaster and sunscreen. Hm. A very thin lacquer. A Venetian summer lacquer.", "it": "Gesso e crema solare. Mm. Una lacca molto sottile. Una lacca estiva veneziana.", "hy": "Գիպս ու արևապաշտպան քսուք։ Հըմ։ Շատ բարակ լաք։ Վենետիկյան ամառային լաք։" } },
           { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
-            "text": { "en": "That’s the third “one more layer”. Is the argument still curing?" },
-            "react": { "en": "Everything is still curing. Arguments too. Especially arguments. Give it overnight." } }
+            "text": { "en": "That’s the third “one more layer”. Is the argument still curing?", "it": "È la terza «un’altra mano». L’argomento sta ancora asciugando?", "hy": "Սա երրորդ «ևս մեկ շերտն» է։ Փաստարկը դեռ չորանո՞ւմ է։" },
+            "react": { "en": "Everything is still curing. Arguments too. Especially arguments. Give it overnight.", "it": "Sta ancora asciugando tutto. Anche gli argomenti. Soprattutto gli argomenti. Lasciateli una notte.", "hy": "Ամեն ինչ դեռ չորանում է։ Փաստարկներն էլ։ Հատկապես փաստարկները։ Մի գիշեր թողեք։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Everyone sees it now. Patience. The surface remembers what you put under it. A walk leaves no surface. It just… goes past. Pleasant. Like weather." },
+        "they": { "en": "Everyone sees it now. Patience. The surface remembers what you put under it. A walk leaves no surface. It just… goes past. Pleasant. Like weather.", "it": "Ora lo vedono tutti. Pazienza. La superficie ricorda cosa ci metti sotto. Una passeggiata non lascia superficie. Passa e basta. Piacevole. Come il tempo che fa.", "hy": "Հիմա բոլորը տեսնում են։ Համբերություն։ Մակերեսը հիշում է, թե ինչ ես դրել տակը։ Զբոսանքը մակերես չի թողնում։ Պարզապես… անցնում է։ Հաճելի։ Եղանակի պես։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "The students say the Cross remembers every bridge. It has the scratches to prove it." },
-            "react": { "en": "Scratches are a record. In lacquer we would sand them in, then gild them. Bring it to the workshop." } },
+            "text": { "en": "The students say the Cross remembers every bridge. It has the scratches to prove it.", "it": "Gli studenti dicono che la Croce ricorda ogni ponte. Ha i graffi a provarlo.", "hy": "Ուսանողներն ասում են, որ Խաչը հիշում է ամեն կամուրջ։ Քերծվածքներն են ապացույցը։" },
+            "react": { "en": "Scratches are a record. In lacquer we would sand them in, then gild them. Bring it to the workshop.", "it": "I graffi sono un registro. Nella lacca li carteggeremmo dentro, poi li doreremmo. Portatela al laboratorio.", "hy": "Քերծվածքները արձանագրություն են։ Լաքի մեջ կհղկեինք, հետո կոսկեզօծեինք։ Բերեք արհեստանոց։" } },
           { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "Weather is free. Lacquer, I imagine, isn’t." },
-            "react": { "en": "Nothing that takes a year is free. But the workshops are. Bring patience. That’s the fee." } },
+            "text": { "en": "Weather is free. Lacquer, I imagine, isn’t.", "it": "Il tempo che fa è gratis. La lacca, immagino, no.", "hy": "Եղանակն անվճար է։ Լաքը, կարծում եմ, ոչ։" },
+            "react": { "en": "Nothing that takes a year is free. But the workshops are. Bring patience. That’s the fee.", "it": "Niente che richieda un anno è gratis. Ma i laboratori sì. Portate pazienza. È quella la tariffa.", "hy": "Մի տարի պահանջող ոչինչ անվճար չէ։ Բայց արհեստանոցներն անվճար են։ Համբերություն բերեք։ Դա է վճարը։" } },
           { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
-            "text": { "en": "We’re very weathered. That’s our finish." },
-            "react": { "en": "A weathered finish. Yes. That is honest. Not lacquer. But honest." } }
+            "text": { "en": "We’re very weathered. That’s our finish.", "it": "Siamo molto vissuti. È la nostra finitura.", "hy": "Մենք շատ մաշված ենք։ Դա է մեր վերջնամշակումը։" },
+            "react": { "en": "A weathered finish. Yes. That is honest. Not lacquer. But honest.", "it": "Una finitura vissuta. Sì. È onesta. Non è lacca. Ma è onesta.", "hy": "Մաշված վերջնամշակում։ Այո։ Անկեղծ է։ Լաք չէ։ Բայց անկեղծ է։" } }
         ]
       }
     },
     {
       "move": "the-collector",
       "even": {
-        "they": { "en": "Collectors keep asking whether lacquer is craft or contemporary art. As if it must be one. And what do your collectors call your units: sculpture, or… souvenirs?" },
+        "they": { "en": "Collectors keep asking whether lacquer is craft or contemporary art. As if it must be one. And what do your collectors call your units: sculpture, or… souvenirs?", "it": "I collezionisti continuano a chiedere se la lacca è artigianato o arte contemporanea. Come se dovesse essere una cosa sola. E i vostri come chiamano i vostri elementi: scultura, o… souvenir?", "hy": "Կոլեկցիոներներն անընդհատ հարցնում են՝ լաքն արհեստ է, թե ժամանակակից արվեստ։ Կարծես պետք է մեկը լինի։ Իսկ ձեր կոլեկցիոներներն ինչպե՞ս են ձեր միավորներն անվանում՝ քանդակ, թե՞… հուշանվեր։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
-            "text": { "en": "Two collectors on our walk said your panels were the most contemporary things near Rialto." },
-            "react": { "en": "Near Rialto, where everything is a souvenir. Thank you. In context, that is a strong compliment." } },
+            "text": { "en": "Two collectors on our walk said your panels were the most contemporary things near Rialto.", "it": "Due collezionisti della passeggiata dicono che i vostri pannelli sono la cosa più contemporanea di Rialto.", "hy": "Մեր զբոսանքի երկու կոլեկցիոներ ասացին, որ ձեր վահանակները Ռիալտոյի մոտ ամենաժամանակակից բանն են։" },
+            "react": { "en": "Near Rialto, where everything is a souvenir. Thank you. In context, that is a strong compliment.", "it": "Vicino a Rialto, dove tutto è souvenir. Grazie. In quel contesto è un gran complimento.", "hy": "Ռիալտոյի մոտ, որտեղ ամեն ինչ հուշանվեր է։ Շնորհակալություն։ Այդ համատեքստում ուժեղ հաճոյախոսություն է։" } },
           { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
-            "text": { "en": "They call them heavy." },
-            "react": { "en": "Heavy is honest. Lacquer is light. People are always surprised. Then they lift it." } },
+            "text": { "en": "They call them heavy.", "it": "Li chiamano pesanti.", "hy": "Ծանր են անվանում։" },
+            "react": { "en": "Heavy is honest. Lacquer is light. People are always surprised. Then they lift it.", "it": "Pesante è onesto. La lacca è leggera. La gente si stupisce sempre. Poi la solleva.", "hy": "Ծանրն անկեղծ է։ Լաքը թեթև է։ Մարդիկ միշտ զարմանում են։ Հետո բարձրացնում են։" } },
           { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
-            "text": { "en": "They call them art. They’ve never had to ask." },
-            "react": { "en": "…Neither should we. And yet. Every day. Yes. That one I felt through every layer." } }
+            "text": { "en": "They call them art. They’ve never had to ask.", "it": "Li chiamano arte. Non hanno mai dovuto chiederselo.", "hy": "Արվեստ են անվանում։ Երբեք հարցնելու կարիք չեն ունեցել։" },
+            "react": { "en": "…Neither should we. And yet. Every day. Yes. That one I felt through every layer.", "it": "…Nemmeno noi dovremmo. Eppure. Ogni giorno. Sì. Questa l’ho sentita attraverso ogni strato.", "hy": "…Մենք էլ չպետք է ունենայինք։ Եվ այնուամենայնիվ։ Ամեն օր։ Այո։ Սա զգացի բոլոր շերտերի միջով։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They steer the conversation, gently, to the workshops." },
-        "they": { "en": "The workshops run all day. You sand, you polish, you watch your face come up out of the black. Then you understand it is not decoration. Will you come?" },
+        "tell": { "en": "They steer the conversation, gently, to the workshops.", "it": "Porta con garbo la conversazione verso i laboratori.", "hy": "Նրբորեն զրույցը տանում է դեպի արհեստանոցները։" },
+        "they": { "en": "The workshops run all day. You sand, you polish, you watch your face come up out of the black. Then you understand it is not decoration. Will you come?", "it": "I laboratori sono aperti tutto il giorno. Carteggi, lucidi, vedi il tuo viso affiorare dal nero. Allora capisci che non è decorazione. Verrete?", "hy": "Արհեստանոցները բաց են ամբողջ օրը։ Հղկում ես, փայլեցնում, տեսնում, թե ինչպես է դեմքդ սևից դուրս գալիս։ Այդ ժամանակ հասկանում ես, որ դա զարդարանք չէ։ Կգա՞ք։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "Workshops where people learn by hand. That’s the best answer to ‘decoration’ there is." },
-            "react": { "en": "Thank you. Hands are the best critics. They don’t write reviews. They just learn." } },
+            "text": { "en": "Workshops where people learn by hand. That’s the best answer to ‘decoration’ there is.", "it": "Laboratori dove si impara con le mani. È la risposta migliore che esista a «decorazione».", "hy": "Արհեստանոցներ, որտեղ ձեռքով են սովորում։ Դա «զարդարանքին» տրվող լավագույն պատասխանն է։" },
+            "react": { "en": "Thank you. Hands are the best critics. They don’t write reviews. They just learn.", "it": "Grazie. Le mani sono i critici migliori. Non scrivono recensioni. Imparano e basta.", "hy": "Շնորհակալություն։ Ձեռքերը լավագույն քննադատներն են։ Գրախոսություններ չեն գրում։ Պարզապես սովորում են։" } },
           { "tac": "confess", "plays": ["student"], "rapport": 0,
-            "text": { "en": "We’ll come. We need to learn patience. And polish." },
-            "react": { "en": "Patience first. Polish second. Always that order. Bring old clothes. Lacquer remembers clothes too." } },
+            "text": { "en": "We’ll come. We need to learn patience. And polish.", "it": "Verremo. Dobbiamo imparare la pazienza. E la lucidatura.", "hy": "Կգանք։ Պետք է համբերություն սովորենք։ Ու փայլեցնել։" },
+            "react": { "en": "Patience first. Polish second. Always that order. Bring old clothes. Lacquer remembers clothes too.", "it": "Prima la pazienza. Poi la lucidatura. Sempre così. Portate vestiti vecchi. La lacca ricorda anche i vestiti.", "hy": "Նախ՝ համբերություն։ Հետո՝ փայլեցում։ Միշտ այդ հերթականությամբ։ Հին հագուստ բերեք։ Լաքը հագուստն էլ է հիշում։" } },
           { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
-            "text": { "en": "If it needs a workshop to stop being decoration, it’s a very good workshop." },
-            "react": { "en": "…That was a sanding. Fine. A workshop is also an argument. Come. Argue with a brush." } },
+            "text": { "en": "If it needs a workshop to stop being decoration, it’s a very good workshop.", "it": "Se ha bisogno di un laboratorio per smettere di essere decorazione, è un ottimo laboratorio.", "hy": "Եթե զարդարանք չլինելու համար արհեստանոց է պետք, ուրեմն շատ լավ արհեստանոց է։" },
+            "react": { "en": "…That was a sanding. Fine. A workshop is also an argument. Come. Argue with a brush.", "it": "…Questa era una carteggiata. Va bene. Anche un laboratorio è un argomento. Discutete col pennello.", "hy": "…Սա հղկում էր։ Լավ։ Արհեստանոցն էլ է փաստարկ։ Եկեք։ Վիճեք վրձինով։" } },
           { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "You’ve described the workshop twice. Is there a third?" },
-            "react": { "en": "There is always another workshop. Like another layer. You see the pattern now." } }
+            "text": { "en": "You’ve described the workshop twice. Is there a third?", "it": "Avete descritto il laboratorio due volte. Ce n’è un terzo?", "hy": "Արհեստանոցը երկու անգամ նկարագրեցիք։ Երրո՞րդն էլ կա։" },
+            "react": { "en": "There is always another workshop. Like another layer. You see the pattern now.", "it": "C’è sempre un altro laboratorio. Come un’altra mano. Ora vedete lo schema.", "hy": "Միշտ կա ևս մեկ արհեստանոց։ Ինչպես ևս մեկ շերտ։ Հիմա տեսնում եք օրինաչափությունը։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Our collectors ask for the gold, the cinnabar, the eggshell. And collectors of a walk ask… for directions? For a smaller Cross?" },
+        "they": { "en": "Our collectors ask for the gold, the cinnabar, the eggshell. And collectors of a walk ask… for directions? For a smaller Cross?", "it": "I nostri collezionisti chiedono l’oro, il cinabro, il guscio d’uovo. E i collezionisti di una passeggiata chiedono… indicazioni? Una Croce più piccola?", "hy": "Մեր կոլեկցիոներներն ուզում են ոսկին, կինովարը, ձվի կճեպը։ Իսկ զբոսանքի կոլեկցիոներներն ուզում են… ուղղությո՞ւն։ Ավելի փոքր Խա՞չ։" },
         "replies": [
           { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
-            "text": { "en": "Whether it’s finished. We say never. We learned that from you." },
-            "react": { "en": "Never finished. Good. The correct answer. Lacquer is never finished. Only paused." } },
+            "text": { "en": "Whether it’s finished. We say never. We learned that from you.", "it": "Se è finita. Diciamo mai. L’abbiamo imparato da voi.", "hy": "Ավարտվա՞ծ է արդյոք։ Ասում ենք՝ երբեք։ Ձեզնից ենք սովորել։" },
+            "react": { "en": "Never finished. Good. The correct answer. Lacquer is never finished. Only paused.", "it": "Mai finita. Bene. La risposta giusta. La lacca non è mai finita. Solo in pausa.", "hy": "Երբեք ավարտված։ Լավ է։ Ճիշտ պատասխանն է։ Լաքը երբեք ավարտված չէ։ Միայն դադարի մեջ։" } },
           { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
-            "text": { "en": "For the walk itself. The one thing we can’t sell them." },
-            "react": { "en": "The thing you can’t sell is the thing that took time. Lacquer agrees. Lacquer is very expensive time." } },
+            "text": { "en": "For the walk itself. The one thing we can’t sell them.", "it": "La passeggiata stessa. L’unica cosa che non possiamo vendergli.", "hy": "Հենց զբոսանքը։ Միակ բանը, որ չենք կարող վաճառել։" },
+            "react": { "en": "The thing you can’t sell is the thing that took time. Lacquer agrees. Lacquer is very expensive time.", "it": "Ciò che non si vende è ciò che ha richiesto tempo. La lacca è d’accordo. La lacca è tempo molto costoso.", "hy": "Չվաճառվողը այն է, ինչ ժամանակ է պահանջել։ Լաքը համաձայն է։ Լաքը շատ թանկ ժամանակ է։" } },
           { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
-            "text": { "en": "For a unit, ready the same day. Nobody waits a year." },
-            "react": { "en": "The ones who wait a year are the ones who keep it. Ask anyone with lacquer at home." } }
+            "text": { "en": "For a unit, ready the same day. Nobody waits a year.", "it": "Un elemento, pronto in giornata. Nessuno aspetta un anno.", "hy": "Միավոր՝ նույն օրը պատրաստ։ Ոչ ոք մի տարի չի սպասում։" },
+            "react": { "en": "The ones who wait a year are the ones who keep it. Ask anyone with lacquer at home.", "it": "Chi aspetta un anno è chi lo tiene. Chiedete a chiunque abbia una lacca in casa.", "hy": "Ովքեր մի տարի սպասում են, նրանք են պահում։ Հարցրեք ցանկացածին, ով տանը լաք ունի։" } }
         ]
       }
     },
     {
       "move": "provoke",
       "even": {
-        "they": { "en": "A question. Does slowness still count in a fast Biennale? Everyone runs from pavilion to pavilion. Lacquer asks you to stop. Your walk asks people to… keep up." },
+        "they": { "en": "A question. Does slowness still count in a fast Biennale? Everyone runs from pavilion to pavilion. Lacquer asks you to stop. Your walk asks people to… keep up.", "it": "Una domanda. La lentezza conta ancora in una Biennale veloce? Tutti corrono da un padiglione all’altro. La lacca chiede di fermarsi. La vostra passeggiata chiede di… stare al passo.", "hy": "Մի հարց։ Դանդաղությունը դեռ հաշվվո՞ւմ է արագ Բիենալեում։ Բոլորը վազում են տաղավարից տաղավար։ Լաքը խնդրում է կանգ առնել։ Ձեր զբոսանքը խնդրում է… հետ չմնալ։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
-            "text": { "en": "Our walk is slow too. Thirty-six feet of Cross cannot hurry down a calle." },
-            "react": { "en": "Cannot hurry. Yes. The material decides the speed. That is lacquer thinking. You have it." } },
+            "text": { "en": "Our walk is slow too. Thirty-six feet of Cross cannot hurry down a calle.", "it": "Anche la nostra passeggiata è lenta. Undici metri di Croce non corrono in una calle.", "hy": "Մեր զբոսանքն էլ է դանդաղ։ Տասնմեկ մետր Խաչը կալլեում չի կարող շտապել։" },
+            "react": { "en": "Cannot hurry. Yes. The material decides the speed. That is lacquer thinking. You have it.", "it": "Non possono correre. Sì. Il materiale decide la velocità. È pensiero della lacca. Ce l’avete.", "hy": "Չի կարող շտապել։ Այո։ Նյութն է որոշում արագությունը։ Դա լաքային մտածողություն է։ Ունեք։" } },
           { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
-            "text": { "en": "Slowness counts. It just doesn’t get filmed." },
-            "react": { "en": "Lacquer films beautifully. Slowly. It’s the phones that are impatient." } },
+            "text": { "en": "Slowness counts. It just doesn’t get filmed.", "it": "La lentezza conta. Solo che non la filmano.", "hy": "Դանդաղությունը հաշվվում է։ Պարզապես չեն տեսագրում։" },
+            "react": { "en": "Lacquer films beautifully. Slowly. It’s the phones that are impatient.", "it": "La lacca si filma benissimo. Lentamente. Sono i telefoni a essere impazienti.", "hy": "Լաքը հիանալի է տեսագրվում։ Դանդաղ։ Հեռախոսներն են անհամբեր։" } },
           { "tac": "flatter", "plays": ["student"], "rapport": 2,
-            "text": { "en": "Our students sat at your workshop table for an hour without looking at a phone." },
-            "react": { "en": "An hour! That is a whole coat of attention. Bring them back. The second coat is better." } }
+            "text": { "en": "Our students sat at your workshop table for an hour without looking at a phone.", "it": "I nostri studenti sono stati un’ora al tavolo del vostro laboratorio senza guardare il telefono.", "hy": "Մեր ուսանողները մեկ ժամ նստեցին ձեր արհեստանոցի սեղանի շուրջ՝ առանց հեռախոսին նայելու։" },
+            "react": { "en": "An hour! That is a whole coat of attention. Bring them back. The second coat is better.", "it": "Un’ora! È un’intera mano di attenzione. Riportateli. La seconda mano è meglio.", "hy": "Մեկ ժա՜մ։ Ուշադրության մի ամբողջ շերտ է։ Նորից բերեք։ Երկրորդ շերտն ավելի լավն է։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They speak more slowly with every sentence. It’s working on the crowd." },
-        "they": { "en": "The silkworms on the sculptures. Living material. They spin, and spin, and the silk grows over the figures. Nobody can hurry a silkworm. Can anyone hurry you?" },
+        "tell": { "en": "They speak more slowly with every sentence. It’s working on the crowd.", "it": "Parla più lentamente a ogni frase. Sulla folla funziona.", "hy": "Ամեն նախադասությամբ ավելի դանդաղ է խոսում։ Ամբոխի վրա ազդում է։" },
+        "they": { "en": "The silkworms on the sculptures. Living material. They spin, and spin, and the silk grows over the figures. Nobody can hurry a silkworm. Can anyone hurry you?", "it": "I bachi da seta sulle sculture. Materiale vivo. Filano, e filano, e la seta cresce sulle figure. Nessuno può mettere fretta a un baco da seta. Qualcuno può mettere fretta a voi?", "hy": "Շերամները քանդակների վրա։ Կենդանի նյութ։ Մանում են, մանում, ու մետաքսն աճում է ֆիգուրների վրա։ Ոչ ոք չի կարող շերամին շտապեցնել։ Իսկ ձե՞զ կարող է մեկը շտապեցնել։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
-            "text": { "en": "Everyone tries. The vaporetto, the guards, the rain. The Cross ignores them all." },
-            "react": { "en": "The Cross is a silkworm. Ha. Patient against everything. I accept this comparison. Gently." } },
+            "text": { "en": "Everyone tries. The vaporetto, the guards, the rain. The Cross ignores them all.", "it": "Ci provano tutti. Il vaporetto, i custodi, la pioggia. La Croce li ignora tutti.", "hy": "Բոլորը փորձում են։ Վապորետտոն, պահակները, անձրևը։ Խաչն անտեսում է բոլորին։" },
+            "react": { "en": "The Cross is a silkworm. Ha. Patient against everything. I accept this comparison. Gently.", "it": "La Croce è un baco da seta. Ah. Paziente contro tutto. Accetto il paragone. Con garbo.", "hy": "Խաչը շերամ է։ Հա։ Համբերատար՝ ամեն ինչի դեմ։ Ընդունում եմ համեմատությունը։ Նրբորեն։" } },
           { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
-            "text": { "en": "A collector watched your silkworms for twenty minutes and missed a dinner." },
-            "react": { "en": "Missed a dinner! The highest praise in Venice. Tell them the silkworms noticed." } },
+            "text": { "en": "A collector watched your silkworms for twenty minutes and missed a dinner.", "it": "Un collezionista ha guardato i vostri bachi per venti minuti e ha perso una cena.", "hy": "Մի կոլեկցիոներ քսան րոպե նայեց ձեր շերամներին ու ընթրիքից ուշացավ։" },
+            "react": { "en": "Missed a dinner! The highest praise in Venice. Tell them the silkworms noticed.", "it": "Ha perso una cena! Il complimento più alto a Venezia. Ditegli che i bachi se ne sono accorti.", "hy": "Ընթրիքից ուշացա՜վ։ Վենետիկում ամենաբարձր գովասանքն է։ Ասեք՝ շերամները նկատեցին։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "Silkworms are slow. Our students are slower." },
-            "react": { "en": "Ha. Then your students are a living material too. We’ll put them on a sculpture." } },
+            "text": { "en": "Silkworms are slow. Our students are slower.", "it": "I bachi da seta sono lenti. I nostri studenti di più.", "hy": "Շերամները դանդաղ են։ Մեր ուսանողներն ավելի դանդաղ են։" },
+            "react": { "en": "Ha. Then your students are a living material too. We’ll put them on a sculpture.", "it": "Ah. Allora anche i vostri studenti sono materiale vivo. Li metteremo su una scultura.", "hy": "Հա։ Ուրեմն ձեր ուսանողներն էլ են կենդանի նյութ։ Կդնենք քանդակի վրա։" } },
           { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "You’re talking slower and slower. Are we being cured?" },
-            "react": { "en": "Yes. Overnight, in the damp. You’ll come out with a shine. Tomorrow. Not today." } }
+            "text": { "en": "You’re talking slower and slower. Are we being cured?", "it": "Parlate sempre più piano. Ci state facendo asciugare?", "hy": "Ավելի ու ավելի դանդաղ եք խոսում։ Մեզ էլ ե՞ք չորացնում։" },
+            "react": { "en": "Yes. Overnight, in the damp. You’ll come out with a shine. Tomorrow. Not today.", "it": "Sì. Per una notte, nell’umido. Uscirete lucidi. Domani. Non oggi.", "hy": "Այո։ Մի գիշեր՝ խոնավության մեջ։ Փայլով դուրս կգաք։ Վաղը։ Ոչ այսօր։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Let’s ask. Who watched the silkworms today? Hands. And who stopped to watch a walk go by? One hand. Hm. A first coat. It’s a start." },
+        "they": { "en": "Let’s ask. Who watched the silkworms today? Hands. And who stopped to watch a walk go by? One hand. Hm. A first coat. It’s a start.", "it": "Chiediamolo. Chi oggi ha guardato i bachi da seta? Mani. E chi si è fermato a guardare passare una passeggiata? Una mano. Mm. Una prima mano. È un inizio.", "hy": "Հարցնենք։ Ո՞վ է այսօր շերամներին նայել։ Ձեռքեր։ Իսկ ո՞վ է կանգ առել՝ անցնող զբոսանքին նայելու։ Մեկ ձեռք։ Հըմ։ Առաջին շերտ։ Սկիզբ է։" },
         "replies": [
           { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
-            "text": { "en": "And who could tell lacquer from varnish, honestly?" },
-            "react": { "en": "Honestly, few. That is why we correct people. Gently. All day. Every day. Lacquer." } },
+            "text": { "en": "And who could tell lacquer from varnish, honestly?", "it": "E chi saprebbe distinguere la lacca dalla vernice, sinceramente?", "hy": "Իսկ ո՞վ կարող է լաքն ալիֆից տարբերել, անկեղծ։" },
+            "react": { "en": "Honestly, few. That is why we correct people. Gently. All day. Every day. Lacquer.", "it": "Sinceramente, pochi. Per questo correggiamo la gente. Con garbo. Tutto il giorno. Ogni giorno. Lacca.", "hy": "Անկեղծ՝ քչերը։ Դրա համար ենք մարդկանց ուղղում։ Նրբորեն։ Ամբողջ օրը։ Ամեն օր։ Լաք։" } },
           { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
-            "text": { "en": "Hands down. Don’t touch anything. It’s curing." },
-            "react": { "en": "Correct! Thank you. Someone was listening. Hands down, phones up, no leaning." } },
+            "text": { "en": "Hands down. Don’t touch anything. It’s curing.", "it": "Giù le mani. Non toccate niente. Sta asciugando.", "hy": "Ձեռքերն իջեցրեք։ Ոչինչ մի դիպչեք։ Չորանում է։" },
+            "react": { "en": "Correct! Thank you. Someone was listening. Hands down, phones up, no leaning.", "it": "Giusto! Grazie. Qualcuno ascoltava. Giù le mani, su i telefoni, niente appoggiarsi.", "hy": "Ճիշտ է։ Շնորհակալություն։ Մեկը լսում էր։ Ձեռքերը ներքև, հեռախոսները վեր, չհենվել։" } },
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "A crowd that stops near Rialto. That’s rarer than gold leaf." },
-            "react": { "en": "Rarer than gold leaf. Yes. Near Rialto nobody stops. It took a year of coats. Worth it." } }
+            "text": { "en": "A crowd that stops near Rialto. That’s rarer than gold leaf.", "it": "Una folla che si ferma vicino a Rialto. È più raro della foglia d’oro.", "hy": "Ռիալտոյի մոտ կանգ առնող ամբոխ։ Ոսկե թերթից հազվադեպ է։" },
+            "react": { "en": "Rarer than gold leaf. Yes. Near Rialto nobody stops. It took a year of coats. Worth it.", "it": "Più raro della foglia d’oro. Sì. A Rialto nessuno si ferma. Ci è voluto un anno di mani. Valeva la pena.", "hy": "Ոսկե թերթից հազվադեպ։ Այո։ Ռիալտոյի մոտ ոչ ոք կանգ չի առնում։ Մի տարվա շերտեր պահանջվեց։ Արժեր։" } }
         ]
       }
     },
     {
       "move": "confide",
       "even": {
-        "they": { "en": "Between us: the home press was proud. Abroad, they call it craft. As if craft were small. What do people call your work when they want to make it small?" },
+        "they": { "en": "Between us: the home press was proud. Abroad, they call it craft. As if craft were small. What do people call your work when they want to make it small?", "it": "Detto tra noi: la stampa di casa era orgogliosa. All’estero lo chiamano artigianato. Come se l’artigianato fosse piccolo. Come chiamano il vostro lavoro quando vogliono farlo piccolo?", "hy": "Մեր մեջ ասած՝ տեղական մամուլը հպարտ էր։ Արտասահմանում արհեստ են անվանում։ Կարծես արհեստը փոքր բան է։ Իսկ ձեր գործն ինչպե՞ս են անվանում, երբ ուզում են փոքրացնել։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "“Just a walk.” They say it like weather. We’ve started agreeing, very slowly." },
-            "react": { "en": "Agreeing slowly. That’s lacquer. Let the insult cure. In a year, it shines." } },
+            "text": { "en": "“Just a walk.” They say it like weather. We’ve started agreeing, very slowly.", "it": "«Solo una passeggiata.» Come si dice del tempo. Gli diamo ragione, lentissimamente.", "hy": "«Ընդամենը զբոսանք»։ Ասում են եղանակի մասին խոսելու պես։ Սկսել ենք համաձայնել, շատ դանդաղ։" },
+            "react": { "en": "Agreeing slowly. That’s lacquer. Let the insult cure. In a year, it shines.", "it": "Dare ragione lentamente. Questa è lacca. Lasciate asciugare l’insulto. Fra un anno, brilla.", "hy": "Դանդաղ համաձայնել։ Դա լաք է։ Թողեք՝ վիրավորանքը չորանա։ Մի տարուց կփայլի։" } },
           { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
-            "text": { "en": "Craft? Lucky you. People call ours exercise." },
-            "react": { "en": "Exercise! Ha. That is worse. Come to the workshop. We’ll call it sanding. More dignified." } },
+            "text": { "en": "Craft? Lucky you. People call ours exercise.", "it": "Artigianato? Beati voi. Il nostro lo chiamano ginnastica.", "hy": "Արհե՞ստ։ Բախտավոր եք։ Մերը մարմնամարզություն են անվանում։" },
+            "react": { "en": "Exercise! Ha. That is worse. Come to the workshop. We’ll call it sanding. More dignified.", "it": "Ginnastica! Ah. È peggio. Venite al laboratorio. La chiameremo carteggiatura. Più dignitoso.", "hy": "Մարմնամարզությու՜ն։ Հա։ Ավելի վատ է։ Եկեք արհեստանոց։ Հղկում կանվանենք։ Ավելի արժանապատիվ է։" } },
           { "tac": "counter", "plays": ["critic"], "rapport": -2,
-            "text": { "en": "Craft isn’t small. But ‘a living language’ every time is a lot of coats." },
-            "react": { "en": "…A lot of coats. Yes. Perhaps one fewer. No. One more. Always one more." } }
+            "text": { "en": "Craft isn’t small. But ‘a living language’ every time is a lot of coats.", "it": "L’artigianato non è piccolo. Ma «una lingua viva» ogni volta sono tante mani.", "hy": "Արհեստը փոքր չէ։ Բայց ամեն անգամ «կենդանի լեզուն» շատ շերտ է։" },
+            "react": { "en": "…A lot of coats. Yes. Perhaps one fewer. No. One more. Always one more.", "it": "…Tante mani. Sì. Forse una di meno. No. Una di più. Sempre una di più.", "hy": "…Շատ շերտ։ Այո։ Գուցե մեկով պակաս։ Ոչ։ Մեկով ավելի։ Միշտ մեկով ավելի։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "For the first time, they stop counting." },
-        "they": { "en": "Honestly. A year of coats, a palazzo restored, live silkworms, and the world says: pretty. How do you make people look under the surface?" },
+        "tell": { "en": "For the first time, they stop counting.", "it": "Per la prima volta, smette di contare.", "hy": "Առաջին անգամ դադարում է հաշվել։" },
+        "they": { "en": "Honestly. A year of coats, a palazzo restored, live silkworms, and the world says: pretty. How do you make people look under the surface?", "it": "Sinceramente. Un anno di mani, un palazzo restaurato, bachi da seta vivi, e il mondo dice: carino. Come si fa a far guardare la gente sotto la superficie?", "hy": "Անկեղծ ասած։ Մի տարվա շերտեր, վերականգնված պալացցո, կենդանի շերամներ, իսկ աշխարհն ասում է՝ սիրուն է։ Ինչպե՞ս ստիպել մարդկանց նայել մակերեսի տակ։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "We can’t. We keep walking until somebody follows and asks what’s underneath." },
-            "react": { "en": "Until someone asks. Yes. That is sanding. You sand with time until someone sees the layer below." } },
+            "text": { "en": "We can’t. We keep walking until somebody follows and asks what’s underneath.", "it": "Non si fa. Continuiamo a camminare finché qualcuno ci segue e chiede cosa c’è sotto.", "hy": "Չենք կարող։ Քայլում ենք, մինչև մեկը հետևի ու հարցնի՝ ինչ կա տակը։" },
+            "react": { "en": "Until someone asks. Yes. That is sanding. You sand with time until someone sees the layer below.", "it": "Finché qualcuno chiede. Sì. È carteggiare. Carteggiate col tempo finché qualcuno vede lo strato sotto.", "hy": "Մինչև մեկը հարցնի։ Այո։ Դա հղկում է։ Ժամանակով եք հղկում, մինչև մեկը ներքևի շերտը տեսնի։" } },
           { "tac": "quip", "plays": ["tourist"], "rapport": 1,
-            "text": { "en": "Give it a mirror finish. They’ll look, and see themselves underneath." },
-            "react": { "en": "Ha! That is exactly what lacquer does. You made our whole method a joke. It still works." } },
+            "text": { "en": "Give it a mirror finish. They’ll look, and see themselves underneath.", "it": "Dategli una finitura a specchio. Guarderanno, e sotto vedranno se stessi.", "hy": "Հայելափայլ վերջնամշակում տվեք։ Կնայեն ու տակը իրենց կտեսնեն։" },
+            "react": { "en": "Ha! That is exactly what lacquer does. You made our whole method a joke. It still works.", "it": "Ah! È esattamente ciò che fa la lacca. Avete fatto di tutto il nostro metodo una battuta. Funziona lo stesso.", "hy": "Հա՜։ Լաքը ճիշտ դա է անում։ Մեր ամբողջ մեթոդը կատակի վերածեցիք։ Միևնույն է՝ աշխատում է։" } },
           { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "Pretty is a start. Some pavilions don’t even get pretty." },
-            "react": { "en": "Pretty is a first coat. You’re right. And sharp. Like the blade we cut eggshell with." } },
+            "text": { "en": "Pretty is a start. Some pavilions don’t even get pretty.", "it": "Carino è un inizio. Certi padiglioni non arrivano nemmeno a carino.", "hy": "Սիրունը սկիզբ է։ Որոշ տաղավարներ նույնիսկ սիրունին չեն հասնում։" },
+            "react": { "en": "Pretty is a first coat. You’re right. And sharp. Like the blade we cut eggshell with.", "it": "Carino è una prima mano. Avete ragione. E siete affilati. Come la lama con cui tagliamo il guscio d’uovo.", "hy": "Սիրունն առաջին շերտն է։ Ճիշտ եք։ Ու սուր։ Ինչպես այն շեղբը, որով ձվի կճեպն ենք կտրում։" } },
           { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
-            "text": { "en": "You stopped counting. We noticed." },
-            "react": { "en": "…I did. Twenty-two. There. Counting again. Everything is fine. Curing nicely." } }
+            "text": { "en": "You stopped counting. We noticed.", "it": "Avete smesso di contare. L’abbiamo notato.", "hy": "Դադարեցիք հաշվել։ Նկատեցինք։" },
+            "react": { "en": "…I did. Twenty-two. There. Counting again. Everything is fine. Curing nicely.", "it": "…È vero. Ventidue. Ecco. Riprendo a contare. Va tutto bene. Asciuga benissimo.", "hy": "…Այո։ Քսաներկու։ Ահա։ Նորից եմ հաշվում։ Ամեն ինչ լավ է։ Հիանալի չորանում է։" } }
         ]
       },
       "behind": {
-        "they": { "en": "We’re all patient people now, aren’t we? And you two, out in the rain every day, the same Cross, never resting. Don’t you long for one more layer?" },
+        "they": { "en": "We’re all patient people now, aren’t we? And you two, out in the rain every day, the same Cross, never resting. Don’t you long for one more layer?", "it": "Ora siamo tutti gente paziente, no? E voi due, fuori sotto la pioggia ogni giorno, la stessa Croce, mai un riposo. Non sognate un’altra mano?", "hy": "Հիմա բոլորս համբերատար մարդիկ ենք, չէ՞։ Իսկ դուք երկուսդ ամեն օր դրսում եք՝ անձրևի տակ, նույն Խաչը, առանց հանգստի։ Եվս մեկ շերտ չե՞ք երազում։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Every night. Then we cast new units and they’ve set by morning. That’s our one more layer." },
-            "react": { "en": "Set by morning. Too fast for lacquer, but a layer. Yes. One more layer, every night. Good." } },
+            "text": { "en": "Every night. Then we cast new units and they’ve set by morning. That’s our one more layer.", "it": "Ogni notte. Poi coliamo nuovi elementi e al mattino hanno fatto presa. È la nostra mano in più.", "hy": "Ամեն գիշեր։ Հետո նոր միավորներ ենք ձուլում, ու առավոտյան պնդացած են։ Դա է մեր ևս մեկ շերտը։" },
+            "react": { "en": "Set by morning. Too fast for lacquer, but a layer. Yes. One more layer, every night. Good.", "it": "Presi al mattino. Troppo veloce per la lacca, ma è una mano. Sì. Un’altra mano, ogni notte. Bene.", "hy": "Առավոտյան պնդացած։ Լաքի համար չափից արագ է, բայց շերտ է։ Այո։ Եվս մեկ շերտ՝ ամեն գիշեր։ Լավ է։" } },
           { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
-            "text": { "en": "One collector says the units need a coat of lacquer. They’ve offered to pay for the cinnabar." },
-            "react": { "en": "Cinnabar on plaster. Hm. Bring a unit. We’ll try one coat. Only one. Then we’ll see." } },
+            "text": { "en": "One collector says the units need a coat of lacquer. They’ve offered to pay for the cinnabar.", "it": "Un collezionista dice che gli elementi hanno bisogno di una mano di lacca. Si è offerto di pagare il cinabro.", "hy": "Մի կոլեկցիոներ ասում է, որ միավորներին լաքի շերտ է պետք։ Առաջարկեց վճարել կինովարի համար։" },
+            "react": { "en": "Cinnabar on plaster. Hm. Bring a unit. We’ll try one coat. Only one. Then we’ll see.", "it": "Cinabro sul gesso. Mm. Portate un elemento. Proviamo una mano. Una sola. Poi vediamo.", "hy": "Կինովար՝ գիպսի վրա։ Հըմ։ Մի միավոր բերեք։ Մեկ շերտ կփորձենք։ Միայն մեկ։ Հետո կտեսնենք։" } },
           { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "We’re one layer. That’s enough." },
-            "react": { "en": "One layer is a start. Never enough. But a start. Come back when you’re three." } }
+            "text": { "en": "We’re one layer. That’s enough.", "it": "Noi siamo una mano. Basta così.", "hy": "Մենք մեկ շերտ ենք։ Բավական է։" },
+            "react": { "en": "One layer is a start. Never enough. But a start. Come back when you’re three.", "it": "Una mano è un inizio. Mai abbastanza. Ma un inizio. Tornate quando sarete tre.", "hy": "Մեկ շերտը սկիզբ է։ Երբեք բավական չէ։ Բայց սկիզբ։ Վերադարձեք, երբ երեք լինեք։" } }
         ]
       }
     }
   ],
   "end": {
-    "both": { "en": "The crowd follows the Cross and they follow slowly, counting coats. Aram is handed a small chip of red lacquer: “For the Cross. One more layer.”" },
-    "friends": { "en": "The crowd goes in to the silkworms. They stay at the door with you: “Come to a workshop. Bring the Cross. And patience.”" },
-    "room": { "en": "The crowd is yours. They go back inside and begin a twenty-third coat, very slowly, on nothing in particular." },
-    "cold": { "en": "“Varnish,” they murmur, the worst word they know, and go in to sand. You’ve been left to cure overnight." },
-    "lost": { "en": "Twelve people sit at the workshop table, sanding, until their faces come up out of the black. The Cross waits in the calle, unlacquered." },
-    "draw": { "en": "A gleam slides across the lacquer inside. Everyone turns to it. Nobody won; it needs one more layer." }
+    "both": { "en": "The crowd follows the Cross and they follow slowly, counting coats. Aram is handed a small chip of red lacquer: “For the Cross. One more layer.”", "it": "La folla segue la Croce e il Vietnam la segue piano, contando le mani. Ad Aram, un frammento di lacca rossa: «Per la Croce. Un’altra mano.»", "hy": "Ամբոխը հետևում է Խաչին, իսկ նա դանդաղ հետևում է՝ շերտերը հաշվելով։ Արամին կարմիր լաքի մի բեկոր է տալիս՝ «Խաչի համար։ Եվս մեկ շերտ»։" },
+    "friends": { "en": "The crowd goes in to the silkworms. They stay at the door with you: “Come to a workshop. Bring the Cross. And patience.”", "it": "La folla entra dai bachi da seta. Il Vietnam resta alla porta con voi: «Venite a un laboratorio. Portate la Croce. E la pazienza.»", "hy": "Ամբոխը ներս է գնում շերամների մոտ։ Նա մնում է դռան մոտ՝ ձեզ հետ՝ «Եկեք արհեստանոց։ Խաչը բերեք։ Ու համբերություն»։" },
+    "room": { "en": "The crowd is yours. They go back inside and begin a twenty-third coat, very slowly, on nothing in particular.", "it": "La folla è vostra. Il Vietnam rientra e comincia una ventitreesima mano, piano piano, su niente in particolare.", "hy": "Ամբոխը ձերն է։ Նա ներս է գնում ու շատ դանդաղ սկսում քսաներեքերորդ շերտը՝ ոչ մի առանձին բանի վրա։" },
+    "cold": { "en": "“Varnish,” they murmur, the worst word they know, and go in to sand. You’ve been left to cure overnight.", "it": "«Vernice», mormora il Vietnam, la parola peggiore che conosca, e rientra a carteggiare. Vi lascia ad asciugare per la notte.", "hy": "«Ալիֆ»,— փնթփնթում է նա, իր իմացած ամենավատ բառը, ու ներս գնում հղկելու։ Ձեզ թողնում է, որ գիշերը չորանաք։" },
+    "lost": { "en": "Twelve people sit at the workshop table, sanding, until their faces come up out of the black. The Cross waits in the calle, unlacquered.", "it": "Dodici persone siedono al tavolo del laboratorio, carteggiando, finché i loro visi non affiorano dal nero. La Croce aspetta nella calle, senza lacca.", "hy": "Տասներկու մարդ նստած է արհեստանոցի սեղանի շուրջ ու հղկում է, մինչև դեմքերը սևից դուրս գան։ Խաչը սպասում է կալլեում՝ անլաք։" },
+    "draw": { "en": "A gleam slides across the lacquer inside. Everyone turns to it. Nobody won; it needs one more layer.", "it": "Un riflesso scivola sulla lacca, dentro. Tutti si voltano. Nessuno ha vinto; ci vuole un’altra mano.", "hy": "Ներսում մի փայլ է սահում լաքի վրայով։ Բոլորը շրջվում են դեպի այն։ Ոչ ոք չհաղթեց, ևս մեկ շերտ է պետք։" }
   }
 }

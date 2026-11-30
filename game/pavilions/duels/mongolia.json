@@ -2,279 +2,279 @@
   "id": "mongolia",
   "version": 2,
   "note": "Calm, hospitable, long-view curators: routes, networks, exchange, entanglement; tea and a seven-century anecdote before the point; dry; never ‘remote’ or ‘exotic’, never hurried. Rattled, they go back to Marco Polo, recite the full title with its colon and overfill the tea. Jokes stay on the colon, the felt, a boat in a boatyard and the wall text; no steppe, nomad or yurt clichés.",
-  "where": { "en": "Outside the Mongolian Pavilion, at the old boatyard’s water door" },
-  "intro": { "en": "the Mongolian Pavilion’s curators" },
+  "where": { "en": "Outside the Mongolian Pavilion, at the old boatyard’s water door", "it": "Davanti al Padiglione Mongolia, alla porta d’acqua del vecchio cantiere", "hy": "Մոնղոլիայի տաղավարի մոտ՝ հին նավաշինարանի ջրային դռան առաջ" },
+  "intro": { "en": "the Mongolian Pavilion’s curators", "it": "chi cura il Padiglione Mongolia", "hy": "Մոնղոլիայի տաղավարի համադրողները" },
   "crowd": ["tourist","tourist","tourist","influencer","critic","critic","student","student","collector","collector","curator","curator"],
   "stages": [
     {
       "move": "welcome",
       "even": {
-        "they": { "en": "Welcome. Sit, there’s tea. Before your question, a short story. In 1271 a Venetian set out east with his father and uncle. It took them years. You have time?" },
+        "they": { "en": "Welcome. Sit, there’s tea. Before your question, a short story. In 1271 a Venetian set out east with his father and uncle. It took them years. You have time?", "it": "Benvenuti. Sedetevi, c’è il tè. Prima della domanda, una breve storia. Nel 1271 un veneziano partì verso est con il padre e lo zio. Ci misero anni. Avete tempo?", "hy": "Բարի գալուստ։ Նստեք, թեյ կա։ Ձեր հարցից առաջ՝ մի կարճ պատմություն։ 1271-⁠ին մի վենետիկցի հոր ու հորեղբոր հետ արևելք մեկնեց։ Տարիներ տևեց։ Ժամանակ ունե՞ք։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
-            "text": { "en": "All afternoon. Your felt wall alone is worth the trip." },
-            "react": { "en": "Five metres by six. It took less than three years. Slightly. Sugar?" } },
+            "text": { "en": "All afternoon. Your felt wall alone is worth the trip.", "it": "Tutto il pomeriggio. La vostra parete di feltro vale da sola il viaggio.", "hy": "Ամբողջ կեսօրը։ Միայն ձեր թաղիքե պատն արժե ճանապարհը։" },
+            "react": { "en": "Five metres by six. It took less than three years. Slightly. Sugar?", "it": "Cinque metri per sei. Ci sono voluti meno di tre anni. Di poco. Zucchero?", "hy": "Հինգ մետր վեց մետրի։ Երեք տարուց քիչ տևեց։ Մի քիչ։ Շաքա՞ր։" } },
           { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
-            "text": { "en": "Years? Our Cross took forty minutes to cross one bridge." },
-            "react": { "en": "Forty minutes for one bridge. Marco would have understood. Every route has its bridge." } },
+            "text": { "en": "Years? Our Cross took forty minutes to cross one bridge.", "it": "Anni? La nostra Croce ci ha messo quaranta minuti per un ponte.", "hy": "Տարինե՞ր։ Մեր Խաչը քառասուն րոպե անցավ մեկ կամուրջ։" },
+            "react": { "en": "Forty minutes for one bridge. Marco would have understood. Every route has its bridge.", "it": "Quaranta minuti per un ponte. Marco avrebbe capito. Ogni rotta ha il suo ponte.", "hy": "Քառասուն րոպե մեկ կամրջի համար։ Մարկոն կհասկանար։ Ամեն ճանապարհ իր կամուրջն ունի։" } },
           { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
-            "text": { "en": "We’ll have the short version." },
-            "react": { "en": "This is the short version. The long version has a colon in it." } }
+            "text": { "en": "We’ll have the short version.", "it": "Prendiamo la versione breve.", "hy": "Կարճ տարբերակը, խնդրում ենք։" },
+            "react": { "en": "This is the short version. The long version has a colon in it.", "it": "Questa è la versione breve. Quella lunga ha i due punti.", "hy": "Սա է կարճ տարբերակը։ Երկարի մեջ երկու կետ կա։" } }
         ]
       }
     },
     {
       "move": "flex",
       "even": {
-        "they": { "en": "A beaded boat hung in a boatyard. Felt five metres by six. Zurag painting as dense as a market. Our work crossed a continent. Yours crossed… five bridges?" },
+        "they": { "en": "A beaded boat hung in a boatyard. Felt five metres by six. Zurag painting as dense as a market. Our work crossed a continent. Yours crossed… five bridges?", "it": "Una barca di perline appesa in un cantiere. Feltro cinque metri per sei. Pittura Zurag fitta come un mercato. La nostra opera ha attraversato un continente. La vostra… cinque ponti?", "hy": "Ուլունքազարդ նավակ՝ կախված նավաշինարանում։ Թաղիք՝ հինգը վեցի։ Զուրագ կտավ՝ շուկայի պես խիտ։ Մեր գործը մայրցամաք անցավ։ Ձերը… հինգ կամո՞ւրջ։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
-            "text": { "en": "Five bridges a day, all summer. Distance is a material. We buy it by the metre." },
-            "react": { "en": "By the metre. Hm. Like felt. Yes. That’s a trade route. A short one. But a trade route." } },
+            "text": { "en": "Five bridges a day, all summer. Distance is a material. We buy it by the metre.", "it": "Cinque ponti al giorno, tutta l’estate. La distanza è un materiale. La compriamo al metro.", "hy": "Օրական հինգ կամուրջ, ամբողջ ամառ։ Հեռավորությունը նյութ է։ Մետրով ենք գնում։" },
+            "react": { "en": "By the metre. Hm. Like felt. Yes. That’s a trade route. A short one. But a trade route.", "it": "Al metro. Mm. Come il feltro. Sì. È una via commerciale. Corta. Ma una via commerciale.", "hy": "Մետրով։ Հըմ։ Թաղիքի պես։ Այո։ Դա առևտրային ճանապարհ է։ Կարճ։ Բայց առևտրային ճանապարհ։" } },
           { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "A boat in a boatyard. Very brave curating." },
-            "react": { "en": "Where else would you hang a boat? A boat in a boatyard is simply a boat at home." } },
+            "text": { "en": "A boat in a boatyard. Very brave curating.", "it": "Una barca in un cantiere. Che coraggio curatoriale.", "hy": "Նավակ՝ նավաշինարանում։ Շատ համարձակ համադրություն։" },
+            "react": { "en": "Where else would you hang a boat? A boat in a boatyard is simply a boat at home.", "it": "Dove altro appendereste una barca? Una barca in un cantiere è solo una barca a casa.", "hy": "Էլ որտե՞ղ կախեիք նավակը։ Նավակը նավաշինարանում պարզապես տանն է։" } },
           { "tac": "deflect", "plays": ["student"], "rapport": 0,
-            "text": { "en": "Our students cross the Arsenale twice a day. They call it the Silk Road. Mostly for the snacks." },
-            "react": { "en": "The snacks ARE the route. Every trade route was mostly snacks. Historians won’t say so. I will." } }
+            "text": { "en": "Our students cross the Arsenale twice a day. They call it the Silk Road. Mostly for the snacks.", "it": "I nostri studenti attraversano l’Arsenale due volte al giorno. La chiamano Via della Seta. Per gli spuntini.", "hy": "Մեր ուսանողներն օրը երկու անգամ անցնում են Արսենալեով։ Մետաքսի ճանապարհ են անվանում։ Հիմնականում՝ նախուտեստների համար։" },
+            "react": { "en": "The snacks ARE the route. Every trade route was mostly snacks. Historians won’t say so. I will.", "it": "Gli spuntini SONO la rotta. Ogni via commerciale era quasi tutta spuntini. Gli storici non lo dicono. Lo dico io.", "hy": "Նախուտեստները ՀԵՆՑ ճանապարհն են։ Ամեն առևտրային ճանապարհ հիմնականում նախուտեստ էր։ Պատմաբանները չեն ասի։ Ես կասեմ։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They go back to Marco Polo, from the beginning, for the second time." },
-        "they": { "en": "As I was saying. Marco, Niccolò, Maffeo. Across a whole continent and back: twenty-four years. Things travel. They entangle. Your Cross leaves at nine and is home by six." },
+        "tell": { "en": "They go back to Marco Polo, from the beginning, for the second time.", "it": "Ripartono da Marco Polo, dall’inizio, per la seconda volta.", "hy": "Երկրորդ անգամ վերադառնում են Մարկո Պոլոյին՝ սկզբից։" },
+        "they": { "en": "As I was saying. Marco, Niccolò, Maffeo. Across a whole continent and back: twenty-four years. Things travel. They entangle. Your Cross leaves at nine and is home by six.", "it": "Come dicevamo. Marco, Niccolò, Maffeo. Attraverso un continente e ritorno: ventiquattro anni. Le cose viaggiano. Si intrecciano. La vostra Croce parte alle nove ed è a casa alle sei.", "hy": "Ինչպես ասում էինք։ Մարկո, Նիկոլո, Մաֆեո։ Մի ամբողջ մայրցամաք ու ետ՝ քսանչորս տարի։ Բաները ճամփորդում են։ Միահյուսվում են։ Ձեր Խաչը դուրս է գալիս իննին ու տանն է վեցին։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
-            "text": { "en": "A collector asked if your felt comes in a smaller size. We said ask the curators." },
-            "react": { "en": "Smaller? Felt doesn’t shrink. Well. It does, in hot water. Tell them not to wash it." } },
+            "text": { "en": "A collector asked if your felt comes in a smaller size. We said ask the curators.", "it": "Un collezionista chiede se il vostro feltro c’è più piccolo. L’abbiamo mandato da voi.", "hy": "Մի կոլեկցիոներ հարցրեց՝ ձեր թաղիքն ավելի փոքր կա՞։ Ասացինք՝ հարցրեք համադրողներին։" },
+            "react": { "en": "Smaller? Felt doesn’t shrink. Well. It does, in hot water. Tell them not to wash it.", "it": "Più piccolo? Il feltro non si restringe. Beh. Sì, in acqua calda. Ditegli di non lavarlo.", "hy": "Ավելի փոքր։ Թաղիքը չի նստում։ Դե։ Նստում է՝ տաք ջրում։ Ասեք՝ թող չլվանա։" } },
           { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
-            "text": { "en": "Home by six. We have tea too." },
-            "react": { "en": "Then we are already entangled. Tea is the oldest network. Sit. Second cup." } },
+            "text": { "en": "Home by six. We have tea too.", "it": "A casa alle sei. Il tè ce l’abbiamo.", "hy": "Տանը՝ վեցին։ Մենք էլ թեյ ունենք։" },
+            "react": { "en": "Then we are already entangled. Tea is the oldest network. Sit. Second cup.", "it": "Allora siamo già intrecciati. Il tè è la rete più antica. Sedetevi. Seconda tazza.", "hy": "Ուրեմն արդեն միահյուսված ենք։ Թեյն ամենահին ցանցն է։ Նստեք։ Երկրորդ բաժակ։" } },
           { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
-            "text": { "en": "Twenty-four years. And the title still needed a colon." },
-            "react": { "en": "The colon is a border crossing. It lets the title travel. Entanglements: through. You see?" } },
+            "text": { "en": "Twenty-four years. And the title still needed a colon.", "it": "Ventiquattro anni. E al titolo servivano ancora i due punti.", "hy": "Քսանչորս տարի։ Ու վերնագրին դեռ երկու կետ էր պետք։" },
+            "react": { "en": "The colon is a border crossing. It lets the title travel. Entanglements: through. You see?", "it": "I due punti sono una dogana. Fanno viaggiare il titolo. Entanglements: attraverso. Vedete?", "hy": "Երկու կետը սահմանային անցակետ է։ Թույլ է տալիս վերնագրին ճամփորդել։ Entanglements: անցում։ Տեսնո՞ւմ եք։" } },
           { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
-            "text": { "en": "That’s the second time Marco has left Venice this afternoon." },
-            "react": { "en": "He left many times. That’s the point. Routes repeat. Fine. He’s back. Tea?" } }
+            "text": { "en": "That’s the second time Marco has left Venice this afternoon.", "it": "È la seconda volta che Marco lascia Venezia, oggi pomeriggio.", "hy": "Սա երկրորդ անգամն է, որ Մարկոն այսօր Վենետիկից մեկնում է։" },
+            "react": { "en": "He left many times. That’s the point. Routes repeat. Fine. He’s back. Tea?", "it": "Partì tante volte. È questo il punto. Le rotte si ripetono. Va bene. È tornato. Tè?", "hy": "Շատ անգամ մեկնեց։ Իմաստը դա է։ Ճանապարհները կրկնվում են։ Լավ։ Վերադարձավ։ Թե՞յ։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Look at the crowd. They understand. A country is a crossing, not a map. A walk is a lovely line on a map. But only one line. And short." },
+        "they": { "en": "Look at the crowd. They understand. A country is a crossing, not a map. A walk is a lovely line on a map. But only one line. And short.", "it": "Guardate la folla. Capiscono. Un paese è un attraversamento, non una mappa. Una passeggiata è una bella linea sulla mappa. Ma una sola linea. E corta.", "hy": "Նայեք ամբոխին։ Հասկանում են։ Երկիրը անցում է, ոչ թե քարտեզ։ Զբոսանքը քարտեզի վրա գեղեցիկ գիծ է։ Բայց միայն մեկ գիծ։ Ու կարճ։" },
         "replies": [
           { "tac": "confess", "plays": ["student"], "rapport": 1,
-            "text": { "en": "Very short. The Cross can’t do steps, so it’s mostly the long way round. Still short." },
-            "react": { "en": "The long way round is how every caravan travelled. You’re closer to the old routes than you think." } },
+            "text": { "en": "Very short. The Cross can’t do steps, so it’s mostly the long way round. Still short.", "it": "Cortissima. La Croce non fa gli scalini, quindi si fa quasi sempre il giro lungo. Corta lo stesso.", "hy": "Շատ կարճ։ Խաչն աստիճաններ չի բարձրանում, ուստի հիմնականում երկար ճանապարհով ենք գնում։ Միևնույն է՝ կարճ։" },
+            "react": { "en": "The long way round is how every caravan travelled. You’re closer to the old routes than you think.", "it": "Il giro lungo è come viaggiava ogni carovana. Siete più vicini alle vecchie rotte di quanto pensiate.", "hy": "Երկար ճանապարհով էր գնում ամեն քարավան։ Հին ճանապարհներին ավելի մոտ եք, քան կարծում եք։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "One line people follow. Nobody follows a network. They get lost in it." },
-            "react": { "en": "Getting lost IS the network. Ask any merchant. Ask any visitor to Castello." } },
+            "text": { "en": "One line people follow. Nobody follows a network. They get lost in it.", "it": "Una linea la gente la segue. Una rete nessuno la segue. Ci si perde.", "hy": "Գծին մարդիկ հետևում են։ Ցանցին ոչ ոք չի հետևում։ Մոլորվում են։" },
+            "react": { "en": "Getting lost IS the network. Ask any merchant. Ask any visitor to Castello.", "it": "Perdersi È la rete. Chiedete a un mercante. Chiedete a chiunque visiti Castello.", "hy": "Մոլորվելը ՀԵՆՑ ցանցն է։ Հարցրեք ցանկացած վաճառականի։ Հարցրեք Կաստելլոյի ցանկացած այցելուի։" } },
           { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
-            "text": { "en": "If a country is a network, where does it end?" },
-            "react": { "en": "Where yours begins. Possibly in this boatyard. Possibly with the tea. It’s entangled." } }
+            "text": { "en": "If a country is a network, where does it end?", "it": "Se un paese è una rete, dove finisce?", "hy": "Եթե երկիրը ցանց է, որտե՞ղ է վերջանում։" },
+            "react": { "en": "Where yours begins. Possibly in this boatyard. Possibly with the tea. It’s entangled.", "it": "Dove comincia il vostro. Forse in questo cantiere. Forse col tè. È intrecciato.", "hy": "Որտեղ ձերն է սկսվում։ Գուցե այս նավաշինարանում։ Գուցե թեյի հետ։ Միահյուսված է։" } }
         ]
       }
     },
     {
       "move": "wall-text",
       "even": {
-        "they": { "en": "Our full title, everyone, please: Entanglements, colon, Connectivities Across Borders. People say it sounds like a conference panel. What does that make you?" },
+        "they": { "en": "Our full title, everyone, please: Entanglements, colon, Connectivities Across Borders. People say it sounds like a conference panel. What does that make you?", "it": "Il titolo completo, tutti insieme, prego: Entanglements, due punti, Connectivities Across Borders. Dicono che sembri un panel di convegno. Voi allora cosa siete?", "hy": "Մեր ամբողջական վերնագիրը, բոլորով, խնդրում ենք՝ Entanglements, երկու կետ, Connectivities Across Borders։ Ասում են՝ գիտաժողովի պանելի է նման։ Իսկ դուք ի՞նչ եք։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "It sounds like a conference we’d actually go to. For the tea." },
-            "react": { "en": "For the tea, yes. Every conference should open with tea and a seven-hundred-year anecdote." } },
+            "text": { "en": "It sounds like a conference we’d actually go to. For the tea.", "it": "Sembra un convegno a cui andremmo davvero. Per il tè.", "hy": "Նման է գիտաժողովի, որին իսկապես կգնայինք։ Թեյի համար։" },
+            "react": { "en": "For the tea, yes. Every conference should open with tea and a seven-hundred-year anecdote.", "it": "Per il tè, sì. Ogni convegno dovrebbe aprirsi con il tè e un aneddoto di settecento anni.", "hy": "Թեյի համար, այո։ Ամեն գիտաժողով պետք է բացվի թեյով ու յոթհարյուրամյա պատմությամբ։" } },
           { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "A conference panel. Everyone described it; nobody argued. That’s a panel." },
-            "react": { "en": "Nobody argued. True. You’re the first. Thank you. It hurts like a good argument." } },
+            "text": { "en": "A conference panel. Everyone described it; nobody argued. That’s a panel.", "it": "Un panel di convegno. Tutti l’hanno descritto; nessuno ha discusso. Ecco un panel.", "hy": "Գիտաժողովի պանել։ Բոլորը նկարագրեցին, ոչ ոք չվիճեց։ Դա է պանելը։" },
+            "react": { "en": "Nobody argued. True. You’re the first. Thank you. It hurts like a good argument.", "it": "Nessuno ha discusso. Vero. Siete i primi. Grazie. Fa male come una bella discussione.", "hy": "Ոչ ոք չվիճեց։ Ճիշտ է։ Դուք առաջինն եք։ Շնորհակալություն։ Ցավում է, ինչպես լավ վեճը։" } },
           { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
-            "text": { "en": "Ours doesn’t have a colon. It has a Cross." },
-            "react": { "en": "A Cross is a kind of colon. Vertical. It introduces what follows. Usually students." } }
+            "text": { "en": "Ours doesn’t have a colon. It has a Cross.", "it": "Il nostro non ha i due punti. Ha una Croce.", "hy": "Մերը երկու կետ չունի։ Խաչ ունի։" },
+            "react": { "en": "A Cross is a kind of colon. Vertical. It introduces what follows. Usually students.", "it": "Una Croce è una specie di due punti. Verticale. Introduce ciò che segue. Di solito studenti.", "hy": "Խաչն էլ մի տեսակ երկու կետ է։ Ուղղահայաց։ Ներկայացնում է հաջորդողը։ Սովորաբար՝ ուսանողներին։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They recite the full title again, colon and all, more slowly." },
-        "they": { "en": "Entanglements. Colon. Connectivities. Across. Borders. Every word is a route. And your wall text is… where is your wall text? Do you even have a wall?" },
+        "tell": { "en": "They recite the full title again, colon and all, more slowly.", "it": "Recitano di nuovo il titolo completo, due punti compresi, più lentamente.", "hy": "Նորից արտասանում են ամբողջական վերնագիրը՝ երկու կետով, ավելի դանդաղ։" },
+        "they": { "en": "Entanglements. Colon. Connectivities. Across. Borders. Every word is a route. And your wall text is… where is your wall text? Do you even have a wall?", "it": "Entanglements. Due punti. Connectivities. Across. Borders. Ogni parola è una rotta. E il vostro testo di sala è… dov’è il vostro testo di sala? Ce l’avete, almeno, un muro?", "hy": "Entanglements։ Երկու կետ։ Connectivities։ Across։ Borders։ Ամեն բառ ճանապարհ է։ Իսկ ձեր պատի տեքստը… որտե՞ղ է ձեր պատի տեքստը։ Պատ գոնե ունե՞ք։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
-            "text": { "en": "The calle is our wall text. Every shop sign is a footnote." },
-            "react": { "en": "A city of footnotes. Hm. Very Venetian. Very merchant. The merchants would have liked you." } },
+            "text": { "en": "The calle is our wall text. Every shop sign is a footnote.", "it": "La calle è il nostro testo di sala. Ogni insegna è una nota a piè di pagina.", "hy": "Կալլեն է մեր պատի տեքստը։ Ամեն ցուցանակ տողատակ է։" },
+            "react": { "en": "A city of footnotes. Hm. Very Venetian. Very merchant. The merchants would have liked you.", "it": "Una città di note. Mm. Molto veneziano. Molto mercante. Ai mercanti sareste piaciuti.", "hy": "Տողատակերի քաղաք։ Հըմ։ Շատ վենետիկյան։ Շատ վաճառականական։ Վաճառականներին դուր կգայիք։" } },
           { "tac": "ask", "plays": ["student"], "rapport": 2,
-            "text": { "en": "How do you write a title that travels? Our students are naming their first show." },
-            "react": { "en": "Long, with a colon. Then wait. People shorten it themselves. That’s how it travels. Students, take notes." } },
+            "text": { "en": "How do you write a title that travels? Our students are naming their first show.", "it": "Come si scrive un titolo che viaggia? I nostri studenti stanno battezzando la loro prima mostra.", "hy": "Ինչպե՞ս գրել ճամփորդող վերնագիր։ Մեր ուսանողներն իրենց առաջին ցուցահանդեսի անունն են դնում։" },
+            "react": { "en": "Long, with a colon. Then wait. People shorten it themselves. That’s how it travels. Students, take notes.", "it": "Lungo, con i due punti. Poi aspettate. La gente lo accorcia da sé. Così viaggia. Studenti, prendete appunti.", "hy": "Երկար, երկու կետով։ Հետո սպասեք։ Մարդիկ իրենք կկրճատեն։ Այդպես է ճամփորդում։ Ուսանողներ, գրի առեք։" } },
           { "tac": "quip", "plays": ["tourist"], "rapport": -1,
-            "text": { "en": "We had a wall. We carried it to the Riva. It’s a unit now." },
-            "react": { "en": "A wall that walks. That is a connectivity. Across borders. Fine. You’re in the title." } },
+            "text": { "en": "We had a wall. We carried it to the Riva. It’s a unit now.", "it": "Avevamo un muro. L’abbiamo portato sulla Riva. Ora è un elemento.", "hy": "Պատ ունեինք։ Տարանք Ռիվա։ Հիմա միավոր է։" },
+            "react": { "en": "A wall that walks. That is a connectivity. Across borders. Fine. You’re in the title.", "it": "Un muro che cammina. Questa è una connettività. Attraverso i confini. Va bene. Siete nel titolo.", "hy": "Քայլող պատ։ Դա է կապակցվածությունը։ Սահմաններից անդին։ Լավ։ Դուք վերնագրում եք։" } },
           { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
-            "text": { "en": "You said “colon” out loud. Twice." },
-            "react": { "en": "It must be said aloud. It is load-bearing. Without it the title falls into the canal." } }
+            "text": { "en": "You said “colon” out loud. Twice.", "it": "Avete detto «due punti» a voce. Due volte.", "hy": "Բարձրաձայն ասացիք «երկու կետ»։ Երկու անգամ։" },
+            "react": { "en": "It must be said aloud. It is load-bearing. Without it the title falls into the canal.", "it": "Va detto ad alta voce. È portante. Senza, il titolo cade in canale.", "hy": "Պետք է բարձրաձայն ասել։ Կրող է։ Առանց դրա վերնագիրն ընկնում է ջրանցքը։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Everyone has a wall text. Ours has Marco Polo, a Venetian merchant, old scripts and binary code. Yours would say: some people walked. True?" },
+        "they": { "en": "Everyone has a wall text. Ours has Marco Polo, a Venetian merchant, old scripts and binary code. Yours would say: some people walked. True?", "it": "Tutti hanno un testo di sala. Il nostro ha Marco Polo, un mercante veneziano, scritture antiche e codice binario. Il vostro direbbe: qualcuno ha camminato. Vero?", "hy": "Բոլորն ունեն պատի տեքստ։ Մերում կան Մարկո Պոլո, վենետիկցի վաճառական, հին գրեր ու երկուական կոդ։ Ձերը կասեր՝ մարդիկ քայլեցին։ Ճի՞շտ է։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Honestly? Ours would say “we don’t know where the work is”. The students wrote it." },
-            "react": { "en": "That is a good wall text. It travels. People will repeat it. That’s a network." } },
+            "text": { "en": "Honestly? Ours would say “we don’t know where the work is”. The students wrote it.", "it": "Sinceramente? Il nostro direbbe «non sappiamo dov’è l’opera». L’hanno scritto gli studenti.", "hy": "Անկեղծ ասա՞ծ։ Մերը կասեր՝ «չգիտենք, թե որտեղ է գործը»։ Ուսանողներն են գրել։" },
+            "react": { "en": "That is a good wall text. It travels. People will repeat it. That’s a network.", "it": "È un buon testo di sala. Viaggia. La gente lo ripeterà. Questa è una rete.", "hy": "Լավ պատի տեքստ է։ Ճամփորդում է։ Մարդիկ կկրկնեն։ Դա ցանց է։" } },
           { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "Marco Polo, a merchant, scripts and code. You’ve left nobody out." },
-            "react": { "en": "We left out the weather. Deliberately. It was a very long journey." } },
+            "text": { "en": "Marco Polo, a merchant, scripts and code. You’ve left nobody out.", "it": "Marco Polo, un mercante, scritture e codice. Non avete lasciato fuori nessuno.", "hy": "Մարկո Պոլո, վաճառական, գրեր ու կոդ։ Ոչ մեկին դուրս չեք թողել։" },
+            "react": { "en": "We left out the weather. Deliberately. It was a very long journey.", "it": "Abbiamo lasciato fuori il meteo. Apposta. È stato un viaggio lunghissimo.", "hy": "Եղանակը դուրս թողեցինք։ Միտումնավոր։ Շատ երկար ճանապարհ էր։" } },
           { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
-            "text": { "en": "Some people walked. Some people carried. One got lost. Accurate." },
-            "react": { "en": "Accurate is underrated. Most wall texts get lost. Did yours find the way back?" } }
+            "text": { "en": "Some people walked. Some people carried. One got lost. Accurate.", "it": "Qualcuno ha camminato. Qualcuno ha portato. Uno si è perso. Esatto.", "hy": "Ոմանք քայլեցին։ Ոմանք տարան։ Մեկը մոլորվեց։ Ճշգրիտ է։" },
+            "react": { "en": "Accurate is underrated. Most wall texts get lost. Did yours find the way back?", "it": "L’esattezza è sottovalutata. Molti testi di sala si perdono. Il vostro è tornato?", "hy": "Ճշգրտությունը թերագնահատված է։ Պատի տեքստերի մեծ մասը մոլորվում է։ Ձերը գտա՞վ ետդարձի ճամփան։" } }
         ]
       }
     },
     {
       "move": "provoke",
       "even": {
-        "they": { "en": "A real question. Is computer code just another script? We hang felt beside binary. Your units are cast plaster: very old. Can an old technique be contemporary?" },
+        "they": { "en": "A real question. Is computer code just another script? We hang felt beside binary. Your units are cast plaster: very old. Can an old technique be contemporary?", "it": "Una domanda vera. Il codice è solo un’altra scrittura? Noi appendiamo il feltro accanto al binario. I vostri elementi sono gesso colato: antichissimo. L’antico può essere contemporaneo?", "hy": "Իսկական հարց։ Համակարգչային կոդը պարզապես մեկ այլ գի՞ր է։ Մենք թաղիքը կախում ենք երկուականի կողքին։ Ձեր միավորները ձուլված գիպս են՝ շատ հին։ Հին տեխնիկան կարո՞ղ է ժամանակակից լինել։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
-            "text": { "en": "Plaster casting is ancient and we learn it new every night. That’s contemporary." },
-            "react": { "en": "Learning it new every night. Yes. That is what we mean. Every felt is the first felt." } },
+            "text": { "en": "Plaster casting is ancient and we learn it new every night. That’s contemporary.", "it": "La colata in gesso è antica e la reimpariamo ogni notte. Questo è contemporaneo.", "hy": "Գիպսաձուլումը հնագույն է, ու մենք ամեն գիշեր նորից ենք սովորում։ Դա է ժամանակակիցը։" },
+            "react": { "en": "Learning it new every night. Yes. That is what we mean. Every felt is the first felt.", "it": "Reimpararla ogni notte. Sì. È quello che intendiamo. Ogni feltro è il primo feltro.", "hy": "Ամեն գիշեր նորից սովորել։ Այո։ Դա ենք նկատի ունենում։ Ամեն թաղիք առաջին թաղիքն է։" } },
           { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
-            "text": { "en": "Felt beside binary. Is that contemporary, or just a very good seating plan?" },
-            "react": { "en": "A seating plan IS a network. Who sits beside whom is the whole history of trade." } },
+            "text": { "en": "Felt beside binary. Is that contemporary, or just a very good seating plan?", "it": "Feltro accanto al binario. È contemporaneo o solo un ottimo piano dei posti?", "hy": "Թաղիք՝ երկուականի կողքին։ Ժամանակակի՞ց է, թե՞ պարզապես շատ լավ նստատեղերի դասավորություն։" },
+            "react": { "en": "A seating plan IS a network. Who sits beside whom is the whole history of trade.", "it": "Un piano dei posti È una rete. Chi siede accanto a chi è tutta la storia del commercio.", "hy": "Նստատեղերի դասավորությունը ՀԵՆՑ ցանց է։ Ով ում կողքին է նստում՝ առևտրի ամբողջ պատմությունն է։" } },
           { "tac": "flatter", "plays": ["student"], "rapport": 2,
-            "text": { "en": "Our students stood at your felt wall for ten minutes, looking for the pattern in the holes." },
-            "react": { "en": "Ten minutes! The holes are a script too. They found it. Or it found them." } }
+            "text": { "en": "Our students stood at your felt wall for ten minutes, looking for the pattern in the holes.", "it": "I nostri studenti sono rimasti dieci minuti davanti alla parete di feltro, cercando lo schema nei buchi.", "hy": "Մեր ուսանողները տասը րոպե կանգնեցին ձեր թաղիքե պատի առաջ՝ անցքերում նախշը փնտրելով։" },
+            "react": { "en": "Ten minutes! The holes are a script too. They found it. Or it found them.", "it": "Dieci minuti! Anche i buchi sono una scrittura. L’hanno trovata. O lei ha trovato loro.", "hy": "Տասը րոպե՜։ Անցքերն էլ են գիր։ Գտան։ Կամ գիրը գտավ նրանց։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They pour more tea into a cup that is already full." },
-        "they": { "en": "Binary is ones and zeros. Felt is fibre and pressure. A unit is plaster and water. Everything is a script if you read slowly. Do you read slowly? Do you read at all?" },
+        "tell": { "en": "They pour more tea into a cup that is already full.", "it": "Versano altro tè in una tazza già piena.", "hy": "Արդեն լիքը բաժակի մեջ էլի թեյ են լցնում։" },
+        "they": { "en": "Binary is ones and zeros. Felt is fibre and pressure. A unit is plaster and water. Everything is a script if you read slowly. Do you read slowly? Do you read at all?", "it": "Il binario è uni e zeri. Il feltro è fibra e pressione. Un elemento è gesso e acqua. Tutto è scrittura, se si legge piano. Voi leggete piano? Leggete, almeno?", "hy": "Երկուականը մեկեր ու զրոներ է։ Թաղիքը՝ մանրաթել ու ճնշում։ Միավորը՝ գիպս ու ջուր։ Ամեն ինչ գիր է, եթե դանդաղ կարդաս։ Դուք դանդաղ կարդո՞ւմ եք։ Ընդհանրապես կարդո՞ւմ եք։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
-            "text": { "en": "We read the plaster every morning to see if it set. It’s a one-word text." },
-            "react": { "en": "One word: yes, or no. That’s binary. You’re coders. You just use buckets." } },
+            "text": { "en": "We read the plaster every morning to see if it set. It’s a one-word text.", "it": "Ogni mattina leggiamo il gesso per vedere se ha fatto presa. È un testo di una parola.", "hy": "Ամեն առավոտ կարդում ենք գիպսը՝ պնդացե՞լ է։ Մեկ բառանոց տեքստ է։" },
+            "react": { "en": "One word: yes, or no. That’s binary. You’re coders. You just use buckets.", "it": "Una parola: sì, o no. Questo è binario. Siete programmatori. Solo che usate i secchi.", "hy": "Մեկ բառ՝ այո կամ ոչ։ Դա երկուական է։ Ծրագրավորողներ եք։ Պարզապես դույլերով։" } },
           { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
-            "text": { "en": "A collector said your Zurag painting reads faster than most novels." },
-            "react": { "en": "Faster? It is very dense. Tell them to read it slowly. Then buy the catalogue. Slowly." } },
+            "text": { "en": "A collector said your Zurag painting reads faster than most novels.", "it": "Un collezionista dice che il vostro Zurag si legge più in fretta di un romanzo.", "hy": "Մի կոլեկցիոներ ասաց, որ ձեր զուրագը վեպերից արագ է կարդացվում։" },
+            "react": { "en": "Faster? It is very dense. Tell them to read it slowly. Then buy the catalogue. Slowly.", "it": "Più in fretta? È fittissimo. Ditegli di leggerlo piano. Poi di comprare il catalogo. Piano.", "hy": "Ավելի արա՞գ։ Շատ խիտ է։ Ասեք՝ թող դանդաղ կարդա։ Հետո գնի կատալոգը։ Դանդաղ։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "We read the vaporetto timetable. Slowly. It’s mostly fiction." },
-            "react": { "en": "Ha. Yes. Fiction with a colon. We respect it." } },
+            "text": { "en": "We read the vaporetto timetable. Slowly. It’s mostly fiction.", "it": "Leggiamo l’orario del vaporetto. Piano. È quasi tutto narrativa.", "hy": "Վապորետտոյի չվացուցակն ենք կարդում։ Դանդաղ։ Հիմնականում հորինվածք է։" },
+            "react": { "en": "Ha. Yes. Fiction with a colon. We respect it.", "it": "Ah. Sì. Narrativa con i due punti. La rispettiamo.", "hy": "Հա։ Այո։ Հորինվածք՝ երկու կետով։ Հարգում ենք։" } },
           { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "That cup was already full." },
-            "react": { "en": "Tea overflows. Routes overflow. That’s entanglement. Also, a napkin, please." } }
+            "text": { "en": "That cup was already full.", "it": "Quella tazza era già piena.", "hy": "Այդ բաժակն արդեն լիքն էր։" },
+            "react": { "en": "Tea overflows. Routes overflow. That’s entanglement. Also, a napkin, please.", "it": "Il tè trabocca. Le rotte traboccano. È l’intreccio. E un tovagliolo, per favore.", "hy": "Թեյը հորդում է։ Ճանապարհները հորդում են։ Դա միահյուսում է։ Ու մի անձեռոցիկ, խնդրում եմ։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Let’s ask. Who here thinks felt is contemporary? Hands. And who thinks plaster is? One. Hmm. A small connectivity." },
+        "they": { "en": "Let’s ask. Who here thinks felt is contemporary? Hands. And who thinks plaster is? One. Hmm. A small connectivity.", "it": "Chiediamolo. Chi qui pensa che il feltro sia contemporaneo? Mani. E chi pensa che lo sia il gesso? Uno. Mm. Una piccola connettività.", "hy": "Հարցնենք։ Ո՞վ է կարծում, որ թաղիքը ժամանակակից է։ Ձեռքեր։ Իսկ ո՞վ է կարծում, որ գիպսն է։ Մեկը։ Հըմ։ Փոքրիկ կապակցվածություն։" },
         "replies": [
           { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
-            "text": { "en": "Lovely. And who can read the binary piece?" },
-            "react": { "en": "Nobody reads it. Everybody feels it. That’s why it hangs beside felt." } },
+            "text": { "en": "Lovely. And who can read the binary piece?", "it": "Bello. E chi sa leggere l’opera in binario?", "hy": "Հրաշալի է։ Իսկ ո՞վ կարող է կարդալ երկուական գործը։" },
+            "react": { "en": "Nobody reads it. Everybody feels it. That’s why it hangs beside felt.", "it": "Nessuno la legge. Tutti la sentono. Per questo è appesa accanto al feltro.", "hy": "Ոչ ոք չի կարդում։ Բոլորը զգում են։ Դրա համար է թաղիքի կողքին կախված։" } },
           { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
-            "text": { "en": "Plaster’s very contemporary. It’s still wet." },
-            "react": { "en": "Ha. Wet is very contemporary. Everything at the Biennale is a little wet." } },
+            "text": { "en": "Plaster’s very contemporary. It’s still wet.", "it": "Il gesso è contemporaneissimo. È ancora bagnato.", "hy": "Գիպսը շատ ժամանակակից է։ Դեռ թաց է։" },
+            "react": { "en": "Ha. Wet is very contemporary. Everything at the Biennale is a little wet.", "it": "Ah. Il bagnato è molto contemporaneo. In Biennale è tutto un po’ bagnato.", "hy": "Հա։ Թացը շատ ժամանակակից է։ Բիենալեում ամեն ինչ մի քիչ թաց է։" } },
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "A room arguing about felt and code at once. That’s a curator’s whole career." },
-            "react": { "en": "Two careers. There are two of us. We argue about it constantly. Over tea." } }
+            "text": { "en": "A room arguing about felt and code at once. That’s a curator’s whole career.", "it": "Una sala che discute di feltro e codice insieme. È l’intera carriera di un curatore.", "hy": "Մի սրահ, որ միաժամանակ վիճում է թաղիքի ու կոդի մասին։ Համադրողի ամբողջ կարիերան է։" },
+            "react": { "en": "Two careers. There are two of us. We argue about it constantly. Over tea.", "it": "Due carriere. Siamo in due. Ne discutiamo di continuo. Davanti al tè.", "hy": "Երկու կարիերա։ Մենք երկուսն ենք։ Անընդհատ վիճում ենք դրա մասին։ Թեյի շուրջ։" } }
         ]
       }
     },
     {
       "move": "the-collector",
       "even": {
-        "they": { "en": "Collectors keep asking about the boat: the beads, the textile, the rainbow tower. Where does it go after Venice? And where do your units go?" },
+        "they": { "en": "Collectors keep asking about the boat: the beads, the textile, the rainbow tower. Where does it go after Venice? And where do your units go?", "it": "I collezionisti chiedono sempre della barca: le perline, il tessuto, la torre arcobaleno. Dove va dopo Venezia? E i vostri elementi dove vanno?", "hy": "Կոլեկցիոներներն անընդհատ նավակի մասին են հարցնում՝ ուլունքները, գործվածքը, ծիածանե աշտարակը։ Ո՞ւր է գնում Վենետիկից հետո։ Իսկ ձեր միավորնե՞րը։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
-            "text": { "en": "Two went to a museum. One went to a collector’s kitchen. All three are happy." },
-            "react": { "en": "A kitchen! That’s a trade route. The kitchen is the oldest museum. Tell them we have felt." } },
+            "text": { "en": "Two went to a museum. One went to a collector’s kitchen. All three are happy.", "it": "Due sono andati in un museo. Uno nella cucina di un collezionista. Tutti e tre felici.", "hy": "Երկուսը թանգարան գնացին։ Մեկը՝ մի կոլեկցիոների խոհանոց։ Երեքն էլ երջանիկ են։" },
+            "react": { "en": "A kitchen! That’s a trade route. The kitchen is the oldest museum. Tell them we have felt.", "it": "Una cucina! È una via commerciale. La cucina è il museo più antico. Ditegli che abbiamo il feltro.", "hy": "Խոհանո՜ց։ Դա առևտրային ճանապարհ է։ Խոհանոցն ամենահին թանգարանն է։ Ասեք՝ թաղիք ունենք։" } },
           { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
-            "text": { "en": "Home. Then out again tomorrow." },
-            "react": { "en": "Home, and out again. That’s a caravan. A small one. But a caravan." } },
+            "text": { "en": "Home. Then out again tomorrow.", "it": "A casa. Poi di nuovo fuori domani.", "hy": "Տուն։ Հետո վաղը նորից դուրս։" },
+            "react": { "en": "Home, and out again. That’s a caravan. A small one. But a caravan.", "it": "A casa, e di nuovo fuori. È una carovana. Piccola. Ma una carovana.", "hy": "Տուն ու նորից դուրս։ Դա քարավան է։ Փոքրիկ։ Բայց քարավան։" } },
           { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
-            "text": { "en": "Where does the boat go? It can’t exactly sail." },
-            "react": { "en": "It sails in the mind. And in a crate. Mostly in a crate. The mind is cheaper." } }
+            "text": { "en": "Where does the boat go? It can’t exactly sail.", "it": "Dove va la barca? Non è che possa navigare.", "hy": "Ո՞ւր է գնում նավակը։ Լողալ չի կարող, չէ՞։" },
+            "react": { "en": "It sails in the mind. And in a crate. Mostly in a crate. The mind is cheaper.", "it": "Naviga nella mente. E in una cassa. Soprattutto in una cassa. La mente costa meno.", "hy": "Լողում է մտքում։ Ու արկղում։ Հիմնականում՝ արկղում։ Միտքն ավելի էժան է։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They start telling you about a Venetian merchant’s will. Nobody asked." },
-        "they": { "en": "There was a Venetian merchant whose will listed everything carried on the road. An inventory is a poem, you know. So, what’s on yours?" },
+        "tell": { "en": "They start telling you about a Venetian merchant’s will. Nobody asked.", "it": "Cominciano a raccontarvi il testamento di un mercante veneziano. Nessuno l’ha chiesto.", "hy": "Սկսում են պատմել մի վենետիկցի վաճառականի կտակի մասին։ Ոչ ոք չէր հարցրել։" },
+        "they": { "en": "There was a Venetian merchant whose will listed everything carried on the road. An inventory is a poem, you know. So, what’s on yours?", "it": "C’era un mercante veneziano il cui testamento elencava tutto ciò che portava per strada. Un inventario è una poesia, sapete. Allora, cosa c’è nel vostro?", "hy": "Մի վենետիկցի վաճառական կար, որի կտակում թվարկված էր ճանապարհին տարած ամեն ինչ։ Գույքացուցակը բանաստեղծություն է, գիտեք։ Իսկ ի՞նչ կա ձերում։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "Yours is the only wall text in Venice that reads like an inventory and a poem." },
-            "react": { "en": "Thank you. Most people say ‘long’. You said ‘poem’. That’s an entanglement I accept." } },
+            "text": { "en": "Yours is the only wall text in Venice that reads like an inventory and a poem.", "it": "Il vostro è l’unico testo di sala a Venezia che si legge come un inventario e una poesia.", "hy": "Ձերը Վենետիկի միակ պատի տեքստն է, որ կարդացվում է որպես գույքացուցակ ու բանաստեղծություն։" },
+            "react": { "en": "Thank you. Most people say ‘long’. You said ‘poem’. That’s an entanglement I accept.", "it": "Grazie. Quasi tutti dicono «lungo». Voi avete detto «poesia». È un intreccio che accettiamo.", "hy": "Շնորհակալություն։ Շատերն ասում են՝ «երկար»։ Դուք ասացիք՝ «բանաստեղծություն»։ Ընդունում ենք։" } },
           { "tac": "confess", "plays": ["student"], "rapport": 0,
-            "text": { "en": "Twelve units, one flag, one Cross, too many students, no umbrella." },
-            "react": { "en": "No umbrella. Every inventory has one tragic gap. That’s yours." } },
+            "text": { "en": "Twelve units, one flag, one Cross, too many students, no umbrella.", "it": "Dodici elementi, una bandiera, una Croce, troppi studenti, niente ombrello.", "hy": "Տասներկու միավոր, մեկ դրոշ, մեկ Խաչ, չափից շատ ուսանողներ, ոչ մի անձրևանոց։" },
+            "react": { "en": "No umbrella. Every inventory has one tragic gap. That’s yours.", "it": "Niente ombrello. Ogni inventario ha un vuoto tragico. Questo è il vostro.", "hy": "Ոչ մի անձրևանոց։ Ամեն գույքացուցակ մեկ ողբերգական բաց ունի։ Սա է ձերը։" } },
           { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
-            "text": { "en": "An inventory is a price list with a long view." },
-            "react": { "en": "Every price list is history. That merchant listed everything. Even the debts." } },
+            "text": { "en": "An inventory is a price list with a long view.", "it": "Un inventario è un listino prezzi lungimirante.", "hy": "Գույքացուցակը հեռատես գնացուցակ է։" },
+            "react": { "en": "Every price list is history. That merchant listed everything. Even the debts.", "it": "Ogni listino prezzi è storia. Quel mercante elencava tutto. Perfino i debiti.", "hy": "Ամեն գնացուցակ պատմություն է։ Այդ վաճառականը ամեն ինչ էր թվարկել։ Նույնիսկ պարտքերը։" } },
           { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "Nobody asked about the merchant." },
-            "react": { "en": "Nobody ever does. That’s why the merchant is in the wall text. Now they’re in your afternoon too." } }
+            "text": { "en": "Nobody asked about the merchant.", "it": "Nessuno ha chiesto del mercante.", "hy": "Ոչ ոք վաճառականի մասին չէր հարցրել։" },
+            "react": { "en": "Nobody ever does. That’s why the merchant is in the wall text. Now they’re in your afternoon too.", "it": "Nessuno lo chiede mai. Per questo il mercante è nel testo di sala. Ora è anche nel vostro pomeriggio.", "hy": "Ոչ ոք երբեք չի հարցնում։ Դրա համար է վաճառականը պատի տեքստում։ Հիմա նաև ձեր կեսօրում է։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Our collectors ask for the boat, the felt, the lapis. Lapis travelled further than any of us. What do your collectors ask for? A smaller Cross?" },
+        "they": { "en": "Our collectors ask for the boat, the felt, the lapis. Lapis travelled further than any of us. What do your collectors ask for? A smaller Cross?", "it": "I nostri collezionisti chiedono la barca, il feltro, il lapislazzuli. Il lapislazzuli ha viaggiato più di tutti noi. I vostri cosa chiedono? Una Croce più piccola?", "hy": "Մեր կոլեկցիոներները նավակն են ուզում, թաղիքը, լապիս լազուլին։ Լապիս լազուլին մեզնից ամենից հեռու է ճամփորդել։ Իսկ ձերոնք ի՞նչ են ուզում։ Ավելի փոքր Խա՞չ։" },
         "replies": [
           { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
-            "text": { "en": "Mostly a smaller Cross. We send them to you for lapis." },
-            "react": { "en": "Send them. Lapis is the original luxury. It crossed half the world to be blue on a wall." } },
+            "text": { "en": "Mostly a smaller Cross. We send them to you for lapis.", "it": "Quasi sempre una Croce più piccola. Per il lapislazzuli li mandiamo da voi.", "hy": "Հիմնականում՝ ավելի փոքր Խաչ։ Լապիս լազուլիի համար ձեզ մոտ ենք ուղարկում։" },
+            "react": { "en": "Send them. Lapis is the original luxury. It crossed half the world to be blue on a wall.", "it": "Mandateli. Il lapislazzuli è il lusso originale. Ha attraversato mezzo mondo per essere blu su un muro.", "hy": "Ուղարկեք։ Լապիս լազուլին առաջին շքեղությունն է։ Կես աշխարհ անցավ՝ պատին կապույտ լինելու համար։" } },
           { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
-            "text": { "en": "They ask for the walk. You can’t sell a walk, so they come along." },
-            "react": { "en": "You can’t sell a route, only travel it. Yes. That’s Marco. You’re very Marco today." } },
+            "text": { "en": "They ask for the walk. You can’t sell a walk, so they come along.", "it": "Chiedono la passeggiata. Una passeggiata non si vende, quindi vengono con noi.", "hy": "Զբոսանքն են ուզում։ Զբոսանքը չես վաճառի, ուստի գալիս են մեզ հետ։" },
+            "react": { "en": "You can’t sell a route, only travel it. Yes. That’s Marco. You’re very Marco today.", "it": "Una rotta non si vende, si percorre. Sì. Questo è Marco. Siete molto Marco, oggi.", "hy": "Ճանապարհը չեն վաճառում, անցնում են։ Այո։ Դա Մարկոն է։ Այսօր շատ Մարկո եք։" } },
           { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
-            "text": { "en": "They ask for the units. Nobody’s ever bought a connectivity." },
-            "react": { "en": "Connectivities are bought daily. They’re called flights. Collectors buy many." } }
+            "text": { "en": "They ask for the units. Nobody’s ever bought a connectivity.", "it": "Chiedono gli elementi. Nessuno ha mai comprato una connettività.", "hy": "Միավորներն են ուզում։ Ոչ ոք երբեք կապակցվածություն չի գնել։" },
+            "react": { "en": "Connectivities are bought daily. They’re called flights. Collectors buy many.", "it": "Le connettività si comprano ogni giorno. Si chiamano voli. I collezionisti ne comprano tanti.", "hy": "Կապակցվածություն ամեն օր են գնում։ Թռիչք է կոչվում։ Կոլեկցիոներները շատ են գնում։" } }
         ]
       }
     },
     {
       "move": "confide",
       "even": {
-        "they": { "en": "Between us. Everyone was kind. Warm write-ups, a lovely video walkthrough. Nobody argued. Not one. Do you know how lonely that is, for a network?" },
+        "they": { "en": "Between us. Everyone was kind. Warm write-ups, a lovely video walkthrough. Nobody argued. Not one. Do you know how lonely that is, for a network?", "it": "Detto tra noi. Sono stati tutti gentili. Recensioni calde, una bella visita filmata. Nessuno ha discusso. Nessuno. Sapete che solitudine, per una rete?", "hy": "Մեր մեջ ասած։ Բոլորը բարի էին։ Ջերմ գրախոսություններ, գեղեցիկ տեսաշրջայց։ Ոչ ոք չվիճեց։ Ոչ մեկը։ Գիտե՞ք՝ ինչ միայնություն է դա ցանցի համար։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Everyone argues with us. Mostly about the calli. We’d trade you a few." },
-            "react": { "en": "A trade! Yes. Send us two arguments. We’ll send felt. That’s a fair route." } },
+            "text": { "en": "Everyone argues with us. Mostly about the calli. We’d trade you a few.", "it": "Con noi discutono tutti. Soprattutto delle calli. Ve ne cederemmo qualcuna.", "hy": "Մեզ հետ բոլորը վիճում են։ Հիմնականում՝ կալլեների մասին։ Մի քանիսը կփոխանակեինք։" },
+            "react": { "en": "A trade! Yes. Send us two arguments. We’ll send felt. That’s a fair route.", "it": "Uno scambio! Sì. Mandateci due discussioni. Noi mandiamo il feltro. È una rotta equa.", "hy": "Փոխանակու՜մ։ Այո։ Երկու վեճ ուղարկեք։ Մենք թաղիք կուղարկենք։ Արդար ճանապարհ է։" } },
           { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
-            "text": { "en": "Nobody arguing sounds like a holiday. We get argued with by bridges." },
-            "react": { "en": "Bridges are hard to persuade. They’ve been here longer. Come for tea. Argue with us." } },
+            "text": { "en": "Nobody arguing sounds like a holiday. We get argued with by bridges.", "it": "Nessuno che discute sembra una vacanza. Noi litighiamo con i ponti.", "hy": "Ոչ ոք չի վիճում՝ արձակուրդ է թվում։ Մեզ հետ կամուրջներն են վիճում։" },
+            "react": { "en": "Bridges are hard to persuade. They’ve been here longer. Come for tea. Argue with us.", "it": "I ponti sono difficili da convincere. Sono qui da prima. Venite per il tè. Discutete con noi.", "hy": "Կամուրջներին դժվար է համոզել։ Մեզնից առաջ են այստեղ եղել։ Եկեք թեյի։ Վիճեք մեզ հետ։" } },
           { "tac": "counter", "plays": ["critic"], "rapport": -2,
-            "text": { "en": "Nobody argued because the wall text answered everything first." },
-            "react": { "en": "…Hm. That’s an argument. At last. Thank you. It stings. Sugar?" } }
+            "text": { "en": "Nobody argued because the wall text answered everything first.", "it": "Nessuno ha discusso perché il testo di sala aveva già risposto a tutto.", "hy": "Ոչ ոք չվիճեց, որովհետև պատի տեքստն արդեն ամեն ինչի պատասխանել էր։" },
+            "react": { "en": "…Hm. That’s an argument. At last. Thank you. It stings. Sugar?", "it": "…Mm. Questa è una discussione. Finalmente. Grazie. Brucia. Zucchero?", "hy": "…Հըմ։ Ահա և վեճ։ Վերջապես։ Շնորհակալություն։ Խայթում է։ Շաքա՞ր։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "For the first time, they don’t offer tea." },
-        "they": { "en": "Off the record. Felt, Zurag, code, Marco Polo, a boat. And still people say: oh, felt. As if felt were the whole route. How do you get past the obvious?" },
+        "tell": { "en": "For the first time, they don’t offer tea.", "it": "Per la prima volta, non offrono il tè.", "hy": "Առաջին անգամ թեյ չեն առաջարկում։" },
+        "they": { "en": "Off the record. Felt, Zurag, code, Marco Polo, a boat. And still people say: oh, felt. As if felt were the whole route. How do you get past the obvious?", "it": "Fuori verbale. Feltro, Zurag, codice, Marco Polo, una barca. E la gente dice ancora: ah, il feltro. Come se il feltro fosse tutta la rotta. Come si supera l’ovvio?", "hy": "Ոչ պաշտոնապես։ Թաղիք, զուրագ, կոդ, Մարկո Պոլո, նավակ։ Ու մարդիկ դեռ ասում են՝ օ՜, թաղիք։ Կարծես թաղիքը ամբողջ ճանապարհն է։ Ինչպե՞ս անցնել ակնհայտից այն կողմ։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "We don’t. People see the Cross and think they know. Then it turns down the wrong calle." },
-            "react": { "en": "Down the wrong calle. Yes. That’s how you leave the obvious. Turn wrong, on purpose." } },
+            "text": { "en": "We don’t. People see the Cross and think they know. Then it turns down the wrong calle.", "it": "Non si supera. La gente vede la Croce e crede di sapere. Poi gira nella calle sbagliata.", "hy": "Չենք անցնում։ Մարդիկ տեսնում են Խաչը ու կարծում, թե գիտեն։ Հետո այն թեքվում է սխալ կալլե։" },
+            "react": { "en": "Down the wrong calle. Yes. That’s how you leave the obvious. Turn wrong, on purpose.", "it": "Nella calle sbagliata. Sì. È così che si esce dall’ovvio. Sbagliare strada, apposta.", "hy": "Սխալ կալլե։ Այո։ Այդպես են դուրս գալիս ակնհայտից։ Սխալ թեքվել՝ միտումնավոր։" } },
           { "tac": "quip", "plays": ["tourist"], "rapport": 1,
-            "text": { "en": "Put the felt on the boat. Nobody expects felt to sail." },
-            "react": { "en": "Felt that sails. Ha. That would get a review. An argument, even. We’ll think about it." } },
+            "text": { "en": "Put the felt on the boat. Nobody expects felt to sail.", "it": "Mettete il feltro sulla barca. Nessuno si aspetta che il feltro navighi.", "hy": "Թաղիքը դրեք նավակի վրա։ Ոչ ոք չի սպասում, որ թաղիքը լողա։" },
+            "react": { "en": "Felt that sails. Ha. That would get a review. An argument, even. We’ll think about it.", "it": "Feltro che naviga. Ah. Avrebbe una recensione. Perfino una discussione. Ci pensiamo.", "hy": "Լողացող թաղիք։ Հա։ Գրախոսություն կստանար։ Նույնիսկ վեճ։ Կմտածենք։" } },
           { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "The obvious is a fine place to start. Some pavilions never leave it." },
-            "react": { "en": "…A compliment to us and a jab at somebody else. Very diplomatic. Very trade route." } },
+            "text": { "en": "The obvious is a fine place to start. Some pavilions never leave it.", "it": "L’ovvio è un ottimo punto di partenza. Certi padiglioni non ne escono mai.", "hy": "Ակնհայտը լավ մեկնակետ է։ Որոշ տաղավարներ երբեք դրանից դուրս չեն գալիս։" },
+            "react": { "en": "…A compliment to us and a jab at somebody else. Very diplomatic. Very trade route.", "it": "…Un complimento a noi e una frecciata a qualcun altro. Molto diplomatico. Molto via commerciale.", "hy": "…Հաճոյախոսություն մեզ ու խայթոց մեկ ուրիշին։ Շատ դիվանագիտական։ Շատ առևտրային ճանապարհ։" } },
           { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
-            "text": { "en": "You didn’t offer tea just now. Are we still friends?" },
-            "react": { "en": "Ah. The tea. Forgive me. A route without tea is a border. Here. Still friends. Entangled." } }
+            "text": { "en": "You didn’t offer tea just now. Are we still friends?", "it": "Poco fa non ci avete offerto il tè. Siamo ancora amici?", "hy": "Քիչ առաջ թեյ չառաջարկեցիք։ Դեռ ընկերնե՞ր ենք։" },
+            "react": { "en": "Ah. The tea. Forgive me. A route without tea is a border. Here. Still friends. Entangled.", "it": "Ah. Il tè. Perdonate. Una rotta senza tè è un confine. Ecco. Ancora amici. Intrecciati.", "hy": "Ա՜խ։ Թեյը։ Ներեցեք։ Առանց թեյի ճանապարհը սահման է։ Ահա։ Դեռ ընկերներ ենք։ Միահյուսված։" } }
         ]
       },
       "behind": {
-        "they": { "en": "We’re all one network now, aren’t we? And you two out walking: no tea, no felt, no boat, just a Cross and a route. Doesn’t it get cold out there?" },
+        "they": { "en": "We’re all one network now, aren’t we? And you two out walking: no tea, no felt, no boat, just a Cross and a route. Doesn’t it get cold out there?", "it": "Ora siamo tutti una rete, no? E voi due fuori a camminare: niente tè, niente feltro, niente barca, solo una Croce e una rotta. Non fa freddo, là fuori?", "hy": "Հիմա բոլորս մեկ ցանց ենք, չէ՞։ Իսկ դուք երկուսդ դրսում քայլում եք՝ ոչ թեյ, ոչ թաղիք, ոչ նավակ, միայն Խաչ ու ճանապարհ։ Դրսում ցուրտ չէ՞։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Freezing. A shop in Castello hands the students hot chocolate when we pass." },
-            "react": { "en": "A shop on the route that feeds the caravan. That is how trade routes began. You’re history." } },
+            "text": { "en": "Freezing. A shop in Castello hands the students hot chocolate when we pass.", "it": "Si gela. Un negozio di Castello dà la cioccolata calda agli studenti quando passiamo.", "hy": "Սառնամանիք է։ Կաստելլոյի մի խանութ տաք շոկոլադ է տալիս ուսանողներին, երբ անցնում ենք։" },
+            "react": { "en": "A shop on the route that feeds the caravan. That is how trade routes began. You’re history.", "it": "Un negozio sulla rotta che sfama la carovana. Così sono nate le vie commerciali. Siete storia.", "hy": "Ճանապարհին մի խանութ, որ կերակրում է քարավանին։ Այդպես են սկսվել առևտրային ճանապարհները։ Դուք պատմություն եք։" } },
           { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
-            "text": { "en": "Cold? A collector lent us a scarf yesterday. We haven’t given it back." },
-            "react": { "en": "A scarf on loan. That’s exchange. That’s our whole show. Tell them felt is warmer." } },
+            "text": { "en": "Cold? A collector lent us a scarf yesterday. We haven’t given it back.", "it": "Freddo? Ieri un collezionista ci ha prestato una sciarpa. Non l’abbiamo ancora resa.", "hy": "Ցուրտ։ Երեկ մի կոլեկցիոներ մեզ շարֆ տվեց պարտքով։ Դեռ չենք վերադարձրել։" },
+            "react": { "en": "A scarf on loan. That’s exchange. That’s our whole show. Tell them felt is warmer.", "it": "Una sciarpa in prestito. È scambio. È tutta la nostra mostra. Ditegli che il feltro scalda di più.", "hy": "Պարտքով շարֆ։ Դա փոխանակում է։ Մեր ամբողջ ցուցահանդեսն է։ Ասեք՝ թաղիքն ավելի տաք է։" } },
           { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "We walk faster when it’s cold." },
-            "react": { "en": "Faster. Of course. Everyone in a hurry. We have tea. Tea is the opposite of a hurry." } }
+            "text": { "en": "We walk faster when it’s cold.", "it": "Col freddo camminiamo più svelti.", "hy": "Ցրտին ավելի արագ ենք քայլում։" },
+            "react": { "en": "Faster. Of course. Everyone in a hurry. We have tea. Tea is the opposite of a hurry.", "it": "Più svelti. Certo. Tutti di corsa. Noi abbiamo il tè. Il tè è il contrario della fretta.", "hy": "Ավելի արագ։ Իհարկե։ Բոլորը շտապում են։ Մենք թեյ ունենք։ Թեյը շտապողականության հակառակն է։" } }
         ]
       }
     }
   ],
   "end": {
-    "both": { "en": "The crowd follows the Cross and they follow the crowd, starting the Marco Polo story again. Aram is handed a square of felt: “For the Cross. Tea any time.”" },
-    "friends": { "en": "The crowd goes in to see the boat. They stay at the water door with you, pouring: “Next time, the long version. With the colon.”" },
-    "room": { "en": "The crowd is yours. They go back inside and recite the full title to the felt, colon included." },
-    "cold": { "en": "They don’t offer tea. They close the boatyard’s water door. Entanglement, it seems, has limits." },
-    "lost": { "en": "Twelve cups of tea, twelve people under the boat. They start the Marco Polo story again. The Cross waits by the canal." },
-    "draw": { "en": "A boat slides past the water door. Everyone watches, half expecting the beaded one. Nobody won; the tea’s gone cold." }
+    "both": { "en": "The crowd follows the Cross and they follow the crowd, starting the Marco Polo story again. Aram is handed a square of felt: “For the Cross. Tea any time.”", "it": "La folla segue la Croce e la Mongolia segue la folla, ricominciando la storia di Marco Polo. Ad Aram, un quadrato di feltro: «Per la Croce. Il tè, quando volete.»", "hy": "Ամբոխը հետևում է Խաչին, իսկ նրանք՝ ամբոխին՝ նորից սկսելով Մարկո Պոլոյի պատմությունը։ Արամին թաղիքի քառակուսի են տալիս՝ «Խաչի համար։ Թեյ՝ ցանկացած ժամի»։" },
+    "friends": { "en": "The crowd goes in to see the boat. They stay at the water door with you, pouring: “Next time, the long version. With the colon.”", "it": "La folla entra a vedere la barca. La Mongolia resta con voi alla porta d’acqua, versando: «La prossima volta, la versione lunga. Con i due punti.»", "hy": "Ամբոխը ներս է գնում նավակը տեսնելու։ Նրանք մնում են ջրային դռան մոտ՝ ձեզ հետ, լցնելով՝ «Հաջորդ անգամ՝ երկար տարբերակը։ Երկու կետով»։" },
+    "room": { "en": "The crowd is yours. They go back inside and recite the full title to the felt, colon included.", "it": "La folla è vostra. La Mongolia rientra e recita il titolo completo al feltro, due punti compresi.", "hy": "Ամբոխը ձերն է։ Նրանք ներս են գնում ու ամբողջական վերնագիրն արտասանում թաղիքին՝ երկու կետով հանդերձ։" },
+    "cold": { "en": "They don’t offer tea. They close the boatyard’s water door. Entanglement, it seems, has limits.", "it": "La Mongolia non offre il tè. Chiude la porta d’acqua del cantiere. L’intreccio, a quanto pare, ha dei limiti.", "hy": "Նրանք թեյ չեն առաջարկում։ Փակում են նավաշինարանի ջրային դուռը։ Միահյուսումը, երևում է, սահմաններ ունի։" },
+    "lost": { "en": "Twelve cups of tea, twelve people under the boat. They start the Marco Polo story again. The Cross waits by the canal.", "it": "Dodici tazze di tè, dodici persone sotto la barca. La Mongolia ricomincia la storia di Marco Polo. La Croce aspetta lungo il canale.", "hy": "Տասներկու բաժակ թեյ, տասներկու մարդ՝ նավակի տակ։ Նրանք նորից սկսում են Մարկո Պոլոյի պատմությունը։ Խաչը սպասում է ջրանցքի մոտ։" },
+    "draw": { "en": "A boat slides past the water door. Everyone watches, half expecting the beaded one. Nobody won; the tea’s gone cold.", "it": "Una barca scivola davanti alla porta d’acqua. Tutti guardano, quasi aspettandosi quella di perline. Nessuno ha vinto; il tè si è freddato.", "hy": "Ջրային դռան առջևով մի նավակ է սահում։ Բոլորը նայում են՝ կիսով չափ սպասելով ուլունքազարդին։ Ոչ ոք չհաղթեց, թեյը սառել է։" }
   }
 }

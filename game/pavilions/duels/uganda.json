@@ -2,279 +2,279 @@
   "id": "uganda",
   "version": 2,
   "note": "Warm, quick, salesy city ambassadors who pour before they argue: invitations, ‘family’, ‘destination’, Robusta; rattled, they refill full cups and say ‘come to Kampala and see’. Jokes stay on the coffee hour, the capital-letter title and the wall text; never the country’s economy, the tribute to Koyo Kouoh, or any artist’s research history.",
-  "where": { "en": "Outside the Uganda Pavilion on the Riva, just after coffee hour" },
-  "intro": { "en": "the Uganda Pavilion’s curator" },
+  "where": { "en": "Outside the Uganda Pavilion on the Riva, just after coffee hour", "it": "Davanti al Padiglione Uganda sulla Riva, appena dopo l’ora del caffè", "hy": "Ուգանդայի տաղավարի դիմաց՝ Ռիվայի վրա, սուրճի ժամից անմիջապես հետո" },
+  "intro": { "en": "the Uganda Pavilion’s curator", "it": "chi cura il Padiglione Uganda", "hy": "Ուգանդայի տաղավարի համադրողը" },
   "crowd": ["tourist","tourist","tourist","tourist","influencer","influencer","influencer","critic","critic","student","collector","curator"],
   "stages": [
     {
       "move": "welcome",
       "even": {
-        "they": { "en": "Welcome, welcome! Coffee first, opinions after. You’re just in time. Robusta or Arabica? In Kampala we don’t make guests choose. Have both." },
+        "they": { "en": "Welcome, welcome! Coffee first, opinions after. You’re just in time. Robusta or Arabica? In Kampala we don’t make guests choose. Have both.", "it": "Benvenuti, benvenuti! Prima il caffè, poi le opinioni. Arrivate giusto in tempo. Robusta o Arabica? A Kampala gli ospiti non scelgono. Tutti e due.", "hy": "Բարի գալուստ, բարի գալուստ։ Նախ սուրճ, հետո՝ կարծիքներ։ Ճիշտ ժամանակին եք։ Ռոբուստա՞, թե՞ արաբիկա։ Կամպալայում հյուրին ընտրել չենք տալիս։ Երկուսն էլ խմեք։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
-            "text": { "en": "A pavilion with a coffee hour. Finally, someone in Venice admits what the art world runs on." },
-            "react": { "en": "Exactly! Every opening runs on it. We just had the courage to put it in the wall text." } },
+            "text": { "en": "A pavilion with a coffee hour. Finally, someone in Venice admits what the art world runs on.", "it": "Un padiglione con l’ora del caffè. Finalmente a Venezia qualcuno ammette che il mondo dell’arte va a caffè.", "hy": "Տաղավար՝ սուրճի ժամով։ Վերջապես Վենետիկում մեկը խոստովանում է, թե ինչով է աշխատում արվեստի աշխարհը։" },
+            "react": { "en": "Exactly! Every opening runs on it. We just had the courage to put it in the wall text.", "it": "Esatto! Ogni inaugurazione va a caffè. Noi abbiamo solo avuto il coraggio di scriverlo nel testo di sala.", "hy": "Ճիշտ այդպես։ Ամեն բացում դրանով է աշխատում։ Մենք պարզապես համարձակվեցինք դա պատի տեքստում գրել։" } },
           { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
-            "text": { "en": "We’d love one. We’ve been carrying a Cross since nine." },
-            "react": { "en": "Since NINE? Sit. Nobody carries anything before coffee. That’s the first rule of the coffee hour." } },
+            "text": { "en": "We’d love one. We’ve been carrying a Cross since nine.", "it": "Volentieri. Portiamo una Croce dalle nove.", "hy": "Սիրով։ Առավոտվա իննից Խաչ ենք տանում։" },
+            "react": { "en": "Since NINE? Sit. Nobody carries anything before coffee. That’s the first rule of the coffee hour.", "it": "Dalle NOVE? Sedetevi. Prima del caffè non si porta niente. È la prima regola dell’ora del caffè.", "hy": "ԻՆՆԻ՞Ց։ Նստեք։ Սուրճից առաջ ոչ ոք ոչինչ չի տանում։ Սուրճի ժամի առաջին կանոնն է։" } },
           { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
-            "text": { "en": "Is the coffee the work, or is the work in there?" },
-            "react": { "en": "The coffee is the welcome. The welcome is the work. The work is ALSO in there. Take the cup with you." } }
+            "text": { "en": "Is the coffee the work, or is the work in there?", "it": "L’opera è il caffè, o l’opera è là dentro?", "hy": "Գործը սո՞ւրճն է, թե՞ գործը ներսում է։" },
+            "react": { "en": "The coffee is the welcome. The welcome is the work. The work is ALSO in there. Take the cup with you.", "it": "Il caffè è l’accoglienza. L’accoglienza è l’opera. L’opera è ANCHE là dentro. Portatevi la tazza.", "hy": "Սուրճը հյուրընկալությունն է։ Հյուրընկալությունը գործն է։ Գործը ՆԱԵՎ ներսում է։ Բաժակը վերցրեք հետներդ։" } }
         ]
       }
     },
     {
       "move": "flex",
       "even": {
-        "they": { "en": "We didn’t bring a theme. We brought a whole city. Seven artists, three generations, one name in capitals: KAMPALA. And you brought… a route?" },
+        "they": { "en": "We didn’t bring a theme. We brought a whole city. Seven artists, three generations, one name in capitals: KAMPALA. And you brought… a route?", "it": "Non abbiamo portato un tema. Abbiamo portato una città intera. Sette artisti, tre generazioni, un nome in maiuscolo: KAMPALA. E voi avete portato… un percorso?", "hy": "Մենք թեմա չենք բերել։ Մենք մի ամբողջ քաղաք ենք բերել։ Յոթ արվեստագետ, երեք սերունդ, մեկ անուն՝ մեծատառերով՝ KAMPALA։ Իսկ դուք բերել եք… երթուղի՞։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
-            "text": { "en": "You put a city in a room. We let a city be the room." },
-            "react": { "en": "Ooh. A city in a room. Can we print that? Bigger than the title. No. Same size as the title." } },
+            "text": { "en": "You put a city in a room. We let a city be the room.", "it": "Voi: la città in una stanza. Noi: la città come stanza.", "hy": "Դուք քաղաքը սենյակ դրեցիք։ Մենք քաղաքը սենյակ դարձրինք։" },
+            "react": { "en": "Ooh. A city in a room. Can we print that? Bigger than the title. No. Same size as the title.", "it": "Ooh. Una città in una stanza. Possiamo stamparlo? Più grande del titolo. No. Grande come il titolo.", "hy": "Օ՜։ Քաղաքը սենյակում։ Կարո՞ղ ենք տպել։ Վերնագրից մեծ։ Ոչ։ Վերնագրի չափ։" } },
           { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "Venice is a city too. We just didn’t have to fly it in." },
-            "react": { "en": "Fly it in? We flew barkcloth, carved wood, drone footage and the coffee. Excess baggage is a medium." } },
+            "text": { "en": "Venice is a city too. We just didn’t have to fly it in.", "it": "Anche Venezia è una città. E non è arrivata in aereo.", "hy": "Վենետիկն էլ է քաղաք։ Պարզապես ստիպված չէինք ինքնաթիռով բերել։" },
+            "react": { "en": "Fly it in? We flew barkcloth, carved wood, drone footage and the coffee. Excess baggage is a medium.", "it": "In aereo? Stoffa di corteccia, legno intagliato, riprese da drone e il caffè. Il bagaglio extra è un medium.", "hy": "Ինքնաթիռո՞վ։ Կեղևե կտոր, փորագիր փայտ, դրոնի կադրեր ու սուրճ։ Ավելորդ ուղեբեռն էլ է արտահայտչամիջոց։" } },
           { "tac": "deflect", "plays": ["student"], "rapport": 0,
-            "text": { "en": "We brought art students. Also multigenerational. Some of them are nearly twenty-one." },
-            "react": { "en": "A family! That’s what we call ours, the family of Kampala. Bring them at ten. Cups for everyone." } }
+            "text": { "en": "We brought art students. Also multigenerational. Some of them are nearly twenty-one.", "it": "Noi abbiamo portato studenti d’arte. Multigenerazionali anche loro. Qualcuno ha quasi ventun anni.", "hy": "Մենք արվեստի ուսանողներ ենք բերել։ Նույնպես բազմասերունդ։ Ոմանք գրեթե քսանմեկ տարեկան են։" },
+            "react": { "en": "A family! That’s what we call ours, the family of Kampala. Bring them at ten. Cups for everyone.", "it": "Una famiglia! Noi la nostra la chiamiamo così, la famiglia di Kampala. Portateli alle dieci. Tazze per tutti.", "hy": "Ընտանի՜ք։ Մենք էլ մերն ենք այդպես կոչում՝ Կամպալայի ընտանիք։ Բերեք ժամը տասին։ Բոլորին՝ բաժակ։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They top up every cup in reach, including two that were already full." },
-        "they": { "en": "A whole city! A royal hunting ground, the hill of impalas, now an art and coffee destination. From impalas to espresso in one wall text. Can your walk do that?" },
+        "tell": { "en": "They top up every cup in reach, including two that were already full.", "it": "Rabbocca ogni tazza a portata di mano, comprese due già piene.", "hy": "Լցնում է ձեռքի տակ եղած բոլոր բաժակները, նաև երկուսը, որ արդեն լիքն էին։" },
+        "they": { "en": "A whole city! A royal hunting ground, the hill of impalas, now an art and coffee destination. From impalas to espresso in one wall text. Can your walk do that?", "it": "Una città intera! Riserva di caccia reale, collina degli impala, oggi meta d’arte e di caffè. Dagli impala all’espresso in un testo di sala. La vostra passeggiata ci riesce?", "hy": "Մի ամբողջ քաղա՜ք։ Թագավորական որսատեղի, իմպալաների բլուր, այժմ՝ արվեստի ու սուրճի ուղղություն։ Իմպալաներից էսպրեսո՝ մեկ պատի տեքստում։ Ձեր զբոսանքը դա կկարողանա՞։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
-            "text": { "en": "A collector at breakfast said your indigo portrait watched them sideways all morning." },
-            "react": { "en": "It does that. It watches everyone sideways. Tell them it watches better in person. In Kampala." } },
+            "text": { "en": "A collector at breakfast said your indigo portrait watched them sideways all morning.", "it": "A colazione un collezionista diceva che il vostro ritratto indaco l’ha fissato di sbieco per ore.", "hy": "Նախաճաշին մի կոլեկցիոներ ասաց, որ ձեր լեղակագույն դիմանկարն ամբողջ առավոտ իրեն կողքից էր նայում։" },
+            "react": { "en": "It does that. It watches everyone sideways. Tell them it watches better in person. In Kampala.", "it": "Lo fa. Guarda tutti di sbieco. Ditegli che dal vivo guarda meglio. A Kampala.", "hy": "Այդպես է անում։ Բոլորին կողքից է նայում։ Ասեք, որ կենդանի ավելի լավ է նայում։ Կամպալայում։" } },
           { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
-            "text": { "en": "Ours goes from the Arsenale to the vaporetto. Same arc. Fewer impalas." },
-            "react": { "en": "Fewer impalas is a real loss. Okay. That one gets a refill." } },
+            "text": { "en": "Ours goes from the Arsenale to the vaporetto. Same arc. Fewer impalas.", "it": "La nostra va dall’Arsenale al vaporetto. Stessa trama. Meno impala.", "hy": "Մերը Արսենալեից հասնում է վապորետտո։ Նույն սյուժեն։ Ավելի քիչ իմպալա։" },
+            "react": { "en": "Fewer impalas is a real loss. Okay. That one gets a refill.", "it": "Meno impala è una vera perdita. Va bene. Questa si merita il bis.", "hy": "Քիչ իմպալան իսկական կորուստ է։ Լավ։ Դրա համար՝ ևս մի բաժակ։" } },
           { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
-            "text": { "en": "It’s a wonderful wall text. I nearly booked flights." },
-            "react": { "en": "You SHOULD book flights. That is the point. Destination! Sorry. The point is also art." } },
+            "text": { "en": "It’s a wonderful wall text. I nearly booked flights.", "it": "Che testo di sala meraviglioso. Per poco non prenotavo il volo.", "hy": "Հիասքանչ պատի տեքստ է։ Քիչ էր մնում տոմս ամրագրեի։" },
+            "react": { "en": "You SHOULD book flights. That is the point. Destination! Sorry. The point is also art.", "it": "DOVETE prenotare il volo. È questo il punto. Meta! Scusate. Il punto è anche l’arte.", "hy": "ՊԵՏՔ Է ամրագրեք։ Իմաստը հենց դա է։ Ուղղությո՜ւն։ Ներեցեք։ Իմաստը նաև արվեստն է։" } },
           { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
-            "text": { "en": "That’s the third refill of the same cup. Is coffee hour now coffee day?" },
-            "react": { "en": "Coffee hour is a minimum, not a maximum. Ask any artist. Ask your students." } }
+            "text": { "en": "That’s the third refill of the same cup. Is coffee hour now coffee day?", "it": "È il terzo rabbocco della stessa tazza. L’ora del caffè ora è la giornata del caffè?", "hy": "Նույն բաժակը երրորդ անգամ եք լցնում։ Սուրճի ժամն արդեն սուրճի օ՞ր է։" },
+            "react": { "en": "Coffee hour is a minimum, not a maximum. Ask any artist. Ask your students.", "it": "L’ora del caffè è un minimo, non un massimo. Chiedete agli artisti. E ai vostri studenti.", "hy": "Սուրճի ժամը նվազագույնն է, ոչ առավելագույնը։ Հարցրեք արվեստագետներին։ Ձեր ուսանողներին։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Hands up if you’ve had a cup. See? A pavilion that GIVES you something. Walks are lovely, but who ever went home from a walk with a coffee?" },
+        "they": { "en": "Hands up if you’ve had a cup. See? A pavilion that GIVES you something. Walks are lovely, but who ever went home from a walk with a coffee?", "it": "Alzi la mano chi ha avuto una tazza. Visto? Un padiglione che vi DÀ qualcosa. Le passeggiate sono belle, ma chi è mai tornato a casa da una passeggiata con un caffè?", "hy": "Ձեռք բարձրացրեք, ով սուրճ է խմել։ Տեսա՞ք։ Տաղավար, որ ձեզ ինչ-որ բան է ՏԱԼԻՍ։ Զբոսանքները սիրուն են, բայց ո՞վ է երբևէ զբոսանքից տուն գնացել սուրճով։" },
         "replies": [
           { "tac": "confess", "plays": ["student"], "rapport": 1,
-            "text": { "en": "Nobody. Our students bring a flask. By noon it’s mostly plaster dust." },
-            "react": { "en": "Plaster coffee. No. Students, come at ten, bring the flask. We’ll rinse it. We’ll fill it." } },
+            "text": { "en": "Nobody. Our students bring a flask. By noon it’s mostly plaster dust.", "it": "Nessuno. Gli studenti portano un thermos. A mezzogiorno è quasi solo polvere di gesso.", "hy": "Ոչ ոք։ Մեր ուսանողները թերմոս են բերում։ Կեսօրին այնտեղ հիմնականում գիպսի փոշի է։" },
+            "react": { "en": "Plaster coffee. No. Students, come at ten, bring the flask. We’ll rinse it. We’ll fill it.", "it": "Caffè al gesso. No. Studenti, venite alle dieci col thermos. Lo sciacquiamo. Lo riempiamo.", "hy": "Գիպսով սուրճ։ Ոչ։ Ուսանողներ, եկեք ժամը տասին, թերմոսն էլ բերեք։ Կլվանանք։ Կլցնենք։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "People follow ours for three kilometres. Nobody follows a cup." },
-            "react": { "en": "Everybody follows a cup. Watch me walk to the door. See? Three tourists." } },
+            "text": { "en": "People follow ours for three kilometres. Nobody follows a cup.", "it": "La nostra, la gente la segue per tre chilometri. Nessuno segue una tazza.", "hy": "Մերի հետևից մարդիկ երեք կիլոմետր քայլում են։ Բաժակի հետևից ոչ ոք չի գնում։" },
+            "react": { "en": "Everybody follows a cup. Watch me walk to the door. See? Three tourists.", "it": "Tutti seguono una tazza. Guardate, vado alla porta. Visto? Tre turisti.", "hy": "Բաժակի հետևից բոլորն են գնում։ Նայեք, դեպի դուռն եմ գնում։ Տեսա՞ք։ Երեք զբոսաշրջիկ։" } },
           { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
-            "text": { "en": "Is the coffee in the catalogue? Asking because a critic will." },
-            "react": { "en": "Page one. Before the essay. Nobody reads an essay before coffee anyway." } }
+            "text": { "en": "Is the coffee in the catalogue? Asking because a critic will.", "it": "Il caffè è nel catalogo? Lo chiediamo perché lo chiederà un critico.", "hy": "Սուրճը կատալոգո՞ւմ կա։ Հարցնում ենք, որովհետև քննադատը կհարցնի։" },
+            "react": { "en": "Page one. Before the essay. Nobody reads an essay before coffee anyway.", "it": "Pagina uno. Prima del saggio. Tanto nessuno legge un saggio prima del caffè.", "hy": "Առաջին էջում։ Էսսեից առաջ։ Միևնույն է, սուրճից առաջ ոչ ոք էսսե չի կարդում։" } }
         ]
       }
     },
     {
       "move": "jab",
       "even": {
-        "they": { "en": "I love a walk, truly. But plaster along the Riva at noon, and nobody stops you for a cup? That isn’t a procession, that’s a delivery." },
+        "they": { "en": "I love a walk, truly. But plaster along the Riva at noon, and nobody stops you for a cup? That isn’t a procession, that’s a delivery.", "it": "Adoro le passeggiate, davvero. Ma gesso lungo la Riva a mezzogiorno, e nessuno vi ferma per un caffè? Non è una processione, è una consegna.", "hy": "Զբոսանք շատ եմ սիրում, իրոք։ Բայց կեսօրին գիպս Ռիվայի երկայնքով, ու ոչ ոք ձեզ սուրճի չի՞ կանչում։ Դա թափոր չէ, դա առաքում է։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator","tourist"], "rapport": 2,
-            "text": { "en": "Honestly? Your indigo portrait stopped us on the Riva. Through the door." },
-            "react": { "en": "It stops everyone. It looks sideways at the door to see who stops. You passed." } },
+            "text": { "en": "Honestly? Your indigo portrait stopped us on the Riva. Through the door.", "it": "Sinceramente? Il vostro ritratto indaco ci ha fermati sulla Riva. Attraverso la porta.", "hy": "Ուզո՞ւմ եք անկեղծ։ Ձեր լեղակագույն դիմանկարը մեզ կանգնեցրեց Ռիվայի վրա։ Դռան միջով։" },
+            "react": { "en": "It stops everyone. It looks sideways at the door to see who stops. You passed.", "it": "Ferma tutti. Guarda la porta di sbieco per vedere chi si ferma. Avete passato l’esame.", "hy": "Բոլորին է կանգնեցնում։ Կողքից նայում է դռանը, տեսնի՝ ով կկանգնի։ Դուք անցաք քննությունը։" } },
           { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "A delivery people follow. Your wall text could get a job at a tourist board." },
-            "react": { "en": "A tourist board would CUT half of it. Too much art. Not enough hotels." } },
+            "text": { "en": "A delivery people follow. Your wall text could get a job at a tourist board.", "it": "Una consegna seguita da tutti. Il vostro testo di sala sembra dell’ente del turismo.", "hy": "Առաքում, որի հետևից գնում են։ Ձեր պատի տեքստին աշխատանք կտային տուրիզմի վարչությունում։" },
+            "react": { "en": "A tourist board would CUT half of it. Too much art. Not enough hotels.", "it": "L’ente del turismo ne TAGLIEREBBE metà. Troppa arte. Pochi alberghi.", "hy": "Տուրիզմի վարչությունը կեսը ԿԿՐՃԵՐ։ Չափից շատ արվեստ։ Քիչ հյուրանոց։" } },
           { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
-            "text": { "en": "Zadik doesn’t stop for coffee. Zadik stops for campi." },
-            "react": { "en": "Then stop here. This is basically a campo. With cups." } }
+            "text": { "en": "Zadik doesn’t stop for coffee. Zadik stops for campi.", "it": "Zadik non si ferma per il caffè. Zadik si ferma per i campi.", "hy": "Զադիկը սուրճի համար չի կանգնում։ Միայն կամպոների։" },
+            "react": { "en": "Then stop here. This is basically a campo. With cups.", "it": "Allora fermatevi qui. È praticamente un campo. Con le tazze.", "hy": "Ուրեմն կանգնեք այստեղ։ Սա գրեթե կամպո է։ Բաժակներով։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They start reading out coffee varieties like a wine list, unprompted." },
-        "they": { "en": "No, really. A walk with no rest stop? We have a coffee hour, a table and seven artists to talk to. Your Cross doesn’t even get a chair." },
+        "tell": { "en": "They start reading out coffee varieties like a wine list, unprompted.", "it": "Elenca le varietà di caffè come una carta dei vini, senza che nessuno chieda.", "hy": "Սկսում է սուրճի տեսակներ թվարկել գինու քարտի պես՝ առանց որևէ մեկի խնդրանքի։" },
+        "they": { "en": "No, really. A walk with no rest stop? We have a coffee hour, a table and seven artists to talk to. Your Cross doesn’t even get a chair.", "it": "No, davvero. Una passeggiata senza soste? Noi abbiamo l’ora del caffè, un tavolo e sette artisti con cui parlare. La vostra Croce non ha nemmeno una sedia.", "hy": "Չէ, իրոք։ Զբոսանք՝ առանց կանգառի՞։ Մենք ունենք սուրճի ժամ, սեղան ու յոթ արվեստագետ՝ զրուցելու։ Ձեր Խաչը նույնիսկ աթոռ չունի։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
-            "text": { "en": "The stops are the work. Every campo is a rest the city never planned." },
-            "react": { "en": "Hm. A rest the city never planned. That’s very Kampala, actually. You’d like it there." } },
+            "text": { "en": "The stops are the work. Every campo is a rest the city never planned.", "it": "Le soste sono l’opera. Ogni campo è una pausa che la città non aveva previsto.", "hy": "Կանգառներն են գործը։ Ամեն կամպո մի դադար է, որ քաղաքը երբեք չէր ծրագրել։" },
+            "react": { "en": "Hm. A rest the city never planned. That’s very Kampala, actually. You’d like it there.", "it": "Mm. Una pausa che la città non aveva previsto. Molto Kampala, in effetti. Vi piacerebbe.", "hy": "Հըմ։ Դադար, որ քաղաքը չէր ծրագրել։ Իրականում շատ կամպալայական է։ Ձեզ այնտեղ դուր կգար։" } },
           { "tac": "ask", "plays": ["student"], "rapport": 2,
-            "text": { "en": "How do you pour for that many at once? Our students would love the method." },
-            "react": { "en": "Six cups a tray, pot low, never ask twice. Students, write it down. Hospitality is a technique." } },
+            "text": { "en": "How do you pour for that many at once? Our students would love the method.", "it": "Come fate a versare per così tanti insieme? I nostri studenti vorrebbero il metodo.", "hy": "Ինչպե՞ս եք միանգամից այդքան մարդու լցնում։ Մեր ուսանողները կուզեին մեթոդն իմանալ։" },
+            "react": { "en": "Six cups a tray, pot low, never ask twice. Students, write it down. Hospitality is a technique.", "it": "Sei tazze a vassoio, caffettiera bassa, mai chiedere due volte. Studenti, segnatevelo. L’ospitalità è una tecnica.", "hy": "Վեց բաժակ՝ մեկ սկուտեղին, սրճամանը ցածր, երկու անգամ չհարցնել։ Ուսանողներ, գրի առեք։ Հյուրընկալությունը տեխնիկա է։" } },
           { "tac": "quip", "plays": ["tourist"], "rapport": -1,
-            "text": { "en": "It doesn’t fit on a chair. We tried. The chair lost." },
-            "react": { "en": "Ha! Then it leans. Leaning is how tall things rest. Lean it on our wall." } },
+            "text": { "en": "It doesn’t fit on a chair. We tried. The chair lost.", "it": "Su una sedia non ci sta. Ci abbiamo provato. Ha perso la sedia.", "hy": "Աթոռին չի տեղավորվում։ Փորձել ենք։ Աթոռը պարտվեց։" },
+            "react": { "en": "Ha! Then it leans. Leaning is how tall things rest. Lean it on our wall.", "it": "Ah! Allora si appoggia. Le cose alte si riposano così. Appoggiatela al nostro muro.", "hy": "Հա՜։ Ուրեմն թող հենվի։ Բարձր բաները հենվելով են հանգստանում։ Հենեք մեր պատին։" } },
           { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
-            "text": { "en": "That’s three coffees and no answer. Is the wall text decaf too?" },
-            "react": { "en": "The wall text is FULL strength. People just read it after the coffee, when it’s too late." } }
+            "text": { "en": "That’s three coffees and no answer. Is the wall text decaf too?", "it": "Tre caffè e nessuna risposta. Anche il testo di sala è decaffeinato?", "hy": "Երեք սուրճ, ու ոչ մի պատասխան։ Պատի տեքստն էլ առանց կոֆեինի՞ է։" },
+            "react": { "en": "The wall text is FULL strength. People just read it after the coffee, when it’s too late.", "it": "Il testo di sala è FORTISSIMO. Solo che la gente lo legge dopo il caffè, quando è troppo tardi.", "hy": "Պատի տեքստը ԼՐԻՎ թունդ է։ Պարզապես մարդիկ կարդում են սուրճից հետո, երբ արդեն ուշ է։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Look, everyone’s holding a cup. Art you can taste, art you can hold. Yours you watch from a distance, going past. Lovely. Like a bus." },
+        "they": { "en": "Look, everyone’s holding a cup. Art you can taste, art you can hold. Yours you watch from a distance, going past. Lovely. Like a bus.", "it": "Guardate, hanno tutti una tazza in mano. Arte da gustare, arte da tenere. La vostra si guarda da lontano, mentre passa. Carina. Come un autobus.", "hy": "Նայեք, բոլորի ձեռքին բաժակ կա։ Արվեստ, որ կարելի է համտեսել ու բռնել։ Ձերը հեռվից ես նայում, երբ անցնում է։ Սիրուն է։ Ավտոբուսի պես։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Our best walk ended at a bar. The barista held the Cross while we ordered. Best review we’ve had." },
-            "react": { "en": "THAT is a city artwork. The barista is a collaborator. Put the barista in the credits." } },
+            "text": { "en": "Our best walk ended at a bar. The barista held the Cross while we ordered. Best review we’ve had.", "it": "La passeggiata migliore è finita al bar. Il barista ci teneva la Croce mentre ordinavamo. Miglior recensione di sempre.", "hy": "Մեր լավագույն զբոսանքն ավարտվեց բարում։ Բարիստան Խաչը պահեց, մինչ պատվիրում էինք։ Լավագույն գրախոսականն էր։" },
+            "react": { "en": "THAT is a city artwork. The barista is a collaborator. Put the barista in the credits.", "it": "QUESTA è un’opera urbana. Il barista è un collaboratore. Mettete il barista nei crediti.", "hy": "ՍԱ է քաղաքային արվեստի գործ։ Բարիստան համահեղինակ է։ Նրա անունը գրեք տիտրերում։" } },
           { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "Art you can taste. Every other pavilion only manages a tote bag. Clever marketing." },
-            "react": { "en": "Not marketing. HOSPITALITY. Marketing gives you a tote. We give you a cup AND a city." } },
+            "text": { "en": "Art you can taste. Every other pavilion only manages a tote bag. Clever marketing.", "it": "Arte da gustare. Gli altri padiglioni arrivano al massimo alla tote bag. Marketing furbo.", "hy": "Արվեստ, որ կարելի է համտեսել։ Մյուս տաղավարները հազիվ կտորե պայուսակ են տալիս։ Խելացի մարքեթինգ է։" },
+            "react": { "en": "Not marketing. HOSPITALITY. Marketing gives you a tote. We give you a cup AND a city.", "it": "Non è marketing. È OSPITALITÀ. Il marketing ti dà una tote. Noi una tazza E una città.", "hy": "Մարքեթինգ չէ։ ՀՅՈՒՐԸՆԿԱԼՈՒԹՅՈՒՆ է։ Մարքեթինգը պայուսակ է տալիս։ Մենք տալիս ենք բաժակ ՈՒ քաղաք։" } },
           { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
-            "text": { "en": "We are a bus. All stops, no tickets, terrible air-conditioning." },
-            "react": { "en": "Ha! Then stop here. Every good route has a coffee stop. We’re it." } }
+            "text": { "en": "We are a bus. All stops, no tickets, terrible air-conditioning.", "it": "Siamo un autobus. Ferma ovunque, niente biglietti, aria condizionata pessima.", "hy": "Մենք ավտոբուս ենք։ Բոլոր կանգառներով, առանց տոմսի, սարսափելի օդորակիչով։" },
+            "react": { "en": "Ha! Then stop here. Every good route has a coffee stop. We’re it.", "it": "Ah! Allora fermatevi qui. Ogni buona linea ha una fermata caffè. Siamo noi.", "hy": "Հա՜։ Ուրեմն կանգնեք այստեղ։ Ամեն լավ երթուղի սուրճի կանգառ ունի։ Դա մենք ենք։" } }
         ]
       }
     },
     {
       "move": "fish",
       "even": {
-        "they": { "en": "Tell me, who are your collectors? We want them on a plane. Seven artists, the studios, the hills, the coffee. One visit and they never leave." },
+        "they": { "en": "Tell me, who are your collectors? We want them on a plane. Seven artists, the studios, the hills, the coffee. One visit and they never leave.", "it": "Ditemi, chi sono i vostri collezionisti? Li vogliamo su un aereo. Sette artisti, gli studi, le colline, il caffè. Una visita e non se ne vanno più.", "hy": "Ասեք, ո՞վքեր են ձեր կոլեկցիոներները։ Ուզում ենք նրանց ինքնաթիռ նստեցնել։ Յոթ արվեստագետ, արվեստանոցներ, բլուրներ, սուրճ։ Մեկ այց, ու այլևս չեն հեռանում։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
-            "text": { "en": "Two of ours are in your crowd. They’ve had two cups each and asked who painted the blue face." },
-            "react": { "en": "Two cups! That’s a collector. Point them out. Gently. With a third cup." } },
+            "text": { "en": "Two of ours are in your crowd. They’ve had two cups each and asked who painted the blue face.", "it": "Due dei nostri sono tra il vostro pubblico. Due tazze a testa, e hanno chiesto chi ha dipinto il volto blu.", "hy": "Մերոնցից երկուսը ձեր ամբոխի մեջ են։ Երկուական բաժակ են խմել ու հարցրել, թե ով է նկարել կապույտ դեմքը։" },
+            "react": { "en": "Two cups! That’s a collector. Point them out. Gently. With a third cup.", "it": "Due tazze! Quello è un collezionista. Indicatemeli. Con garbo. Con una terza tazza.", "hy": "Երկու բաժա՜կ։ Ահա սա է կոլեկցիոները։ Ցույց տվեք։ Նրբորեն։ Երրորդ բաժակով։" } },
           { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
-            "text": { "en": "Ours mostly ask if the units come in a smaller size." },
-            "react": { "en": "Everything comes in a smaller size. Ask any espresso." } },
+            "text": { "en": "Ours mostly ask if the units come in a smaller size.", "it": "I nostri chiedono se c’è l’elemento in formato mini.", "hy": "Մերոնք հիմնականում հարցնում են՝ միավորներն ավելի փոքր չափի կա՞ն։" },
+            "react": { "en": "Everything comes in a smaller size. Ask any espresso.", "it": "Tutto esiste in formato mini. Chiedete a un espresso.", "hy": "Ամեն ինչ ավելի փոքր չափի էլ կա։ Հարցրեք ցանկացած էսպրեսոյի։" } },
           { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
-            "text": { "en": "We’d send them. They love a destination. They’re less sure about art." },
-            "react": { "en": "They are VERY sure about the art. And the coffee. And the view from the hills. Mostly the art." } }
+            "text": { "en": "We’d send them. They love a destination. They’re less sure about art.", "it": "Ve li manderemmo. Adorano le mete. Sull’arte sono meno sicuri.", "hy": "Կուղարկեինք։ Նրանք ճամփորդություն շատ են սիրում։ Արվեստի հարցում այնքան էլ վստահ չեն։" },
+            "react": { "en": "They are VERY sure about the art. And the coffee. And the view from the hills. Mostly the art.", "it": "Sull’arte saranno SICURISSIMI. E sul caffè. E sulla vista dalle colline. Soprattutto sull’arte.", "hy": "Արվեստի հարցում ՇԱՏ վստահ կլինեն։ Եվ սուրճի։ Եվ բլուրներից բացվող տեսարանի։ Հիմնականում՝ արվեստի։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They’ve started saying “come to Kampala and see” to people just walking past." },
-        "they": { "en": "Come to Kampala and see! Studios, galleries, hills, coffee. Every collector who comes, comes back. Does anyone ever come back to a walk?" },
+        "tell": { "en": "They’ve started saying “come to Kampala and see” to people just walking past.", "it": "Ha cominciato a dire «venite a Kampala e vedrete» a chiunque passi.", "hy": "Սկսել է «եկեք Կամպալա ու տեսեք» ասել պարզապես կողքով անցնողներին։" },
+        "they": { "en": "Come to Kampala and see! Studios, galleries, hills, coffee. Every collector who comes, comes back. Does anyone ever come back to a walk?", "it": "Venite a Kampala e vedrete! Studi, gallerie, colline, caffè. Ogni collezionista che viene, ritorna. Qualcuno ritorna mai a una passeggiata?", "hy": "Եկեք Կամպալա ու տեսե՜ք։ Արվեստանոցներ, պատկերասրահներ, բլուրներ, սուրճ։ Ամեն կոլեկցիոներ, որ գալիս է, վերադառնում է։ Զբոսանքի երբևէ վերադառնո՞ւմ են։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator","collector"], "rapport": 2,
-            "text": { "en": "Seven artists in one room made a better case than any brochure ever could." },
-            "react": { "en": "Seven! Across generations. You counted. You actually counted. You’re family now." } },
+            "text": { "en": "Seven artists in one room made a better case than any brochure ever could.", "it": "Sette artisti in una stanza convincono più di qualunque brochure.", "hy": "Մեկ սենյակում յոթ արվեստագետն ավելի համոզիչ է, քան ցանկացած գովազդային գրքույկ։" },
+            "react": { "en": "Seven! Across generations. You counted. You actually counted. You’re family now.", "it": "Sette! Di generazioni diverse. Avete contato. Avete contato davvero. Ormai siete di famiglia.", "hy": "Յո՜թ։ Տարբեր սերունդներից։ Հաշվել եք։ Իսկապես հաշվել եք։ Հիմա ընտանիքից եք։" } },
           { "tac": "confess", "plays": ["student"], "rapport": 0,
-            "text": { "en": "Nobody comes back. We do. Every day. Same route." },
-            "react": { "en": "That’s love, not art. Although. At home that’s also art." } },
+            "text": { "en": "Nobody comes back. We do. Every day. Same route.", "it": "Nessuno ritorna. Noi sì. Ogni giorno. Stesso percorso.", "hy": "Ոչ ոք չի վերադառնում։ Մենք՝ այո։ Ամեն օր։ Նույն երթուղով։" },
+            "react": { "en": "That’s love, not art. Although. At home that’s also art.", "it": "Quello è amore, non arte. Anche se. A casa nostra è anche arte.", "hy": "Դա սեր է, ոչ թե արվեստ։ Թեև։ Մեզ մոտ դա էլ է արվեստ։" } },
           { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
-            "text": { "en": "A city should be the art, not the brochure. Your wall text sells flights." },
-            "react": { "en": "Flights are a medium! Ask the Biennale. Everyone here flew." } },
+            "text": { "en": "A city should be the art, not the brochure. Your wall text sells flights.", "it": "La città dovrebbe essere l’arte, non la brochure. Il vostro testo di sala vende voli.", "hy": "Քաղաքը պետք է արվեստը լինի, ոչ թե գովազդը։ Ձեր պատի տեքստն ավիատոմսեր է վաճառում։" },
+            "react": { "en": "Flights are a medium! Ask the Biennale. Everyone here flew.", "it": "I voli sono un medium! Chiedete alla Biennale. Qui tutti hanno volato.", "hy": "Թռիչքն էլ է արտահայտչամիջոց։ Հարցրեք Բիենալեին։ Այստեղ բոլորը թռչել են։" } },
           { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "You just said “come and see” to a pigeon." },
-            "react": { "en": "And the pigeon WILL come. Pigeons know a destination when they see one." } }
+            "text": { "en": "You just said “come and see” to a pigeon.", "it": "Avete detto «venite e vedrete» a un piccione.", "hy": "Դուք հենց նոր «եկեք ու տեսեք» ասացիք աղավնուն։" },
+            "react": { "en": "And the pigeon WILL come. Pigeons know a destination when they see one.", "it": "E il piccione VERRÀ. I piccioni una meta la riconoscono al volo.", "hy": "Եվ աղավնին ԿԳԱ։ Աղավնիները լավ ուղղությունը միանգամից են ճանաչում։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Our collectors ask for the indigo. Our visitors ask for the coffee. Our neighbours ask for their cups back. And what do people ask you for?" },
+        "they": { "en": "Our collectors ask for the indigo. Our visitors ask for the coffee. Our neighbours ask for their cups back. And what do people ask you for?", "it": "I collezionisti ci chiedono l’indaco. I visitatori, il caffè. I vicini, le loro tazze. E a voi la gente cosa chiede?", "hy": "Մեր կոլեկցիոներները լեղակն են ուզում։ Այցելուները՝ սուրճը։ Հարևանները՝ իրենց բաժակները։ Իսկ ձեզնից մարդիկ ի՞նչ են խնդրում։" },
         "replies": [
           { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
-            "text": { "en": "Directions, mostly. We’ve started sending them to you for coffee." },
-            "react": { "en": "Generous! Send them all. Ten o’clock. We’ll seat them by neighbourhood." } },
+            "text": { "en": "Directions, mostly. We’ve started sending them to you for coffee.", "it": "La strada, quasi sempre. Abbiamo cominciato a mandarli da voi per il caffè.", "hy": "Հիմնականում՝ ճանապարհը։ Սկսել ենք նրանց սուրճի համար ձեզ մոտ ուղարկել։" },
+            "react": { "en": "Generous! Send them all. Ten o’clock. We’ll seat them by neighbourhood.", "it": "Che generosi! Mandateli tutti. Alle dieci. Li faremo sedere per quartiere.", "hy": "Ի՜նչ առատաձեռն եք։ Ուղարկեք բոլորին։ Ժամը տասին։ Կնստեցնենք ըստ թաղամասերի։" } },
           { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
-            "text": { "en": "They ask what it’s for. Nobody asks a coffee what it’s for." },
-            "react": { "en": "Ha. Nobody. A coffee is for the next sentence. Fine. That’s good." } },
+            "text": { "en": "They ask what it’s for. Nobody asks a coffee what it’s for.", "it": "Ci chiedono a cosa serve. Nessuno chiede a un caffè a cosa serve.", "hy": "Հարցնում են՝ ինչի՞ համար է։ Ոչ ոք սուրճին չի հարցնում՝ ինչի համար է։" },
+            "react": { "en": "Ha. Nobody. A coffee is for the next sentence. Fine. That’s good.", "it": "Ah. Nessuno. Il caffè serve per la frase dopo. Va bene. È buona.", "hy": "Հա։ Ոչ ոք։ Սուրճը հաջորդ նախադասության համար է։ Լավ։ Լավն է։" } },
           { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
-            "text": { "en": "They ask what a unit costs. Nobody’s ever asked what a cup costs." },
-            "react": { "en": "Because it’s FREE. Free is the most expensive thing in Venice." } }
+            "text": { "en": "They ask what a unit costs. Nobody’s ever asked what a cup costs.", "it": "Chiedono quanto costa un elemento. Nessuno ha mai chiesto quanto costa una tazza.", "hy": "Հարցնում են՝ միավորն ինչ արժե։ Ոչ ոք երբեք չի հարցրել՝ բաժակն ինչ արժե։" },
+            "react": { "en": "Because it’s FREE. Free is the most expensive thing in Venice.", "it": "Perché è GRATIS. A Venezia, gratis è la cosa più cara che ci sia.", "hy": "Որովհետև ԱՆՎՃԱՐ է։ Վենետիկում անվճարը ամենաթանկ բանն է։" } }
         ]
       }
     },
     {
       "move": "provoke",
       "even": {
-        "they": { "en": "Real question. Is hospitality a medium? We pour, you drink, you stay, you talk. Isn’t that more participatory than any procession?" },
+        "they": { "en": "Real question. Is hospitality a medium? We pour, you drink, you stay, you talk. Isn’t that more participatory than any procession?", "it": "Domanda seria. L’ospitalità è un medium? Noi versiamo, voi bevete, restate, parlate. Non è più partecipativo di qualsiasi processione?", "hy": "Լուրջ հարց։ Հյուրընկալությունն արտահայտչամիջո՞ց է։ Մենք լցնում ենք, դուք խմում եք, մնում, զրուցում։ Սա ավելի մասնակցային չէ՞, քան ցանկացած թափոր։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
-            "text": { "en": "Hospitality is the oldest medium. Ours walks it round the city and knocks." },
-            "react": { "en": "Knocking is good. Knocking is very Kampala. Next time knock here. With the Cross." } },
+            "text": { "en": "Hospitality is the oldest medium. Ours walks it round the city and knocks.", "it": "L’ospitalità è il medium più antico. La nostra fa il giro della città e bussa.", "hy": "Հյուրընկալությունն ամենահին արտահայտչամիջոցն է։ Մերը քայլում է քաղաքով մեկ ու դուռ թակում։" },
+            "react": { "en": "Knocking is good. Knocking is very Kampala. Next time knock here. With the Cross.", "it": "Bussare va bene. Bussare è molto Kampala. La prossima volta bussate qui. Con la Croce.", "hy": "Թակելը լավ է։ Թակելը շատ կամպալայական է։ Հաջորդ անգամ այստեղ թակեք։ Խաչով։" } },
           { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
-            "text": { "en": "Participatory for six minutes. Then everyone leaves to film the gold next door." },
-            "react": { "en": "Six minutes is a COFFEE. Next door is gold and mirrors. Different medium. Excellent neighbours." } },
+            "text": { "en": "Participatory for six minutes. Then everyone leaves to film the gold next door.", "it": "Partecipativo per sei minuti. Poi tutti vanno a filmare l’oro della porta accanto.", "hy": "Մասնակցային է վեց րոպե։ Հետո բոլորը գնում են կողքի ոսկին նկարելու։" },
+            "react": { "en": "Six minutes is a COFFEE. Next door is gold and mirrors. Different medium. Excellent neighbours.", "it": "Sei minuti sono un CAFFÈ. Accanto ci sono oro e specchi. Altro medium. Vicini eccellenti.", "hy": "Վեց րոպեն մի ՍՈՒՐՃ է։ Կողքը ոսկի ու հայելիներ են։ Ուրիշ արտահայտչամիջոց։ Հիանալի հարևաններ։" } },
           { "tac": "flatter", "plays": ["student","tourist"], "rapport": 2,
-            "text": { "en": "Our students came at ten and were still here at eleven. Best seminar of the week." },
-            "react": { "en": "Of course. A cup is a seminar. With better attendance." } }
+            "text": { "en": "Our students came at ten and were still here at eleven. Best seminar of the week.", "it": "Studenti arrivati alle dieci, ancora qui alle undici. Il miglior seminario della settimana.", "hy": "Մեր ուսանողները եկան ժամը տասին ու տասնմեկին դեռ այստեղ էին։ Շաբաթվա լավագույն սեմինարն էր։" },
+            "react": { "en": "Of course. A cup is a seminar. With better attendance.", "it": "Certo. Una tazza è un seminario. Con più presenze.", "hy": "Իհարկե։ Բաժակը սեմինար է։ Ավելի լավ հաճախելիությամբ։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They hold a cup out to you as if it were the counter-argument." },
-        "they": { "en": "Hospitality IS a medium! Pour, sit, talk. Seven artists, one table. That beats a procession that never stops. Who here disagrees? Have a cup." },
+        "tell": { "en": "They hold a cup out to you as if it were the counter-argument.", "it": "Vi porge una tazza, come fosse la controargomentazione.", "hy": "Բաժակ է մեկնում ձեզ, կարծես դա հակափաստարկ լինի։" },
+        "they": { "en": "Hospitality IS a medium! Pour, sit, talk. Seven artists, one table. That beats a procession that never stops. Who here disagrees? Have a cup.", "it": "L’ospitalità È un medium! Versare, sedersi, parlare. Sette artisti, un tavolo. Batte una processione che non si ferma mai. Chi non è d’accordo? Una tazza.", "hy": "Հյուրընկալությունը ՀԵՆՑ արտահայտչամիջոց է։ Լցնել, նստել, զրուցել։ Յոթ արվեստագետ, մեկ սեղան։ Դա ավելին է, քան չկանգնող թափորը։ Ո՞վ համաձայն չէ։ Բաժակ վերցրեք։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
-            "text": { "en": "Ours never stops because the Cross won’t fit anywhere you can sit." },
-            "react": { "en": "Then lean it by the door. We’ll pour for the Cross. Nobody leaves Kampala empty-handed." } },
+            "text": { "en": "Ours never stops because the Cross won’t fit anywhere you can sit.", "it": "La nostra non si ferma perché la Croce non entra dove ci si siede.", "hy": "Մերը չի կանգնում, որովհետև Խաչը չի տեղավորվում ոչ մի տեղ, ուր կարելի է նստել։" },
+            "react": { "en": "Then lean it by the door. We’ll pour for the Cross. Nobody leaves Kampala empty-handed.", "it": "Allora appoggiatela alla porta. Versiamo anche per la Croce. Da Kampala nessuno se ne va a mani vuote.", "hy": "Ուրեմն հենեք դռան մոտ։ Խաչի համար էլ կլցնենք։ Կամպալայից ոչ ոք դատարկ ձեռքով չի հեռանում։" } },
           { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
-            "text": { "en": "A collector took a second cup and asked if the pot is editioned." },
-            "react": { "en": "Not editioned. Although for the right home… no. No. The pot stays." } },
+            "text": { "en": "A collector took a second cup and asked if the pot is editioned.", "it": "Un collezionista, alla seconda tazza, ha chiesto se la caffettiera è numerata.", "hy": "Մի կոլեկցիոներ երկրորդ բաժակից հետո հարցրեց՝ սրճամանը համարակալվա՞ծ է։" },
+            "react": { "en": "Not editioned. Although for the right home… no. No. The pot stays.", "it": "Non è numerata. Anche se, per la casa giusta… no. No. La caffettiera resta.", "hy": "Համարակալված չէ։ Թեև ճիշտ տան համար… ոչ։ Ոչ։ Սրճամանը մնում է։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "We disagree. But we’ll take the cup." },
-            "react": { "en": "Disagreeing over a cup is a conversation. That’s the work. You’re IN the work now." } },
+            "text": { "en": "We disagree. But we’ll take the cup.", "it": "Non siamo d’accordo. Ma la tazza la prendiamo.", "hy": "Համաձայն չենք։ Բայց բաժակը կվերցնենք։" },
+            "react": { "en": "Disagreeing over a cup is a conversation. That’s the work. You’re IN the work now.", "it": "Litigare davanti a una tazza è conversazione. È questa l’opera. Ora ci siete DENTRO.", "hy": "Բաժակի շուրջ վիճելը զրույց է։ Դա է գործը։ Հիմա դուք գործի ՄԵՋ եք։" } },
           { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "You’re handing us coffee instead of an answer." },
-            "react": { "en": "The coffee IS the answer. Read the wall text. Paragraph two. It’s mostly coffee." } }
+            "text": { "en": "You’re handing us coffee instead of an answer.", "it": "Ci date un caffè invece di una risposta.", "hy": "Պատասխանի փոխարեն սուրճ եք մեկնում։" },
+            "react": { "en": "The coffee IS the answer. Read the wall text. Paragraph two. It’s mostly coffee.", "it": "Il caffè È la risposta. Leggete il testo di sala. Secondo paragrafo. È quasi tutto caffè.", "hy": "Սուրճը ՀԵՆՑ պատասխանն է։ Կարդացեք պատի տեքստը։ Երկրորդ պարբերությունը։ Հիմնականում սուրճ է։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Let’s ask! Who came for the art and stayed for the coffee? Hands! And who followed a Cross here today? Ah. One student. Sweet." },
+        "they": { "en": "Let’s ask! Who came for the art and stayed for the coffee? Hands! And who followed a Cross here today? Ah. One student. Sweet.", "it": "Chiediamolo! Chi è venuto per l’arte ed è rimasto per il caffè? Mani! E chi oggi ha seguito una Croce fin qui? Ah. Uno studente. Carino.", "hy": "Հարցնե՜նք։ Ո՞վ եկավ արվեստի համար ու մնաց սուրճի համար։ Ձեռքե՜րը։ Իսկ ո՞վ է այսօր Խաչի հետևից եկել։ Ա՜։ Մեկ ուսանող։ Անուշ է։" },
         "replies": [
           { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
-            "text": { "en": "Lovely. Now, who can name all seven artists? Go." },
-            "react": { "en": "Nobody remembers seven names on the first cup. That’s why there’s a second." } },
+            "text": { "en": "Lovely. Now, who can name all seven artists? Go.", "it": "Bello. Ora, chi sa i nomi di tutti e sette? Via.", "hy": "Հրաշալի է։ Իսկ հիմա ո՞վ կթվարկի յոթ արվեստագետին էլ։ Սկսեք։" },
+            "react": { "en": "Nobody remembers seven names on the first cup. That’s why there’s a second.", "it": "Alla prima tazza nessuno ricorda sette nomi. Per questo c’è la seconda.", "hy": "Առաջին բաժակից ոչ ոք յոթ անուն չի հիշում։ Դրա համար էլ կա երկրորդը։" } },
           { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
-            "text": { "en": "Hands down, everyone. You’ll spill." },
-            "react": { "en": "Ha! Yes. Cups first, democracy second. House rules." } },
+            "text": { "en": "Hands down, everyone. You’ll spill.", "it": "Giù le mani, tutti. Vi rovesciate il caffè.", "hy": "Ձեռքերն իջեցրեք, բոլորդ։ Կթափեք։" },
+            "react": { "en": "Ha! Yes. Cups first, democracy second. House rules.", "it": "Ah! Sì. Prima le tazze, poi la democrazia. Regole della casa.", "hy": "Հա՜։ Այո։ Նախ բաժակներ, հետո ժողովրդավարություն։ Տան կանոն։" } },
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "A room that stays a whole hour is every curator’s dream. On the Riva, of all places." },
-            "react": { "en": "On the RIVA. With the vaporetto honking. A whole hour. Put that in the catalogue." } }
+            "text": { "en": "A room that stays a whole hour is every curator’s dream. On the Riva, of all places.", "it": "Un pubblico che resta un’ora intera è il sogno di ogni curatore. E sulla Riva, poi.", "hy": "Մի ամբողջ ժամ մնացող դահլիճն ամեն համադրողի երազանքն է։ Այն էլ՝ Ռիվայի վրա։" },
+            "react": { "en": "On the RIVA. With the vaporetto honking. A whole hour. Put that in the catalogue.", "it": "Sulla RIVA. Col vaporetto che suona. Un’ora intera. Mettetelo nel catalogo.", "hy": "ՌԻՎԱՅԻ վրա։ Վապորետտոյի ազդանշանների տակ։ Մի ամբողջ ժամ։ Գրեք դա կատալոգում։" } }
         ]
       }
     },
     {
       "move": "confide",
       "even": {
-        "they": { "en": "Between us, family to family: we hardly got reviews. People list us, nobody argues. What’s the worst anyone has said about yours?" },
+        "they": { "en": "Between us, family to family: we hardly got reviews. People list us, nobody argues. What’s the worst anyone has said about yours?", "it": "Tra noi, da famiglia a famiglia: di recensioni quasi niente. Ci elencano, nessuno discute. Qual è la cosa peggiore che hanno detto del vostro?", "hy": "Մեր մեջ ասած, ընտանիքից ընտանիք՝ գրախոսություն համարյա չունեցանք։ Մեզ թվարկում են, ոչ ոք չի վիճում։ Ձեր մասին ամենավատն ի՞նչ են ասել։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "That a walk is not a pavilion. We’re thinking of printing it on a unit." },
-            "react": { "en": "On plaster! Okay, we’re stealing that. “A coffee is not a pavilion.” In capitals." } },
+            "text": { "en": "That a walk is not a pavilion. We’re thinking of printing it on a unit.", "it": "Che una passeggiata non è un padiglione. Pensiamo di stamparlo su un elemento.", "hy": "Որ զբոսանքը տաղավար չէ։ Մտածում ենք դա տպել մի միավորի վրա։" },
+            "react": { "en": "On plaster! Okay, we’re stealing that. “A coffee is not a pavilion.” In capitals.", "it": "Sul gesso! Va bene, ve la rubiamo. «Un caffè non è un padiglione.» In maiuscolo.", "hy": "Գիպսի՜ վրա։ Լավ, գողանում ենք։ «Սուրճը տաղավար չէ»։ Մեծատառերով։" } },
           { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
-            "text": { "en": "Nobody arguing sounds restful. Everyone argues with us. Mostly about the calli." },
-            "react": { "en": "Ha! Come and argue here. We’ll pour. Arguments are better with milk." } },
+            "text": { "en": "Nobody arguing sounds restful. Everyone argues with us. Mostly about the calli.", "it": "Nessuno che discute: che riposo. Con noi discutono tutti. Soprattutto sulle calli.", "hy": "Երբ ոչ ոք չի վիճում, հանգստացնող է։ Մեզ հետ բոլորն են վիճում։ Հիմնականում՝ նրբանցքների մասին։" },
+            "react": { "en": "Ha! Come and argue here. We’ll pour. Arguments are better with milk.", "it": "Ah! Venite a discutere qui. Versiamo noi. Le discussioni vengono meglio col latte.", "hy": "Հա՜։ Եկեք այստեղ վիճեք։ Մենք կլցնենք։ Վեճերը կաթով ավելի համեղ են։" } },
           { "tac": "counter", "plays": ["critic"], "rapport": -2,
-            "text": { "en": "Nobody argues with a brochure. They just take one." },
-            "react": { "en": "Ouch. Strong. Like Robusta. I’ll count that as a review. Finally." } }
+            "text": { "en": "Nobody argues with a brochure. They just take one.", "it": "Nessuno discute con una brochure. La prende e basta.", "hy": "Գովազդային գրքույկի հետ ոչ ոք չի վիճում։ Պարզապես վերցնում են։" },
+            "react": { "en": "Ouch. Strong. Like Robusta. I’ll count that as a review. Finally.", "it": "Ahi. Forte. Come la Robusta. La conto come recensione. Finalmente.", "hy": "Վա՜յ։ Թունդ է։ Ռոբուստայի պես։ Դա կհամարեմ գրախոսություն։ Վերջապես։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They pour a cup for themselves and just hold it." },
-        "they": { "en": "Okay, off the record. Hardly a review. People list us and walk on to the gold. You get crowds, critics, students. What do you DO?" },
+        "tell": { "en": "They pour a cup for themselves and just hold it.", "it": "Si versa una tazza e la tiene lì, in mano.", "hy": "Իր համար մի բաժակ է լցնում ու պարզապես բռնած պահում։" },
+        "they": { "en": "Okay, off the record. Hardly a review. People list us and walk on to the gold. You get crowds, critics, students. What do you DO?", "it": "Va bene, detto tra noi. Quasi nessuna recensione. Ci elencano e passano all’oro. Voi avete folle, critici, studenti. Cosa FATE?", "hy": "Լավ, մեր մեջ ասած։ Գրախոսություն համարյա չկա։ Մեզ թվարկում են ու գնում ոսկու մոտ։ Ձեզ մոտ ամբոխներ են, քննադատներ, ուսանողներ։ Ի՞նչ եք ԱՆՈՒՄ։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "It’s the students. They tell everyone. Loudly. In four languages." },
-            "react": { "en": "Students! We need some of those. Can we borrow them at ten tomorrow?" } },
+            "text": { "en": "It’s the students. They tell everyone. Loudly. In four languages.", "it": "Sono gli studenti. Lo raccontano a tutti. Ad alta voce. In quattro lingue.", "hy": "Ուսանողներն են։ Բոլորին պատմում են։ Բարձրաձայն։ Չորս լեզվով։" },
+            "react": { "en": "Students! We need some of those. Can we borrow them at ten tomorrow?", "it": "Studenti! Ce ne servono. Ce li prestate domani alle dieci?", "hy": "Ուսանողնե՜ր։ Մեզ էլ են պետք։ Վաղը ժամը տասին պարտքով կտա՞ք։" } },
           { "tac": "quip", "plays": ["tourist"], "rapport": 1,
-            "text": { "en": "Free coffee every day and no reviews? Critics never write about what they enjoy." },
-            "react": { "en": "HA. True. They only review what they suffer. Pour them something bitter next time." } },
+            "text": { "en": "Free coffee every day and no reviews? Critics never write about what they enjoy.", "it": "Caffè gratis ogni giorno e niente recensioni? I critici non scrivono mai di ciò che si godono.", "hy": "Ամեն օր անվճար սուրճ, ու ոչ մի գրախոսությո՞ւն։ Քննադատները չեն գրում այն մասին, ինչ վայելում են։" },
+            "react": { "en": "HA. True. They only review what they suffer. Pour them something bitter next time.", "it": "AH. Vero. Recensiscono solo ciò che soffrono. La prossima volta versiamo qualcosa di amaro.", "hy": "ՀԱ։ Ճիշտ է։ Գրում են միայն այն մասին, ինչից տանջվում են։ Հաջորդ անգամ մի դառը բան կլցնենք։" } },
           { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "It helps to make something nobody has to taste to understand." },
-            "react": { "en": "…Was that a compliment? It tasted like one. Then it didn’t." } },
+            "text": { "en": "It helps to make something nobody has to taste to understand.", "it": "Aiuta fare qualcosa che non serve assaggiare per capire.", "hy": "Օգնում է, երբ ստեղծում ես մի բան, որ հասկանալու համար համտեսել պետք չէ։" },
+            "react": { "en": "…Was that a compliment? It tasted like one. Then it didn’t.", "it": "…Era un complimento? Sapeva di complimento. Poi non più.", "hy": "…Դա հաճոյախոսությո՞ւն էր։ Սկզբում այդպիսի համ ուներ։ Հետո՝ ոչ։" } },
           { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
-            "text": { "en": "You’ve held that cup a whole minute without drinking. That’s the review." },
-            "react": { "en": "It’s cooling. Coffee needs time. So does a pavilion. Come back in October." } }
+            "text": { "en": "You’ve held that cup a whole minute without drinking. That’s the review.", "it": "Tenete quella tazza da un minuto senza bere. Ecco la recensione.", "hy": "Մի ամբողջ րոպե այդ բաժակը բռնած եք ու չեք խմում։ Ահա և գրախոսությունը։" },
+            "react": { "en": "It’s cooling. Coffee needs time. So does a pavilion. Come back in October.", "it": "Si sta raffreddando. Il caffè vuole tempo. Anche un padiglione. Tornate a ottobre.", "hy": "Սառչում է։ Սուրճը ժամանակ է ուզում։ Տաղավարն էլ։ Եկեք հոկտեմբերին։" } }
         ]
       },
       "behind": {
-        "they": { "en": "We’re all friends here, a cup in every hand. And you, walkers? All day on foot, no table, no cup. Doesn’t it get lonely out there?" },
+        "they": { "en": "We’re all friends here, a cup in every hand. And you, walkers? All day on foot, no table, no cup. Doesn’t it get lonely out there?", "it": "Qui siamo tutti amici, una tazza in ogni mano. E voi, camminatori? Tutto il giorno a piedi, niente tavolo, niente tazza. Non vi sentite soli, là fuori?", "hy": "Այստեղ բոլորս ընկերներ ենք, ամեն ձեռքում՝ բաժակ։ Իսկ դուք, քայլողնե՞ր։ Ամբողջ օրը ոտքով, ոչ սեղան, ոչ բաժակ։ Այնտեղ միայնակ չե՞ք զգում։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Never. A bar on the Fondamenta brings us coffee whenever the Cross gets stuck. It gets stuck a lot." },
-            "react": { "en": "That bar understands art. Give me its name. We’re sending them beans." } },
+            "text": { "en": "Never. A bar on the Fondamenta brings us coffee whenever the Cross gets stuck. It gets stuck a lot.", "it": "Mai. Un bar sulla Fondamenta ci porta il caffè ogni volta che la Croce si incastra. Si incastra spesso.", "hy": "Երբեք։ Ֆոնդամենտայի մի բար մեզ սուրճ է բերում, երբ Խաչը խրվում է։ Իսկ այն հաճախ է խրվում։" },
+            "react": { "en": "That bar understands art. Give me its name. We’re sending them beans.", "it": "Quel bar capisce l’arte. Datemi il nome. Gli mandiamo i chicchi.", "hy": "Այդ բարն արվեստից հասկանում է։ Անունը տվեք։ Սուրճի հատիկներ կուղարկենք։" } },
           { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
-            "text": { "en": "Lonely? Two collectors walked with us this morning. Lonely would be nice." },
-            "react": { "en": "Two collectors, on FOOT? Bring them at ten. They’ll want to sit down." } },
+            "text": { "en": "Lonely? Two collectors walked with us this morning. Lonely would be nice.", "it": "Soli? Stamattina due collezionisti hanno camminato con noi. Essere soli sarebbe bello.", "hy": "Միայնա՞կ։ Այսօր առավոտյան երկու կոլեկցիոներ մեզ հետ քայլեցին։ Միայնակ լինելը լավ կլիներ։" },
+            "react": { "en": "Two collectors, on FOOT? Bring them at ten. They’ll want to sit down.", "it": "Due collezionisti, A PIEDI? Portateli alle dieci. Vorranno sedersi.", "hy": "Երկու կոլեկցիոներ՝ ՈՏՔՈ՞Վ։ Բերեք ժամը տասին։ Նստել կուզենան։" } },
           { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "We had a coffee once. In 2019." },
-            "react": { "en": "2019! Sit. Sit down. Nobody leaves Kampala like this." } }
+            "text": { "en": "We had a coffee once. In 2019.", "it": "Un caffè, una volta. Nel 2019.", "hy": "Մի անգամ սուրճ խմել ենք։ 2019-⁠ին։" },
+            "react": { "en": "2019! Sit. Sit down. Nobody leaves Kampala like this.", "it": "Il 2019! Sedetevi. Subito. Da Kampala nessuno se ne va così.", "hy": "2019-⁠ի՞ն։ Նստեք։ Անմիջապես։ Կամպալայից ոչ ոք այսպես չի հեռանում։" } }
         ]
       }
     }
   ],
   "end": {
-    "both": { "en": "The crowd follows the Cross, and they follow it with a tray. Aram gets a bag of beans and a card: “Come to Kampala. Bring the students.”" },
-    "friends": { "en": "The crowd drifts back for a refill. They walk you to the Riva anyway: “Ten tomorrow. I’ll save you the good cups.”" },
-    "room": { "en": "The crowd is yours. They pour themselves a long one and read their own wall text again, slowly." },
-    "cold": { "en": "“Decaf,” they say, to nobody, and carry the tray inside. That’s coffee hour gone for the rest of the Biennale." },
-    "lost": { "en": "Twelve hands, twelve cups. They raise a toast to Kampala. The Cross waits outside, uncaffeinated." },
-    "draw": { "en": "A vaporetto honks. Everyone looks at the lagoon. The coffee goes cold; nobody won and nobody spilled." }
+    "both": { "en": "The crowd follows the Cross, and they follow it with a tray. Aram gets a bag of beans and a card: “Come to Kampala. Bring the students.”", "it": "La folla segue la Croce, e l’Uganda la segue con un vassoio. Ad Aram, chicchi in un sacchetto e un biglietto: «Venite a Kampala. Portate gli studenti.»", "hy": "Ամբոխը հետևում է Խաչին, իսկ նա՝ սկուտեղով։ Արամին տալիս են մի տոպրակ սուրճ ու այցեքարտ՝ «Եկեք Կամպալա։ Ուսանողներին էլ բերեք»։" },
+    "friends": { "en": "The crowd drifts back for a refill. They walk you to the Riva anyway: “Ten tomorrow. I’ll save you the good cups.”", "it": "La folla torna per un altro giro. L’Uganda vi accompagna comunque alla Riva: «Domani alle dieci. Vi tengo le tazze buone.»", "hy": "Ամբոխը վերադառնում է նոր բաժակի համար։ Նա, միևնույն է, ձեզ ուղեկցում է մինչև Ռիվա՝ «Վաղը ժամը տասին։ Լավ բաժակները ձեզ կպահեմ»։" },
+    "room": { "en": "The crowd is yours. They pour themselves a long one and read their own wall text again, slowly.", "it": "La folla è vostra. L’Uganda si versa un caffè lungo e rilegge il proprio testo di sala, piano piano.", "hy": "Ամբոխը ձերն է։ Նա իր համար մի մեծ բաժակ է լցնում ու դանդաղ վերընթերցում սեփական պատի տեքստը։" },
+    "cold": { "en": "“Decaf,” they say, to nobody, and carry the tray inside. That’s coffee hour gone for the rest of the Biennale.", "it": "«Decaffeinato», dice l’Uganda, a nessuno, e riporta dentro il vassoio. Addio ora del caffè, per tutta la Biennale.", "hy": "«Առանց կոֆեինի»,— ասում է նա ոչ մեկին ու սկուտեղը ներս տանում։ Մինչև Բիենալեի վերջ սուրճի ժամ այլևս չկա։" },
+    "lost": { "en": "Twelve hands, twelve cups. They raise a toast to Kampala. The Cross waits outside, uncaffeinated.", "it": "Dodici mani, dodici tazze. L’Uganda brinda a Kampala. La Croce aspetta fuori, senza caffeina.", "hy": "Տասներկու ձեռք, տասներկու բաժակ։ Նա կենաց է խմում Կամպալայի համար։ Խաչը սպասում է դրսում՝ առանց կոֆեինի։" },
+    "draw": { "en": "A vaporetto honks. Everyone looks at the lagoon. The coffee goes cold; nobody won and nobody spilled.", "it": "Un vaporetto suona. Tutti guardano la laguna. Il caffè si fredda: non ha vinto nessuno e nessuno l’ha rovesciato.", "hy": "Վապորետտոն ազդանշան է տալիս։ Բոլորը նայում են ծովածոցին։ Սուրճը սառչում է՝ ոչ ոք չհաղթեց, ոչ ոք չթափեց։" }
   }
 }

@@ -3,10 +3,14 @@
   "version": 2,
   "note": "The durational painter-in-residence (Merike Estna): calm, always mid-task, trails off to finish a stroke; says living, becoming, care, maintenance; never ‘finished’, ‘masterpiece’ or ‘genius’. Rattled, they pick up a brush, recite the opening days and remind you it isn’t done. Jokes stay on the painting, ladder, buckets, tiles, hoop and ceiling; never family or motherhood, never politics.",
   "where": {
-    "en": "Outside the Estonian Pavilion, a church door off Via Garibaldi"
+    "en": "Outside the Estonian Pavilion, a church door off Via Garibaldi",
+    "it": "Davanti al Padiglione Estonia, una porta di chiesa vicino a Via Garibaldi",
+    "hy": "Էստոնիայի տաղավարի դիմաց՝ եկեղեցու դուռ Վիա Գարիբալդիի մոտ"
   },
   "intro": {
-    "en": "the Estonian Pavilion’s curator"
+    "en": "the Estonian Pavilion’s curator",
+    "it": "chi cura il Padiglione Estonia",
+    "hy": "Էստոնիայի տաղավարի համադրողը"
   },
   "crowd": ["tourist","tourist","tourist","influencer","influencer","critic","critic","student","student","student","collector","curator"],
   "stages": [
@@ -14,7 +18,9 @@
       "move": "welcome",
       "even": {
         "they": {
-          "en": "Oh, hello. Come in, come in, mind the buckets. We’re mid-stroke. We’re always mid-stroke. Is that plaster? Still wet? Lovely. So are we."
+          "en": "Oh, hello. Come in, come in, mind the buckets. We’re mid-stroke. We’re always mid-stroke. Is that plaster? Still wet? Lovely. So are we.",
+          "it": "Oh, salve. Entrate, entrate, attenti ai secchi. Siamo a metà pennellata. Siamo sempre a metà pennellata. È gesso? Ancora fresco? Bello. Anche noi.",
+          "hy": "Օ՜, բարև։ Ներս եկեք, ներս եկեք, զգույշ՝ դույլերը։ Վրձնահարվածի կեսին ենք։ Միշտ վրձնահարվածի կեսին ենք։ Գիպս է՞։ Դեռ թա՞ց։ Սիրուն է։ Մենք էլ։"
         },
         "replies": [
           {
@@ -25,10 +31,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "We came in May and again in October. It had changed. So had we."
+              "en": "We came in May and again in October. It had changed. So had we.",
+              "it": "Siamo venuti a maggio e di nuovo a ottobre. Era cambiato. Anche noi.",
+              "hy": "Եկանք մայիսին ու նորից հոկտեմբերին։ Փոխվել էր։ Մենք էլ։"
             },
             "react": {
-              "en": "So had you. Yes. That’s the work. Not the wall. The coming back."
+              "en": "So had you. Yes. That’s the work. Not the wall. The coming back.",
+              "it": "Anche voi. Sì. È quella l’opera. Non la parete. Il ritorno.",
+              "hy": "Դուք էլ։ Այո։ Դա է գործը։ Ոչ թե պատը։ Վերադառնալը։"
             }
           },
           {
@@ -39,10 +49,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "We’d come in, but the Cross won’t fit through a church door. It’s tried."
+              "en": "We’d come in, but the Cross won’t fit through a church door. It’s tried.",
+              "it": "Entreremmo, ma la Croce dalla porta di una chiesa non passa. Ci ha provato.",
+              "hy": "Կմտնեինք, բայց Խաչը եկեղեցու դռնից չի անցնում։ Փորձել է։"
             },
             "react": {
-              "en": "Churches are used to crosses. This one’s a gym now. It might let you in for a layup."
+              "en": "Churches are used to crosses. This one’s a gym now. It might let you in for a layup.",
+              "it": "Le chiese ci sono abituate, alle croci. Questa ora è una palestra. Magari vi lascia fare un terzo tempo.",
+              "hy": "Եկեղեցիները խաչերին սովոր են։ Այս մեկը հիմա մարզասրահ է։ Գուցե թույլ տա մի նետում անել։"
             }
           },
           {
@@ -53,10 +67,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Still wet? Our plaster dries. That’s the point of plaster."
+              "en": "Still wet? Our plaster dries. That’s the point of plaster.",
+              "it": "Ancora fresco? Il nostro gesso asciuga. È il senso del gesso.",
+              "hy": "Դեռ թա՞ց։ Մեր գիպսը չորանում է։ Գիպսի իմաստը դա է։"
             },
             "react": {
-              "en": "Drying is becoming, with a deadline. We don’t do deadlines. We do Wednesday to Sunday."
+              "en": "Drying is becoming, with a deadline. We don’t do deadlines. We do Wednesday to Sunday.",
+              "it": "Asciugare è divenire, con una scadenza. Noi le scadenze non le facciamo. Facciamo da mercoledì a domenica.",
+              "hy": "Չորանալը դառնալ է՝ վերջնաժամկետով։ Մենք վերջնաժամկետ չունենք։ Մենք ունենք չորեքշաբթիից կիրակի։"
             }
           }
         ]
@@ -66,7 +84,9 @@
       "move": "flex",
       "even": {
         "they": {
-          "en": "Twenty-two metres. Twenty-five thousand tiles, every one by hand. Five days a week, all season, in public. And yours? How long does a unit take? An… afternoon?"
+          "en": "Twenty-two metres. Twenty-five thousand tiles, every one by hand. Five days a week, all season, in public. And yours? How long does a unit take? An… afternoon?",
+          "it": "Ventidue metri. Venticinquemila piastrelle, tutte a mano. Cinque giorni a settimana, tutta la stagione, in pubblico. E voi? Quanto ci vuole per un elemento? Un… pomeriggio?",
+          "hy": "Քսաներկու մետր։ Քսանհինգ հազար սալիկ, ամեն մեկը՝ ձեռքով։ Շաբաթը հինգ օր, ամբողջ սեզոն, հանրության առաջ։ Իսկ դո՞ւք։ Միավորն ինչքա՞ն է տևում։ Մի… կեսօր։"
         },
         "replies": [
           {
@@ -77,10 +97,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "A unit takes an afternoon. A walk takes a city. The making just moved outside."
+              "en": "A unit takes an afternoon. A walk takes a city. The making just moved outside.",
+              "it": "Un elemento, un pomeriggio. Una passeggiata, una città. Il fare si è solo spostato fuori.",
+              "hy": "Միավորը՝ մի կեսօր։ Զբոսանքը՝ մի քաղաք։ Ստեղծելը պարզապես դուրս է տեղափոխվել։"
             },
             "react": {
-              "en": "The making moved outside. Yes. Maintenance in the street. Ukeles would have carried a unit."
+              "en": "The making moved outside. Yes. Maintenance in the street. Ukeles would have carried a unit.",
+              "it": "Il fare spostato fuori. Sì. Manutenzione in strada. Ukeles un elemento l’avrebbe portato.",
+              "hy": "Ստեղծելը դուրս է տեղափոխվել։ Այո։ Խնամք՝ փողոցում։ Յուքելեսը միավոր կտաներ։"
             }
           },
           {
@@ -91,10 +115,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "An afternoon, and then it’s done. We recommend it. You get to go home."
+              "en": "An afternoon, and then it’s done. We recommend it. You get to go home.",
+              "it": "Un pomeriggio, ed è finito. Ve lo consigliamo. Si torna a casa.",
+              "hy": "Մի կեսօր, ու պատրաստ է։ Խորհուրդ ենք տալիս։ Տուն ես գնում։"
             },
             "react": {
-              "en": "Done. Hm. We don’t use that word in here. It upsets the wall."
+              "en": "Done. Hm. We don’t use that word in here. It upsets the wall.",
+              "it": "Finito. Mm. Qui dentro quella parola non la usiamo. La parete si agita.",
+              "hy": "Պատրաստ։ Հմ։ Այստեղ այդ բառը չենք օգտագործում։ Պատը նեղվում է։"
             }
           },
           {
@@ -104,20 +132,28 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Twelve students, a bucket and a radio. It goes faster with the radio."
+              "en": "Twelve students, a bucket and a radio. It goes faster with the radio.",
+              "it": "Dodici studenti, un secchio e una radio. Con la radio si fa prima.",
+              "hy": "Տասներկու ուսանող, մի դույլ ու ռադիո։ Ռադիոյով ավելի արագ է։"
             },
             "react": {
-              "en": "A radio. Yes. We have a basketball hoop. It doesn’t help, but it watches."
+              "en": "A radio. Yes. We have a basketball hoop. It doesn’t help, but it watches.",
+              "it": "Una radio. Sì. Noi abbiamo un canestro. Non aiuta, ma guarda.",
+              "hy": "Ռադիո։ Այո։ Մենք բասկետբոլի օղակ ունենք։ Չի օգնում, բայց նայում է։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "You see, a painting is most alive while it’s being born. Not on a wall, not in a crate. Here. Now. Wet. Your units… set. And then? They’re just… there."
+          "en": "You see, a painting is most alive while it’s being born. Not on a wall, not in a crate. Here. Now. Wet. Your units… set. And then? They’re just… there.",
+          "it": "Vedete, un dipinto è più vivo mentre nasce. Non su una parete, non in una cassa. Qui. Ora. Fresco. I vostri elementi… fanno presa. E poi? Stanno… lì.",
+          "hy": "Տեսնո՞ւմ եք, նկարը ամենակենդանին է, երբ ծնվում է։ Ոչ պատին, ոչ արկղում։ Այստեղ։ Հիմա։ Թաց։ Իսկ ձեր միավորները… պնդանում են։ Հետո՞։ Պարզապես… կան։"
         },
         "tell": {
-          "en": "They pick up a brush mid-sentence and add a stroke to make the point."
+          "en": "They pick up a brush mid-sentence and add a stroke to make the point.",
+          "it": "A metà frase prende un pennello e aggiunge una pennellata, per chiarire.",
+          "hy": "Նախադասության կեսին վրձին է վերցնում ու մի հարված ավելացնում՝ միտքն ընդգծելու։"
         },
         "replies": [
           {
@@ -128,10 +164,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "A museum director asked us if the whole wall could travel. Twenty-two metres. They went pale."
+              "en": "A museum director asked us if the whole wall could travel. Twenty-two metres. They went pale.",
+              "it": "Un direttore di museo ci ha chiesto se può viaggiare tutta la parete. Ventidue metri. È impallidito.",
+              "hy": "Թանգարանի մի տնօրեն հարցրեց՝ ամբողջ պատը կարո՞ղ է ճամփորդել։ Քսաներկու մետր։ Գունատվեց։"
             },
             "react": {
-              "en": "The whole wall. Yes. That’s the dream. Which museum? No, don’t. Let it dry first. It won’t."
+              "en": "The whole wall. Yes. That’s the dream. Which museum? No, don’t. Let it dry first. It won’t.",
+              "it": "Tutta la parete. Sì. È il sogno. Quale museo? No, aspettate. Che si asciughi prima. Non succederà.",
+              "hy": "Ամբողջ պատը։ Այո։ Դա է երազանքը։ Ո՞ր թանգարանը։ Ոչ, սպասեք։ Թող նախ չորանա։ Չի չորանա։"
             }
           },
           {
@@ -141,10 +181,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "They’re just there. It’s their best quality."
+              "en": "They’re just there. It’s their best quality.",
+              "it": "Stanno lì e basta. È la loro qualità migliore.",
+              "hy": "Պարզապես կան։ Դա նրանց լավագույն հատկությունն է։"
             },
             "react": {
-              "en": "Just there. Hm. Very calm. We could learn from your units. We won’t. But we could."
+              "en": "Just there. Hm. Very calm. We could learn from your units. We won’t. But we could.",
+              "it": "Lì e basta. Mm. Molto calmi. Potremmo imparare dai vostri elementi. Non lo faremo. Ma potremmo.",
+              "hy": "Պարզապես կան։ Հմ։ Շատ հանգիստ։ Կարող էինք սովորել ձեր միավորներից։ Չենք սովորի։ Բայց կարող էինք։"
             }
           },
           {
@@ -155,10 +199,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "It’s wonderful you’ve found a way never to have to finish."
+              "en": "It’s wonderful you’ve found a way never to have to finish.",
+              "it": "È splendido che abbiate trovato un modo per non dover finire mai.",
+              "hy": "Հիասքանչ է, որ ճանապարհ եք գտել երբեք չավարտելու։"
             },
             "react": {
-              "en": "Never finishing is the hard part. Ask anyone who ever finished. They stopped."
+              "en": "Never finishing is the hard part. Ask anyone who ever finished. They stopped.",
+              "it": "Non finire è la parte difficile. Chiedete in giro: chi finisce, smette.",
+              "hy": "Չավարտելն է դժվարը։ Հարցրեք նրանց, ովքեր ավարտել են։ Կանգ են առել։"
             }
           },
           {
@@ -169,17 +217,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You added a stroke to win the point. Is that the work or the argument?"
+              "en": "You added a stroke to win the point. Is that the work or the argument?",
+              "it": "Avete aggiunto una pennellata per vincere il punto. È l’opera o la discussione?",
+              "hy": "Վրձնահարված ավելացրիք՝ վեճում հաղթելու համար։ Դա գո՞րծն է, թե՞ փաստարկը։"
             },
             "react": {
-              "en": "Both. Everything in here is the work. This too. Especially this. Mind the bucket."
+              "en": "Both. Everything in here is the work. This too. Especially this. Mind the bucket.",
+              "it": "Tutte e due. Qui dentro tutto è l’opera. Anche questo. Soprattutto questo. Attenti al secchio.",
+              "hy": "Երկուսն էլ։ Այստեղ ամեն ինչ գործն է։ Սա էլ։ Հատկապես սա։ Զգույշ՝ դույլը։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "See, everyone? A painting, alive, growing a metre a week. And there, plaster on a walk. Lovely. Very portable. A sketch, really. Before the real thing."
+          "en": "See, everyone? A painting, alive, growing a metre a week. And there, plaster on a walk. Lovely. Very portable. A sketch, really. Before the real thing.",
+          "it": "Visto, tutti? Un dipinto vivo, che cresce di un metro a settimana. E là, gesso a passeggio. Bello. Molto portatile. Uno schizzo, in fondo. Prima della cosa vera.",
+          "hy": "Տեսա՞ք, բոլորդ։ Կենդանի նկար, որ շաբաթը մեկ մետր է աճում։ Իսկ այնտեղ՝ զբոսնող գիպս։ Սիրուն է։ Շատ դյուրակիր։ Էսքիզ, իրականում։ Իսկականից առաջ։"
         },
         "replies": [
           {
@@ -189,10 +243,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "It is a sketch. We redo it every week. We never get it right."
+              "en": "It is a sketch. We redo it every week. We never get it right.",
+              "it": "È uno schizzo. Lo rifacciamo ogni settimana. Non ci viene mai bene.",
+              "hy": "Էսքիզ է։ Ամեն շաբաթ նորից ենք անում։ Երբեք չի ստացվում։"
             },
             "react": {
-              "en": "Never getting it right. That’s painting. Welcome. You’re painters now. Sorry."
+              "en": "Never getting it right. That’s painting. Welcome. You’re painters now. Sorry.",
+              "it": "Non venire mai bene. Questa è pittura. Benvenuti. Ora siete pittori. Ci dispiace.",
+              "hy": "Երբեք չստացվել։ Դա է նկարչությունը։ Բարի գալուստ։ Հիմա նկարիչ եք։ Ցավում ենք։"
             }
           },
           {
@@ -203,10 +261,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "A sketch people follow for three kilometres. Nobody follows a wall."
+              "en": "A sketch people follow for three kilometres. Nobody follows a wall.",
+              "it": "Uno schizzo che la gente segue per tre chilometri. Nessuno segue una parete.",
+              "hy": "Էսքիզ, որի հետևից երեք կիլոմետր են գնում։ Պատի հետևից ոչ ոք չի գնում։"
             },
             "react": {
-              "en": "People come back to a wall. Every week. Following is just coming back, faster."
+              "en": "People come back to a wall. Every week. Following is just coming back, faster.",
+              "it": "A una parete si ritorna. Ogni settimana. Seguire è solo ritornare, più in fretta.",
+              "hy": "Պատի մոտ վերադառնում են։ Ամեն շաբաթ։ Հետևելը պարզապես ավելի արագ վերադառնալն է։"
             }
           },
           {
@@ -217,10 +279,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "And when you leave in November, who looks after the painting?"
+              "en": "And when you leave in November, who looks after the painting?",
+              "it": "E quando a novembre ve ne andate, chi si occupa del dipinto?",
+              "hy": "Իսկ երբ նոյեմբերին գնաք, ո՞վ կխնամի նկարը։"
             },
             "react": {
-              "en": "It goes to sleep, rolled. Someone checks on it. Maintenance never ends. It just changes address."
+              "en": "It goes to sleep, rolled. Someone checks on it. Maintenance never ends. It just changes address.",
+              "it": "Va a dormire, arrotolato. Qualcuno passa a controllarlo. La cura non finisce. Cambia solo indirizzo.",
+              "hy": "Քնում է՝ գլորված։ Մեկը ստուգում է։ Խնամքը չի ավարտվում։ Պարզապես հասցեն է փոխում։"
             }
           }
         ]
@@ -230,7 +296,9 @@
       "move": "jab",
       "even": {
         "they": {
-          "en": "We love a walk. Labour, made visible. But so quick! There and gone. A critic called our painting a racket. Imagine what they’d call a walk."
+          "en": "We love a walk. Labour, made visible. But so quick! There and gone. A critic called our painting a racket. Imagine what they’d call a walk.",
+          "it": "Adoriamo le passeggiate. Lavoro reso visibile. Ma così veloce! Arriva e se ne va. Un critico ha chiamato il nostro dipinto una gran caciara. Figuratevi la passeggiata.",
+          "hy": "Զբոսանք սիրում ենք։ Տեսանելի դարձած աշխատանք։ Բայց այնքա՜ն արագ։ Եկավ ու գնաց։ Մի քննադատ մեր նկարը աղմուկ անվանեց։ Պատկերացրեք՝ զբոսանքն ինչ կանվաներ։"
         },
         "replies": [
           {
@@ -240,10 +308,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "A racket? It’s the one place in Venice we watched paint dry, and stayed."
+              "en": "A racket? It’s the one place in Venice we watched paint dry, and stayed.",
+              "it": "Caciara? L’unico posto a Venezia dove abbiamo visto asciugare la vernice, e siamo rimasti.",
+              "hy": "Աղմո՞ւկ։ Վենետիկի միակ տեղն է, ուր նայեցինք, թե ներկն ինչպես է չորանում, ու մնացինք։"
             },
             "react": {
-              "en": "Watched paint dry and stayed. Put that over the hoop. Best review we’ve had."
+              "en": "Watched paint dry and stayed. Put that over the hoop. Best review we’ve had.",
+              "it": "Guardato la vernice asciugare, e rimasti. Mettetelo sopra il canestro. La recensione migliore.",
+              "hy": "Նայեցինք՝ ինչպես է ներկը չորանում, ու մնացինք։ Գրեք օղակի վրա։ Լավագույն գրախոսականն է։"
             }
           },
           {
@@ -254,10 +326,14 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "They called it a racket because you took a basketball court. We just take the street."
+              "en": "They called it a racket because you took a basketball court. We just take the street.",
+              "it": "Ha detto caciara perché vi siete presi un campo da basket. Noi ci prendiamo solo la strada.",
+              "hy": "Աղմուկ ասաց, որովհետև բասկետբոլի դաշտ վերցրիք։ Մենք միայն փողոցն ենք վերցնում։"
             },
             "react": {
-              "en": "The court is still here. The hoop is still here. Nobody plays. It’s a little sad. And very beautiful."
+              "en": "The court is still here. The hoop is still here. Nobody plays. It’s a little sad. And very beautiful.",
+              "it": "Il campo c’è ancora. Il canestro c’è ancora. Nessuno gioca. È un po’ triste. E bellissimo.",
+              "hy": "Դաշտը դեռ այստեղ է։ Օղակը դեռ այստեղ է։ Ոչ ոք չի խաղում։ Մի քիչ տխուր է։ Ու շատ գեղեցիկ։"
             }
           },
           {
@@ -267,20 +343,28 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "A walk is a racket too. Ask anyone on the Riva."
+              "en": "A walk is a racket too. Ask anyone on the Riva.",
+              "it": "Anche una passeggiata è caciara. Chiedete sulla Riva.",
+              "hy": "Զբոսանքն էլ է աղմուկ։ Հարցրեք Ռիվայի վրա ցանկացածին։"
             },
             "react": {
-              "en": "The Riva is loud. Painting is quiet. Mostly. Except the ladder."
+              "en": "The Riva is loud. Painting is quiet. Mostly. Except the ladder.",
+              "it": "La Riva è rumorosa. La pittura è silenziosa. Quasi sempre. Tranne la scala.",
+              "hy": "Ռիվան աղմկոտ է։ Նկարչությունը լուռ է։ Հիմնականում։ Բացի սանդուղքից։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "Duration IS the work. Every day the same: climb, mix, stroke, step back. Since May. You walk for an afternoon and call it a practice? Process, please."
+          "en": "Duration IS the work. Every day the same: climb, mix, stroke, step back. Since May. You walk for an afternoon and call it a practice? Process, please.",
+          "it": "La durata È l’opera. Ogni giorno uguale: salire, mescolare, pennellata, un passo indietro. Da maggio. Voi camminate un pomeriggio e la chiamate pratica? Processo, prego.",
+          "hy": "Տևողությունն Է գործը։ Ամեն օր նույնը՝ բարձրանալ, խառնել, վրձնահարված, մի քայլ հետ։ Մայիսից։ Դուք մի կեսօր քայլում եք ու պրակտիկա՞ եք անվանում։ Պրոցես, խնդրում ենք։"
         },
         "tell": {
-          "en": "They keep glancing back at the wall, to check it hasn’t changed without them."
+          "en": "They keep glancing back at the wall, to check it hasn’t changed without them.",
+          "it": "Continua a lanciare occhiate alla parete, a controllare che non cambi in sua assenza.",
+          "hy": "Անընդհատ հետ է նայում պատին՝ ստուգելու, որ առանց իրեն չփոխվի։"
         },
         "replies": [
           {
@@ -291,10 +375,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "An afternoon a week since May is duration too. Ours just has bridges in it."
+              "en": "An afternoon a week since May is duration too. Ours just has bridges in it.",
+              "it": "Un pomeriggio a settimana da maggio è durata anche quella. La nostra ha i ponti.",
+              "hy": "Մայիսից շաբաթը մի կեսօրն էլ է տևողություն։ Մերը պարզապես կամուրջներ ունի։"
             },
             "react": {
-              "en": "Bridges in it. Hm. Duration with stairs. Fine. We have a ladder. It’s similar."
+              "en": "Bridges in it. Hm. Duration with stairs. Fine. We have a ladder. It’s similar.",
+              "it": "Con i ponti. Mm. Durata con gradini. E va bene. Noi abbiamo una scala. È simile.",
+              "hy": "Կամուրջներով։ Հմ։ Տևողություն՝ աստիճաններով։ Լավ։ Մենք սանդուղք ունենք։ Նման է։"
             }
           },
           {
@@ -304,10 +392,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "How do you keep going every day? Our students run out of steam by Thursday."
+              "en": "How do you keep going every day? Our students run out of steam by Thursday.",
+              "it": "Come fate ad andare avanti ogni giorno? I nostri studenti il giovedì sono già scarichi.",
+              "hy": "Ինչպե՞ս եք ամեն օր շարունակում։ Մեր ուսանողները հինգշաբթի օրն արդեն ուժասպառ են։"
             },
             "react": {
-              "en": "Coffee. Routine. Never step back too far: if you see all of it, you stop. Write that down."
+              "en": "Coffee. Routine. Never step back too far: if you see all of it, you stop. Write that down.",
+              "it": "Caffè. Routine. Mai fare un passo indietro troppo lungo: se vedi tutto, ti fermi. Segnatevelo.",
+              "hy": "Սուրճ։ Ռեժիմ։ Երբեք շատ հետ մի գնա՝ եթե ամբողջը տեսնես, կկանգնես։ Գրի առեք։"
             }
           },
           {
@@ -317,10 +409,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Since May? That’s not duration, that’s a lease."
+              "en": "Since May? That’s not duration, that’s a lease.",
+              "it": "Da maggio? Non è durata, è un contratto d’affitto.",
+              "hy": "Մայիսի՞ց։ Դա տևողություն չէ, վարձակալություն է։"
             },
             "react": {
-              "en": "A lease with a frescoed sky. Excellent light. Very good lease."
+              "en": "A lease with a frescoed sky. Excellent light. Very good lease.",
+              "it": "Un affitto con cielo affrescato. Luce eccellente. Ottimo affitto.",
+              "hy": "Վարձակալություն՝ որմնանկարված երկնքով։ Գերազանց լույս։ Լավ պայմանագիր։"
             }
           },
           {
@@ -331,17 +427,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You keep looking back at the wall. Is it going to get done without you?"
+              "en": "You keep looking back at the wall. Is it going to get done without you?",
+              "it": "Continuate a voltarvi verso la parete. Rischia di finirsi senza di voi?",
+              "hy": "Անընդհատ հետ եք նայում պատին։ Վախենում եք՝ առանց ձեզ կավարտվի՞։"
             },
             "react": {
-              "en": "It can’t. It… mustn’t. We don’t say that word. Excuse us one second. One stroke."
+              "en": "It can’t. It… mustn’t. We don’t say that word. Excuse us one second. One stroke.",
+              "it": "Non può. Non… deve. Quella parola non la diciamo. Scusate un secondo. Una pennellata.",
+              "hy": "Չի կարող։ Չի… պետք։ Այդ բառը չենք ասում։ Մի վայրկյան ներեցեք։ Մի հարված։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "You see? Everyone nodding. A walk is lovely. A walk is how you get HERE. Then you sit on the bench. Then you watch. Then you come back next week."
+          "en": "You see? Everyone nodding. A walk is lovely. A walk is how you get HERE. Then you sit on the bench. Then you watch. Then you come back next week.",
+          "it": "Visto? Annuiscono tutti. La passeggiata è bella. È il modo per arrivare QUI. Poi ci si siede sulla panca. Poi si guarda. Poi si torna la settimana dopo.",
+          "hy": "Տեսա՞ք։ Բոլորը գլխով են անում։ Զբոսանքը սիրուն է։ Զբոսանքով ԱՅՍՏԵՂ են հասնում։ Հետո նստում ես նստարանին։ Հետո նայում։ Հետո հաջորդ շաբաթ վերադառնում։"
         },
         "replies": [
           {
@@ -352,10 +454,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "We came back three times. A student cried the second time. The wall had a new blue."
+              "en": "We came back three times. A student cried the second time. The wall had a new blue.",
+              "it": "Siamo tornati tre volte. La seconda uno studente ha pianto. La parete aveva un blu nuovo.",
+              "hy": "Երեք անգամ վերադարձանք։ Երկրորդ անգամ մի ուսանող լաց եղավ։ Պատին նոր կապույտ կար։"
             },
             "react": {
-              "en": "A new blue. Yes. That was June. Hard week. Good blue. We cried too, honestly."
+              "en": "A new blue. Yes. That was June. Hard week. Good blue. We cried too, honestly.",
+              "it": "Un blu nuovo. Sì. Era giugno. Settimana dura. Blu buono. Abbiamo pianto anche noi, sinceramente.",
+              "hy": "Նոր կապույտ։ Այո։ Հունիսն էր։ Ծանր շաբաթ։ Լավ կապույտ։ Մենք էլ լացեցինք, անկեղծ ասած։"
             }
           },
           {
@@ -366,10 +472,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Walk, watch, come back. A subscription model. Very now."
+              "en": "Walk, watch, come back. A subscription model. Very now.",
+              "it": "Cammina, guarda, ritorna. Un modello in abbonamento. Molto attuale.",
+              "hy": "Քայլել, նայել, վերադառնալ։ Բաժանորդային մոդել։ Շատ արդիական։"
             },
             "react": {
-              "en": "It’s free. Wednesday to Sunday. The one subscription in Venice nobody cancels."
+              "en": "It’s free. Wednesday to Sunday. The one subscription in Venice nobody cancels.",
+              "it": "È gratis. Da mercoledì a domenica. L’unico abbonamento di Venezia che nessuno disdice.",
+              "hy": "Անվճար է։ Չորեքշաբթիից կիրակի։ Վենետիկի միակ բաժանորդագրությունը, որը ոչ ոք չի չեղարկում։"
             }
           },
           {
@@ -379,10 +489,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "We came on a Tuesday. Twice."
+              "en": "We came on a Tuesday. Twice.",
+              "it": "Siamo venuti di martedì. Due volte.",
+              "hy": "Երեքշաբթի եկանք։ Երկու անգամ։"
             },
             "react": {
-              "en": "Twice! That’s devotion. And a calendar problem. Closed Tuesdays. The wall needs its sleep."
+              "en": "Twice! That’s devotion. And a calendar problem. Closed Tuesdays. The wall needs its sleep.",
+              "it": "Due volte! Questa è devozione. E un problema di calendario. Il martedì è chiuso. La parete dorme.",
+              "hy": "Երկու անգա՜մ։ Դա նվիրվածություն է։ Ու օրացույցի խնդիր։ Երեքշաբթի փակ է։ Պատը քնում է։"
             }
           }
         ]
@@ -392,7 +506,9 @@
       "move": "fish",
       "even": {
         "they": {
-          "en": "When it’s at rest, the wall will need a home. Twenty-two metres. A museum with a long wall. You walk everywhere. Seen any long walls?"
+          "en": "When it’s at rest, the wall will need a home. Twenty-two metres. A museum with a long wall. You walk everywhere. Seen any long walls?",
+          "it": "Quando riposerà, la parete avrà bisogno di una casa. Ventidue metri. Un museo con una parete lunga. Voi camminate ovunque. Visto pareti lunghe?",
+          "hy": "Երբ հանգստանա, պատին տուն է պետք լինելու։ Քսաներկու մետր։ Երկար պատով թանգարան։ Դուք ամենուր քայլում եք։ Երկար պատեր տեսե՞լ եք։"
         },
         "replies": [
           {
@@ -403,10 +519,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "A museum director stood at your wall and counted the panels. Twice. We saw their lips move."
+              "en": "A museum director stood at your wall and counted the panels. Twice. We saw their lips move.",
+              "it": "Un direttore di museo ha contato i pannelli della vostra parete. Due volte. Gli si muovevano le labbra.",
+              "hy": "Թանգարանի մի տնօրեն ձեր պատի պանելներն էր հաշվում։ Երկու անգամ։ Շուրթերը շարժվում էին։"
             },
             "react": {
-              "en": "Twice! That’s interest. Once is manners. Which museum? No. Don’t. We’ll keep painting till they’re back."
+              "en": "Twice! That’s interest. Once is manners. Which museum? No. Don’t. We’ll keep painting till they’re back.",
+              "it": "Due volte! È interesse. Una volta è educazione. Quale museo? No. Zitti. Dipingiamo finché non torna.",
+              "hy": "Երկու անգա՜մ։ Դա հետաքրքրություն է։ Մեկ անգամը՝ քաղաքավարություն։ Ո՞ր թանգարանը։ Ոչ։ Կնկարենք, մինչև վերադառնա։"
             }
           },
           {
@@ -417,10 +537,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "The Arsenale. Very long walls. Lots of rope."
+              "en": "The Arsenale. Very long walls. Lots of rope.",
+              "it": "L’Arsenale. Pareti lunghissime. Tanta corda.",
+              "hy": "Արսենալեն։ Շատ երկար պատեր։ Շատ պարան։"
             },
             "react": {
-              "en": "Rope. Hm. We could hang it from rope. No. It needs care. Rope is not care."
+              "en": "Rope. Hm. We could hang it from rope. No. It needs care. Rope is not care.",
+              "it": "Corda. Mm. Potremmo appenderlo alla corda. No. Ha bisogno di cura. La corda non è cura.",
+              "hy": "Պարան։ Հմ։ Կարող էինք պարանից կախել։ Ոչ։ Խնամք է պետք։ Պարանը խնամք չէ։"
             }
           },
           {
@@ -431,20 +555,28 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Any museum would love it. They could finally roll it up."
+              "en": "Any museum would love it. They could finally roll it up.",
+              "it": "Qualsiasi museo lo adorerebbe. Finalmente potrebbero arrotolarlo.",
+              "hy": "Ցանկացած թանգարան կսիրեր։ Վերջապես կկարողանային գլորել։"
             },
             "react": {
-              "en": "Rolled is sleeping. It wakes up when it’s unrolled. Nothing here is over. Nothing."
+              "en": "Rolled is sleeping. It wakes up when it’s unrolled. Nothing here is over. Nothing.",
+              "it": "Arrotolato vuol dire che dorme. Si sveglia quando lo srotoli. Qui niente è chiuso. Niente.",
+              "hy": "Գլորվածը քնած է։ Արթնանում է, երբ բացում ես։ Այստեղ ոչինչ ավարտված չէ։ Ոչինչ։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "After Venice it wakes again somewhere. A long wall, more days of becoming. And yours? Where do the units go after? A shelf? A drawer? A… cupboard?"
+          "en": "After Venice it wakes again somewhere. A long wall, more days of becoming. And yours? Where do the units go after? A shelf? A drawer? A… cupboard?",
+          "it": "Dopo Venezia si risveglia da qualche parte. Una parete lunga, altri giorni di divenire. E voi? Dove vanno poi gli elementi? Su uno scaffale? In un cassetto? In un… armadio?",
+          "hy": "Վենետիկից հետո մի տեղ նորից կարթնանա։ Երկար պատ, դառնալու նոր օրեր։ Իսկ ձե՞րը։ Հետո ո՞ւր են գնում միավորները։ Դարակի՞ն։ Գզրո՞ց։ Պահա՞րան։"
         },
         "tell": {
-          "en": "They have started reciting the opening days, unprompted."
+          "en": "They have started reciting the opening days, unprompted.",
+          "it": "Si mette a recitare i giorni d’apertura, senza che nessuno chieda.",
+          "hy": "Սկսել է թվարկել աշխատանքային օրերը՝ առանց որևէ մեկի հարցնելու։"
         },
         "replies": [
           {
@@ -454,10 +586,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Whoever takes the wall will need someone just to look after it. That’s real institutional care."
+              "en": "Whoever takes the wall will need someone just to look after it. That’s real institutional care.",
+              "it": "Chi prenderà la parete dovrà assumere qualcuno solo per curarla. Questa sì che è cura istituzionale.",
+              "hy": "Ով պատը վերցնի, մեկին պետք է վարձի միայն այն խնամելու համար։ Սա է իսկական ինստիտուցիոնալ խնամքը։"
             },
             "react": {
-              "en": "A carer for a painting. On a salary. That’s the whole manifesto, as a job advert."
+              "en": "A carer for a painting. On a salary. That’s the whole manifesto, as a job advert.",
+              "it": "Una badante per un dipinto. Stipendiata. È tutto il manifesto, in forma di annuncio di lavoro.",
+              "hy": "Նկարի խնամակալ։ Աշխատավարձով։ Ամբողջ մանիֆեստը՝ աշխատանքի հայտարարության տեսքով։"
             }
           },
           {
@@ -467,10 +603,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Some go home with the people who carried them. Most go back on the rack. Waiting."
+              "en": "Some go home with the people who carried them. Most go back on the rack. Waiting.",
+              "it": "Alcuni vanno a casa con chi li ha portati. Quasi tutti tornano sulla rastrelliera. In attesa.",
+              "hy": "Որոշները տուն են գնում իրենց տանողների հետ։ Մեծ մասը վերադառնում է դարակաշարին։ Սպասում են։"
             },
             "react": {
-              "en": "Waiting is maintenance too. The rack is a little museum. We like your rack."
+              "en": "Waiting is maintenance too. The rack is a little museum. We like your rack.",
+              "it": "Anche aspettare è cura. La rastrelliera è un piccolo museo. Ci piace la vostra rastrelliera.",
+              "hy": "Սպասելն էլ է խնամք։ Դարակաշարը փոքրիկ թանգարան է։ Մեզ դուր է գալիս ձեր դարակաշարը։"
             }
           },
           {
@@ -481,10 +621,14 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "A cupboard is fine. Not everything has to keep becoming. Some things can just be."
+              "en": "A cupboard is fine. Not everything has to keep becoming. Some things can just be.",
+              "it": "Un armadio va benissimo. Non tutto deve continuare a divenire. Certe cose possono solo essere.",
+              "hy": "Պահարանը լավ է։ Պարտադիր չէ, որ ամեն ինչ դառնա։ Որոշ բաներ կարող են պարզապես լինել։"
             },
             "react": {
-              "en": "Just be. Hm. Very restful. Very… done. We find it hard to look at."
+              "en": "Just be. Hm. Very restful. Very… done. We find it hard to look at.",
+              "it": "Solo essere. Mm. Molto riposante. Molto… concluso. Ci fa fatica guardarlo.",
+              "hy": "Պարզապես լինել։ Հմ։ Շատ հանգստացնող։ Շատ… ավարտուն։ Դժվարանում ենք նայել։"
             }
           },
           {
@@ -495,17 +639,23 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Wednesday to Sunday. We know. You’ve said it twice."
+              "en": "Wednesday to Sunday. We know. You’ve said it twice.",
+              "it": "Da mercoledì a domenica. Lo sappiamo. L’avete detto due volte.",
+              "hy": "Չորեքշաբթիից կիրակի։ Գիտենք։ Երկու անգամ ասացիք։"
             },
             "react": {
-              "en": "Three times. It matters. People come on Tuesdays and stand outside. Very loyal. Very sad."
+              "en": "Three times. It matters. People come on Tuesdays and stand outside. Very loyal. Very sad.",
+              "it": "Tre. È importante. La gente viene il martedì e resta fuori. Molto fedele. Molto triste.",
+              "hy": "Երեք։ Կարևոր է։ Մարդիկ երեքշաբթի են գալիս ու դրսում կանգնում։ Շատ հավատարիմ։ Շատ տխուր։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "People ask us what colour comes next. They ask about the hoop. They ask when it will be… you know. That word. And people ask the walkers… directions?"
+          "en": "People ask us what colour comes next. They ask about the hoop. They ask when it will be… you know. That word. And people ask the walkers… directions?",
+          "it": "Ci chiedono che colore viene dopo. Chiedono del canestro. Chiedono quando sarà… sapete. Quella parola. E a chi cammina cosa chiedono… indicazioni?",
+          "hy": "Մեզ հարցնում են՝ հաջորդը որ գույնն է։ Հարցնում են օղակի մասին։ Հարցնում են՝ երբ կլինի… գիտեք։ Այդ բառը։ Իսկ քայլողներին հարցնում են… ճանապա՞րհը։"
         },
         "replies": [
           {
@@ -515,10 +665,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Whether they can help carry. We always say yes. Can they help paint?"
+              "en": "Whether they can help carry. We always say yes. Can they help paint?",
+              "it": "Se possono aiutare a portare. Diciamo sempre di sì. Possono aiutare a dipingere?",
+              "hy": "Կարո՞ղ են օգնել տանել։ Միշտ ասում ենք՝ այո։ Իսկ նկարել օգնե՞լ կարող են։"
             },
             "react": {
-              "en": "No. Well. The tiles, maybe. Twenty-five thousand. Ask us in November."
+              "en": "No. Well. The tiles, maybe. Twenty-five thousand. Ask us in November.",
+              "it": "No. Be’. Le piastrelle, forse. Venticinquemila. Chiedeteci a novembre.",
+              "hy": "Ոչ։ Դե։ Սալիկները՝ գուցե։ Քսանհինգ հազար։ Նոյեմբերին հարցրեք։"
             }
           },
           {
@@ -529,10 +683,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "They ask what the walk means. We say: ask next week, it’ll have changed."
+              "en": "They ask what the walk means. We say: ask next week, it’ll have changed.",
+              "it": "Chiedono cosa vuol dire. Diciamo: chiedete la settimana prossima, sarà cambiata.",
+              "hy": "Հարցնում են՝ ի՞նչ է նշանակում զբոսանքը։ Ասում ենք՝ հաջորդ շաբաթ հարցրեք, կփոխվի։"
             },
             "react": {
-              "en": "Ask next week. Hm. You took that from us. We’re flattered. Slightly."
+              "en": "Ask next week. Hm. You took that from us. We’re flattered. Slightly.",
+              "it": "Chiedete la settimana prossima. Mm. L’avete presa da noi. Siamo lusingati. Un po’.",
+              "hy": "Հաջորդ շաբաթ հարցրեք։ Հմ։ Մեզնից եք վերցրել։ Շոյված ենք։ Մի քիչ։"
             }
           },
           {
@@ -543,10 +701,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "They ask if they can buy a unit. Nobody can buy a wall that’s still wet."
+              "en": "They ask if they can buy a unit. Nobody can buy a wall that’s still wet.",
+              "it": "Chiedono se possono comprare un elemento. Nessuno può comprare una parete ancora fresca.",
+              "hy": "Հարցնում են՝ կարո՞ղ են միավոր գնել։ Դեռ թաց պատը ոչ ոք չի կարող գնել։"
             },
             "react": {
-              "en": "Exactly. That’s the beauty. It can’t be bought while it’s alive. After… we’ll talk."
+              "en": "Exactly. That’s the beauty. It can’t be bought while it’s alive. After… we’ll talk.",
+              "it": "Esatto. È questo il bello. Finché è viva non si compra. Dopo… ne parliamo.",
+              "hy": "Ճիշտ։ Դա է գեղեցիկը։ Քանի կենդանի է, չի գնվում։ Հետո… կխոսենք։"
             }
           }
         ]
@@ -556,7 +718,9 @@
       "move": "provoke",
       "even": {
         "they": {
-          "en": "A question for everyone. Is the artwork the making, or the thing made? We say the making. And you? You make in a studio and show in the street. Which is it?"
+          "en": "A question for everyone. Is the artwork the making, or the thing made? We say the making. And you? You make in a studio and show in the street. Which is it?",
+          "it": "Una domanda per tutti. L’opera è il fare o la cosa fatta? Noi diciamo il fare. E voi? Fate in studio e mostrate in strada. Qual è?",
+          "hy": "Մի հարց բոլորին։ Արվեստի գործը ստեղծելն է, թե՞ ստեղծվածը։ Մենք ասում ենք՝ ստեղծելը։ Իսկ դո՞ւք։ Ստեղծում եք արվեստանոցում, ցույց տալիս փողոցում։ Ո՞րն է։"
         },
         "replies": [
           {
@@ -567,10 +731,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Neither. It’s the carrying. The bit between the making and the made."
+              "en": "Neither. It’s the carrying. The bit between the making and the made.",
+              "it": "Nessuno dei due. È il portare. Quel tratto tra il fare e il fatto.",
+              "hy": "Ոչ մեկը։ Տանելն է։ Ստեղծելու ու ստեղծվածի միջև ընկած հատվածը։"
             },
             "react": {
-              "en": "The in-between. Yes. We live there too. On the ladder. Between two strokes."
+              "en": "The in-between. Yes. We live there too. On the ladder. Between two strokes.",
+              "it": "Il tra. Sì. Ci viviamo anche noi. Sulla scala. Tra due pennellate.",
+              "hy": "Արանքը։ Այո։ Մենք էլ ենք այնտեղ ապրում։ Սանդուղքին։ Երկու վրձնահարվածի միջև։"
             }
           },
           {
@@ -581,10 +749,14 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "The thing made. Otherwise you could film yourself painting and stay home."
+              "en": "The thing made. Otherwise you could film yourself painting and stay home.",
+              "it": "La cosa fatta. Se no potreste filmarvi mentre dipingete e restare a casa.",
+              "hy": "Ստեղծվածը։ Թե չէ կարող էիք նկարելիս ձեզ տեսագրել ու տանը մնալ։"
             },
             "react": {
-              "en": "Some do. We don’t. The wall needs us here. It’s very needy. Like every good work."
+              "en": "Some do. We don’t. The wall needs us here. It’s very needy. Like every good work.",
+              "it": "Qualcuno lo fa. Noi no. La parete ha bisogno di noi qui. È molto bisognosa. Come ogni buona opera.",
+              "hy": "Ոմանք անում են։ Մենք՝ ոչ։ Պատին մենք այստեղ ենք պետք։ Շատ կարոտ է։ Ինչպես ամեն լավ գործ։"
             }
           },
           {
@@ -594,20 +766,28 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Our students watched you paint for an hour, then went back and recast a whole unit."
+              "en": "Our students watched you paint for an hour, then went back and recast a whole unit.",
+              "it": "I nostri studenti vi hanno visto dipingere per un’ora, poi sono tornati a rifondere un elemento intero.",
+              "hy": "Մեր ուսանողները մեկ ժամ նայեցին, թե ինչպես եք նկարում, հետո գնացին ու մի ամբողջ միավոր նորից ձուլեցին։"
             },
             "react": {
-              "en": "They recast it! That’s it. That’s the work. Not ours. Theirs. Tell them we said so."
+              "en": "They recast it! That’s it. That’s the work. Not ours. Theirs. Tell them we said so.",
+              "it": "L’hanno rifuso! Ecco. È quella l’opera. Non la nostra. La loro. Diteglielo da parte nostra.",
+              "hy": "Նորից ձուլեցի՜ն։ Ահա։ Դա է գործը։ Ոչ թե մերը։ Իրենցը։ Ասեք, որ մենք ենք ասել։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "The MAKING. Always. A painting is most alive at its birth. Once it’s… we don’t say it. Once it’s resting, it’s something else. A souvenir of itself."
+          "en": "The MAKING. Always. A painting is most alive at its birth. Once it’s… we don’t say it. Once it’s resting, it’s something else. A souvenir of itself.",
+          "it": "Il FARE. Sempre. Un dipinto è più vivo alla nascita. Una volta che è… non lo diciamo. Una volta a riposo, è un’altra cosa. Un souvenir di sé stesso.",
+          "hy": "ՍՏԵՂԾԵԼԸ։ Միշտ։ Նկարն ամենակենդանին է ծնվելիս։ Երբ արդեն… չենք ասում։ Երբ հանգստանում է, ուրիշ բան է։ Ինքն իր հուշանվերը։"
         },
         "tell": {
-          "en": "They are holding a brush again and haven’t noticed."
+          "en": "They are holding a brush again and haven’t noticed.",
+          "it": "Ha di nuovo in mano un pennello, a sua insaputa.",
+          "hy": "Նորից վրձինը ձեռքին է ու չի նկատել։"
         },
         "replies": [
           {
@@ -618,10 +798,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Honestly? We like our units best before they set. After that, we just carry them."
+              "en": "Honestly? We like our units best before they set. After that, we just carry them.",
+              "it": "Sinceramente? I nostri elementi li amiamo di più prima che facciano presa. Dopo, li portiamo.",
+              "hy": "Ուզո՞ւմ եք անկեղծ։ Մեր միավորները ամենաշատը սիրում ենք մինչև պնդանալը։ Հետո պարզապես տանում ենք։"
             },
             "react": {
-              "en": "Before they set. Yes. The living part. We knew you’d understand. Walkers understand."
+              "en": "Before they set. Yes. The living part. We knew you’d understand. Walkers understand.",
+              "it": "Prima della presa. Sì. La parte viva. Sapevamo che avreste capito. Chi cammina capisce.",
+              "hy": "Մինչև պնդանալը։ Այո։ Կենդանի մասը։ Գիտեինք, որ կհասկանաք։ Քայլողները հասկանում են։"
             }
           },
           {
@@ -631,10 +815,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "A collector said they’d happily buy the souvenir. They asked us to tell you."
+              "en": "A collector said they’d happily buy the souvenir. They asked us to tell you.",
+              "it": "Un collezionista comprerebbe volentieri il souvenir. Ci ha chiesto di dirvelo.",
+              "hy": "Մի կոլեկցիոներ սիրով կգներ հուշանվերը։ Խնդրեց ձեզ ասել։"
             },
             "react": {
-              "en": "The souvenir. Hm. Tell them it isn’t resting yet. Tell them November. Tell them… which collector?"
+              "en": "The souvenir. Hm. Tell them it isn’t resting yet. Tell them November. Tell them… which collector?",
+              "it": "Il souvenir. Mm. Ditegli che non riposa ancora. Ditegli novembre. Ditegli… quale collezionista?",
+              "hy": "Հուշանվերը։ Հմ։ Ասեք՝ դեռ չի հանգստանում։ Ասեք՝ նոյեմբեր։ Ասեք… ո՞ր կոլեկցիոները։"
             }
           },
           {
@@ -645,10 +833,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "A souvenir of itself. A fridge magnet, twenty-two metres long."
+              "en": "A souvenir of itself. A fridge magnet, twenty-two metres long.",
+              "it": "Un souvenir di sé stesso. Una calamita da frigo lunga ventidue metri.",
+              "hy": "Ինքն իր հուշանվերը։ Քսաներկու մետրանոց սառնարանի մագնիս։"
             },
             "react": {
-              "en": "A very big fridge. Ha. Don’t tell the museum. They’ll want the magnet."
+              "en": "A very big fridge. Ha. Don’t tell the museum. They’ll want the magnet.",
+              "it": "Un frigo molto grande. Ah. Non ditelo al museo. Vorranno la calamita.",
+              "hy": "Շատ մեծ սառնարան։ Հա։ Թանգարանին մի ասեք։ Մագնիսը կուզեն։"
             }
           },
           {
@@ -659,17 +851,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You’re holding a brush. You weren’t a second ago."
+              "en": "You’re holding a brush. You weren’t a second ago.",
+              "it": "Avete un pennello in mano. Un secondo fa non l’avevate.",
+              "hy": "Վրձինը ձեր ձեռքին է։ Մի վայրկյան առաջ չկար։"
             },
             "react": {
-              "en": "It… We pick one up when we think. It helps. Please don’t write that down. It’s process."
+              "en": "It… We pick one up when we think. It helps. Please don’t write that down. It’s process.",
+              "it": "È… Lo prendiamo quando pensiamo. Aiuta. Non scrivetelo, per favore. È processo.",
+              "hy": "Դա… Մտածելիս ենք վերցնում։ Օգնում է։ Խնդրում ենք, մի գրեք։ Պրոցես է։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "Let’s ask them. Who here has come back more than once? Hands. Look! Regulars. And who followed a walk today? Ah. Once. Sweet. Once is a start."
+          "en": "Let’s ask them. Who here has come back more than once? Hands. Look! Regulars. And who followed a walk today? Ah. Once. Sweet. Once is a start.",
+          "it": "Chiediamolo a loro. Chi è tornato più di una volta? Mani. Guardate! Habitué. E chi oggi ha seguito una passeggiata? Ah. Una volta. Teneri. Una volta è un inizio.",
+          "hy": "Հարցնենք իրենց։ Ո՞վ է մեկից ավելի անգամ վերադարձել։ Ձեռքերը։ Տեսեք։ Մշտական այցելուներ։ Իսկ ո՞վ այսօր զբոսանքի հետևից գնաց։ Ա՜։ Մեկ անգամ։ Քնքուշ է։ Մեկ անգամը սկիզբ է։"
         },
         "replies": [
           {
@@ -680,10 +878,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Lovely. And who’s seen the wall change since last time? Not the label. The wall."
+              "en": "Lovely. And who’s seen the wall change since last time? Not the label. The wall.",
+              "it": "Bello. E chi ha visto la parete cambiare dall’ultima volta? Non la didascalia. La parete.",
+              "hy": "Սիրուն է։ Իսկ ո՞վ է տեսել, թե պատը որքան է փոխվել նախորդ անգամից։ Ոչ թե պիտակը։ Պատը։"
             },
             "react": {
-              "en": "Everyone. Well. Some. It changes slowly, like a season. You have to stand very still."
+              "en": "Everyone. Well. Some. It changes slowly, like a season. You have to stand very still.",
+              "it": "Tutti. Be’. Alcuni. Cambia piano, come una stagione. Bisogna stare fermissimi.",
+              "hy": "Բոլորը։ Դե։ Ոմանք։ Դանդաղ է փոխվում, եղանակի պես։ Պետք է շատ անշարժ կանգնել։"
             }
           },
           {
@@ -694,10 +896,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Hands down, everyone. There’s wet paint and you’ll need them on the ladder."
+              "en": "Hands down, everyone. There’s wet paint and you’ll need them on the ladder.",
+              "it": "Giù le mani, tutti. C’è vernice fresca e vi serviranno sulla scala.",
+              "hy": "Ձեռքերն իջեցրեք, բոլորդ։ Ներկը թաց է, սանդուղքին պետք կգան։"
             },
             "react": {
-              "en": "Ha. Yes. Mind the ladder. Mind the buckets. Mind the sky. It leaks."
+              "en": "Ha. Yes. Mind the ladder. Mind the buckets. Mind the sky. It leaks.",
+              "it": "Ah. Sì. Attenti alla scala. Ai secchi. Al cielo. Gocciola.",
+              "hy": "Հա։ Այո։ Զգույշ՝ սանդուղքը։ Դույլերը։ Երկինքը։ Կաթում է։"
             }
           },
           {
@@ -707,10 +913,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "A crowd that keeps coming back is every curator’s dream. Ask the one by the hoop."
+              "en": "A crowd that keeps coming back is every curator’s dream. Ask the one by the hoop.",
+              "it": "Un pubblico che continua a tornare: il sogno di ogni curatela. Chiedete lì, vicino al canestro.",
+              "hy": "Անընդհատ վերադարձող ամբոխը ամեն համադրողի երազանքն է։ Հարցրեք օղակի մոտ կանգնածին։"
             },
             "react": {
-              "en": "The one by the hoop comes every Friday. Hello! You’re in the painting now. Top left."
+              "en": "The one by the hoop comes every Friday. Hello! You’re in the painting now. Top left.",
+              "it": "Lì vicino al canestro viene ogni venerdì. Ciao! Adesso sei nel dipinto. In alto a sinistra.",
+              "hy": "Օղակի մոտինն ամեն ուրբաթ է գալիս։ Բարև՜։ Հիմա դուք նկարում եք։ Վերևում՝ ձախից։"
             }
           }
         ]
@@ -720,7 +930,9 @@
       "move": "confide",
       "even": {
         "they": {
-          "en": "Between us. The ladder wobbles. The tiles are cold. Nobody ever washes the buckets. And we’ve never been happier. What’s the worst part of yours?"
+          "en": "Between us. The ladder wobbles. The tiles are cold. Nobody ever washes the buckets. And we’ve never been happier. What’s the worst part of yours?",
+          "it": "Tra noi. La scala traballa. Le piastrelle sono fredde. I secchi non li lava mai nessuno. E non siamo mai stati così felici. Il peggio del vostro?",
+          "hy": "Մեր մեջ ասած։ Սանդուղքը երերում է։ Սալիկները սառն են։ Դույլերը ոչ ոք չի լվանում։ Ու երբեք այսքան երջանիկ չենք եղել։ Իսկ ձեր ամենավատ մա՞սը։"
         },
         "replies": [
           {
@@ -731,10 +943,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Washing the buckets. Nobody wants to. The students draw lots."
+              "en": "Washing the buckets. Nobody wants to. The students draw lots.",
+              "it": "Lavare i secchi. Nessuno vuole. Gli studenti tirano a sorte.",
+              "hy": "Դույլերը լվանալը։ Ոչ ոք չի ուզում։ Ուսանողները վիճակ են գցում։"
             },
             "react": {
-              "en": "Washing the buckets! That’s maintenance art. That’s Ukeles. You do the manifesto every night."
+              "en": "Washing the buckets! That’s maintenance art. That’s Ukeles. You do the manifesto every night.",
+              "it": "Lavare i secchi! È arte della manutenzione. È Ukeles. Fate il manifesto ogni sera.",
+              "hy": "Դույլերը լվանա՜լ։ Դա խնամքի արվեստ է։ Դա Յուքելեսն է։ Ամեն երեկո մանիֆեստն եք կատարում։"
             }
           },
           {
@@ -745,10 +961,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Going home to a studio where nothing’s still wet. It feels so unambitious."
+              "en": "Going home to a studio where nothing’s still wet. It feels so unambitious.",
+              "it": "Tornare in uno studio dove non c’è niente di fresco. Sembra così poco ambizioso.",
+              "hy": "Վերադառնալ արվեստանոց, որտեղ ոչինչ թաց չէ։ Այնքան անհավակնոտ է թվում։"
             },
             "react": {
-              "en": "Ha! Come and wet it. Bring the students. We have spare buckets. Unwashed, but spare."
+              "en": "Ha! Come and wet it. Bring the students. We have spare buckets. Unwashed, but spare.",
+              "it": "Ah! Venite a bagnarlo. Portate gli studenti. Abbiamo secchi in più. Sporchi, ma in più.",
+              "hy": "Հա՜։ Եկեք, թրջեք։ Ուսանողներին բերեք։ Ավելորդ դույլեր ունենք։ Չլվացված, բայց ավելորդ։"
             }
           },
           {
@@ -758,20 +978,28 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "There’s no worst part. It’s art, not housework."
+              "en": "There’s no worst part. It’s art, not housework.",
+              "it": "Non c’è una parte peggiore. È arte, non faccende di casa.",
+              "hy": "Ամենավատ մաս չկա։ Արվեստ է, ոչ թե տնային գործ։"
             },
             "react": {
-              "en": "Art IS housework. That’s the whole point. Somebody has to mop the sky."
+              "en": "Art IS housework. That’s the whole point. Somebody has to mop the sky.",
+              "it": "L’arte SONO le faccende di casa. È tutto il punto. Qualcuno deve pur lavare il cielo.",
+              "hy": "Արվեստը ՀԵՆՑ տնային գործ է։ Ամբողջ իմաստը դա է։ Մեկը պետք է երկինքը սրբի։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "Off the record. The ladder wobbles, the tiles are cold, the buckets never get washed. And we have never been happier. Ever. Your turn. The worst part?"
+          "en": "Off the record. The ladder wobbles, the tiles are cold, the buckets never get washed. And we have never been happier. Ever. Your turn. The worst part?",
+          "it": "Fuori verbale. La scala traballa, le piastrelle sono fredde, i secchi non si lavano mai. E non siamo mai stati così felici. Mai. Tocca a voi. Il peggio?",
+          "hy": "Մեր մեջ ասած։ Սանդուղքը երերում է, սալիկները սառն են, դույլերը երբեք չեն լվացվում։ Ու երբեք այսքան երջանիկ չենք եղել։ Երբեք։ Ձեր հերթն է։ Ամենավա՞տը։"
         },
         "tell": {
-          "en": "“Off the record,” they say, while somebody films the stroke."
+          "en": "“Off the record,” they say, while somebody films the stroke.",
+          "it": "«Fuori verbale», dice, mentre qualcuno filma la pennellata.",
+          "hy": "«Մեր մեջ ասած»,— ասում է, մինչ մեկը տեսագրում է վրձնահարվածը։"
         },
         "replies": [
           {
@@ -782,10 +1010,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Waiting. The units sit drying and nobody can touch them. The longest hour of the day."
+              "en": "Waiting. The units sit drying and nobody can touch them. The longest hour of the day.",
+              "it": "L’attesa. Gli elementi asciugano e nessuno può toccarli. L’ora più lunga della giornata.",
+              "hy": "Սպասելը։ Միավորները չորանում են, ու ոչ ոք չի կարող դիպչել։ Օրվա ամենաերկար ժամը։"
             },
             "react": {
-              "en": "The longest hour. Yes. For us it’s the paint at three o’clock. Same hour. Same itch."
+              "en": "The longest hour. Yes. For us it’s the paint at three o’clock. Same hour. Same itch.",
+              "it": "L’ora più lunga. Sì. Per noi è la vernice delle tre. Stessa ora. Stesso prurito.",
+              "hy": "Ամենաերկար ժամը։ Այո։ Մեզ համար դա ժամը երեքի ներկն է։ Նույն ժամը։ Նույն քորը։"
             }
           },
           {
@@ -795,10 +1027,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "The worst part? Plaster doesn’t leak. We wanted a leaky sky too."
+              "en": "The worst part? Plaster doesn’t leak. We wanted a leaky sky too.",
+              "it": "Il peggio? Il gesso non gocciola. Volevamo anche noi un cielo che gocciola.",
+              "hy": "Ամենավա՞տը։ Գիպսը չի կաթում։ Մենք էլ կաթող երկինք էինք ուզում։"
             },
             "react": {
-              "en": "Leave a unit out tonight. Venice will provide. Venice always provides a leak."
+              "en": "Leave a unit out tonight. Venice will provide. Venice always provides a leak.",
+              "it": "Lasciate fuori un elemento stanotte. Ci pensa Venezia. Venezia una perdita la trova sempre.",
+              "hy": "Այս գիշեր մի միավոր դրսում թողեք։ Վենետիկը կհոգա։ Վենետիկը միշտ կաթոց է գտնում։"
             }
           },
           {
@@ -809,10 +1045,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "We’ll never know what it’s like to be watched while we work. Must be so relaxing."
+              "en": "We’ll never know what it’s like to be watched while we work. Must be so relaxing.",
+              "it": "Non sapremo mai cosa vuol dire essere guardati mentre si lavora. Dev’essere rilassantissimo.",
+              "hy": "Երբեք չենք իմանա, թե ինչ է աշխատելիս դիտվելը։ Երևի շատ հանգստացնող է։"
             },
             "react": {
-              "en": "It IS relaxing. Once you forget them. After a month. Or two."
+              "en": "It IS relaxing. Once you forget them. After a month. Or two.",
+              "it": "È rilassante DAVVERO. Quando te ne dimentichi. Dopo un mese. O due.",
+              "hy": "ԻՍԿԱՊԵՍ հանգստացնող է։ Երբ մոռանում ես նրանց մասին։ Մեկ ամսից։ Կամ երկու։"
             }
           },
           {
@@ -823,17 +1063,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "“Off the record”, while someone films you."
+              "en": "“Off the record”, while someone films you.",
+              "it": "«Fuori verbale», mentre qualcuno vi filma.",
+              "hy": "«Մեր մեջ ասած»՝ մինչ մեկը ձեզ տեսագրում է։"
             },
             "react": {
-              "en": "Filming is fine. Filming is maintenance. Of memory. Keep going. Get the ceiling in."
+              "en": "Filming is fine. Filming is maintenance. Of memory. Keep going. Get the ceiling in.",
+              "it": "Filmare va bene. Filmare è manutenzione. Della memoria. Continuate. Prendete anche il soffitto.",
+              "hy": "Տեսագրելը լավ է։ Տեսագրելը խնամք է։ Հիշողության։ Շարունակեք։ Առաստաղն էլ կադր մտցրեք։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "Since we’re all friends: the ladder wobbles, the tiles are cold, and everyone keeps coming BACK. And you, walkers? Gone every evening. Isn’t it lonely?"
+          "en": "Since we’re all friends: the ladder wobbles, the tiles are cold, and everyone keeps coming BACK. And you, walkers? Gone every evening. Isn’t it lonely?",
+          "it": "Visto che siamo tutti amici: la scala traballa, le piastrelle sono fredde, e tutti continuano a TORNARE. E voi che camminate? Spariti ogni sera. Non vi sentite soli?",
+          "hy": "Քանի որ բոլորս ընկերներ ենք՝ սանդուղքը երերում է, սալիկները սառն են, ու բոլորը ՎԵՐԱԴԱՌՆՈՒՄ են։ Իսկ դուք, քայլողնե՞ր։ Ամեն երեկո չքանում եք։ Միայնակ չե՞ք։"
         },
         "replies": [
           {
@@ -844,10 +1090,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Never. The same people turn up every week to carry. We know their coffee orders."
+              "en": "Never. The same people turn up every week to carry. We know their coffee orders.",
+              "it": "Mai. Ogni settimana tornano le stesse persone a portare. Sappiamo come prendono il caffè.",
+              "hy": "Երբեք։ Ամեն շաբաթ նույն մարդիկ են գալիս տանելու։ Գիտենք, թե ինչպիսի սուրճ են խմում։"
             },
             "react": {
-              "en": "Their coffee orders. Yes. Regulars. That’s the work. Ours take theirs with a view of the hoop."
+              "en": "Their coffee orders. Yes. Regulars. That’s the work. Ours take theirs with a view of the hoop.",
+              "it": "Come prendono il caffè. Sì. Habitué. È l’opera. I nostri lo prendono con vista canestro.",
+              "hy": "Ինչպիսի սուրճ։ Այո։ Մշտականներ։ Դա է գործը։ Մերոնք իրենցը խմում են օղակին նայելով։"
             }
           },
           {
@@ -857,10 +1107,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Lonely? A collector walked the whole route with us yesterday. They asked about you."
+              "en": "Lonely? A collector walked the whole route with us yesterday. They asked about you.",
+              "it": "Soli? Ieri un collezionista ha fatto tutto il percorso con noi. Ha chiesto di voi.",
+              "hy": "Միայնա՞կ։ Երեկ մի կոլեկցիոներ ամբողջ երթուղին մեզ հետ քայլեց։ Ձեր մասին էր հարցնում։"
             },
             "react": {
-              "en": "About us? Tell them Wednesday. Any Wednesday. We’ll be up the ladder. Waving."
+              "en": "About us? Tell them Wednesday. Any Wednesday. We’ll be up the ladder. Waving.",
+              "it": "Di noi? Ditegli mercoledì. Un mercoledì qualsiasi. Saremo in cima alla scala. A salutare.",
+              "hy": "Մեր մասի՞ն։ Ասեք՝ չորեքշաբթի։ Ցանկացած չորեքշաբթի։ Սանդուղքի վրա կլինենք։ Ձեռքով անելիս։"
             }
           },
           {
@@ -871,10 +1125,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Lonely’s fine. Nobody has ever had to come back twice to see us."
+              "en": "Lonely’s fine. Nobody has ever had to come back twice to see us.",
+              "it": "La solitudine va bene. Nessuno ha mai dovuto tornare due volte per vederci.",
+              "hy": "Միայնակ լինելը լավ է։ Ոչ ոք երբեք ստիպված չի եղել երկու անգամ գալ՝ մեզ տեսնելու։"
             },
             "react": {
-              "en": "That’s… not the boast you think. Is it? Coming back is the whole point. Come back."
+              "en": "That’s… not the boast you think. Is it? Coming back is the whole point. Come back.",
+              "it": "Questo… non è il vanto che credete. O sì? Tornare è tutto il punto. Tornate.",
+              "hy": "Դա… այն պարծանքը չէ, ինչ կարծում եք։ Թե՞ է։ Վերադառնալն է ամբողջ իմաստը։ Վերադարձեք։"
             }
           }
         ]
@@ -883,22 +1141,34 @@
   ],
   "end": {
     "both": {
-      "en": "The crowd follows the Cross and they follow the crowd, brush still in hand. A card for Aram: “Our curator. Tell them the painter sent you.”"
+      "en": "The crowd follows the Cross and they follow the crowd, brush still in hand. A card for Aram: “Our curator. Tell them the painter sent you.”",
+      "it": "La folla segue la Croce e l’Estonia segue la folla, pennello ancora in mano. Un biglietto per Aram: «La nostra curatela. Dite che vi manda la pittura.»",
+      "hy": "Ամբոխը հետևում է Խաչին, իսկ նա՝ ամբոխին, վրձինը դեռ ձեռքին։ Մի այցեքարտ Արամի համար՝ «Մեր համադրողը։ Ասեք, որ նկարիչն է ձեզ ուղարկել»։"
     },
     "friends": {
-      "en": "The crowd drifts back to the ladder. They don’t. “Come on a Wednesday. We’ll paint you in, somewhere near the hoop.”"
+      "en": "The crowd drifts back to the ladder. They don’t. “Come on a Wednesday. We’ll paint you in, somewhere near the hoop.”",
+      "it": "La folla torna pian piano alla scala. L’Estonia no. «Venite un mercoledì. Vi dipingiamo dentro, da qualche parte vicino al canestro.»",
+      "hy": "Ամբոխը կամաց վերադառնում է սանդուղքի մոտ։ Նա՝ ոչ։ «Եկեք չորեքշաբթի։ Ձեզ էլ նկարի մեջ կմտցնենք, օղակի մոտերքում»։"
     },
     "room": {
-      "en": "The crowd is yours. They watch it go, then climb back up and add one long, slightly cross stroke."
+      "en": "The crowd is yours. They watch it go, then climb back up and add one long, slightly cross stroke.",
+      "it": "La folla è vostra. L’Estonia la guarda andare, poi risale in cima e aggiunge una pennellata lunga, un po’ stizzita.",
+      "hy": "Ամբոխը ձերն է։ Նա նայում է նրա ետևից, հետո նորից բարձրանում ու ավելացնում մի երկար, թեթևակի նեղացած վրձնահարված։"
     },
     "cold": {
-      "en": "“Come back in November,” they say. “It might be dry by then.” The church door shuts, and the sky leaks a little."
+      "en": "“Come back in November,” they say. “It might be dry by then.” The church door shuts, and the sky leaks a little.",
+      "it": "«Tornate a novembre», dice. «Magari sarà asciutto.» La porta della chiesa si chiude, e il cielo gocciola un po’.",
+      "hy": "«Նոյեմբերին եկեք»,— ասում է։ «Գուցե չորացած լինի»։ Եկեղեցու դուռը փակվում է, ու երկինքը մի քիչ կաթում է։"
     },
     "lost": {
-      "en": "A long blue stroke goes up the wall. All twelve go in to watch it dry. They’ll be back next week. They always are."
+      "en": "A long blue stroke goes up the wall. All twelve go in to watch it dry. They’ll be back next week. They always are.",
+      "it": "Una lunga pennellata blu sale sulla parete. Tutti e dodici entrano a guardarla asciugare. Torneranno la settimana prossima. Tornano sempre.",
+      "hy": "Մի երկար կապույտ հարված բարձրանում է պատով։ Տասներկուսն էլ մտնում են՝ նայելու, թե ինչպես է չորանում։ Կգան հաջորդ շաբաթ։ Միշտ գալիս են։"
     },
     "draw": {
-      "en": "Somebody knocks a bucket over on the tiles. Everyone turns. Nobody won; the painting, as usual, isn’t done."
+      "en": "Somebody knocks a bucket over on the tiles. Everyone turns. Nobody won; the painting, as usual, isn’t done.",
+      "it": "Qualcuno rovescia un secchio sulle piastrelle. Tutti si voltano. Non ha vinto nessuno; il dipinto, come al solito, non è finito.",
+      "hy": "Մեկը դույլ է շուռ տալիս սալիկներին։ Բոլորը շրջվում են։ Ոչ ոք չհաղթեց՝ նկարը, ինչպես միշտ, ավարտված չէ։"
     }
   }
 }

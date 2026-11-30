@@ -3,10 +3,14 @@
   "version": 2,
   "note": "A compact, philosophical sculptor (Velimir Zernovski) of the provisional and the protean, mixing Michelangelo with rescue-kit words; rattled, they invoke Michelangelo, go very abstract and hand out foil. Jokes stay on the foil, the crinkle, Christo, wall-text words and the long walk to Castello 77; never the people the blankets stand for, never the Pietà’s figures.",
   "where": {
-    "en": "Outside the North Macedonian Pavilion, at the far end of Castello"
+    "en": "Outside the North Macedonian Pavilion, at the far end of Castello",
+    "it": "Davanti al Padiglione Macedonia del Nord, in fondo a Castello",
+    "hy": "Հյուսիսային Մակեդոնիայի տաղավարի դիմաց՝ Կաստելլոյի ամենածայրին"
   },
   "intro": {
-    "en": "the North Macedonian Pavilion’s artist"
+    "en": "the North Macedonian Pavilion’s artist",
+    "it": "l’artista del Padiglione Macedonia del Nord",
+    "hy": "Հյուսիսային Մակեդոնիայի տաղավարի արվեստագետը"
   },
   "crowd": [
     "tourist",
@@ -27,7 +31,9 @@
       "move": "welcome",
       "even": {
         "they": {
-          "en": "You walked all the way to Castello 77. Most people turn back at San Pietro. Welcome. Mind the foil inside, it’s louder than it looks."
+          "en": "You walked all the way to Castello 77. Most people turn back at San Pietro. Welcome. Mind the foil inside, it’s louder than it looks.",
+          "it": "Siete arrivati fino a Castello 77. Quasi tutti tornano indietro a San Pietro. Benvenuti. Attenti alla lamina dentro, fa più rumore di quanto sembri.",
+          "hy": "Մինչև Կաստելլո 77 քայլեցիք։ Շատերը Սան Պիետրոյի մոտ հետ են դառնում։ Բարի գալուստ։ Ներսում զգույշ փայլաթիթեղի հետ, ավելի աղմկոտ է, քան թվում է։"
         },
         "replies": [
           {
@@ -38,10 +44,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "From the door we thought it was gold leaf. Then we heard it breathe."
+              "en": "From the door we thought it was gold leaf. Then we heard it breathe.",
+              "it": "Dalla porta ci sembrava foglia d’oro. Poi l’abbiamo sentita respirare.",
+              "hy": "Դռնից թվաց՝ ոսկեթերթ է։ Հետո լսեցինք, թե ինչպես է շնչում։"
             },
             "react": {
-              "en": "It breathes when the door opens. You opened the door. So, thank you."
+              "en": "It breathes when the door opens. You opened the door. So, thank you.",
+              "it": "Respira quando si apre la porta. Voi avete aperto la porta. Quindi, grazie.",
+              "hy": "Շնչում է, երբ դուռը բացվում է։ Դուք բացեցիք դուռը։ Ուրեմն՝ շնորհակալություն։"
             }
           },
           {
@@ -52,10 +62,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "We walk everywhere. Castello 77 is just a longer everywhere."
+              "en": "We walk everywhere. Castello 77 is just a longer everywhere.",
+              "it": "Noi andiamo a piedi dappertutto. Castello 77 è solo un dappertutto più lungo.",
+              "hy": "Մենք ամենուր ոտքով ենք գնում։ Կաստելլո 77-⁠ը պարզապես ավելի երկար ամենուր է։"
             },
             "react": {
-              "en": "A longer everywhere. Good. Distance is a material. We use a lot of it."
+              "en": "A longer everywhere. Good. Distance is a material. We use a lot of it.",
+              "it": "Un dappertutto più lungo. Bene. La distanza è un materiale. Noi ne usiamo tanta.",
+              "hy": "Ավելի երկար ամենուր։ Լավ է։ Հեռավորությունը նյութ է։ Մենք շատ ենք օգտագործում։"
             }
           },
           {
@@ -66,10 +80,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "We turned back at San Pietro too. The Cross didn’t."
+              "en": "We turned back at San Pietro too. The Cross didn’t.",
+              "it": "Anche noi siamo tornati indietro a San Pietro. La Croce no.",
+              "hy": "Մենք էլ Սան Պիետրոյի մոտ հետ դարձանք։ Խաչը՝ ոչ։"
             },
             "react": {
-              "en": "The Cross knew the way. Things that are carried often do."
+              "en": "The Cross knew the way. Things that are carried often do.",
+              "it": "La Croce conosceva la strada. Le cose portate a spalla spesso la sanno.",
+              "hy": "Խաչը ճանապարհը գիտեր։ Այն, ինչ տանում են, հաճախ գիտի։"
             }
           }
         ]
@@ -79,7 +97,9 @@
       "move": "flex",
       "even": {
         "they": {
-          "en": "Inside, a monument re-clothed in gold: foil made for space that reads as gilding, and changes with every draught. Your units are… what colour today? Still?"
+          "en": "Inside, a monument re-clothed in gold: foil made for space that reads as gilding, and changes with every draught. Your units are… what colour today? Still?",
+          "it": "Dentro, un monumento rivestito d’oro: una lamina fatta per lo spazio che sembra doratura, e cambia a ogni spiffero. I vostri elementi sono… di che colore oggi? Ancora quello?",
+          "hy": "Ներսում՝ ոսկով նորից զգեստավորված հուշարձան՝ տիեզերքի համար ստեղծված փայլաթիթեղ, որ ոսկեզօծ է թվում ու փոխվում է ամեն քամուց։ Ձեր միավորներն այսօր… ի՞նչ գույնի են։ Նո՞ւյնը։"
         },
         "replies": [
           {
@@ -90,10 +110,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Ours change too. Every bridge, a new crowd. Our draught is people."
+              "en": "Ours change too. Every bridge, a new crowd. Our draught is people.",
+              "it": "Anche i nostri cambiano. A ogni ponte, folla nuova. Il nostro spiffero è la gente.",
+              "hy": "Մերոնք էլ են փոխվում։ Ամեն կամրջի մոտ՝ նոր ամբոխ։ Մեր քամին մարդիկ են։"
             },
             "react": {
-              "en": "Your draught is people. Yes. A protean material. More protean than foil, I admit."
+              "en": "Your draught is people. Yes. A protean material. More protean than foil, I admit.",
+              "it": "Il vostro spiffero è la gente. Sì. Un materiale proteiforme. Più proteiforme della lamina, lo ammetto.",
+              "hy": "Ձեր քամին մարդիկ են։ Այո։ Պրոտեոսյան նյութ։ Փայլաթիթեղից ավելի պրոտեոսյան, խոստովանում եմ։"
             }
           },
           {
@@ -104,10 +128,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Yellow today. Yellow tomorrow. It saves on press releases."
+              "en": "Yellow today. Yellow tomorrow. It saves on press releases.",
+              "it": "Gialli oggi. Gialli domani. Si risparmia sui comunicati stampa.",
+              "hy": "Այսօր դեղին։ Վաղը դեղին։ Մամուլի հաղորդագրությունների վրա խնայում ենք։"
             },
             "react": {
-              "en": "Consistency. A monument would envy you. I don’t. But a monument would."
+              "en": "Consistency. A monument would envy you. I don’t. But a monument would.",
+              "it": "Coerenza. Un monumento vi invidierebbe. Io no. Ma un monumento sì.",
+              "hy": "Հետևողականություն։ Հուշարձանը կնախանձեր ձեզ։ Ես՝ ոչ։ Բայց հուշարձանը կնախանձեր։"
             }
           },
           {
@@ -117,20 +145,28 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "The students painted one gold, to compete. It looked like a cheese."
+              "en": "The students painted one gold, to compete. It looked like a cheese.",
+              "it": "Gli studenti ne hanno dipinto uno d’oro, per competere. Sembrava un formaggio.",
+              "hy": "Ուսանողները մեկը ոսկեգույն ներկեցին՝ մրցելու համար։ Պանրի նման էր։"
             },
             "react": {
-              "en": "A cheese is also provisional. Very provisional. Especially in August."
+              "en": "A cheese is also provisional. Very provisional. Especially in August.",
+              "it": "Anche un formaggio è provvisorio. Molto provvisorio. Soprattutto ad agosto.",
+              "hy": "Պանիրն էլ է ժամանակավոր։ Շատ ժամանակավոր։ Հատկապես օգոստոսին։"
             }
           }
         ]
       },
       "ahead": {
         "tell": {
-          "en": "They invoke Michelangelo, as if he were waiting just inside the door."
+          "en": "They invoke Michelangelo, as if he were waiting just inside the door.",
+          "it": "Invoca Michelangelo, come se aspettasse appena oltre la porta.",
+          "hy": "Միքելանջելոյին է կանչում, կարծես նա հենց դռան հետևում սպասում է։"
         },
         "they": {
-          "en": "Michelangelo carved for eternity. Marble. Polish. Forever. We said: no. Re-clothe it. Make it provisional. Make it shine for now. You, I think, carve for… Tuesday?"
+          "en": "Michelangelo carved for eternity. Marble. Polish. Forever. We said: no. Re-clothe it. Make it provisional. Make it shine for now. You, I think, carve for… Tuesday?",
+          "it": "Michelangelo scolpiva per l’eternità. Marmo. Lucidatura. Per sempre. Noi abbiamo detto: no. Rivestila. Rendila provvisoria. Falla brillare per ora. Voi, credo, scolpite per… martedì?",
+          "hy": "Միքելանջելոն քանդակում էր հավերժության համար։ Մարմար։ Փայլեցում։ Ընդմիշտ։ Մենք ասացինք՝ ոչ։ Նորից զգեստավորիր։ Ժամանակավոր դարձրու։ Թող հիմա փայլի։ Իսկ դուք, կարծում եմ, քանդակում եք… երեքշաբթվա՞ համար։"
         },
         "replies": [
           {
@@ -141,10 +177,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "A collector asked us if the foil comes off. They want to see underneath."
+              "en": "A collector asked us if the foil comes off. They want to see underneath.",
+              "it": "Un collezionista ci ha chiesto se la lamina si toglie. Vuole vedere sotto.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ փայլաթիթեղը հանվո՞ւմ է։ Ուզում է տեսնել՝ տակն ինչ կա։"
             },
             "react": {
-              "en": "Underneath is not the point. The folds are the point. The collector may have a fold."
+              "en": "Underneath is not the point. The folds are the point. The collector may have a fold.",
+              "it": "Il sotto non è il punto. Il punto sono le pieghe. Il collezionista potrebbe avere una piega.",
+              "hy": "Տակը կարևոր չէ։ Կարևորը ծալքերն են։ Կոլեկցիոները կարող է մի ծալք ունենալ։"
             }
           },
           {
@@ -154,10 +194,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Tuesday is a very good day. Nothing happens on a Tuesday. It’s permanent, in a way."
+              "en": "Tuesday is a very good day. Nothing happens on a Tuesday. It’s permanent, in a way.",
+              "it": "Il martedì è un ottimo giorno. Di martedì non succede niente. È permanente, a suo modo.",
+              "hy": "Երեքշաբթին շատ լավ օր է։ Երեքշաբթի ոչինչ չի պատահում։ Յուրովի մշտական է։"
             },
             "react": {
-              "en": "Permanent Tuesday. Ha. All right. That I didn’t expect."
+              "en": "Permanent Tuesday. Ha. All right. That I didn’t expect.",
+              "it": "Martedì permanente. Ah. D’accordo. Questa non me l’aspettavo.",
+              "hy": "Մշտական երեքշաբթի։ Հա։ Լավ։ Սա չէի սպասում։"
             }
           },
           {
@@ -168,10 +212,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Remarkable how Michelangelo keeps turning up in other people’s statements."
+              "en": "Remarkable how Michelangelo keeps turning up in other people’s statements.",
+              "it": "Notevole come Michelangelo salti sempre fuori nelle dichiarazioni altrui.",
+              "hy": "Ուշագրավ է, թե ինչպես է Միքելանջելոն միշտ հայտնվում ուրիշների ասելիքում։"
             },
             "react": {
-              "en": "He turns up everywhere. Five hundred years of turning up. Someone had to answer him."
+              "en": "He turns up everywhere. Five hundred years of turning up. Someone had to answer him.",
+              "it": "Salta fuori ovunque. Cinquecento anni di saltar fuori. Qualcuno doveva rispondergli.",
+              "hy": "Ամենուր է հայտնվում։ Հինգ հարյուր տարի հայտնվելով։ Մեկը պետք է պատասխաներ նրան։"
             }
           },
           {
@@ -182,17 +230,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Twice now, Michelangelo. Is he coming out to join us?"
+              "en": "Twice now, Michelangelo. Is he coming out to join us?",
+              "it": "Due volte, ormai, Michelangelo. Esce a raggiungerci?",
+              "hy": "Արդեն երկրորդ անգամ՝ Միքելանջելո։ Դուրս կգա՞ մեզ միանալու։"
             },
             "react": {
-              "en": "He is always here. That is the trouble with masterpieces. They never leave the room."
+              "en": "He is always here. That is the trouble with masterpieces. They never leave the room.",
+              "it": "È sempre qui. È il guaio dei capolavori. Non escono mai dalla stanza.",
+              "hy": "Նա միշտ այստեղ է։ Գլուխգործոցների խնդիրն այդ է։ Երբեք սենյակից դուրս չեն գալիս։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "See how they stay? Gold does that. And plaster… plaster is what you find when the gold comes off. Honest. A little grey."
+          "en": "See how they stay? Gold does that. And plaster… plaster is what you find when the gold comes off. Honest. A little grey.",
+          "it": "Visto come restano? L’oro fa questo effetto. E il gesso… il gesso è ciò che trovi quando l’oro viene via. Onesto. Un po’ grigio.",
+          "hy": "Տեսնո՞ւմ եք, թե ինչպես են մնում։ Ոսկին այդպես է անում։ Իսկ գիպսը… գիպսն այն է, ինչ գտնում ես, երբ ոսկին պոկվում է։ Ազնիվ։ Մի քիչ մոխրագույն։"
         },
         "replies": [
           {
@@ -202,10 +256,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "It is grey under the paint. The students call it ‘the before’."
+              "en": "It is grey under the paint. The students call it ‘the before’.",
+              "it": "Sotto la pittura è grigio. Gli studenti lo chiamano «il prima».",
+              "hy": "Ներկի տակ մոխրագույն է։ Ուսանողներն այն անվանում են «նախկինը»։"
             },
             "react": {
-              "en": "The before. Good. Every monument has one. Most of them hide it."
+              "en": "The before. Good. Every monument has one. Most of them hide it.",
+              "it": "Il prima. Bene. Ogni monumento ne ha uno. Quasi tutti lo nascondono.",
+              "hy": "Նախկինը։ Լավ է։ Ամեն հուշարձան ունի։ Մեծ մասը թաքցնում է։"
             }
           },
           {
@@ -216,10 +274,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Grey is very this year. Ask the lagoon."
+              "en": "Grey is very this year. Ask the lagoon.",
+              "it": "Il grigio va molto quest’anno. Chiedete alla laguna.",
+              "hy": "Մոխրագույնն այս տարի շատ մոդայիկ է։ Հարցրեք ծովածոցին։"
             },
             "react": {
-              "en": "The lagoon is grey with a little gold at six. We borrowed that."
+              "en": "The lagoon is grey with a little gold at six. We borrowed that.",
+              "it": "La laguna è grigia con un po’ d’oro alle sei. L’abbiamo preso in prestito.",
+              "hy": "Ծովածոցը մոխրագույն է՝ ժամը վեցին մի քիչ ոսկիով։ Փոխառել ենք։"
             }
           },
           {
@@ -230,10 +292,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "When the show closes, does the foil come off? Or has the wrapping become the work?"
+              "en": "When the show closes, does the foil come off? Or has the wrapping become the work?",
+              "it": "Quando la mostra chiude, la lamina si toglie? O l’involucro è diventato l’opera?",
+              "hy": "Երբ ցուցահանդեսը փակվի, փայլաթիթեղը կհանե՞ք։ Թե՞ փաթեթն արդեն գործն է։"
             },
             "react": {
-              "en": "The wrapping IS the work. The form underneath was always its guest."
+              "en": "The wrapping IS the work. The form underneath was always its guest.",
+              "it": "L’involucro È l’opera. La forma sotto è sempre stata sua ospite.",
+              "hy": "Փաթեթը ՀԵՆՑ գործն է։ Տակի ձևը միշտ նրա հյուրն է եղել։"
             }
           }
         ]
@@ -243,7 +309,9 @@
       "move": "provoke",
       "even": {
         "they": {
-          "en": "A question. Should a monument be permanent? Ours is wrapped for now. Yours is never allowed to settle. Are we both against monuments, or just against sitting down?"
+          "en": "A question. Should a monument be permanent? Ours is wrapped for now. Yours is never allowed to settle. Are we both against monuments, or just against sitting down?",
+          "it": "Una domanda. Un monumento deve essere permanente? Il nostro è avvolto per ora. Il vostro non può mai assestarsi. Siamo tutti e due contro i monumenti, o solo contro lo stare seduti?",
+          "hy": "Մի հարց։ Հուշարձանը պե՞տք է մշտական լինի։ Մերը առայժմ փաթաթված է։ Ձերին երբեք թույլ չեն տալիս տեղավորվել։ Երկուսս էլ հուշարձանների՞ դեմ ենք, թե՞ պարզապես նստելու դեմ։"
         },
         "replies": [
           {
@@ -254,10 +322,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Against sitting down. A monument is just a procession that got tired."
+              "en": "Against sitting down. A monument is just a procession that got tired.",
+              "it": "Contro lo stare seduti. Un monumento è solo una processione che si è stancata.",
+              "hy": "Նստելու դեմ։ Հուշարձանը պարզապես հոգնած թափոր է։"
             },
             "react": {
-              "en": "A procession that got tired. That is better than half my catalogue. May I use it?"
+              "en": "A procession that got tired. That is better than half my catalogue. May I use it?",
+              "it": "Una processione che si è stancata. È meglio di metà del mio catalogo. Posso usarla?",
+              "hy": "Հոգնած թափոր։ Սա իմ կատալոգի կեսից լավն է։ Կարո՞ղ եմ օգտագործել։"
             }
           },
           {
@@ -268,10 +340,14 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Wrapping is a lovely gesture. Christo thought so too."
+              "en": "Wrapping is a lovely gesture. Christo thought so too.",
+              "it": "Avvolgere è un bel gesto. Lo pensava anche Christo.",
+              "hy": "Փաթաթելը գեղեցիկ ժեստ է։ Քրիստոն էլ էր այդպես կարծում։"
             },
             "react": {
-              "en": "Christo wrapped buildings so you’d look again. So do we. The difference is everything. And the budget."
+              "en": "Christo wrapped buildings so you’d look again. So do we. The difference is everything. And the budget.",
+              "it": "Christo avvolgeva gli edifici perché li guardassi di nuovo. Anche noi. La differenza è tutto. E il budget.",
+              "hy": "Քրիստոն շենքեր էր փաթաթում, որ նորից նայես։ Մենք էլ։ Տարբերությունն ամեն ինչ է։ Ու բյուջեն։"
             }
           },
           {
@@ -281,20 +357,28 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Our students went quiet in your chapel. They still can’t say what they saw. That’s a monument."
+              "en": "Our students went quiet in your chapel. They still can’t say what they saw. That’s a monument.",
+              "it": "I nostri studenti si sono zittiti nella vostra cappella. Ancora non sanno dire cosa hanno visto. Questo è un monumento.",
+              "hy": "Մեր ուսանողները լռեցին ձեր մատուռում։ Մինչև հիմա չեն կարողանում ասել, թե ինչ տեսան։ Սա է հուշարձանը։"
             },
             "react": {
-              "en": "Can’t say what they saw. Good. A beginning, not a caption."
+              "en": "Can’t say what they saw. Good. A beginning, not a caption.",
+              "it": "Non sanno dire cosa hanno visto. Bene. Un inizio, non una didascalia.",
+              "hy": "Չեն կարողանում ասել, թե ինչ տեսան։ Լավ է։ Սկիզբ, ոչ թե մակագրություն։"
             }
           }
         ]
       },
       "ahead": {
         "tell": {
-          "en": "They go very abstract, and “protean” comes out twice in one breath."
+          "en": "They go very abstract, and “protean” comes out twice in one breath.",
+          "it": "Diventa molto astratto, e «proteiforme» esce due volte in un fiato.",
+          "hy": "Շատ վերացական է դառնում, ու «պրոտեոսյան» բառը մեկ շնչով երկու անգամ է հնչում։"
         },
         "they": {
-          "en": "The provisional is protean. The protean is provisional. A monument that refuses to stay is a protean transformation. Yours, frankly, is just… commuting."
+          "en": "The provisional is protean. The protean is provisional. A monument that refuses to stay is a protean transformation. Yours, frankly, is just… commuting.",
+          "it": "Il provvisorio è proteiforme. Il proteiforme è provvisorio. Un monumento che si rifiuta di restare è una trasformazione proteiforme. Il vostro, francamente, è solo… pendolarismo.",
+          "hy": "Ժամանակավորը պրոտեոսյան է։ Պրոտեոսյանը ժամանակավոր է։ Մնալ մերժող հուշարձանը պրոտեոսյան փոխակերպում է։ Ձերը, անկեղծ ասած, պարզապես… երթևեկություն է։"
         },
         "replies": [
           {
@@ -305,10 +389,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "True. We commute. Studio, bridge, campo, home. Our transformation is mostly sweat."
+              "en": "True. We commute. Studio, bridge, campo, home. Our transformation is mostly sweat.",
+              "it": "Vero. Facciamo i pendolari. Studio, ponte, campo, casa. La nostra trasformazione è soprattutto sudore.",
+              "hy": "Ճիշտ է։ Երթևեկում ենք։ Արվեստանոց, կամուրջ, հրապարակ, տուն։ Մեր փոխակերպումը հիմնականում քրտինքն է։"
             },
             "react": {
-              "en": "Sweat is protean. It appears, it vanishes. Fine. You are accidentally theoretical."
+              "en": "Sweat is protean. It appears, it vanishes. Fine. You are accidentally theoretical.",
+              "it": "Il sudore è proteiforme. Appare, svanisce. Va bene. Siete teorici per caso.",
+              "hy": "Քրտինքը պրոտեոսյան է։ Հայտնվում է, անհետանում։ Լավ։ Դուք պատահաբար տեսաբաններ եք։"
             }
           },
           {
@@ -318,10 +406,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "A collector asked us what protean means. We sent them to you."
+              "en": "A collector asked us what protean means. We sent them to you.",
+              "it": "Un collezionista ci ha chiesto cosa vuol dire proteiforme. Gli abbiamo detto: da voi.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ ի՞նչ է նշանակում «պրոտեոսյան»։ Ձեզ մոտ ուղարկեցինք։"
             },
             "react": {
-              "en": "And I sent them to a dictionary. Then they bought the dictionary. Protean."
+              "en": "And I sent them to a dictionary. Then they bought the dictionary. Protean.",
+              "it": "E io l’ho mandato al dizionario. Poi ha comprato il dizionario. Proteiforme.",
+              "hy": "Իսկ ես նրան բառարանի մոտ ուղարկեցի։ Հետո նա բառարանը գնեց։ Պրոտեոսյան։"
             }
           },
           {
@@ -332,10 +424,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Commuting is protean. Ask anyone on the number one at eight."
+              "en": "Commuting is protean. Ask anyone on the number one at eight.",
+              "it": "Il pendolarismo è proteiforme. Chiedete a chiunque sull’uno alle otto.",
+              "hy": "Երթևեկությունը պրոտեոսյան է։ Հարցրեք առավոտյան ութի վապորետտոյի ուղևորներին։"
             },
             "react": {
-              "en": "The vaporetto is not protean. The vaporetto is eternal. Like a bad monument."
+              "en": "The vaporetto is not protean. The vaporetto is eternal. Like a bad monument.",
+              "it": "Il vaporetto non è proteiforme. Il vaporetto è eterno. Come un brutto monumento.",
+              "hy": "Վապորետտոն պրոտեոսյան չէ։ Վապորետտոն հավերժ է։ Վատ հուշարձանի պես։"
             }
           },
           {
@@ -346,17 +442,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "That’s ‘protean’ twice in one breath. Is the word wrapped too?"
+              "en": "That’s ‘protean’ twice in one breath. Is the word wrapped too?",
+              "it": "«Proteiforme» due volte in un fiato. Anche la parola è avvolta?",
+              "hy": "«Պրոտեոսյան»՝ երկու անգամ մեկ շնչով։ Բառն է՞լ է փաթաթված։"
             },
             "react": {
-              "en": "Everything I say is wrapped. You have to wait for the draught. … Fine. Once more. Protean."
+              "en": "Everything I say is wrapped. You have to wait for the draught. … Fine. Once more. Protean.",
+              "it": "Tutto ciò che dico è avvolto. Bisogna aspettare lo spiffero. … Va bene. Un’altra volta. Proteiforme.",
+              "hy": "Իմ ասածն ամբողջը փաթաթված է։ Պետք է քամուն սպասել։ … Լավ։ Եվս մեկ անգամ։ Պրոտեոսյան։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "Friends, which is the monument? The one in the chapel you walked an hour to see, or the one that walks past you and leaves? … I think you know."
+          "en": "Friends, which is the monument? The one in the chapel you walked an hour to see, or the one that walks past you and leaves? … I think you know.",
+          "it": "Amici, qual è il monumento? Quello nella cappella che avete raggiunto dopo un’ora di cammino, o quello che vi passa accanto e se ne va? … Credo lo sappiate.",
+          "hy": "Ընկերներ, ո՞րն է հուշարձանը։ Մատուռինը, որին մի ժամ քայլեցիք տեսնելու, թե՞ այն, որ ձեր կողքով անցնում ու գնում է։ … Կարծում եմ՝ գիտեք։"
         },
         "replies": [
           {
@@ -367,10 +469,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Honestly, the one in the chapel. We walked the hour too. Our feet remember."
+              "en": "Honestly, the one in the chapel. We walked the hour too. Our feet remember.",
+              "it": "Sinceramente, quello nella cappella. Anche noi abbiamo camminato un’ora. I piedi se lo ricordano.",
+              "hy": "Անկեղծ ասած՝ մատուռինը։ Մենք էլ մի ժամ քայլեցինք։ Ոտքերս հիշում են։"
             },
             "react": {
-              "en": "Then we agree. And your feet are a monument. Provisional. Like everything worth anything."
+              "en": "Then we agree. And your feet are a monument. Provisional. Like everything worth anything.",
+              "it": "Allora siamo d’accordo. E i vostri piedi sono un monumento. Provvisorio. Come tutto ciò che vale qualcosa.",
+              "hy": "Ուրեմն համաձայն ենք։ Եվ ձեր ոտքերը հուշարձան են։ Ժամանակավոր։ Ինչպես արժեքավոր ամեն բան։"
             }
           },
           {
@@ -381,10 +487,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "The one you walked an hour to see. Distance is a wonderful curator."
+              "en": "The one you walked an hour to see. Distance is a wonderful curator.",
+              "it": "Quello che si raggiunge dopo un’ora a piedi. La distanza è una curatrice meravigliosa.",
+              "hy": "Այն, որին մի ժամ քայլում ես տեսնելու։ Հեռավորությունը հրաշալի համադրող է։"
             },
             "react": {
-              "en": "Distance is the only curator who never asks for a budget."
+              "en": "Distance is the only curator who never asks for a budget.",
+              "it": "La distanza è l’unica curatrice che non chiede mai un budget.",
+              "hy": "Հեռավորությունը միակ համադրողն է, որ երբեք բյուջե չի խնդրում։"
             }
           },
           {
@@ -394,10 +504,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "The one that leaves. It’s easier to photograph from behind."
+              "en": "The one that leaves. It’s easier to photograph from behind.",
+              "it": "Quello che se ne va. Si fotografa meglio da dietro.",
+              "hy": "Այն, որ գնում է։ Հետևից ավելի հեշտ է լուսանկարել։"
             },
             "react": {
-              "en": "From behind. Everything is easier from behind. Monuments especially."
+              "en": "From behind. Everything is easier from behind. Monuments especially.",
+              "it": "Da dietro. Tutto è più facile da dietro. Soprattutto i monumenti.",
+              "hy": "Հետևից։ Հետևից ամեն ինչ ավելի հեշտ է։ Հատկապես հուշարձանները։"
             }
           }
         ]
@@ -407,7 +521,9 @@
       "move": "wall-text",
       "even": {
         "they": {
-          "en": "Our curators write that the foil re-clothes the figure to generate new meanings, that the monumental gives way to the provisional. Your wall text, I assume, is shorter?"
+          "en": "Our curators write that the foil re-clothes the figure to generate new meanings, that the monumental gives way to the provisional. Your wall text, I assume, is shorter?",
+          "it": "Chi cura il padiglione scrive che la lamina riveste la figura per generare nuovi significati, che il monumentale cede al provvisorio. Il vostro testo in sala, suppongo, è più breve?",
+          "hy": "Մեր համադրողները գրում են, որ փայլաթիթեղը նորից զգեստավորում է կերպարը՝ նոր իմաստներ ծնելու համար, որ մոնումենտալը տեղը զիջում է ժամանակավորին։ Ձեր պատի տեքստը, ենթադրում եմ, ավելի կարճ է։"
         },
         "replies": [
           {
@@ -417,10 +533,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Shorter, and much worse. Yours reads the way the foil looks. It catches the light."
+              "en": "Shorter, and much worse. Yours reads the way the foil looks. It catches the light.",
+              "it": "Più breve, e molto peggio. Il vostro si legge come la lamina si guarda. Cattura la luce.",
+              "hy": "Ավելի կարճ ու շատ ավելի վատ։ Ձերը կարդացվում է այնպես, ինչպես փայլաթիթեղն է երևում։ Լույսն է որսում։"
             },
             "react": {
-              "en": "It does catch the light. We wrote it at night. Under a very provisional lamp."
+              "en": "It does catch the light. We wrote it at night. Under a very provisional lamp.",
+              "it": "La cattura, sì. L’abbiamo scritto di notte. Sotto una lampada molto provvisoria.",
+              "hy": "Որսում է, այո։ Գիշերով ենք գրել։ Շատ ժամանակավոր լամպի տակ։"
             }
           },
           {
@@ -431,10 +551,14 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Ours says the same thing in one word: ‘Lift.’"
+              "en": "Ours says the same thing in one word: ‘Lift.’",
+              "it": "Il nostro dice la stessa cosa in una parola: «Solleva.»",
+              "hy": "Մերը նույնն ասում է մեկ բառով՝ «Բարձրացրու»։"
             },
             "react": {
-              "en": "‘Lift’ is a verb, not a wall text. Though I admit it’s a very good verb."
+              "en": "‘Lift’ is a verb, not a wall text. Though I admit it’s a very good verb.",
+              "it": "«Solleva» è un verbo, non un testo in sala. Anche se, lo ammetto, è un ottimo verbo.",
+              "hy": "«Բարձրացրու» բառը բայ է, ոչ թե պատի տեքստ։ Թեև, խոստովանում եմ, շատ լավ բայ է։"
             }
           },
           {
@@ -444,20 +568,28 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Much shorter. ‘Please don’t touch the Cross.’"
+              "en": "Much shorter. ‘Please don’t touch the Cross.’",
+              "it": "Molto più breve. «Si prega di non toccare la Croce.»",
+              "hy": "Շատ ավելի կարճ։ «Խնդրում ենք Խաչին ձեռք չտալ»։"
             },
             "react": {
-              "en": "We say the same about the foil. Nobody listens. It crinkles. They jump."
+              "en": "We say the same about the foil. Nobody listens. It crinkles. They jump.",
+              "it": "Noi diciamo lo stesso della lamina. Nessuno ascolta. Fruscia. Fanno un salto.",
+              "hy": "Մենք նույնն ենք ասում փայլաթիթեղի մասին։ Ոչ ոք չի լսում։ Խշշում է։ Վեր են թռչում։"
             }
           }
         ]
       },
       "ahead": {
         "tell": {
-          "en": "They take a square of gold foil from a pocket and hold it out to Aram."
+          "en": "They take a square of gold foil from a pocket and hold it out to Aram.",
+          "it": "Tira fuori di tasca un quadrato di lamina dorata e lo porge ad Aram.",
+          "hy": "Գրպանից ոսկեգույն փայլաթիթեղի մի քառակուսի է հանում ու մեկնում Արամին։"
         },
         "they": {
-          "en": "Here. For the Cross, on rainy days. Not a gesture. A sculpture. Wrap a unit, see what it becomes. Our curators would write a paragraph about it. Two."
+          "en": "Here. For the Cross, on rainy days. Not a gesture. A sculpture. Wrap a unit, see what it becomes. Our curators would write a paragraph about it. Two.",
+          "it": "Ecco. Per la Croce, nei giorni di pioggia. Non un gesto. Una scultura. Avvolgete un elemento, guardate cosa diventa. Chi cura il padiglione ci scriverebbe un paragrafo. Due.",
+          "hy": "Ահա։ Խաչի համար՝ անձրևոտ օրերին։ Ոչ թե ժեստ։ Քանդակ։ Փաթաթեք մի միավոր, տեսեք՝ ինչ է դառնում։ Մեր համադրողները դրա մասին մի պարբերություն կգրեին։ Երկու։"
         },
         "replies": [
           {
@@ -468,10 +600,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "A wrapped unit becomes a gift. A gift becomes a promise. You’d need three paragraphs."
+              "en": "A wrapped unit becomes a gift. A gift becomes a promise. You’d need three paragraphs.",
+              "it": "Un elemento avvolto diventa un dono. Un dono diventa una promessa. Vi servirebbero tre paragrafi.",
+              "hy": "Փաթաթված միավորը նվեր է դառնում։ Նվերը՝ խոստում։ Երեք պարբերություն պետք կգա։"
             },
             "react": {
-              "en": "Three paragraphs. You’re thinking like a curator. Be careful. It’s contagious."
+              "en": "Three paragraphs. You’re thinking like a curator. Be careful. It’s contagious.",
+              "it": "Tre paragrafi. Ragionate da curatori. Attenzione. È contagioso.",
+              "hy": "Երեք պարբերություն։ Համադրողի պես եք մտածում։ Զգույշ։ Վարակիչ է։"
             }
           },
           {
@@ -481,10 +617,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "How do you fold it so things appear and vanish? The students want to try it on a unit."
+              "en": "How do you fold it so things appear and vanish? The students want to try it on a unit.",
+              "it": "Come si piega perché le cose appaiano e svaniscano? Gli studenti vogliono provarci su un elemento.",
+              "hy": "Ինչպե՞ս են ծալում, որ իրերը հայտնվեն ու անհետանան։ Ուսանողները ուզում են միավորի վրա փորձել։"
             },
             "react": {
-              "en": "Slowly. Fold, step back, fold again. Let the draught finish it. Students: patience."
+              "en": "Slowly. Fold, step back, fold again. Let the draught finish it. Students: patience.",
+              "it": "Piano. Piega, un passo indietro, piega ancora. Lo spiffero finisce il lavoro. Studenti: pazienza.",
+              "hy": "Դանդաղ։ Ծալիր, մի քայլ հետ գնա, նորից ծալիր։ Թող քամին ավարտի։ Ուսանողներ՝ համբերություն։"
             }
           },
           {
@@ -494,10 +634,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Wrap the Cross? Then nobody would see the crimson. It’s our only marketing."
+              "en": "Wrap the Cross? Then nobody would see the crimson. It’s our only marketing.",
+              "it": "Avvolgere la Croce? Poi nessuno vedrebbe il cremisi. È il nostro unico marketing.",
+              "hy": "Խաչը փաթաթե՞լ։ Այդ դեպքում ոչ ոք ալ կարմիրը չի տեսնի։ Դա մեր միակ մարքեթինգն է։"
             },
             "react": {
-              "en": "Under foil, crimson glows through. That is the whole idea. Your marketing would improve."
+              "en": "Under foil, crimson glows through. That is the whole idea. Your marketing would improve.",
+              "it": "Sotto la lamina, il cremisi traspare e brilla. È proprio questa l’idea. Il vostro marketing migliorerebbe.",
+              "hy": "Փայլաթիթեղի տակից ալ կարմիրը շողում է։ Ամբողջ գաղափարը դա է։ Ձեր մարքեթինգը կլավանար։"
             }
           },
           {
@@ -508,17 +652,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You keep spare foil in your pocket. Is the gesture also provisional?"
+              "en": "You keep spare foil in your pocket. Is the gesture also provisional?",
+              "it": "Tenete lamina di scorta in tasca. Anche il gesto è provvisorio?",
+              "hy": "Պահեստային փայլաթիթեղ եք պահում գրպանում։ Ժեստն է՞լ է ժամանակավոր։"
             },
             "react": {
-              "en": "Everything is provisional. Even pockets. Take it. Please. It crinkles less when shared."
+              "en": "Everything is provisional. Even pockets. Take it. Please. It crinkles less when shared.",
+              "it": "Tutto è provvisorio. Anche le tasche. Prendetela. Vi prego. Fruscia meno, se condivisa.",
+              "hy": "Ամեն ինչ ժամանակավոր է։ Գրպաններն էլ։ Վերցրեք։ Խնդրում եմ։ Կիսվելիս ավելի քիչ է խշշում։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "Read the room. Our text: re-clothing, transformation, beginnings. Yours: ‘Mind your heads’. One makes meaning. One makes way. Both are needed, of course."
+          "en": "Read the room. Our text: re-clothing, transformation, beginnings. Yours: ‘Mind your heads’. One makes meaning. One makes way. Both are needed, of course.",
+          "it": "Leggete la sala. Il nostro testo: rivestimento, trasformazione, inizi. Il vostro: «Attenti alla testa». Uno crea significato. L’altro fa strada. Servono tutti e due, certo.",
+          "hy": "Կարդացեք սրահը։ Մեր տեքստը՝ նորից զգեստավորում, փոխակերպում, սկիզբներ։ Ձերը՝ «Զգույշ, գլուխներդ»։ Մեկն իմաստ է ստեղծում։ Մյուսը՝ ճանապարհ բացում։ Երկուսն էլ պետք են, իհարկե։"
         },
         "replies": [
           {
@@ -529,10 +679,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "True. Most of our wall text is shouted from the front of the Cross. It’s mostly ‘sorry’."
+              "en": "True. Most of our wall text is shouted from the front of the Cross. It’s mostly ‘sorry’.",
+              "it": "Vero. Gran parte del nostro testo in sala si urla dalla testa della Croce. È soprattutto «scusate».",
+              "hy": "Ճիշտ է։ Մեր պատի տեքստի մեծ մասը գոռում ենք Խաչի առջևից։ Հիմնականում՝ «ներողություն»։"
             },
             "react": {
-              "en": "Sorry is a beginning too. A small one, repeated. That’s a practice."
+              "en": "Sorry is a beginning too. A small one, repeated. That’s a practice.",
+              "it": "Anche «scusate» è un inizio. Piccolo, ripetuto. Questa è una pratica.",
+              "hy": "«Ներողությունն» էլ է սկիզբ։ Փոքրիկ, կրկնվող։ Սա արդեն պրակտիկա է։"
             }
           },
           {
@@ -543,10 +697,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Meaning is lovely. Making way is how we got here before you finished the paragraph."
+              "en": "Meaning is lovely. Making way is how we got here before you finished the paragraph.",
+              "it": "Il significato è bello. Fare strada è il modo in cui siamo arrivati prima che finiste il paragrafo.",
+              "hy": "Իմաստը հաճելի է։ Ճանապարհ բացելով էլ հասանք այստեղ, մինչ դուք պարբերությունն էիք ավարտում։"
             },
             "react": {
-              "en": "We finish paragraphs slowly. On purpose. Like folds."
+              "en": "We finish paragraphs slowly. On purpose. Like folds.",
+              "it": "Noi i paragrafi li finiamo piano. Apposta. Come le pieghe.",
+              "hy": "Մենք պարբերությունները դանդաղ ենք ավարտում։ Դիտմամբ։ Ծալքերի պես։"
             }
           },
           {
@@ -556,10 +714,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "‘Mind your heads’ is the most useful wall text in Venice."
+              "en": "‘Mind your heads’ is the most useful wall text in Venice.",
+              "it": "«Attenti alla testa» è il testo in sala più utile di Venezia.",
+              "hy": "«Զգույշ, գլուխներդ» գրությունը Վենետիկի ամենաօգտակար պատի տեքստն է։"
             },
             "react": {
-              "en": "Useful. Yes. Ours is less useful. But it glints."
+              "en": "Useful. Yes. Ours is less useful. But it glints.",
+              "it": "Utile. Sì. Il nostro è meno utile. Ma luccica.",
+              "hy": "Օգտակար։ Այո։ Մերը քիչ է օգտակար։ Բայց փայլփլում է։"
             }
           }
         ]
@@ -569,7 +731,9 @@
       "move": "fish",
       "even": {
         "they": {
-          "en": "Where does a provisional monument go next? A museum? A church? Somewhere people don’t have to walk to the end of Castello? And your walk, where does it go?"
+          "en": "Where does a provisional monument go next? A museum? A church? Somewhere people don’t have to walk to the end of Castello? And your walk, where does it go?",
+          "it": "Dove va, dopo, un monumento provvisorio? In un museo? In una chiesa? Da qualche parte dove la gente non debba camminare fino in fondo a Castello? E la vostra passeggiata, dove va?",
+          "hy": "Ո՞ւր է գնում ժամանակավոր հուշարձանը հետո։ Թանգարա՞ն։ Եկեղեցի՞։ Մի տեղ, ուր մարդիկ ստիպված չեն մինչև Կաստելլոյի ծայրը քայլել։ Իսկ ձեր զբոսանքը ո՞ւր է գնում։"
         },
         "replies": [
           {
@@ -580,10 +744,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "We had coffee with a museum director yesterday. They asked who was at the end of Castello."
+              "en": "We had coffee with a museum director yesterday. They asked who was at the end of Castello.",
+              "it": "Ieri abbiamo preso un caffè con chi dirige un museo. Ha chiesto chi c’era in fondo a Castello.",
+              "hy": "Երեկ մի թանգարանի տնօրենի հետ սուրճ խմեցինք։ Հարցրեց՝ ով է Կաստելլոյի ծայրում։"
             },
             "react": {
-              "en": "They asked? Which museum? No. Don’t say. Send them by boat. It’s quicker."
+              "en": "They asked? Which museum? No. Don’t say. Send them by boat. It’s quicker.",
+              "it": "Ha chiesto? Quale museo? No. Non ditelo. Mandatelo in barca. Si fa prima.",
+              "hy": "Հարցրե՞ց։ Ո՞ր թանգարանը։ Ոչ։ Մի ասեք։ Նավակով ուղարկեք։ Ավելի արագ է։"
             }
           },
           {
@@ -594,10 +762,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Ours goes back to Tesa 41 for dinner."
+              "en": "Ours goes back to Tesa 41 for dinner.",
+              "it": "La nostra torna a Tesa 41 per cena.",
+              "hy": "Մերն ընթրիքին վերադառնում է տուն՝ Tesa 41։"
             },
             "react": {
-              "en": "Home for dinner. A provisional monument with a curfew. Very reasonable."
+              "en": "Home for dinner. A provisional monument with a curfew. Very reasonable.",
+              "it": "A casa per cena. Un monumento provvisorio con il coprifuoco. Molto ragionevole.",
+              "hy": "Ընթրիքին՝ տուն։ Պարետային ժամով ժամանակավոր հուշարձան։ Շատ խելամիտ է։"
             }
           },
           {
@@ -608,20 +780,28 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Somewhere with a bigger audience, we hope. For both of us."
+              "en": "Somewhere with a bigger audience, we hope. For both of us.",
+              "it": "Da qualche parte con un pubblico più grande, speriamo. Per tutti e due.",
+              "hy": "Մի տեղ, ուր հանդիսատեսն ավելի մեծ է, հուսով ենք։ Երկուսիս համար էլ։"
             },
             "react": {
-              "en": "Bigger is not better. Bigger is just further from the door."
+              "en": "Bigger is not better. Bigger is just further from the door.",
+              "it": "Più grande non è meglio. È solo più lontano dalla porta.",
+              "hy": "Ավելի մեծը ավելի լավը չէ։ Ավելի մեծը պարզապես դռնից ավելի հեռու է։"
             }
           }
         ]
       },
       "ahead": {
         "tell": {
-          "en": "They begin to name possible hosts, softly, and stop at the third, embarrassed."
+          "en": "They begin to name possible hosts, softly, and stop at the third, embarrassed.",
+          "it": "Comincia a nominare possibili sedi, sottovoce, e si ferma alla terza, con imbarazzo.",
+          "hy": "Սկսում է կամացուկ թվարկել հնարավոր ընդունող վայրերը ու կանգ առնում երրորդի վրա՝ շփոթված։"
         },
         "they": {
-          "en": "A cathedral? The museum in Skopje? A biennial with a better ferry? We had almost no international press. Almost none. Who, honestly, writes about you?"
+          "en": "A cathedral? The museum in Skopje? A biennial with a better ferry? We had almost no international press. Almost none. Who, honestly, writes about you?",
+          "it": "Una cattedrale? Il museo di Skopje? Una biennale con un traghetto migliore? Non abbiamo avuto quasi nessuna stampa internazionale. Quasi nessuna. Chi, sinceramente, scrive di voi?",
+          "hy": "Մայր տաճա՞ր։ Սկոպյեի թանգարա՞նը։ Ավելի լավ լաստանավով մի բիենալե՞։ Միջազգային մամուլ համարյա չունեցանք։ Համարյա։ Իսկ ձեր մասին, անկեղծ, ո՞վ է գրում։"
         },
         "replies": [
           {
@@ -631,10 +811,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Not enough people. But we’d trade all our press for one visitor going quiet in your chapel."
+              "en": "Not enough people. But we’d trade all our press for one visitor going quiet in your chapel.",
+              "it": "Non abbastanza gente. Ma daremmo tutta la nostra stampa per un visitatore che si zittisce nella vostra cappella.",
+              "hy": "Բավական մարդ չէ։ Բայց մեր ամբողջ մամուլը կտայինք մեկ այցելուի համար, որ լռում է ձեր մատուռում։"
             },
             "react": {
-              "en": "That trade I would make too. Though the press would be nice. Just once. One paragraph."
+              "en": "That trade I would make too. Though the press would be nice. Just once. One paragraph.",
+              "it": "Lo scambio lo farei anch’io. Anche se la stampa farebbe piacere. Una volta sola. Un paragrafo.",
+              "hy": "Այդ փոխանակումը ես էլ կանեի։ Թեև մամուլը հաճելի կլիներ։ Մեկ անգամ։ Մեկ պարբերություն։"
             }
           },
           {
@@ -644,10 +828,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Mostly us. In the group chat. With typos."
+              "en": "Mostly us. In the group chat. With typos.",
+              "it": "Soprattutto noi. Nella chat di gruppo. Con i refusi.",
+              "hy": "Հիմնականում մենք։ Խմբային չաթում։ Տառասխալներով։"
             },
             "react": {
-              "en": "Typos are provisional. The group chat is eternal. That is a monument."
+              "en": "Typos are provisional. The group chat is eternal. That is a monument.",
+              "it": "I refusi sono provvisori. La chat di gruppo è eterna. Questo è un monumento.",
+              "hy": "Տառասխալները ժամանակավոր են։ Խմբային չաթը հավերժ է։ Ահա հուշարձանը։"
             }
           },
           {
@@ -657,10 +845,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Nobody writes about us. They just film the back of the Cross."
+              "en": "Nobody writes about us. They just film the back of the Cross.",
+              "it": "Nessuno scrive di noi. Filmano solo il retro della Croce.",
+              "hy": "Մեր մասին ոչ ոք չի գրում։ Միայն Խաչի հետևն են նկարում։"
             },
             "react": {
-              "en": "Film is a kind of writing. Blurry. Vertical. Still writing."
+              "en": "Film is a kind of writing. Blurry. Vertical. Still writing.",
+              "it": "Filmare è una specie di scrittura. Mossa. Verticale. Ma scrittura.",
+              "hy": "Նկարելն էլ է մի տեսակ գրություն։ Պղտոր։ Ուղղահայաց։ Բայց գրություն։"
             }
           },
           {
@@ -671,17 +863,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You stopped at the third museum. Who’s the fourth?"
+              "en": "You stopped at the third museum. Who’s the fourth?",
+              "it": "Vi siete fermati al terzo museo. Chi è il quarto?",
+              "hy": "Երրորդ թանգարանի վրա կանգ առաք։ Ո՞վ է չորրորդը։"
             },
             "react": {
-              "en": "The fourth is wrapped. You’ll find out when the draught comes."
+              "en": "The fourth is wrapped. You’ll find out when the draught comes.",
+              "it": "Il quarto è avvolto. Lo scoprirete quando arriva lo spiffero.",
+              "hy": "Չորրորդը փաթաթված է։ Կիմանաք, երբ քամին գա։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "Look at our crowd. They walked an hour to the end of Castello. Yours follows you a hundred metres, then stops for gelato. That is the difference."
+          "en": "Look at our crowd. They walked an hour to the end of Castello. Yours follows you a hundred metres, then stops for gelato. That is the difference.",
+          "it": "Guardate la nostra folla. Ha camminato un’ora fino in fondo a Castello. La vostra vi segue per cento metri, poi si ferma per un gelato. Ecco la differenza.",
+          "hy": "Նայեք մեր ամբոխին։ Մի ժամ քայլել են մինչև Կաստելլոյի ծայրը։ Ձերը հարյուր մետր ձեր հետևից է գալիս, հետո կանգնում պաղպաղակի համար։ Ահա տարբերությունը։"
         },
         "replies": [
           {
@@ -692,10 +890,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "True. We lose people at every gelateria. We count it as hospitality."
+              "en": "True. We lose people at every gelateria. We count it as hospitality.",
+              "it": "Vero. Perdiamo gente a ogni gelateria. La contiamo come ospitalità.",
+              "hy": "Ճիշտ է։ Ամեն պաղպաղակի կրպակի մոտ մարդ ենք կորցնում։ Դա հյուրընկալություն ենք համարում։"
             },
             "react": {
-              "en": "Hospitality. Then you are a provisional host. Unplanned, but generous."
+              "en": "Hospitality. Then you are a provisional host. Unplanned, but generous.",
+              "it": "Ospitalità. Allora siete padroni di casa provvisori. Non previsti, ma generosi.",
+              "hy": "Հյուրընկալություն։ Ուրեմն ժամանակավոր տանտերեր եք։ Չնախատեսված, բայց առատաձեռն։"
             }
           },
           {
@@ -705,10 +907,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "One stopped for gelato with a collector, and now we’re in their foundation’s autumn programme."
+              "en": "One stopped for gelato with a collector, and now we’re in their foundation’s autumn programme.",
+              "it": "Una persona si è fermata per un gelato con un collezionista, e ora siamo nel programma autunnale della sua fondazione.",
+              "hy": "Մեկը պաղպաղակի համար կանգ առավ մի կոլեկցիոների հետ, ու հիմա մենք նրա հիմնադրամի աշնանային ծրագրում ենք։"
             },
             "react": {
-              "en": "From gelato to a programme. Venice works in strange ways. Mostly through gelato."
+              "en": "From gelato to a programme. Venice works in strange ways. Mostly through gelato.",
+              "it": "Dal gelato a un programma. Venezia ha vie strane. Soprattutto attraverso il gelato.",
+              "hy": "Պաղպաղակից՝ ծրագիր։ Վենետիկը տարօրինակ ճանապարհներ ունի։ Հիմնականում՝ պաղպաղակի միջոցով։"
             }
           },
           {
@@ -719,10 +925,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "They walked an hour because they got lost. It’s also how they found you."
+              "en": "They walked an hour because they got lost. It’s also how they found you.",
+              "it": "Hanno camminato un’ora perché si erano persi. È così che hanno trovato anche voi.",
+              "hy": "Մի ժամ քայլեցին, որովհետև մոլորվել էին։ Ձեզ էլ այդպես գտան։"
             },
             "react": {
-              "en": "Lost is a beginning. Everything here is a beginning."
+              "en": "Lost is a beginning. Everything here is a beginning.",
+              "it": "Perdersi è un inizio. Qui tutto è un inizio.",
+              "hy": "Մոլորվելը սկիզբ է։ Այստեղ ամեն ինչ սկիզբ է։"
             }
           }
         ]
@@ -732,7 +942,9 @@
       "move": "confide",
       "even": {
         "they": {
-          "en": "Between us. The foil is loud. Every draught, every visitor, it crinkles. Silence is impossible in that chapel. What can’t YOU keep quiet?"
+          "en": "Between us. The foil is loud. Every draught, every visitor, it crinkles. Silence is impossible in that chapel. What can’t YOU keep quiet?",
+          "it": "Tra noi. La lamina è rumorosa. A ogni spiffero, a ogni visitatore, fruscia. In quella cappella il silenzio è impossibile. Cos’è che VOI non riuscite a far tacere?",
+          "hy": "Մեր մեջ ասած։ Փայլաթիթեղն աղմկոտ է։ Ամեն քամուց, ամեն այցելուից խշշում է։ Այդ մատուռում լռությունն անհնար է։ Իսկ ԴՈՒՔ ի՞նչը չեք կարողանում լռեցնել։"
         },
         "replies": [
           {
@@ -743,10 +955,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "The units. They knock together in the crate like crockery. Every bridge announces us."
+              "en": "The units. They knock together in the crate like crockery. Every bridge announces us.",
+              "it": "Gli elementi. Nella cassa sbattono tra loro come stoviglie. Ogni ponte ci annuncia.",
+              "hy": "Միավորները։ Արկղում իրար են խփվում ամանեղենի պես։ Ամեն կամուրջ մեր գալուստն է ազդարարում։"
             },
             "react": {
-              "en": "Every bridge announces you. A herald in plaster. Very old. Very loud."
+              "en": "Every bridge announces you. A herald in plaster. Very old. Very loud.",
+              "it": "Ogni ponte vi annuncia. Un araldo in gesso. Antichissimo. Rumorosissimo.",
+              "hy": "Ամեն կամուրջ ձեզ է ազդարարում։ Գիպսե մունետիկ։ Շատ հին։ Շատ բարձրաձայն։"
             }
           },
           {
@@ -757,10 +973,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Aram. He explains the walk to anyone who stands still for four seconds."
+              "en": "Aram. He explains the walk to anyone who stands still for four seconds.",
+              "it": "Aram. Spiega la passeggiata a chiunque stia fermo per quattro secondi.",
+              "hy": "Արամը։ Զբոսանքը բացատրում է բոլորին, ովքեր չորս վայրկյան անշարժ են կանգնում։"
             },
             "react": {
-              "en": "Four seconds! Generous. In there, the foil explains itself in one."
+              "en": "Four seconds! Generous. In there, the foil explains itself in one.",
+              "it": "Quattro secondi! Generoso. Là dentro la lamina si spiega da sola in uno.",
+              "hy": "Չորս վայրկյա՜ն։ Առատաձեռն է։ Ներսում փայլաթիթեղը ինքն իրեն մեկում է բացատրում։"
             }
           },
           {
@@ -770,20 +990,28 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Nothing. We’re quiet. It’s the city that’s loud."
+              "en": "Nothing. We’re quiet. It’s the city that’s loud.",
+              "it": "Niente. Noi siamo silenziosi. È la città che fa rumore.",
+              "hy": "Ոչինչ։ Մենք լուռ ենք։ Քաղաքն է աղմկոտ։"
             },
             "react": {
-              "en": "Blaming the city. Every artist’s last refuge. Before blaming the curator."
+              "en": "Blaming the city. Every artist’s last refuge. Before blaming the curator.",
+              "it": "Dare la colpa alla città. L’ultimo rifugio di ogni artista. Prima di incolpare chi cura.",
+              "hy": "Քաղաքին մեղադրել։ Ամեն արվեստագետի վերջին ապաստանը։ Համադրողին մեղադրելուց առաջ։"
             }
           }
         ]
       },
       "ahead": {
         "tell": {
-          "en": "They hand the crowd a square of foil each. It crinkles in twelve directions."
+          "en": "They hand the crowd a square of foil each. It crinkles in twelve directions.",
+          "it": "Distribuisce alla folla un quadrato di lamina a testa. Fruscia in dodici direzioni.",
+          "hy": "Ամբոխին մեկական քառակուսի փայլաթիթեղ է բաժանում։ Խշշում է տասներկու ուղղությամբ։"
         },
         "they": {
-          "en": "Honestly? People say wrapping a famous icon is easy. A gesture. Christo did it. I lie awake hearing that word. Gesture. Is your walk a gesture?"
+          "en": "Honestly? People say wrapping a famous icon is easy. A gesture. Christo did it. I lie awake hearing that word. Gesture. Is your walk a gesture?",
+          "it": "Sinceramente? Dicono che avvolgere un’icona famosa sia facile. Un gesto. L’ha fatto Christo. Non ci dormo, su quella parola. Gesto. La vostra passeggiata è un gesto?",
+          "hy": "Անկեղծ ասա՞ծ։ Ասում են՝ հայտնի պատկեր փաթաթելը հեշտ է։ Ժեստ։ Քրիստոն արել է։ Այդ բառից գիշերները չեմ քնում։ Ժեստ։ Ձեր զբոսանքը ժե՞ստ է։"
         },
         "replies": [
           {
@@ -794,10 +1022,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Every day someone calls it one. We pick up the Cross again. Gestures don’t weigh this much."
+              "en": "Every day someone calls it one. We pick up the Cross again. Gestures don’t weigh this much.",
+              "it": "Ogni giorno qualcuno lo chiama così. Noi riprendiamo la Croce. I gesti non pesano così tanto.",
+              "hy": "Ամեն օր մեկն այդպես է անվանում։ Մենք նորից վերցնում ենք Խաչը։ Ժեստերն այսքան չեն կշռում։"
             },
             "react": {
-              "en": "Gestures don’t weigh this much. Yes. My foil weighs nothing and it still took everything. Both are work."
+              "en": "Gestures don’t weigh this much. Yes. My foil weighs nothing and it still took everything. Both are work.",
+              "it": "I gesti non pesano così tanto. Sì. La mia lamina non pesa niente ed è costata tutto. Sono lavoro tutti e due.",
+              "hy": "Ժեստերն այսքան չեն կշռում։ Այո։ Իմ փայլաթիթեղը ոչինչ չի կշռում, բայց ամեն ինչ արժեցավ։ Երկուսն էլ աշխատանք են։"
             }
           },
           {
@@ -807,10 +1039,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Christo needed a whole Reichstag. You did it with one chapel. That’s efficiency."
+              "en": "Christo needed a whole Reichstag. You did it with one chapel. That’s efficiency.",
+              "it": "A Christo è servito un Reichstag intero. Voi ce l’avete fatta con una cappella. Questa è efficienza.",
+              "hy": "Քրիստոյին ամբողջ Ռայխստագ պետք եկավ։ Դուք մեկ մատուռով կարողացաք։ Սա արդյունավետություն է։"
             },
             "react": {
-              "en": "Efficiency. Ha. Nobody has ever praised me for efficiency. I’ll take it."
+              "en": "Efficiency. Ha. Nobody has ever praised me for efficiency. I’ll take it.",
+              "it": "Efficienza. Ah. Nessuno mi ha mai lodato per l’efficienza. Me la prendo.",
+              "hy": "Արդյունավետություն։ Հա։ Ինձ երբեք արդյունավետության համար չեն գովել։ Կվերցնեմ։"
             }
           },
           {
@@ -821,10 +1057,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "A gesture with good lighting is still more than most pavilions manage."
+              "en": "A gesture with good lighting is still more than most pavilions manage.",
+              "it": "Un gesto ben illuminato è già più di quanto riescano quasi tutti i padiglioni.",
+              "hy": "Լավ լուսավորված ժեստն էլ ավելին է, քան տաղավարների մեծ մասին է հաջողվում։"
             },
             "react": {
-              "en": "Thank you. I think. Was that a compliment? It crinkled like one."
+              "en": "Thank you. I think. Was that a compliment? It crinkled like one.",
+              "it": "Grazie. Credo. Era un complimento? Ha frusciato come un complimento.",
+              "hy": "Շնորհակալություն։ Կարծեմ։ Հաճոյախոսությո՞ւն էր։ Հաճոյախոսության պես խշշաց։"
             }
           },
           {
@@ -835,17 +1075,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You’ve handed out twelve squares of foil. The whole street is crinkling."
+              "en": "You’ve handed out twelve squares of foil. The whole street is crinkling.",
+              "it": "Avete distribuito dodici quadrati di lamina. Tutta la strada fruscia.",
+              "hy": "Տասներկու քառակուսի փայլաթիթեղ բաժանեցիք։ Ամբողջ փողոցը խշշում է։"
             },
             "react": {
-              "en": "Good. Now everyone is part of it. Provisionally. Fold, don’t crumple. Please."
+              "en": "Good. Now everyone is part of it. Provisionally. Fold, don’t crumple. Please.",
+              "it": "Bene. Ora tutti ne fanno parte. Provvisoriamente. Piegate, non accartocciate. Per favore.",
+              "hy": "Լավ է։ Հիմա բոլորը դրա մասն են։ Ժամանակավորապես։ Ծալեք, մի ճմռթեք։ Խնդրում եմ։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "Since we’re friends now. Inside, it glints and everyone stays. Out here, your Cross goes by and the street forgets. Doesn’t the leaving ache a little?"
+          "en": "Since we’re friends now. Inside, it glints and everyone stays. Out here, your Cross goes by and the street forgets. Doesn’t the leaving ache a little?",
+          "it": "Visto che ormai siamo amici. Dentro luccica e tutti restano. Qui fuori la vostra Croce passa e la strada dimentica. Andarsene non fa un po’ male?",
+          "hy": "Քանի որ արդեն ընկերներ ենք։ Ներսում փայլփլում է, ու բոլորը մնում են։ Այստեղ ձեր Խաչն անցնում է, ու փողոցը մոռանում է։ Գնալը մի քիչ չի՞ ցավեցնում։"
         },
         "replies": [
           {
@@ -856,10 +1102,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "A little. But some days a kid runs after us for three bridges. That’s the monument."
+              "en": "A little. But some days a kid runs after us for three bridges. That’s the monument.",
+              "it": "Un po’. Ma certi giorni un bambino ci corre dietro per tre ponti. Quello è il monumento.",
+              "hy": "Մի քիչ։ Բայց որոշ օրեր մի երեխա երեք կամուրջ մեր հետևից վազում է։ Ահա հուշարձանը։"
             },
             "react": {
-              "en": "A child running for three bridges. That is a better monument than most in this city."
+              "en": "A child running for three bridges. That is a better monument than most in this city.",
+              "it": "Un bambino che corre per tre ponti. È un monumento migliore della maggior parte di quelli in città.",
+              "hy": "Երեք կամուրջ վազող երեխա։ Սա քաղաքի հուշարձանների մեծ մասից լավն է։"
             }
           },
           {
@@ -869,10 +1119,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "A collector followed us all the way to Tesa 41 once. It aches less with company."
+              "en": "A collector followed us all the way to Tesa 41 once. It aches less with company.",
+              "it": "Una volta un collezionista ci ha seguiti fino a Tesa 41. Fa meno male in compagnia.",
+              "hy": "Մի անգամ մի կոլեկցիոներ մեր հետևից եկավ մինչև Tesa 41։ Ընկերակցությամբ ավելի քիչ է ցավում։"
             },
             "react": {
-              "en": "All the way to the Arsenale? That is dedication. Or a lost collector. Both are lovely."
+              "en": "All the way to the Arsenale? That is dedication. Or a lost collector. Both are lovely.",
+              "it": "Fino all’Arsenale? Questa è dedizione. O un collezionista perso. Belli tutti e due.",
+              "hy": "Մինչև Արսենալե՞։ Սա նվիրվածություն է։ Կամ մոլորված կոլեկցիոներ։ Երկուսն էլ հրաշալի են։"
             }
           },
           {
@@ -883,10 +1137,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "No. Leaving is the best part. The Cross gets lighter at the door."
+              "en": "No. Leaving is the best part. The Cross gets lighter at the door.",
+              "it": "No. Andarsene è la parte migliore. Sulla porta la Croce si fa più leggera.",
+              "hy": "Ոչ։ Գնալը լավագույն մասն է։ Դռան մոտ Խաչը թեթևանում է։"
             },
             "react": {
-              "en": "Lighter at the door. Hm. Foil gets lighter at the door too. It blows away."
+              "en": "Lighter at the door. Hm. Foil gets lighter at the door too. It blows away.",
+              "it": "Più leggera sulla porta. Mm. Anche la lamina si fa più leggera sulla porta. Vola via.",
+              "hy": "Դռան մոտ թեթևանում է։ Հըմ։ Փայլաթիթեղն էլ է դռան մոտ թեթևանում։ Քամին տանում է։"
             }
           }
         ]
@@ -895,22 +1153,34 @@
   ],
   "end": {
     "both": {
-      "en": "The crowd follows the Cross and they follow the crowd, crinkling. In Aram’s hand, a square of gold: “For a rainy day. Provisionally.”"
+      "en": "The crowd follows the Cross and they follow the crowd, crinkling. In Aram’s hand, a square of gold: “For a rainy day. Provisionally.”",
+      "it": "La folla segue la Croce e la Macedonia del Nord segue la folla, frusciando. In mano ad Aram, un quadrato d’oro: «Per un giorno di pioggia. Provvisoriamente.»",
+      "hy": "Ամբոխը հետևում է Խաչին, իսկ նա՝ ամբոխին՝ խշշալով։ Արամի ձեռքում ոսկեգույն մի քառակուսի է՝ «Անձրևոտ օրվա համար։ Ժամանակավորապես»։"
     },
     "friends": {
-      "en": "The crowd drifts back into the chapel. They don’t. “Come back at dusk. The gold is warmer then. Bring the students.”"
+      "en": "The crowd drifts back into the chapel. They don’t. “Come back at dusk. The gold is warmer then. Bring the students.”",
+      "it": "La folla rientra pian piano nella cappella. La Macedonia del Nord no. «Tornate al tramonto. L’oro è più caldo, allora. Portate gli studenti.»",
+      "hy": "Ամբոխը կամաց վերադառնում է մատուռ։ Նա՝ ոչ։ «Մթնշաղին վերադարձեք։ Այդ ժամին ոսկին ավելի ջերմ է։ Ուսանողներին բերեք»։"
     },
     "room": {
-      "en": "The crowd is yours. They watch it go, very still, then fold the moment away carefully. Gold side up."
+      "en": "The crowd is yours. They watch it go, very still, then fold the moment away carefully. Gold side up.",
+      "it": "La folla è vostra. La Macedonia del Nord la guarda andare, immobile, poi ripiega il momento con cura. Lato oro in su.",
+      "hy": "Ամբոխը ձերն է։ Նա նայում է, թե ինչպես է այն հեռանում՝ անշարժ, հետո զգուշորեն ծալում է այդ պահը։ Ոսկե կողմը վերև։"
     },
     "cold": {
-      "en": "They go back inside. The foil crinkles once, disapprovingly. You’ve made a rival at the far end of Castello."
+      "en": "They go back inside. The foil crinkles once, disapprovingly. You’ve made a rival at the far end of Castello.",
+      "it": "La Macedonia del Nord rientra. La lamina fruscia una volta, con disapprovazione. Ora avete una rivalità in fondo a Castello.",
+      "hy": "Նա վերադառնում է ներս։ Փայլաթիթեղը մեկ անգամ դժգոհ խշշում է։ Դուք մրցակից ձեռք բերեցիք Կաստելլոյի ամենածայրին։"
     },
     "lost": {
-      "en": "The chapel door opens. All twelve go in. A draught crosses the gold, and nobody comes back out to see you off."
+      "en": "The chapel door opens. All twelve go in. A draught crosses the gold, and nobody comes back out to see you off.",
+      "it": "La porta della cappella si apre. Tutti e dodici entrano. Uno spiffero attraversa l’oro, e nessuno esce a salutarvi.",
+      "hy": "Մատուռի դուռը բացվում է։ Տասներկուսն էլ ներս են մտնում։ Մի քամի անցնում է ոսկու վրայով, ու ոչ ոք դուրս չի գալիս ձեզ ճանապարհելու։"
     },
     "draw": {
-      "en": "A draught comes off the lagoon. Everyone turns. The conversation is over; nobody won, and the foil had the last word."
+      "en": "A draught comes off the lagoon. Everyone turns. The conversation is over; nobody won, and the foil had the last word.",
+      "it": "Dalla laguna arriva uno spiffero. Tutti si voltano. La conversazione è finita: non ha vinto nessuno, e l’ultima parola l’ha avuta la lamina.",
+      "hy": "Ծովածոցից քամի է գալիս։ Բոլորը շրջվում են։ Զրույցն ավարտվեց՝ ոչ ոք չհաղթեց, իսկ վերջին խոսքը փայլաթիթեղինն էր։"
     }
   }
 }

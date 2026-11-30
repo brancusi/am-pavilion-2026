@@ -3,10 +3,14 @@
   "version": 2,
   "note": "A dry, wry, slightly tired carpet pilot (Pavel Brăila) who jokes sideways about machines and fairy tales; rattled, they check the battery readout, mention the Grand Canal test flight and let the propellers answer. Jokes stay on carpets, batteries, breezes, propellers and the dark chapel; never drones in war or the border, and no prize jokes (they withdrew from the Visitors’ Lion).",
   "where": {
-    "en": "Outside the Moldovan Pavilion, a low hum through the church door"
+    "en": "Outside the Moldovan Pavilion, a low hum through the church door",
+    "it": "Davanti al Padiglione Moldova, un ronzio basso dalla porta della chiesa",
+    "hy": "Մոլդովայի տաղավարի դիմաց՝ եկեղեցու դռնից ցածր բզզոց է գալիս"
   },
   "intro": {
-    "en": "the Moldovan Pavilion’s artist"
+    "en": "the Moldovan Pavilion’s artist",
+    "it": "l’artista del Padiglione Moldova",
+    "hy": "Մոլդովայի տաղավարի արվեստագետը"
   },
   "crowd": [
     "tourist",
@@ -27,7 +31,9 @@
       "move": "welcome",
       "even": {
         "they": {
-          "en": "Ah, the walkers. Come in, but quickly, the batteries are at sixty percent. Mind your hair, the carpets make a breeze. Only air-conditioning in Cannaregio."
+          "en": "Ah, the walkers. Come in, but quickly, the batteries are at sixty percent. Mind your hair, the carpets make a breeze. Only air-conditioning in Cannaregio.",
+          "it": "Ah, quelli della passeggiata. Entrate, ma in fretta, le batterie sono al sessanta per cento. Attenti ai capelli, i tappeti fanno vento. Unica aria condizionata di Cannaregio.",
+          "hy": "Ա՜, քայլողները։ Ներս եկեք, բայց արագ, մարտկոցները վաթսուն տոկոսի վրա են։ Զգույշ մազերով, գորգերը քամի են բարձրացնում։ Կաննարեջոյի միակ օդորակիչը։"
         },
         "replies": [
           {
@@ -38,10 +44,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "We heard you before we saw you. Best entrance in Venice."
+              "en": "We heard you before we saw you. Best entrance in Venice.",
+              "it": "Vi abbiamo sentiti prima di vedervi. Il miglior ingresso di Venezia.",
+              "hy": "Ձեզ լսեցինք նախքան տեսնելը։ Վենետիկի լավագույն մուտքը։"
             },
             "react": {
-              "en": "Thank you. The propellers do the introductions. I stand at the side and look tired."
+              "en": "Thank you. The propellers do the introductions. I stand at the side and look tired.",
+              "it": "Grazie. Le presentazioni le fanno le eliche. Io sto di lato, con l’aria stanca.",
+              "hy": "Շնորհակալություն։ Ներկայացնում են պտուտակները։ Ես կանգնում եմ մի կողմում ու հոգնած տեսք ունեմ։"
             }
           },
           {
@@ -52,10 +62,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Air-conditioning? Our studio would trade the Cross for that."
+              "en": "Air-conditioning? Our studio would trade the Cross for that.",
+              "it": "Aria condizionata? Il nostro studio darebbe la Croce in cambio.",
+              "hy": "Օդորակի՞չ։ Մեր արվեստանոցը դրա դիմաց Խաչը կտար։"
             },
             "react": {
-              "en": "Don’t. A carpet can cool a chapel. It cannot carry a Cross. I asked."
+              "en": "Don’t. A carpet can cool a chapel. It cannot carry a Cross. I asked.",
+              "it": "Non fatelo. Un tappeto rinfresca una cappella. Non porta una Croce. Ho chiesto.",
+              "hy": "Մի արեք։ Գորգը կարող է մատուռը զովացնել։ Խաչ տանել չի կարող։ Հարցրել եմ։"
             }
           },
           {
@@ -66,10 +80,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Sixty percent. So we have time for about one argument."
+              "en": "Sixty percent. So we have time for about one argument.",
+              "it": "Sessanta per cento. Quindi abbiamo tempo per circa una discussione.",
+              "hy": "Վաթսուն տոկոս։ Ուրեմն մոտ մեկ վեճի ժամանակ ունենք։"
             },
             "react": {
-              "en": "Half an argument. Make it short. The carpets don’t do encores."
+              "en": "Half an argument. Make it short. The carpets don’t do encores.",
+              "it": "Mezza discussione. Siate brevi. I tappeti non fanno bis.",
+              "hy": "Կես վեճի։ Կարճ արեք։ Գորգերը բիս չեն անում։"
             }
           }
         ]
@@ -79,7 +97,9 @@
       "move": "flex",
       "even": {
         "they": {
-          "en": "Moldova’s first pavilion. Carpets that actually fly. Fifty thousand visitors with their heads tipped back. And yours? The flying is done by… students? Lifting?"
+          "en": "Moldova’s first pavilion. Carpets that actually fly. Fifty thousand visitors with their heads tipped back. And yours? The flying is done by… students? Lifting?",
+          "it": "Il primo padiglione della Moldova. Tappeti che volano davvero. Cinquantamila visitatori con la testa all’insù. E il vostro? A volare sono… gli studenti? Sollevando?",
+          "hy": "Մոլդովայի առաջին տաղավարը։ Իսկապես թռչող գորգեր։ Հիսուն հազար այցելու՝ գլուխները վեր։ Իսկ ձե՞րը։ Թռչողը… ուսանողնե՞րն են։ Բարձրացնելո՞վ։"
         },
         "replies": [
           {
@@ -90,10 +110,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Ours is the opposite fairy tale: the carpet that refuses to fly, so people carry it."
+              "en": "Ours is the opposite fairy tale: the carpet that refuses to fly, so people carry it.",
+              "it": "Il nostro è la fiaba al contrario: il tappeto che si rifiuta di volare, così la gente lo porta.",
+              "hy": "Մերը հակառակ հեքիաթն է՝ գորգը, որ հրաժարվում է թռչել, ու մարդիկ այն տանում են։"
             },
             "react": {
-              "en": "The carpet that refuses. Hm. That’s night one thousand and three. You can have it."
+              "en": "The carpet that refuses. Hm. That’s night one thousand and three. You can have it.",
+              "it": "Il tappeto che si rifiuta. Mm. È la notte milleetré. Ve la lascio.",
+              "hy": "Հրաժարվող գորգը։ Հըմ։ Դա հազար ու երրորդ գիշերն է։ Ձերը լինի։"
             }
           },
           {
@@ -104,10 +128,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Our students don’t need charging. Mostly. Coffee, sometimes."
+              "en": "Our students don’t need charging. Mostly. Coffee, sometimes.",
+              "it": "I nostri studenti non vanno ricaricati. Quasi mai. Un caffè, ogni tanto.",
+              "hy": "Մեր ուսանողներին լիցքավորել պետք չէ։ Հիմնականում։ Երբեմն՝ սուրճով։"
             },
             "react": {
-              "en": "Coffee is a battery. A worse one. It runs out at four and complains."
+              "en": "Coffee is a battery. A worse one. It runs out at four and complains.",
+              "it": "Il caffè è una batteria. Peggiore. Si scarica alle quattro e si lamenta.",
+              "hy": "Սուրճը մարտկոց է։ Ավելի վատը։ Ժամը չորսին նստում է ու բողոքում։"
             }
           },
           {
@@ -117,20 +145,28 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Our students fly too. Mostly over puddles, holding units."
+              "en": "Our students fly too. Mostly over puddles, holding units.",
+              "it": "Anche i nostri studenti volano. Sopra le pozzanghere, elementi in mano.",
+              "hy": "Մեր ուսանողներն էլ են թռչում։ Ջրափոսերի վրայով՝ միավորները ձեռքներին։"
             },
             "react": {
-              "en": "Short flights. Low altitude. I respect the test phase."
+              "en": "Short flights. Low altitude. I respect the test phase.",
+              "it": "Voli brevi. Bassa quota. Rispetto la fase di collaudo.",
+              "hy": "Կարճ թռիչքներ։ Ցածր բարձրություն։ Հարգում եմ փորձարկման փուլը։"
             }
           }
         ]
       },
       "ahead": {
         "tell": {
-          "en": "They glance at a battery readout on a tablet, then glance again."
+          "en": "They glance at a battery readout on a tablet, then glance again.",
+          "it": "Dà un’occhiata alla carica della batteria su un tablet, poi un’altra.",
+          "hy": "Մի հայացք է նետում պլանշետի վրա մարտկոցի ցուցմունքին, հետո՝ ևս մեկը։"
         },
         "they": {
-          "en": "Do you know how hard it is to keep a rug FLAT in the air? Four motors, perfect sync, a low vault. One gust and it’s a very expensive blanket."
+          "en": "Do you know how hard it is to keep a rug FLAT in the air? Four motors, perfect sync, a low vault. One gust and it’s a very expensive blanket.",
+          "it": "Sapete quanto è difficile tenere un tappeto PIATTO in aria? Quattro motori, sincronia perfetta, una volta bassa. Un colpo di vento ed è una coperta costosissima.",
+          "hy": "Գիտե՞ք, թե որքան դժվար է գորգը օդում ՀԱՐԹ պահելը։ Չորս շարժիչ, կատարյալ համաժամանակություն, ցածր կամար։ Մի պոռթկում քամի, ու դա շատ թանկ ծածկոց է։"
         },
         "replies": [
           {
@@ -141,10 +177,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "A collector asked us if the rugs come without the motors. For the floor."
+              "en": "A collector asked us if the rugs come without the motors. For the floor.",
+              "it": "Un collezionista ci ha chiesto se i tappeti si vendono senza motori. Per il pavimento.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ գորգերը առանց շարժիչների կլինե՞ն։ Հատակի համար։"
             },
             "react": {
-              "en": "For the floor. A carpet on a floor. How… traditional. Tell them it’s possible. Boring, but possible."
+              "en": "For the floor. A carpet on a floor. How… traditional. Tell them it’s possible. Boring, but possible.",
+              "it": "Per il pavimento. Un tappeto sul pavimento. Che… tradizionale. Ditegli che si può. Noioso, ma si può.",
+              "hy": "Հատակի համար։ Գորգ՝ հատակին։ Ինչ… ավանդական։ Ասեք՝ հնարավոր է։ Ձանձրալի, բայց հնարավոր։"
             }
           },
           {
@@ -154,10 +194,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "We know the feeling. Most days the Cross is a very expensive pole."
+              "en": "We know the feeling. Most days the Cross is a very expensive pole.",
+              "it": "Conosciamo la sensazione. Quasi ogni giorno la Croce è un palo costosissimo.",
+              "hy": "Ծանոթ զգացողություն է։ Գրեթե ամեն օր Խաչը շատ թանկ ձող է։"
             },
             "react": {
-              "en": "A grounded Cross, a grounded carpet. We should start a support group. On the ground."
+              "en": "A grounded Cross, a grounded carpet. We should start a support group. On the ground.",
+              "it": "Una Croce a terra, un tappeto a terra. Dovremmo fondare un gruppo di sostegno. A terra.",
+              "hy": "Գետնին մնացած Խաչ, գետնին մնացած գորգ։ Պետք է աջակցության խումբ բացենք։ Գետնին։"
             }
           },
           {
@@ -168,10 +212,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Amazing how much engineering it takes to make a rug look relaxed."
+              "en": "Amazing how much engineering it takes to make a rug look relaxed.",
+              "it": "Incredibile quanta ingegneria serva perché un tappeto sembri rilassato.",
+              "hy": "Զարմանալի է, թե որքան ճարտարագիտություն է պետք, որ գորգը հանգիստ երևա։"
             },
             "react": {
-              "en": "That IS the work. Effortless is very hard. Ask any carpet."
+              "en": "That IS the work. Effortless is very hard. Ask any carpet.",
+              "it": "L’opera È quella. La leggerezza è difficilissima. Chiedete a un tappeto.",
+              "hy": "Գործը ՀԵՆՑ դա է։ Թեթևությունը շատ դժվար է։ Հարցրեք ցանկացած գորգի։"
             }
           },
           {
@@ -182,17 +230,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You’ve checked that battery twice. Should we start filming the landing?"
+              "en": "You’ve checked that battery twice. Should we start filming the landing?",
+              "it": "Avete controllato la batteria due volte. Cominciamo a filmare l’atterraggio?",
+              "hy": "Երկու անգամ ստուգեցիք մարտկոցը։ Սկսե՞նք վայրէջքը նկարահանել։"
             },
             "react": {
-              "en": "No landing. Never a landing. … Thirty-eight percent. We’re fine. Keep talking. Faster."
+              "en": "No landing. Never a landing. … Thirty-eight percent. We’re fine. Keep talking. Faster.",
+              "it": "Niente atterraggio. Mai. … Trentotto per cento. Va tutto bene. Continuate a parlare. Più in fretta.",
+              "hy": "Վայրէջք չկա։ Երբեք վայրէջք։ … Երեսունութ տոկոս։ Ամեն ինչ կարգին է։ Շարունակեք խոսել։ Ավելի արագ։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "See how they look up? Everyone in there looks up. Out here everyone looks… at your feet. Feet are fine. Feet are very folk. We had feet before motors."
+          "en": "See how they look up? Everyone in there looks up. Out here everyone looks… at your feet. Feet are fine. Feet are very folk. We had feet before motors.",
+          "it": "Visto come guardano in su? Là dentro guardano tutti in su. Qui fuori guardano tutti… i vostri piedi. I piedi vanno bene. I piedi sono molto folk. I piedi c’erano prima dei motori.",
+          "hy": "Տեսնո՞ւմ եք՝ ինչպես են վեր նայում։ Ներսում բոլորը վեր են նայում։ Այստեղ բոլորը նայում են… ձեր ոտքերին։ Ոտքերը լավ են։ Ոտքերը շատ ֆոլկ են։ Ոտքեր ունեինք շարժիչներից առաջ։"
         },
         "replies": [
           {
@@ -202,10 +256,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "We do look at our feet. The bridges in Venice have opinions."
+              "en": "We do look at our feet. The bridges in Venice have opinions.",
+              "it": "Guardiamo i nostri piedi, sì. I ponti di Venezia hanno le loro opinioni.",
+              "hy": "Այո, մեր ոտքերին ենք նայում։ Վենետիկի կամուրջները կարծիք ունեն։"
             },
             "react": {
-              "en": "Bridges have opinions. Carpets have none. That’s why carpets are better company."
+              "en": "Bridges have opinions. Carpets have none. That’s why carpets are better company.",
+              "it": "I ponti hanno opinioni. I tappeti no. Per questo i tappeti sono compagnia migliore.",
+              "hy": "Կամուրջները կարծիք ունեն։ Գորգերը՝ ոչ։ Դրա համար էլ գորգերն ավելի լավ ընկերակցություն են։"
             }
           },
           {
@@ -216,10 +274,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Looking up is lovely. Until someone walks into the Cross."
+              "en": "Looking up is lovely. Until someone walks into the Cross.",
+              "it": "Guardare in su è bello. Finché qualcuno non va a sbattere contro la Croce.",
+              "hy": "Վեր նայելը հաճելի է։ Մինչև մեկը չի բախվում Խաչին։"
             },
             "react": {
-              "en": "In our chapel nobody walks into anything. It’s too dark. They just drift. Gently."
+              "en": "In our chapel nobody walks into anything. It’s too dark. They just drift. Gently.",
+              "it": "Nella nostra cappella nessuno sbatte contro niente. È troppo buio. Si va alla deriva. Dolcemente.",
+              "hy": "Մեր մատուռում ոչ ոք ոչ մի բանի չի բախվում։ Շատ մութ է։ Պարզապես լողում են։ Մեղմորեն։"
             }
           },
           {
@@ -230,10 +292,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "When a rug is in the air, is it still a rug? Or is it a ceiling?"
+              "en": "When a rug is in the air, is it still a rug? Or is it a ceiling?",
+              "it": "Quando un tappeto è in aria, è ancora un tappeto? O è un soffitto?",
+              "hy": "Երբ գորգը օդում է, դեռ գո՞րգ է։ Թե՞ առաստաղ։"
             },
             "react": {
-              "en": "A ceiling that breathes. A rug that forgot the floor. I’ll let the critics choose."
+              "en": "A ceiling that breathes. A rug that forgot the floor. I’ll let the critics choose.",
+              "it": "Un soffitto che respira. Un tappeto che ha dimenticato il pavimento. Lascio scegliere ai critici.",
+              "hy": "Շնչող առաստաղ։ Գորգ, որ մոռացել է հատակը։ Թող քննադատներն ընտրեն։"
             }
           }
         ]
@@ -243,7 +309,9 @@
       "move": "jab",
       "even": {
         "they": {
-          "en": "Honestly, a walk is lovely. Very honest. But why use people? Four small motors could lift your Cross. … Fine. Eight. Maybe twelve. Maybe a crane."
+          "en": "Honestly, a walk is lovely. Very honest. But why use people? Four small motors could lift your Cross. … Fine. Eight. Maybe twelve. Maybe a crane.",
+          "it": "Sinceramente, una passeggiata è bella. Molto onesta. Ma perché usare le persone? Quattro piccoli motori potrebbero sollevare la vostra Croce. … Va bene. Otto. Forse dodici. Forse una gru.",
+          "hy": "Անկեղծ ասած, զբոսանքը սիրուն է։ Շատ ազնիվ։ Բայց ինչո՞ւ մարդկանց օգտագործել։ Չորս փոքր շարժիչ ձեր Խաչը կբարձրացներ։ … Լավ։ Ութ։ Գուցե տասներկու։ Գուցե ամբարձիչ։"
         },
         "replies": [
           {
@@ -254,10 +322,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Only you could make it look effortless. We’d fly it straight into San Geremia’s bell tower."
+              "en": "Only you could make it look effortless. We’d fly it straight into San Geremia’s bell tower.",
+              "it": "Solo voi potreste farla sembrare facile. Noi la manderemmo dritta contro il campanile di San Geremia.",
+              "hy": "Միայն դուք կարող էիք դա թեթև ցույց տալ։ Մենք ուղիղ Սան Ջերեմիայի զանգակատանը կխփեինք։"
             },
             "react": {
-              "en": "Everyone thinks that at first. Then they hear about the Grand Canal test flight and feel better."
+              "en": "Everyone thinks that at first. Then they hear about the Grand Canal test flight and feel better.",
+              "it": "All’inizio lo pensano tutti. Poi sentono del volo di prova sul Canal Grande e si sentono meglio.",
+              "hy": "Սկզբում բոլորն այդպես են կարծում։ Հետո լսում են Մեծ ջրանցքի վրա փորձնական թռիչքի մասին ու հանգստանում։"
             }
           },
           {
@@ -268,10 +340,14 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "With motors it’s a delivery. With people it’s a procession."
+              "en": "With motors it’s a delivery. With people it’s a procession.",
+              "it": "Con i motori è una consegna. Con le persone è una processione.",
+              "hy": "Շարժիչներով դա առաքում է։ Մարդկանցով՝ թափոր։"
             },
             "react": {
-              "en": "A procession. Yes. I knew you’d say that. It’s a good answer. I hate good answers."
+              "en": "A procession. Yes. I knew you’d say that. It’s a good answer. I hate good answers.",
+              "it": "Una processione. Sì. Sapevo che l’avreste detto. È una buona risposta. Odio le buone risposte.",
+              "hy": "Թափոր։ Այո։ Գիտեի, որ այդպես կասեք։ Լավ պատասխան է։ Ատում եմ լավ պատասխանները։"
             }
           },
           {
@@ -281,20 +357,28 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "We tried. A pigeon sat on it."
+              "en": "We tried. A pigeon sat on it.",
+              "it": "Ci abbiamo provato. Ci si è seduto un piccione.",
+              "hy": "Փորձել ենք։ Մի աղավնի վրան նստեց։"
             },
             "react": {
-              "en": "Pigeons. The original flying objects. No battery, terrible manners."
+              "en": "Pigeons. The original flying objects. No battery, terrible manners.",
+              "it": "I piccioni. Gli oggetti volanti originali. Niente batteria, pessime maniere.",
+              "hy": "Աղավնիներ։ Առաջին թռչող առարկաները։ Առանց մարտկոցի, սարսափելի վարքով։"
             }
           }
         ]
       },
       "ahead": {
         "tell": {
-          "en": "They hold up a hand for silence and let the propellers answer."
+          "en": "They hold up a hand for silence and let the propellers answer.",
+          "it": "Alza una mano per chiedere silenzio e lascia rispondere le eliche.",
+          "hy": "Ձեռքը բարձրացնում է՝ լռություն խնդրելով, ու թողնում, որ պտուտակները պատասխանեն։"
         },
         "they": {
-          "en": "Hear that? Low, steady. Our curator calls it a murmur. A whole show in a minor key. … Your walk, I think, is in… a major hurry."
+          "en": "Hear that? Low, steady. Our curator calls it a murmur. A whole show in a minor key. … Your walk, I think, is in… a major hurry.",
+          "it": "Sentite? Basso, costante. Chi cura la mostra lo chiama mormorio. Tutta la mostra in minore. … La vostra passeggiata, credo, è in maggiore. Allegro. Molto allegro.",
+          "hy": "Լսո՞ւմ եք։ Ցածր, հավասար։ Մեր համադրողը դա մրմունջ է անվանում։ Ամբողջ ցուցահանդեսը մինոր է։ … Իսկ ձեր զբոսանքը, կարծում եմ, մաժոր է։ Ալեգրո։ Շատ ալեգրո։"
         },
         "replies": [
           {
@@ -305,10 +389,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Funny. Our pavilion is called In Minor Keys. You’ve been humming our title all summer."
+              "en": "Funny. Our pavilion is called In Minor Keys. You’ve been humming our title all summer.",
+              "it": "Buffo. Il nostro padiglione si chiama In Minor Keys. Avete canticchiato il nostro titolo tutta l’estate.",
+              "hy": "Զավեշտալի է։ Մեր տաղավարը կոչվում է In Minor Keys։ Ամբողջ ամառ մեր վերնագիրն եք մրմնջում։"
             },
             "react": {
-              "en": "Have I? Then sorry. Or you’re welcome. With propellers, it’s hard to tell."
+              "en": "Have I? Then sorry. Or you’re welcome. With propellers, it’s hard to tell.",
+              "it": "Davvero? Allora scusate. O prego. Con le eliche è difficile capirlo.",
+              "hy": "Իրո՞ք։ Ուրեմն ներողություն։ Կամ խնդրեմ։ Պտուտակների պատճառով դժվար է հասկանալ։"
             }
           },
           {
@@ -318,10 +406,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "How do you tune a propeller? Our students want to know if the units could hum."
+              "en": "How do you tune a propeller? Our students want to know if the units could hum.",
+              "it": "Come si accorda un’elica? I nostri studenti vogliono sapere se gli elementi potrebbero ronzare.",
+              "hy": "Ինչպե՞ս են պտուտակը լարում։ Մեր ուսանողները ուզում են իմանալ՝ միավորները կարո՞ղ են բզզալ։"
             },
             "react": {
-              "en": "You don’t tune it. You listen until it tunes you. Very slow. Very tiring. Good for students."
+              "en": "You don’t tune it. You listen until it tunes you. Very slow. Very tiring. Good for students.",
+              "it": "Non la accordi. Ascolti finché non è lei ad accordare te. Lentissimo. Sfiancante. Ottimo per gli studenti.",
+              "hy": "Չես լարում։ Լսում ես, մինչև ինքը քեզ լարի։ Շատ դանդաղ։ Շատ հոգնեցուցիչ։ Ուսանողների համար լավ է։"
             }
           },
           {
@@ -331,10 +423,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "A major hurry. The vaporetto leaves at ten past."
+              "en": "A major hurry. The vaporetto leaves at ten past.",
+              "it": "Allegro, sì. Il vaporetto parte alle e dieci.",
+              "hy": "Ալեգրո, այո։ Վապորետտոն մեկնում է տասն անց։"
             },
             "react": {
-              "en": "The carpets don’t catch the vaporetto. They ARE the vaporetto. Low budget."
+              "en": "The carpets don’t catch the vaporetto. They ARE the vaporetto. Low budget.",
+              "it": "I tappeti non prendono il vaporetto. SONO il vaporetto. A basso costo.",
+              "hy": "Գորգերը վապորետտո չեն նստում։ Իրենք ՀԵՆՑ վապորետտոն են։ Փոքր բյուջեով։"
             }
           },
           {
@@ -345,17 +441,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You held up your hand for the hum. The hum is a fan."
+              "en": "You held up your hand for the hum. The hum is a fan.",
+              "it": "Avete alzato la mano per il ronzio. Il ronzio è un ventilatore.",
+              "hy": "Ձեռք բարձրացրիք բզզոցի համար։ Բզզոցը օդափոխիչ է։"
             },
             "react": {
-              "en": "It is FOUR fans. In formation. … Fine. It’s a fan. A very poetic fan."
+              "en": "It is FOUR fans. In formation. … Fine. It’s a fan. A very poetic fan.",
+              "it": "Sono QUATTRO ventilatori. In formazione. … Va bene. È un ventilatore. Molto poetico.",
+              "hy": "ՉՈՐՍ օդափոխիչ է։ Կազմավորված։ … Լավ։ Օդափոխիչ է։ Շատ բանաստեղծական օդափոխիչ։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "Look. They love the carpets. Nobody has ever said: I love that person carrying a pole. … No offence. Carrying is old. Flying is older. Ask Scheherazade."
+          "en": "Look. They love the carpets. Nobody has ever said: I love that person carrying a pole. … No offence. Carrying is old. Flying is older. Ask Scheherazade.",
+          "it": "Guardate. Adorano i tappeti. Nessuno ha mai detto: adoro quella persona che porta un palo. … Senza offesa. Portare è antico. Volare è più antico. Chiedete a Sherazade.",
+          "hy": "Նայեք։ Գորգերը սիրում են։ Ոչ ոք երբեք չի ասել՝ սիրում եմ ձող տանող այն մարդուն։ … Չնեղանաք։ Տանելը հին է։ Թռչելն ավելի հին է։ Հարցրեք Շեհերազադեին։"
         },
         "replies": [
           {
@@ -366,10 +468,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "None taken. Some days we carry the Cross and nobody looks up. So we look up for them."
+              "en": "None taken. Some days we carry the Cross and nobody looks up. So we look up for them.",
+              "it": "Nessuna offesa. Certi giorni portiamo la Croce e nessuno alza gli occhi. Allora li alziamo noi per loro.",
+              "hy": "Չենք նեղանում։ Որոշ օրեր Խաչը տանում ենք, ու ոչ ոք վեր չի նայում։ Այդ ժամանակ մենք ենք վեր նայում նրանց փոխարեն։"
             },
             "react": {
-              "en": "Looking up for others. That’s… what I wanted the show to do. You stole it. Kindly."
+              "en": "Looking up for others. That’s… what I wanted the show to do. You stole it. Kindly.",
+              "it": "Alzare gli occhi per gli altri. È… quello che volevo facesse la mostra. Me l’avete rubato. Con garbo.",
+              "hy": "Ուրիշների փոխարեն վեր նայել։ Դա… այն է, ինչ ուզում էի, որ ցուցահանդեսն աներ։ Գողացաք։ Բարությամբ։"
             }
           },
           {
@@ -380,10 +486,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Flying is older. Charging is newer. Lovely combination."
+              "en": "Flying is older. Charging is newer. Lovely combination.",
+              "it": "Volare è più antico. Ricaricare è più recente. Bella combinazione.",
+              "hy": "Թռչելն ավելի հին է։ Լիցքավորելն ավելի նոր։ Հրաշալի համադրություն։"
             },
             "react": {
-              "en": "Old dream, new plug. That IS the work. You read the wall text without reading it."
+              "en": "Old dream, new plug. That IS the work. You read the wall text without reading it.",
+              "it": "Sogno antico, spina nuova. L’opera È quella. Avete letto il testo in sala senza leggerlo.",
+              "hy": "Հին երազ, նոր վարդակ։ Գործը ՀԵՆՑ դա է։ Պատի տեքստը կարդացիք առանց կարդալու։"
             }
           },
           {
@@ -393,10 +503,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Scheherazade never took eleven metres of Cross over a bridge."
+              "en": "Scheherazade never took eleven metres of Cross over a bridge.",
+              "it": "Sherazade non ha mai portato undici metri di Croce su un ponte.",
+              "hy": "Շեհերազադեն երբեք տասնմեկ մետր Խաչ կամրջով չի անցկացրել։"
             },
             "react": {
-              "en": "Scheherazade never flew a rug under a low vault. We all have our limits."
+              "en": "Scheherazade never flew a rug under a low vault. We all have our limits.",
+              "it": "Sherazade non ha mai fatto volare un tappeto sotto una volta bassa. Ognuno ha i suoi limiti.",
+              "hy": "Շեհերազադեն երբեք գորգ չի թռցրել ցածր կամարի տակ։ Ամեն մեկս մեր սահմաններն ունենք։"
             }
           }
         ]
@@ -406,7 +520,9 @@
       "move": "provoke",
       "even": {
         "they": {
-          "en": "Something I wonder. Is a thing that moves too easy? Carpets fly, everyone films. You walk, everyone films. Are we both cheating?"
+          "en": "Something I wonder. Is a thing that moves too easy? Carpets fly, everyone films. You walk, everyone films. Are we both cheating?",
+          "it": "Una cosa che mi chiedo. Una cosa che si muove è troppo facile? I tappeti volano, tutti filmano. Voi camminate, tutti filmano. Barate tutti e due?",
+          "hy": "Մի բան եմ մտածում։ Շարժվող բանը չափից հե՞շտ է։ Գորգերը թռչում են՝ բոլորը նկարում են։ Դուք քայլում եք՝ բոլորը նկարում են։ Երկուսս էլ խաբո՞ւմ ենք։"
         },
         "replies": [
           {
@@ -417,10 +533,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Moving isn’t cheating. It’s the oldest way to get attention. Ask any parade."
+              "en": "Moving isn’t cheating. It’s the oldest way to get attention. Ask any parade.",
+              "it": "Muoversi non è barare. È il modo più antico di attirare l’attenzione. Chiedete a qualsiasi parata.",
+              "hy": "Շարժվելը խաբել չէ։ Ուշադրություն գրավելու ամենահին ձևն է։ Հարցրեք ցանկացած շքերթի։"
             },
             "react": {
-              "en": "Parades. Yes. Mine is a parade that never leaves the room. A very lazy parade."
+              "en": "Parades. Yes. Mine is a parade that never leaves the room. A very lazy parade.",
+              "it": "Le parate. Sì. La mia è una parata che non esce mai dalla stanza. Una parata molto pigra.",
+              "hy": "Շքերթներ։ Այո։ Իմը շքերթ է, որ երբեք սենյակից դուրս չի գալիս։ Շատ ծույլ շքերթ։"
             }
           },
           {
@@ -431,10 +551,14 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You’re cheating. Ours has no battery. Our only special effect is sweat."
+              "en": "You’re cheating. Ours has no battery. Our only special effect is sweat.",
+              "it": "Barate voi. Il nostro non ha batteria. L’unico effetto speciale è il sudore.",
+              "hy": "Դուք եք խաբում։ Մերը մարտկոց չունի։ Մեր միակ հատուկ էֆեկտը քրտինքն է։"
             },
             "react": {
-              "en": "Sweat is a special effect. Very old. Not very photogenic. But old."
+              "en": "Sweat is a special effect. Very old. Not very photogenic. But old.",
+              "it": "Il sudore è un effetto speciale. Antichissimo. Poco fotogenico. Ma antico.",
+              "hy": "Քրտինքը հատուկ էֆեկտ է։ Շատ հին։ Ոչ այնքան ֆոտոգենիկ։ Բայց հին։"
             }
           },
           {
@@ -444,20 +568,28 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "If it’s cheating, our students want lessons. They spent the whole visit with their mouths open."
+              "en": "If it’s cheating, our students want lessons. They spent the whole visit with their mouths open.",
+              "it": "Se è barare, i nostri studenti vogliono lezioni. Sono stati a bocca aperta per tutta la visita.",
+              "hy": "Եթե խաբել է, մեր ուսանողները դասեր են ուզում։ Ամբողջ այցի ընթացքում բերանները բաց էին։"
             },
             "react": {
-              "en": "Mouths open is the review I wanted. Close them on the way out. The breeze is dusty."
+              "en": "Mouths open is the review I wanted. Close them on the way out. The breeze is dusty.",
+              "it": "Bocca aperta è la recensione che volevo. Chiudetela all’uscita. Il vento è polveroso.",
+              "hy": "Բաց բերանը հենց այն գրախոսականն է, որ ուզում էի։ Դուրս գալիս փակեք։ Քամին փոշոտ է։"
             }
           }
         ]
       },
       "ahead": {
         "tell": {
-          "en": "They mention the Grand Canal test flight, softly, as if it might still be listening."
+          "en": "They mention the Grand Canal test flight, softly, as if it might still be listening.",
+          "it": "Cita il volo di prova sul Canal Grande, sottovoce, come se potesse ancora sentire.",
+          "hy": "Կամացուկ հիշատակում է Մեծ ջրանցքի վրա փորձնական թռիչքը, կարծես այն դեռ կարող է լսել։"
         },
         "they": {
-          "en": "We tested over the Grand Canal once. A rug, four motors, water underneath, the whole bank watching. Then we brought it inside. Was that cowardly?"
+          "en": "We tested over the Grand Canal once. A rug, four motors, water underneath, the whole bank watching. Then we brought it inside. Was that cowardly?",
+          "it": "Una volta abbiamo fatto una prova sul Canal Grande. Un tappeto, quattro motori, l’acqua sotto, tutta la riva a guardare. Poi l’abbiamo portato dentro. È stata vigliaccheria?",
+          "hy": "Մի անգամ փորձարկեցինք Մեծ ջրանցքի վրա։ Մեկ գորգ, չորս շարժիչ, ներքևում ջուր, ամբողջ ափը նայում էր։ Հետո ներս բերեցինք։ Վախկոտությո՞ւն էր։"
         },
         "replies": [
           {
@@ -468,10 +600,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "No. We tested outdoors too. The Cross is still outdoors. We never found a door big enough."
+              "en": "No. We tested outdoors too. The Cross is still outdoors. We never found a door big enough.",
+              "it": "No. Anche noi abbiamo provato all’aperto. La Croce è ancora fuori. Non abbiamo mai trovato una porta abbastanza grande.",
+              "hy": "Ոչ։ Մենք էլ բացօթյա փորձարկեցինք։ Խաչը մինչև հիմա բացօթյա է։ Բավական մեծ դուռ այդպես էլ չգտանք։"
             },
             "react": {
-              "en": "Never found a door. That’s a fairy tale too. A very practical one."
+              "en": "Never found a door. That’s a fairy tale too. A very practical one.",
+              "it": "Mai trovata una porta. Anche questa è una fiaba. Molto pratica.",
+              "hy": "Դուռ չգտանք։ Սա էլ է հեքիաթ։ Շատ գործնական հեքիաթ։"
             }
           },
           {
@@ -481,10 +617,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "A collector saw it from their balcony. They’ve talked about nothing else since."
+              "en": "A collector saw it from their balcony. They’ve talked about nothing else since.",
+              "it": "Un collezionista l’ha visto dal suo balcone. Da allora non parla d’altro.",
+              "hy": "Մի կոլեկցիոներ այն տեսավ իր պատշգամբից։ Այդ օրվանից ուրիշ բանի մասին չի խոսում։"
             },
             "react": {
-              "en": "From a balcony. Of course. Collectors always have the best balcony. Ask them for a photo."
+              "en": "From a balcony. Of course. Collectors always have the best balcony. Ask them for a photo.",
+              "it": "Da un balcone. Certo. I collezionisti hanno sempre il balcone migliore. Chiedetegli una foto.",
+              "hy": "Պատշգամբից։ Իհարկե։ Կոլեկցիոներները միշտ լավագույն պատշգամբն ունեն։ Լուսանկար խնդրեք։"
             }
           },
           {
@@ -495,10 +635,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Cowardly? The Grand Canal has seen worse things fly over it. Mostly selfie sticks."
+              "en": "Cowardly? The Grand Canal has seen worse things fly over it. Mostly selfie sticks.",
+              "it": "Vigliaccheria? Sul Canal Grande è volato di peggio. Soprattutto aste per selfie.",
+              "hy": "Վախկոտությո՞ւն։ Մեծ ջրանցքի վրայով ավելի վատ բաներ են թռել։ Հիմնականում՝ սելֆիի ձողիկներ։"
             },
             "react": {
-              "en": "Selfie sticks don’t hover. They wobble. There’s a difference. I’ve measured it."
+              "en": "Selfie sticks don’t hover. They wobble. There’s a difference. I’ve measured it.",
+              "it": "Le aste per selfie non restano sospese. Traballano. C’è differenza. L’ho misurata.",
+              "hy": "Սելֆիի ձողիկները օդում չեն կախվում։ Երերում են։ Տարբերություն կա։ Չափել եմ։"
             }
           },
           {
@@ -509,17 +653,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You whispered ‘Grand Canal’ as if the carpet could hear you."
+              "en": "You whispered ‘Grand Canal’ as if the carpet could hear you.",
+              "it": "Avete sussurrato «Canal Grande» come se il tappeto potesse sentirvi.",
+              "hy": "«Մեծ ջրանցք» շշնջացիք, կարծես գորգը կարող է լսել։"
             },
             "react": {
-              "en": "It can. They all can. … I don’t know if that’s true. I don’t want to find out."
+              "en": "It can. They all can. … I don’t know if that’s true. I don’t want to find out.",
+              "it": "Può. Possono tutti. … Non so se è vero. Non voglio scoprirlo.",
+              "hy": "Կարող է։ Բոլորն էլ կարող են։ … Չգիտեմ՝ ճիշտ է, թե ոչ։ Չեմ ուզում պարզել։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "Friends, a vote. Who filmed the carpets? Every hand. Who filmed the walk? Some hands. It’s fine. Walking is a slower medium. Like letters."
+          "en": "Friends, a vote. Who filmed the carpets? Every hand. Who filmed the walk? Some hands. It’s fine. Walking is a slower medium. Like letters.",
+          "it": "Amici, votiamo. Chi ha filmato i tappeti? Tutte le mani. Chi ha filmato la passeggiata? Qualche mano. Va bene. Camminare è un medium più lento. Come le lettere.",
+          "hy": "Ընկերներ, քվեարկենք։ Ո՞վ նկարեց գորգերը։ Բոլոր ձեռքերը։ Ո՞վ նկարեց զբոսանքը։ Մի քանի ձեռք։ Ոչինչ։ Քայլելը ավելի դանդաղ միջոց է։ Նամակների պես։"
         },
         "replies": [
           {
@@ -530,10 +680,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "And who remembers the carpets’ patterns? Not the motors. The roses."
+              "en": "And who remembers the carpets’ patterns? Not the motors. The roses.",
+              "it": "E chi si ricorda i disegni dei tappeti? Non i motori. Le rose.",
+              "hy": "Իսկ ո՞վ է հիշում գորգերի նախշերը։ Ոչ թե շարժիչները։ Վարդերը։"
             },
             "react": {
-              "en": "…Fair. Everyone films the motors. The weavers did the hard part. I’ll tell them."
+              "en": "…Fair. Everyone films the motors. The weavers did the hard part. I’ll tell them.",
+              "it": "…Giusto. Tutti filmano i motori. Il lavoro difficile l’ha fatto chi li ha tessuti. Glielo dirò.",
+              "hy": "…Արդարացի է։ Բոլորը շարժիչներն են նկարում։ Դժվար գործը գործվածքագործներն են արել։ Կասեմ նրանց։"
             }
           },
           {
@@ -544,10 +698,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Slower medium, longer battery. We’re still going at six o’clock."
+              "en": "Slower medium, longer battery. We’re still going at six o’clock.",
+              "it": "Medium più lento, batteria più lunga. Alle sei siamo ancora in giro.",
+              "hy": "Ավելի դանդաղ միջոց, ավելի երկար մարտկոց։ Ժամը վեցին դեռ քայլում ենք։"
             },
             "react": {
-              "en": "Six o’clock. Showing off. Mine are asleep by then, on the floor, like normal rugs."
+              "en": "Six o’clock. Showing off. Mine are asleep by then, on the floor, like normal rugs.",
+              "it": "Alle sei. Che sbruffoni. I miei a quell’ora dormono, sul pavimento, come tappeti normali.",
+              "hy": "Ժամը վեցին։ Պարծենկոտներ։ Իմոնք այդ ժամին քնած են՝ հատակին, սովորական գորգերի պես։"
             }
           },
           {
@@ -557,10 +715,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Every hand filmed the carpets. Every curator in Venice will ask where they fly next."
+              "en": "Every hand filmed the carpets. Every curator in Venice will ask where they fly next.",
+              "it": "Tutte le mani hanno filmato i tappeti. Ogni curatore di Venezia chiederà dove voleranno dopo.",
+              "hy": "Բոլոր ձեռքերը նկարեցին գորգերը։ Վենետիկի ամեն համադրող կհարցնի՝ հետո ո՞ւր են թռչելու։"
             },
             "react": {
-              "en": "Somewhere with a high ceiling and a generous plug. Tell them that."
+              "en": "Somewhere with a high ceiling and a generous plug. Tell them that.",
+              "it": "Da qualche parte con un soffitto alto e una presa generosa. Diteglielo.",
+              "hy": "Մի տեղ, որտեղ բարձր առաստաղ ու առատաձեռն վարդակ կա։ Այդպես ասեք։"
             }
           }
         ]
@@ -570,7 +732,9 @@
       "move": "the-dinner",
       "even": {
         "they": {
-          "en": "We had dinner last night, the whole team, on a rug, on the floor. It wouldn’t stay down. Joke. … Who do you have dinner with, walkers?"
+          "en": "We had dinner last night, the whole team, on a rug, on the floor. It wouldn’t stay down. Joke. … Who do you have dinner with, walkers?",
+          "it": "Ieri sera abbiamo cenato, tutta la squadra, su un tappeto, per terra. Non voleva stare giù. Scherzo. … Voi con chi cenate, camminatori?",
+          "hy": "Երեկ երեկոյան ամբողջ թիմով ընթրեցինք գորգի վրա, հատակին։ Չէր ուզում ներքևում մնալ։ Կատակ է։ … Իսկ դուք ո՞ւմ հետ եք ընթրում, քայլողներ։"
         },
         "replies": [
           {
@@ -581,10 +745,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "A collector who asked us to fly a unit across their garden. We said we know someone."
+              "en": "A collector who asked us to fly a unit across their garden. We said we know someone.",
+              "it": "Un collezionista che vuole far volare un elemento sopra il suo giardino. Gli abbiamo detto che conosciamo qualcuno.",
+              "hy": "Մի կոլեկցիոների հետ, որ խնդրեց միավորը թռցնել իր այգու վրայով։ Ասացինք՝ մեկին ճանաչում ենք։"
             },
             "react": {
-              "en": "You know someone. Yes. I charge for gardens. In batteries."
+              "en": "You know someone. Yes. I charge for gardens. In batteries.",
+              "it": "Conoscete qualcuno. Sì. Per i giardini mi faccio pagare. In batterie.",
+              "hy": "Մեկին ճանաչում եք։ Այո։ Այգիների համար վճար եմ վերցնում։ Մարտկոցներով։"
             }
           },
           {
@@ -594,10 +762,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "The students. Pasta, on the studio floor, around the units. Very glamorous."
+              "en": "The students. Pasta, on the studio floor, around the units. Very glamorous.",
+              "it": "Con gli studenti. Pasta, sul pavimento dello studio, intorno agli elementi. Glamour puro.",
+              "hy": "Ուսանողների հետ։ Մակարոն՝ արվեստանոցի հատակին, միավորների շուրջ։ Շատ շքեղ։"
             },
             "react": {
-              "en": "On a floor. A real floor, with a real dinner. I envy you. My floor is for flight cases."
+              "en": "On a floor. A real floor, with a real dinner. I envy you. My floor is for flight cases.",
+              "it": "Sul pavimento. Un pavimento vero, con una cena vera. Vi invidio. Il mio pavimento è per i flight case.",
+              "hy": "Հատակին։ Իսկական հատակ՝ իսկական ընթրիքով։ Նախանձում եմ ձեզ։ Իմ հատակը տրանսպորտային արկղերի համար է։"
             }
           },
           {
@@ -608,20 +780,28 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "With people who sit on chairs. Rugs are for walking on."
+              "en": "With people who sit on chairs. Rugs are for walking on.",
+              "it": "Con gente che usa le sedie. I tappeti sono per camminarci sopra.",
+              "hy": "Աթոռներին նստող մարդկանց հետ։ Գորգերը վրայով քայլելու համար են։"
             },
             "react": {
-              "en": "For walking on. Of course. You walk on everything. Rugs, bridges, conversations."
+              "en": "For walking on. Of course. You walk on everything. Rugs, bridges, conversations.",
+              "it": "Per camminarci sopra. Ma certo. Voi camminate su tutto. Tappeti, ponti, conversazioni.",
+              "hy": "Վրայով քայլելու։ Իհարկե։ Դուք ամեն ինչի վրայով եք քայլում։ Գորգերի, կամուրջների, զրույցների։"
             }
           }
         ]
       },
       "ahead": {
         "tell": {
-          "en": "They check the battery readout again, mid-sentence, without stopping."
+          "en": "They check the battery readout again, mid-sentence, without stopping.",
+          "it": "Ricontrolla la carica della batteria, a metà frase, senza fermarsi.",
+          "hy": "Նախադասության կեսին նորից ստուգում է մարտկոցը՝ առանց կանգ առնելու։"
         },
         "they": {
-          "en": "Truth: the dinner list is long this year. The flying carpets get invited everywhere. People think we’ll bring one. We don’t. We bring a charger."
+          "en": "Truth: the dinner list is long this year. The flying carpets get invited everywhere. People think we’ll bring one. We don’t. We bring a charger.",
+          "it": "La verità: quest’anno la lista delle cene è lunga. I tappeti volanti sono invitati ovunque. Pensano che ne porteremo uno. No. Portiamo un caricabatterie.",
+          "hy": "Ճիշտն ասած՝ այս տարի ընթրիքների ցուցակը երկար է։ Թռչող գորգերին ամենուր են հրավիրում։ Կարծում են՝ մեկը կբերենք։ Չենք բերում։ Լիցքավորիչ ենք բերում։"
         },
         "replies": [
           {
@@ -632,10 +812,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "We’d invite you without the carpet. The charger, maybe. For the students’ phones."
+              "en": "We’d invite you without the carpet. The charger, maybe. For the students’ phones.",
+              "it": "Noi vi inviteremmo senza tappeto. Il caricabatterie, magari. Per i telefoni degli studenti.",
+              "hy": "Մենք ձեզ կհրավիրեինք առանց գորգի։ Լիցքավորիչով՝ գուցե։ Ուսանողների հեռախոսների համար։"
             },
             "react": {
-              "en": "That’s the nicest invitation I’ve had. Most only want the carpet. Or the charger."
+              "en": "That’s the nicest invitation I’ve had. Most only want the carpet. Or the charger.",
+              "it": "È l’invito più gentile che abbia ricevuto. Quasi tutti vogliono solo il tappeto. O il caricabatterie.",
+              "hy": "Իմ ստացած ամենաջերմ հրավերն է։ Մեծ մասը միայն գորգն է ուզում։ Կամ լիցքավորիչը։"
             }
           },
           {
@@ -645,10 +829,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Nobody invites us. They invite the Cross. It never comes. It doesn’t fit."
+              "en": "Nobody invites us. They invite the Cross. It never comes. It doesn’t fit.",
+              "it": "Nessuno invita noi. Invitano la Croce. Non viene mai. Non ci sta.",
+              "hy": "Մեզ ոչ ոք չի հրավիրում։ Խաչին են հրավիրում։ Երբեք չի գալիս։ Չի տեղավորվում։"
             },
             "react": {
-              "en": "The Cross and the carpet. Both too big for dinner. We should eat together. Outside."
+              "en": "The Cross and the carpet. Both too big for dinner. We should eat together. Outside.",
+              "it": "La Croce e il tappeto. Tutti e due troppo grandi per una cena. Dovremmo mangiare insieme. Fuori.",
+              "hy": "Խաչն ու գորգը։ Երկուսն էլ ընթրիքի համար չափից մեծ են։ Պետք է միասին ուտենք։ Դրսում։"
             }
           },
           {
@@ -658,10 +846,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Bring a carpet next time. We’ll float the dessert."
+              "en": "Bring a carpet next time. We’ll float the dessert.",
+              "it": "Portate un tappeto, la prossima volta. Faremo fluttuare il dolce.",
+              "hy": "Հաջորդ անգամ գորգ բերեք։ Աղանդերը օդում կճախրի։"
             },
             "react": {
-              "en": "Floating dessert. Every host asks. Nobody wants to clean the ceiling."
+              "en": "Floating dessert. Every host asks. Nobody wants to clean the ceiling.",
+              "it": "Il dolce fluttuante. Lo chiedono tutti. Nessuno vuole pulire il soffitto.",
+              "hy": "Ճախրող աղանդեր։ Բոլոր տանտերերն են խնդրում։ Ոչ ոք չի ուզում առաստաղը մաքրել։"
             }
           },
           {
@@ -672,17 +864,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You checked the battery in the middle of that story. Is dinner running out?"
+              "en": "You checked the battery in the middle of that story. Is dinner running out?",
+              "it": "Avete controllato la batteria a metà racconto. La cena si sta scaricando?",
+              "hy": "Պատմության կեսին մարտկոցը ստուգեցիք։ Ընթրիքը լիցքաթափվո՞ւմ է։"
             },
             "react": {
-              "en": "Everything runs out. Dinners, batteries, stories. Only the guest list is renewable."
+              "en": "Everything runs out. Dinners, batteries, stories. Only the guest list is renewable.",
+              "it": "Tutto si scarica. Cene, batterie, storie. Solo la lista degli invitati è rinnovabile.",
+              "hy": "Ամեն ինչ լիցքաթափվում է՝ ընթրիքներ, մարտկոցներ, պատմություններ։ Միայն հյուրերի ցուցակն է վերականգնվող։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "See? Everybody wants the carpet dinner. You’re all invited. Even you, walkers. Bring the units. They can be the table."
+          "en": "See? Everybody wants the carpet dinner. You’re all invited. Even you, walkers. Bring the units. They can be the table.",
+          "it": "Visto? Tutti vogliono la cena del tappeto. Siete tutti invitati. Anche voi, camminatori. Portate gli elementi. Possono fare da tavolo.",
+          "hy": "Տեսա՞ք։ Բոլորն ուզում են գորգի ընթրիքը։ Բոլորդ հրավիրված եք։ Դուք էլ, քայլողներ։ Միավորները բերեք։ Սեղան կլինեն։"
         },
         "replies": [
           {
@@ -693,10 +891,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "We’d love that. We’ve never been to a dinner where the art doesn’t need lifting."
+              "en": "We’d love that. We’ve never been to a dinner where the art doesn’t need lifting.",
+              "it": "Ci piacerebbe. Non siamo mai stati a una cena dove l’arte non va sollevata.",
+              "hy": "Սիրով։ Երբեք չենք եղել մի ընթրիքի, որտեղ արվեստը բարձրացնել պետք չէ։"
             },
             "react": {
-              "en": "Oh, it needs lifting. Just not by you. That’s the luxury. Someone else’s battery."
+              "en": "Oh, it needs lifting. Just not by you. That’s the luxury. Someone else’s battery.",
+              "it": "Oh, va sollevata. Solo non da voi. Questo è il lusso. La batteria di qualcun altro.",
+              "hy": "Օ՜, պետք է բարձրացնել։ Պարզապես ոչ դուք։ Շքեղությունն այդ է։ Ուրիշի մարտկոցը։"
             }
           },
           {
@@ -706,10 +908,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "A collector offered us their palazzo for dinner. We’d rather eat under a carpet."
+              "en": "A collector offered us their palazzo for dinner. We’d rather eat under a carpet.",
+              "it": "Un collezionista ci ha offerto il suo palazzo per cena. Preferiamo mangiare sotto un tappeto.",
+              "hy": "Մի կոլեկցիոներ ընթրիքի համար իր պալացցոն առաջարկեց։ Մենք գորգի տակ ուտելը կնախընտրեինք։"
             },
             "react": {
-              "en": "Under a carpet! Smart. The breeze keeps the wine cool. And the guests honest."
+              "en": "Under a carpet! Smart. The breeze keeps the wine cool. And the guests honest.",
+              "it": "Sotto un tappeto! Furbi. Il vento tiene fresco il vino. E onesti gli ospiti.",
+              "hy": "Գորգի տա՜կ։ Խելացի է։ Քամին գինին զով է պահում։ Իսկ հյուրերին՝ ազնիվ։"
             }
           },
           {
@@ -720,10 +926,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Units as a table. They’ve been used for worse. Mostly as seats."
+              "en": "Units as a table. They’ve been used for worse. Mostly as seats.",
+              "it": "Elementi come tavolo. Hanno fatto di peggio. Soprattutto da sedie.",
+              "hy": "Միավորները՝ սեղան։ Ավելի վատ բաների էլ են ծառայել։ Հիմնականում՝ որպես աթոռ։"
             },
             "react": {
-              "en": "Seats. Of course. Practical plaster. Very good. Very low."
+              "en": "Seats. Of course. Practical plaster. Very good. Very low.",
+              "it": "Sedie. Certo. Gesso pratico. Molto bene. Molto basso.",
+              "hy": "Աթոռներ։ Իհարկե։ Գործնական գիպս։ Շատ լավ։ Շատ ցածր։"
             }
           }
         ]
@@ -733,7 +943,9 @@
       "move": "confide",
       "even": {
         "they": {
-          "en": "Off the record: I’d like the next work to be quieter. No motors. A rug on a floor, being a rug. Do you ever want to put the Cross down?"
+          "en": "Off the record: I’d like the next work to be quieter. No motors. A rug on a floor, being a rug. Do you ever want to put the Cross down?",
+          "it": "Fuori verbale: vorrei che la prossima opera fosse più quieta. Niente motori. Un tappeto sul pavimento, che fa il tappeto. Vi viene mai voglia di posare la Croce?",
+          "hy": "Մեր մեջ ասած՝ կուզեի, որ հաջորդ գործն ավելի հանգիստ լինի։ Առանց շարժիչների։ Գորգ՝ հատակին, որ պարզապես գորգ է։ Երբևէ ուզո՞ւմ եք Խաչը վայր դնել։"
         },
         "replies": [
           {
@@ -744,10 +956,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Every evening. And every morning we pick it up again. That’s the work, we think."
+              "en": "Every evening. And every morning we pick it up again. That’s the work, we think.",
+              "it": "Ogni sera. E ogni mattina la riprendiamo. Crediamo che sia questo, il lavoro.",
+              "hy": "Ամեն երեկո։ Ու ամեն առավոտ նորից վերցնում ենք։ Կարծում ենք՝ գործն էլ դա է։"
             },
             "react": {
-              "en": "Down in the evening, up in the morning. That’s a carpet’s whole life too. Without me."
+              "en": "Down in the evening, up in the morning. That’s a carpet’s whole life too. Without me.",
+              "it": "Giù la sera, su la mattina. È anche tutta la vita di un tappeto. Senza di me.",
+              "hy": "Երեկոյան՝ վայր, առավոտյան՝ վեր։ Գորգի ամբողջ կյանքն էլ է այդպես։ Առանց ինձ։"
             }
           },
           {
@@ -758,10 +974,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "A rug on a floor? Your fans would riot."
+              "en": "A rug on a floor? Your fans would riot.",
+              "it": "Un tappeto sul pavimento? I fan si ribellerebbero.",
+              "hy": "Գորգը հատակի՞ն։ Ձեր երկրպագուները խռովություն կսարքեին։"
             },
             "react": {
-              "en": "Let them riot. Quietly. On the rug. That’s the next work."
+              "en": "Let them riot. Quietly. On the rug. That’s the next work.",
+              "it": "Che la facciano. In silenzio. Sul tappeto. È quella la prossima opera.",
+              "hy": "Թող սարքեն։ Կամաց։ Գորգի վրա։ Հաջորդ գործը դա է։"
             }
           },
           {
@@ -771,20 +991,28 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Never. If we put it down, it’s just a sculpture."
+              "en": "Never. If we put it down, it’s just a sculpture.",
+              "it": "Mai. Se la posiamo, è solo una scultura.",
+              "hy": "Երբեք։ Եթե վայր դնենք, պարզապես քանդակ կլինի։"
             },
             "react": {
-              "en": "Just a sculpture. Ouch. Some of us would love to be just a sculpture. For a day."
+              "en": "Just a sculpture. Ouch. Some of us would love to be just a sculpture. For a day.",
+              "it": "Solo una scultura. Ahi. C’è chi sognerebbe di essere solo una scultura. Per un giorno.",
+              "hy": "Պարզապես քանդակ։ Վա՜յ։ Ոմանք կերազեին պարզապես քանդակ լինել։ Մեկ օրով։"
             }
           }
         ]
       },
       "ahead": {
         "tell": {
-          "en": "Inside, a propeller changes pitch. They wince, very slightly."
+          "en": "Inside, a propeller changes pitch. They wince, very slightly.",
+          "it": "Dentro, un’elica cambia tono. Fa una smorfia, appena accennata.",
+          "hy": "Ներսում մի պտուտակ փոխում է ձայնը։ Թեթևակի ծամածռվում է։"
         },
         "they": {
-          "en": "Off the record. Some days I think it’s a gadget, a one-liner with motors. Then a child stands under the roses, hair flying up, and I forget. What’s yours?"
+          "en": "Off the record. Some days I think it’s a gadget, a one-liner with motors. Then a child stands under the roses, hair flying up, and I forget. What’s yours?",
+          "it": "Fuori verbale. Certi giorni penso che sia un gadget, una battuta con i motori. Poi un bambino si mette sotto le rose, i capelli che volano su, e me ne dimentico. E voi?",
+          "hy": "Մեր մեջ ասած։ Որոշ օրեր մտածում եմ, որ սա գաջեթ է՝ շարժիչներով մի սրամտություն։ Հետո մի երեխա կանգնում է վարդերի տակ, մազերը վեր են թռչում, ու մոռանում եմ։ Իսկ ձե՞րը։"
         },
         "replies": [
           {
@@ -795,10 +1023,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Some days ours is just a heavy thing in a narrow street. Then a stranger grabs the other end."
+              "en": "Some days ours is just a heavy thing in a narrow street. Then a stranger grabs the other end.",
+              "it": "Certi giorni il nostro è solo una cosa pesante in una via stretta. Poi uno sconosciuto afferra l’altra estremità.",
+              "hy": "Որոշ օրեր մերը պարզապես ծանր բան է նեղ փողոցում։ Հետո մի անծանոթ բռնում է մյուս ծայրից։"
             },
             "react": {
-              "en": "A stranger grabs the other end. Yes. That’s the line. That’s the whole line."
+              "en": "A stranger grabs the other end. Yes. That’s the line. That’s the whole line.",
+              "it": "Uno sconosciuto afferra l’altra estremità. Sì. È questa la battuta. È tutta qui.",
+              "hy": "Մի անծանոթ բռնում է մյուս ծայրից։ Այո։ Սա է սրամտությունը։ Ամբողջը սա է։"
             }
           },
           {
@@ -808,10 +1040,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "A gadget? Our Cross can’t even send a notification."
+              "en": "A gadget? Our Cross can’t even send a notification.",
+              "it": "Un gadget? La nostra Croce non sa nemmeno mandare una notifica.",
+              "hy": "Գաջե՞թ։ Մեր Խաչը նույնիսկ ծանուցում ուղարկել չի կարող։"
             },
             "react": {
-              "en": "Lucky Cross. Mine sends notifications all night. Mostly: low battery."
+              "en": "Lucky Cross. Mine sends notifications all night. Mostly: low battery.",
+              "it": "Beata Croce. Il mio manda notifiche tutta la notte. Soprattutto: batteria scarica.",
+              "hy": "Բախտավոր Խաչ։ Իմը ամբողջ գիշեր ծանուցումներ է ուղարկում։ Հիմնականում՝ «լիցքը վերջանում է»։"
             }
           },
           {
@@ -822,10 +1058,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "A one-liner that takes four motors to say. Very generous of it."
+              "en": "A one-liner that takes four motors to say. Very generous of it.",
+              "it": "Una battuta che ci vogliono quattro motori per dire. Molto generosa.",
+              "hy": "Մի սրամտություն, որն ասելու համար չորս շարժիչ է պետք։ Շատ առատաձեռն է։"
             },
             "react": {
-              "en": "Four motors, one line. Most pavilions need forty pages for one line. I’m efficient."
+              "en": "Four motors, one line. Most pavilions need forty pages for one line. I’m efficient.",
+              "it": "Quattro motori, una battuta. A quasi tutti i padiglioni servono quaranta pagine per una. Sono efficiente.",
+              "hy": "Չորս շարժիչ, մեկ սրամտություն։ Տաղավարների մեծ մասին դրա համար քառասուն էջ է պետք։ Ես արդյունավետ եմ։"
             }
           },
           {
@@ -836,17 +1076,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Something inside just changed pitch. Should you go?"
+              "en": "Something inside just changed pitch. Should you go?",
+              "it": "Dentro qualcosa ha appena cambiato tono. Dovete andare?",
+              "hy": "Ներսում ինչ-որ բան հենց նոր ձայնը փոխեց։ Պետք է գնա՞ք։"
             },
             "react": {
-              "en": "It’s fine. It’s fine. … It’s probably fine. Keep talking. Louder than the propellers."
+              "en": "It’s fine. It’s fine. … It’s probably fine. Keep talking. Louder than the propellers.",
+              "it": "Va tutto bene. Va tutto bene. … Probabilmente va tutto bene. Continuate a parlare. Più forte delle eliche.",
+              "hy": "Ամեն ինչ կարգին է։ Կարգին է։ … Հավանաբար կարգին է։ Շարունակեք խոսել։ Պտուտակներից բարձր։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "Since we’re friends: in there, people stand still and their hair flies. Out here, your hair stays down and you keep moving. Doesn’t it get… heavy?"
+          "en": "Since we’re friends: in there, people stand still and their hair flies. Out here, your hair stays down and you keep moving. Doesn’t it get… heavy?",
+          "it": "Visto che siamo amici: là dentro la gente sta ferma e i capelli volano. Qui fuori i vostri capelli restano giù e voi continuate a muovervi. Non diventa… pesante?",
+          "hy": "Քանի որ ընկերներ ենք՝ ներսում մարդիկ կանգնած են, ու մազերը թռչում են։ Այստեղ ձեր մազերը տեղում են, իսկ դուք շարունակում եք շարժվել։ Չի՞ ծանրանում։"
         },
         "replies": [
           {
@@ -857,10 +1103,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Very. But at every bridge a stranger takes a corner. That’s our propeller."
+              "en": "Very. But at every bridge a stranger takes a corner. That’s our propeller.",
+              "it": "Molto. Ma a ogni ponte uno sconosciuto prende un angolo. È quella la nostra elica.",
+              "hy": "Շատ։ Բայց ամեն կամրջի մոտ մի անծանոթ բռնում է մի անկյունից։ Դա է մեր պտուտակը։"
             },
             "react": {
-              "en": "A stranger as a propeller. Better than mine. No charging. Some complaining."
+              "en": "A stranger as a propeller. Better than mine. No charging. Some complaining.",
+              "it": "Uno sconosciuto come elica. Meglio della mia. Niente ricarica. Qualche lamentela.",
+              "hy": "Անծանոթը՝ որպես պտուտակ։ Իմից լավն է։ Լիցքավորում պետք չէ։ Մի քիչ բողոք։"
             }
           },
           {
@@ -870,10 +1120,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "A collector offered to hire porters. We said no. Porters would make it logistics."
+              "en": "A collector offered to hire porters. We said no. Porters would make it logistics.",
+              "it": "Un collezionista voleva pagarci dei facchini. Abbiamo detto di no. Con i facchini diventa logistica.",
+              "hy": "Մի կոլեկցիոներ առաջարկեց բեռնակիրներ վարձել։ Ասացինք՝ ոչ։ Բեռնակիրներով լոգիստիկա կդառնա։"
             },
             "react": {
-              "en": "Motors make it logistics too. Don’t tell anyone. Especially the curator."
+              "en": "Motors make it logistics too. Don’t tell anyone. Especially the curator.",
+              "it": "Anche i motori la rendono logistica. Non ditelo a nessuno. Soprattutto a chi cura la mostra.",
+              "hy": "Շարժիչներով էլ է լոգիստիկա դառնում։ Ոչ մեկին մի ասեք։ Հատկապես համադրողին։"
             }
           },
           {
@@ -884,10 +1138,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Our hair stays down. That’s the plaster dust."
+              "en": "Our hair stays down. That’s the plaster dust.",
+              "it": "I nostri capelli restano giù. È la polvere di gesso.",
+              "hy": "Մեր մազերը տեղում են մնում։ Գիպսի փոշին է։"
             },
             "react": {
-              "en": "Plaster hairspray. That’s a product. Don’t sell it to Venice."
+              "en": "Plaster hairspray. That’s a product. Don’t sell it to Venice.",
+              "it": "Lacca al gesso. Questo è un prodotto. Non vendetelo a Venezia.",
+              "hy": "Գիպսե լաք մազերի համար։ Սա ապրանք է։ Վենետիկին մի վաճառեք։"
             }
           }
         ]
@@ -896,22 +1154,34 @@
   ],
   "end": {
     "both": {
-      "en": "The crowd follows the Cross and they follow the crowd, battery pack in hand. To Aram: “If the Cross ever needs a lift, call me. I’ll say no. Kindly.”"
+      "en": "The crowd follows the Cross and they follow the crowd, battery pack in hand. To Aram: “If the Cross ever needs a lift, call me. I’ll say no. Kindly.”",
+      "it": "La folla segue la Croce e la Moldova segue la folla, batteria in mano. Ad Aram: «Se la Croce ha mai bisogno di un passaggio, chiamatemi. Dirò di no. Con garbo.»",
+      "hy": "Ամբոխը հետևում է Խաչին, իսկ նա՝ ամբոխին՝ մարտկոցը ձեռքին։ Արամին՝ «Եթե Խաչին երբևէ թռիչք պետք լինի, զանգեք։ Կասեմ՝ ոչ։ Բարությամբ»։"
     },
     "friends": {
-      "en": "The crowd drifts back into the hum. They don’t. “Come at closing. The carpets land. Nobody sees that part. You can.”"
+      "en": "The crowd drifts back into the hum. They don’t. “Come at closing. The carpets land. Nobody sees that part. You can.”",
+      "it": "La folla rientra pian piano nel ronzio. La Moldova no. «Venite alla chiusura. I tappeti atterrano. Quella parte non la vede nessuno. Voi sì.»",
+      "hy": "Ամբոխը կամաց վերադառնում է բզզոցի մեջ։ Նա՝ ոչ։ «Եկեք փակվելու ժամին։ Գորգերը վայրէջք են անում։ Այդ մասը ոչ ոք չի տեսնում։ Դուք կտեսնեք»։"
     },
     "room": {
-      "en": "The crowd is yours. They watch it go, then check the battery. Even the carpets seem to lean your way."
+      "en": "The crowd is yours. They watch it go, then check the battery. Even the carpets seem to lean your way.",
+      "it": "La folla è vostra. La Moldova la guarda andare, poi controlla la batteria. Perfino i tappeti sembrano pendere dalla vostra parte.",
+      "hy": "Ամբոխը ձերն է։ Նա նայում է, թե ինչպես է այն հեռանում, հետո ստուգում մարտկոցը։ Նույնիսկ գորգերը կարծես ձեր կողմն են թեքվում։"
     },
     "cold": {
-      "en": "They go back inside without a word, and the hum goes up a key. You’ve made a rival with four propellers."
+      "en": "They go back inside without a word, and the hum goes up a key. You’ve made a rival with four propellers.",
+      "it": "La Moldova rientra senza una parola, e il ronzio sale di un tono. Ora avete una rivalità con quattro eliche.",
+      "hy": "Նա առանց մի բառի վերադառնում է ներս, ու բզզոցը մի տոն բարձրանում է։ Դուք չորս պտուտակով մրցակից ձեռք բերեցիք։"
     },
     "lost": {
-      "en": "The door opens on the dark and the roses. All twelve go in, heads back, hair lifting. They let the hum say goodbye."
+      "en": "The door opens on the dark and the roses. All twelve go in, heads back, hair lifting. They let the hum say goodbye.",
+      "it": "La porta si apre sul buio e sulle rose. Tutti e dodici entrano, testa all’indietro, capelli che si sollevano. A salutare ci pensa il ronzio.",
+      "hy": "Դուռը բացվում է դեպի մութն ու վարդերը։ Տասներկուսն էլ ներս են մտնում՝ գլուխները հետ գցած, մազերը բարձրանում են։ Հրաժեշտը բզզոցն է տալիս։"
     },
     "draw": {
-      "en": "A propeller changes pitch inside. Everyone turns. The conversation is over; nobody won, and the battery is at twelve percent."
+      "en": "A propeller changes pitch inside. Everyone turns. The conversation is over; nobody won, and the battery is at twelve percent.",
+      "it": "Dentro, un’elica cambia tono. Tutti si voltano. La conversazione è finita: non ha vinto nessuno, e la batteria è al dodici per cento.",
+      "hy": "Ներսում մի պտուտակ փոխում է ձայնը։ Բոլորը շրջվում են։ Զրույցն ավարտվեց՝ ոչ ոք չհաղթեց, իսկ մարտկոցը տասներկու տոկոսի վրա է։"
     }
   }
 }

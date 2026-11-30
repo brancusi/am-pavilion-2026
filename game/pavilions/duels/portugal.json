@@ -2,279 +2,279 @@
   "id": "portugal",
   "version": 2,
   "note": "A precise, playful, slightly spooky sentinel-engineer (Alexandre Estrela) who talks signals, feeds and nodes and defers to the catfish; rattled, they check the seismic feed mid-sentence and claim to have sensed your argument yesterday. Jokes stay on the twitching, the desktop mountain, the catfish and the five-city network; never real earthquakes or their victims (1755 included), no gross-out about the animal parts, no prize talk (they withdrew from the Visitors’ Lions), and the opening-day strike is left alone.",
-  "where": { "en": "Outside the Portugal Pavilion, on the Grand Canal by the traghetto" },
-  "intro": { "en": "the Portugal Pavilion’s artist" },
+  "where": { "en": "Outside the Portugal Pavilion, on the Grand Canal by the traghetto", "it": "Davanti al Padiglione Portogallo, sul Canal Grande accanto al traghetto", "hy": "Պորտուգալիայի տաղավարի դիմաց՝ Մեծ ջրանցքի ափին, տրագետտոյի մոտ" },
+  "intro": { "en": "the Portugal Pavilion’s artist", "it": "l’artista del Padiglione Portogallo", "hy": "Պորտուգալիայի տաղավարի արվեստագետը" },
   "crowd": ["tourist","tourist","tourist","influencer","influencer","influencer","critic","critic","student","student","collector","curator"],
   "stages": [
     {
       "move": "welcome",
       "even": {
-        "they": { "en": "There you are. The Réplicas twitched twenty minutes ago, three calli away. A whisker, then a wing. We knew it was you. The catfish knows first." },
+        "they": { "en": "There you are. The Réplicas twitched twenty minutes ago, three calli away. A whisker, then a wing. We knew it was you. The catfish knows first.", "it": "Eccovi. Le Réplicas hanno sussultato venti minuti fa, a tre calli da qui. Un baffo, poi un’ala. Sapevamo che eravate voi. Il pesce gatto lo sa per primo.", "hy": "Ահա և դուք։ Ռեպլիկաները քսան րոպե առաջ ցնցվեցին, երեք կալլե հեռվից։ Մի բեղ, հետո մի թև։ Գիտեինք, որ դուք եք։ Լոքոն առաջինն է իմանում։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
-            "text": { "en": "We swear the fly’s wing moved before we turned the corner." },
-            "react": { "en": "It did. It does. It senses intention. Yours was very… crimson." } },
+            "text": { "en": "We swear the fly’s wing moved before we turned the corner.", "it": "Giuriamo che l’ala della mosca si è mossa prima che girassimo l’angolo.", "hy": "Երդվում ենք՝ ճանճի թևը շարժվեց, դեռ անկյունը չթեքած։" },
+            "react": { "en": "It did. It does. It senses intention. Yours was very… crimson.", "it": "Sì. Lo fa. Sente le intenzioni. La vostra era molto… cremisi.", "hy": "Այո։ Միշտ էլ շարժվում է։ Մտադրությունն է զգում։ Ձերը շատ… բոսոր էր։" } },
           { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
-            "text": { "en": "The catfish could have warned us about the bridge." },
-            "react": { "en": "It did. You weren’t listening. Nobody listens to the catfish." } },
+            "text": { "en": "The catfish could have warned us about the bridge.", "it": "Il pesce gatto poteva avvertirci del ponte.", "hy": "Լոքոն կարող էր մեզ կամրջի մասին զգուշացնել։" },
+            "react": { "en": "It did. You weren’t listening. Nobody listens to the catfish.", "it": "L’ha fatto. Non ascoltavate. Nessuno ascolta il pesce gatto.", "hy": "Զգուշացրեց։ Դուք չէիք լսում։ Լոքոյին ոչ ոք չի լսում։" } },
           { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
-            "text": { "en": "Or it was the vaporetto." },
-            "react": { "en": "The vaporetto has a different signature. Lower. Sadder. We know the vaporetto." } }
+            "text": { "en": "Or it was the vaporetto.", "it": "Oppure era il vaporetto.", "hy": "Կամ էլ վապորետտոն էր։" },
+            "react": { "en": "The vaporetto has a different signature. Lower. Sadder. We know the vaporetto.", "it": "Il vaporetto ha un’altra firma. Più bassa. Più triste. Il vaporetto lo conosciamo.", "hy": "Վապորետտոն ուրիշ ստորագրություն ունի։ Ավելի ցածր։ Ավելի տխուր։ Վապորետտոյին ճանաչում ենք։" } }
         ]
       }
     },
     {
       "move": "flex",
       "even": {
-        "they": { "en": "Our pavilion is wired to the whole planet. Every tremor, anywhere, reaches this room in real time. Yours is wired to… Aram’s phone?" },
+        "they": { "en": "Our pavilion is wired to the whole planet. Every tremor, anywhere, reaches this room in real time. Yours is wired to… Aram’s phone?", "it": "Il nostro padiglione è collegato al pianeta intero. Ogni scossa, ovunque, arriva in questa sala in tempo reale. Il vostro è collegato… al telefono di Aram?", "hy": "Մեր տաղավարը միացված է ամբողջ մոլորակին։ Ամեն ցնցում, որտեղ էլ լինի, իրական ժամանակում հասնում է այս սենյակ։ Իսկ ձերը միացված է… Արամի հեռախոսի՞ն։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
-            "text": { "en": "Yours listens to the planet. Ours makes a city listen to us. Same system, other direction." },
-            "react": { "en": "Input, output. Hm. You’re a transmitter. Low bandwidth. But I’ll allow it." } },
+            "text": { "en": "Yours listens to the planet. Ours makes a city listen to us. Same system, other direction.", "it": "Il vostro ascolta il pianeta. Il nostro si fa ascoltare da una città. Stesso sistema, verso opposto.", "hy": "Ձերը լսում է մոլորակին։ Մերը ստիպում է, որ քաղաքը մեզ լսի։ Նույն համակարգը, հակառակ ուղղությամբ։" },
+            "react": { "en": "Input, output. Hm. You’re a transmitter. Low bandwidth. But I’ll allow it.", "it": "Input, output. Mm. Siete un trasmettitore. Banda stretta. Ma passi.", "hy": "Մուտք, ելք։ Հըմ։ Դուք հաղորդիչ եք։ Նեղ թողունակությամբ։ Բայց թող լինի։" } },
           { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "Wired to the planet, and the biggest thing on the wall is a screensaver." },
-            "react": { "en": "A desktop landscape. From 2017. It has more history than most mountains in this Biennale." } },
+            "text": { "en": "Wired to the planet, and the biggest thing on the wall is a screensaver.", "it": "Collegati al pianeta, e la cosa più grande sulla parete è uno screensaver.", "hy": "Միացված է մոլորակին, իսկ պատի ամենամեծ բանը էկրանապահ է։" },
+            "react": { "en": "A desktop landscape. From 2017. It has more history than most mountains in this Biennale.", "it": "Uno sfondo del desktop. Del 2017. Ha più storia di quasi tutte le montagne di questa Biennale.", "hy": "Աշխատասեղանի բնանկար։ 2017 թվականից։ Ավելի շատ պատմություն ունի, քան այս Բիենալեի լեռների մեծ մասը։" } },
           { "tac": "deflect", "plays": ["student"], "rapport": 0,
-            "text": { "en": "Ours is wired to the students. They also twitch before anything happens." },
-            "react": { "en": "Then they’re sentinels. Feed them. Sentinels run on snacks." } }
+            "text": { "en": "Ours is wired to the students. They also twitch before anything happens.", "it": "Il nostro è collegato agli studenti. Anche loro sussultano prima che succeda qualcosa.", "hy": "Մերը միացված է ուսանողներին։ Նրանք էլ են ցնցվում՝ դեռ ոչինչ չպատահած։" },
+            "react": { "en": "Then they’re sentinels. Feed them. Sentinels run on snacks.", "it": "Allora sono sentinelle. Dategli da mangiare. Le sentinelle vanno a merendine.", "hy": "Ուրեմն պահակներ են։ Կերակրեք։ Պահակներն աշխատում են խորտիկներով։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They check a seismic feed on their phone, mid-sentence." },
-        "they": { "en": "Right now, somewhere, a tiny tremor, and in there a whisker answers. A live system, five cities, no off switch. What does a unit sense? Weather?" },
+        "tell": { "en": "They check a seismic feed on their phone, mid-sentence.", "it": "A metà frase, controlla sul telefono un feed sismico.", "hy": "Նախադասության կեսին հեռախոսով սեյսմիկ տվյալներն է ստուգում։" },
+        "they": { "en": "Right now, somewhere, a tiny tremor, and in there a whisker answers. A live system, five cities, no off switch. What does a unit sense? Weather?", "it": "Proprio ora, da qualche parte, una scossa minuscola, e là dentro un baffo risponde. Un sistema vivo, cinque città, nessun interruttore. Un elemento cosa sente? Il meteo?", "hy": "Հենց հիմա, ինչ-որ տեղ, մի փոքրիկ ցնցում, ու այնտեղ, ներսում, մի բեղ պատասխանում է։ Կենդանի համակարգ, հինգ քաղաք, անջատիչ չկա։ Իսկ միավորն ի՞նչ է զգում։ Եղանա՞կը։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
-            "text": { "en": "A collector asked us if your mountain comes as a print. We said check your settings." },
-            "react": { "en": "It’s not a print. It’s a SIGNAL. Tell them it’s not in their settings. Not that version." } },
+            "text": { "en": "A collector asked us if your mountain comes as a print. We said check your settings.", "it": "Un collezionista voleva la vostra montagna in stampa. Gli abbiamo detto di guardare nelle impostazioni.", "hy": "Մի կոլեկցիոներ հարցրեց՝ ձեր լեռը տպված տարբերակով կա՞։ Ասացինք՝ կարգավորումներում նայեք։" },
+            "react": { "en": "It’s not a print. It’s a SIGNAL. Tell them it’s not in their settings. Not that version.", "it": "Non è una stampa. È un SEGNALE. Ditegli che nelle sue impostazioni non c’è. Non quella versione.", "hy": "Տպվածք չէ։ ԱԶԴԱՆՇԱՆ է։ Ասեք, որ իր կարգավորումներում չկա։ Այդ տարբերակը՝ ոչ։" } },
           { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
-            "text": { "en": "A unit senses when it’s about to be lifted. Then it gets heavier." },
-            "react": { "en": "Ha. Anticipation. That’s my whole thesis. Your plaster has read my thesis." } },
+            "text": { "en": "A unit senses when it’s about to be lifted. Then it gets heavier.", "it": "Un elemento sente quando sta per essere sollevato. E diventa più pesante.", "hy": "Միավորը զգում է, երբ պատրաստվում են այն բարձրացնել։ Եվ ծանրանում է։" },
+            "react": { "en": "Ha. Anticipation. That’s my whole thesis. Your plaster has read my thesis.", "it": "Ah. Anticipazione. È tutta la mia tesi. Il vostro gesso ha letto la mia tesi.", "hy": "Հա՜։ Կանխազգացում։ Դա իմ ամբողջ թեզն է։ Ձեր գիպսը կարդացել է իմ թեզը։" } },
           { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
-            "text": { "en": "So generous of the planet to do your editing for you." },
-            "react": { "en": "The planet is the best editor I’ve ever had. It never asks for a wall text." } },
+            "text": { "en": "So generous of the planet to do your editing for you.", "it": "Che generoso il pianeta, a farvi il montaggio.", "hy": "Ինչ առատաձեռն է մոլորակը, որ ձեր փոխարեն մոնտաժն է անում։" },
+            "react": { "en": "The planet is the best editor I’ve ever had. It never asks for a wall text.", "it": "Il pianeta è il miglior montatore che abbia mai avuto. Non chiede mai un testo in sala.", "hy": "Մոլորակն իմ ունեցած լավագույն մոնտաժողն է։ Երբեք պատի տեքստ չի խնդրում։" } },
           { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
-            "text": { "en": "You checked your phone mid-sentence. Was that a tremor or a text?" },
-            "react": { "en": "Both are signals. That one was a text. From Lima. Their Réplica is fine. Thank you for asking." } }
+            "text": { "en": "You checked your phone mid-sentence. Was that a tremor or a text?", "it": "Avete guardato il telefono a metà frase. Era una scossa o un messaggio?", "hy": "Նախադասության կեսին հեռախոսին նայեցիք։ Ցնցո՞ւմ էր, թե՞ հաղորդագրություն։" },
+            "react": { "en": "Both are signals. That one was a text. From Lima. Their Réplica is fine. Thank you for asking.", "it": "Sono segnali tutti e due. Era un messaggio. Da Lima. La loro Réplica sta bene. Grazie di averlo chiesto.", "hy": "Երկուսն էլ ազդանշան են։ Հաղորդագրություն էր։ Լիմայից։ Նրանց ռեպլիկան լավ է։ Շնորհակալ եմ, որ հարցրիք։" } }
         ]
       },
       "behind": {
-        "they": { "en": "See how they all lean in, waiting for the next twitch? That’s attention. A procession gets looked at. A sentinel gets watched." },
+        "they": { "en": "See how they all lean in, waiting for the next twitch? That’s attention. A procession gets looked at. A sentinel gets watched.", "it": "Vedete come si sporgono tutti, in attesa del prossimo sussulto? Questa è attenzione. Una processione la si guarda. Una sentinella la si osserva.", "hy": "Տեսնո՞ւմ եք՝ բոլորը կռացել են՝ հաջորդ ցնցմանը սպասելով։ Ահա ուշադրությունը։ Թափորին նայում են։ Պահակին՝ հետևում։" },
         "replies": [
           { "tac": "confess", "plays": ["student"], "rapport": 1,
-            "text": { "en": "Fair. Mostly we get looked at by people trying to get past." },
-            "react": { "en": "Still a signal. Weak, but persistent. Like a whisker." } },
+            "text": { "en": "Fair. Mostly we get looked at by people trying to get past.", "it": "Giusto. Perlopiù ci guarda chi cerca di passare.", "hy": "Արդարացի է։ Մեզ հիմնականում նայում են նրանք, ովքեր փորձում են կողքով անցնել։" },
+            "react": { "en": "Still a signal. Weak, but persistent. Like a whisker.", "it": "È comunque un segnale. Debole, ma persistente. Come un baffo.", "hy": "Միևնույն է՝ ազդանշան է։ Թույլ, բայց համառ։ Բեղի պես։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "Waiting for a twitch is also how people watch a fishing float." },
-            "react": { "en": "A float! That’s the catfish’s point of view entirely. You understood more than you meant to." } },
+            "text": { "en": "Waiting for a twitch is also how people watch a fishing float.", "it": "Aspettare un sussulto è anche il modo in cui si guarda un galleggiante.", "hy": "Ցնցման սպասելով են նաև կարթի լողանին նայում։" },
+            "react": { "en": "A float! That’s the catfish’s point of view entirely. You understood more than you meant to.", "it": "Un galleggiante! È esattamente il punto di vista del pesce gatto. Avete capito più di quanto volevate.", "hy": "Լողա՜ն։ Դա ամբողջովին լոքոյի տեսանկյունն է։ Ավելին հասկացաք, քան ուզում էիք։" } },
           { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
-            "text": { "en": "When nothing twitches, is the work still on?" },
-            "react": { "en": "Always. Waiting is the work. The twitch is just the receipt." } }
+            "text": { "en": "When nothing twitches, is the work still on?", "it": "Quando non sussulta niente, l’opera è ancora accesa?", "hy": "Երբ ոչինչ չի ցնցվում, գործը դեռ միացվա՞ծ է։" },
+            "react": { "en": "Always. Waiting is the work. The twitch is just the receipt.", "it": "Sempre. L’attesa è l’opera. Il sussulto è solo la ricevuta.", "hy": "Միշտ։ Սպասելն է գործը։ Ցնցումը պարզապես անդորրագիր է։" } }
         ]
       }
     },
     {
       "move": "provoke",
       "even": {
-        "they": { "en": "The real question. My creatures seem to twitch BEFORE the alert arrives. Do they sense what’s coming, or do they cause it? I honestly don’t know." },
+        "they": { "en": "The real question. My creatures seem to twitch BEFORE the alert arrives. Do they sense what’s coming, or do they cause it? I honestly don’t know.", "it": "La vera domanda. Le mie creature sembrano sussultare PRIMA che arrivi l’allerta. Sentono quello che sta per arrivare, o lo provocano? Sinceramente non lo so.", "hy": "Իսկական հարցը։ Իմ արարածները կարծես ցնցվում են ԱՎԵԼԻ ՇՈՒՏ, քան ահազանգը կհասնի։ Զգո՞ւմ են, թե ինչ է գալիս, թե՞ իրենք են դա առաջացնում։ Անկեղծ՝ չգիտեմ։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
-            "text": { "en": "Every good work arrives a little before its explanation. Yours just has the data." },
-            "react": { "en": "Before its explanation. Yes. The wall text always arrives late. Like the alert." } },
+            "text": { "en": "Every good work arrives a little before its explanation. Yours just has the data.", "it": "Ogni buona opera arriva un po’ prima della sua spiegazione. La vostra ha anche i dati.", "hy": "Ամեն լավ գործ իր բացատրությունից մի քիչ շուտ է հասնում։ Ձերը պարզապես տվյալներ էլ ունի։" },
+            "react": { "en": "Before its explanation. Yes. The wall text always arrives late. Like the alert.", "it": "Prima della spiegazione. Sì. Il testo in sala arriva sempre tardi. Come l’allerta.", "hy": "Բացատրությունից շուտ։ Այո։ Պատի տեքստը միշտ ուշանում է։ Ահազանգի պես։" } },
           { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
-            "text": { "en": "Or the alert’s just slow. Have you tried the Wi-Fi in Venice?" },
-            "react": { "en": "Latency is accounted for. Twice. The catfish is faster than the Wi-Fi." } },
+            "text": { "en": "Or the alert’s just slow. Have you tried the Wi-Fi in Venice?", "it": "Oppure l’allerta è solo lenta. Avete provato il Wi-Fi a Venezia?", "hy": "Կամ էլ ահազանգն է դանդաղ։ Վենետիկի Wi-Fi-⁠ը փորձե՞լ եք։" },
+            "react": { "en": "Latency is accounted for. Twice. The catfish is faster than the Wi-Fi.", "it": "La latenza è calcolata. Due volte. Il pesce gatto è più veloce del Wi-Fi.", "hy": "Ուշացումը հաշվի է առնված։ Երկու անգամ։ Լոքոն Wi-Fi-⁠ից արագ է։" } },
           { "tac": "flatter", "plays": ["student"], "rapport": 2,
-            "text": { "en": "Our students have argued about that since they saw it. Nobody’s won." },
-            "react": { "en": "Good. Don’t let anyone win. An open argument is a sentinel too." } }
+            "text": { "en": "Our students have argued about that since they saw it. Nobody’s won.", "it": "I nostri studenti ne discutono da quando l’hanno vista. Non ha vinto nessuno.", "hy": "Մեր ուսանողները տեսնելուց ի վեր վիճում են դրա շուրջ։ Ոչ ոք չի հաղթել։" },
+            "react": { "en": "Good. Don’t let anyone win. An open argument is a sentinel too.", "it": "Bene. Non lasciate vincere nessuno. Anche una discussione aperta è una sentinella.", "hy": "Լավ է։ Թույլ մի տվեք, որ որևէ մեկը հաղթի։ Բաց վեճն էլ է պահակ։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They say they sensed this argument coming yesterday." },
-        "they": { "en": "I knew you’d say that. I felt it yesterday, a little spike at four o’clock. Your argument arrived before you did. Cause and effect, slipping." },
+        "tell": { "en": "They say they sensed this argument coming yesterday.", "it": "Dice di aver sentito arrivare questa discussione già ieri.", "hy": "Ասում է, որ այս վեճի գալը զգացել էր դեռ երեկ։" },
+        "they": { "en": "I knew you’d say that. I felt it yesterday, a little spike at four o’clock. Your argument arrived before you did. Cause and effect, slipping.", "it": "Sapevo che l’avreste detto. L’ho sentito ieri, un piccolo picco alle quattro. La vostra tesi è arrivata prima di voi. Causa ed effetto che scivolano.", "hy": "Գիտեի, որ այդ կասեք։ Երեկ զգացի՝ ժամը չորսին մի փոքրիկ ցատկ։ Ձեր փաստարկը ձեզնից շուտ հասավ։ Պատճառն ու հետևանքը սահում են։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
-            "text": { "en": "Then you know how this ends. Tell us. We have a Cross to get home." },
-            "react": { "en": "It ends with you walking away. That’s not a prophecy. That’s your practice." } },
+            "text": { "en": "Then you know how this ends. Tell us. We have a Cross to get home.", "it": "Allora sapete come va a finire. Ditecelo. Abbiamo una Croce da riportare a casa.", "hy": "Ուրեմն գիտեք, թե ինչով է վերջանում։ Ասեք։ Խաչը տուն տանելու ենք։" },
+            "react": { "en": "It ends with you walking away. That’s not a prophecy. That’s your practice.", "it": "Finisce con voi che ve ne andate a piedi. Non è una profezia. È la vostra pratica.", "hy": "Վերջանում է նրանով, որ դուք քայլելով հեռանում եք։ Դա մարգարեություն չէ։ Դա ձեր պրակտիկան է։" } },
           { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
-            "text": { "en": "A collector told us they felt the same spike. At dinner. After the third glass." },
-            "react": { "en": "The third glass is a well-known sensor. Not peer-reviewed. Very sensitive." } },
+            "text": { "en": "A collector told us they felt the same spike. At dinner. After the third glass.", "it": "Un collezionista ci ha detto di aver sentito lo stesso picco. A cena. Dopo il terzo bicchiere.", "hy": "Մի կոլեկցիոներ ասաց, որ նույն ցատկը զգացել է։ Ընթրիքին։ Երրորդ բաժակից հետո։" },
+            "react": { "en": "The third glass is a well-known sensor. Not peer-reviewed. Very sensitive.", "it": "Il terzo bicchiere è un sensore noto. Mai sottoposto a revisione. Sensibilissimo.", "hy": "Երրորդ բաժակը հայտնի սենսոր է։ Գրախոսված չէ։ Շատ զգայուն է։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "If you felt it yesterday, why did you let us talk?" },
-            "react": { "en": "Data has to be confirmed. You confirmed it. Very slowly. Thank you." } },
+            "text": { "en": "If you felt it yesterday, why did you let us talk?", "it": "Se l’avete sentito ieri, perché ci avete lasciati parlare?", "hy": "Եթե երեկ զգացել էիք, ինչո՞ւ թողեցիք, որ խոսենք։" },
+            "react": { "en": "Data has to be confirmed. You confirmed it. Very slowly. Thank you.", "it": "I dati vanno confermati. Voi li avete confermati. Molto lentamente. Grazie.", "hy": "Տվյալները պետք է հաստատվեն։ Դուք հաստատեցիք։ Շատ դանդաղ։ Շնորհակալություն։" } },
           { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "So you predicted this conversation. Can you predict who wins it?" },
-            "react": { "en": "The catfish has not commented. The catfish rarely comments. Next question." } }
+            "text": { "en": "So you predicted this conversation. Can you predict who wins it?", "it": "Quindi avete previsto questa conversazione. Sapete prevedere chi la vince?", "hy": "Ուրեմն այս զրույցը կանխատեսեցիք։ Կարո՞ղ եք կանխատեսել, թե ով կհաղթի։" },
+            "react": { "en": "The catfish has not commented. The catfish rarely comments. Next question.", "it": "Il pesce gatto non ha rilasciato commenti. Il pesce gatto commenta di rado. Prossima domanda.", "hy": "Լոքոն մեկնաբանություն չի տվել։ Լոքոն հազվադեպ է մեկնաբանում։ Հաջորդ հարցը։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Ask them. Who heard the green call in there this morning? Every hand. Who felt the Armenian walk go past? Ah. Some feet. Maybe." },
+        "they": { "en": "Ask them. Who heard the green call in there this morning? Every hand. Who felt the Armenian walk go past? Ah. Some feet. Maybe.", "it": "Chiedetelo a loro. Chi ha sentito il richiamo verde stamattina, là dentro? Tutte le mani. Chi ha sentito passare la passeggiata armena? Ah. Qualche piede. Forse.", "hy": "Հարցրեք նրանց։ Ո՞վ լսեց կանաչ կանչն այսօր առավոտյան, ներսում։ Բոլոր ձեռքերը։ Իսկ ո՞վ զգաց, թե ինչպես անցավ հայկական զբոսանքը։ Ա՜։ Մի քանի ոտք։ Գուցե։" },
         "replies": [
           { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
-            "text": { "en": "And who understood what the call was saying?" },
-            "react": { "en": "Nobody. That’s why it’s a call and not a caption." } },
+            "text": { "en": "And who understood what the call was saying?", "it": "E chi ha capito cosa diceva il richiamo?", "hy": "Իսկ ո՞վ հասկացավ, թե կանչն ինչ էր ասում։" },
+            "react": { "en": "Nobody. That’s why it’s a call and not a caption.", "it": "Nessuno. Per questo è un richiamo e non una didascalia.", "hy": "Ոչ ոք։ Դրա համար էլ կանչ է, ոչ թե մակագրություն։" } },
           { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
-            "text": { "en": "Feet are sensors too. Ask anyone who crossed the Rialto in sandals." },
-            "react": { "en": "Ha. Sole sensitivity. That’s a real field. I’ll send you a paper." } },
+            "text": { "en": "Feet are sensors too. Ask anyone who crossed the Rialto in sandals.", "it": "Anche i piedi sono sensori. Chiedete a chiunque abbia passato Rialto in sandali.", "hy": "Ոտքերն էլ են սենսոր։ Հարցրեք ցանկացածին, ով սանդալներով անցել է Ռիալտոն։" },
+            "react": { "en": "Ha. Sole sensitivity. That’s a real field. I’ll send you a paper.", "it": "Ah. Sensibilità plantare. È un campo vero. Vi mando un articolo.", "hy": "Հա՜։ Ներբանային զգայունություն։ Իսկական գիտաճյուղ է։ Մի հոդված կուղարկեմ։" } },
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "That green call is the best sound in the Biennale. Better than any bell." },
-            "react": { "en": "Don’t tell Austria. Actually, do tell Austria." } }
+            "text": { "en": "That green call is the best sound in the Biennale. Better than any bell.", "it": "Quel richiamo verde è il suono più bello della Biennale. Meglio di qualsiasi campana.", "hy": "Այդ կանաչ կանչը Բիենալեի լավագույն ձայնն է։ Ցանկացած զանգից լավ։" },
+            "react": { "en": "Don’t tell Austria. Actually, do tell Austria.", "it": "Non ditelo all’Austria. Anzi, ditelo all’Austria.", "hy": "Ավստրիային մի ասեք։ Չէ, ասեք Ավստրիային։" } }
         ]
       }
     },
     {
       "move": "wall-text",
       "even": {
-        "they": { "en": "My curators call it a cybernetic system with animal sensitivity. I call it a very nervous room. What does your wall text say? Mine says ‘slip’ a lot." },
+        "they": { "en": "My curators call it a cybernetic system with animal sensitivity. I call it a very nervous room. What does your wall text say? Mine says ‘slip’ a lot.", "it": "La mia curatela lo chiama un sistema cibernetico con sensibilità animale. Io lo chiamo una stanza molto nervosa. Il vostro testo in sala cosa dice? Il mio dice spesso «scivolare».", "hy": "Իմ համադրողներն այն անվանում են կիբեռնետիկ համակարգ՝ կենդանական զգայունությամբ։ Ես անվանում եմ շատ նյարդային սենյակ։ Ձեր պատի տեքստն ի՞նչ է ասում։ Իմը հաճախ է ասում «սահել»։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Ours says ‘durational’. Our feet use other words." },
-            "react": { "en": "Feet are honest. Wall texts are anticipatory. They describe the work you’ll see once you’ve read them." } },
+            "text": { "en": "Ours says ‘durational’. Our feet use other words.", "it": "Il nostro dice «di durata». I nostri piedi usano altre parole.", "hy": "Մերն ասում է «տևողական»։ Մեր ոտքերն ուրիշ բառեր են օգտագործում։" },
+            "react": { "en": "Feet are honest. Wall texts are anticipatory. They describe the work you’ll see once you’ve read them.", "it": "I piedi sono onesti. I testi in sala sono anticipatori. Descrivono l’opera che vedrete dopo averli letti.", "hy": "Ոտքերն անկեղծ են։ Պատի տեքստերը կանխող են։ Նկարագրում են այն գործը, որ կտեսնեք՝ դրանք կարդալուց հետո։" } },
           { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "Animal sensitivity. In front of a desktop mountain. Bold." },
-            "react": { "en": "The mountain is the habitat. The creatures are the sensitivity. Read it again. Slower." } },
+            "text": { "en": "Animal sensitivity. In front of a desktop mountain. Bold.", "it": "Sensibilità animale. Davanti a una montagna da desktop. Audace.", "hy": "Կենդանական զգայունություն։ Աշխատասեղանի լեռան առջև։ Համարձակ է։" },
+            "react": { "en": "The mountain is the habitat. The creatures are the sensitivity. Read it again. Slower.", "it": "La montagna è l’habitat. Le creature sono la sensibilità. Rileggetelo. Più piano.", "hy": "Լեռը միջավայրն է։ Արարածներն են զգայունությունը։ Նորից կարդացեք։ Ավելի դանդաղ։" } },
           { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
-            "text": { "en": "Ours is still drying." },
-            "react": { "en": "A wet wall text. Honestly? The most alive one in Venice." } }
+            "text": { "en": "Ours is still drying.", "it": "Il nostro è ancora bagnato.", "hy": "Մերը դեռ չորանում է։" },
+            "react": { "en": "A wet wall text. Honestly? The most alive one in Venice.", "it": "Un testo in sala bagnato. Sinceramente? Il più vivo di Venezia.", "hy": "Թաց պատի տեքստ։ Անկեղծ ասած՝ Վենետիկի ամենակենդանին։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They glance at the feed. Then at you. Then at the feed." },
-        "they": { "en": "Ours calls the Réplicas digital sentinels. SENTINELS. They keep watch for the planet. Your units keep… wherever you put them, mostly." },
+        "tell": { "en": "They glance at the feed. Then at you. Then at the feed.", "it": "Un’occhiata al feed. Poi a voi. Poi al feed.", "hy": "Մի հայացք տվյալներին։ Հետո՝ ձեզ։ Հետո՝ տվյալներին։" },
+        "they": { "en": "Ours calls the Réplicas digital sentinels. SENTINELS. They keep watch for the planet. Your units keep… wherever you put them, mostly.", "it": "Il nostro chiama le Réplicas sentinelle digitali. SENTINELLE. Fanno la guardia al pianeta. I vostri elementi fanno… la guardia a dove li mettete, perlopiù.", "hy": "Մերն ռեպլիկաներին անվանում է թվային պահակներ։ ՊԱՀԱԿՆԵՐ։ Հսկում են մոլորակը։ Ձեր միավորները հսկում են… հիմնականում այն տեղը, որտեղ դնում եք։" },
         "replies": [
           { "tac": "ask", "plays": ["student"], "rapport": 2,
-            "text": { "en": "How do you keep a sentinel interested for six months? Ours drift off by noon." },
-            "react": { "en": "Feed them signals. Small, constant, unpredictable. Like students. Write that down." } },
+            "text": { "en": "How do you keep a sentinel interested for six months? Ours drift off by noon.", "it": "Come si tiene sveglia una sentinella per sei mesi? Le nostre si distraggono entro mezzogiorno.", "hy": "Ինչպե՞ս եք պահակին վեց ամիս հետաքրքրված պահում։ Մերոնք կեսօրին արդեն ցրվում են։" },
+            "react": { "en": "Feed them signals. Small, constant, unpredictable. Like students. Write that down.", "it": "Nutritele di segnali. Piccoli, costanti, imprevedibili. Come gli studenti. Segnatevelo.", "hy": "Կերակրեք ազդանշաններով։ Փոքր, մշտական, անկանխատեսելի։ Ուսանողների պես։ Գրի առեք։" } },
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
-            "text": { "en": "Standing where you’re put is what sentinels do. Ours get put somewhere new every day." },
-            "react": { "en": "…Mobile sentinels. That’s a network. That is annoyingly a network." } },
+            "text": { "en": "Standing where you’re put is what sentinels do. Ours get put somewhere new every day.", "it": "Stare dove le metti è il mestiere delle sentinelle. Le nostre finiscono ogni giorno in un posto nuovo.", "hy": "Դրված տեղում կանգնելը պահակների գործն է։ Մերոնց ամեն օր նոր տեղ ենք դնում։" },
+            "react": { "en": "…Mobile sentinels. That’s a network. That is annoyingly a network.", "it": "…Sentinelle mobili. È una rete. È, irritantemente, una rete.", "hy": "…Շարժական պահակներ։ Դա ցանց է։ Նյարդայնացնող չափով ցանց է։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "Your sentinels stand on poles. Ours ride on students. Ours complain more." },
-            "react": { "en": "Complaint is a signal. Mine don’t complain. Mine twitch. It’s more dignified." } },
+            "text": { "en": "Your sentinels stand on poles. Ours ride on students. Ours complain more.", "it": "Le vostre sentinelle stanno sui pali. Le nostre girano sugli studenti. E si lamentano di più.", "hy": "Ձեր պահակները ձողերին են կանգնած։ Մերոնք ուսանողների ուսերին են։ Ու ավելի շատ են բողոքում։" },
+            "react": { "en": "Complaint is a signal. Mine don’t complain. Mine twitch. It’s more dignified.", "it": "La lamentela è un segnale. Le mie non si lamentano. Sussultano. È più dignitoso.", "hy": "Բողոքն ազդանշան է։ Իմոնք չեն բողոքում։ Իմոնք ցնցվում են։ Ավելի արժանապատիվ է։" } },
           { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
-            "text": { "en": "That’s the third look at the feed. Waiting for a better argument to come in?" },
-            "react": { "en": "Waiting for a signal. Arguments are signals. Yours just came in. Faint." } }
+            "text": { "en": "That’s the third look at the feed. Waiting for a better argument to come in?", "it": "È la terza occhiata al feed. Aspettate che arrivi un argomento migliore?", "hy": "Երրորդ հայացքն է տվյալներին։ Սպասում եք, որ ավելի լավ փաստարկ գա՞։" },
+            "react": { "en": "Waiting for a signal. Arguments are signals. Yours just came in. Faint.", "it": "Aspetto un segnale. Gli argomenti sono segnali. Il vostro è appena arrivato. Debole.", "hy": "Ազդանշանի եմ սպասում։ Փաստարկներն ազդանշաններ են։ Ձերը հենց նոր հասավ։ Թույլ։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Everyone reads our wall text. People stand in the dark reading every word, waiting for a twitch. When did anyone last read yours to the end?" },
+        "they": { "en": "Everyone reads our wall text. People stand in the dark reading every word, waiting for a twitch. When did anyone last read yours to the end?", "it": "Tutti leggono il nostro testo in sala. La gente sta al buio a leggere ogni parola, aspettando un sussulto. Quand’è che qualcuno ha letto il vostro fino in fondo?", "hy": "Բոլորը կարդում են մեր պատի տեքստը։ Մարդիկ մթության մեջ կանգնած կարդում են ամեն բառ՝ ցնցման սպասելով։ Վերջին անգամ ե՞րբ է որևէ մեկը ձերը մինչև վերջ կարդացել։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "Yours is the only wall text people read hoping it will move." },
-            "react": { "en": "It won’t. But now everyone will watch it to make sure. Thank you." } },
+            "text": { "en": "Yours is the only wall text people read hoping it will move.", "it": "Il vostro è l’unico testo in sala che la gente legge sperando che si muova.", "hy": "Ձերը միակ պատի տեքստն է, որ մարդիկ կարդում են՝ հուսալով, որ կշարժվի։" },
+            "react": { "en": "It won’t. But now everyone will watch it to make sure. Thank you.", "it": "Non si muoverà. Ma ora lo guarderanno tutti per esserne sicuri. Grazie.", "hy": "Չի շարժվի։ Բայց հիմա բոլորը կնայեն՝ համոզվելու համար։ Շնորհակալություն։" } },
           { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
-            "text": { "en": "They read it to the end because it’s too dark to find the exit." },
-            "react": { "en": "The exit is on the left. It doesn’t twitch either. Small mercies." } },
+            "text": { "en": "They read it to the end because it’s too dark to find the exit.", "it": "Lo leggono fino in fondo perché è troppo buio per trovare l’uscita.", "hy": "Մինչև վերջ են կարդում, որովհետև չափազանց մութ է՝ ելքը գտնելու համար։" },
+            "react": { "en": "The exit is on the left. It doesn’t twitch either. Small mercies.", "it": "L’uscita è a sinistra. Neanche lei sussulta. Piccole grazie.", "hy": "Ելքը ձախ կողմում է։ Այն էլ չի ցնցվում։ Փոքրիկ ողորմություն։" } },
           { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
-            "text": { "en": "Ours you can only read while walking. Very fast." },
-            "react": { "en": "A walking wall text. The latency must be terrible." } }
+            "text": { "en": "Ours you can only read while walking. Very fast.", "it": "Il nostro si può leggere solo camminando. Molto in fretta.", "hy": "Մերը կարելի է կարդալ միայն քայլելիս։ Շատ արագ։" },
+            "react": { "en": "A walking wall text. The latency must be terrible.", "it": "Un testo in sala che cammina. La latenza dev’essere terribile.", "hy": "Քայլող պատի տեքստ։ Ուշացումը երևի սարսափելի է։" } }
         ]
       }
     },
     {
       "move": "fish",
       "even": {
-        "they": { "en": "We have Réplicas in San Francisco, Los Angeles, Lima, Mexico City and Lisbon, all twitching together. Where else does your walk walk? Asking for the network." },
+        "they": { "en": "We have Réplicas in San Francisco, Los Angeles, Lima, Mexico City and Lisbon, all twitching together. Where else does your walk walk? Asking for the network.", "it": "Abbiamo Réplicas a San Francisco, Los Angeles, Lima, Città del Messico e Lisbona, che sussultano tutte insieme. La vostra passeggiata dove altro passeggia? Chiediamo per la rete.", "hy": "Ռեպլիկաներ ունենք Սան Ֆրանցիսկոյում, Լոս Անջելեսում, Լիմայում, Մեխիկոյում և Լիսաբոնում, ու բոլորը միասին են ցնցվում։ Ձեր զբոսանքն էլ ո՞ւր է զբոսնում։ Ցանցի համար ենք հարցնում։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
-            "text": { "en": "A museum in Yerevan has asked for a walk. We said only if the Réplicas come." },
-            "react": { "en": "Yerevan. A node. I’ll ask the catfish. The catfish loves a new node." } },
+            "text": { "en": "A museum in Yerevan has asked for a walk. We said only if the Réplicas come.", "it": "Un museo di Erevan ci ha chiesto una passeggiata. Abbiamo detto: solo se vengono le Réplicas.", "hy": "Երևանի մի թանգարան զբոսանք է խնդրել։ Ասացինք՝ միայն եթե ռեպլիկաներն էլ գան։" },
+            "react": { "en": "Yerevan. A node. I’ll ask the catfish. The catfish loves a new node.", "it": "Erevan. Un nodo. Chiederò al pesce gatto. Il pesce gatto adora i nodi nuovi.", "hy": "Երևան։ Հանգույց։ Լոքոյին կհարցնեմ։ Լոքոն նոր հանգույցներ է սիրում։" } },
           { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
-            "text": { "en": "We have one city. It’s mostly water. We’re still on the first node." },
-            "react": { "en": "One node, known deeply. Fine. Very analogue. Very Venetian." } },
+            "text": { "en": "We have one city. It’s mostly water. We’re still on the first node.", "it": "Noi abbiamo una città. È quasi tutta acqua. Siamo ancora al primo nodo.", "hy": "Մենք մեկ քաղաք ունենք։ Հիմնականում ջուր է։ Դեռ առաջին հանգույցում ենք։" },
+            "react": { "en": "One node, known deeply. Fine. Very analogue. Very Venetian.", "it": "Un nodo, conosciuto a fondo. Va bene. Molto analogico. Molto veneziano.", "hy": "Մեկ հանգույց՝ խորապես ճանաչված։ Լավ։ Շատ անալոգային։ Շատ վենետիկյան։" } },
           { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
-            "text": { "en": "Five cities. You’re the only pavilion with franchises." },
-            "react": { "en": "Not franchises. NODES. A franchise sells sandwiches. A node senses things." } }
+            "text": { "en": "Five cities. You’re the only pavilion with franchises.", "it": "Cinque città. Siete l’unico padiglione in franchising.", "hy": "Հինգ քաղաք։ Միակ տաղավարն եք ֆրանշիզով։" },
+            "react": { "en": "Not franchises. NODES. A franchise sells sandwiches. A node senses things.", "it": "Non franchising. NODI. Un franchising vende panini. Un nodo sente le cose.", "hy": "Ոչ թե ֆրանշիզ։ ՀԱՆԳՈՒՅՑՆԵՐ։ Ֆրանշիզը սենդվիչ է վաճառում։ Հանգույցը զգում է։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They name the five cities again, a little faster each time." },
-        "they": { "en": "San Francisco, Los Angeles, Lima, Mexico City, Lisbon: one nervous system. And yours? One city, one Cross, one very tired student?" },
+        "tell": { "en": "They name the five cities again, a little faster each time.", "it": "Elenca di nuovo le cinque città, ogni volta un po’ più in fretta.", "hy": "Նորից թվարկում է հինգ քաղաքները՝ ամեն անգամ մի քիչ ավելի արագ։" },
+        "they": { "en": "San Francisco, Los Angeles, Lima, Mexico City, Lisbon: one nervous system. And yours? One city, one Cross, one very tired student?", "it": "San Francisco, Los Angeles, Lima, Città del Messico, Lisbona: un unico sistema nervoso. E il vostro? Una città, una Croce, uno studente molto stanco?", "hy": "Սան Ֆրանցիսկո, Լոս Անջելես, Լիմա, Մեխիկո, Լիսաբոն՝ մեկ նյարդային համակարգ։ Իսկ ձե՞րը։ Մեկ քաղաք, մեկ Խաչ, մեկ շատ հոգնած ուսանո՞ղ։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "Five museums, one nervous system. That’s real institutional choreography." },
-            "react": { "en": "Choreography. Yes. Mostly emails. Beautiful, synchronised emails." } },
+            "text": { "en": "Five museums, one nervous system. That’s real institutional choreography.", "it": "Cinque musei, un sistema nervoso. Questa sì che è coreografia istituzionale.", "hy": "Հինգ թանգարան, մեկ նյարդային համակարգ։ Սա է իսկական ինստիտուցիոնալ խորեոգրաֆիան։" },
+            "react": { "en": "Choreography. Yes. Mostly emails. Beautiful, synchronised emails.", "it": "Coreografia. Sì. Soprattutto email. Bellissime email sincronizzate.", "hy": "Խորեոգրաֆիա։ Այո։ Հիմնականում նամակներ։ Գեղեցիկ, համաժամանակյա նամակներ։" } },
           { "tac": "confess", "plays": ["student"], "rapport": 0,
-            "text": { "en": "Several tired students. We rotate them." },
-            "react": { "en": "A rota! That’s a network. A small one. With blisters." } },
+            "text": { "en": "Several tired students. We rotate them.", "it": "Diversi studenti stanchi. Facciamo i turni.", "hy": "Մի քանի հոգնած ուսանող։ Հերթափոխով։" },
+            "react": { "en": "A rota! That’s a network. A small one. With blisters.", "it": "I turni! È una rete. Piccola. Con le vesciche.", "hy": "Հերթափո՜խ։ Դա ցանց է։ Փոքրիկ։ Բշտիկներով։" } },
           { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
-            "text": { "en": "Five cities, and the same screensaver in all of them." },
-            "react": { "en": "Not a screensaver. A habitat. It just happens to be on everyone’s laptop." } },
+            "text": { "en": "Five cities, and the same screensaver in all of them.", "it": "Cinque città, e lo stesso screensaver in tutte.", "hy": "Հինգ քաղաք, ու բոլորում՝ նույն էկրանապահը։" },
+            "react": { "en": "Not a screensaver. A habitat. It just happens to be on everyone’s laptop.", "it": "Non è uno screensaver. È un habitat. Solo che è sul portatile di tutti.", "hy": "Էկրանապահ չէ։ Միջավայր է։ Պարզապես պատահաբար բոլորի նոութբուքում է։" } },
           { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "Faster every time. Does the list twitch too?" },
-            "react": { "en": "…The list is stable. The list is fine. San Francisco, Los Angeles, Lima…" } }
+            "text": { "en": "Faster every time. Does the list twitch too?", "it": "Ogni volta più veloce. Sussulta anche l’elenco?", "hy": "Ամեն անգամ ավելի արագ։ Ցուցակն էլ է ցնցվո՞ւմ։" },
+            "react": { "en": "…The list is stable. The list is fine. San Francisco, Los Angeles, Lima…", "it": "…L’elenco è stabile. L’elenco sta bene. San Francisco, Los Angeles, Lima…", "hy": "…Ցուցակը կայուն է։ Ցուցակը լավ է։ Սան Ֆրանցիսկո, Լոս Անջելես, Լիմա…" } }
         ]
       },
       "behind": {
-        "they": { "en": "Look, everyone: five cities, one system, live. And the Armenians have a very nice campo. Which campo is it? It keeps changing." },
+        "they": { "en": "Look, everyone: five cities, one system, live. And the Armenians have a very nice campo. Which campo is it? It keeps changing.", "it": "Guardate, tutti: cinque città, un sistema, in diretta. E gli armeni hanno un campo molto carino. Quale campo, poi? Cambia sempre.", "hy": "Նայեք, բոլորդ՝ հինգ քաղաք, մեկ համակարգ, ուղիղ եթերում։ Իսկ հայերն ունեն շատ սիրուն մի կամպո։ Ո՞ր կամպոն է։ Անընդհատ փոխվում է։" },
         "replies": [
           { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
-            "text": { "en": "It changes daily. People ask us for directions, and we send them to you." },
-            "react": { "en": "Send them! The dark helps. They come out calmer than they went in." } },
+            "text": { "en": "It changes daily. People ask us for directions, and we send them to you.", "it": "Cambia ogni giorno. La gente ci chiede la strada, e noi la mandiamo da voi.", "hy": "Ամեն օր փոխվում է։ Մարդիկ մեզ ճանապարհ են հարցնում, ու մենք նրանց ձեզ մոտ ենք ուղարկում։" },
+            "react": { "en": "Send them! The dark helps. They come out calmer than they went in.", "it": "Mandateli! Il buio aiuta. Escono più calmi di come sono entrati.", "hy": "Ուղարկե՜ք։ Մութն օգնում է։ Դուրս են գալիս ավելի հանգիստ, քան ներս էին մտել։" } },
           { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
-            "text": { "en": "It keeps changing. That’s our network. Every campo is a node for an afternoon." },
-            "react": { "en": "A node for an afternoon. Ugh. That’s good. A temporary node. I’m writing it down." } },
+            "text": { "en": "It keeps changing. That’s our network. Every campo is a node for an afternoon.", "it": "Cambia sempre. È la nostra rete. Ogni campo è un nodo per un pomeriggio.", "hy": "Անընդհատ փոխվում է։ Դա է մեր ցանցը։ Ամեն կամպո մեկ կեսօրով հանգույց է։" },
+            "react": { "en": "A node for an afternoon. Ugh. That’s good. A temporary node. I’m writing it down.", "it": "Un nodo per un pomeriggio. Uff. È buona. Un nodo temporaneo. Me lo segno.", "hy": "Մեկ կեսօրով հանգույց։ Օֆ։ Լավն է։ Ժամանակավոր հանգույց։ Գրի եմ առնում։" } },
           { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
-            "text": { "en": "Ours fits in a campo. Yours needs five museums and a satellite." },
-            "react": { "en": "No satellite. Fibre. The satellite is a rumour. Everybody loves a rumour." } }
+            "text": { "en": "Ours fits in a campo. Yours needs five museums and a satellite.", "it": "Il nostro sta in un campo. Al vostro servono cinque musei e un satellite.", "hy": "Մերը տեղավորվում է մի կամպոյում։ Ձերին հինգ թանգարան ու մի արբանյակ է պետք։" },
+            "react": { "en": "No satellite. Fibre. The satellite is a rumour. Everybody loves a rumour.", "it": "Niente satellite. Fibra. Il satellite è una voce. Tutti amano le voci.", "hy": "Արբանյակ չկա։ Օպտիկամանրաթել։ Արբանյակը բամբասանք է։ Բոլորը սիրում են բամբասանք։" } }
         ]
       }
     },
     {
       "move": "confide",
       "even": {
-        "they": { "en": "Between us: the hard part is the quiet. Long minutes in the dark, everyone waiting, nothing twitching. What’s your quiet part?" },
+        "they": { "en": "Between us: the hard part is the quiet. Long minutes in the dark, everyone waiting, nothing twitching. What’s your quiet part?", "it": "Tra noi: la parte difficile è il silenzio. Lunghi minuti al buio, tutti in attesa, niente che sussulta. E la vostra parte silenziosa?", "hy": "Մեր մեջ ասած՝ դժվարը լռությունն է։ Երկար րոպեներ մթության մեջ, բոլորը սպասում են, ոչինչ չի ցնցվում։ Իսկ ձեր լուռ մա՞սը։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Mornings. The Cross against the wall, nobody sure who’s carrying it today." },
-            "react": { "en": "Waiting for the signal to move. Yes. Every sentinel knows that morning." } },
+            "text": { "en": "Mornings. The Cross against the wall, nobody sure who’s carrying it today.", "it": "Le mattine. La Croce contro il muro, e nessuno sa bene chi la porta oggi.", "hy": "Առավոտները։ Խաչը պատին հենված, ու ոչ ոք վստահ չէ, թե այսօր ով է այն տանելու։" },
+            "react": { "en": "Waiting for the signal to move. Yes. Every sentinel knows that morning.", "it": "Aspettare il segnale per muoversi. Sì. Ogni sentinella conosce quella mattina.", "hy": "Շարժվելու ազդանշանին սպասել։ Այո։ Ամեն պահակ գիտի այդ առավոտը։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": 1,
-            "text": { "en": "When the gelato place by the bridge is closed." },
-            "react": { "en": "Then come here. It’s dark, it’s cool, nothing is for sale. Very restful." } },
+            "text": { "en": "When the gelato place by the bridge is closed.", "it": "Quando la gelateria vicino al ponte è chiusa.", "hy": "Երբ կամրջի մոտի պաղպաղակի կրպակը փակ է։" },
+            "react": { "en": "Then come here. It’s dark, it’s cool, nothing is for sale. Very restful.", "it": "Allora venite qui. È buio, è fresco, niente è in vendita. Molto riposante.", "hy": "Ուրեմն եկեք այստեղ։ Մութ է, զով է, ոչինչ վաճառքի չէ։ Շատ հանգստացնող է։" } },
           { "tac": "counter", "plays": ["critic"], "rapport": -2,
-            "text": { "en": "Ours has no quiet part. The city never stops moving." },
-            "react": { "en": "Then you never hear anything. The quiet is where the signal is. Ask the catfish." } }
+            "text": { "en": "Ours has no quiet part. The city never stops moving.", "it": "Il nostro non ha silenzi. La città non smette mai di muoversi.", "hy": "Մերը լուռ մաս չունի։ Քաղաքը երբեք չի դադարում շարժվել։" },
+            "react": { "en": "Then you never hear anything. The quiet is where the signal is. Ask the catfish.", "it": "Allora non sentite mai niente. Il segnale sta nel silenzio. Chiedete al pesce gatto.", "hy": "Ուրեմն երբեք ոչինչ չեք լսում։ Ազդանշանը լռության մեջ է։ Հարցրեք լոքոյին։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They mention that the catfish saw this conversation coming." },
-        "they": { "en": "Off the record: I don’t know if they sense it or cause it. Some days I think they’re just very good at being nervous. Do you ever not know what yours does?" },
+        "tell": { "en": "They mention that the catfish saw this conversation coming.", "it": "Fa notare che il pesce gatto aveva previsto questa conversazione.", "hy": "Նշում է, որ լոքոն այս զրույցը կանխատեսել էր։" },
+        "they": { "en": "Off the record: I don’t know if they sense it or cause it. Some days I think they’re just very good at being nervous. Do you ever not know what yours does?", "it": "Detto tra noi: non so se lo sentono o lo provocano. Certi giorni penso che siano solo bravissime a essere nervose. A voi capita di non sapere cosa fa la vostra?", "hy": "Մեր մեջ ասած՝ չգիտեմ՝ զգո՞ւմ են, թե՞ առաջացնում։ Որոշ օրեր մտածում եմ, որ ուղղակի շատ լավ են նյարդայնանում։ Պատահո՞ւմ է, որ չգիտեք՝ ձերն ինչ է անում։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Every day. We carry it, people follow, and we don’t know why. That’s the work." },
-            "react": { "en": "Not knowing, out loud, in public. That’s the most honest system in Venice." } },
+            "text": { "en": "Every day. We carry it, people follow, and we don’t know why. That’s the work.", "it": "Ogni giorno. La portiamo, la gente ci segue, e non sappiamo perché. L’opera è questa.", "hy": "Ամեն օր։ Տանում ենք, մարդիկ հետևում են, ու չգիտենք՝ ինչու։ Գործը դա է։" },
+            "react": { "en": "Not knowing, out loud, in public. That’s the most honest system in Venice.", "it": "Non sapere, ad alta voce, in pubblico. È il sistema più onesto di Venezia.", "hy": "Չիմանալ՝ բարձրաձայն, հանրության առջև։ Դա Վենետիկի ամենաազնիվ համակարգն է։" } },
           { "tac": "quip", "plays": ["tourist"], "rapport": 1,
-            "text": { "en": "We know what ours does. It gets stuck on bridges." },
-            "react": { "en": "That’s a signal too. The bridge is talking. You’re not listening." } },
+            "text": { "en": "We know what ours does. It gets stuck on bridges.", "it": "Noi sappiamo cosa fa la nostra. Si incastra sui ponti.", "hy": "Մենք գիտենք՝ մերն ինչ է անում։ Կամուրջների վրա խրվում է։" },
+            "react": { "en": "That’s a signal too. The bridge is talking. You’re not listening.", "it": "Anche quello è un segnale. Il ponte parla. Voi non ascoltate.", "hy": "Դա էլ է ազդանշան։ Կամուրջը խոսում է։ Դուք չեք լսում։" } },
           { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "Being very good at being nervous is a real talent. Most artists only manage it at openings." },
-            "react": { "en": "Openings are the worst. Everyone twitches, nobody senses anything." } },
+            "text": { "en": "Being very good at being nervous is a real talent. Most artists only manage it at openings.", "it": "Essere bravissimi a essere nervosi è un vero talento. Quasi tutti gli artisti ci riescono solo alle inaugurazioni.", "hy": "Շատ լավ նյարդայնանալն իսկական տաղանդ է։ Արվեստագետների մեծ մասին դա հաջողվում է միայն բացումներին։" },
+            "react": { "en": "Openings are the worst. Everyone twitches, nobody senses anything.", "it": "Le inaugurazioni sono il peggio. Sussultano tutti, nessuno sente niente.", "hy": "Բացումներն ամենավատն են։ Բոլորը ցնցվում են, ոչ ոք ոչինչ չի զգում։" } },
           { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
-            "text": { "en": "The catfish knew. Does the catfish know you’re losing?" },
-            "react": { "en": "The catfish knows everything first. The catfish is not available for comment." } }
+            "text": { "en": "The catfish knew. Does the catfish know you’re losing?", "it": "Il pesce gatto lo sapeva. Sa anche che state perdendo?", "hy": "Լոքոն գիտեր։ Իսկ գիտի՞, որ պարտվում եք։" },
+            "react": { "en": "The catfish knows everything first. The catfish is not available for comment.", "it": "Il pesce gatto sa tutto per primo. Il pesce gatto non rilascia commenti.", "hy": "Լոքոն ամեն ինչ առաջինն է իմանում։ Լոքոն մեկնաբանություններ չի տալիս։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Since everyone’s listening: one day the network will run without me. Five cities, twitching on their own. And yours? Does the walk walk without you?" },
+        "they": { "en": "Since everyone’s listening: one day the network will run without me. Five cities, twitching on their own. And yours? Does the walk walk without you?", "it": "Visto che ascoltano tutti: un giorno la rete andrà avanti senza di me. Cinque città che sussultano da sole. E la vostra? La passeggiata passeggia senza di voi?", "hy": "Քանի որ բոլորը լսում են՝ մի օր ցանցն առանց ինձ կաշխատի։ Հինգ քաղաք՝ ինքնուրույն ցնցվող։ Իսկ ձե՞րը։ Զբոսանքն առանց ձեզ զբոսնո՞ւմ է։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Not yet. But the students know the way. Some days they lead." },
-            "react": { "en": "Then it already does. That’s a system. You just haven’t noticed you built one." } },
+            "text": { "en": "Not yet. But the students know the way. Some days they lead.", "it": "Non ancora. Ma gli studenti conoscono la strada. Certi giorni sono loro a guidare.", "hy": "Դեռ ոչ։ Բայց ուսանողները ճանապարհը գիտեն։ Որոշ օրեր իրենք են առաջնորդում։" },
+            "react": { "en": "Then it already does. That’s a system. You just haven’t noticed you built one.", "it": "Allora lo fa già. È un sistema. Solo che non vi siete accorti di averlo costruito.", "hy": "Ուրեմն արդեն զբոսնում է։ Դա համակարգ է։ Պարզապես չեք նկատել, որ կառուցել եք այն։" } },
           { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
-            "text": { "en": "A collector offered to carry it for us next year. We’re considering it." },
-            "react": { "en": "A collector carrying the work. That’s a signal. Accept. Film it." } },
+            "text": { "en": "A collector offered to carry it for us next year. We’re considering it.", "it": "Un collezionista si è offerto di portarla l’anno prossimo. Ci stiamo pensando.", "hy": "Մի կոլեկցիոներ առաջարկեց հաջորդ տարի մեր փոխարեն տանել։ Մտածում ենք։" },
+            "react": { "en": "A collector carrying the work. That’s a signal. Accept. Film it.", "it": "Un collezionista che porta l’opera. È un segnale. Accettate. E filmate.", "hy": "Գործը տանող կոլեկցիոներ։ Դա ազդանշան է։ Համաձայնեք։ Տեսագրեք։" } },
           { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "It walks. We just go with it." },
-            "react": { "en": "That’s not a system, that’s a dog. Dogs are sentinels too. Good dog." } }
+            "text": { "en": "It walks. We just go with it.", "it": "Va da sola. Noi la seguiamo.", "hy": "Ինքն է քայլում։ Մենք հետևից ենք գնում։" },
+            "react": { "en": "That’s not a system, that’s a dog. Dogs are sentinels too. Good dog.", "it": "Non è un sistema, è un cane. Anche i cani sono sentinelle. Bravo cane.", "hy": "Դա համակարգ չէ, շուն է։ Շներն էլ են պահակ։ Լավ շնիկ է։" } }
         ]
       }
     }
   ],
   "end": {
-    "both": { "en": "The crowd follows the Cross and they follow the crowd, watching the feed. A card for Aram: “Our curators. Don’t worry, they’ll know you’re coming.”" },
-    "friends": { "en": "The crowd drifts back into the dark. They don’t. “Come at closing. The Réplicas are calmer then. So am I.”" },
-    "room": { "en": "The crowd is yours. Inside, a single whisker twitches. They insist it’s unrelated." },
-    "cold": { "en": "“I sensed this,” they say, and go back into the dark. You’ve made a rival who will always know you’re coming." },
-    "lost": { "en": "A green call from inside. All twelve file into the dark to wait for the next one. The Cross waits by the traghetto." },
-    "draw": { "en": "Somewhere, a whisker twitches. Everyone looks inside. Nobody won. The catfish, presumably, knew." }
+    "both": { "en": "The crowd follows the Cross and they follow the crowd, watching the feed. A card for Aram: “Our curators. Don’t worry, they’ll know you’re coming.”", "it": "La folla segue la Croce e il Portogallo segue la folla, con gli occhi sul feed. Un biglietto per Aram: «La nostra curatela. Tranquilli, saprà che state arrivando.»", "hy": "Ամբոխը գնում է Խաչի հետևից, իսկ նա՝ ամբոխի՝ տվյալներին նայելով։ Մի այցեքարտ Արամին՝ «Մեր համադրողները։ Մի անհանգստացեք, կիմանան, որ գալիս եք»։" },
+    "friends": { "en": "The crowd drifts back into the dark. They don’t. “Come at closing. The Réplicas are calmer then. So am I.”", "it": "La folla torna pian piano nel buio. Il Portogallo no. «Venite alla chiusura. Le Réplicas sono più calme. E anch’io.»", "hy": "Ամբոխը կամաց վերադառնում է մթության մեջ։ Նա՝ ոչ։ «Եկեք փակվելու ժամին։ Ռեպլիկաներն այդ ժամին ավելի հանգիստ են։ Ես էլ»։" },
+    "room": { "en": "The crowd is yours. Inside, a single whisker twitches. They insist it’s unrelated.", "it": "La folla è vostra. Dentro, sussulta un baffo solo. Il Portogallo giura che non c’entra.", "hy": "Ամբոխը ձերն է։ Ներսում մի միակ բեղ է ցնցվում։ Նա պնդում է, որ կապ չունի։" },
+    "cold": { "en": "“I sensed this,” they say, and go back into the dark. You’ve made a rival who will always know you’re coming.", "it": "«Me lo sentivo», dice il Portogallo, e torna nel buio. Vi siete fatti un rivale che saprà sempre quando arrivate.", "hy": "«Զգում էի»,— ասում է նա ու վերադառնում մթության մեջ։ Մրցակից ձեռք բերեցիք, որը միշտ կիմանա, որ գալիս եք։" },
+    "lost": { "en": "A green call from inside. All twelve file into the dark to wait for the next one. The Cross waits by the traghetto.", "it": "Un richiamo verde da dentro. Tutti e dodici entrano in fila nel buio ad aspettare il prossimo. La Croce aspetta accanto al traghetto.", "hy": "Ներսից կանաչ կանչ։ Տասներկուսն էլ շարքով մտնում են մթության մեջ՝ հաջորդին սպասելու։ Խաչը սպասում է տրագետտոյի մոտ։" },
+    "draw": { "en": "Somewhere, a whisker twitches. Everyone looks inside. Nobody won. The catfish, presumably, knew.", "it": "Da qualche parte, sussulta un baffo. Tutti guardano dentro. Non ha vinto nessuno. Il pesce gatto, presumibilmente, lo sapeva.", "hy": "Ինչ-որ տեղ մի բեղ ցնցվում է։ Բոլորը ներս են նայում։ Ոչ ոք չհաղթեց։ Լոքոն, ենթադրաբար, գիտեր։" }
   }
 }

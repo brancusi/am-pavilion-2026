@@ -2,279 +2,279 @@
   "id": "senegal",
   "version": 2,
   "note": "An exact, calm astrophysicist-artist (Caroline Gueye) who answers questions with measurements, asks you to take a step to the side and never calls gold ‘precious’ without ‘constructed’; rattled, they correct your angle, recalculate out loud and say ‘it depends where you stand’. Jokes stay on angles, mirrors, slits, the asterisk and measuring the Cross; never mining, never wealth or Kankan Musa ‘richest man’ jokes, and Uganda next door stays out of it.",
-  "where": { "en": "Outside the Senegal Pavilion, on the Riva degli Schiavoni" },
-  "intro": { "en": "the Senegal Pavilion’s artist" },
+  "where": { "en": "Outside the Senegal Pavilion, on the Riva degli Schiavoni", "it": "Davanti al Padiglione Senegal, sulla Riva degli Schiavoni", "hy": "Սենեգալի տաղավարի դիմաց՝ Ռիվա դելի Սկյավոնիի վրա" },
+  "intro": { "en": "the Senegal Pavilion’s artist", "it": "l’artista del Padiglione Senegal", "hy": "Սենեգալի տաղավարի արվեստագետը" },
   "crowd": ["tourist","tourist","tourist","tourist","influencer","influencer","influencer","critic","critic","student","collector","curator"],
   "stages": [
     {
       "move": "welcome",
       "even": {
-        "they": { "en": "Welcome. Please, one step to your left. There. Now the light on the Cross is correct. You were standing in the wrong place. Most people are." },
+        "they": { "en": "Welcome. Please, one step to your left. There. Now the light on the Cross is correct. You were standing in the wrong place. Most people are.", "it": "Benvenuti. Per favore, un passo a sinistra. Ecco. Ora la luce sulla Croce è corretta. Eravate nel posto sbagliato. Come quasi tutti.", "hy": "Բարի գալուստ։ Խնդրում եմ, մեկ քայլ ձախ։ Այդպես։ Հիմա Խաչի վրայի լույսը ճիշտ է։ Սխալ տեղում էիք կանգնած։ Ինչպես մարդկանց մեծ մասը։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
-            "text": { "en": "We moved twenty centimetres inside and saw a different show." },
-            "react": { "en": "Twenty-two, probably. But yes. That’s the work. You were paying attention with your feet." } },
+            "text": { "en": "We moved twenty centimetres inside and saw a different show.", "it": "Dentro ci siamo spostati di venti centimetri e abbiamo visto un’altra mostra.", "hy": "Ներսում քսան սանտիմետր տեղաշարժվեցինք ու ուրիշ ցուցադրություն տեսանք։" },
+            "react": { "en": "Twenty-two, probably. But yes. That’s the work. You were paying attention with your feet.", "it": "Ventidue, probabilmente. Ma sì. È l’opera. Stavate attenti con i piedi.", "hy": "Քսաներկու, հավանաբար։ Բայց այո։ Գործը դա է։ Ոտքերով էիք ուշադիր։" } },
           { "tac": "quip", "plays": ["tourist","student"], "rapport": 1,
-            "text": { "en": "One more step left is the lagoon. Is that correct too?" },
-            "react": { "en": "From the lagoon the angle is excellent. The swimming is not my department." } },
+            "text": { "en": "One more step left is the lagoon. Is that correct too?", "it": "Un altro passo a sinistra c’è la laguna. Va bene anche quello?", "hy": "Եվս մեկ քայլ ձախ՝ ծովածոցն է։ Դա էլ է ճի՞շտ։" },
+            "react": { "en": "From the lagoon the angle is excellent. The swimming is not my department.", "it": "Dalla laguna l’angolazione è eccellente. Il nuoto non è di mia competenza.", "hy": "Ծովածոցից անկյունը գերազանց է։ Լողն իմ բաժինը չէ։" } },
           { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
-            "text": { "en": "We walk for a living. We know where to stand." },
-            "react": { "en": "You know where to walk. Standing is a separate discipline. Few master it." } }
+            "text": { "en": "We walk for a living. We know where to stand.", "it": "Camminare è il nostro mestiere. Sappiamo dove metterci.", "hy": "Քայլելը մեր մասնագիտությունն է։ Գիտենք՝ որտեղ կանգնել։" },
+            "react": { "en": "You know where to walk. Standing is a separate discipline. Few master it.", "it": "Sapete dove camminare. Stare fermi è un’altra disciplina. Pochi la padroneggiano.", "hy": "Գիտեք՝ որտեղ քայլել։ Կանգնելն առանձին արվեստ է։ Քչերին է տրված։" } }
         ]
       }
     },
     {
       "move": "flex",
       "even": {
-        "they": { "en": "Inside: brass lines, mirrors, controlled light. Gold, precious, which is to say constructed. Nothing is seen the same way twice. And your Cross? The same everywhere?" },
+        "they": { "en": "Inside: brass lines, mirrors, controlled light. Gold, precious, which is to say constructed. Nothing is seen the same way twice. And your Cross? The same everywhere?", "it": "Dentro: linee d’ottone, specchi, luce controllata. Oro, prezioso, cioè costruito. Niente si vede due volte allo stesso modo. E la vostra Croce? È uguale ovunque?", "hy": "Ներսում՝ արույրե գծեր, հայելիներ, վերահսկված լույս։ Ոսկի՝ թանկարժեք, այսինքն՝ կառուցված։ Ոչինչ երկու անգամ նույն կերպ չի երևում։ Իսկ ձեր Խա՞չը։ Ամենուր նո՞ւյնն է։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
-            "text": { "en": "The Cross stays the same. The city around it changes. Same experiment, flipped." },
-            "react": { "en": "Fixed object, moving frame. You built the inverse of my apparatus. Inconvenient." } },
+            "text": { "en": "The Cross stays the same. The city around it changes. Same experiment, flipped.", "it": "La Croce resta uguale. Cambia la città intorno. Stesso esperimento, rovesciato.", "hy": "Խաչը նույնն է մնում։ Փոխվում է շուրջը քաղաքը։ Նույն փորձը՝ շրջված։" },
+            "react": { "en": "Fixed object, moving frame. You built the inverse of my apparatus. Inconvenient.", "it": "Oggetto fisso, cornice mobile. Avete costruito l’inverso del mio apparato. Scomodo.", "hy": "Անշարժ առարկա, շարժվող շրջանակ։ Իմ սարքի հակադարձն եք կառուցել։ Անհարմար է։" } },
           { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "Nothing seen the same way twice. Or seen at all, through those slits." },
-            "react": { "en": "A slit is an aperture. Every telescope starts with one. You saw enough." } },
+            "text": { "en": "Nothing seen the same way twice. Or seen at all, through those slits.", "it": "Niente si vede due volte allo stesso modo. O non si vede proprio, da quelle fessure.", "hy": "Ոչինչ երկու անգամ նույն կերպ չի երևում։ Կամ ընդհանրապես չի երևում՝ այդ ճեղքերից։" },
+            "react": { "en": "A slit is an aperture. Every telescope starts with one. You saw enough.", "it": "Una fessura è un’apertura. Ogni telescopio comincia da lì. Avete visto abbastanza.", "hy": "Ճեղքը բացվածք է։ Ամեն աստղադիտակ դրանով է սկսվում։ Բավականաչափ տեսաք։" } },
           { "tac": "deflect", "plays": ["student"], "rapport": 0,
-            "text": { "en": "The students see it differently. Mostly from underneath." },
-            "react": { "en": "Underneath is a valid frame. Low angle. Heavy, I imagine." } }
+            "text": { "en": "The students see it differently. Mostly from underneath.", "it": "Gli studenti la vedono diversamente. Perlopiù da sotto.", "hy": "Ուսանողներն այն այլ կերպ են տեսնում։ Հիմնականում՝ տակից։" },
+            "react": { "en": "Underneath is a valid frame. Low angle. Heavy, I imagine.", "it": "Da sotto è una cornice valida. Angolo basso. Pesante, immagino.", "hy": "Տակից նայելն էլ օրինական շրջանակ է։ Ցածր անկյուն։ Ծանր է, երևի։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They begin recalculating your position, out loud." },
-        "they": { "en": "Every step inside changes the image. Every step out here changes your Cross too: it’s two degrees off vertical. I measured it from the bridge." },
+        "tell": { "en": "They begin recalculating your position, out loud.", "it": "Comincia a ricalcolare la vostra posizione, ad alta voce.", "hy": "Սկսում է բարձրաձայն վերահաշվարկել ձեր դիրքը։" },
+        "they": { "en": "Every step inside changes the image. Every step out here changes your Cross too: it’s two degrees off vertical. I measured it from the bridge.", "it": "Ogni passo dentro cambia l’immagine. Anche qui fuori ogni passo cambia la vostra Croce: è fuori piombo di due gradi. L’ho misurata dal ponte.", "hy": "Ներսում ամեն քայլ փոխում է պատկերը։ Այստեղ էլ ամեն քայլ փոխում է ձեր Խաչը՝ ուղղաձիգից երկու աստիճան շեղված է։ Կամրջից եմ չափել։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
-            "text": { "en": "A collector said your mirrors showed them six versions of their own collection." },
-            "react": { "en": "Six versions, one collection. Value is constructed. Tell them it depends where they stood." } },
+            "text": { "en": "A collector said your mirrors showed them six versions of their own collection.", "it": "Un collezionista ha detto che i vostri specchi gli hanno mostrato sei versioni della sua collezione.", "hy": "Մի կոլեկցիոներ ասաց, որ ձեր հայելիները նրան իր հավաքածուի վեց տարբերակ ցույց տվեցին։" },
+            "react": { "en": "Six versions, one collection. Value is constructed. Tell them it depends where they stood.", "it": "Sei versioni, una collezione. Il valore è costruito. Ditegli che dipende da dove si trovava.", "hy": "Վեց տարբերակ, մեկ հավաքածու։ Արժեքը կառուցված է։ Ասեք, որ կախված է նրանից, թե որտեղ էր կանգնած։" } },
           { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
-            "text": { "en": "It leans. So do we, by four o’clock." },
-            "react": { "en": "Fatigue is a variable. I’ll add it. The Cross leans at four. Noted." } },
+            "text": { "en": "It leans. So do we, by four o’clock.", "it": "Pende. Anche noi, verso le quattro.", "hy": "Թեքվում է։ Մենք էլ՝ ժամը չորսին մոտ։" },
+            "react": { "en": "Fatigue is a variable. I’ll add it. The Cross leans at four. Noted.", "it": "La stanchezza è una variabile. La aggiungo. La Croce pende alle quattro. Annotato.", "hy": "Հոգնածությունը փոփոխական է։ Կավելացնեմ։ Խաչը թեքվում է ժամը չորսին։ Նշված է։" } },
           { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
-            "text": { "en": "How lucky, that mirrors make everything look like more." },
-            "react": { "en": "They don’t make more. They show you all the places you weren’t standing." } },
+            "text": { "en": "How lucky, that mirrors make everything look like more.", "it": "Che fortuna, gli specchi fanno sembrare tutto di più.", "hy": "Ի՜նչ բախտ է, որ հայելիներն ամեն ինչ ավելի շատ են ցույց տալիս։" },
+            "react": { "en": "They don’t make more. They show you all the places you weren’t standing.", "it": "Non fanno di più. Vi mostrano tutti i posti in cui non eravate.", "hy": "Ավելի շատ չեն անում։ Ցույց են տալիս բոլոր այն տեղերը, որտեղ դուք չէիք։" } },
           { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
-            "text": { "en": "You measured our Cross from a bridge? You brought a protractor to Venice?" },
-            "react": { "en": "Two. One is a backup. Every serious viewer travels with a protractor." } }
+            "text": { "en": "You measured our Cross from a bridge? You brought a protractor to Venice?", "it": "Avete misurato la nostra Croce da un ponte? Vi siete portati un goniometro a Venezia?", "hy": "Մեր Խաչը կամրջի՞ց եք չափել։ Վենետիկ անկյունաչա՞փ եք բերել։" },
+            "react": { "en": "Two. One is a backup. Every serious viewer travels with a protractor.", "it": "Due. Uno di scorta. Ogni osservatore serio viaggia col goniometro.", "hy": "Երկու։ Մեկը՝ պահեստային։ Ամեն լուրջ դիտող անկյունաչափով է ճամփորդում։" } }
         ]
       },
       "behind": {
-        "they": { "en": "See how they all step sideways, then back? Finding the angle. A walk asks nothing of them. Mine asks them to move one step." },
+        "they": { "en": "See how they all step sideways, then back? Finding the angle. A walk asks nothing of them. Mine asks them to move one step.", "it": "Vedete come fanno tutti un passo di lato, poi indietro? Cercano l’angolazione. Una passeggiata non chiede niente. La mia chiede di spostarsi di un passo.", "hy": "Տեսնո՞ւմ եք՝ բոլորը մի քայլ կողք են անում, հետո ետ։ Անկյունն են փնտրում։ Զբոսանքը նրանցից ոչինչ չի պահանջում։ Իմը պահանջում է մեկ քայլ։" },
         "replies": [
           { "tac": "confess", "plays": ["student"], "rapport": 1,
-            "text": { "en": "Ours asks them to move three kilometres. Most decline." },
-            "react": { "en": "Three kilometres is too large a step. One is enough. You’re over-specifying." } },
+            "text": { "en": "Ours asks them to move three kilometres. Most decline.", "it": "La nostra chiede di spostarsi di tre chilometri. Quasi tutti declinano.", "hy": "Մերը պահանջում է երեք կիլոմետր։ Մեծ մասը հրաժարվում է։" },
+            "react": { "en": "Three kilometres is too large a step. One is enough. You’re over-specifying.", "it": "Tre chilometri è un passo troppo grande. Ne basta uno. State esagerando le specifiche.", "hy": "Երեք կիլոմետրը չափազանց մեծ քայլ է։ Մեկը բավական է։ Չափն անցնում եք։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "They step sideways because the Riva is full of rolling suitcases." },
-            "react": { "en": "Suitcases are moving viewpoints too. Badly calibrated." } },
+            "text": { "en": "They step sideways because the Riva is full of rolling suitcases.", "it": "Fanno un passo di lato perché la Riva è piena di trolley.", "hy": "Կողք են քայլում, որովհետև Ռիվան լի է անվավոր ճամպրուկներով։" },
+            "react": { "en": "Suitcases are moving viewpoints too. Badly calibrated.", "it": "Anche i trolley sono punti di vista mobili. Calibrati male.", "hy": "Ճամպրուկներն էլ շարժվող տեսակետներ են։ Վատ չափաբերված։" } },
           { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
-            "text": { "en": "If every step changes the work, which one is the real work?" },
-            "react": { "en": "The one between the steps. That’s where perception happens. You won’t catch it." } }
+            "text": { "en": "If every step changes the work, which one is the real work?", "it": "Se ogni passo cambia l’opera, qual è l’opera vera?", "hy": "Եթե ամեն քայլ փոխում է գործը, ո՞րն է իսկական գործը։" },
+            "react": { "en": "The one between the steps. That’s where perception happens. You won’t catch it.", "it": "Quella tra un passo e l’altro. È lì che avviene la percezione. Non riuscirete a coglierla.", "hy": "Քայլերի միջևինը։ Ընկալումը հենց այնտեղ է տեղի ունենում։ Չեք հասցնի բռնել։" } }
         ]
       }
     },
     {
       "move": "provoke",
       "even": {
-        "they": { "en": "A question. My pavilion makes you bend, sidle, peer through a slit. Should art make you work to see it? Yours walks up to the viewer. Very generous." },
+        "they": { "en": "A question. My pavilion makes you bend, sidle, peer through a slit. Should art make you work to see it? Yours walks up to the viewer. Very generous.", "it": "Una domanda. Il mio padiglione vi fa piegare, scivolare di lato, sbirciare da una fessura. L’arte deve farsi guadagnare? La vostra va incontro allo spettatore. Molto generosa.", "hy": "Մի հարց։ Իմ տաղավարը ստիպում է կռանալ, կողքով սահել, ճեղքից նայել։ Արվեստը պե՞տք է ջանք պահանջի։ Ձերն ինքն է գնում դիտողին ընդառաջ։ Շատ առատաձեռն է։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
-            "text": { "en": "Yours makes people move to see. Ours makes them move to follow. Both cost a step." },
-            "react": { "en": "A step is the unit of attention. Plaster and brass agree on something. Note the date." } },
+            "text": { "en": "Yours makes people move to see. Ours makes them move to follow. Both cost a step.", "it": "La vostra fa muovere per vedere. La nostra fa muovere per seguire. Entrambe costano un passo.", "hy": "Ձերը ստիպում է շարժվել՝ տեսնելու համար։ Մերը՝ հետևելու համար։ Երկուսն էլ մեկ քայլ արժեն։" },
+            "react": { "en": "A step is the unit of attention. Plaster and brass agree on something. Note the date.", "it": "Il passo è l’unità di misura dell’attenzione. Gesso e ottone d’accordo su qualcosa. Segnatevi la data.", "hy": "Քայլն ուշադրության չափման միավորն է։ Գիպսն ու արույրը ինչ-որ բանում համաձայն են։ Նշեք ամսաթիվը։" } },
           { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
-            "text": { "en": "Making people bend to look through a slit. Also very generous." },
-            "react": { "en": "The slit is generous. It gives you exactly what you need. Not one centimetre more." } },
+            "text": { "en": "Making people bend to look through a slit. Also very generous.", "it": "Far piegare la gente per guardare da una fessura. Anche questo molto generoso.", "hy": "Մարդկանց ստիպել կռանալ՝ ճեղքից նայելու համար։ Սա էլ շատ առատաձեռն է։" },
+            "react": { "en": "The slit is generous. It gives you exactly what you need. Not one centimetre more.", "it": "La fessura è generosa. Vi dà esattamente quello che vi serve. Non un centimetro di più.", "hy": "Ճեղքն առատաձեռն է։ Տալիս է ճիշտ այնքան, որքան պետք է։ Ոչ մի սանտիմետր ավել։" } },
           { "tac": "flatter", "plays": ["student"], "rapport": 2,
-            "text": { "en": "Our students came out of your rooms walking sideways. They still are." },
-            "react": { "en": "Then the work is still running, in them. Excellent. Please don’t cure it." } }
+            "text": { "en": "Our students came out of your rooms walking sideways. They still are.", "it": "I nostri studenti sono usciti dalle vostre sale camminando di lato. E continuano.", "hy": "Մեր ուսանողները ձեր սրահներից դուրս եկան կողքով քայլելով։ Մինչև հիմա այդպես են քայլում։" },
+            "react": { "en": "Then the work is still running, in them. Excellent. Please don’t cure it.", "it": "Allora l’opera è ancora in funzione, dentro di loro. Ottimo. Non curateli, per favore.", "hy": "Ուրեմն գործը դեռ աշխատում է՝ նրանց ներսում։ Գերազանց է։ Խնդրում եմ, մի բուժեք։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They correct someone’s angle of view, mid-sentence." },
-        "they": { "en": "It depends where you stand. Literally. Here, a lattice. One step left, a starburst. Right, nothing. Your Cross is the same from every side. That’s a statement." },
+        "tell": { "en": "They correct someone’s angle of view, mid-sentence.", "it": "Corregge l’angolo visuale di qualcuno, a metà frase.", "hy": "Նախադասության կեսին ուղղում է ինչ-որ մեկի տեսանկյունը։" },
+        "they": { "en": "It depends where you stand. Literally. Here, a lattice. One step left, a starburst. Right, nothing. Your Cross is the same from every side. That’s a statement.", "it": "Dipende da dove vi mettete. Letteralmente. Qui, un reticolo. Un passo a sinistra, una stella. A destra, niente. La vostra Croce è uguale da ogni lato. È una presa di posizione.", "hy": "Կախված է նրանից, թե որտեղ եք կանգնած։ Բառացիորեն։ Այստեղ՝ ցանցավանդակ։ Մեկ քայլ ձախ՝ աստղաճառագայթ։ Աջ՝ ոչինչ։ Ձեր Խաչը բոլոր կողմերից նույնն է։ Դա դիրքորոշում է։" },
         "replies": [
           { "tac": "confess", "plays": ["tourist","student"], "rapport": 1,
-            "text": { "en": "From the back it looks like four people and a problem." },
-            "react": { "en": "Four people and a problem. That’s a perspective. So you have more than one. Good." } },
+            "text": { "en": "From the back it looks like four people and a problem.", "it": "Da dietro sembra quattro persone e un problema.", "hy": "Հետևից նման է չորս մարդու ու մի խնդրի։" },
+            "react": { "en": "Four people and a problem. That’s a perspective. So you have more than one. Good.", "it": "Quattro persone e un problema. È una prospettiva. Quindi ne avete più d’una. Bene.", "hy": "Չորս մարդ ու մի խնդիր։ Դա տեսանկյուն է։ Ուրեմն մեկից ավելի ունեք։ Լավ է։" } },
           { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
-            "text": { "en": "A collector told us they stood still in your corridor for an hour and saw everything." },
-            "react": { "en": "Then they found the right place. Rare for a collector. They usually stand by the door." } },
+            "text": { "en": "A collector told us they stood still in your corridor for an hour and saw everything.", "it": "Un collezionista ci ha detto di aver passato un’ora immobile nel vostro corridoio, e di aver visto tutto.", "hy": "Մի կոլեկցիոներ ասաց, որ մի ժամ անշարժ կանգնել է ձեր միջանցքում ու ամեն ինչ տեսել։" },
+            "react": { "en": "Then they found the right place. Rare for a collector. They usually stand by the door.", "it": "Allora ha trovato il posto giusto. Raro, per un collezionista. Di solito stanno vicino alla porta.", "hy": "Ուրեմն ճիշտ տեղը գտել է։ Կոլեկցիոների համար հազվադեպ է։ Սովորաբար դռան մոտ են կանգնում։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "Where we stand right now is in the way of a tour group." },
-            "react": { "en": "The tour group is in MY way. I measured. The tour group is wrong." } },
+            "text": { "en": "Where we stand right now is in the way of a tour group.", "it": "Dove siamo adesso, siamo d’intralcio a un gruppo con la guida.", "hy": "Հիմա, որտեղ կանգնած ենք, խանգարում ենք զբոսաշրջային խմբին։" },
+            "react": { "en": "The tour group is in MY way. I measured. The tour group is wrong.", "it": "È il gruppo a intralciare ME. Ho misurato. Il gruppo è sbagliato.", "hy": "Խումբն է ԻՆՁ խանգարում։ Չափել եմ։ Խումբը սխալ է։" } },
           { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "You just moved that critic’s head two centimetres. Without asking." },
-            "react": { "en": "Three. And they thanked me. Perception is a service. You’re welcome too." } }
+            "text": { "en": "You just moved that critic’s head two centimetres. Without asking.", "it": "Avete appena spostato di due centimetri la testa di quel critico. Senza chiedere.", "hy": "Հենց նոր այդ քննադատի գլուխը երկու սանտիմետր տեղաշարժեցիք։ Առանց հարցնելու։" },
+            "react": { "en": "Three. And they thanked me. Perception is a service. You’re welcome too.", "it": "Tre. E mi ha ringraziato. La percezione è un servizio. Prego anche a voi.", "hy": "Երեք։ Ու շնորհակալություն հայտնեց։ Ընկալումը ծառայություն է։ Ձեզ էլ՝ խնդրեմ։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Look: everyone here is peering, leaning, adjusting. That’s attention. Your crowd mostly walks after you. That’s… gravity." },
+        "they": { "en": "Look: everyone here is peering, leaning, adjusting. That’s attention. Your crowd mostly walks after you. That’s… gravity.", "it": "Guardate: qui tutti sbirciano, si sporgono, si aggiustano. Questa è attenzione. Il vostro pubblico perlopiù vi cammina dietro. Questa è… gravità.", "hy": "Նայեք՝ այստեղ բոլորը զննում են, թեքվում, ճշգրտում։ Ահա ուշադրությունը։ Ձեր ամբոխը հիմնականում քայլում է ձեր հետևից։ Դա… ձգողություն է։" },
         "replies": [
           { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
-            "text": { "en": "And when they leave, which angle do they remember?" },
-            "react": { "en": "The last one. Always the last one. That’s why the exit is designed so carefully." } },
+            "text": { "en": "And when they leave, which angle do they remember?", "it": "E quando se ne vanno, che angolazione ricordano?", "hy": "Իսկ երբ հեռանում են, ո՞ր անկյունն են հիշում։" },
+            "react": { "en": "The last one. Always the last one. That’s why the exit is designed so carefully.", "it": "L’ultima. Sempre l’ultima. Per questo l’uscita è progettata con tanta cura.", "hy": "Վերջինը։ Միշտ վերջինը։ Դրա համար էլ ելքն այդքան խնամքով է նախագծված։" } },
           { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
-            "text": { "en": "Gravity is very underrated. Ask anyone carrying a Cross." },
-            "react": { "en": "Gravity is the only force that never needs a wall text. I envy it." } },
+            "text": { "en": "Gravity is very underrated. Ask anyone carrying a Cross.", "it": "La gravità è molto sottovalutata. Chiedete a chiunque porti una Croce.", "hy": "Ձգողությունը շատ թերագնահատված է։ Հարցրեք ցանկացածին, ով Խաչ է տանում։" },
+            "react": { "en": "Gravity is the only force that never needs a wall text. I envy it.", "it": "La gravità è l’unica forza che non ha mai bisogno di un testo in sala. La invidio.", "hy": "Ձգողությունը միակ ուժն է, որին պատի տեքստ երբեք պետք չէ։ Նախանձում եմ։" } },
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "Your corridors are the most precise thing in Castello. Including the clocks." },
-            "react": { "en": "The clocks are two minutes slow. I checked. Thank you." } }
+            "text": { "en": "Your corridors are the most precise thing in Castello. Including the clocks.", "it": "I vostri corridoi sono la cosa più precisa di Castello. Orologi compresi.", "hy": "Ձեր միջանցքները Կաստելլոյի ամենաճշգրիտ բանն են։ Ժամացույցներից էլ ճշգրիտ։" },
+            "react": { "en": "The clocks are two minutes slow. I checked. Thank you.", "it": "Gli orologi sono indietro di due minuti. Ho controllato. Grazie.", "hy": "Ժամացույցները երկու րոպե ետ են։ Ստուգել եմ։ Շնորհակալություն։" } }
         ]
       }
     },
     {
       "move": "wall-text",
       "even": {
-        "they": { "en": "Our wall text speaks of thresholds you cannot always cross. Correct. Some openings you only look through. On purpose. Does yours admit that much?" },
+        "they": { "en": "Our wall text speaks of thresholds you cannot always cross. Correct. Some openings you only look through. On purpose. Does yours admit that much?", "it": "Il nostro testo in sala parla di soglie che non sempre si possono varcare. Giusto. Certe aperture si guardano soltanto. Apposta. Il vostro lo ammette?", "hy": "Մեր պատի տեքստը խոսում է շեմերի մասին, որոնք միշտ չէ, որ կարելի է անցնել։ Ճիշտ է։ Որոշ բացվածքներից միայն նայում ես։ Դիտմամբ։ Ձերն այդքանը խոստովանո՞ւմ է։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Ours admits nothing. But the Cross can’t get through most doors either." },
-            "react": { "en": "Then we share a condition. The threshold decides. Not the artist." } },
+            "text": { "en": "Ours admits nothing. But the Cross can’t get through most doors either.", "it": "Il nostro non ammette niente. Ma anche la Croce non passa da quasi nessuna porta.", "hy": "Մերը ոչինչ չի խոստովանում։ Բայց Խաչն էլ դռների մեծ մասով չի անցնում։" },
+            "react": { "en": "Then we share a condition. The threshold decides. Not the artist.", "it": "Allora condividiamo una condizione. Decide la soglia. Non l’artista.", "hy": "Ուրեմն նույն վիճակն ենք կիսում։ Շեմն է որոշում։ Ոչ թե արվեստագետը։" } },
           { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "A door you can’t go through. In a palazzo. That’s just a palazzo." },
-            "react": { "en": "A palazzo door is locked by accident. Mine is closed by design. The difference is the work." } },
+            "text": { "en": "A door you can’t go through. In a palazzo. That’s just a palazzo.", "it": "Una porta che non si può varcare. In un palazzo. È solo un palazzo.", "hy": "Դուռ, որով չես կարող անցնել։ Պալացցոյում։ Դա պարզապես պալացցո է։" },
+            "react": { "en": "A palazzo door is locked by accident. Mine is closed by design. The difference is the work.", "it": "La porta di un palazzo è chiusa per caso. La mia è chiusa per progetto. La differenza è l’opera.", "hy": "Պալացցոյի դուռը պատահաբար է փակ։ Իմը՝ նախագծով։ Տարբերությունն է գործը։" } },
           { "tac": "deflect", "plays": ["tourist"], "rapport": 1,
-            "text": { "en": "Ours is on a sandwich board. The wind takes it." },
-            "react": { "en": "Then the wall text is a moving viewpoint. I approve. Weigh it down, though." } }
+            "text": { "en": "Ours is on a sandwich board. The wind takes it.", "it": "Il nostro è su un cavalletto in strada. Se lo porta via il vento.", "hy": "Մերը փողոցային ցուցանակի վրա է։ Քամին տանում է։" },
+            "react": { "en": "Then the wall text is a moving viewpoint. I approve. Weigh it down, though.", "it": "Allora il testo in sala è un punto di vista mobile. Approvo. Però zavorratelo.", "hy": "Ուրեմն պատի տեքստը շարժվող տեսակետ է։ Հավանություն եմ տալիս։ Բայց մի ծանր բան դրեք վրան։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "“It depends where you stand,” they say, standing very still." },
-        "they": { "en": "A review said the light catches before the form does. Precisely. Light first, object later. Yours is the other way round. Object first, light whenever." },
+        "tell": { "en": "“It depends where you stand,” they say, standing very still.", "it": "«Dipende da dove vi mettete», dice, immobile.", "hy": "«Կախված է նրանից, թե որտեղ եք կանգնած»,— ասում է՝ միանգամայն անշարժ։" },
+        "they": { "en": "A review said the light catches before the form does. Precisely. Light first, object later. Yours is the other way round. Object first, light whenever.", "it": "Una recensione dice che la luce arriva prima della forma. Precisamente. Prima la luce, poi l’oggetto. Il vostro è al contrario. Prima l’oggetto, la luce quando capita.", "hy": "Մի գրախոսություն ասում է, որ լույսը ձևից շուտ է որսվում։ Ճշգրիտ։ Նախ՝ լույսը, հետո՝ առարկան։ Ձերը հակառակն է։ Նախ՝ առարկան, լույսը՝ երբ պատահի։" },
         "replies": [
           { "tac": "ask", "plays": ["student"], "rapport": 2,
-            "text": { "en": "How do you make the light arrive first? Our students want to know." },
-            "react": { "en": "Hide the object a little. Not much. Enough that the eye arrives early. Students, write that down." } },
+            "text": { "en": "How do you make the light arrive first? Our students want to know.", "it": "Come si fa a far arrivare prima la luce? I nostri studenti vogliono saperlo.", "hy": "Ինչպե՞ս եք անում, որ լույսն առաջինը հասնի։ Մեր ուսանողներն ուզում են իմանալ։" },
+            "react": { "en": "Hide the object a little. Not much. Enough that the eye arrives early. Students, write that down.", "it": "Nascondete un po’ l’oggetto. Non troppo. Quanto basta perché l’occhio arrivi prima. Studenti, segnatevelo.", "hy": "Առարկան մի քիչ թաքցրեք։ Ոչ շատ։ Այնքան, որ աչքը շուտ հասնի։ Ուսանողներ, գրի առեք։" } },
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
-            "text": { "en": "Ours is object first, light whenever, city always. That’s three variables." },
-            "react": { "en": "Three uncontrolled variables. That’s not an experiment. That’s weather. Very good weather." } },
+            "text": { "en": "Ours is object first, light whenever, city always. That’s three variables.", "it": "Il nostro è prima l’oggetto, la luce quando capita, la città sempre. Tre variabili.", "hy": "Մերը՝ նախ առարկան, լույսը՝ երբ պատահի, քաղաքը՝ միշտ։ Երեք փոփոխական։" },
+            "react": { "en": "Three uncontrolled variables. That’s not an experiment. That’s weather. Very good weather.", "it": "Tre variabili non controllate. Non è un esperimento. È il meteo. Ottimo meteo.", "hy": "Երեք չվերահսկվող փոփոխական։ Դա փորձ չէ։ Եղանակ է։ Շատ լավ եղանակ։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "Our light arrives when the sun does. Usually after the vaporetto." },
-            "react": { "en": "The sun is unreliable. That’s why I built my own." } },
+            "text": { "en": "Our light arrives when the sun does. Usually after the vaporetto.", "it": "La nostra luce arriva quando arriva il sole. Di solito dopo il vaporetto.", "hy": "Մեր լույսը գալիս է արևի հետ։ Սովորաբար՝ վապորետտոյից հետո։" },
+            "react": { "en": "The sun is unreliable. That’s why I built my own.", "it": "Il sole è inaffidabile. Per questo me ne sono costruito uno.", "hy": "Արևն անվստահելի է։ Դրա համար իմն եմ կառուցել։" } },
           { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
-            "text": { "en": "You haven’t moved in a minute. Is this the right place to stand?" },
-            "react": { "en": "Yes. I calculated it before you arrived. Everyone else here is slightly wrong." } }
+            "text": { "en": "You haven’t moved in a minute. Is this the right place to stand?", "it": "Non vi muovete da un minuto. È questo il posto giusto in cui stare?", "hy": "Մեկ րոպե է՝ չեք շարժվում։ Սա՞ է կանգնելու ճիշտ տեղը։" },
+            "react": { "en": "Yes. I calculated it before you arrived. Everyone else here is slightly wrong.", "it": "Sì. L’ho calcolato prima che arrivaste. Tutti gli altri qui sono leggermente fuori posto.", "hy": "Այո։ Հաշվարկել էի ձեր գալուց առաջ։ Այստեղ մնացած բոլորը մի փոքր սխալ տեղում են։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Everyone who read our wall text went in and found exactly what it promised: almost nothing, from many angles. And what did yours promise?" },
+        "they": { "en": "Everyone who read our wall text went in and found exactly what it promised: almost nothing, from many angles. And what did yours promise?", "it": "Chi ha letto il nostro testo in sala è entrato e ha trovato esattamente ciò che prometteva: quasi niente, da molte angolazioni. E il vostro cosa prometteva?", "hy": "Ով կարդաց մեր պատի տեքստը, ներս մտավ ու գտավ ճիշտ այն, ինչ խոստացված էր՝ գրեթե ոչինչ, շատ անկյուններից։ Իսկ ձերն ի՞նչ էր խոստանում։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "‘Almost nothing, from many angles’ is the most honest promise on the Riva." },
-            "react": { "en": "It is. Most promise everything from one angle. I prefer the reverse." } },
+            "text": { "en": "‘Almost nothing, from many angles’ is the most honest promise on the Riva.", "it": "«Quasi niente, da molte angolazioni» è la promessa più onesta della Riva.", "hy": "«Գրեթե ոչինչ, շատ անկյուններից» խոստումը Ռիվայի ամենաազնիվն է։" },
+            "react": { "en": "It is. Most promise everything from one angle. I prefer the reverse.", "it": "Lo è. Quasi tutti promettono tutto da un’angolazione sola. Io preferisco il contrario.", "hy": "Այդպես է։ Մեծ մասը խոստանում է ամեն ինչ՝ մեկ անկյունից։ Ես հակառակն եմ նախընտրում։" } },
           { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
-            "text": { "en": "It must be restful, promising almost nothing and delivering exactly that." },
-            "react": { "en": "Almost nothing is very hard to deliver. Ask any physicist." } },
+            "text": { "en": "It must be restful, promising almost nothing and delivering exactly that.", "it": "Dev’essere riposante, promettere quasi niente e consegnare esattamente quello.", "hy": "Երևի հանգստացնող է՝ գրեթե ոչինչ խոստանալ ու ճիշտ դա էլ տալ։" },
+            "react": { "en": "Almost nothing is very hard to deliver. Ask any physicist.", "it": "Quasi niente è difficilissimo da consegnare. Chiedete a qualsiasi fisico.", "hy": "Գրեթե ոչինչը շատ դժվար է տալ։ Հարցրեք ցանկացած ֆիզիկոսի։" } },
           { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
-            "text": { "en": "Ours promised a walk. Then it walked off." },
-            "react": { "en": "A wall text that leaves. I’d have to measure it in motion." } }
+            "text": { "en": "Ours promised a walk. Then it walked off.", "it": "Il nostro prometteva una passeggiata. Poi se n’è andato.", "hy": "Մերը զբոսանք էր խոստանում։ Հետո ինքն էլ զբոսնելով գնաց։" },
+            "react": { "en": "A wall text that leaves. I’d have to measure it in motion.", "it": "Un testo in sala che se ne va. Dovrei misurarlo in movimento.", "hy": "Հեռացող պատի տեքստ։ Պիտի շարժման մեջ չափեմ։" } }
         ]
       }
     },
     {
       "move": "introduce",
       "even": {
-        "they": { "en": "You must meet our curator. And yourselves: inside, the mirrors will introduce you to at least six of you. Most people prefer the fourth." },
+        "they": { "en": "You must meet our curator. And yourselves: inside, the mirrors will introduce you to at least six of you. Most people prefer the fourth.", "it": "Dovete conoscere la nostra curatela. E voi stessi: dentro, gli specchi vi presenteranno almeno sei di voi. Quasi tutti preferiscono il quarto.", "hy": "Պետք է ծանոթանաք մեր համադրողի հետ։ Եվ ինքներդ ձեզ հետ՝ ներսում հայելիները ձեզ կներկայացնեն ձեզնից առնվազն վեցին։ Մեծ մասը չորրորդն է նախընտրում։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
-            "text": { "en": "We’d love to meet your curator. Ours has asked about the mirrors since May." },
-            "react": { "en": "Bring them. Two curators, six reflections each. Twelve opinions. A normal afternoon." } },
+            "text": { "en": "We’d love to meet your curator. Ours has asked about the mirrors since May.", "it": "Conosceremmo volentieri la vostra curatela. Anche la nostra chiede degli specchi da maggio.", "hy": "Սիրով կծանոթանանք ձեր համադրողի հետ։ Մերը մայիսից հայելիների մասին է հարցնում։" },
+            "react": { "en": "Bring them. Two curators, six reflections each. Twelve opinions. A normal afternoon.", "it": "Portatela. Due curatele, sei riflessi a testa. Dodici opinioni. Un pomeriggio normale.", "hy": "Բերեք։ Երկու համադրող, ամեն մեկին՝ վեց արտացոլանք։ Տասներկու կարծիք։ Սովորական կեսօր։" } },
           { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
-            "text": { "en": "We met ourselves on the vaporetto. Once was enough." },
-            "react": { "en": "Once is a sample. Six is data. Come in." } },
+            "text": { "en": "We met ourselves on the vaporetto. Once was enough.", "it": "Ci siamo già incontrati sul vaporetto. Una volta è bastata.", "hy": "Մենք մեզ հանդիպել ենք վապորետտոյում։ Մեկ անգամը բավական էր։" },
+            "react": { "en": "Once is a sample. Six is data. Come in.", "it": "Una volta è un campione. Sei sono dati. Entrate.", "hy": "Մեկ անգամը նմուշ է։ Վեցը՝ տվյալներ։ Ներս եկեք։" } },
           { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "Six of us and the Cross. Your corridors may not be wide enough." },
-            "react": { "en": "My corridors are exactly as wide as needed. Your Cross is too wide for everything. Including the Riva." } }
+            "text": { "en": "Six of us and the Cross. Your corridors may not be wide enough.", "it": "Sei di noi e la Croce. I vostri corridoi potrebbero non bastare.", "hy": "Մեզնից վեցը՝ գումարած Խաչը։ Ձեր միջանցքները կարող է բավական լայն չլինեն։" },
+            "react": { "en": "My corridors are exactly as wide as needed. Your Cross is too wide for everything. Including the Riva.", "it": "I miei corridoi sono larghi esattamente quanto serve. La vostra Croce è troppo larga per tutto. Riva compresa.", "hy": "Իմ միջանցքները ճիշտ այնքան լայն են, որքան պետք է։ Ձեր Խաչն ամեն ինչի համար է լայն։ Ռիվայի համար էլ։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They’ve started measuring the Cross with their hands." },
-        "they": { "en": "Then meet the asterisk in our title. It leads to a footnote, the footnote to the room, the room back to you. Very elegant. You don’t have one." },
+        "tell": { "en": "They’ve started measuring the Cross with their hands.", "it": "Ha cominciato a misurare la Croce a spanne.", "hy": "Սկսել է Խաչը թզերով չափել։" },
+        "they": { "en": "Then meet the asterisk in our title. It leads to a footnote, the footnote to the room, the room back to you. Very elegant. You don’t have one.", "it": "Allora conoscete l’asterisco del nostro titolo. Porta a una nota, la nota alla sala, la sala di nuovo a voi. Elegantissimo. Voi non ce l’avete.", "hy": "Ուրեմն ծանոթացեք մեր վերնագրի աստղանիշի հետ։ Այն տանում է ծանոթագրության, ծանոթագրությունը՝ սրահ, սրահը՝ ետ ձեզ մոտ։ Շատ նրբագեղ է։ Դուք չունեք։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "That asterisk is the best-designed thing in the Biennale." },
-            "react": { "en": "It is. It took a long time. Most of it was deciding where it stands." } },
+            "text": { "en": "That asterisk is the best-designed thing in the Biennale.", "it": "Quell’asterisco è la cosa progettata meglio della Biennale.", "hy": "Այդ աստղանիշը Բիենալեի ամենալավ նախագծված բանն է։" },
+            "react": { "en": "It is. It took a long time. Most of it was deciding where it stands.", "it": "Lo è. Ci è voluto molto. Soprattutto per decidere dove metterlo.", "hy": "Այդպես է։ Երկար տևեց։ Մեծ մասը՝ որոշելու, թե որտեղ կանգնի։" } },
           { "tac": "confess", "plays": ["student","tourist"], "rapport": 1,
-            "text": { "en": "We don’t have an asterisk. We have a Cross. An asterisk that won’t fit." },
-            "react": { "en": "A Cross is an asterisk with ambitions. Fine. I’ll footnote you." } },
+            "text": { "en": "We don’t have an asterisk. We have a Cross. An asterisk that won’t fit.", "it": "Noi non abbiamo un asterisco. Abbiamo una Croce. Un asterisco che non entra.", "hy": "Մենք աստղանիշ չունենք։ Խաչ ունենք։ Աստղանիշ, որ ոչ մի տեղ չի տեղավորվում։" },
+            "react": { "en": "A Cross is an asterisk with ambitions. Fine. I’ll footnote you.", "it": "Una Croce è un asterisco con ambizioni. Va bene. Vi metto in nota.", "hy": "Խաչը փառասեր աստղանիշ է։ Լավ։ Ձեզ ծանոթագրության մեջ կնշեմ։" } },
           { "tac": "counter", "plays": ["critic","tourist"], "rapport": -1,
-            "text": { "en": "An asterisk and an ellipsis. Your title is mostly punctuation." },
-            "react": { "en": "Punctuation is precise. Words drift. Every great equation is mostly punctuation." } },
+            "text": { "en": "An asterisk and an ellipsis. Your title is mostly punctuation.", "it": "Un asterisco e tre puntini. Il vostro titolo è quasi tutto punteggiatura.", "hy": "Աստղանիշ ու բազմակետ։ Ձեր վերնագիրը հիմնականում կետադրություն է։" },
+            "react": { "en": "Punctuation is precise. Words drift. Every great equation is mostly punctuation.", "it": "La punteggiatura è precisa. Le parole vanno alla deriva. Ogni grande equazione è quasi tutta punteggiatura.", "hy": "Կետադրությունը ճշգրիտ է։ Բառերը շեղվում են։ Ամեն մեծ հավասարում հիմնականում կետադրություն է։" } },
           { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
-            "text": { "en": "You’re measuring the Cross with your hands. What’s the verdict?" },
-            "react": { "en": "Thirty-six feet. Two degrees off. Moving. Exactly as I said. Please stop moving." } }
+            "text": { "en": "You’re measuring the Cross with your hands. What’s the verdict?", "it": "State misurando la Croce a spanne. Il verdetto?", "hy": "Խաչը թզերով եք չափում։ Ո՞րն է դատավճիռը։" },
+            "react": { "en": "Thirty-six feet. Two degrees off. Moving. Exactly as I said. Please stop moving.", "it": "Trentasei piedi. Due gradi fuori. In movimento. Esattamente come dicevo. Per favore, smettete di muovervi.", "hy": "Տասնմեկ մետր։ Երկու աստիճան շեղում։ Շարժման մեջ։ Ճիշտ ինչպես ասացի։ Խնդրում եմ, մի շարժվեք։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Everyone, meet the Armenians. They walk. And these are my mirrors. They multiply. You can guess which ones get more followers." },
+        "they": { "en": "Everyone, meet the Armenians. They walk. And these are my mirrors. They multiply. You can guess which ones get more followers.", "it": "Tutti, vi presento gli armeni. Camminano. E questi sono i miei specchi. Si moltiplicano. Indovinate chi ha più follower.", "hy": "Բոլորդ, ծանոթացեք՝ հայերը։ Քայլում են։ Իսկ սրանք իմ հայելիներն են։ Բազմանում են։ Կռահեք՝ ով ավելի շատ հետևորդ ունի։" },
         "replies": [
           { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
-            "text": { "en": "The mirrors, obviously. We send all our followers to you." },
-            "react": { "en": "Generous. They see themselves six times and leave with better posture." } },
+            "text": { "en": "The mirrors, obviously. We send all our followers to you.", "it": "Gli specchi, ovvio. Tutti i nostri follower li mandiamo da voi.", "hy": "Հայելիները, իհարկե։ Մեր բոլոր հետևորդներին ձեզ մոտ ենք ուղարկում։" },
+            "react": { "en": "Generous. They see themselves six times and leave with better posture.", "it": "Generosi. Si vedono sei volte ed escono con una postura migliore.", "hy": "Առատաձեռն եք։ Իրենց վեց անգամ են տեսնում ու դուրս գալիս ավելի ուղիղ մեջքով։" } },
           { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
-            "text": { "en": "A walk multiplies too. Every street is a mirror for an afternoon." },
-            "react": { "en": "Every street a mirror. Not precise. But correct. Irritating." } },
+            "text": { "en": "A walk multiplies too. Every street is a mirror for an afternoon.", "it": "Anche una passeggiata moltiplica. Ogni strada è uno specchio per un pomeriggio.", "hy": "Զբոսանքն էլ է բազմացնում։ Ամեն փողոց մեկ կեսօրով հայելի է։" },
+            "react": { "en": "Every street a mirror. Not precise. But correct. Irritating.", "it": "Ogni strada uno specchio. Non preciso. Ma corretto. Irritante.", "hy": "Ամեն փողոց՝ հայելի։ Ճշգրիտ չէ։ Բայց ճիշտ է։ Նյարդայնացնող է։" } },
           { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
-            "text": { "en": "Mirrors multiply. They don’t follow you home." },
-            "react": { "en": "They do. Every time you look in one at home, you’ll think of this. That’s the work." } }
+            "text": { "en": "Mirrors multiply. They don’t follow you home.", "it": "Gli specchi moltiplicano. Non ti seguono a casa.", "hy": "Հայելիները բազմացնում են։ Մինչև տուն հետևից չեն գալիս։" },
+            "react": { "en": "They do. Every time you look in one at home, you’ll think of this. That’s the work.", "it": "Invece sì. Ogni volta che vi guarderete allo specchio, a casa, ci penserete. È l’opera.", "hy": "Գալիս են։ Ամեն անգամ տանը հայելուն նայելիս սա կհիշեք։ Գործը դա է։" } }
         ]
       }
     },
     {
       "move": "confide",
       "even": {
-        "they": { "en": "Between us: the reviews are lovely, and vague. ‘Glimmer’, ‘shimmer’, ‘intensity’. Nobody measured anything. What do your reviews get wrong?" },
+        "they": { "en": "Between us: the reviews are lovely, and vague. ‘Glimmer’, ‘shimmer’, ‘intensity’. Nobody measured anything. What do your reviews get wrong?", "it": "Tra noi: le recensioni sono belle, e vaghe. «Barlume», «luccichio», «intensità». Nessuno ha misurato niente. Su di voi cosa sbagliano?", "hy": "Մեր մեջ ասած՝ գրախոսությունները սիրուն են ու անորոշ։ «Առկայծում», «փայլ», «ինտենսիվություն»։ Ոչ ոք ոչինչ չի չափել։ Իսկ ձեր մասին ի՞նչն են սխալ գրում։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "They call us ‘poetic’. We think they mean ‘slow’." },
-            "react": { "en": "Poetic is what critics write when they couldn’t find a ruler." } },
+            "text": { "en": "They call us ‘poetic’. We think they mean ‘slow’.", "it": "Ci chiamano «poetici». Crediamo intendano «lenti».", "hy": "Մեզ «բանաստեղծական» են անվանում։ Կարծում ենք՝ նկատի ունեն «դանդաղ»։" },
+            "react": { "en": "Poetic is what critics write when they couldn’t find a ruler.", "it": "«Poetico» è quello che scrivono i critici quando non trovano il righello.", "hy": "«Բանաստեղծական» գրում են քննադատները, երբ քանոն չեն գտնում։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": 1,
-            "text": { "en": "They write ‘a walk is not a pavilion’. Then they follow it home." },
-            "react": { "en": "So the review is a hypothesis and the walk is the experiment. You win that one." } },
+            "text": { "en": "They write ‘a walk is not a pavilion’. Then they follow it home.", "it": "Scrivono «una passeggiata non è un padiglione». Poi la seguono fino a casa.", "hy": "Գրում են՝ «զբոսանքը տաղավար չէ»։ Հետո մինչև տուն հետևում են դրան։" },
+            "react": { "en": "So the review is a hypothesis and the walk is the experiment. You win that one.", "it": "Quindi la recensione è un’ipotesi e la passeggiata è l’esperimento. Questa la vincete voi.", "hy": "Ուրեմն գրախոսությունը վարկած է, իսկ զբոսանքը՝ փորձ։ Այս մեկում դուք հաղթեցիք։" } },
           { "tac": "counter", "plays": ["critic"], "rapport": -2,
-            "text": { "en": "Nobody measured anything because nobody could see anything." },
-            "react": { "en": "They saw. They just couldn’t say. Seeing is easier than saying. Ask a physicist." } }
+            "text": { "en": "Nobody measured anything because nobody could see anything.", "it": "Nessuno ha misurato niente perché nessuno vedeva niente.", "hy": "Ոչ ոք ոչինչ չի չափել, որովհետև ոչ ոք ոչինչ չէր տեսնում։" },
+            "react": { "en": "They saw. They just couldn’t say. Seeing is easier than saying. Ask a physicist.", "it": "Hanno visto. Solo che non sapevano dirlo. Vedere è più facile che dire. Chiedete a un fisico.", "hy": "Տեսան։ Պարզապես չկարողացան ասել։ Տեսնելն ավելի հեշտ է, քան ասելը։ Հարցրեք ֆիզիկոսին։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They recalculate something on their fingers, then start again." },
-        "they": { "en": "Off the record: in physics you prove it. Here, I build the conditions and hope someone stands in the right place. Do you ever just… hope?" },
+        "tell": { "en": "They recalculate something on their fingers, then start again.", "it": "Ricalcola qualcosa sulle dita, poi ricomincia da capo.", "hy": "Ինչ-որ բան է վերահաշվարկում մատների վրա, հետո նորից սկսում։" },
+        "they": { "en": "Off the record: in physics you prove it. Here, I build the conditions and hope someone stands in the right place. Do you ever just… hope?", "it": "Detto tra noi: in fisica lo dimostri. Qui costruisco le condizioni e spero che qualcuno si metta nel posto giusto. A voi capita di… sperare e basta?", "hy": "Մեր մեջ ասած՝ ֆիզիկայում ապացուցում ես։ Այստեղ ստեղծում եմ պայմանները ու հուսում, որ մեկը ճիշտ տեղում կկանգնի։ Դուք երբևէ պարզապես… հուսո՞ւմ եք։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Every walk. We carry it out and hope someone stops. Usually someone does." },
-            "react": { "en": "Then we run the same experiment. Hope as a method. Don’t tell my old colleagues." } },
+            "text": { "en": "Every walk. We carry it out and hope someone stops. Usually someone does.", "it": "A ogni passeggiata. La portiamo fuori e speriamo che qualcuno si fermi. Di solito qualcuno si ferma.", "hy": "Ամեն զբոսանքի։ Դուրս ենք տանում ու հուսում, որ մեկը կանգ կառնի։ Սովորաբար մեկը կանգ է առնում։" },
+            "react": { "en": "Then we run the same experiment. Hope as a method. Don’t tell my old colleagues.", "it": "Allora facciamo lo stesso esperimento. La speranza come metodo. Non ditelo ai miei vecchi colleghi.", "hy": "Ուրեմն նույն փորձն ենք անում։ Հույսը՝ որպես մեթոդ։ Իմ նախկին գործընկերներին մի ասեք։" } },
           { "tac": "quip", "plays": ["tourist"], "rapport": 1,
-            "text": { "en": "We hope the bridge is wide enough. Science says no." },
-            "react": { "en": "Science is usually right about bridges. I’d listen to science." } },
+            "text": { "en": "We hope the bridge is wide enough. Science says no.", "it": "Speriamo che il ponte sia abbastanza largo. La scienza dice di no.", "hy": "Հուսում ենք, որ կամուրջը բավական լայն է։ Գիտությունն ասում է՝ ոչ։" },
+            "react": { "en": "Science is usually right about bridges. I’d listen to science.", "it": "Sui ponti la scienza di solito ha ragione. Io darei retta alla scienza.", "hy": "Կամուրջների հարցում գիտությունը սովորաբար ճիշտ է։ Ես գիտությանը կլսեի։" } },
           { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "It must be hard, needing everyone to stand exactly where you calculated." },
-            "react": { "en": "Not hard. Precise. Everyone else is just standing in the wrong place, happily." } },
+            "text": { "en": "It must be hard, needing everyone to stand exactly where you calculated.", "it": "Dev’essere dura, aver bisogno che tutti stiano esattamente dove avete calcolato.", "hy": "Երևի դժվար է, երբ պետք է, որ բոլորը կանգնեն ճիշտ այնտեղ, որտեղ հաշվարկել եք։" },
+            "react": { "en": "Not hard. Precise. Everyone else is just standing in the wrong place, happily.", "it": "Non è dura. È precisa. Tutti gli altri stanno semplicemente nel posto sbagliato, felici.", "hy": "Դժվար չէ։ Ճշգրիտ է։ Մնացած բոլորը պարզապես սխալ տեղում են կանգնած՝ երջանիկ։" } },
           { "tac": "press", "plays": ["influencer","tourist"], "rapport": -1,
-            "text": { "en": "That’s twice on your fingers. What’s the answer?" },
-            "react": { "en": "That you’re too close. One step back. There. Now I can concede nothing." } }
+            "text": { "en": "That’s twice on your fingers. What’s the answer?", "it": "È la seconda volta sulle dita. Qual è la risposta?", "hy": "Երկրորդ անգամ եք մատների վրա հաշվում։ Ո՞րն է պատասխանը։" },
+            "react": { "en": "That you’re too close. One step back. There. Now I can concede nothing.", "it": "Che siete troppo vicini. Un passo indietro. Ecco. Ora posso non concedervi niente.", "hy": "Որ չափազանց մոտ եք։ Մեկ քայլ ետ։ Այդպես։ Հիմա կարող եմ ոչինչ չզիջել։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Since everyone’s listening: I want people to leave knowing that what they value depends on where they stood. And yours? What should they leave knowing?" },
+        "they": { "en": "Since everyone’s listening: I want people to leave knowing that what they value depends on where they stood. And yours? What should they leave knowing?", "it": "Visto che ascoltano tutti: voglio che la gente esca sapendo che ciò a cui dà valore dipende da dove si trovava. E voi? Cosa devono sapere uscendo?", "hy": "Քանի որ բոլորը լսում են՝ ուզում եմ, որ մարդիկ դուրս գան՝ իմանալով, որ իրենց արժեքները կախված են նրանից, թե որտեղ էին կանգնած։ Իսկ դուք ի՞նչ եք ուզում, որ իմանան։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "That something heavy can be carried, if enough people take a corner." },
-            "react": { "en": "Distributed load. Elegant. You’re structural engineers and you didn’t tell me." } },
+            "text": { "en": "That something heavy can be carried, if enough people take a corner.", "it": "Che una cosa pesante si può portare, se abbastanza persone prendono un angolo.", "hy": "Որ ծանր բանը կարելի է տանել, եթե բավական մարդ մի-մի անկյունից բռնի։" },
+            "react": { "en": "Distributed load. Elegant. You’re structural engineers and you didn’t tell me.", "it": "Carico distribuito. Elegante. Siete ingegneri strutturisti e non me l’avete detto.", "hy": "Բաշխված բեռ։ Նրբագեղ է։ Դուք կառուցվածքային ինժեներ եք, ու ինձ չեք ասել։" } },
           { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
-            "text": { "en": "A collector told us they rehung their whole house after your show. New angles." },
-            "react": { "en": "Then the work went home with them. The only kind of collecting I care about." } },
+            "text": { "en": "A collector told us they rehung their whole house after your show. New angles.", "it": "Un collezionista ci ha detto che dopo la vostra mostra ha riallestito tutta la casa. Angolazioni nuove.", "hy": "Մի կոլեկցիոներ ասաց, որ ձեր ցուցադրությունից հետո ամբողջ տան գործերը նորից է կախել։ Նոր անկյուններ։" },
+            "react": { "en": "Then the work went home with them. The only kind of collecting I care about.", "it": "Allora l’opera è tornata a casa con chi l’ha vista. L’unico collezionismo che mi interessa.", "hy": "Ուրեմն գործը նրա հետ տուն գնաց։ Միակ հավաքորդությունը, որ ինձ հետաքրքրում է։" } },
           { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "Where the vaporetto stop is." },
-            "react": { "en": "That also depends where you stand. On the Riva: everywhere. Unhelpfully." } }
+            "text": { "en": "Where the vaporetto stop is.", "it": "Dov’è la fermata del vaporetto.", "hy": "Որտեղ է վապորետտոյի կանգառը։" },
+            "react": { "en": "That also depends where you stand. On the Riva: everywhere. Unhelpfully.", "it": "Anche quello dipende da dove vi trovate. Sulla Riva: ovunque. Purtroppo.", "hy": "Դա էլ է կախված նրանից, թե որտեղ եք կանգնած։ Ռիվայի վրա՝ ամենուր։ Ցավոք։" } }
         ]
       }
     }
   ],
   "end": {
-    "both": { "en": "The crowd follows the Cross and they follow the crowd, one step to the left. A card for Aram: “Our curator. Stand exactly here when you call.”" },
-    "friends": { "en": "The crowd drifts back along the Riva. They don’t. “Come at dusk. The angle is better. I’ve calculated it.”" },
-    "room": { "en": "The crowd is yours. They stay on the Riva, recalculating, and conclude they were standing in the wrong place." },
-    "cold": { "en": "“It depends where you stand,” they say, and step out of view. You’ve made a rival who knows your angle." },
-    "lost": { "en": "All twelve go in to meet themselves, six times each. Nobody comes out for a while. The Cross leans on the Riva, two degrees off." },
-    "draw": { "en": "A cloud crosses the sun and every angle changes at once. Nobody won. Somewhere in the mirrors, one version of you did." }
+    "both": { "en": "The crowd follows the Cross and they follow the crowd, one step to the left. A card for Aram: “Our curator. Stand exactly here when you call.”", "it": "La folla segue la Croce e il Senegal segue la folla, un passo a sinistra. Un biglietto per Aram: «La nostra curatela. Quando chiamate, mettetevi esattamente qui.»", "hy": "Ամբոխը գնում է Խաչի հետևից, իսկ նա՝ ամբոխի՝ մեկ քայլ ձախ։ Մի այցեքարտ Արամին՝ «Մեր համադրողը։ Զանգելիս կանգնեք ճիշտ այստեղ»։" },
+    "friends": { "en": "The crowd drifts back along the Riva. They don’t. “Come at dusk. The angle is better. I’ve calculated it.”", "it": "La folla torna pian piano lungo la Riva. Il Senegal no. «Venite al tramonto. L’angolazione è migliore. L’ho calcolato.»", "hy": "Ամբոխը կամաց հեռանում է Ռիվայով։ Նա՝ ոչ։ «Եկեք մթնշաղին։ Անկյունն ավելի լավ է։ Հաշվարկել եմ»։" },
+    "room": { "en": "The crowd is yours. They stay on the Riva, recalculating, and conclude they were standing in the wrong place.", "it": "La folla è vostra. Il Senegal resta sulla Riva a ricalcolare, e conclude di essere stato nel posto sbagliato.", "hy": "Ամբոխը ձերն է։ Նա մնում է Ռիվայի վրա, վերահաշվարկում ու եզրակացնում, որ սխալ տեղում էր կանգնած։" },
+    "cold": { "en": "“It depends where you stand,” they say, and step out of view. You’ve made a rival who knows your angle.", "it": "«Dipende da dove vi mettete», dice il Senegal, ed esce dall’inquadratura. Vi siete fatti un rivale che conosce la vostra angolazione.", "hy": "«Կախված է նրանից, թե որտեղ եք կանգնած»,— ասում է նա ու դուրս գալիս տեսադաշտից։ Մրցակից ձեռք բերեցիք, որը գիտի ձեր անկյունը։" },
+    "lost": { "en": "All twelve go in to meet themselves, six times each. Nobody comes out for a while. The Cross leans on the Riva, two degrees off.", "it": "Tutti e dodici entrano a conoscere se stessi, sei volte a testa. Per un po’ non esce nessuno. La Croce pende sulla Riva, di due gradi.", "hy": "Տասներկուսն էլ ներս են մտնում՝ ծանոթանալու իրենց հետ, ամեն մեկը՝ վեց անգամ։ Որոշ ժամանակ ոչ ոք դուրս չի գալիս։ Խաչը թեքված է Ռիվայի վրա՝ երկու աստիճանով։" },
+    "draw": { "en": "A cloud crosses the sun and every angle changes at once. Nobody won. Somewhere in the mirrors, one version of you did.", "it": "Una nuvola passa davanti al sole e tutte le angolazioni cambiano insieme. Non ha vinto nessuno. Da qualche parte negli specchi, una versione di voi sì.", "hy": "Մի ամպ անցնում է արևի առջևով, ու բոլոր անկյունները միանգամից փոխվում են։ Ոչ ոք չհաղթեց։ Հայելիներում ինչ-որ տեղ ձեր մի տարբերակը հաղթեց։" }
   }
 }

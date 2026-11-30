@@ -3,10 +3,14 @@
   "version": 2,
   "note": "A warm, reverent, intense portraitist (Fiona Pardington) who introduces each bird by name and never hurries; rattled, they recite names and frame colours and go very quiet. Jokes stay on the frames, Dante’s palette, the height, the dark room and our walk; never Māori belief, mana, the pounamu, extinction or taxidermy, and no prize jokes (they withdrew from the Visitors’ Lion).",
   "where": {
-    "en": "Outside the New Zealand Pavilion, at the Pietà’s iron gate"
+    "en": "Outside the New Zealand Pavilion, at the Pietà’s iron gate",
+    "it": "Davanti al Padiglione Nuova Zelanda, al cancello di ferro della Pietà",
+    "hy": "Նոր Զելանդիայի տաղավարի դիմաց՝ Պիետայի երկաթե դարպասի մոտ"
   },
   "intro": {
-    "en": "the New Zealand Pavilion’s artist"
+    "en": "the New Zealand Pavilion’s artist",
+    "it": "l’artista del Padiglione Nuova Zelanda",
+    "hy": "Նոր Զելանդիայի տաղավարի արվեստագետը"
   },
   "crowd": [
     "tourist",
@@ -27,7 +31,9 @@
       "move": "welcome",
       "even": {
         "they": {
-          "en": "Kia ora, walkers. Come, but softly. Seventeen birds are sitting for their portraits in there, each two metres tall, and they prefer it quiet."
+          "en": "Kia ora, walkers. Come, but softly. Seventeen birds are sitting for their portraits in there, each two metres tall, and they prefer it quiet.",
+          "it": "Kia ora, camminatori. Venite, ma piano. Là dentro diciassette uccelli posano per il ritratto, ognuno alto due metri, e preferiscono il silenzio.",
+          "hy": "Կիա օրա, քայլողներ։ Եկեք, բայց կամաց։ Ներսում տասնյոթ թռչուն դիմանկարի համար են նստած, ամեն մեկը երկու մետր բարձրությամբ, ու լռություն են նախընտրում։"
         },
         "replies": [
           {
@@ -38,10 +44,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Halfway round we noticed the landscapes in their eyes, and had to start again."
+              "en": "Halfway round we noticed the landscapes in their eyes, and had to start again.",
+              "it": "A metà giro abbiamo notato i paesaggi nei loro occhi, e abbiamo dovuto ricominciare.",
+              "hy": "Կես ճանապարհին նկատեցինք բնապատկերները նրանց աչքերում ու ստիպված նորից սկսեցինք։"
             },
             "react": {
-              "en": "Then you met them properly. Most people only meet the frames. The frames are very pink."
+              "en": "Then you met them properly. Most people only meet the frames. The frames are very pink.",
+              "it": "Allora li avete conosciuti davvero. Quasi tutti conoscono solo le cornici. Le cornici sono molto rosa.",
+              "hy": "Ուրեմն իսկապես ծանոթացաք։ Շատերը միայն շրջանակներին են ծանոթանում։ Շրջանակները շատ վարդագույն են։"
             }
           },
           {
@@ -52,10 +62,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Softly? We’re carrying eleven metres of crimson. Softly is relative."
+              "en": "Softly? We’re carrying eleven metres of crimson. Softly is relative.",
+              "it": "Piano? Portiamo undici metri di cremisi. Piano è relativo.",
+              "hy": "Կամա՞ց։ Տասնմեկ մետր ալ կարմիր ենք տանում։ Կամացը հարաբերական է։"
             },
             "react": {
-              "en": "Crimson the birds understand. The takahē has a red beak. You’ll get on."
+              "en": "Crimson the birds understand. The takahē has a red beak. You’ll get on.",
+              "it": "Il cremisi gli uccelli lo capiscono. Il takahē ha il becco rosso. Andrete d’accordo.",
+              "hy": "Ալ կարմիրը թռչունները հասկանում են։ Տակահեն կարմիր կտուց ունի։ Կընկերանաք։"
             }
           },
           {
@@ -66,10 +80,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "We’ll whisper. The Cross won’t."
+              "en": "We’ll whisper. The Cross won’t.",
+              "it": "Noi sussurriamo. La Croce no.",
+              "hy": "Մենք կշշնջանք։ Խաչը՝ ոչ։"
             },
             "react": {
-              "en": "Then the Cross can wait at the gate. Patience is good for tall things."
+              "en": "Then the Cross can wait at the gate. Patience is good for tall things.",
+              "it": "Allora la Croce può aspettare al cancello. La pazienza fa bene alle cose alte.",
+              "hy": "Ուրեմն Խաչը թող դարպասի մոտ սպասի։ Համբերությունը բարձրահասակներին օգտակար է։"
             }
           }
         ]
@@ -79,7 +97,9 @@
       "move": "flex",
       "even": {
         "they": {
-          "en": "Seventeen portraits, each taller than you, each framed in Dante’s colours: rose, teal, the blues of two hemispheres’ skies. And your colours? Where are they from?"
+          "en": "Seventeen portraits, each taller than you, each framed in Dante’s colours: rose, teal, the blues of two hemispheres’ skies. And your colours? Where are they from?",
+          "it": "Diciassette ritratti, ognuno più alto di voi, ognuno incorniciato nei colori di Dante: rosa, verde acqua, gli azzurri dei cieli di due emisferi. E i vostri colori? Da dove vengono?",
+          "hy": "Տասնյոթ դիմանկար, ամեն մեկը ձեզնից բարձր, ամեն մեկը Դանթեի գույներով շրջանակված՝ վարդագույն, փիրուզագույն, երկու կիսագնդերի երկնքի կապույտները։ Իսկ ձեր գույնե՞րը։ Որտեղի՞ց են։"
         },
         "replies": [
           {
@@ -90,10 +110,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Ours are from the Arsenale at dawn. Dante got Paradise. We got the paint shop."
+              "en": "Ours are from the Arsenale at dawn. Dante got Paradise. We got the paint shop.",
+              "it": "I nostri vengono dall’Arsenale all’alba. Dante ha avuto il Paradiso. Noi la verniciatura.",
+              "hy": "Մերը արշալույսին Արսենալեից են։ Դանթեին Դրախտը բաժին հասավ։ Մեզ՝ ներկարանը։"
             },
             "react": {
-              "en": "Paradise is overrated as a palette. The paint shop is more honest. I like that."
+              "en": "Paradise is overrated as a palette. The paint shop is more honest. I like that.",
+              "it": "Il Paradiso, come tavolozza, è sopravvalutato. La verniciatura è più onesta. Mi piace.",
+              "hy": "Դրախտը որպես ներկապնակ գերագնահատված է։ Ներկարանն ավելի ազնիվ է։ Դուր է գալիս։"
             }
           },
           {
@@ -104,10 +128,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "From the hardware shop on Via Garibaldi. It also cuts keys."
+              "en": "From the hardware shop on Via Garibaldi. It also cuts keys.",
+              "it": "Dalla ferramenta di via Garibaldi. Fa anche le chiavi.",
+              "hy": "Վիա Գարիբալդիի տնտեսական խանութից։ Բանալիներ էլ են պատրաստում։"
             },
             "react": {
-              "en": "A hardware shop. That’s a colour story too. Not Dante’s. But a story."
+              "en": "A hardware shop. That’s a colour story too. Not Dante’s. But a story.",
+              "it": "Una ferramenta. Anche quella è una storia di colore. Non di Dante. Ma una storia.",
+              "hy": "Տնտեսական խանութ։ Դա էլ գույնի պատմություն է։ Ոչ Դանթեի։ Բայց պատմություն։"
             }
           },
           {
@@ -117,20 +145,28 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "From the students. They mixed them. Some on purpose."
+              "en": "From the students. They mixed them. Some on purpose.",
+              "it": "Dagli studenti. Li hanno mescolati loro. Alcuni apposta.",
+              "hy": "Ուսանողներից։ Իրենք են խառնել։ Որոշները՝ դիտմամբ։"
             },
             "react": {
-              "en": "Accidents are how colour starts. Mine started after years of black and white."
+              "en": "Accidents are how colour starts. Mine started after years of black and white.",
+              "it": "Il colore nasce dagli incidenti. Il mio è nato dopo anni di bianco e nero.",
+              "hy": "Գույնը պատահականություններից է սկսվում։ Իմը սկսվեց տարիներ սև-սպիտակից հետո։"
             }
           }
         ]
       },
       "ahead": {
         "tell": {
-          "en": "They begin naming each bird in turn, and the museum it came from."
+          "en": "They begin naming each bird in turn, and the museum it came from.",
+          "it": "Comincia a nominare gli uccelli uno per uno, e il museo da cui vengono.",
+          "hy": "Սկսում է հերթով անվանել թռչուններին և այն թանգարանը, որտեղից եկել են։"
         },
         "they": {
-          "en": "The huia. The kākāpō. The albatross. The takahē. Each a portrait, each with its own name, each from its own museum. Each one TWO METRES. And yours?"
+          "en": "The huia. The kākāpō. The albatross. The takahē. Each a portrait, each with its own name, each from its own museum. Each one TWO METRES. And yours?",
+          "it": "L’huia. Il kākāpō. L’albatro. Il takahē. Ognuno un ritratto, ognuno col suo nome, ognuno dal suo museo. Ognuno DUE METRI. E i vostri?",
+          "hy": "Հուիան։ Կակապոն։ Ալբատրոսը։ Տակահեն։ Ամեն մեկը՝ դիմանկար, ամեն մեկն իր անունով, ամեն մեկն իր թանգարանից։ Ամեն մեկը ԵՐԿՈՒ ՄԵՏՐ։ Իսկ ձե՞րը։"
         },
         "replies": [
           {
@@ -141,10 +177,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "A collector asked us if they come smaller. For a hallway."
+              "en": "A collector asked us if they come smaller. For a hallway.",
+              "it": "Un collezionista ci ha chiesto se esistono più piccoli. Per un corridoio.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ ավելի փոքր չափի կա՞ն։ Միջանցքի համար։"
             },
             "react": {
-              "en": "A hallway! No. They are two metres so they can look down at us. Respect is a height."
+              "en": "A hallway! No. They are two metres so they can look down at us. Respect is a height.",
+              "it": "Un corridoio! No. Sono di due metri perché possano guardarci dall’alto. Il rispetto è un’altezza.",
+              "hy": "Միջանցքի՜։ Ոչ։ Երկու մետր են, որ կարողանան մեզ վերևից նայել։ Հարգանքը բարձրություն է։"
             }
           },
           {
@@ -154,10 +194,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Ours are about thirty centimetres. But there are a lot of them."
+              "en": "Ours are about thirty centimetres. But there are a lot of them.",
+              "it": "I nostri sono una trentina di centimetri. Ma sono tantissimi.",
+              "hy": "Մերը մոտ երեսուն սանտիմետր է։ Բայց շատ են։"
             },
             "react": {
-              "en": "A flock, then. Small, bright, many. I’ll allow it."
+              "en": "A flock, then. Small, bright, many. I’ll allow it.",
+              "it": "Uno stormo, allora. Piccoli, vivaci, numerosi. Lo concedo.",
+              "hy": "Ուրեմն երամ։ Փոքր, վառ, շատ։ Թույլատրում եմ։"
             }
           },
           {
@@ -168,10 +212,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Two metres each. The room must be very tall, or very crowded."
+              "en": "Two metres each. The room must be very tall, or very crowded.",
+              "it": "Due metri ciascuno. La sala dev’essere altissima, o affollatissima.",
+              "hy": "Երկուական մետր։ Սրահը կամ շատ բարձր պիտի լինի, կամ շատ մարդաշատ։"
             },
             "react": {
-              "en": "It is very dark. That’s how a room gets taller. Try it in your studio."
+              "en": "It is very dark. That’s how a room gets taller. Try it in your studio.",
+              "it": "È buissima. È così che una sala diventa più alta. Provateci in studio.",
+              "hy": "Շատ մութ է։ Սրահն այդպես է բարձրանում։ Փորձեք ձեր արվեստանոցում։"
             }
           },
           {
@@ -182,17 +230,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You’ve said two metres twice. Is the height the subject?"
+              "en": "You’ve said two metres twice. Is the height the subject?",
+              "it": "Avete detto due metri due volte. Il soggetto è l’altezza?",
+              "hy": "Երկու անգամ ասացիք՝ երկու մետր։ Թեման բարձրությո՞ւնն է։"
             },
             "react": {
-              "en": "The gaze is the subject. The height makes sure you can’t avoid it."
+              "en": "The gaze is the subject. The height makes sure you can’t avoid it.",
+              "it": "Il soggetto è lo sguardo. L’altezza fa sì che non possiate evitarlo.",
+              "hy": "Թեման հայացքն է։ Բարձրությունը երաշխավորում է, որ չկարողանաք խուսափել դրանից։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "Come and see, everyone. Seventeen faces looking at you out of the dark. And out here: plaster, moving. It’s hard to look a unit in the eye. It won’t stay still."
+          "en": "Come and see, everyone. Seventeen faces looking at you out of the dark. And out here: plaster, moving. It’s hard to look a unit in the eye. It won’t stay still.",
+          "it": "Venite a vedere, tutti. Diciassette volti che vi guardano dal buio. E qui fuori: gesso, in movimento. È difficile guardare negli occhi un elemento. Non sta mai fermo.",
+          "hy": "Եկեք տեսեք, բոլորդ։ Տասնյոթ դեմք, որ մթից ձեզ են նայում։ Իսկ այստեղ՝ գիպս, շարժման մեջ։ Դժվար է միավորի աչքերին նայել։ Տեղում չի մնում։"
         },
         "replies": [
           {
@@ -202,10 +256,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "True. Our units have no eyes. The students drew some on once. Zadik made them sand it off."
+              "en": "True. Our units have no eyes. The students drew some on once. Zadik made them sand it off.",
+              "it": "Vero. I nostri elementi non hanno occhi. Gli studenti una volta li hanno disegnati. Zadik li ha fatti cancellare.",
+              "hy": "Ճիշտ է։ Մեր միավորները աչքեր չունեն։ Մի անգամ ուսանողները նկարեցին։ Զադիկը ստիպեց հղկել։"
             },
             "react": {
-              "en": "Zadik was right. Eyes are a commitment. Once it looks at you, you’re responsible."
+              "en": "Zadik was right. Eyes are a commitment. Once it looks at you, you’re responsible.",
+              "it": "Zadik aveva ragione. Gli occhi sono un impegno. Quando una cosa ti guarda, ne sei responsabile.",
+              "hy": "Զադիկը ճիշտ էր։ Աչքերը պարտավորություն են։ Երբ մի բան քեզ նայում է, պատասխանատու ես։"
             }
           },
           {
@@ -216,10 +274,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "A unit doesn’t look you in the eye. It looks you in the shin. Usually on a bridge."
+              "en": "A unit doesn’t look you in the eye. It looks you in the shin. Usually on a bridge.",
+              "it": "Un elemento non ti guarda negli occhi. Ti guarda negli stinchi. Di solito su un ponte.",
+              "hy": "Միավորը քո աչքերին չի նայում։ Սրունքներիդ է նայում։ Սովորաբար՝ կամրջի վրա։"
             },
             "react": {
-              "en": "Shins are a kind of gaze. A low one. Very honest."
+              "en": "Shins are a kind of gaze. A low one. Very honest.",
+              "it": "Anche gli stinchi sono uno sguardo. Basso. Molto onesto.",
+              "hy": "Սրունքներն էլ են մի տեսակ հայացք։ Ցածր հայացք։ Շատ ազնիվ։"
             }
           },
           {
@@ -230,10 +292,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "When the birds look at us, who’s doing the looking? You, or them?"
+              "en": "When the birds look at us, who’s doing the looking? You, or them?",
+              "it": "Quando gli uccelli ci guardano, chi è che guarda? Voi, o loro?",
+              "hy": "Երբ թռչունները մեզ են նայում, ո՞վ է նայողը։ Դո՞ւք, թե՞ նրանք։"
             },
             "react": {
-              "en": "Them. I only opened the drawer. They did the rest."
+              "en": "Them. I only opened the drawer. They did the rest.",
+              "it": "Loro. Io ho solo aperto il cassetto. Il resto l’hanno fatto loro.",
+              "hy": "Նրանք։ Ես միայն դարակը բացեցի։ Մնացածը նրանք արեցին։"
             }
           }
         ]
@@ -243,7 +309,9 @@
       "move": "wall-text",
       "even": {
         "they": {
-          "en": "Our curators call the works portraiture, not documentation. A portrait, not a record. And your walk: a portrait, or a record?"
+          "en": "Our curators call the works portraiture, not documentation. A portrait, not a record. And your walk: a portrait, or a record?",
+          "it": "Chi cura il nostro padiglione parla di ritratto, non di documentazione. Un ritratto, non un archivio. E la vostra passeggiata: ritratto o archivio?",
+          "hy": "Մեր համադրողներն այս գործերն անվանում են դիմանկար, ոչ թե վավերագրություն։ Դիմանկար, ոչ թե արձանագրություն։ Իսկ ձեր զբոսանքը՝ դիմանկա՞ր, թե՞ արձանագրություն։"
         },
         "replies": [
           {
@@ -253,10 +321,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "A portrait of Venice, we hope. But yours look back. Venice mostly looks at its phone."
+              "en": "A portrait of Venice, we hope. But yours look back. Venice mostly looks at its phone.",
+              "it": "Un ritratto di Venezia, speriamo. Ma i vostri ricambiano lo sguardo. Venezia di solito guarda il telefono.",
+              "hy": "Վենետիկի դիմանկար, հուսով ենք։ Բայց ձերոնք հետ են նայում։ Վենետիկը հիմնականում հեռախոսին է նայում։"
             },
             "react": {
-              "en": "Venice looks at its phone. My birds look at Venice. Someone has to."
+              "en": "Venice looks at its phone. My birds look at Venice. Someone has to.",
+              "it": "Venezia guarda il telefono. I miei uccelli guardano Venezia. Qualcuno deve farlo.",
+              "hy": "Վենետիկը հեռախոսին է նայում։ Իմ թռչունները՝ Վենետիկին։ Ինչ-որ մեկը պետք է նայի։"
             }
           },
           {
@@ -267,10 +339,14 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "A record. We count every bridge. Portraits are what you make when you stop walking."
+              "en": "A record. We count every bridge. Portraits are what you make when you stop walking.",
+              "it": "Un archivio. Contiamo ogni ponte. I ritratti sono ciò che fai quando smetti di camminare.",
+              "hy": "Արձանագրություն։ Հաշվում ենք ամեն կամուրջ։ Դիմանկարն այն է, ինչ անում ես, երբ դադարում ես քայլել։"
             },
             "react": {
-              "en": "Portraits are what you make when you start paying attention. Keep walking. You’ll get there."
+              "en": "Portraits are what you make when you start paying attention. Keep walking. You’ll get there.",
+              "it": "I ritratti sono ciò che fai quando cominci a fare attenzione. Continuate a camminare. Ci arriverete.",
+              "hy": "Դիմանկարն այն է, ինչ անում ես, երբ սկսում ես ուշադիր լինել։ Շարունակեք քայլել։ Կհասնեք։"
             }
           },
           {
@@ -280,20 +356,28 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "A record. Mostly of near misses with the Cross."
+              "en": "A record. Mostly of near misses with the Cross.",
+              "it": "Un archivio. Soprattutto di incidenti sfiorati con la Croce.",
+              "hy": "Արձանագրություն։ Հիմնականում՝ Խաչի հետ հազիվ խուսափված վթարների։"
             },
             "react": {
-              "en": "Then it’s a portrait of Venice’s corners. Very detailed. Very bruised."
+              "en": "Then it’s a portrait of Venice’s corners. Very detailed. Very bruised.",
+              "it": "Allora è un ritratto degli angoli di Venezia. Molto dettagliato. Molto ammaccato.",
+              "hy": "Ուրեմն դա Վենետիկի անկյունների դիմանկարն է։ Շատ մանրամասն։ Շատ ճզմված։"
             }
           }
         ]
       },
       "ahead": {
         "tell": {
-          "en": "They lower their voice, as if the frieze might overhear them from inside."
+          "en": "They lower their voice, as if the frieze might overhear them from inside.",
+          "it": "Abbassa la voce, come se il fregio potesse sentirla da dentro.",
+          "hy": "Իջեցնում է ձայնը, կարծես ներսից ֆրիզը կարող է լսել։"
         },
         "they": {
-          "en": "Our curators say that in the room you meet the birds eye to eye. Eye to eye! Can a walk look anyone in the eye? Or does it only… pass by?"
+          "en": "Our curators say that in the room you meet the birds eye to eye. Eye to eye! Can a walk look anyone in the eye? Or does it only… pass by?",
+          "it": "Chi cura il padiglione dice che nella sala incontri gli uccelli occhi negli occhi. Occhi negli occhi! Una passeggiata può guardare qualcuno negli occhi? O si limita a… passare?",
+          "hy": "Մեր համադրողներն ասում են, որ սրահում թռչուններին հանդիպում ես աչք աչքի։ Աչք աչքի՜։ Զբոսանքը կարո՞ղ է որևէ մեկի աչքերին նայել։ Թե՞ միայն… անցնում է կողքով։"
         },
         "replies": [
           {
@@ -304,10 +388,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Passing by is a gaze too. Brief, but everyone gets one."
+              "en": "Passing by is a gaze too. Brief, but everyone gets one.",
+              "it": "Anche passare è uno sguardo. Breve, ma tocca a tutti.",
+              "hy": "Կողքով անցնելն էլ է հայացք։ Կարճ, բայց բոլորին է բաժին հասնում։"
             },
             "react": {
-              "en": "Brief, and for everyone. Hm. Like a bird overhead. I’ll give you that."
+              "en": "Brief, and for everyone. Hm. Like a bird overhead. I’ll give you that.",
+              "it": "Breve, e per tutti. Mm. Come un uccello in volo sopra la testa. Questa ve la concedo.",
+              "hy": "Կարճ, ու բոլորի համար։ Հըմ։ Գլխավերևով թռչող թռչունի պես։ Այս մեկը զիջում եմ։"
             }
           },
           {
@@ -317,10 +405,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "How do you make a portrait look back? Our students only ever get the backs of heads."
+              "en": "How do you make a portrait look back? Our students only ever get the backs of heads.",
+              "it": "Come si fa a far ricambiare lo sguardo a un ritratto? I nostri studenti prendono sempre solo nuche.",
+              "hy": "Ինչպե՞ս են անում, որ դիմանկարը հետ նայի։ Մեր ուսանողները միշտ միայն ծոծրակներ են նկարում։"
             },
             "react": {
-              "en": "Light the eye last. Wait until it answers. Then stop. The waiting is the portrait."
+              "en": "Light the eye last. Wait until it answers. Then stop. The waiting is the portrait.",
+              "it": "Illuminate l’occhio per ultimo. Aspettate che risponda. Poi fermatevi. L’attesa è il ritratto.",
+              "hy": "Աչքը վերջում լուսավորեք։ Սպասեք, մինչև պատասխանի։ Հետո կանգ առեք։ Սպասելն է դիմանկարը։"
             }
           },
           {
@@ -330,10 +422,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Eye to eye with a two-metre bird? We’d need a ladder."
+              "en": "Eye to eye with a two-metre bird? We’d need a ladder.",
+              "it": "Occhi negli occhi con un uccello di due metri? Serve una scala.",
+              "hy": "Աչք աչքի՝ երկու մետրանոց թռչունի՞ հետ։ Սանդուղք պետք կգա։"
             },
             "react": {
-              "en": "That’s why the room is dark. In the dark, everyone is the same height."
+              "en": "That’s why the room is dark. In the dark, everyone is the same height.",
+              "it": "Per questo la sala è buia. Al buio, siamo tutti alti uguale.",
+              "hy": "Դրա համար էլ սրահը մութ է։ Մթության մեջ բոլորը նույն հասակն ունեն։"
             }
           },
           {
@@ -344,17 +440,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You’re whispering in the street so the birds won’t hear. They’re two rooms away."
+              "en": "You’re whispering in the street so the birds won’t hear. They’re two rooms away.",
+              "it": "Sussurrate in strada perché gli uccelli non sentano. Sono a due sale di distanza.",
+              "hy": "Փողոցում շշնջում եք, որ թռչունները չլսեն։ Նրանք երկու սրահ հեռու են։"
             },
             "react": {
-              "en": "Two rooms is nothing. They’ve come from the other side of the world. They hear."
+              "en": "Two rooms is nothing. They’ve come from the other side of the world. They hear.",
+              "it": "Due sale non sono niente. Vengono dall’altra parte del mondo. Sentono.",
+              "hy": "Երկու սրահը ոչինչ է։ Աշխարհի մյուս ծայրից են եկել։ Լսում են։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "See how they lean in when I talk about the eyes? Everyone does. A gaze is the oldest wall text. And yours? Ah. A sign that says ‘Mind the Cross’."
+          "en": "See how they lean in when I talk about the eyes? Everyone does. A gaze is the oldest wall text. And yours? Ah. A sign that says ‘Mind the Cross’.",
+          "it": "Visto come si sporgono quando parlo degli occhi? Lo fanno tutti. Lo sguardo è il testo in sala più antico. E il vostro? Ah. Un cartello: «Attenti alla Croce».",
+          "hy": "Տեսնո՞ւմ եք, թե ինչպես են առաջ թեքվում, երբ աչքերի մասին եմ խոսում։ Բոլորն են թեքվում։ Հայացքը պատի ամենահին տեքստն է։ Իսկ ձե՞րը։ Ա՜։ Ցուցանակ՝ «Զգույշ, Խաչ»։"
         },
         "replies": [
           {
@@ -365,10 +467,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "We don’t have a sign. Aram walks backwards in front and says sorry a lot."
+              "en": "We don’t have a sign. Aram walks backwards in front and says sorry a lot.",
+              "it": "Non abbiamo un cartello. Aram cammina all’indietro davanti a tutti e chiede scusa parecchio.",
+              "hy": "Ցուցանակ չունենք։ Արամը առջևից հետընթաց է քայլում ու շատ ներողություն խնդրում։"
             },
             "react": {
-              "en": "Sorry is a good wall text. Most of us should use it more."
+              "en": "Sorry is a good wall text. Most of us should use it more.",
+              "it": "«Scusate» è un buon testo in sala. Quasi tutti dovremmo usarlo di più.",
+              "hy": "«Ներողությունը» լավ պատի տեքստ է։ Շատերս պետք է ավելի հաճախ ասենք։"
             }
           },
           {
@@ -379,10 +485,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "The oldest wall text. So you didn’t really need the curators to write one."
+              "en": "The oldest wall text. So you didn’t really need the curators to write one.",
+              "it": "Il testo in sala più antico. Quindi non vi serviva davvero che lo scrivessero i curatori.",
+              "hy": "Պատի ամենահին տեքստը։ Ուրեմն համադրողների գրելու կարիքն իրականում չկար։"
             },
             "react": {
-              "en": "Of course we did. Even a gaze needs a caption. For the people at the back."
+              "en": "Of course we did. Even a gaze needs a caption. For the people at the back.",
+              "it": "Certo che serviva. Anche uno sguardo ha bisogno di una didascalia. Per chi sta in fondo.",
+              "hy": "Իհարկե կար։ Հայացքին էլ է մակագրություն պետք։ Հետևում կանգնածների համար։"
             }
           },
           {
@@ -392,10 +502,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Our sign is the Cross. It says ‘go round’."
+              "en": "Our sign is the Cross. It says ‘go round’.",
+              "it": "Il nostro cartello è la Croce. Dice «girate intorno».",
+              "hy": "Մեր ցուցանակը Խաչն է։ Ասում է՝ «շրջանցեք»։"
             },
             "react": {
-              "en": "Go round. Like a frieze. You walk round us too. We’re all going round."
+              "en": "Go round. Like a frieze. You walk round us too. We’re all going round.",
+              "it": "Girate intorno. Come un fregio. Anche intorno a noi si gira. Giriamo tutti.",
+              "hy": "Շրջանցեք։ Ֆրիզի պես։ Մեզ էլ եք շրջանցում։ Բոլորս ենք պտտվում։"
             }
           }
         ]
@@ -405,7 +519,9 @@
       "move": "provoke",
       "even": {
         "they": {
-          "en": "Here’s the question I keep asking. A portrait asks you to stand still. Your practice refuses to. Can anything that moves ever be a portrait?"
+          "en": "Here’s the question I keep asking. A portrait asks you to stand still. Your practice refuses to. Can anything that moves ever be a portrait?",
+          "it": "Ecco la domanda che continuo a farmi. Un ritratto ti chiede di stare fermo. La vostra pratica si rifiuta. Qualcosa che si muove può mai essere un ritratto?",
+          "hy": "Ահա հարցը, որ անընդհատ տալիս եմ։ Դիմանկարը խնդրում է անշարժ կանգնել։ Ձեր պրակտիկան հրաժարվում է։ Կարո՞ղ է շարժվող բանը երբևէ դիմանկար լինել։"
         },
         "replies": [
           {
@@ -416,10 +532,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "A portrait of a city has to move. Venice won’t sit still either."
+              "en": "A portrait of a city has to move. Venice won’t sit still either.",
+              "it": "Il ritratto di una città deve muoversi. Nemmeno Venezia sta ferma.",
+              "hy": "Քաղաքի դիմանկարը պետք է շարժվի։ Վենետիկն էլ տեղում չի մնում։"
             },
             "react": {
-              "en": "Venice sits very still. It’s the water that moves. And the tourists. You’re in good company."
+              "en": "Venice sits very still. It’s the water that moves. And the tourists. You’re in good company.",
+              "it": "Venezia sta fermissima. È l’acqua che si muove. E i turisti. Siete in buona compagnia.",
+              "hy": "Վենետիկը շատ անշարժ է։ Ջուրն է շարժվում։ Ու զբոսաշրջիկները։ Լավ ընկերակցության մեջ եք։"
             }
           },
           {
@@ -430,10 +550,14 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Can anything in a frame ever really be free?"
+              "en": "Can anything in a frame ever really be free?",
+              "it": "E qualcosa in una cornice può mai essere davvero libero?",
+              "hy": "Իսկ շրջանակի մեջ որևէ բան կարո՞ղ է իսկապես ազատ լինել։"
             },
             "react": {
-              "en": "That’s exactly what I keep asking the frames. They’re still thinking."
+              "en": "That’s exactly what I keep asking the frames. They’re still thinking.",
+              "it": "È esattamente quello che continuo a chiedere alle cornici. Ci stanno ancora pensando.",
+              "hy": "Ճիշտ դա եմ անընդհատ հարցնում շրջանակներին։ Դեռ մտածում են։"
             }
           },
           {
@@ -443,20 +567,28 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Our students stood still in your room for forty minutes. That has never happened in their lives."
+              "en": "Our students stood still in your room for forty minutes. That has never happened in their lives.",
+              "it": "I nostri studenti sono rimasti fermi nella vostra sala quaranta minuti. Non era mai successo in vita loro.",
+              "hy": "Մեր ուսանողները քառասուն րոպե անշարժ կանգնեցին ձեր սրահում։ Նրանց կյանքում նման բան չէր եղել։"
             },
             "react": {
-              "en": "Forty minutes still. That’s the kākāpō. It does that to people. It does that to me."
+              "en": "Forty minutes still. That’s the kākāpō. It does that to people. It does that to me.",
+              "it": "Quaranta minuti fermi. È il kākāpō. Fa quell’effetto. Lo fa anche a me.",
+              "hy": "Քառասուն րոպե անշարժ։ Կակապոն է։ Այդպես է ազդում։ Ինձ վրա էլ։"
             }
           }
         ]
       },
       "ahead": {
         "tell": {
-          "en": "They begin introducing the birds one by one, by name, very slowly."
+          "en": "They begin introducing the birds one by one, by name, very slowly.",
+          "it": "Comincia a presentare gli uccelli uno a uno, per nome, molto lentamente.",
+          "hy": "Սկսում է թռչուններին մեկ առ մեկ ներկայացնել՝ անունով, շատ դանդաղ։"
         },
         "they": {
-          "en": "This is the kākāpō. Moss green, an owl’s face, the patience of a mountain. And the takahē, blue as deep sky. They hold still. You. Never. Hold. Still."
+          "en": "This is the kākāpō. Moss green, an owl’s face, the patience of a mountain. And the takahē, blue as deep sky. They hold still. You. Never. Hold. Still.",
+          "it": "Questo è il kākāpō. Verde muschio, faccia da gufo, la pazienza di una montagna. E il takahē, blu come il cielo profondo. Loro stanno fermi. Voi. Mai. Fermi.",
+          "hy": "Սա կակապոն է։ Մամռականաչ, բվի դեմք, լեռան համբերություն։ Իսկ տակահեն՝ խոր երկնքի պես կապույտ։ Նրանք անշարժ են։ Դուք։ Երբեք։ Անշարժ։"
         },
         "replies": [
           {
@@ -467,10 +599,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "True. If we stop, we start explaining. Walking is how we avoid wall texts."
+              "en": "True. If we stop, we start explaining. Walking is how we avoid wall texts.",
+              "it": "Vero. Se ci fermiamo, cominciamo a spiegare. Camminiamo per evitare i testi in sala.",
+              "hy": "Ճիշտ է։ Եթե կանգնենք, կսկսենք բացատրել։ Քայլում ենք, որ պատի տեքստերից խուսափենք։"
             },
             "react": {
-              "en": "Walking to avoid explaining. I know that feeling. I made a dark room for it."
+              "en": "Walking to avoid explaining. I know that feeling. I made a dark room for it.",
+              "it": "Camminare per non spiegare. Conosco la sensazione. Per quella ho fatto una sala buia.",
+              "hy": "Քայլել՝ չբացատրելու համար։ Ծանոթ զգացողություն է։ Դրա համար մութ սրահ սարքեցի։"
             }
           },
           {
@@ -480,10 +616,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "A collector told us the takahē outstared them for ten minutes. They never lose staring contests."
+              "en": "A collector told us the takahē outstared them for ten minutes. They never lose staring contests.",
+              "it": "Un collezionista dice che il takahē l’ha battuto a sguardi per dieci minuti. E lui a sguardi non perde mai.",
+              "hy": "Մի կոլեկցիոներ պատմեց, որ տակահեն տասը րոպե նրան հայացքով հաղթել է։ Իսկ ինքը հայացքների մրցույթում երբեք չի պարտվում։"
             },
             "react": {
-              "en": "The takahē never blinks first. Tell them it’s an honour to lose to a takahē."
+              "en": "The takahē never blinks first. Tell them it’s an honour to lose to a takahē.",
+              "it": "Il takahē non sbatte mai le palpebre per primo. Ditegli che perdere con un takahē è un onore.",
+              "hy": "Տակահեն երբեք առաջինը չի թարթում։ Ասեք՝ տակահեին պարտվելը պատիվ է։"
             }
           },
           {
@@ -494,10 +634,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "We’d hold still, but there’s a gondola behind us and it isn’t patient."
+              "en": "We’d hold still, but there’s a gondola behind us and it isn’t patient.",
+              "it": "Staremmo fermi, ma dietro di noi c’è una gondola e non è paziente.",
+              "hy": "Կկանգնեինք, բայց մեր հետևում գոնդոլ կա, ու համբերատար չէ։"
             },
             "react": {
-              "en": "Gondolas are not patient. Birds are. Choose your company."
+              "en": "Gondolas are not patient. Birds are. Choose your company.",
+              "it": "Le gondole non sono pazienti. Gli uccelli sì. Scegliete con chi stare.",
+              "hy": "Գոնդոլները համբերատար չեն։ Թռչունները՝ այո։ Ընտրեք ձեր ընկերակցությունը։"
             }
           },
           {
@@ -508,17 +652,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Two birds introduced and we’re still in the street. Are we meeting all seventeen?"
+              "en": "Two birds introduced and we’re still in the street. Are we meeting all seventeen?",
+              "it": "Due uccelli presentati e siamo ancora in strada. Li conosceremo tutti e diciassette?",
+              "hy": "Երկու թռչուն ներկայացվեց, ու մենք դեռ փողոցում ենք։ Տասնյոթի՞ն էլ ենք ծանոթանալու։"
             },
             "react": {
-              "en": "Yes. Slowly. Each one. That is the work. … Fine. Five. We’ll meet five."
+              "en": "Yes. Slowly. Each one. That is the work. … Fine. Five. We’ll meet five.",
+              "it": "Sì. Piano. Uno per uno. È questa l’opera. … Va bene. Cinque. Ne conosceremo cinque.",
+              "hy": "Այո։ Դանդաղ։ Ամեն մեկին։ Գործն այդ է։ … Լավ։ Հինգ։ Հինգին կծանոթանանք։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "Shall we ask? Who here stood a whole minute in front of one bird? Lovely. And who stood a whole minute in front of the walk? Ah. It had already gone."
+          "en": "Shall we ask? Who here stood a whole minute in front of one bird? Lovely. And who stood a whole minute in front of the walk? Ah. It had already gone.",
+          "it": "Chiediamo? Chi qui è rimasto un minuto intero davanti a un uccello? Bene. E chi è rimasto un minuto intero davanti alla passeggiata? Ah. Era già passata.",
+          "hy": "Հարցնե՞նք։ Ո՞վ է մի ամբողջ րոպե կանգնել մեկ թռչունի առաջ։ Հրաշալի է։ Իսկ ո՞վ է մի ամբողջ րոպե կանգնել զբոսանքի առաջ։ Ա՜։ Այն արդեն անցել էր։"
         },
         "replies": [
           {
@@ -529,10 +679,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "And who remembers which bird? Not the frame colour. The bird."
+              "en": "And who remembers which bird? Not the frame colour. The bird.",
+              "it": "E chi si ricorda quale uccello? Non il colore della cornice. L’uccello.",
+              "hy": "Իսկ ո՞վ է հիշում՝ որ թռչունը։ Ոչ թե շրջանակի գույնը։ Թռչունը։"
             },
             "react": {
-              "en": "The frame colour was chosen for its bird. Try again. Hint: pink."
+              "en": "The frame colour was chosen for its bird. Try again. Hint: pink.",
+              "it": "Il colore della cornice è scelto per il suo uccello. Riprovate. Indizio: rosa.",
+              "hy": "Շրջանակի գույնն ընտրված է իր թռչունի համար։ Նորից փորձեք։ Հուշում՝ վարդագույն։"
             }
           },
           {
@@ -543,10 +697,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "It had gone. That’s the trick. You remember what leaves."
+              "en": "It had gone. That’s the trick. You remember what leaves.",
+              "it": "Era passata. È questo il trucco. Ci si ricorda di ciò che se ne va.",
+              "hy": "Անցել էր։ Գաղտնիքն այդ է։ Հիշում ես այն, ինչ հեռանում է։"
             },
             "react": {
-              "en": "Then come back slowly next time. We’ll all remember better."
+              "en": "Then come back slowly next time. We’ll all remember better.",
+              "it": "Allora la prossima volta tornate piano. Ricorderemo tutti meglio.",
+              "hy": "Ուրեմն հաջորդ անգամ դանդաղ վերադարձեք։ Բոլորս ավելի լավ կհիշենք։"
             }
           },
           {
@@ -556,10 +714,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "A whole minute with one bird. Every curator in Venice dreams of that dwell time."
+              "en": "A whole minute with one bird. Every curator in Venice dreams of that dwell time.",
+              "it": "Un minuto intero con un solo uccello. Ogni curatore a Venezia sogna un tempo di permanenza così.",
+              "hy": "Մի ամբողջ րոպե մեկ թռչունի հետ։ Վենետիկի ամեն համադրող այդպիսի մնալու ժամանակի մասին է երազում։"
             },
             "react": {
-              "en": "Dwell time. Such a museum word. The birds would say you stayed because you were welcome."
+              "en": "Dwell time. Such a museum word. The birds would say you stayed because you were welcome.",
+              "it": "Tempo di permanenza. Che parola da museo. Gli uccelli direbbero che siete rimasti perché eravate i benvenuti.",
+              "hy": "Մնալու ժամանակ։ Ինչ թանգարանային բառ է։ Թռչունները կասեին՝ մնացիք, որովհետև ձեզ սիրով էին ընդունում։"
             }
           }
         ]
@@ -569,7 +731,9 @@
       "move": "introduce",
       "even": {
         "they": {
-          "en": "You must meet our neighbours. We share the Pietà with Zimbabwe. They talk neuroplasticity at breakfast. Lovely. Very lively. Do you have neighbours?"
+          "en": "You must meet our neighbours. We share the Pietà with Zimbabwe. They talk neuroplasticity at breakfast. Lovely. Very lively. Do you have neighbours?",
+          "it": "Dovete conoscere i nostri vicini. Dividiamo la Pietà con lo Zimbabwe. A colazione parlano di neuroplasticità. Delizioso. Molto vivace. Voi avete vicini?",
+          "hy": "Պետք է ծանոթանաք մեր հարևաններին։ Պիետան կիսում ենք Զիմբաբվեի հետ։ Նախաճաշին նեյրոպլաստիկության մասին են խոսում։ Հաճելի է։ Շատ աշխույժ։ Դուք հարևաններ ունե՞ք։"
         },
         "replies": [
           {
@@ -580,10 +744,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "We share the Arsenale with everyone. A curator there asked us to introduce you, actually."
+              "en": "We share the Arsenale with everyone. A curator there asked us to introduce you, actually.",
+              "it": "Noi dividiamo l’Arsenale con tutti. Anzi, un curatore lì ci ha chiesto di presentarvi.",
+              "hy": "Մենք Արսենալեն կիսում ենք բոլորի հետ։ Ի դեպ, այնտեղ մի համադրող խնդրեց ձեզ ծանոթացնել։"
             },
             "react": {
-              "en": "To me? Which one? No, tell me later. Softly. In the dark room."
+              "en": "To me? Which one? No, tell me later. Softly. In the dark room.",
+              "it": "A me? Chi? No, ditemelo dopo. Piano. Nella sala buia.",
+              "hy": "Ի՞նձ։ Ո՞ր մեկը։ Ոչ, հետո ասեք։ Կամաց։ Մութ սրահում։"
             }
           },
           {
@@ -593,10 +761,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Our neighbours are a boatyard. They talk about varnish at breakfast."
+              "en": "Our neighbours are a boatyard. They talk about varnish at breakfast.",
+              "it": "I nostri vicini sono un cantiere navale. A colazione parlano di vernice.",
+              "hy": "Մեր հարևանները նավաշինարան են։ Նախաճաշին լաքի մասին են խոսում։"
             },
             "react": {
-              "en": "Varnish is a lovely subject. Very glossy. Very patient."
+              "en": "Varnish is a lovely subject. Very glossy. Very patient.",
+              "it": "La vernice è un argomento delizioso. Molto lucido. Molto paziente.",
+              "hy": "Լաքը հրաշալի թեմա է։ Շատ փայլուն։ Շատ համբերատար։"
             }
           },
           {
@@ -607,20 +779,28 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "We don’t do breakfast. We’re out by seven, while your birds are still sitting."
+              "en": "We don’t do breakfast. We’re out by seven, while your birds are still sitting.",
+              "it": "Noi non facciamo colazione. Alle sette siamo fuori, mentre i vostri uccelli stanno ancora posando.",
+              "hy": "Մենք չենք նախաճաշում։ Յոթին արդեն դրսում ենք, երբ ձեր թռչունները դեռ բնորդի պես նստած են։"
             },
             "react": {
-              "en": "The birds are ALWAYS sitting. That is portraiture. You make it sound lazy."
+              "en": "The birds are ALWAYS sitting. That is portraiture. You make it sound lazy.",
+              "it": "Gli uccelli posano SEMPRE. È questo il ritratto. Lo fate sembrare pigrizia.",
+              "hy": "Թռչունները ՄԻՇՏ են նստած։ Դիմանկարն այդ է։ Դուք դա ծուլության տեղ եք դնում։"
             }
           }
         ]
       },
       "ahead": {
         "tell": {
-          "en": "They start explaining every frame colour, from the first rose to the last teal."
+          "en": "They start explaining every frame colour, from the first rose to the last teal.",
+          "it": "Comincia a spiegare ogni colore delle cornici, dal primo rosa all’ultimo verde acqua.",
+          "hy": "Սկսում է բացատրել շրջանակների ամեն գույնը՝ առաջին վարդագույնից մինչև վերջին փիրուզագույնը։"
         },
         "they": {
-          "en": "And you must meet the frames. The rose is from Dante’s Paradise. The teal, a southern sky. The blue, a northern one. Two hemispheres, one room."
+          "en": "And you must meet the frames. The rose is from Dante’s Paradise. The teal, a southern sky. The blue, a northern one. Two hemispheres, one room.",
+          "it": "E dovete conoscere le cornici. Il rosa viene dal Paradiso di Dante. Il verde acqua, un cielo australe. L’azzurro, uno boreale. Due emisferi, una sala.",
+          "hy": "Եվ պետք է ծանոթանաք շրջանակներին։ Վարդագույնը Դանթեի Դրախտից է։ Փիրուզագույնը՝ հարավային երկինք։ Կապույտը՝ հյուսիսային։ Երկու կիսագունդ, մեկ սրահ։"
         },
         "replies": [
           {
@@ -630,10 +810,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Two hemispheres in one room. We can’t even get two units through one door."
+              "en": "Two hemispheres in one room. We can’t even get two units through one door.",
+              "it": "Due emisferi in una sala. Noi non riusciamo a far passare due elementi da una porta.",
+              "hy": "Երկու կիսագունդ մեկ սրահում։ Մենք երկու միավոր մեկ դռնով չենք կարողանում անցկացնել։"
             },
             "react": {
-              "en": "It took a great deal of planning. And a great deal of dark."
+              "en": "It took a great deal of planning. And a great deal of dark.",
+              "it": "C’è voluta parecchia pianificazione. E parecchio buio.",
+              "hy": "Շատ պլանավորում պահանջվեց։ Եվ շատ մթություն։"
             }
           },
           {
@@ -643,10 +827,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "We only have one hemisphere. And it’s mostly the Arsenale."
+              "en": "We only have one hemisphere. And it’s mostly the Arsenale.",
+              "it": "Noi abbiamo un emisfero solo. Ed è quasi tutto Arsenale.",
+              "hy": "Մենք միայն մեկ կիսագունդ ունենք։ Ու դա հիմնականում Արսենալեն է։"
             },
             "react": {
-              "en": "One hemisphere is enough to start with. I started with black and white."
+              "en": "One hemisphere is enough to start with. I started with black and white.",
+              "it": "Un emisfero basta per cominciare. Io ho cominciato col bianco e nero.",
+              "hy": "Սկսելու համար մեկ կիսագունդը բավական է։ Ես սկսեցի սև-սպիտակից։"
             }
           },
           {
@@ -656,10 +844,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Dante’s pink? We thought it was flamingo."
+              "en": "Dante’s pink? We thought it was flamingo.",
+              "it": "Il rosa di Dante? Pensavamo fosse fenicottero.",
+              "hy": "Դանթեի վարդագո՞ւյնը։ Կարծում էինք՝ ֆլամինգո է։"
             },
             "react": {
-              "en": "The flamingo is a fine bird. Not one of ours. But a fine bird."
+              "en": "The flamingo is a fine bird. Not one of ours. But a fine bird.",
+              "it": "Il fenicottero è un bell’uccello. Non è dei nostri. Ma è un bell’uccello.",
+              "hy": "Ֆլամինգոն լավ թռչուն է։ Մերոնցից չէ։ Բայց լավ թռչուն է։"
             }
           },
           {
@@ -670,17 +862,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "We came to meet the birds and you’re introducing the frames."
+              "en": "We came to meet the birds and you’re introducing the frames.",
+              "it": "Siamo venuti a conoscere gli uccelli e voi ci presentate le cornici.",
+              "hy": "Եկել էինք թռչուններին ծանոթանալու, իսկ դուք շրջանակներն եք ներկայացնում։"
             },
             "react": {
-              "en": "You’re right. Forgive me. The frames are for us. The birds don’t need them."
+              "en": "You’re right. Forgive me. The frames are for us. The birds don’t need them.",
+              "it": "Avete ragione. Perdonatemi. Le cornici sono per noi. Agli uccelli non servono.",
+              "hy": "Ճիշտ եք։ Ներեցեք։ Շրջանակները մեզ համար են։ Թռչուններին պետք չեն։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "You see? Everyone wants to meet the birds. I could introduce you, walkers. They’re very good with visitors. They just need you to be still."
+          "en": "You see? Everyone wants to meet the birds. I could introduce you, walkers. They’re very good with visitors. They just need you to be still.",
+          "it": "Visto? Tutti vogliono conoscere gli uccelli. Potrei presentarveli, camminatori. Sono bravissimi con i visitatori. Basta che stiate fermi.",
+          "hy": "Տեսնո՞ւմ եք։ Բոլորն ուզում են թռչուններին ծանոթանալ։ Կարող եմ ձեզ ծանոթացնել, քայլողներ։ Նրանք շատ լավ են ընդունում այցելուներին։ Միայն թե անշարժ մնաք։"
         },
         "replies": [
           {
@@ -691,10 +889,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "We’d love that. We’ll leave the Cross at the gate. It can be still on its own."
+              "en": "We’d love that. We’ll leave the Cross at the gate. It can be still on its own.",
+              "it": "Ci piacerebbe. Lasciamo la Croce al cancello. Sa stare ferma da sola.",
+              "hy": "Սիրով։ Խաչը կթողնենք դարպասի մոտ։ Ինքն էլ կարող է անշարժ մնալ։"
             },
             "react": {
-              "en": "Good. A Cross at the gate, resting. That’s a portrait too. I might photograph it."
+              "en": "Good. A Cross at the gate, resting. That’s a portrait too. I might photograph it.",
+              "it": "Bene. Una Croce al cancello, a riposo. Anche quello è un ritratto. Potrei fotografarla.",
+              "hy": "Լավ է։ Խաչը դարպասի մոտ՝ հանգստանալիս։ Դա էլ է դիմանկար։ Գուցե լուսանկարեմ։"
             }
           },
           {
@@ -704,10 +906,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "A collector already introduced us. They said the kākāpō has better posture than their board."
+              "en": "A collector already introduced us. They said the kākāpō has better posture than their board.",
+              "it": "Un collezionista ce li ha già presentati. Dice che il kākāpō sta più dritto del suo consiglio d’amministrazione.",
+              "hy": "Մի կոլեկցիոներ արդեն ծանոթացրեց։ Ասում է՝ կակապոյի կեցվածքն իր տնօրենների խորհրդից լավն է։"
             },
             "react": {
-              "en": "Every bird has better posture than a board. That’s why I photograph birds."
+              "en": "Every bird has better posture than a board. That’s why I photograph birds.",
+              "it": "Ogni uccello sta più dritto di un consiglio d’amministrazione. Per questo fotografo uccelli.",
+              "hy": "Ամեն թռչունի կեցվածքն ավելի լավն է, քան ցանկացած խորհրդինը։ Դրա համար եմ թռչուններ լուսանկարում։"
             }
           },
           {
@@ -718,10 +924,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "We can be still. We just can’t stay."
+              "en": "We can be still. We just can’t stay.",
+              "it": "Fermi sappiamo stare. È restare che non ci riesce.",
+              "hy": "Անշարժ կարող ենք մնալ։ Մնալ չենք կարող։"
             },
             "react": {
-              "en": "Still, but not staying. Like a migration. I know a few birds like that."
+              "en": "Still, but not staying. Like a migration. I know a few birds like that.",
+              "it": "Fermi, ma senza restare. Come una migrazione. Conosco qualche uccello così.",
+              "hy": "Անշարժ, բայց չմնալով։ Չվի պես։ Մի քանի այդպիսի թռչուն գիտեմ։"
             }
           }
         ]
@@ -731,7 +941,9 @@
       "move": "confide",
       "even": {
         "they": {
-          "en": "Between us. The room is so dark that people go round the wrong way and meet the last bird first. It’s fine. Birds don’t mind. What do people get wrong with you?"
+          "en": "Between us. The room is so dark that people go round the wrong way and meet the last bird first. It’s fine. Birds don’t mind. What do people get wrong with you?",
+          "it": "Detto tra noi. La sala è così buia che la gente gira dalla parte sbagliata e incontra prima l’ultimo uccello. Va bene. Agli uccelli non importa. Con voi la gente cosa sbaglia?",
+          "hy": "Մեր մեջ ասած։ Սրահն այնքան մութ է, որ մարդիկ սխալ կողմով են պտտվում ու առաջինը վերջին թռչունին հանդիպում։ Ոչինչ։ Թռչունները դեմ չեն։ Իսկ ձեր դեպքում մարդիկ ինչո՞ւմ են սխալվում։"
         },
         "replies": [
           {
@@ -742,10 +954,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "They think the walk is over when we stop for coffee. It isn’t. Coffee is a chapter."
+              "en": "They think the walk is over when we stop for coffee. It isn’t. Coffee is a chapter.",
+              "it": "Pensano che la passeggiata sia finita quando ci fermiamo per un caffè. Non lo è. Il caffè è un capitolo.",
+              "hy": "Կարծում են՝ զբոսանքն ավարտվեց, երբ սուրճի համար կանգ ենք առնում։ Չէ։ Սուրճը գլուխ է։"
             },
             "react": {
-              "en": "Coffee is a chapter. I like that. Every long story needs somewhere to sit."
+              "en": "Coffee is a chapter. I like that. Every long story needs somewhere to sit.",
+              "it": "Il caffè è un capitolo. Mi piace. Ogni storia lunga ha bisogno di un posto per sedersi.",
+              "hy": "Սուրճը գլուխ է։ Դուր է գալիս։ Ամեն երկար պատմության նստելու տեղ է պետք։"
             }
           },
           {
@@ -756,10 +972,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "They think the Cross is the queue for the Pietà. They follow us for twenty minutes."
+              "en": "They think the Cross is the queue for the Pietà. They follow us for twenty minutes.",
+              "it": "Pensano che la Croce sia la coda per la Pietà. Ci seguono per venti minuti.",
+              "hy": "Կարծում են՝ Խաչը Պիետայի հերթն է։ Քսան րոպե մեր հետևից գալիս են։"
             },
             "react": {
-              "en": "Then you bring me visitors. Very kind. Accidentally. Thank you."
+              "en": "Then you bring me visitors. Very kind. Accidentally. Thank you.",
+              "it": "Allora mi portate visitatori. Gentilissimi. Per sbaglio. Grazie.",
+              "hy": "Ուրեմն ինձ այցելուներ եք բերում։ Շատ բարի եք։ Պատահաբար։ Շնորհակալություն։"
             }
           },
           {
@@ -769,20 +989,28 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Nothing. A walk is very hard to get wrong."
+              "en": "Nothing. A walk is very hard to get wrong.",
+              "it": "Niente. Una passeggiata è difficilissima da sbagliare.",
+              "hy": "Ոչինչ։ Զբոսանքում սխալվելը շատ դժվար է։"
             },
             "react": {
-              "en": "Oh, people get walking wrong all the time. You’re doing it with a very big Cross."
+              "en": "Oh, people get walking wrong all the time. You’re doing it with a very big Cross.",
+              "it": "Oh, la gente sbaglia a camminare in continuazione. Voi lo fate con una Croce enorme.",
+              "hy": "Օ՜, մարդիկ անընդհատ սխալ են քայլում։ Դուք դա անում եք մի հսկա Խաչով։"
             }
           }
         ]
       },
       "ahead": {
         "tell": {
-          "en": "Their voice drops to the room’s hush, though the room is a block away."
+          "en": "Their voice drops to the room’s hush, though the room is a block away.",
+          "it": "La voce scende al silenzio della sala, anche se la sala è a un isolato di distanza.",
+          "hy": "Ձայնն իջնում է սրահի լռության չափ, թեև սրահը մի թաղամաս հեռու է։"
         },
         "they": {
-          "en": "Honestly? People say it’s beautiful, like a catalogue. A gorgeous catalogue. As if gorgeous meant safe. Has anyone ever called your walk… safe?"
+          "en": "Honestly? People say it’s beautiful, like a catalogue. A gorgeous catalogue. As if gorgeous meant safe. Has anyone ever called your walk… safe?",
+          "it": "Sinceramente? Dicono che è bello, come un catalogo. Un catalogo stupendo. Come se stupendo volesse dire innocuo. Qualcuno ha mai chiamato la vostra passeggiata… innocua?",
+          "hy": "Անկեղծ ասա՞ծ։ Ասում են՝ գեղեցիկ է, կատալոգի պես։ Հիասքանչ կատալոգ։ Կարծես հիասքանչը նշանակում է անվտանգ։ Որևէ մեկը ձեր զբոսանքը երբևէ… անվտանգ անվանե՞լ է։"
         },
         "replies": [
           {
@@ -793,10 +1021,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Never. Somebody always nearly loses a toe. Safe would be lovely."
+              "en": "Never. Somebody always nearly loses a toe. Safe would be lovely.",
+              "it": "Mai. C’è sempre qualcuno che rischia un dito del piede. Innocua sarebbe bello.",
+              "hy": "Երբեք։ Միշտ մեկը քիչ է մնում ոտքի մատը կորցնի։ Անվտանգը հրաշալի կլիներ։"
             },
             "react": {
-              "en": "Ha. Let’s swap. One week. You get safe, I get the toe."
+              "en": "Ha. Let’s swap. One week. You get safe, I get the toe.",
+              "it": "Ah. Facciamo cambio. Una settimana. Voi avete l’innocuo, io il dito.",
+              "hy": "Հա։ Փոխանակվենք։ Մեկ շաբաթով։ Ձեզ՝ անվտանգը, ինձ՝ մատը։"
             }
           },
           {
@@ -806,10 +1038,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Gorgeous is never safe. Ask anyone who’s tried to photograph a gondolier."
+              "en": "Gorgeous is never safe. Ask anyone who’s tried to photograph a gondolier.",
+              "it": "Stupendo non è mai innocuo. Chiedete a chiunque abbia provato a fotografare un gondoliere.",
+              "hy": "Հիասքանչը երբեք անվտանգ չէ։ Հարցրեք ցանկացածին, ով փորձել է գոնդոլավարին լուսանկարել։"
             },
             "react": {
-              "en": "Ha. Gondoliers. They look straight back at you too. Very birdlike."
+              "en": "Ha. Gondoliers. They look straight back at you too. Very birdlike.",
+              "it": "Ah. I gondolieri. Anche loro ricambiano lo sguardo. Molto da uccelli.",
+              "hy": "Հա։ Գոնդոլավարներ։ Նրանք էլ են ուղիղ հետ նայում։ Շատ թռչնային է։"
             }
           },
           {
@@ -820,10 +1056,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "A gorgeous catalogue. Most of us only get a stapled one."
+              "en": "A gorgeous catalogue. Most of us only get a stapled one.",
+              "it": "Un catalogo stupendo. Quasi tutti noi ne abbiamo uno con le graffette.",
+              "hy": "Հիասքանչ կատալոգ։ Մեզնից շատերին միայն կարած կատալոգ է բաժին հասնում։"
             },
             "react": {
-              "en": "Stapled is honest. Gorgeous is work. Both are paper. Both are fine."
+              "en": "Stapled is honest. Gorgeous is work. Both are paper. Both are fine.",
+              "it": "Le graffette sono oneste. Lo stupendo è fatica. Entrambi carta. Vanno bene entrambi.",
+              "hy": "Կարածն ազնիվ է։ Հիասքանչը աշխատանք է։ Երկուսն էլ թուղթ են։ Երկուսն էլ լավ են։"
             }
           },
           {
@@ -834,17 +1074,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You said ‘gorgeous’ like an accusation. Who said it?"
+              "en": "You said ‘gorgeous’ like an accusation. Who said it?",
+              "it": "Avete detto «stupendo» come un’accusa. Chi l’ha detto?",
+              "hy": "«Հիասքանչ» ասացիք մեղադրանքի պես։ Ո՞վ ասաց։"
             },
             "react": {
-              "en": "A friend. A good friend. I’ve forgiven them. Mostly."
+              "en": "A friend. A good friend. I’ve forgiven them. Mostly.",
+              "it": "Una persona amica. Molto amica. Ho perdonato. Quasi del tutto.",
+              "hy": "Մի ընկեր։ Լավ ընկեր։ Ներել եմ։ Հիմնականում։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "Since we’re all friends here. They’re inside, in the dark, being looked at. You’re out here, in the sun, being looked at. Which is harder, do you think?"
+          "en": "Since we’re all friends here. They’re inside, in the dark, being looked at. You’re out here, in the sun, being looked at. Which is harder, do you think?",
+          "it": "Visto che qui siamo tutti amici. Loro sono dentro, al buio, a farsi guardare. Voi siete qui fuori, al sole, a farvi guardare. Cosa è più difficile, secondo voi?",
+          "hy": "Քանի որ այստեղ բոլորս ընկերներ ենք։ Նրանք ներսում են՝ մթության մեջ, ու իրենց նայում են։ Դուք այստեղ եք՝ արևի տակ, ու ձեզ են նայում։ Ձեր կարծիքով՝ ո՞րն է ավելի դժվար։"
         },
         "replies": [
           {
@@ -855,10 +1101,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Ours, honestly. In the dark nobody sees the plaster dust on us."
+              "en": "Ours, honestly. In the dark nobody sees the plaster dust on us.",
+              "it": "Il nostro, sinceramente. Al buio nessuno vede il gesso che abbiamo addosso.",
+              "hy": "Մերը, անկեղծ ասած։ Մթության մեջ ոչ ոք չի տեսնում մեզ վրայի գիպսի փոշին։"
             },
             "react": {
-              "en": "In the dark, everyone is dusty. That’s the kindness of a dark room."
+              "en": "In the dark, everyone is dusty. That’s the kindness of a dark room.",
+              "it": "Al buio siamo tutti impolverati. È la gentilezza di una sala buia.",
+              "hy": "Մթության մեջ բոլորն են փոշոտ։ Մութ սրահի բարությունն այդ է։"
             }
           },
           {
@@ -868,10 +1118,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "A collector asked if the Cross could stand in their hallway. We said only if it can look back."
+              "en": "A collector asked if the Cross could stand in their hallway. We said only if it can look back.",
+              "it": "Un collezionista ha chiesto se la Croce potrebbe stare nel suo corridoio. Abbiamo detto solo se può ricambiare lo sguardo.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ Խաչը կարո՞ղ է իր միջանցքում կանգնել։ Ասացինք՝ միայն եթե կարող է հետ նայել։"
             },
             "react": {
-              "en": "Only if it can look back. Good. That’s my one rule too."
+              "en": "Only if it can look back. Good. That’s my one rule too.",
+              "it": "Solo se può ricambiare lo sguardo. Bene. È anche la mia unica regola.",
+              "hy": "Միայն եթե կարող է հետ նայել։ Լավ է։ Դա իմ միակ կանոնն էլ է։"
             }
           },
           {
@@ -882,10 +1136,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "The sun. Your birds don’t need sunscreen."
+              "en": "The sun. Your birds don’t need sunscreen.",
+              "it": "Il sole. Ai vostri uccelli non serve la crema solare.",
+              "hy": "Արևը։ Ձեր թռչուններին արևապաշտպան քսուք պետք չէ։"
             },
             "react": {
-              "en": "They need darkness, which is much harder to buy. Believe me."
+              "en": "They need darkness, which is much harder to buy. Believe me.",
+              "it": "Hanno bisogno del buio, che è molto più difficile da comprare. Credetemi.",
+              "hy": "Նրանց մթություն է պետք, որը շատ ավելի դժվար է գնել։ Հավատացեք։"
             }
           }
         ]
@@ -894,22 +1152,34 @@
   ],
   "end": {
     "both": {
-      "en": "The crowd follows the Cross and they follow the crowd, at a bird’s pace. To Aram: “Come and meet them. Bring the students. Bring no noise.”"
+      "en": "The crowd follows the Cross and they follow the crowd, at a bird’s pace. To Aram: “Come and meet them. Bring the students. Bring no noise.”",
+      "it": "La folla segue la Croce e la Nuova Zelanda segue la folla, a passo d’uccello. Ad Aram: «Venite a conoscerli. Portate gli studenti. Non portate rumore.»",
+      "hy": "Ամբոխը հետևում է Խաչին, իսկ նա՝ ամբոխին՝ թռչունի քայլքով։ Արամին՝ «Եկեք ծանոթացեք նրանց։ Ուսանողներին բերեք։ Աղմուկ մի բերեք»։"
     },
     "friends": {
-      "en": "The crowd drifts back through the iron gate. They don’t. “Come at closing. The frames glow longer then. I’ll introduce you.”"
+      "en": "The crowd drifts back through the iron gate. They don’t. “Come at closing. The frames glow longer then. I’ll introduce you.”",
+      "it": "La folla torna pian piano oltre il cancello di ferro. La Nuova Zelanda no. «Venite alla chiusura. Allora le cornici brillano più a lungo. Ve li presento.»",
+      "hy": "Ամբոխը կամաց վերադառնում է երկաթե դարպասից ներս։ Նա՝ ոչ։ «Եկեք փակվելու ժամին։ Այդ ժամին շրջանակներն ավելի երկար են փայլում։ Կծանոթացնեմ»։"
     },
     "room": {
-      "en": "The crowd is yours. They watch it go from the gate, perfectly still, like a two-metre portrait of mild annoyance."
+      "en": "The crowd is yours. They watch it go from the gate, perfectly still, like a two-metre portrait of mild annoyance.",
+      "it": "La folla è vostra. La Nuova Zelanda la guarda andare dal cancello, immobile, come un ritratto di due metri di lieve irritazione.",
+      "hy": "Ամբոխը ձերն է։ Նա դարպասից նայում է, թե ինչպես է այն հեռանում՝ կատարելապես անշարժ, ինչպես թեթև նեղսրտության երկու մետրանոց դիմանկար։"
     },
     "cold": {
-      "en": "They go back into the dark without a word. You’ve made a rival who never blinks first."
+      "en": "They go back into the dark without a word. You’ve made a rival who never blinks first.",
+      "it": "La Nuova Zelanda torna nel buio senza una parola. Ora avete una rivalità che non abbassa mai lo sguardo per prima.",
+      "hy": "Նա առանց մի բառի վերադառնում է մթության մեջ։ Դուք մրցակից ձեռք բերեցիք, որ երբեք առաջինը չի թարթում։"
     },
     "lost": {
-      "en": "They lead all twelve through the gate into the dark, where seventeen birds look back at them. Nobody looks back at you."
+      "en": "They lead all twelve through the gate into the dark, where seventeen birds look back at them. Nobody looks back at you.",
+      "it": "La Nuova Zelanda porta tutti e dodici oltre il cancello, nel buio, dove diciassette uccelli ricambiano lo sguardo. Nessuno si volta verso di voi.",
+      "hy": "Նա տասներկուսին էլ դարպասով տանում է մթության մեջ, ուր տասնյոթ թռչուն հետ են նայում նրանց։ Ոչ ոք ձեզ հետ չի նայում։"
     },
     "draw": {
-      "en": "A vaporetto pulls in at San Zaccaria. Everyone turns. The conversation is over; nobody won, and nobody stood still."
+      "en": "A vaporetto pulls in at San Zaccaria. Everyone turns. The conversation is over; nobody won, and nobody stood still.",
+      "it": "Un vaporetto attracca a San Zaccaria. Tutti si voltano. La conversazione è finita: non ha vinto nessuno, e nessuno è stato fermo.",
+      "hy": "Մի վապորետտո կառանում է Սան Զաքարիայում։ Բոլորը շրջվում են։ Զրույցն ավարտվեց՝ ոչ ոք չհաղթեց, ու ոչ ոք անշարժ չմնաց։"
     }
   }
 }

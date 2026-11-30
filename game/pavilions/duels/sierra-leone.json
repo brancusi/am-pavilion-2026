@@ -2,279 +2,279 @@
   "id": "sierra-leone",
   "version": 2,
   "note": "Gracious, inclusive, slightly formal debut hosts (the curators, Sandro Orlandi Stagl and Willy Montini) who talk ‘vital processes’, ‘dialogue’, ‘non-hierarchical’ and never rank one work above another; rattled, they introduce another artist instead of answering and insist every seat is equal. Jokes stay on hosting, the art school, sixteen artists and the chairs; never the commissioner, the artists’ nationalities, or medicine and health.",
-  "where": { "en": "Outside the Sierra Leone Pavilion, at the art school by the Carmini" },
-  "intro": { "en": "the Sierra Leone Pavilion’s two curators" },
+  "where": { "en": "Outside the Sierra Leone Pavilion, at the art school by the Carmini", "it": "Davanti al Padiglione Sierra Leone, alla scuola d’arte dei Carmini", "hy": "Սիերա Լեոնեի տաղավարի դիմաց՝ Կարմինիի մոտ, արվեստի դպրոցում" },
+  "intro": { "en": "the Sierra Leone Pavilion’s two curators", "it": "la curatela del Padiglione Sierra Leone", "hy": "Սիերա Լեոնեի տաղավարի երկու համադրողները" },
   "crowd": ["tourist","tourist","tourist","influencer","influencer","critic","critic","student","student","student","collector","curator"],
   "stages": [
     {
       "move": "welcome",
       "even": {
-        "they": { "en": "Welcome, welcome. Please, sit. Any chair. In this pavilion no seat is better than another. We are the hosts, you are our guests. So is the Cross." },
+        "they": { "en": "Welcome, welcome. Please, sit. Any chair. In this pavilion no seat is better than another. We are the hosts, you are our guests. So is the Cross.", "it": "Benvenuti, benvenuti. Prego, sedetevi. Una sedia qualsiasi. In questo padiglione nessun posto vale più di un altro. Noi siamo i padroni di casa, voi i nostri ospiti. Anche la Croce.", "hy": "Բարի գալուստ, բարի գալուստ։ Խնդրեմ, նստեք։ Ցանկացած աթոռ։ Այս տաղավարում ոչ մի տեղ մյուսից լավը չէ։ Մենք տանտերերն ենք, դուք՝ մեր հյուրերը։ Խաչն էլ։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
-            "text": { "en": "It doesn’t feel like a debut. It feels like you’ve been hosting for years." },
-            "react": { "en": "Thank you. We arrived as hosts, not newcomers. It saves a great deal on nerves." } },
+            "text": { "en": "It doesn’t feel like a debut. It feels like you’ve been hosting for years.", "it": "Non sembra un debutto. Sembra che facciate gli onori di casa da anni.", "hy": "Դեբյուտի տպավորություն չի թողնում։ Կարծես տարիներ է՝ հյուր եք ընդունում։" },
+            "react": { "en": "Thank you. We arrived as hosts, not newcomers. It saves a great deal on nerves.", "it": "Grazie. Siamo arrivati da padroni di casa, non da esordienti. Si risparmia parecchio sui nervi.", "hy": "Շնորհակալություն։ Եկանք որպես տանտերեր, ոչ թե նորեկներ։ Նյարդերի մեծ խնայողություն է։" } },
           { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
-            "text": { "en": "Any chair? Even the teacher’s?" },
-            "react": { "en": "Especially the teacher’s. It’s a school. Someone has to sit there and pretend." } },
+            "text": { "en": "Any chair? Even the teacher’s?", "it": "Qualsiasi sedia? Anche quella del prof?", "hy": "Ցանկացա՞ծ աթոռ։ Նույնիսկ ուսուցչի՞նը։" },
+            "react": { "en": "Especially the teacher’s. It’s a school. Someone has to sit there and pretend.", "it": "Soprattutto quella del professore. È una scuola. Qualcuno deve sedersi lì e fingere.", "hy": "Հատկապես ուսուցչինը։ Դպրոց է։ Ինչ-որ մեկը պետք է այնտեղ նստի ու ձևացնի։" } },
           { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
-            "text": { "en": "We’ll stand. The Cross doesn’t sit." },
-            "react": { "en": "Then it can lean. Leaning is a form of sitting. Non-hierarchical." } }
+            "text": { "en": "We’ll stand. The Cross doesn’t sit.", "it": "Restiamo in piedi. La Croce non si siede.", "hy": "Կանգնած կմնանք։ Խաչը չի նստում։" },
+            "react": { "en": "Then it can lean. Leaning is a form of sitting. Non-hierarchical.", "it": "Allora può appoggiarsi. Appoggiarsi è una forma di seduta. Non gerarchica.", "hy": "Ուրեմն կարող է հենվել։ Հենվելը նստելու ձև է։ Ոչ հիերարխիկ։" } }
         ]
       }
     },
     {
       "move": "introduce",
       "even": {
-        "they": { "en": "Before anything, you must meet the artists. All sixteen. Three continents, one school. This is artist one. Artist two is by the window. Shall we begin?" },
+        "they": { "en": "Before anything, you must meet the artists. All sixteen. Three continents, one school. This is artist one. Artist two is by the window. Shall we begin?", "it": "Prima di tutto, dovete conoscere gli artisti. Tutti e sedici. Tre continenti, una scuola. Ecco l’artista numero uno. Il numero due è vicino alla finestra. Cominciamo?", "hy": "Ամենից առաջ պետք է ծանոթանաք արվեստագետներին։ Բոլոր տասնվեցին։ Երեք մայրցամաք, մեկ դպրոց։ Ահա առաջին արվեստագետը։ Երկրորդը պատուհանի մոտ է։ Սկսե՞նք։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
-            "text": { "en": "Please. Our curator wants to meet all sixteen. They brought a notebook." },
-            "react": { "en": "Wonderful. Sixteen pages. One each. Equal margins." } },
+            "text": { "en": "Please. Our curator wants to meet all sixteen. They brought a notebook.", "it": "Prego. La nostra curatela vuole conoscerli tutti e sedici. Ha portato un quaderno.", "hy": "Խնդրեմ։ Մեր համադրողն ուզում է բոլոր տասնվեցին ճանաչել։ Տետր է բերել։" },
+            "react": { "en": "Wonderful. Sixteen pages. One each. Equal margins.", "it": "Meraviglioso. Sedici pagine. Una a testa. Margini uguali.", "hy": "Հրաշալի է։ Տասնվեց էջ։ Ամեն մեկին՝ մեկը։ Հավասար լուսանցքներ։" } },
           { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
-            "text": { "en": "We have a walk at four." },
-            "react": { "en": "Then we’ll go quickly. Sixteen artists in forty minutes. It’s a school. We have a bell." } },
+            "text": { "en": "We have a walk at four.", "it": "Alle quattro si cammina.", "hy": "Ժամը չորսին զբոսանք ունենք։" },
+            "react": { "en": "Then we’ll go quickly. Sixteen artists in forty minutes. It’s a school. We have a bell.", "it": "Allora andiamo veloci. Sedici artisti in quaranta minuti. È una scuola. Abbiamo la campanella.", "hy": "Ուրեմն արագ կանցնենք։ Տասնվեց արվեստագետ՝ քառասուն րոպեում։ Դպրոց է։ Զանգ ունենք։" } },
           { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "Sixteen artists. At least nobody can say you played it safe." },
-            "react": { "en": "Safe would have been one. We are not interested in one. One is a hierarchy." } }
+            "text": { "en": "Sixteen artists. At least nobody can say you played it safe.", "it": "Sedici artisti. Almeno nessuno può dire che siete andati sul sicuro.", "hy": "Տասնվեց արվեստագետ։ Գոնե ոչ ոք չի ասի, թե ռիսկից խուսափել եք։" },
+            "react": { "en": "Safe would have been one. We are not interested in one. One is a hierarchy.", "it": "Sul sicuro sarebbe stato uno. Uno non ci interessa. Uno è una gerarchia.", "hy": "Անվտանգը մեկը կլիներ։ Մեկը մեզ չի հետաքրքրում։ Մեկը հիերարխիա է։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "Instead of answering, they introduce another artist." },
-        "they": { "en": "Sixteen artists, no hierarchy, every voice equal. And the Armenian Pavilion is… one artist? And a Cross? That’s very… vertical." },
+        "tell": { "en": "Instead of answering, they introduce another artist.", "it": "Invece di rispondere, vi presentano un altro artista.", "hy": "Պատասխանելու փոխարեն ձեզ մեկ այլ արվեստագետի են ներկայացնում։" },
+        "they": { "en": "Sixteen artists, no hierarchy, every voice equal. And the Armenian Pavilion is… one artist? And a Cross? That’s very… vertical.", "it": "Sedici artisti, nessuna gerarchia, ogni voce uguale. E il Padiglione Armenia è… un artista solo? E una Croce? Molto… verticale.", "hy": "Տասնվեց արվեստագետ, ոչ մի հիերարխիա, ամեն ձայն հավասար։ Իսկ Հայաստանի տաղավարը… մեկ արվեստագե՞տ է։ Ու մի Խա՞չ։ Շատ… ուղղահայաց է։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
-            "text": { "en": "A collector told us they came here for one work and stayed for nine." },
-            "react": { "en": "Nine! Nearly all of them. Bring them back for the other seven. Fair is fair." } },
+            "text": { "en": "A collector told us they came here for one work and stayed for nine.", "it": "Un collezionista ci ha detto che è venuto qui per un’opera ed è rimasto per nove.", "hy": "Մի կոլեկցիոներ ասաց, որ եկել էր մեկ գործի համար, մնաց ինը գործի համար։" },
+            "react": { "en": "Nine! Nearly all of them. Bring them back for the other seven. Fair is fair.", "it": "Nove! Quasi tutte. Riportatelo per le altre sette. Giusto è giusto.", "hy": "Ի՜նը։ Համարյա բոլորը։ Մնացած յոթի համար էլ բերեք։ Արդարը արդար է։" } },
           { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
-            "text": { "en": "One artist, one collaborator, one Cross, many students. That’s four." },
-            "react": { "en": "Four is a beginning. Five is a group. Sixteen is a school. You’re on your way." } },
+            "text": { "en": "One artist, one collaborator, one Cross, many students. That’s four.", "it": "Un artista, un collaboratore, una Croce, tanti studenti. Fanno quattro.", "hy": "Մեկ արվեստագետ, մեկ համահեղինակ, մեկ Խաչ, շատ ուսանողներ։ Չորս է։" },
+            "react": { "en": "Four is a beginning. Five is a group. Sixteen is a school. You’re on your way.", "it": "Quattro è un inizio. Cinque è un gruppo. Sedici è una scuola. Siete sulla buona strada.", "hy": "Չորսը սկիզբ է։ Հինգը՝ խումբ։ Տասնվեցը՝ դպրոց։ Ճիշտ ճանապարհին եք։" } },
           { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
-            "text": { "en": "It must take great discipline never to have a favourite." },
-            "react": { "en": "Discipline, and practice. We love all sixteen equally. Out loud. In alphabetical order." } },
+            "text": { "en": "It must take great discipline never to have a favourite.", "it": "Ci vuole una gran disciplina per non avere mai un preferito.", "hy": "Երևի մեծ կարգապահություն է պետք՝ երբեք սիրելի չունենալու համար։" },
+            "react": { "en": "Discipline, and practice. We love all sixteen equally. Out loud. In alphabetical order.", "it": "Disciplina, ed esercizio. Li amiamo tutti e sedici allo stesso modo. Ad alta voce. In ordine alfabetico.", "hy": "Կարգապահություն ու վարժանք։ Բոլոր տասնվեցին հավասար ենք սիրում։ Բարձրաձայն։ Այբբենական կարգով։" } },
           { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
-            "text": { "en": "You just introduced artist ten instead of answering." },
-            "react": { "en": "Artist ten would like to answer, actually. Through texture. Please, go and look." } }
+            "text": { "en": "You just introduced artist ten instead of answering.", "it": "Avete appena presentato l’artista numero dieci invece di rispondere.", "hy": "Պատասխանելու փոխարեն հենց նոր տասներորդ արվեստագետին ներկայացրիք։" },
+            "react": { "en": "Artist ten would like to answer, actually. Through texture. Please, go and look.", "it": "L’artista numero dieci vorrebbe rispondere, in effetti. Con la materia. Prego, andate a vedere.", "hy": "Տասներորդն իրականում ուզում է պատասխանել։ Ֆակտուրայով։ Խնդրեմ, գնացեք նայեք։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Look: everyone has a chair, everyone is listening. That is a pavilion. On a walk, everyone stands, everyone follows. Who is listening?" },
+        "they": { "en": "Look: everyone has a chair, everyone is listening. That is a pavilion. On a walk, everyone stands, everyone follows. Who is listening?", "it": "Guardate: tutti hanno una sedia, tutti ascoltano. Questo è un padiglione. In una passeggiata tutti stanno in piedi, tutti seguono. Chi ascolta?", "hy": "Նայեք՝ բոլորն աթոռ ունեն, բոլորը լսում են։ Ահա տաղավարը։ Զբոսանքի ժամանակ բոլորը կանգնած են, բոլորը հետևում են։ Իսկ ո՞վ է լսում։" },
         "replies": [
           { "tac": "confess", "plays": ["student"], "rapport": 1,
-            "text": { "en": "The students listen. Mostly for the word ‘lift’." },
-            "react": { "en": "That is listening. Very specific. Very attentive. Good students." } },
+            "text": { "en": "The students listen. Mostly for the word ‘lift’.", "it": "Gli studenti ascoltano. Soprattutto la parola «su».", "hy": "Ուսանողները լսում են։ Հիմնականում «բարձրացրեք» բառը։" },
+            "react": { "en": "That is listening. Very specific. Very attentive. Good students.", "it": "Questo è ascoltare. Molto specifico. Molto attento. Bravi studenti.", "hy": "Դա լսել է։ Շատ կոնկրետ։ Շատ ուշադիր։ Լավ ուսանողներ են։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "They follow us because they can’t find a chair. You have all of them." },
-            "react": { "en": "We have enough for everyone. That isn’t a monopoly. That’s hospitality." } },
+            "text": { "en": "They follow us because they can’t find a chair. You have all of them.", "it": "Vi seguono perché non trovano una sedia. Le avete tutte voi.", "hy": "Մեր հետևից գալիս են, որովհետև աթոռ չեն գտնում։ Բոլորը ձեզ մոտ են։" },
+            "react": { "en": "We have enough for everyone. That isn’t a monopoly. That’s hospitality.", "it": "Ne abbiamo abbastanza per tutti. Non è un monopolio. È ospitalità.", "hy": "Բոլորի համար բավական ունենք։ Դա մենաշնորհ չէ։ Հյուրընկալություն է։" } },
           { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
-            "text": { "en": "Can sixteen artists really share a room with no centre?" },
-            "react": { "en": "There is a centre. It moves. Like your walk, actually. Only seated." } }
+            "text": { "en": "Can sixteen artists really share a room with no centre?", "it": "Sedici artisti possono davvero condividere una sala senza centro?", "hy": "Տասնվեց արվեստագետ իսկապե՞ս կարող է առանց կենտրոնի սրահ կիսել։" },
+            "react": { "en": "There is a centre. It moves. Like your walk, actually. Only seated.", "it": "Un centro c’è. Si sposta. Come la vostra passeggiata, in effetti. Solo che si sta seduti.", "hy": "Կենտրոն կա։ Շարժվում է։ Ինչպես ձեր զբոսանքը, ի դեպ։ Միայն թե նստած։" } }
         ]
       }
     },
     {
       "move": "provoke",
       "even": {
-        "they": { "en": "A question for the students. Can a group show truly be non-hierarchical? Or does someone always end up by the window, in the good light?" },
+        "they": { "en": "A question for the students. Can a group show truly be non-hierarchical? Or does someone always end up by the window, in the good light?", "it": "Una domanda per gli studenti. Una collettiva può essere davvero non gerarchica? O qualcuno finisce sempre vicino alla finestra, nella luce buona?", "hy": "Մի հարց ուսանողներին։ Խմբային ցուցադրությունը կարո՞ղ է իսկապես ոչ հիերարխիկ լինել։ Թե՞ մեկը միշտ պատուհանի մոտ է հայտնվում՝ լավ լույսի տակ։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
-            "text": { "en": "A walk is non-hierarchical. Whoever’s at the front changes at every bridge." },
-            "react": { "en": "Rotation. A host’s dream. Perhaps we should rotate the window." } },
+            "text": { "en": "A walk is non-hierarchical. Whoever’s at the front changes at every bridge.", "it": "Una passeggiata non è gerarchica. Chi sta davanti cambia a ogni ponte.", "hy": "Զբոսանքը հիերարխիկ չէ։ Առջևում քայլողը փոխվում է ամեն կամրջի մոտ։" },
+            "react": { "en": "Rotation. A host’s dream. Perhaps we should rotate the window.", "it": "La rotazione. Il sogno di chi ospita. Forse dovremmo far ruotare la finestra.", "hy": "Ռոտացիա։ Տանտիրոջ երազանքը։ Գուցե պատուհանն էլ պտտենք։" } },
           { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
-            "text": { "en": "Someone always gets the window. Ask whoever got the radiator." },
-            "react": { "en": "The radiator has its own dignity. We introduce it too." } },
+            "text": { "en": "Someone always gets the window. Ask whoever got the radiator.", "it": "Qualcuno la finestra la prende sempre. Chiedete a chi ha preso il termosifone.", "hy": "Պատուհանը միշտ մեկին բաժին է ընկնում։ Հարցրեք նրան, ում ռադիատորն ընկավ։" },
+            "react": { "en": "The radiator has its own dignity. We introduce it too.", "it": "Il termosifone ha una sua dignità. Presentiamo anche lui.", "hy": "Ռադիատորն իր արժանապատվությունն ունի։ Նրան էլ ենք ներկայացնում։" } },
           { "tac": "flatter", "plays": ["student"], "rapport": 2,
-            "text": { "en": "Our students sat in your rooms for an hour and didn’t want to leave." },
-            "react": { "en": "Of course. It’s a school. They felt at home. Tell them there’s no test." } }
+            "text": { "en": "Our students sat in your rooms for an hour and didn’t want to leave.", "it": "I nostri studenti sono rimasti seduti nelle vostre sale un’ora e non volevano andarsene.", "hy": "Մեր ուսանողները մի ժամ նստեցին ձեր սրահներում ու չէին ուզում գնալ։" },
+            "react": { "en": "Of course. It’s a school. They felt at home. Tell them there’s no test.", "it": "Certo. È una scuola. Si sentivano a casa. Ditegli che non c’è la verifica.", "hy": "Իհարկե։ Դպրոց է։ Իրենց տանն էին զգում։ Ասեք, որ ստուգողական չի լինի։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They insist, once more, that every seat is equal." },
-        "they": { "en": "Every seat equal. Every work equal. Every artist introduced, every visitor heard. A walk has a front and a back. Who decides who carries the front?" },
+        "tell": { "en": "They insist, once more, that every seat is equal.", "it": "Ribadiscono, ancora una volta, che ogni posto è uguale.", "hy": "Մեկ անգամ էլ պնդում են, որ բոլոր տեղերը հավասար են։" },
+        "they": { "en": "Every seat equal. Every work equal. Every artist introduced, every visitor heard. A walk has a front and a back. Who decides who carries the front?", "it": "Ogni posto uguale. Ogni opera uguale. Ogni artista presentato, ogni visitatore ascoltato. Una passeggiata ha un davanti e un dietro. Chi decide chi porta il davanti?", "hy": "Ամեն տեղ՝ հավասար։ Ամեն գործ՝ հավասար։ Ամեն արվեստագետ ներկայացված է, ամեն այցելու՝ լսված։ Զբոսանքն առջև ու հետև ունի։ Ո՞վ է որոշում, թե ով է առջևից տանում։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
-            "text": { "en": "Whoever’s tallest. Which is a hierarchy. You’ve got us." },
-            "react": { "en": "Height is a hierarchy. But a kind one. Nobody wants the front of a Cross." } },
+            "text": { "en": "Whoever’s tallest. Which is a hierarchy. You’ve got us.", "it": "Il più alto. Che è una gerarchia. Ci avete presi.", "hy": "Ամենաբարձրահասակը։ Որը հիերարխիա է։ Բռնացրիք։" },
+            "react": { "en": "Height is a hierarchy. But a kind one. Nobody wants the front of a Cross.", "it": "L’altezza è una gerarchia. Ma gentile. Nessuno vuole il davanti di una Croce.", "hy": "Հասակը հիերարխիա է։ Բայց բարի։ Ոչ ոք Խաչի առջևն ուզում չէ։" } },
           { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
-            "text": { "en": "A collector asked us which of your works is the best. We said ask the hosts." },
-            "react": { "en": "We would say all of them. In order. Starting with artist one. Send them back." } },
+            "text": { "en": "A collector asked us which of your works is the best. We said ask the hosts.", "it": "Un collezionista ci ha chiesto la vostra opera migliore. Gli abbiamo detto: chiedete a chi ospita.", "hy": "Մի կոլեկցիոներ հարցրեց՝ ձեր գործերից որն է լավագույնը։ Ասացինք՝ տանտերերին հարցրեք։" },
+            "react": { "en": "We would say all of them. In order. Starting with artist one. Send them back.", "it": "Diremmo tutte. In ordine. A cominciare dall’artista numero uno. Rimandatelo qui.", "hy": "Կասեինք՝ բոլորը։ Հերթով։ Սկսած առաջին արվեստագետից։ Ետ ուղարկեք։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "Whoever loses the coin toss carries the front." },
-            "react": { "en": "A coin toss! Chance is the most non-hierarchical system there is. You’re almost us." } },
+            "text": { "en": "Whoever loses the coin toss carries the front.", "it": "Il davanti lo porta chi perde a testa o croce.", "hy": "Առջևից տանում է նա, ով վիճակահանությունում պարտվում է։" },
+            "react": { "en": "A coin toss! Chance is the most non-hierarchical system there is. You’re almost us.", "it": "Testa o croce! Il caso è il sistema meno gerarchico che esista. Siete quasi come noi.", "hy": "Վիճակահանությո՜ւն։ Պատահականությունն ամենաքիչ հիերարխիկ համակարգն է։ Համարյա մեզ նման եք։" } },
           { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "That’s three times every seat is equal. Is this one? It wobbles." },
-            "react": { "en": "A wobbling seat is equal. It simply expresses itself more. Sit. Please." } }
+            "text": { "en": "That’s three times every seat is equal. Is this one? It wobbles.", "it": "Sono tre volte che ogni posto è uguale. Anche questo? Traballa.", "hy": "Երրորդ անգամ է՝ բոլոր տեղերը հավասար են։ Սա՞ էլ։ Երերում է։" },
+            "react": { "en": "A wobbling seat is equal. It simply expresses itself more. Sit. Please.", "it": "Una sedia che traballa è uguale. Solo che si esprime di più. Sedetevi. Prego.", "hy": "Երերացող աթոռը հավասար է։ Պարզապես ավելի արտահայտիչ է։ Նստեք։ Խնդրեմ։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Ask them. Who felt they had to see one work first? Nobody. Good. Who felt the walk had a leader? Ah. Everyone. The Cross." },
+        "they": { "en": "Ask them. Who felt they had to see one work first? Nobody. Good. Who felt the walk had a leader? Ah. Everyone. The Cross.", "it": "Chiedetelo a loro. Chi ha sentito di dover vedere prima un’opera? Nessuno. Bene. Chi ha sentito che la passeggiata aveva un capo? Ah. Tutti. La Croce.", "hy": "Հարցրեք նրանց։ Ո՞վ զգաց, որ պետք է նախ մեկ գործ տեսնի։ Ոչ ոք։ Լավ է։ Ո՞վ զգաց, որ զբոսանքն առաջնորդ ունի։ Ա՜։ Բոլորը։ Խաչը։" },
         "replies": [
           { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
-            "text": { "en": "And who went home remembering one work more than the others?" },
-            "react": { "en": "Then they remember one, and come back for another. That’s a constellation." } },
+            "text": { "en": "And who went home remembering one work more than the others?", "it": "E chi è tornato a casa ricordando un’opera più delle altre?", "hy": "Իսկ ո՞վ տուն գնաց՝ մի գործը մյուսներից ավելի հիշելով։" },
+            "react": { "en": "Then they remember one, and come back for another. That’s a constellation.", "it": "Allora ne ricorda una, e torna per un’altra. È una costellazione.", "hy": "Ուրեմն մեկը հիշում է, հետո գալիս է մյուսի համար։ Դա համաստեղություն է։" } },
           { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
-            "text": { "en": "The Cross does lead. Mostly into walls." },
-            "react": { "en": "Then the wall is part of the dialogue. Everyone is welcome. Even walls." } },
+            "text": { "en": "The Cross does lead. Mostly into walls.", "it": "La Croce guida, sì. Perlopiù contro i muri.", "hy": "Խաչն իսկապես առաջնորդում է։ Հիմնականում՝ դեպի պատերը։" },
+            "react": { "en": "Then the wall is part of the dialogue. Everyone is welcome. Even walls.", "it": "Allora il muro fa parte del dialogo. Sono tutti benvenuti. Anche i muri.", "hy": "Ուրեմն պատը երկխոսության մաս է։ Բոլորն են բարի գալուստ։ Պատերն էլ։" } },
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "Your hang is the most generous in Venice. Nobody gets the good wall. Everybody does." },
-            "react": { "en": "Thank you. That took a long time. And a great many chairs." } }
+            "text": { "en": "Your hang is the most generous in Venice. Nobody gets the good wall. Everybody does.", "it": "Il vostro allestimento è il più generoso di Venezia. Nessuno ha la parete buona. Ce l’hanno tutti.", "hy": "Ձեր կախումը Վենետիկում ամենաառատաձեռնն է։ Լավ պատը ոչ մեկինը չէ։ Բոլորինն է։" },
+            "react": { "en": "Thank you. That took a long time. And a great many chairs.", "it": "Grazie. Ci è voluto molto. E moltissime sedie.", "hy": "Շնորհակալություն։ Երկար տևեց։ Ու շատ-շատ աթոռներ։" } }
         ]
       }
     },
     {
       "move": "wall-text",
       "even": {
-        "they": { "en": "Our wall text says we are not a display of static objects but a constellation of vital processes. What does yours say? Be honest. We are listening." },
+        "they": { "en": "Our wall text says we are not a display of static objects but a constellation of vital processes. What does yours say? Be honest. We are listening.", "it": "Il nostro testo in sala dice che non siamo un’esposizione di oggetti statici ma una costellazione di processi vitali. Il vostro cosa dice? Siate sinceri. Ascoltiamo.", "hy": "Մեր պատի տեքստն ասում է, որ մենք ոչ թե ստատիկ առարկաների ցուցադրություն ենք, այլ կենսական գործընթացների համաստեղություն։ Իսկ ձերն ի՞նչ է ասում։ Անկեղծ։ Լսում ենք։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Ours says we’re a walk. Mostly we’re a display of very heavy objects." },
-            "react": { "en": "Heavy objects that move. That’s a vital process. You’re a constellation. A slow one." } },
+            "text": { "en": "Ours says we’re a walk. Mostly we’re a display of very heavy objects.", "it": "Il nostro dice che siamo una passeggiata. Perlopiù siamo oggetti pesantissimi in mostra.", "hy": "Մերն ասում է, որ մենք զբոսանք ենք։ Հիմնականում շատ ծանր առարկաների ցուցադրություն ենք։" },
+            "react": { "en": "Heavy objects that move. That’s a vital process. You’re a constellation. A slow one.", "it": "Oggetti pesanti che si muovono. È un processo vitale. Siete una costellazione. Lenta.", "hy": "Ծանր առարկաներ, որ շարժվում են։ Դա կենսական գործընթաց է։ Դուք համաստեղություն եք։ Դանդաղ։" } },
           { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "A constellation of vital processes. In a school. So, a timetable." },
-            "react": { "en": "A timetable is a constellation with a bell. We accept the comparison. Graciously." } },
+            "text": { "en": "A constellation of vital processes. In a school. So, a timetable.", "it": "Una costellazione di processi vitali. In una scuola. Quindi, un orario.", "hy": "Կենսական գործընթացների համաստեղություն։ Դպրոցում։ Այսինքն՝ դասացուցակ։" },
+            "react": { "en": "A timetable is a constellation with a bell. We accept the comparison. Graciously.", "it": "Un orario è una costellazione con la campanella. Accettiamo il paragone. Con garbo.", "hy": "Դասացուցակը զանգով համաստեղություն է։ Համեմատությունն ընդունում ենք։ Վայելչորեն։" } },
           { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
-            "text": { "en": "Ours says ‘walk’. Then it walks. Then it’s gone." },
-            "react": { "en": "A wall text that leaves. Very non-hierarchical. Nobody gets to read it first." } }
+            "text": { "en": "Ours says ‘walk’. Then it walks. Then it’s gone.", "it": "Il nostro dice «passeggiata». Poi passeggia. Poi non c’è più.", "hy": "Մերն ասում է՝ «զբոսանք»։ Հետո զբոսնում է։ Հետո չկա։" },
+            "react": { "en": "A wall text that leaves. Very non-hierarchical. Nobody gets to read it first.", "it": "Un testo in sala che se ne va. Molto non gerarchico. Nessuno lo legge per primo.", "hy": "Հեռացող պատի տեքստ։ Շատ ոչ հիերարխիկ է։ Ոչ ոք առաջինը չի կարդում։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They mention the inner room for artists from across the region, again." },
-        "they": { "en": "Vital processes, not static objects. And at the heart, a room for artists from across the region. Your units are, forgive us, rather static. Unless carried." },
+        "tell": { "en": "They mention the inner room for artists from across the region, again.", "it": "Tornano a parlare della sala interna per gli artisti di tutta la regione.", "hy": "Նորից հիշատակում են ամբողջ տարածաշրջանի արվեստագետների ներքին սրահը։" },
+        "they": { "en": "Vital processes, not static objects. And at the heart, a room for artists from across the region. Your units are, forgive us, rather static. Unless carried.", "it": "Processi vitali, non oggetti statici. E al cuore, una sala per artisti di tutta la regione. I vostri elementi sono, perdonateci, piuttosto statici. Se non vengono portati.", "hy": "Կենսական գործընթացներ, ոչ թե ստատիկ առարկաներ։ Իսկ կենտրոնում՝ սրահ ամբողջ տարածաշրջանի արվեստագետների համար։ Ձեր միավորները, ներեցեք, բավական ստատիկ են։ Եթե չեն տանում։" },
         "replies": [
           { "tac": "ask", "plays": ["student"], "rapport": 2,
-            "text": { "en": "How do you hang a show where no work is the centre? Our students want to know." },
-            "react": { "en": "Hang it twice. Once for the eye, once for the ear. Then step back and listen." } },
+            "text": { "en": "How do you hang a show where no work is the centre? Our students want to know.", "it": "Come si allestisce una mostra in cui nessuna opera è il centro? I nostri studenti vogliono saperlo.", "hy": "Ինչպե՞ս կախել ցուցադրություն, որտեղ ոչ մի գործ կենտրոն չէ։ Մեր ուսանողներն ուզում են իմանալ։" },
+            "react": { "en": "Hang it twice. Once for the eye, once for the ear. Then step back and listen.", "it": "Allestitela due volte. Una per l’occhio, una per l’orecchio. Poi fate un passo indietro e ascoltate.", "hy": "Կախեք երկու անգամ։ Մեկը՝ աչքի, մեկը՝ ականջի համար։ Հետո մի քայլ ետ գնացեք ու լսեք։" } },
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
-            "text": { "en": "Static until carried. So are all of us. That’s the vital process." },
-            "react": { "en": "Static until carried. That’s very good. That goes on our wall. With your name. Equal size." } },
+            "text": { "en": "Static until carried. So are all of us. That’s the vital process.", "it": "Statici finché non vengono portati. Come tutti noi. È quello il processo vitale.", "hy": "Ստատիկ են, մինչև չտանեն։ Ինչպես մենք բոլորս։ Դա է կենսական գործընթացը։" },
+            "react": { "en": "Static until carried. That’s very good. That goes on our wall. With your name. Equal size.", "it": "Statici finché non vengono portati. Molto bello. Va sulla nostra parete. Col vostro nome. Stessa misura.", "hy": "Ստատիկ, մինչև չտանեն։ Շատ լավ է։ Կգրենք մեր պատին։ Ձեր անունով։ Նույն չափի։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "They’re static until someone drops one. Then they’re very vital." },
-            "react": { "en": "A dropped unit is a vital process. Brief. Loud. Highly participatory." } },
+            "text": { "en": "They’re static until someone drops one. Then they’re very vital.", "it": "Sono statici finché qualcuno non ne fa cadere uno. Allora diventano vitalissimi.", "hy": "Ստատիկ են, մինչև մեկը վայր գցի։ Այդ ժամանակ շատ կենսական են դառնում։" },
+            "react": { "en": "A dropped unit is a vital process. Brief. Loud. Highly participatory.", "it": "Un elemento caduto è un processo vitale. Breve. Rumoroso. Molto partecipativo.", "hy": "Վայր ընկած միավորը կենսական գործընթաց է։ Կարճ։ Աղմկոտ։ Շատ մասնակցային։" } },
           { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
-            "text": { "en": "That’s the inner room again. Is there an outer room we’re allowed in?" },
-            "react": { "en": "Every room is an inner room, depending where you come in. Please. Come in." } }
+            "text": { "en": "That’s the inner room again. Is there an outer room we’re allowed in?", "it": "Di nuovo la sala interna. C’è una sala esterna in cui possiamo entrare?", "hy": "Էլի ներքին սրահը։ Արտաքին սրահ կա՞, որ մեզ թույլ տան մտնել։" },
+            "react": { "en": "Every room is an inner room, depending where you come in. Please. Come in.", "it": "Ogni sala è interna, dipende da dove entrate. Prego. Entrate.", "hy": "Ամեն սրահ ներքին է՝ կախված նրանից, թե որտեղից եք մտնում։ Խնդրեմ։ Ներս եկեք։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Everyone has read our wall text. ‘Vital processes.’ They’re nodding. They understand. Who has read the Armenian wall text? It was walking." },
+        "they": { "en": "Everyone has read our wall text. ‘Vital processes.’ They’re nodding. They understand. Who has read the Armenian wall text? It was walking.", "it": "Tutti hanno letto il nostro testo in sala. «Processi vitali». Annuiscono. Capiscono. Chi ha letto il testo in sala armeno? Stava camminando.", "hy": "Բոլորը կարդացել են մեր պատի տեքստը։ «Կենսական գործընթացներ»։ Գլխով են անում։ Հասկանում են։ Իսկ ո՞վ է կարդացել հայկական պատի տեքստը։ Այն քայլում էր։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "Yours is the only wall text in Venice that names everyone. That’s rare." },
-            "react": { "en": "It is long. It is fair. Fair is usually long." } },
+            "text": { "en": "Yours is the only wall text in Venice that names everyone. That’s rare.", "it": "Il vostro è l’unico testo in sala di Venezia che nomina tutti. È raro.", "hy": "Ձերը Վենետիկի միակ պատի տեքստն է, որ բոլորի անունն է տալիս։ Հազվադեպ է։" },
+            "react": { "en": "It is long. It is fair. Fair is usually long.", "it": "È lungo. È giusto. Il giusto di solito è lungo.", "hy": "Երկար է։ Արդար է։ Արդարը սովորաբար երկար է։" } },
           { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
-            "text": { "en": "It’s generous of your wall text to explain which part is vital." },
-            "react": { "en": "Some processes need explaining. Most need listening. We do both. Politely." } },
+            "text": { "en": "It’s generous of your wall text to explain which part is vital.", "it": "È generoso da parte del vostro testo in sala spiegare quale parte è vitale.", "hy": "Ձեր պատի տեքստի կողմից առատաձեռն է բացատրել, թե որ մասն է կենսական։" },
+            "react": { "en": "Some processes need explaining. Most need listening. We do both. Politely.", "it": "Certi processi vanno spiegati. I più vanno ascoltati. Noi facciamo entrambe le cose. Con garbo.", "hy": "Որոշ գործընթացներ բացատրություն են պահանջում։ Մեծ մասը՝ լսել։ Մենք երկուսն էլ անում ենք։ Քաղաքավարի։" } },
           { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
-            "text": { "en": "Ours is with the students. They read it out at every bridge." },
-            "react": { "en": "A read-aloud wall text! That’s listening. That’s us. You’re basically a school." } }
+            "text": { "en": "Ours is with the students. They read it out at every bridge.", "it": "Il nostro ce l’hanno gli studenti. Lo leggono ad alta voce a ogni ponte.", "hy": "Մերը ուսանողների մոտ է։ Ամեն կամրջի մոտ բարձրաձայն կարդում են։" },
+            "react": { "en": "A read-aloud wall text! That’s listening. That’s us. You’re basically a school.", "it": "Un testo in sala letto ad alta voce! Questo è ascoltare. Questo siamo noi. Siete praticamente una scuola.", "hy": "Բարձրաձայն կարդացվող պատի տեքստ։ Ահա լսելը։ Ահա մենք։ Դուք գրեթե դպրոց եք։" } }
         ]
       }
     },
     {
       "move": "the-collector",
       "even": {
-        "they": { "en": "A collector came yesterday and asked which work is the best. We introduced them to all sixteen. They left at six. Very happy. Very tired." },
+        "they": { "en": "A collector came yesterday and asked which work is the best. We introduced them to all sixteen. They left at six. Very happy. Very tired.", "it": "Ieri è venuto un collezionista e ha chiesto quale opera è la migliore. Gli abbiamo presentato tutti e sedici. Se n’è andato alle sei. Felicissimo. Stanchissimo.", "hy": "Երեկ մի կոլեկցիոներ եկավ ու հարցրեց՝ որ գործն է լավագույնը։ Ներկայացրինք բոլոր տասնվեցին։ Գնաց ժամը վեցին։ Շատ երջանիկ։ Շատ հոգնած։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
-            "text": { "en": "Ours asked which unit is the best. We said the one you carry home yourself." },
-            "react": { "en": "A hosting answer. We would have said the same. Sixteen times." } },
+            "text": { "en": "Ours asked which unit is the best. We said the one you carry home yourself.", "it": "Il nostro ha chiesto qual è l’elemento migliore. Abbiamo detto: quello che vi portate a casa voi.", "hy": "Մերը հարցրեց՝ որ միավորն է լավագույնը։ Ասացինք՝ այն, որ ինքներդ տուն կտանեք։" },
+            "react": { "en": "A hosting answer. We would have said the same. Sixteen times.", "it": "Una risposta da padroni di casa. Avremmo detto lo stesso. Sedici volte.", "hy": "Տանտիրոջ պատասխան է։ Մենք էլ նույնը կասեինք։ Տասնվեց անգամ։" } },
           { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
-            "text": { "en": "Ours asked if the Cross comes with a chair." },
-            "react": { "en": "It should. Everything should come with a chair. That’s our whole position." } },
+            "text": { "en": "Ours asked if the Cross comes with a chair.", "it": "Il nostro ha chiesto se la Croce viene con una sedia.", "hy": "Մերը հարցրեց՝ Խաչը աթոռի հետ է գալի՞ս։" },
+            "react": { "en": "It should. Everything should come with a chair. That’s our whole position.", "it": "Dovrebbe. Tutto dovrebbe venire con una sedia. È tutta la nostra posizione.", "hy": "Պետք է գա։ Ամեն ինչ պետք է աթոռով գա։ Մեր ամբողջ դիրքորոշումը դա է։" } },
           { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "Sixteen introductions and they left at six. Very non-hierarchical of them." },
-            "react": { "en": "We don’t count what leaves. We count conversations. Sixteen. An excellent day." } }
+            "text": { "en": "Sixteen introductions and they left at six. Very non-hierarchical of them.", "it": "Sedici presentazioni e se n’è andato alle sei. Molto non gerarchico da parte sua.", "hy": "Տասնվեց ծանոթություն, ու գնաց ժամը վեցին։ Շատ ոչ հիերարխիկ էր իր կողմից։" },
+            "react": { "en": "We don’t count what leaves. We count conversations. Sixteen. An excellent day.", "it": "Non contiamo chi se ne va. Contiamo le conversazioni. Sedici. Una giornata eccellente.", "hy": "Գնացողներին չենք հաշվում։ Զրույցներն ենք հաշվում։ Տասնվեց։ Գերազանց օր էր։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They insist the collector’s chair was exactly like everyone else’s." },
-        "they": { "en": "We want collectors to follow all our artists, not one star. A constellation. Your collectors follow… one Cross. That’s a star." },
+        "tell": { "en": "They insist the collector’s chair was exactly like everyone else’s.", "it": "Insistono che la sedia del collezionista era identica a tutte le altre.", "hy": "Պնդում են, որ կոլեկցիոների աթոռը ճիշտ մյուսներինի նման էր։" },
+        "they": { "en": "We want collectors to follow all our artists, not one star. A constellation. Your collectors follow… one Cross. That’s a star.", "it": "Vogliamo che i collezionisti seguano tutti i nostri artisti, non una stella. Una costellazione. I vostri collezionisti seguono… una Croce. Quella è una stella.", "hy": "Ուզում ենք, որ կոլեկցիոներները հետևեն մեր բոլոր արվեստագետներին, ոչ թե մեկ աստղի։ Համաստեղություն։ Իսկ ձեր կոլեկցիոներները հետևում են… մեկ Խաչի։ Դա աստղ է։" },
         "replies": [
           { "tac": "flatter", "plays": ["collector"], "rapport": 2,
-            "text": { "en": "Any collector who sits through all sixteen deserves a medal. And first pick." },
-            "react": { "en": "No first pick. Equal picks. But yes, a medal. A small one. Non-hierarchical." } },
+            "text": { "en": "Any collector who sits through all sixteen deserves a medal. And first pick.", "it": "Un collezionista che regge tutti e sedici merita una medaglia. E la prima scelta.", "hy": "Կոլեկցիոները, որ դիմանում է բոլոր տասնվեցին, մեդալի է արժանի։ Ու առաջին ընտրության իրավունքի։" },
+            "react": { "en": "No first pick. Equal picks. But yes, a medal. A small one. Non-hierarchical.", "it": "Niente prima scelta. Scelte uguali. Ma sì, una medaglia. Piccola. Non gerarchica.", "hy": "Առաջին ընտրություն չկա։ Հավասար ընտրություն։ Բայց այո, մեդալ։ Փոքրիկ։ Ոչ հիերարխիկ։" } },
           { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
-            "text": { "en": "Ours follow the Cross until it gets stuck. Then they help." },
-            "react": { "en": "Then they’re participants, not collectors. That’s better. Ask them to come and sit." } },
+            "text": { "en": "Ours follow the Cross until it gets stuck. Then they help.", "it": "I nostri seguono la Croce finché non s’incastra. Poi danno una mano.", "hy": "Մերոնք Խաչի հետևից են գնում, մինչև խրվի։ Հետո օգնում են։" },
+            "react": { "en": "Then they’re participants, not collectors. That’s better. Ask them to come and sit.", "it": "Allora sono partecipanti, non collezionisti. Meglio. Invitateli a sedersi qui.", "hy": "Ուրեմն մասնակիցներ են, ոչ թե կոլեկցիոներներ։ Ավելի լավ։ Հրավիրեք, թող գան նստեն։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "A constellation for collectors. So they can never decide." },
-            "react": { "en": "Deciding is overrated. Listening first, deciding at the end. Sometimes next year." } },
+            "text": { "en": "A constellation for collectors. So they can never decide.", "it": "Una costellazione per collezionisti. Così non decidono mai.", "hy": "Համաստեղություն կոլեկցիոներների համար։ Որ երբեք չորոշեն։" },
+            "react": { "en": "Deciding is overrated. Listening first, deciding at the end. Sometimes next year.", "it": "Decidere è sopravvalutato. Prima si ascolta, si decide alla fine. A volte l’anno dopo.", "hy": "Որոշելը գերագնահատված է։ Նախ՝ լսել, որոշել՝ վերջում։ Երբեմն՝ հաջորդ տարի։" } },
           { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "You keep saying the collector had the same chair. Did they ask for a better one?" },
-            "react": { "en": "They asked. We said every chair is equal. They sat. It was very moving." } }
+            "text": { "en": "You keep saying the collector had the same chair. Did they ask for a better one?", "it": "Continuate a dire che il collezionista aveva la stessa sedia. Ne aveva chiesta una migliore?", "hy": "Անընդհատ ասում եք, որ կոլեկցիոներն էլ նույն աթոռն ուներ։ Ավելի լա՞վն էր խնդրել։" },
+            "react": { "en": "They asked. We said every chair is equal. They sat. It was very moving.", "it": "L’ha chiesta. Abbiamo detto che ogni sedia è uguale. Si è seduto. Molto commovente.", "hy": "Խնդրեց։ Ասացինք՝ բոլոր աթոռները հավասար են։ Նստեց։ Շատ հուզիչ էր։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Our collectors sit, listen and meet everyone. Yours chase a walk through the calli. Hosting, and chasing. Everyone can see the difference." },
+        "they": { "en": "Our collectors sit, listen and meet everyone. Yours chase a walk through the calli. Hosting, and chasing. Everyone can see the difference.", "it": "I nostri collezionisti si siedono, ascoltano e conoscono tutti. I vostri rincorrono una passeggiata per le calli. Ospitare, e rincorrere. La differenza si vede.", "hy": "Մեր կոլեկցիոներները նստում են, լսում ու բոլորին ծանոթանում։ Ձերոնք զբոսանքի հետևից են վազում փողոցներով։ Հյուրընկալել ու հետապնդել։ Տարբերությունն ակնհայտ է։" },
         "replies": [
           { "tac": "confess", "plays": ["student"], "rapport": 1,
-            "text": { "en": "They do chase. Mostly to ask where the toilets are." },
-            "react": { "en": "It’s a school, we have toilets. Send them. We’ll introduce them to the artists on the way." } },
+            "text": { "en": "They do chase. Mostly to ask where the toilets are.", "it": "Rincorrono, sì. Perlopiù per chiedere dove sono i bagni.", "hy": "Վազում են, այո։ Հիմնականում՝ հարցնելու, թե որտեղ է զուգարանը։" },
+            "react": { "en": "It’s a school, we have toilets. Send them. We’ll introduce them to the artists on the way.", "it": "È una scuola, abbiamo i bagni. Mandateli. Strada facendo gli presentiamo gli artisti.", "hy": "Դպրոց է, զուգարաններ ունենք։ Ուղարկեք։ Ճանապարհին արվեստագետներին կներկայացնենք։" } },
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 0,
-            "text": { "en": "Chasing is hosting in reverse. The guest leads." },
-            "react": { "en": "The guest leads. Hm. Generous. We may have to rethink who hosts whom." } },
+            "text": { "en": "Chasing is hosting in reverse. The guest leads.", "it": "Rincorrere è ospitare al contrario. L’ospite fa strada.", "hy": "Հետապնդելը հակառակ հյուրընկալություն է։ Հյուրն է առաջնորդում։" },
+            "react": { "en": "The guest leads. Hm. Generous. We may have to rethink who hosts whom.", "it": "L’ospite fa strada. Mh. Generoso. Forse dobbiamo ripensare chi ospita chi.", "hy": "Հյուրն է առաջնորդում։ Հմ։ Առատաձեռն է։ Գուցե պետք է վերանայենք՝ ով ում է հյուրընկալում։" } },
           { "tac": "namedrop", "plays": ["collector","tourist"], "rapport": -1,
-            "text": { "en": "One of yours chased us yesterday. They said sixteen is a lot before lunch." },
-            "react": { "en": "Sixteen IS a lot before lunch. That’s why there is lunch." } }
+            "text": { "en": "One of yours chased us yesterday. They said sixteen is a lot before lunch.", "it": "Ieri uno dei vostri ci ha rincorsi. Ha detto che sedici sono tanti prima di pranzo.", "hy": "Երեկ ձերոնցից մեկը մեր հետևից վազեց։ Ասաց՝ տասնվեցը շատ է ճաշից առաջ։" },
+            "react": { "en": "Sixteen IS a lot before lunch. That’s why there is lunch.", "it": "Sedici SONO tanti prima di pranzo. Per questo c’è il pranzo.", "hy": "Տասնվեցը ԻՍԿԱՊԵՍ շատ է ճաշից առաջ։ Դրա համար էլ ճաշ կա։" } }
         ]
       }
     },
     {
       "move": "confide",
       "even": {
-        "they": { "en": "Between us: a first pavilion is a lot. Everyone asks if we’re nervous. We say we’re hosts. Hosts aren’t nervous. Hosts are busy. And you?" },
+        "they": { "en": "Between us: a first pavilion is a lot. Everyone asks if we’re nervous. We say we’re hosts. Hosts aren’t nervous. Hosts are busy. And you?", "it": "Tra noi: un primo padiglione è tanto. Tutti ci chiedono se siamo nervosi. Diciamo che siamo padroni di casa. I padroni di casa non sono nervosi. Sono indaffarati. E voi?", "hy": "Մեր մեջ ասած՝ առաջին տաղավարը շատ բան է։ Բոլորը հարցնում են՝ նյարդայնանո՞ւմ ենք։ Ասում ենք՝ տանտերեր ենք։ Տանտերերը չեն նյարդայնանում։ Զբաղված են։ Իսկ դո՞ւք։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Nervous every morning. Then the Cross goes out of the door and we’re just busy." },
-            "react": { "en": "Then we’re the same. Busy is nervous with a job to do." } },
+            "text": { "en": "Nervous every morning. Then the Cross goes out of the door and we’re just busy.", "it": "Nervosi ogni mattina. Poi la Croce esce dalla porta e siamo solo indaffarati.", "hy": "Ամեն առավոտ նյարդայնանում ենք։ Հետո Խաչը դռնից դուրս է գալիս, ու ուղղակի զբաղված ենք։" },
+            "react": { "en": "Then we’re the same. Busy is nervous with a job to do.", "it": "Allora siamo uguali. Indaffarati vuol dire nervosi con un compito.", "hy": "Ուրեմն նույնն ենք։ Զբաղվածը գործ ունեցող նյարդայնացածն է։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": 1,
-            "text": { "en": "On our first walk we forgot the Cross. We went back for it." },
-            "react": { "en": "Ha! Then you were hosts. You forgot yourselves first. Very correct." } },
+            "text": { "en": "On our first walk we forgot the Cross. We went back for it.", "it": "Alla prima passeggiata abbiamo scordato la Croce. Siamo tornati a prenderla.", "hy": "Առաջին զբոսանքին Խաչը մոռացանք։ Ետ գնացինք հետևից։" },
+            "react": { "en": "Ha! Then you were hosts. You forgot yourselves first. Very correct.", "it": "Ah! Allora eravate padroni di casa. Prima avete dimenticato voi stessi. Correttissimo.", "hy": "Հա՜։ Ուրեմն տանտերեր էիք։ Նախ ինքներդ ձեզ մոռացաք։ Միանգամայն ճիշտ։" } },
           { "tac": "counter", "plays": ["critic"], "rapport": -2,
-            "text": { "en": "Hosts are always nervous. That’s why they keep introducing people." },
-            "react": { "en": "We introduce people because they should meet. Not because we’re nervous. Mostly." } }
+            "text": { "en": "Hosts are always nervous. That’s why they keep introducing people.", "it": "I padroni di casa sono sempre nervosi. Per questo continuano a presentare gente.", "hy": "Տանտերերը միշտ նյարդայնանում են։ Դրա համար են անընդհատ մարդկանց ներկայացնում։" },
+            "react": { "en": "We introduce people because they should meet. Not because we’re nervous. Mostly.", "it": "Presentiamo la gente perché deve conoscersi. Non perché siamo nervosi. Perlopiù.", "hy": "Ներկայացնում ենք, որովհետև պետք է ծանոթանան։ Ոչ թե որովհետև նյարդայնանում ենք։ Հիմնականում։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They begin formally introducing the Cross to the crowd." },
-        "they": { "en": "Off the record: some say sixteen voices make a mixed bag, that the theory is bigger than the works. Have they said that about you? Be honest. Hosts listen." },
+        "tell": { "en": "They begin formally introducing the Cross to the crowd.", "it": "Cominciano a presentare formalmente la Croce alla folla.", "hy": "Սկսում են Խաչը պաշտոնապես ներկայացնել ամբոխին։" },
+        "they": { "en": "Off the record: some say sixteen voices make a mixed bag, that the theory is bigger than the works. Have they said that about you? Be honest. Hosts listen.", "it": "Detto tra noi: c’è chi dice che sedici voci fanno un miscuglio, che la teoria è più grande delle opere. L’hanno detto anche di voi? Siate sinceri. I padroni di casa ascoltano.", "hy": "Մեր մեջ ասած՝ ոմանք ասում են, որ տասնվեց ձայնը խառնաշփոթ է, որ տեսությունը գործերից մեծ է։ Ձեր մասին էլ ասե՞լ են։ Անկեղծ։ Տանտերերը լսում են։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "They say a walk is not a pavilion. We still don’t have an answer. We keep walking." },
-            "react": { "en": "That is the answer. You keep walking, we keep hosting. Let them keep asking." } },
+            "text": { "en": "They say a walk is not a pavilion. We still don’t have an answer. We keep walking.", "it": "Dicono che una passeggiata non è un padiglione. Non abbiamo ancora una risposta. Continuiamo a camminare.", "hy": "Ասում են՝ զբոսանքը տաղավար չէ։ Դեռ պատասխան չունենք։ Շարունակում ենք քայլել։" },
+            "react": { "en": "That is the answer. You keep walking, we keep hosting. Let them keep asking.", "it": "È quella la risposta. Voi continuate a camminare, noi a ospitare. Lasciateli chiedere.", "hy": "Պատասխանը դա է։ Դուք քայլում եք, մենք՝ հյուրընկալում։ Թող շարունակեն հարցնել։" } },
           { "tac": "quip", "plays": ["tourist"], "rapport": 1,
-            "text": { "en": "They say the Cross is bigger than our theory. It’s thirty-six feet. It’s bigger than everything." },
-            "react": { "en": "Then you’re our opposite. Good. We needed one. Sit. We’ll talk." } },
+            "text": { "en": "They say the Cross is bigger than our theory. It’s thirty-six feet. It’s bigger than everything.", "it": "Dicono che la Croce è più grande della nostra teoria. È di trentasei piedi. È più grande di tutto.", "hy": "Ասում են՝ Խաչը մեր տեսությունից մեծ է։ Տասնմեկ մետր է։ Ամեն ինչից մեծ է։" },
+            "react": { "en": "Then you’re our opposite. Good. We needed one. Sit. We’ll talk.", "it": "Allora siete il nostro opposto. Bene. Ce ne serviva uno. Sedetevi. Parliamone.", "hy": "Ուրեմն մեր հակադիրն եք։ Լավ է։ Մեկը պետք էր։ Նստեք։ Կխոսենք։" } },
           { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "A mixed bag is still a bag. Some people love a bag." },
-            "react": { "en": "A bag holds everything and everyone. We accept. Graciously." } },
+            "text": { "en": "A mixed bag is still a bag. Some people love a bag.", "it": "Un miscuglio è pur sempre un insieme. C’è chi adora gli insiemi.", "hy": "Խառնաշփոթն էլ է ամբողջություն։ Ոմանք ամբողջություններ են սիրում։" },
+            "react": { "en": "A bag holds everything and everyone. We accept. Graciously.", "it": "Un insieme contiene tutto e tutti. Accettiamo. Con garbo.", "hy": "Ամբողջությունը տեղ ունի ամեն ինչի ու բոլորի համար։ Ընդունում ենք։ Վայելչորեն։" } },
           { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
-            "text": { "en": "You’re introducing the Cross to the crowd. They’ve met. It’s fine." },
-            "react": { "en": "Everyone should be introduced properly. Especially a Cross. It’s our guest." } }
+            "text": { "en": "You’re introducing the Cross to the crowd. They’ve met. It’s fine.", "it": "State presentando la Croce alla folla. Si conoscono già. Va bene così.", "hy": "Խաչն ամբոխին եք ներկայացնում։ Արդեն ծանոթ են։ Ոչինչ։" },
+            "react": { "en": "Everyone should be introduced properly. Especially a Cross. It’s our guest.", "it": "Tutti vanno presentati come si deve. Soprattutto una Croce. È nostra ospite.", "hy": "Բոլորին պետք է պատշաճ ներկայացնել։ Հատկապես Խաչին։ Մեր հյուրն է։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Since everyone’s listening: next time, we want to host the whole region again, bigger. And you? What do you want next time? Don’t say a building." },
+        "they": { "en": "Since everyone’s listening: next time, we want to host the whole region again, bigger. And you? What do you want next time? Don’t say a building.", "it": "Visto che ascoltano tutti: la prossima volta vogliamo ospitare di nuovo tutta la regione, più in grande. E voi? Cosa volete la prossima volta? Non dite un edificio.", "hy": "Քանի որ բոլորը լսում են՝ հաջորդ անգամ ուզում ենք նորից ամբողջ տարածաշրջանը հյուրընկալել, ավելի մեծ։ Իսկ դո՞ւք։ Ի՞նչ եք ուզում հաջորդ անգամ։ Մի ասեք՝ շենք։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "To stop at every school on the way and let the students carry it a little." },
-            "react": { "en": "Then start with ours. We’ll swap timetables. You teach carrying. We teach sitting." } },
+            "text": { "en": "To stop at every school on the way and let the students carry it a little.", "it": "Fermarci a ogni scuola lungo la strada e lasciarla portare un po’ agli studenti.", "hy": "Ճանապարհին կանգ առնել ամեն դպրոցում ու թույլ տալ, որ ուսանողները մի քիչ տանեն։" },
+            "react": { "en": "Then start with ours. We’ll swap timetables. You teach carrying. We teach sitting.", "it": "Allora cominciate dalla nostra. Ci scambiamo l’orario. Voi insegnate a portare. Noi a sedersi.", "hy": "Ուրեմն մերից սկսեք։ Դասացուցակներ կփոխանակենք։ Դուք տանել եք սովորեցնում։ Մենք՝ նստել։" } },
           { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
-            "text": { "en": "A collector offered us a building. We said only if it has sixteen chairs." },
-            "react": { "en": "Sixteen equal chairs. Then you’re ready. Call us. We’ll host the opening." } },
+            "text": { "en": "A collector offered us a building. We said only if it has sixteen chairs.", "it": "Un collezionista ci ha offerto un edificio. Abbiamo detto: solo se ha sedici sedie.", "hy": "Մի կոլեկցիոներ մեզ շենք առաջարկեց։ Ասացինք՝ միայն եթե տասնվեց աթոռ ունի։" },
+            "react": { "en": "Sixteen equal chairs. Then you’re ready. Call us. We’ll host the opening.", "it": "Sedici sedie uguali. Allora siete pronti. Chiamateci. Ospitiamo noi l’inaugurazione.", "hy": "Տասնվեց հավասար աթոռ։ Ուրեմն պատրաստ եք։ Զանգեք։ Բացումը մենք կհյուրընկալենք։" } },
           { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "A building." },
-            "react": { "en": "We said don’t say a building. Everyone says a building. Even us, after six." } }
+            "text": { "en": "A building.", "it": "Un edificio.", "hy": "Շենք։" },
+            "react": { "en": "We said don’t say a building. Everyone says a building. Even us, after six.", "it": "Avevamo detto di non dire un edificio. Tutti dicono un edificio. Anche noi, dopo le sei.", "hy": "Ասացինք՝ մի ասեք շենք։ Բոլորն ասում են շենք։ Մենք էլ՝ ժամը վեցից հետո։" } }
         ]
       }
     }
   ],
   "end": {
-    "both": { "en": "The crowd follows the Cross and so do they, introducing it to everyone on the way. A note for Aram: “The school is open. Bring the students.”" },
-    "friends": { "en": "The crowd drifts back to the chairs. They don’t. “Next time, stop at the school. The students want to meet the Cross.”" },
-    "room": { "en": "The crowd is yours. They wave it off from the steps, like hosts. Then they introduce each other, just to be sure." },
-    "cold": { "en": "“Thank you for coming,” they say, very politely, and close the school door. A rival who will always be gracious about you." },
-    "lost": { "en": "All twelve take a chair. The introductions begin. You hear about artist nine through the window. The bell rings." },
-    "draw": { "en": "A school bell rings. Everyone looks for a timetable. Nobody won. Everybody was introduced." }
+    "both": { "en": "The crowd follows the Cross and so do they, introducing it to everyone on the way. A note for Aram: “The school is open. Bring the students.”", "it": "La folla segue la Croce e la Sierra Leone pure, presentandola a tutti lungo la strada. Un biglietto per Aram: «La scuola è aperta. Portate gli studenti.»", "hy": "Ամբոխը գնում է Խաչի հետևից, նրանք էլ՝ ճանապարհին այն բոլորին ներկայացնելով։ Մի գրություն Արամին՝ «Դպրոցը բաց է։ Բերեք ուսանողներին»։" },
+    "friends": { "en": "The crowd drifts back to the chairs. They don’t. “Next time, stop at the school. The students want to meet the Cross.”", "it": "La folla torna pian piano alle sedie. La Sierra Leone no. «La prossima volta fermatevi alla scuola. Gli studenti vogliono conoscere la Croce.»", "hy": "Ամբոխը կամաց վերադառնում է աթոռներին։ Նրանք՝ ոչ։ «Հաջորդ անգամ կանգ առեք դպրոցում։ Ուսանողներն ուզում են Խաչին ծանոթանալ»։" },
+    "room": { "en": "The crowd is yours. They wave it off from the steps, like hosts. Then they introduce each other, just to be sure.", "it": "La folla è vostra. La Sierra Leone la saluta dai gradini, da padrona di casa. Poi i due si presentano a vicenda, per sicurezza.", "hy": "Ամբոխը ձերն է։ Նրանք աստիճաններից ձեռքով են անում՝ տանտերերի պես։ Հետո իրար են ներկայացնում՝ ամեն դեպքում։" },
+    "cold": { "en": "“Thank you for coming,” they say, very politely, and close the school door. A rival who will always be gracious about you.", "it": "«Grazie di essere venuti», dice la Sierra Leone, con grande garbo, e chiude la porta della scuola. Un rivale che parlerà sempre bene di voi.", "hy": "«Շնորհակալ ենք, որ եկաք»,— ասում են շատ քաղաքավարի ու փակում դպրոցի դուռը։ Մրցակից, որ ձեր մասին միշտ բարեհաճ կխոսի։" },
+    "lost": { "en": "All twelve take a chair. The introductions begin. You hear about artist nine through the window. The bell rings.", "it": "Tutti e dodici prendono una sedia. Cominciano le presentazioni. Dell’artista numero nove sentite parlare dalla finestra. Suona la campanella.", "hy": "Տասներկուսն էլ աթոռ են վերցնում։ Ծանոթությունները սկսվում են։ Իններորդ արվեստագետի մասին լսում եք պատուհանից։ Զանգը հնչում է։" },
+    "draw": { "en": "A school bell rings. Everyone looks for a timetable. Nobody won. Everybody was introduced.", "it": "Suona una campanella. Tutti cercano un orario. Non ha vinto nessuno. Sono stati presentati tutti.", "hy": "Դպրոցի զանգը հնչում է։ Բոլորը դասացուցակ են փնտրում։ Ոչ ոք չհաղթեց։ Բոլորը ծանոթացան։" }
   }
 }

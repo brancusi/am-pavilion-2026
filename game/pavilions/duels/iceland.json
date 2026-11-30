@@ -2,279 +2,279 @@
   "id": "iceland",
   "version": 2,
   "note": "A playful, whispery oracle who giggles and does numerology: square zero, talisman, original rock, coincidence; never preaches, never explains the joke. Rattled, they add up digits, declare it the wrong date to decide anything and hand out amulets instead of answers. Jokes stay on the blue, the luck, the empty chair and the costume; never the artist’s body.",
-  "where": { "en": "On the quay outside the Icelandic Pavilion, by the blue-and-white boat" },
-  "intro": { "en": "the Icelandic Pavilion’s artist" },
+  "where": { "en": "On the quay outside the Icelandic Pavilion, by the blue-and-white boat", "it": "Sulla fondamenta davanti al Padiglione Islanda, accanto alla barca bianca e blu", "hy": "Իսլանդիայի տաղավարի դիմացի առափնյակում՝ կապույտ-սպիտակ նավակի մոտ" },
+  "intro": { "en": "the Icelandic Pavilion’s artist", "it": "l’artista del Padiglione Islanda", "hy": "Իսլանդիայի տաղավարի արվեստագետը" },
   "crowd": ["tourist","tourist","influencer","influencer","influencer","critic","critic","student","student","collector","curator","curator"],
   "stages": [
     {
       "move": "welcome",
       "even": {
-        "they": { "en": "Oh! You came at 3:33. Very lucky. Or very unlucky. We’ll find out. Welcome to square zero, where everything begins. Even you." },
+        "they": { "en": "Oh! You came at 3:33. Very lucky. Or very unlucky. We’ll find out. Welcome to square zero, where everything begins. Even you.", "it": "Oh! Siete arrivati alle 3:33. Che fortuna. O che sfortuna. Lo scopriremo. Benvenuti alla casella zero, dove comincia tutto. Anche voi.", "hy": "Օ՜։ Եկաք ժամը 3:33-⁠ին։ Շատ բախտավոր է։ Կամ շատ անբախտ։ Կտեսնենք։ Բարի գալուստ զրոյական վանդակ, որտեղից ամեն ինչ սկսվում է։ Դուք էլ։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
-            "text": { "en": "We saw your blue through the boatyard door. It’s the bluest thing in Castello." },
-            "react": { "en": "Bluer than the lagoon! The lagoon is jealous. We hear it at night. Shh." } },
+            "text": { "en": "We saw your blue through the boatyard door. It’s the bluest thing in Castello.", "it": "Abbiamo visto il vostro blu dalla porta del cantiere. È la cosa più blu di Castello.", "hy": "Ձեր կապույտը նավաշինարանի դռնից տեսանք։ Կաստելլոյի ամենակապույտ բանն է։" },
+            "react": { "en": "Bluer than the lagoon! The lagoon is jealous. We hear it at night. Shh.", "it": "Più blu della laguna! La laguna è gelosa. Di notte la sentiamo. Shh.", "hy": "Ծովածոցից կապո՜ւյտ։ Ծովածոցը խանդում է։ Գիշերները լսում ենք։ Շշշ։" } },
           { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
-            "text": { "en": "Square zero? We’ve only just reached square one." },
-            "react": { "en": "Oh no, you went the wrong way. Everyone does. Go back one. There. Now you’re here." } },
+            "text": { "en": "Square zero? We’ve only just reached square one.", "it": "Casella zero? Noi siamo appena arrivati alla casella uno.", "hy": "Զրոյական վանդա՞կ։ Մենք նոր ենք հասել առաջինին։" },
+            "react": { "en": "Oh no, you went the wrong way. Everyone does. Go back one. There. Now you’re here.", "it": "Oh no, siete andati dalla parte sbagliata. Come tutti. Indietro di una. Ecco. Ora siete qui.", "hy": "Օ՜, ոչ, սխալ կողմ եք գնացել։ Բոլորի հետ է պատահում։ Մեկ վանդակ հետ գնացեք։ Ահա։ Հիմա այստեղ եք։" } },
           { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
-            "text": { "en": "It’s 3:34 now." },
-            "react": { "en": "Oh. OH. Well. Then it’s a different conversation. Luckier for you. Don’t tell anyone." } }
+            "text": { "en": "It’s 3:34 now.", "it": "Ora sono le 3:34.", "hy": "Արդեն 3:34 է։" },
+            "react": { "en": "Oh. OH. Well. Then it’s a different conversation. Luckier for you. Don’t tell anyone.", "it": "Oh. OH. Beh. Allora è un’altra conversazione. Più fortunata per voi. Non ditelo a nessuno.", "hy": "Օ՜։ Օ՜։ Դե։ Ուրեմն ուրիշ զրույց է։ Ձեզ համար ավելի բախտավոր։ Ոչ մեկին մի ասեք։" } }
         ]
       }
     },
     {
       "move": "flex",
       "even": {
-        "they": { "en": "Blue carpet, glowing buoys, a museum where you draw your own luck, an angel on an empty chair. And you? A Cross of thirty-six feet? Three plus six: nine. Lucky." },
+        "they": { "en": "Blue carpet, glowing buoys, a museum where you draw your own luck, an angel on an empty chair. And you? A Cross of thirty-six feet? Three plus six: nine. Lucky.", "it": "Moquette blu, boe luminose, un museo dove ti peschi la fortuna, un angelo su una sedia vuota. E voi? Una Croce di undici metri? Undici! Numero fortunato.", "hy": "Կապույտ գորգ, լուսավոր լողաններ, թանգարան, որտեղ ինքդ ես բախտդ քաշում, հրեշտակ դատարկ աթոռին։ Իսկ դո՞ւք։ Տասնմեկ մետրանոց Խա՞չ։ Տասնմեկ։ Բախտավոր թիվ է։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
-            "text": { "en": "An angel on an empty chair is the best performance at the Biennale. Nobody can film it." },
-            "react": { "en": "Nobody! It’s alive because it isn’t recorded. You understand. You get an amulet. Two." } },
+            "text": { "en": "An angel on an empty chair is the best performance at the Biennale. Nobody can film it.", "it": "Un angelo su una sedia vuota è la performance migliore della Biennale. Nessuno può filmarla.", "hy": "Հրեշտակը դատարկ աթոռին Բիենալեի լավագույն պերֆորմանսն է։ Ոչ ոք չի կարող տեսագրել։" },
+            "react": { "en": "Nobody! It’s alive because it isn’t recorded. You understand. You get an amulet. Two.", "it": "Nessuno! È viva perché non è registrata. Voi capite. Vi spetta un amuleto. Due.", "hy": "Ոչ ո՜ք։ Կենդանի է, որովհետև չի ձայնագրվում։ Դուք հասկանում եք։ Մի հմայիլ եք վաստակել։ Երկու։" } },
           { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "Your angel never turns up. Ours is thirty-six feet and turns up daily." },
-            "react": { "en": "The angel turns up! Just not for phones. Phones are very bad luck for angels." } },
+            "text": { "en": "Your angel never turns up. Ours is thirty-six feet and turns up daily.", "it": "Il vostro angelo non si vede mai. Il nostro è di undici metri e si vede ogni giorno.", "hy": "Ձեր հրեշտակը երբեք չի հայտնվում։ Մերը տասնմեկ մետր է ու ամեն օր հայտնվում է։" },
+            "react": { "en": "The angel turns up! Just not for phones. Phones are very bad luck for angels.", "it": "L’angelo si fa vedere! Solo non dai telefoni. I telefoni portano malissimo agli angeli.", "hy": "Հրեշտակը հայտնվում է։ Պարզապես ոչ հեռախոսներին։ Հեռախոսները հրեշտակներին վատ բախտ են բերում։" } },
           { "tac": "deflect", "plays": ["student"], "rapport": 0,
-            "text": { "en": "Our students cast units at night. Some come out lucky, some come out lopsided." },
-            "react": { "en": "Lopsided IS lucky. Take the world apart, put it back differently. They’re already doing it." } }
+            "text": { "en": "Our students cast units at night. Some come out lucky, some come out lopsided.", "it": "I nostri studenti colano gli elementi di notte. Alcuni escono fortunati, altri sbilenchi.", "hy": "Մեր ուսանողները միավորները գիշերն են ձուլում։ Ոմանք բախտավոր են դուրս գալիս, ոմանք՝ ծռված։" },
+            "react": { "en": "Lopsided IS lucky. Take the world apart, put it back differently. They’re already doing it.", "it": "Sbilenco È fortunato. Smonta il mondo, rimontalo diverso. Lo stanno già facendo.", "hy": "Ծռվածը ՀԵՆՑ բախտավորն է։ Աշխարհը քանդիր, ուրիշ կերպ հավաքիր։ Նրանք արդեն անում են։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They start adding up the digits of everything in sight." },
-        "they": { "en": "Your Cross is a line. A line is a one. The loneliest number! Our carpet is a circle, a zero, and zero is where everything begins. Which would you rather be?" },
+        "tell": { "en": "They start adding up the digits of everything in sight.", "it": "Comincia a sommare le cifre di tutto quello che vede.", "hy": "Սկսում է գումարել տեսադաշտի ամեն ինչի թվանշանները։" },
+        "they": { "en": "Your Cross is a line. A line is a one. The loneliest number! Our carpet is a circle, a zero, and zero is where everything begins. Which would you rather be?", "it": "La vostra Croce è una linea. Una linea è un uno. Il numero più solo! La nostra moquette è un cerchio, uno zero, e lo zero è dove comincia tutto. Voi cosa preferite essere?", "hy": "Ձեր Խաչը գիծ է։ Գիծը մեկ է։ Ամենամենակ թիվը։ Մեր գորգը շրջան է, զրո, իսկ զրոյից է ամեն ինչ սկսվում։ Դուք ո՞րը կնախընտրեիք լինել։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
-            "text": { "en": "A collector drew an amulet in your museum and bought a unit from us the same afternoon." },
-            "react": { "en": "Of COURSE they did. Coincidence is a method. Tell them to come back on the eleventh, at eleven." } },
+            "text": { "en": "A collector drew an amulet in your museum and bought a unit from us the same afternoon.", "it": "Un collezionista ha pescato un amuleto nel vostro museo e lo stesso pomeriggio ci ha comprato un elemento.", "hy": "Մի կոլեկցիոներ ձեր թանգարանում հմայիլ քաշեց ու նույն կեսօրին մեզնից միավոր գնեց։" },
+            "react": { "en": "Of COURSE they did. Coincidence is a method. Tell them to come back on the eleventh, at eleven.", "it": "CERTO che l’ha fatto. La coincidenza è un metodo. Ditegli di tornare l’undici, alle undici.", "hy": "ԻՀԱՐԿԵ։ Զուգադիպությունը մեթոդ է։ Ասեք՝ թող գա տասնմեկին, ժամը տասնմեկին։" } },
           { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
-            "text": { "en": "A one. With students. Who are also ones." },
-            "react": { "en": "Lots of ones make a big number! You were lucky all along. Hee." } },
+            "text": { "en": "A one. With students. Who are also ones.", "it": "Un uno. Con studenti. Che sono anche loro degli uno.", "hy": "Մեկ։ Ուսանողներով։ Որոնք նույնպես մեկեր են։" },
+            "react": { "en": "Lots of ones make a big number! You were lucky all along. Hee.", "it": "Tanti uno fanno un numero grande! Eravate fortunati da sempre. Ih ih.", "hy": "Շատ մեկերից մեծ թիվ է ստացվում։ Դուք միշտ էլ բախտավոր եք եղել։ Հի՜։" } },
           { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
-            "text": { "en": "It’s lovely how much meaning you find in a number. Some of us just count." },
-            "react": { "en": "Counting IS meaning. You count units, you count bridges. You’re a numerologist and you don’t know it." } },
+            "text": { "en": "It’s lovely how much meaning you find in a number. Some of us just count.", "it": "È bello quanto significato trovate in un numero. Alcuni di noi contano e basta.", "hy": "Հրաշալի է, թե որքան իմաստ եք գտնում թվի մեջ։ Մեզնից ոմանք պարզապես հաշվում են։" },
+            "react": { "en": "Counting IS meaning. You count units, you count bridges. You’re a numerologist and you don’t know it.", "it": "Contare È significare. Contate elementi, contate ponti. Siete numerologi e non lo sapete.", "hy": "Հաշվելը ՀԵՆՑ իմաստն է։ Միավորներ եք հաշվում, կամուրջներ եք հաշվում։ Դուք թվաբան եք ու չգիտեք։" } },
           { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
-            "text": { "en": "You just added up the vaporetto number. It came to luck again." },
-            "react": { "en": "It always comes to luck! That isn’t a trick. That’s the universe being polite." } }
+            "text": { "en": "You just added up the vaporetto number. It came to luck again.", "it": "Avete appena sommato il numero del vaporetto. È uscita di nuovo fortuna.", "hy": "Հենց նոր գումարեցիք վապորետտոյի համարը։ Նորից բախտ ստացվեց։" },
+            "react": { "en": "It always comes to luck! That isn’t a trick. That’s the universe being polite.", "it": "Esce sempre fortuna! Non è un trucco. È l’universo che è educato.", "hy": "Միշտ բախտ է ստացվում։ Դա հնարք չէ։ Դա տիեզերքի քաղաքավարությունն է։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Everyone feels it, don’t they? Playful, blue, lucky. And a walk is so serious. Heavy things, careful faces. Where’s the play? Even Fluxus played." },
+        "they": { "en": "Everyone feels it, don’t they? Playful, blue, lucky. And a walk is so serious. Heavy things, careful faces. Where’s the play? Even Fluxus played.", "it": "Lo sentono tutti, no? Giocoso, blu, fortunato. E una passeggiata è così seria. Cose pesanti, facce attente. Dov’è il gioco? Perfino Fluxus giocava.", "hy": "Բոլորը զգում են, չէ՞։ Խաղային, կապույտ, բախտավոր։ Իսկ զբոսանքն այնքան լուրջ է։ Ծանր բաներ, զգույշ դեմքեր։ Ո՞ւր է խաղը։ Նույնիսկ Fluxus-⁠ը խաղում էր։" },
         "replies": [
           { "tac": "confess", "plays": ["student"], "rapport": 1,
-            "text": { "en": "We play. The students race units to the next campo. Nobody has won yet." },
-            "react": { "en": "Nobody wins! Perfect. A game that keeps going. The art is never over. It just continues." } },
+            "text": { "en": "We play. The students race units to the next campo. Nobody has won yet.", "it": "Giochiamo. Gli studenti fanno a gara con gli elementi fino al campo. Mai vinto nessuno.", "hy": "Մենք խաղում ենք։ Ուսանողները միավորներով մրցում են մինչև կամպո։ Դեռ ոչ ոք չի հաղթել։" },
+            "react": { "en": "Nobody wins! Perfect. A game that keeps going. The art is never over. It just continues.", "it": "Non vince nessuno! Perfetto. Un gioco che continua. L’arte non finisce mai. Continua e basta.", "hy": "Ոչ ոք չի հաղթում։ Կատարյալ է։ Շարունակվող խաղ։ Արվեստը երբեք չի ավարտվում։ Պարզապես շարունակվում է։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "We play. You’re just not on our board." },
-            "react": { "en": "Everyone is on the board! That’s the rule. You just haven’t drawn your card. Here." } },
+            "text": { "en": "We play. You’re just not on our board.", "it": "Giochiamo. Non siete sul nostro tabellone.", "hy": "Մենք խաղում ենք։ Պարզապես դուք մեր խաղատախտակին չեք։" },
+            "react": { "en": "Everyone is on the board! That’s the rule. You just haven’t drawn your card. Here.", "it": "Sono tutti sul tabellone! È la regola. Solo che non avete pescato la vostra carta. Ecco.", "hy": "Բոլորն են խաղատախտակին։ Կանոնն այդպիսին է։ Պարզապես դեռ ձեր քարտը չեք քաշել։ Ահա։" } },
           { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
-            "text": { "en": "Is play still serious once it’s on every must-see list?" },
-            "react": { "en": "Ooh. Clever. Play gets very serious when people queue for it. That’s why we hand out amulets. To keep it light." } }
+            "text": { "en": "Is play still serious once it’s on every must-see list?", "it": "Il gioco è ancora serio quando finisce in tutte le liste da non perdere?", "hy": "Խաղը դեռ լո՞ւրջ է, երբ հայտնվում է «պարտադիր տեսնել» բոլոր ցուցակներում։" },
+            "react": { "en": "Ooh. Clever. Play gets very serious when people queue for it. That’s why we hand out amulets. To keep it light.", "it": "Ooh. Furbo. Il gioco diventa serissimo quando ci si fa la coda. Per questo diamo amuleti. Per tenerlo leggero.", "hy": "Օ՜։ Խելացի է։ Խաղը շատ լուրջ է դառնում, երբ դրա համար հերթ են կանգնում։ Դրա համար ենք հմայիլներ բաժանում՝ թեթև պահելու համար։" } }
         ]
       }
     },
     {
       "move": "jab",
       "even": {
-        "they": { "en": "I love your units. They’re talismans, you know. You just carry them the wrong way round. And not one of them is blue. Why is none of them blue?" },
+        "they": { "en": "I love your units. They’re talismans, you know. You just carry them the wrong way round. And not one of them is blue. Why is none of them blue?", "it": "Adoro i vostri elementi. Sono talismani, sapete. Solo che li portate al contrario. E nessuno è blu. Perché nessuno è blu?", "hy": "Սիրում եմ ձեր միավորները։ Դրանք թալիսմաններ են, գիտեք։ Պարզապես հակառակ կողմով եք տանում։ Ու ոչ մեկը կապույտ չէ։ Ինչո՞ւ ոչ մեկը կապույտ չէ։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "Your blue is so good we’ve stopped arguing about colour." },
-            "react": { "en": "Everyone stops arguing in the blue. It goes in through the eyes and calms the numbers. Stay longer." } },
+            "text": { "en": "Your blue is so good we’ve stopped arguing about colour.", "it": "Il vostro blu è così bello che abbiamo smesso di litigare sui colori.", "hy": "Ձեր կապույտն այնքան լավն է, որ դադարեցինք գույների մասին վիճել։" },
+            "react": { "en": "Everyone stops arguing in the blue. It goes in through the eyes and calms the numbers. Stay longer.", "it": "Nel blu smettono tutti di litigare. Entra dagli occhi e calma i numeri. Restate ancora.", "hy": "Կապույտի մեջ բոլորը դադարում են վիճել։ Աչքերով ներս է մտնում ու հանգստացնում թվերը։ Մի քիչ էլ մնացեք։" } },
           { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "Blue everywhere isn’t a colour choice. It’s a filter." },
-            "react": { "en": "A filter! On LIFE! Yes! Exactly. You meant it as a jab. It’s a compliment. Ha." } },
+            "text": { "en": "Blue everywhere isn’t a colour choice. It’s a filter.", "it": "Tutto blu non è una scelta di colore. È un filtro.", "hy": "Ամեն ինչ կապույտ՝ գույնի ընտրություն չէ։ Ֆիլտր է։" },
+            "react": { "en": "A filter! On LIFE! Yes! Exactly. You meant it as a jab. It’s a compliment. Ha.", "it": "Un filtro! Sulla VITA! Sì! Esatto. Voleva essere una frecciata. È un complimento. Ah.", "hy": "Ֆիլտր։ ԿՅԱՆՔԻ վրա։ Այո՜։ Ճիշտ այդպես։ Ուզում էիք խայթել։ Գովասանք ստացվեց։ Հա։" } },
           { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
-            "text": { "en": "One was blue. It cracked. Bad luck." },
-            "react": { "en": "No! Cracks are doors. Put it back together differently. Square zero." } }
+            "text": { "en": "One was blue. It cracked. Bad luck.", "it": "Uno era blu. Si è crepato. Sfortuna.", "hy": "Մեկը կապույտ էր։ Ճաքեց։ Անբախտություն։" },
+            "react": { "en": "No! Cracks are doors. Put it back together differently. Square zero.", "it": "No! Le crepe sono porte. Rimontatelo diverso. Casella zero.", "hy": "Ոչ։ Ճաքերը դռներ են։ Ուրիշ կերպ հավաքեք։ Զրոյական վանդակ։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They press an amulet into your hand instead of an answer." },
-        "they": { "en": "Here. Take it. Don’t open it yet; it’s the wrong date to know things. Your walk wants to KNOW: where, when, how long. We prefer chance. Who’s more alive?" },
+        "tell": { "en": "They press an amulet into your hand instead of an answer.", "it": "Vi mette in mano un amuleto al posto di una risposta.", "hy": "Պատասխանի փոխարեն հմայիլ է դնում ձեր ձեռքը։" },
+        "they": { "en": "Here. Take it. Don’t open it yet; it’s the wrong date to know things. Your walk wants to KNOW: where, when, how long. We prefer chance. Who’s more alive?", "it": "Ecco. Prendetelo. Non apritelo ancora: è la data sbagliata per sapere le cose. La vostra passeggiata vuole SAPERE: dove, quando, quanto. Noi preferiamo il caso. Chi è più vivo?", "hy": "Ահա։ Վերցրեք։ Դեռ մի բացեք՝ սխալ օր է բաներ իմանալու համար։ Ձեր զբոսանքն ուզում է ԻՄԱՆԱԼ՝ ուր, երբ, որքան։ Մենք պատահականությունն ենք նախընտրում։ Ո՞վ է ավելի կենդանի։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
-            "text": { "en": "A walk is chance with a route. Every corner is a coin toss." },
-            "react": { "en": "A coin toss with a Cross! Oh, that’s good. Heads it fits, tails it doesn’t. Ha." } },
+            "text": { "en": "A walk is chance with a route. Every corner is a coin toss.", "it": "Una passeggiata è caso con un percorso. Ogni angolo è un testa o croce.", "hy": "Զբոսանքը երթուղի ունեցող պատահականություն է։ Ամեն անկյուն գիր կամ նիշ է։" },
+            "react": { "en": "A coin toss with a Cross! Oh, that’s good. Heads it fits, tails it doesn’t. Ha.", "it": "Testa o Croce! Oh, è bella. Testa, ci passa. Croce, no. Ah.", "hy": "Գիր կամ Խա՜չ։ Օ՜, լավն է։ Գիր՝ անցնում է։ Խաչ՝ չի անցնում։ Հա։" } },
           { "tac": "ask", "plays": ["student"], "rapport": 2,
-            "text": { "en": "Can chance be a method? Our students want to know if it can be graded." },
-            "react": { "en": "Grade it by luck! Draw from a box. A, B, C, angel. Angel is the top mark." } },
+            "text": { "en": "Can chance be a method? Our students want to know if it can be graded.", "it": "Il caso può essere un metodo? I nostri studenti vogliono sapere se si può valutare.", "hy": "Պատահականությունը մեթո՞դ է։ Մեր ուսանողներն ուզում են իմանալ՝ գնահատվո՞ւմ է։" },
+            "react": { "en": "Grade it by luck! Draw from a box. A, B, C, angel. Angel is the top mark.", "it": "A sorte! Pescate da una scatola. Sei, sette, otto, angelo. Angelo è il voto massimo.", "hy": "Վիճակով։ Քաշեք տուփից։ Երեք, չորս, հինգ, հրեշտակ։ Հրեշտակը բարձրագույն գնահատականն է։" } },
           { "tac": "quip", "plays": ["tourist"], "rapport": -1,
-            "text": { "en": "We plan the routes. The Cross plans the rest." },
-            "react": { "en": "See? The Cross is your oracle. It decides. You just carry the oracle." } },
+            "text": { "en": "We plan the routes. The Cross plans the rest.", "it": "Noi pianifichiamo i percorsi. Il resto lo decide la Croce.", "hy": "Մենք երթուղիներն ենք պլանավորում։ Մնացածը Խաչն է որոշում։" },
+            "react": { "en": "See? The Cross is your oracle. It decides. You just carry the oracle.", "it": "Visto? La Croce è il vostro oracolo. Decide lei. Voi portate solo l’oracolo.", "hy": "Տեսա՞ք։ Խաչը ձեր գուշակն է։ Նա է որոշում։ Դուք պարզապես տանում եք գուշակին։" } },
           { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
-            "text": { "en": "That’s the second amulet you’ve given us instead of an answer." },
-            "react": { "en": "Two amulets IS an answer. A very good one. Twice as lucky. You’re welcome." } }
+            "text": { "en": "That’s the second amulet you’ve given us instead of an answer.", "it": "È il secondo amuleto che ci date al posto di una risposta.", "hy": "Սա երկրորդ հմայիլն է, որ պատասխանի փոխարեն տալիս եք։" },
+            "react": { "en": "Two amulets IS an answer. A very good one. Twice as lucky. You’re welcome.", "it": "Due amuleti SONO una risposta. Ottima. Fortuna doppia. Prego.", "hy": "Երկու հմայիլը ՀԵՆՑ պատասխան է։ Շատ լավ պատասխան։ Կրկնակի բախտ։ Խնդրեմ։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Look at them smiling. Blue does that. A procession is a ritual, a ritual is a game, a game is luck. You just forgot the luck. Want to borrow some?" },
+        "they": { "en": "Look at them smiling. Blue does that. A procession is a ritual, a ritual is a game, a game is luck. You just forgot the luck. Want to borrow some?", "it": "Guardateli sorridere. Il blu fa così. Una processione è un rito, un rito è un gioco, un gioco è fortuna. Voi avete solo dimenticato la fortuna. Ne volete un po’?", "hy": "Նայեք՝ ժպտում են։ Կապույտը դա է անում։ Թափորը ծես է, ծեսը խաղ է, խաղը բախտ է։ Դուք պարզապես մոռացել եք բախտը։ Մի քիչ պարտքով տա՞մ։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Yes, please. The Cross got stuck three times yesterday. Three is too many." },
-            "react": { "en": "Three is fine! Three is a triangle. The fourth time, it fits. Trust the fourth." } },
+            "text": { "en": "Yes, please. The Cross got stuck three times yesterday. Three is too many.", "it": "Sì, grazie. Ieri la Croce si è incastrata tre volte. Tre sono troppe.", "hy": "Այո, խնդրում ենք։ Երեկ Խաչը երեք անգամ խրվեց։ Երեքը շատ է։" },
+            "react": { "en": "Three is fine! Three is a triangle. The fourth time, it fits. Trust the fourth.", "it": "Tre va benissimo! Tre è un triangolo. La quarta volta, passa. Fidatevi della quarta.", "hy": "Երեքը լավ է։ Երեքը եռանկյուն է։ Չորրորդ անգամ կանցնի։ Վստահեք չորրորդին։" } },
           { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "Luck you can borrow from a carpet. That would make a great tote bag." },
-            "react": { "en": "We’d make it blue. With a number on it. You’d draw your tote at random. Ooh." } },
+            "text": { "en": "Luck you can borrow from a carpet. That would make a great tote bag.", "it": "Fortuna in prestito da una moquette. Verrebbe una tote bag stupenda.", "hy": "Գորգից պարտքով վերցրած բախտ։ Հիանալի կտորե պայուսակ կստացվի։" },
+            "react": { "en": "We’d make it blue. With a number on it. You’d draw your tote at random. Ooh.", "it": "La faremmo blu. Con un numero sopra. La tote la pescheresti a caso. Ooh.", "hy": "Կապույտ կանեինք։ Վրան՝ թիվ։ Պայուսակդ պատահականությամբ կքաշեիր։ Օ՜։" } },
           { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
-            "text": { "en": "Luck doesn’t fit on the vaporetto. Too heavy." },
-            "react": { "en": "Then put it in your pocket. Luck folds small. Ask the Norse ship that fits in a pocket." } }
+            "text": { "en": "Luck doesn’t fit on the vaporetto. Too heavy.", "it": "La fortuna non entra nel vaporetto. Troppo pesante.", "hy": "Բախտը վապորետտոյի մեջ չի տեղավորվում։ Չափից ծանր է։" },
+            "react": { "en": "Then put it in your pocket. Luck folds small. Ask the Norse ship that fits in a pocket.", "it": "Allora mettetela in tasca. La fortuna si piega piccola. Chiedete alla nave norrena che sta in tasca.", "hy": "Ուրեմն գրպանը դրեք։ Բախտը փոքր է ծալվում։ Հարցրեք գրպանում տեղավորվող սկանդինավյան նավին։" } }
         ]
       }
     },
     {
       "move": "fish",
       "even": {
-        "they": { "en": "We only perform on lucky dates. The next one is soon! Who should come? Do you know people who believe in luck? Collectors LOVE luck." },
+        "they": { "en": "We only perform on lucky dates. The next one is soon! Who should come? Do you know people who believe in luck? Collectors LOVE luck.", "it": "Facciamo la performance solo nei giorni fortunati. Il prossimo è vicino! Chi deve venire? Gente che crede nella fortuna? I collezionisti la ADORANO.", "hy": "Մենք ներկայացնում ենք միայն բախտավոր օրերին։ Հաջորդը շուտով է։ Ո՞վ գա։ Ճանաչո՞ւմ եք մարդկանց, ովքեր բախտին հավատում են։ Կոլեկցիոներները ՍԻՐՈՒՄ են բախտը։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
-            "text": { "en": "A collector we walked with today carries a lucky coin. They’d come on any number you like." },
-            "react": { "en": "ANY number? That’s the dream collector. Bring them on the eleventh. At eleven past eleven." } },
+            "text": { "en": "A collector we walked with today carries a lucky coin. They’d come on any number you like.", "it": "Un collezionista che ha camminato con noi oggi porta una moneta portafortuna. Verrebbe in qualunque numero.", "hy": "Այսօր մեզ հետ քայլած մի կոլեկցիոներ բախտի մետաղադրամ է կրում։ Ցանկացած թվին կգա։" },
+            "react": { "en": "ANY number? That’s the dream collector. Bring them on the eleventh. At eleven past eleven.", "it": "QUALUNQUE numero? È il collezionista dei sogni. Portatelo l’undici. Alle undici e undici.", "hy": "ՑԱՆԿԱՑԱԾ թվի՞ն։ Երազանքի կոլեկցիոներ է։ Բերեք տասնմեկին։ Ժամը տասնմեկն անց տասնմեկին։" } },
           { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
-            "text": { "en": "Everyone we know believes in luck. Mostly on the vaporetto." },
-            "react": { "en": "That’s the right place. Nowhere needs more luck than the vaporetto." } },
+            "text": { "en": "Everyone we know believes in luck. Mostly on the vaporetto.", "it": "Tutti quelli che conosciamo credono nella fortuna. Soprattutto sul vaporetto.", "hy": "Մեր բոլոր ծանոթները բախտին հավատում են։ Հատկապես վապորետտոյում։" },
+            "react": { "en": "That’s the right place. Nowhere needs more luck than the vaporetto.", "it": "È il posto giusto. Nessun posto ha più bisogno di fortuna del vaporetto.", "hy": "Ճիշտ տեղն է։ Ոչ մի տեղ այնքան բախտ պետք չէ, որքան վապորետտոյում։" } },
           { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
-            "text": { "en": "We know a critic who calls luck whimsy with a press release." },
-            "react": { "en": "Whimsy is a word for people who’ve never drawn an amulet. Let them draw one. They’ll stop." } }
+            "text": { "en": "We know a critic who calls luck whimsy with a press release.", "it": "Un critico che conosciamo chiama la fortuna «fantasia con comunicato».", "hy": "Մի քննադատ բախտն անվանում է «մամուլի հաղորդագրությամբ քմահաճույք»։" },
+            "react": { "en": "Whimsy is a word for people who’ve never drawn an amulet. Let them draw one. They’ll stop.", "it": "Fantasia è una parola per chi non ha mai pescato un amuleto. Fateglielo pescare. Smetterà.", "hy": "«Քմահաճույքը» նրանց բառն է, ովքեր երբեք հմայիլ չեն քաշել։ Թող մեկը քաշի։ Կդադարի։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They announce that today is the wrong date to decide anything." },
-        "they": { "en": "Oh. Oh no. I just counted. Today is not a deciding day. Nobody can decide anything today. Not even who won. Isn’t that lucky? For me, I mean?" },
+        "tell": { "en": "They announce that today is the wrong date to decide anything.", "it": "Annuncia che oggi è la data sbagliata per decidere qualsiasi cosa.", "hy": "Հայտարարում է, որ այսօր սխալ օր է որևէ բան որոշելու համար։" },
+        "they": { "en": "Oh. Oh no. I just counted. Today is not a deciding day. Nobody can decide anything today. Not even who won. Isn’t that lucky? For me, I mean?", "it": "Oh. Oh no. Ho appena contato. Oggi non è un giorno da decisioni. Oggi nessuno può decidere niente. Nemmeno chi ha vinto. Che fortuna, no? Per me, intendo.", "hy": "Օ՜։ Օ՜, ոչ։ Հենց նոր հաշվեցի։ Այսօր որոշումների օր չէ։ Այսօր ոչ ոք ոչինչ չի կարող որոշել։ Նույնիսկ թե ով հաղթեց։ Բախտավոր է, չէ՞։ Ինձ համար, նկատի ունեմ։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "Then let’s not decide. Your blue room is the best argument on this side of Castello." },
-            "react": { "en": "You didn’t decide! You just said it! That’s allowed. Ha. You’re very good at days." } },
+            "text": { "en": "Then let’s not decide. Your blue room is the best argument on this side of Castello.", "it": "Allora non decidiamo. La vostra sala blu è l’argomento migliore di questo lato di Castello.", "hy": "Ուրեմն չորոշենք։ Ձեր կապույտ սրահը Կաստելլոյի այս կողմի լավագույն փաստարկն է։" },
+            "react": { "en": "You didn’t decide! You just said it! That’s allowed. Ha. You’re very good at days.", "it": "Non avete deciso! L’avete solo detto! È permesso. Ah. Siete bravissimi con i giorni.", "hy": "Չորոշեցիք։ Պարզապես ասացիք։ Թույլատրվում է։ Հա։ Օրերի հարցում շատ լավն եք։" } },
           { "tac": "confess", "plays": ["student"], "rapport": 0,
-            "text": { "en": "Every day is a deciding day for us. The plaster decides by noon." },
-            "react": { "en": "The plaster is an oracle too! Everything is an oracle. Except calendars. Calendars lie." } },
+            "text": { "en": "Every day is a deciding day for us. The plaster decides by noon.", "it": "Per noi ogni giorno è da decisioni. Il gesso decide entro mezzogiorno.", "hy": "Մեզ համար ամեն օր որոշումների օր է։ Գիպսը որոշում է մինչև կեսօր։" },
+            "react": { "en": "The plaster is an oracle too! Everything is an oracle. Except calendars. Calendars lie.", "it": "Anche il gesso è un oracolo! Tutto è un oracolo. Tranne i calendari. I calendari mentono.", "hy": "Գիպսն էլ է գուշակ։ Ամեն ինչ գուշակ է։ Բացի օրացույցներից։ Օրացույցները ստում են։" } },
           { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
-            "text": { "en": "Convenient. And tomorrow, will it be lucky for us?" },
-            "react": { "en": "Tomorrow is a… seven. No. An eight. No. Ask me tomorrow. On the right date." } },
+            "text": { "en": "Convenient. And tomorrow, will it be lucky for us?", "it": "Comodo. E domani, sarà fortunato per noi?", "hy": "Հարմար է։ Իսկ վաղը մեզ համար բախտավո՞ր կլինի։" },
+            "react": { "en": "Tomorrow is a… seven. No. An eight. No. Ask me tomorrow. On the right date.", "it": "Domani è un… sette. No. Un otto. No. Chiedetemelo domani. Nella data giusta.", "hy": "Վաղը… յոթ է։ Ոչ։ Ութ։ Ոչ։ Վաղը հարցրեք։ Ճիշտ օրը։" } },
           { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "You decided it isn’t a deciding day. That’s a decision." },
-            "react": { "en": "That’s… oh. OH. A paradox! Paradoxes are lucky. I think. Today they are." } }
+            "text": { "en": "You decided it isn’t a deciding day. That’s a decision.", "it": "Avete deciso che non è un giorno da decisioni. Questa è una decisione.", "hy": "Որոշեցիք, որ որոշումների օր չէ։ Դա որոշում է։" },
+            "react": { "en": "That’s… oh. OH. A paradox! Paradoxes are lucky. I think. Today they are.", "it": "Questo è… oh. OH. Un paradosso! I paradossi portano fortuna. Credo. Oggi sì.", "hy": "Դա… օ՜։ Օ՜։ Պարադո՜քս։ Պարադոքսները բախտ են բերում։ Կարծեմ։ Այսօր՝ այո։" } }
         ]
       },
       "behind": {
-        "they": { "en": "People come to us for the blue, for luck, for an amulet, for the boat. And people come to you for… shade from the Cross? What do they ask a walk for?" },
+        "they": { "en": "People come to us for the blue, for luck, for an amulet, for the boat. And people come to you for… shade from the Cross? What do they ask a walk for?", "it": "Da noi vengono per il blu, la fortuna, un amuleto, la barca. E da voi per… l’ombra della Croce? Cosa si chiede a una passeggiata?", "hy": "Մեզ մոտ գալիս են կապույտի, բախտի, հմայիլի, նավակի համար։ Իսկ ձեզ մոտ… Խաչի ստվերի՞։ Զբոսանքից ի՞նչ են խնդրում։" },
         "replies": [
           { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
-            "text": { "en": "What day it is. We’ve started telling them it’s a lucky one." },
-            "react": { "en": "Oh! Good! Always say lucky. It comes true. Mostly. On the right date." } },
+            "text": { "en": "What day it is. We’ve started telling them it’s a lucky one.", "it": "Che giorno è. Abbiamo cominciato a dire che è un giorno fortunato.", "hy": "Թե ինչ օր է։ Սկսել ենք ասել, որ բախտավոր օր է։" },
+            "react": { "en": "Oh! Good! Always say lucky. It comes true. Mostly. On the right date.", "it": "Oh! Bene! Dite sempre fortunato. Si avvera. Quasi sempre. Nella data giusta.", "hy": "Օ՜։ Լավ է։ Միշտ ասեք՝ բախտավոր։ Իրականանում է։ Հիմնականում։ Ճիշտ օրը։" } },
           { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
-            "text": { "en": "They ask where it ends. It doesn’t. The art is never over; it just continues." },
-            "react": { "en": "Hey! That’s mine! That’s exactly mine. Oh, you’re good. Have an amulet." } },
+            "text": { "en": "They ask where it ends. It doesn’t. The art is never over; it just continues.", "it": "Chiedono dove finisce. Non finisce. L’arte non è mai finita; continua e basta.", "hy": "Հարցնում են՝ որտե՞ղ է ավարտվում։ Չի ավարտվում։ Արվեստը չի ավարտվում, պարզապես շարունակվում է։" },
+            "react": { "en": "Hey! That’s mine! That’s exactly mine. Oh, you’re good. Have an amulet.", "it": "Ehi! È mia! È esattamente mia. Oh, siete bravi. Prendete un amuleto.", "hy": "Է՜յ։ Դա իմն է։ Ճիշտ իմն է։ Օ՜, լավն եք։ Մի հմայիլ վերցրեք։" } },
           { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
-            "text": { "en": "They ask what a unit costs. Nobody ever asks what luck costs." },
-            "react": { "en": "Luck is free. That’s why it’s so precious. The vases, on the other hand… ask me on a better date." } }
+            "text": { "en": "They ask what a unit costs. Nobody ever asks what luck costs.", "it": "Chiedono quanto costa un elemento. Mai quanto costa la fortuna.", "hy": "Հարցնում են՝ միավորն ինչ արժե։ Ոչ ոք երբեք չի հարցնում՝ բախտն ինչ արժե։" },
+            "react": { "en": "Luck is free. That’s why it’s so precious. The vases, on the other hand… ask me on a better date.", "it": "La fortuna è gratis. Per questo è preziosa. I vasi, invece… chiedetemelo in una data migliore.", "hy": "Բախտն անվճար է։ Դրա համար է թանկ։ Իսկ ծաղկամանները… ավելի լավ օր հարցրեք։" } }
         ]
       }
     },
     {
       "move": "provoke",
       "even": {
-        "they": { "en": "A riddle. Is a performance more alive when nobody records it? Our angel has never been filmed. Your walk has been filmed by everyone. Is it still alive?" },
+        "they": { "en": "A riddle. Is a performance more alive when nobody records it? Our angel has never been filmed. Your walk has been filmed by everyone. Is it still alive?", "it": "Un indovinello. Una performance è più viva se nessuno la registra? Il nostro angelo non è mai stato filmato. La vostra passeggiata l’hanno filmata tutti. È ancora viva?", "hy": "Հանելուկ։ Պերֆորմանսն ավելի կենդանի՞ է, երբ ոչ ոք չի ձայնագրում։ Մեր հրեշտակին երբեք չեն տեսագրել։ Ձեր զբոսանքը բոլորն են տեսագրել։ Դեռ կենդանի՞ է։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
-            "text": { "en": "It’s alive because it happens again tomorrow. Filming only proves it happened once." },
-            "react": { "en": "Again tomorrow! A ritual. Yes. That’s another way of never being over. I like your way too." } },
+            "text": { "en": "It’s alive because it happens again tomorrow. Filming only proves it happened once.", "it": "È viva perché domani succede di nuovo. Filmarla prova solo che è successa una volta.", "hy": "Կենդանի է, որովհետև վաղը նորից է լինելու։ Տեսագրությունը միայն ապացուցում է, որ մեկ անգամ եղել է։" },
+            "react": { "en": "Again tomorrow! A ritual. Yes. That’s another way of never being over. I like your way too.", "it": "Di nuovo domani! Un rito. Sì. È un altro modo di non finire mai. Mi piace anche il vostro.", "hy": "Վաղը նորի՜ց։ Ծես։ Այո։ Երբեք չավարտվելու ևս մի ձև։ Ձեր ձևն էլ է ինձ դուր գալիս։" } },
           { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
-            "text": { "en": "Your angel is alive because nobody can check." },
-            "react": { "en": "Exactly! That is the POINT. Some things are better unchecked. Angels. Luck. The vaporetto timetable." } },
+            "text": { "en": "Your angel is alive because nobody can check.", "it": "Il vostro angelo è vivo perché nessuno può controllare.", "hy": "Ձեր հրեշտակը կենդանի է, որովհետև ոչ ոք չի կարող ստուգել։" },
+            "react": { "en": "Exactly! That is the POINT. Some things are better unchecked. Angels. Luck. The vaporetto timetable.", "it": "Esatto! È questo il PUNTO. Certe cose è meglio non controllarle. Gli angeli. La fortuna. L’orario del vaporetto.", "hy": "Ճիշտ այդպես։ ԻՄԱՍՏԸ դա է։ Որոշ բաներ ավելի լավ է չստուգել։ Հրեշտակները։ Բախտը։ Վապորետտոյի չվացուցակը։" } },
           { "tac": "flatter", "plays": ["student"], "rapport": 2,
-            "text": { "en": "Our students sat with the empty chair for ten minutes. They swear it moved." },
-            "react": { "en": "It moved! Of course it moved! Students see angels. That’s why we need students." } }
+            "text": { "en": "Our students sat with the empty chair for ten minutes. They swear it moved.", "it": "I nostri studenti sono stati dieci minuti con la sedia vuota. Giurano che si è mossa.", "hy": "Մեր ուսանողները տասը րոպե նստեցին դատարկ աթոռի մոտ։ Երդվում են, որ շարժվեց։" },
+            "react": { "en": "It moved! Of course it moved! Students see angels. That’s why we need students.", "it": "Si è mossa! Certo che si è mossa! Gli studenti vedono gli angeli. Per questo servono gli studenti.", "hy": "Շարժվե՜ց։ Իհարկե շարժվեց։ Ուսանողները հրեշտակներ են տեսնում։ Դրա համար են ուսանողները պետք։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They switch from riddles to numerology and back, mid-sentence." },
-        "they": { "en": "Playful is serious! People think whimsy is easy. Easy and… cheesy. Is a blue carpet less serious than a heavy Cross? Discuss. Two minutes. No, three. Three is better." },
+        "tell": { "en": "They switch from riddles to numerology and back, mid-sentence.", "it": "Passa dagli indovinelli alla numerologia e ritorno, a metà frase.", "hy": "Նախադասության կեսին հանելուկներից անցնում է թվաբանության ու հետ։" },
+        "they": { "en": "Playful is serious! People think whimsy is easy. Easy and… cheesy. Is a blue carpet less serious than a heavy Cross? Discuss. Two minutes. No, three. Three is better.", "it": "Il gioco è serio! La gente pensa che la fantasia sia facile. Facile e… sdolcinata. Una moquette blu è meno seria di una Croce pesante? Discutete. Due minuti. No, tre. Tre è meglio.", "hy": "Խաղը լուրջ է։ Մարդիկ կարծում են, թե քմահաճույքը հեշտ է։ Հեշտ ու… քաղցրիկ։ Կապույտ գորգը ծանր Խաչից պակաս լո՞ւրջ է։ Քննարկեք։ Երկու րոպե։ Ոչ, երեք։ Երեքն ավելի լավ է։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
-            "text": { "en": "Honestly? The carpet is harder. A Cross only has to be carried. Joy has to be believed." },
-            "react": { "en": "Oh. That’s lovely. Joy has to be believed. Can I put it on an amulet? I’m putting it on an amulet." } },
+            "text": { "en": "Honestly? The carpet is harder. A Cross only has to be carried. Joy has to be believed.", "it": "Sinceramente? La moquette è più difficile. Una Croce basta portarla. La gioia bisogna crederci.", "hy": "Անկեղծ ասա՞մ։ Գորգն ավելի դժվար է։ Խաչը պարզապես տանում ես։ Ուրախությանը պետք է հավատալ։" },
+            "react": { "en": "Oh. That’s lovely. Joy has to be believed. Can I put it on an amulet? I’m putting it on an amulet.", "it": "Oh. Che bello. La gioia bisogna crederci. Posso metterlo su un amuleto? Lo metto su un amuleto.", "hy": "Օ՜։ Ինչ գեղեցիկ է։ Ուրախությանը պետք է հավատալ։ Կարո՞ղ եմ հմայիլի վրա գրել։ Գրում եմ հմայիլի վրա։" } },
           { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
-            "text": { "en": "A collector told us your blue carpet was the most serious thing they’d seen all week." },
-            "react": { "en": "They’re right! Tell them it isn’t for sale. Carpets are for walking on. Barefoot, on a lucky day." } },
+            "text": { "en": "A collector told us your blue carpet was the most serious thing they’d seen all week.", "it": "Un collezionista ci ha detto che la vostra moquette blu è la cosa più seria vista in tutta la settimana.", "hy": "Մի կոլեկցիոներ ասաց, որ ձեր կապույտ գորգը շաբաթվա ընթացքում իր տեսած ամենալուրջ բանն է։" },
+            "react": { "en": "They’re right! Tell them it isn’t for sale. Carpets are for walking on. Barefoot, on a lucky day.", "it": "Ha ragione! Ditegli che non è in vendita. Le moquette sono per camminarci. Scalzi, in un giorno fortunato.", "hy": "Ճիշտ է։ Ասեք՝ վաճառքի չէ։ Գորգերը քայլելու համար են։ Բոբիկ, բախտավոր օրը։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "Less serious. More comfortable." },
-            "react": { "en": "More comfortable IS more serious! Ask any chair. Especially the angel’s." } },
+            "text": { "en": "Less serious. More comfortable.", "it": "Meno seria. Più comoda.", "hy": "Պակաս լուրջ։ Ավելի հարմար։" },
+            "react": { "en": "More comfortable IS more serious! Ask any chair. Especially the angel’s.", "it": "Più comoda È più seria! Chiedete a una sedia. Soprattutto a quella dell’angelo.", "hy": "Ավելի հարմարը ՀԵՆՑ ավելի լուրջն է։ Հարցրեք ցանկացած աթոռի։ Հատկապես հրեշտակինին։" } },
           { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "You said cheesy before we could." },
-            "react": { "en": "I say it first so nobody else can. That’s a talisman too. A word talisman. Ha." } }
+            "text": { "en": "You said cheesy before we could.", "it": "Avete detto sdolcinata prima di noi.", "hy": "«Քաղցրիկ» ասացիք մեզնից առաջ։" },
+            "react": { "en": "I say it first so nobody else can. That’s a talisman too. A word talisman. Ha.", "it": "Lo dico io, prima, così nessun altro può. Anche quello è un talismano. Di parole. Ah.", "hy": "Առաջինն եմ ասում, որ ուրիշը չկարողանա։ Դա էլ է թալիսման։ Բառային թալիսման։ Հա։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Let’s ask! Who drew an amulet today? Hands! Lucky hands. And who walked behind a Cross today? One hand. Hmm. Brave. Unlucky? No. Brave." },
+        "they": { "en": "Let’s ask! Who drew an amulet today? Hands! Lucky hands. And who walked behind a Cross today? One hand. Hmm. Brave. Unlucky? No. Brave.", "it": "Chiediamolo! Chi ha pescato un amuleto oggi? Mani! Mani fortunate. E chi oggi ha camminato dietro una Croce? Una mano. Mm. Coraggio. Sfortuna? No. Coraggio.", "hy": "Հարցնե՜նք։ Ո՞վ է այսօր հմայիլ քաշել։ Ձեռքե՜ր։ Բախտավոր ձեռքեր։ Իսկ ո՞վ է այսօր Խաչի հետևից քայլել։ Մեկ ձեռք։ Հըմ։ Քաջ է։ Անբա՞խտ։ Ոչ։ Քաջ։" },
         "replies": [
           { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
-            "text": { "en": "Lovely. And who knows what their amulet actually says?" },
-            "react": { "en": "Nobody! You don’t read it straight away. You wait for the right day. That’s the rule. Some of you cheated." } },
+            "text": { "en": "Lovely. And who knows what their amulet actually says?", "it": "Bello. E chi sa cosa dice davvero il suo amuleto?", "hy": "Հրաշալի է։ Իսկ ո՞վ գիտի, թե իրականում ինչ է գրված իր հմայիլին։" },
+            "react": { "en": "Nobody! You don’t read it straight away. You wait for the right day. That’s the rule. Some of you cheated.", "it": "Nessuno! Non si legge subito. Si aspetta il giorno giusto. È la regola. Qualcuno ha barato.", "hy": "Ոչ ոք։ Միանգամից չեն կարդում։ Սպասում են ճիշտ օրվան։ Կանոնն այդպիսին է։ Ոմանք խաբեցին։" } },
           { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
-            "text": { "en": "Careful. Count the hands. That’s a number now." },
-            "react": { "en": "Ha! It IS a number. Eleven. Oh, that’s lucky. Nobody move. Nobody lower anything." } },
+            "text": { "en": "Careful. Count the hands. That’s a number now.", "it": "Attenzione. Contate le mani. Ora è un numero.", "hy": "Զգույշ։ Հաշվեք ձեռքերը։ Հիմա դա թիվ է։" },
+            "react": { "en": "Ha! It IS a number. Eleven. Oh, that’s lucky. Nobody move. Nobody lower anything.", "it": "Ah! È un numero. Undici. Oh, che fortuna. Nessuno si muova. Nessuno abbassi niente.", "hy": "Հա՜։ ԻՐՈՔ թիվ է։ Տասնմեկ։ Օ՜, բախտավոր է։ Ոչ ոք չշարժվի։ Ոչ ոք ոչինչ չիջեցնի։" } },
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "A whole quay of people holding talismans. Curators dream of a crowd like that." },
-            "react": { "en": "And they’re all smiling! Smiling crowds are rare at a Biennale. That’s the luck. That’s the blue." } }
+            "text": { "en": "A whole quay of people holding talismans. Curators dream of a crowd like that.", "it": "Una fondamenta intera di gente con talismani in mano. I curatori sognano un pubblico così.", "hy": "Մի ամբողջ առափնյակ՝ թալիսմաններ բռնած մարդկանցով։ Համադրողներն այսպիսի ամբոխ են երազում։" },
+            "react": { "en": "And they’re all smiling! Smiling crowds are rare at a Biennale. That’s the luck. That’s the blue.", "it": "E sorridono tutti! Le folle sorridenti sono rare in Biennale. È la fortuna. È il blu.", "hy": "Ու բոլորը ժպտում են։ Ժպտացող ամբոխը Բիենալեում հազվադեպ է։ Դա բախտն է։ Դա կապույտն է։" } }
         ]
       }
     },
     {
       "move": "confide",
       "even": {
-        "they": { "en": "A secret. Sometimes I worry it’s all too sweet: luck, amulets, blue. Then a child draws an amulet and shrieks with joy. What do you worry about?" },
+        "they": { "en": "A secret. Sometimes I worry it’s all too sweet: luck, amulets, blue. Then a child draws an amulet and shrieks with joy. What do you worry about?", "it": "Un segreto. A volte temo che sia tutto troppo dolce: fortuna, amuleti, blu. Poi un bambino pesca un amuleto e strilla di gioia. Voi cosa temete?", "hy": "Գաղտնիք։ Երբեմն վախենում եմ, որ ամեն ինչ չափից քաղցր է՝ բախտ, հմայիլներ, կապույտ։ Հետո մի երեխա հմայիլ է քաշում ու ճչում ուրախությունից։ Իսկ դուք ինչի՞ց եք վախենում։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "That nobody knows where the work is. Then someone follows us for a mile and we stop worrying." },
-            "react": { "en": "Following is enough! You don’t need to know where. Here, an amulet for the worry." } },
+            "text": { "en": "That nobody knows where the work is. Then someone follows us for a mile and we stop worrying.", "it": "Che nessuno sappia dov’è l’opera. Poi qualcuno ci segue per un chilometro e smettiamo di temere.", "hy": "Որ ոչ ոք չգիտի, թե որտեղ է գործը։ Հետո մեկը մի կիլոմետր հետևում է մեզ, ու դադարում ենք վախենալ։" },
+            "react": { "en": "Following is enough! You don’t need to know where. Here, an amulet for the worry.", "it": "Seguire basta! Non serve sapere dove. Ecco, un amuleto per la paura.", "hy": "Հետևելը բավական է։ Պետք չէ իմանալ՝ ուր։ Ահա, մի հմայիլ վախի դեմ։" } },
           { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
-            "text": { "en": "Too sweet? We’d love too sweet. We’re mostly too heavy." },
-            "react": { "en": "Then take some sweet! Here. And some blue. You need blue. Everybody needs blue." } },
+            "text": { "en": "Too sweet? We’d love too sweet. We’re mostly too heavy.", "it": "Troppo dolce? Magari. Noi siamo quasi sempre troppo pesanti.", "hy": "Չափից քաղցր։ Երանի՜։ Մենք հիմնականում չափից ծանր ենք։" },
+            "react": { "en": "Then take some sweet! Here. And some blue. You need blue. Everybody needs blue.", "it": "Allora prendete un po’ di dolce! Ecco. E un po’ di blu. Vi serve il blu. Serve a tutti.", "hy": "Ուրեմն մի քիչ քաղցր վերցրեք։ Ահա։ Ու մի քիչ կապույտ։ Ձեզ կապույտ է պետք։ Բոլորին է պետք։" } },
           { "tac": "counter", "plays": ["critic"], "rapport": -2,
-            "text": { "en": "You’re right to worry. Luck is a lovely theme and a thin argument." },
-            "react": { "en": "Ouch. Thin is fine. Thin things fold small, like the Norse ship, and unfold huge. Wait and see." } }
+            "text": { "en": "You’re right to worry. Luck is a lovely theme and a thin argument.", "it": "Fate bene a temere. La fortuna è un bel tema e un argomento sottile.", "hy": "Ճիշտ եք, որ վախենում եք։ Բախտը գեղեցիկ թեմա է ու բարակ փաստարկ։" },
+            "react": { "en": "Ouch. Thin is fine. Thin things fold small, like the Norse ship, and unfold huge. Wait and see.", "it": "Ahi. Sottile va bene. Le cose sottili si piegano piccole, come la nave norrena, e si aprono enormi. Vedrete.", "hy": "Վա՜յ։ Բարակը լավ է։ Բարակ բաները փոքր են ծալվում, սկանդինավյան նավի պես, ու հսկայական բացվում։ Կտեսնեք։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They giggle, then stop, then look out at the boat." },
-        "they": { "en": "Okay. Not a riddle. The boat, the buoys, the creature looking for the first rock. People call it cute. I want it to be a beginning. Is a beginning enough?" },
+        "tell": { "en": "They giggle, then stop, then look out at the boat.", "it": "Ride, poi smette, poi guarda la barca.", "hy": "Քրքջում է, հետո դադարում, հետո նայում նավակին։" },
+        "they": { "en": "Okay. Not a riddle. The boat, the buoys, the creature looking for the first rock. People call it cute. I want it to be a beginning. Is a beginning enough?", "it": "Va bene. Niente indovinelli. La barca, le boe, la creatura che cerca la prima roccia. La chiamano carina. Io voglio che sia un inizio. Un inizio basta?", "hy": "Լավ։ Առանց հանելուկի։ Նավակը, լողանները, առաջին ժայռը փնտրող արարածը։ Ասում են՝ սիրունիկ է։ Ես ուզում եմ, որ սկիզբ լինի։ Սկիզբը բավակա՞ն է։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Every walk is a beginning. We go home, cast new units, start again. It’s never enough. That’s why it works." },
-            "react": { "en": "Never enough is why it works. Square zero, every day. You get it. You really do." } },
+            "text": { "en": "Every walk is a beginning. We go home, cast new units, start again. It’s never enough. That’s why it works.", "it": "Ogni passeggiata è un inizio. Torniamo a casa, coliamo nuovi elementi, ricominciamo. Non basta mai. Per questo funziona.", "hy": "Ամեն զբոսանք սկիզբ է։ Տուն ենք գնում, նոր միավորներ ձուլում, նորից սկսում։ Երբեք բավական չէ։ Դրա համար է աշխատում։" },
+            "react": { "en": "Never enough is why it works. Square zero, every day. You get it. You really do.", "it": "Non basta mai, per questo funziona. Casella zero, ogni giorno. Avete capito. Davvero.", "hy": "Երբեք բավական չէ, դրա համար է աշխատում։ Զրոյական վանդակ՝ ամեն օր։ Հասկանում եք։ Իսկապես։" } },
           { "tac": "quip", "plays": ["tourist"], "rapport": 1,
-            "text": { "en": "Plenty. Ours is still looking for its first rock too." },
-            "react": { "en": "Ha! Then Creature Zero should visit your studio. Lots of rocks. Plaster rocks. Close enough." } },
+            "text": { "en": "Plenty. Ours is still looking for its first rock too.", "it": "Basta e avanza. Anche la nostra sta ancora cercando la prima roccia.", "hy": "Բավական է։ Մերն էլ դեռ իր առաջին ժայռն է փնտրում։" },
+            "react": { "en": "Ha! Then Creature Zero should visit your studio. Lots of rocks. Plaster rocks. Close enough.", "it": "Ah! Allora Creature Zero deve visitare il vostro studio. Tante rocce. Rocce di gesso. Quasi uguale.", "hy": "Հա՜։ Ուրեմն Creature Zero-⁠ն պետք է գա ձեր արվեստանոց։ Շատ ժայռեր։ Գիպսե ժայռեր։ Մոտավորապես նույնն է։" } },
           { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "Cute is underrated. It gets you on every must-see list." },
-            "react": { "en": "It DID get us on the lists. I’m grateful. And slightly cross. Is that lucky? It feels lucky." } },
+            "text": { "en": "Cute is underrated. It gets you on every must-see list.", "it": "Carino è sottovalutato. Ti mette in tutte le liste da non perdere.", "hy": "Սիրունիկը թերագնահատված է։ Քեզ մտցնում է «պարտադիր տեսնել» բոլոր ցուցակները։" },
+            "react": { "en": "It DID get us on the lists. I’m grateful. And slightly cross. Is that lucky? It feels lucky.", "it": "CI HA messo nelle liste. Gratitudine. E un po’ di stizza. Porta fortuna? Sembra di sì.", "hy": "ԻՐՈՔ մտցրեց ցուցակները։ Երախտապարտ եմ։ Ու մի քիչ նեղացած։ Բախտ է բերո՞ւմ։ Կարծես՝ այո։" } },
           { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
-            "text": { "en": "You stopped giggling. That’s the first serious thing you’ve said." },
-            "react": { "en": "…Oops. Bad luck. Undo. Hee. There. Back to normal. Don’t tell the angel." } }
+            "text": { "en": "You stopped giggling. That’s the first serious thing you’ve said.", "it": "Avete smesso di ridere. È la prima cosa seria che avete detto.", "hy": "Դադարեցիք քրքջալ։ Սա ձեր ասած առաջին լուրջ բանն է։" },
+            "react": { "en": "…Oops. Bad luck. Undo. Hee. There. Back to normal. Don’t tell the angel.", "it": "…Ops. Sfortuna. Annulla. Ih ih. Ecco. Tutto normale. Non ditelo all’angelo.", "hy": "…Վա՜յ։ Անբախտություն։ Չեղարկել։ Հի՜։ Ահա։ Ամեն ինչ նորմալ է։ Հրեշտակին մի ասեք։" } }
         ]
       },
       "behind": {
-        "they": { "en": "We’re all friends now, on the quay. And you, walking every day: the same Cross, no blue, no boat. Doesn’t it ever feel a bit unlucky?" },
+        "they": { "en": "We’re all friends now, on the quay. And you, walking every day: the same Cross, no blue, no boat. Doesn’t it ever feel a bit unlucky?", "it": "Ora siamo tutti amici, sulla fondamenta. E voi, che camminate ogni giorno: la stessa Croce, niente blu, niente barca. Non vi sembra mai un po’ sfortunato?", "hy": "Հիմա բոլորս ընկերներ ենք՝ առափնյակում։ Իսկ դուք ամեն օր քայլում եք՝ նույն Խաչը, ոչ կապույտ, ոչ նավակ։ Երբևէ մի քիչ անբախտ չի՞ թվում։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Sometimes. Then a gondolier stops to let the Cross through. That’s our luck." },
-            "react": { "en": "A gondolier! That’s a VERY lucky number. Gondoliers never stop. You’re charmed." } },
+            "text": { "en": "Sometimes. Then a gondolier stops to let the Cross through. That’s our luck.", "it": "A volte. Poi un gondoliere si ferma per far passare la Croce. È la nostra fortuna.", "hy": "Երբեմն։ Հետո մի գոնդոլավար կանգնում է, որ Խաչն անցնի։ Դա է մեր բախտը։" },
+            "react": { "en": "A gondolier! That’s a VERY lucky number. Gondoliers never stop. You’re charmed.", "it": "Un gondoliere! È un numero MOLTO fortunato. I gondolieri non si fermano mai. Siete benedetti.", "hy": "Գոնդոլավա՜ր։ ՇԱՏ բախտավոր թիվ է։ Գոնդոլավարները երբեք չեն կանգնում։ Ձեզ հաջողություն է ժպտում։" } },
           { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
-            "text": { "en": "Unlucky? Three collectors walked with us today. Three is a triangle." },
-            "react": { "en": "A triangle! You remembered! Three collectors is very lucky. Bring them on the right date." } },
+            "text": { "en": "Unlucky? Three collectors walked with us today. Three is a triangle.", "it": "Sfortunato? Oggi tre collezionisti hanno camminato con noi. Tre è un triangolo.", "hy": "Անբա՞խտ։ Այսօր երեք կոլեկցիոներ մեզ հետ քայլեցին։ Երեքը եռանկյուն է։" },
+            "react": { "en": "A triangle! You remembered! Three collectors is very lucky. Bring them on the right date.", "it": "Un triangolo! Ve lo siete ricordato! Tre collezionisti è fortunatissimo. Portateli nella data giusta.", "hy": "Եռանկյո՜ւն։ Հիշեցիք։ Երեք կոլեկցիոները շատ բախտավոր է։ Բերեք ճիշտ օրը։" } },
           { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "We don’t believe in luck. We believe in plaster." },
-            "react": { "en": "Plaster is just rock that got lucky twice. You believe in luck. You just call it plaster." } }
+            "text": { "en": "We don’t believe in luck. We believe in plaster.", "it": "Noi non crediamo nella fortuna. Crediamo nel gesso.", "hy": "Մենք բախտին չենք հավատում։ Մենք գիպսին ենք հավատում։" },
+            "react": { "en": "Plaster is just rock that got lucky twice. You believe in luck. You just call it plaster.", "it": "Il gesso è solo roccia che ha avuto fortuna due volte. Voi credete nella fortuna. Solo che la chiamate gesso.", "hy": "Գիպսը պարզապես ժայռ է, որի բախտը երկու անգամ բերել է։ Դուք բախտին հավատում եք։ Պարզապես այն գիպս եք անվանում։" } }
         ]
       }
     }
   ],
   "end": {
-    "both": { "en": "The crowd follows the Cross and they follow the crowd, counting steps. Aram is handed an amulet: “For the Cross. Open it on 11/11. Then come back.”" },
-    "friends": { "en": "The crowd drifts back to the blue. They stay on the quay with you: “Not today. Wrong date. Come back on a seven.”" },
-    "room": { "en": "The crowd is yours. They go inside, sit on the blue carpet and quietly add up the digits of the day." },
-    "cold": { "en": "“Unlucky,” they say, not giggling, and go inside. The empty chair, somehow, looks at you." },
-    "lost": { "en": "Twelve hands draw twelve amulets. They giggle and bow to the empty chair. The Cross waits on the quay, unlucky." },
-    "draw": { "en": "Every yellow buoy on the boat bobs at once. Everyone turns to look. It’s the wrong date for a winner." }
+    "both": { "en": "The crowd follows the Cross and they follow the crowd, counting steps. Aram is handed an amulet: “For the Cross. Open it on 11/11. Then come back.”", "it": "La folla segue la Croce e l’Islanda segue la folla, contando i passi. Ad Aram, un amuleto: «Per la Croce. Apritelo l’11/11. Poi tornate.»", "hy": "Ամբոխը հետևում է Խաչին, իսկ նա՝ ամբոխին՝ քայլերը հաշվելով։ Արամին հմայիլ է տալիս՝ «Խաչի համար։ Բացեք 11/11-⁠ին։ Հետո վերադարձեք»։" },
+    "friends": { "en": "The crowd drifts back to the blue. They stay on the quay with you: “Not today. Wrong date. Come back on a seven.”", "it": "La folla torna verso il blu. L’Islanda resta con voi sulla fondamenta: «Non oggi. Data sbagliata. Tornate in un giorno sette.»", "hy": "Ամբոխը կամաց վերադառնում է կապույտին։ Նա մնում է առափնյակում՝ ձեզ հետ՝ «Այսօր չէ։ Սխալ օր է։ Վերադարձեք յոթ թվով մի օր»։" },
+    "room": { "en": "The crowd is yours. They go inside, sit on the blue carpet and quietly add up the digits of the day.", "it": "La folla è vostra. L’Islanda rientra, si siede sulla moquette blu e somma piano le cifre del giorno.", "hy": "Ամբոխը ձերն է։ Նա ներս է գնում, նստում կապույտ գորգին ու կամաց գումարում օրվա թվանշանները։" },
+    "cold": { "en": "“Unlucky,” they say, not giggling, and go inside. The empty chair, somehow, looks at you.", "it": "«Sfortuna», dice l’Islanda, senza ridere, e rientra. La sedia vuota, chissà come, vi guarda.", "hy": "«Անբախտություն»,— ասում է նա առանց քրքջալու ու ներս գնում։ Դատարկ աթոռը, չգիտես ինչու, նայում է ձեզ։" },
+    "lost": { "en": "Twelve hands draw twelve amulets. They giggle and bow to the empty chair. The Cross waits on the quay, unlucky.", "it": "Dodici mani pescano dodici amuleti. L’Islanda ride e si inchina alla sedia vuota. La Croce aspetta sulla fondamenta, sfortunata.", "hy": "Տասներկու ձեռք տասներկու հմայիլ է քաշում։ Նա քրքջում է ու խոնարհվում դատարկ աթոռի առաջ։ Խաչը սպասում է առափնյակում՝ անբախտ։" },
+    "draw": { "en": "Every yellow buoy on the boat bobs at once. Everyone turns to look. It’s the wrong date for a winner.", "it": "Tutte le boe gialle della barca ondeggiano insieme. Tutti si voltano. È la data sbagliata per un vincitore.", "hy": "Նավակի բոլոր դեղին լողանները միաժամանակ օրորվում են։ Բոլորը շրջվում են։ Հաղթողի համար սխալ օր է։" }
   }
 }

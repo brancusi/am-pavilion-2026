@@ -2,279 +2,279 @@
   "id": "nauru",
   "version": 2,
   "note": "Calm, worldly, always-plural conveners who never say ‘I’: archipelagic, diagnostic, precarity, asymmetry; they answer with a catalogue reference. Rattled, they defer to volume two, introduce yet another associate curator and announce a seminar. Jokes stay on the ten artists, three curators, the acronym and the two volumes; never the island, its size, water, mining or the hanging shell’s subject; no politics.",
-  "where": { "en": "Outside the Nauru Pavilion’s glass shopfront, in Calle Bosello" },
-  "intro": { "en": "the Nauru Pavilion’s curators" },
+  "where": { "en": "Outside the Nauru Pavilion’s glass shopfront, in Calle Bosello", "it": "Davanti alla vetrina del Padiglione Nauru, in Calle Bosello", "hy": "Նաուրուի տաղավարի ապակե ցուցափեղկի մոտ, Կալլե Բոզելլո" },
+  "intro": { "en": "the Nauru Pavilion’s curators", "it": "chi cura il Padiglione Nauru", "hy": "Նաուրուի տաղավարի համադրողները" },
   "crowd": ["tourist","tourist","influencer","critic","critic","critic","student","student","student","collector","curator","curator"],
   "stages": [
     {
       "move": "welcome",
       "even": {
-        "they": { "en": "Welcome. All of us welcome you: ten artists, three curators, one acronym. Entry is free. The catalogue is two volumes. We’ll begin with volume one." },
+        "they": { "en": "Welcome. All of us welcome you: ten artists, three curators, one acronym. Entry is free. The catalogue is two volumes. We’ll begin with volume one.", "it": "Benvenuti. Vi diamo il benvenuto tutti: dieci artisti, tre curatori, una sigla. L’ingresso è libero. Il catalogo è in due volumi. Cominciamo dal primo.", "hy": "Բարի գալուստ։ Բոլորս ենք ողջունում ձեզ՝ տասը արվեստագետ, երեք համադրող, մեկ հապավում։ Մուտքն ազատ է։ Կատալոգը երկու հատոր է։ Սկսենք առաջինից։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
-            "text": { "en": "Free entry and a two-volume catalogue. You’ve turned the whole Biennale inside out." },
-            "react": { "en": "Inside out. Yes. A useful phrase. It appears in volume two. Page forty, roughly." } },
+            "text": { "en": "Free entry and a two-volume catalogue. You’ve turned the whole Biennale inside out.", "it": "Ingresso libero e catalogo in due volumi. Avete rovesciato la Biennale come un calzino.", "hy": "Ազատ մուտք ու երկհատորյա կատալոգ։ Ամբողջ Բիենալեն գլխիվայր շուռ տվեցիք։" },
+            "react": { "en": "Inside out. Yes. A useful phrase. It appears in volume two. Page forty, roughly.", "it": "Come un calzino. Sì. Espressione utile. Compare nel secondo volume. Pagina quaranta, circa.", "hy": "Գլխիվայր։ Այո։ Օգտակար արտահայտություն։ Երկրորդ հատորում կա։ Մոտավորապես քառասուներորդ էջ։" } },
           { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
-            "text": { "en": "We only have a tote bag. It’s one volume. Mostly plaster dust." },
-            "react": { "en": "A tote bag is a portable archive. Every archive starts as dust. Sign it, please. All of you." } },
+            "text": { "en": "We only have a tote bag. It’s one volume. Mostly plaster dust.", "it": "Noi abbiamo solo una tote bag. Un volume. Quasi tutto polvere di gesso.", "hy": "Մենք միայն կտորե պայուսակ ունենք։ Մեկ հատոր։ Հիմնականում գիպսի փոշի։" },
+            "react": { "en": "A tote bag is a portable archive. Every archive starts as dust. Sign it, please. All of you.", "it": "Una tote bag è un archivio portatile. Ogni archivio nasce come polvere. Firmatela, per favore. Tutti.", "hy": "Կտորե պայուսակը շարժական արխիվ է։ Ամեն արխիվ փոշուց է սկսվում։ Ստորագրեք, խնդրում ենք։ Բոլորդ։" } },
           { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
-            "text": { "en": "Can we skip to volume two?" },
-            "react": { "en": "Nobody skips to volume two. Volume two is earned. Even we haven’t finished it." } }
+            "text": { "en": "Can we skip to volume two?", "it": "Possiamo saltare al secondo volume?", "hy": "Կարո՞ղ ենք անցնել երկրորդ հատորին։" },
+            "react": { "en": "Nobody skips to volume two. Volume two is earned. Even we haven’t finished it.", "it": "Nessuno salta al secondo volume. Il secondo volume si conquista. Nemmeno noi l’abbiamo finito.", "hy": "Ոչ ոք չի անցնում երկրորդ հատորին։ Երկրորդ հատորը վաստակում են։ Նույնիսկ մենք չենք ավարտել։" } }
         ]
       }
     },
     {
       "move": "flex",
       "even": {
-        "they": { "en": "Ten artists, three curators, one title. Painting, chains, a sail of fragments, video, sand, a poem. Archipelagic thinking. And you: one walk, one direction?" },
+        "they": { "en": "Ten artists, three curators, one title. Painting, chains, a sail of fragments, video, sand, a poem. Archipelagic thinking. And you: one walk, one direction?", "it": "Dieci artisti, tre curatori, un titolo. Pittura, catene, una vela di frammenti, video, sabbia, una poesia. Pensiero arcipelagico. E voi: una passeggiata, una direzione?", "hy": "Տասը արվեստագետ, երեք համադրող, մեկ վերնագիր։ Գեղանկար, շղթաներ, բեկորներից առագաստ, տեսագործ, ավազ, բանաստեղծություն։ Արշիպելագային մտածողություն։ Իսկ դուք՝ մեկ զբոսանք, մեկ ուղղությո՞ւն։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
-            "text": { "en": "A walk is archipelagic too: campo, bridge, campo. Islands joined by feet." },
-            "react": { "en": "Islands joined by feet. Hm. That goes in the seminar. You’ll be credited. In a footnote." } },
+            "text": { "en": "A walk is archipelagic too: campo, bridge, campo. Islands joined by feet.", "it": "Anche una passeggiata è arcipelagica: campo, ponte, campo. Isole unite dai piedi.", "hy": "Զբոսանքն էլ է արշիպելագային՝ կամպո, կամուրջ, կամպո։ Ոտքերով միացված կղզիներ։" },
+            "react": { "en": "Islands joined by feet. Hm. That goes in the seminar. You’ll be credited. In a footnote.", "it": "Isole unite dai piedi. Mm. Va nel seminario. Sarete citati. In nota.", "hy": "Ոտքերով միացված կղզիներ։ Հըմ։ Կմտնի սեմինար։ Ձեզ կհիշատակենք։ Տողատակում։" } },
           { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "Ten artists and one title. Who chose the acronym?" },
-            "react": { "en": "Collectively. It took… a while. The minutes are in volume two. Appendix C." } },
+            "text": { "en": "Ten artists and one title. Who chose the acronym?", "it": "Dieci artisti e un titolo. Chi ha scelto la sigla?", "hy": "Տասը արվեստագետ ու մեկ վերնագիր։ Ո՞վ ընտրեց հապավումը։" },
+            "react": { "en": "Collectively. It took… a while. The minutes are in volume two. Appendix C.", "it": "Collettivamente. Ci è voluto… un po’. Il verbale è nel secondo volume. Appendice C.", "hy": "Կոլեկտիվ։ Մի քիչ… տևեց։ Արձանագրությունը երկրորդ հատորում է։ Հավելված Գ։" } },
           { "tac": "deflect", "plays": ["student"], "rapport": 0,
-            "text": { "en": "Our students are an archipelago too. They drift apart at lunch." },
-            "react": { "en": "Drifting apart at lunch is a classic archipelagic pattern. Very diagnostic. Feed them together." } }
+            "text": { "en": "Our students are an archipelago too. They drift apart at lunch.", "it": "Anche i nostri studenti sono un arcipelago. A pranzo si disperdono.", "hy": "Մեր ուսանողներն էլ են արշիպելագ։ Ճաշին ցրվում են։" },
+            "react": { "en": "Drifting apart at lunch is a classic archipelagic pattern. Very diagnostic. Feed them together.", "it": "Disperdersi a pranzo è un classico schema arcipelagico. Molto diagnostico. Fateli mangiare insieme.", "hy": "Ճաշին ցրվելը դասական արշիպելագային օրինաչափություն է։ Շատ ախտորոշիչ։ Միասին կերակրեք։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They start listing all ten artists, with countries, from the left." },
-        "they": { "en": "Diagnosis, not spectacle. We read what’s happening from many places at once and hand you the map. Your Cross is one object, one voice. Where are the other nine?" },
+        "tell": { "en": "They start listing all ten artists, with countries, from the left.", "it": "Cominciano a elencare tutti e dieci gli artisti, con i paesi, da sinistra.", "hy": "Սկսում են թվարկել բոլոր տասը արվեստագետներին՝ երկրներով, ձախից։" },
+        "they": { "en": "Diagnosis, not spectacle. We read what’s happening from many places at once and hand you the map. Your Cross is one object, one voice. Where are the other nine?", "it": "Diagnosi, non spettacolo. Leggiamo ciò che accade da molti luoghi insieme e vi consegniamo la mappa. La vostra Croce è un oggetto, una voce. Dove sono gli altri nove?", "hy": "Ախտորոշում, ոչ թե տեսարան։ Կարդում ենք կատարվողը միաժամանակ շատ տեղերից ու քարտեզը տալիս ձեզ։ Ձեր Խաչը մեկ առարկա է, մեկ ձայն։ Որտե՞ղ են մյուս ինը։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
-            "text": { "en": "A collector asked which of your ten to start with. We said the sail." },
-            "react": { "en": "The sail is a fine start. Hundreds of fragments, one form. Then the chains. Then volume one." } },
+            "text": { "en": "A collector asked which of your ten to start with. We said the sail.", "it": "Un collezionista ha chiesto da quale dei dieci cominciare. Gli abbiamo detto la vela.", "hy": "Մի կոլեկցիոներ հարցրեց՝ ձեր տասից որից սկսի։ Ասացինք՝ առագաստից։" },
+            "react": { "en": "The sail is a fine start. Hundreds of fragments, one form. Then the chains. Then volume one.", "it": "La vela è un ottimo inizio. Centinaia di frammenti, una forma. Poi le catene. Poi il primo volume.", "hy": "Առագաստը լավ սկիզբ է։ Հարյուրավոր բեկորներ, մեկ ձև։ Հետո՝ շղթաները։ Հետո՝ առաջին հատորը։" } },
           { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
-            "text": { "en": "The other nine are students. They’re at lunch." },
-            "react": { "en": "Nine at lunch, one at work. That’s an asymmetry. We study those. Sit." } },
+            "text": { "en": "The other nine are students. They’re at lunch.", "it": "Gli altri nove sono studenti. Sono a pranzo.", "hy": "Մյուս ինը ուսանողներ են։ Ճաշի են։" },
+            "react": { "en": "Nine at lunch, one at work. That’s an asymmetry. We study those. Sit.", "it": "Nove a pranzo, uno al lavoro. È un’asimmetria. Le studiamo. Sedetevi.", "hy": "Ինը՝ ճաշի, մեկը՝ աշխատանքի։ Դա անհամաչափություն է։ Ուսումնասիրում ենք։ Նստեք։" } },
           { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
-            "text": { "en": "Ten voices is wonderful. It must be hard to hear any one of them." },
-            "react": { "en": "That is the precarity of the group show. We named it. In a seminar. You weren’t there." } },
+            "text": { "en": "Ten voices is wonderful. It must be hard to hear any one of them.", "it": "Dieci voci è meraviglioso. Dev’essere difficile sentirne una qualsiasi.", "hy": "Տասը ձայնը հրաշալի է։ Երևի դժվար է դրանցից որևէ մեկը լսել։" },
+            "react": { "en": "That is the precarity of the group show. We named it. In a seminar. You weren’t there.", "it": "È la precarietà della collettiva. L’abbiamo nominata. In un seminario. Voi non c’eravate.", "hy": "Դա խմբային ցուցահանդեսի անկայունությունն է։ Անուն ենք տվել։ Սեմինարում։ Դուք այնտեղ չէիք։" } },
           { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
-            "text": { "en": "You’re on artist number six. Could we stop at six?" },
-            "react": { "en": "Six is a sampler. Ten is a statement. We’ll finish later. In writing. Volume two." } }
+            "text": { "en": "You’re on artist number six. Could we stop at six?", "it": "Siete all’artista numero sei. Possiamo fermarci al sei?", "hy": "Վեցերորդ արվեստագետին եք հասել։ Կարո՞ղ ենք վեցում կանգնել։" },
+            "react": { "en": "Six is a sampler. Ten is a statement. We’ll finish later. In writing. Volume two.", "it": "Sei è un assaggio. Dieci è una dichiarazione. Finiremo dopo. Per iscritto. Secondo volume.", "hy": "Վեցը նմուշ է։ Տասը՝ հայտարարություն։ Հետո կավարտենք։ Գրավոր։ Երկրորդ հատոր։" } }
         ]
       },
       "behind": {
-        "they": { "en": "See, they understand. A group show is a conversation, not a sampler. One walk is a monologue. Lovely, but a monologue. Who answers back?" },
+        "they": { "en": "See, they understand. A group show is a conversation, not a sampler. One walk is a monologue. Lovely, but a monologue. Who answers back?", "it": "Vedete, capiscono. Una collettiva è una conversazione, non un campionario. Una passeggiata è un monologo. Bello, ma un monologo. Chi risponde?", "hy": "Տեսնո՞ւմ եք, հասկանում են։ Խմբային ցուցահանդեսը զրույց է, ոչ թե ասորտի։ Զբոսանքը մենախոսություն է։ Գեղեցիկ, բայց մենախոսություն։ Ո՞վ է պատասխանում։" },
         "replies": [
           { "tac": "confess", "plays": ["student"], "rapport": 1,
-            "text": { "en": "Everyone. The bridges, the bakers, the students. Mostly the students." },
-            "react": { "en": "Students answering back. Good. That’s the archipelago at work. Pass them our reading list." } },
+            "text": { "en": "Everyone. The bridges, the bakers, the students. Mostly the students.", "it": "Tutti. I ponti, i fornai, gli studenti. Soprattutto gli studenti.", "hy": "Բոլորը։ Կամուրջները, հացթուխները, ուսանողները։ Հիմնականում ուսանողները։" },
+            "react": { "en": "Students answering back. Good. That’s the archipelago at work. Pass them our reading list.", "it": "Studenti che rispondono. Bene. È l’arcipelago all’opera. Passategli la nostra bibliografia.", "hy": "Պատասխանող ուսանողներ։ Լավ է։ Դա արշիպելագն է՝ գործի մեջ։ Տվեք նրանց մեր գրականության ցանկը։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "A monologue three hundred people follow. Your conversation needs a moderator." },
-            "react": { "en": "We have a moderator. Three, actually. That is, perhaps, the issue." } },
+            "text": { "en": "A monologue three hundred people follow. Your conversation needs a moderator.", "it": "Un monologo che seguono in trecento. La vostra conversazione ha bisogno di un moderatore.", "hy": "Մենախոսություն, որին երեք հարյուր հոգի է հետևում։ Ձեր զրույցին մոդերատոր է պետք։" },
+            "react": { "en": "We have a moderator. Three, actually. That is, perhaps, the issue.", "it": "Abbiamo un moderatore. Tre, a dire il vero. Forse è proprio questo il problema.", "hy": "Մոդերատոր ունենք։ Իրականում՝ երեք։ Գուցե դա է խնդիրը։" } },
           { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
-            "text": { "en": "So is a group show a statement or a sampler?" },
-            "react": { "en": "A statement made of samples. That’s the archipelagic answer. Footnoted. Twice." } }
+            "text": { "en": "So is a group show a statement or a sampler?", "it": "Allora una collettiva è una dichiarazione o un campionario?", "hy": "Ուրեմն խմբայինը հայտարարությո՞ւն է, թե՞ ասորտի։" },
+            "react": { "en": "A statement made of samples. That’s the archipelagic answer. Footnoted. Twice.", "it": "Una dichiarazione fatta di campioni. È la risposta arcipelagica. Con nota. Due.", "hy": "Նմուշներից կազմված հայտարարություն։ Դա է արշիպելագային պատասխանը։ Տողատակով։ Երկու անգամ։" } }
         ]
       }
     },
     {
       "move": "wall-text",
       "even": {
-        "they": { "en": "Our title is an acronym, then a colon, then a sentence. AIM. People ask what it stands for. We tell them: it stands for something. It’s in the catalogue." },
+        "they": { "en": "Our title is an acronym, then a colon, then a sentence. AIM. People ask what it stands for. We tell them: it stands for something. It’s in the catalogue.", "it": "Il nostro titolo è una sigla, poi due punti, poi una frase. AIM. Ci chiedono cosa significa. Rispondiamo: significa qualcosa. Sta nel catalogo.", "hy": "Մեր վերնագիրը հապավում է, հետո երկու կետ, հետո նախադասություն։ AIM։ Հարցնում են՝ ինչ է նշանակում։ Պատասխանում ենք՝ ինչ-որ բան է նշանակում։ Կատալոգում է։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "An acronym nobody explains is the most confident thing in Castello." },
-            "react": { "en": "Confident. Thank you. Also collective. Thirteen people agreed not to explain it." } },
+            "text": { "en": "An acronym nobody explains is the most confident thing in Castello.", "it": "Una sigla che nessuno spiega è la cosa più sicura di sé di Castello.", "hy": "Հապավումը, որ ոչ ոք չի բացատրում, Կաստելլոյի ամենաինքնավստահ բանն է։" },
+            "react": { "en": "Confident. Thank you. Also collective. Thirteen people agreed not to explain it.", "it": "Sicura di sé. Grazie. E anche collettiva. Tredici persone hanno deciso di non spiegarla.", "hy": "Ինքնավստահ։ Շնորհակալություն։ Նաև կոլեկտիվ։ Տասներեք հոգի համաձայնեցին չբացատրել։" } },
           { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "An acronym in a wall text is a password. You locked the door and put the key in volume two." },
-            "react": { "en": "Volume two is open access. Eventually. When it’s finished. Which it will be. Collectively." } },
+            "text": { "en": "An acronym in a wall text is a password. You locked the door and put the key in volume two.", "it": "Una sigla in un testo di sala è una password. Avete chiuso la porta e messo la chiave nel secondo volume.", "hy": "Հապավումը պատի տեքստում գաղտնաբառ է։ Դուռը փակեցիք ու բանալին դրեցիք երկրորդ հատորում։" },
+            "react": { "en": "Volume two is open access. Eventually. When it’s finished. Which it will be. Collectively.", "it": "Il secondo volume è open access. Prima o poi. Quando sarà finito. E lo sarà. Collettivamente.", "hy": "Երկրորդ հատորը բաց հասանելիությամբ է։ Վերջիվերջո։ Երբ ավարտվի։ Ու կավարտվի։ Կոլեկտիվ։" } },
           { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
-            "text": { "en": "Ours stands for nothing. It’s a Cross." },
-            "react": { "en": "Nothing is also a position. We have a seminar on that. Thursday." } }
+            "text": { "en": "Ours stands for nothing. It’s a Cross.", "it": "Il nostro non significa niente. È una Croce.", "hy": "Մերը ոչինչ չի նշանակում։ Խաչ է։" },
+            "react": { "en": "Nothing is also a position. We have a seminar on that. Thursday.", "it": "Anche il niente è una posizione. Abbiamo un seminario su questo. Giovedì.", "hy": "Ոչինչն էլ է դիրքորոշում։ Դրա մասին սեմինար ունենք։ Հինգշաբթի։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They announce a seminar. Nobody can tell if it’s today." },
-        "they": { "en": "We don’t illustrate. We diagnose. Precarity, asymmetry, the archipelagic. Our wall text is a method. And yours is… do you have a wall text, or just a direction?" },
+        "tell": { "en": "They announce a seminar. Nobody can tell if it’s today.", "it": "Annunciano un seminario. Nessuno capisce se è oggi.", "hy": "Սեմինար են հայտարարում։ Ոչ ոք չի հասկանում՝ այսօ՞ր է։" },
+        "they": { "en": "We don’t illustrate. We diagnose. Precarity, asymmetry, the archipelagic. Our wall text is a method. And yours is… do you have a wall text, or just a direction?", "it": "Noi non illustriamo. Diagnostichiamo. Precarietà, asimmetria, l’arcipelagico. Il nostro testo di sala è un metodo. E il vostro è… avete un testo di sala, o solo una direzione?", "hy": "Մենք չենք պատկերազարդում։ Ախտորոշում ենք։ Անկայունություն, անհամաչափություն, արշիպելագայինը։ Մեր պատի տեքստը մեթոդ է։ Իսկ ձերը… պատի տեքստ ունե՞ք, թե՞ միայն ուղղություն։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
-            "text": { "en": "Our wall text is the route. You read it with your feet." },
-            "react": { "en": "Read with the feet. That is a diagnostic method. Unfunded, but a method. We approve." } },
+            "text": { "en": "Our wall text is the route. You read it with your feet.", "it": "Il nostro testo di sala è il percorso. Si legge con i piedi.", "hy": "Մեր պատի տեքստը երթուղին է։ Ոտքերով են կարդում։" },
+            "react": { "en": "Read with the feet. That is a diagnostic method. Unfunded, but a method. We approve.", "it": "Leggere con i piedi. È un metodo diagnostico. Senza fondi, ma un metodo. Approviamo.", "hy": "Ոտքերով կարդալ։ Դա ախտորոշման մեթոդ է։ Առանց ֆինանսավորման, բայց մեթոդ։ Հավանություն ենք տալիս։" } },
           { "tac": "ask", "plays": ["student"], "rapport": 2,
-            "text": { "en": "How do thirteen people write one wall text? Our students can’t agree on a caption." },
-            "react": { "en": "Slowly. With minutes. In a shared document nobody closes. Students: never close the document." } },
+            "text": { "en": "How do thirteen people write one wall text? Our students can’t agree on a caption.", "it": "Come scrivono in tredici un testo di sala? I nostri studenti non si accordano su una didascalia.", "hy": "Ինչպե՞ս են տասներեքով մեկ պատի տեքստ գրում։ Մեր ուսանողները մեկ մակագրության շուրջ չեն համաձայնում։" },
+            "react": { "en": "Slowly. With minutes. In a shared document nobody closes. Students: never close the document.", "it": "Lentamente. Con verbale. In un documento condiviso che nessuno chiude. Studenti: mai chiudere il documento.", "hy": "Դանդաղ։ Արձանագրությամբ։ Ընդհանուր փաստաթղթում, որ ոչ ոք չի փակում։ Ուսանողներ, երբեք մի փակեք փաստաթուղթը։" } },
           { "tac": "quip", "plays": ["tourist"], "rapport": -1,
-            "text": { "en": "A direction. Usually the wrong one. Very archipelagic." },
-            "react": { "en": "Wrong directions are data. Keep them. We’ll publish them. With your permission." } },
+            "text": { "en": "A direction. Usually the wrong one. Very archipelagic.", "it": "Una direzione. Di solito quella sbagliata. Molto arcipelagico.", "hy": "Ուղղություն։ Սովորաբար՝ սխալը։ Շատ արշիպելագային։" },
+            "react": { "en": "Wrong directions are data. Keep them. We’ll publish them. With your permission.", "it": "Le direzioni sbagliate sono dati. Teneteli. Li pubblicheremo. Con il vostro permesso.", "hy": "Սխալ ուղղությունները տվյալներ են։ Պահեք։ Կհրատարակենք։ Ձեր թույլտվությամբ։" } },
           { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
-            "text": { "en": "Is the seminar today, or is the seminar this?" },
-            "react": { "en": "This is a pre-seminar. The seminar is the formal part. You’re welcome to both. Free entry." } }
+            "text": { "en": "Is the seminar today, or is the seminar this?", "it": "Il seminario è oggi, o il seminario è questo?", "hy": "Սեմինարն այսօ՞ր է, թե՞ սեմինարը սա է։" },
+            "react": { "en": "This is a pre-seminar. The seminar is the formal part. You’re welcome to both. Free entry.", "it": "Questo è un pre-seminario. Il seminario è la parte formale. Siete i benvenuti a entrambi. Ingresso libero.", "hy": "Սա նախասեմինար է։ Սեմինարը պաշտոնական մասն է։ Սպասում ենք երկուսին էլ։ Մուտքն ազատ է։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Everyone has read the wall text. You can tell; they nod at ‘archipelagic’. And your text, if you had one, would say… what? ‘We walked’?" },
+        "they": { "en": "Everyone has read the wall text. You can tell; they nod at ‘archipelagic’. And your text, if you had one, would say… what? ‘We walked’?", "it": "Hanno letto tutti il testo di sala. Si vede: annuiscono a «arcipelagico». E il vostro testo, se ne aveste uno, direbbe… cosa? «Abbiamo camminato»?", "hy": "Բոլորը կարդացել են պատի տեքստը։ Երևում է՝ «արշիպելագային» բառի վրա գլխով են անում։ Իսկ ձեր տեքստը, եթե լիներ, ի՞նչ կասեր։ «Քայլեցի՞նք»։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Ours would say “please mind the Cross”. It’s the only sign we’ve ever needed." },
-            "react": { "en": "Please mind the Cross. A public notice. Public notices are the purest wall texts. Very diagnostic." } },
+            "text": { "en": "Ours would say “please mind the Cross”. It’s the only sign we’ve ever needed.", "it": "Il nostro direbbe «attenzione alla Croce». È l’unico cartello di cui abbiamo mai avuto bisogno.", "hy": "Մերը կասեր՝ «զգույշ, Խաչ»։ Միակ ցուցանակն է, որ երբևէ պետք է եկել։" },
+            "react": { "en": "Please mind the Cross. A public notice. Public notices are the purest wall texts. Very diagnostic.", "it": "Attenzione alla Croce. Un avviso pubblico. Gli avvisi pubblici sono i testi di sala più puri. Molto diagnostico.", "hy": "Զգույշ, Խաչ։ Հանրային ծանուցում։ Հանրային ծանուցումները ամենամաքուր պատի տեքստերն են։ Շատ ախտորոշիչ։" } },
           { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "Archipelagic. Word of the year. Every pavilion has one." },
-            "react": { "en": "Every pavilion has one. Ours has the footnotes. That is the difference. Check the footnotes." } },
+            "text": { "en": "Archipelagic. Word of the year. Every pavilion has one.", "it": "Arcipelagico. Parola dell’anno. Ogni padiglione ne ha una.", "hy": "Արշիպելագային։ Տարվա բառը։ Ամեն տաղավար մեկն ունի։" },
+            "react": { "en": "Every pavilion has one. Ours has the footnotes. That is the difference. Check the footnotes.", "it": "Ogni padiglione ne ha una. Noi abbiamo le note. Ecco la differenza. Controllate le note.", "hy": "Ամեն տաղավար մեկն ունի։ Մերն ունի տողատակեր։ Դա է տարբերությունը։ Ստուգեք տողատակերը։" } },
           { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
-            "text": { "en": "It would say “sorry” in four languages. We say it a lot." },
-            "react": { "en": "Sorry in four languages is an archipelago of apology. Very much our field." } }
+            "text": { "en": "It would say “sorry” in four languages. We say it a lot.", "it": "Direbbe «scusi» in quattro lingue. Lo diciamo spesso.", "hy": "Չորս լեզվով «ներողություն» կասեր։ Հաճախ ենք ասում։" },
+            "react": { "en": "Sorry in four languages is an archipelago of apology. Very much our field.", "it": "Scusi in quattro lingue è un arcipelago di scuse. Proprio il nostro campo.", "hy": "Չորս լեզվով «ներողությունը» ներողությունների արշիպելագ է։ Հենց մեր ոլորտն է։" } }
         ]
       }
     },
     {
       "move": "introduce",
       "even": {
-        "they": { "en": "You must meet our associate curators. And our artists. All of them. One by one. It takes a while. And who would you introduce us to?" },
+        "they": { "en": "You must meet our associate curators. And our artists. All of them. One by one. It takes a while. And who would you introduce us to?", "it": "Dovete conoscere i nostri curatori associati. E i nostri artisti. Tutti. Uno per uno. Ci vuole un po’. E voi chi ci presentereste?", "hy": "Պետք է ծանոթանաք մեր ասոցիացված համադրողներին։ Ու մեր արվեստագետներին։ Բոլորին։ Մեկ առ մեկ։ Մի քիչ ժամանակ է պետք։ Իսկ դուք ո՞ւմ կծանոթացնեիք մեզ։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
-            "text": { "en": "A museum curator walked with us this morning. They asked about your sail." },
-            "react": { "en": "The sail! Introduce us. All three of us. We’ll come together. We always do." } },
+            "text": { "en": "A museum curator walked with us this morning. They asked about your sail.", "it": "Stamattina ha camminato con noi un curatore di museo. Ha chiesto della vostra vela.", "hy": "Այսօր առավոտյան մեզ հետ քայլում էր մի թանգարանային համադրող։ Ձեր առագաստի մասին հարցրեց։" },
+            "react": { "en": "The sail! Introduce us. All three of us. We’ll come together. We always do.", "it": "La vela! Presentatecelo. A tutti e tre. Veniamo insieme. Veniamo sempre insieme.", "hy": "Առագա՜ստը։ Ծանոթացրեք։ Երեքիս էլ։ Միասին կգանք։ Միշտ միասին ենք գալիս։" } },
           { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
-            "text": { "en": "Our vaporetto driver. Knows every stop, says nothing." },
-            "react": { "en": "A networked agent with opacity. Many stops, one route. Bring them to the seminar." } },
+            "text": { "en": "Our vaporetto driver. Knows every stop, says nothing.", "it": "Il nostro conducente del vaporetto. Conosce ogni fermata, non dice niente.", "hy": "Մեր վապորետտոյի վարորդին։ Գիտի բոլոր կանգառները, ոչինչ չի ասում։" },
+            "react": { "en": "A networked agent with opacity. Many stops, one route. Bring them to the seminar.", "it": "Un agente in rete, con opacità. Tante fermate, una rotta. Portatelo al seminario.", "hy": "Ցանցային գործակալ՝ անթափանցությամբ։ Շատ կանգառներ, մեկ երթուղի։ Բերեք սեմինարի։" } },
           { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
-            "text": { "en": "We’d introduce you to a critic, but they’d ask which artist the pavilion is about." },
-            "react": { "en": "It’s about ten. Plus three. That’s the answer. It doesn’t fit in a review. Which is the review." } }
+            "text": { "en": "We’d introduce you to a critic, but they’d ask which artist the pavilion is about.", "it": "Vi presenteremmo un critico, ma chiederebbe di quale artista parla il padiglione.", "hy": "Մի քննադատի կծանոթացնեինք, բայց կհարցնի՝ տաղավարը ո՞ր արվեստագետի մասին է։" },
+            "react": { "en": "It’s about ten. Plus three. That’s the answer. It doesn’t fit in a review. Which is the review.", "it": "Parla di dieci. Più tre. È questa la risposta. Non entra in una recensione. Ed è quella la recensione.", "hy": "Տասի մասին։ Գումարած երեք։ Դա է պատասխանը։ Գրախոսության մեջ չի տեղավորվում։ Դա էլ հենց գրախոսությունն է։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They’re introducing a third associate curator. There may be a fourth." },
-        "they": { "en": "And this is our associate curator, and this is our other associate curator, and our curator is just inside. Ten artists. How many people are in your pavilion? Really?" },
+        "tell": { "en": "They’re introducing a third associate curator. There may be a fourth.", "it": "Stanno presentando un terzo curatore associato. Forse c’è un quarto.", "hy": "Երրորդ ասոցիացված համադրողին են ներկայացնում։ Գուցե չորրորդն էլ կա։" },
+        "they": { "en": "And this is our associate curator, and this is our other associate curator, and our curator is just inside. Ten artists. How many people are in your pavilion? Really?", "it": "E questo è il nostro curatore associato, e questo è l’altro nostro curatore associato, e il curatore è qui dentro. Dieci artisti. Quanti siete nel vostro padiglione? Davvero?", "hy": "Իսկ սա մեր ասոցիացված համադրողն է, իսկ սա՝ մեր մյուս ասոցիացված համադրողը, իսկ համադրողը հենց ներսում է։ Տասը արվեստագետ։ Ձեր տաղավարում քանի՞ հոգի եք։ Իրո՞ք։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "Three curators who still speak to each other. That’s the real achievement of this Biennale." },
-            "react": { "en": "Still speaking. Mostly. Through the catalogue. Thank you. That is generous and accurate." } },
+            "text": { "en": "Three curators who still speak to each other. That’s the real achievement of this Biennale.", "it": "Tre curatori che si parlano ancora. È il vero traguardo di questa Biennale.", "hy": "Երեք համադրող, որ դեռ խոսում են իրար հետ։ Սա է այս Բիենալեի իսկական նվաճումը։" },
+            "react": { "en": "Still speaking. Mostly. Through the catalogue. Thank you. That is generous and accurate.", "it": "Ci parliamo ancora. Quasi sempre. Attraverso il catalogo. Grazie. È generoso ed esatto.", "hy": "Դեռ խոսում ենք։ Հիմնականում։ Կատալոգի միջոցով։ Շնորհակալություն։ Առատաձեռն է ու ճշգրիտ։" } },
           { "tac": "confess", "plays": ["student"], "rapport": 0,
-            "text": { "en": "Two artists, some students and a Cross. The Cross does most of the talking." },
-            "react": { "en": "An object that speaks for the group. That is a curatorial strategy. Ours speaks in two volumes." } },
+            "text": { "en": "Two artists, some students and a Cross. The Cross does most of the talking.", "it": "Due artisti, un po’ di studenti e una Croce. Parla quasi sempre la Croce.", "hy": "Երկու արվեստագետ, մի քանի ուսանող ու Խաչ։ Հիմնականում Խաչն է խոսում։" },
+            "react": { "en": "An object that speaks for the group. That is a curatorial strategy. Ours speaks in two volumes.", "it": "Un oggetto che parla per il gruppo. È una strategia curatoriale. Il nostro parla in due volumi.", "hy": "Առարկա, որ խոսում է խմբի անունից։ Համադրողական ռազմավարություն է։ Մերը խոսում է երկու հատորով։" } },
           { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
-            "text": { "en": "Ten artists, three curators. That’s not a pavilion, it’s a committee." },
-            "react": { "en": "A committee is a pavilion with minutes. We have very good minutes. Volume two, appendix." } },
+            "text": { "en": "Ten artists, three curators. That’s not a pavilion, it’s a committee.", "it": "Dieci artisti, tre curatori. Non è un padiglione, è un comitato.", "hy": "Տասը արվեստագետ, երեք համադրող։ Սա տաղավար չէ, հանձնաժողով է։" },
+            "react": { "en": "A committee is a pavilion with minutes. We have very good minutes. Volume two, appendix.", "it": "Un comitato è un padiglione con verbale. Abbiamo ottimi verbali. Secondo volume, appendice.", "hy": "Հանձնաժողովն արձանագրություն ունեցող տաղավար է։ Շատ լավ արձանագրություններ ունենք։ Երկրորդ հատոր, հավելված։" } },
           { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "That’s three introductions. We still haven’t met an artist." },
-            "react": { "en": "The artists are… elsewhere. Archipelagically. One is inside. Two are on a call. The rest are in volume one." } }
+            "text": { "en": "That’s three introductions. We still haven’t met an artist.", "it": "Sono tre presentazioni. Non abbiamo ancora conosciuto un artista.", "hy": "Սա երեք ծանոթացում է։ Դեռ ոչ մի արվեստագետի չենք հանդիպել։" },
+            "react": { "en": "The artists are… elsewhere. Archipelagically. One is inside. Two are on a call. The rest are in volume one.", "it": "Gli artisti sono… altrove. Arcipelagicamente. Uno è dentro. Due sono in call. Gli altri nel primo volume.", "hy": "Արվեստագետները… այլ տեղ են։ Արշիպելագաբար։ Մեկը ներսում է։ Երկուսը զանգի մեջ են։ Մնացածը՝ առաջին հատորում։" } }
         ]
       },
       "behind": {
-        "they": { "en": "People come for the hanging shell, the sail, the chains, the ice on the screens. And they stay for the catalogue. What do people stay for, with a walk?" },
+        "they": { "en": "People come for the hanging shell, the sail, the chains, the ice on the screens. And they stay for the catalogue. What do people stay for, with a walk?", "it": "Vengono per la conchiglia sospesa, la vela, le catene, il ghiaccio sugli schermi. E restano per il catalogo. Per cosa si resta, con una passeggiata?", "hy": "Գալիս են կախված խեցու, առագաստի, շղթաների, էկրանների սառույցի համար։ Ու մնում են կատալոգի համար։ Իսկ զբոսանքի դեպքում ինչի՞ համար են մնում։" },
         "replies": [
           { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
-            "text": { "en": "A photo, mostly. Two volumes won’t fit in a selfie. A Cross does." },
-            "react": { "en": "Fair. The catalogue is not photogenic. It is thorough. Thoroughness rarely trends." } },
+            "text": { "en": "A photo, mostly. Two volumes won’t fit in a selfie. A Cross does.", "it": "Per una foto, quasi sempre. Due volumi in un selfie non entrano. Una Croce sì.", "hy": "Հիմնականում՝ լուսանկարի։ Երկու հատորը սելֆիում չի տեղավորվում։ Խաչը՝ այո։" },
+            "react": { "en": "Fair. The catalogue is not photogenic. It is thorough. Thoroughness rarely trends.", "it": "Giusto. Il catalogo non è fotogenico. È esauriente. L’esaustività raramente va di tendenza.", "hy": "Արդարացի է։ Կատալոգը լուսանկարչական չէ։ Սպառիչ է։ Սպառիչությունը հազվադեպ է թրենդ դառնում։" } },
           { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
-            "text": { "en": "They stay to carry something. Then they’re in the work." },
-            "react": { "en": "Participation by load. Hm. That is diagnostic. It belongs in a footnote. Yours." } },
+            "text": { "en": "They stay to carry something. Then they’re in the work.", "it": "Restano per portare qualcosa. Poi sono dentro l’opera.", "hy": "Մնում են ինչ-որ բան տանելու համար։ Հետո արդեն գործի մեջ են։" },
+            "react": { "en": "Participation by load. Hm. That is diagnostic. It belongs in a footnote. Yours.", "it": "Partecipazione per carico. Mm. È diagnostico. Merita una nota. Vostra.", "hy": "Մասնակցություն՝ բեռով։ Հըմ։ Ախտորոշիչ է։ Տողատակի արժանի է։ Ձեր անունով։" } },
           { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
-            "text": { "en": "They stay for a unit. Nobody stays for a footnote." },
-            "react": { "en": "People stay for footnotes. Scholars. Quietly. For years. Ask any footnote." } }
+            "text": { "en": "They stay for a unit. Nobody stays for a footnote.", "it": "Restano per un elemento. Nessuno resta per una nota.", "hy": "Մնում են միավորի համար։ Ոչ ոք տողատակի համար չի մնում։" },
+            "react": { "en": "People stay for footnotes. Scholars. Quietly. For years. Ask any footnote.", "it": "Per le note si resta. Gli studiosi. In silenzio. Per anni. Chiedete a una nota.", "hy": "Տողատակերի համար մնում են։ Գիտնականները։ Լուռ։ Տարիներով։ Հարցրեք ցանկացած տողատակի։" } }
         ]
       }
     },
     {
       "move": "provoke",
       "even": {
-        "they": { "en": "Our question. Can art diagnose rather than illustrate? Illustration shows you a thing. Diagnosis tells you what it means. Your walk shows. Does it diagnose?" },
+        "they": { "en": "Our question. Can art diagnose rather than illustrate? Illustration shows you a thing. Diagnosis tells you what it means. Your walk shows. Does it diagnose?", "it": "La nostra domanda. L’arte può diagnosticare invece di illustrare? L’illustrazione ti mostra una cosa. La diagnosi ti dice cosa significa. La vostra passeggiata mostra. Diagnostica?", "hy": "Մեր հարցը։ Արվեստը կարո՞ղ է ախտորոշել՝ պատկերազարդելու փոխարեն։ Պատկերազարդումը ցույց է տալիս բանը։ Ախտորոշումն ասում է՝ ինչ է նշանակում։ Ձեր զբոսանքը ցույց է տալիս։ Ախտորոշո՞ւմ է։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
-            "text": { "en": "A walk diagnoses a city. Where the Cross gets stuck is where the city is narrowest." },
-            "react": { "en": "Where it gets stuck is the symptom. Yes. That’s diagnostic. We’ll cite you. Properly." } },
+            "text": { "en": "A walk diagnoses a city. Where the Cross gets stuck is where the city is narrowest.", "it": "Una passeggiata diagnostica una città. Dove la Croce si incastra, lì la città è più stretta.", "hy": "Զբոսանքն ախտորոշում է քաղաքը։ Որտեղ Խաչը խրվում է, այնտեղ է քաղաքն ամենանեղը։" },
+            "react": { "en": "Where it gets stuck is the symptom. Yes. That’s diagnostic. We’ll cite you. Properly.", "it": "Dove si incastra è il sintomo. Sì. È diagnostico. Vi citeremo. Come si deve.", "hy": "Որտեղ խրվում է՝ ախտանիշն է։ Այո։ Ախտորոշիչ է։ Կհղենք ձեզ։ Պատշաճ կերպով։" } },
           { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
-            "text": { "en": "A diagnosis needs a cure. Does volume two have one?" },
-            "react": { "en": "Volume two has… an index. Which is a kind of cure. For confusion." } },
+            "text": { "en": "A diagnosis needs a cure. Does volume two have one?", "it": "Una diagnosi vuole una cura. Il secondo volume ce l’ha?", "hy": "Ախտորոշմանը բուժում է պետք։ Երկրորդ հատորն ունի՞։" },
+            "react": { "en": "Volume two has… an index. Which is a kind of cure. For confusion.", "it": "Il secondo volume ha… un indice. Che è una specie di cura. Per la confusione.", "hy": "Երկրորդ հատորն ունի… ցանկ։ Որը մի տեսակ բուժում է։ Շփոթմունքի դեմ։" } },
           { "tac": "flatter", "plays": ["student"], "rapport": 2,
-            "text": { "en": "Our students read your volume one on the vaporetto and argued all the way to the Lido." },
-            "react": { "en": "All the way to the Lido! Good. Arguing is reading properly. Tell them volume two is denser." } }
+            "text": { "en": "Our students read your volume one on the vaporetto and argued all the way to the Lido.", "it": "I nostri studenti hanno letto il vostro primo volume sul vaporetto e hanno discusso fino al Lido.", "hy": "Մեր ուսանողները վապորետտոյում կարդացին ձեր առաջին հատորը ու վիճեցին մինչև Լիդո։" },
+            "react": { "en": "All the way to the Lido! Good. Arguing is reading properly. Tell them volume two is denser.", "it": "Fino al Lido! Bene. Discutere è leggere come si deve. Ditegli che il secondo volume è più denso.", "hy": "Մինչև Լիդո՜։ Լավ է։ Վիճելը ճիշտ կարդալն է։ Ասեք՝ երկրորդ հատորն ավելի խիտ է։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They defer the question, politely, to volume two." },
-        "they": { "en": "That’s addressed in volume two. In depth. With footnotes. Volume one asks the questions; volume two… diagnoses them. Your walk has no volume two. Or does it?" },
+        "tell": { "en": "They defer the question, politely, to volume two.", "it": "Rimandano la domanda, con garbo, al secondo volume.", "hy": "Քաղաքավարի հետաձգում են հարցը՝ երկրորդ հատորին։" },
+        "they": { "en": "That’s addressed in volume two. In depth. With footnotes. Volume one asks the questions; volume two… diagnoses them. Your walk has no volume two. Or does it?", "it": "È trattato nel secondo volume. In profondità. Con note. Il primo volume pone le domande; il secondo… le diagnostica. La vostra passeggiata non ha un secondo volume. O sì?", "hy": "Դա երկրորդ հատորում է քննարկված։ Խորությամբ։ Տողատակերով։ Առաջին հատորը հարցեր է տալիս, երկրորդը… ախտորոշում։ Ձեր զբոսանքը երկրորդ հատոր չունի։ Թե՞ ունի։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
-            "text": { "en": "Our volume two is tomorrow’s walk. Same Cross, new campo, more footnotes." },
-            "react": { "en": "Tomorrow’s walk as volume two. A serial publication. We respect serials." } },
+            "text": { "en": "Our volume two is tomorrow’s walk. Same Cross, new campo, more footnotes.", "it": "Il nostro secondo volume è la passeggiata di domani. Stessa Croce, nuovo campo, più note.", "hy": "Մեր երկրորդ հատորը վաղվա զբոսանքն է։ Նույն Խաչը, նոր կամպո, ավելի շատ տողատակեր։" },
+            "react": { "en": "Tomorrow’s walk as volume two. A serial publication. We respect serials.", "it": "La passeggiata di domani come secondo volume. Un’opera a puntate. Rispettiamo le puntate.", "hy": "Վաղվա զբոսանքը՝ որպես երկրորդ հատոր։ Պարբերական։ Պարբերականները հարգում ենք։" } },
           { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
-            "text": { "en": "A collector bought volume one and asked when volume two is out." },
-            "react": { "en": "When it is complete. Collectively. Tell them it will be worth the wait. And heavier." } },
+            "text": { "en": "A collector bought volume one and asked when volume two is out.", "it": "Un collezionista ha comprato il primo volume e chiede quando esce il secondo.", "hy": "Մի կոլեկցիոներ գնեց առաջին հատորն ու հարցրեց՝ երբ է երկրորդը լույս տեսնում։" },
+            "react": { "en": "When it is complete. Collectively. Tell them it will be worth the wait. And heavier.", "it": "Quando sarà completo. Collettivamente. Ditegli che varrà l’attesa. E peserà di più.", "hy": "Երբ ավարտվի։ Կոլեկտիվ։ Ասեք՝ սպասելն արժե։ Ու ավելի ծանր կլինի։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "Our volume two is a tote bag with a coffee stain." },
-            "react": { "en": "A stained tote is a document. Archive it. We would. We archive everything." } },
+            "text": { "en": "Our volume two is a tote bag with a coffee stain.", "it": "Il nostro secondo volume è una tote bag con una macchia di caffè.", "hy": "Մեր երկրորդ հատորը սուրճի բծով կտորե պայուսակ է։" },
+            "react": { "en": "A stained tote is a document. Archive it. We would. We archive everything.", "it": "Una tote macchiata è un documento. Archiviatela. Noi lo faremmo. Archiviamo tutto.", "hy": "Բծավոր պայուսակը փաստաթուղթ է։ Արխիվացրեք։ Մենք կանեինք։ Ամեն ինչ արխիվացնում ենք։" } },
           { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "Everything’s in volume two. Is anything in volume one?" },
-            "react": { "en": "Volume one has the questions. That isn’t nothing. Questions are the expensive part." } }
+            "text": { "en": "Everything’s in volume two. Is anything in volume one?", "it": "È tutto nel secondo volume. C’è qualcosa nel primo?", "hy": "Ամեն ինչ երկրորդ հատորում է։ Առաջինում որևէ բան կա՞։" },
+            "react": { "en": "Volume one has the questions. That isn’t nothing. Questions are the expensive part.", "it": "Il primo volume ha le domande. Non è poco. Le domande sono la parte costosa.", "hy": "Առաջին հատորում հարցերն են։ Քիչ չէ։ Հարցերը թանկ մասն են։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Let’s ask. Who here has the catalogue? Hands. Both volumes? Fewer hands. And who has a souvenir from a walk? One hand. A plaster crumb, perhaps?" },
+        "they": { "en": "Let’s ask. Who here has the catalogue? Hands. Both volumes? Fewer hands. And who has a souvenir from a walk? One hand. A plaster crumb, perhaps?", "it": "Chiediamolo. Chi ha il catalogo? Mani. Tutti e due i volumi? Meno mani. E chi ha un souvenir di una passeggiata? Una mano. Una briciola di gesso, forse?", "hy": "Հարցնենք։ Ո՞վ ունի կատալոգը։ Ձեռքեր։ Երկու հատո՞րն էլ։ Ավելի քիչ ձեռքեր։ Իսկ ո՞վ ունի զբոսանքից հուշանվեր։ Մեկ ձեռք։ Գիպսի փշո՞ւր, գուցե։" },
         "replies": [
           { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
-            "text": { "en": "Lovely. And who has read past page ten?" },
-            "react": { "en": "Fewer hands. Yes. That’s also data. The precarity of attention. Volume two, chapter one." } },
+            "text": { "en": "Lovely. And who has read past page ten?", "it": "Bello. E chi ha letto oltre pagina dieci?", "hy": "Հրաշալի է։ Իսկ ո՞վ է տասներորդ էջից այն կողմ կարդացել։" },
+            "react": { "en": "Fewer hands. Yes. That’s also data. The precarity of attention. Volume two, chapter one.", "it": "Meno mani. Sì. Anche questo è un dato. La precarietà dell’attenzione. Secondo volume, capitolo uno.", "hy": "Ավելի քիչ ձեռքեր։ Այո։ Դա էլ տվյալ է։ Ուշադրության անկայունությունը։ Երկրորդ հատոր, առաջին գլուխ։" } },
           { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
-            "text": { "en": "Could someone minute the hands before they come down?" },
-            "react": { "en": "Already minuted. Appendix D. We minute everything. Even hands." } },
+            "text": { "en": "Could someone minute the hands before they come down?", "it": "Qualcuno può verbalizzare le mani prima che si abbassino?", "hy": "Մեկը կարո՞ղ է արձանագրել ձեռքերը, մինչև կիջնեն։" },
+            "react": { "en": "Already minuted. Appendix D. We minute everything. Even hands.", "it": "Già verbalizzate. Appendice D. Verbalizziamo tutto. Anche le mani.", "hy": "Արդեն արձանագրված է։ Հավելված Դ։ Ամեն ինչ արձանագրում ենք։ Նույնիսկ ձեռքերը։" } },
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "A crowd that buys both volumes. Every curator’s dream. And you have three curators to share it." },
-            "react": { "en": "Three curators, one dream. We take turns with it. It works. Mostly." } }
+            "text": { "en": "A crowd that buys both volumes. Every curator’s dream. And you have three curators to share it.", "it": "Una folla che compra tutti e due i volumi. Il sogno di ogni curatore. E voi siete in tre a dividerlo.", "hy": "Ամբոխ, որ երկու հատորն էլ գնում է։ Ամեն համադրողի երազանքը։ Ու դուք երեքով եք կիսում։" },
+            "react": { "en": "Three curators, one dream. We take turns with it. It works. Mostly.", "it": "Tre curatori, un sogno. Facciamo a turno. Funziona. Più o meno.", "hy": "Երեք համադրող, մեկ երազանք։ Հերթով ենք երազում։ Աշխատում է։ Հիմնականում։" } }
         ]
       }
     },
     {
       "move": "confide",
       "even": {
-        "they": { "en": "Between us. The coverage was kind. Lists, mostly: ‘to discover’. Nobody argued. We wanted an argument. We even prepared a seminar for it. What do you want?" },
+        "they": { "en": "Between us. The coverage was kind. Lists, mostly: ‘to discover’. Nobody argued. We wanted an argument. We even prepared a seminar for it. What do you want?", "it": "Detto tra noi. La stampa è stata gentile. Liste, soprattutto: «da scoprire». Nessuno ha discusso. Volevamo una discussione. Avevamo preparato perfino un seminario. Voi cosa volete?", "hy": "Մեր մեջ ասած։ Մամուլը բարի էր։ Հիմնականում ցուցակներ՝ «բացահայտելու»։ Ոչ ոք չվիճեց։ Վեճ էինք ուզում։ Նույնիսկ սեմինար էինք պատրաստել դրա համար։ Իսկ դուք ի՞նչ եք ուզում։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Someone to tell us where the work is. We ask every day. Every day it’s somewhere else." },
-            "react": { "en": "Somewhere else every day. That is archipelagic. You’ve been doing our seminar without signing up." } },
+            "text": { "en": "Someone to tell us where the work is. We ask every day. Every day it’s somewhere else.", "it": "Qualcuno che ci dica dov’è l’opera. Lo chiediamo ogni giorno. Ogni giorno è altrove.", "hy": "Մեկին, որ ասի՝ որտեղ է գործը։ Ամեն օր հարցնում ենք։ Ամեն օր այլ տեղ է։" },
+            "react": { "en": "Somewhere else every day. That is archipelagic. You’ve been doing our seminar without signing up.", "it": "Altrove ogni giorno. Questo è arcipelagico. Fate il nostro seminario senza esservi iscritti.", "hy": "Ամեն օր այլ տեղ։ Դա արշիպելագային է։ Մեր սեմինարն անցնում եք՝ առանց գրանցվելու։" } },
           { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
-            "text": { "en": "Lists are lovely. They’re where reviews go to be polite." },
-            "react": { "en": "Polite. Yes. Precisely the issue. Come to the seminar. Be impolite. We’ll minute it." } },
+            "text": { "en": "Lists are lovely. They’re where reviews go to be polite.", "it": "Le liste sono belle. È dove le recensioni vanno a essere educate.", "hy": "Ցուցակները հաճելի են։ Այնտեղ են գրախոսությունները գնում քաղաքավարի լինելու։" },
+            "react": { "en": "Polite. Yes. Precisely the issue. Come to the seminar. Be impolite. We’ll minute it.", "it": "Educate. Sì. Proprio questo è il problema. Venite al seminario. Siate maleducati. Lo metteremo a verbale.", "hy": "Քաղաքավարի։ Այո։ Հենց դա է խնդիրը։ Եկեք սեմինարի։ Անքաղաքավարի եղեք։ Կարձանագրենք։" } },
           { "tac": "counter", "plays": ["critic"], "rapport": -2,
-            "text": { "en": "Nobody argued because there was nothing to argue with. Only ten things to describe." },
-            "react": { "en": "Ten things to describe. That’s… an argument. At last. Thank you. We’ll need a moment. Thirteen moments." } }
+            "text": { "en": "Nobody argued because there was nothing to argue with. Only ten things to describe.", "it": "Nessuno ha discusso perché non c’era niente con cui discutere. Solo dieci cose da descrivere.", "hy": "Ոչ ոք չվիճեց, որովհետև վիճելու բան չկար։ Միայն տասը բան՝ նկարագրելու։" },
+            "react": { "en": "Ten things to describe. That’s… an argument. At last. Thank you. We’ll need a moment. Thirteen moments.", "it": "Dieci cose da descrivere. Questa è… una discussione. Finalmente. Grazie. Ci serve un momento. Tredici momenti.", "hy": "Տասը բան՝ նկարագրելու։ Ահա… վեճ։ Վերջապես։ Շնորհակալություն։ Մի պահ է պետք։ Տասներեք պահ։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "For a moment, someone almost says “I”. Then it’s “we” again." },
-        "they": { "en": "We— honestly. We worry we became a list. Ten names, three curators, an acronym. Filed, politely. How do you keep from being filed?" },
+        "tell": { "en": "For a moment, someone almost says “I”. Then it’s “we” again.", "it": "Per un attimo, qualcuno quasi dice «io». Poi è di nuovo «noi».", "hy": "Մի պահ մեկը քիչ է մնում «ես» ասի։ Հետո նորից «մենք» է։" },
+        "they": { "en": "We— honestly. We worry we became a list. Ten names, three curators, an acronym. Filed, politely. How do you keep from being filed?", "it": "Noi— sinceramente. Temiamo di essere diventati una lista. Dieci nomi, tre curatori, una sigla. Archiviati, con garbo. Come si evita di essere archiviati?", "hy": "Մենք— անկեղծ ասած։ Վախենում ենք, որ ցուցակ դարձանք։ Տասը անուն, երեք համադրող, մեկ հապավում։ Քաղաքավարի արխիվացված։ Ինչպե՞ս չարխիվացվել։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "We keep moving. It’s hard to file something that’s halfway down a calle." },
-            "react": { "en": "Hard to file a moving thing. Yes. That’s the archipelago. Always between. Never on the shelf." } },
+            "text": { "en": "We keep moving. It’s hard to file something that’s halfway down a calle.", "it": "Continuiamo a muoverci. È difficile archiviare qualcosa che è a metà di una calle.", "hy": "Շարունակում ենք շարժվել։ Դժվար է արխիվացնել մի բան, որ կալլեի կեսին է։" },
+            "react": { "en": "Hard to file a moving thing. Yes. That’s the archipelago. Always between. Never on the shelf.", "it": "Difficile archiviare ciò che si muove. Sì. È l’arcipelago. Sempre in mezzo. Mai sullo scaffale.", "hy": "Դժվար է շարժվողն արխիվացնել։ Այո։ Դա արշիպելագն է։ Միշտ մեջտեղում։ Երբեք դարակին։" } },
           { "tac": "quip", "plays": ["tourist"], "rapport": 1,
-            "text": { "en": "Be thirty-six feet long. No filing cabinet will take it." },
-            "react": { "en": "No cabinet takes it. Ha. That is a curatorial strategy. Oversize as resistance." } },
+            "text": { "en": "Be thirty-six feet long. No filing cabinet will take it.", "it": "Siate lunghi undici metri. Nessuno schedario vi prende.", "hy": "Եղեք տասնմեկ մետր երկարությամբ։ Ոչ մի պահարան չի տեղավորի։" },
+            "react": { "en": "No cabinet takes it. Ha. That is a curatorial strategy. Oversize as resistance.", "it": "Nessuno schedario. Ah. È una strategia curatoriale. Il fuori formato come resistenza.", "hy": "Ոչ մի պահարան։ Հա։ Դա համադրողական ռազմավարություն է։ Չափից մեծը՝ որպես դիմադրություն։" } },
           { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "Being filed is still being kept. Plenty of shows never made a list." },
-            "react": { "en": "True. Kept, filed, catalogued. A kind of permanence. A polite kind." } },
+            "text": { "en": "Being filed is still being kept. Plenty of shows never made a list.", "it": "Archiviati è pur sempre conservati. Tante mostre una lista non l’hanno mai vista.", "hy": "Արխիվացվելը միևնույն է պահպանվել է։ Շատ ցուցահանդեսներ երբեք ցուցակ չեն ընկել։" },
+            "react": { "en": "True. Kept, filed, catalogued. A kind of permanence. A polite kind.", "it": "Vero. Conservati, archiviati, catalogati. Una permanenza. Di tipo educato.", "hy": "Ճիշտ է։ Պահպանված, արխիվացված, կատալոգված։ Մնայունություն։ Քաղաքավարի տեսակի։" } },
           { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
-            "text": { "en": "Somebody nearly said “I” just now." },
-            "react": { "en": "Nobody said it. We all heard nobody say it. Collectively. That’s the record." } }
+            "text": { "en": "Somebody nearly said “I” just now.", "it": "Poco fa qualcuno ha quasi detto «io».", "hy": "Քիչ առաջ մեկը համարյա «ես» ասաց։" },
+            "react": { "en": "Nobody said it. We all heard nobody say it. Collectively. That’s the record.", "it": "Nessuno l’ha detto. Abbiamo tutti sentito nessuno dirlo. Collettivamente. È agli atti.", "hy": "Ոչ ոք չասաց։ Բոլորս լսեցինք, թե ինչպես ոչ ոք չասաց։ Կոլեկտիվ։ Արձանագրված է։" } }
         ]
       },
       "behind": {
-        "they": { "en": "We’re all colleagues now. And you two, walking: just two names, no associate curators, no volume two. Doesn’t it feel exposed, so few of you?" },
+        "they": { "en": "We’re all colleagues now. And you two, walking: just two names, no associate curators, no volume two. Doesn’t it feel exposed, so few of you?", "it": "Ora siamo tutti colleghi. E voi due, che camminate: solo due nomi, niente curatori associati, niente secondo volume. Non vi sentite esposti, così pochi?", "hy": "Հիմա բոլորս գործընկերներ ենք։ Իսկ դուք երկուսդ, որ քայլում եք՝ ընդամենը երկու անուն, ոչ ասոցիացված համադրողներ, ոչ երկրորդ հատոր։ Այսքան քիչ լինելով՝ ձեզ բաց չե՞ք զգում։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Never. The students make it feel like thirty. Loudly." },
-            "react": { "en": "Thirty, loudly. That’s a group show. You’re a group show. Welcome to the problem." } },
+            "text": { "en": "Never. The students make it feel like thirty. Loudly.", "it": "Mai. Con gli studenti sembriamo trenta. Rumorosi.", "hy": "Երբեք։ Ուսանողների շնորհիվ երեսուն ենք թվում։ Աղմկոտ։" },
+            "react": { "en": "Thirty, loudly. That’s a group show. You’re a group show. Welcome to the problem.", "it": "Trenta, rumorosi. È una collettiva. Siete una collettiva. Benvenuti nel problema.", "hy": "Երեսուն՝ աղմկոտ։ Դա խմբային ցուցահանդես է։ Դուք խմբային ցուցահանդես եք։ Բարի գալուստ խնդրի մեջ։" } },
           { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
-            "text": { "en": "Exposed? A collector has offered to join the walk as an associate. Unpaid." },
-            "react": { "en": "An associate, unpaid. That is very much how associate curators begin. Welcome them." } },
+            "text": { "en": "Exposed? A collector has offered to join the walk as an associate. Unpaid.", "it": "Esposti? Un collezionista si è offerto di unirsi alla passeggiata come associato. Gratis.", "hy": "Բա՞ց։ Մի կոլեկցիոներ առաջարկեց միանալ զբոսանքին որպես ասոցիացված։ Անվճար։" },
+            "react": { "en": "An associate, unpaid. That is very much how associate curators begin. Welcome them.", "it": "Un associato, gratis. È proprio così che cominciano i curatori associati. Accoglietelo.", "hy": "Ասոցիացված՝ անվճար։ Հենց այդպես են սկսում ասոցիացված համադրողները։ Ընդունեք։" } },
           { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "Two names fit on a poster." },
-            "react": { "en": "…That was aimed at our poster. Ten names. Three curators. Small font. It landed." } }
+            "text": { "en": "Two names fit on a poster.", "it": "Due nomi stanno su un manifesto.", "hy": "Երկու անունը պաստառին տեղավորվում է։" },
+            "react": { "en": "…That was aimed at our poster. Ten names. Three curators. Small font. It landed.", "it": "…Questa era per il nostro manifesto. Dieci nomi. Tre curatori. Corpo piccolo. È arrivata.", "hy": "…Սա մեր պաստառին էր ուղղված։ Տասը անուն։ Երեք համադրող։ Մանր տառ։ Դիպավ։" } }
         ]
       }
     }
   ],
   "end": {
-    "both": { "en": "The crowd follows the Cross and they follow the crowd, introducing each other. Aram is handed both volumes: “From all of us. All of us. Read the footnotes.”" },
-    "friends": { "en": "The crowd drifts in for the catalogue. They stay at the shopfront with you: “Come to the seminar. Bring the Cross. We’ll minute it.”" },
-    "room": { "en": "The crowd is yours. They go back inside and take turns reading volume two to each other." },
-    "cold": { "en": "They confer. All thirteen. The verdict, unanimous, is a closed glass door." },
-    "lost": { "en": "The crowd files in for both volumes. Every artist is introduced, in order. The Cross waits in the calle, outside the minutes." },
-    "draw": { "en": "Someone inside announces a seminar. Everyone turns to see if it’s now. It isn’t. Nobody won; it has been minuted." }
+    "both": { "en": "The crowd follows the Cross and they follow the crowd, introducing each other. Aram is handed both volumes: “From all of us. All of us. Read the footnotes.”", "it": "La folla segue la Croce e Nauru segue la folla, tutti a presentarsi a vicenda. Ad Aram, tutti e due i volumi: «Da tutti noi. Tutti noi. Leggete le note.»", "hy": "Ամբոխը հետևում է Խաչին, իսկ նրանք՝ ամբոխին՝ միմյանց ներկայացնելով։ Արամին երկու հատորն էլ են տալիս՝ «Բոլորիս կողմից։ Բոլորիս։ Կարդացեք տողատակերը»։" },
+    "friends": { "en": "The crowd drifts in for the catalogue. They stay at the shopfront with you: “Come to the seminar. Bring the Cross. We’ll minute it.”", "it": "La folla entra per il catalogo. Nauru resta alla vetrina con voi: «Venite al seminario. Portate la Croce. Lo metteremo a verbale.»", "hy": "Ամբոխը ներս է գնում կատալոգի համար։ Նրանք մնում են ցուցափեղկի մոտ՝ ձեզ հետ՝ «Եկեք սեմինարի։ Խաչը բերեք։ Կարձանագրենք»։" },
+    "room": { "en": "The crowd is yours. They go back inside and take turns reading volume two to each other.", "it": "La folla è vostra. Nauru rientra e, a turno, si legge ad alta voce il secondo volume.", "hy": "Ամբոխը ձերն է։ Նրանք ներս են գնում ու հերթով իրար համար կարդում երկրորդ հատորը։" },
+    "cold": { "en": "They confer. All thirteen. The verdict, unanimous, is a closed glass door.", "it": "Nauru si consulta. Tutti e tredici. Il verdetto, unanime, è una porta a vetri chiusa.", "hy": "Նրանք խորհրդակցում են։ Բոլոր տասներեքը։ Միաձայն վճիռը փակ ապակե դուռ է։" },
+    "lost": { "en": "The crowd files in for both volumes. Every artist is introduced, in order. The Cross waits in the calle, outside the minutes.", "it": "La folla entra in fila per tutti e due i volumi. Ogni artista viene presentato, in ordine. La Croce aspetta nella calle, fuori verbale.", "hy": "Ամբոխը շարքով ներս է գնում երկու հատորի համար։ Ամեն արվեստագետ ներկայացվում է՝ հերթով։ Խաչը սպասում է կալլեում՝ արձանագրությունից դուրս։" },
+    "draw": { "en": "Someone inside announces a seminar. Everyone turns to see if it’s now. It isn’t. Nobody won; it has been minuted.", "it": "Dentro qualcuno annuncia un seminario. Tutti si voltano a vedere se è adesso. Non lo è. Nessuno ha vinto; è stato messo a verbale.", "hy": "Ներսում մեկը սեմինար է հայտարարում։ Բոլորը շրջվում են՝ հիմա՞ է։ Ոչ։ Ոչ ոք չհաղթեց, արձանագրված է։" }
   }
 }

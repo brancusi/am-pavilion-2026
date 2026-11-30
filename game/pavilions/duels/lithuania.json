@@ -2,279 +2,279 @@
   "id": "lithuania",
   "version": 2,
   "note": "A soft, collective animist who always says ‘we’ and speaks in lower case (their lines are lower case on purpose): multitudes, unlearning, trembling, gesture; winces at ‘represent’. Rattled, they hum under their own sentences and turn your question into a desire to unlearn. Jokes stay on the trembling, the lower case, the photocopied goddesses and the forty minutes; never Russia, governments or Biennale politics.",
-  "where": { "en": "In Campo San Lorenzo, outside the Lithuanian Pavilion" },
-  "intro": { "en": "the Lithuanian Pavilion’s artist" },
+  "where": { "en": "In Campo San Lorenzo, outside the Lithuanian Pavilion", "it": "In Campo San Lorenzo, davanti al Padiglione Lituania", "hy": "Սան Լորենցո կամպոյում՝ Լիտվայի տաղավարի դիմաց" },
+  "intro": { "en": "the Lithuanian Pavilion’s artist", "it": "l’artista del Padiglione Lituania", "hy": "Լիտվայի տաղավարի արվեստագետը" },
   "crowd": ["tourist","tourist","influencer","critic","critic","critic","student","student","student","collector","curator","curator"],
   "stages": [
     {
       "move": "welcome",
       "even": {
-        "they": { "en": "hello. we are many voices, so forgive us if we answer in three parts. you’re carrying something upright and very sure. we noticed. we always notice." },
+        "they": { "en": "hello. we are many voices, so forgive us if we answer in three parts. you’re carrying something upright and very sure. we noticed. we always notice.", "it": "ciao. siamo molte voci, perdonateci se rispondiamo in tre parti. state portando qualcosa di dritto e molto sicuro. l’abbiamo notato. notiamo sempre.", "hy": "բարև։ մենք շատ ձայներ ենք, ներեցեք, եթե պատասխանենք երեք մասով։ դուք ուղղաձիգ ու շատ վստահ մի բան եք տանում։ նկատեցինք։ մենք միշտ նկատում ենք։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
-            "text": { "en": "We heard your singing across the campo. It made the church front sound finished." },
-            "react": { "en": "oh. that’s kind. the church has been unfinished for centuries. we only tremble for forty minutes." } },
+            "text": { "en": "We heard your singing across the campo. It made the church front sound finished.", "it": "Abbiamo sentito il vostro canto dall’altro capo del campo. La chiesa sembrava finita.", "hy": "Կամպոյի մյուս ծայրից լսեցինք ձեր երգը։ Եկեղեցու ճակատն ավարտուն հնչեց։" },
+            "react": { "en": "oh. that’s kind. the church has been unfinished for centuries. we only tremble for forty minutes.", "it": "oh. che gentili. la chiesa è incompiuta da secoli. noi tremiamo solo per quaranta minuti.", "hy": "օ՜։ բարի եք։ եկեղեցին դարեր շարունակ անավարտ է։ մենք դողում ենք ընդամենը քառասուն րոպե։" } },
           { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
-            "text": { "en": "Sure? It wobbles on every bridge." },
-            "react": { "en": "a wobble is the beginning of a tremble. we’re so proud of you. keep going." } },
+            "text": { "en": "Sure? It wobbles on every bridge.", "it": "Sicura? Traballa su ogni ponte.", "hy": "Վստա՞հ։ Ամեն կամրջի վրա երերում է։" },
+            "react": { "en": "a wobble is the beginning of a tremble. we’re so proud of you. keep going.", "it": "un traballare è l’inizio di un tremore. che orgoglio, per voi. andate avanti.", "hy": "երերալը դողի սկիզբն է։ այնքա՜ն հպարտ ենք ձեզնով։ շարունակեք։" } },
           { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
-            "text": { "en": "We’re not sure. We’re just tall." },
-            "react": { "en": "tall is a kind of certainty. we are unlearning tall. it takes a while." } }
+            "text": { "en": "We’re not sure. We’re just tall.", "it": "Non siamo sicuri. Siamo solo alti.", "hy": "Վստահ չենք։ Պարզապես բարձր ենք։" },
+            "react": { "en": "tall is a kind of certainty. we are unlearning tall. it takes a while.", "it": "l’altezza è una specie di certezza. noi stiamo disimparando l’altezza. ci vuole un po’.", "hy": "բարձրությունը վստահության տեսակ է։ մենք ապասովորում ենք բարձրությունը։ ժամանակ է պետք։" } }
         ]
       }
     },
     {
       "move": "flex",
       "even": {
-        "they": { "en": "three screens of real 16mm, forty minutes. singers trembling on apulian rocks, goddesses fresh off the photocopier, a lower-case title. and you have… capital letters?" },
+        "they": { "en": "three screens of real 16mm, forty minutes. singers trembling on apulian rocks, goddesses fresh off the photocopier, a lower-case title. and you have… capital letters?", "it": "tre schermi di vero 16 mm, quaranta minuti. cantanti che tremano sulle rocce pugliesi, dee fresche di fotocopiatrice, un titolo in minuscolo. e voi avete… le maiuscole?", "hy": "երեք էկրան՝ իսկական 16 մմ, քառասուն րոպե։ ապուլիական ժայռերին դողացող երգիչներ, պատճենահանող սարքից նոր հանված աստվածուհիներ, փոքրատառ վերնագիր։ իսկ դուք ունեք… մեծատառե՞ր։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
-            "text": { "en": "Lower case is the bravest typography at the Biennale. Everyone else is shouting." },
-            "react": { "en": "everyone else is shouting. yes. we hum instead. humming carries further, if you let it." } },
+            "text": { "en": "Lower case is the bravest typography at the Biennale. Everyone else is shouting.", "it": "Il minuscolo è la tipografia più coraggiosa della Biennale. Tutti gli altri urlano.", "hy": "Փոքրատառը Բիենալեի ամենահամարձակ տառատեսակն է։ Մնացած բոլորը գոռում են։" },
+            "react": { "en": "everyone else is shouting. yes. we hum instead. humming carries further, if you let it.", "it": "tutti gli altri urlano. sì. noi invece canticchiamo. a bocca chiusa si arriva più lontano, se lo lasci fare.", "hy": "մնացած բոլորը գոռում են։ այո։ մենք փոխարենը մռմռում ենք։ մռմռոցն ավելի հեռու է հասնում, եթե թողնես։" } },
           { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "Forty minutes of trembling. We tremble after the first bridge, for free." },
-            "react": { "en": "free trembling is still trembling. we don’t charge. we only ask that you stay." } },
+            "text": { "en": "Forty minutes of trembling. We tremble after the first bridge, for free.", "it": "Quaranta minuti di tremore. Noi tremiamo dopo il primo ponte, gratis.", "hy": "Քառասուն րոպե դող։ Մենք դողում ենք առաջին կամրջից հետո, անվճար։" },
+            "react": { "en": "free trembling is still trembling. we don’t charge. we only ask that you stay.", "it": "un tremore gratis è sempre un tremore. noi non facciamo pagare. chiediamo solo che restiate.", "hy": "անվճար դողն էլ է դող։ մենք փող չենք վերցնում։ միայն խնդրում ենք, որ մնաք։" } },
           { "tac": "deflect", "plays": ["student"], "rapport": 0,
-            "text": { "en": "Our students photocopy everything too. Mostly the reading list." },
-            "react": { "en": "a photocopied reading list is a goddess in waiting. keep copying. something will start to sing." } }
+            "text": { "en": "Our students photocopy everything too. Mostly the reading list.", "it": "Anche i nostri studenti fotocopiano tutto. Soprattutto la bibliografia.", "hy": "Մեր ուսանողներն էլ են ամեն ինչ պատճենում։ Հիմնականում՝ գրականության ցանկը։" },
+            "react": { "en": "a photocopied reading list is a goddess in waiting. keep copying. something will start to sing.", "it": "una bibliografia fotocopiata è una dea in attesa. continuate a copiare. qualcosa comincerà a cantare.", "hy": "պատճենված գրականության ցանկը սպասող աստվածուհի է։ շարունակեք պատճենել։ ինչ-որ բան կսկսի երգել։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They begin to hum, very quietly, under every sentence." },
-        "they": { "en": "we don’t represent. we— sorry. that word. we host multitudes. the cross is one shape, carried one way. couldn’t it host a little doubt? just a tremor?" },
+        "tell": { "en": "They begin to hum, very quietly, under every sentence.", "it": "Comincia a canticchiare, piano piano, sotto ogni frase.", "hy": "Սկսում է մռմռալ, շատ կամաց, ամեն նախադասության տակ։" },
+        "they": { "en": "we don’t represent. we— sorry. that word. we host multitudes. the cross is one shape, carried one way. couldn’t it host a little doubt? just a tremor?", "it": "noi non rappresentiamo. noi— scusate. quella parola. noi ospitiamo moltitudini. la croce è una forma sola, portata in un solo modo. non potrebbe ospitare un piccolo dubbio? un tremito?", "hy": "մենք չենք ներկայացնում։ մենք— ներեցեք։ այդ բառը։ մենք բազմություններ ենք հյուրընկալում։ խաչը մեկ ձև է՝ մեկ կերպ տարվող։ չէ՞ր կարող մի քիչ կասկած հյուրընկալել։ ընդամենը մի դող։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
-            "text": { "en": "A collector asked if your photocopied goddesses come in an edition." },
-            "react": { "en": "they are an edition. a very humble one. the photocopier is our foundry. tell them to bring paper." } },
+            "text": { "en": "A collector asked if your photocopied goddesses come in an edition.", "it": "Un collezionista ha chiesto se le vostre dee fotocopiate sono in edizione.", "hy": "Մի կոլեկցիոներ հարցրեց՝ ձեր պատճենված աստվածուհիները տպաքանակո՞վ են։" },
+            "react": { "en": "they are an edition. a very humble one. the photocopier is our foundry. tell them to bring paper.", "it": "sono un’edizione. umilissima. la fotocopiatrice è la nostra fonderia. ditegli di portare la carta.", "hy": "տպաքանակ են։ շատ համեստ։ պատճենահանող սարքը մեր ձուլարանն է։ ասեք՝ թուղթ բերի։" } },
           { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
-            "text": { "en": "It trembles. It’s thirty-six feet long and there are four arms under it." },
-            "react": { "en": "four arms, one cross, a tremor. that’s choreography. you’re in the film now. quietly." } },
+            "text": { "en": "It trembles. It’s thirty-six feet long and there are four arms under it.", "it": "Trema. È lunga undici metri e sotto ci sono quattro braccia.", "hy": "Դողում է։ Տասնմեկ մետր է, ու տակը չորս ձեռք կա։" },
+            "react": { "en": "four arms, one cross, a tremor. that’s choreography. you’re in the film now. quietly.", "it": "quattro braccia, una croce, un tremito. è coreografia. ora siete nel film. in silenzio.", "hy": "չորս ձեռք, մեկ խաչ, մի դող։ դա խորեոգրաֆիա է։ հիմա դուք ֆիլմում եք։ լուռ։" } },
           { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
-            "text": { "en": "Doubt is lovely. It must be restful, never having to be sure of anything." },
-            "react": { "en": "restful? unlearning certainty is the hardest work there is. ask the goddesses. they’ve been at it for millennia." } },
+            "text": { "en": "Doubt is lovely. It must be restful, never having to be sure of anything.", "it": "Il dubbio è bello. Dev’essere riposante non dover mai essere sicuri di niente.", "hy": "Կասկածը գեղեցիկ է։ Երևի հանգստացնող է՝ երբեք ոչ մի բանում վստահ չլինել։" },
+            "react": { "en": "restful? unlearning certainty is the hardest work there is. ask the goddesses. they’ve been at it for millennia.", "it": "riposante? disimparare la certezza è il lavoro più duro che ci sia. chiedete alle dee. ci provano da millenni.", "hy": "հանգստացնո՞ղ։ վստահությունից ապասովորելն ամենադժվար աշխատանքն է։ հարցրեք աստվածուհիներին։ հազարամյակներ է՝ փորձում են։" } },
           { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
-            "text": { "en": "You’re humming under your own sentences. Which voice is answering?" },
-            "react": { "en": "all three. you asked one question and got a chord. that’s how we answer. hm-mm-mm." } }
+            "text": { "en": "You’re humming under your own sentences. Which voice is answering?", "it": "Canticchiate sotto le vostre stesse frasi. Quale voce sta rispondendo?", "hy": "Ձեր իսկ նախադասությունների տակ մռմռում եք։ Ո՞ր ձայնն է պատասխանում։" },
+            "react": { "en": "all three. you asked one question and got a chord. that’s how we answer. hm-mm-mm.", "it": "tutte e tre. avete fatto una domanda e avete avuto un accordo. rispondiamo così. mm-mm-mm.", "hy": "երեքն էլ։ մեկ հարց տվեցիք ու ակորդ ստացաք։ մենք այդպես ենք պատասխանում։ մմ-մմ-մմ։" } }
         ]
       },
       "behind": {
-        "they": { "en": "you see? the campo understands. a procession wants to be seen. we are unlearning the wish to be seen. it’s much quieter. and, honestly, cheaper." },
+        "they": { "en": "you see? the campo understands. a procession wants to be seen. we are unlearning the wish to be seen. it’s much quieter. and, honestly, cheaper.", "it": "vedete? il campo capisce. una processione vuole essere vista. noi stiamo disimparando il desiderio di essere visti. è molto più silenzioso. e, onestamente, costa meno.", "hy": "տեսնո՞ւմ եք։ կամպոն հասկանում է։ թափորն ուզում է, որ իրեն տեսնեն։ մենք ապասովորում ենք տեսանելի լինելու ցանկությունը։ շատ ավելի հանգիստ է։ ու, անկեղծ ասած, ավելի էժան։" },
         "replies": [
           { "tac": "confess", "plays": ["student"], "rapport": 1,
-            "text": { "en": "We want to be seen a little. The students mostly want to be seen by their families." },
-            "react": { "en": "that’s a lovely wish. we won’t make them unlearn that one. families are a polyphony too." } },
+            "text": { "en": "We want to be seen a little. The students mostly want to be seen by their families.", "it": "Noi un po’ vogliamo essere visti. Gli studenti soprattutto dalle loro famiglie.", "hy": "Մենք մի քիչ ուզում ենք, որ մեզ տեսնեն։ Ուսանողները՝ հիմնականում իրենց ընտանիքները։" },
+            "react": { "en": "that’s a lovely wish. we won’t make them unlearn that one. families are a polyphony too.", "it": "è un bel desiderio. quello non glielo faremo disimparare. anche le famiglie sono una polifonia.", "hy": "գեղեցիկ ցանկություն է։ դրանից չենք ստիպի ապասովորել։ ընտանիքներն էլ են բազմաձայնություն։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "Unlearning to be seen. On three screens. In Venice. In May." },
-            "react": { "en": "yes. it’s a contradiction. we hold it gently. contradictions tremble too." } },
+            "text": { "en": "Unlearning to be seen. On three screens. In Venice. In May.", "it": "Disimparare a essere visti. Su tre schermi. A Venezia. A maggio.", "hy": "Ապասովորել տեսանելի լինելուց։ Երեք էկրանի վրա։ Վենետիկում։ Մայիսին։" },
+            "react": { "en": "yes. it’s a contradiction. we hold it gently. contradictions tremble too.", "it": "sì. è una contraddizione. la teniamo con delicatezza. anche le contraddizioni tremano.", "hy": "այո։ հակասություն է։ մեղմորեն ենք պահում։ հակասություններն էլ են դողում։" } },
           { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
-            "text": { "en": "If a pavilion refuses to represent a nation, what does it represent?" },
-            "react": { "en": "…that word. a multitude. a rock. a song in three parts. anything but one shape." } }
+            "text": { "en": "If a pavilion refuses to represent a nation, what does it represent?", "it": "Se un padiglione rifiuta di rappresentare una nazione, che cosa rappresenta?", "hy": "Եթե տաղավարը հրաժարվում է ազգ ներկայացնել, ապա ի՞նչ է ներկայացնում։" },
+            "react": { "en": "…that word. a multitude. a rock. a song in three parts. anything but one shape.", "it": "…quella parola. una moltitudine. una roccia. un canto in tre parti. tutto tranne una forma sola.", "hy": "…այդ բառը։ բազմություն։ ժայռ։ եռաձայն երգ։ ամեն ինչ, բացի մեկ ձևից։" } }
         ]
       }
     },
     {
       "move": "jab",
       "even": {
-        "they": { "en": "we love your walk. bodies carrying a shape through public space, many hands. but it’s so upright. so steady. does the cross ever tremble? it should, a little." },
+        "they": { "en": "we love your walk. bodies carrying a shape through public space, many hands. but it’s so upright. so steady. does the cross ever tremble? it should, a little.", "it": "amiamo la vostra passeggiata. corpi che portano una forma nello spazio pubblico, tante mani. ma è così dritta. così ferma. la croce trema mai? dovrebbe, un poco.", "hy": "սիրում ենք ձեր զբոսանքը։ մարմիններ, որ ձև են տանում հանրային տարածքով, բազում ձեռքեր։ բայց այնքան ուղղաձիգ է։ այնքան կայուն։ խաչը երբևէ դողո՞ւմ է։ պետք է մի քիչ դողա։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "Your singers trembling on the rock are the steadiest thing we’ve seen all week." },
-            "react": { "en": "oh. the steadiest trembling. yes. that’s the paradox we hoped someone would see." } },
+            "text": { "en": "Your singers trembling on the rock are the steadiest thing we’ve seen all week.", "it": "I vostri cantanti che tremano sulla roccia sono la cosa più ferma vista in tutta la settimana.", "hy": "Ժայռին դողացող ձեր երգիչները շաբաթվա մեր տեսած ամենակայուն բանն են։" },
+            "react": { "en": "oh. the steadiest trembling. yes. that’s the paradox we hoped someone would see.", "it": "oh. il tremore più fermo. sì. è il paradosso che speravamo qualcuno vedesse.", "hy": "օ՜։ ամենակայուն դողը։ այո։ սա է այն պարադոքսը, որ հույս ունեինք՝ մեկը կնկատի։" } },
           { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "Trembling for forty minutes is a very steady way to make a point." },
-            "react": { "en": "…that’s true, and we don’t like it. we’ll hum about it later." } },
+            "text": { "en": "Trembling for forty minutes is a very steady way to make a point.", "it": "Tremare per quaranta minuti è un modo molto fermo di dire la propria.", "hy": "Քառասուն րոպե դողալը միտք ասելու շատ կայուն ձև է։" },
+            "react": { "en": "…that’s true, and we don’t like it. we’ll hum about it later.", "it": "…è vero, e non ci piace. ci canticchieremo sopra più tardi.", "hy": "…ճիշտ է, ու մեզ դուր չի գալիս։ հետո կմռմռանք դրա մասին։" } },
           { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
-            "text": { "en": "It trembles in acqua alta. Ask the students." },
-            "react": { "en": "water is a great teacher of trembling. the lagoon has been unlearning land for centuries." } }
+            "text": { "en": "It trembles in acqua alta. Ask the students.", "it": "Trema con l’acqua alta. Chiedete agli studenti.", "hy": "Մակընթացությանը դողում է։ Հարցրեք ուսանողներին։" },
+            "react": { "en": "water is a great teacher of trembling. the lagoon has been unlearning land for centuries.", "it": "l’acqua è una grande maestra di tremore. la laguna disimpara la terraferma da secoli.", "hy": "ջուրը դողի մեծ ուսուցիչ է։ ծովածոցը դարեր շարունակ ապասովորում է ցամաքը։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They answer in “we” so firmly that the “we” starts to tremble." },
-        "they": { "en": "glissant says trembling thought is the thought that holds the world. not certainty. a tremor. your units are so solid. what would it take to make them shake?" },
+        "tell": { "en": "They answer in “we” so firmly that the “we” starts to tremble.", "it": "Risponde col «noi» con tanta fermezza che il «noi» comincia a tremare.", "hy": "Այնքան հաստատուն է ասում «մենք», որ «մենքը» սկսում է դողալ։" },
+        "they": { "en": "glissant says trembling thought is the thought that holds the world. not certainty. a tremor. your units are so solid. what would it take to make them shake?", "it": "glissant dice che il pensiero del tremore è quello che tiene il mondo. non la certezza. un tremito. i vostri elementi sono così solidi. cosa servirebbe per farli tremare?", "hy": "գլիսանն ասում է՝ դողի միտքն է աշխարհը պահում։ ոչ թե վստահությունը։ դողը։ ձեր միավորներն այնքան ամուր են։ ի՞նչ է պետք, որ ցնցվեն։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
-            "text": { "en": "A bridge, a crowd and a student who sneezes. They shake daily. We just don’t film it on 16mm." },
-            "react": { "en": "you should. 16mm is very forgiving to shaking. digital is so… sure of itself." } },
+            "text": { "en": "A bridge, a crowd and a student who sneezes. They shake daily. We just don’t film it on 16mm.", "it": "Un ponte, una folla e uno studente che starnutisce. Tremano ogni giorno. Solo che non li giriamo in 16 mm.", "hy": "Կամուրջ, ամբոխ ու փռշտացող ուսանող։ Ամեն օր ցնցվում են։ Պարզապես 16 մմ-ով չենք նկարում։" },
+            "react": { "en": "you should. 16mm is very forgiving to shaking. digital is so… sure of itself.", "it": "dovreste. il 16 mm perdona molto il tremore. il digitale è così… sicuro di sé.", "hy": "պետք է նկարեք։ 16 մմ-ը շատ ներողամիտ է դողի հանդեպ։ թվայինն այնքա՜ն… ինքնավստահ է։" } },
           { "tac": "ask", "plays": ["student"], "rapport": 2,
-            "text": { "en": "How do you teach trembling? Our students want to try it in the studio." },
-            "react": { "en": "you don’t teach it. you unlearn standing still. start with the knees. then the voice. then the opinions." } },
+            "text": { "en": "How do you teach trembling? Our students want to try it in the studio.", "it": "Come si insegna il tremore? I nostri studenti vogliono provarci in studio.", "hy": "Ինչպե՞ս են դող սովորեցնում։ Մեր ուսանողներն ուզում են արվեստանոցում փորձել։" },
+            "react": { "en": "you don’t teach it. you unlearn standing still. start with the knees. then the voice. then the opinions.", "it": "non si insegna. si disimpara lo stare fermi. cominciate dalle ginocchia. poi la voce. poi le opinioni.", "hy": "չեն սովորեցնում։ ապասովորում են անշարժ կանգնելը։ սկսեք ծնկներից։ հետո՝ ձայնից։ հետո՝ կարծիքներից։" } },
           { "tac": "quip", "plays": ["tourist"], "rapport": -1,
-            "text": { "en": "A vaporetto wake. Takes four seconds." },
-            "react": { "en": "four seconds is a sketch. forty minutes is a practice. but yes. the wake is very good." } },
+            "text": { "en": "A vaporetto wake. Takes four seconds.", "it": "La scia di un vaporetto. Quattro secondi.", "hy": "Վապորետտոյի ալիքը։ Չորս վայրկյան։" },
+            "react": { "en": "four seconds is a sketch. forty minutes is a practice. but yes. the wake is very good.", "it": "quattro secondi sono un bozzetto. quaranta minuti sono una pratica. ma sì. la scia è ottima.", "hy": "չորս վայրկյանը էսքիզ է։ քառասուն րոպեն՝ պրակտիկա։ բայց այո։ ալիքը շատ լավն է։" } },
           { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
-            "text": { "en": "Your “we” is trembling now." },
-            "react": { "en": "it is. we noticed. thank you. that’s the work working. please don’t film it." } }
+            "text": { "en": "Your “we” is trembling now.", "it": "Il vostro «noi» adesso trema.", "hy": "Ձեր «մենքը» հիմա դողում է։" },
+            "react": { "en": "it is. we noticed. thank you. that’s the work working. please don’t film it.", "it": "è vero. ce ne siamo accorti. grazie. è l’opera che funziona. per favore, non filmatelo.", "hy": "այո։ նկատեցինք։ շնորհակալ ենք։ դա գործն է, որ աշխատում է։ խնդրում ենք, մի տեսագրեք։" } }
         ]
       },
       "behind": {
-        "they": { "en": "everyone is nodding, softly. upright things are a little old-fashioned, aren’t they? the goddesses were never upright. they were round, and they sang." },
+        "they": { "en": "everyone is nodding, softly. upright things are a little old-fashioned, aren’t they? the goddesses were never upright. they were round, and they sang.", "it": "annuiscono tutti, piano. le cose dritte sono un po’ antiquate, no? le dee non erano mai dritte. erano rotonde, e cantavano.", "hy": "բոլորը մեղմ գլխով են անում։ ուղղաձիգ բաները մի քիչ հնաոճ են, չէ՞։ աստվածուհիները երբեք ուղղաձիգ չէին։ կլոր էին ու երգում էին։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "When the Cross gets stuck we lay it down and the students hum to it in three parts. Two, really." },
-            "react": { "en": "two parts is a beginning. every polyphony started somewhere. lay it down more often. it likes it." } },
+            "text": { "en": "When the Cross gets stuck we lay it down and the students hum to it in three parts. Two, really.", "it": "Quando la Croce si incastra la posiamo e gli studenti le canticchiano a tre voci. A due, in realtà.", "hy": "Երբ Խաչը խրվում է, պառկեցնում ենք, ու ուսանողները եռաձայն մռմռում են նրա համար։ Իրականում՝ երկձայն։" },
+            "react": { "en": "two parts is a beginning. every polyphony started somewhere. lay it down more often. it likes it.", "it": "due voci sono un inizio. ogni polifonia è cominciata da qualche parte. posatela più spesso. le piace.", "hy": "երկձայնը սկիզբ է։ ամեն բազմաձայնություն ինչ-որ տեղից է սկսվել։ ավելի հաճախ պառկեցրեք։ նրան դուր է գալիս։" } },
           { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "Round and singing. Gimbutas would be thrilled. Most archaeologists, less so." },
-            "react": { "en": "archaeologists can tremble too. some of them do. we’ve met them. in museums. at night." } },
+            "text": { "en": "Round and singing. Gimbutas would be thrilled. Most archaeologists, less so.", "it": "Rotonde e canterine. Gimbutas ne sarebbe entusiasta. Gli archeologi, meno.", "hy": "Կլոր ու երգող։ Գիմբուտասը հիացած կլիներ։ Հնագետների մեծ մասը՝ ոչ այնքան։" },
+            "react": { "en": "archaeologists can tremble too. some of them do. we’ve met them. in museums. at night.", "it": "anche gli archeologi possono tremare. alcuni lo fanno. li abbiamo incontrati. nei musei. di notte.", "hy": "հնագետներն էլ կարող են դողալ։ ոմանք դողում են։ հանդիպել ենք։ թանգարաններում։ գիշերը։" } },
           { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
-            "text": { "en": "Upright is just how it fits the calle. Sideways it takes the whole street." },
-            "react": { "en": "sideways is very anarchic. we’d love to see it. we’d hum along." } }
+            "text": { "en": "Upright is just how it fits the calle. Sideways it takes the whole street.", "it": "Dritta è solo il modo in cui entra nella calle. Di traverso prende tutta la strada.", "hy": "Ուղղաձիգը պարզապես կալլեում տեղավորվելու ձևն է։ Կողքի վրա ամբողջ փողոցն է զբաղեցնում։" },
+            "react": { "en": "sideways is very anarchic. we’d love to see it. we’d hum along.", "it": "di traverso è molto anarchico. ci piacerebbe vederlo. canticchieremmo insieme.", "hy": "կողքի վրան շատ անարխիկ է։ կուզեինք տեսնել։ հետը կմռմռայինք։" } }
         ]
       }
     },
     {
       "move": "fish",
       "even": {
-        "they": { "en": "we don’t need to be seen. but… if someone wanted to see the whole forty minutes. a curator, perhaps. who do you know who stays?" },
+        "they": { "en": "we don’t need to be seen. but… if someone wanted to see the whole forty minutes. a curator, perhaps. who do you know who stays?", "it": "non abbiamo bisogno di essere visti. ma… se qualcuno volesse vedere tutti i quaranta minuti. un curatore, magari. chi conoscete che resta?", "hy": "մեզ պետք չէ, որ տեսնեն։ բայց… եթե մեկն ուզենար ամբողջ քառասուն րոպեն տեսնել։ գուցե մի համադրող։ ո՞ւմ գիտեք, ով մնում է։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
-            "text": { "en": "A film curator we know watched yours twice. To the end, both times." },
-            "react": { "en": "twice, to the end. that’s love. which museum? no. don’t say. let it be a rumour. rumours tremble beautifully." } },
+            "text": { "en": "A film curator we know watched yours twice. To the end, both times.", "it": "Un curatore di cinema ha visto il vostro due volte. Fino in fondo, tutte e due.", "hy": "Մեր ծանոթ կինոհամադրողը ձերը երկու անգամ դիտեց։ Երկու անգամն էլ՝ մինչև վերջ։" },
+            "react": { "en": "twice, to the end. that’s love. which museum? no. don’t say. let it be a rumour. rumours tremble beautifully.", "it": "due volte, fino alla fine. è amore. quale museo? no. non ditelo. che resti una voce. le voci tremano benissimo.", "hy": "երկու անգամ՝ մինչև վերջ։ դա սեր է։ ո՞ր թանգարանը։ ոչ։ մի ասեք։ թող լուր մնա։ լուրերը գեղեցիկ են դողում։" } },
           { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
-            "text": { "en": "Everyone we know leaves after the second bridge." },
-            "react": { "en": "the second bridge is where the trembling starts. they’ll come back. people always come back to the tremble." } },
+            "text": { "en": "Everyone we know leaves after the second bridge.", "it": "Chi conosciamo se ne va dopo il secondo ponte.", "hy": "Մեր բոլոր ծանոթները երկրորդ կամրջից հետո հեռանում են։" },
+            "react": { "en": "the second bridge is where the trembling starts. they’ll come back. people always come back to the tremble.", "it": "il secondo ponte è dove comincia il tremore. torneranno. si torna sempre al tremore.", "hy": "երկրորդ կամրջից է դողը սկսվում։ կվերադառնան։ մարդիկ միշտ վերադառնում են դողին։" } },
           { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
-            "text": { "en": "We know critics who loved it. The first ten minutes, anyway." },
-            "react": { "en": "ten minutes is a third of a voice. fine. we’ll take a third. polyphony is generous." } }
+            "text": { "en": "We know critics who loved it. The first ten minutes, anyway.", "it": "Conosciamo critici che l’hanno adorato. I primi dieci minuti, almeno.", "hy": "Քննադատներ ենք ճանաչում, որոնց շատ դուր եկավ։ Գոնե առաջին տասը րոպեն։" },
+            "react": { "en": "ten minutes is a third of a voice. fine. we’ll take a third. polyphony is generous.", "it": "dieci minuti sono un terzo di voce. va bene. prendiamo un terzo. la polifonia è generosa.", "hy": "տասը րոպեն ձայնի մեկ երրորդն է։ լավ։ մեկ երրորդն էլ ենք վերցնում։ բազմաձայնությունն առատաձեռն է։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They hum one held note the whole time you’re speaking." },
-        "they": { "en": "visibility is a trap, isn’t it? lists, likes, lions. we prefer a dark room where people tremble with us. you work in daylight, so visibly. aren’t you tired of being seen?" },
+        "tell": { "en": "They hum one held note the whole time you’re speaking.", "it": "Tiene una nota a bocca chiusa per tutto il tempo che parlate.", "hy": "Ամբողջ ընթացքում, մինչ խոսում եք, մի երկար նոտա է մռմռում։" },
+        "they": { "en": "visibility is a trap, isn’t it? lists, likes, lions. we prefer a dark room where people tremble with us. you work in daylight, so visibly. aren’t you tired of being seen?", "it": "la visibilità è una trappola, no? liste, like, leoni. preferiamo una stanza buia dove la gente trema con noi. voi lavorate alla luce del giorno, così visibili. non siete stanchi di essere visti?", "hy": "տեսանելիությունը թակարդ է, չէ՞։ ցուցակներ, լայքեր, առյուծներ։ մենք նախընտրում ենք մութ սենյակ, ուր մարդիկ մեզ հետ են դողում։ դուք աշխատում եք ցերեկվա լույսի տակ, այնքան տեսանելի։ չե՞ք հոգնել, որ ձեզ տեսնում են։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "Your dark room did what daylight can’t. We came out quieter." },
-            "react": { "en": "quieter. yes. that’s all we hoped for. come back. bring nobody. that’s best." } },
+            "text": { "en": "Your dark room did what daylight can’t. We came out quieter.", "it": "La vostra stanza buia fa ciò che il giorno non sa. Ne usciamo più quieti.", "hy": "Ձեր մութ սենյակն արեց այն, ինչ ցերեկը չի կարող։ Ավելի լուռ դուրս եկանք։" },
+            "react": { "en": "quieter. yes. that’s all we hoped for. come back. bring nobody. that’s best.", "it": "più quieti. sì. speravamo solo questo. tornate. non portate nessuno. è meglio.", "hy": "ավելի լուռ։ այո։ միայն դրա հույսն ունեինք։ վերադարձեք։ ոչ մեկին մի բերեք։ այդպես ավելի լավ է։" } },
           { "tac": "confess", "plays": ["student"], "rapport": 0,
-            "text": { "en": "Exhausted. The students would love a dark room. Mostly for a nap." },
-            "react": { "en": "a nap is a very anarchic act in a pavilion. we would never stop them." } },
+            "text": { "en": "Exhausted. The students would love a dark room. Mostly for a nap.", "it": "Sfiniti. Gli studenti adorerebbero una stanza buia. Soprattutto per un pisolino.", "hy": "Հոգնած ենք։ Ուսանողները մութ սենյակ շատ կուզեին։ Հիմնականում՝ ննջելու համար։" },
+            "react": { "en": "a nap is a very anarchic act in a pavilion. we would never stop them.", "it": "un pisolino è un atto molto anarchico, in un padiglione. non li fermeremmo mai.", "hy": "տաղավարում ննջելը շատ անարխիկ արարք է։ երբեք չէինք խանգարի։" } },
           { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
-            "text": { "en": "A dark room is a stage too. It just hides the audience." },
-            "react": { "en": "…it does. we didn’t want to know that. we’ll unlearn it later." } },
+            "text": { "en": "A dark room is a stage too. It just hides the audience.", "it": "Anche una stanza buia è un palcoscenico. Nasconde solo il pubblico.", "hy": "Մութ սենյակն էլ է բեմ։ Պարզապես թաքցնում է հանդիսատեսին։" },
+            "react": { "en": "…it does. we didn’t want to know that. we’ll unlearn it later.", "it": "…è vero. non volevamo saperlo. lo disimpareremo più tardi.", "hy": "…այո։ չէինք ուզում դա իմանալ։ հետո կապասովորենք։" } },
           { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "You’re holding a note while we talk. We can’t tell if it’s a yes." },
-            "react": { "en": "it’s a yes and a no and a maybe. three parts. you heard all three. you just picked one." } }
+            "text": { "en": "You’re holding a note while we talk. We can’t tell if it’s a yes.", "it": "Tenete una nota mentre parliamo. Non capiamo se è un sì.", "hy": "Մինչ խոսում ենք, նոտա եք պահում։ Չենք հասկանում՝ դա «այո՞» է։" },
+            "react": { "en": "it’s a yes and a no and a maybe. three parts. you heard all three. you just picked one.", "it": "è un sì e un no e un forse. tre voci. le avete sentite tutte e tre. ne avete scelta una.", "hy": "դա «այո» է, «ոչ» ու «գուցե»։ երեք ձայն։ երեքն էլ լսեցիք։ պարզապես մեկն ընտրեցիք։" } }
         ]
       },
       "behind": {
-        "they": { "en": "people ask us about the goddesses, the song, the rocks. nobody asks how to get past. does anyone ever ask your walk anything but the way?" },
+        "they": { "en": "people ask us about the goddesses, the song, the rocks. nobody asks how to get past. does anyone ever ask your walk anything but the way?", "it": "a noi chiedono delle dee, del canto, delle rocce. nessuno chiede come passare. alla vostra passeggiata chiedono mai altro che la strada?", "hy": "մեզ հարցնում են աստվածուհիների, երգի, ժայռերի մասին։ ոչ ոք չի հարցնում՝ ինչպես անցնել։ ձեր զբոսանքին երբևէ ճանապարհից բացի այլ բան հարցնո՞ւմ են։" },
         "replies": [
           { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
-            "text": { "en": "Mostly the way. We send them to you. “Follow the humming,” we say." },
-            "react": { "en": "follow the humming. yes. that’s the best wayfinding in castello. thank you." } },
+            "text": { "en": "Mostly the way. We send them to you. “Follow the humming,” we say.", "it": "Quasi sempre la strada. Li mandiamo da voi. «Seguite il canticchiare», diciamo.", "hy": "Հիմնականում՝ ճանապարհը։ Ձեզ մոտ ենք ուղարկում։ «Գնացեք մռմռոցի ետևից»,— ասում ենք։" },
+            "react": { "en": "follow the humming. yes. that’s the best wayfinding in castello. thank you.", "it": "seguite il canticchiare. sì. è la segnaletica migliore di castello. grazie.", "hy": "գնացեք մռմռոցի ետևից։ այո։ կաստելլոյի լավագույն ուղեցույցն է։ շնորհակալ ենք։" } },
           { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
-            "text": { "en": "They ask where it’s going. Nobody knows. That’s our trembling." },
-            "react": { "en": "oh. you tremble by not knowing. that’s glissant. you’re in the bibliography now. lower case." } },
+            "text": { "en": "They ask where it’s going. Nobody knows. That’s our trembling.", "it": "Chiedono dove va. Nessuno lo sa. È il nostro tremore.", "hy": "Հարցնում են՝ ուր է գնում։ Ոչ ոք չգիտի։ Դա է մեր դողը։" },
+            "react": { "en": "oh. you tremble by not knowing. that’s glissant. you’re in the bibliography now. lower case.", "it": "oh. tremate non sapendo. questo è glissant. ora siete in bibliografia. in minuscolo.", "hy": "օ՜։ դողում եք՝ չիմանալով։ դա գլիսան է։ հիմա դուք գրականության ցանկում եք։ փոքրատառով։" } },
           { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
-            "text": { "en": "They ask what a unit costs. Nobody asks what a tremble costs." },
-            "react": { "en": "a tremble is free. and it can’t be collected. we hope. the goddesses… we’re discussing." } }
+            "text": { "en": "They ask what a unit costs. Nobody asks what a tremble costs.", "it": "Chiedono quanto costa un elemento. Nessuno chiede quanto costa un tremore.", "hy": "Հարցնում են՝ միավորն ինչ արժե։ Ոչ ոք չի հարցնում՝ դողն ինչ արժե։" },
+            "react": { "en": "a tremble is free. and it can’t be collected. we hope. the goddesses… we’re discussing.", "it": "il tremore è gratis. e non si colleziona. speriamo. le dee… ne stiamo discutendo.", "hy": "դողն անվճար է։ ու չի հավաքվում։ հուսով ենք։ աստվածուհիները… քննարկում ենք։" } }
         ]
       }
     },
     {
       "move": "provoke",
       "even": {
-        "they": { "en": "a question for everyone, softly. is trembling a way of knowing? not shaking from fear. trembling with the world. does a body know more when it isn’t sure?" },
+        "they": { "en": "a question for everyone, softly. is trembling a way of knowing? not shaking from fear. trembling with the world. does a body know more when it isn’t sure?", "it": "una domanda per tutti, piano. il tremore è un modo di conoscere? non tremare di paura. tremare col mondo. un corpo sa di più quando non è sicuro?", "hy": "մի հարց բոլորին, կամաց։ դողը ճանաչելու միջո՞ց է։ ոչ թե վախից դողալ։ աշխարհի հետ դողալ։ մարմինն ավելին գիտի՞, երբ վստահ չէ։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
-            "text": { "en": "Carrying a thirty-six-foot Cross down a calle is all uncertainty. Our arms know a lot." },
-            "react": { "en": "your arms know a lot. yes. the body as research. that’s our whole bibliography in one sentence." } },
+            "text": { "en": "Carrying a thirty-six-foot Cross down a calle is all uncertainty. Our arms know a lot.", "it": "Portare una Croce di undici metri in una calle è pura incertezza. Le nostre braccia sanno molto.", "hy": "Տասնմեկ մետրանոց Խաչը կալլեով տանելը մաքուր անորոշություն է։ Մեր ձեռքերը շատ բան գիտեն։" },
+            "react": { "en": "your arms know a lot. yes. the body as research. that’s our whole bibliography in one sentence.", "it": "le vostre braccia sanno molto. sì. il corpo come ricerca. è tutta la nostra bibliografia in una frase.", "hy": "ձեր ձեռքերը շատ բան գիտեն։ այո։ մարմինը՝ որպես հետազոտություն։ մեր ամբողջ գրականության ցանկը՝ մեկ նախադասությամբ։" } },
           { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
-            "text": { "en": "Not being sure is easy to film. Knowing is harder to show." },
-            "react": { "en": "…that one landed in the knees. we’re trembling. that counts as agreeing, in our method." } },
+            "text": { "en": "Not being sure is easy to film. Knowing is harder to show.", "it": "Non essere sicuri è facile da filmare. Sapere è più difficile da mostrare.", "hy": "Անվստահությունը հեշտ է նկարել։ Իմացությունը ցույց տալն ավելի դժվար է։" },
+            "react": { "en": "…that one landed in the knees. we’re trembling. that counts as agreeing, in our method.", "it": "…questa è arrivata alle ginocchia. tremiamo. nel nostro metodo vale come essere d’accordo.", "hy": "…սա ծնկներին դիպավ։ դողում ենք։ մեր մեթոդով դա համաձայնություն է համարվում։" } },
           { "tac": "flatter", "plays": ["student"], "rapport": 2,
-            "text": { "en": "Our students watched all forty minutes and walked home shaking a little. In a good way." },
-            "react": { "en": "in a good way. the only way. bring them back. they’re ready for the second chord." } }
+            "text": { "en": "Our students watched all forty minutes and walked home shaking a little. In a good way.", "it": "I nostri studenti hanno visto tutti i quaranta minuti e sono tornati a casa tremando un po’. In senso buono.", "hy": "Մեր ուսանողները դիտեցին ամբողջ քառասուն րոպեն ու տուն գնացին մի քիչ դողալով։ Լավ իմաստով։" },
+            "react": { "en": "in a good way. the only way. bring them back. they’re ready for the second chord.", "it": "in senso buono. l’unico. riportateli. sono pronti per il secondo accordo.", "hy": "լավ իմաստով։ միակ իմաստով։ նորից բերեք։ պատրաստ են երկրորդ ակորդին։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They hum, stop, then hum the same note a third lower." },
-        "they": { "en": "we unlearn certainty. you seem so certain. a cross, a route, a time. where’s the anarchy? the anarchy is in the tremble, you see. and you don’t tremble." },
+        "tell": { "en": "They hum, stop, then hum the same note a third lower.", "it": "Canticchia, si ferma, poi canticchia la stessa nota una terza sotto.", "hy": "Մռմռում է, կանգնում, հետո նույն նոտան մռմռում տերցիայով ցածր։" },
+        "they": { "en": "we unlearn certainty. you seem so certain. a cross, a route, a time. where’s the anarchy? the anarchy is in the tremble, you see. and you don’t tremble.", "it": "noi disimpariamo la certezza. voi sembrate così certi. una croce, un percorso, un orario. dov’è l’anarchia? l’anarchia è nel tremore, vedete. e voi non tremate.", "hy": "մենք ապասովորում ենք վստահությունը։ դուք այնքան վստահ եք թվում։ խաչ, երթուղի, ժամ։ ո՞ւր է անարխիան։ անարխիան դողի մեջ է, տեսնո՞ւմ եք։ իսկ դուք չեք դողում։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
-            "text": { "en": "We tremble every morning, waiting to see if the units have set. That’s our anarchy." },
-            "react": { "en": "waiting to see if it holds. yes. that’s a tremble. we do the same, waiting for the film to come back." } },
+            "text": { "en": "We tremble every morning, waiting to see if the units have set. That’s our anarchy.", "it": "Tremiamo ogni mattina, aspettando di vedere se gli elementi hanno fatto presa. È la nostra anarchia.", "hy": "Ամեն առավոտ դողում ենք՝ սպասելով, թե միավորները պնդացե՞լ են։ Դա է մեր անարխիան։" },
+            "react": { "en": "waiting to see if it holds. yes. that’s a tremble. we do the same, waiting for the film to come back.", "it": "aspettare di vedere se regge. sì. è un tremore. noi facciamo lo stesso, aspettando che torni la pellicola.", "hy": "սպասել՝ կդիմանա՞։ այո։ դա դող է։ մենք էլ ենք այդպես սպասում, որ ժապավենը վերադառնա։" } },
           { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
-            "text": { "en": "A collector said your goddesses are the best value at the Biennale. Photocopied." },
-            "react": { "en": "best value. ha. the photocopier will be so pleased. tell them the originals are older than money." } },
+            "text": { "en": "A collector said your goddesses are the best value at the Biennale. Photocopied.", "it": "Un collezionista dice che le vostre dee sono l’affare migliore della Biennale. Fotocopiate.", "hy": "Մի կոլեկցիոներ ասաց, որ ձեր աստվածուհիները Բիենալեի ամենաշահավետ գնումն են։ Պատճենված։" },
+            "react": { "en": "best value. ha. the photocopier will be so pleased. tell them the originals are older than money.", "it": "l’affare migliore. ah. la fotocopiatrice sarà felicissima. ditegli che gli originali sono più vecchi del denaro.", "hy": "ամենաշահավետ։ հա։ պատճենահանող սարքը շատ կուրախանա։ ասեք նրան, որ բնօրինակները փողից հին են։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "Anarchy, in lower case. Very polite anarchy." },
-            "react": { "en": "the politest anarchy. that’s the hardest kind. you have to mean it quietly." } },
+            "text": { "en": "Anarchy, in lower case. Very polite anarchy.", "it": "Anarchia, in minuscolo. Un’anarchia molto educata.", "hy": "Անարխիա՝ փոքրատառով։ Շատ քաղաքավարի անարխիա։" },
+            "react": { "en": "the politest anarchy. that’s the hardest kind. you have to mean it quietly.", "it": "l’anarchia più educata. è la più difficile. bisogna crederci sottovoce.", "hy": "ամենաքաղաքավարի անարխիան։ ամենադժվարն է։ պետք է կամացուկ հավատալ դրան։" } },
           { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "That was the same note, a third lower. Is that a no?" },
-            "react": { "en": "it’s a harmony. you just haven’t sung the top line. try. no? fine. the third holds." } }
+            "text": { "en": "That was the same note, a third lower. Is that a no?", "it": "Era la stessa nota, una terza sotto. È un no?", "hy": "Նույն նոտան էր, տերցիայով ցածր։ Դա «ո՞չ» է։" },
+            "react": { "en": "it’s a harmony. you just haven’t sung the top line. try. no? fine. the third holds.", "it": "è un’armonia. solo che non avete cantato la voce di sopra. provate. no? va bene. la terza tiene.", "hy": "դա ներդաշնակություն է։ պարզապես վերին ձայնը չեք երգել։ փորձեք։ ո՞չ։ լավ։ տերցիան պահում է։" } }
         ]
       },
       "behind": {
-        "they": { "en": "let’s ask, gently. who stayed all forty minutes? hands. so many. and who followed a walk for forty minutes? oh. one hand. that’s still a voice." },
+        "they": { "en": "let’s ask, gently. who stayed all forty minutes? hands. so many. and who followed a walk for forty minutes? oh. one hand. that’s still a voice.", "it": "chiediamo, piano. chi è rimasto tutti i quaranta minuti? mani. tantissime. e chi ha seguito una passeggiata per quaranta minuti? oh. una mano. è comunque una voce.", "hy": "հարցնենք, մեղմ։ ո՞վ մնաց ամբողջ քառասուն րոպե։ ձեռքեր։ այնքա՜ն շատ։ իսկ ո՞վ է քառասուն րոպե զբոսանքի հետևից գնացել։ օ՜։ մեկ ձեռք։ դա էլ է ձայն։" },
         "replies": [
           { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
-            "text": { "en": "Lovely. Now, who could hum one of the three parts back?" },
-            "react": { "en": "nobody yet. that’s fine. the song stays in the body. it comes out later. in the shower, mostly." } },
+            "text": { "en": "Lovely. Now, who could hum one of the three parts back?", "it": "Bello. Ora, chi saprebbe ricanticchiare una delle tre voci?", "hy": "Հրաշալի է։ Իսկ հիմա ո՞վ կմռմռա երեք ձայներից մեկը։" },
+            "react": { "en": "nobody yet. that’s fine. the song stays in the body. it comes out later. in the shower, mostly.", "it": "nessuno, per ora. va bene. il canto resta nel corpo. esce dopo. sotto la doccia, di solito.", "hy": "դեռ ոչ ոք։ ոչինչ։ երգը մնում է մարմնում։ հետո է դուրս գալիս։ հիմնականում՝ լոգանքի տակ։" } },
           { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
-            "text": { "en": "Hands down, everyone. Your arms are trembling." },
-            "react": { "en": "they are. that’s the work spreading. very contagious. sorry. not sorry." } },
+            "text": { "en": "Hands down, everyone. Your arms are trembling.", "it": "Giù le mani, tutti. Vi tremano le braccia.", "hy": "Ձեռքերն իջեցրեք, բոլորդ։ Ձեր ձեռքերը դողում են։" },
+            "react": { "en": "they are. that’s the work spreading. very contagious. sorry. not sorry.", "it": "è vero. è l’opera che si diffonde. molto contagiosa. scusate. anzi, no.", "hy": "այո։ գործն է տարածվում։ շատ վարակիչ է։ ներողություն։ իրականում՝ ոչ։" } },
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "A whole campo staying for forty minutes of film. Ask any curator: that never happens." },
-            "react": { "en": "it never happens. and we didn’t even want to be seen. funny how that works." } }
+            "text": { "en": "A whole campo staying for forty minutes of film. Ask any curator: that never happens.", "it": "Un campo intero che resta per quaranta minuti di film. Chiedete a un curatore: non succede mai.", "hy": "Մի ամբողջ կամպո մնում է քառասուն րոպե ֆիլմի համար։ Հարցրեք ցանկացած համադրողի՝ դա երբեք չի պատահում։" },
+            "react": { "en": "it never happens. and we didn’t even want to be seen. funny how that works.", "it": "non succede mai. e noi non volevamo nemmeno essere visti. buffo come funziona.", "hy": "երբեք չի պատահում։ ու մենք նույնիսկ չէինք ուզում, որ տեսնեն։ զարմանալի է, չէ՞։" } }
         ]
       }
     },
     {
       "move": "confide",
       "even": {
-        "they": { "en": "a small confession. we worry forty minutes asks too much. people come in, tremble for five, leave. what do you worry people won’t give you?" },
+        "they": { "en": "a small confession. we worry forty minutes asks too much. people come in, tremble for five, leave. what do you worry people won’t give you?", "it": "una piccola confessione. temiamo che quaranta minuti siano troppi. la gente entra, trema per cinque, se ne va. voi cosa temete che la gente non vi dia?", "hy": "մի փոքր խոստովանություն։ վախենում ենք, որ քառասուն րոպեն շատ է։ մարդիկ մտնում են, հինգ րոպե դողում ու գնում։ իսկ դուք վախենում եք, որ մարդիկ ձեզ ի՞նչ չեն տա։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Their attention past the first campo. Then one stays to the end and we forget the rest." },
-            "react": { "en": "one who stays. yes. one is a voice. one is enough to begin a song." } },
+            "text": { "en": "Their attention past the first campo. Then one stays to the end and we forget the rest.", "it": "L’attenzione oltre il primo campo. Poi qualcuno resta fino alla fine e ci scordiamo il resto.", "hy": "Ուշադրություն՝ առաջին կամպոյից հետո։ Հետո մեկը մնում է մինչև վերջ, ու մոռանում ենք մնացածը։" },
+            "react": { "en": "one who stays. yes. one is a voice. one is enough to begin a song.", "it": "uno che resta. sì. uno è una voce. uno basta per cominciare un canto.", "hy": "մեկը, որ մնում է։ այո։ մեկը ձայն է։ մեկը բավական է երգ սկսելու համար։" } },
           { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
-            "text": { "en": "Five minutes? Most people give us five seconds and a photo." },
-            "react": { "en": "five seconds is still a gesture. we’d count it. we’re very generous with counting." } },
+            "text": { "en": "Five minutes? Most people give us five seconds and a photo.", "it": "Cinque minuti? A noi quasi tutti danno cinque secondi e una foto.", "hy": "Հինգ րոպե՞։ Մեզ մեծ մասը հինգ վայրկյան ու մեկ լուսանկար է տալիս։" },
+            "react": { "en": "five seconds is still a gesture. we’d count it. we’re very generous with counting.", "it": "cinque secondi sono comunque un gesto. li conteremmo. contiamo con grande generosità.", "hy": "հինգ վայրկյանն էլ է ժեստ։ կհաշվեինք։ հաշվելիս շատ առատաձեռն ենք։" } },
           { "tac": "counter", "plays": ["critic"], "rapport": -2,
-            "text": { "en": "You’re right to worry. Forty minutes is a long time to be humble." },
-            "react": { "en": "…ouch. long humility. that’s a good line. we’ll unlearn it. might take forty minutes." } }
+            "text": { "en": "You’re right to worry. Forty minutes is a long time to be humble.", "it": "Fate bene a preoccuparvi. Quaranta minuti sono tanti, per essere umili.", "hy": "Ճիշտ եք անում, որ անհանգստանում եք։ Քառասուն րոպեն երկար է համեստ լինելու համար։" },
+            "react": { "en": "…ouch. long humility. that’s a good line. we’ll unlearn it. might take forty minutes.", "it": "…ahi. umiltà lunga. bella battuta. la disimpareremo. potrebbero volerci quaranta minuti.", "hy": "…վա՜յ։ երկար համեստություն։ լավ տող է։ կապասովորենք։ գուցե քառասուն րոպե տևի։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They gently reframe your question as a desire that needs unlearning." },
-        "they": { "en": "you want to be seen. we hear it. that’s a desire, and desires can be unlearned. we chose a dark room, lower case, hardly a word on the wall. how do you bear the light?" },
+        "tell": { "en": "They gently reframe your question as a desire that needs unlearning.", "it": "Riformula con dolcezza la vostra domanda come un desiderio da disimparare.", "hy": "Մեղմորեն ձեր հարցը վերաձևակերպում է որպես ցանկություն, որից պետք է ապասովորել։" },
+        "they": { "en": "you want to be seen. we hear it. that’s a desire, and desires can be unlearned. we chose a dark room, lower case, hardly a word on the wall. how do you bear the light?", "it": "volete essere visti. lo sentiamo. è un desiderio, e i desideri si disimparano. noi abbiamo scelto una stanza buia, il minuscolo, quasi niente sul muro. come sopportate la luce?", "hy": "ուզում եք, որ ձեզ տեսնեն։ լսում ենք։ դա ցանկություն է, իսկ ցանկություններից կարելի է ապասովորել։ մենք ընտրեցինք մութ սենյակ, փոքրատառ, պատին համարյա ոչ մի բառ։ ինչպե՞ս եք լույսին դիմանում։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "We don’t. We hide behind the Cross. It’s very good for hiding behind." },
-            "react": { "en": "hiding in plain sight behind something thirty-six feet tall. that’s anarchy. that’s perfect." } },
+            "text": { "en": "We don’t. We hide behind the Cross. It’s very good for hiding behind.", "it": "Non la sopportiamo. Ci nascondiamo dietro la Croce. È ottima per nascondersi.", "hy": "Չենք դիմանում։ Թաքնվում ենք Խաչի հետևում։ Թաքնվելու համար շատ հարմար է։" },
+            "react": { "en": "hiding in plain sight behind something thirty-six feet tall. that’s anarchy. that’s perfect.", "it": "nascondersi in piena vista dietro qualcosa alto undici metri. è anarchia. è perfetto.", "hy": "թաքնվել բոլորի աչքի առաջ՝ տասնմեկ մետրանոց բանի հետևում։ դա անարխիա է։ կատարյալ է։" } },
           { "tac": "quip", "plays": ["tourist"], "rapport": 1,
-            "text": { "en": "We’re not easy to find. We’re just hard to miss." },
-            "react": { "en": "hard to miss. ha. that’s different. we’re easy to miss. we’re working on it. slowly." } },
+            "text": { "en": "We’re not easy to find. We’re just hard to miss.", "it": "Non siamo facili da trovare. Siamo solo difficili da non vedere.", "hy": "Մեզ հեշտ չէ գտնել։ Պարզապես դժվար է չնկատել։" },
+            "react": { "en": "hard to miss. ha. that’s different. we’re easy to miss. we’re working on it. slowly.", "it": "difficili da non vedere. ah. è diverso. noi siamo facili da non vedere. ci stiamo lavorando. piano.", "hy": "դժվար է չնկատել։ հա։ դա ուրիշ է։ մեզ հեշտ է չնկատել։ աշխատում ենք դրա վրա։ դանդաղ։" } },
           { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "Hidden is a luxury. Some of us have to be seen to get the next show." },
-            "react": { "en": "…yes. we know. we’re not unaware. we tremble about that too." } },
+            "text": { "en": "Hidden is a luxury. Some of us have to be seen to get the next show.", "it": "Nascondersi è un lusso. Qualcuno deve farsi vedere per la prossima mostra.", "hy": "Թաքնվելը շքեղություն է։ Ոմանք պետք է երևան, որ հաջորդ ցուցահանդեսը ստանան։" },
+            "react": { "en": "…yes. we know. we’re not unaware. we tremble about that too.", "it": "…sì. lo sappiamo. non è che non lo sappiamo. tremiamo anche per quello.", "hy": "…այո։ գիտենք։ անտեղյակ չենք։ դրա համար էլ ենք դողում։" } },
           { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
-            "text": { "en": "You’ve turned our question into a desire again." },
-            "react": { "en": "we have. it’s a habit. a desire to unlearn desires. we see the problem. we’re humming about it." } }
+            "text": { "en": "You’ve turned our question into a desire again.", "it": "Avete di nuovo trasformato la nostra domanda in un desiderio.", "hy": "Նորից մեր հարցը ցանկության վերածեցիք։" },
+            "react": { "en": "we have. it’s a habit. a desire to unlearn desires. we see the problem. we’re humming about it.", "it": "sì. è un’abitudine. un desiderio di disimparare i desideri. vediamo il problema. ci canticchiamo sopra.", "hy": "այո։ սովորություն է։ ցանկություններից ապասովորելու ցանկություն։ տեսնում ենք խնդիրը։ մռմռում ենք դրա մասին։" } }
         ]
       },
       "behind": {
-        "they": { "en": "we’re one chorus now, aren’t we? and you two walk in daylight: one route, one shape. doesn’t it get lonely, singing in one part?" },
+        "they": { "en": "we’re one chorus now, aren’t we? and you two walk in daylight: one route, one shape. doesn’t it get lonely, singing in one part?", "it": "ora siamo un coro solo, no? e voi due camminate alla luce del giorno: un percorso, una forma. non vi sentite soli, a cantare a una voce?", "hy": "հիմա մենք մեկ երգչախումբ ենք, չէ՞։ իսկ դուք երկուսդ քայլում եք ցերեկվա լույսի տակ՝ մեկ երթուղի, մեկ ձև։ միաձայն երգելիս միայնակ չե՞ք զգում։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Never. The students talk the whole way. Three conversations at once." },
-            "react": { "en": "three conversations at once. that is polyphony. you’ve been singing in parts and didn’t know." } },
+            "text": { "en": "Never. The students talk the whole way. Three conversations at once.", "it": "Mai. Gli studenti parlano per tutto il tragitto. Tre conversazioni insieme.", "hy": "Երբեք։ Ուսանողներն ամբողջ ճանապարհին խոսում են։ Միաժամանակ երեք զրույց։" },
+            "react": { "en": "three conversations at once. that is polyphony. you’ve been singing in parts and didn’t know.", "it": "tre conversazioni insieme. questa è polifonia. cantavate a più voci e non lo sapevate.", "hy": "միաժամանակ երեք զրույց։ դա բազմաձայնություն է։ բազմաձայն էիք երգում ու չգիտեիք։" } },
           { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
-            "text": { "en": "Lonely? A collector asked to sing the third part. We said carry first." },
-            "react": { "en": "carry first, then sing. the right order. a very expensive voice. bring them. let them sit in the dark." } },
+            "text": { "en": "Lonely? A collector asked to sing the third part. We said carry first.", "it": "Soli? Un collezionista voleva cantare la terza voce. Gli abbiamo detto: prima porta.", "hy": "Միայնա՞կ։ Մի կոլեկցիոներ խնդրեց երրորդ ձայնը երգել։ Ասացինք՝ նախ տար։" },
+            "react": { "en": "carry first, then sing. the right order. a very expensive voice. bring them. let them sit in the dark.", "it": "prima portare, poi cantare. l’ordine giusto. una voce molto costosa. portatelo. che si sieda al buio.", "hy": "նախ տանել, հետո երգել։ ճիշտ հերթականությունն է։ շատ թանկ ձայն։ բերեք։ թող մթության մեջ նստի։" } },
           { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "We’re loud enough in one part." },
-            "react": { "en": "…you are. we heard you from inside the film. we forgive you. in three parts." } }
+            "text": { "en": "We’re loud enough in one part.", "it": "A una voce facciamo già abbastanza rumore.", "hy": "Միաձայն էլ բավական բարձր ենք։" },
+            "react": { "en": "…you are. we heard you from inside the film. we forgive you. in three parts.", "it": "…è vero. vi abbiamo sentiti da dentro il film. vi perdoniamo. a tre voci.", "hy": "…այո։ ֆիլմի ներսից լսեցինք ձեզ։ ներում ենք։ եռաձայն։" } }
         ]
       }
     }
   ],
   "end": {
-    "both": { "en": "The crowd follows the Cross; they follow too, humming the low part. Aram is handed a photocopied goddess: “for the studio. tremble a little.”" },
-    "friends": { "en": "The crowd goes in for the forty minutes. They stay outside with you, humming: “come back. bring nobody. stay to the end.”" },
-    "room": { "en": "The crowd is yours. They go back into the dark and hum at the screens, in lower case." },
-    "cold": { "en": "They say nothing at all, in three parts, and go back into the dark. The door trembles shut." },
-    "lost": { "en": "The whole crowd goes in and stays all forty minutes. You can hear them humming from across the campo." },
-    "draw": { "en": "The church of San Lorenzo stays unfinished. So does the argument. Everyone hums a little and drifts away." }
+    "both": { "en": "The crowd follows the Cross; they follow too, humming the low part. Aram is handed a photocopied goddess: “for the studio. tremble a little.”", "it": "La folla segue la Croce; la Lituania la segue anche lei, canticchiando la voce bassa. Ad Aram, una dea fotocopiata: «per lo studio. tremate un po’.»", "hy": "Ամբոխը հետևում է Խաչին, նա էլ է հետևում՝ ցածր ձայնը մռմռալով։ Արամին պատճենված աստվածուհի են տալիս՝ «արվեստանոցի համար։ մի քիչ դողացեք»։" },
+    "friends": { "en": "The crowd goes in for the forty minutes. They stay outside with you, humming: “come back. bring nobody. stay to the end.”", "it": "La folla entra per i quaranta minuti. La Lituania resta fuori con voi, canticchiando: «tornate. non portate nessuno. restate fino alla fine.»", "hy": "Ամբոխը ներս է գնում քառասուն րոպեի համար։ Նա մնում է դրսում՝ ձեզ հետ, մռմռալով՝ «վերադարձեք։ ոչ մեկին մի բերեք։ մնացեք մինչև վերջ»։" },
+    "room": { "en": "The crowd is yours. They go back into the dark and hum at the screens, in lower case.", "it": "La folla è vostra. La Lituania torna nel buio e canticchia agli schermi, in minuscolo.", "hy": "Ամբոխը ձերն է։ Նա վերադառնում է մթության մեջ ու մռմռում էկրանների առաջ՝ փոքրատառով։" },
+    "cold": { "en": "They say nothing at all, in three parts, and go back into the dark. The door trembles shut.", "it": "La Lituania non dice niente, a tre voci, e torna nel buio. La porta si chiude tremando.", "hy": "Նա ոչինչ չի ասում՝ եռաձայն, ու վերադառնում մթության մեջ։ Դուռը դողալով փակվում է։" },
+    "lost": { "en": "The whole crowd goes in and stays all forty minutes. You can hear them humming from across the campo.", "it": "Tutta la folla entra e resta tutti i quaranta minuti. Si sente canticchiare dall’altra parte del campo.", "hy": "Ամբողջ ամբոխը ներս է գնում ու մնում ամբողջ քառասուն րոպե։ Կամպոյի մյուս ծայրից լսվում է նրանց մռմռոցը։" },
+    "draw": { "en": "The church of San Lorenzo stays unfinished. So does the argument. Everyone hums a little and drifts away.", "it": "La chiesa di San Lorenzo resta incompiuta. Anche la discussione. Tutti canticchiano un po’ e se ne vanno.", "hy": "Սան Լորենցոյի եկեղեցին մնում է անավարտ։ Վեճն էլ։ Բոլորը մի քիչ մռմռում են ու ցրվում։" }
   }
 }

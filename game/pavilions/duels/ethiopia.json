@@ -3,10 +3,14 @@
   "version": 2,
   "note": "The silent patchwork abstractionist (Tegene Kunbi): soft, slow, few words, long pauses; answers in images, turns questions back, offers coffee; never says ‘identity’ or ‘what it means is’. Rattled, the pauses lengthen and they say ‘it’s just colour’. Jokes stay on wall text, silence, coffee and the size of the canvases; never conflicts, politics, family, or where the artist lives.",
   "where": {
-    "en": "Outside the Ethiopian Pavilion, in a little courtyard by the Pietà"
+    "en": "Outside the Ethiopian Pavilion, in a little courtyard by the Pietà",
+    "it": "Davanti al Padiglione Etiopia, in un cortiletto vicino alla Pietà",
+    "hy": "Եթովպիայի տաղավարի դիմաց՝ Պիետայի մոտ մի փոքրիկ բակում"
   },
   "intro": {
-    "en": "the Ethiopian Pavilion’s curator"
+    "en": "the Ethiopian Pavilion’s curator",
+    "it": "chi cura il Padiglione Etiopia",
+    "hy": "Եթովպիայի տաղավարի համադրողը"
   },
   "crowd": ["tourist","tourist","tourist","tourist","influencer","critic","critic","student","student","collector","collector","curator"],
   "stages": [
@@ -14,7 +18,9 @@
       "move": "welcome",
       "even": {
         "they": {
-          "en": "…Welcome. Coffee? Sit. No. Don’t explain the walk. We saw it from the window. That was enough."
+          "en": "…Welcome. Coffee? Sit. No. Don’t explain the walk. We saw it from the window. That was enough.",
+          "it": "…Benvenuti. Un caffè? Sedetevi. No. Non spiegate la passeggiata. L’abbiamo vista dalla finestra. Bastava.",
+          "hy": "…Բարի գալուստ։ Սո՞ւրճ։ Նստեք։ Ոչ։ Զբոսանքը մի բացատրեք։ Պատուհանից տեսանք։ Բավական էր։"
         },
         "replies": [
           {
@@ -25,10 +31,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "We stood in front of the yellow one for ten minutes and didn’t read a single label."
+              "en": "We stood in front of the yellow one for ten minutes and didn’t read a single label.",
+              "it": "Siamo stati dieci minuti davanti a quello giallo senza leggere una sola didascalia.",
+              "hy": "Տասը րոպե կանգնեցինք դեղինի առաջ ու ոչ մի պիտակ չկարդացինք։"
             },
             "react": {
-              "en": "…Good. Ten minutes. The label would have taken one. You won nine."
+              "en": "…Good. Ten minutes. The label would have taken one. You won nine.",
+              "it": "…Bene. Dieci minuti. La didascalia ne avrebbe preso uno. Ne avete vinti nove.",
+              "hy": "…Լավ է։ Տասը րոպե։ Պիտակը մեկ րոպե կխլեր։ Ինը շահեցիք։"
             }
           },
           {
@@ -39,10 +49,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Don’t worry. The walk explains itself. Loudly. With a flag."
+              "en": "Don’t worry. The walk explains itself. Loudly. With a flag.",
+              "it": "Tranquilli. La passeggiata si spiega da sé. A voce alta. Con bandiera.",
+              "hy": "Մի անհանգստացեք։ Զբոսանքն ինքն իրեն է բացատրում։ Բարձրաձայն։ Դրոշով։"
             },
             "react": {
-              "en": "…Yes. We heard it. Flags are louder than they look."
+              "en": "…Yes. We heard it. Flags are louder than they look.",
+              "it": "…Sì. Sentita. Le bandiere fanno più rumore di quanto sembri.",
+              "hy": "…Այո։ Լսեցինք։ Դրոշներն ավելի աղմկոտ են, քան թվում է։"
             }
           },
           {
@@ -53,10 +67,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "We brought our own silence. It’s in the units."
+              "en": "We brought our own silence. It’s in the units.",
+              "it": "Il silenzio ce lo siamo portato. È negli elementi.",
+              "hy": "Մեր լռությունը մեզ հետ ենք բերել։ Միավորների մեջ է։"
             },
             "react": {
-              "en": "…Hm. Plaster is very quiet. …We’ll see."
+              "en": "…Hm. Plaster is very quiet. …We’ll see.",
+              "it": "…Mm. Il gesso è molto silenzioso. …Vedremo.",
+              "hy": "…Հմ։ Գիպսը շատ լուռ է։ …Կտեսնենք։"
             }
           }
         ]
@@ -66,7 +84,9 @@
       "move": "flex",
       "even": {
         "they": {
-          "en": "…Four metres. Paint, then cloth, then paint again. Knitting. Mattress ticking. Thirty years of looking. …And your units? …One colour each?"
+          "en": "…Four metres. Paint, then cloth, then paint again. Knitting. Mattress ticking. Thirty years of looking. …And your units? …One colour each?",
+          "it": "…Quattro metri. Pittura, poi stoffa, poi di nuovo pittura. Maglia. Fodera di materasso. Trent’anni di sguardo. …E i vostri elementi? …Un colore ciascuno?",
+          "hy": "…Չորս մետր։ Ներկ, հետո կտոր, հետո նորից ներկ։ Գործվածք։ Ներքնակի երեսացու։ Երեսուն տարվա նայել։ …Իսկ ձեր միավորնե՞րը։ …Ամեն մեկը՝ մեկ գո՞ւյն։"
         },
         "replies": [
           {
@@ -77,10 +97,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "One colour each, so the walk makes the patchwork. Venice does the stitching."
+              "en": "One colour each, so the walk makes the patchwork. Venice does the stitching.",
+              "it": "Un colore ciascuno, così il patchwork lo fa la passeggiata. Le cuciture le fa Venezia.",
+              "hy": "Ամեն մեկը՝ մեկ գույն, որ կարկատանը զբոսանքն անի։ Վենետիկն է կարում։"
             },
             "react": {
-              "en": "…Venice as the needle. Hm. …Yes. Fine. That’s good."
+              "en": "…Venice as the needle. Hm. …Yes. Fine. That’s good.",
+              "it": "…Venezia come ago. Mm. …Sì. Va bene. È buona.",
+              "hy": "…Վենետիկը՝ որպես ասեղ։ Հմ։ …Այո։ Լավ։ Լավն է։"
             }
           },
           {
@@ -91,10 +115,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "One colour each. It saves a lot of explaining."
+              "en": "One colour each. It saves a lot of explaining.",
+              "it": "Un colore ciascuno. Si risparmiano un sacco di spiegazioni.",
+              "hy": "Ամեն մեկը՝ մեկ գույն։ Շատ բացատրություն է խնայում։"
             },
             "react": {
-              "en": "…Ha. Yes. …So does four metres. People just stand there."
+              "en": "…Ha. Yes. …So does four metres. People just stand there.",
+              "it": "…Ah. Sì. …Anche quattro metri. La gente resta lì e basta.",
+              "hy": "…Հա։ Այո։ …Չորս մետրն էլ։ Մարդիկ պարզապես կանգնում են։"
             }
           },
           {
@@ -104,20 +132,28 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "One colour each. The students argue about which. That’s our layering."
+              "en": "One colour each. The students argue about which. That’s our layering.",
+              "it": "Un colore ciascuno. Gli studenti litigano su quale. Sono i nostri strati.",
+              "hy": "Ամեն մեկը՝ մեկ գույն։ Ուսանողները վիճում են՝ որը։ Դա է մեր շերտավորումը։"
             },
             "react": {
-              "en": "…Arguing is a layer. Good. Paint over it. Keep the edges."
+              "en": "…Arguing is a layer. Good. Paint over it. Keep the edges.",
+              "it": "…Anche litigare è uno strato. Bene. Dipingeteci sopra. Tenete i bordi.",
+              "hy": "…Վեճն էլ է շերտ։ Լավ է։ Վրան ներկեք։ Եզրերը պահեք։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "…The colourful is also the silence. You walk with a flag, a Cross, a crowd… and talking. So much talking. …Where is the silence? …Coffee?"
+          "en": "…The colourful is also the silence. You walk with a flag, a Cross, a crowd… and talking. So much talking. …Where is the silence? …Coffee?",
+          "it": "…Anche il colore è silenzio. Voi camminate con una bandiera, una Croce, una folla… e parlate. Quanto parlate. …Dov’è il silenzio? …Caffè?",
+          "hy": "…Գունավորն էլ է լռություն։ Դուք քայլում եք դրոշով, Խաչով, ամբոխով… ու խոսում։ Այնքա՜ն խոսում։ …Ո՞ւր է լռությունը։ …Սո՞ւրճ։"
         },
         "tell": {
-          "en": "The pauses are getting longer. Someone checks whether they’ve finished."
+          "en": "The pauses are getting longer. Someone checks whether they’ve finished.",
+          "it": "Le pause si allungano. Qualcuno controlla se ha finito.",
+          "hy": "Դադարները երկարում են։ Մեկը ստուգում է՝ ավարտե՞լ է, թե՞ ոչ։"
         },
         "replies": [
           {
@@ -128,10 +164,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "A museum curator stood at your yellow painting and said nothing for ages. They meant it as praise."
+              "en": "A museum curator stood at your yellow painting and said nothing for ages. They meant it as praise.",
+              "it": "Chi cura un museo è rimasto davanti al vostro giallo senza dire nulla per un’eternità. Era un complimento.",
+              "hy": "Թանգարանի մի համադրող ձեր դեղին նկարի առաջ մի հավերժություն լուռ կանգնեց։ Գովասանք էր։"
             },
             "react": {
-              "en": "…Good. The best review. …Which museum? …No. Don’t say. Say nothing. Better."
+              "en": "…Good. The best review. …Which museum? …No. Don’t say. Say nothing. Better.",
+              "it": "…Bene. La recensione migliore. …Quale museo? …No. Non ditelo. Non dite niente. Meglio.",
+              "hy": "…Լավ է։ Լավագույն գրախոսականը։ …Ո՞ր թանգարանը։ …Ոչ։ Մի ասեք։ Ոչինչ մի ասեք։ Ավելի լավ է։"
             }
           },
           {
@@ -141,10 +181,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "…"
+              "en": "…",
+              "it": "…",
+              "hy": "…"
             },
             "react": {
-              "en": "…Yes. That. …More of that. …Coffee?"
+              "en": "…Yes. That. …More of that. …Coffee?",
+              "it": "…Sì. Questo. …Di più. …Caffè?",
+              "hy": "…Այո։ Սա։ …Ավելի շատ սա։ …Սո՞ւրճ։"
             }
           },
           {
@@ -155,10 +199,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "It’s wonderful how much you say by saying so little. Almost a strategy."
+              "en": "It’s wonderful how much you say by saying so little. Almost a strategy.",
+              "it": "È splendido quanto diciate dicendo così poco. Quasi una strategia.",
+              "hy": "Հիասքանչ է, թե որքան բան եք ասում՝ այդքան քիչ խոսելով։ Գրեթե ռազմավարություն։"
             },
             "react": {
-              "en": "…It’s not a strategy. …It’s just colour."
+              "en": "…It’s not a strategy. …It’s just colour.",
+              "it": "…Non è una strategia. …È solo colore.",
+              "hy": "…Ռազմավարություն չէ։ …Պարզապես գույն է։"
             }
           },
           {
@@ -169,17 +217,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You’ve offered us coffee four times instead of an answer."
+              "en": "You’ve offered us coffee four times instead of an answer.",
+              "it": "Ci avete offerto il caffè quattro volte invece di rispondere.",
+              "hy": "Պատասխանի փոխարեն չորս անգամ սուրճ առաջարկեցիք։"
             },
             "react": {
-              "en": "…Five. …It’s good coffee. …The answer is in the coffee."
+              "en": "…Five. …It’s good coffee. …The answer is in the coffee.",
+              "it": "…Cinque. …È un buon caffè. …La risposta è nel caffè.",
+              "hy": "…Հինգ։ …Լավ սուրճ է։ …Պատասխանը սուրճի մեջ է։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "…See them looking? Nobody reading. Just looking. …And out there, a flag, a Cross, someone explaining. …Explaining is a wall text. …Walking."
+          "en": "…See them looking? Nobody reading. Just looking. …And out there, a flag, a Cross, someone explaining. …Explaining is a wall text. …Walking.",
+          "it": "…Li vedete guardare? Nessuno legge. Guardano e basta. …E là fuori, una bandiera, una Croce, qualcuno che spiega. …Spiegare è un testo in sala. …Che cammina.",
+          "hy": "…Տեսնո՞ւմ եք՝ ինչպես են նայում։ Ոչ ոք չի կարդում։ Պարզապես նայում են։ …Իսկ դրսում՝ դրոշ, Խաչ, մեկը, որ բացատրում է։ …Բացատրելը պատի տեքստ է։ …Քայլող։"
         },
         "replies": [
           {
@@ -189,10 +243,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "It’s true. Aram explains. We’ve tried to stop him. The units don’t mind."
+              "en": "It’s true. Aram explains. We’ve tried to stop him. The units don’t mind.",
+              "it": "È vero. Aram spiega. Abbiamo provato a fermarlo. Agli elementi non dispiace.",
+              "hy": "Ճիշտ է։ Արամը բացատրում է։ Փորձել ենք կանգնեցնել։ Միավորները դեմ չեն։"
             },
             "react": {
-              "en": "…Units are patient. …Let him talk. …The plaster isn’t listening."
+              "en": "…Units are patient. …Let him talk. …The plaster isn’t listening.",
+              "it": "…Gli elementi sono pazienti. …Lasciatelo parlare. …Il gesso non ascolta.",
+              "hy": "…Միավորները համբերատար են։ …Թող խոսի։ …Գիպսը չի լսում։"
             }
           },
           {
@@ -203,10 +261,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "A wall text people follow for three kilometres. Nobody follows a label."
+              "en": "A wall text people follow for three kilometres. Nobody follows a label.",
+              "it": "Un testo in sala che la gente segue per tre chilometri. Nessuno segue una didascalia.",
+              "hy": "Պատի տեքստ, որի հետևից երեք կիլոմետր են գնում։ Պիտակի հետևից ոչ ոք չի գնում։"
             },
             "react": {
-              "en": "…People follow a label to the toilets. …The arrow. …It works."
+              "en": "…People follow a label to the toilets. …The arrow. …It works.",
+              "it": "…La gente segue un cartello fino ai bagni. …La freccia. …Funziona.",
+              "hy": "…Մարդիկ ցուցանակի հետևից գնում են մինչև զուգարան։ …Սլաքը։ …Աշխատում է։"
             }
           },
           {
@@ -217,10 +279,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Where does the cloth come from? Or is that a wall-text question?"
+              "en": "Where does the cloth come from? Or is that a wall-text question?",
+              "it": "Da dove viene la stoffa? O è una domanda da testo in sala?",
+              "hy": "Որտեղի՞ց է կտորը։ Թե՞ դա պատի տեքստի հարց է։"
             },
             "react": {
-              "en": "…Home. Factories. Old garments. A mattress. …That’s enough. The rest is in the paint."
+              "en": "…Home. Factories. Old garments. A mattress. …That’s enough. The rest is in the paint.",
+              "it": "…Casa. Fabbriche. Vecchi abiti. Un materasso. …Basta così. Il resto è nella pittura.",
+              "hy": "…Տնից։ Գործարաններից։ Հին հագուստից։ Ներքնակից։ …Բավական է։ Մնացածը ներկի մեջ է։"
             }
           }
         ]
@@ -230,7 +296,9 @@
       "move": "jab",
       "even": {
         "they": {
-          "en": "…We like a walk. Hands, effort, colour. …But you talk. On bridges. In campi. Into phones. …Must art always explain itself?"
+          "en": "…We like a walk. Hands, effort, colour. …But you talk. On bridges. In campi. Into phones. …Must art always explain itself?",
+          "it": "…Ci piace una passeggiata. Mani, fatica, colore. …Ma voi parlate. Sui ponti. Nei campi. Al telefono. …L’arte deve sempre spiegarsi?",
+          "hy": "…Զբոսանք սիրում ենք։ Ձեռքեր, ջանք, գույն։ …Բայց դուք խոսում եք։ Կամուրջներին։ Հրապարակներում։ Հեռախոսով։ …Արվեստը միշտ պե՞տք է ինքն իրեն բացատրի։"
         },
         "replies": [
           {
@@ -240,10 +308,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Yours doesn’t. It’s the one room in Venice where we forgot to read."
+              "en": "Yours doesn’t. It’s the one room in Venice where we forgot to read.",
+              "it": "La vostra no. È l’unica sala di Venezia dove ci siamo scordati di leggere.",
+              "hy": "Ձերը՝ ոչ։ Վենետիկի միակ սրահն է, ուր մոռացանք կարդալ։"
             },
             "react": {
-              "en": "…Good. …Forgetting to read. Put that… no. Don’t put it anywhere."
+              "en": "…Good. …Forgetting to read. Put that… no. Don’t put it anywhere.",
+              "it": "…Bene. …Scordarsi di leggere. Scrivetelo… no. Non scrivetelo da nessuna parte.",
+              "hy": "…Լավ է։ …Մոռանալ կարդալ։ Գրեք դա… ոչ։ Ոչ մի տեղ մի գրեք։"
             }
           },
           {
@@ -254,10 +326,14 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Silence is easy at four metres. Ours are the size of a brick. They have to shout."
+              "en": "Silence is easy at four metres. Ours are the size of a brick. They have to shout.",
+              "it": "Il silenzio è facile a quattro metri. I nostri sono grandi come un mattone. Devono gridare.",
+              "hy": "Չորս մետրի վրա լռությունը հեշտ է։ Մերոնք աղյուսի չափ են։ Ստիպված են գոռալ։"
             },
             "react": {
-              "en": "…A brick that shouts. …Hm. …Some of the best bricks do."
+              "en": "…A brick that shouts. …Hm. …Some of the best bricks do.",
+              "it": "…Un mattone che grida. …Mm. …Certi dei mattoni migliori lo fanno.",
+              "hy": "…Գոռացող աղյուս։ …Հմ։ …Ամենալավ աղյուսներից ոմանք գոռում են։"
             }
           },
           {
@@ -267,20 +343,28 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Only when it gets stuck on a bridge. Then it explains a lot."
+              "en": "Only when it gets stuck on a bridge. Then it explains a lot.",
+              "it": "Solo quando si incastra su un ponte. Lì spiega parecchio.",
+              "hy": "Միայն երբ կամրջի վրա խրվում է։ Այդ ժամանակ շատ է բացատրում։"
             },
             "react": {
-              "en": "…Yes. Stuck things explain. …Free things don’t need to."
+              "en": "…Yes. Stuck things explain. …Free things don’t need to.",
+              "it": "…Sì. Le cose incastrate spiegano. …Quelle libere non ne hanno bisogno.",
+              "hy": "…Այո։ Խրվածները բացատրում են։ …Ազատները կարիք չունեն։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "…Someone called it decorative. Patchwork. Nice for a wall. …It’s not a quilt. …It’s not a cushion. …It’s… …it’s just colour."
+          "en": "…Someone called it decorative. Patchwork. Nice for a wall. …It’s not a quilt. …It’s not a cushion. …It’s… …it’s just colour.",
+          "it": "…Qualcuno l’ha chiamato decorativo. Patchwork. Carino per una parete. …Non è una trapunta. …Non è un cuscino. …È… …è solo colore.",
+          "hy": "…Մեկը դա դեկորատիվ անվանեց։ Կարկատան։ Պատի համար սիրուն։ …Ծածկոց չէ։ …Բարձ չէ։ …Դա… …պարզապես գույն է։"
         },
         "tell": {
-          "en": "They say “it’s just colour”, and look away at the yellow canvas."
+          "en": "They say “it’s just colour”, and look away at the yellow canvas.",
+          "it": "Dice «è solo colore» e distoglie lo sguardo verso la tela gialla.",
+          "hy": "Ասում է «պարզապես գույն է» ու հայացքը դարձնում դեղին կտավին։"
         },
         "replies": [
           {
@@ -291,10 +375,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Decorative is what critics say when they didn’t stand there long enough."
+              "en": "Decorative is what critics say when they didn’t stand there long enough.",
+              "it": "Decorativo è ciò che dice un critico quando non è rimasto lì abbastanza.",
+              "hy": "Դեկորատիվ ասում են այն քննադատները, որ բավական երկար չեն կանգնել։"
             },
             "react": {
-              "en": "…Long enough. Yes. …Ten minutes. …They stood two."
+              "en": "…Long enough. Yes. …Ten minutes. …They stood two.",
+              "it": "…Abbastanza. Sì. …Dieci minuti. …Ne ha fatti due.",
+              "hy": "…Բավական երկար։ Այո։ …Տասը րոպե։ …Նա երկուսն էր կանգնել։"
             }
           },
           {
@@ -304,10 +392,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "How do you know when a canvas is done? Our students never know when to stop."
+              "en": "How do you know when a canvas is done? Our students never know when to stop.",
+              "it": "Come si capisce quando una tela è finita? I nostri studenti non sanno mai quando fermarsi.",
+              "hy": "Ինչպե՞ս եք հասկանում, որ կտավը պատրաստ է։ Մեր ուսանողները երբեք չգիտեն՝ երբ կանգ առնել։"
             },
             "react": {
-              "en": "…You don’t know. …You stop. …Then you look for a year. Then you know."
+              "en": "…You don’t know. …You stop. …Then you look for a year. Then you know.",
+              "it": "…Non lo capisci. …Ti fermi. …Poi guardi per un anno. Poi lo sai.",
+              "hy": "…Չես հասկանում։ …Կանգ ես առնում։ …Հետո մի տարի նայում ես։ Հետո գիտես։"
             }
           },
           {
@@ -317,10 +409,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "A four-metre cushion. Our units would love a nap on it."
+              "en": "A four-metre cushion. Our units would love a nap on it.",
+              "it": "Un cuscino di quattro metri. I nostri elementi ci dormirebbero su.",
+              "hy": "Չորս մետրանոց բարձ։ Մեր միավորները սիրով մի քիչ կքնեին վրան։"
             },
             "react": {
-              "en": "…Nobody naps. …Well. One guard. On Tuesdays."
+              "en": "…Nobody naps. …Well. One guard. On Tuesdays.",
+              "it": "…Nessuno fa pisolini. …Be’. Un custode. Il martedì.",
+              "hy": "…Ոչ ոք չի քնում։ …Դե։ Մի հսկիչ։ Երեքշաբթի օրերին։"
             }
           },
           {
@@ -331,17 +427,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You said “just colour” and turned to the yellow one. It’s doing the talking for you."
+              "en": "You said “just colour” and turned to the yellow one. It’s doing the talking for you.",
+              "it": "Avete detto «solo colore» e vi siete girati verso il giallo. Parla lui al posto vostro.",
+              "hy": "Ասացիք «պարզապես գույն» ու շրջվեցիք դեղինի կողմը։ Նա է ձեր փոխարեն խոսում։"
             },
             "react": {
-              "en": "…It is. …That’s the point. …It talks. …I don’t."
+              "en": "…It is. …That’s the point. …It talks. …I don’t.",
+              "it": "…Sì. …È questo il punto. …Lui parla. …Io no.",
+              "hy": "…Այո։ …Դա է իմաստը։ …Նա խոսում է։ …Ես՝ ոչ։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "…See? They nod. Quietly. …A walk is lovely. …A walk is what you do before you stand still. …Then you look. …Then you see."
+          "en": "…See? They nod. Quietly. …A walk is lovely. …A walk is what you do before you stand still. …Then you look. …Then you see.",
+          "it": "…Visto? Annuiscono. In silenzio. …Una passeggiata è bella. …È ciò che si fa prima di fermarsi. …Poi si guarda. …Poi si vede.",
+          "hy": "…Տեսա՞ք։ Գլխով են անում։ Լուռ։ …Զբոսանքը սիրուն է։ …Զբոսանքն այն է, ինչ անում ես, մինչև կանգ առնես։ …Հետո նայում ես։ …Հետո տեսնում։"
         },
         "replies": [
           {
@@ -352,10 +454,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "We stood still once, in your courtyard. The students called it the best five minutes of the walk."
+              "en": "We stood still once, in your courtyard. The students called it the best five minutes of the walk.",
+              "it": "Una volta ci siamo fermati, nel vostro cortile. Per gli studenti, i cinque minuti migliori della passeggiata.",
+              "hy": "Մի անգամ կանգ առանք ձեր բակում։ Ուսանողներն ասացին՝ զբոսանքի լավագույն հինգ րոպեն էր։"
             },
             "react": {
-              "en": "…Five minutes. …A beginning. …Come back for ten."
+              "en": "…Five minutes. …A beginning. …Come back for ten.",
+              "it": "…Cinque minuti. …Un inizio. …Tornate per dieci.",
+              "hy": "…Հինգ րոպե։ …Սկիզբ է։ …Վերադարձեք տասի համար։"
             }
           },
           {
@@ -366,10 +472,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Walk, stand, see. Very efficient. Very few words. Your curator must be relieved."
+              "en": "Walk, stand, see. Very efficient. Very few words. Your curator must be relieved.",
+              "it": "Cammina, fermati, vedi. Molto efficiente. Pochissime parole. La vostra curatela sarà sollevata.",
+              "hy": "Քայլել, կանգնել, տեսնել։ Շատ արդյունավետ։ Շատ քիչ բառ։ Ձեր համադրողը երևի թեթևացած է։"
             },
             "react": {
-              "en": "…The curator writes. …I paint. …We each have our silence."
+              "en": "…The curator writes. …I paint. …We each have our silence.",
+              "it": "…La curatela scrive. …Io dipingo. …Ognuno ha il suo silenzio.",
+              "hy": "…Համադրողը գրում է։ …Ես նկարում եմ։ …Ամեն մեկս մեր լռությունն ունենք։"
             }
           },
           {
@@ -379,10 +489,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "We stand still a lot. Mostly waiting for the Cross to get round a corner."
+              "en": "We stand still a lot. Mostly waiting for the Cross to get round a corner.",
+              "it": "Ci fermiamo spesso. Soprattutto aspettando che la Croce giri l’angolo.",
+              "hy": "Մենք հաճախ ենք կանգնում։ Հիմնականում սպասում ենք, որ Խաչն անկյունը թեքվի։"
             },
             "react": {
-              "en": "…That is looking. …You just didn’t notice."
+              "en": "…That is looking. …You just didn’t notice.",
+              "it": "…Quello è guardare. …Solo che non ve ne siete accorti.",
+              "hy": "…Դա նայել է։ …Պարզապես չեք նկատել։"
             }
           }
         ]
@@ -392,7 +506,9 @@
       "move": "fish",
       "even": {
         "they": {
-          "en": "…After Venice. A museum. A big white room. Long benches. No labels. …Do you know a museum like that? …You walk everywhere."
+          "en": "…After Venice. A museum. A big white room. Long benches. No labels. …Do you know a museum like that? …You walk everywhere.",
+          "it": "…Dopo Venezia. Un museo. Una grande sala bianca. Panche lunghe. Niente didascalie. …Conoscete un museo così? …Voi camminate ovunque.",
+          "hy": "…Վենետիկից հետո։ Թանգարան։ Մեծ սպիտակ սրահ։ Երկար նստարաններ։ Առանց պիտակների։ …Այդպիսի թանգարան գիտե՞ք։ …Դուք ամենուր քայլում եք։"
         },
         "replies": [
           {
@@ -403,10 +519,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "A museum director asked about you at dinner. They want a room with no labels at all."
+              "en": "A museum director asked about you at dinner. They want a room with no labels at all.",
+              "it": "Un direttore di museo ha chiesto di voi a cena. Vuole una sala senza nessuna didascalia.",
+              "hy": "Թանգարանի մի տնօրեն ընթրիքին ձեր մասին էր հարցնում։ Ուզում է սրահ՝ առանց որևէ պիտակի։"
             },
             "react": {
-              "en": "…No labels. …Which museum? …No. Tell them yes. …Then tell me which."
+              "en": "…No labels. …Which museum? …No. Tell them yes. …Then tell me which.",
+              "it": "…Niente didascalie. …Quale museo? …No. Ditegli di sì. …Poi ditemi quale.",
+              "hy": "…Առանց պիտակների։ …Ո՞ր թանգարանը։ …Ոչ։ Ասեք՝ այո։ …Հետո ինձ ասեք՝ որը։"
             }
           },
           {
@@ -417,10 +537,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "We know a church with long benches. Good light. Lots of labels."
+              "en": "We know a church with long benches. Good light. Lots of labels.",
+              "it": "Conosciamo una chiesa con panche lunghe. Bella luce. Un sacco di didascalie.",
+              "hy": "Մի եկեղեցի գիտենք՝ երկար նստարաններով։ Լավ լույս։ Շատ պիտակներ։"
             },
             "react": {
-              "en": "…Churches have the best silence. …And the worst labels."
+              "en": "…Churches have the best silence. …And the worst labels.",
+              "it": "…Le chiese hanno il silenzio migliore. …E le didascalie peggiori.",
+              "hy": "…Եկեղեցիներն ամենալավ լռությունն ունեն։ …Եվ ամենավատ պիտակները։"
             }
           },
           {
@@ -431,20 +555,28 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "No labels? Museums love labels. They’d give you a whole wall of them."
+              "en": "No labels? Museums love labels. They’d give you a whole wall of them.",
+              "it": "Niente didascalie? I musei le adorano. Ve ne darebbero una parete intera.",
+              "hy": "Առանց պիտակնե՞րի։ Թանգարանները պիտակ են սիրում։ Մի ամբողջ պատ կտան ձեզ։"
             },
             "react": {
-              "en": "…Then we paint over it. …Slowly. …It’s what we do."
+              "en": "…Then we paint over it. …Slowly. …It’s what we do.",
+              "it": "…Allora ci dipingiamo sopra. …Piano. …È quello che facciamo.",
+              "hy": "…Ուրեմն վրան կներկենք։ …Կամաց։ …Մենք դա ենք անում։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "…A big room. Four canvases. No captions. No audio guide. No… …explaining. …And yours? …Where do units go after Venice? …A shelf? …With a label?"
+          "en": "…A big room. Four canvases. No captions. No audio guide. No… …explaining. …And yours? …Where do units go after Venice? …A shelf? …With a label?",
+          "it": "…Una grande sala. Quattro tele. Niente didascalie. Niente audioguida. Niente… …spiegazioni. …E voi? …Dove vanno gli elementi dopo Venezia? …Su uno scaffale? …Con l’etichetta?",
+          "hy": "…Մեծ սրահ։ Չորս կտավ։ Առանց մակագրության։ Առանց աուդիոգիդի։ Առանց… …բացատրության։ …Իսկ դո՞ւք։ …Վենետիկից հետո ո՞ւր են գնում միավորները։ …Դարակի՞ն։ …Պիտակո՞վ։"
         },
         "tell": {
-          "en": "They pour a coffee nobody asked for."
+          "en": "They pour a coffee nobody asked for.",
+          "it": "Versa un caffè che nessuno ha chiesto.",
+          "hy": "Սուրճ է լցնում, որ ոչ ոք չի խնդրել։"
         },
         "replies": [
           {
@@ -454,10 +586,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Any museum that takes yours will have to switch off the audio guide. That’s real institutional change."
+              "en": "Any museum that takes yours will have to switch off the audio guide. That’s real institutional change.",
+              "it": "Il museo che vi prende dovrà spegnere l’audioguida. Questo sì che è cambiamento istituzionale.",
+              "hy": "Ով ձեզ վերցնի, ստիպված կլինի աուդիոգիդն անջատել։ Սա է իսկական ինստիտուցիոնալ փոփոխությունը։"
             },
             "react": {
-              "en": "…Switch it off. …Yes. …A whole building, listening. …That would be something."
+              "en": "…Switch it off. …Yes. …A whole building, listening. …That would be something.",
+              "it": "…Spegnerla. …Sì. …Un intero edificio in ascolto. …Sarebbe qualcosa.",
+              "hy": "…Անջատել։ …Այո։ …Մի ամբողջ շենք, որ լսում է։ …Դա մի բան կլիներ։"
             }
           },
           {
@@ -467,10 +603,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Some go home with the people who carried them. No labels. Just a kitchen."
+              "en": "Some go home with the people who carried them. No labels. Just a kitchen.",
+              "it": "Alcuni vanno a casa con chi li ha portati. Niente didascalie. Solo una cucina.",
+              "hy": "Որոշները տուն են գնում իրենց տանողների հետ։ Առանց պիտակի։ Պարզապես խոհանոց։"
             },
             "react": {
-              "en": "…A kitchen is a good wall. …The best paintings I know are in kitchens."
+              "en": "…A kitchen is a good wall. …The best paintings I know are in kitchens.",
+              "it": "…Una cucina è una buona parete. …I quadri migliori che conosco sono in cucina.",
+              "hy": "…Խոհանոցը լավ պատ է։ …Իմ իմացած լավագույն նկարները խոհանոցներում են։"
             }
           },
           {
@@ -481,10 +621,14 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Everything ends up with a label. Even silence. Especially silence."
+              "en": "Everything ends up with a label. Even silence. Especially silence.",
+              "it": "Tutto finisce con un’etichetta. Anche il silenzio. Soprattutto il silenzio.",
+              "hy": "Ամեն ինչ վերջում պիտակ է ստանում։ Լռությունն էլ։ Հատկապես լռությունը։"
             },
             "react": {
-              "en": "…Hm. …Yes. …That’s why we keep painting. …To stay ahead of the label."
+              "en": "…Hm. …Yes. …That’s why we keep painting. …To stay ahead of the label.",
+              "it": "…Mm. …Sì. …Per questo continuiamo a dipingere. …Per stare davanti all’etichetta.",
+              "hy": "…Հմ։ …Այո։ …Դրա համար էլ շարունակում ենք նկարել։ …Որ պիտակից առաջ լինենք։"
             }
           },
           {
@@ -495,17 +639,23 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "That’s the third coffee you’ve poured instead of answering."
+              "en": "That’s the third coffee you’ve poured instead of answering.",
+              "it": "È il terzo caffè che versate invece di rispondere.",
+              "hy": "Պատասխանելու փոխարեն երրորդ սուրճն եք լցնում։"
             },
             "react": {
-              "en": "…Fourth. …The answer is: drink it. …Slowly."
+              "en": "…Fourth. …The answer is: drink it. …Slowly.",
+              "it": "…Il quarto. …La risposta è: bevetelo. …Piano.",
+              "hy": "…Չորրորդ։ …Պատասխանը սա է՝ խմեք։ …Կամաց։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "…People ask us what it means. …We say: look. …They look. …They stop asking. …And people ask the walkers? …What it means?"
+          "en": "…People ask us what it means. …We say: look. …They look. …They stop asking. …And people ask the walkers? …What it means?",
+          "it": "…Ci chiedono cosa significa. …Diciamo: guardate. …Guardano. …Smettono di chiedere. …E a chi cammina? …Cosa significa?",
+          "hy": "…Մեզ հարցնում են՝ ի՞նչ է նշանակում։ …Ասում ենք՝ նայեք։ …Նայում են։ …Դադարում են հարցնել։ …Իսկ քայլողների՞ն։ …Ի՞նչ է նշանակում։"
         },
         "replies": [
           {
@@ -515,10 +665,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Where the Pietà is, mostly. We point them here."
+              "en": "Where the Pietà is, mostly. We point them here.",
+              "it": "Soprattutto dov’è la Pietà. Li mandiamo qui.",
+              "hy": "Հիմնականում՝ որտե՞ղ է Պիետան։ Այստեղ ենք ուղարկում։"
             },
             "react": {
-              "en": "…Good. …They come in. …Look. …Leave quieter. …Thank you."
+              "en": "…Good. …They come in. …Look. …Leave quieter. …Thank you.",
+              "it": "…Bene. …Entrano. …Guardano. …Escono più silenziosi. …Grazie.",
+              "hy": "…Լավ է։ …Մտնում են։ …Նայում։ …Լուռ դուրս գալիս։ …Շնորհակալ եմ։"
             }
           },
           {
@@ -529,10 +683,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "They ask what it means. We hand them a unit. They stop asking."
+              "en": "They ask what it means. We hand them a unit. They stop asking.",
+              "it": "Chiedono cosa significa. Gli diamo un elemento. Smettono di chiedere.",
+              "hy": "Հարցնում են՝ ի՞նչ է նշանակում։ Միավոր ենք տալիս։ Դադարում են հարցնել։"
             },
             "react": {
-              "en": "…Hm. …Weight instead of words. …We’re closer than we thought."
+              "en": "…Hm. …Weight instead of words. …We’re closer than we thought.",
+              "it": "…Mm. …Peso invece di parole. …Siamo più vicini di quanto pensassimo.",
+              "hy": "…Հմ։ …Կշիռ՝ բառերի փոխարեն։ …Ավելի մոտ ենք, քան կարծում էինք։"
             }
           },
           {
@@ -543,10 +701,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "They ask what a unit costs. Nobody has ever asked what silence costs."
+              "en": "They ask what a unit costs. Nobody has ever asked what silence costs.",
+              "it": "Chiedono quanto costa un elemento. Nessuno ha mai chiesto quanto costa il silenzio.",
+              "hy": "Հարցնում են՝ միավորն ինչ արժե։ Ոչ ոք երբեք չի հարցրել՝ լռությունն ինչ արժե։"
             },
             "react": {
-              "en": "…Silence costs time. …Everyone can afford it. …Almost nobody pays."
+              "en": "…Silence costs time. …Everyone can afford it. …Almost nobody pays.",
+              "it": "…Il silenzio costa tempo. …Tutti possono permetterselo. …Quasi nessuno paga.",
+              "hy": "…Լռությունն արժե ժամանակ։ …Բոլորին է հասու։ …Գրեթե ոչ ոք չի վճարում։"
             }
           }
         ]
@@ -556,7 +718,9 @@
       "move": "provoke",
       "even": {
         "they": {
-          "en": "…A question. For everyone. …Do labels silence a work? …Or does a work need a few words to be heard? …Your walk: …words, or no words?"
+          "en": "…A question. For everyone. …Do labels silence a work? …Or does a work need a few words to be heard? …Your walk: …words, or no words?",
+          "it": "…Una domanda. Per tutti. …Le didascalie zittiscono un’opera? …O le servono due parole per farsi sentire? …La vostra passeggiata: …parole o niente?",
+          "hy": "…Մի հարց։ Բոլորին։ …Պիտակները լռեցնո՞ւմ են գործը։ …Թե՞ գործին մի քանի բառ է պետք, որ լսվի։ …Ձեր զբոսանքը՝ …բառերո՞վ, թե՞ առանց։"
         },
         "replies": [
           {
@@ -567,10 +731,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Our walk is a label that moves. It points at the city and says: look there."
+              "en": "Our walk is a label that moves. It points at the city and says: look there.",
+              "it": "La nostra passeggiata è una didascalia che si muove. Indica la città e dice: guarda là.",
+              "hy": "Մեր զբոսանքը շարժվող պիտակ է։ Ցույց է տալիս քաղաքն ու ասում՝ նայիր այնտեղ։"
             },
             "react": {
-              "en": "…A moving label. …Pointing away from itself. …A good label. …Rare."
+              "en": "…A moving label. …Pointing away from itself. …A good label. …Rare.",
+              "it": "…Una didascalia mobile. …Che indica lontano da sé. …Buona. …Rara.",
+              "hy": "…Շարժվող պիտակ։ …Որ ինքն իրենից հեռու է ցույց տալիս։ …Լավ պիտակ։ …Հազվագյուտ։"
             }
           },
           {
@@ -581,10 +749,14 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Some words. Otherwise people think a four-metre painting is a very big rug."
+              "en": "Some words. Otherwise people think a four-metre painting is a very big rug.",
+              "it": "Qualche parola. Se no la gente scambia un dipinto di quattro metri per un tappeto enorme.",
+              "hy": "Մի քանի բառ։ Թե չէ մարդիկ չորս մետրանոց նկարը շատ մեծ գորգ կկարծեն։"
             },
             "react": {
-              "en": "…Hm. …A rug is not an insult. …Rugs are honest. …But no."
+              "en": "…Hm. …A rug is not an insult. …Rugs are honest. …But no.",
+              "it": "…Mm. …Un tappeto non è un insulto. …I tappeti sono onesti. …Ma no.",
+              "hy": "…Հմ։ …Գորգը վիրավորանք չէ։ …Գորգերն ազնիվ են։ …Բայց ոչ։"
             }
           },
           {
@@ -594,20 +766,28 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Our students sat in your rooms for an hour without a word. First time all year."
+              "en": "Our students sat in your rooms for an hour without a word. First time all year.",
+              "it": "I nostri studenti sono stati un’ora nelle vostre sale senza una parola. Prima volta quest’anno.",
+              "hy": "Մեր ուսանողները մեկ ժամ ձեր սրահներում անցկացրին՝ առանց մի բառի։ Այս տարի առաջին անգամ։"
             },
             "react": {
-              "en": "…An hour. …Quiet students. …That is the work. …Not mine. …Theirs."
+              "en": "…An hour. …Quiet students. …That is the work. …Not mine. …Theirs.",
+              "it": "…Un’ora. …Studenti silenziosi. …Quella è l’opera. …Non la mia. …La loro.",
+              "hy": "…Մեկ ժամ։ …Լուռ ուսանողներ։ …Դա է գործը։ …Ոչ թե իմը։ …Իրենցը։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "…Labels claim authority. …The painting answers with… cloth. …Time. …Being close. …Not words. …You walk with words. …Many words. …So many."
+          "en": "…Labels claim authority. …The painting answers with… cloth. …Time. …Being close. …Not words. …You walk with words. …Many words. …So many.",
+          "it": "…Le didascalie rivendicano autorità. …Il dipinto risponde con… stoffa. …Tempo. …Vicinanza. …Non parole. …Voi camminate con le parole. …Tante parole. …Tantissime.",
+          "hy": "…Պիտակները հեղինակություն են պահանջում։ …Նկարը պատասխանում է… կտորով։ …Ժամանակով։ …Մոտ լինելով։ …Ոչ բառերով։ …Դուք բառերով եք քայլում։ …Շատ բառերով։ …Այնքա՜ն շատ։"
         },
         "tell": {
-          "en": "The pause before each sentence is now longer than the sentence."
+          "en": "The pause before each sentence is now longer than the sentence.",
+          "it": "La pausa prima di ogni frase ormai è più lunga della frase.",
+          "hy": "Ամեն նախադասությունից առաջ դադարն արդեն նախադասությունից երկար է։"
         },
         "replies": [
           {
@@ -618,10 +798,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Honestly? We talk because we’re nervous. Steering a Cross through Venice is nerve-racking."
+              "en": "Honestly? We talk because we’re nervous. Steering a Cross through Venice is nerve-racking.",
+              "it": "Sinceramente? Parliamo perché siamo nervosi. Guidare una Croce per Venezia è snervante.",
+              "hy": "Ուզո՞ւմ եք անկեղծ։ Խոսում ենք, որովհետև լարված ենք։ Խաչը Վենետիկով տանելը նյարդեր է ուտում։"
             },
             "react": {
-              "en": "…Nervous. …Yes. …Silence is nerves too. …Just with better posture."
+              "en": "…Nervous. …Yes. …Silence is nerves too. …Just with better posture.",
+              "it": "…Nervosi. …Sì. …Anche il silenzio è nervi. …Solo con una postura migliore.",
+              "hy": "…Լարված։ …Այո։ …Լռությունն էլ է նյարդեր։ …Պարզապես ավելի լավ կեցվածքով։"
             }
           },
           {
@@ -631,10 +815,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "A collector stood in your rooms an hour and never asked the price. They said it was a first."
+              "en": "A collector stood in your rooms an hour and never asked the price. They said it was a first.",
+              "it": "Un collezionista è stato un’ora nelle vostre sale senza chiedere il prezzo. Dice che è la prima volta.",
+              "hy": "Մի կոլեկցիոներ մեկ ժամ ձեր սրահներում էր ու գինը չհարցրեց։ Ասաց՝ առաջին անգամ է։"
             },
             "react": {
-              "en": "…An hour. …Good. …A price is a label too. …It can wait."
+              "en": "…An hour. …Good. …A price is a label too. …It can wait.",
+              "it": "…Un’ora. …Bene. …Anche un prezzo è una didascalia. …Può aspettare.",
+              "hy": "…Մեկ ժամ։ …Լավ է։ …Գինն էլ է պիտակ։ …Կարող է սպասել։"
             }
           },
           {
@@ -645,10 +833,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Words are free. Four-metre canvases aren’t. We use what we can carry."
+              "en": "Words are free. Four-metre canvases aren’t. We use what we can carry.",
+              "it": "Le parole sono gratis. Le tele di quattro metri no. Usiamo ciò che si porta.",
+              "hy": "Բառերն անվճար են։ Չորսմետրանոց կտավները՝ ոչ։ Օգտագործում ենք այն, ինչ տանում ենք։"
             },
             "react": {
-              "en": "…Hm. …Carry less. …Look more."
+              "en": "…Hm. …Carry less. …Look more.",
+              "it": "…Mm. …Portate meno. …Guardate di più.",
+              "hy": "…Հմ։ …Քիչ տարեք։ …Շատ նայեք։"
             }
           },
           {
@@ -659,17 +851,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "That pause was longer than our walk."
+              "en": "That pause was longer than our walk.",
+              "it": "Quella pausa è durata più della passeggiata.",
+              "hy": "Այդ դադարը մեր զբոսանքից երկար էր։"
             },
             "react": {
-              "en": "…Then we both… …took our time. …Good."
+              "en": "…Then we both… …took our time. …Good.",
+              "it": "…Allora ce la siamo… …presa comoda. …Bene.",
+              "hy": "…Ուրեմն երկուսս էլ… …չշտապեցինք։ …Լավ է։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "…Let’s ask them. …Who here read a label today? …Ah. Many. …And who stood ten minutes in front of one painting? …Fewer. …Sweet."
+          "en": "…Let’s ask them. …Who here read a label today? …Ah. Many. …And who stood ten minutes in front of one painting? …Fewer. …Sweet.",
+          "it": "…Chiediamolo a loro. …Chi ha letto una didascalia oggi? …Ah. Tanti. …E chi è stato dieci minuti davanti a un solo dipinto? …Meno. …Teneri.",
+          "hy": "…Հարցնենք իրենց։ …Ո՞վ է այսօր պիտակ կարդացել։ …Ա՜։ Շատերը։ …Իսկ ո՞վ է տասը րոպե կանգնել մի նկարի առաջ։ …Ավելի քիչ։ …Քնքուշ է։"
         },
         "replies": [
           {
@@ -680,10 +878,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Lovely. And who can tell us what the yellow one is about? No reading."
+              "en": "Lovely. And who can tell us what the yellow one is about? No reading.",
+              "it": "Bello. E chi sa dirci di cosa parla quello giallo? Senza leggere.",
+              "hy": "Սիրուն է։ Իսկ ո՞վ կասի՝ դեղինն ինչի՞ մասին է։ Առանց կարդալու։"
             },
             "react": {
-              "en": "…Nobody. …Good. …That’s what it’s about."
+              "en": "…Nobody. …Good. …That’s what it’s about.",
+              "it": "…Nessuno. …Bene. …Parla di questo.",
+              "hy": "…Ոչ ոք։ …Լավ է։ …Դրա մասին է։"
             }
           },
           {
@@ -694,10 +896,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Hands down, everyone. It’s a small courtyard, and the lanterns are low."
+              "en": "Hands down, everyone. It’s a small courtyard, and the lanterns are low.",
+              "it": "Giù le mani, tutti. Il cortile è piccolo, e le lanterne sono basse.",
+              "hy": "Ձեռքերն իջեցրեք, բոլորդ։ Բակը փոքր է, լապտերները՝ ցածր։"
             },
             "react": {
-              "en": "…Yes. …Mind the lanterns. …They were here first."
+              "en": "…Yes. …Mind the lanterns. …They were here first.",
+              "it": "…Sì. …Attenti alle lanterne. …Erano qui prima.",
+              "hy": "…Այո։ …Զգույշ՝ լապտերները։ …Նրանք առաջինն են եկել։"
             }
           },
           {
@@ -707,10 +913,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "A crowd that looks before it reads is every curator’s dream. Ask the one by the lions."
+              "en": "A crowd that looks before it reads is every curator’s dream. Ask the one by the lions.",
+              "it": "Un pubblico che guarda prima di leggere: il sogno di ogni curatela. Chiedete lì, vicino ai leoni.",
+              "hy": "Կարդալուց առաջ նայող ամբոխը ամեն համադրողի երազանքն է։ Հարցրեք առյուծների մոտ կանգնածին։"
             },
             "react": {
-              "en": "…The one by the stone lions read everything. …Twice. …We forgive them."
+              "en": "…The one by the stone lions read everything. …Twice. …We forgive them.",
+              "it": "…Lì vicino ai leoni di pietra hanno letto tutto. …Due volte. …Glielo perdoniamo.",
+              "hy": "…Քարե առյուծների մոտինը ամեն ինչ կարդացել է։ …Երկու անգամ։ …Ներում ենք։"
             }
           }
         ]
@@ -720,7 +930,9 @@
       "move": "confide",
       "even": {
         "they": {
-          "en": "…Between us. …The canvases are heavy. …The coffee goes cold. …Nobody reads the wall text. …I have never been happier. …Yours?"
+          "en": "…Between us. …The canvases are heavy. …The coffee goes cold. …Nobody reads the wall text. …I have never been happier. …Yours?",
+          "it": "…Tra noi. …Le tele sono pesanti. …Il caffè si fredda. …Nessuno legge il testo in sala. …Mai così felice. …E voi?",
+          "hy": "…Մեր մեջ ասած։ …Կտավները ծանր են։ …Սուրճը սառչում է։ …Ոչ ոք պատի տեքստը չի կարդում։ …Երբեք այսքան երջանիկ չեմ եղել։ …Իսկ դո՞ւք։"
         },
         "replies": [
           {
@@ -731,10 +943,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "The talking. We’d love one walk without a word. We’ve never managed it."
+              "en": "The talking. We’d love one walk without a word. We’ve never managed it.",
+              "it": "Le parole. Vorremmo una passeggiata senza una parola. Non ci siamo mai riusciti.",
+              "hy": "Խոսելը։ Կուզենայինք մի զբոսանք՝ առանց մի բառի։ Երբեք չի ստացվել։"
             },
             "react": {
-              "en": "…Try. …One bridge. …Then two. …Silence is a practice."
+              "en": "…Try. …One bridge. …Then two. …Silence is a practice.",
+              "it": "…Provate. …Un ponte. …Poi due. …Il silenzio è una pratica.",
+              "hy": "…Փորձեք։ …Մեկ կամուրջ։ …Հետո երկու։ …Լռությունը պրակտիկա է։"
             }
           },
           {
@@ -745,10 +961,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Going home to a studio where nobody’s quiet. It feels so unambitious."
+              "en": "Going home to a studio where nobody’s quiet. It feels so unambitious.",
+              "it": "Tornare in uno studio dove nessuno sta zitto. Sembra così poco ambizioso.",
+              "hy": "Վերադառնալ արվեստանոց, որտեղ ոչ ոք չի լռում։ Այնքան անհավակնոտ է թվում։"
             },
             "react": {
-              "en": "…Ha. …Come here. …Sit. …We’ll be unambitious together."
+              "en": "…Ha. …Come here. …Sit. …We’ll be unambitious together.",
+              "it": "…Ah. …Venite qui. …Sedetevi. …Saremo poco ambiziosi insieme.",
+              "hy": "…Հա։ …Եկեք այստեղ։ …Նստեք։ …Միասին անհավակնոտ կլինենք։"
             }
           },
           {
@@ -758,20 +978,28 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "There’s no worst part. It’s art, not a silent retreat."
+              "en": "There’s no worst part. It’s art, not a silent retreat.",
+              "it": "Non c’è una parte peggiore. È arte, non un ritiro in silenzio.",
+              "hy": "Ամենավատ մաս չկա։ Արվեստ է, ոչ թե լռության ռետրիտ։"
             },
             "react": {
-              "en": "…Hm. …It is a little bit a retreat. …You’re welcome to leave."
+              "en": "…Hm. …It is a little bit a retreat. …You’re welcome to leave.",
+              "it": "…Mm. …È un po’ un ritiro. …Siete liberi di andarvene.",
+              "hy": "…Հմ։ …Մի քիչ ռետրիտ է։ …Կարող եք գնալ։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "…Off the record. …The canvases are heavy. …The coffee goes cold. …Nobody reads the wall text, and I like that. …Never happier. …Your turn."
+          "en": "…Off the record. …The canvases are heavy. …The coffee goes cold. …Nobody reads the wall text, and I like that. …Never happier. …Your turn.",
+          "it": "…Fuori verbale. …Le tele sono pesanti. …Il caffè si fredda. …Nessuno legge il testo in sala, e mi piace. …Mai così felice. …Tocca a voi.",
+          "hy": "…Մեր մեջ ասած։ …Կտավները ծանր են։ …Սուրճը սառչում է։ …Ոչ ոք պատի տեքստը չի կարդում, ու դա ինձ դուր է գալիս։ …Երբեք այսքան երջանիկ։ …Ձեր հերթն է։"
         },
         "tell": {
-          "en": "“Off the record,” they whisper. It’s the loudest thing they’ve said."
+          "en": "“Off the record,” they whisper. It’s the loudest thing they’ve said.",
+          "it": "«Fuori verbale», sussurra. È la cosa più rumorosa che abbia detto.",
+          "hy": "«Մեր մեջ ասած»,— շշնջում է։ Դա իր ասածներից ամենաբարձրն է։"
         },
         "replies": [
           {
@@ -782,10 +1010,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Not knowing if a unit will hold until we lift it. Nobody breathes."
+              "en": "Not knowing if a unit will hold until we lift it. Nobody breathes.",
+              "it": "Non sapere se un elemento regge finché non lo solleviamo. Nessuno respira.",
+              "hy": "Չիմանալ՝ միավորը կդիմանա՞, մինչև չբարձրացնենք։ Ոչ ոք չի շնչում։"
             },
             "react": {
-              "en": "…Nobody breathes. …Yes. …Lifting a canvas. …Same breath. …Same quiet."
+              "en": "…Nobody breathes. …Yes. …Lifting a canvas. …Same breath. …Same quiet.",
+              "it": "…Nessuno respira. …Sì. …Sollevare una tela. …Stesso respiro. …Stesso silenzio.",
+              "hy": "…Ոչ ոք չի շնչում։ …Այո։ …Կտավ բարձրացնելիս։ …Նույն շունչը։ …Նույն լռությունը։"
             }
           },
           {
@@ -795,10 +1027,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "The worst part? Nobody reads our wall text either. We don’t have one."
+              "en": "The worst part? Nobody reads our wall text either. We don’t have one.",
+              "it": "Il peggio? Nessuno legge nemmeno il nostro testo in sala. Non ce l’abbiamo.",
+              "hy": "Ամենավա՞տը։ Մեր պատի տեքստն էլ ոչ ոք չի կարդում։ Չունենք։"
             },
             "react": {
-              "en": "…No wall text. …Ha. …We’re jealous. …Quietly."
+              "en": "…No wall text. …Ha. …We’re jealous. …Quietly.",
+              "it": "…Niente testo in sala. …Ah. …Che invidia. …Silenziosa.",
+              "hy": "…Առանց պատի տեքստի։ …Հա։ …Նախանձում ենք։ …Լուռ։"
             }
           },
           {
@@ -809,10 +1045,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "We’ll never know how it feels when nobody reads your wall text. Must be peaceful."
+              "en": "We’ll never know how it feels when nobody reads your wall text. Must be peaceful.",
+              "it": "Non sapremo mai cosa si prova quando nessuno legge il tuo testo in sala. Dev’essere rilassante.",
+              "hy": "Երբեք չենք իմանա, թե ինչ է, երբ ոչ ոք քո պատի տեքստը չի կարդում։ Երևի խաղաղ է։"
             },
             "react": {
-              "en": "…It is. …You should try. …Start by not writing one."
+              "en": "…It is. …You should try. …Start by not writing one.",
+              "it": "…Lo è. …Dovreste provare. …Cominciate col non scriverne uno.",
+              "hy": "…Այո։ …Փորձեք։ …Սկսեք նրանից, որ չգրեք։"
             }
           },
           {
@@ -823,17 +1063,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You whispered “off the record”, and everyone leaned in."
+              "en": "You whispered “off the record”, and everyone leaned in.",
+              "it": "Avete sussurrato «fuori verbale», e tutti si sono sporti in avanti.",
+              "hy": "Շշնջացիք «մեր մեջ ասած», ու բոլորն առաջ թեքվեցին։"
             },
             "react": {
-              "en": "…Yes. …That’s how silence works. …You lean in. …Now you understand."
+              "en": "…Yes. …That’s how silence works. …You lean in. …Now you understand.",
+              "it": "…Sì. …Il silenzio funziona così. …Ci si sporge. …Ora avete capito.",
+              "hy": "…Այո։ …Լռությունն այդպես է աշխատում։ …Թեքվում ես։ …Հիմա հասկացաք։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "…Since we are friends. …The canvases are heavy, …the coffee is cold, …and everyone is HERE. Quiet. …And you, walkers? …So much noise. …Isn’t it lonely?"
+          "en": "…Since we are friends. …The canvases are heavy, …the coffee is cold, …and everyone is HERE. Quiet. …And you, walkers? …So much noise. …Isn’t it lonely?",
+          "it": "…Visto che siamo amici. …Le tele sono pesanti, …il caffè è freddo, …e sono tutti QUI. In silenzio. …E voi che camminate? …Quanto rumore. …Non vi sentite soli?",
+          "hy": "…Քանի որ ընկերներ ենք։ …Կտավները ծանր են, …սուրճը սառն է, …ու բոլորն ԱՅՍՏԵՂ են։ Լուռ։ …Իսկ դուք, քայլողնե՞ր։ …Այնքան աղմուկ։ …Միայնակ չե՞ք։"
         },
         "replies": [
           {
@@ -844,10 +1090,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Never. On the last bridge home, everyone goes quiet. It’s our favourite part."
+              "en": "Never. On the last bridge home, everyone goes quiet. It’s our favourite part.",
+              "it": "Mai. Sull’ultimo ponte verso casa stanno tutti zitti. È la nostra parte preferita.",
+              "hy": "Երբեք։ Տուն տանող վերջին կամրջին բոլորը լռում են։ Մեր սիրելի մասն է։"
             },
             "react": {
-              "en": "…The last bridge. …Yes. …That is a painting. …Keep it."
+              "en": "…The last bridge. …Yes. …That is a painting. …Keep it.",
+              "it": "…L’ultimo ponte. …Sì. …Quello è un dipinto. …Tenetevelo.",
+              "hy": "…Վերջին կամուրջը։ …Այո։ …Դա նկար է։ …Պահեք։"
             }
           },
           {
@@ -857,10 +1107,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Lonely? A collector walked the whole route with us yesterday. Didn’t say a word."
+              "en": "Lonely? A collector walked the whole route with us yesterday. Didn’t say a word.",
+              "it": "Soli? Ieri un collezionista ha fatto tutto il percorso con noi. Senza dire una parola.",
+              "hy": "Միայնա՞կ։ Երեկ մի կոլեկցիոներ ամբողջ երթուղին մեզ հետ քայլեց։ Ոչ մի բառ չասաց։"
             },
             "react": {
-              "en": "…A good collector. …Bring them. …Coffee."
+              "en": "…A good collector. …Bring them. …Coffee.",
+              "it": "…Un buon collezionista. …Portatelo qui. …Caffè.",
+              "hy": "…Լավ կոլեկցիոներ է։ …Բերեք։ …Սուրճ։"
             }
           },
           {
@@ -871,10 +1125,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Lonely’s fine. At least nobody has to stand still ten minutes to see us."
+              "en": "Lonely’s fine. At least nobody has to stand still ten minutes to see us.",
+              "it": "La solitudine va bene. Almeno nessuno deve stare fermo dieci minuti per vederci.",
+              "hy": "Միայնակ լինելը լավ է։ Գոնե ոչ ոք ստիպված չէ տասը րոպե կանգնել՝ մեզ տեսնելու։"
             },
             "react": {
-              "en": "…That is… …not a boast. …Is it? …Hm. …Stand still. …See."
+              "en": "…That is… …not a boast. …Is it? …Hm. …Stand still. …See.",
+              "it": "…Questo… …non è un vanto. …O sì? …Mm. …State fermi. …Guardate.",
+              "hy": "…Դա… …պարծանք չէ։ …Թե՞ է։ …Հմ։ …Կանգ առեք։ …Տեսեք։"
             }
           }
         ]
@@ -883,22 +1141,34 @@
   ],
   "end": {
     "both": {
-      "en": "The crowd follows the Cross and they follow the crowd, without a word. A card for Aram, almost blank: “Our curator.”"
+      "en": "The crowd follows the Cross and they follow the crowd, without a word. A card for Aram, almost blank: “Our curator.”",
+      "it": "La folla segue la Croce e l’Etiopia segue la folla, senza una parola. Un biglietto per Aram, quasi bianco: «La nostra curatela.»",
+      "hy": "Ամբոխը հետևում է Խաչին, իսկ նա՝ ամբոխին, առանց մի բառի։ Մի գրեթե դատարկ այցեքարտ Արամի համար՝ «Մեր համադրողը»։"
     },
     "friends": {
-      "en": "The crowd drifts back into the courtyard. They don’t. They pour you a coffee and say nothing, kindly."
+      "en": "The crowd drifts back into the courtyard. They don’t. They pour you a coffee and say nothing, kindly.",
+      "it": "La folla torna pian piano nel cortile. L’Etiopia no. Vi versa un caffè e non dice niente, con gentilezza.",
+      "hy": "Ամբոխը կամաց վերադառնում է բակ։ Նա՝ ոչ։ Ձեզ սուրճ է լցնում ու ոչինչ չի ասում՝ բարությամբ։"
     },
     "room": {
-      "en": "The crowd is yours. They watch it go and say nothing. This time, it doesn’t sound like praise."
+      "en": "The crowd is yours. They watch it go and say nothing. This time, it doesn’t sound like praise.",
+      "it": "La folla è vostra. L’Etiopia la guarda andare e non dice niente. Stavolta non sembra un complimento.",
+      "hy": "Ամբոխը ձերն է։ Նա նայում է նրա ետևից ու ոչինչ չի ասում։ Այս անգամ դա գովասանք չի թվում։"
     },
     "cold": {
-      "en": "A very long pause. Then the carved door closes. You’ve made a rival who will never, ever mention you."
+      "en": "A very long pause. Then the carved door closes. You’ve made a rival who will never, ever mention you.",
+      "it": "Una pausa lunghissima. Poi la porta intagliata si chiude. Ora avete una rivalità che non vi nominerà mai, mai più.",
+      "hy": "Շատ երկար դադար։ Հետո փորագիր դուռը փակվում է։ Դուք մրցակից ձեռք բերեցիք, որ երբեք, երբեք ձեր անունը չի տա։"
     },
     "lost": {
-      "en": "The yellow canvas catches the light. All twelve go in and stand before it, silent. Nobody reads a label."
+      "en": "The yellow canvas catches the light. All twelve go in and stand before it, silent. Nobody reads a label.",
+      "it": "La tela gialla prende la luce. Tutti e dodici entrano e si fermano davanti a lei, in silenzio. Nessuno legge una didascalia.",
+      "hy": "Դեղին կտավը լույս է որսում։ Տասներկուսն էլ ներս են մտնում ու լուռ կանգնում նրա առաջ։ Ոչ ոք պիտակ չի կարդում։"
     },
     "draw": {
-      "en": "The bells ring over the courtyard. Everyone looks up. Nobody won, and nobody says so."
+      "en": "The bells ring over the courtyard. Everyone looks up. Nobody won, and nobody says so.",
+      "it": "Le campane suonano sopra il cortile. Tutti alzano lo sguardo. Non ha vinto nessuno, e nessuno lo dice.",
+      "hy": "Բակի վրա զանգերը հնչում են։ Բոլորը գլուխները բարձրացնում են։ Ոչ ոք չհաղթեց, ու ոչ ոք դա չի ասում։"
     }
   }
 }

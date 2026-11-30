@@ -4,7 +4,7 @@
 
 ## 2026-11-30 — THE STUDIO: every pavilion talks back, money bites, Venice grumbles
 
-- **Duels everywhere**: 45 Giardini and Arsenale pavilions now have a battle of wits in front of their own
+- **Duels everywhere**: all 81 pavilions that aren’t quiet (45 Giardini and Arsenale, 36 round the city) now have a battle of wits in front of their own
   animated paper-cutout scene (`game/pavilions/duels/`, `game/scenes/`), each played thousands of times by
   `npm run game:sim` until "Balanced.". The pavilion card adds what the curator says, and our own aside on it.
 - **Money can run out**: €34,000 to start, Tony's daily stipend follows his mood, three days below zero and

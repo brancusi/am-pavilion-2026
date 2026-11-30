@@ -2,279 +2,279 @@
   "id": "georgia",
   "version": 2,
   "note": "Mythic, courteous ship’s captains reading a cipher aloud: crew, never group show; vessel, palimpsest, fleece; fond of lists. Rattled, they retell the Argonauts from Iolcus, list the seventeen and say ‘palimpsest’ twice. Jokes stay on the Argo, the three scripts, the crew of seventeen and the sourceless sound; never government, politics or neighbours.",
-  "where": { "en": "Outside the Georgian Pavilion, in Calle Lunga San Barnaba" },
-  "intro": { "en": "the Georgian Pavilion’s curators" },
+  "where": { "en": "Outside the Georgian Pavilion, in Calle Lunga San Barnaba", "it": "Davanti al Padiglione Georgia, in Calle Lunga San Barnaba", "hy": "Վրաստանի տաղավարի դիմաց՝ Կալլե Լունգա Սան Բառնաբայում" },
+  "intro": { "en": "the Georgian Pavilion’s curators", "it": "chi cura il Padiglione Georgia", "hy": "Վրաստանի տաղավարի համադրողները" },
   "crowd": ["tourist","tourist","influencer","influencer","critic","critic","critic","student","student","collector","curator","curator"],
   "stages": [
     {
       "move": "welcome",
       "even": {
-        "they": { "en": "Ahoy, walkers! Welcome aboard. This palazzo is the Argo: a vessel, a caravanserai, a museum in motion. And you came on foot. Charming. A shore party." },
+        "they": { "en": "Ahoy, walkers! Welcome aboard. This palazzo is the Argo: a vessel, a caravanserai, a museum in motion. And you came on foot. Charming. A shore party.", "it": "Ohè, camminatori! Benvenuti a bordo. Questo palazzo è l’Argo: nave, caravanserraglio, museo in movimento. E voi siete venuti a piedi. Che carini. Uno sbarco.", "hy": "Ահո՜յ, քայլողներ։ Բարի գալուստ նավ։ Այս պալացցոն «Արգոն» է՝ նավ, քարավանատուն, շարժվող թանգարան։ Իսկ դուք ոտքով եք եկել։ Հմայիչ է։ Ափ իջած ջոկատ։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
-            "text": { "en": "We heard your sound from the calle and couldn’t find the speaker. We’re still looking." },
-            "react": { "en": "Nobody finds it. It has no fixed source. Like every good myth, it comes from everywhere at once." } },
+            "text": { "en": "We heard your sound from the calle and couldn’t find the speaker. We’re still looking.", "it": "Abbiamo sentito il vostro suono dalla calle e non troviamo la cassa. La stiamo ancora cercando.", "hy": "Կալլեից լսեցինք ձեր ձայնը ու բարձրախոսը չգտանք։ Դեռ փնտրում ենք։" },
+            "react": { "en": "Nobody finds it. It has no fixed source. Like every good myth, it comes from everywhere at once.", "it": "Non la trova nessuno. Non ha una fonte fissa. Come ogni buon mito, viene da ovunque insieme.", "hy": "Ոչ ոք չի գտնում։ Հաստատուն աղբյուր չունի։ Ինչպես ամեն լավ առասպել, միաժամանակ ամենուրեքից է գալիս։" } },
           { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
-            "text": { "en": "Shore party, yes. Our ship is a Cross. It doesn’t float, but it does list." },
-            "react": { "en": "A listing vessel! Very Argo. Ours listed for weeks before the opening. Seventeen crew, one hull." } },
+            "text": { "en": "Shore party, yes. Our ship is a Cross. It doesn’t float, but it does list.", "it": "Sbarco, sì. La nostra nave è una Croce. Non galleggia, ma sbanda.", "hy": "Ափ իջած, այո։ Մեր նավը Խաչ է։ Չի լողում, բայց թեքվում է։" },
+            "react": { "en": "A listing vessel! Very Argo. Ours listed for weeks before the opening. Seventeen crew, one hull.", "it": "Che sbanda! Molto Argo. La nostra ha sbandato per settimane prima dell’apertura. Diciassette a bordo, uno scafo.", "hy": "Թեքվող նա՜վ։ Շատ «Արգո» է։ Մերը բացումից առաջ շաբաթներով թեքված էր։ Տասնյոթ անձնակազմ, մեկ իրան։" } },
           { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
-            "text": { "en": "We’re not aboard. We’re in a calle." },
-            "react": { "en": "Everything is aboard, friend. The calle too. You just haven’t noticed the swell." } }
+            "text": { "en": "We’re not aboard. We’re in a calle.", "it": "Non siamo a bordo. Siamo in una calle.", "hy": "Մենք նավում չենք։ Մենք կալլեում ենք։" },
+            "react": { "en": "Everything is aboard, friend. The calle too. You just haven’t noticed the swell.", "it": "Tutto è a bordo, amici. Anche la calle. Solo che non avete notato il mare mosso.", "hy": "Ամեն ինչ նավում է, բարեկամ։ Կալլեն էլ։ Պարզապես ալեկոծությունը չեք նկատել։" } }
         ]
       }
     },
     {
       "move": "flex",
       "even": {
-        "they": { "en": "Seventeen artists, six countries, one ship. Three scripts turned into a living code. The oldest story there is. And your crew? Two artists and some students?" },
+        "they": { "en": "Seventeen artists, six countries, one ship. Three scripts turned into a living code. The oldest story there is. And your crew? Two artists and some students?", "it": "Diciassette artisti, sei paesi, una nave. Tre alfabeti trasformati in un codice vivo. La storia più antica che ci sia. E il vostro equipaggio? Due artisti e qualche studente?", "hy": "Տասնյոթ արվեստագետ, վեց երկիր, մեկ նավ։ Երեք գիր՝ վերածված կենդանի ծածկագրի։ Ամենահին պատմությունը։ Իսկ ձեր անձնակա՞զմը։ Երկու արվեստագետ ու մի քանի ուսանո՞ղ։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
-            "text": { "en": "A crew of two is still a voyage. The Argo began as one idea and a plank." },
-            "react": { "en": "One idea and a plank. Ha. Apollonius would weep. That’s good. That goes in the logbook." } },
+            "text": { "en": "A crew of two is still a voyage. The Argo began as one idea and a plank.", "it": "Un equipaggio di due è sempre un viaggio. L’Argo è nata da un’idea e un’asse.", "hy": "Երկու հոգանոց անձնակազմն էլ է ճամփորդություն։ «Արգոն» սկսվեց մի գաղափարից ու տախտակից։" },
+            "react": { "en": "One idea and a plank. Ha. Apollonius would weep. That’s good. That goes in the logbook.", "it": "Un’idea e un’asse. Ah. Apollonio piangerebbe. È buona. Finisce nel diario di bordo.", "hy": "Մեկ գաղափար ու մեկ տախտակ։ Հա։ Ապոլոնիոսը լաց կլիներ։ Լավն է։ Գրում ենք նավամատյանում։" } },
           { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "Seventeen artists in one ship. Who’s steering?" },
-            "react": { "en": "Everyone steers! That’s the crossroads! The ship just goes a little… in circles. Beautifully." } },
+            "text": { "en": "Seventeen artists in one ship. Who’s steering?", "it": "Diciassette artisti su una nave. Chi tiene il timone?", "hy": "Տասնյոթ արվեստագետ մեկ նավում։ Ո՞վ է ղեկին։" },
+            "react": { "en": "Everyone steers! That’s the crossroads! The ship just goes a little… in circles. Beautifully.", "it": "Lo tengono tutti! È questo il crocevia! La nave va solo un po’… in tondo. Splendidamente.", "hy": "Բոլո՜րը։ Խաչմերուկն էլ դա է։ Պարզապես նավը մի քիչ… պտտվում է։ Գեղեցիկ է պտտվում։" } },
           { "tac": "deflect", "plays": ["student"], "rapport": 0,
-            "text": { "en": "Our students are crew too. They row with their shoulders." },
-            "react": { "en": "Rowing with shoulders. That’s an Argonaut. Every Argonaut was mostly shoulders and a song." } }
+            "text": { "en": "Our students are crew too. They row with their shoulders.", "it": "Anche i nostri studenti sono equipaggio. Remano con le spalle.", "hy": "Մեր ուսանողներն էլ են անձնակազմ։ Ուսերով են թիավարում։" },
+            "react": { "en": "Rowing with shoulders. That’s an Argonaut. Every Argonaut was mostly shoulders and a song.", "it": "Remare con le spalle. Ecco un argonauta. Ogni argonauta era quasi solo spalle e una canzone.", "hy": "Ուսերով թիավարել։ Ահա արգոնավտը։ Ամեն արգոնավտ հիմնականում ուսեր էր ու մի երգ։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They begin the myth again, from Iolcus, and get as far as the ship." },
-        "they": { "en": "Listen. From Iolcus they sailed, past the clashing rocks, to the land of the Fleece. A voyage, not a return. That’s us. And what myth is a walk? A stroll to the bakery?" },
+        "tell": { "en": "They begin the myth again, from Iolcus, and get as far as the ship.", "it": "Ricominciano il mito da capo, da Iolco, e arrivano fino alla nave.", "hy": "Առասպելը նորից սկսում են Իոլկոսից ու հասնում մինչև նավը։" },
+        "they": { "en": "Listen. From Iolcus they sailed, past the clashing rocks, to the land of the Fleece. A voyage, not a return. That’s us. And what myth is a walk? A stroll to the bakery?", "it": "Ascoltate. Da Iolco salparono, oltre le Simplegadi, fino alla terra del Vello. Un viaggio, non un ritorno. Siamo noi. E una passeggiata che mito è? Un giro dal fornaio?", "hy": "Լսեք։ Իոլկոսից նավարկեցին, բախվող ժայռերի կողքով, դեպի Գեղմի երկիրը։ Ճամփորդություն, ոչ թե վերադարձ։ Դա մենք ենք։ Իսկ զբոսանքն ի՞նչ առասպել է։ Գնալ հացի՞։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
-            "text": { "en": "A collector asked which of your seventeen is the Fleece. We didn’t know. Do you?" },
-            "react": { "en": "The Fleece is the crossing itself. Tell them that. Then tell them which artist. Privately." } },
+            "text": { "en": "A collector asked which of your seventeen is the Fleece. We didn’t know. Do you?", "it": "Un collezionista ha chiesto quale dei vostri diciassette sia il Vello. Non lo sapevamo. Voi sì?", "hy": "Մի կոլեկցիոներ հարցրեց՝ ձեր տասնյոթից ո՞րն է Գեղմը։ Չգիտեինք։ Դուք գիտե՞ք։" },
+            "react": { "en": "The Fleece is the crossing itself. Tell them that. Then tell them which artist. Privately.", "it": "Il Vello è l’attraversamento stesso. Diteglielo. Poi ditegli quale artista. In privato.", "hy": "Գեղմը հենց անցումն է։ Այդպես ասեք։ Հետո ասեք՝ որ արվեստագետը։ Առանձին։" } },
           { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
-            "text": { "en": "The bakery is very good. Left at the bridge." },
-            "react": { "en": "Left at the bridge. Ha. Every epic begins with a direction. Even that one." } },
+            "text": { "en": "The bakery is very good. Left at the bridge.", "it": "Il fornaio è ottimo. A sinistra dopo il ponte.", "hy": "Փուռը շատ լավն է։ Կամրջից հետո՝ ձախ։" },
+            "react": { "en": "Left at the bridge. Ha. Every epic begins with a direction. Even that one.", "it": "A sinistra dopo il ponte. Ah. Ogni epopea comincia con un’indicazione. Anche quella.", "hy": "Կամրջից հետո՝ ձախ։ Հա։ Ամեն էպոս սկսվում է ուղղությունից։ Այդ մեկն էլ։" } },
           { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
-            "text": { "en": "It’s a wonderful myth. Imagine what it could do with one proposition." },
-            "react": { "en": "One proposition? We have SEVENTEEN propositions in one hull. That IS the proposition." } },
+            "text": { "en": "It’s a wonderful myth. Imagine what it could do with one proposition.", "it": "È un mito meraviglioso. Pensate cosa farebbe con una tesi sola.", "hy": "Հրաշալի առասպել է։ Պատկերացրեք, ինչ կաներ մեկ թեզով։" },
+            "react": { "en": "One proposition? We have SEVENTEEN propositions in one hull. That IS the proposition.", "it": "Una tesi? Abbiamo DICIASSETTE tesi in uno scafo. È QUESTA la tesi.", "hy": "Մե՞կ թեզ։ Մենք մեկ իրանում ՏԱՍՆՅՈԹ թեզ ունենք։ ՀԵՆՑ ԴԱ է թեզը։" } },
           { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
-            "text": { "en": "You’ve started the myth again. We’re still in Iolcus." },
-            "react": { "en": "Iolcus is where it STARTS. You can’t skip Iolcus. Fine. Skip. Clashing rocks. Done." } }
+            "text": { "en": "You’ve started the myth again. We’re still in Iolcus.", "it": "Avete ricominciato il mito. Siamo ancora a Iolco.", "hy": "Առասպելը նորից սկսեցիք։ Դեռ Իոլկոսում ենք։" },
+            "react": { "en": "Iolcus is where it STARTS. You can’t skip Iolcus. Fine. Skip. Clashing rocks. Done.", "it": "Iolco è dove COMINCIA. Non si salta Iolco. Va bene. Saltate. Simplegadi. Fatto.", "hy": "Իոլկոսից է ՍԿՍՎՈՒՄ։ Իոլկոսը չի կարելի բաց թողնել։ Լավ։ Բաց թողեք։ Բախվող ժայռեր։ Վերջ։" } }
         ]
       },
       "behind": {
-        "they": { "en": "See, they understand. A ship crosses seas, gathers a crew, comes home changed. A walk crosses… a campo. Lovely. A very short odyssey." },
+        "they": { "en": "See, they understand. A ship crosses seas, gathers a crew, comes home changed. A walk crosses… a campo. Lovely. A very short odyssey.", "it": "Visto, loro capiscono. Una nave attraversa i mari, raduna un equipaggio, torna cambiata. Una passeggiata attraversa… un campo. Carina. Un’odissea molto breve.", "hy": "Տեսա՞ք, նրանք հասկանում են։ Նավը ծովեր է անցնում, անձնակազմ հավաքում, փոխված վերադառնում։ Զբոսանքն անցնում է… մի կամպո։ Սիրուն է։ Շատ կարճ ոդիսական։" },
         "replies": [
           { "tac": "confess", "plays": ["student"], "rapport": 1,
-            "text": { "en": "Very short. The Cross can’t take bridges with steps, so we go the long way round." },
-            "react": { "en": "The long way round! That is the Argo’s whole route. You’re more Argonaut than you know." } },
+            "text": { "en": "Very short. The Cross can’t take bridges with steps, so we go the long way round.", "it": "Molto breve. La Croce non fa i ponti a gradini, così facciamo il giro lungo.", "hy": "Շատ կարճ։ Խաչը աստիճաններով կամուրջներից չի անցնում, դրա համար երկար ճանապարհով ենք գնում։" },
+            "react": { "en": "The long way round! That is the Argo’s whole route. You’re more Argonaut than you know.", "it": "Il giro lungo! È tutta la rotta dell’Argo. Siete più argonauti di quanto pensiate.", "hy": "Երկար ճանապարհո՜վ։ Դա «Արգոյի» ամբողջ երթուղին է։ Դուք ավելի արգոնավտ եք, քան կարծում եք։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "Short. But we’re home for dinner. Odysseus wasn’t." },
-            "react": { "en": "Wrong myth! Same sea, wrong myth. But yes. Dinner is a perfectly good Fleece." } },
+            "text": { "en": "Short. But we’re home for dinner. Odysseus wasn’t.", "it": "Breve. Ma a cena siamo a casa. Ulisse no.", "hy": "Կարճ է։ Բայց ընթրիքին տանն ենք։ Ոդիսևսը տանը չէր։" },
+            "react": { "en": "Wrong myth! Same sea, wrong myth. But yes. Dinner is a perfectly good Fleece.", "it": "Mito sbagliato! Stesso mare, mito sbagliato. Ma sì. Anche la cena è un ottimo Vello.", "hy": "Սխալ առասպել է։ Նույն ծովը, սխալ առասպել։ Բայց այո։ Ընթրիքն էլ լավ Գեղմ է։" } },
           { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
-            "text": { "en": "If your walls fail to divide, where does one work end and the next begin?" },
-            "react": { "en": "In the next one. A palimpsest. Everything overwrites everything. Kindly." } }
+            "text": { "en": "If your walls fail to divide, where does one work end and the next begin?", "it": "Se i vostri muri non riescono a dividere, dove finisce un’opera e comincia l’altra?", "hy": "Եթե ձեր պատերը չեն կարողանում բաժանել, որտե՞ղ է մի գործն ավարտվում ու մյուսը սկսվում։" },
+            "react": { "en": "In the next one. A palimpsest. Everything overwrites everything. Kindly.", "it": "Nella prossima. Un palinsesto. Tutto riscrive tutto. Con gentilezza.", "hy": "Հաջորդում։ Պալիմպսեստ։ Ամեն ինչ ամեն ինչի վրա է գրվում։ Բարությամբ։" } }
         ]
       }
     },
     {
       "move": "jab",
       "even": {
-        "they": { "en": "We admire your Cross. A mast with no ship! Very bold. But where is your Fleece? Every voyage needs something golden at the end." },
+        "they": { "en": "We admire your Cross. A mast with no ship! Very bold. But where is your Fleece? Every voyage needs something golden at the end.", "it": "Ammiriamo la vostra Croce. Un albero maestro senza nave! Molto audace. Ma dov’è il vostro Vello? Ogni viaggio ha bisogno di qualcosa d’oro alla fine.", "hy": "Հիանում ենք ձեր Խաչով։ Կայմ՝ առանց նավի։ Շատ համարձակ է։ Բայց ո՞ւր է ձեր Գեղմը։ Ամեն ճամփորդության վերջում ոսկե մի բան է պետք։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "Your golden hulls are the Fleece. We saw them and forgot the rest of the calle." },
-            "react": { "en": "The hulls! They sway, gently, like boats at anchor waiting for a crew. You, perhaps." } },
+            "text": { "en": "Your golden hulls are the Fleece. We saw them and forgot the rest of the calle.", "it": "I vostri scafi dorati sono il Vello. Li abbiamo visti e ci siamo scordati il resto della calle.", "hy": "Ձեր ոսկե իրաններն են Գեղմը։ Տեսանք ու մոռացանք կալլեի մնացած մասը։" },
+            "react": { "en": "The hulls! They sway, gently, like boats at anchor waiting for a crew. You, perhaps.", "it": "Gli scafi! Ondeggiano, piano, come barche all’ancora in attesa di un equipaggio. Voi, magari.", "hy": "Իրաննե՜րը։ Կամաց օրորվում են, ինչպես խարսխված նավակներ՝ անձնակազմի սպասելիս։ Գուցե ձեզ։" } },
           { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "Our Fleece is a crowd. Yours is a myth that needs a wall text to sail." },
-            "react": { "en": "Every myth needs a wall text. Homer had one. Very long. People still read it." } },
+            "text": { "en": "Our Fleece is a crowd. Yours is a myth that needs a wall text to sail.", "it": "Il nostro Vello è una folla. Il vostro è un mito che senza testo in sala non salpa.", "hy": "Մեր Գեղմն ամբոխն է։ Ձերն առասպել է, որ առանց պատի տեքստի չի նավարկում։" },
+            "react": { "en": "Every myth needs a wall text. Homer had one. Very long. People still read it.", "it": "Ogni mito ha bisogno di un testo in sala. Omero ne aveva uno. Lunghissimo. Lo leggono ancora.", "hy": "Ամեն առասպելի պատի տեքստ է պետք։ Հոմերոսն էլ ուներ։ Շատ երկար։ Մինչև հիմա կարդում են։" } },
           { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
-            "text": { "en": "Our Fleece is plaster. It just hasn’t been painted gold yet." },
-            "react": { "en": "Ha. A plaster Fleece. Gild it tonight and sail at dawn." } }
+            "text": { "en": "Our Fleece is plaster. It just hasn’t been painted gold yet.", "it": "Il nostro Vello è di gesso. Solo che non l’abbiamo ancora dorato.", "hy": "Մեր Գեղմը գիպսից է։ Պարզապես դեռ ոսկեգույն չենք ներկել։" },
+            "react": { "en": "Ha. A plaster Fleece. Gild it tonight and sail at dawn.", "it": "Ah. Un Vello di gesso. Doratelo stanotte e salpate all’alba.", "hy": "Հա։ Գիպսե Գեղմ։ Այս գիշեր ոսկեզօծեք ու արշալույսին նավարկեք։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They say “palimpsest”, then, after a pause, “palimpsest” again." },
-        "they": { "en": "Three scripts layered, letter over letter: a palimpsest. A living code! Your units are one colour each. Where’s the layering? Where is the palimpsest?" },
+        "tell": { "en": "They say “palimpsest”, then, after a pause, “palimpsest” again.", "it": "Dicono «palinsesto», poi, dopo una pausa, di nuovo «palinsesto».", "hy": "Ասում են «պալիմպսեստ», հետո, մի դադարից հետո, նորից «պալիմպսեստ»։" },
+        "they": { "en": "Three scripts layered, letter over letter: a palimpsest. A living code! Your units are one colour each. Where’s the layering? Where is the palimpsest?", "it": "Tre alfabeti sovrapposti, lettera su lettera: un palinsesto. Un codice vivo! I vostri elementi hanno un colore ciascuno. Dov’è la stratificazione? Dov’è il palinsesto?", "hy": "Երեք գիր՝ իրար վրա, տառը տառի վրա՝ պալիմպսեստ։ Կենդանի ծածկագիր։ Ձեր միավորներից ամեն մեկը մեկ գույն ունի։ Ո՞ւր է շերտավորումը։ Ո՞ւր է պալիմպսեստը։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
-            "text": { "en": "Every walk overwrites the last. Same calli, new crowd. That’s a palimpsest in shoes." },
-            "react": { "en": "A palimpsest in shoes. Hm. Irritatingly good. Write it in all three scripts." } },
+            "text": { "en": "Every walk overwrites the last. Same calli, new crowd. That’s a palimpsest in shoes.", "it": "Ogni passeggiata riscrive l’ultima. Stesse calli, folla nuova. È un palinsesto con le scarpe.", "hy": "Ամեն զբոսանք վերագրում է նախորդը։ Նույն կալլեները, նոր ամբոխ։ Կոշիկներով պալիմպսեստ է։" },
+            "react": { "en": "A palimpsest in shoes. Hm. Irritatingly good. Write it in all three scripts.", "it": "Un palinsesto con le scarpe. Mm. Irritantemente buono. Scrivetelo in tutti e tre gli alfabeti.", "hy": "Կոշիկներով պալիմպսեստ։ Հըմ։ Նյարդայնացնող լավն է։ Գրեք երեք գրերով էլ։" } },
           { "tac": "ask", "plays": ["student"], "rapport": 2,
-            "text": { "en": "Could you read us one line of the projected letters? Our students have tried for ten minutes." },
-            "react": { "en": "It scrambles as you read it. That is the point. Students, keep trying. The trying is the reading." } },
+            "text": { "en": "Could you read us one line of the projected letters? Our students have tried for ten minutes.", "it": "Ci leggete una riga delle lettere proiettate? I nostri studenti ci provano da dieci minuti.", "hy": "Պրոյեկտված տառերից մի տող կկարդա՞ք մեզ համար։ Մեր ուսանողները տասը րոպե է՝ փորձում են։" },
+            "react": { "en": "It scrambles as you read it. That is the point. Students, keep trying. The trying is the reading.", "it": "Si rimescola mentre la leggi. È questo il punto. Studenti, insistete. Provarci è leggere.", "hy": "Կարդալիս խառնվում է։ Իմաստը դա է։ Ուսանողներ, շարունակեք։ Փորձելն էլ կարդալ է։" } },
           { "tac": "quip", "plays": ["tourist"], "rapport": -1,
-            "text": { "en": "We have layers. Plaster, sweat, rain, plaster again." },
-            "react": { "en": "That’s… a palimpsest. A damp one. But a palimpsest. Fine." } },
+            "text": { "en": "We have layers. Plaster, sweat, rain, plaster again.", "it": "Noi abbiamo strati. Gesso, sudore, pioggia, di nuovo gesso.", "hy": "Մենք շերտեր ունենք։ Գիպս, քրտինք, անձրև, նորից գիպս։" },
+            "react": { "en": "That’s… a palimpsest. A damp one. But a palimpsest. Fine.", "it": "Questo è… un palinsesto. Umido. Ma un palinsesto. Va bene.", "hy": "Դա… պալիմպսեստ է։ Խոնավ։ Բայց պալիմպսեստ։ Լավ։" } },
           { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
-            "text": { "en": "You’ve said palimpsest twice. Is that a palimpsest?" },
-            "react": { "en": "Saying it twice overwrites the first. That IS a palimpsest. Thank you for proving it." } }
+            "text": { "en": "You’ve said palimpsest twice. Is that a palimpsest?", "it": "Avete detto palinsesto due volte. È un palinsesto?", "hy": "Երկու անգամ «պալիմպսեստ» ասացիք։ Դա պալիմպսե՞ստ է։" },
+            "react": { "en": "Saying it twice overwrites the first. That IS a palimpsest. Thank you for proving it.", "it": "Dirlo due volte riscrive la prima. È UN palinsesto. Grazie di averlo dimostrato.", "hy": "Երկրորդ անգամն առաջինի վրա է գրվում։ ՀԵՆՑ պալիմպսեստ է։ Շնորհակալ եմ, որ ապացուցեցիք։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Everyone’s nodding. A ship is a world: cabins, crew, cargo, a destination. A walk is a nice afternoon with a long thing. And then home for tea." },
+        "they": { "en": "Everyone’s nodding. A ship is a world: cabins, crew, cargo, a destination. A walk is a nice afternoon with a long thing. And then home for tea.", "it": "Annuiscono tutti. Una nave è un mondo: cabine, equipaggio, carico, una meta. Una passeggiata è un bel pomeriggio con una cosa lunga. E poi a casa per il tè.", "hy": "Բոլորը գլխով են անում։ Նավն աշխարհ է՝ նավախցեր, անձնակազմ, բեռ, նպատակակետ։ Զբոսանքը հաճելի կեսօր է մի երկար բանի հետ։ Հետո՝ տուն, թեյի։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Some afternoons the students forget the route and we follow them. That’s our navigation." },
-            "react": { "en": "Navigation by crew! That’s the Argo. Nobody on that ship knew the route either. They just sang." } },
+            "text": { "en": "Some afternoons the students forget the route and we follow them. That’s our navigation.", "it": "Certi pomeriggi gli studenti si scordano il percorso e li seguiamo noi. È la nostra navigazione.", "hy": "Որոշ կեսօրերի ուսանողները մոռանում են երթուղին, ու մենք նրանց ենք հետևում։ Դա է մեր նավարկությունը։" },
+            "react": { "en": "Navigation by crew! That’s the Argo. Nobody on that ship knew the route either. They just sang.", "it": "Navigazione a equipaggio! È l’Argo. Nemmeno su quella nave sapevano la rotta. Cantavano e basta.", "hy": "Նավարկություն՝ անձնակազմով։ Դա «Արգոն» է։ Այդ նավում էլ ոչ ոք երթուղին չգիտեր։ Պարզապես երգում էին։" } },
           { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "Seventeen cabins. Very comfortable. Hardly any sea." },
-            "react": { "en": "Hardly any sea? This is VENICE. The sea is in the cellar. Check the cellar." } },
+            "text": { "en": "Seventeen cabins. Very comfortable. Hardly any sea.", "it": "Diciassette cabine. Comodissime. Pochissimo mare.", "hy": "Տասնյոթ նավախուց։ Շատ հարմարավետ։ Ծով համարյա չկա։" },
+            "react": { "en": "Hardly any sea? This is VENICE. The sea is in the cellar. Check the cellar.", "it": "Pochissimo mare? Siamo a VENEZIA. Il mare è in cantina. Controllate la cantina.", "hy": "Ծով չկա՞։ Սա ՎԵՆԵՏԻԿՆ է։ Ծովը նկուղում է։ Նկուղը ստուգեք։" } },
           { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
-            "text": { "en": "We do go home for tea. It’s our longest voyage." },
-            "react": { "en": "Tea is a fine harbour. Every crew needs one. Bring the Cross. We have a long table." } }
+            "text": { "en": "We do go home for tea. It’s our longest voyage.", "it": "Per il tè torniamo davvero. È il nostro viaggio più lungo.", "hy": "Իրոք տուն ենք գնում թեյի։ Դա մեր ամենաերկար ճամփորդությունն է։" },
+            "react": { "en": "Tea is a fine harbour. Every crew needs one. Bring the Cross. We have a long table.", "it": "Il tè è un ottimo porto. Ogni equipaggio ne ha bisogno. Portate la Croce. Abbiamo un tavolo lungo.", "hy": "Թեյը լավ նավահանգիստ է։ Ամեն անձնակազմի պետք է։ Խաչը բերեք։ Երկար սեղան ունենք։" } }
         ]
       }
     },
     {
       "move": "fish",
       "even": {
-        "they": { "en": "We want reviews beyond the home press. A crew needs a chronicler. Who writes about you? Is there an Apollonius among your friends?" },
+        "they": { "en": "We want reviews beyond the home press. A crew needs a chronicler. Who writes about you? Is there an Apollonius among your friends?", "it": "Vogliamo recensioni oltre la stampa di casa. Un equipaggio ha bisogno di un cronista. Chi scrive di voi? C’è un Apollonio tra i vostri amici?", "hy": "Գրախոսություններ ենք ուզում տեղական մամուլից դուրս։ Անձնակազմին տարեգիր է պետք։ Ձեր մասին ո՞վ է գրում։ Ձեր ընկերների մեջ Ապոլոնիոս կա՞։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
-            "text": { "en": "A curator from a big museum walked with us yesterday. They asked about your letters." },
-            "react": { "en": "Our letters travel. That’s their nature. Which museum? Send them aboard. There’s room." } },
+            "text": { "en": "A curator from a big museum walked with us yesterday. They asked about your letters.", "it": "Ieri un curatore di un grande museo ha camminato con noi. Ha chiesto delle vostre lettere.", "hy": "Երեկ մի մեծ թանգարանի համադրող մեզ հետ էր քայլում։ Ձեր տառերի մասին էր հարցնում։" },
+            "react": { "en": "Our letters travel. That’s their nature. Which museum? Send them aboard. There’s room.", "it": "Le nostre lettere viaggiano. È la loro natura. Quale museo? Mandatelo a bordo. C’è posto.", "hy": "Մեր տառերը ճամփորդում են։ Այդպիսին է նրանց բնույթը։ Ո՞ր թանգարանը։ Ուղարկեք նավ։ Տեղ կա։" } },
           { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
-            "text": { "en": "Our chronicler is a pigeon. Very loyal. Terrible spelling." },
-            "react": { "en": "Spelling is overrated. Our letters scramble on purpose. Your pigeon may be one of us." } },
+            "text": { "en": "Our chronicler is a pigeon. Very loyal. Terrible spelling.", "it": "Il nostro cronista è un piccione. Fedelissimo. Ortografia pessima.", "hy": "Մեր տարեգիրն աղավնի է։ Շատ հավատարիմ։ Սարսափելի ուղղագրություն։" },
+            "react": { "en": "Spelling is overrated. Our letters scramble on purpose. Your pigeon may be one of us.", "it": "L’ortografia è sopravvalutata. Le nostre lettere si rimescolano apposta. Il piccione è dei nostri.", "hy": "Ուղղագրությունը գերագնահատված է։ Մեր տառերը դիտմամբ են խառնվում։ Ձեր աղավնին գուցե մերոնցից է։" } },
           { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
-            "text": { "en": "A critic we know asked if seventeen artists make one show or one theme." },
-            "react": { "en": "That critic wrote a LONG essay about us. We read every word. Some twice. Painfully." } }
+            "text": { "en": "A critic we know asked if seventeen artists make one show or one theme.", "it": "Un critico che conosciamo si chiedeva se diciassette artisti fanno una mostra o un tema.", "hy": "Մեր ծանոթ քննադատը հարցնում էր՝ տասնյոթ արվեստագետը մեկ ցուցահանդե՞ս է, թե՞ մեկ թեմա։" },
+            "react": { "en": "That critic wrote a LONG essay about us. We read every word. Some twice. Painfully.", "it": "Quel critico ha scritto un saggio LUNGO su di noi. Letto tutto. Certe parti due volte. Con dolore.", "hy": "Այդ քննադատը մեր մասին ԵՐԿԱՐ էսսե գրեց։ Կարդացինք ամեն բառը։ Որոշները՝ երկու անգամ։ Ցավով։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They start listing all seventeen artists. They’re on the sixth." },
-        "they": { "en": "Seventeen crew, six countries! Painting, sound, light, sculpture, code! Each one a cabin on one ship. And who in your crew could be our chronicler? Anyone?" },
+        "tell": { "en": "They start listing all seventeen artists. They’re on the sixth.", "it": "Cominciano a elencare tutti e diciassette gli artisti. Sono al sesto.", "hy": "Սկսում են թվարկել տասնյոթ արվեստագետին էլ։ Վեցերորդին են հասել։" },
+        "they": { "en": "Seventeen crew, six countries! Painting, sound, light, sculpture, code! Each one a cabin on one ship. And who in your crew could be our chronicler? Anyone?", "it": "Diciassette d’equipaggio, sei paesi! Pittura, suono, luce, scultura, codice! Ognuno una cabina della stessa nave. E chi del vostro equipaggio ci farebbe da cronista? Qualcuno?", "hy": "Տասնյոթ անձնակազմ, վեց երկի՜ր։ Գեղանկար, ձայն, լույս, քանդակ, ծածկագիր։ Ամեն մեկը՝ մեկ նավի նավախուց։ Իսկ ձեր անձնակազմից ո՞վ կլինի մեր տարեգիրը։ Որևէ մե՞կը։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "Seventeen cabins that feel like one ship. That’s the hardest thing to curate." },
-            "react": { "en": "One ship. Not seventeen cabins. Thank you. You saw it. Nobody sees it. You saw it." } },
+            "text": { "en": "Seventeen cabins that feel like one ship. That’s the hardest thing to curate.", "it": "Diciassette cabine che sembrano una nave sola. È la cosa più difficile da curare.", "hy": "Տասնյոթ նավախուց, որ մեկ նավ են թվում։ Համադրելու ամենադժվար բանն է։" },
+            "react": { "en": "One ship. Not seventeen cabins. Thank you. You saw it. Nobody sees it. You saw it.", "it": "Una nave. Non diciassette cabine. Grazie. L’avete visto. Nessuno lo vede. Voi l’avete visto.", "hy": "Մեկ նավ։ Ոչ թե տասնյոթ նավախուց։ Շնորհակալություն։ Տեսաք։ Ոչ ոք չի տեսնում։ Դուք տեսաք։" } },
           { "tac": "confess", "plays": ["student"], "rapport": 0,
-            "text": { "en": "Our students keep a diary. It’s mostly about which calle floods." },
-            "react": { "en": "A logbook of floods! That is a chronicle. Every voyage has one. Publish it." } },
+            "text": { "en": "Our students keep a diary. It’s mostly about which calle floods.", "it": "I nostri studenti tengono un diario. Parla soprattutto di quale calle si allaga.", "hy": "Մեր ուսանողներն օրագիր են պահում։ Հիմնականում՝ թե որ կալլեն է ողողվում։" },
+            "react": { "en": "A logbook of floods! That is a chronicle. Every voyage has one. Publish it.", "it": "Un diario di bordo delle alluvioni! È una cronaca. Ogni viaggio ne ha una. Pubblicatelo.", "hy": "Ջրհեղեղների նավամատյա՜ն։ Ահա և տարեգրությունը։ Ամեն ճամփորդություն ունի։ Հրատարակեք։" } },
           { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
-            "text": { "en": "Seventeen names is a crew. Is it a voyage?" },
-            "react": { "en": "It is a VOYAGE. We are CROSSING. It says so on every wall. In three scripts." } },
+            "text": { "en": "Seventeen names is a crew. Is it a voyage?", "it": "Diciassette nomi fanno un equipaggio. Fanno un viaggio?", "hy": "Տասնյոթ անունն անձնակազմ է։ Իսկ ճամփորդությո՞ւն է։" },
+            "react": { "en": "It is a VOYAGE. We are CROSSING. It says so on every wall. In three scripts.", "it": "È un VIAGGIO. Stiamo ATTRAVERSANDO. C’è scritto su ogni muro. In tre alfabeti.", "hy": "ՃԱՄՓՈՐԴՈՒԹՅՈՒՆ է։ Մենք ԱՆՑՆՈՒՄ ենք։ Ամեն պատին գրված է։ Երեք գրով։" } },
           { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "You stopped at six. We’ll take the other eleven on trust." },
-            "react": { "en": "Trust is the crew’s first law. Seven, eight… no. Trust. Yes. Fine." } }
+            "text": { "en": "You stopped at six. We’ll take the other eleven on trust.", "it": "Vi siete fermati al sesto. Gli altri undici ve li abboniamo.", "hy": "Վեցերորդին կանգնեցիք։ Մնացած տասնմեկին կհավատանք։" },
+            "react": { "en": "Trust is the crew’s first law. Seven, eight… no. Trust. Yes. Fine.", "it": "Fiducia: prima legge dell’equipaggio. Sette, otto… no. Fiducia. Sì. Va bene.", "hy": "Վստահությունն անձնակազմի առաջին օրենքն է։ Յոթ, ութ… ոչ։ Վստահություն։ Այո։ Լավ։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Collectors ask about the hulls, critics about the scripts, students about the sound. And people who meet a walk? What do they ask you?" },
+        "they": { "en": "Collectors ask about the hulls, critics about the scripts, students about the sound. And people who meet a walk? What do they ask you?", "it": "I collezionisti chiedono degli scafi, i critici degli alfabeti, gli studenti del suono. E chi incontra una passeggiata? Cosa vi chiede?", "hy": "Կոլեկցիոներները հարցնում են իրանների, քննադատները՝ գրերի, ուսանողները՝ ձայնի մասին։ Իսկ զբոսանքի հանդիպողնե՞րը։ Ձեզ ի՞նչ են հարցնում։" },
         "replies": [
           { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
-            "text": { "en": "Whether we’re lost. We always say no. We’re always lost." },
-            "react": { "en": "Always lost, never admitting it. That’s a sailor. That’s an Argonaut. Welcome aboard." } },
+            "text": { "en": "Whether we’re lost. We always say no. We’re always lost.", "it": "Se ci siamo persi. Diciamo sempre di no. Siamo sempre persi.", "hy": "Արդյոք մոլորվել ենք։ Միշտ ասում ենք՝ ոչ։ Միշտ մոլորված ենք։" },
+            "react": { "en": "Always lost, never admitting it. That’s a sailor. That’s an Argonaut. Welcome aboard.", "it": "Sempre persi, mai ammetterlo. Questo è un marinaio. Questo è un argonauta. Benvenuti a bordo.", "hy": "Միշտ մոլորված, երբեք չխոստովանող։ Ահա նավաստին։ Ահա արգոնավտը։ Բարի գալուստ նավ։" } },
           { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
-            "text": { "en": "They ask where the ship is. We say: you’re standing on it." },
-            "react": { "en": "Ha. Standing on it. The city as the vessel. That’s ours. But fine." } },
+            "text": { "en": "They ask where the ship is. We say: you’re standing on it.", "it": "Chiedono dov’è la nave. Rispondiamo: ci state sopra.", "hy": "Հարցնում են՝ որտե՞ղ է նավը։ Ասում ենք՝ դուք դրա վրա եք կանգնած։" },
+            "react": { "en": "Ha. Standing on it. The city as the vessel. That’s ours. But fine.", "it": "Ah. Ci state sopra. La città come vascello. Quella è nostra. Ma va bene.", "hy": "Հա։ Կանգնած եք վրան։ Քաղաքը՝ որպես նավ։ Դա մերն է։ Բայց լավ։" } },
           { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
-            "text": { "en": "They ask what a unit costs. Nobody asks what a myth costs." },
-            "react": { "en": "A myth is priceless. And unsellable. The hulls, though… speak to the gallery." } }
+            "text": { "en": "They ask what a unit costs. Nobody asks what a myth costs.", "it": "Chiedono quanto costa un elemento. Nessuno chiede quanto costa un mito.", "hy": "Հարցնում են՝ միավորն ինչ արժե։ Ոչ ոք չի հարցնում՝ առասպելն ինչ արժե։" },
+            "react": { "en": "A myth is priceless. And unsellable. The hulls, though… speak to the gallery.", "it": "Un mito non ha prezzo. E non si vende. Gli scafi, però… parlate con la galleria.", "hy": "Առասպելն անգին է։ Ու անվաճառելի։ Իսկ իրանները… խոսեք պատկերասրահի հետ։" } }
         ]
       }
     },
     {
       "move": "provoke",
       "even": {
-        "they": { "en": "A real question. Is a crossroads automatically a place of openness? People cross, yes. But do they meet? Your walk crosses everyone. Who stops?" },
+        "they": { "en": "A real question. Is a crossroads automatically a place of openness? People cross, yes. But do they meet? Your walk crosses everyone. Who stops?", "it": "Domanda seria. Un crocevia è per forza un luogo aperto? La gente lo attraversa, sì. Ma si incontra? La vostra passeggiata attraversa tutti. Chi si ferma?", "hy": "Լուրջ հարց։ Խաչմերուկն ինքնըստինքյան բաց վա՞յր է։ Մարդիկ անցնում են, այո։ Բայց հանդիպո՞ւմ են։ Ձեր զբոսանքը բոլորի միջով է անցնում։ Ո՞վ է կանգնում։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
-            "text": { "en": "A crossroads opens when someone stops in it. We stop in campi on purpose. That’s the work." },
-            "react": { "en": "Stopping on purpose. Yes. A crossroads needs a pause. Into the logbook it goes. Grudgingly." } },
+            "text": { "en": "A crossroads opens when someone stops in it. We stop in campi on purpose. That’s the work.", "it": "Un crocevia si apre quando qualcuno ci si ferma. Noi ci fermiamo nei campi apposta. È l’opera.", "hy": "Խաչմերուկը բացվում է, երբ մեկը կանգնում է այնտեղ։ Մենք դիտմամբ ենք կանգնում կամպոներում։ Դա է գործը։" },
+            "react": { "en": "Stopping on purpose. Yes. A crossroads needs a pause. Into the logbook it goes. Grudgingly.", "it": "Fermarsi apposta. Sì. Un crocevia ha bisogno di una pausa. Finisce nel diario di bordo. A malincuore.", "hy": "Դիտմամբ կանգնել։ Այո։ Խաչմերուկին դադար է պետք։ Գրում ենք նավամատյանում։ Ակամա։" } },
           { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
-            "text": { "en": "Seventeen artists in one palazzo. Do they meet, or just pass in the corridors?" },
-            "react": { "en": "They MEET. In the corridors. That’s what corridors are for. Ask any caravanserai." } },
+            "text": { "en": "Seventeen artists in one palazzo. Do they meet, or just pass in the corridors?", "it": "Diciassette artisti in un palazzo. Si incontrano, o si incrociano nei corridoi?", "hy": "Տասնյոթ արվեստագետ մեկ պալացցոյում։ Հանդիպո՞ւմ են, թե՞ միջանցքներում իրար կողքով են անցնում։" },
+            "react": { "en": "They MEET. In the corridors. That’s what corridors are for. Ask any caravanserai.", "it": "Si INCONTRANO. Nei corridoi. I corridoi servono a questo. Chiedete a un caravanserraglio.", "hy": "ՀԱՆԴԻՊՈՒՄ են։ Միջանցքներում։ Միջանցքները դրա համար են։ Հարցրեք ցանկացած քարավանատան։" } },
           { "tac": "flatter", "plays": ["student"], "rapport": 2,
-            "text": { "en": "Our students spent an hour in your rooms trying to read the walls. That’s a meeting." },
-            "react": { "en": "An hour! With the letters! That’s the voyage. Bring them back. The letters will have moved." } }
+            "text": { "en": "Our students spent an hour in your rooms trying to read the walls. That’s a meeting.", "it": "I nostri studenti hanno passato un’ora nelle vostre sale a cercare di leggere i muri. È un incontro.", "hy": "Մեր ուսանողները մեկ ժամ ձեր սենյակներում փորձում էին պատերը կարդալ։ Դա հանդիպում է։" },
+            "react": { "en": "An hour! With the letters! That’s the voyage. Bring them back. The letters will have moved.", "it": "Un’ora! Con le lettere! Questo è il viaggio. Riportateli. Le lettere si saranno spostate.", "hy": "Մեկ ժա՜մ։ Տառերի հետ։ Ահա ճամփորդությունը։ Նորից բերեք։ Տառերն արդեն տեղաշարժված կլինեն։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They demonstrate the walls that don’t divide, with their arms, dividing the air." },
-        "they": { "en": "Our walls fail to divide! On purpose! Rooms bleed into rooms, sound has no source. That is openness. Your Cross divides every calle it enters. Discuss." },
+        "tell": { "en": "They demonstrate the walls that don’t divide, with their arms, dividing the air.", "it": "Mostrano i muri che non dividono, con le braccia, dividendo l’aria.", "hy": "Ձեռքերով ցույց են տալիս չբաժանող պատերը՝ օդը բաժանելով։" },
+        "they": { "en": "Our walls fail to divide! On purpose! Rooms bleed into rooms, sound has no source. That is openness. Your Cross divides every calle it enters. Discuss.", "it": "I nostri muri non riescono a dividere! Apposta! Le sale sconfinano, il suono non ha fonte. Questa è apertura. La vostra Croce divide ogni calle in cui entra. Discutiamone.", "hy": "Մեր պատերը չեն բաժանում։ Դիտմա՜մբ։ Սենյակները հոսում են իրար մեջ, ձայնն աղբյուր չունի։ Սա է բացությունը։ Ձեր Խաչը բաժանում է ամեն կալլե, ուր մտնում է։ Քննարկենք։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
-            "text": { "en": "True. People flatten themselves against the walls. We apologise in four languages." },
-            "react": { "en": "Four languages! A palimpsest of apology. That’s almost Argonaut. Almost." } },
+            "text": { "en": "True. People flatten themselves against the walls. We apologise in four languages.", "it": "Vero. La gente si schiaccia contro i muri. Chiediamo scusa in quattro lingue.", "hy": "Ճիշտ է։ Մարդիկ սեղմվում են պատերին։ Չորս լեզվով ներողություն ենք խնդրում։" },
+            "react": { "en": "Four languages! A palimpsest of apology. That’s almost Argonaut. Almost.", "it": "Quattro lingue! Un palinsesto di scuse. Quasi da argonauti. Quasi.", "hy": "Չորս լեզվո՜վ։ Ներողությունների պալիմպսեստ։ Համարյա արգոնավտական է։ Համարյա։" } },
           { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
-            "text": { "en": "A collector said your walls are the best thing in Dorsoduro. The ones that don’t work." },
-            "react": { "en": "The ones that don’t work ARE the work. Tell them. Also that they’re not for sale. Yet." } },
+            "text": { "en": "A collector said your walls are the best thing in Dorsoduro. The ones that don’t work.", "it": "Un collezionista dice che i vostri muri sono la cosa migliore di Dorsoduro. Quelli che non funzionano.", "hy": "Մի կոլեկցիոներ ասաց, որ ձեր պատերը Դորսոդուրոյի լավագույն բանն են։ Այն պատերը, որ չեն աշխատում։" },
+            "react": { "en": "The ones that don’t work ARE the work. Tell them. Also that they’re not for sale. Yet.", "it": "Quelli che non funzionano SONO l’opera. Diteglielo. E che non sono in vendita. Per ora.", "hy": "Չաշխատողները ՀԵՆՑ գործն են։ Ասեք նրան։ Ու որ վաճառքի չեն։ Առայժմ։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "Your walls fail to divide. Our Cross fails to fit. Same research." },
-            "react": { "en": "Ha! Failure as method. Two crews, one shipwreck. We’ll call it a conference." } },
+            "text": { "en": "Your walls fail to divide. Our Cross fails to fit. Same research.", "it": "I vostri muri non dividono. La nostra Croce non passa. Stessa ricerca.", "hy": "Ձեր պատերը չեն բաժանում։ Մեր Խաչը չի անցնում։ Նույն հետազոտությունը։" },
+            "react": { "en": "Ha! Failure as method. Two crews, one shipwreck. We’ll call it a conference.", "it": "Ah! Il fallimento come metodo. Due equipaggi, un naufragio. Lo chiameremo convegno.", "hy": "Հա՜։ Ձախողումը՝ որպես մեթոդ։ Երկու անձնակազմ, մեկ նավաբեկություն։ Կանվանենք գիտաժողով։" } },
           { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "Your arms just divided the air into three rooms." },
-            "react": { "en": "Three rooms! Three scripts! It’s structural. The body is a palimpsest too. Arms down." } }
+            "text": { "en": "Your arms just divided the air into three rooms.", "it": "Le vostre braccia hanno appena diviso l’aria in tre stanze.", "hy": "Ձեր ձեռքերը հենց նոր օդը երեք սենյակի բաժանեցին։" },
+            "react": { "en": "Three rooms! Three scripts! It’s structural. The body is a palimpsest too. Arms down.", "it": "Tre stanze! Tre alfabeti! È strutturale. Anche il corpo è un palinsesto. Giù le braccia.", "hy": "Երեք սենյա՜կ։ Երեք գիր։ Կառուցվածքային է։ Մարմինն էլ է պալիմպսեստ։ Ձեռքերը ցած։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Let’s ask the crowd. Who felt at sea in our rooms? Hands! Lost in the best way. And who got lost following a Cross? Ah. One. Lost the usual way." },
+        "they": { "en": "Let’s ask the crowd. Who felt at sea in our rooms? Hands! Lost in the best way. And who got lost following a Cross? Ah. One. Lost the usual way.", "it": "Chiediamolo alla folla. Chi si è sentito in alto mare nelle nostre sale? Mani! Persi nel modo migliore. E chi si è perso seguendo una Croce? Ah. Uno. Perso nel solito modo.", "hy": "Հարցնենք ամբոխին։ Ո՞վ է մեր սենյակներում իրեն բաց ծովում զգացել։ Ձեռքե՜ր։ Մոլորված՝ ամենալավ իմաստով։ Իսկ ո՞վ է մոլորվել Խաչի հետևից գնալով։ Ա՜։ Մեկը։ Սովորական ձևով։" },
         "replies": [
           { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
-            "text": { "en": "Lovely. Who can say what the show proposes, in one sentence?" },
-            "react": { "en": "One sentence? We are seventeen sentences in three scripts. That’s the proposal. Next." } },
+            "text": { "en": "Lovely. Who can say what the show proposes, in one sentence?", "it": "Bello. Chi sa dire cosa propone la mostra, in una frase?", "hy": "Հրաշալի է։ Ո՞վ կասի, թե ինչ է առաջարկում ցուցահանդեսը՝ մեկ նախադասությամբ։" },
+            "react": { "en": "One sentence? We are seventeen sentences in three scripts. That’s the proposal. Next.", "it": "Una frase? Siamo diciassette frasi in tre alfabeti. Questa è la proposta. Avanti.", "hy": "Մեկ նախադասությո՞ւն։ Մենք տասնյոթ նախադասություն ենք՝ երեք գրով։ Առաջարկը դա է։ Հաջորդը։" } },
           { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
-            "text": { "en": "All hands on deck, then. Somebody has to row." },
-            "react": { "en": "Ha! Very good. All hands on deck. Phones up. The hulls are swaying. That’s the shot." } },
+            "text": { "en": "All hands on deck, then. Somebody has to row.", "it": "Tutti ai posti di manovra, allora. Qualcuno deve remare.", "hy": "Ուրեմն բոլորը՝ տախտակամած։ Ինչ-որ մեկը պետք է թիավարի։" },
+            "react": { "en": "Ha! Very good. All hands on deck. Phones up. The hulls are swaying. That’s the shot.", "it": "Ah! Molto bene. Tutti ai posti. Telefoni in alto. Gli scafi ondeggiano. È quella l’inquadratura.", "hy": "Հա՜։ Շատ լավ։ Բոլորը՝ տախտակամած։ Հեռախոսները վեր։ Իրանները օրորվում են։ Ահա կադրը։" } },
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "A whole calle lost at sea in Dorsoduro. You two must be very proud." },
-            "react": { "en": "Ha. Both of us. Yes. We dreamed it. Now it sails. Most days." } }
+            "text": { "en": "A whole calle lost at sea in Dorsoduro. You two must be very proud.", "it": "Un’intera calle in alto mare a Dorsoduro. Sarete molto orgogliosi, voi due.", "hy": "Մի ամբողջ կալլե՝ բաց ծովում, Դորսոդուրոյում։ Դուք երկուսդ երևի շատ հպարտ եք։" },
+            "react": { "en": "Ha. Both of us. Yes. We dreamed it. Now it sails. Most days.", "it": "Ah. Tutti e due. Sì. L’abbiamo sognato. Ora naviga. Quasi sempre.", "hy": "Հա։ Երկուսս էլ։ Այո։ Երազել էինք։ Հիմա նավարկում է։ Գրեթե ամեն օր։" } }
         ]
       }
     },
     {
       "move": "confide",
       "even": {
-        "they": { "en": "Between crew: one critic asked if we’re a voyage or just a theme. It kept us up a night. What’s the question that keeps you up?" },
+        "they": { "en": "Between crew: one critic asked if we’re a voyage or just a theme. It kept us up a night. What’s the question that keeps you up?", "it": "Tra marinai: un critico ci ha chiesto se siamo un viaggio o solo un tema. Ci ha tenuti svegli una notte. Qual è la domanda che tiene svegli voi?", "hy": "Անձնակազմի մեջ ասած՝ մի քննադատ հարցրեց՝ ճամփորդությո՞ւն ենք, թե՞ պարզապես թեմա։ Մի գիշեր չքնեցինք։ Իսկ ձեզ ո՞ր հարցն է արթուն պահում։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Whether a walk is a pavilion. We’re still walking to find out." },
-            "react": { "en": "Walking to find out. That’s the voyage, not the return. Same myth as ours. The right one." } },
+            "text": { "en": "Whether a walk is a pavilion. We’re still walking to find out.", "it": "Se una passeggiata è un padiglione. Continuiamo a camminare per scoprirlo.", "hy": "Արդյոք զբոսանքը տաղավար է։ Դեռ քայլում ենք՝ պարզելու համար։" },
+            "react": { "en": "Walking to find out. That’s the voyage, not the return. Same myth as ours. The right one.", "it": "Camminare per scoprirlo. È il viaggio, non il ritorno. Lo stesso mito nostro. Quello giusto.", "hy": "Քայլել՝ պարզելու համար։ Դա ճամփորդությունն է, ոչ թե վերադարձը։ Նույն առասպելը, ինչ մերը։ Ճիշտը։" } },
           { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
-            "text": { "en": "Only one critic? Lucky ship. We get asked that daily, by tourists." },
-            "react": { "en": "Ha! Tourists are the harshest critics. They paid for the vaporetto. Come and be lost with us." } },
+            "text": { "en": "Only one critic? Lucky ship. We get asked that daily, by tourists.", "it": "Un critico solo? Nave fortunata. A noi lo chiedono ogni giorno, i turisti.", "hy": "Ընդամենը մե՞կ քննադատ։ Բախտավոր նավ։ Մեզ դա ամեն օր հարցնում են՝ զբոսաշրջիկները։" },
+            "react": { "en": "Ha! Tourists are the harshest critics. They paid for the vaporetto. Come and be lost with us.", "it": "Ah! I turisti sono i critici più duri. Hanno pagato il vaporetto. Venite a perdervi con noi.", "hy": "Հա՜։ Զբոսաշրջիկներն ամենախիստ քննադատներն են։ Վապորետտոյի համար են վճարել։ Եկեք մեզ հետ մոլորվեք։" } },
           { "tac": "counter", "plays": ["critic"], "rapport": -2,
-            "text": { "en": "That critic had a point. A crossroads is just a place people pass through." },
-            "react": { "en": "Ouch. Clashing rocks. Fine. A crossroads is where every myth starts. Even the harsh ones." } }
+            "text": { "en": "That critic had a point. A crossroads is just a place people pass through.", "it": "Quel critico aveva ragione. Un crocevia è solo un posto dove la gente passa.", "hy": "Այդ քննադատը իրավացի էր։ Խաչմերուկը պարզապես մի տեղ է, որտեղով մարդիկ անցնում են։" },
+            "react": { "en": "Ouch. Clashing rocks. Fine. A crossroads is where every myth starts. Even the harsh ones.", "it": "Ahi. Simplegadi. Va bene. Al crocevia comincia ogni mito. Anche quelli duri.", "hy": "Վա՜յ։ Բախվող ժայռեր։ Լավ։ Խաչմերուկում է սկսվում ամեն առասպել։ Նույնիսկ խիստ առասպելները։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They lower their voices, as if the ship might overhear." },
-        "they": { "en": "Off the record, then. The home press loved us. Abroad, hardly a word. Seventeen artists, and the world says nothing. How do you get them to look?" },
+        "tell": { "en": "They lower their voices, as if the ship might overhear.", "it": "Abbassano la voce, come se la nave potesse sentire.", "hy": "Ձայնն իջեցնում են, կարծես նավը կարող է լսել։" },
+        "they": { "en": "Off the record, then. The home press loved us. Abroad, hardly a word. Seventeen artists, and the world says nothing. How do you get them to look?", "it": "Detto tra noi, allora. La stampa di casa ci ha adorati. All’estero, quasi niente. Diciassette artisti, e il mondo tace. Come fate a farvi guardare?", "hy": "Ուրեմն մեր մեջ ասած։ Տեղական մամուլը մեզ սիրեց։ Արտերկրում՝ համարյա ոչ մի բառ։ Տասնյոթ արվեստագետ, ու աշխարհը լռում է։ Ինչպե՞ս եք ստիպում նայել։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "We carry something too big to ignore down a street too narrow for it." },
-            "react": { "en": "Too big for the street. That’s the Argo through the clashing rocks. That’s the whole trick. Yes." } },
+            "text": { "en": "We carry something too big to ignore down a street too narrow for it.", "it": "Portiamo una cosa troppo grande da ignorare in una strada troppo stretta.", "hy": "Անտեսելու համար չափից մեծ բան ենք տանում մի փողոցով, որ դրա համար չափից նեղ է։" },
+            "react": { "en": "Too big for the street. That’s the Argo through the clashing rocks. That’s the whole trick. Yes.", "it": "Troppo grande per la strada. È l’Argo tra le Simplegadi. È tutto il trucco. Sì.", "hy": "Փողոցի համար չափից մեծ։ Դա «Արգոն» է բախվող ժայռերի միջով։ Ամբողջ հնարքը դա է։ Այո։" } },
           { "tac": "quip", "plays": ["tourist"], "rapport": 1,
-            "text": { "en": "Hire a Harpy. They’re very loud." },
-            "react": { "en": "Ha! A Harpy for press. Wrong side of the myth. Excellent idea." } },
+            "text": { "en": "Hire a Harpy. They’re very loud.", "it": "Ingaggiate un’Arpia. Sono rumorosissime.", "hy": "Մի Հարպիա վարձեք։ Շատ աղմկոտ են։" },
+            "react": { "en": "Ha! A Harpy for press. Wrong side of the myth. Excellent idea.", "it": "Ah! Un’Arpia come ufficio stampa. Lato sbagliato del mito. Idea eccellente.", "hy": "Հա՜։ Հարպիա՝ մամուլի համար։ Առասպելի սխալ կողմն է։ Հիանալի միտք է։" } },
           { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "Seventeen is a lot to look at. The world likes one name." },
-            "react": { "en": "The world likes one hero. We’re a crew. Crews get remembered later. Ask the Argonauts." } },
+            "text": { "en": "Seventeen is a lot to look at. The world likes one name.", "it": "Diciassette sono tanti da guardare. Al mondo piace un nome solo.", "hy": "Տասնյոթը շատ է նայելու համար։ Աշխարհը մեկ անուն է սիրում։" },
+            "react": { "en": "The world likes one hero. We’re a crew. Crews get remembered later. Ask the Argonauts.", "it": "Al mondo piace un eroe. Noi siamo un equipaggio. Gli equipaggi si ricordano dopo. Chiedete agli Argonauti.", "hy": "Աշխարհը մեկ հերոս է սիրում։ Մենք անձնակազմ ենք։ Անձնակազմերին հետո են հիշում։ Հարցրեք արգոնավտներին։" } },
           { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
-            "text": { "en": "You’re whispering so the ship won’t hear. It’s a palazzo." },
-            "react": { "en": "The palazzo IS the ship. It hears everything. Sound has no source here. Neither does gossip." } }
+            "text": { "en": "You’re whispering so the ship won’t hear. It’s a palazzo.", "it": "Sussurrate perché la nave non senta. È un palazzo.", "hy": "Շշնջում եք, որ նավը չլսի։ Սա պալացցո է։" },
+            "react": { "en": "The palazzo IS the ship. It hears everything. Sound has no source here. Neither does gossip.", "it": "Il palazzo È la nave. Sente tutto. Qui il suono non ha fonte. E nemmeno i pettegolezzi.", "hy": "Պալացցոն ՀԵՆՑ նավն է։ Ամեն ինչ լսում է։ Այստեղ ձայնն աղբյուր չունի։ Բամբասանքն էլ։" } }
         ]
       },
       "behind": {
-        "they": { "en": "We’re all crew here now. And you two, out at sea every day, no hull, no cabins, no crew of seventeen. Doesn’t it get lonely on deck?" },
+        "they": { "en": "We’re all crew here now. And you two, out at sea every day, no hull, no cabins, no crew of seventeen. Doesn’t it get lonely on deck?", "it": "Ora siamo tutti equipaggio. E voi due, in mare ogni giorno, senza scafo, senza cabine, senza diciassette compagni. Non vi sentite soli sul ponte?", "hy": "Հիմա բոլորս անձնակազմ ենք։ Իսկ դուք երկուսդ ամեն օր ծովում եք՝ առանց իրանի, առանց նավախցերի, առանց տասնյոթ ընկերների։ Տախտակամածին միայնակ չե՞ք։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Never. The students sing shanties when the Cross gets stuck. They know exactly one." },
-            "react": { "en": "One shanty is plenty. The Argonauts had Orpheus. You have students. Similar repertoire." } },
+            "text": { "en": "Never. The students sing shanties when the Cross gets stuck. They know exactly one.", "it": "Mai. Gli studenti cantano canzoni marinare quando la Croce si incastra. Ne sanno esattamente una.", "hy": "Երբեք։ Երբ Խաչը խրվում է, ուսանողները նավաստիական երգեր են երգում։ Ճիշտ մեկ երգ գիտեն։" },
+            "react": { "en": "One shanty is plenty. The Argonauts had Orpheus. You have students. Similar repertoire.", "it": "Una canzone basta e avanza. Gli Argonauti avevano Orfeo. Voi avete gli studenti. Repertorio simile.", "hy": "Մեկ երգը բավական է։ Արգոնավտներն Օրփեոս ունեին։ Դուք ուսանողներ ունեք։ Նման երգացանկ։" } },
           { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
-            "text": { "en": "Lonely? Three collectors on deck this morning. Lonely would be restful." },
-            "react": { "en": "Three collectors on deck? You’re a ship after all. Bring them aboard. The hulls want to meet them." } },
+            "text": { "en": "Lonely? Three collectors on deck this morning. Lonely would be restful.", "it": "Soli? Tre collezionisti sul ponte stamattina. Essere soli sarebbe riposante.", "hy": "Միայնա՞կ։ Այսօր տախտակամածին երեք կոլեկցիոներ կար։ Միայնությունը հանգիստ կլիներ։" },
+            "react": { "en": "Three collectors on deck? You’re a ship after all. Bring them aboard. The hulls want to meet them.", "it": "Tre collezionisti sul ponte? Allora siete una nave. Portateli a bordo. Gli scafi vogliono conoscerli.", "hy": "Տախտակամածին երեք կոլեկցիոնե՞ր։ Ուրեմն դուք էլ եք նավ։ Բերեք նավ։ Իրանները ուզում են ծանոթանալ։" } },
           { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "There are two of us. Much quicker to list." },
-            "react": { "en": "…That was aimed at our list. It landed. It landed in all three scripts." } }
+            "text": { "en": "There are two of us. Much quicker to list.", "it": "Siamo in due. Molto più veloci da elencare.", "hy": "Մենք երկուսն ենք։ Թվարկելը շատ ավելի արագ է։" },
+            "react": { "en": "…That was aimed at our list. It landed. It landed in all three scripts.", "it": "…Questa era per il nostro elenco. Colpito. Colpito in tutti e tre gli alfabeti.", "hy": "…Դա մեր ցուցակին էր ուղղված։ Դիպավ։ Դիպավ երեք գրերով էլ։" } }
         ]
       }
     }
   ],
   "end": {
-    "both": { "en": "The crowd follows the Cross and they follow the crowd, narrating. Aram is handed a card in three scripts: “Our curators. Come aboard.”" },
-    "friends": { "en": "The crowd drifts in to hunt for the speaker. They stay on deck with you: “Come back. The letters will have moved.”" },
-    "room": { "en": "The crowd is yours. They go back inside and recite the crew list to the golden hulls, from the start." },
-    "cold": { "en": "“A stroll,” they say, and go back aboard. The gangway, metaphorically, goes up." },
-    "lost": { "en": "The crowd files aboard to look for the sound. They wave from the doorway like a departing ship. The Cross stays ashore." },
-    "draw": { "en": "Voices drift out of the palazzo from nowhere. Everyone looks for the source. Nobody finds it; nobody wins." }
+    "both": { "en": "The crowd follows the Cross and they follow the crowd, narrating. Aram is handed a card in three scripts: “Our curators. Come aboard.”", "it": "La folla segue la Croce e la Georgia segue la folla, raccontando. Ad Aram, un biglietto in tre alfabeti: «La nostra curatela. Salite a bordo.»", "hy": "Ամբոխը հետևում է Խաչին, իսկ նրանք՝ ամբոխին՝ պատմելով։ Արամին այցեքարտ են տալիս երեք գրով՝ «Մեր համադրողները։ Բարի գալուստ նավ»։" },
+    "friends": { "en": "The crowd drifts in to hunt for the speaker. They stay on deck with you: “Come back. The letters will have moved.”", "it": "La folla entra a caccia della cassa. La Georgia resta sul ponte con voi: «Tornate. Le lettere si saranno spostate.»", "hy": "Ամբոխը ներս է գնում բարձրախոսը փնտրելու։ Նրանք մնում են տախտակամածին՝ ձեզ հետ՝ «Վերադարձեք։ Տառերն արդեն տեղաշարժված կլինեն»։" },
+    "room": { "en": "The crowd is yours. They go back inside and recite the crew list to the golden hulls, from the start.", "it": "La folla è vostra. La Georgia rientra e recita l’elenco dell’equipaggio agli scafi dorati, dall’inizio.", "hy": "Ամբոխը ձերն է։ Նրանք ներս են գնում ու ոսկե իրաններին սկզբից արտասանում անձնակազմի ցուցակը։" },
+    "cold": { "en": "“A stroll,” they say, and go back aboard. The gangway, metaphorically, goes up.", "it": "«Una passeggiatina», dice la Georgia, e torna a bordo. La passerella, metaforicamente, si alza.", "hy": "«Զբոսանք է»,— ասում են ու վերադառնում նավ։ Նավասանդուղքը, փոխաբերաբար, բարձրանում է։" },
+    "lost": { "en": "The crowd files aboard to look for the sound. They wave from the doorway like a departing ship. The Cross stays ashore.", "it": "La folla sale a bordo a cercare il suono. La Georgia saluta dalla porta come una nave che salpa. La Croce resta a terra.", "hy": "Ամբոխը շարքով նավ է բարձրանում ձայնը փնտրելու։ Նրանք դռնից ձեռքով են անում, ինչպես մեկնող նավ։ Խաչը մնում է ափին։" },
+    "draw": { "en": "Voices drift out of the palazzo from nowhere. Everyone looks for the source. Nobody finds it; nobody wins.", "it": "Voci escono dal palazzo, da nessun luogo. Tutti cercano la fonte. Nessuno la trova; nessuno vince.", "hy": "Պալացցոյից ոչ մի տեղից ձայներ են հոսում։ Բոլորն աղբյուրն են փնտրում։ Ոչ ոք չի գտնում, ոչ ոք չի հաղթում։" }
   }
 }
