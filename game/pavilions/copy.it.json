@@ -350,7 +350,7 @@
    "La Finlandia ha cinque venti in parrucca. Noi condotti e sospiri. I Giardini sono molto ben ventilati.",
    "Ogni coda dei Giardini è una collezione di sospiri. Quella dell’Austria da sola riempirebbe un secondo padiglione."
   ],
-  "ours": "Condotti di ventilazione come arte. Tesa 41 pagherebbe per averli in prestito."
+  "ours": "Condotti di ventilazione come arte. Il Padiglione Armenia pagherebbe per averli in prestito."
  },
  {
   "id": "brazil",
@@ -625,9 +625,9 @@
   "weak": "deadpan",
   "who": "Wang Dongling, Xu Jiang, Game Science… · a cura di Yu Xuhong",
   "title": "梦溪",
-  "what": "Ventidue artisti e collettivi, da un libro di saggi dell’XI secolo: un braccio robotico che fa calligrafia per una folla di telefonini, il videogioco Black Myth: Wukong, girasoli, semi e gocce cinetiche.",
+  "what": "Ventidue artisti e collettivi, da un libro di saggi dell’XI secolo: un robot seduto che fa calligrafia per una folla di telefonini, il videogioco Black Myth: Wukong, girasoli, semi e gocce cinetiche.",
   "press": "Pareri misti: per qualcuno uno showroom tecnologico, ma il robot calligrafo è stato la foto preferita di tutti.",
-  "crit": "Il nostro braccio robotico attira la folla senza muovere un passo. Voi avete camminato tutta la mattina.",
+  "crit": "Il nostro robot attira la folla senza alzarsi dalla sedia. Voi avete camminato tutta la mattina.",
   "win": "Il robot ha posato il pennello. Vuol dire rispetto.",
   "lose": "Il robot ha dipinto la vostra passeggiata. Tutti hanno filmato il robot.",
   "gossip": [
@@ -635,7 +635,7 @@
    "Gli dèi dell’Italia, qui accanto, sono modellati a mano nell’argilla. Il nostro robot si chiede come funzionino le mani.",
    "Il Re Scimmia è finalmente entrato alla Biennale. Gli sono serviti cinquecento anni e uno studio di videogiochi."
   ],
-  "ours": "Un braccio robotico. Potrebbe portare una Croce? Chiedo per gli studenti."
+  "ours": "Un robot che dipinge seduto. Potrebbe portare una Croce? Chiedo per gli studenti."
  },
  {
   "id": "india",
@@ -969,7 +969,7 @@
    "Psst: il Messico, accanto, ha del sale che si mangia i suoi uccellini d’argilla. Apposta. Ma pensa.",
    "Psst. Cinquantadue altoparlanti, un segreto: l’eco delle Artiglierie è gratis. Acqua in bocca."
   ],
-  "ours": "Una panchina del pettegolezzo come opera d’arte. Ce ne serve una a Tesa 41."
+  "ours": "Una panchina del pettegolezzo come opera d’arte. Ce ne serve una al Padiglione Armenia."
  },
  {
   "id": "uzbekistan",
@@ -1058,7 +1058,7 @@
    "L’Islanda ha trasformato i giochi da tavolo in scultura; noi abbiamo fatto un videogioco. La Biennale è ufficialmente serata giochi.",
    "Studiamo i «siti fungo» in una città dove metà delle calli non ha campo. Il lavoro sul campo va a rilento."
   ],
-  "ours": "Vengono dal futuro. Chiedetegli se qualcuno trova mai Tesa 41."
+  "ours": "Vengono dal futuro. Chiedetegli se qualcuno trova mai il nostro padiglione."
  },
  {
   "id": "cameroon",
@@ -1274,7 +1274,7 @@
   "win": "Nessuna risposta? …Preso atto. Mormorato, anzi. Vi riscriveremo domani.",
   "lose": "Ricevuto, grazie. La prossima volta rispondete a tutti: il Guatemala divide il nostro campanello.",
   "gossip": [
-   "Abbiamo scritto all’Armenia a Tesa 41. La risposta è arrivata in taxi acqueo, una settimana dopo.",
+   "Abbiamo scritto al Padiglione Armenia. La risposta è arrivata in taxi acqueo, una settimana dopo.",
    "Il Guatemala divide con noi l’edificio: due paesi, un campanello, una corrispondenza infinita su chi va ad aprire.",
    "A Walk in the Park with Doctor Bob. A Venezia. Stiamo ancora cercando il parco."
   ],
@@ -1392,7 +1392,7 @@
    "La Georgia insegue ancora il Vello d’oro. La nostra flotta ha attraccato nel 1486. Allora le pratiche erano più rapide.",
    "Abitiamo in una vera scuola di stampa. Qualche opera è ancora fresca. Attenti alla tote bag."
   ],
-  "ours": "La loro flotta ha trovato Venezia nel 1486. Certe mattine noi non troviamo Tesa 41."
+  "ours": "La loro flotta ha trovato Venezia nel 1486. Certe mattine non troviamo nemmeno il nostro padiglione."
  },
  {
   "id": "kazakhstan",
@@ -1610,11 +1610,11 @@
   "title": "Tropical Hyperstition",
   "what": "Qui accanto, alla Tesa 42: un’amaca indaco colossale tesa attraverso una sala lavata d’indaco, tessuti stampati con collage di foto d’archivio delle città perdute del Canale e un paesaggio sonoro di acqua, macchine e voci.",
   "press": "Per Finestre sull’Arte l’amaca è lunga venti metri (la Biennale dice sette) e la mostra è una rilettura critica della storia.",
-  "crit": "Tesa 41! Qui c’è chi sta in orizzontale. Potreste portare la Croce un po’ più piano?",
+  "crit": "Armeni! Qui c’è chi sta in orizzontale. Potreste portare la Croce un po’ più piano?",
   "win": "Oh, vicini. Va bene. Venite a sdraiarvi nell’amaca. Sette metri o venti, c’è posto.",
   "lose": "Detto dalla tesa senza amaca. Godetevi le sedie pieghevoli, vicini.",
   "gossip": [
-   "La Tesa 41 qui accanto è uscita all’alba con una Croce di 36 piedi, è tornata, è uscita di nuovo. Vicini.",
+   "Gli armeni qui accanto sono usciti all’alba con una Croce di 36 piedi, sono tornati, sono usciti di nuovo. Vicini.",
    "I tappeti della Moldova fluttuano. La nostra amaca pende e basta. Stessa idea, migliore per il pisolino.",
    "Sette metri o venti? La Biennale e la stampa non sono d’accordo. Noi non ci alziamo a misurare."
   ],

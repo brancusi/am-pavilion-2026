@@ -561,7 +561,7 @@
   "visit": "Quanto rumore. Gesso, studenti, secchi. Eppure gli elementi sono calmissimi.",
   "thanks": "Grazie per la tote bag. L’abbiamo messa nella terza sala e le abbiamo chiesto di fare silenzio.",
   "counter": "Il padiglione egiziano diffonde un comunicato stampa senza alcuna parola",
-  "toast": "Ai nostri amici di Tesa 41. Beviamo in silenzio. Voi per primi. Più a lungo.",
+  "toast": "Ai nostri amici del Padiglione Armenia. Beviamo in silenzio. Voi per primi. Più a lungo.",
   "carry": "Piano… piano… ce l’ha insegnato il granito. Ogni passo è un punto.",
   "walk": "Sst. Passa un monolite. Telefoni via, Venezia. Grazie.",
   "standoff": "Restiamo qui in silenzio. Il primo che parla si sposta."
@@ -722,7 +722,7 @@
   "claims": [
    "Benvenuti! Pulitevi i piedi all’uscita, per favore, non all’entrata. Fate parte dell’opera.",
    "Voi portate l’arte sopra la città. Noi lasciamo che la città cammini sopra l’arte. Meno spalle doloranti.",
-   "Abbiamo chiamato il padiglione Monitor e non abbiamo messo nessuno schermo. Il medium è la sicurezza di sé."
+   "L’abbiamo chiamato Monitor: tre schermi, una scrivania. Anche guardare è lavoro. Voi vi sedete mai?"
   ],
   "concede": "I sensori l’hanno registrato. La qualità dell’aria di Venezia è appena migliorata, un pochino.",
   "sniff": "I nostri sensori hanno captato un sospiro. Era il vostro. Molto musicale.",
@@ -776,7 +776,7 @@
   "sniff": "La goccia scava la pietra. Il robot dipingerà questo momento per il pubblico.",
   "visit": "Tutto fatto a mano? Audaci. Il nostro robot vorrebbe fare un giro. Prende appunti.",
   "thanks": "Grazie per la tote bag. Il biglietto di ringraziamento l’ha scritto il robot, a pennellate perfette. Noi abbiamo solo firmato.",
-  "counter": "Un braccio robotico riscrive il comunicato armeno: più veloce, più pulito, inchiostro migliore",
+  "counter": "Un robot calligrafo riscrive il comunicato armeno: più veloce, più pulito, inchiostro migliore",
   "toast": "All’amicizia tra la mano e la macchina. Le vostre mani sono notevoli. Per essere mani.",
   "carry": "Interessante. Pesante. Il robot avrebbe già finito, e qualcuno l’avrebbe filmato.",
   "walk": "Largo! Ventidue artisti, un robot e una scimmia! In fila per uno, prego!",
@@ -1914,13 +1914,13 @@
   ],
   "concede": "Va bene, avete vinto. Lo accettiamo sdraiati, ma avete vinto.",
   "sniff": "Non prendetevela. Venite qui accanto e sdraiatevi. Aiuta.",
-  "visit": "Ah, ecco com’è la Tesa 41 in verticale.",
+  "visit": "Ah, ecco com’è il Padiglione Armenia in verticale.",
   "thanks": "Grazie per la tote bag, vicini. La usiamo come cuscino. È un po’ piatta.",
   "counter": "La Tesa 42 conferma di essere ancora sdraiata. Nessun altro commento",
-  "toast": "Ai nostri vicini della Tesa 41: che un giorno possiate sedervi. Anche una volta sola.",
+  "toast": "Ai nostri vicini armeni: che un giorno possiate sedervi. Anche una volta sola.",
   "carry": "Possiamo portarlo da sdraiati? Stiamo provando una cosa. Va bene, in piedi. Va bene.",
   "walk": "Passa l’amaca! Sette metri! O venti! Qualcuno prenda l’altro capo!",
-  "standoff": "Vicini che si incontrano in una calle: si sposta chi abita alla Tesa 41. Regole di casa."
+  "standoff": "Vicini che si incontrano in una calle: si sposta il Padiglione Armenia. Regole di casa."
  },
  {
   "id": "portugal",

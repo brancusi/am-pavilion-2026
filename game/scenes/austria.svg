@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Seaworld Venice (Austria, 2026), as a paper cutout. The bell on the crane in front of Hoffmann's portal swings on
+     the hour with the performer inside (a covered paper figure); the queue looks up at each clang; a diver's bubbles
+     rise in the courtyard tank. One 9 s loop. -->
+<defs>
+  <filter id="au-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <style>
+    .au-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .au-bell { transform-origin: 160px 20px; animation: au-swing 9s ease-in-out infinite; }
+    .au-hair { transform-origin: 160px 98px; animation: au-swing 9s ease-in-out -.25s infinite; }
+    .au-clang { opacity: 0; animation: au-clang 9s linear infinite; }
+    .au-look { animation: au-look 9s ease-in-out infinite; }
+    .au-shuffle { animation: au-shuffle 9s steps(1) infinite; }
+    .au-bub { animation: au-bub 3s ease-in infinite; }
+    .au-mop { transform-origin: 268px 148px; animation: au-mop 2.4s ease-in-out infinite alternate; }
+    @keyframes au-swing { 0%, 74%, 100% { transform: rotate(0); } 9% { transform: rotate(14deg); } 22% { transform: rotate(-15deg); } 35% { transform: rotate(15deg); } 48% { transform: rotate(-13deg); } 60% { transform: rotate(7deg); } 68% { transform: rotate(-3deg); } }
+    @keyframes au-clang { 0%, 8%, 12%, 21%, 25%, 34%, 38%, 47%, 51%, 100% { opacity: 0; } 9%, 22%, 35%, 48% { opacity: 1; } }
+    @keyframes au-look { 0%, 6%, 56%, 100% { transform: translateY(0); } 9%, 50% { transform: translateY(-1.6px); } }
+    @keyframes au-shuffle { 0%, 80% { transform: translateX(0); } 81%, 100% { transform: translateX(3px); } }
+    @keyframes au-bub { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: .9; } 100% { transform: translateY(-22px); opacity: 0; } }
+    @keyframes au-mop { from { transform: rotate(-7deg); } to { transform: rotate(7deg); } }
+    @media (prefers-reduced-motion: reduce) { .au-bell, .au-hair, .au-clang, .au-look, .au-shuffle, .au-bub, .au-mop { animation: none; } }
+  </style>
+</defs>
+<!-- back: sky, crane mast, trees -->
+<rect width="320" height="180" fill="#bfe3f0"/>
+<g filter="url(#au-p)">
+  <path d="M296 0h12v120h-12z" fill="#2f5d3a" class="au-e"/>
+  <path d="M296 6l12 10M308 16l-12 10M296 26l12 10M308 36l-12 10M296 46l12 10M308 56l-12 10" stroke="#9fc2a5" stroke-width="1"/>
+  <path d="M302 2L156 16l1 4L304 10z" fill="#2f5d3a" class="au-e"/>
+  <path d="M290 4l-8 9M276 6l-8 8M262 7l-8 8M248 8l-8 8M234 10l-8 7M220 11l-8 7M206 12l-8 7M192 13l-8 6M178 14l-8 6" stroke="#9fc2a5" stroke-width="1"/>
+</g>
+<g filter="url(#au-p)" fill="#3f7a46" class="au-e">
+  <path d="M-4 62c6-14 22-18 30-10 6-12 26-14 32-2 8-10 26-8 30 4 8-8 22-4 24 6l-116 4z"/>
+  <path d="M196 60c4-12 22-16 30-6 8-12 28-10 32 2 8-8 24-4 28 6 6-6 20-2 22 6l-112 0z"/>
+</g>
+<!-- mid: the facade -->
+<g filter="url(#au-p)">
+  <rect x="-2" y="62" width="324" height="7" fill="#e6dcc8" class="au-e"/>
+  <rect x="-2" y="69" width="110" height="81" fill="#f4f4f2" class="au-e"/>
+  <rect x="212" y="69" width="110" height="81" fill="#f4f4f2" class="au-e"/>
+  <rect x="0" y="71" width="106" height="13" fill="#8c9ba3"/><rect x="214" y="71" width="106" height="13" fill="#8c9ba3"/>
+  <path d="M12 71v13M26 71v13M40 71v13M54 71v13M68 71v13M82 71v13M96 71v13M226 71v13M240 71v13M254 71v13M268 71v13M282 71v13M296 71v13M310 71v13" stroke="#3b4348" stroke-width="1.2"/>
+  <path d="M0 92h106M0 98h106M0 104h106M0 110h106M0 116h106M0 122h106M0 128h106M0 134h106M0 140h106M214 92h106M214 98h106M214 104h106M214 110h106M214 116h106M214 122h106M214 128h106M214 134h106M214 140h106" stroke="#d6d6d2" stroke-width="1.4"/>
+  <!-- the travertine portal -->
+  <path d="M106 50h108v100h-108z" fill="#e6dcc8" class="au-e"/>
+  <path d="M106 64h22M192 64h22M106 80h22M192 80h22M106 96h22M192 96h22M106 112h22M192 112h22M106 128h22M192 128h22M117 50v14M203 50v14M117 80v16M203 80v16M117 112v16M203 112v16" stroke="#cfc3a7" stroke-width=".8"/>
+  <rect x="128" y="64" width="64" height="86" fill="#2b2a27"/>
+  <!-- through the portal: trees and the courtyard tank -->
+  <rect x="131" y="70" width="58" height="80" fill="#7fb07a"/>
+  <path d="M131 70h58v18c-8 6-14-4-22 2s-14-4-20 2-12-2-16 2z" fill="#3f7a46"/>
+  <rect x="131" y="124" width="58" height="26" fill="#cfcabd"/>
+  <rect x="144" y="100" width="32" height="28" fill="#3ccfd0" stroke="#1c1c1c" stroke-width="2.4"/>
+  <path d="M144 107h32M144 120h32" stroke="#1c1c1c" stroke-width=".8" opacity=".5"/>
+  <path d="M146 128v10M174 128v10" stroke="#1c1c1c" stroke-width="2"/>
+  <ellipse cx="160" cy="118" rx="2.6" ry="5" fill="#1c1c1c"/><circle cx="160" cy="111" r="2.2" fill="#1c1c1c"/><rect x="158.6" y="110" width="3" height="1.6" fill="#3ccfd0"/>
+  <circle cx="161" cy="106" r="1" fill="#fffcf5" class="au-bub"/><circle cx="159" cy="106" r=".8" fill="#fffcf5" class="au-bub" style="animation-delay:-1s"/><circle cx="162" cy="106" r=".7" fill="#fffcf5" class="au-bub" style="animation-delay:-2s"/>
+  <path d="M130 68h6v4h-6zM184 68h6v4h-6z" fill="#1c1c1c"/>
+</g>
+<!-- the bell, the chain and the performer -->
+<path d="M160 18v20" stroke="#1c1c1c" stroke-width="2.4"/>
+<g class="au-bell" filter="url(#au-p)"><g transform="translate(160 20) scale(1.45) translate(-160 -20)">
+  <path d="M160 18v22" stroke="#1c1c1c" stroke-width="2"/>
+  <path d="M154 36h12v6h-12z" fill="#1c1c1c"/>
+  <path d="M147 46c0-5 6-6 13-6s13 1 13 6l4 26c2 5 6 7 9 9h-52c3-2 7-4 9-9z" fill="#c9a65a" class="au-e"/>
+  <path d="M146 52h28" stroke="#a88a42" stroke-width="3"/>
+  <path d="M149 52h2M153 52h1.5M156.5 52h2M160.5 52h1.5M164 52h2M168 52h1.5M171 52h1.5" stroke="#e8d39a" stroke-width="1"/>
+  <path d="M152 46c2-3 6-4 8-4" stroke="#ecd9a3" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M145 66c5 2 25 2 30 0" stroke="#a88a42" stroke-width="1" fill="none"/>
+  <!-- the performer, head-down out of the bell's mouth: a covered paper figure -->
+  <path d="M154 81h12l-1 15h-10z" fill="#b8915a" class="au-e"/>
+  <path d="M160 82v13M155.5 88h9" stroke="#8a6a3c" stroke-width=".8"/>
+  <path d="M155 84l-7 14M165 84l7 14" stroke="#b8915a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M148.6 97.2l-.9 1.6M171.4 97.2l.9 1.6" stroke="#e9c6a2" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="160" cy="99" r="4" fill="#e9c6a2" class="au-e"/>
+</g></g>
+<g class="au-bell"><g transform="translate(160 20) scale(1.45) translate(-160 -20)"><g class="au-hair" filter="url(#au-p)"><path d="M156 101c-1 6 0 12 2 16 1-3 2-4 2-2 1-2 2-3 2 0 2-4 3-10 2-14z" fill="#e8c86a" class="au-e"/></g></g></g>
+<!-- clang -->
+<g class="au-clang" stroke="#1b1a17" stroke-width="1.6" stroke-linecap="round" fill="none">
+  <path d="M112 70l-9-3M110 84l-10 1M114 98l-8 4M208 70l9-3M210 84l10 1M206 98l8 4"/>
+</g>
+<!-- front: the paving, the queue, the sign, the cleaner -->
+<rect x="0" y="150" width="320" height="30" fill="#d9d6cf"/>
+<path d="M0 162h320M0 172h320M40 150v12M100 150v12M160 150v12M220 150v12M280 150v12M70 162v10M130 162v10M190 162v10M250 162v10" stroke="#c9c5bc" stroke-width=".8"/>
+<g class="au-shuffle"><g class="au-look" filter="url(#au-p)">
+  <g class="au-e"><ellipse cx="8" cy="168" rx="5" ry="7" fill="#ec8e9a"/><circle cx="8" cy="158" r="3.6" fill="#f1c9a5"/></g>
+  <g class="au-e"><ellipse cx="22" cy="166" rx="5" ry="7" fill="#2d5287"/><circle cx="22" cy="156" r="3.6" fill="#c99a76"/><rect x="25" y="150" width="3" height="5" fill="#1b1a17"/></g>
+  <g class="au-e"><ellipse cx="36" cy="168" rx="5" ry="7" fill="#eac54f"/><circle cx="36" cy="158" r="3.6" fill="#f1c9a5"/><path d="M31 155h10" stroke="#fffcf5" stroke-width="2"/></g>
+  <g class="au-e"><ellipse cx="50" cy="165" rx="5" ry="7" fill="#4aaab0"/><circle cx="50" cy="155" r="3.6" fill="#8a5a3c"/><rect x="53" y="149" width="3" height="5" fill="#1b1a17"/></g>
+  <g class="au-e"><ellipse cx="64" cy="167" rx="5" ry="7" fill="#bf3b2f"/><circle cx="64" cy="157" r="3.6" fill="#f1c9a5"/></g>
+  <g class="au-e"><ellipse cx="78" cy="164" rx="5" ry="7" fill="#a28670"/><circle cx="78" cy="154" r="3.6" fill="#c99a76"/><rect x="81" y="148" width="3" height="5" fill="#1b1a17"/></g>
+  <g class="au-e"><ellipse cx="92" cy="166" rx="5" ry="7" fill="#2d5287"/><circle cx="92" cy="156" r="3.6" fill="#f1c9a5"/></g>
+  <g class="au-e"><ellipse cx="106" cy="163" rx="5" ry="7" fill="#ec8e9a"/><circle cx="106" cy="153" r="3.6" fill="#8a5a3c"/><rect x="109" y="147" width="3" height="5" fill="#1b1a17"/></g>
+  <g class="au-e"><ellipse cx="120" cy="165" rx="5" ry="7" fill="#eac54f"/><circle cx="120" cy="155" r="3.6" fill="#f1c9a5"/></g>
+</g></g>
+<g filter="url(#au-p)">
+  <path d="M236 168l7-18 7 18z" fill="#f5d000" class="au-e"/><path d="M243 156v6M243 164v1" stroke="#1b1a17" stroke-width="1.6" stroke-linecap="round"/>
+  <g class="au-e"><rect x="262" y="146" width="10" height="16" rx="3" fill="#1e2f5a"/><circle cx="267" cy="141" r="3.6" fill="#c99a76"/><path d="M263 138h8v-2h-8z" fill="#fffcf5"/></g>
+  <g class="au-mop"><path d="M268 148l-14 22" stroke="#a28670" stroke-width="1.6"/><path d="M248 170h12l-2 4h-8z" fill="#f4f4f2"/><circle cx="268" cy="149" r="2" fill="#f5d000"/></g>
+</g>
+</svg>

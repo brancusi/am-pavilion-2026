@@ -3,7 +3,7 @@
 // (data-host="site": fills the overlay and follows the site's .dark class). Every rule is scoped to .tsg.
 // The markup and CSS were extracted from the bible page; edit them here. The markup holds no words: its
 // data-t keys are filled from the game's catalogues (i18n.js), in the page's language.
-import { setLocale, paint } from './i18n.js';
+import { setLocale, paint, t } from './i18n.js';
 
 export const CSS = ".tsg {\n  --paper: #f5f0e4; --paper-raised: #fffcf5; --paper-sunk: #ebe4d4;\n  --ink: #1b1a17; --ink-muted: #5a544a; --rule: #d8cfbd;\n  --red: #bf3b2f; --blue: #2d5287; --blue-text: #2d5287; --yellow: #eac54f;\n  --turquoise: #4aaab0; --pink: #ec8e9a; --brick: #a28670; --night: #1b1a17; --on-night: #f5f0e4;\n  --on-pigment: #fffcf5; --stage-ground: #3f8f9b; --hud: rgba(255, 252, 245, 0.94); --hud-ink: #1b1a17;\n  --font-display: Jost, \"Noto Sans Armenian\", Futura, \"Century Gothic\", system-ui, sans-serif;\n  --font-text: Newsreader, \"Noto Serif Armenian\", \"Noto Sans Armenian\", Georgia, \"Times New Roman\", serif;\n  --font-mono: \"IBM Plex Mono\", \"Noto Sans Armenian\", ui-monospace, Menlo, monospace;\n  --gap: 6px; --wrap: 1240px;\n}\n@media (prefers-color-scheme: dark) {\n  :root:not([data-theme=\"light\"]) .tsg:not([data-host=\"site\"]) {\n    --paper: #171512; --paper-raised: #221f1b; --paper-sunk: #0f0e0c; --ink: #f3ecdd; --ink-muted: #b5ad9e;\n    --rule: #38332c; --blue-text: #93acde; --night: #0f0e0c; --on-night: #f3ecdd; --stage-ground: #0d2230;\n    --hud: rgba(34, 31, 27, 0.94); --hud-ink: #f3ecdd; color-scheme: dark;\n  }\n}\n:root[data-theme=\"dark\"] .tsg, .dark .tsg[data-host=\"site\"] {\n  --paper: #171512; --paper-raised: #221f1b; --paper-sunk: #0f0e0c; --ink: #f3ecdd; --ink-muted: #b5ad9e;\n  --rule: #38332c; --blue-text: #93acde; --night: #0f0e0c; --on-night: #f3ecdd; --stage-ground: #0d2230;\n  --hud: rgba(34, 31, 27, 0.94); --hud-ink: #f3ecdd; color-scheme: dark;\n}\n\n.tsg, .tsg * { box-sizing: border-box; }\n.tsg { font-family: var(--font-text); color: var(--ink); line-height: 1.55; -webkit-font-smoothing: antialiased; }\n.tsg p, .tsg h3, .tsg ol, .tsg dl { margin: 0; }\n.tsg h3 { font-family: var(--font-display); font-weight: 500; }\n.tsg :where(a, button, [tabindex]):focus-visible { outline: 2px solid var(--blue-text); outline-offset: 2px; }\n.tsg .num { font-variant-numeric: tabular-nums; }\n.tsg .caption { font-family: var(--font-mono); font-size: 13px; line-height: 1.45; color: var(--ink-muted); }\n.tsg .credit { font-family: var(--font-mono); font-size: 11px; color: var(--ink-muted); align-self: center; margin-left: auto; }\n.tsg .credit a { color: inherit; }\n.tsg .stage { position: relative; width: 100%; aspect-ratio: 16 / 9; max-height: 78vh; min-height: 420px; background: var(--stage-ground); overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; }\n.tsg .stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }\n.tsg #gl { cursor: grab; }\n.tsg #gl:active { cursor: grabbing; }\n.tsg #ui { pointer-events: none; }\n.tsg .hud { position: absolute; display: flex; gap: var(--gap); pointer-events: none; }\n.tsg .hud > * { pointer-events: auto; }\n.tsg .hud--tl { top: 12px; left: 12px; flex-direction: column; align-items: flex-start; }\n.tsg .hud--tr { top: 12px; right: 12px; flex-direction: column; align-items: flex-end; }\n.tsg .hud--bl { left: 12px; bottom: 12px; flex-direction: column-reverse; width: min(360px, calc(100% - 24px)); }\n.tsg .hud--br { right: 12px; bottom: 12px; }\n.tsg .card { background: var(--hud); color: var(--hud-ink); padding: 8px 12px; }\n.tsg .date { display: flex; align-items: baseline; gap: 12px; }\n.tsg .date b { font-family: var(--font-display); font-weight: 500; font-size: 20px; }\n.tsg .date span { font-family: var(--font-mono); font-size: 14px; }\n.tsg .speeds { display: flex; gap: 2px; }\n.tsg .speeds button, .tsg .chips button { font-family: var(--font-mono); font-size: 12px; letter-spacing: .04em; border: 0; background: var(--hud); color: var(--hud-ink); padding: 8px 10px; min-height: 36px; cursor: pointer; }\n.tsg .speeds button[aria-pressed=\"true\"], .tsg .chips button[aria-pressed=\"true\"] { background: var(--hud-ink); color: var(--paper-raised); }\n:root[data-theme=\"dark\"] .tsg .speeds button[aria-pressed=\"true\"], .dark .tsg[data-host=\"site\"] .speeds button[aria-pressed=\"true\"], :root[data-theme=\"dark\"] .tsg .chips button[aria-pressed=\"true\"], .dark .tsg[data-host=\"site\"] .chips button[aria-pressed=\"true\"] { color: var(--paper-sunk); }\n.tsg .stat { display: grid; grid-template-columns: auto auto; gap: 2px 12px; align-items: baseline; text-align: right; }\n.tsg .stat dt { font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; opacity: .7; }\n.tsg .stat dd { margin: 0; font-family: var(--font-display); font-weight: 500; font-size: 18px; font-variant-numeric: tabular-nums; }\n.tsg .meter { display: inline-block; width: 64px; height: 8px; background: var(--rule); vertical-align: middle; margin-right: 6px; position: relative; }\n.tsg .meter i { position: absolute; inset: 0 auto 0 0; background: var(--yellow); }\n.tsg .toast { display: grid; grid-template-columns: 28px 1fr; gap: 10px; align-items: start; animation: toast-in .35s cubic-bezier(.2,.9,.1,1); }\n.tsg .toast .who { width: 28px; height: 28px; display: grid; place-items: center; font-family: var(--font-display); font-weight: 600; font-size: 14px; color: var(--on-pigment); }\n.tsg .toast p { font-family: var(--font-text); font-size: 15px; line-height: 1.35; }\n.tsg .toast small { display: block; font-family: var(--font-mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; opacity: .7; margin-bottom: 2px; }\n@keyframes toast-in { from { transform: translateY(8px); opacity: 0; } }\n.tsg #mini { position: static; width: 200px; height: auto; aspect-ratio: 660 / 394; cursor: crosshair; display: block; background: var(--stage-ground); }\n.tsg .minicard { padding: 4px; }\n.tsg .loading { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--font-mono); font-size: 13px; color: #fffcf5; letter-spacing: .06em; }\n.tsg .chips { display: flex; flex-wrap: wrap; gap: var(--gap); padding-block: 8px 0; }\n.tsg .chips .sep { width: 12px; }\n.tsg .chips button { background: var(--paper-sunk); color: var(--ink); }\n.tsg .stage-note { padding-block: 8px 0; }\n@media (max-width: 720px) {\n  .tsg .stage { aspect-ratio: auto; height: 72vh; }\n  .tsg .hud--tr { top: 104px; left: 12px; right: auto; align-items: flex-start; }\n  .tsg .hud--tr .stat { text-align: left; padding: 6px 10px; }\n  .tsg .hud--tr .stat dd { font-size: 15px; }\n  .tsg .hud--br { display: none; }\n  .tsg .toast p { font-size: 14px; }\n  .tsg .date b { font-size: 17px; }\n\n}\n@media (max-width: 460px) { .tsg .hud--tr dl > :nth-child(n+5) { display: none; } .tsg .hud--bl .toast:nth-child(n+2) { display: none; } \n}\n@media (prefers-reduced-motion: reduce) { .tsg .toast { animation: none; } \n}\n/* ── Tasks, ticker, cards ─────────────────────────────── */\n.tsg .hud--tl, .tsg .hud--tr { top: 44px; }\n.tsg .tasks { margin: 0; padding: 8px 12px; list-style: none; display: flex; flex-direction: column; gap: 8px; width: 290px; }\n.tsg .tasks li { display: grid; gap: 1px; }\n.tsg .tasks b { font-family: var(--font-display); font-weight: 500; font-size: 14px; line-height: 1.2; }\n.tsg .tasks span { font-family: var(--font-mono); font-size: 11px; line-height: 1.3; opacity: .75; }\n.tsg .tasks i { display: block; height: 3px; margin-top: 3px; background: linear-gradient(90deg, var(--c) var(--p), var(--rule) var(--p)); }\n.tsg .ticker { position: absolute; top: 0; left: 0; right: 0; height: 32px; display: flex; align-items: center; gap: 10px; padding: 0 12px; background: #1b1a17; color: #f5f0e4; border-bottom: 1px solid rgba(245,240,228,.14); overflow: hidden; font-family: var(--font-mono); font-size: 12px; white-space: nowrap; --tick-plus: #eac54f; --tick-minus: #ec8e9a; }\n.tsg .ticker-label { font-family: var(--font-display); font-weight: 600; font-size: 15px; flex: none; }\n.tsg .ticker-items { display: flex; gap: 22px; overflow: hidden; mask-image: linear-gradient(90deg, #000 85%, transparent); }\n.tsg .tick-item { flex: none; animation: tick-in .4s cubic-bezier(.2,.9,.1,1); }\n.tsg .tick-item b { font-weight: 500; }\n@keyframes tick-in { from { transform: translateX(-24px); opacity: 0; } }\n.tsg .unlock { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(340px, calc(100% - 32px)); background: var(--paper-raised); color: var(--ink); border-top: 8px solid var(--card-tone, var(--red)); padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 8px; box-shadow: 0 12px 40px rgba(27,26,23,.28); animation: card-in .45s cubic-bezier(.2,.9,.1,1); z-index: 3; }\n.tsg .unlock[hidden] { display: none; }\n.tsg .unlock canvas { width: 100%; height: auto; aspect-ratio: 280 / 96; display: block; position: static; }\n.tsg .card-kicker { font-family: var(--font-mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-muted); }\n.tsg .card-title { font-size: 22px; line-height: 1.1; }\n.tsg .card-body { font-size: 15px; line-height: 1.4; }\n.tsg .card-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }\n.tsg .card-actions button { font-family: var(--font-mono); font-size: 12px; border: 1px solid var(--ink); background: transparent; color: var(--ink); padding: 8px 12px; min-height: 36px; cursor: pointer; }\n.tsg .card-actions button.primary { background: var(--ink); color: var(--paper-raised); }\n@keyframes card-in { from { transform: translate(-50%, -46%) scale(.96); opacity: 0; } }\n.tsg .chips-label { font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-muted); align-self: center; margin-right: 4px; }\n.tsg .stage[data-view=\"studio\"] .hud--br { display: none; }\n.tsg .stage[data-view=\"studio\"] #gl { cursor: move; }\n@media (max-width: 720px) {\n  .tsg .hud--tr, .tsg .stage[data-view=\"studio\"] .hud--tr { top: 132px; }\n\n}\n@media (prefers-reduced-motion: reduce) { .tsg .tick-item, .tsg .unlock { animation: none; } \n}\n\n/* On the website: the game fills its overlay. */\n.tsg[data-host=\"site\"] { display: flex; flex-direction: column; height: 100%; background: var(--paper); }\n.tsg[data-host=\"site\"] .stage { flex: 1; aspect-ratio: auto; max-height: none; min-height: 0; height: auto; }\n.tsg[data-host=\"site\"] .chips { flex-wrap: nowrap; overflow-x: auto; padding: 6px 12px; scrollbar-width: none; }\n.tsg[data-host=\"site\"] .chips + .chips { padding-top: 0; }\n.tsg[data-host=\"site\"] .chips button { flex: none; }\n.tsg[data-host=\"site\"] .stage-note { display: none; }\n\n.tsg:lang(hy) .stat dt, .tsg:lang(hy) .toast small, .tsg:lang(hy) .card-kicker, .tsg:lang(hy) .chips-label { text-transform: none; letter-spacing: .02em; }\n" + `
 
@@ -148,13 +148,161 @@ export const CSS = ".tsg {\n  --paper: #f5f0e4; --paper-raised: #fffcf5; --paper
   .tsg .stage[data-debate="on"] .hud--bl, .tsg .stage[data-debate="on"] .tasks { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .tsg .debate { animation: none; } .tsg .debate-meter i b { transition: none; } }
+
+/* ── Splash, loading and How to play ─────────────────── */
+.tsg .splash { position: absolute; inset: 0; z-index: 30; display: grid; place-items: center; padding: 24px 16px; background: #1b1a17; color: #f5f0e4; transition: background .9s ease, opacity .6s ease; }
+.tsg .splash[data-state="ready"] { background: radial-gradient(ellipse 62% 58% at 50% 48%, rgba(27,26,23,.86), rgba(27,26,23,.62) 55%, rgba(27,26,23,.18)); }
+.tsg .splash[data-state="gone"] { opacity: 0; pointer-events: none; }
+.tsg .splash-in { display: grid; justify-items: center; gap: 14px; text-align: center; max-width: 440px; }
+.tsg .splash-mark { display: grid; grid-template-columns: repeat(3, 22px); gap: 3px; margin-bottom: 6px; }
+.tsg .splash-mark i { width: 22px; height: 22px; box-shadow: 0 2px 0 rgba(0,0,0,.35); animation: tsg-drop .5s cubic-bezier(.3,1.5,.5,1) both; }
+.tsg .splash[data-state="loading"] .splash-mark i { animation: tsg-drop .5s cubic-bezier(.3,1.5,.5,1) both, tsg-breathe 2.4s ease-in-out 1s infinite; }
+@keyframes tsg-drop { from { transform: translateY(-26px) rotate(-8deg); opacity: 0; } }
+@keyframes tsg-breathe { 50% { transform: translateY(-3px); } }
+.tsg .splash-title { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: clamp(30px, 6vw, 44px); letter-spacing: .22em; text-transform: uppercase; line-height: 1; padding-left: .22em; }
+.tsg .splash-sub { margin: 0; font-family: var(--font-text); font-size: 17px; line-height: 1.4; color: rgba(245,240,228,.86); text-wrap: balance; }
+.tsg .splash-load { display: grid; justify-items: center; gap: 8px; height: 52px; align-content: center; }
+.tsg .splash-bar { width: 220px; height: 3px; background: rgba(245,240,228,.16); overflow: hidden; }
+.tsg .splash-bar i { display: block; height: 100%; width: 100%; background: #eac54f; transform-origin: left; transform: scaleX(0); transition: transform .35s ease-out; }
+.tsg .splash-step { margin: 0; font-family: var(--font-mono); font-size: 12px; letter-spacing: .06em; color: rgba(245,240,228,.7); min-height: 1.4em; }
+.tsg .splash-acts { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; height: 52px; align-items: center; }
+.tsg .splash-acts[hidden] { display: none; }
+.tsg .splash-load[hidden] { display: none; }
+.tsg .splash-acts button, .tsg .howto-nav button { font-family: var(--font-mono); font-size: 13px; letter-spacing: .04em; padding: 11px 20px; border: 1px solid #f5f0e4; background: transparent; color: #f5f0e4; cursor: pointer; }
+.tsg .splash-acts button.primary { background: #f5f0e4; color: #1b1a17; min-width: 150px; font-weight: 600; }
+.tsg .splash-acts button:hover { background: rgba(245,240,228,.14); }
+.tsg .splash-acts button.primary:hover { background: #eac54f; border-color: #eac54f; }
+.tsg .splash-acts button:focus-visible, .tsg .howto button:focus-visible, .tsg .home-pin:focus-visible { outline: 2px solid #eac54f; outline-offset: 3px; }
+.tsg .splash-foot { position: absolute; left: 0; right: 0; bottom: 14px; margin: 0; font-family: var(--font-mono); font-size: 11px; letter-spacing: .06em; color: rgba(245,240,228,.5); text-align: center; }
+.tsg .howto { position: absolute; inset: 0; z-index: 40; display: grid; place-items: center; padding: 16px; background: rgba(27,26,23,.6); }
+.tsg .howto[hidden] { display: none; }
+.tsg .howto-card { width: min(560px, 100%); max-height: 100%; overflow: auto; background: var(--paper-raised); color: var(--ink); border-top: 6px solid var(--red); box-shadow: 0 18px 50px rgba(0,0,0,.4); }
+.tsg .howto-art { display: block; width: 100%; height: auto; aspect-ratio: 280 / 120; background: var(--paper-sunk); }
+.tsg .howto-art svg { display: block; width: 100%; height: 100%; }
+.tsg .howto-text { padding: 16px 22px 4px; }
+.tsg .howto-kicker { margin: 0 0 4px; font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-muted); }
+.tsg .howto-title { margin: 0 0 8px; font-family: var(--font-display); font-weight: 600; font-size: 22px; line-height: 1.15; }
+.tsg .howto-body { margin: 0; font-family: var(--font-text); font-size: 16px; line-height: 1.45; min-height: 4.4em; }
+.tsg .howto-nav { display: flex; align-items: center; gap: 10px; padding: 14px 22px 18px; }
+.tsg .howto-dots { display: flex; gap: 6px; }
+.tsg .howto-dots i { width: 8px; height: 8px; border-radius: 50%; background: var(--rule); }
+.tsg .howto-dots i[aria-current="true"] { background: var(--ink); }
+.tsg .howto-nav button { border-color: var(--ink); color: var(--ink); padding: 9px 16px; }
+.tsg .howto-nav button.primary { background: var(--ink); color: var(--paper-raised); }
+.tsg .howto-nav button[hidden] { display: none; }
+.tsg .howto-skip { border: 0 !important; text-decoration: underline; padding: 9px 4px !important; white-space: nowrap; margin-right: auto; }
+/* Until Play: the city drifts behind the splash; the HUD waits. */
+.tsg[data-phase="splash"] .hud, .tsg[data-phase="splash"] .ticker, .tsg[data-phase="splash"] .unlock,
+.tsg[data-phase="splash"] .chips, .tsg[data-phase="splash"] .home-pin, .tsg[data-phase="splash"] .atlas { visibility: hidden; opacity: 0; }
+.tsg .hud, .tsg .ticker, .tsg .chips { transition: opacity .6s ease .2s; }
+.tsg[data-phase="intro"] .unlock { visibility: hidden; opacity: 0; }
+.tsg .unlock { transition: opacity .35s ease; }
+/* The way home: a pill at the edge of the view when the Armenian Pavilion is off screen. */
+.tsg .home-pin { position: absolute; left: 0; top: 0; z-index: 4; display: flex; align-items: center; gap: 6px; padding: 6px 10px 6px 6px; border: 0; border-radius: 999px; background: #1b1a17; color: #f5f0e4; font-family: var(--font-display); font-weight: 500; font-size: 13px; white-space: nowrap; cursor: pointer; box-shadow: 0 3px 10px rgba(0,0,0,.3); will-change: transform; }
+.tsg .home-pin[hidden] { display: none; }
+.tsg .home-pin b { display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: #bf3b2f; font-size: 13px; line-height: 1; }
+.tsg .home-pin:hover { background: #2d2b26; }
+/* The battle of wits: a conversation in front of a paper-cutout scene of their work. */
+.tsg .duel { position: absolute; inset: 0; z-index: 30; display: grid; place-items: center; padding: 16px; background: rgba(27,26,23,.5); }
+.tsg .duel[hidden] { display: none; }
+.tsg .duel-card { position: relative; width: min(640px, 100%); max-height: 100%; overflow: auto; display: flex; flex-direction: column; gap: 10px; background: var(--paper-raised); color: var(--ink); border-top: 6px solid var(--them, var(--red)); box-shadow: 0 18px 50px rgba(0,0,0,.35); padding: 0 16px 16px; }
+.tsg .duel-card > * { flex-shrink: 0; }
+.tsg .duel-scene { position: relative; margin: 0 -16px; aspect-ratio: 320 / 180; background: var(--paper-sunk); overflow: hidden; }
+.tsg .duel-art, .tsg .duel-art svg { display: block; width: 100%; height: 100%; }
+.tsg .duel-figs { position: absolute; inset: auto 0 0 0; height: 0; }
+.tsg .duel-fig { position: absolute; bottom: 8px; display: grid; justify-items: center; gap: 3px; }
+.tsg .duel-fig.us { left: 14px; } .tsg .duel-fig.them { right: 14px; }
+.tsg .duel-fig i { width: 22px; height: 34px; border-radius: 11px 11px 4px 4px; background: var(--red); border: 2px solid #fffcf5; box-shadow: 0 2px 3px rgba(27,26,23,.35); position: relative; transform-origin: 50% 100%; transition: transform .2s ease; }
+.tsg .duel-fig i::before { content: ""; position: absolute; left: 50%; top: -17px; width: 15px; height: 15px; margin-left: -9.5px; border-radius: 50%; background: #e9c6a2; border: 2px solid #fffcf5; }
+.tsg .duel-fig.them i { background: var(--them, var(--blue)); }
+.tsg .duel-fig b { font-family: var(--font-mono); font-size: 10px; font-weight: 500; padding: 2px 6px; background: #fffcf5; color: #1b1a17; box-shadow: 0 1px 2px rgba(27,26,23,.3); white-space: nowrap; max-width: 40vw; overflow: hidden; text-overflow: ellipsis; }
+.tsg .duel-fig.speaking i { animation: tsg-talk .36s ease-in-out infinite alternate; }
+@keyframes tsg-talk { from { transform: translateY(0) scaleY(1); } to { transform: translateY(-3px) scaleY(1.04); } }
+.tsg .duel-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.tsg .duel-head small { display: block; font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-muted); }
+.tsg .duel-head b { font-family: var(--font-display); font-weight: 500; font-size: 20px; line-height: 1.15; }
+.tsg .duel-beats { display: flex; gap: 4px; list-style: none; margin: 4px 0 0; padding: 0; }
+.tsg .duel-beats li { width: 10px; height: 10px; border: 1.5px solid var(--ink); border-radius: 50%; }
+.tsg .duel-beats li[data-s="now"] { background: var(--rule); }
+.tsg .duel-beats li[data-s="done"] { background: var(--ink); }
+.tsg .duel-meters { display: grid; gap: 6px; }
+.tsg .duel-m { display: grid; grid-template-columns: 5.5em 1fr 5.5em; gap: 8px; align-items: center; font-family: var(--font-mono); font-size: 10px; color: var(--ink-muted); }
+.tsg .duel-m .r { text-align: right; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tsg .duel-m i { position: relative; height: 8px; background: var(--paper-sunk); box-shadow: inset 0 0 0 1px var(--rule); }
+.tsg .duel-m b { position: absolute; top: 0; bottom: 0; left: 0; transition: left .9s cubic-bezier(.2,.9,.1,1), width .9s cubic-bezier(.2,.9,.1,1); }
+.tsg .duel-m.rapport i::after { content: ""; position: absolute; left: 50%; top: -3px; bottom: -3px; width: 1.5px; background: var(--ink); }
+.tsg .duel-m.rapport b { background: var(--blue); }
+.tsg .duel-m.rapport[data-v="warm"] b { background: #e0a33a; }
+.tsg .duel-m.room i { background: var(--them, var(--blue)); }
+.tsg .duel-m.room b { background: var(--red); }
+.tsg .duel-m.room .l { color: var(--red); font-weight: 600; }
+.tsg .duel.now .duel-m b { transition: none; }
+.tsg .duel-talk { display: grid; gap: 8px; min-height: 6.5em; }
+.tsg .duel-talk p { margin: 0; }
+.tsg .duel-talk p[hidden] { display: none; }
+.tsg .duel-they { font-family: var(--font-text); font-size: 18px; line-height: 1.3; }
+.tsg .duel-tell { font-size: 13px; font-style: italic; color: var(--ink-muted); padding-left: 10px; border-left: 3px solid #e0a33a; }
+.tsg .duel-us { justify-self: end; max-width: 88%; font-size: 15px; line-height: 1.35; padding: 7px 10px; background: var(--red); color: #fffcf5; }
+.tsg .duel-react { font-family: var(--font-text); font-size: 16px; line-height: 1.3; padding-left: 10px; border-left: 3px solid var(--them, var(--blue)); }
+.tsg .duel-react[data-fx~="room"] { border-left-color: var(--red); }
+.tsg .duel-hand { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; min-height: 44px; }
+.tsg .duel-r { position: relative; overflow: hidden; display: grid; gap: 3px; align-content: start; text-align: left; border: 1px solid var(--ink); background: transparent; color: var(--ink); padding: 8px 10px 10px; min-height: 52px; cursor: pointer; font: inherit; font-size: 14px; line-height: 1.3; }
+.tsg .duel-r small { font-family: var(--font-mono); font-size: 10px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-muted); }
+.tsg .duel-r:not(:disabled):hover, .tsg .duel-r:focus-visible { background: var(--ink); color: var(--paper-raised); }
+.tsg .duel-r:not(:disabled):hover small, .tsg .duel-r:focus-visible small { color: inherit; opacity: .75; }
+.tsg .duel-r:disabled { opacity: .3; cursor: default; }
+.tsg .duel-r[data-quick] { border-color: var(--red); }
+.tsg .duel-r[data-quick] small { color: var(--red); }
+.tsg .duel-r .fuse { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--red); transform-origin: left; }
+.tsg .duel-r.burning .fuse { animation: tsg-fuse var(--fuse, 5s) linear forwards; }
+.tsg .duel-r.gone { text-decoration: line-through; }
+@keyframes tsg-fuse { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+.tsg .duel-r.press { grid-column: 1 / -1; border: 1.5px dashed #e0a33a; background: rgba(224,163,58,.12); }
+.tsg .duel-r.press small { color: #b07818; }
+.tsg .duel-go { grid-column: 1 / -1; min-height: 44px; border: 0; background: var(--ink); color: var(--paper-raised); font-family: var(--font-mono); font-size: 12px; cursor: pointer; }
+.tsg .duel-fx { grid-column: 1 / -1; list-style: none; margin: 0 0 4px; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.tsg .duel-fx li { font-family: var(--font-mono); font-size: 11px; padding: 3px 8px; background: var(--paper-sunk); }
+.tsg:lang(hy) .duel-head small, .tsg:lang(hy) .duel-r small { text-transform: none; letter-spacing: .02em; }
+@media (min-width: 900px) {
+  .tsg .duel-card { width: min(1080px, 100%); display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); grid-template-rows: auto auto 1fr auto; column-gap: 22px; row-gap: 10px; padding: 0 22px 0 0; }
+  .tsg .duel-scene { grid-row: 1 / -1; margin: 0; aspect-ratio: auto; height: 100%; min-height: 400px; }
+  .tsg .duel-head { padding-top: 18px; } .tsg .duel-hand { padding-bottom: 20px; }
+}
+@media (max-width: 720px) { .tsg .duel { padding: 0; align-items: end; } .tsg .duel-card { max-height: 100%; padding: 0 12px 12px; gap: 8px; } .tsg .duel-scene { margin: 0 -12px; } .tsg .duel-they { font-size: 16px; } .tsg .duel-react { font-size: 15px; } .tsg .duel-hand { grid-template-columns: 1fr; } .tsg .duel-r { min-height: 44px; } }
+@media (prefers-reduced-motion: reduce) { .tsg .duel-fig.speaking i { animation: none; } .tsg .duel-r.burning .fuse { animation-duration: calc(var(--fuse, 5s) * 1); } }
+@media (max-width: 720px) { .tsg .splash[data-state="ready"] { background: radial-gradient(ellipse 90% 60% at 50% 46%, rgba(27,26,23,.9), rgba(27,26,23,.7) 60%, rgba(27,26,23,.35)); } .tsg .howto-dots { width: 100%; margin-bottom: 4px; } .tsg .howto-nav { flex-wrap: wrap; justify-content: flex-end; } .tsg .splash-sub { font-size: 15px; } .tsg .howto-body { font-size: 15px; } .tsg .howto-text { padding: 14px 16px 2px; } .tsg .howto-nav { padding: 12px 16px 16px; } }
+@media (prefers-reduced-motion: reduce) { .tsg .splash-mark i { animation: none !important; } .tsg .splash, .tsg .hud, .tsg .ticker, .tsg .chips { transition: none; } }
 `;
 
+const PIGMENTS = ['#bf3b2f', '#2d5287', '#eac54f', '#4aaab0', '#bf3b2f', '#ec8e9a', '#a28670', '#2d5287', '#f5f0e4'];
 export const MARKUP = `
   <div class="stage" id="stage">
     <canvas id="gl" tabindex="0" data-t-label="stage.gl"></canvas>
     <canvas id="ui" aria-hidden="true"></canvas>
-    <div class="loading" id="loading" data-t="stage.loading"></div>
+    <div class="splash" id="splash" data-state="loading">
+      <div class="splash-in">
+        <span class="splash-mark" aria-hidden="true">${PIGMENTS.map((c, i) => `<i style="background:${c};animation-delay:${(i * 0.07).toFixed(2)}s"></i>`).join('')}</span>
+        <h2 class="splash-title">The Studio</h2>
+        <p class="splash-sub" data-t="splash.sub"></p>
+        <div class="splash-load" id="splash-load"><div class="splash-bar"><i id="splash-bar"></i></div><p class="splash-step" id="splash-step" aria-live="polite"></p></div>
+        <div class="splash-acts" id="splash-acts" hidden>
+          <button type="button" class="primary" id="splash-play" data-t="splash.play"></button>
+          <button type="button" id="splash-how" data-t="splash.how"></button>
+        </div>
+      </div>
+      <p class="splash-foot" data-t="splash.foot"></p>
+    </div>
+    <div class="howto" id="howto" role="dialog" aria-modal="true" aria-labelledby="howto-title" hidden>
+      <div class="howto-card">
+        <div class="howto-art" id="howto-art" aria-hidden="true"></div>
+        <div class="howto-text"><p class="howto-kicker" id="howto-kicker"></p><h3 class="howto-title" id="howto-title"></h3><p class="howto-body" id="howto-body"></p></div>
+        <div class="howto-nav"><span class="howto-dots" id="howto-dots"></span>
+          <button type="button" class="howto-skip" id="howto-skip" data-t="howto.skip"></button>
+          <button type="button" id="howto-back" data-t="howto.back"></button>
+          <button type="button" class="primary" id="howto-next"></button></div>
+      </div>
+    </div>
+    <button type="button" class="home-pin" id="home-pin" hidden><b aria-hidden="true" id="home-pin-arrow">↑</b><span data-t="map.us"></span></button>
     <div class="hud hud--tl">
       <div class="card date"><b class="num" id="hud-date"></b><span class="num" id="hud-clock"></span></div>
       <div class="speeds" role="group" data-t-label="stage.speeds">
@@ -215,9 +363,107 @@ export const MARKUP = `
     <button type="button" id="cam-island" aria-pressed="false" data-t="stage.island"></button>
     <span class="sep" aria-hidden="true"></span>
     <button type="button" id="atlas-toggle" aria-pressed="false" data-t="stage.atlas"></button>
+    <button type="button" id="howto-open" data-t="stage.howto"></button>
     <span class="credit" data-t-html="stage.credit"></span>
   </div>
   <p class="caption stage-note" data-t="stage.note"></p>`;
+
+
+// ── Splash, loading and How to play ─────────────────────────────────────
+// proto.js reports its progress ('tsg:progress' {p, k}) and 'tsg:ready' once the city has rendered behind
+// the splash; Play sends 'tsg:play'. The first Play shows How to play (remembered in localStorage).
+const SEEN = 'tsg:howto';
+// The illustrations: paper cutouts, no words (viewBox 280 × 120).
+const PAPER = 'stroke="#fffcf5" stroke-width="2" stroke-linejoin="round"';
+const SH = '<filter id="hs" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="1.2" flood-opacity=".25"/></filter>';
+const units = (x, y, cols, w = 12, h = 16) => cols.map((c, i) => `<rect x="${x + i * (w + 3)}" y="${y}" width="${w}" height="${h}" fill="${c}" ${PAPER}/>`).join('');
+const person = (x, y, c) => `<ellipse cx="${x}" cy="${y + 9}" rx="5" ry="7" fill="${c}" ${PAPER}/><circle cx="${x}" cy="${y}" r="4" fill="#f1c9a5" ${PAPER}/>`;
+const ART = [
+  // 1. Us: the pavilion in the Arsenale, and the Lion to win
+  `<rect width="280" height="120" fill="#4aaab0"/><rect y="78" width="280" height="42" fill="#e8dcc4"/>
+   <g filter="url(#hs)"><path d="M58 78V44l42-18 42 18v34z" fill="#a8553a" ${PAPER}/><path d="M50 46l50-24 50 24" fill="none" stroke="#7a3826" stroke-width="7" stroke-linecap="round"/>
+   ${[0, 1, 2, 3].map(i => `<path d="M${68 + i * 18} 78v-14a6 6 0 0 1 12 0v14z" fill="#3b2a22"/>`).join('')}
+   ${units(64, 32, ['#bf3b2f', '#2d5287', '#eac54f', '#4aaab0', '#ec8e9a'], 10, 6)}
+   <circle cx="214" cy="52" r="26" fill="#eac54f" ${PAPER}/><path d="M200 62c2-10 6-16 14-18 2-6 8-8 12-4-2 2-1 5 2 6-3 4-8 4-10 2 0 6 2 10 0 14z" fill="#b8860b"/>
+   ${person(112, 84, '#bf3b2f')}${person(126, 86, '#2d5287')}</g>`,
+  // 2. The studio: casting units, racks, students
+  `<rect width="280" height="120" fill="#e8dcc4"/><rect y="96" width="280" height="24" fill="#d2c3a6"/>
+   <g filter="url(#hs)"><rect x="20" y="30" width="96" height="66" fill="#c9b58f" ${PAPER}/>
+   ${[0, 1, 2].map(r => units(26, 36 + r * 20, ['#bf3b2f', '#2d5287', '#eac54f', '#4aaab0', '#ec8e9a', '#a28670'].slice(r, r + 5), 13, 14)).join('')}
+   <rect x="150" y="70" width="70" height="26" fill="#fffcf5" ${PAPER}/><rect x="158" y="56" width="16" height="20" fill="#bf3b2f" ${PAPER}/><rect x="190" y="60" width="16" height="16" fill="#eac54f" ${PAPER}/>
+   <path d="M232 96l10-34h18l6 34z" fill="#f5f0e4" ${PAPER}/>${person(146, 52, '#2d5287')}${person(222, 50, '#4aaab0')}</g>`,
+  // 3. A walk: the work carried through the calli, a crowd gathering
+  `<rect width="280" height="120" fill="#e8dcc4"/><path d="M0 52h280v22H0z" fill="#4aaab0"/><path d="M118 48h44v30h-44z" fill="#d2c3a6" ${PAPER}/>
+   <path d="M14 100 C70 100 90 64 140 64 S220 30 268 26" fill="none" stroke="#bf3b2f" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
+   <g filter="url(#hs)">${units(122, 40, ['#CD212A', '#f5f0e4', '#008C45'], 11, 18)}${person(116, 62, '#2d5287')}${person(168, 60, '#bf3b2f')}
+   ${[[220, 30], [236, 38], [250, 28], [228, 18], [256, 44]].map(([x, y], i) => person(x, y, ['#ec8e9a', '#eac54f', '#a28670', '#4aaab0', '#2d5287'][i])).join('')}
+   <path d="M196 8h56a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6h-40l-8 7v-7h-8a6 6 0 0 1-6-6V14a6 6 0 0 1 6-6z" fill="#fffcf5"/><circle cx="214" cy="19" r="2.5" fill="#1b1a17"/><circle cx="224" cy="19" r="2.5" fill="#1b1a17"/><circle cx="234" cy="19" r="2.5" fill="#1b1a17"/></g>`,
+  // 4. Ninety-nine rivals: pavilions all around ours, and a battle of wits
+  `<rect width="280" height="120" fill="#d9e6c9"/><g filter="url(#hs)">
+   ${[[30, 30, '#2d5287'], [64, 78, '#eac54f'], [214, 26, '#ec8e9a'], [244, 76, '#4aaab0'], [186, 92, '#a28670'], [96, 22, '#bf3b2f'], [150, 100, '#2d5287']].map(([x, y, c]) => `<rect x="${x - 12}" y="${y - 9}" width="24" height="18" fill="${c}" ${PAPER}/><path d="M${x - 14} ${y - 9}l14-9 14 9z" fill="#fffcf5" opacity=".85"/>`).join('')}
+   <rect x="122" y="44" width="36" height="28" fill="#a8553a" ${PAPER}/>${units(126, 48, ['#bf3b2f', '#2d5287', '#eac54f'], 8, 6)}
+   ${person(104, 58, '#bf3b2f')}${person(176, 58, '#4aaab0')}
+   <path d="M66 36h34a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5h-6l-4 6-2-6H66a5 5 0 0 1-5-5v-8a5 5 0 0 1 5-5z" fill="#fffcf5"/><path d="M180 36h34a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5h-22l-2 6-4-6h-6a5 5 0 0 1-5-5v-8a5 5 0 0 1 5-5z" fill="#1b1a17"/>
+   <path d="M76 45h14M190 45h14" stroke="#bf3b2f" stroke-width="3" stroke-linecap="round"/></g>`,
+  // 5. Getting around: drag, zoom, the pavilion map, the way home
+  `<rect width="280" height="120" fill="#e8dcc4"/><g filter="url(#hs)">
+   <rect x="16" y="20" width="108" height="80" rx="4" fill="#4aaab0" ${PAPER}/><path d="M28 74c14-20 34-6 46-22s30-8 40-26" fill="none" stroke="#fffcf5" stroke-width="10" stroke-linecap="round"/>
+   <path d="M62 66v-18a5 5 0 0 1 10 0v12-16a5 5 0 0 1 10 0v16-12a5 5 0 0 1 10 0v20c0 10-6 18-16 18h-2c-8 0-12-4-16-10l-8-12a5 5 0 0 1 8-6z" fill="#fffcf5" stroke="#1b1a17" stroke-width="2"/>
+   <rect x="142" y="22" width="34" height="34" rx="4" fill="#fffcf5" ${PAPER}/><path d="M152 39h14M159 32v14" stroke="#1b1a17" stroke-width="3"/>
+   <rect x="142" y="64" width="34" height="34" rx="4" fill="#fffcf5" ${PAPER}/><path d="M152 81h14" stroke="#1b1a17" stroke-width="3"/>
+   <rect x="190" y="22" width="34" height="34" rx="4" fill="#1b1a17"/><path d="M201 48V30h8a6 6 0 0 1 0 12h-8" fill="none" stroke="#f5f0e4" stroke-width="3"/>
+   <rect x="190" y="70" width="76" height="22" rx="11" fill="#1b1a17"/><circle cx="202" cy="81" r="8" fill="#bf3b2f"/><path d="M202 85v-8m-3 3l3-3 3 3" stroke="#f5f0e4" stroke-width="2" fill="none"/><rect x="214" y="78" width="44" height="6" rx="3" fill="#f5f0e4" opacity=".8"/></g>`,
+];
+
+function splash(el) {
+  const $ = id => el.querySelector('#' + id), sp = $('splash'), bar = $('splash-bar'), step = $('splash-step');
+  el.dataset.phase = 'splash';
+  let shown = 0, target = 0.04;
+  const say = k => { const v = t(k); return v === k ? '' : v; };   // before the words are in: nothing
+  const show = v => { shown = v; bar.style.transform = `scaleX(${v.toFixed(3)})`; };
+  // Between milestones the bar keeps creeping (never past the next one), so it never looks stuck.
+  const room = () => target < 0.3 ? 0.22 : 0.07;   // the engine's download is the long wait, with no news until it lands
+  const creep = setInterval(() => { if (shown < target + room()) show(Math.min(target + room(), shown + 0.003)); }, 90);
+  el.addEventListener('tsg:progress', e => { if (e.detail.p < target) return; target = e.detail.p; if (shown < target) show(target); step.textContent = say('splash.step.' + e.detail.k); });
+  el.addEventListener('tsg:error', e => { clearInterval(creep); step.textContent = say('stage.mapFailed'); });
+  el.addEventListener('tsg:ready', () => {
+    clearInterval(creep); show(1); step.textContent = '';
+    setTimeout(() => { sp.dataset.state = 'ready'; $('splash-load').hidden = true; $('splash-acts').hidden = false; $('splash-play').focus({ preventScroll: true }); }, 250);
+  }, { once: true });
+  const start = () => {
+    sp.dataset.state = 'gone'; el.dataset.phase = 'intro';      // the camera flies down; the first card waits for it
+    setTimeout(() => { el.dataset.phase = 'play'; }, matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 1300);
+    el.dispatchEvent(new Event('tsg:play'));
+    setTimeout(() => { sp.hidden = true; el.querySelector('#gl')?.focus({ preventScroll: true }); }, 650);
+  };
+  const seen = () => { try { return localStorage.getItem(SEEN) === '1'; } catch { return false; } };
+  $('splash-play').onclick = () => seen() ? start() : howto(el, start);
+  $('splash-how').onclick = () => howto(el, () => $('splash-play').focus({ preventScroll: true }));
+  el.querySelector('#howto-open')?.addEventListener('click', () => howto(el, () => el.querySelector('#gl')?.focus({ preventScroll: true })));
+}
+
+function howto(el, done) {
+  const $ = id => el.querySelector('#' + id), box = $('howto'), n = ART.length;
+  let k = 0;
+  const render = () => {
+    $('howto-art').innerHTML = `<svg viewBox="0 0 280 120" preserveAspectRatio="xMidYMid slice"><defs>${SH}</defs>${ART[k]}</svg>`;
+    $('howto-kicker').textContent = t('howto.count', { n: k + 1, total: n });
+    $('howto-title').textContent = t(`howto.${k + 1}.title`);
+    $('howto-body').textContent = t(`howto.${k + 1}.body`);
+    $('howto-dots').innerHTML = ART.map((_, i) => `<i aria-current="${i === k}"></i>`).join('');
+    $('howto-back').hidden = k === 0; $('howto-skip').hidden = k === n - 1;
+    $('howto-next').textContent = t(k === n - 1 ? 'howto.go' : 'howto.next');
+  };
+  const close = () => { box.hidden = true; box.onkeydown = null; try { localStorage.setItem(SEEN, '1'); } catch {} done?.(); };
+  $('howto-next').onclick = () => { if (k < n - 1) { k++; render(); $('howto-next').focus({ preventScroll: true }); } else close(); };
+  $('howto-back').onclick = () => { if (k > 0) { k--; render(); } };
+  $('howto-skip').onclick = close;
+  box.onkeydown = e => {
+    if (e.key === 'ArrowRight') $('howto-next').click(); else if (e.key === 'ArrowLeft') $('howto-back').click();
+    else if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); close(); }
+  };
+  render(); box.hidden = false; $('howto-next').focus({ preventScroll: true });
+}
 
 let started = null, root = null;
 // Mount the stage into an element and start the game, in `locale` (en, it or hy; English otherwise).
@@ -230,7 +476,10 @@ export function mount(el, { host, locale } = {}) {
   el.classList.add('tsg');
   if (host) el.dataset.host = host;
   el.innerHTML = MARKUP;
-  return (started = setLocale(locale).then(() => { paint(el); return import('./proto.js'); }));
+  splash(el);
+  // The words and the engine download side by side; proto.js waits for the words (i18n.ready) itself.
+  const words = setLocale(locale).then(() => { paint(el); el.dispatchEvent(new CustomEvent('tsg:progress', { detail: { p: 0.06, k: 'engine' } })); });
+  return (started = Promise.all([words, import('./proto.js')]));
 }
 
 // Switch language while running: the stage's words now, the game's from the next line it says.

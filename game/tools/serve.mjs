@@ -22,6 +22,7 @@ async function find(path) {
   const cat = path.match(/^i18n\/(en|it|hy)\.json$/);
   if (cat) return join(root, '..', 'resources/i18n', cat[1], 'game.json');
   if (/^audio\/[a-z0-9-]+\.mp3$/.test(path)) return join(root, path);
+  if (/^scenes\/[a-z0-9-]+\.svg$/.test(path)) return join(root, path);
   for (const d of DIRS) {
     const f = normalize(join(d, path));
     if (!f.startsWith(d)) return null;

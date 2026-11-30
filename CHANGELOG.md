@@ -2,6 +2,18 @@
 
 <!-- Append new entries above this line -->
 
+## 2026-11-30 — THE STUDIO: a splash, a how-to, the way home, and the first battle of wits
+
+- **Start**: a splash with real loading progress (the city is built in steps behind it and warmed up, so the
+  first frame no longer stutters), then Play or a five-card how-to (reopen it from the "How to play" chip).
+- **The way home**: rings over the Armenian Pavilion from any zoom, and a pill at the edge of the view that
+  flies you back when it's off screen. "Tesa 41" is "the Armenian Pavilion" everywhere in the game's words.
+- **The battle of wits** (Austria first): "Talk shop" on a pavilion's card opens a duel in front of a
+  paper-cutout scene of their work (`game/scenes/<id>.svg`): six exchanges, Rapport against the Room, quick
+  replies that burn out, tells and pressing the point, introductions. Written in `game/pavilions/duels/<id>.json`
+  (en/it/hy; Armenian awaits native review), engine in `game/prototype/duel.js`, its own chunk.
+
+
 ## 2026-11-30 — THE STUDIO, a game on the home page; a secrets check
 
 - **THE STUDIO**: a top-down game of running Tesa 41 from 5 May to the Golden Lion, behind "Click to play the

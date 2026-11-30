@@ -114,6 +114,7 @@ export function createRivals(G) {
       const S0 = S(), actions = [[t('card.ok')]];
       if (!quiet && !r.weak && !st().wall.includes(e.id)) actions.push([t('rv.read', { cost: G.money(COST.wall) }), () => readWall(e), { disabled: S0.money < COST.wall }]);
       if (!st().invites.includes(e.id)) actions.push([t('rv.invite'), () => invite(e)]);
+      if (!quiet && e.d && peek(e.id).duel !== S0.day) actions.unshift([t('rv.talk'), () => duel(e)]);
       G.showCard({
         kicker: t('pv.kicker.' + G.VENUE[e.v]) + (rk ? ' · #' + rk : ''), title: nm(e), tone: col(e), art: PV().art(e),
         body: [['', w.title ? `«${w.title}»` + (w.who ? ' · ' + w.who : '') : w.who], ['', w.what], [t('pv.press'), w.press], [t('rv.move'), !quiet && w.crit ? q(w.crit) : null]],
@@ -134,6 +135,34 @@ export function createRivals(G) {
   }
   // A crit on the way: we've met; if our comeback landed, now we know their weakness.
   function crit(e, won) { const r = meet(e); if (won) r.weak = true; }
+
+  // ── The battle of wits (duel.js, its own chunk) ───────────────────────
+  // A conversation in front of their work. What it leaves behind: the room (buzz and a win or a loss on the
+  // record), their regard (standing), their weakness (once you've talked, you know what lands), and, if they
+  // like us enough, an introduction.
+  let duels = null;
+  const duelsIn = () => duels ||= import('./duel.js').then(m => m.createDuel({
+    t, stage: G.stage, sound: G.sound, get PV() { return PV(); }, standing: G.standing, rankOf: G.rankOf,
+    rel: id => peek(id).r, focus: () => { G.stage.querySelector('#gl')?.focus({ preventScroll: true }); G.nextCard(); },
+  }));
+  function duel(e) {
+    G.stage.dataset.duel = 'on';      // the clock stops and cards wait from the click, not from the download
+    duelsIn().catch(() => { delete G.stage.dataset.duel; G.nextCard(); }).then(D => D && D.start(e, 'pavilion', res => {
+      if (!res) return [];
+      const S0 = S(), r = meet(e), fx = [];
+      r.duel = S0.day; r.weak = true;
+      const won = res.room === 'won', lost = res.room === 'lost';
+      const buzz = won ? 80 + Math.round((res.c - 50) * 2) : lost ? -30 : 20;
+      if (won) { r.w++; S0.heard += 40; S0.recent += 150; } else if (lost) r.l++;
+      S0.buzz = Math.max(0, S0.buzz + buzz);
+      fx.push(t(buzz >= 0 ? 'duel.fx.buzz' : 'duel.fx.buzzDown', { n: Math.abs(buzz) }));
+      const step = res.regard === 'warm' ? 1 : res.regard === 'cold' ? -1 : 0;
+      if (step) { shift(e, step); fx.push(t('duel.fx.rel', { rel: t('rv.rel.' + REL[r.r + 2]) })); }
+      if (res.intro) { (st().intros ||= []).push({ id: e.id, who: res.intro, day: S0.day }); fx.push(t('duel.fx.intro', { who: res.intro })); }
+      fx.push(t('duel.fx.weak', { st: t('rv.st.' + e.weak) }));
+      return fx;
+    }));
+  }
 
   // ── 2. The Debate ─────────────────────────────────────────────────────
   const panel = el('section', 'debate'); panel.hidden = true; panel.setAttribute('aria-live', 'polite');
@@ -598,6 +627,7 @@ export function createRivals(G) {
     metCount: () => Object.values(G.S?.rv?.p || {}).filter(r => r.met).length,
     rel: id => G.S?.rv?.p[id]?.r ?? 0,
     debate: (id, where = 'campo') => { const e = PV().byId(id); if (e) startDebate(e, where); },
+    duel: id => { const e = PV().byId(id); if (e) duel(e); },
     visit, spawnWalk, get state() { return st(); },
   };
 }

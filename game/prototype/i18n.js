@@ -19,13 +19,16 @@ async function fetchCatalog(l) {
   return r.json();
 }
 
+// Resolves once the first language is in (proto.js waits for it, having downloaded alongside).
+let wordsIn; export const ready = new Promise(r => { wordsIn = r; });
+
 // Load a language (anything else falls back to English). Resolves once its words are in.
 export async function setLocale(want) {
   const l = LOCALES.includes(want) ? want : 'en';
   if (l === L) return;
   let c;
   try { c = await fetchCatalog(l); } catch (e) { if (l === 'en') throw e; return setLocale('en'); }
-  L = l; C = c; fmt = new Map(); group = new Map();
+  L = l; C = c; fmt = new Map(); group = new Map(); wordsIn();
 }
 
 export const locale = () => L || 'en';

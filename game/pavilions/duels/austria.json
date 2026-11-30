@@ -1,0 +1,415 @@
+{
+  "id": "austria",
+  "note": "Written from the persona (Dropbox research_notes, personas-g2.json): loud, cheerful, unembarrassed; proud of the queue, the bell and the plumbing; stung by ‘derivative’ and by ‘feeds the tourism it critiques’; rattled, they quote litres per day and call the question ‘very theatre’. Jokes stay on the systems (bell, toilets, tank, jet ski, queue), never on performers’ bodies. fx = [rapport, room].",
+  "where": {
+    "en": "Outside the Austrian Pavilion, just before the hour",
+    "it": "Davanti al Padiglione Austria, poco prima che scocchi l’ora",
+    "hy": "Ավստրիայի տաղավարի դիմաց՝ ժամը խփելուց քիչ առաջ"
+  },
+  "beats": [
+    {
+      "move": "welcome",
+      "they": {
+        "en": "Armenia! The walkers! Come, skip the queue, artists skip. Did you see the bell at noon? Everyone saw the bell at noon.",
+        "it": "Armenia! Quelli della passeggiata! Venite, saltate la coda, gli artisti la saltano. Avete visto la campana a mezzogiorno? Tutti hanno visto la campana a mezzogiorno.",
+        "hy": "Հայաստա՜ն։ Քայլողնե՜րը։ Եկեք, հերթը շրջանցեք, արվեստագետները հերթ չեն կանգնում։ Կեսօրին զանգը տեսա՞ք։ Կեսօրին բոլորն են զանգը տեսել։"
+      },
+      "replies": [
+        { "tac": "flatter", "fx": [1, -4],
+          "text": {
+            "en": "We heard it from the Arsenale. Then we felt it.",
+            "it": "L’abbiamo sentita dall’Arsenale. Poi l’abbiamo sentita nelle ossa.",
+            "hy": "Արսենալեից լսեցինք։ Հետո ոսկորներով զգացինք։"
+          },
+          "react": {
+            "en": "Of course you did. It’s tuned to the whole lagoon.",
+            "it": "Ovvio. È accordata su tutta la laguna.",
+            "hy": "Իհարկե։ Այն լարված է ամբողջ ծովածոցի համար։"
+          } },
+        { "tac": "deadpan", "fx": [-1, 8],
+          "text": {
+            "en": "We heard it. We thought it was the vaporetto.",
+            "it": "L’abbiamo sentita. Pensavamo fosse il vaporetto.",
+            "hy": "Լսեցինք։ Կարծեցինք՝ վապորետտոն է։"
+          },
+          "react": {
+            "en": "Ha! The vaporetto wishes. The vaporetto has no queue.",
+            "it": "Ah! Il vaporetto se lo sogna. Il vaporetto non ha la coda.",
+            "hy": "Հա՜։ Վապորետտոն միայն երազել կարող է։ Վապորետտոն հերթ չունի։"
+          } },
+        { "tac": "ask", "fx": [2, -6],
+          "text": {
+            "en": "How long is the queue today?",
+            "it": "Quanto è lunga la coda oggi?",
+            "hy": "Այսօր հերթը որքա՞ն երկար է։"
+          },
+          "react": {
+            "en": "Two hours forty. A record. We hand out water. Recycled, obviously.",
+            "it": "Due ore e quaranta. Record. Distribuiamo acqua. Riciclata, ovviamente.",
+            "hy": "Երկու ժամ քառասուն րոպե։ Ռեկորդ է։ Ջուր ենք բաժանում։ Վերամշակված, իհարկե։"
+          } },
+        { "tac": "quip", "quick": true, "fx": [0, 12],
+          "text": {
+            "en": "Skip the queue? We’re used to walking past things.",
+            "it": "Saltare la coda? Siamo abituati a tirare dritto.",
+            "hy": "Շրջանցե՞լ հերթը։ Մենք սովոր ենք ամեն ինչի կողքով անցնել։"
+          },
+          "react": {
+            "en": "Ooh. Walking past things. Is that a practice or a habit?",
+            "it": "Oh. Tirare dritto. È una pratica o un’abitudine?",
+            "hy": "Օ՜։ Ամեն ինչի կողքով անցնել։ Դա պրակտիկա՞ է, թե սովորություն։"
+          } }
+      ]
+    },
+    {
+      "move": "flex",
+      "they": {
+        "en": "Our pavilion is a system. Water in, water out, art in between. A total ecosystem. And yours? Plaster in, plaster… still plaster?",
+        "it": "Il nostro padiglione è un sistema. Entra acqua, esce acqua, in mezzo l’arte. Un ecosistema totale. E il vostro? Entra gesso, esce gesso… sempre gesso?",
+        "hy": "Մեր տաղավարը համակարգ է։ Ջուրը ներս, ջուրը դուրս, արանքում՝ արվեստ։ Ամբողջական էկոհամակարգ։ Իսկ ձե՞րը։ Գիպսը ներս, գիպսը… նորից գի՞պս։"
+      },
+      "replies": [
+        { "tac": "counter", "fx": [-1, 10],
+          "text": {
+            "en": "Ours is a system too. We carry it, Venice watches, nobody needs a pump.",
+            "it": "Anche il nostro è un sistema. Noi lo portiamo, Venezia guarda, nessuno ha bisogno di una pompa.",
+            "hy": "Մերն էլ է համակարգ։ Մենք տանում ենք, Վենետիկը նայում է, պոմպ պետք չէ։"
+          },
+          "react": {
+            "en": "No pump! Brave. A system without plumbing is just a mood.",
+            "it": "Niente pompa! Che coraggio. Un sistema senza idraulica è solo un’atmosfera.",
+            "hy": "Առանց պոմպի՜։ Համարձակ է։ Առանց ջրմուղի համակարգը պարզապես տրամադրություն է։"
+          } },
+        { "tac": "elevate", "fx": [1, 8],
+          "text": {
+            "en": "Plaster is slow water. It just waited longer to set.",
+            "it": "Il gesso è acqua lenta. Ha solo aspettato di più a far presa.",
+            "hy": "Գիպսը դանդաղ ջուր է։ Ուղղակի ավելի երկար սպասեց, որ պնդանա։"
+          },
+          "react": {
+            "en": "Slow water. I like that. I hate that I like that.",
+            "it": "Acqua lenta. Mi piace. Odio che mi piaccia.",
+            "hy": "Դանդաղ ջուր։ Դուր է գալիս։ Ատում եմ, որ դուր է գալիս։"
+          } },
+        { "tac": "backhand", "fx": [-2, 12],
+          "text": {
+            "en": "It’s wonderful how much infrastructure you needed to make a point.",
+            "it": "È splendido quanta infrastruttura vi sia servita per arrivare al punto.",
+            "hy": "Հիասքանչ է, թե որքան ենթակառուցվածք պետք եկավ ձեզ՝ մի միտք ասելու համար։"
+          },
+          "react": {
+            "en": "Thank you. Eleven thousand litres a day of point.",
+            "it": "Grazie. Undicimila litri al giorno di punto.",
+            "hy": "Շնորհակալություն։ Օրական տասնմեկ հազար լիտր միտք։"
+          } },
+        { "tac": "deflect", "fx": [1, 2],
+          "text": {
+            "en": "Plaster in, plaster out, students in between. Also an ecosystem.",
+            "it": "Entra gesso, esce gesso, in mezzo gli studenti. Ecosistema anche questo.",
+            "hy": "Գիպսը ներս, գիպսը դուրս, արանքում՝ ուսանողներ։ Սա էլ է էկոհամակարգ։"
+          },
+          "react": {
+            "en": "Students! The original renewable resource.",
+            "it": "Gli studenti! La prima risorsa rinnovabile.",
+            "hy": "Ուսանողնե՜ր։ Առաջին վերականգնվող ռեսուրսը։"
+          } }
+      ]
+    },
+    {
+      "move": "jab",
+      "they": {
+        "en": "Honestly, I love a walk. Bodies, effort, public space. But dry? Clothed? Silent? It’s very… nineteen seventies.",
+        "it": "Sinceramente, adoro le passeggiate. Corpi, fatica, spazio pubblico. Ma asciutti? Vestiti? In silenzio? È molto… anni Settanta.",
+        "hy": "Անկեղծ ասած, զբոսանք շատ եմ սիրում։ Մարմիններ, ջանք, հանրային տարածք։ Բայց չո՞ր։ Հագնվա՞ծ։ Լո՞ւռ։ Շատ… յոթանասունական է։"
+      },
+      "tell": {
+        "en": "They tap the bell rope, twice, like a metronome.",
+        "it": "Dà due colpetti alla corda della campana, come un metronomo.",
+        "hy": "Երկու անգամ թեթև խփում է զանգի պարանին՝ մետրոնոմի պես։"
+      },
+      "replies": [
+        { "tac": "counter", "fx": [-2, 16],
+          "text": {
+            "en": "The seventies are your whole bibliography. We just walked out of them.",
+            "it": "Gli anni Settanta sono tutta la vostra bibliografia. Noi ne siamo usciti a piedi.",
+            "hy": "Յոթանասունականները ձեր ամբողջ մատենագիտությունն են։ Մենք պարզապես ոտքով դուրս եկանք դրանցից։"
+          },
+          "react": {
+            "en": "That was the sixties, actually. Vienna. Look it up.",
+            "it": "Erano gli anni Sessanta, a dire il vero. Vienna. Controllate.",
+            "hy": "Իրականում դա վաթսունականներն էին։ Վիեննա։ Ստուգեք։"
+          } },
+        { "tac": "flatter", "fx": [3, -2],
+          "text": {
+            "en": "Honestly? The plumbing is immaculate.",
+            "it": "Sinceramente? L’idraulica è impeccabile.",
+            "hy": "Ուզո՞ւմ եք անկեղծ։ Ջրմուղն անթերի է։"
+          },
+          "react": {
+            "en": "THANK you. Nobody mentions the plumbing. It’s ninety per cent of the work.",
+            "it": "GRAZIE. Nessuno parla mai dell’idraulica. È il novanta per cento del lavoro.",
+            "hy": "ՇՆՈՐՀԱԿԱԼ եմ։ Ջրմուղի մասին ոչ ոք չի խոսում։ Դա աշխատանքի իննսուն տոկոսն է։"
+          } },
+        { "tac": "deadpan", "fx": [0, 4],
+          "text": {
+            "en": "Zadik doesn’t do wet.",
+            "it": "Zadik non si bagna.",
+            "hy": "Զադիկը չի թրջվում։"
+          },
+          "react": {
+            "en": "Everybody does wet eventually. Ask the Lido.",
+            "it": "Prima o poi si bagnano tutti. Chiedete al Lido.",
+            "hy": "Վաղ թե ուշ բոլորն էլ թրջվում են։ Հարցրեք Լիդոյին։"
+          } },
+        { "tac": "ask", "fx": [1, -6],
+          "text": {
+            "en": "What would you add to our walk?",
+            "it": "Voi cosa aggiungereste alla nostra passeggiata?",
+            "hy": "Դուք ի՞նչ կավելացնեիք մեր զբոսանքին։"
+          },
+          "react": {
+            "en": "A crane. A bell. A donation point. A jet ski, if the calli were wider. They are not.",
+            "it": "Una gru. Una campana. Un punto donazioni. Una moto d’acqua, se le calli fossero più larghe. Non lo sono.",
+            "hy": "Ամբարձիչ։ Զանգ։ Նվիրատվության կետ։ Ջեթ սկի, եթե նրբանցքներն ավելի լայն լինեին։ Լայն չեն։"
+          } }
+      ],
+      "press": { "fx": [-1, 14],
+        "text": {
+          "en": "Keep tapping. It’s the only thing here that keeps time.",
+          "it": "Continuate a battere. È l’unica cosa qui che tiene il tempo.",
+          "hy": "Շարունակեք խփել։ Այստեղ միակ բանն է, որ տակտը պահում է։"
+        },
+        "react": {
+          "en": "It keeps EXCELLENT time. On the hour. Every hour. Eight hours a day.",
+          "it": "Tiene il tempo PERFETTAMENTE. All’ora esatta. Ogni ora. Otto ore al giorno.",
+          "hy": "Տակտը ԳԵՐԱԶԱՆՑ է պահում։ Ժամը ժամին։ Ամեն ժամ։ Օրը ութ ժամ։"
+        } }
+    },
+    {
+      "move": "fish",
+      "they": {
+        "en": "We tour next: Berlin, Vienna, Brooklyn. Where does a walk tour? Do you… ship the students?",
+        "it": "Poi andiamo in tournée: Berlino, Vienna, Brooklyn. Una passeggiata dove va in tournée? Spedite gli studenti… in container?",
+        "hy": "Հետո հյուրախաղերի ենք գնում՝ Բեռլին, Վիեննա, Բրուքլին։ Իսկ զբոսանքը ո՞ւր է հյուրախաղերի գնում։ Ուսանողներին… կոնտեյներո՞վ եք ուղարկում։"
+      },
+      "tell": {
+        "en": "They start quoting litres per day to nobody in particular.",
+        "it": "Comincia a snocciolare litri al giorno, a nessuno in particolare.",
+        "hy": "Սկսում է օրական լիտրեր թվարկել՝ ոչ մեկին չդիմելով։"
+      },
+      "replies": [
+        { "tac": "namedrop", "fx": [2, 4],
+          "text": {
+            "en": "We had lunch with a museum from Seoul. They asked about you, actually.",
+            "it": "Abbiamo pranzato con un museo di Seul. Hanno chiesto di voi, tra l’altro.",
+            "hy": "Սեուլից մի թանգարանի հետ ճաշեցինք։ Ի դեպ, ձեր մասին հարցնում էին։"
+          },
+          "react": {
+            "en": "Did they. Which museum? No, don’t tell me. I’ll find out.",
+            "it": "Ah sì? Quale museo? No, non ditemelo. Lo scoprirò.",
+            "hy": "Իրո՞ք։ Ո՞ր թանգարանը։ Ոչ, մի ասեք։ Ինքս կպարզեմ։"
+          } },
+        { "tac": "deadpan", "fx": [0, 8],
+          "text": {
+            "en": "We walk to Brooklyn. It takes a while.",
+            "it": "Andiamo a piedi fino a Brooklyn. Ci vuole un po’.",
+            "hy": "Մինչև Բրուքլին ոտքով ենք գնում։ Մի քիչ երկար է տևում։"
+          },
+          "react": {
+            "en": "Commitment. I respect commitment. Even dry commitment.",
+            "it": "Dedizione. Rispetto la dedizione. Anche quella asciutta.",
+            "hy": "Նվիրվածություն։ Հարգում եմ նվիրվածությունը։ Նույնիսկ չոր նվիրվածությունը։"
+          } },
+        { "tac": "backhand", "fx": [-2, 12],
+          "text": {
+            "en": "Brooklyn will love it. They love anything that’s already been to Vienna.",
+            "it": "A Brooklyn piacerà. Lì amano tutto ciò che è già passato da Vienna.",
+            "hy": "Բրուքլինը կսիրի։ Այնտեղ սիրում են ամեն ինչ, որ արդեն Վիեննայում եղել է։"
+          },
+          "react": {
+            "en": "Vienna is not a warm-up. Vienna is a CITY.",
+            "it": "Vienna non è un riscaldamento. Vienna è una CITTÀ.",
+            "hy": "Վիեննան տաքացում չէ։ Վիեննան ՔԱՂԱՔ է։"
+          } },
+        { "tac": "confess", "fx": [1, 0],
+          "text": {
+            "en": "Venice is the tour. We don’t leave.",
+            "it": "La tournée è Venezia. Non ce ne andiamo.",
+            "hy": "Մեր հյուրախաղը Վենետիկն է։ Մենք չենք մեկնում։"
+          },
+          "react": {
+            "en": "Romantic. Also cheaper.",
+            "it": "Romantico. E costa meno.",
+            "hy": "Ռոմանտիկ է։ Նաև ավելի էժան։"
+          } }
+      ],
+      "press": { "fx": [-2, 18],
+        "text": {
+          "en": "How many litres was that again? Per idea?",
+          "it": "Quanti litri, avevate detto? Per idea?",
+          "hy": "Քանի՞ լիտր ասացիք։ Ամեն գաղափարի՞ համար։"
+        },
+        "react": {
+          "en": "…Eleven thousand. Per DAY. Ideas are not metered.",
+          "it": "…Undicimila. Al GIORNO. Le idee non hanno il contatore.",
+          "hy": "…Տասնմեկ հազար։ ՕՐԱԿԱՆ։ Գաղափարները հաշվիչ չունեն։"
+        } }
+    },
+    {
+      "move": "provoke",
+      "they": {
+        "en": "Here’s the real question. Is the audience complicit by queuing? Yours just follows you down the street. Is that consent?",
+        "it": "Ecco la vera domanda. Il pubblico, facendo la coda, è complice? Il vostro vi segue per strada e basta. È consenso, quello?",
+        "hy": "Ահա իսկական հարցը։ Հերթ կանգնելով՝ հանդիսատեսը մեղսակի՞ց է դառնում։ Ձերը պարզապես հետևում է ձեզ փողոցով։ Դա համաձայնությո՞ւն է։"
+      },
+      "tell": {
+        "en": "They call the question ‘very theatre’, though nobody has asked one yet.",
+        "it": "Definisce la domanda «molto teatro», anche se nessuno ne ha ancora fatta una.",
+        "hy": "Հարցն անվանում է «շատ թատրոն», թեև դեռ ոչ ոք հարց չի տվել։"
+      },
+      "replies": [
+        { "tac": "elevate", "fx": [1, 10],
+          "text": {
+            "en": "Following is the oldest kind of participation. Ask any procession since 1300.",
+            "it": "Seguire è la forma più antica di partecipazione. Chiedete a qualsiasi processione dal 1300.",
+            "hy": "Հետևելը մասնակցության ամենահին ձևն է։ Հարցրեք 1300 թվականից ի վեր ցանկացած թափորի։"
+          },
+          "react": {
+            "en": "Processions. Churches. Bells. We’re closer than you think, Armenia.",
+            "it": "Processioni. Chiese. Campane. Abbiamo più in comune di quanto pensiate, Armenia.",
+            "hy": "Թափորներ։ Եկեղեցիներ։ Զանգեր։ Մենք ավելի մոտ ենք, քան կարծում եք, Հայաստան։"
+          } },
+        { "tac": "counter", "fx": [-2, 16],
+          "text": {
+            "en": "Your queue is the best critique of tourism in Venice. It’s also the longest example.",
+            "it": "La vostra coda è la miglior critica del turismo a Venezia. Ed è anche il suo esempio più lungo.",
+            "hy": "Ձեր հերթը Վենետիկում զբոսաշրջության լավագույն քննադատությունն է։ Եվ նրա ամենաերկար օրինակը։"
+          },
+          "react": {
+            "en": "The queue IS the work. The queue is complicit. That is the POINT.",
+            "it": "La coda È l’opera. La coda è complice. È questo il PUNTO.",
+            "hy": "Հերթը ՀԵՆՑ գործն է։ Հերթը մեղսակից է։ Ամբողջ ԻՄԱՍՏԸ դա է։"
+          } },
+        { "tac": "flatter", "fx": [2, -6],
+          "text": {
+            "en": "We’d queue for you. We did, actually.",
+            "it": "Per voi faremmo la coda. Anzi, l’abbiamo fatta.",
+            "hy": "Ձեզ համար հերթ կկանգնեինք։ Իրականում՝ կանգնեցինք։"
+          },
+          "react": {
+            "en": "I know. I saw you. Very patient, for walkers.",
+            "it": "Lo so. Vi ho visti. Molto pazienti, per essere camminatori.",
+            "hy": "Գիտեմ։ Տեսա ձեզ։ Շատ համբերատար էիք՝ քայլողների համար։"
+          } },
+        { "tac": "deflect", "fx": [0, 6],
+          "text": {
+            "en": "Our audience consents to everything except the heat.",
+            "it": "Il nostro pubblico acconsente a tutto, tranne che al caldo.",
+            "hy": "Մեր հանդիսատեսը համաձայն է ամեն ինչի, բացի շոգից։"
+          },
+          "react": {
+            "en": "Fair. Ours consents to everything except the toilets. Which are art.",
+            "it": "Giusto. Il nostro a tutto, tranne che ai bagni. Che sono arte.",
+            "hy": "Արդարացի է։ Մերը՝ ամեն ինչի, բացի զուգարաններից։ Որոնք արվեստ են։"
+          } }
+      ],
+      "press": { "fx": [-1, 14],
+        "text": {
+          "en": "It is theatre. That’s why we left the building.",
+          "it": "È teatro. Per questo siamo usciti dall’edificio.",
+          "hy": "Թատրոն է։ Դրա համար էլ դուրս եկանք շենքից։"
+        },
+        "react": {
+          "en": "Leaving the building is ALSO theatre. Everything is theatre. Including this.",
+          "it": "ANCHE uscire dall’edificio è teatro. Tutto è teatro. Compreso questo.",
+          "hy": "Շենքից դուրս գալը ՆՈՒՅՆՊԵՍ թատրոն է։ Ամեն ինչ թատրոն է։ Սա էլ։"
+        } }
+    },
+    {
+      "move": "confide",
+      "they": {
+        "en": "Off the record: the bell is heavy, the water is cold and I’ve never been happier. What’s the worst part of yours?",
+        "it": "Detto tra noi: la campana pesa, l’acqua è fredda e sono al settimo cielo. Qual è la parte peggiore del vostro?",
+        "hy": "Մեր մեջ ասած՝ զանգը ծանր է, ջուրը սառն է, ու ես երբեք այսքան երջանիկ չեմ եղել։ Իսկ ձեր գործի ամենավատ կողմը ո՞րն է։"
+      },
+      "replies": [
+        { "tac": "confess", "fx": [2, 4],
+          "text": {
+            "en": "The Cross doesn’t fit through the calli. We fit it through anyway.",
+            "it": "La Croce non passa per le calli. La facciamo passare lo stesso.",
+            "hy": "Խաչը նրբանցքներով չի անցնում։ Միևնույն է՝ անցկացնում ենք։"
+          },
+          "react": {
+            "en": "That’s the best sentence I’ve heard all Biennale. Can I steal it?",
+            "it": "È la frase più bella di tutta la Biennale. Posso rubarla?",
+            "hy": "Ամբողջ Բիենալեի ընթացքում լսածս լավագույն նախադասությունն է։ Կարո՞ղ եմ գողանալ։"
+          } },
+        { "tac": "backhand", "fx": [1, 8],
+          "text": {
+            "en": "Coming home to a pavilion that doesn’t flood. It feels so unambitious.",
+            "it": "Tornare a un padiglione che non si allaga. Sembra così poco ambizioso.",
+            "hy": "Վերադառնալ մի տաղավար, որը չի ողողվում։ Այնքա՜ն անհավակնոտ է։"
+          },
+          "react": {
+            "en": "Ha! Come and flood ours. Bring the students. Bring towels.",
+            "it": "Ah! Venite ad allagare il nostro. Portate gli studenti. Portate gli asciugamani.",
+            "hy": "Հա՜։ Եկեք մերը ողողեք։ Ուսանողներին բերեք։ Սրբիչներ բերեք։"
+          } },
+        { "tac": "counter", "fx": [-3, 10],
+          "text": {
+            "en": "There’s no worst part. It’s art, not a stunt.",
+            "it": "Non c’è una parte peggiore. È arte, non una trovata.",
+            "hy": "Ամենավատ կողմ չկա։ Սա արվեստ է, ոչ թե հնարք։"
+          },
+          "react": {
+            "en": "Ouch. Everything is a stunt. Even saying that.",
+            "it": "Ahi. Tutto è una trovata. Anche dire questo.",
+            "hy": "Վա՜յ։ Ամեն ինչ հնարք է։ Նույնիսկ դա ասելը։"
+          } },
+        { "tac": "quip", "quick": true, "fx": [1, 12],
+          "text": {
+            "en": "The worst part? Nobody donates.",
+            "it": "La parte peggiore? Nessuno fa donazioni.",
+            "hy": "Ամենավա՞տը։ Ոչ ոք նվիրատվություն չի անում։"
+          },
+          "react": {
+            "en": "HA. Put a box on the Cross. I’m serious. I’m always serious.",
+            "it": "AH. Mettete una cassetta sulla Croce. Dico sul serio. Dico sempre sul serio.",
+            "hy": "ՀԱ։ Խաչի վրա արկղ դրեք։ Լուրջ եմ ասում։ Ես միշտ լուրջ եմ։"
+          } }
+      ]
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "You won the room and they’re still laughing. A card, pressed into Aram’s hand: “Our curator. Tell them the bell sent you.”",
+      "it": "Avete conquistato la sala e l’Austria ride ancora. Un biglietto da visita, infilato in mano ad Aram: «La nostra curatela. Dite che vi manda la campana.»",
+      "hy": "Դահլիճը նվաճեցիք, իսկ նա դեռ ծիծաղում է։ Արամի ձեռքն է սեղմում մի այցեքարտ՝ «Մեր համադրողը։ Ասեք, որ զանգն է ձեզ ուղարկել»։"
+    },
+    "friends": {
+      "en": "The crowd drifts back to the queue. They don’t. “Come for the noon bell. I’ll get you in the side door.”",
+      "it": "La folla torna pian piano in coda. L’Austria no. «Venite per la campana di mezzogiorno. Vi faccio entrare dalla porta laterale.»",
+      "hy": "Ամբոխը կամաց վերադառնում է հերթին։ Նա՝ ոչ։ «Եկեք կեսօրվա զանգին։ Կողքի դռնով ներս կտանեմ ձեզ»։"
+    },
+    "room": {
+      "en": "The crowd is yours. They’re already on the phone to Vienna, loudly, in litres.",
+      "it": "La folla è vostra. L’Austria è già al telefono con Vienna, a voce alta, in litri.",
+      "hy": "Ամբոխը ձերն է։ Նա արդեն զանգում է Վիեննա՝ բարձրաձայն, լիտրերով։"
+    },
+    "cold": {
+      "en": "“Very theatre,” they say, and walk back to the bell. You’ve made a rival with excellent acoustics.",
+      "it": "«Molto teatro», dice, e torna alla campana. Ora avete una rivalità con un’acustica eccellente.",
+      "hy": "«Շատ թատրոն»,— ասում է ու վերադառնում զանգի մոտ։ Դուք գերազանց ակուստիկայով մրցակից ձեռք բերեցիք։"
+    },
+    "draw": {
+      "en": "The bell rings. Everyone looks up. The conversation is over; nobody won and everybody filmed it.",
+      "it": "La campana suona. Tutti alzano lo sguardo. La conversazione è finita: non ha vinto nessuno e l’hanno filmata tutti.",
+      "hy": "Զանգը հնչում է։ Բոլորը գլուխները բարձրացնում են։ Զրույցն ավարտվեց՝ ոչ ոք չհաղթեց, բայց բոլորը տեսագրեցին։"
+    }
+  },
+  "intro": {
+    "en": "the Austrian Pavilion’s curator",
+    "it": "chi cura il Padiglione Austria",
+    "hy": "Ավստրիայի տաղավարի համադրողը"
+  }
+}

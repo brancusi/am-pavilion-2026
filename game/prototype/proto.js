@@ -3,7 +3,7 @@
 import * as THREE from 'three';
 import { buildStudio } from './studio.js';
 import { createSound } from './sound.js';
-import { t, lines, locale, num, money, date } from './i18n.js';
+import { t, lines, locale, num, money, date, ready } from './i18n.js';
 
 // Everything is looked up inside the game's root (stage.js mounts it), so the page around it can't collide.
 const ROOT = document.querySelector('.tsg') || document;
@@ -13,9 +13,15 @@ const sound = createSound(stage);
 const mini = $('mini'), mctx = mini.getContext('2d');
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+// Loading: the splash (stage.js) shows these steps. Between the heavy parts the module yields a frame, so
+// the bar moves instead of the page freezing.
+const progress = (p, k) => ROOT.dispatchEvent(new CustomEvent('tsg:progress', { detail: { p, k } }));
+const breathe = (p, k) => { progress(p, k); return new Promise(r => { const d = () => setTimeout(r, 0); requestAnimationFrame(d); setTimeout(r, 60); }); };
+progress(0.3, 'map');
 let M;
-try { M = await (await fetch(new URL('venice.json', import.meta.url))).json(); }
-catch (e) { $('loading').textContent = t('stage.mapFailed'); throw e; }
+try { [M] = await Promise.all([fetch(new URL('venice.json', import.meta.url)).then(r => r.json()), ready]); }
+catch (e) { ROOT.dispatchEvent(new Event('tsg:error')); throw e; }
+await breathe(0.45, 'city');
 
 // ── The map ─────────────────────────────────────────────────────────────
 const W = M.w, H = M.h, K = M.kinds;
@@ -149,6 +155,7 @@ const ground = new THREE.Mesh(new THREE.PlaneGeometry(W + 1600, H + 1600), new T
 ground.rotation.x = -Math.PI / 2; ground.position.set(W / 2, 0, H / 2);
 scene.add(ground);
 
+await breathe(0.55, 'city');
 // ── Buildings: cast blocks ──────────────────────────────────────────────
 // Coppi in every shade of baked clay, and the plaster of Venice: salmon, ochre, Pompeian red, rosa, cream.
 // Mostly the warm Venetian range, turned up; a few Burano blues, greens and lilacs for fun.
@@ -382,6 +389,7 @@ function scatter(geo, mat, items) {
   scene.add(mesh); return mesh;
 }
 
+await breathe(0.66, 'detail');
 // ── Close-up detail ─────────────────────────────────────────────────────
 // Venetian chimneys (camini: a stack and a funnel), altane (wooden roof
 // terraces), bridge parapets, wellheads in the campi, bricole in the water,
@@ -610,6 +618,7 @@ try {
   for (const k of FIELD_KEYS) fields[k] = fieldCompute(T, W, H, COST, ...M.pois[k]);
 }
 
+await breathe(0.74, 'people');
 // ── People ──────────────────────────────────────────────────────────────
 const MAX = 2600;
 const bodyGeo = new THREE.SphereGeometry(1, 10, 6); bodyGeo.scale(0.34, 0.22, 0.26);
@@ -1102,7 +1111,8 @@ function flushCoins(dt) { coinT += dt; if (coinT > 10 && coins) { tick(coins * 2
 let cardTimer = 0, cardDefault = null;
 const cards = [];
 function queueCard(c) { cards.push(c); if ($('card').hidden) nextCard(); }
-function nextCard() { const c = cards.shift(); if (c) showCard(c); }
+// Cards wait while a duel is on (it hands back with nextCard when it closes).
+function nextCard() { if (stage.dataset.duel) return; const c = cards.shift(); if (c) showCard(c); }
 function showCard({ kicker, title, body, art, actions = [], timeout = 0, tone = '#bf3b2f', menu = false, extra = null }) {
   const el = $('card');
   sound.play('card', { gain: 0.55 });
@@ -1912,7 +1922,8 @@ function overlay(time) {
     }
     ctx.textAlign = 'left';
   }
-  { const [sx, sy] = toScreen(tesaMesh.cx, tesaMesh.cy - tesaMesh.wid / 2 - 1.4, tesaMesh.yR, vw, vh); label(sx, sy - 16, 'Tesa 41', true); if (cam.h < 120) label(sx, sy, t('map.inside')); }
+  { const [hx, hy, hz] = toScreen(tesaMesh.cx, tesaMesh.cy, 0.5, vw, vh); home(hx, hy, hz, vw, vh, time);
+    const [sx, sy] = toScreen(tesaMesh.cx, tesaMesh.cy - tesaMesh.wid / 2 - 1.4, tesaMesh.yR, vw, vh); if (cam.h < 75) label(sx, sy - 16, t('map.us'), true); if (cam.h < 120) label(sx, sy, t('map.inside')); }
   if (S.taxi.state === 'lost' && S.taxi.t > 8) { const [x, y] = taxiPos(); const [sx, sy] = toScreen(x, y, 0.6, vw, vh); bubble(sx, sy, t('say.gate'), 'blue'); }
   if (cam.h < 240) {
     const list = [];
@@ -1931,6 +1942,7 @@ function overlay(time) {
   for (const b of pvSaid) { const [sx, sy, sz] = toScreen(b.e.at[0], b.e.at[1], 2.2, vw, vh); if (sz < 1 && sx > 0 && sx < vw && sy > 40 && sy < vh) bubble(sx, sy - 14, b.text, 'blue'); }
 }
 
+await breathe(0.82, 'studio');
 // ── The studio, inside ──────────────────────────────────────────────────
 const studio = buildStudio({ THREE, lam: c => new THREE.MeshLambertMaterial({ color: c }), toast, tick, coin, bubble, label, ctx, rnd, pick, t, lines });
 
@@ -1952,7 +1964,7 @@ function loadPavilions() {
       R = rv.createRivals({
         get S() { return S; }, get PV() { return PV; }, get preset() { return preset; }, A, M, PRESETS, CARRIERS, VENUE, fields, stage, sound,
         t, lines, num, money, pick, rnd, clamp, toast, tick, showCard, queueCard, say, standing, borrow, release, stepToward, moveTo,
-        walkable: walk, cardHidden: () => $('card').hidden,
+        walkable: walk, cardHidden: () => $('card').hidden, nextCard,
         rankOf: e => e.r == null ? null : e.r + 1 + (e.r + 1 >= standing().rank ? 1 : 0),
       });
     })
@@ -2164,6 +2176,70 @@ function gossip(dt) {
   });
 }
 
+
+// ── Before Play: the city drifts behind the splash ──────────────────────
+// The first frames compile the shaders (the city's and the studio's) behind the opaque splash; then the
+// splash says ready and the camera drifts slowly over the island until the visitor presses Play.
+let held = true, attractT = 0, warm = 3;
+function attract(dt, now) {
+  if (!reduceMotion) attractT += dt;
+  const [vw, vh] = viewSize(), tn = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+  const fit = Math.max(H / (2 * tn), W / (2 * tn * (vw / vh))), a = attractT * 0.05;
+  cam.x = W * (0.5 + 0.14 * Math.sin(a)); cam.z = H * (0.52 + 0.08 * Math.sin(a * 1.6)); cam.h = clampH(fit * 0.5);
+  camera.position.set(cam.x, cam.h, cam.z); camera.lookAt(cam.x, 0, cam.z);
+  U.uTime.value = attractT; U.uDetail.value = bU.uDetail.value = Math.max(0, Math.min(1, (60 - cam.h) / 30));
+  tesaMesh.update(now); drawAgents(attractT); drawBoats(dt); drawGondolas(dt, attractT);
+  if (warm === 3) { renderer.compile(scene, camera); studio.draw(renderer, 0, [vw, vh]); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, ui.width, ui.height); }
+  renderer.render(scene, camera);
+  if (warm > 0 && --warm === 0) ROOT.dispatchEvent(new Event('tsg:ready'));
+}
+ROOT.addEventListener('tsg:play', () => {
+  if (!held) return;
+  held = false; last = performance.now(); hud();
+  if (camMode === 'free') { cam.tx = cam.x; cam.tz = cam.z; }   // otherwise follow mode flies down to the pavilion
+  if (reduceMotion) { cam.x = cam.tx; cam.z = cam.tz; cam.h = cam.th; }
+});
+
+// ── The way home ────────────────────────────────────────────────────────
+// Rings pulse gently out of the Armenian Pavilion, more as the camera pulls back; off screen, a pill at the
+// edge of the view points to it and flies back on a tap.
+const pin = $('home-pin'), pinArrow = $('home-pin-arrow');
+let pinShown = false, pinW = 0, pinH = 0;
+function home(sx, sy, sz, vw, vh, tm) {
+  const on = sz < 1 && sx > 0 && sx < vw && sy > 0 && sy < vh;
+  const far = Math.max(0, Math.min(1, (cam.h - 30) / 150));
+  if (on && far > 0.02) {
+    const per = 2.8, now = performance.now() / 1000;
+    for (let k = 0; k < 2; k++) {
+      const ph = ((now + k * per / 2) % per) / per, r = 8 + ph * (22 + 46 * far);
+      const a = (1 - ph) * (0.35 + 0.55 * far);
+      ctx.beginPath(); ctx.arc(sx, sy, r, 0, Math.PI * 2);
+      ctx.lineWidth = 4 + 3 * far; ctx.strokeStyle = `rgba(255,252,245,${(a * 0.8).toFixed(3)})`; ctx.stroke();
+      ctx.lineWidth = 2 + 1.5 * far; ctx.strokeStyle = `rgba(191,59,47,${a.toFixed(3)})`; ctx.stroke();
+    }
+    ctx.beginPath(); ctx.arc(sx, sy, 4 + 3 * far, 0, Math.PI * 2); ctx.fillStyle = '#bf3b2f'; ctx.fill();
+    ctx.lineWidth = 2; ctx.strokeStyle = '#fffcf5'; ctx.stroke();
+    if (far > 0.3) {   // far out, the name is a red pill, apart from the place names
+      ctx.font = '600 13px Jost, "Noto Sans Armenian", Futura, sans-serif';
+      const txt = t('map.us'), w = ctx.measureText(txt).width + 18, y = sy - 30;
+      ctx.fillStyle = 'rgba(27,26,23,.25)'; ctx.beginPath(); ctx.roundRect(sx - w / 2, y - 10 + 2, w, 22, 11); ctx.fill();
+      ctx.fillStyle = '#bf3b2f'; ctx.beginPath(); ctx.roundRect(sx - w / 2, y - 10, w, 22, 11); ctx.fill();
+      ctx.fillStyle = '#fffcf5'; ctx.textAlign = 'center'; ctx.fillText(txt, sx, y + 5); ctx.textAlign = 'left';
+    }
+  }
+  const show = !on && view === 'city' && !atlas.on;
+  if (show !== pinShown) { pin.hidden = !show; pinShown = show; if (show) { pinW = pin.offsetWidth; pinH = pin.offsetHeight; } }
+  if (!show) return;
+  // From the middle of the clear part of the view (the HUD takes the corners), towards the pavilion.
+  const wide = vw > 720, xl = wide ? 340 : 12, xr = vw - pinW - (wide ? 250 : 12), yt = wide ? 56 : 236, yb = vh - pinH - (wide ? 24 : 120);
+  const cx = (xl + xr) / 2, cy = (yt + yb) / 2;
+  let dx = sx - (cx + pinW / 2), dy = sy - (cy + pinH / 2); if (sz >= 1) { dx = -dx; dy = -dy; }
+  const k = Math.min(dx ? (dx > 0 ? xr - cx : cx - xl) / Math.abs(dx) : Infinity, dy ? (dy > 0 ? yb - cy : cy - yt) / Math.abs(dy) : Infinity);
+  pin.style.transform = `translate(${Math.round(cx + dx * k)}px, ${Math.round(cy + dy * k)}px)`;
+  pinArrow.style.transform = `rotate(${(Math.atan2(dy, dx) + Math.PI / 2).toFixed(3)}rad)`;
+}
+pin.onclick = () => { if (atlas.on) setAtlas(false); setCam('free'); cam.tx = tesaMesh.cx; cam.tz = tesaMesh.cy; cam.th = Math.min(cam.th, 70); glCanvas.focus({ preventScroll: true }); };
+
 // ── Loop ────────────────────────────────────────────────────────────────
 function resize() {
   const [w, h] = viewSize();
@@ -2193,8 +2269,9 @@ function frame(now) {
   raf = 0;
   if (!visible || document.hidden) return;
   const dt = Math.min(0.05, (now - last) / 1000); last = now;
+  if (held) { attract(dt, now); raf = requestAnimationFrame(frame); return; }
   // A card on screen stops the clock; a decision's timer runs in real seconds.
-  const carded = !$('card').hidden;
+  const carded = !$('card').hidden || stage.dataset.duel === 'on';
   R?.frame(dt, carded);
   if (carded && cardTimer > 0) { cardTimer -= dt; if (cardTimer <= 0) { const f = cardDefault; hideCard(); f?.(); if ($('card').hidden) nextCard(); } }
   const sdt = carded || S.over ? 0 : dt * speed; time += sdt;
@@ -2231,6 +2308,6 @@ setView('city');
 if (new URLSearchParams(location.search).has('debug')) window.tsgDebug = { get S() { return S; }, get PV() { return PV; }, get R() { return R; }, cam, sound, openPavilion, standing, endOfDay, startWalk, get speed() { return speed; }, set speed(v) { speed = v; } };
 if (camMode === 'free') { cam.x = cam.tx = M.pois.sanMarco[0]; cam.z = cam.tz = M.pois.sanMarco[1]; cam.h = cam.th = 90; setCam('free'); }
 if (reduceMotion) { ROOT.querySelectorAll('[data-speed]').forEach(o => o.setAttribute('aria-pressed', String(o.dataset.speed === '0'))); toast('studio', t('toast.reduced'), 'ink'); }
-$('loading').remove();
+await breathe(0.92, 'warm');
 resize();
 raf = requestAnimationFrame(frame);
