@@ -2,279 +2,279 @@
   "id": "seychelles",
   "version": 2,
   "note": "An unhurried, gentle carver (Egbert Marday) with a biology teacher’s patience about wood and tides; plain words, warm, never rushes, never talks prices; rattled, they talk about how long the wood dried and say the tide will come back. Jokes stay on slowness, wood versus plaster, the busy palazzo and finding the room; the works on view are thinly documented, so no specific pieces, and never the Pompe Story, slavery or resistance, the artist’s age or person.",
-  "where": { "en": "Outside the Seychelles Pavilion, on the busy Strada Nova" },
-  "intro": { "en": "the Seychelles Pavilion’s artist" },
+  "where": { "en": "Outside the Seychelles Pavilion, on the busy Strada Nova", "it": "Davanti al Padiglione Seychelles, sull’affollata Strada Nova", "hy": "Սեյշելների տաղավարի դիմաց՝ մարդաշատ Ստրադա Նովայի վրա" },
+  "intro": { "en": "the Seychelles Pavilion’s artist", "it": "l’artista del Padiglione Seychelles", "hy": "Սեյշելների տաղավարի արվեստագետը" },
   "crowd": ["tourist","tourist","tourist","tourist","influencer","influencer","influencer","critic","student","student","collector","curator"],
   "stages": [
     {
       "move": "welcome",
       "even": {
-        "they": { "en": "Ah. You walked. Good. No rush. Sit, if you like. The Strada Nova goes past at its speed, we go at ours. The tide will come back." },
+        "they": { "en": "Ah. You walked. Good. No rush. Sit, if you like. The Strada Nova goes past at its speed, we go at ours. The tide will come back.", "it": "Ah. Siete venuti a piedi. Bene. Nessuna fretta. Sedetevi, se volete. La Strada Nova va alla sua velocità, noi alla nostra. La marea tornerà.", "hy": "Ա՜։ Ոտքով եկաք։ Լավ է։ Մի շտապեք։ Նստեք, եթե ուզում եք։ Ստրադա Նովան իր արագությամբ է անցնում, մենք՝ մերով։ Մակընթացությունը նորից կգա։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
-            "text": { "en": "We could tell which tree each piece came from." },
-            "react": { "en": "Then you looked properly. Most people look at the label. The wood was there first." } },
+            "text": { "en": "We could tell which tree each piece came from.", "it": "Si capiva da quale albero veniva ogni pezzo.", "hy": "Կարողանում էինք ասել, թե ամեն գործը որ ծառից է։" },
+            "react": { "en": "Then you looked properly. Most people look at the label. The wood was there first.", "it": "Allora avete guardato bene. Quasi tutti guardano l’etichetta. Il legno c’era prima.", "hy": "Ուրեմն ճիշտ եք նայել։ Մեծ մասը պիտակին է նայում։ Փայտն ավելի շուտ էր այստեղ։" } },
           { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
-            "text": { "en": "No rush? We have a Cross on a timetable." },
-            "react": { "en": "Timetables are for ferries. A Cross can wait. Wood waits years." } },
+            "text": { "en": "No rush? We have a Cross on a timetable.", "it": "Nessuna fretta? Abbiamo una Croce con un orario.", "hy": "Մի՞ շտապենք։ Մենք ժամանակացույցով Խաչ ունենք։" },
+            "react": { "en": "Timetables are for ferries. A Cross can wait. Wood waits years.", "it": "Gli orari sono per i traghetti. Una Croce può aspettare. Il legno aspetta anni.", "hy": "Ժամանակացույցները լաստանավերի համար են։ Խաչը կարող է սպասել։ Փայտը տարիներ է սպասում։" } },
           { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
-            "text": { "en": "We found you. It took two tries and a guard." },
-            "react": { "en": "Two tries is good. Some people find us on the third day. They stay longer." } }
+            "text": { "en": "We found you. It took two tries and a guard.", "it": "Vi abbiamo trovati. Due tentativi e un custode.", "hy": "Գտանք ձեզ։ Երկու փորձ ու մի հսկիչ պահանջվեց։" },
+            "react": { "en": "Two tries is good. Some people find us on the third day. They stay longer.", "it": "Due tentativi va bene. C’è chi ci trova il terzo giorno. E resta più a lungo.", "hy": "Երկու փորձը լավ է։ Ոմանք մեզ գտնում են երրորդ օրը։ Ավելի երկար են մնում։" } }
         ]
       }
     },
     {
       "move": "flex",
       "even": {
-        "they": { "en": "Everything in my room was a tree once. I know which, and how long each one dried before I cut it. Your units were… a bag? Last Tuesday?" },
+        "they": { "en": "Everything in my room was a tree once. I know which, and how long each one dried before I cut it. Your units were… a bag? Last Tuesday?", "it": "Tutto quello che c’è nella mia sala una volta era un albero. So quale, e quanto ha seccato ognuno prima che lo tagliassi. I vostri elementi erano… un sacco? Martedì scorso?", "hy": "Իմ սրահում ամեն ինչ ժամանակին ծառ է եղել։ Գիտեմ՝ որ ծառը, և թե ամեն մեկն ինչքան է չորացել, մինչև կտրեի։ Իսկ ձեր միավորները… մի պա՞րկ էին։ Անցյալ երեքշաբթի՞։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
-            "text": { "en": "A carving remembers a tree. A cast remembers a mould. Both remember something." },
-            "react": { "en": "A mould remembers. Yes. A short memory, but honest. I’ll give you that." } },
+            "text": { "en": "A carving remembers a tree. A cast remembers a mould. Both remember something.", "it": "Un intaglio ricorda un albero. Un calco ricorda uno stampo. Tutti e due ricordano qualcosa.", "hy": "Փորագրությունը հիշում է ծառը։ Ձուլվածքը հիշում է կաղապարը։ Երկուսն էլ ինչ-որ բան են հիշում։" },
+            "react": { "en": "A mould remembers. Yes. A short memory, but honest. I’ll give you that.", "it": "Lo stampo ricorda. Sì. Memoria corta, ma onesta. Questo ve lo concedo.", "hy": "Կաղապարը հիշում է։ Այո։ Կարճ հիշողություն, բայց ազնիվ։ Սա ձեզ կզիջեմ։" } },
           { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "Last Tuesday is very contemporary. Your trees are older than the Biennale." },
-            "react": { "en": "The Biennale is young. The trees are patient with it. So am I." } },
+            "text": { "en": "Last Tuesday is very contemporary. Your trees are older than the Biennale.", "it": "Martedì scorso è molto contemporaneo. I vostri alberi sono più vecchi della Biennale.", "hy": "Անցյալ երեքշաբթին շատ ժամանակակից է։ Ձեր ծառերը Բիենալեից հին են։" },
+            "react": { "en": "The Biennale is young. The trees are patient with it. So am I.", "it": "La Biennale è giovane. Gli alberi sono pazienti con lei. Anch’io.", "hy": "Բիենալեն երիտասարդ է։ Ծառերը համբերատար են նրա հանդեպ։ Ես էլ։" } },
           { "tac": "deflect", "plays": ["student"], "rapport": 0,
-            "text": { "en": "The students know which bag. They write it on the bottom." },
-            "react": { "en": "Good. Write the species on the bottom of everything. That’s how a teacher knows you listened." } }
+            "text": { "en": "The students know which bag. They write it on the bottom.", "it": "Gli studenti sanno quale sacco. Lo scrivono sotto.", "hy": "Ուսանողները գիտեն՝ որ պարկը։ Գրում են տակը։" },
+            "react": { "en": "Good. Write the species on the bottom of everything. That’s how a teacher knows you listened.", "it": "Bene. Scrivete la specie sotto ogni cosa. È così che un insegnante capisce che avete ascoltato.", "hy": "Լավ է։ Ամեն բանի տակ գրեք տեսակը։ Այդպես է ուսուցիչն իմանում, որ լսել եք։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They begin telling you which tree each piece came from, slowly." },
-        "they": { "en": "Every piece dried for years before I touched it. You can’t hurry wood. You hurried plaster. I heard it set from the Strada Nova." },
+        "tell": { "en": "They begin telling you which tree each piece came from, slowly.", "it": "Comincia a dirvi da quale albero viene ogni pezzo, piano piano.", "hy": "Կամաց սկսում է պատմել, թե ամեն գործը որ ծառից է։" },
+        "they": { "en": "Every piece dried for years before I touched it. You can’t hurry wood. You hurried plaster. I heard it set from the Strada Nova.", "it": "Ogni pezzo ha seccato per anni prima che lo toccassi. Il legno non si può affrettare. Voi il gesso l’avete affrettato. L’ho sentito far presa dalla Strada Nova.", "hy": "Ամեն գործ տարիներ չորացել է, մինչև ձեռք տայի։ Փայտին չես կարող շտապեցնել։ Դուք գիպսին շտապեցրիք։ Ստրադա Նովայից լսեցի, թե ինչպես պնդացավ։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
-            "text": { "en": "A collector told us your room is the only calm one in the palazzo." },
-            "react": { "en": "Then they stayed long enough. Tell them the wood is calm. I only stand next to it." } },
+            "text": { "en": "A collector told us your room is the only calm one in the palazzo.", "it": "Un collezionista ci ha detto che la vostra è l’unica sala tranquilla del palazzo.", "hy": "Մի կոլեկցիոներ ասաց, որ ձեր սրահը պալացցոյի միակ հանգիստ սրահն է։" },
+            "react": { "en": "Then they stayed long enough. Tell them the wood is calm. I only stand next to it.", "it": "Allora si è fermato abbastanza. Ditegli che il legno è calmo. Io gli sto solo accanto.", "hy": "Ուրեմն բավական երկար է մնացել։ Ասեք, որ փայտն է հանգիստ։ Ես ուղղակի կողքին եմ կանգնած։" } },
           { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
-            "text": { "en": "We did hurry it. It forgave us." },
-            "react": { "en": "Plaster forgives. Wood remembers. Both are good teachers." } },
+            "text": { "en": "We did hurry it. It forgave us.", "it": "Sì, l’abbiamo affrettato. Ci ha perdonati.", "hy": "Այո, շտապեցրինք։ Ներեց մեզ։" },
+            "react": { "en": "Plaster forgives. Wood remembers. Both are good teachers.", "it": "Il gesso perdona. Il legno ricorda. Tutti e due sono buoni maestri.", "hy": "Գիպսը ներում է։ Փայտը հիշում է։ Երկուսն էլ լավ ուսուցիչներ են։" } },
           { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
-            "text": { "en": "So patient of you, letting the wood do all the waiting." },
-            "react": { "en": "Patience is work too. Ask anyone who has waited for a tide." } },
+            "text": { "en": "So patient of you, letting the wood do all the waiting.", "it": "Che pazienza, lasciare che sia il legno ad aspettare per voi.", "hy": "Ի՜նչ համբերատար եք՝ ամբողջ սպասելը փայտին թողնելով։" },
+            "react": { "en": "Patience is work too. Ask anyone who has waited for a tide.", "it": "Anche la pazienza è lavoro. Chiedete a chiunque abbia aspettato una marea.", "hy": "Համբերությունն էլ է աշխատանք։ Հարցրեք ցանկացածին, ով մակընթացության է սպասել։" } },
           { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
-            "text": { "en": "That’s every tree again. The influencers would like the short version." },
-            "react": { "en": "The short version is a tree. The long version is its life. The influencers can choose." } }
+            "text": { "en": "That’s every tree again. The influencers would like the short version.", "it": "Di nuovo ogni albero. Gli influencer vorrebbero la versione breve.", "hy": "Էլի ամեն ծառը։ Ինֆլյուենսերները կարճ տարբերակն են ուզում։" },
+            "react": { "en": "The short version is a tree. The long version is its life. The influencers can choose.", "it": "La versione breve è un albero. Quella lunga è la sua vita. Gli influencer possono scegliere.", "hy": "Կարճ տարբերակը ծառն է։ Երկարը՝ նրա կյանքը։ Ինֆլյուենսերները կարող են ընտրել։" } }
         ]
       },
       "behind": {
-        "they": { "en": "See how slowly they walk round the carvings? That’s respect. Nobody walks slowly round a unit. They walk round it because it’s in the way." },
+        "they": { "en": "See how slowly they walk round the carvings? That’s respect. Nobody walks slowly round a unit. They walk round it because it’s in the way.", "it": "Vedete con che lentezza girano intorno agli intagli? È rispetto. Nessuno gira lentamente intorno a un elemento. Ci girano intorno perché è d’intralcio.", "hy": "Տեսնո՞ւմ եք՝ ինչ դանդաղ են շրջում փորագրությունների շուրջ։ Դա հարգանք է։ Միավորի շուրջ ոչ ոք դանդաղ չի շրջում։ Շրջանցում են, որովհետև խանգարում է։" },
         "replies": [
           { "tac": "confess", "plays": ["student"], "rapport": 1,
-            "text": { "en": "True. We once left one in a doorway. Twice." },
-            "react": { "en": "In a doorway, a thing becomes a threshold. An accident. But true." } },
+            "text": { "en": "True. We once left one in a doorway. Twice.", "it": "Vero. Una volta ne abbiamo lasciato uno sulla porta. Due volte.", "hy": "Ճիշտ է։ Մի անգամ մեկը թողեցինք դռան բացվածքում։ Երկու անգամ։" },
+            "react": { "en": "In a doorway, a thing becomes a threshold. An accident. But true.", "it": "Sulla porta, una cosa diventa una soglia. Un incidente. Ma vero.", "hy": "Դռան բացվածքում իրը շեմ է դառնում։ Պատահականություն։ Բայց ճիշտ է։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "They walk slowly because it’s Palazzo Mora. Everyone in there is lost." },
-            "react": { "en": "Lost people are the best visitors. They don’t hurry. They find things." } },
+            "text": { "en": "They walk slowly because it’s Palazzo Mora. Everyone in there is lost.", "it": "Camminano lenti perché è Palazzo Mora. Là dentro si perdono tutti.", "hy": "Դանդաղ են քայլում, որովհետև Պալացցո Մորան է։ Այնտեղ բոլորը մոլորվում են։" },
+            "react": { "en": "Lost people are the best visitors. They don’t hurry. They find things.", "it": "Chi si perde è il visitatore migliore. Non ha fretta. Trova le cose.", "hy": "Մոլորվածները լավագույն այցելուներն են։ Չեն շտապում։ Բաներ են գտնում։" } },
           { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
-            "text": { "en": "Is it respect, or the sign saying don’t touch?" },
-            "react": { "en": "Both. The sign is for the hands. The respect is for the tree." } }
+            "text": { "en": "Is it respect, or the sign saying don’t touch?", "it": "È rispetto, o il cartello che dice di non toccare?", "hy": "Հարգա՞նք է, թե՞ «ձեռք չտալ» ցուցանակը։" },
+            "react": { "en": "Both. The sign is for the hands. The respect is for the tree.", "it": "Tutti e due. Il cartello è per le mani. Il rispetto è per l’albero.", "hy": "Երկուսն էլ։ Ցուցանակը ձեռքերի համար է։ Հարգանքը՝ ծառի։" } }
         ]
       }
     },
     {
       "move": "provoke",
       "even": {
-        "they": { "en": "A question for your students. Is carving still alive? People call it old. I call it slow. Slow isn’t old. Slow is just slow." },
+        "they": { "en": "A question for your students. Is carving still alive? People call it old. I call it slow. Slow isn’t old. Slow is just slow.", "it": "Una domanda per i vostri studenti. L’intaglio è ancora vivo? La gente lo chiama vecchio. Io lo chiamo lento. Lento non è vecchio. Lento è solo lento.", "hy": "Մի հարց ձեր ուսանողներին։ Փորագրությունը դեռ կենդանի՞ է։ Մարդիկ այն հին են անվանում։ Ես՝ դանդաղ։ Դանդաղը հին չէ։ Դանդաղը պարզապես դանդաղ է։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
-            "text": { "en": "Carving is the first subtraction. Everyone else is still adding." },
-            "react": { "en": "Subtraction. Yes. I take away until the tree agrees. You add until the students complain." } },
+            "text": { "en": "Carving is the first subtraction. Everyone else is still adding.", "it": "Intagliare è la prima sottrazione. Tutti gli altri stanno ancora aggiungendo.", "hy": "Փորագրությունն առաջին հանումն է։ Մնացած բոլորը դեռ գումարում են։" },
+            "react": { "en": "Subtraction. Yes. I take away until the tree agrees. You add until the students complain.", "it": "Sottrazione. Sì. Tolgo finché l’albero è d’accordo. Voi aggiungete finché gli studenti protestano.", "hy": "Հանում։ Այո։ Հանում եմ, մինչև ծառը համաձայնի։ Դուք գումարում եք, մինչև ուսանողները բողոքեն։" } },
           { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
-            "text": { "en": "Slow, yes. We passed a snail on the way here. It looked busy by comparison." },
-            "react": { "en": "The snail has somewhere to be. I don’t. That’s the difference." } },
+            "text": { "en": "Slow, yes. We passed a snail on the way here. It looked busy by comparison.", "it": "Lento, sì. Venendo qui abbiamo superato una lumaca. Al confronto sembrava indaffarata.", "hy": "Դանդաղ, այո։ Ճանապարհին մի խխունջի անցանք։ Համեմատած՝ զբաղված էր թվում։" },
+            "react": { "en": "The snail has somewhere to be. I don’t. That’s the difference.", "it": "La lumaca ha un posto dove andare. Io no. Ecco la differenza.", "hy": "Խխունջը գնալու տեղ ունի։ Ես՝ ոչ։ Տարբերությունը դա է։" } },
           { "tac": "flatter", "plays": ["student"], "rapport": 2,
-            "text": { "en": "Our students left your room wanting to hold a chisel instead of a bucket." },
-            "react": { "en": "Good. Hold it lightly. Wood can tell when you’re in a hurry." } }
+            "text": { "en": "Our students left your room wanting to hold a chisel instead of a bucket.", "it": "I nostri studenti sono usciti da voi con la voglia di tenere uno scalpello invece di un secchio.", "hy": "Մեր ուսանողները ձեր սրահից դուրս եկան՝ դույլի փոխարեն դուր բռնելու ցանկությամբ։" },
+            "react": { "en": "Good. Hold it lightly. Wood can tell when you’re in a hurry.", "it": "Bene. Tenetelo leggero. Il legno sente quando avete fretta.", "hy": "Լավ է։ Թեթև բռնեք։ Փայտը զգում է, երբ շտապում եք։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They mention that the tide will come back, though nobody mentioned the tide." },
-        "they": { "en": "People ask: must island art be about the island? I’m from an island, showing in a city of islands. Your art is about… walking? Is walking about anything?" },
+        "tell": { "en": "They mention that the tide will come back, though nobody mentioned the tide.", "it": "Ricorda che la marea tornerà, anche se nessuno ha parlato di marea.", "hy": "Հիշեցնում է, որ մակընթացությունը նորից կգա, թեև ոչ ոք մակընթացության մասին չէր խոսել։" },
+        "they": { "en": "People ask: must island art be about the island? I’m from an island, showing in a city of islands. Your art is about… walking? Is walking about anything?", "it": "Mi chiedono: l’arte di un’isola deve parlare dell’isola? Vengo da un’isola ed espongo in una città di isole. La vostra arte parla di… camminare? Camminare parla di qualcosa?", "hy": "Ինձ հարցնում են՝ կղզու արվեստը պե՞տք է կղզու մասին լինի։ Ես կղզուց եմ ու ցուցադրում եմ կղզիների քաղաքում։ Իսկ ձեր արվեստը… քայլելու մասի՞ն է։ Քայլելն ինչ-որ բանի մասի՞ն է։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
-            "text": { "en": "Walking is about getting the Cross home before dark. Mostly." },
-            "react": { "en": "Then it’s about home. Most good work is. Even the slow work." } },
+            "text": { "en": "Walking is about getting the Cross home before dark. Mostly.", "it": "Camminare parla di riportare la Croce a casa prima che faccia buio. Perlopiù.", "hy": "Քայլելը Խաչը մինչև մութն ընկնելը տուն հասցնելու մասին է։ Հիմնականում։" },
+            "react": { "en": "Then it’s about home. Most good work is. Even the slow work.", "it": "Allora parla di casa. Come quasi tutto il lavoro buono. Anche quello lento.", "hy": "Ուրեմն տան մասին է։ Լավ գործերի մեծ մասն այդպես է։ Նույնիսկ դանդաղները։" } },
           { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
-            "text": { "en": "A collector asked if your work is about the island. We said ask the wood." },
-            "react": { "en": "Good answer. The wood will tell them. It takes a while. Collectors can wait." } },
+            "text": { "en": "A collector asked if your work is about the island. We said ask the wood.", "it": "Un collezionista chiedeva se parlate dell’isola. Abbiamo detto: chiedete al legno.", "hy": "Մի կոլեկցիոներ հարցրեց՝ ձեր գործը կղզու մասի՞ն է։ Ասացինք՝ փայտին հարցրեք։" },
+            "react": { "en": "Good answer. The wood will tell them. It takes a while. Collectors can wait.", "it": "Buona risposta. Il legno glielo dirà. Ci vuole un po’. I collezionisti possono aspettare.", "hy": "Լավ պատասխան է։ Փայտը կասի։ Մի քիչ ժամանակ է պետք։ Կոլեկցիոներները կարող են սպասել։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "An island, in a city of islands. Site-specific by accident." },
-            "react": { "en": "Nothing here is an accident. Except the vaporetto timetable." } },
+            "text": { "en": "An island, in a city of islands. Site-specific by accident.", "it": "Un’isola, in una città di isole. Site-specific per caso.", "hy": "Կղզի՝ կղզիների քաղաքում։ Պատահաբար վայրին հարմարեցված։" },
+            "react": { "en": "Nothing here is an accident. Except the vaporetto timetable.", "it": "Qui niente è per caso. Tranne gli orari del vaporetto.", "hy": "Այստեղ ոչինչ պատահական չէ։ Բացի վապորետտոյի ժամանակացույցից։" } },
           { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "Nobody mentioned the tide. You did. Twice." },
-            "react": { "en": "It comes back. That’s why I mention it. Things come back. So will you." } }
+            "text": { "en": "Nobody mentioned the tide. You did. Twice.", "it": "Nessuno ha parlato di marea. Voi sì. Due volte.", "hy": "Մակընթացության մասին ոչ ոք չէր խոսել։ Դուք՝ այո։ Երկու անգամ։" },
+            "react": { "en": "It comes back. That’s why I mention it. Things come back. So will you.", "it": "Torna. Per questo ne parlo. Le cose tornano. Anche voi tornerete.", "hy": "Վերադառնում է։ Դրա համար եմ ասում։ Ամեն ինչ վերադառնում է։ Դուք էլ կվերադառնաք։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Ask them. Who touched the wood? Nobody. Good. Who wanted to? Everyone. That’s carving. Now, who wanted to touch a unit?" },
+        "they": { "en": "Ask them. Who touched the wood? Nobody. Good. Who wanted to? Everyone. That’s carving. Now, who wanted to touch a unit?", "it": "Chiedetelo a loro. Chi ha toccato il legno? Nessuno. Bene. Chi avrebbe voluto? Tutti. Questo è l’intaglio. E ora, chi avrebbe voluto toccare un elemento?", "hy": "Հարցրեք նրանց։ Ո՞վ դիպավ փայտին։ Ոչ ոք։ Լավ է։ Ո՞վ էր ուզում։ Բոլորը։ Ահա փորագրությունը։ Իսկ հիմա՝ ո՞վ էր ուզում դիպչել միավորին։" },
         "replies": [
           { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
-            "text": { "en": "And who actually stayed? Not looked. Stayed." },
-            "react": { "en": "The ones who sat. There is a bench. Not everyone finds it. The ones who do, stay." } },
+            "text": { "en": "And who actually stayed? Not looked. Stayed.", "it": "E chi è rimasto davvero? Non chi ha guardato. Chi è rimasto.", "hy": "Իսկ ո՞վ իսկապես մնաց։ Ոչ թե նայեց։ Մնաց։" },
+            "react": { "en": "The ones who sat. There is a bench. Not everyone finds it. The ones who do, stay.", "it": "Chi si è seduto. C’è una panchina. Non tutti la trovano. Chi la trova, resta.", "hy": "Նրանք, ովքեր նստեցին։ Նստարան կա։ Ոչ բոլորն են գտնում։ Ով գտնում է, մնում է։" } },
           { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
-            "text": { "en": "Everyone touches a unit. They have to. They’re carrying it." },
-            "react": { "en": "Ha. That’s cheating. But it’s good cheating." } },
+            "text": { "en": "Everyone touches a unit. They have to. They’re carrying it.", "it": "Un elemento lo toccano tutti. Per forza. Lo stanno portando.", "hy": "Միավորին բոլորն են դիպչում։ Ստիպված են։ Տանում են։" },
+            "react": { "en": "Ha. That’s cheating. But it’s good cheating.", "it": "Ah. Questo è barare. Ma è un bel barare.", "hy": "Հա՜։ Դա խաբեություն է։ Բայց լավ խաբեություն է։" } },
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "Your room is the calmest place on the Strada Nova." },
-            "react": { "en": "That isn’t difficult. But thank you. Calm takes work." } }
+            "text": { "en": "Your room is the calmest place on the Strada Nova.", "it": "La vostra sala è il posto più tranquillo della Strada Nova.", "hy": "Ձեր սրահը Ստրադա Նովայի ամենահանգիստ տեղն է։" },
+            "react": { "en": "That isn’t difficult. But thank you. Calm takes work.", "it": "Non è difficile. Ma grazie. La calma richiede lavoro.", "hy": "Դժվար չէ։ Բայց շնորհակալություն։ Հանգստությունն աշխատանք է պահանջում։" } }
         ]
       }
     },
     {
       "move": "recruit",
       "even": {
-        "they": { "en": "Stay a week. I’ll teach your students to carve. One chisel each, one piece of wood, one week. They’ll make one small thing. It will be enough." },
+        "they": { "en": "Stay a week. I’ll teach your students to carve. One chisel each, one piece of wood, one week. They’ll make one small thing. It will be enough.", "it": "Restate una settimana. Insegnerò ai vostri studenti a intagliare. Uno scalpello a testa, un pezzo di legno, una settimana. Faranno una cosa piccola. Basterà.", "hy": "Մի շաբաթ մնացեք։ Ձեր ուսանողներին փորագրել կսովորեցնեմ։ Ամեն մեկին՝ մեկ դուր, մեկ կտոր փայտ, մեկ շաբաթ։ Մի փոքրիկ բան կսարքեն։ Բավական կլինի։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
-            "text": { "en": "Our curator would love that. They’ve asked for a workshop since May." },
-            "react": { "en": "Bring them. Every curator should hold a chisel once. It shortens the wall text." } },
+            "text": { "en": "Our curator would love that. They’ve asked for a workshop since May.", "it": "La nostra curatela ne sarebbe felice. Chiede un laboratorio da maggio.", "hy": "Մեր համադրողը շատ կուրախանա։ Մայիսից արհեստանոց է խնդրում։" },
+            "react": { "en": "Bring them. Every curator should hold a chisel once. It shortens the wall text.", "it": "Portatela. Ogni curatela dovrebbe impugnare uno scalpello almeno una volta. Accorcia il testo in sala.", "hy": "Բերեք։ Ամեն համադրող գոնե մեկ անգամ պետք է դուր բռնի։ Պատի տեքստը կարճացնում է։" } },
           { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
-            "text": { "en": "A week. The Cross has a walk on Thursday." },
-            "react": { "en": "Then carve on Monday. Walk on Thursday. That’s a good week." } },
+            "text": { "en": "A week. The Cross has a walk on Thursday.", "it": "Una settimana. La Croce ha una passeggiata giovedì.", "hy": "Մի շաբա՞թ։ Խաչը հինգշաբթի զբոսանք ունի։" },
+            "react": { "en": "Then carve on Monday. Walk on Thursday. That’s a good week.", "it": "Allora intagliate lunedì. Camminate giovedì. È una bella settimana.", "hy": "Ուրեմն երկուշաբթի փորագրեք։ Հինգշաբթի քայլեք։ Լավ շաբաթ է։" } },
           { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "One small thing a week. Our students cast that before lunch." },
-            "react": { "en": "And by dinner you’ve forgotten it. Mine they’ll keep. That’s the difference." } }
+            "text": { "en": "One small thing a week. Our students cast that before lunch.", "it": "Una cosa piccola a settimana. I nostri studenti la colano prima di pranzo.", "hy": "Շաբաթը մեկ փոքրիկ բա՞ն։ Մեր ուսանողները դա ճաշից առաջ են ձուլում։" },
+            "react": { "en": "And by dinner you’ve forgotten it. Mine they’ll keep. That’s the difference.", "it": "E a cena l’avete già dimenticata. La mia la terranno. È questa la differenza.", "hy": "Ու ընթրիքին արդեն մոռացել եք։ Իմը կպահեն։ Տարբերությունը դա է։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They hold up an open hand, as if feeling the grain of the air." },
-        "they": { "en": "A week is nothing. A tree takes forty years. Then the drying. Your students would learn to wait. That’s the whole lesson. Waiting, with a chisel." },
+        "tell": { "en": "They hold up an open hand, as if feeling the grain of the air.", "it": "Alza una mano aperta, come per sentire la venatura dell’aria.", "hy": "Բաց ափն է բարձրացնում, կարծես օդի շերտերն է շոշափում։" },
+        "they": { "en": "A week is nothing. A tree takes forty years. Then the drying. Your students would learn to wait. That’s the whole lesson. Waiting, with a chisel.", "it": "Una settimana è niente. Un albero ci mette quarant’anni. Poi la stagionatura. I vostri studenti imparerebbero ad aspettare. È tutta la lezione. Aspettare, con uno scalpello.", "hy": "Մեկ շաբաթը ոչինչ է։ Ծառին քառասուն տարի է պետք։ Հետո՝ չորացումը։ Ձեր ուսանողները կսովորեին սպասել։ Ամբողջ դասը դա է։ Սպասել՝ դուրը ձեռքին։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "“Waiting, with a chisel.” That’s the best wall text we’ve heard all week." },
-            "react": { "en": "Then put it on yours. I don’t need it. I have the wood." } },
+            "text": { "en": "“Waiting, with a chisel.” That’s the best wall text we’ve heard all week.", "it": "«Aspettare, con uno scalpello.» Il miglior testo in sala che abbiamo sentito questa settimana.", "hy": "«Սպասել՝ դուրը ձեռքին»։ Այս շաբաթ լսած լավագույն պատի տեքստն է։" },
+            "react": { "en": "Then put it on yours. I don’t need it. I have the wood.", "it": "Allora mettetelo nel vostro. A me non serve. Ho il legno.", "hy": "Ուրեմն դրեք ձերի մեջ։ Ինձ պետք չէ։ Ես փայտն ունեմ։" } },
           { "tac": "confess", "plays": ["student"], "rapport": 0,
-            "text": { "en": "Our students are very good at waiting. For the units to dry." },
-            "react": { "en": "Then they’re halfway. Plaster waits a night. Wood waits years. Same lesson, shorter." } },
+            "text": { "en": "Our students are very good at waiting. For the units to dry.", "it": "I nostri studenti sono bravissimi ad aspettare. Che gli elementi asciughino.", "hy": "Մեր ուսանողները շատ լավ են սպասում։ Որ միավորները չորանան։" },
+            "react": { "en": "Then they’re halfway. Plaster waits a night. Wood waits years. Same lesson, shorter.", "it": "Allora sono a metà strada. Il gesso aspetta una notte. Il legno anni. Stessa lezione, più corta.", "hy": "Ուրեմն կես ճանապարհին են։ Գիպսը մեկ գիշեր է սպասում։ Փայտը՝ տարիներ։ Նույն դասը՝ ավելի կարճ։" } },
           { "tac": "counter", "plays": ["critic","tourist"], "rapport": -1,
-            "text": { "en": "Waiting is lovely. The Biennale closes in November." },
-            "react": { "en": "The Biennale closes. The tree doesn’t. You think in seasons. Think in trees." } },
+            "text": { "en": "Waiting is lovely. The Biennale closes in November.", "it": "Aspettare è bellissimo. La Biennale chiude a novembre.", "hy": "Սպասելը հրաշալի է։ Բիենալեն նոյեմբերին փակվում է։" },
+            "react": { "en": "The Biennale closes. The tree doesn’t. You think in seasons. Think in trees.", "it": "La Biennale chiude. L’albero no. Voi pensate in stagioni. Pensate in alberi.", "hy": "Բիենալեն փակվում է։ Ծառը՝ ոչ։ Դուք եղանակներով եք մտածում։ Ծառերով մտածեք։" } },
           { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
-            "text": { "en": "You’re feeling the grain of the air. What’s it made of?" },
-            "react": { "en": "Lagoon, mostly. Damp. Bad for drying. Good for listening." } }
+            "text": { "en": "You’re feeling the grain of the air. What’s it made of?", "it": "State sentendo la venatura dell’aria. Di cosa è fatta?", "hy": "Օդի շերտերն եք շոշափում։ Ինչի՞ց է այն։" },
+            "react": { "en": "Lagoon, mostly. Damp. Bad for drying. Good for listening.", "it": "Laguna, perlopiù. Umida. Pessima per stagionare. Ottima per ascoltare.", "hy": "Հիմնականում՝ ծովածոցից։ Խոնավ է։ Չորացնելու համար վատ է։ Լսելու համար՝ լավ։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Everyone, picture it: the Armenian students, a week here, one small carving each. They want to. Look at their faces." },
+        "they": { "en": "Everyone, picture it: the Armenian students, a week here, one small carving each. They want to. Look at their faces.", "it": "Immaginate, tutti: gli studenti armeni, una settimana qui, un piccolo intaglio a testa. Lo vogliono. Guardate le loro facce.", "hy": "Բոլորդ պատկերացրեք՝ հայ ուսանողները մի շաբաթ այստեղ, ամեն մեկը՝ մի փոքրիկ փորագրությամբ։ Ուզում են։ Նայեք նրանց դեմքերին։" },
         "replies": [
           { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
-            "text": { "en": "They do. They’ve been eyeing your bench all afternoon." },
-            "react": { "en": "The bench is the first lesson. Sit. Then the chisel. Then the waiting." } },
+            "text": { "en": "They do. They’ve been eyeing your bench all afternoon.", "it": "Lo vogliono. È tutto il pomeriggio che adocchiano la vostra panchina.", "hy": "Ուզում են։ Ամբողջ կեսօր ձեր նստարանին են աչք դրել։" },
+            "react": { "en": "The bench is the first lesson. Sit. Then the chisel. Then the waiting.", "it": "La panchina è la prima lezione. Sedersi. Poi lo scalpello. Poi l’attesa.", "hy": "Նստարանն առաջին դասն է։ Նստել։ Հետո՝ դուրը։ Հետո՝ սպասելը։" } },
           { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
-            "text": { "en": "A cast is a carving the plaster did for us. We’re already halfway." },
-            "react": { "en": "Halfway is generous. A third. But you’re on the path. Slowly." } },
+            "text": { "en": "A cast is a carving the plaster did for us. We’re already halfway.", "it": "Un calco è un intaglio che il gesso ha fatto per noi. Siamo già a metà strada.", "hy": "Ձուլվածքը փորագրություն է, որ գիպսն արել է մեր փոխարեն։ Արդեն կես ճանապարհին ենք։" },
+            "react": { "en": "Halfway is generous. A third. But you’re on the path. Slowly.", "it": "A metà è generoso. Un terzo. Ma siete sulla strada. Piano piano.", "hy": "Կեսը առատաձեռն է։ Մեկ երրորդը։ Բայց ճանապարհին եք։ Կամաց-կամաց։" } },
           { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
-            "text": { "en": "They want to. But someone has to carry the Cross home." },
-            "react": { "en": "Leave it here. It can rest against the wall. It looks tired." } }
+            "text": { "en": "They want to. But someone has to carry the Cross home.", "it": "Lo vogliono. Ma qualcuno deve riportare la Croce a casa.", "hy": "Ուզում են։ Բայց ինչ-որ մեկը պետք է Խաչը տուն տանի։" },
+            "react": { "en": "Leave it here. It can rest against the wall. It looks tired.", "it": "Lasciatela qui. Può riposare contro il muro. Sembra stanca.", "hy": "Թողեք այստեղ։ Կարող է պատին հենված հանգստանալ։ Հոգնած տեսք ունի։" } }
         ]
       }
     },
     {
       "move": "the-dinner",
       "even": {
-        "they": { "en": "There’s a dinner tonight upstairs. The whole palazzo. Too many people, too many speeches. Come. Sit next to me. We’ll leave early." },
+        "they": { "en": "There’s a dinner tonight upstairs. The whole palazzo. Too many people, too many speeches. Come. Sit next to me. We’ll leave early.", "it": "Stasera c’è una cena di sopra. Tutto il palazzo. Troppa gente, troppi discorsi. Venite. Sedetevi accanto a me. Ce ne andiamo presto.", "hy": "Այսօր երեկոյան վերևում ընթրիք կա։ Ամբողջ պալացցոն։ Չափազանց շատ մարդ, չափազանց շատ ճառ։ Եկեք։ Նստեք կողքիս։ Շուտ կգնանք։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
-            "text": { "en": "We’ll come. We were at one last night with three collectors. We’d rather sit with you." },
-            "react": { "en": "Collectors talk about prices. I talk about trees. Sit on my left. The trees side." } },
+            "text": { "en": "We’ll come. We were at one last night with three collectors. We’d rather sit with you.", "it": "Veniamo. Ieri sera eravamo a una cena con tre collezionisti. Preferiamo sederci con voi.", "hy": "Կգանք։ Երեկ երեկոյան մի ընթրիքի էինք՝ երեք կոլեկցիոների հետ։ Ավելի լավ է՝ ձեզ հետ նստենք։" },
+            "react": { "en": "Collectors talk about prices. I talk about trees. Sit on my left. The trees side.", "it": "I collezionisti parlano di prezzi. Io parlo di alberi. Sedetevi alla mia sinistra. Il lato degli alberi.", "hy": "Կոլեկցիոներները գների մասին են խոսում։ Ես՝ ծառերի։ Նստեք ձախ կողմս։ Ծառերի կողմը։" } },
           { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
-            "text": { "en": "We’ll bring the Cross. It never gets a seat." },
-            "react": { "en": "It can stand by the door, like the guard. It will hear everything." } },
+            "text": { "en": "We’ll bring the Cross. It never gets a seat.", "it": "Portiamo la Croce. Non ha mai un posto a tavola.", "hy": "Խաչն էլ կբերենք։ Նրան երբեք աթոռ չի հասնում։" },
+            "react": { "en": "It can stand by the door, like the guard. It will hear everything.", "it": "Può stare in piedi vicino alla porta, come il custode. Sentirà tutto.", "hy": "Կարող է դռան մոտ կանգնել, պահակի պես։ Ամեն ինչ կլսի։" } },
           { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "Too many speeches. None of them about wood, presumably." },
-            "react": { "en": "Not one. I’ll make one. Short. Very short. About a tree." } }
+            "text": { "en": "Too many speeches. None of them about wood, presumably.", "it": "Troppi discorsi. Nessuno sul legno, immagino.", "hy": "Չափազանց շատ ճառ։ Ոչ մեկը՝ փայտի մասին, ենթադրում եմ։" },
+            "react": { "en": "Not one. I’ll make one. Short. Very short. About a tree.", "it": "Nemmeno uno. Ne farò uno io. Breve. Brevissimo. Su un albero.", "hy": "Ոչ մեկը։ Ես մեկը կասեմ։ Կարճ։ Շատ կարճ։ Մի ծառի մասին։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They glance at the dinner table and estimate how long its wood dried." },
-        "they": { "en": "The table upstairs is pine, badly dried. It creaks under the speeches. A good table takes years. A good dinner, one evening. A good speech… never." },
+        "tell": { "en": "They glance at the dinner table and estimate how long its wood dried.", "it": "Lancia un’occhiata alla tavola e stima quanto ha seccato il suo legno.", "hy": "Մի հայացք է նետում ընթրիքի սեղանին ու գնահատում, թե դրա փայտը որքան է չորացել։" },
+        "they": { "en": "The table upstairs is pine, badly dried. It creaks under the speeches. A good table takes years. A good dinner, one evening. A good speech… never.", "it": "Il tavolo di sopra è pino, stagionato male. Scricchiola sotto i discorsi. Un buon tavolo richiede anni. Una buona cena, una sera. Un buon discorso… mai.", "hy": "Վերևի սեղանը սոճի է՝ վատ չորացրած։ Ճռռում է ճառերի տակ։ Լավ սեղանին տարիներ են պետք։ Լավ ընթրիքին՝ մեկ երեկո։ Լավ ճառին… երբեք։" },
         "replies": [
           { "tac": "flatter", "plays": ["collector"], "rapport": 2,
-            "text": { "en": "Yours would be the one speech worth hearing. We’ll tell the collectors to listen." },
-            "react": { "en": "Tell them nothing. Let them find out. Things you find last longer." } },
+            "text": { "en": "Yours would be the one speech worth hearing. We’ll tell the collectors to listen.", "it": "Il vostro sarebbe l’unico discorso da ascoltare. Diremo ai collezionisti di stare attenti.", "hy": "Ձերը միակ ճառը կլինի, որ արժե լսել։ Կոլեկցիոներներին կասենք, որ լսեն։" },
+            "react": { "en": "Tell them nothing. Let them find out. Things you find last longer.", "it": "Non dite niente. Lasciate che lo scoprano. Le cose che si trovano durano di più.", "hy": "Ոչինչ մի ասեք։ Թող իրենք գտնեն։ Գտնված բաներն ավելի երկար են ապրում։" } },
           { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
-            "text": { "en": "Our speeches are worse. Aram once thanked the Cross." },
-            "react": { "en": "Thanking the Cross is the right instinct. Thank the material. I thank the wood every morning." } },
+            "text": { "en": "Our speeches are worse. Aram once thanked the Cross.", "it": "I nostri discorsi sono peggio. Una volta Aram ha ringraziato la Croce.", "hy": "Մեր ճառերն ավելի վատն են։ Մի անգամ Արամը Խաչին շնորհակալություն հայտնեց։" },
+            "react": { "en": "Thanking the Cross is the right instinct. Thank the material. I thank the wood every morning.", "it": "Ringraziare la Croce è l’istinto giusto. Ringraziate il materiale. Io ringrazio il legno ogni mattina.", "hy": "Խաչին շնորհակալություն հայտնելը ճիշտ բնազդ է։ Շնորհակալ եղեք նյութին։ Ես ամեն առավոտ շնորհակալություն եմ հայտնում փայտին։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "You can hear the table creak? We can’t hear our own Cross over the vaporetto." },
-            "react": { "en": "Because you’re walking. Sit, and you hear everything. Even pine." } },
+            "text": { "en": "You can hear the table creak? We can’t hear our own Cross over the vaporetto.", "it": "Sentite scricchiolare il tavolo? Noi non sentiamo la nostra Croce sopra il vaporetto.", "hy": "Սեղանի ճռռոցը լսո՞ւմ եք։ Մենք վապորետտոյի ձայնից մեր Խաչը չենք լսում։" },
+            "react": { "en": "Because you’re walking. Sit, and you hear everything. Even pine.", "it": "Perché camminate. Sedetevi, e sentirete tutto. Anche il pino.", "hy": "Որովհետև քայլում եք։ Նստեք, ու ամեն ինչ կլսեք։ Նույնիսկ սոճին։" } },
           { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "You’re dating the dinner table. The speeches haven’t even started." },
-            "react": { "en": "They have. Upstairs. I can hear the pine. It’s suffering." } }
+            "text": { "en": "You’re dating the dinner table. The speeches haven’t even started.", "it": "State datando il tavolo della cena. I discorsi non sono nemmeno cominciati.", "hy": "Ընթրիքի սեղանի տարիքն եք որոշում։ Ճառերը դեռ չեն էլ սկսվել։" },
+            "react": { "en": "They have. Upstairs. I can hear the pine. It’s suffering.", "it": "Sono cominciati. Di sopra. Sento il pino. Sta soffrendo.", "hy": "Սկսվել են։ Վերևում։ Սոճին լսում եմ։ Տառապում է։" } }
         ]
       },
       "behind": {
-        "they": { "en": "See? Everyone’s going upstairs. In this palazzo, every room ends in a dinner. You walk all day. When do you ever sit down to eat?" },
+        "they": { "en": "See? Everyone’s going upstairs. In this palazzo, every room ends in a dinner. You walk all day. When do you ever sit down to eat?", "it": "Visto? Salgono tutti. In questo palazzo ogni sala finisce in una cena. Voi camminate tutto il giorno. Quand’è che vi sedete a mangiare?", "hy": "Տեսա՞ք։ Բոլորը վեր են բարձրանում։ Այս պալացցոյում ամեն սրահ ընթրիքով է ավարտվում։ Դուք ամբողջ օրը քայլում եք։ Ե՞րբ եք նստում ուտելու։" },
         "replies": [
           { "tac": "confess", "plays": ["student"], "rapport": 1,
-            "text": { "en": "On the steps of a church, with the Cross across our knees." },
-            "react": { "en": "That’s a good table. Stone dries well. Come upstairs anyway." } },
+            "text": { "en": "On the steps of a church, with the Cross across our knees.", "it": "Sui gradini di una chiesa, con la Croce sulle ginocchia.", "hy": "Եկեղեցու աստիճաններին՝ Խաչը մեր ծնկներին։" },
+            "react": { "en": "That’s a good table. Stone dries well. Come upstairs anyway.", "it": "È un buon tavolo. La pietra stagiona bene. Salite lo stesso.", "hy": "Լավ սեղան է։ Քարը լավ է չորանում։ Միևնույն է, վերև բարձրացեք։" } },
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 0,
-            "text": { "en": "We eat walking. It’s a durational meal." },
-            "react": { "en": "A durational meal. Clever. I’ll still have mine sitting down." } },
+            "text": { "en": "We eat walking. It’s a durational meal.", "it": "Mangiamo camminando. È un pasto di durata.", "hy": "Քայլելիս ենք ուտում։ Տևողական ճաշ է։" },
+            "react": { "en": "A durational meal. Clever. I’ll still have mine sitting down.", "it": "Un pasto di durata. Furbi. Io però a tavola mi siedo.", "hy": "Տևողական ճաշ։ Խելացի է։ Ես, միևնույն է, նստած կուտեմ։" } },
           { "tac": "namedrop", "plays": ["collector","tourist"], "rapport": -1,
-            "text": { "en": "When a collector invites us. They always want the small unit." },
-            "react": { "en": "They always want the small one. Give them a small one. Keep the big one for the city." } }
+            "text": { "en": "When a collector invites us. They always want the small unit.", "it": "Quando ci invita un collezionista. Vuole sempre l’elemento piccolo.", "hy": "Երբ կոլեկցիոներ է հրավիրում։ Միշտ փոքր միավորն են ուզում։" },
+            "react": { "en": "They always want the small one. Give them a small one. Keep the big one for the city.", "it": "Vogliono sempre quello piccolo. Dategli quello piccolo. Quello grande tenetelo per la città.", "hy": "Միշտ փոքրն են ուզում։ Փոքրը տվեք։ Մեծը պահեք քաղաքի համար։" } }
         ]
       }
     },
     {
       "move": "confide",
       "even": {
-        "they": { "en": "Between us: this palazzo is very busy. People come up the stairs, see so many rooms, and miss mine. What do people miss about yours?" },
+        "they": { "en": "Between us: this palazzo is very busy. People come up the stairs, see so many rooms, and miss mine. What do people miss about yours?", "it": "Tra noi: questo palazzo è molto affollato. La gente sale le scale, vede tante sale e salta la mia. Della vostra cosa salta la gente?", "hy": "Մեր մեջ ասած՝ այս պալացցոն շատ մարդաշատ է։ Մարդիկ բարձրանում են աստիճաններով, տեսնում այնքան սրահ ու բաց թողնում իմը։ Իսկ ձերից ի՞նչն են բաց թողնում։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "The quiet part. The walk home, when nobody’s watching and we talk." },
-            "react": { "en": "That’s the work. The part nobody sees. Carving is all that part." } },
+            "text": { "en": "The quiet part. The walk home, when nobody’s watching and we talk.", "it": "La parte quieta. Il ritorno a casa, quando nessuno guarda e parliamo.", "hy": "Լուռ մասը։ Տուն վերադառնալը, երբ ոչ ոք չի նայում, ու մենք զրուցում ենք։" },
+            "react": { "en": "That’s the work. The part nobody sees. Carving is all that part.", "it": "È quella l’opera. La parte che nessuno vede. Intagliare è tutta quella parte.", "hy": "Գործը դա է։ Այն մասը, որ ոչ ոք չի տեսնում։ Փորագրությունն ամբողջովին այդ մասն է։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": 1,
-            "text": { "en": "The Cross, somehow. It’s thirty-six feet and people still ask where it is." },
-            "react": { "en": "People miss big things. They’re looking for small ones. It’s Venice." } },
+            "text": { "en": "The Cross, somehow. It’s thirty-six feet and people still ask where it is.", "it": "La Croce, chissà come. È di trentasei piedi e la gente chiede ancora dov’è.", "hy": "Խաչը, ինչ-որ կերպ։ Տասնմեկ մետր է, ու մարդիկ դեռ հարցնում են՝ որտե՞ղ է։" },
+            "react": { "en": "People miss big things. They’re looking for small ones. It’s Venice.", "it": "La gente si perde le cose grandi. Cerca quelle piccole. È Venezia.", "hy": "Մարդիկ մեծ բաները բաց են թողնում։ Փոքրերն են փնտրում։ Վենետիկ է։" } },
           { "tac": "counter", "plays": ["critic"], "rapport": -2,
-            "text": { "en": "Maybe a bigger sign." },
-            "react": { "en": "A bigger sign is for people in a hurry. I make work for the ones who aren’t." } }
+            "text": { "en": "Maybe a bigger sign.", "it": "Forse un cartello più grande.", "hy": "Գուցե ավելի մեծ ցուցանա՞կ։" },
+            "react": { "en": "A bigger sign is for people in a hurry. I make work for the ones who aren’t.", "it": "Un cartello più grande è per chi ha fretta. Io lavoro per chi non ne ha.", "hy": "Ավելի մեծ ցուցանակը շտապողների համար է։ Ես աշխատում եմ նրանց համար, ովքեր չեն շտապում։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They say the tide will come back, again, gently." },
-        "they": { "en": "Off the record: at home, people know my work. Here, they walk past. It’s fine. The tide goes out, it comes back. Do you ever walk past yourselves?" },
+        "tell": { "en": "They say the tide will come back, again, gently.", "it": "Dice che la marea tornerà, di nuovo, con dolcezza.", "hy": "Նորից, մեղմորեն, ասում է, որ մակընթացությունը կվերադառնա։" },
+        "they": { "en": "Off the record: at home, people know my work. Here, they walk past. It’s fine. The tide goes out, it comes back. Do you ever walk past yourselves?", "it": "Detto tra noi: a casa la gente conosce il mio lavoro. Qui ci passa davanti. Va bene. La marea va, la marea torna. A voi capita di passare davanti a voi stessi?", "hy": "Մեր մեջ ասած՝ տանը մարդիկ գիտեն իմ գործը։ Այստեղ կողքով են անցնում։ Ոչինչ։ Մակընթացությունը գնում է, վերադառնում։ Դուք երբևէ ձեր կողքով անցնո՞ւմ եք։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Every day. Some days we walk past the studio and forget it’s ours." },
-            "react": { "en": "Then you live with it. Good. Work you can forget is work you trust." } },
+            "text": { "en": "Every day. Some days we walk past the studio and forget it’s ours.", "it": "Ogni giorno. Certi giorni passiamo davanti allo studio e dimentichiamo che è nostro.", "hy": "Ամեն օր։ Որոշ օրեր արվեստանոցի կողքով անցնում ենք ու մոռանում, որ մերն է։" },
+            "react": { "en": "Then you live with it. Good. Work you can forget is work you trust.", "it": "Allora ci vivete insieme. Bene. Un lavoro che puoi dimenticare è un lavoro di cui ti fidi.", "hy": "Ուրեմն նրա հետ ապրում եք։ Լավ է։ Գործը, որ կարող ես մոռանալ, գործ է, որին վստահում ես։" } },
           { "tac": "quip", "plays": ["tourist"], "rapport": 1,
-            "text": { "en": "Only in the mirrors at the Senegal Pavilion. Six times." },
-            "react": { "en": "Six of you. That’s a lot of people to walk past." } },
+            "text": { "en": "Only in the mirrors at the Senegal Pavilion. Six times.", "it": "Solo negli specchi del Padiglione Senegal. Sei volte.", "hy": "Միայն Սենեգալի տաղավարի հայելիներում։ Վեց անգամ։" },
+            "react": { "en": "Six of you. That’s a lot of people to walk past.", "it": "Sei di voi. È un sacco di gente a cui passare davanti.", "hy": "Ձեզնից վեցը։ Դա շատ մարդ է՝ կողքով անցնելու համար։" } },
           { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "It must be peaceful, not being noticed." },
-            "react": { "en": "Peaceful, yes. I didn’t come for peace. But I’ll take it." } },
+            "text": { "en": "It must be peaceful, not being noticed.", "it": "Dev’essere rilassante, che nessuno ti noti.", "hy": "Երևի խաղաղ է, երբ քեզ չեն նկատում։" },
+            "react": { "en": "Peaceful, yes. I didn’t come for peace. But I’ll take it.", "it": "Rilassante, sì. Non cercavo la pace. Ma la prendo.", "hy": "Խաղաղ է, այո։ Խաղաղության համար չէի եկել։ Բայց կվերցնեմ։" } },
           { "tac": "press", "plays": ["influencer","tourist"], "rapport": -1,
-            "text": { "en": "That’s the tide again. It came back. Like you said." },
-            "react": { "en": "There. You see. It always does. Even in an argument." } }
+            "text": { "en": "That’s the tide again. It came back. Like you said.", "it": "Ecco di nuovo la marea. È tornata. Come avevate detto.", "hy": "Էլի մակընթացությունը։ Վերադարձավ։ Ինչպես ասում էիք։" },
+            "react": { "en": "There. You see. It always does. Even in an argument.", "it": "Ecco. Vedete. Torna sempre. Anche in una discussione.", "hy": "Ահա։ Տեսնո՞ւմ եք։ Միշտ վերադառնում է։ Նույնիսկ վեճի մեջ։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Since everyone’s listening: I want people to find the room and stay. Ten minutes, with the wood. And you? What do you want them to do?" },
+        "they": { "en": "Since everyone’s listening: I want people to find the room and stay. Ten minutes, with the wood. And you? What do you want them to do?", "it": "Visto che ascoltano tutti: voglio che la gente trovi la sala e resti. Dieci minuti, col legno. E voi? Cosa volete che facciano?", "hy": "Քանի որ բոլորը լսում են՝ ուզում եմ, որ մարդիկ գտնեն սրահն ու մնան։ Տասը րոպե՝ փայտի հետ։ Իսկ դուք ի՞նչ եք ուզում, որ անեն։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Follow us for ten minutes. Then turn round and find your room." },
-            "react": { "en": "Ten minutes each way. Good. We’ll share them." } },
+            "text": { "en": "Follow us for ten minutes. Then turn round and find your room.", "it": "Che ci seguano per dieci minuti. Poi tornino indietro e trovino la vostra sala.", "hy": "Տասը րոպե մեր հետևից գան։ Հետո շրջվեն ու ձեր սրահը գտնեն։" },
+            "react": { "en": "Ten minutes each way. Good. We’ll share them.", "it": "Dieci minuti per parte. Bene. Ce li dividiamo.", "hy": "Տասական րոպե։ Լավ է։ Կկիսենք։" } },
           { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
-            "text": { "en": "A collector told us they stayed an hour in your room and missed their dinner." },
-            "react": { "en": "Good. Dinners come back. Like the tide." } },
+            "text": { "en": "A collector told us they stayed an hour in your room and missed their dinner.", "it": "Un collezionista ci ha detto di essere rimasto un’ora nella vostra sala, e di aver perso la cena.", "hy": "Մի կոլեկցիոներ ասաց, որ մի ժամ մնաց ձեր սրահում ու ընթրիքից ուշացավ։" },
+            "react": { "en": "Good. Dinners come back. Like the tide.", "it": "Bene. Le cene tornano. Come la marea.", "hy": "Լավ է։ Ընթրիքները վերադառնում են։ Մակընթացության պես։" } },
           { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "Carry something." },
-            "react": { "en": "That’s a lot to ask of a visitor. I only ask them to stand still." } }
+            "text": { "en": "Carry something.", "it": "Portare qualcosa.", "hy": "Ինչ-որ բան տանեն։" },
+            "react": { "en": "That’s a lot to ask of a visitor. I only ask them to stand still.", "it": "È tanto da chiedere a un visitatore. Io chiedo solo di stare fermi.", "hy": "Շատ է այցելուից այդքան պահանջել։ Ես միայն խնդրում եմ, որ անշարժ կանգնեն։" } }
         ]
       }
     }
   ],
   "end": {
-    "both": { "en": "The crowd follows the Cross and they walk with it, slowly, to the corner. A card for Aram: “Our curator. No rush. Call when the tide’s in.”" },
-    "friends": { "en": "The crowd drifts back into the palazzo. They don’t. “Come back on a quiet morning. Bring the students. Bring nothing else.”" },
-    "room": { "en": "The crowd is yours. They watch it go, unhurried. “It will come back,” they say, to no one in particular." },
-    "cold": { "en": "“No rush,” they say, and go back up the stairs. They mean it. You may be waiting a while." },
-    "lost": { "en": "All twelve go in and find the room first time. Nobody comes out for a long while. The Cross waits on the Strada Nova." },
-    "draw": { "en": "A tour group pours down the Strada Nova between you. When it’s gone, so is the question. Nobody won. Nobody rushed." }
+    "both": { "en": "The crowd follows the Cross and they walk with it, slowly, to the corner. A card for Aram: “Our curator. No rush. Call when the tide’s in.”", "it": "La folla segue la Croce e le Seychelles la accompagnano, piano, fino all’angolo. Un biglietto per Aram: «La nostra curatela. Nessuna fretta. Chiamate con l’alta marea.»", "hy": "Ամբոխը գնում է Խաչի հետևից, իսկ նա քայլում է Խաչի հետ՝ դանդաղ, մինչև անկյուն։ Մի այցեքարտ Արամին՝ «Մեր համադրողը։ Մի շտապեք։ Զանգեք մակընթացության ժամին»։" },
+    "friends": { "en": "The crowd drifts back into the palazzo. They don’t. “Come back on a quiet morning. Bring the students. Bring nothing else.”", "it": "La folla torna pian piano nel palazzo. Le Seychelles no. «Tornate in una mattina tranquilla. Portate gli studenti. Nient’altro.»", "hy": "Ամբոխը կամաց վերադառնում է պալացցո։ Նա՝ ոչ։ «Եկեք մի հանգիստ առավոտ։ Ուսանողներին բերեք։ Ուրիշ ոչինչ»։" },
+    "room": { "en": "The crowd is yours. They watch it go, unhurried. “It will come back,” they say, to no one in particular.", "it": "La folla è vostra. Le Seychelles la guardano andare, senza fretta. «Tornerà», dicono, a nessuno in particolare.", "hy": "Ամբոխը ձերն է։ Նա անշտապ նայում է, թե ինչպես է այն հեռանում։ «Կվերադառնա»,— ասում է՝ ոչ մեկին չդիմելով։" },
+    "cold": { "en": "“No rush,” they say, and go back up the stairs. They mean it. You may be waiting a while.", "it": "«Nessuna fretta», dicono le Seychelles, e risalgono le scale. Dicono sul serio. Potreste dover aspettare un bel po’.", "hy": "«Մի շտապեք»,— ասում է նա ու նորից բարձրանում աստիճաններով։ Լուրջ է ասում։ Գուցե երկար սպասեք։" },
+    "lost": { "en": "All twelve go in and find the room first time. Nobody comes out for a long while. The Cross waits on the Strada Nova.", "it": "Tutti e dodici entrano e trovano la sala al primo colpo. Per un bel po’ non esce nessuno. La Croce aspetta sulla Strada Nova.", "hy": "Տասներկուսն էլ ներս են մտնում ու սրահն առաջին իսկ փորձից գտնում։ Երկար ժամանակ ոչ ոք դուրս չի գալիս։ Խաչը սպասում է Ստրադա Նովայի վրա։" },
+    "draw": { "en": "A tour group pours down the Strada Nova between you. When it’s gone, so is the question. Nobody won. Nobody rushed.", "it": "Un gruppo turistico si riversa sulla Strada Nova tra voi. Quando è passato, è sparita anche la domanda. Non ha vinto nessuno. Nessuno ha avuto fretta.", "hy": "Մի զբոսաշրջային խումբ հոսում է Ստրադա Նովայով՝ ձեր միջով։ Երբ անցնում է, հարցն էլ է անհետացած։ Ոչ ոք չհաղթեց։ Ոչ ոք չշտապեց։" }
   }
 }

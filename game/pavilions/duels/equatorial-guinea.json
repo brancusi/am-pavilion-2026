@@ -3,10 +3,14 @@
   "version": 2,
   "note": "The mystical forest committee (23 artists, curated by Joan Abelló’s team): many voices, one retreat brochure, ‘inhabit the work’, ‘the unconscious’, ‘sacred’; never says ‘market’ or ‘list’. Rattled, they answer with the wall text and a different artist finishes the sentence. Jokes stay on the committee, the meetings, the forest, the wall text, the quay; never the government, where artists come from, or the cassava paste.",
   "where": {
-    "en": "Outside the Equatorial Guinea Pavilion, on the Fondamente Nove"
+    "en": "Outside the Equatorial Guinea Pavilion, on the Fondamente Nove",
+    "it": "Davanti al Padiglione Guinea Equatoriale, sulle Fondamente Nove",
+    "hy": "Հասարակածային Գվինեայի տաղավարի դիմաց՝ Ֆոնդամենտե Նովեի վրա"
   },
   "intro": {
-    "en": "the Equatorial Guinea Pavilion’s curator"
+    "en": "the Equatorial Guinea Pavilion’s curator",
+    "it": "chi cura il Padiglione Guinea Equatoriale",
+    "hy": "Հասարակածային Գվինեայի տաղավարի համադրողը"
   },
   "crowd": ["tourist","tourist","tourist","influencer","influencer","collector","collector","critic","critic","student","student","curator"],
   "stages": [
@@ -14,7 +18,9 @@
       "move": "welcome",
       "even": {
         "they": {
-          "en": "Welcome to the undergrowth. We would shake hands, but there are twenty-three of us. Please, don’t look at the work. Inhabit it."
+          "en": "Welcome to the undergrowth. We would shake hands, but there are twenty-three of us. Please, don’t look at the work. Inhabit it.",
+          "it": "Benvenuti nel sottobosco. Vi stringeremmo la mano, ma siamo in ventitré. Per favore, non guardate l’opera. Abitatela.",
+          "hy": "Բարի գալուստ թփուտ։ Ձեռք կսեղմեինք, բայց քսաներեք հոգի ենք։ Խնդրում ենք, մի նայեք գործին։ Բնակվեք նրա մեջ։"
         },
         "replies": [
           {
@@ -25,10 +31,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Walking through your rooms, we forgot we were in Venice. We were somewhere deeper."
+              "en": "Walking through your rooms, we forgot we were in Venice. We were somewhere deeper.",
+              "it": "Attraversando le vostre sale ci siamo scordati di essere a Venezia. Eravamo più in profondità.",
+              "hy": "Ձեր սրահներով անցնելիս մոռացանք, որ Վենետիկում ենք։ Ավելի խորն էինք։"
             },
             "react": {
-              "en": "Deeper. Yes. That is the unconscious. It has no vaporetto stop. You found it anyway."
+              "en": "Deeper. Yes. That is the unconscious. It has no vaporetto stop. You found it anyway.",
+              "it": "Più in profondità. Sì. È l’inconscio. Non ha fermata del vaporetto. L’avete trovato lo stesso.",
+              "hy": "Ավելի խորը։ Այո։ Դա անգիտակցականն է։ Վապորետտոյի կանգառ չունի։ Միևնույն է՝ գտաք։"
             }
           },
           {
@@ -39,10 +49,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "We’d inhabit it, but the Cross is double-parked on the quay."
+              "en": "We’d inhabit it, but the Cross is double-parked on the quay.",
+              "it": "La abiteremmo, ma la Croce è in doppia fila sulla fondamenta.",
+              "hy": "Կբնակվեինք, բայց Խաչը ափին երկրորդ շարքում է կայանված։"
             },
             "react": {
-              "en": "The Cross may inhabit the quay. The quay is also sacred. Most of it."
+              "en": "The Cross may inhabit the quay. The quay is also sacred. Most of it.",
+              "it": "La Croce può abitare la fondamenta. Anche la fondamenta è sacra. Quasi tutta.",
+              "hy": "Խաչը կարող է ափին բնակվել։ Ափն էլ է սրբազան։ Մեծ մասը։"
             }
           },
           {
@@ -53,10 +67,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "We looked at it. Sorry. Force of habit."
+              "en": "We looked at it. Sorry. Force of habit.",
+              "it": "L’abbiamo guardata. Scusate. Forza dell’abitudine.",
+              "hy": "Նայեցինք։ Ներեցեք։ Սովորություն է։"
             },
             "react": {
-              "en": "Looking is the visible side. We are the invisible side. You will get there."
+              "en": "Looking is the visible side. We are the invisible side. You will get there.",
+              "it": "Guardare è il lato visibile. Noi siamo il lato invisibile. Ci arriverete.",
+              "hy": "Նայելը տեսանելի կողմն է։ Մենք անտեսանելի կողմն ենք։ Կհասնեք։"
             }
           }
         ]
@@ -66,7 +84,9 @@
       "move": "flex",
       "even": {
         "they": {
-          "en": "Inside: hardwood, marble, terracotta, a tall paper creature, all by hand. A first pavilion, and a whole forest. And you? A walk is a path. A forest has no path."
+          "en": "Inside: hardwood, marble, terracotta, a tall paper creature, all by hand. A first pavilion, and a whole forest. And you? A walk is a path. A forest has no path.",
+          "it": "Dentro: legno duro, marmo, terracotta, un’alta creatura di carta, tutto a mano. Un primo padiglione, e un’intera foresta. E voi? Una passeggiata è un sentiero. Una foresta non ne ha.",
+          "hy": "Ներսում՝ պինդ փայտ, մարմար, թրծակավ, թղթե բարձրահասակ արարած, ամենը ձեռքով։ Առաջին տաղավար, ու մի ամբողջ անտառ։ Իսկ դո՞ւք։ Զբոսանքը արահետ է։ Անտառն արահետ չունի։"
         },
         "replies": [
           {
@@ -77,10 +97,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "A path is a forest that agreed on a direction. We’re a very small forest."
+              "en": "A path is a forest that agreed on a direction. We’re a very small forest.",
+              "it": "Un sentiero è una foresta d’accordo su una direzione. Noi siamo una foresta piccola.",
+              "hy": "Արահետը անտառ է, որ համաձայնել է ուղղության շուրջ։ Մենք շատ փոքր անտառ ենք։"
             },
             "react": {
-              "en": "A forest that agreed. Ah. The hardest kind. We are still agreeing. Since March."
+              "en": "A forest that agreed. Ah. The hardest kind. We are still agreeing. Since March.",
+              "it": "Una foresta d’accordo. Ah. La più difficile. Noi ci stiamo ancora provando. Da marzo.",
+              "hy": "Համաձայնած անտառ։ Ա՜։ Ամենադժվար տեսակը։ Մենք դեռ համաձայնում ենք։ Մարտից ի վեր։"
             }
           },
           {
@@ -91,10 +115,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "A forest with no path is why we walked round your building three times."
+              "en": "A forest with no path is why we walked round your building three times.",
+              "it": "Foresta senza sentiero: ecco perché abbiamo girato tre volte attorno al palazzo.",
+              "hy": "Առանց արահետի անտառ։ Դրա համար երեք անգամ պտտվեցինք ձեր շենքի շուրջը։"
             },
             "react": {
-              "en": "That was the threshold. You were inhabiting it. Three times is the archetype."
+              "en": "That was the threshold. You were inhabiting it. Three times is the archetype.",
+              "it": "Quella era la soglia. La stavate abitando. Tre volte è l’archetipo.",
+              "hy": "Դա շեմն էր։ Դուք բնակվում էիք նրանում։ Երեք անգամը արքետիպ է։"
             }
           },
           {
@@ -104,20 +132,28 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "We have a path. The students made it. It’s mostly bridges."
+              "en": "We have a path. The students made it. It’s mostly bridges.",
+              "it": "Noi un sentiero l’abbiamo. L’hanno fatto gli studenti. Quasi tutto ponti.",
+              "hy": "Մենք արահետ ունենք։ Ուսանողներն են սարքել։ Հիմնականում կամուրջներ։"
             },
             "react": {
-              "en": "Bridges are roots, seen from above. The students are very wise. Tell them so."
+              "en": "Bridges are roots, seen from above. The students are very wise. Tell them so.",
+              "it": "I ponti sono radici viste dall’alto. Gli studenti sono saggissimi. Diteglielo.",
+              "hy": "Կամուրջները վերևից տեսած արմատներ են։ Ուսանողները շատ իմաստուն են։ Ասեք նրանց։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "The forest is the unconscious, a sacred place. We reveal the invisible bond between humanity and nature. That is… from the wall text. It is also true."
+          "en": "The forest is the unconscious, a sacred place. We reveal the invisible bond between humanity and nature. That is… from the wall text. It is also true.",
+          "it": "La foresta è l’inconscio, un luogo sacro. Riveliamo il legame invisibile tra umanità e natura. Questo è… dal testo in sala. Ma è anche vero.",
+          "hy": "Անտառը անգիտակցականն է, սրբազան վայր։ Մենք բացահայտում ենք մարդու ու բնության անտեսանելի կապը։ Սա… պատի տեքստից է։ Բայց նաև ճիշտ է։"
         },
         "tell": {
-          "en": "A different artist steps in mid-sentence to finish the thought."
+          "en": "A different artist steps in mid-sentence to finish the thought.",
+          "it": "A metà frase subentra un altro artista a finire il pensiero.",
+          "hy": "Նախադասության կեսին մեկ ուրիշ արվեստագետ է միջամտում՝ միտքն ավարտելու։"
         },
         "replies": [
           {
@@ -128,10 +164,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "A collector stood under your marble tree for twenty minutes. They asked who to speak to."
+              "en": "A collector stood under your marble tree for twenty minutes. They asked who to speak to.",
+              "it": "Un collezionista è rimasto venti minuti sotto il vostro albero di marmo. Ha chiesto con chi parlare.",
+              "hy": "Մի կոլեկցիոներ քսան րոպե կանգնած էր ձեր մարմարե ծառի տակ։ Հարցրեց՝ ո՞ւմ հետ խոսի։"
             },
             "react": {
-              "en": "To the forest. The forest will answer. In turns. It may take a while. …Where is the collector now?"
+              "en": "To the forest. The forest will answer. In turns. It may take a while. …Where is the collector now?",
+              "it": "Con la foresta. La foresta risponderà. A turno. Ci vorrà un po’. …Dov’è adesso il collezionista?",
+              "hy": "Անտառի հետ։ Անտառը կպատասխանի։ Հերթով։ Մի քիչ երկար կտևի։ …Իսկ հիմա ո՞ւր է կոլեկցիոները։"
             }
           },
           {
@@ -141,10 +181,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Our wall text is one line. It says “Please don’t touch”."
+              "en": "Our wall text is one line. It says “Please don’t touch”.",
+              "it": "Il nostro testo in sala è di una riga. Dice «Non toccare».",
+              "hy": "Մեր պատի տեքստը մեկ տող է։ Գրված է՝ «Չդիպչել»։"
             },
             "react": {
-              "en": "That is also sacred. We have it too. In the undergrowth it is mostly ignored."
+              "en": "That is also sacred. We have it too. In the undergrowth it is mostly ignored.",
+              "it": "Anche questo è sacro. Ce l’abbiamo anche noi. Nel sottobosco lo ignorano quasi tutti.",
+              "hy": "Դա էլ է սրբազան։ Մենք էլ ունենք։ Թփուտում հիմնականում անտեսում են։"
             }
           },
           {
@@ -155,10 +199,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "It’s wonderful how much a wall text can do in a room this big."
+              "en": "It’s wonderful how much a wall text can do in a room this big.",
+              "it": "È splendido quanto possa fare un testo in sala, in una sala così grande.",
+              "hy": "Հիասքանչ է, թե պատի տեքստն ինչքան բան կարող է անել այսքան մեծ սրահում։"
             },
             "react": {
-              "en": "The room is big because the forest is big. The wall text is big because… we are many."
+              "en": "The room is big because the forest is big. The wall text is big because… we are many.",
+              "it": "La sala è grande perché la foresta è grande. Il testo è lungo perché… siamo tanti.",
+              "hy": "Սրահը մեծ է, որովհետև անտառն է մեծ։ Տեքստը երկար է, որովհետև… շատ ենք։"
             }
           },
           {
@@ -169,17 +217,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Three of you have now finished that sentence. Who started it?"
+              "en": "Three of you have now finished that sentence. Who started it?",
+              "it": "Quella frase l’hanno finita in tre. Chi l’aveva cominciata?",
+              "hy": "Այդ նախադասությունն արդեն երեքն ավարտեցին։ Ո՞վ էր սկսել։"
             },
             "react": {
-              "en": "The forest started it. Nobody remembers who. That is the unconscious. Please inhabit the question."
+              "en": "The forest started it. Nobody remembers who. That is the unconscious. Please inhabit the question.",
+              "it": "L’ha cominciata la foresta. Nessuno ricorda chi. È l’inconscio. Abitate la domanda, prego.",
+              "hy": "Անտառն էր սկսել։ Ոչ ոք չի հիշում՝ ով։ Դա անգիտակցականն է։ Խնդրում ենք, բնակվեք հարցի մեջ։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "You see? Everyone feels it. Hardwood, marble, terracotta, twenty-three pairs of hands. And out there, plaster on a little walk. A path. A very… direct path."
+          "en": "You see? Everyone feels it. Hardwood, marble, terracotta, twenty-three pairs of hands. And out there, plaster on a little walk. A path. A very… direct path.",
+          "it": "Visto? Lo sentono tutti. Legno duro, marmo, terracotta, ventitré paia di mani. E là fuori, gesso a passeggio. Un sentiero. Un sentiero molto… diretto.",
+          "hy": "Տեսա՞ք։ Բոլորը զգում են։ Պինդ փայտ, մարմար, թրծակավ, քսաներեք զույգ ձեռք։ Իսկ դրսում՝ զբոսնող գիպս։ Արահետ։ Շատ… ուղիղ արահետ։"
         },
         "replies": [
           {
@@ -189,10 +243,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Very direct. We get lost anyway. Venice is an undergrowth with house numbers."
+              "en": "Very direct. We get lost anyway. Venice is an undergrowth with house numbers.",
+              "it": "Molto diretto. Ci perdiamo lo stesso. Venezia è un sottobosco con i numeri civici.",
+              "hy": "Շատ ուղիղ։ Միևնույն է մոլորվում ենք։ Վենետիկը տան համարներով թփուտ է։"
             },
             "react": {
-              "en": "An undergrowth with house numbers. Yes. Venice is a forest that learned to file."
+              "en": "An undergrowth with house numbers. Yes. Venice is a forest that learned to file.",
+              "it": "Un sottobosco coi numeri civici. Sì. Venezia è una foresta che ha imparato l’archivio.",
+              "hy": "Տան համարներով թփուտ։ Այո։ Վենետիկը անտառ է, որ սովորել է թղթաբանություն։"
             }
           },
           {
@@ -203,10 +261,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "A direct path people follow for three kilometres. Nobody follows a forest. They get lost in it."
+              "en": "A direct path people follow for three kilometres. Nobody follows a forest. They get lost in it.",
+              "it": "Un sentiero diretto che la gente segue per tre chilometri. Una foresta nessuno la segue. Ci si perde.",
+              "hy": "Ուղիղ արահետ, որի հետևից երեք կիլոմետր են գնում։ Անտառի հետևից ոչ ոք չի գնում։ Մոլորվում են։"
             },
             "react": {
-              "en": "Getting lost is the point. Following is a habit. You will unlearn it. Inside. Slowly."
+              "en": "Getting lost is the point. Following is a habit. You will unlearn it. Inside. Slowly.",
+              "it": "Perdersi è il punto. Seguire è un’abitudine. La disimparerete. Dentro. Piano.",
+              "hy": "Մոլորվելն է իմաստը։ Հետևելը սովորություն է։ Կմոռանաք։ Ներսում։ Կամաց։"
             }
           },
           {
@@ -217,10 +279,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Twenty-three artists. Who decided which room got the marble tree?"
+              "en": "Twenty-three artists. Who decided which room got the marble tree?",
+              "it": "Ventitré artisti. Chi ha deciso quale sala si prendeva l’albero di marmo?",
+              "hy": "Քսաներեք արվեստագետ։ Ո՞վ որոշեց, թե որ սրահին բաժին կհասնի մարմարե ծառը։"
             },
             "react": {
-              "en": "The tree chose. Then we discussed it, for some weeks. Then the tree chose again."
+              "en": "The tree chose. Then we discussed it, for some weeks. Then the tree chose again.",
+              "it": "Ha scelto l’albero. Poi ne abbiamo discusso, per qualche settimana. Poi l’albero ha scelto di nuovo.",
+              "hy": "Ծառն ընտրեց։ Հետո մի քանի շաբաթ քննարկեցինք։ Հետո ծառը նորից ընտրեց։"
             }
           }
         ]
@@ -230,7 +296,9 @@
       "move": "jab",
       "even": {
         "they": {
-          "en": "A walk is lovely. But so… outside. The unconscious lives indoors. Warm. Quiet. Why carry art through the streets when you could grow it, in silence?"
+          "en": "A walk is lovely. But so… outside. The unconscious lives indoors. Warm. Quiet. Why carry art through the streets when you could grow it, in silence?",
+          "it": "Una passeggiata è bella. Ma così… all’aperto. L’inconscio vive al chiuso. Al caldo. In silenzio. Perché portare l’arte per strada quando potreste farla crescere, in silenzio?",
+          "hy": "Զբոսանքը սիրուն է։ Բայց այնքան… դրսում։ Անգիտակցականը ներսում է ապրում։ Տաք։ Լուռ։ Ինչո՞ւ արվեստը փողոցով տանել, երբ կարելի է աճեցնել՝ լռության մեջ։"
         },
         "replies": [
           {
@@ -240,10 +308,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Because we can’t grow anything. You did it with twenty-three gardeners and no weeds."
+              "en": "Because we can’t grow anything. You did it with twenty-three gardeners and no weeds.",
+              "it": "Perché non sappiamo far crescere niente. Voi ci siete riusciti con ventitré giardinieri e zero erbacce.",
+              "hy": "Որովհետև ոչինչ աճեցնել չենք կարողանում։ Դուք կարողացաք՝ քսաներեք այգեպանով ու առանց մոլախոտի։"
             },
             "react": {
-              "en": "No weeds. You are kind. There were some weeds. We inhabited them."
+              "en": "No weeds. You are kind. There were some weeds. We inhabited them.",
+              "it": "Zero erbacce. Siete gentili. Qualche erbaccia c’era. L’abbiamo abitata.",
+              "hy": "Առանց մոլախոտի։ Բարի եք։ Մի քանի մոլախոտ կար։ Բնակվեցինք նրանց մեջ։"
             }
           },
           {
@@ -254,10 +326,14 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Silence is easy indoors. Try being sacred on the Fondamente Nove at rush hour."
+              "en": "Silence is easy indoors. Try being sacred on the Fondamente Nove at rush hour.",
+              "it": "Il silenzio al chiuso è facile. Provate a essere sacri sulle Fondamente Nove all’ora di punta.",
+              "hy": "Ներսում լռությունը հեշտ է։ Փորձեք սրբազան լինել Ֆոնդամենտե Նովեում՝ պիկ ժամին։"
             },
             "react": {
-              "en": "The vaporetto is sacred too. Loud, but sacred. The Murano boat especially."
+              "en": "The vaporetto is sacred too. Loud, but sacred. The Murano boat especially.",
+              "it": "Anche il vaporetto è sacro. Rumoroso, ma sacro. Soprattutto quello per Murano.",
+              "hy": "Վապորետտոն էլ է սրբազան։ Աղմկոտ, բայց սրբազան։ Հատկապես Մուրանոյինը։"
             }
           },
           {
@@ -267,20 +343,28 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "We tried growing. The units came up square."
+              "en": "We tried growing. The units came up square.",
+              "it": "Coltivati, gli elementi sono spuntati quadrati.",
+              "hy": "Փորձեցինք աճեցնել։ Միավորները քառակուսի բուսան։"
             },
             "react": {
-              "en": "Square is also nature. Crystals. Salt. Some very determined trees."
+              "en": "Square is also nature. Crystals. Salt. Some very determined trees.",
+              "it": "Anche il quadrato è natura. Cristalli. Sale. Certi alberi molto determinati.",
+              "hy": "Քառակուսին էլ է բնություն։ Բյուրեղներ։ Աղ։ Մի քանի շատ համառ ծառ։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "Some critics only listed us. Listed! As if a forest were a list. We are not a list. We are an undergrowth. An undergrowth cannot be listed. They… listed us."
+          "en": "Some critics only listed us. Listed! As if a forest were a list. We are not a list. We are an undergrowth. An undergrowth cannot be listed. They… listed us.",
+          "it": "Certi critici ci hanno solo elencati. Elencati! Come se una foresta fosse un elenco. Non siamo un elenco. Siamo un sottobosco. Un sottobosco non si elenca. Ci hanno… elencati.",
+          "hy": "Որոշ քննադատներ մեզ պարզապես թվարկեցին։ Թվարկեցի՜ն։ Կարծես անտառը ցուցակ լինի։ Մենք ցուցակ չենք։ Մենք թփուտ ենք։ Թփուտը չեն թվարկում։ Իսկ նրանք… թվարկեցին։"
         },
         "tell": {
-          "en": "They are answering with the wall text again, word for word."
+          "en": "They are answering with the wall text again, word for word.",
+          "it": "Rispondono di nuovo col testo in sala, parola per parola.",
+          "hy": "Նորից պատի տեքստով են պատասխանում՝ բառացի։"
         },
         "replies": [
           {
@@ -291,10 +375,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "A list is a forest seen from a plane. You just need a critic who walks."
+              "en": "A list is a forest seen from a plane. You just need a critic who walks.",
+              "it": "Un elenco è una foresta vista dall’aereo. Vi serve solo un critico che cammini.",
+              "hy": "Ցուցակը ինքնաթիռից տեսած անտառ է։ Ձեզ պարզապես քայլող քննադատ է պետք։"
             },
             "react": {
-              "en": "A critic who walks. Yes. Send us one. We will inhabit them. Gently."
+              "en": "A critic who walks. Yes. Send us one. We will inhabit them. Gently.",
+              "it": "Un critico che cammina. Sì. Mandatecene uno. Lo abiteremo. Con delicatezza.",
+              "hy": "Քայլող քննադատ։ Այո։ Ուղարկեք մեզ մեկին։ Կբնակվենք նրա մեջ։ Նրբորեն։"
             }
           },
           {
@@ -304,10 +392,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "How do twenty-three artists agree on a hang? Our students can’t agree on a playlist."
+              "en": "How do twenty-three artists agree on a hang? Our students can’t agree on a playlist.",
+              "it": "Come si accordano ventitré artisti sull’allestimento? I nostri studenti litigano sulla playlist.",
+              "hy": "Քսաներեք արվեստագետ ինչպե՞ս համաձայնեցին կախելու շուրջ։ Մերոնք փլեյլիստի համար են վիճում։"
             },
             "react": {
-              "en": "Slowly. In turns. With tea. And in the end the forest decides. The forest has good taste."
+              "en": "Slowly. In turns. With tea. And in the end the forest decides. The forest has good taste.",
+              "it": "Piano. A turno. Col tè. E alla fine decide la foresta. La foresta ha buon gusto.",
+              "hy": "Կամաց։ Հերթով։ Թեյով։ Ու վերջում անտառն է որոշում։ Անտառը լավ ճաշակ ունի։"
             }
           },
           {
@@ -317,10 +409,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Listed is good. We’re not even on the map. We’re on foot."
+              "en": "Listed is good. We’re not even on the map. We’re on foot.",
+              "it": "Elencati va bene. Noi non siamo neanche sulla mappa. Siamo a piedi.",
+              "hy": "Թվարկվելը լավ է։ Մենք քարտեզի վրա էլ չկանք։ Ոտքով ենք։"
             },
             "react": {
-              "en": "On foot is honest. Lists are also honest. Just less leafy."
+              "en": "On foot is honest. Lists are also honest. Just less leafy.",
+              "it": "A piedi è onesto. Anche gli elenchi sono onesti. Solo meno frondosi.",
+              "hy": "Ոտքով՝ ազնիվ է։ Ցուցակներն էլ են ազնիվ։ Պարզապես ավելի քիչ սաղարթ ունեն։"
             }
           },
           {
@@ -331,17 +427,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You said “inhabit” three times in one answer. Is that the wall text or you?"
+              "en": "You said “inhabit” three times in one answer. Is that the wall text or you?",
+              "it": "Avete detto «abitare» tre volte in una risposta. È il testo in sala o siete voi?",
+              "hy": "Մեկ պատասխանում երեք անգամ ասացիք «բնակվել»։ Պատի տեքստն է, թե՞ դուք։"
             },
             "react": {
-              "en": "We are the wall text. We are twenty-three wall texts. Please… inhabit that."
+              "en": "We are the wall text. We are twenty-three wall texts. Please… inhabit that.",
+              "it": "Noi siamo il testo in sala. Siamo ventitré testi in sala. Per favore… abitatelo.",
+              "hy": "Մենք ենք պատի տեքստը։ Մենք քսաներեք պատի տեքստ ենք։ Խնդրում ենք… բնակվեք դրանում։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "You see? Everyone is nodding. A walk is what you do BEFORE the forest. Then you enter. Then you sit. Then the invisible side shows itself. Then you understand."
+          "en": "You see? Everyone is nodding. A walk is what you do BEFORE the forest. Then you enter. Then you sit. Then the invisible side shows itself. Then you understand.",
+          "it": "Visto? Annuiscono tutti. La passeggiata è ciò che si fa PRIMA della foresta. Poi si entra. Poi ci si siede. Poi si mostra il lato invisibile. Poi si capisce.",
+          "hy": "Տեսա՞ք։ Բոլորը գլխով են անում։ Զբոսանքն այն է, ինչ անում ես անտառից ԱՌԱՋ։ Հետո մտնում ես։ Հետո նստում։ Հետո անտեսանելին երևում է։ Հետո հասկանում ես։"
         },
         "replies": [
           {
@@ -352,10 +454,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "We sat in your marble room for ten minutes. A student started crying. In a good way."
+              "en": "We sat in your marble room for ten minutes. A student started crying. In a good way.",
+              "it": "Siamo stati dieci minuti nella sala del marmo. Uno studente si è messo a piangere. In senso buono.",
+              "hy": "Տասը րոպե նստեցինք ձեր մարմարե սրահում։ Մի ուսանող սկսեց լացել։ Լավ իմաստով։"
             },
             "react": {
-              "en": "In a good way. Yes. That is the archetype working. It usually happens on the second floor."
+              "en": "In a good way. Yes. That is the archetype working. It usually happens on the second floor.",
+              "it": "In senso buono. Sì. È l’archetipo che lavora. Di solito succede al secondo piano.",
+              "hy": "Լավ իմաստով։ Այո։ Արքետիպն է աշխատում։ Սովորաբար երկրորդ հարկում է լինում։"
             }
           },
           {
@@ -366,10 +472,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Walk, sit, understand. Very efficient, for a forest."
+              "en": "Walk, sit, understand. Very efficient, for a forest.",
+              "it": "Cammina, siediti, capisci. Molto efficiente, per una foresta.",
+              "hy": "Քայլել, նստել, հասկանալ։ Շատ արդյունավետ է՝ անտառի համար։"
             },
             "react": {
-              "en": "A forest is the most efficient thing there is. Nothing wasted. Except time. We waste time beautifully."
+              "en": "A forest is the most efficient thing there is. Nothing wasted. Except time. We waste time beautifully.",
+              "it": "La foresta è la cosa più efficiente che esista. Niente sprecato. Tranne il tempo. Lo sprechiamo splendidamente.",
+              "hy": "Անտառն ամենաարդյունավետ բանն է։ Ոչինչ չի վատնվում։ Բացի ժամանակից։ Ժամանակը գեղեցիկ ենք վատնում։"
             }
           },
           {
@@ -379,10 +489,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "We sit too. On the Murano boat. Twice a day. Very sacred."
+              "en": "We sit too. On the Murano boat. Twice a day. Very sacred.",
+              "it": "Anche noi ci sediamo. Sul battello di Murano, due volte al dì. Sacro.",
+              "hy": "Մենք էլ ենք նստում։ Մուրանոյի նավակում։ Օրը երկու անգամ։ Շատ սրբազան։"
             },
             "react": {
-              "en": "It leaves from right there. The forest watches it go. Glass people. Very different energy."
+              "en": "It leaves from right there. The forest watches it go. Glass people. Very different energy.",
+              "it": "Parte proprio da lì. La foresta lo guarda andare. Gente del vetro. Tutt’altra energia.",
+              "hy": "Հենց այստեղից է մեկնում։ Անտառը նայում է նրա ետևից։ Ապակու մարդիկ։ Բոլորովին այլ էներգիա։"
             }
           }
         ]
@@ -392,7 +506,9 @@
       "move": "fish",
       "even": {
         "they": {
-          "en": "After Venice, the forest must travel. A museum, a foundation, collectors for our guest artists. You walk everywhere. Whom have you met? Whom should we meet?"
+          "en": "After Venice, the forest must travel. A museum, a foundation, collectors for our guest artists. You walk everywhere. Whom have you met? Whom should we meet?",
+          "it": "Dopo Venezia la foresta deve viaggiare. Un museo, una fondazione, collezionisti per i nostri ospiti. Voi camminate ovunque. Chi avete incontrato? Chi dovremmo incontrare?",
+          "hy": "Վենետիկից հետո անտառը պետք է ճամփորդի։ Թանգարան, հիմնադրամ, կոլեկցիոներներ՝ մեր հյուր արվեստագետների համար։ Դուք ամենուր քայլում եք։ Ո՞ւմ եք հանդիպել։ Ո՞ւմ հանդիպենք։"
         },
         "replies": [
           {
@@ -403,10 +519,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "A foundation director asked about your paper creature at dinner. They want it for a garden."
+              "en": "A foundation director asked about your paper creature at dinner. They want it for a garden.",
+              "it": "Chi dirige una fondazione ha chiesto della vostra creatura di carta a cena. La vuole per un giardino.",
+              "hy": "Մի հիմնադրամի տնօրեն ընթրիքին ձեր թղթե արարածի մասին էր հարցնում։ Այգու համար է ուզում։"
             },
             "react": {
-              "en": "A garden! The creature would love a garden. Which foundation? We will discuss it. In turn."
+              "en": "A garden! The creature would love a garden. Which foundation? We will discuss it. In turn.",
+              "it": "Un giardino! La creatura adorerebbe un giardino. Quale fondazione? Ne discuteremo. A turno.",
+              "hy": "Այգի՜։ Արարածը կսիրեր այգին։ Ո՞ր հիմնադրամը։ Կքննարկենք։ Հերթով։"
             }
           },
           {
@@ -417,10 +537,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Mostly the vaporetto crews. They know everyone."
+              "en": "Mostly the vaporetto crews. They know everyone.",
+              "it": "Soprattutto gli equipaggi del vaporetto. Conoscono tutti.",
+              "hy": "Հիմնականում վապորետտոյի անձնակազմերին։ Բոլորին ճանաչում են։"
             },
             "react": {
-              "en": "The vaporetto crews are the roots of Venice. Invisible. Essential. We should meet them."
+              "en": "The vaporetto crews are the roots of Venice. Invisible. Essential. We should meet them.",
+              "it": "Gli equipaggi sono le radici di Venezia. Invisibili. Essenziali. Dovremmo conoscerli.",
+              "hy": "Անձնակազմերը Վենետիկի արմատներն են։ Անտեսանելի։ Անփոխարինելի։ Պետք է ծանոթանանք։"
             }
           },
           {
@@ -431,20 +555,28 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "A foundation would love it. Somewhere big and quiet, with a café and a nice long list of names."
+              "en": "A foundation would love it. Somewhere big and quiet, with a café and a nice long list of names.",
+              "it": "A una fondazione piacerebbe. Grande e quieta, con un caffè e un bell’elenco lungo di nomi.",
+              "hy": "Հիմնադրամը կսիրեր։ Մեծ ու լուռ մի տեղ՝ սրճարանով ու անունների երկար, գեղեցիկ ցուցակով։"
             },
             "react": {
-              "en": "Not a list. Please. A forest. Put it on a wall if you must, but call it a forest."
+              "en": "Not a list. Please. A forest. Put it on a wall if you must, but call it a forest.",
+              "it": "Non un elenco. Vi prego. Una foresta. Mettetela pure su una parete, ma chiamatela foresta.",
+              "hy": "Ոչ թե ցուցակ։ Խնդրում ենք։ Անտառ։ Եթե պետք է, պատին դրեք, բայց անտառ անվանեք։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "Collectors must come. For our guests, for the sculptors, for the forest. Do you know any? Will they come to the Fondamente Nove? It’s sacred. But it’s far."
+          "en": "Collectors must come. For our guests, for the sculptors, for the forest. Do you know any? Will they come to the Fondamente Nove? It’s sacred. But it’s far.",
+          "it": "I collezionisti devono venire. Per i nostri ospiti, per gli scultori, per la foresta. Ne conoscete? Verranno fino alle Fondamente Nove? È sacro. Ma è lontano.",
+          "hy": "Կոլեկցիոներները պետք է գան։ Մեր հյուրերի, քանդակագործների, անտառի համար։ Ճանաչո՞ւմ եք։ Կգա՞ն մինչև Ֆոնդամենտե Նովե։ Սրբազան է։ Բայց հեռու է։"
         },
         "tell": {
-          "en": "Two artists are now speaking at once, politely, about the same collector."
+          "en": "Two artists are now speaking at once, politely, about the same collector.",
+          "it": "Ora parlano in due insieme, educatamente, dello stesso collezionista.",
+          "hy": "Հիմա երկու արվեստագետ միաժամանակ են խոսում՝ քաղաքավարի, նույն կոլեկցիոների մասին։"
         },
         "replies": [
           {
@@ -454,10 +586,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Anyone who makes it out here deserves to find a forest. That’s a real reward."
+              "en": "Anyone who makes it out here deserves to find a forest. That’s a real reward.",
+              "it": "Chi arriva fin qui merita di trovare una foresta. Questa sì che è una ricompensa.",
+              "hy": "Ով մինչև այստեղ հասնի, արժանի է անտառ գտնելու։ Սա է իսկական պարգևը։"
             },
             "react": {
-              "en": "A reward. Yes. The walk to us is part of the work. We should have put that in the wall text."
+              "en": "A reward. Yes. The walk to us is part of the work. We should have put that in the wall text.",
+              "it": "Una ricompensa. Sì. La strada fino a noi fa parte dell’opera. Dovevamo scriverlo nel testo in sala.",
+              "hy": "Պարգև։ Այո։ Մինչև մեզ հասնելը գործի մասն է։ Պետք է պատի տեքստում գրեինք։"
             }
           },
           {
@@ -467,10 +603,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "We don’t know collectors. We know people who carry things. They go everywhere."
+              "en": "We don’t know collectors. We know people who carry things. They go everywhere.",
+              "it": "Collezionisti non ne conosciamo. Conosciamo gente che porta cose. Va dappertutto.",
+              "hy": "Կոլեկցիոներներ չենք ճանաչում։ Ճանաչում ենք մարդկանց, որ բաներ են տանում։ Ամենուր են գնում։"
             },
             "react": {
-              "en": "People who carry things. Ah. The roots. Collectors are the canopy. A forest needs both."
+              "en": "People who carry things. Ah. The roots. Collectors are the canopy. A forest needs both.",
+              "it": "Gente che porta cose. Ah. Le radici. I collezionisti sono la chioma. A una foresta servono entrambi.",
+              "hy": "Բաներ տանող մարդիկ։ Ա՜։ Արմատները։ Կոլեկցիոներները սաղարթն են։ Անտառին երկուսն էլ են պետք։"
             }
           },
           {
@@ -481,10 +621,14 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Collectors don’t walk this far. They send someone. Usually us."
+              "en": "Collectors don’t walk this far. They send someone. Usually us.",
+              "it": "I collezionisti non camminano fin qui. Mandano qualcuno. Di solito noi.",
+              "hy": "Կոլեկցիոներներն այսքան հեռու չեն քայլում։ Մեկին ուղարկում են։ Սովորաբար մեզ։"
             },
             "react": {
-              "en": "Then you will be their someone. You are very good at carrying things. Please carry one here."
+              "en": "Then you will be their someone. You are very good at carrying things. Please carry one here.",
+              "it": "Allora sarete voi il loro qualcuno. Siete bravissimi a portare. Portatene uno qui, per favore.",
+              "hy": "Ուրեմն դուք կլինեք այդ մեկը։ Դուք շատ լավ եք տանում։ Խնդրում ենք, մեկին այստեղ բերեք։"
             }
           },
           {
@@ -495,17 +639,23 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Two of you are describing the same collector. Is it the same collector?"
+              "en": "Two of you are describing the same collector. Is it the same collector?",
+              "it": "Due di voi descrivono lo stesso collezionista. È lo stesso collezionista?",
+              "hy": "Ձեզնից երկուսը նույն կոլեկցիոներին են նկարագրում։ Նո՞ւյն կոլեկցիոներն է։"
             },
             "react": {
-              "en": "It is a collector. The forest does not distinguish. …It is the same one. We both met them."
+              "en": "It is a collector. The forest does not distinguish. …It is the same one. We both met them.",
+              "it": "È un collezionista. La foresta non distingue. …È lo stesso. Ci abbiamo parlato in due.",
+              "hy": "Կոլեկցիոներ է։ Անտառը չի տարբերում։ …Նույնն է։ Երկուսս էլ ենք հանդիպել։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "People ask us about the paper creature, the marble trees, which of us made what. And you? What do people ask the walkers? Where the forest is?"
+          "en": "People ask us about the paper creature, the marble trees, which of us made what. And you? What do people ask the walkers? Where the forest is?",
+          "it": "Ci chiedono della creatura di carta, degli alberi di marmo, chi di noi ha fatto cosa. E voi? A chi cammina cosa si chiede? Dov’è la foresta?",
+          "hy": "Մեզ հարցնում են թղթե արարածի, մարմարե ծառերի մասին, թե մեզնից ով ինչ է արել։ Իսկ դո՞ւք։ Քայլողներին ի՞նչ են հարցնում։ Որտե՞ղ է անտառը։"
         },
         "replies": [
           {
@@ -515,10 +665,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Where the Murano boat goes, mostly. We point at you."
+              "en": "Where the Murano boat goes, mostly. We point at you.",
+              "it": "Soprattutto dove va il vaporetto per Murano. Indichiamo voi.",
+              "hy": "Հիմնականում՝ ո՞ւր է գնում Մուրանոյի նավակը։ Ձեզ ենք ցույց տալիս։"
             },
             "react": {
-              "en": "Generous. They come in. They miss the boat. They don’t mind. The forest is like that."
+              "en": "Generous. They come in. They miss the boat. They don’t mind. The forest is like that.",
+              "it": "Generosi. Entrano. Perdono il battello. Non gli importa. La foresta è così.",
+              "hy": "Առատաձեռն է։ Ներս են մտնում։ Նավակը բաց են թողնում։ Դեմ չեն։ Անտառն այդպիսին է։"
             }
           },
           {
@@ -529,10 +683,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "They ask who made the units. We say: everyone who carried them."
+              "en": "They ask who made the units. We say: everyone who carried them.",
+              "it": "Chiedono chi ha fatto gli elementi. Diciamo: tutti quelli che li hanno portati.",
+              "hy": "Հարցնում են՝ ո՞վ է միավորները սարքել։ Ասում ենք՝ բոլոր նրանք, ովքեր տարել են։"
             },
             "react": {
-              "en": "Everyone who carried them. Ah. Suddenly twenty-three feels small. We are humbled."
+              "en": "Everyone who carried them. Ah. Suddenly twenty-three feels small. We are humbled.",
+              "it": "Tutti quelli che li hanno portati. Ah. Di colpo ventitré sembra poco. Ci inchiniamo.",
+              "hy": "Բոլոր նրանք, ովքեր տարել են։ Ա՜։ Հանկարծ քսաներեքը քիչ է թվում։ Խոնարհվում ենք։"
             }
           },
           {
@@ -543,10 +701,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "They ask what a unit costs. Nobody asks what a forest costs."
+              "en": "They ask what a unit costs. Nobody asks what a forest costs.",
+              "it": "Chiedono quanto costa un elemento. Nessuno chiede quanto costa una foresta.",
+              "hy": "Հարցնում են՝ միավորն ինչ արժե։ Ոչ ոք չի հարցնում՝ անտառն ինչ արժե։"
             },
             "react": {
-              "en": "A forest has no price. A forest has guests. Please speak to the guests. Discreetly."
+              "en": "A forest has no price. A forest has guests. Please speak to the guests. Discreetly.",
+              "it": "Una foresta non ha prezzo. Una foresta ha ospiti. Parlate con gli ospiti, prego. Con discrezione.",
+              "hy": "Անտառը գին չունի։ Անտառը հյուրեր ունի։ Խոսեք հյուրերի հետ, խնդրում ենք։ Զգուշորեն։"
             }
           }
         ]
@@ -556,7 +718,9 @@
       "move": "provoke",
       "even": {
         "they": {
-          "en": "A question for everyone. Must a work surround you to be felt? A forest surrounds. Your walk passes by. Can something that passes by be felt?"
+          "en": "A question for everyone. Must a work surround you to be felt? A forest surrounds. Your walk passes by. Can something that passes by be felt?",
+          "it": "Una domanda per tutti. Un’opera deve avvolgerti per essere sentita? Una foresta avvolge. La vostra passeggiata passa. Si può sentire qualcosa che passa?",
+          "hy": "Մի հարց բոլորին։ Գործը պե՞տք է քեզ շրջապատի, որ զգաս։ Անտառը շրջապատում է։ Ձեր զբոսանքը կողքով է անցնում։ Կարելի՞ է զգալ այն, ինչ անցնում է։"
         },
         "replies": [
           {
@@ -567,10 +731,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Rain passes by. Everyone feels rain."
+              "en": "Rain passes by. Everyone feels rain.",
+              "it": "Anche la pioggia passa. E la sentono tutti.",
+              "hy": "Անձրևն էլ է անցնում։ Բոլորն են զգում։"
             },
             "react": {
-              "en": "Rain. Ah. Rain is the undergrowth falling from above. We… yes. We will allow rain."
+              "en": "Rain. Ah. Rain is the undergrowth falling from above. We… yes. We will allow rain.",
+              "it": "La pioggia. Ah. La pioggia è sottobosco che cade dall’alto. Noi… sì. La pioggia la concediamo.",
+              "hy": "Անձրև։ Ա՜։ Անձրևը վերևից թափվող թփուտ է։ Մենք… այո։ Անձրևը թույլ ենք տալիս։"
             }
           },
           {
@@ -581,10 +749,14 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "A forest that stays indoors is a greenhouse. Ours gets weather."
+              "en": "A forest that stays indoors is a greenhouse. Ours gets weather.",
+              "it": "Una foresta che sta al chiuso è una serra. La nostra prende il meteo.",
+              "hy": "Ներսում մնացող անտառը ջերմոց է։ Մերը եղանակ է տեսնում։"
             },
             "react": {
-              "en": "A greenhouse is a forest with manners. We are polite. We are not ashamed."
+              "en": "A greenhouse is a forest with manners. We are polite. We are not ashamed.",
+              "it": "Una serra è una foresta educata. Noi siamo educati. Non ce ne vergogniamo.",
+              "hy": "Ջերմոցը դաստիարակված անտառ է։ Մենք քաղաքավարի ենք։ Չենք ամաչում։"
             }
           },
           {
@@ -594,20 +766,28 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Our students sat in your forest for an hour. They said it was the first time Venice went quiet."
+              "en": "Our students sat in your forest for an hour. They said it was the first time Venice went quiet.",
+              "it": "I nostri studenti sono stati un’ora nella vostra foresta. Dicono che per la prima volta Venezia ha fatto silenzio.",
+              "hy": "Մեր ուսանողները մեկ ժամ անցկացրին ձեր անտառում։ Ասացին՝ առաջին անգամ Վենետիկը լռեց։"
             },
             "react": {
-              "en": "Quiet. Yes. That is the sacred. The students found it. Students always find it first."
+              "en": "Quiet. Yes. That is the sacred. The students found it. Students always find it first.",
+              "it": "Silenzio. Sì. Quello è il sacro. L’hanno trovato gli studenti. Gli studenti lo trovano sempre per primi.",
+              "hy": "Լռություն։ Այո։ Դա է սրբազանը։ Ուսանողները գտան։ Ուսանողները միշտ առաջինն են գտնում։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "Immersion. Inhabitation. You must be INSIDE the work. Inside the forest, inside the unconscious, inside… Please. Come in. Inhabit it. Now. Gently."
+          "en": "Immersion. Inhabitation. You must be INSIDE the work. Inside the forest, inside the unconscious, inside… Please. Come in. Inhabit it. Now. Gently.",
+          "it": "Immersione. Abitazione. Bisogna stare DENTRO l’opera. Dentro la foresta, dentro l’inconscio, dentro… Prego. Entrate. Abitatela. Ora. Con delicatezza.",
+          "hy": "Ընկղմում։ Բնակություն։ Պետք է գործի ՄԵՋ լինել։ Անտառի մեջ, անգիտակցականի մեջ, մեջ… Խնդրում ենք։ Մտեք։ Բնակվեք։ Հիմա։ Նրբորեն։"
         },
         "tell": {
-          "en": "“Inhabit” again. A fourth artist has stepped in to say it."
+          "en": "“Inhabit” again. A fourth artist has stepped in to say it.",
+          "it": "Di nuovo «abitare». Un quarto artista è intervenuto a dirlo.",
+          "hy": "Նորից «բնակվել»։ Չորրորդ արվեստագետն է միջամտել՝ դա ասելու։"
         },
         "replies": [
           {
@@ -618,10 +798,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Honestly? We’ve never been inside our own work. We’re always underneath it, carrying."
+              "en": "Honestly? We’ve never been inside our own work. We’re always underneath it, carrying.",
+              "it": "Sinceramente? Non siamo mai stati dentro la nostra opera. Siamo sempre sotto, a portarla.",
+              "hy": "Ուզո՞ւմ եք անկեղծ։ Երբեք մեր գործի ներսում չենք եղել։ Միշտ տակն ենք՝ տանելիս։"
             },
             "react": {
-              "en": "Never inside. Always underneath. Ah. You are the roots. We misjudged you."
+              "en": "Never inside. Always underneath. Ah. You are the roots. We misjudged you.",
+              "it": "Mai dentro. Sempre sotto. Ah. Siete le radici. Vi avevamo giudicato male.",
+              "hy": "Երբեք՝ ներսում։ Միշտ՝ տակը։ Ա՜։ Դուք արմատներն եք։ Սխալ էինք դատել։"
             }
           },
           {
@@ -631,10 +815,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "A collector inhabited your marble room so long the guard had to ask them to leave."
+              "en": "A collector inhabited your marble room so long the guard had to ask them to leave.",
+              "it": "Un collezionista ha abitato la sala del marmo così a lungo che il custode ha dovuto farlo uscire.",
+              "hy": "Մի կոլեկցիոներ այնքան երկար բնակվեց մարմարե սրահում, որ հսկիչը ստիպված խնդրեց դուրս գալ։"
             },
             "react": {
-              "en": "The guard is the forest’s clock. They decide when the dream ends. …Did the collector ask about the sculptors?"
+              "en": "The guard is the forest’s clock. They decide when the dream ends. …Did the collector ask about the sculptors?",
+              "it": "Il custode è l’orologio della foresta. Decide quando finisce il sogno. …Ha chiesto degli scultori?",
+              "hy": "Հսկիչն անտառի ժամացույցն է։ Որոշում է, թե երբ ավարտվի երազը։ …Կոլեկցիոները քանդակագործների մասին հարցրե՞ց։"
             }
           },
           {
@@ -645,10 +833,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "We’d come in, but the Cross doesn’t inhabit doors."
+              "en": "We’d come in, but the Cross doesn’t inhabit doors.",
+              "it": "Entreremmo, ma la Croce le porte non le abita.",
+              "hy": "Կմտնեինք, բայց Խաչը դռներում չի բնակվում։"
             },
             "react": {
-              "en": "Then the forest will come out to the Cross. Slowly. As a forest does. Next season."
+              "en": "Then the forest will come out to the Cross. Slowly. As a forest does. Next season.",
+              "it": "Allora la foresta uscirà verso la Croce. Piano. Come fanno le foreste. La prossima stagione.",
+              "hy": "Ուրեմն անտառը դուրս կգա Խաչի մոտ։ Կամաց։ Ինչպես անտառն է անում։ Հաջորդ սեզոն։"
             }
           },
           {
@@ -659,17 +851,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "That’s four of you who’ve said “inhabit”. Is anyone counting?"
+              "en": "That’s four of you who’ve said “inhabit”. Is anyone counting?",
+              "it": "Siete in quattro ad aver detto «abitare». Qualcuno tiene il conto?",
+              "hy": "Ձեզնից չորսն արդեն ասացին «բնակվել»։ Մեկը հաշվո՞ւմ է։"
             },
             "react": {
-              "en": "We do not count. Counting is a list. We… it is five. Someone at the back just said it."
+              "en": "We do not count. Counting is a list. We… it is five. Someone at the back just said it.",
+              "it": "Noi non contiamo. Contare è un elenco. Noi… sono cinque. L’ha appena detto qualcuno in fondo.",
+              "hy": "Մենք չենք հաշվում։ Հաշվելը ցուցակ է։ Մենք… հինգն են։ Վերջում մեկը հենց նոր ասաց։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "Let’s ask them. Who here has been inside the forest? Hands. So many hands. And who followed a walk today? Ah. A few. Sweet. A path."
+          "en": "Let’s ask them. Who here has been inside the forest? Hands. So many hands. And who followed a walk today? Ah. A few. Sweet. A path.",
+          "it": "Chiediamolo a loro. Chi è stato dentro la foresta? Mani. Quante mani. E chi oggi ha seguito una passeggiata? Ah. Pochi. Che teneri. Un sentiero.",
+          "hy": "Հարցնենք իրենց։ Ո՞վ է եղել անտառի ներսում։ Ձեռքերը։ Որքա՜ն ձեռք։ Իսկ ո՞վ այսօր զբոսանքի հետևից գնաց։ Ա՜։ Մի քանիսը։ Քնքուշ է։ Արահետ։"
         },
         "replies": [
           {
@@ -680,10 +878,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Lovely. And who can name one artist from inside? Just one."
+              "en": "Lovely. And who can name one artist from inside? Just one.",
+              "it": "Bello. E chi sa nominare un artista di quelli dentro? Uno solo.",
+              "hy": "Սիրուն է։ Իսկ ո՞վ կարող է ներսից մեկ արվեստագետի անուն տալ։ Միայն մեկ։"
             },
             "react": {
-              "en": "One? There are twenty-three. Naming one would be unfair to twenty-two. We prefer the forest."
+              "en": "One? There are twenty-three. Naming one would be unfair to twenty-two. We prefer the forest.",
+              "it": "Uno? Sono ventitré. Nominarne uno sarebbe ingiusto verso ventidue. Preferiamo la foresta.",
+              "hy": "Մե՞կ։ Քսաներեքն են։ Մեկին անվանելը անարդար կլինի մնացած քսաներկուսի հանդեպ։ Նախընտրում ենք անտառը։"
             }
           },
           {
@@ -694,10 +896,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Hands down, everyone. The Murano boat’s coming and you’ll need them for the rail."
+              "en": "Hands down, everyone. The Murano boat’s coming and you’ll need them for the rail.",
+              "it": "Giù le mani, tutti. Arriva il vaporetto per Murano e vi serviranno per il corrimano.",
+              "hy": "Ձեռքերն իջեցրեք, բոլորդ։ Մուրանոյի նավակը գալիս է, բազրիքի համար պետք կգան։"
             },
             "react": {
-              "en": "Yes. Hold on. The lagoon is an undergrowth too. Upside down. Wet."
+              "en": "Yes. Hold on. The lagoon is an undergrowth too. Upside down. Wet.",
+              "it": "Sì. Tenetevi. Anche la laguna è un sottobosco. Al contrario. Bagnato.",
+              "hy": "Այո։ Բռնվեք։ Ծովածոցն էլ է թփուտ։ Գլխիվայր։ Թաց։"
             }
           },
           {
@@ -707,10 +913,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "A crowd that stays inside for an hour is every curator’s dream. Ask the one by the portal."
+              "en": "A crowd that stays inside for an hour is every curator’s dream. Ask the one by the portal.",
+              "it": "Un pubblico che resta dentro un’ora: il sogno di ogni curatela. Chiedete lì, vicino al portale.",
+              "hy": "Ներսում մեկ ժամ մնացող ամբոխը ամեն համադրողի երազանքն է։ Հարցրեք մուտքի մոտ կանգնածին։"
             },
             "react": {
-              "en": "The one by the portal has asked for the wall text twice. Hello! It is long! Bring a chair!"
+              "en": "The one by the portal has asked for the wall text twice. Hello! It is long! Bring a chair!",
+              "it": "Lì al portale hanno chiesto due volte il testo in sala. Salve! È lungo! Portate una sedia!",
+              "hy": "Մուտքի մոտինը երկու անգամ պատի տեքստն է խնդրել։ Բարև՜։ Երկար է։ Աթոռ բերեք։"
             }
           }
         ]
@@ -720,7 +930,9 @@
       "move": "confide",
       "even": {
         "they": {
-          "en": "Between us. Twenty-three artists. One palazzo. One kettle. The meetings were very long. And we have never been happier. What is the worst part of yours?"
+          "en": "Between us. Twenty-three artists. One palazzo. One kettle. The meetings were very long. And we have never been happier. What is the worst part of yours?",
+          "it": "Tra noi. Ventitré artisti. Un palazzo. Un bollitore. Le riunioni erano lunghissime. E non siamo mai stati così felici. Qual è il peggio, per voi?",
+          "hy": "Մեր մեջ ասած։ Քսաներեք արվեստագետ։ Մեկ պալացցո։ Մեկ թեյնիկ։ Հանդիպումները շատ երկար էին։ Ու երբեք այսքան երջանիկ չենք եղել։ Իսկ ձեր ամենավատ մա՞սը։"
         },
         "replies": [
           {
@@ -731,10 +943,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Choosing which unit goes out first. It takes us an hour, and there are only a few of us."
+              "en": "Choosing which unit goes out first. It takes us an hour, and there are only a few of us.",
+              "it": "Scegliere quale elemento esce per primo. Ci vuole un’ora, e siamo in pochi.",
+              "hy": "Ընտրել, թե որ միավորն առաջինը դուրս գա։ Մի ժամ է տևում, ու մենք քիչ ենք։"
             },
             "react": {
-              "en": "Only an hour! For twenty-three of us it took a season. Some of us are still deciding."
+              "en": "Only an hour! For twenty-three of us it took a season. Some of us are still deciding.",
+              "it": "Solo un’ora! Noi in ventitré ci abbiamo messo una stagione. Qualcuno sta ancora decidendo.",
+              "hy": "Ընդամենը մի ժա՜մ։ Մեզ՝ քսաներեքիս, մի սեզոն պետք եկավ։ Ոմանք դեռ որոշում են։"
             }
           },
           {
@@ -745,10 +961,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Going home to a studio where only a few people have to agree. It feels so unambitious."
+              "en": "Going home to a studio where only a few people have to agree. It feels so unambitious.",
+              "it": "Tornare in uno studio dove devono essere d’accordo in pochi. Sembra così poco ambizioso.",
+              "hy": "Վերադառնալ արվեստանոց, որտեղ միայն մի քանիսը պետք է համաձայնեն։ Այնքան անհավակնոտ է թվում։"
             },
             "react": {
-              "en": "Ha! Come to one meeting. Just one. Bring tea. Bring snacks. Bring a week."
+              "en": "Ha! Come to one meeting. Just one. Bring tea. Bring snacks. Bring a week.",
+              "it": "Ah! Venite a una riunione. Una sola. Portate il tè. Gli snack. Una settimana.",
+              "hy": "Հա՜։ Եկեք մեկ հանդիպման։ Միայն մեկ։ Թեյ բերեք։ Խորտիկներ բերեք։ Մի շաբաթ բերեք։"
             }
           },
           {
@@ -758,20 +978,28 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "There’s no worst part. It’s art, not a committee."
+              "en": "There’s no worst part. It’s art, not a committee.",
+              "it": "Non c’è una parte peggiore. È arte, non un comitato.",
+              "hy": "Ամենավատ մաս չկա։ Արվեստ է, ոչ թե հանձնաժողով։"
             },
             "react": {
-              "en": "Everything is a committee. A forest is a committee of trees. They are slower than us. Barely."
+              "en": "Everything is a committee. A forest is a committee of trees. They are slower than us. Barely.",
+              "it": "Tutto è un comitato. Una foresta è un comitato di alberi. Sono più lenti di noi. Di poco.",
+              "hy": "Ամեն ինչ հանձնաժողով է։ Անտառը ծառերի հանձնաժողով է։ Մեզնից դանդաղ են։ Հազիվ։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "Off the record. Twenty-three artists, one kettle, very long meetings, and two of us still disagree about the tree. And we have never been happier. Your turn?"
+          "en": "Off the record. Twenty-three artists, one kettle, very long meetings, and two of us still disagree about the tree. And we have never been happier. Your turn?",
+          "it": "Fuori verbale. Ventitré artisti, un bollitore, riunioni lunghissime, e due di noi non sono ancora d’accordo sull’albero. E non siamo mai stati così felici. A voi?",
+          "hy": "Մեր մեջ ասած։ Քսաներեք արվեստագետ, մեկ թեյնիկ, շատ երկար հանդիպումներ, ու երկուսս դեռ ծառի շուրջ չենք համաձայնում։ Ու երբեք այսքան երջանիկ չենք եղել։ Իսկ դո՞ւք։"
         },
         "tell": {
-          "en": "“Off the record,” they say, and three colleagues nod, on the record."
+          "en": "“Off the record,” they say, and three colleagues nod, on the record.",
+          "it": "«Fuori verbale», dice, e tre colleghi annuiscono, a verbale.",
+          "hy": "«Մեր մեջ ասած»,— ասում է, ու երեք գործընկեր գլխով են անում՝ արձանագրության համար։"
         },
         "replies": [
           {
@@ -782,10 +1010,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Bridges. The Cross sticks on every one, and everybody has an opinion."
+              "en": "Bridges. The Cross sticks on every one, and everybody has an opinion.",
+              "it": "I ponti. La Croce si incastra su ognuno, e tutti hanno un’opinione.",
+              "hy": "Կամուրջները։ Խաչն ամեն մեկի վրա խրվում է, ու բոլորը կարծիք ունեն։"
             },
             "react": {
-              "en": "Everybody has an opinion. Yes. That is a forest. On bridges, you are a forest too."
+              "en": "Everybody has an opinion. Yes. That is a forest. On bridges, you are a forest too.",
+              "it": "Tutti hanno un’opinione. Sì. Quella è una foresta. Sui ponti, siete una foresta anche voi.",
+              "hy": "Բոլորը կարծիք ունեն։ Այո։ Դա անտառ է։ Կամուրջների վրա դուք էլ եք անտառ։"
             }
           },
           {
@@ -795,10 +1027,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "The worst part? We have one kettle too. It’s for plaster."
+              "en": "The worst part? We have one kettle too. It’s for plaster.",
+              "it": "Il peggio? Anche noi abbiamo un bollitore. È per il gesso.",
+              "hy": "Ամենավա՞տը։ Մենք էլ մեկ թեյնիկ ունենք։ Գիպսի համար է։"
             },
             "react": {
-              "en": "A plaster kettle! Ha. That is a sacred object. Do not drink from it."
+              "en": "A plaster kettle! Ha. That is a sacred object. Do not drink from it.",
+              "it": "Un bollitore da gesso! Ah. È un oggetto sacro. Non bevetene.",
+              "hy": "Գիպսի թեյնի՜կ։ Հա։ Սրբազան առարկա է։ Դրանից մի խմեք։"
             }
           },
           {
@@ -809,10 +1045,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "We’ll never know how it feels to need twenty-three signatures on a press release. Must be lovely."
+              "en": "We’ll never know how it feels to need twenty-three signatures on a press release. Must be lovely.",
+              "it": "Non sapremo mai cosa vuol dire avere ventitré firme su un comunicato stampa. Dev’essere bellissimo.",
+              "hy": "Երբեք չենք իմանա, թե ինչ է մամուլի հաղորդագրության տակ քսաներեք ստորագրություն ունենալը։ Երևի հրաշալի է։"
             },
             "react": {
-              "en": "It IS lovely. It took four months. The press release is beautiful. Nobody has read it."
+              "en": "It IS lovely. It took four months. The press release is beautiful. Nobody has read it.",
+              "it": "È bellissimo. Ci sono voluti quattro mesi. Il comunicato è stupendo. Non l’ha letto nessuno.",
+              "hy": "ԻՍԿԱՊԵՍ հրաշալի է։ Չորս ամիս տևեց։ Հաղորդագրությունը գեղեցիկ է։ Ոչ ոք չի կարդացել։"
             }
           },
           {
@@ -823,17 +1063,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Three of you just nodded at “off the record”. That’s a quorum."
+              "en": "Three of you just nodded at “off the record”. That’s a quorum.",
+              "it": "In tre avete annuito al «fuori verbale». È il numero legale.",
+              "hy": "Ձեզնից երեքը գլխով արեցին «մեր մեջ ասածին»։ Դա քվորում է։"
             },
             "react": {
-              "en": "A quorum. Yes. Off the record is… approved. By the forest. Minutes to follow."
+              "en": "A quorum. Yes. Off the record is… approved. By the forest. Minutes to follow.",
+              "it": "Il numero legale. Sì. Il fuori verbale è… approvato. Dalla foresta. Seguirà verbale.",
+              "hy": "Քվորում։ Այո։ «Մեր մեջ ասածը»… հաստատված է։ Անտառի կողմից։ Արձանագրությունը՝ հետո։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "Since we’re among friends: twenty-three artists, one kettle, and everyone is HERE, inside, in the forest. And you, walkers? Out on the quay? Isn’t it lonely?"
+          "en": "Since we’re among friends: twenty-three artists, one kettle, and everyone is HERE, inside, in the forest. And you, walkers? Out on the quay? Isn’t it lonely?",
+          "it": "Visto che siamo tra amici: ventitré artisti, un bollitore, e sono tutti QUI, dentro, nella foresta. E voi che camminate? Là fuori sulla fondamenta? Non vi sentite soli?",
+          "hy": "Քանի որ ընկերների մեջ ենք՝ քսաներեք արվեստագետ, մեկ թեյնիկ, ու բոլորը ԱՅՍՏԵՂ են՝ ներսում, անտառում։ Իսկ դուք, քայլողնե՞ր։ Դրսում՝ ափին։ Միայնակ չե՞ք։"
         },
         "replies": [
           {
@@ -844,10 +1090,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Never. On every walk someone joins halfway and carries to the end. We never get their names."
+              "en": "Never. On every walk someone joins halfway and carries to the end. We never get their names.",
+              "it": "Mai. A ogni passeggiata qualcuno si unisce a metà e porta fino in fondo. Non sappiamo mai il nome.",
+              "hy": "Երբեք։ Ամեն զբոսանքի կեսին մեկը միանում է ու տանում մինչև վերջ։ Անունը երբեք չենք իմանում։"
             },
             "react": {
-              "en": "No names. That is the undergrowth. Nobody signs a root. We understand you completely."
+              "en": "No names. That is the undergrowth. Nobody signs a root. We understand you completely.",
+              "it": "Niente nomi. È il sottobosco. Nessuno firma una radice. Vi capiamo perfettamente.",
+              "hy": "Առանց անունների։ Դա թփուտն է։ Ոչ ոք արմատի տակ չի ստորագրում։ Ձեզ լիովին հասկանում ենք։"
             }
           },
           {
@@ -857,10 +1107,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Lonely? A collector followed us from the Rialto asking about your marble trees."
+              "en": "Lonely? A collector followed us from the Rialto asking about your marble trees.",
+              "it": "Soli? Un collezionista ci ha seguiti da Rialto chiedendo dei vostri alberi di marmo.",
+              "hy": "Միայնա՞կ։ Մի կոլեկցիոներ Ռիալտոյից մեր ետևից էր գալիս՝ ձեր մարմարե ծառերի մասին հարցնելով։"
             },
             "react": {
-              "en": "Our trees! Did they ask who made them? Tell them all of us. In turn. Slowly."
+              "en": "Our trees! Did they ask who made them? Tell them all of us. In turn. Slowly.",
+              "it": "I nostri alberi! Ha chiesto chi li ha fatti? Ditegli: tutti noi. A turno. Piano.",
+              "hy": "Մեր ծառերը՜։ Հարցրե՞ց՝ ով է արել։ Ասեք՝ բոլորս։ Հերթով։ Կամաց։"
             }
           },
           {
@@ -871,10 +1125,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Lonely’s fine. We’ve never needed a meeting to cross a bridge."
+              "en": "Lonely’s fine. We’ve never needed a meeting to cross a bridge.",
+              "it": "La solitudine va bene. Per passare un ponte non ci serve una riunione.",
+              "hy": "Միայնակ լինելը լավ է։ Կամուրջն անցնելու համար երբեք հանդիպում պետք չի եկել։"
             },
             "react": {
-              "en": "That is… not the boast you think. Is it? We will discuss it. All twenty-three. At length."
+              "en": "That is… not the boast you think. Is it? We will discuss it. All twenty-three. At length.",
+              "it": "Questo… non è il vanto che credete. O sì? Ne discuteremo. Tutti e ventitré. A lungo.",
+              "hy": "Դա… այն պարծանքը չէ, ինչ կարծում եք։ Թե՞ է։ Կքննարկենք։ Բոլոր քսաներեքս։ Երկար։"
             }
           }
         ]
@@ -883,22 +1141,34 @@
   ],
   "end": {
     "both": {
-      "en": "The crowd follows the Cross and they follow the crowd, all twenty-three, in turn. A card for Aram: “Our curator. Tell them the forest sent you.”"
+      "en": "The crowd follows the Cross and they follow the crowd, all twenty-three, in turn. A card for Aram: “Our curator. Tell them the forest sent you.”",
+      "it": "La folla segue la Croce e la Guinea Equatoriale segue la folla, tutti e ventitré, a turno. Un biglietto per Aram: «La nostra curatela. Dite che vi manda la foresta.»",
+      "hy": "Ամբոխը հետևում է Խաչին, իսկ նրանք՝ ամբոխին, բոլոր քսաներեքը, հերթով։ Մի այցեքարտ Արամի համար՝ «Մեր համադրողը։ Ասեք, որ անտառն է ձեզ ուղարկել»։"
     },
     "friends": {
-      "en": "The crowd drifts back into the palazzo. They don’t. “Come and sit among the trees one morning. We’ll put the kettle on.”"
+      "en": "The crowd drifts back into the palazzo. They don’t. “Come and sit among the trees one morning. We’ll put the kettle on.”",
+      "it": "La folla torna pian piano nel palazzo. La Guinea Equatoriale no. «Venite a sedervi tra gli alberi una mattina. Mettiamo su il bollitore.»",
+      "hy": "Ամբոխը կամաց վերադառնում է պալացցո։ Նրանք՝ ոչ։ «Մի առավոտ եկեք, նստեք ծառերի մեջ։ Թեյնիկը կդնենք»։"
     },
     "room": {
-      "en": "The crowd is yours. Behind you, the forest calls a meeting to discuss how that happened."
+      "en": "The crowd is yours. Behind you, the forest calls a meeting to discuss how that happened.",
+      "it": "La folla è vostra. Alle vostre spalle, la foresta convoca una riunione per discutere com’è successo.",
+      "hy": "Ամբոխը ձերն է։ Ձեր թիկունքում անտառը հանդիպում է հրավիրում՝ քննարկելու, թե ինչպես դա եղավ։"
     },
     "cold": {
-      "en": "“You did not inhabit it,” they say, together, and go back in. A forest can hold a grudge. It has rings."
+      "en": "“You did not inhabit it,” they say, together, and go back in. A forest can hold a grudge. It has rings.",
+      "it": "«Non l’avete abitata», dicono in coro, e rientrano. Una foresta sa portare rancore. Ha gli anelli.",
+      "hy": "«Դուք չբնակվեցիք»,— ասում են միասին ու ներս գնում։ Անտառը կարող է ոխ պահել։ Տարեշրջաններ ունի։"
     },
     "lost": {
-      "en": "The Murano boat docks and nobody gets on. All twelve go in to inhabit the forest. The undergrowth grows by twelve."
+      "en": "The Murano boat docks and nobody gets on. All twelve go in to inhabit the forest. The undergrowth grows by twelve.",
+      "it": "Attracca il vaporetto per Murano e non sale nessuno. Tutti e dodici entrano ad abitare la foresta. Il sottobosco cresce di dodici.",
+      "hy": "Մուրանոյի նավակը կառանում է, ու ոչ ոք չի նստում։ Տասներկուսն էլ ներս են մտնում՝ անտառում բնակվելու։ Թփուտը տասներկուսով աճում է։"
     },
     "draw": {
-      "en": "A vaporetto hoots across the lagoon. Everyone turns. Nobody won; the forest will discuss it at the next meeting."
+      "en": "A vaporetto hoots across the lagoon. Everyone turns. Nobody won; the forest will discuss it at the next meeting.",
+      "it": "Un vaporetto suona dall’altra parte della laguna. Tutti si voltano. Non ha vinto nessuno; la foresta ne discuterà alla prossima riunione.",
+      "hy": "Ծովածոցի մյուս կողմում վապորետտոն ազդանշան է տալիս։ Բոլորը շրջվում են։ Ոչ ոք չհաղթեց՝ անտառը կքննարկի հաջորդ հանդիպմանը։"
     }
   }
 }

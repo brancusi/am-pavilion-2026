@@ -2,279 +2,279 @@
   "id": "guinea",
   "version": 2,
   "note": "A warm, courtly conductor introducing a big ensemble: rhythm, resonance, echo, matter, silence as structure; never says ‘crowded’, never apologises for the boat. Rattled, they recite the vaporetto timetable and call every awkward pause ‘structure’. Jokes stay on the boat, the light poem, the tapestries and the silences; nothing about the island’s past, the line-up, or politics.",
-  "where": { "en": "On the San Servolo landing, outside the Guinea Pavilion" },
-  "intro": { "en": "the Guinea Pavilion’s curator" },
+  "where": { "en": "On the San Servolo landing, outside the Guinea Pavilion", "it": "All’approdo di San Servolo, davanti al Padiglione Guinea", "hy": "Սան Սերվոլոյի նավամատույցին՝ Գվինեայի տաղավարի դիմաց" },
+  "intro": { "en": "the Guinea Pavilion’s curator", "it": "chi cura il Padiglione Guinea", "hy": "Գվինեայի տաղավարի համադրողը" },
   "crowd": ["tourist","tourist","tourist","influencer","critic","critic","critic","student","student","collector","curator","curator"],
   "stages": [
     {
       "move": "welcome",
       "even": {
-        "they": { "en": "Welcome to the island! You made the crossing. Good. The crossing is the overture: first water, then music. Every visit here begins with a rest." },
+        "they": { "en": "Welcome to the island! You made the crossing. Good. The crossing is the overture: first water, then music. Every visit here begins with a rest.", "it": "Benvenuti sull’isola! Avete fatto la traversata. Bene. La traversata è l’ouverture: prima l’acqua, poi la musica. Ogni visita qui comincia con una pausa.", "hy": "Բարի գալուստ կղզի։ Անցաք ջուրը։ Լավ է։ Անցումը նախերգանքն է՝ նախ ջուր, հետո երաժշտություն։ Այստեղ ամեն այց սկսվում է դադարով։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
-            "text": { "en": "We read the poem in light on your facade from the water. Best surtitles in Venice." },
-            "react": { "en": "Surtitles! Yes. The building sings and the light translates. You understand opera. Welcome." } },
+            "text": { "en": "We read the poem in light on your facade from the water. Best surtitles in Venice.", "it": "Abbiamo letto dall’acqua la poesia di luce sulla vostra facciata. I sopratitoli migliori di Venezia.", "hy": "Ջրից կարդացինք ձեր ճակատին լույսով գրված բանաստեղծությունը։ Վենետիկի լավագույն վերնագրերն են։" },
+            "react": { "en": "Surtitles! Yes. The building sings and the light translates. You understand opera. Welcome.", "it": "Sopratitoli! Sì. L’edificio canta e la luce traduce. Voi capite l’opera lirica. Benvenuti.", "hy": "Վերնագրե՜ր։ Այո։ Շենքը երգում է, լույսը թարգմանում։ Դուք օպերա հասկանում եք։ Բարի գալուստ։" } },
           { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
-            "text": { "en": "We brought the Cross on the vaporetto. It took up the whole boat." },
-            "react": { "en": "Then the Cross made the crossing! It’s a chosen listener now. Welcome, Cross." } },
+            "text": { "en": "We brought the Cross on the vaporetto. It took up the whole boat.", "it": "Abbiamo portato la Croce sul vaporetto. Ha occupato tutto il battello.", "hy": "Խաչը վապորետտոյով բերեցինք։ Ամբողջ նավակը զբաղեցրեց։" },
+            "react": { "en": "Then the Cross made the crossing! It’s a chosen listener now. Welcome, Cross.", "it": "Allora la Croce ha fatto la traversata! Ora è un’ascoltatrice scelta. Benvenuta, Croce.", "hy": "Ուրեմն Խաչն անցավ ջուրը։ Հիմա նա ընտրյալ ունկնդիր է։ Բարի գալուստ, Խաչ։" } },
           { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
-            "text": { "en": "The boat was late. We timed it." },
-            "react": { "en": "Late? The boat keeps tempo. Rubato. A little late is expressive." } }
+            "text": { "en": "The boat was late. We timed it.", "it": "Il battello era in ritardo. Cronometrato.", "hy": "Նավակն ուշացավ։ Ժամանակը չափել ենք։" },
+            "react": { "en": "Late? The boat keeps tempo. Rubato. A little late is expressive.", "it": "In ritardo? Il battello tiene il tempo. Rubato. Un piccolo ritardo è espressivo.", "hy": "Ուշացա՞վ։ Նավակը տեմպը պահում է։ Ռուբատո։ Մի փոքր ուշանալն արտահայտիչ է։" } }
         ]
       }
     },
     {
       "move": "flex",
       "even": {
-        "they": { "en": "Our first pavilion, a whole island, tapestries hung in silence so they sing, and Pasolini’s poem written in light on the walls. And yours? Under a roof?" },
+        "they": { "en": "Our first pavilion, a whole island, tapestries hung in silence so they sing, and Pasolini’s poem written in light on the walls. And yours? Under a roof?", "it": "Il nostro primo padiglione, un’isola intera, arazzi appesi nel silenzio perché cantino, e la poesia di Pasolini scritta in luce sui muri. E il vostro? Sotto un tetto?", "hy": "Մեր առաջին տաղավարը, մի ամբողջ կղզի, լռության մեջ կախված գոբելեններ, որ երգեն, ու Պազոլինիի բանաստեղծությունը՝ լույսով գրված պատերին։ Իսկ ձե՞րը։ Տանիքի տա՞կ։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
-            "text": { "en": "You hang tapestries in silence. We carry a Cross through noise. Same score, different dynamics." },
-            "react": { "en": "Pianissimo and fortissimo. Yes. Together, a symphony. Apart, two very good movements." } },
+            "text": { "en": "You hang tapestries in silence. We carry a Cross through noise. Same score, different dynamics.", "it": "Voi appendete arazzi nel silenzio. Noi portiamo una Croce nel rumore. Stessa partitura, dinamiche diverse.", "hy": "Դուք գոբելեններ եք կախում լռության մեջ։ Մենք Խաչ ենք տանում աղմուկի միջով։ Նույն պարտիտուրան, տարբեր դինամիկա։" },
+            "react": { "en": "Pianissimo and fortissimo. Yes. Together, a symphony. Apart, two very good movements.", "it": "Pianissimo e fortissimo. Sì. Insieme, una sinfonia. Separati, due ottimi movimenti.", "hy": "Պիանիսիմո ու ֆորտիսիմո։ Այո։ Միասին՝ սիմֆոնիա։ Առանձին՝ երկու շատ լավ մաս։" } },
           { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "A whole island. Lovely. Does anyone come, or just the gulls?" },
-            "react": { "en": "The gulls come AND the people. The people who come are the ones who mean it. A boat is a filter." } },
+            "text": { "en": "A whole island. Lovely. Does anyone come, or just the gulls?", "it": "Un’isola intera. Che bello. Viene qualcuno, o solo i gabbiani?", "hy": "Մի ամբողջ կղզի։ Հրաշալի է։ Որևէ մեկը գալի՞ս է, թե՞ միայն ճայերը։" },
+            "react": { "en": "The gulls come AND the people. The people who come are the ones who mean it. A boat is a filter.", "it": "Vengono i gabbiani E la gente. Chi viene è chi ci tiene davvero. Il battello è un filtro.", "hy": "Գալիս են ճայերն ՈՒ մարդիկ։ Եկողներն այն մարդիկ են, ովքեր իսկապես ուզում են։ Նավակը զտիչ է։" } },
           { "tac": "deflect", "plays": ["student"], "rapport": 0,
-            "text": { "en": "Ours is a tesa in the Arsenale. The students call it a studio. The pigeons call it home." },
-            "react": { "en": "Pigeons are percussion. Every studio needs a percussion section." } }
+            "text": { "en": "Ours is a tesa in the Arsenale. The students call it a studio. The pigeons call it home.", "it": "Il nostro è una tesa all’Arsenale. Gli studenti lo chiamano studio. I piccioni, casa.", "hy": "Մերը Արսենալեի մի թեզա է։ Ուսանողներն այն արվեստանոց են կոչում։ Աղավնիները՝ տուն։" },
+            "react": { "en": "Pigeons are percussion. Every studio needs a percussion section.", "it": "I piccioni sono percussioni. Ogni studio ha bisogno di una sezione ritmica.", "hy": "Աղավնիները հարվածային գործիքներ են։ Ամեն արվեստանոցի հարվածայիններ են պետք։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They begin to recite the vaporetto timetable, with feeling." },
-        "they": { "en": "Listen. Line twenty from San Zaccaria, then the island. A crossing! A pause on the water before the music. You skip the pause. You just arrive. Where is your rest?" },
+        "tell": { "en": "They begin to recite the vaporetto timetable, with feeling.", "it": "Comincia a recitare l’orario del vaporetto, con sentimento.", "hy": "Սկսում է արտասանել վապորետտոյի չվացուցակը՝ զգացմունքով։" },
+        "they": { "en": "Listen. Line twenty from San Zaccaria, then the island. A crossing! A pause on the water before the music. You skip the pause. You just arrive. Where is your rest?", "it": "Ascoltate. Linea venti da San Zaccaria, poi l’isola. Una traversata! Una pausa sull’acqua prima della musica. Voi la pausa la saltate. Arrivate e basta. Dov’è la vostra pausa?", "hy": "Լսեք։ Քսաներորդ գիծը՝ Սան Զաքարիայից, հետո կղզին։ Ջրանցո՜ւմ։ Դադար ջրի վրա՝ երաժշտությունից առաջ։ Դուք դադարը բաց եք թողնում։ Պարզապես հասնում եք։ Ո՞ւր է ձեր դադարը։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
-            "text": { "en": "A collector said your tapestries were worth the boat. Then asked if the boat was worth the tapestries." },
-            "react": { "en": "Tell them both are worth it. And the boat comes with a ticket. Well. With a ticket." } },
+            "text": { "en": "A collector said your tapestries were worth the boat. Then asked if the boat was worth the tapestries.", "it": "Per un collezionista i vostri arazzi valevano il battello. Poi ha chiesto se il battello valeva gli arazzi.", "hy": "Մի կոլեկցիոներ ասաց, որ ձեր գոբելենները նավակին արժեին։ Հետո հարցրեց՝ նավակն արժե՞ր գոբելեններին։" },
+            "react": { "en": "Tell them both are worth it. And the boat comes with a ticket. Well. With a ticket.", "it": "Ditegli che valgono entrambi. E il battello ha pure il biglietto. Beh. Ha il biglietto.", "hy": "Ասեք՝ երկուսն էլ արժեն։ Ու նավակը տոմսով է։ Դե։ Տոմսով է։" } },
           { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
-            "text": { "en": "Our rest is the bar on the corner. Very structural." },
-            "react": { "en": "Ha! A bar is a fermata. You hold it as long as you like. I accept this." } },
+            "text": { "en": "Our rest is the bar on the corner. Very structural.", "it": "La nostra pausa è il bar all’angolo. Molto strutturale.", "hy": "Մեր դադարն անկյունի բարն է։ Շատ կառուցվածքային։" },
+            "react": { "en": "Ha! A bar is a fermata. You hold it as long as you like. I accept this.", "it": "Ah! Un bar è una corona, in musica. La tieni quanto vuoi. Lo accetto.", "hy": "Հա՜։ Բարը ֆերմատա է։ Պահում ես, որքան ուզես։ Ընդունում եմ։" } },
           { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
-            "text": { "en": "It’s brave to put a pavilion where the audience has to really want it." },
-            "react": { "en": "Brave, yes. Wanting is the first movement. The boat is the second. The tapestries are the third." } },
+            "text": { "en": "It’s brave to put a pavilion where the audience has to really want it.", "it": "Ci vuole coraggio a mettere un padiglione dove il pubblico deve volerlo davvero.", "hy": "Համարձակություն է պետք տաղավարը դնել այնտեղ, ուր հանդիսատեսը պետք է իսկապես ուզենա գալ։" },
+            "react": { "en": "Brave, yes. Wanting is the first movement. The boat is the second. The tapestries are the third.", "it": "Coraggio, sì. Volerlo è il primo movimento. Il battello il secondo. Gli arazzi il terzo.", "hy": "Համարձակություն, այո։ Ուզելն առաջին մասն է։ Նավակը՝ երկրորդը։ Գոբելենները՝ երրորդը։" } },
           { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
-            "text": { "en": "You know the timetable by heart. Is that the work?" },
-            "react": { "en": "The timetable IS a score. Departures, arrivals, rests. Very regular. Mostly." } }
+            "text": { "en": "You know the timetable by heart. Is that the work?", "it": "Sapete l’orario a memoria. È quella l’opera?", "hy": "Չվացուցակն անգիր գիտեք։ Գործը դա՞ է։" },
+            "react": { "en": "The timetable IS a score. Departures, arrivals, rests. Very regular. Mostly.", "it": "L’orario È una partitura. Partenze, arrivi, pause. Regolarissimo. Quasi sempre.", "hy": "Չվացուցակը ՀԵՆՑ պարտիտուրա է։ Մեկնումներ, ժամանումներ, դադարներ։ Շատ կանոնավոր։ Հիմնականում։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Look around. Everyone here crossed the water. They chose to listen. Your audience just happened to be standing in your way. A listener, or an obstacle?" },
+        "they": { "en": "Look around. Everyone here crossed the water. They chose to listen. Your audience just happened to be standing in your way. A listener, or an obstacle?", "it": "Guardatevi intorno. Qui hanno tutti attraversato l’acqua. Hanno scelto di ascoltare. Il vostro pubblico vi stava solo tra i piedi. Ascoltatori o ostacoli?", "hy": "Նայեք շուրջներդ։ Այստեղ բոլորն անցել են ջուրը։ Ընտրել են լսել։ Ձեր հանդիսատեսը պարզապես ձեր ճանապարհին էր կանգնած։ Ունկնդի՞ր, թե՞ խոչընդոտ։" },
         "replies": [
           { "tac": "confess", "plays": ["student"], "rapport": 1,
-            "text": { "en": "Sometimes both. The students apologise as we pass. In rhythm." },
-            "react": { "en": "In rhythm! Then it’s a chorus. Apology in four-four time. Beautiful." } },
+            "text": { "en": "Sometimes both. The students apologise as we pass. In rhythm.", "it": "A volte entrambi. Gli studenti chiedono scusa mentre passiamo. A tempo.", "hy": "Երբեմն՝ երկուսն էլ։ Ուսանողներն անցնելիս ներողություն են խնդրում։ Ռիթմով։" },
+            "react": { "en": "In rhythm! Then it’s a chorus. Apology in four-four time. Beautiful.", "it": "A tempo! Allora è un coro. Scuse in quattro quarti. Bellissimo.", "hy": "Ռիթմո՜վ։ Ուրեմն երգչախումբ է։ Ներողություն՝ չորս քառորդով։ Գեղեցիկ է։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "An obstacle who follows you for three kilometres is a fan." },
-            "react": { "en": "A fan who never crosses water is a passer-by. Ours have sea legs." } },
+            "text": { "en": "An obstacle who follows you for three kilometres is a fan.", "it": "Un ostacolo che ti segue per tre chilometri è un fan.", "hy": "Խոչընդոտը, որ երեք կիլոմետր հետևում է քեզ, երկրպագու է։" },
+            "react": { "en": "A fan who never crosses water is a passer-by. Ours have sea legs.", "it": "Un fan che non attraversa l’acqua è un passante. I nostri hanno il piede marino.", "hy": "Երկրպագուն, որ երբեք ջուրը չի անցնում, անցորդ է։ Մերոնք ծովային ոտքեր ունեն։" } },
           { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
-            "text": { "en": "If the works follow a sonic logic, what’s the key signature?" },
-            "react": { "en": "A minor key. Always. That’s the narrative. The rooms hum it and the tapestries answer." } }
+            "text": { "en": "If the works follow a sonic logic, what’s the key signature?", "it": "Se le opere seguono una logica sonora, qual è l’armatura di chiave?", "hy": "Եթե գործերը ձայնային տրամաբանությամբ են դասավորված, ո՞րն է տոնայնությունը։" },
+            "react": { "en": "A minor key. Always. That’s the narrative. The rooms hum it and the tapestries answer.", "it": "Tonalità minore. Sempre. È il racconto. Le sale lo canticchiano e gli arazzi rispondono.", "hy": "Մինոր։ Միշտ։ Դա է պատումը։ Սենյակները մռմռում են, գոբելենները պատասխանում։" } }
         ]
       }
     },
     {
       "move": "jab",
       "even": {
-        "they": { "en": "Your walk is very percussive. Footsteps, wheels, a Cross knocking on corners. I like it. But where is the silence? Music without silence is just noise." },
+        "they": { "en": "Your walk is very percussive. Footsteps, wheels, a Cross knocking on corners. I like it. But where is the silence? Music without silence is just noise.", "it": "La vostra passeggiata è molto percussiva. Passi, ruote, una Croce che bussa agli angoli. Mi piace. Ma dov’è il silenzio? La musica senza silenzio è solo rumore.", "hy": "Ձեր զբոսանքը շատ հարվածային է։ Քայլեր, անիվներ, անկյուններին խփող Խաչ։ Դուր է գալիս։ Բայց ո՞ւր է լռությունը։ Առանց լռության երաժշտությունը պարզապես աղմուկ է։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "Your rooms are the quietest at the Biennale. We stood in one and forgot to talk." },
-            "react": { "en": "Forgot to talk! The highest praise. Silence is the structure. You heard the structure." } },
+            "text": { "en": "Your rooms are the quietest at the Biennale. We stood in one and forgot to talk.", "it": "Le vostre sale sono le più silenziose della Biennale. Ci siamo stati e ci siamo scordati di parlare.", "hy": "Ձեր սենյակները Բիենալեի ամենալուռն են։ Կանգնեցինք մեկում ու մոռացանք խոսել։" },
+            "react": { "en": "Forgot to talk! The highest praise. Silence is the structure. You heard the structure.", "it": "Scordati di parlare! Il complimento più alto. Il silenzio è la struttura. Avete sentito la struttura.", "hy": "Մոռացաք խոսե՜լ։ Ամենաբարձր գովասանքն է։ Լռությունը կառուցվածքն է։ Դուք լսեցիք կառուցվածքը։" } },
           { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "Silence is easy with a lagoon round it. Try the Strada Nova at noon." },
-            "react": { "en": "Easy? Silence is the hardest material there is. You have to bring it in by boat. Daily." } },
+            "text": { "en": "Silence is easy with a lagoon round it. Try the Strada Nova at noon.", "it": "Il silenzio è facile con una laguna intorno. Provate la Strada Nova a mezzogiorno.", "hy": "Լռությունը հեշտ է, երբ շուրջդ ծովածոց է։ Փորձեք Ստրադա Նովան կեսօրին։" },
+            "react": { "en": "Easy? Silence is the hardest material there is. You have to bring it in by boat. Daily.", "it": "Facile? Il silenzio è il materiale più difficile che ci sia. Bisogna portarlo in battello. Ogni giorno.", "hy": "Հե՞շտ։ Լռությունն ամենադժվար նյութն է։ Պետք է նավակով բերել։ Ամեն օր։" } },
           { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
-            "text": { "en": "We have silence. It’s when the Cross gets stuck." },
-            "react": { "en": "Ha. A grand pause. Every symphony has one. Yours lasts until somebody lifts." } }
+            "text": { "en": "We have silence. It’s when the Cross gets stuck.", "it": "Il silenzio ce l’abbiamo. È quando la Croce si incastra.", "hy": "Մենք էլ լռություն ունենք։ Երբ Խաչը խրվում է։" },
+            "react": { "en": "Ha. A grand pause. Every symphony has one. Yours lasts until somebody lifts.", "it": "Ah. Una pausa generale. Ogni sinfonia ne ha una. La vostra dura finché qualcuno solleva.", "hy": "Հա։ Մեծ դադար։ Ամեն սիմֆոնիա ունի։ Ձերը տևում է, մինչև մեկը բարձրացնի։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "A long pause. They call it “structure”." },
-        "they": { "en": "…That pause was structure. Did you hear it? Our tapestries hang free so they can breathe between the walls. Your units sit in rows. Where do they breathe?" },
+        "tell": { "en": "A long pause. They call it “structure”.", "it": "Una lunga pausa. La chiama «struttura».", "hy": "Երկար դադար։ Այն անվանում է «կառուցվածք»։" },
+        "they": { "en": "…That pause was structure. Did you hear it? Our tapestries hang free so they can breathe between the walls. Your units sit in rows. Where do they breathe?", "it": "…Quella pausa era struttura. L’avete sentita? I nostri arazzi pendono liberi per respirare tra i muri. I vostri elementi stanno in fila. Dove respirano?", "hy": "…Այդ դադարը կառուցվածք էր։ Լսեցի՞ք։ Մեր գոբելենները կախված են ազատ, որ պատերի միջև շնչեն։ Ձեր միավորները շարքով են դրված։ Որտե՞ղ են շնչում։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
-            "text": { "en": "Between campi. Every stop is a bar line." },
-            "react": { "en": "A bar line. Hm. The city as a stave. Yes. That’s a score. I would conduct it." } },
+            "text": { "en": "Between campi. Every stop is a bar line.", "it": "Tra un campo e l’altro. Ogni sosta è una stanghetta.", "hy": "Կամպոների միջև։ Ամեն կանգառ տակտագիծ է։" },
+            "react": { "en": "A bar line. Hm. The city as a stave. Yes. That’s a score. I would conduct it.", "it": "Una stanghetta. Mm. La città come pentagramma. Sì. È una partitura. La dirigerei.", "hy": "Տակտագիծ։ Հըմ։ Քաղաքը՝ որպես հնգագիծ։ Այո։ Դա պարտիտուրա է։ Կդիրիժորեի։" } },
           { "tac": "ask", "plays": ["student"], "rapport": 2,
-            "text": { "en": "How do you hang a tapestry so it moves with sound? Our students are desperate to know." },
-            "react": { "en": "Fine wire, open space, patience. And a little air off the lagoon. Students: the lagoon is the secret." } },
+            "text": { "en": "How do you hang a tapestry so it moves with sound? Our students are desperate to know.", "it": "Come si appende un arazzo perché si muova col suono? I nostri studenti muoiono dalla voglia di saperlo.", "hy": "Ինչպե՞ս են գոբելենը կախում, որ ձայնից շարժվի։ Մեր ուսանողները մեռնում են իմանալու համար։" },
+            "react": { "en": "Fine wire, open space, patience. And a little air off the lagoon. Students: the lagoon is the secret.", "it": "Filo sottile, spazio aperto, pazienza. E un filo d’aria dalla laguna. Studenti: il segreto è la laguna.", "hy": "Բարակ մետաղալար, բաց տարածք, համբերություն։ Ու մի քիչ քամի ծովածոցից։ Ուսանողներ՝ գաղտնիքը ծովածոցն է։" } },
           { "tac": "quip", "plays": ["tourist"], "rapport": -1,
-            "text": { "en": "They breathe when we put them down. Usually because our arms gave up." },
-            "react": { "en": "Arms giving up is a rest. The body writes rests too. Mark it in the score." } },
+            "text": { "en": "They breathe when we put them down. Usually because our arms gave up.", "it": "Respirano quando li posiamo. Di solito perché ci hanno ceduto le braccia.", "hy": "Շնչում են, երբ վայր ենք դնում։ Սովորաբար, որովհետև ձեռքներս հանձնվել են։" },
+            "react": { "en": "Arms giving up is a rest. The body writes rests too. Mark it in the score.", "it": "Le braccia che cedono sono una pausa. Anche il corpo scrive pause. Segnatela in partitura.", "hy": "Հանձնվող ձեռքերը դադար են։ Մարմինն էլ է դադարներ գրում։ Նշեք պարտիտուրայում։" } },
           { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
-            "text": { "en": "That pause lasted eleven seconds. Is everything structure?" },
-            "react": { "en": "Everything is structure. Including that. Especially that. Eleven seconds is a good bar." } }
+            "text": { "en": "That pause lasted eleven seconds. Is everything structure?", "it": "Quella pausa è durata undici secondi. È tutto struttura?", "hy": "Այդ դադարը տասնմեկ վայրկյան տևեց։ Ամեն ինչ կառուցվածք է՞։" },
+            "react": { "en": "Everything is structure. Including that. Especially that. Eleven seconds is a good bar.", "it": "Tutto è struttura. Anche quello. Soprattutto quello. Undici secondi sono una bella battuta.", "hy": "Ամեն ինչ կառուցվածք է։ Դա էլ։ Հատկապես դա։ Տասնմեկ վայրկյանը լավ տակտ է։" } }
         ]
       },
       "behind": {
-        "they": { "en": "See how still they are, listening? That’s what a pavilion should do. Yours makes people move aside. Ours makes them stay. Which one is music?" },
+        "they": { "en": "See how still they are, listening? That’s what a pavilion should do. Yours makes people move aside. Ours makes them stay. Which one is music?", "it": "Vedete come stanno fermi, ad ascoltare? È questo che deve fare un padiglione. Il vostro fa spostare la gente. Il nostro la fa restare. Quale dei due è musica?", "hy": "Տեսնո՞ւմ եք՝ ինչքան անշարժ են, լսում են։ Տաղավարը հենց դա պետք է անի։ Ձերը մարդկանց մի կողմ է քաշում։ Մերը՝ մնալ է տալիս։ Ո՞րն է երաժշտությունը։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Ours makes people move aside, then follow. The students call it a canon." },
-            "react": { "en": "A canon! Voices following voices. Yes. That’s music. Late, but music." } },
+            "text": { "en": "Ours makes people move aside, then follow. The students call it a canon.", "it": "Il nostro fa spostare la gente, poi la fa seguire. Gli studenti lo chiamano canone.", "hy": "Մերը մարդկանց մի կողմ է քաշում, հետո՝ հետևից տանում։ Ուսանողներն այն կանոն են կոչում։" },
+            "react": { "en": "A canon! Voices following voices. Yes. That’s music. Late, but music.", "it": "Un canone! Voci che seguono voci. Sì. È musica. In ritardo, ma musica.", "hy": "Կանո՜ն։ Ձայներ՝ ձայների հետևից։ Այո։ Երաժշտություն է։ Ուշացած, բայց երաժշտություն։" } },
           { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "Staying is easy when you’re waiting for the next boat." },
-            "react": { "en": "The boat comes. The boat ALWAYS comes. Eventually is also a tempo." } },
+            "text": { "en": "Staying is easy when you’re waiting for the next boat.", "it": "Restare è facile quando aspetti il prossimo battello.", "hy": "Մնալը հեշտ է, երբ հաջորդ նավակին ես սպասում։" },
+            "react": { "en": "The boat comes. The boat ALWAYS comes. Eventually is also a tempo.", "it": "Il battello arriva. Il battello arriva SEMPRE. Prima o poi è anche un tempo.", "hy": "Նավակը գալիս է։ Նավակը ՄԻՇՏ գալիս է։ «Վաղ թե ուշն» էլ է տեմպ։" } },
           { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
-            "text": { "en": "We make people move aside. It’s a dance. Venetians are very good at it." },
-            "react": { "en": "Ha. Venice is a ballet of stepping aside. Your Cross is the choreographer." } }
+            "text": { "en": "We make people move aside. It’s a dance. Venetians are very good at it.", "it": "Noi facciamo spostare la gente. È una danza. I veneziani sono bravissimi.", "hy": "Մենք մարդկանց մի կողմ ենք քաշում։ Դա պար է։ Վենետիկցիները դրանում շատ լավն են։" },
+            "react": { "en": "Ha. Venice is a ballet of stepping aside. Your Cross is the choreographer.", "it": "Ah. Venezia è un balletto di gente che si scansa. La vostra Croce è il coreografo.", "hy": "Հա։ Վենետիկը մի կողմ քաշվելու բալետ է։ Ձեր Խաչը պարուսույցն է։" } }
         ]
       }
     },
     {
       "move": "fish",
       "even": {
-        "they": { "en": "We want people to make the crossing. Tell me, who do you know who doesn’t mind a boat? Collectors? Critics with sea legs?" },
+        "they": { "en": "We want people to make the crossing. Tell me, who do you know who doesn’t mind a boat? Collectors? Critics with sea legs?", "it": "Vogliamo che la gente faccia la traversata. Ditemi, chi conoscete a cui non dispiace la barca? Collezionisti? Critici col piede marino?", "hy": "Ուզում ենք, որ մարդիկ ջուրն անցնեն։ Ասեք, ո՞ւմ գիտեք, որ նավակից չի նեղվում։ Կոլեկցիոներնե՞ր։ Ծովային ոտքերով քննադատնե՞ր։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
-            "text": { "en": "A curator who walked with us said yours is the one pavilion they’d take a boat to twice." },
-            "react": { "en": "Twice! By boat! That’s the review. The only review. Send them." } },
+            "text": { "en": "A curator who walked with us said yours is the one pavilion they’d take a boat to twice.", "it": "Un curatore che ha camminato con noi dice che per il vostro prenderebbe il battello due volte.", "hy": "Մեզ հետ քայլած մի համադրող ասաց, որ ձերը միակ տաղավարն է, որի համար երկու անգամ նավակ կնստի։" },
+            "react": { "en": "Twice! By boat! That’s the review. The only review. Send them.", "it": "Due volte! In battello! Questa è la recensione. L’unica. Mandatelo.", "hy": "Երկու անգա՜մ։ Նավակով։ Ահա գրախոսությունը։ Միակը։ Ուղարկեք։" } },
           { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
-            "text": { "en": "Everyone we know gets seasick on the Grand Canal." },
-            "react": { "en": "The Grand Canal is turbulent. The lagoon is calm. Come by line twenty. Andante." } },
+            "text": { "en": "Everyone we know gets seasick on the Grand Canal.", "it": "Chi conosciamo soffre il mal di mare sul Canal Grande.", "hy": "Մեր բոլոր ծանոթներին Մեծ ջրանցքում ծովախտ է բռնում։" },
+            "react": { "en": "The Grand Canal is turbulent. The lagoon is calm. Come by line twenty. Andante.", "it": "Il Canal Grande è agitato. La laguna è calma. Prendete la linea venti. Andante.", "hy": "Մեծ ջրանցքն ալեկոծ է։ Ծովածոցը հանգիստ է։ Եկեք քսաներորդ գծով։ Անդանտե։" } },
           { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
-            "text": { "en": "We know critics who reviewed you without making the crossing." },
-            "react": { "en": "Then they reviewed the timetable. Fine. The timetable also has a sonic logic." } }
+            "text": { "en": "We know critics who reviewed you without making the crossing.", "it": "Conosciamo critici che vi hanno recensito senza fare la traversata.", "hy": "Քննադատներ ենք ճանաչում, որ ձեր մասին գրել են՝ առանց ջուրն անցնելու։" },
+            "react": { "en": "Then they reviewed the timetable. Fine. The timetable also has a sonic logic.", "it": "Allora hanno recensito l’orario. Va bene. Anche l’orario ha una logica sonora.", "hy": "Ուրեմն չվացուցակի մասին են գրել։ Լավ։ Չվացուցակն էլ ձայնային տրամաբանություն ունի։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They hum the vaporetto’s engine note, then do the horn." },
-        "they": { "en": "Our island asks something of you: a crossing, a commitment. Every visitor is a chosen listener. Your walk asks nothing. Who would chase a walk?" },
+        "tell": { "en": "They hum the vaporetto’s engine note, then do the horn.", "it": "Canticchia la nota del motore del vaporetto, poi fa la sirena.", "hy": "Մռմռում է վապորետտոյի շարժիչի նոտան, հետո ազդանշանն է նմանակում։" },
+        "they": { "en": "Our island asks something of you: a crossing, a commitment. Every visitor is a chosen listener. Your walk asks nothing. Who would chase a walk?", "it": "La nostra isola chiede qualcosa: una traversata, un impegno. Ogni visitatore è un ascoltatore scelto. La vostra passeggiata non chiede niente. Chi la inseguirebbe?", "hy": "Մեր կղզին ձեզնից մի բան է խնդրում՝ ջրանցում, նվիրում։ Ամեն այցելու ընտրյալ ունկնդիր է։ Ձեր զբոսանքը ոչինչ չի խնդրում։ Ո՞վ կվազի զբոսանքի հետևից։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "Asking something of an audience is the bravest curatorial move there is." },
-            "react": { "en": "Thank you. Most people say ‘inconvenient’. You said ‘brave’. You may come to the dinner. It’s on the island." } },
+            "text": { "en": "Asking something of an audience is the bravest curatorial move there is.", "it": "Chiedere qualcosa al pubblico è la mossa curatoriale più coraggiosa che ci sia.", "hy": "Հանդիսատեսից ինչ-որ բան խնդրելը ամենահամարձակ համադրողական քայլն է։" },
+            "react": { "en": "Thank you. Most people say ‘inconvenient’. You said ‘brave’. You may come to the dinner. It’s on the island.", "it": "Grazie. Quasi tutti dicono «scomodo». Voi avete detto «coraggioso». Siete invitati alla cena. È sull’isola.", "hy": "Շնորհակալություն։ Շատերն ասում են «անհարմար»։ Դուք ասացիք «համարձակ»։ Կարող եք գալ ընթրիքին։ Կղզում է։" } },
           { "tac": "confess", "plays": ["student"], "rapport": 0,
-            "text": { "en": "Nobody chases it. It’s too slow to need chasing." },
-            "react": { "en": "Slow is a tempo marking. Lento. You’re practically a nocturne." } },
+            "text": { "en": "Nobody chases it. It’s too slow to need chasing.", "it": "Nessuno la insegue. È troppo lenta per doverla inseguire.", "hy": "Ոչ ոք չի վազում հետևից։ Չափից դանդաղ է, որ վազելու կարիք լինի։" },
+            "react": { "en": "Slow is a tempo marking. Lento. You’re practically a nocturne.", "it": "Lento è un’indicazione di tempo. Lento. Siete praticamente un notturno.", "hy": "Դանդաղը տեմպի նշում է։ Լենտո։ Դուք գրեթե նոկտյուրն եք։" } },
           { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
-            "text": { "en": "A boat isn’t a commitment. It’s a ticket." },
-            "react": { "en": "A ticket IS a commitment. Have you seen what a ticket costs? Commitment." } },
+            "text": { "en": "A boat isn’t a commitment. It’s a ticket.", "it": "Una barca non è un impegno. È un biglietto.", "hy": "Նավակը նվիրում չէ։ Տոմս է։" },
+            "react": { "en": "A ticket IS a commitment. Have you seen what a ticket costs? Commitment.", "it": "Un biglietto È un impegno. Avete visto quanto costa un biglietto? Impegno.", "hy": "Տոմսը ՀԵՆՑ նվիրում է։ Տեսե՞լ եք՝ տոմսն ինչ արժե։ Նվիրում է։" } },
           { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "That was the horn. You just did the horn." },
-            "react": { "en": "The horn is the downbeat. Every crossing starts with it. You’re welcome." } }
+            "text": { "en": "That was the horn. You just did the horn.", "it": "Quella era la sirena. Avete appena fatto la sirena.", "hy": "Դա ազդանշանն էր։ Դուք հենց նոր ազդանշան տվեցիք։" },
+            "react": { "en": "The horn is the downbeat. Every crossing starts with it. You’re welcome.", "it": "La sirena è il battere. Ogni traversata comincia così. Prego.", "hy": "Ազդանշանն ուժեղ բաբախն է։ Ամեն ջրանցում սրանով է սկսվում։ Խնդրեմ։" } }
         ]
       },
       "behind": {
-        "they": { "en": "People ask us about the tapestries, the light, the music. People ask you… where to stand? How to get past? Is that a dialogue?" },
+        "they": { "en": "People ask us about the tapestries, the light, the music. People ask you… where to stand? How to get past? Is that a dialogue?", "it": "A noi chiedono degli arazzi, della luce, della musica. A voi chiedono… dove mettersi? Come passare? È un dialogo, questo?", "hy": "Մեզ հարցնում են գոբելենների, լույսի, երաժշտության մասին։ Ձեզ հարցնում են… որտե՞ղ կանգնել։ Ինչպե՞ս անցնել։ Դա երկխոսությո՞ւն է։" },
         "replies": [
           { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
-            "text": { "en": "They ask where the boat is. We send them to you." },
-            "react": { "en": "Send them! Line twenty. Come at dusk, when the light poem shows. Best seat on the water." } },
+            "text": { "en": "They ask where the boat is. We send them to you.", "it": "Chiedono dov’è il battello. Li mandiamo da voi.", "hy": "Հարցնում են՝ որտե՞ղ է նավակը։ Ձեզ մոտ ենք ուղարկում։" },
+            "react": { "en": "Send them! Line twenty. Come at dusk, when the light poem shows. Best seat on the water.", "it": "Mandateli! Linea venti. Venite al tramonto, quando si accende la poesia di luce. Il posto migliore sull’acqua.", "hy": "Ուղարկե՜ք։ Քսաներորդ գիծ։ Եկեք մթնշաղին, երբ լույսի բանաստեղծությունը վառվում է։ Ջրի վրա լավագույն տեղը։" } },
           { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
-            "text": { "en": "They ask what it means. Then they walk with us until they stop asking." },
-            "react": { "en": "They stop asking. That’s a resolution. A cadence, even. Fine. That’s good." } },
+            "text": { "en": "They ask what it means. Then they walk with us until they stop asking.", "it": "Chiedono cosa significa. Poi camminano con noi finché smettono di chiederlo.", "hy": "Հարցնում են՝ ինչ է նշանակում։ Հետո քայլում են մեզ հետ, մինչև դադարում են հարցնել։" },
+            "react": { "en": "They stop asking. That’s a resolution. A cadence, even. Fine. That’s good.", "it": "Smettono di chiedere. È una risoluzione. Una cadenza, persino. Va bene. È buona.", "hy": "Դադարում են հարցնել։ Դա լուծում է։ Նույնիսկ կադանս։ Լավ։ Լավն է։" } },
           { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
-            "text": { "en": "They ask what a unit costs. Nobody asks what an echo costs." },
-            "react": { "en": "An echo is free. The boat costs. A small price for an echo." } }
+            "text": { "en": "They ask what a unit costs. Nobody asks what an echo costs.", "it": "Chiedono quanto costa un elemento. Nessuno chiede quanto costa un’eco.", "hy": "Հարցնում են՝ միավորն ինչ արժե։ Ոչ ոք չի հարցնում՝ արձագանքն ինչ արժե։" },
+            "react": { "en": "An echo is free. The boat costs. A small price for an echo.", "it": "L’eco è gratis. Il battello si paga. Un piccolo prezzo per un’eco.", "hy": "Արձագանքն անվճար է։ Նավակն է վճարովի։ Փոքր գին՝ արձագանքի համար։" } }
         ]
       }
     },
     {
       "move": "provoke",
       "even": {
-        "they": { "en": "My question. Does a far-off venue filter its audience, or exclude it? We say filter. The listeners who arrive are the ones who wanted to hear." },
+        "they": { "en": "My question. Does a far-off venue filter its audience, or exclude it? We say filter. The listeners who arrive are the ones who wanted to hear.", "it": "La mia domanda. Una sede lontana filtra il pubblico o lo esclude? Noi diciamo filtra. Chi arriva è chi voleva sentire.", "hy": "Իմ հարցը։ Հեռավոր վայրը զտո՞ւմ է հանդիսատեսին, թե՞ բացառում։ Մենք ասում ենք՝ զտում։ Եկողները նրանք են, ովքեր ուզում էին լսել։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
-            "text": { "en": "Both. We go to the audience so nobody gets filtered. You wait. We knock." },
-            "react": { "en": "Knock, yes. And we open the door, across the water. Two methods. One music." } },
+            "text": { "en": "Both. We go to the audience so nobody gets filtered. You wait. We knock.", "it": "Entrambe. Noi andiamo dal pubblico, così nessuno è filtrato. Voi aspettate. Noi bussiamo.", "hy": "Երկուսն էլ։ Մենք գնում ենք հանդիսատեսի մոտ, որ ոչ ոք չզտվի։ Դուք սպասում եք։ Մենք թակում։" },
+            "react": { "en": "Knock, yes. And we open the door, across the water. Two methods. One music.", "it": "Bussare, sì. E noi apriamo la porta, al di là dell’acqua. Due metodi. Una musica.", "hy": "Թակել, այո։ Իսկ մենք դուռն ենք բացում՝ ջրի այն կողմում։ Երկու մեթոդ։ Մեկ երաժշտություն։" } },
           { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
-            "text": { "en": "Filter is a kind word. Most people looked at the map and gave up." },
-            "react": { "en": "Then they missed a poem written in light. That’s their loss. Not ours. Mostly." } },
+            "text": { "en": "Filter is a kind word. Most people looked at the map and gave up.", "it": "Filtro è una parola gentile. Quasi tutti hanno visto la mappa e rinunciato.", "hy": "Զտել բառը մեղմ է։ Շատերը նայեցին քարտեզին ու հրաժարվեցին։" },
+            "react": { "en": "Then they missed a poem written in light. That’s their loss. Not ours. Mostly.", "it": "Allora si sono persi una poesia scritta in luce. Peggio per loro. Non per noi. Quasi.", "hy": "Ուրեմն բաց թողեցին լույսով գրված բանաստեղծությունը։ Նրանց կորուստն է։ Ոչ թե մերը։ Հիմնականում։" } },
           { "tac": "flatter", "plays": ["student"], "rapport": 2,
-            "text": { "en": "Our students made the crossing on their day off. They said it felt like an expedition." },
-            "react": { "en": "An expedition! Yes. Students understand. The young always take the boat." } }
+            "text": { "en": "Our students made the crossing on their day off. They said it felt like an expedition.", "it": "I nostri studenti hanno fatto la traversata nel giorno libero. Dicono che sembrava una spedizione.", "hy": "Մեր ուսանողներն իրենց հանգստյան օրն անցան ջուրը։ Ասացին՝ արշավի էր նման։" },
+            "react": { "en": "An expedition! Yes. Students understand. The young always take the boat.", "it": "Una spedizione! Sì. Gli studenti capiscono. I giovani prendono sempre il battello.", "hy": "Արշա՜վ։ Այո։ Ուսանողները հասկանում են։ Երիտասարդները միշտ նավակ են նստում։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They raise a hand for silence. Then hold it. Then hold it." },
-        "they": { "en": "Silence. Listen. …There. That was material. Silence is our first artist. You never stop moving. When does your walk fall silent? Does it ever?" },
+        "tell": { "en": "They raise a hand for silence. Then hold it. Then hold it.", "it": "Alza una mano per chiedere silenzio. Poi la tiene. Poi la tiene.", "hy": "Ձեռքն է բարձրացնում՝ լռություն խնդրելով։ Հետո պահում է։ Հետո պահում է։" },
+        "they": { "en": "Silence. Listen. …There. That was material. Silence is our first artist. You never stop moving. When does your walk fall silent? Does it ever?", "it": "Silenzio. Ascoltate. …Ecco. Quello era materia. Il silenzio è il nostro primo artista. Voi non vi fermate mai. Quando tace la vostra passeggiata? Tace mai?", "hy": "Լռություն։ Լսեք։ …Ահա։ Դա նյութ էր։ Լռությունը մեր առաջին արվեստագետն է։ Դուք երբեք չեք կանգնում։ Ե՞րբ է ձեր զբոսանքը լռում։ Երբևէ լռո՞ւմ է։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
-            "text": { "en": "When we set the Cross down in a campo. For one second, everyone goes quiet." },
-            "react": { "en": "That second. Yes. That’s the material. You make it with thirty-six feet of Cross. We make it with water." } },
+            "text": { "en": "When we set the Cross down in a campo. For one second, everyone goes quiet.", "it": "Quando posiamo la Croce in un campo. Per un secondo tacciono tutti.", "hy": "Երբ Խաչը դնում ենք կամպոյում։ Մի վայրկյան բոլորը լռում են։" },
+            "react": { "en": "That second. Yes. That’s the material. You make it with thirty-six feet of Cross. We make it with water.", "it": "Quel secondo. Sì. È quella la materia. Voi la fate con undici metri di Croce. Noi con l’acqua.", "hy": "Այդ վայրկյանը։ Այո։ Ահա նյութը։ Դուք այն ստեղծում եք տասնմեկ մետր Խաչով։ Մենք՝ ջրով։" } },
           { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
-            "text": { "en": "A collector called your silence the most expensive thing on the island." },
-            "react": { "en": "It IS. It cost a boat, a light poem and a year of work. Silence is never cheap." } },
+            "text": { "en": "A collector called your silence the most expensive thing on the island.", "it": "Un collezionista ha detto che il vostro silenzio è la cosa più cara dell’isola.", "hy": "Մի կոլեկցիոներ ձեր լռությունը կղզու ամենաթանկ բանն անվանեց։" },
+            "react": { "en": "It IS. It cost a boat, a light poem and a year of work. Silence is never cheap.", "it": "Lo È. Un battello, una poesia di luce e un anno di lavoro. Il silenzio non è mai economico.", "hy": "ԻՐՈՔ է։ Մի նավակ, լույսի բանաստեղծություն ու մեկ տարվա աշխատանք։ Լռությունը երբեք էժան չէ։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "When the Cross hits a bridge. Everyone falls silent. Then everyone shouts." },
-            "react": { "en": "Fortissimo after silence. That’s Beethoven. Fine. Your walk is Beethoven. Loud and late." } },
+            "text": { "en": "When the Cross hits a bridge. Everyone falls silent. Then everyone shouts.", "it": "Quando la Croce sbatte contro un ponte. Tutti tacciono. Poi tutti urlano.", "hy": "Երբ Խաչը կամրջին է խփվում։ Բոլորը լռում են։ Հետո բոլորը գոռում են։" },
+            "react": { "en": "Fortissimo after silence. That’s Beethoven. Fine. Your walk is Beethoven. Loud and late.", "it": "Fortissimo dopo il silenzio. È Beethoven. Va bene. La vostra passeggiata è Beethoven. Forte e in ritardo.", "hy": "Ֆորտիսիմո՝ լռությունից հետո։ Բեթհովեն է։ Լավ։ Ձեր զբոսանքը Բեթհովեն է։ Բարձր ու ուշացած։" } },
           { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "You’ve held that silence long enough for the vaporetto to arrive." },
-            "react": { "en": "And it ARRIVED. That is structure. The silence brought the boat." } }
+            "text": { "en": "You’ve held that silence long enough for the vaporetto to arrive.", "it": "Avete tenuto quel silenzio abbastanza a lungo da far arrivare il vaporetto.", "hy": "Այդ լռությունն այնքան երկար պահեցիք, որ վապորետտոն հասավ։" },
+            "react": { "en": "And it ARRIVED. That is structure. The silence brought the boat.", "it": "Ed è ARRIVATO. Questa è struttura. Il silenzio ha portato il battello.", "hy": "Եվ ՀԱՍԱՎ։ Ահա կառուցվածքը։ Լռությունը բերեց նավակը։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Let’s ask. Who crossed the water to be here? Hands. And who waited for a walk to pass? Ah. One. Very patient. Very… terrestrial." },
+        "they": { "en": "Let’s ask. Who crossed the water to be here? Hands. And who waited for a walk to pass? Ah. One. Very patient. Very… terrestrial.", "it": "Chiediamolo. Chi ha attraversato l’acqua per essere qui? Mani. E chi ha aspettato che passasse una passeggiata? Ah. Uno. Molto paziente. Molto… terrestre.", "hy": "Հարցնենք։ Ո՞վ է ջուրն անցել այստեղ լինելու համար։ Ձեռքեր։ Իսկ ո՞վ է սպասել, որ զբոսանքն անցնի։ Ա՜։ Մեկը։ Շատ համբերատար։ Շատ… ցամաքային։" },
         "replies": [
           { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
-            "text": { "en": "Lovely. Now, who could hum the show’s key signature?" },
-            "react": { "en": "Nobody hums it. It hums you. Wait for the boat home. You’ll find yourself humming." } },
+            "text": { "en": "Lovely. Now, who could hum the show’s key signature?", "it": "Bello. Ora, chi sa canticchiare la tonalità della mostra?", "hy": "Հրաշալի է։ Իսկ հիմա ո՞վ կմռմռա ցուցահանդեսի տոնայնությունը։" },
+            "react": { "en": "Nobody hums it. It hums you. Wait for the boat home. You’ll find yourself humming.", "it": "Nessuno la canticchia. È lei che canticchia voi. Sul battello del ritorno, vedrete.", "hy": "Ոչ ոք չի մռմռում այն։ Այն է ձեզ մռմռում։ Սպասեք վերադարձի նավակին։ Կնկատեք, որ մռմռում եք։" } },
           { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
-            "text": { "en": "Hands down, everyone. The boat’s coming. You’ll need them for the rail." },
-            "react": { "en": "Ha! Yes. Hold the rail. Safety is also rhythm. Steady. Steady." } },
+            "text": { "en": "Hands down, everyone. The boat’s coming. You’ll need them for the rail.", "it": "Giù le mani, tutti. Arriva il battello. Vi serviranno per il corrimano.", "hy": "Ձեռքերն իջեցրեք, բոլորդ։ Նավակը գալիս է։ Բազրիքի համար պետք կգան։" },
+            "react": { "en": "Ha! Yes. Hold the rail. Safety is also rhythm. Steady. Steady.", "it": "Ah! Sì. Tenetevi al corrimano. Anche la sicurezza è ritmo. Fermi. Fermi.", "hy": "Հա՜։ Այո։ Բռնեք բազրիքը։ Անվտանգությունն էլ է ռիթմ։ Կայուն։ Կայուն։" } },
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "A crowd that crossed water to listen. Every curator’s dream, and you got it on an island." },
-            "react": { "en": "On an island! With a light poem! It IS a dream. A long one. With a timetable." } }
+            "text": { "en": "A crowd that crossed water to listen. Every curator’s dream, and you got it on an island.", "it": "Una folla che ha attraversato l’acqua per ascoltare. Il sogno di ogni curatore, e voi l’avete su un’isola.", "hy": "Ամբոխ, որ ջուրն անցել է լսելու համար։ Ամեն համադրողի երազանքը, ու դուք այն ունեք կղզում։" },
+            "react": { "en": "On an island! With a light poem! It IS a dream. A long one. With a timetable.", "it": "Su un’isola! Con una poesia di luce! È un sogno. Lungo. Con orario.", "hy": "Կղզո՜ւմ։ Լույսի բանաստեղծությամբ։ Երազ է։ Երկար երազ։ Չվացուցակով։" } }
         ]
       }
     },
     {
       "move": "confide",
       "even": {
-        "they": { "en": "Between us. A critic wrote that nobody will take the boat. I read it once. Then again, slowly, at dusk. Which line about you did you read twice?" },
+        "they": { "en": "Between us. A critic wrote that nobody will take the boat. I read it once. Then again, slowly, at dusk. Which line about you did you read twice?", "it": "Tra noi. Un critico ha scritto che nessuno prenderà il battello. L’ho letto una volta. Poi di nuovo, piano, al tramonto. Quale frase su di voi avete letto due volte?", "hy": "Մեր մեջ ասած։ Մի քննադատ գրեց, որ ոչ ոք նավակ չի նստի։ Մեկ անգամ կարդացի։ Հետո նորից՝ դանդաղ, մթնշաղին։ Ձեր մասին ո՞ր տողն եք երկու անգամ կարդացել։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "“A walk is not a pavilion.” We read it every morning before we go out." },
-            "react": { "en": "Every morning! Then it’s your refrain. Good music always has a refrain that hurts." } },
+            "text": { "en": "“A walk is not a pavilion.” We read it every morning before we go out.", "it": "«Una passeggiata non è un padiglione.» La leggiamo ogni mattina prima di uscire.", "hy": "«Զբոսանքը տաղավար չէ»։ Ամեն առավոտ կարդում ենք՝ դուրս գալուց առաջ։" },
+            "react": { "en": "Every morning! Then it’s your refrain. Good music always has a refrain that hurts.", "it": "Ogni mattina! Allora è il vostro ritornello. La buona musica ha sempre un ritornello che fa male.", "hy": "Ամեն առավո՜տ։ Ուրեմն ձեր կրկներգն է։ Լավ երաժշտությունը միշտ ցավեցնող կրկներգ ունի։" } },
           { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
-            "text": { "en": "Only one critic said it? Lucky. We hear ours from every tourist on every bridge." },
-            "react": { "en": "Ha! Tourists are the toughest audience. Come take the boat with us. My treat." } },
+            "text": { "en": "Only one critic said it? Lucky. We hear ours from every tourist on every bridge.", "it": "L’ha detto un critico solo? Fortunati. Noi ce lo sentiamo dire da ogni turista su ogni ponte.", "hy": "Ընդամենը մեկ քննադա՞տ։ Բախտավոր եք։ Մենք դա լսում ենք ամեն կամրջի վրա, ամեն զբոսաշրջիկից։" },
+            "react": { "en": "Ha! Tourists are the toughest audience. Come take the boat with us. My treat.", "it": "Ah! I turisti sono il pubblico più duro. Venite a prendere il battello con noi. Offro io.", "hy": "Հա՜։ Զբոսաշրջիկներն ամենախիստ հանդիսատեսն են։ Եկեք մեզ հետ նավակ նստեք։ Ես եմ հյուրասիրում։" } },
           { "tac": "counter", "plays": ["critic"], "rapport": -2,
-            "text": { "en": "That critic took the boat just to say it. That’s commitment." },
-            "react": { "en": "Ha. Ouch. Yes. They came, they saw, they doubted. Still counts as a visitor." } }
+            "text": { "en": "That critic took the boat just to say it. That’s commitment.", "it": "Quel critico ha preso il battello solo per dirlo. Questo è impegno.", "hy": "Այդ քննադատը նավակ նստեց միայն դա ասելու համար։ Ահա նվիրում։" },
+            "react": { "en": "Ha. Ouch. Yes. They came, they saw, they doubted. Still counts as a visitor.", "it": "Ah. Ahi. Sì. È venuto, ha visto, ha dubitato. Conta comunque come visitatore.", "hy": "Հա։ Վա՜յ։ Այո։ Եկավ, տեսավ, կասկածեց։ Միևնույն է՝ այցելու է համարվում։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "The pause is longer this time. They don’t call it structure." },
-        "they": { "en": "Off the record. Some days the boat brings ten people. Ten. The tapestries move for ten. The light poem plays for ten. How do you draw a crowd like this one?" },
+        "tell": { "en": "The pause is longer this time. They don’t call it structure.", "it": "Stavolta la pausa è più lunga. Non la chiama struttura.", "hy": "Այս անգամ դադարն ավելի երկար է։ Այն կառուցվածք չի անվանում։" },
+        "they": { "en": "Off the record. Some days the boat brings ten people. Ten. The tapestries move for ten. The light poem plays for ten. How do you draw a crowd like this one?", "it": "Detto tra noi. Certi giorni il battello porta dieci persone. Dieci. Gli arazzi si muovono per dieci. La poesia di luce suona per dieci. Come fate ad attirare una folla così?", "hy": "Մեր մեջ ասած։ Որոշ օրեր նավակը տասը մարդ է բերում։ Տասը։ Գոբելենները շարժվում են տասի համար։ Լույսի բանաստեղծությունը հնչում է տասի համար։ Ինչպե՞ս եք այսպիսի ամբոխ հավաքում։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "We stop wherever the Cross gets stuck. A crowd is mostly an accident with good timing." },
-            "react": { "en": "An accident with good timing. That’s music. That’s all music. Let me borrow it for the island." } },
+            "text": { "en": "We stop wherever the Cross gets stuck. A crowd is mostly an accident with good timing.", "it": "Ci fermiamo dove si incastra la Croce. Una folla è quasi sempre un incidente col tempismo giusto.", "hy": "Կանգնում ենք, որտեղ Խաչը խրվում է։ Ամբոխը հիմնականում ճիշտ ժամանակին պատահած դեպք է։" },
+            "react": { "en": "An accident with good timing. That’s music. That’s all music. Let me borrow it for the island.", "it": "Un incidente col tempismo giusto. È musica. È tutta la musica. Prestatemelo per l’isola.", "hy": "Ճիշտ ժամանակին պատահած դեպք։ Դա երաժշտություն է։ Ամբողջ երաժշտությունը։ Պարտքով տվեք կղզու համար։" } },
           { "tac": "quip", "plays": ["tourist"], "rapport": 1,
-            "text": { "en": "Ten people on an island is a crowd. Ten in a calle is a queue." },
-            "react": { "en": "Ha. A queue. In Venice. True. Ten on an island is an orchestra." } },
+            "text": { "en": "Ten people on an island is a crowd. Ten in a calle is a queue.", "it": "Dieci persone su un’isola sono una folla. Dieci in una calle sono una coda.", "hy": "Տասը մարդը կղզում ամբոխ է։ Տասը մարդը կալլեում հերթ է։" },
+            "react": { "en": "Ha. A queue. In Venice. True. Ten on an island is an orchestra.", "it": "Ah. Una coda. A Venezia. Vero. Dieci su un’isola sono un’orchestra.", "hy": "Հա։ Հերթ։ Վենետիկում։ Ճիշտ է։ Տասը մարդը կղզում նվագախումբ է։" } },
           { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "Ten who chose to come. Most pavilions can’t say one chose." },
-            "react": { "en": "That’s… kind. With a sting at the end. Like a good cadence." } },
+            "text": { "en": "Ten who chose to come. Most pavilions can’t say one chose.", "it": "Dieci che hanno scelto. Molti padiglioni non ne hanno uno.", "hy": "Տասը, որ ընտրել են գալ։ Տաղավարների մեծ մասը մեկի մասին էլ չի կարող դա ասել։" },
+            "react": { "en": "That’s… kind. With a sting at the end. Like a good cadence.", "it": "È… gentile. Con una punta alla fine. Come una buona cadenza.", "hy": "Դա… բարի էր։ Վերջում՝ խայթով։ Լավ կադանսի պես։" } },
           { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
-            "text": { "en": "That pause was longer. You didn’t call it structure." },
-            "react": { "en": "…It was structure. I forgot to say. Very structural. Thank you for listening to it." } }
+            "text": { "en": "That pause was longer. You didn’t call it structure.", "it": "Quella pausa era più lunga. Non l’avete chiamata struttura.", "hy": "Այդ դադարն ավելի երկար էր։ Կառուցվածք չանվանեցիք։" },
+            "react": { "en": "…It was structure. I forgot to say. Very structural. Thank you for listening to it.", "it": "…Era struttura. Ho scordato di dirlo. Molto strutturale. Grazie di averla ascoltata.", "hy": "…Կառուցվածք էր։ Մոռացա ասել։ Շատ կառուցվածքային։ Շնորհակալություն, որ լսեցիք։" } }
         ]
       },
       "behind": {
-        "they": { "en": "We’re all friends here on the landing, aren’t we? And you two, on foot every day, no boat, no island. Doesn’t it ever sound a little… thin?" },
+        "they": { "en": "We’re all friends here on the landing, aren’t we? And you two, on foot every day, no boat, no island. Doesn’t it ever sound a little… thin?", "it": "Siamo tutti amici qui sull’approdo, no? E voi due, a piedi ogni giorno, niente battello, niente isola. Non vi suona mai un po’… esile?", "hy": "Այստեղ՝ նավամատույցին, բոլորս ընկերներ ենք, չէ՞։ Իսկ դուք երկուսդ ամեն օր ոտքով, առանց նավակի, առանց կղզու։ Երբևէ մի քիչ… նոսր չի՞ հնչում։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Never. The Cross scrapes, the wheels squeak, the students argue. That’s a whole orchestra." },
-            "react": { "en": "Strings, winds and brass. Yes. That’s how every ensemble begins. Then it finds the rhythm." } },
+            "text": { "en": "Never. The Cross scrapes, the wheels squeak, the students argue. That’s a whole orchestra.", "it": "Mai. La Croce gratta, le ruote cigolano, gli studenti litigano. È un’orchestra intera.", "hy": "Երբեք։ Խաչը քերծվում է, անիվները ճռռում են, ուսանողները վիճում են։ Մի ամբողջ նվագախումբ է։" },
+            "react": { "en": "Strings, winds and brass. Yes. That’s how every ensemble begins. Then it finds the rhythm.", "it": "Archi, fiati e ottoni. Sì. Ogni ensemble comincia così. Poi trova il ritmo.", "hy": "Լարային, փողային ու պղնձե։ Այո։ Ամեն անսամբլ այդպես է սկսվում։ Հետո ռիթմը գտնում է։" } },
           { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
-            "text": { "en": "Thin? A collector hummed your tapestries all the way down the Riva." },
-            "react": { "en": "Hummed them! Then they heard them. Bring them by water next. Collectors look wonderful on a boat." } },
+            "text": { "en": "Thin? A collector hummed your tapestries all the way down the Riva.", "it": "Esile? Un collezionista ha canticchiato i vostri arazzi per tutta la Riva.", "hy": "Նո՞սր։ Մի կոլեկցիոներ ամբողջ Ռիվայով մեկ ձեր գոբելեններն էր մռմռում։" },
+            "react": { "en": "Hummed them! Then they heard them. Bring them by water next. Collectors look wonderful on a boat.", "it": "Li ha canticchiati! Allora li ha sentiti. Portatelo per acqua. I collezionisti in barca stanno benissimo.", "hy": "Մռմռո՜ւմ էր։ Ուրեմն լսել է։ Հաջորդ անգամ ջրով բերեք։ Կոլեկցիոներները նավակում հրաշալի են երևում։" } },
           { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "It sounds like footsteps. We like footsteps." },
-            "react": { "en": "Footsteps are percussion. Fine. Fine. Percussion is underrated. Even by me." } }
+            "text": { "en": "It sounds like footsteps. We like footsteps.", "it": "Suona come dei passi. A noi i passi piacciono.", "hy": "Քայլերի պես է հնչում։ Մենք քայլեր սիրում ենք։" },
+            "react": { "en": "Footsteps are percussion. Fine. Fine. Percussion is underrated. Even by me.", "it": "I passi sono percussioni. Va bene. Va bene. Le percussioni sono sottovalutate. Anche da me.", "hy": "Քայլերը հարվածային են։ Լավ։ Լավ։ Հարվածայինները թերագնահատված են։ Նույնիսկ իմ կողմից։" } }
         ]
       }
     }
   ],
   "end": {
-    "both": { "en": "The crowd follows the Cross back to the landing, and they come too, conducting. Aram gets a card: “Our curator. Come back at dusk, for the light.”" },
-    "friends": { "en": "The boat takes the crowd back. They stay on the landing with you, humming: “Next crossing’s on me. Come at dusk.”" },
-    "room": { "en": "The crowd is yours. They go inside alone and stand very still under a tapestry. It’s structure." },
-    "cold": { "en": "A long pause. They don’t call it structure. They go inside, and the light poem carries on without you." },
-    "lost": { "en": "Twelve listeners go in to the tapestries. A long rest. The Cross waits on the landing for the boat." },
-    "draw": { "en": "The vaporetto horn sounds. Everyone turns to the water. When they turn back, the argument has sailed." }
+    "both": { "en": "The crowd follows the Cross back to the landing, and they come too, conducting. Aram gets a card: “Our curator. Come back at dusk, for the light.”", "it": "La folla segue la Croce fino all’approdo, e la Guinea viene anche lei, dirigendo. Ad Aram, un biglietto: «La nostra curatela. Tornate al tramonto, per la luce.»", "hy": "Ամբոխը Խաչի հետևից վերադառնում է նավամատույց, նա էլ է գալիս՝ դիրիժորելով։ Արամին այցեքարտ է տալիս՝ «Մեր համադրողը։ Վերադարձեք մթնշաղին՝ լույսի համար»։" },
+    "friends": { "en": "The boat takes the crowd back. They stay on the landing with you, humming: “Next crossing’s on me. Come at dusk.”", "it": "Il battello riporta indietro la folla. La Guinea resta con voi sull’approdo: «La prossima traversata la offro io. Al tramonto.»", "hy": "Նավակը տանում է ամբոխին։ Նա մնում է նավամատույցին՝ ձեզ հետ, մռմռալով՝ «Հաջորդ ջրանցումը իմ հաշվին։ Եկեք մթնշաղին»։" },
+    "room": { "en": "The crowd is yours. They go inside alone and stand very still under a tapestry. It’s structure.", "it": "La folla è vostra. La Guinea entra in disparte e resta immobile sotto un arazzo. È struttura.", "hy": "Ամբոխը ձերն է։ Նա մենակ ներս է գնում ու անշարժ կանգնում գոբելենի տակ։ Կառուցվածք է։" },
+    "cold": { "en": "A long pause. They don’t call it structure. They go inside, and the light poem carries on without you.", "it": "Una lunga pausa. La Guinea non la chiama struttura. Rientra, e la poesia di luce continua senza di voi.", "hy": "Երկար դադար։ Նա այն կառուցվածք չի անվանում։ Ներս է գնում, ու լույսի բանաստեղծությունը շարունակվում է առանց ձեզ։" },
+    "lost": { "en": "Twelve listeners go in to the tapestries. A long rest. The Cross waits on the landing for the boat.", "it": "Dodici ascoltatori entrano dagli arazzi. Una lunga pausa. La Croce aspetta il battello sull’approdo.", "hy": "Տասներկու ունկնդիր ներս են գնում գոբելենների մոտ։ Երկար դադար։ Խաչը նավամատույցին սպասում է նավակին։" },
+    "draw": { "en": "The vaporetto horn sounds. Everyone turns to the water. When they turn back, the argument has sailed.", "it": "Suona la sirena del vaporetto. Tutti si voltano verso l’acqua. Quando si girano, la discussione è salpata.", "hy": "Հնչում է վապորետտոյի ազդանշանը։ Բոլորը շրջվում են դեպի ջուրը։ Երբ ետ են շրջվում, վեճն արդեն նավարկել է։" }
   }
 }

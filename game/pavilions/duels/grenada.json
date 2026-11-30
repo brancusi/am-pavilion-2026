@@ -3,10 +3,14 @@
   "version": 2,
   "note": "The correspondent of relation (curator Daniele Radini Tedeschi’s show): courteous, epistolary, opens with thanks and closes with regards, quotes Glissant and Ingold before the art; rattled, they sign off mid-chat and promise to follow up in writing. Jokes stay on the letters, theorists, murmuring, the long walk to the Mendicanti and the shared doorbell; never pay-to-play, the hurricane, or where artists come from.",
   "where": {
-    "en": "Outside the Grenada Pavilion, on the Rio dei Mendicanti"
+    "en": "Outside the Grenada Pavilion, on the Rio dei Mendicanti",
+    "it": "Davanti al Padiglione Grenada, sul Rio dei Mendicanti",
+    "hy": "Գրենադայի տաղավարի դիմաց՝ Մենդիկանտի ջրանցքի ափին"
   },
   "intro": {
-    "en": "the Grenada Pavilion’s curator"
+    "en": "the Grenada Pavilion’s curator",
+    "it": "chi cura il Padiglione Grenada",
+    "hy": "Գրենադայի տաղավարի համադրողը"
   },
   "crowd": ["critic","critic","critic","student","student","student","curator","curator","tourist","tourist","influencer","collector"],
   "stages": [
@@ -14,7 +18,9 @@
       "move": "welcome",
       "even": {
         "they": {
-          "en": "Dear colleagues, thank you for coming all the way to the Mendicanti. Truly. Most never do. We were about to write to you. We still will."
+          "en": "Dear colleagues, thank you for coming all the way to the Mendicanti. Truly. Most never do. We were about to write to you. We still will.",
+          "it": "Cari colleghi, grazie di essere venuti fino ai Mendicanti. Davvero. Quasi nessuno ci arriva. Stavamo per scrivervi. Lo faremo comunque.",
+          "hy": "Սիրելի գործընկերներ, շնորհակալություն, որ եկաք մինչև Մենդիկանտի։ Իրոք։ Շատերը չեն հասնում։ Պատրաստվում էինք ձեզ գրել։ Միևնույն է՝ կգրենք։"
         },
         "replies": [
           {
@@ -25,10 +31,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "We walked all the way here for the crimson tree. Worth every bridge."
+              "en": "We walked all the way here for the crimson tree. Worth every bridge.",
+              "it": "Abbiamo camminato fin qui per l’albero cremisi. Valeva ogni ponte.",
+              "hy": "Մինչև այստեղ քայլեցինք բոսորագույն ծառի համար։ Արժեր ամեն կամուրջը։"
             },
             "react": {
-              "en": "Every bridge! Thank you. We will write that down, then write to you about it. Warmly."
+              "en": "Every bridge! Thank you. We will write that down, then write to you about it. Warmly.",
+              "it": "Ogni ponte! Grazie. Ce lo annotiamo, poi ve ne scriviamo. Calorosamente.",
+              "hy": "Ամեն կամուրջը՜։ Շնորհակալություն։ Կգրառենք, հետո ձեզ կգրենք այդ մասին։ Ջերմորեն։"
             }
           },
           {
@@ -39,10 +49,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "We got your last letter. It came by water taxi. A week late."
+              "en": "We got your last letter. It came by water taxi. A week late.",
+              "it": "Ricevuta la vostra lettera. In taxi acqueo. Con una settimana di ritardo.",
+              "hy": "Ձեր վերջին նամակը ստացանք։ Ջրային տաքսիով եկավ։ Մեկ շաբաթ ուշացումով։"
             },
             "react": {
-              "en": "The lagoon is a slow postman. Per Glissant, delay is relation. Per us, sorry."
+              "en": "The lagoon is a slow postman. Per Glissant, delay is relation. Per us, sorry.",
+              "it": "La laguna è un postino lento. Per Glissant, il ritardo è relazione. Per noi, scusate.",
+              "hy": "Ծովածոցը դանդաղ փոստատար է։ Ըստ Գլիսանի՝ ուշացումը հարաբերություն է։ Ըստ մեզ՝ ներեցեք։"
             }
           },
           {
@@ -53,10 +67,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "We didn’t come for you. We got lost."
+              "en": "We didn’t come for you. We got lost.",
+              "it": "Non siamo venuti per voi. Ci siamo persi.",
+              "hy": "Մենք ձեզ համար չենք եկել։ Մոլորվել ենք։"
             },
             "react": {
-              "en": "Lost is a correspondence too. With the city. You just didn’t read its reply."
+              "en": "Lost is a correspondence too. With the city. You just didn’t read its reply.",
+              "it": "Anche perdersi è corrispondenza. Con la città. Solo che non avete letto la risposta.",
+              "hy": "Մոլորվելն էլ է նամակագրություն։ Քաղաքի հետ։ Պարզապես նրա պատասխանը չկարդացիք։"
             }
           }
         ]
@@ -66,7 +84,9 @@
       "move": "flex",
       "even": {
         "they": {
-          "en": "Per Ingold, social life is one long correspondence. Our works don’t proclaim; they murmur. Shared breath, sustained encounter. And yours? Does plaster… reply?"
+          "en": "Per Ingold, social life is one long correspondence. Our works don’t proclaim; they murmur. Shared breath, sustained encounter. And yours? Does plaster… reply?",
+          "it": "Per Ingold, la vita sociale è un’unica lunga corrispondenza. Le nostre opere non proclamano; mormorano. Respiro condiviso, incontro prolungato. E il vostro gesso… risponde?",
+          "hy": "Ըստ Ինգոլդի՝ հասարակական կյանքը մեկ երկար նամակագրություն է։ Մեր գործերը չեն հռչակում, շշնջում են։ Ընդհանուր շունչ, տևական հանդիպում։ Իսկ ձեր գիպսը… պատասխանո՞ւմ է։"
         },
         "replies": [
           {
@@ -77,10 +97,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Plaster replies slowly. It takes the shape of whatever writes to it."
+              "en": "Plaster replies slowly. It takes the shape of whatever writes to it.",
+              "it": "Il gesso risponde piano. Prende la forma di chi gli scrive.",
+              "hy": "Գիպսը դանդաղ է պատասխանում։ Ընդունում է նրա ձևը, ով իրեն գրում է։"
             },
             "react": {
-              "en": "Takes the shape of what writes to it. Oh. That is nearly Ingold. We will cite you. Warmly."
+              "en": "Takes the shape of what writes to it. Oh. That is nearly Ingold. We will cite you. Warmly.",
+              "it": "Prende la forma di chi gli scrive. Oh. È quasi Ingold. Vi citeremo. Calorosamente.",
+              "hy": "Ընդունում է գրողի ձևը։ Օ՜։ Գրեթե Ինգոլդ է։ Կմեջբերենք ձեզ։ Ջերմորեն։"
             }
           },
           {
@@ -91,10 +115,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Ours doesn’t murmur. It bangs into doorframes. Loudly."
+              "en": "Ours doesn’t murmur. It bangs into doorframes. Loudly.",
+              "it": "Il nostro non mormora. Sbatte contro gli stipiti. Forte.",
+              "hy": "Մերը չի շշնջում։ Դռների շրջանակներին է խփվում։ Բարձր։"
             },
             "react": {
-              "en": "Banging is a correspondence. Not a polite one. We will reply in writing, gently."
+              "en": "Banging is a correspondence. Not a polite one. We will reply in writing, gently.",
+              "it": "Anche sbattere è corrispondenza. Non educata. Risponderemo per iscritto, con dolcezza.",
+              "hy": "Խփվելն էլ է նամակագրություն։ Ոչ քաղաքավարի։ Կպատասխանենք գրավոր՝ մեղմորեն։"
             }
           },
           {
@@ -104,20 +132,28 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "It replies to the students. Mostly with blisters."
+              "en": "It replies to the students. Mostly with blisters.",
+              "it": "Risponde agli studenti. Soprattutto con le vesciche.",
+              "hy": "Ուսանողներին է պատասխանում։ Հիմնականում՝ բշտիկներով։"
             },
             "react": {
-              "en": "Blisters as a reply. Yes. The body writes back. Per Ingold, again. He is always right there."
+              "en": "Blisters as a reply. Yes. The body writes back. Per Ingold, again. He is always right there.",
+              "it": "Le vesciche come risposta. Sì. Il corpo risponde. Per Ingold, di nuovo. È sempre lì.",
+              "hy": "Բշտիկը՝ որպես պատասխան։ Այո։ Մարմինն է ետ գրում։ Ըստ Ինգոլդի, նորից։ Նա միշտ այնտեղ է։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "A walk is surely a correspondence: bodies, city, work, co-becoming. As Glissant says… as Glissant… as somebody says, everything is relation. Yours in relation."
+          "en": "A walk is surely a correspondence: bodies, city, work, co-becoming. As Glissant says… as Glissant… as somebody says, everything is relation. Yours in relation.",
+          "it": "Una passeggiata è di certo corrispondenza: corpi, città, opera, co-divenire. Come dice Glissant… come Glissant… come dice qualcuno, tutto è relazione. Cordialmente, in relazione.",
+          "hy": "Զբոսանքն անշուշտ նամակագրություն է՝ մարմին, քաղաք, գործ, համա-դառնալ։ Ինչպես Գլիսանն է ասում… ինչպես Գլիսանը… ինչպես մեկն ասում է՝ ամեն ինչ հարաբերություն է։ Հարգանքով՝ հարաբերության մեջ։"
         },
         "tell": {
-          "en": "They have signed off mid-conversation, and are still standing there."
+          "en": "They have signed off mid-conversation, and are still standing there.",
+          "it": "Ha preso congedo a metà conversazione, ma è ancora lì.",
+          "hy": "Զրույցի կեսին հրաժեշտ տվեց, բայց դեռ կանգնած է։"
         },
         "replies": [
           {
@@ -128,10 +164,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "A collector told us your crimson tree is the best painting north of the Rialto."
+              "en": "A collector told us your crimson tree is the best painting north of the Rialto.",
+              "it": "Un collezionista dice che il vostro albero cremisi è il miglior quadro a nord di Rialto.",
+              "hy": "Մի կոլեկցիոներ ասաց, որ ձեր բոսորագույն ծառը Ռիալտոյից հյուսիս լավագույն նկարն է։"
             },
             "react": {
-              "en": "North of the Rialto! A generous postcode. Which collector? We should like to write to them."
+              "en": "North of the Rialto! A generous postcode. Which collector? We should like to write to them.",
+              "it": "A nord di Rialto! Un codice postale generoso. Quale collezionista? Vorremmo scrivergli.",
+              "hy": "Ռիալտոյից հյուսի՜ս։ Առատաձեռն փոստային ինդեքս։ Ո՞ր կոլեկցիոները։ Կուզենայինք նամակ գրել։"
             }
           },
           {
@@ -141,10 +181,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Received."
+              "en": "Received.",
+              "it": "Ricevuto.",
+              "hy": "Ստացված է։"
             },
             "react": {
-              "en": "Received! Thank you. Short. Very short. We may need a longer reply. In time."
+              "en": "Received! Thank you. Short. Very short. We may need a longer reply. In time.",
+              "it": "Ricevuto! Grazie. Breve. Brevissimo. Forse servirà una risposta più lunga. Col tempo.",
+              "hy": "Ստացվա՜ծ է։ Շնորհակալություն։ Կարճ։ Շատ կարճ։ Գուցե ավելի երկար պատասխան պետք լինի։ Ժամանակին։"
             }
           },
           {
@@ -155,10 +199,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "It’s wonderful how much Glissant one room can hold."
+              "en": "It’s wonderful how much Glissant one room can hold.",
+              "it": "È splendido quanto Glissant possa contenere una sala sola.",
+              "hy": "Հիասքանչ է, թե որքան Գլիսան կարող է տեղավորել մեկ սրահը։"
             },
             "react": {
-              "en": "Glissant holds rooms. That is the point of Glissant. And of rooms, frankly."
+              "en": "Glissant holds rooms. That is the point of Glissant. And of rooms, frankly.",
+              "it": "Glissant contiene le sale. È il senso di Glissant. E delle sale, francamente.",
+              "hy": "Գլիսանն է սրահներ տեղավորում։ Դա է Գլիսանի իմաստը։ Եվ սրահների, անկեղծ ասած։"
             }
           },
           {
@@ -169,17 +217,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You said “yours in relation” and you’re still here."
+              "en": "You said “yours in relation” and you’re still here.",
+              "it": "Avete detto «cordialmente, in relazione» e siete ancora qui.",
+              "hy": "Ասացիք «հարգանքով՝ հարաբերության մեջ» ու դեռ այստեղ եք։"
             },
             "react": {
-              "en": "One signs off; one stays. That is relation. It is not an ending. It is a postscript."
+              "en": "One signs off; one stays. That is relation. It is not an ending. It is a postscript.",
+              "it": "Ci si congeda; si resta. Questa è relazione. Non è una fine. È un poscritto.",
+              "hy": "Հրաժեշտ ես տալիս, մնում ես։ Դա է հարաբերությունը։ Վերջ չէ։ Հետգրություն է։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "You see? A gathering, a murmur, a relation. Everyone so attentive. And there, plaster on a little walk. So direct. Like a postcard. One line. No reply needed."
+          "en": "You see? A gathering, a murmur, a relation. Everyone so attentive. And there, plaster on a little walk. So direct. Like a postcard. One line. No reply needed.",
+          "it": "Visto? Un incontro, un mormorio, una relazione. Tutti così attenti. E là, gesso a passeggio. Così diretto. Come una cartolina. Una riga. Nessuna risposta richiesta.",
+          "hy": "Տեսա՞ք։ Հավաք, շշուկ, հարաբերություն։ Բոլորն այնքան ուշադիր։ Իսկ այնտեղ՝ զբոսնող գիպս։ Այնքան ուղիղ։ Բացիկի պես։ Մեկ տող։ Պատասխան պետք չէ։"
         },
         "replies": [
           {
@@ -189,10 +243,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "It is a postcard. We send one a week. Nobody ever writes back."
+              "en": "It is a postcard. We send one a week. Nobody ever writes back.",
+              "it": "È una cartolina. Ne mandiamo una a settimana. Nessuno risponde mai.",
+              "hy": "Բացիկ է։ Շաբաթը մեկ ենք ուղարկում։ Ոչ ոք երբեք չի պատասխանում։"
             },
             "react": {
-              "en": "Nobody writes back. Oh. We know the feeling. We will write back. Today. In triplicate."
+              "en": "Nobody writes back. Oh. We know the feeling. We will write back. Today. In triplicate.",
+              "it": "Nessuno risponde. Oh. Conosciamo la sensazione. Risponderemo noi. Oggi. In triplice copia.",
+              "hy": "Ոչ ոք չի պատասխանում։ Օ՜։ Ծանոթ զգացում է։ Մենք կպատասխանենք։ Այսօր։ Երեք օրինակով։"
             }
           },
           {
@@ -203,10 +261,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "A postcard people follow for three kilometres. Nobody follows a letter."
+              "en": "A postcard people follow for three kilometres. Nobody follows a letter.",
+              "it": "Una cartolina che la gente segue per tre chilometri. Nessuno segue una lettera.",
+              "hy": "Բացիկ, որի հետևից երեք կիլոմետր են գնում։ Նամակի հետևից ոչ ոք չի գնում։"
             },
             "react": {
-              "en": "Letters follow people. That’s their gift. They find you. Eventually. By water taxi."
+              "en": "Letters follow people. That’s their gift. They find you. Eventually. By water taxi.",
+              "it": "Le lettere seguono le persone. È il loro dono. Ti trovano. Prima o poi. In taxi acqueo.",
+              "hy": "Նամակներն են մարդկանց հետևից գնում։ Դա է նրանց շնորհը։ Գտնում են քեզ։ Վաղ թե ուշ։ Ջրային տաքսիով։"
             }
           },
           {
@@ -217,10 +279,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Two theorists in the wall text. Did either of them get a vote on the hang?"
+              "en": "Two theorists in the wall text. Did either of them get a vote on the hang?",
+              "it": "Due teorici nel testo in sala. Qualcuno dei due ha votato sull’allestimento?",
+              "hy": "Երկու տեսաբան՝ պատի տեքստում։ Նրանցից մեկը կախելու հարցում քվեարկե՞լ է։"
             },
             "react": {
-              "en": "Per Glissant, everything had a vote. Per Ingold, the vote was a correspondence. Per us, the tree won."
+              "en": "Per Glissant, everything had a vote. Per Ingold, the vote was a correspondence. Per us, the tree won.",
+              "it": "Per Glissant votava tutto. Per Ingold, il voto era corrispondenza. Per noi, ha vinto l’albero.",
+              "hy": "Ըստ Գլիսանի՝ ամեն ինչ էր քվեարկում։ Ըստ Ինգոլդի՝ քվեն նամակագրություն էր։ Ըստ մեզ՝ ծառը հաղթեց։"
             }
           }
         ]
@@ -230,7 +296,9 @@
       "move": "jab",
       "even": {
         "they": {
-          "en": "We adore a walk. Bodies, city, relation. But a walk proclaims. It arrives with a flag. Our works murmur. Have you ever tried… murmuring?"
+          "en": "We adore a walk. Bodies, city, relation. But a walk proclaims. It arrives with a flag. Our works murmur. Have you ever tried… murmuring?",
+          "it": "Adoriamo le passeggiate. Corpi, città, relazione. Ma una passeggiata proclama. Arriva con una bandiera. Le nostre opere mormorano. Avete mai provato a… mormorare?",
+          "hy": "Զբոսանքը պաշտում ենք։ Մարմիններ, քաղաք, հարաբերություն։ Բայց զբոսանքը հռչակում է։ Գալիս է դրոշով։ Մեր գործերը շշնջում են։ Երբևէ փորձե՞լ եք… շշնջալ։"
         },
         "replies": [
           {
@@ -240,10 +308,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Your room murmured so well we forgot the canal was right outside the window."
+              "en": "Your room murmured so well we forgot the canal was right outside the window.",
+              "it": "La vostra sala mormorava così bene che ci siamo scordati del canale fuori dalla finestra.",
+              "hy": "Ձեր սրահն այնքան լավ էր շշնջում, որ մոռացանք՝ պատուհանից դուրս ջրանցք կա։"
             },
             "react": {
-              "en": "The canal murmurs too. That is the venue. It amplifies. We are so glad you heard both."
+              "en": "The canal murmurs too. That is the venue. It amplifies. We are so glad you heard both.",
+              "it": "Anche il canale mormora. È la sede. Amplifica. Siamo felici che li abbiate sentiti entrambi.",
+              "hy": "Ջրանցքն էլ է շշնջում։ Դա է վայրը։ Ուժեղացնում է։ Ուրախ ենք, որ երկուսն էլ լսեցիք։"
             }
           },
           {
@@ -254,10 +326,14 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Murmuring is lovely, if anyone can hear it from the Giardini."
+              "en": "Murmuring is lovely, if anyone can hear it from the Giardini.",
+              "it": "Il mormorio è bello, se dai Giardini qualcuno lo sente.",
+              "hy": "Շշուկը գեղեցիկ է, եթե Ջարդինիից որևէ մեկը լսի։"
             },
             "react": {
-              "en": "Few hear it. Those who do, stay. A murmur is a choice. We chose it. Mostly."
+              "en": "Few hear it. Those who do, stay. A murmur is a choice. We chose it. Mostly.",
+              "it": "Lo sentono in pochi. Chi lo sente, resta. Il mormorio è una scelta. La nostra. Più o meno.",
+              "hy": "Քչերն են լսում։ Ով լսում է, մնում է։ Շշուկը ընտրություն է։ Մենք ընտրեցինք։ Մոտավորապես։"
             }
           },
           {
@@ -267,20 +343,28 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "We tried. The Cross wouldn’t."
+              "en": "We tried. The Cross wouldn’t.",
+              "it": "Ci abbiamo provato. La Croce no.",
+              "hy": "Փորձեցինք։ Խաչը չուզեց։"
             },
             "react": {
-              "en": "The Cross is a proclamation. We forgive it. It was raised that way."
+              "en": "The Cross is a proclamation. We forgive it. It was raised that way.",
+              "it": "La Croce è un proclama. La perdoniamo. È stata cresciuta così.",
+              "hy": "Խաչը հռչակագիր է։ Ներում ենք։ Այդպես է դաստիարակվել։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "A ninth Biennale. Nine! And the big reviews… did not quite arrive. They may be in the post. We wrote to them. Warmly. We are awaiting their reply."
+          "en": "A ninth Biennale. Nine! And the big reviews… did not quite arrive. They may be in the post. We wrote to them. Warmly. We are awaiting their reply.",
+          "it": "Nona Biennale. Nove! E le grandi recensioni… non sono proprio arrivate. Forse sono in posta. Abbiamo scritto. Calorosamente. Attendiamo risposta.",
+          "hy": "Իններորդ Բիենալե։ Ի՜նը։ Իսկ մեծ գրախոսականները… այդպես էլ չհասան։ Գուցե փոստում են։ Գրեցինք նրանց։ Ջերմորեն։ Սպասում ենք պատասխանի։"
         },
         "tell": {
-          "en": "They have begun drafting the review themselves, aloud, in the second person."
+          "en": "They have begun drafting the review themselves, aloud, in the second person.",
+          "it": "Ha cominciato a scriversi la recensione da sé, ad alta voce, in seconda persona.",
+          "hy": "Սկսել է ինքն իր գրախոսականը գրել՝ բարձրաձայն, երկրորդ դեմքով։"
         },
         "replies": [
           {
@@ -291,10 +375,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Nine Biennales is a correspondence with Venice. Reviews are just the envelopes."
+              "en": "Nine Biennales is a correspondence with Venice. Reviews are just the envelopes.",
+              "it": "Nove Biennali sono una corrispondenza con Venezia. Le recensioni sono solo le buste.",
+              "hy": "Ինը Բիենալեն նամակագրություն է Վենետիկի հետ։ Գրախոսականները պարզապես ծրարներն են։"
             },
             "react": {
-              "en": "Envelopes. Oh. Yes. The content was always the relation. We will frame the envelopes."
+              "en": "Envelopes. Oh. Yes. The content was always the relation. We will frame the envelopes.",
+              "it": "Le buste. Oh. Sì. Il contenuto è sempre stato la relazione. Incorniceremo le buste.",
+              "hy": "Ծրարներ։ Օ՜։ Այո։ Բովանդակությունը միշտ հարաբերությունն էր։ Ծրարները կշրջանակենք։"
             }
           },
           {
@@ -304,10 +392,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Nine! What’s changed since the first? Our students want to know how a pavilion grows."
+              "en": "Nine! What’s changed since the first? Our students want to know how a pavilion grows.",
+              "it": "Nove! Cos’è cambiato dalla prima? I nostri studenti vogliono sapere come cresce un padiglione.",
+              "hy": "Ի՜նը։ Ի՞նչ է փոխվել առաջինից ի վեր։ Ուսանողներն ուզում են իմանալ, թե ինչպես է տաղավարն աճում։"
             },
             "react": {
-              "en": "More theory. Fewer walls. Every year, a better window. Per Ingold, growth is a line. Ours bends."
+              "en": "More theory. Fewer walls. Every year, a better window. Per Ingold, growth is a line. Ours bends.",
+              "it": "Più teoria. Meno pareti. Ogni anno una finestra migliore. Per Ingold la crescita è una linea. La nostra curva.",
+              "hy": "Ավելի շատ տեսություն։ Ավելի քիչ պատ։ Ամեն տարի՝ ավելի լավ պատուհան։ Ըստ Ինգոլդի՝ աճը գիծ է։ Մերը թեքվում է։"
             }
           },
           {
@@ -317,10 +409,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "We’re not reviewed either. We’re not even in a building."
+              "en": "We’re not reviewed either. We’re not even in a building.",
+              "it": "Neanche noi abbiamo recensioni. Non siamo nemmeno in un edificio.",
+              "hy": "Մեզ էլ չեն գրախոսում։ Մենք նույնիսկ շենքում չենք։"
             },
             "react": {
-              "en": "Then we shall write to you. Someone must. We’ll begin: “Dear walk, in relation…”"
+              "en": "Then we shall write to you. Someone must. We’ll begin: “Dear walk, in relation…”",
+              "it": "Allora vi scriveremo noi. Qualcuno deve. Cominciamo: «Cara passeggiata, in relazione…»",
+              "hy": "Ուրեմն մենք ձեզ կգրենք։ Ինչ-որ մեկը պետք է գրի։ Սկսում ենք՝ «Սիրելի զբոսանք, հարաբերության մեջ…»։"
             }
           },
           {
@@ -331,17 +427,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You’re writing your own review, out loud, in the second person."
+              "en": "You’re writing your own review, out loud, in the second person.",
+              "it": "Vi state scrivendo la recensione da soli, ad alta voce, in seconda persona.",
+              "hy": "Ինքներդ ձեր գրախոսականն եք գրում՝ բարձրաձայն, երկրորդ դեմքով։"
             },
             "react": {
-              "en": "“You murmur. You correspond. You…” Yes. Somebody had to. We signed it “a friend”."
+              "en": "“You murmur. You correspond. You…” Yes. Somebody had to. We signed it “a friend”.",
+              "it": "«Tu mormori. Tu corrispondi. Tu…» Sì. Qualcuno doveva farlo. Firmato «da chi vi vuole bene».",
+              "hy": "«Դու շշնջում ես։ Դու նամակագրում ես։ Դու…»։ Այո։ Ինչ-որ մեկը պետք է աներ։ Ստորագրեցինք՝ «մի ընկեր»։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "You see? Everyone listening. A walk is lovely. A walk is how a letter reaches the post box. Then it waits. Then it is read. Then… correspondence."
+          "en": "You see? Everyone listening. A walk is lovely. A walk is how a letter reaches the post box. Then it waits. Then it is read. Then… correspondence.",
+          "it": "Visto? Ascoltano tutti. Una passeggiata è bella. È il modo in cui una lettera arriva alla buca. Poi aspetta. Poi viene letta. Poi… corrispondenza.",
+          "hy": "Տեսա՞ք։ Բոլորը լսում են։ Զբոսանքը սիրուն է։ Զբոսանքով է նամակը հասնում փոստարկղին։ Հետո սպասում է։ Հետո կարդում են։ Հետո… նամակագրություն։"
         },
         "replies": [
           {
@@ -352,10 +454,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "We got your last letter. The students read it aloud on a bridge. A gondolier applauded."
+              "en": "We got your last letter. The students read it aloud on a bridge. A gondolier applauded.",
+              "it": "Ricevuta la vostra lettera. Gli studenti l’hanno letta su un ponte. Un gondoliere ha applaudito.",
+              "hy": "Ձեր վերջին նամակը ստացանք։ Ուսանողները բարձրաձայն կարդացին կամրջին։ Մի գոնդոլավար ծափահարեց։"
             },
             "react": {
-              "en": "A gondolier! Our first review from the water. We shall cite them. Glissant would."
+              "en": "A gondolier! Our first review from the water. We shall cite them. Glissant would.",
+              "it": "Un gondoliere! La nostra prima recensione dall’acqua. Lo citeremo. Glissant lo farebbe.",
+              "hy": "Գոնդոլավա՜ր։ Մեր առաջին գրախոսականը ջրից։ Կմեջբերենք։ Գլիսանը կմեջբերեր։"
             }
           },
           {
@@ -366,10 +472,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Walk, wait, read. A three-week turnaround. Very relational."
+              "en": "Walk, wait, read. A three-week turnaround. Very relational.",
+              "it": "Cammina, aspetta, leggi. Tre settimane di attesa. Molto relazionale.",
+              "hy": "Քայլել, սպասել, կարդալ։ Երեք շաբաթ։ Շատ հարաբերական։"
             },
             "react": {
-              "en": "Three weeks is fast, for relation. Some of ours take a whole Biennale. Some take two."
+              "en": "Three weeks is fast, for relation. Some of ours take a whole Biennale. Some take two.",
+              "it": "Tre settimane è veloce, per la relazione. Certe nostre ci mettono una Biennale. Certe due.",
+              "hy": "Երեք շաբաթն արագ է հարաբերության համար։ Մերոնցից ոմանց մի ամբողջ Բիենալե է պետք։ Ոմանց՝ երկու։"
             }
           },
           {
@@ -379,10 +489,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "We’d write, but we can never find a post box in Venice."
+              "en": "We’d write, but we can never find a post box in Venice.",
+              "it": "Vi scriveremmo, ma a Venezia non troviamo mai una buca delle lettere.",
+              "hy": "Կգրեինք, բայց Վենետիկում երբեք փոստարկղ չենք գտնում։"
             },
             "react": {
-              "en": "Venice hides its post boxes. Like its pavilions. Some of us are very well hidden."
+              "en": "Venice hides its post boxes. Like its pavilions. Some of us are very well hidden.",
+              "it": "Venezia nasconde le buche. Come i padiglioni. Alcuni di noi sono nascostissimi.",
+              "hy": "Վենետիկը թաքցնում է փոստարկղերը։ Տաղավարների պես։ Մերոնցից ոմանք շատ լավ են թաքնված։"
             }
           }
         ]
@@ -392,7 +506,9 @@
       "move": "fish",
       "even": {
         "they": {
-          "en": "We hope to correspond onwards: another city, another reading, one proper review. You walk everywhere. Whom do you write to? Whom should we write to?"
+          "en": "We hope to correspond onwards: another city, another reading, one proper review. You walk everywhere. Whom do you write to? Whom should we write to?",
+          "it": "Speriamo di continuare a corrispondere: un’altra città, un’altra lettura, una vera recensione. Voi camminate ovunque. A chi scrivete? A chi dovremmo scrivere?",
+          "hy": "Հուսով ենք շարունակել նամակագրությունը՝ մեկ այլ քաղաք, մեկ այլ ընթերցում, մեկ իսկական գրախոսական։ Դուք ամենուր քայլում եք։ Ո՞ւմ եք գրում։ Ո՞ւմ գրենք։"
         },
         "replies": [
           {
@@ -403,10 +519,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "A critic from London asked about your crimson tree at dinner. They promised to walk up."
+              "en": "A critic from London asked about your crimson tree at dinner. They promised to walk up.",
+              "it": "Un critico di Londra ha chiesto del vostro albero cremisi a cena. Ha promesso di salire fin qui.",
+              "hy": "Լոնդոնցի մի քննադատ ընթրիքին ձեր բոսորագույն ծառի մասին էր հարցնում։ Խոստացավ քայլել մինչև այստեղ։"
             },
             "react": {
-              "en": "Promised! In writing? No matter. We’ll write first. We always write first."
+              "en": "Promised! In writing? No matter. We’ll write first. We always write first.",
+              "it": "Promesso! Per iscritto? Non importa. Scriveremo prima noi. Scriviamo sempre prima noi.",
+              "hy": "Խոստացա՜վ։ Գրավո՞ր։ Կարևոր չէ։ Մենք առաջինը կգրենք։ Միշտ առաջինն ենք գրում։"
             }
           },
           {
@@ -417,10 +537,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Mostly the vaporetto company. About the Cross. They haven’t replied."
+              "en": "Mostly the vaporetto company. About the Cross. They haven’t replied.",
+              "it": "Soprattutto all’ACTV. Per la Croce. Non hanno risposto.",
+              "hy": "Հիմնականում՝ վապորետտոյի ընկերությանը։ Խաչի մասին։ Չեն պատասխանել։"
             },
             "react": {
-              "en": "Nobody replies to a Cross. It is a monologue. Try a letter."
+              "en": "Nobody replies to a Cross. It is a monologue. Try a letter.",
+              "it": "Nessuno risponde a una Croce. È un monologo. Provate con una lettera.",
+              "hy": "Խաչին ոչ ոք չի պատասխանում։ Մենախոսություն է։ Նամակ փորձեք։"
             }
           },
           {
@@ -431,20 +555,28 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Write to the big magazines. They love a pavilion they can find."
+              "en": "Write to the big magazines. They love a pavilion they can find.",
+              "it": "Scrivete alle grandi riviste. Adorano un padiglione che si riesce a trovare.",
+              "hy": "Գրեք մեծ ամսագրերին։ Նրանք սիրում են տաղավարներ, որոնք հնարավոր է գտնել։"
             },
             "react": {
-              "en": "We are findable. Cannaregio is findable. It is simply… for those who correspond."
+              "en": "We are findable. Cannaregio is findable. It is simply… for those who correspond.",
+              "it": "Siamo trovabili. Cannaregio è trovabile. È solo… per chi corrisponde.",
+              "hy": "Մեզ կարելի է գտնել։ Կաննարեջոն կարելի է գտնել։ Պարզապես… նամակագրողների համար է։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "Write to us. Please. From anywhere. We will reply, and reply to the reply. And you? When the walk is over, what remains? A letter? A postcard? A blister?"
+          "en": "Write to us. Please. From anywhere. We will reply, and reply to the reply. And you? When the walk is over, what remains? A letter? A postcard? A blister?",
+          "it": "Scriveteci. Vi prego. Da ovunque. Risponderemo, e risponderemo alla risposta. E voi? Finita la passeggiata, cosa resta? Una lettera? Una cartolina? Una vescica?",
+          "hy": "Գրեք մեզ։ Խնդրում ենք։ Որտեղից ուզեք։ Կպատասխանենք ու պատասխանին էլ կպատասխանենք։ Իսկ դո՞ւք։ Զբոսանքից հետո ի՞նչ է մնում։ Նամա՞կ։ Բացի՞կ։ Բշտի՞կ։"
         },
         "tell": {
-          "en": "They are now promising to follow up in writing on the follow-up."
+          "en": "They are now promising to follow up in writing on the follow-up.",
+          "it": "Ora promette di farsi risentire per iscritto sul farsi risentire.",
+          "hy": "Հիմա խոստանում է գրավոր պատասխանել պատասխանի մասին։"
         },
         "replies": [
           {
@@ -454,10 +586,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Any archive that takes your letters will need a new reading room. That’s real institutional change."
+              "en": "Any archive that takes your letters will need a new reading room. That’s real institutional change.",
+              "it": "L’archivio che prenderà le vostre lettere avrà bisogno di una nuova sala lettura. Questo sì che è cambiamento.",
+              "hy": "Ով ձեր նամակները վերցնի, նոր ընթերցասրահ է պետք ունենա։ Սա է իսկական ինստիտուցիոնալ փոփոխությունը։"
             },
             "react": {
-              "en": "A reading room, with a window on a canal, murmuring. Yes. That’s the dream. Yours in relation."
+              "en": "A reading room, with a window on a canal, murmuring. Yes. That’s the dream. Yours in relation.",
+              "it": "Una sala lettura, con una finestra sul canale che mormora. Sì. È il sogno. Cordialmente, in relazione.",
+              "hy": "Ընթերցասրահ՝ ջրանցքին նայող պատուհանով, որ շշնջում է։ Այո։ Դա է երազանքը։ Հարգանքով՝ հարաբերության մեջ։"
             }
           },
           {
@@ -467,10 +603,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "A few units in people’s kitchens. A lot of photos. And a blister each."
+              "en": "A few units in people’s kitchens. A lot of photos. And a blister each.",
+              "it": "Qualche elemento nelle cucine della gente. Un sacco di foto. E una vescica a testa.",
+              "hy": "Մի քանի միավոր մարդկանց խոհանոցներում։ Շատ լուսանկարներ։ Եվ ամեն մեկին՝ մեկ բշտիկ։"
             },
             "react": {
-              "en": "A blister each. A correspondence with the body. We will write to each blister. Separately."
+              "en": "A blister each. A correspondence with the body. We will write to each blister. Separately.",
+              "it": "Una vescica a testa. Una corrispondenza col corpo. Scriveremo a ogni vescica. Separatamente.",
+              "hy": "Ամեն մեկին՝ մեկ բշտիկ։ Նամակագրություն մարմնի հետ։ Ամեն բշտիկին կգրենք։ Առանձին։"
             }
           },
           {
@@ -481,10 +621,14 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "A walk ends. That’s its manners. A correspondence never does. That’s its problem."
+              "en": "A walk ends. That’s its manners. A correspondence never does. That’s its problem.",
+              "it": "Una passeggiata finisce. È la sua educazione. Una corrispondenza mai. È il suo problema.",
+              "hy": "Զբոսանքն ավարտվում է։ Դա նրա քաղաքավարությունն է։ Նամակագրությունը՝ երբեք։ Դա նրա խնդիրն է։"
             },
             "react": {
-              "en": "Never ending is not a problem. It is a relation. You sound like our last critic. We wrote to them too."
+              "en": "Never ending is not a problem. It is a relation. You sound like our last critic. We wrote to them too.",
+              "it": "Non finire non è un problema. È una relazione. Parlate come il nostro ultimo critico. Abbiamo scritto anche a lui.",
+              "hy": "Չավարտվելը խնդիր չէ։ Հարաբերություն է։ Խոսում եք մեր վերջին քննադատի պես։ Նրան էլ ենք գրել։"
             }
           },
           {
@@ -495,17 +639,23 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "You’ll follow up on the follow-up?"
+              "en": "You’ll follow up on the follow-up?",
+              "it": "Vi farete risentire sul farvi risentire?",
+              "hy": "Պատասխանի մասին պատասխան կգրե՞ք։"
             },
             "react": {
-              "en": "In writing. With a postscript. And a postscript to the postscript. That is how one shows care."
+              "en": "In writing. With a postscript. And a postscript to the postscript. That is how one shows care.",
+              "it": "Per iscritto. Con un poscritto. E un poscritto al poscritto. È così che si mostra cura.",
+              "hy": "Գրավոր։ Հետգրությամբ։ Ու հետգրության հետգրությամբ։ Այդպես են հոգատարություն ցույց տալիս։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "People write to us about the crimson tree. People write to Guatemala about our doorbell. And people ask the walkers… where they’re going?"
+          "en": "People write to us about the crimson tree. People write to Guatemala about our doorbell. And people ask the walkers… where they’re going?",
+          "it": "Ci scrivono per l’albero cremisi. Scrivono al Guatemala per il nostro campanello. E a chi cammina chiedono… dove sta andando?",
+          "hy": "Մեզ գրում են բոսորագույն ծառի մասին։ Գվատեմալային գրում են մեր դռան զանգի մասին։ Իսկ քայլողներին հարցնում են… ո՞ւր են գնում։"
         },
         "replies": [
           {
@@ -515,10 +665,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Where the Mendicanti is, mostly. We point and say: keep going, it’s worth it."
+              "en": "Where the Mendicanti is, mostly. We point and say: keep going, it’s worth it.",
+              "it": "Soprattutto dove sono i Mendicanti. Indichiamo e diciamo: avanti, ne vale la pena.",
+              "hy": "Հիմնականում՝ որտե՞ղ է Մենդիկանտին։ Ցույց ենք տալիս ու ասում՝ շարունակեք, արժե։"
             },
             "react": {
-              "en": "Worth it! Thank you. You are our most generous signpost. We will write to your feet."
+              "en": "Worth it! Thank you. You are our most generous signpost. We will write to your feet.",
+              "it": "Ne vale la pena! Grazie. Siete il nostro cartello più generoso. Scriveremo ai vostri piedi.",
+              "hy": "Արժե՜։ Շնորհակալություն։ Դուք մեր ամենաառատաձեռն ցուցանակն եք։ Ձեր ոտքերին կգրենք։"
             }
           },
           {
@@ -529,10 +683,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "They ask if the walk is the work. We say: it’s the correspondence."
+              "en": "They ask if the walk is the work. We say: it’s the correspondence.",
+              "it": "Chiedono se la passeggiata è l’opera. Diciamo: è la corrispondenza.",
+              "hy": "Հարցնում են՝ զբոսա՞նքն է գործը։ Ասում ենք՝ նամակագրությունն է։"
             },
             "react": {
-              "en": "You took that. From us. From Ingold. It’s all right. Theft is a kind of relation."
+              "en": "You took that. From us. From Ingold. It’s all right. Theft is a kind of relation.",
+              "it": "Questa l’avete presa. Da noi. Da Ingold. Va bene. Anche il furto è una relazione.",
+              "hy": "Վերցրիք։ Մեզնից։ Ինգոլդից։ Ոչինչ։ Գողությունն էլ է հարաբերություն։"
             }
           },
           {
@@ -543,10 +701,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "They ask what a unit costs. Nobody asks what a letter costs."
+              "en": "They ask what a unit costs. Nobody asks what a letter costs.",
+              "it": "Chiedono quanto costa un elemento. Nessuno chiede quanto costa una lettera.",
+              "hy": "Հարցնում են՝ միավորն ինչ արժե։ Ոչ ոք չի հարցնում՝ նամակն ինչ արժե։"
             },
             "react": {
-              "en": "A stamp. That’s all. Correspondence is the cheapest art there is. And the slowest."
+              "en": "A stamp. That’s all. Correspondence is the cheapest art there is. And the slowest.",
+              "it": "Un francobollo. Tutto qui. La corrispondenza è l’arte più economica che ci sia. E la più lenta.",
+              "hy": "Մեկ նամականիշ։ Վերջ։ Նամակագրությունն ամենաէժան արվեստն է։ Եվ ամենադանդաղը։"
             }
           }
         ]
@@ -556,7 +718,9 @@
       "move": "provoke",
       "even": {
         "they": {
-          "en": "A question for our friends. Is an artwork an object, or a relation? We say relation. Your units are… very much objects. Heavy objects. Are they in relation?"
+          "en": "A question for our friends. Is an artwork an object, or a relation? We say relation. Your units are… very much objects. Heavy objects. Are they in relation?",
+          "it": "Una domanda agli amici. Un’opera è un oggetto o una relazione? Noi diciamo relazione. I vostri elementi sono… molto oggetti. Oggetti pesanti. Sono in relazione?",
+          "hy": "Մի հարց ընկերներին։ Արվեստի գործն առարկա՞ է, թե՞ հարաբերություն։ Մենք ասում ենք՝ հարաբերություն։ Ձեր միավորները… շատ առարկա են։ Ծանր առարկաներ։ Հարաբերության մե՞ջ են։"
         },
         "replies": [
           {
@@ -567,10 +731,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Only in relation. Alone in the studio, a unit is a doorstop."
+              "en": "Only in relation. Alone in the studio, a unit is a doorstop.",
+              "it": "Solo in relazione. Da solo in studio, un elemento è un fermaporta.",
+              "hy": "Միայն հարաբերության մեջ։ Արվեստանոցում մենակ միավորը դռան հենակ է։"
             },
             "react": {
-              "en": "A doorstop! In relation, a monument; alone, a doorstop. That is Glissant, roughly. Very roughly."
+              "en": "A doorstop! In relation, a monument; alone, a doorstop. That is Glissant, roughly. Very roughly.",
+              "it": "Un fermaporta! In relazione, monumento; da solo, fermaporta. È Glissant, più o meno. Molto più o meno.",
+              "hy": "Դռան հենա՜կ։ Հարաբերության մեջ՝ հուշարձան, մենակ՝ հենակ։ Մոտավորապես Գլիսան է։ Շատ մոտավորապես։"
             }
           },
           {
@@ -581,10 +749,14 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "They’re objects. You can drop one on your foot. Try that with a relation."
+              "en": "They’re objects. You can drop one on your foot. Try that with a relation.",
+              "it": "Sono oggetti. Ve ne può cadere uno su un piede. Provateci con una relazione.",
+              "hy": "Առարկաներ են։ Կարող է ոտքիդ ընկնել։ Փորձիր դա հարաբերության հետ։"
             },
             "react": {
-              "en": "One can drop a relation on one’s foot. We have. It still hurts. Thank you for asking."
+              "en": "One can drop a relation on one’s foot. We have. It still hurts. Thank you for asking.",
+              "it": "Una relazione può cadere su un piede. A noi è successo. Fa ancora male. Grazie di averlo chiesto.",
+              "hy": "Հարաբերությունն էլ կարող է ոտքիդ ընկնել։ Մեզ հետ եղել է։ Դեռ ցավում է։ Շնորհակալ ենք հարցի համար։"
             }
           },
           {
@@ -594,20 +766,28 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Our students came out of your show and wrote each other letters. On paper."
+              "en": "Our students came out of your show and wrote each other letters. On paper.",
+              "it": "I nostri studenti sono usciti dalla vostra mostra e si sono scritti lettere. Su carta.",
+              "hy": "Մեր ուսանողները ձեր ցուցահանդեսից դուրս եկան ու իրար նամակներ գրեցին։ Թղթի վրա։"
             },
             "react": {
-              "en": "On paper! Correspondence lives. We will reply to every one of them. Individually."
+              "en": "On paper! Correspondence lives. We will reply to every one of them. Individually.",
+              "it": "Su carta! La corrispondenza vive. Risponderemo a ognuno. Individualmente.",
+              "hy": "Թղթի վրա՜։ Նամակագրությունը կենդանի է։ Ամեն մեկին կպատասխանենք։ Անհատապես։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "Relation. Always relation. Per Glissant, per Ingold, per Baudelaire, a little: everything corresponds. The work is between. Your units are between… as Glissant… as…"
+          "en": "Relation. Always relation. Per Glissant, per Ingold, per Baudelaire, a little: everything corresponds. The work is between. Your units are between… as Glissant… as…",
+          "it": "Relazione. Sempre relazione. Per Glissant, per Ingold, per Baudelaire, un po’: tutto corrisponde. L’opera è nel tra. I vostri elementi sono tra… come Glissant… come…",
+          "hy": "Հարաբերություն։ Միշտ հարաբերություն։ Ըստ Գլիսանի, ըստ Ինգոլդի, մի քիչ էլ ըստ Բոդլերի՝ ամեն ինչ համապատասխանում է։ Գործն արանքում է։ Ձեր միավորները… ինչպես Գլիսանը… ինչպես…"
         },
         "tell": {
-          "en": "They reach for Glissant again, and come up with Baudelaire."
+          "en": "They reach for Glissant again, and come up with Baudelaire.",
+          "it": "Cerca di nuovo Glissant, e tira fuori Baudelaire.",
+          "hy": "Նորից ձեռքը մեկնում է Գլիսանին ու հանում Բոդլերին։"
         },
         "replies": [
           {
@@ -618,10 +798,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Honestly? The units are between the students and the city. We just hold the corners."
+              "en": "Honestly? The units are between the students and the city. We just hold the corners.",
+              "it": "Sinceramente? Gli elementi stanno tra gli studenti e la città. Noi teniamo gli angoli.",
+              "hy": "Ուզո՞ւմ եք անկեղծ։ Միավորները ուսանողների ու քաղաքի արանքում են։ Մենք միայն անկյուններն ենք բռնում։"
             },
             "react": {
-              "en": "Holding the corners. Oh. The most honest relation we’ve heard all season. Yours in… yes."
+              "en": "Holding the corners. Oh. The most honest relation we’ve heard all season. Yours in… yes.",
+              "it": "Tenere gli angoli. Oh. La relazione più onesta sentita in tutta la stagione. Cordialmente, in… sì.",
+              "hy": "Անկյունները բռնել։ Օ՜։ Ամբողջ սեզոնի ամենաազնիվ հարաբերությունը։ Հարգանքով՝ … այո։"
             }
           },
           {
@@ -631,10 +815,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "A collector asked us whether the crimson tree is in relation with their living room."
+              "en": "A collector asked us whether the crimson tree is in relation with their living room.",
+              "it": "Un collezionista ci ha chiesto se l’albero cremisi è in relazione col suo salotto.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ բոսորագույն ծառը իր հյուրասենյակի հետ հարաբերության մե՞ջ է։"
             },
             "react": {
-              "en": "Everything is in relation. Even a living room. Especially a living room. Which collector?"
+              "en": "Everything is in relation. Even a living room. Especially a living room. Which collector?",
+              "it": "Tutto è in relazione. Anche un salotto. Soprattutto un salotto. Quale collezionista?",
+              "hy": "Ամեն ինչ հարաբերության մեջ է։ Հյուրասենյակն էլ։ Հատկապես հյուրասենյակը։ Ո՞ր կոլեկցիոները։"
             }
           },
           {
@@ -645,10 +833,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Baudelaire too? You’ll need a bigger building. Or a smaller bibliography."
+              "en": "Baudelaire too? You’ll need a bigger building. Or a smaller bibliography.",
+              "it": "Anche Baudelaire? Vi servirà un edificio più grande. O una bibliografia più piccola.",
+              "hy": "Բոդլե՞րն էլ։ Ավելի մեծ շենք պետք կգա։ Կամ ավելի փոքր մատենագիտություն։"
             },
             "react": {
-              "en": "We share the building with Guatemala. They keep the hearth; we keep the library. Very cosy."
+              "en": "We share the building with Guatemala. They keep the hearth; we keep the library. Very cosy.",
+              "it": "Dividiamo l’edificio col Guatemala. Loro tengono il focolare; noi la biblioteca. Molto intimo.",
+              "hy": "Շենքը Գվատեմալայի հետ ենք կիսում։ Նրանք օջախն են պահում, մենք՝ գրադարանը։ Շատ հարմարավետ է։"
             }
           },
           {
@@ -659,17 +851,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Three theorists in one sentence. Is the tree in there anywhere?"
+              "en": "Three theorists in one sentence. Is the tree in there anywhere?",
+              "it": "Tre teorici in una frase. L’albero c’è, da qualche parte?",
+              "hy": "Երեք տեսաբան մեկ նախադասության մեջ։ Ծառն այնտեղ ինչ-որ տեղ կա՞։"
             },
             "react": {
-              "en": "The tree… murmurs. Beneath the theorists. It is very patient. It is crimson."
+              "en": "The tree… murmurs. Beneath the theorists. It is very patient. It is crimson.",
+              "it": "L’albero… mormora. Sotto i teorici. È molto paziente. È cremisi.",
+              "hy": "Ծառը… շշնջում է։ Տեսաբանների տակ։ Շատ համբերատար է։ Բոսորագույն է։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "Let’s ask our friends. Who here has written a letter this year? On paper? Hands. Ah, lovely. And who followed a walk today? Ah. A postcard. Sweet."
+          "en": "Let’s ask our friends. Who here has written a letter this year? On paper? Hands. Ah, lovely. And who followed a walk today? Ah. A postcard. Sweet.",
+          "it": "Chiediamolo agli amici. Chi ha scritto una lettera quest’anno? Su carta? Mani. Ah, che bello. E chi oggi ha seguito una passeggiata? Ah. Una cartolina. Teneri.",
+          "hy": "Հարցնենք ընկերներին։ Ո՞վ է այս տարի նամակ գրել։ Թղթի վրա՞։ Ձեռքերը։ Ա՜խ, սիրուն է։ Իսկ ո՞վ այսօր զբոսանքի հետևից գնաց։ Ա՜։ Բացիկ։ Քնքուշ է։"
         },
         "replies": [
           {
@@ -680,10 +878,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Lovely. And who has read the whole wall text? Both theorists?"
+              "en": "Lovely. And who has read the whole wall text? Both theorists?",
+              "it": "Bello. E chi ha letto tutto il testo in sala? Tutti e due i teorici?",
+              "hy": "Սիրուն է։ Իսկ ո՞վ է ամբողջ պատի տեքստը կարդացել։ Երկու տեսաբանին էլ։"
             },
             "react": {
-              "en": "Some. One. The guard, twice. It is a long wall. It is a long correspondence."
+              "en": "Some. One. The guard, twice. It is a long wall. It is a long correspondence.",
+              "it": "Alcuni. Uno. Il custode, due volte. È una parete lunga. È una lunga corrispondenza.",
+              "hy": "Ոմանք։ Մեկը։ Հսկիչը՝ երկու անգամ։ Երկար պատ է։ Երկար նամակագրություն է։"
             }
           },
           {
@@ -694,10 +896,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Hands down, everyone. There’s a canal behind you and no railing."
+              "en": "Hands down, everyone. There’s a canal behind you and no railing.",
+              "it": "Giù le mani, tutti. Alle vostre spalle c’è un canale e nessuna ringhiera.",
+              "hy": "Ձեռքերն իջեցրեք, բոլորդ։ Ձեր ետևում ջրանցք է, ու բազրիք չկա։"
             },
             "react": {
-              "en": "Mind the canal! It is very relational. It takes everything. Phones especially."
+              "en": "Mind the canal! It is very relational. It takes everything. Phones especially.",
+              "it": "Attenti al canale! È molto relazionale. Si prende tutto. Soprattutto i telefoni.",
+              "hy": "Զգույշ՝ ջրանցքը։ Շատ հարաբերական է։ Ամեն ինչ վերցնում է։ Հատկապես հեռախոսները։"
             }
           },
           {
@@ -707,10 +913,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "A crowd that reads to the end is every curator’s dream. Ask the one by the window."
+              "en": "A crowd that reads to the end is every curator’s dream. Ask the one by the window.",
+              "it": "Un pubblico che legge fino in fondo: il sogno di ogni curatela. Chiedete lì, alla finestra.",
+              "hy": "Մինչև վերջ կարդացող ամբոխը ամեն համադրողի երազանքն է։ Հարցրեք պատուհանի մոտ կանգնածին։"
             },
             "react": {
-              "en": "The one by the window has watched boats for an hour. That is correspondence. Leave them be."
+              "en": "The one by the window has watched boats for an hour. That is correspondence. Leave them be.",
+              "it": "Lì alla finestra guardano le barche da un’ora. Questa è corrispondenza. Lasciateli stare.",
+              "hy": "Պատուհանի մոտինը մի ժամ է՝ նավակներին է նայում։ Դա նամակագրություն է։ Հանգիստ թողեք։"
             }
           }
         ]
@@ -720,7 +930,9 @@
       "move": "confide",
       "even": {
         "they": {
-          "en": "Between us. The doorbell is shared. The canal is right there. Our letters go mostly unanswered. And we have never been happier. What is the hardest part of yours?"
+          "en": "Between us. The doorbell is shared. The canal is right there. Our letters go mostly unanswered. And we have never been happier. What is the hardest part of yours?",
+          "it": "Tra noi. Il campanello è in comune. Il canale è lì. Le nostre lettere restano quasi tutte senza risposta. E non siamo mai stati così felici. Il vostro lato più duro?",
+          "hy": "Մեր մեջ ասած։ Դռան զանգը ընդհանուր է։ Ջրանցքը հենց այնտեղ է։ Մեր նամակները հիմնականում անպատասխան են մնում։ Ու երբեք այսքան երջանիկ չենք եղել։ Իսկ ձեր ամենադժվար մա՞սը։"
         },
         "replies": [
           {
@@ -731,10 +943,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Rain. Wet plaster writes back to everything it touches."
+              "en": "Rain. Wet plaster writes back to everything it touches.",
+              "it": "La pioggia. Il gesso bagnato risponde a tutto ciò che tocca.",
+              "hy": "Անձրևը։ Թաց գիպսը պատասխանում է ամեն ինչի, ինչին դիպչում է։"
             },
             "react": {
-              "en": "Writes back to everything! Oh. Plaster is a correspondent. We misjudged you. Warmly."
+              "en": "Writes back to everything! Oh. Plaster is a correspondent. We misjudged you. Warmly.",
+              "it": "Risponde a tutto! Oh. Il gesso è un corrispondente. Vi avevamo giudicato male. Calorosamente.",
+              "hy": "Ամեն ինչի՜ է պատասխանում։ Օ՜։ Գիպսը նամակագիր է։ Սխալ էինք դատել։ Ջերմորեն։"
             }
           },
           {
@@ -745,10 +961,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Going home to a studio that writes to nobody. It feels so unambitious."
+              "en": "Going home to a studio that writes to nobody. It feels so unambitious.",
+              "it": "Tornare in uno studio che non scrive a nessuno. Sembra così poco ambizioso.",
+              "hy": "Վերադառնալ արվեստանոց, որ ոչ ոքի չի գրում։ Այնքան անհավակնոտ է թվում։"
             },
             "react": {
-              "en": "Ha! Write to us. Today. We’ll reply by Thursday. By water taxi, the Thursday after."
+              "en": "Ha! Write to us. Today. We’ll reply by Thursday. By water taxi, the Thursday after.",
+              "it": "Ah! Scriveteci. Oggi. Risponderemo entro giovedì. In taxi acqueo, il giovedì dopo.",
+              "hy": "Հա՜։ Գրեք մեզ։ Այսօր։ Կպատասխանենք մինչև հինգշաբթի։ Ջրային տաքսիով՝ հաջորդ հինգշաբթի։"
             }
           },
           {
@@ -758,20 +978,28 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "There’s no hardest part. It’s art, not a pen pal."
+              "en": "There’s no hardest part. It’s art, not a pen pal.",
+              "it": "Non c’è un lato più duro. È arte, non un amico di penna.",
+              "hy": "Ամենադժվար մաս չկա։ Արվեստ է, ոչ թե գրչընկեր։"
             },
             "react": {
-              "en": "Every artist is a pen pal. Some just never write back. You, for example."
+              "en": "Every artist is a pen pal. Some just never write back. You, for example.",
+              "it": "Ogni artista è un amico di penna. Alcuni non rispondono mai. Voi, per esempio.",
+              "hy": "Ամեն արվեստագետ գրչընկեր է։ Ոմանք երբեք չեն պատասխանում։ Դուք, օրինակ։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "Off the record. The doorbell is shared. The canal is very close to the paintings. Our letters go mostly unanswered. And we have never been happier. Your turn?"
+          "en": "Off the record. The doorbell is shared. The canal is very close to the paintings. Our letters go mostly unanswered. And we have never been happier. Your turn?",
+          "it": "Fuori verbale. Il campanello è in comune. Il canale è vicinissimo ai quadri. Le lettere restano quasi tutte senza risposta. E non siamo mai stati così felici. A voi?",
+          "hy": "Մեր մեջ ասած։ Դռան զանգն ընդհանուր է։ Ջրանցքը նկարներին շատ մոտ է։ Նամակներն անպատասխան են մնում։ Ու երբեք այսքան երջանիկ չենք եղել։ Ձեր հերթն է։"
         },
         "tell": {
-          "en": "“Off the record,” they say, and promise to confirm it in writing."
+          "en": "“Off the record,” they say, and promise to confirm it in writing.",
+          "it": "«Fuori verbale», dice, e promette di confermarlo per iscritto.",
+          "hy": "«Մեր մեջ ասած»,— ասում է ու խոստանում գրավոր հաստատել։"
         },
         "replies": [
           {
@@ -782,10 +1010,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "The first corner of every walk. Nobody knows if the Cross will make it."
+              "en": "The first corner of every walk. Nobody knows if the Cross will make it.",
+              "it": "Il primo angolo di ogni passeggiata. Nessuno sa se la Croce ce la farà.",
+              "hy": "Ամեն զբոսանքի առաջին անկյունը։ Ոչ ոք չգիտի՝ Խաչը կանցնի՞։"
             },
             "react": {
-              "en": "The first corner. The first line of a letter. Always the hardest. Per everyone."
+              "en": "The first corner. The first line of a letter. Always the hardest. Per everyone.",
+              "it": "Il primo angolo. La prima riga di una lettera. Sempre la più difficile. Per tutti.",
+              "hy": "Առաջին անկյունը։ Նամակի առաջին տողը։ Միշտ ամենադժվարը։ Ըստ բոլորի։"
             }
           },
           {
@@ -795,10 +1027,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "The hardest part? We never get letters. We have no letterbox."
+              "en": "The hardest part? We never get letters. We have no letterbox.",
+              "it": "Il lato più duro? Non riceviamo mai lettere. Non abbiamo una buca.",
+              "hy": "Ամենադժվա՞րը։ Երբեք նամակ չենք ստանում։ Փոստարկղ չունենք։"
             },
             "react": {
-              "en": "No letterbox! We will send you one. By letter. It may take a while."
+              "en": "No letterbox! We will send you one. By letter. It may take a while.",
+              "it": "Niente buca! Ve ne manderemo una. Per lettera. Potrebbe volerci un po’.",
+              "hy": "Առանց փոստարկղի՜։ Կուղարկենք ձեզ։ Նամակով։ Մի քիչ կարող է ուշանալ։"
             }
           },
           {
@@ -809,10 +1045,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "We’ll never know what it’s like to wait nine Biennales for a reply. Must be serene."
+              "en": "We’ll never know what it’s like to wait nine Biennales for a reply. Must be serene.",
+              "it": "Non sapremo mai cosa vuol dire aspettare una risposta per nove Biennali. Dev’essere sereno.",
+              "hy": "Երբեք չենք իմանա, թե ինչ է ինը Բիենալե պատասխանի սպասելը։ Երևի խաղաղ է։"
             },
             "react": {
-              "en": "It IS serene. A murmur takes time. We are very patient. Very, very patient."
+              "en": "It IS serene. A murmur takes time. We are very patient. Very, very patient.",
+              "it": "È DAVVERO sereno. Un mormorio richiede tempo. Siamo molto pazienti. Molto, molto pazienti.",
+              "hy": "ԻՍԿԱՊԵՍ խաղաղ է։ Շշուկը ժամանակ է պահանջում։ Շատ համբերատար ենք։ Շատ-շատ։"
             }
           },
           {
@@ -823,17 +1063,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You’ll confirm “off the record” in writing?"
+              "en": "You’ll confirm “off the record” in writing?",
+              "it": "Confermerete il «fuori verbale» per iscritto?",
+              "hy": "«Մեր մեջ ասածը» գրավոր կհաստատե՞ք։"
             },
             "react": {
-              "en": "In triplicate. One for you, one for us, one for Glissant. He would want a copy."
+              "en": "In triplicate. One for you, one for us, one for Glissant. He would want a copy.",
+              "it": "In triplice copia. Una per voi, una per noi, una per Glissant. Ne vorrebbe una copia.",
+              "hy": "Երեք օրինակով։ Մեկը ձեզ, մեկը մեզ, մեկը Գլիսանին։ Նա օրինակ կուզեր։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "Since we are among friends: the doorbell is shared, the canal is close, and everyone is HERE, murmuring. And you, walkers, with your postcard? Isn’t it lonely?"
+          "en": "Since we are among friends: the doorbell is shared, the canal is close, and everyone is HERE, murmuring. And you, walkers, with your postcard? Isn’t it lonely?",
+          "it": "Visto che siamo tra amici: il campanello è in comune, il canale è vicino, e sono tutti QUI, a mormorare. E voi che camminate, con la vostra cartolina? Non vi sentite soli?",
+          "hy": "Քանի որ ընկերների մեջ ենք՝ զանգն ընդհանուր է, ջրանցքը մոտ է, ու բոլորն ԱՅՍՏԵՂ են՝ շշնջում են։ Իսկ դուք, քայլողներ, ձեր բացիկո՞վ։ Միայնակ չե՞ք։"
         },
         "replies": [
           {
@@ -844,10 +1090,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Never. On every bridge someone asks what we’re doing. We’ve answered about four hundred times."
+              "en": "Never. On every bridge someone asks what we’re doing. We’ve answered about four hundred times.",
+              "it": "Mai. Su ogni ponte qualcuno chiede cosa stiamo facendo. Avremo risposto quattrocento volte.",
+              "hy": "Երբեք։ Ամեն կամրջի վրա մեկը հարցնում է՝ ինչ ենք անում։ Մոտ չորս հարյուր անգամ ենք պատասխանել։"
             },
             "react": {
-              "en": "Four hundred replies! You are correspondents. Truly. We salute you. In writing. Later."
+              "en": "Four hundred replies! You are correspondents. Truly. We salute you. In writing. Later.",
+              "it": "Quattrocento risposte! Siete corrispondenti. Davvero. Vi salutiamo. Per iscritto. Più tardi.",
+              "hy": "Չորս հարյուր պատասխա՜ն։ Դուք նամակագիրներ եք։ Իրոք։ Ողջունում ենք ձեզ։ Գրավոր։ Հետո։"
             }
           },
           {
@@ -857,10 +1107,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Lonely? A collector walked the whole route with us yesterday. They asked about your tree."
+              "en": "Lonely? A collector walked the whole route with us yesterday. They asked about your tree.",
+              "it": "Soli? Ieri un collezionista ha fatto tutto il percorso con noi. Ha chiesto del vostro albero.",
+              "hy": "Միայնա՞կ։ Երեկ մի կոլեկցիոներ ամբողջ երթուղին մեզ հետ քայլեց։ Ձեր ծառի մասին էր հարցնում։"
             },
             "react": {
-              "en": "Our tree! Please give them our address. Tell them to write. Tell them we write back."
+              "en": "Our tree! Please give them our address. Tell them to write. Tell them we write back.",
+              "it": "Il nostro albero! Dategli il nostro indirizzo, vi prego. Che scriva. Ditegli che rispondiamo.",
+              "hy": "Մեր ծառը՜։ Խնդրում ենք, տվեք մեր հասցեն։ Թող գրի։ Ասեք, որ պատասխանում ենք։"
             }
           },
           {
@@ -871,10 +1125,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Lonely’s fine. Nobody has ever had to reply to us."
+              "en": "Lonely’s fine. Nobody has ever had to reply to us.",
+              "it": "La solitudine va bene. Nessuno ha mai dovuto risponderci.",
+              "hy": "Միայնակ լինելը լավ է։ Մեզ ոչ ոք պատասխանելու կարիք չի ունեցել։"
             },
             "react": {
-              "en": "That is… not the boast you think. Is it? We will reflect. We will write to you about it."
+              "en": "That is… not the boast you think. Is it? We will reflect. We will write to you about it.",
+              "it": "Questo… non è il vanto che credete. O sì? Rifletteremo. Ve ne scriveremo.",
+              "hy": "Դա… այն պարծանքը չէ, ինչ կարծում եք։ Թե՞ է։ Կմտածենք։ Կգրենք ձեզ այդ մասին։"
             }
           }
         ]
@@ -883,22 +1141,34 @@
   ],
   "end": {
     "both": {
-      "en": "The crowd follows the Cross and they follow the crowd. A letter for Aram, by hand: “Our curator. Tell them we wrote first.”"
+      "en": "The crowd follows the Cross and they follow the crowd. A letter for Aram, by hand: “Our curator. Tell them we wrote first.”",
+      "it": "La folla segue la Croce e Grenada segue la folla. Una lettera per Aram, scritta a mano: «La nostra curatela. Dite che abbiamo scritto prima noi.»",
+      "hy": "Ամբոխը հետևում է Խաչին, իսկ նա՝ ամբոխին։ Մի ձեռագիր նամակ Արամի համար՝ «Մեր համադրողը։ Ասեք, որ մենք առաջինը գրեցինք»։"
     },
     "friends": {
-      "en": "The crowd drifts back in to the crimson tree. They don’t. “Do write. We answer the same day. Well. That week.”"
+      "en": "The crowd drifts back in to the crimson tree. They don’t. “Do write. We answer the same day. Well. That week.”",
+      "it": "La folla rientra pian piano verso l’albero cremisi. Grenada no. «Scriveteci. Rispondiamo in giornata. Be’. In settimana.»",
+      "hy": "Ամբոխը կամաց վերադառնում է բոսորագույն ծառի մոտ։ Նա՝ ոչ։ «Գրեք։ Նույն օրը պատասխանում ենք։ Դե։ Նույն շաբաթը»։"
     },
     "room": {
-      "en": "The crowd is yours. Three days later a letter arrives, conceding warmly, in triplicate, with a postscript on Glissant."
+      "en": "The crowd is yours. Three days later a letter arrives, conceding warmly, in triplicate, with a postscript on Glissant.",
+      "it": "La folla è vostra. Tre giorni dopo arriva una lettera che vi dà ragione, calorosamente, in triplice copia, con un poscritto su Glissant.",
+      "hy": "Ամբոխը ձերն է։ Երեք օր անց նամակ է գալիս, որը ջերմորեն զիջում է՝ երեք օրինակով, Գլիսանի մասին հետգրությամբ։"
     },
     "cold": {
-      "en": "“Yours in relation,” they say, very coldly, and close the door. A strongly worded letter is already being drafted."
+      "en": "“Yours in relation,” they say, very coldly, and close the door. A strongly worded letter is already being drafted.",
+      "it": "«Cordialmente, in relazione», con voce gelida, e la porta si chiude. Una lettera molto risentita è già in bozza.",
+      "hy": "«Հարգանքով՝ հարաբերության մեջ»,— ասում է շատ սառը ու փակում դուռը։ Խիստ ձևակերպված նամակն արդեն գրվում է։"
     },
     "lost": {
-      "en": "A boat glides past the canal window. All twelve go in to see the crimson tree. The murmur wins; here, it usually does."
+      "en": "A boat glides past the canal window. All twelve go in to see the crimson tree. The murmur wins; here, it usually does.",
+      "it": "Una barca scivola davanti alla finestra sul canale. Tutti e dodici entrano a vedere l’albero cremisi. Vince il mormorio; qui, di solito, vince.",
+      "hy": "Մի նավակ սահում է ջրանցքի պատուհանի դիմացով։ Տասներկուսն էլ մտնում են բոսորագույն ծառը տեսնելու։ Շշուկը հաղթում է՝ այստեղ, սովորաբար։"
     },
     "draw": {
-      "en": "Guatemala answers the shared doorbell. Everyone turns. Nobody won; minutes will follow by post."
+      "en": "Guatemala answers the shared doorbell. Everyone turns. Nobody won; minutes will follow by post.",
+      "it": "Il Guatemala risponde al campanello in comune. Tutti si voltano. Non ha vinto nessuno; seguirà verbale per posta.",
+      "hy": "Գվատեմալան պատասխանում է ընդհանուր զանգին։ Բոլորը շրջվում են։ Ոչ ոք չհաղթեց՝ արձանագրությունը կուղարկվի փոստով։"
     }
   }
 }

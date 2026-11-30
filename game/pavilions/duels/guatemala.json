@@ -3,10 +3,14 @@
   "version": 2,
   "note": "The keepers of unseen hands (curators Stefania Pieralice and Elsie Wunderlich’s seven-artist show): warm, measured, a little solemn; dawn, stone, fire, hands; gives credit before taking it. Rattled, they pass every compliment on, go formal and recite the artist list. Jokes stay on crediting everyone, the hearth, the shared door with Grenada; never the women themselves, the civil war, pay-to-play or where artists come from.",
   "where": {
-    "en": "Outside the Guatemala Pavilion, by the door it shares with Grenada"
+    "en": "Outside the Guatemala Pavilion, by the door it shares with Grenada",
+    "it": "Davanti al Padiglione Guatemala, alla porta che condivide con Grenada",
+    "hy": "Գվատեմալայի տաղավարի դիմաց՝ Գրենադայի հետ ընդհանուր դռան մոտ"
   },
   "intro": {
-    "en": "the Guatemala Pavilion’s curators"
+    "en": "the Guatemala Pavilion’s curators",
+    "it": "chi cura il Padiglione Guatemala",
+    "hy": "Գվատեմալայի տաղավարի համադրողները"
   },
   "crowd": ["student","student","student","tourist","tourist","tourist","influencer","influencer","critic","critic","collector","curator"],
   "stages": [
@@ -14,7 +18,9 @@
       "move": "welcome",
       "even": {
         "they": {
-          "en": "Good morning. You’re up early. So are the people nobody sees; they started first. Come in. And who carried all this? We’d like to thank them."
+          "en": "Good morning. You’re up early. So are the people nobody sees; they started first. Come in. And who carried all this? We’d like to thank them.",
+          "it": "Buongiorno. Siete mattinieri. Come le persone che nessuno vede; loro hanno cominciato prima. Entrate. E chi ha portato tutto questo? Vorremmo ringraziarli.",
+          "hy": "Բարի լույս։ Շուտ եք արթնացել։ Ինչպես այն մարդիկ, որոնց ոչ ոք չի տեսնում՝ նրանք ավելի շուտ են սկսել։ Ներս եկեք։ Ո՞վ է այս ամենը տարել։ Ուզում ենք շնորհակալ լինել։"
         },
         "replies": [
           {
@@ -25,10 +31,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Every work in there stands on its own feet. We checked. Twice."
+              "en": "Every work in there stands on its own feet. We checked. Twice.",
+              "it": "Ogni opera là dentro si regge sulle sue gambe. Abbiamo controllato. Due volte.",
+              "hy": "Այնտեղ ամեն գործ իր ոտքերի վրա է կանգնած։ Ստուգել ենք։ Երկու անգամ։"
             },
             "react": {
-              "en": "Thank you. Not us. The artists. And whoever carried the plinths. They stand on theirs too."
+              "en": "Thank you. Not us. The artists. And whoever carried the plinths. They stand on theirs too.",
+              "it": "Grazie. Non a noi. Agli artisti. E a chi ha portato i plinti. Anche loro si reggono sulle loro.",
+              "hy": "Շնորհակալություն։ Ոչ թե մեզ՝ արվեստագետներին։ Եվ պատվանդանները տանողներին։ Նրանք էլ են իրենց ոտքերին կանգնած։"
             }
           },
           {
@@ -39,10 +49,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "The students carried it. Aram carried the coffee."
+              "en": "The students carried it. Aram carried the coffee.",
+              "it": "L’hanno portato gli studenti. Aram ha portato il caffè.",
+              "hy": "Ուսանողները տարան։ Արամը սուրճը տարավ։"
             },
             "react": {
-              "en": "Then thank you, students. And thank you, coffee. Someone grew it. Someone always grew it."
+              "en": "Then thank you, students. And thank you, coffee. Someone grew it. Someone always grew it.",
+              "it": "Allora grazie, studenti. E grazie, caffè. Qualcuno l’ha coltivato. Qualcuno lo coltiva sempre.",
+              "hy": "Ուրեմն շնորհակալ ենք, ուսանողներ։ Եվ քեզ, սուրճ։ Ինչ-որ մեկն է աճեցրել։ Միշտ ինչ-որ մեկն է աճեցնում։"
             }
           },
           {
@@ -53,10 +67,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Nobody carried it. It walked."
+              "en": "Nobody carried it. It walked.",
+              "it": "Nessuno. È venuto a piedi.",
+              "hy": "Ոչ ոք չի տարել։ Ինքն է քայլել։"
             },
             "react": {
-              "en": "Things don’t walk. Hands walk them. Whose hands? Let’s start there."
+              "en": "Things don’t walk. Hands walk them. Whose hands? Let’s start there.",
+              "it": "Le cose non camminano. Le fanno camminare le mani. Quali mani? Cominciamo da lì.",
+              "hy": "Իրերը չեն քայլում։ Ձեռքերն են քայլեցնում։ Ո՞ւմ ձեռքերը։ Դրանից սկսենք։"
             }
           }
         ]
@@ -66,7 +84,9 @@
       "move": "flex",
       "even": {
         "they": {
-          "en": "Inside, a comal, a grinding stone, a fingerprint on amber: the daily work nobody sees, at the centre of the room. And yours? Who is at the centre of yours?"
+          "en": "Inside, a comal, a grinding stone, a fingerprint on amber: the daily work nobody sees, at the centre of the room. And yours? Who is at the centre of yours?",
+          "it": "Dentro, un comal, una pietra per macinare, un’impronta sull’ambra: il lavoro quotidiano che nessuno vede, al centro della sala. E voi? Chi c’è al centro della vostra?",
+          "hy": "Ներսում՝ կոմալ, աղացքար, մատնահետք սաթի վրա՝ ամենօրյա աշխատանքը, որ ոչ ոք չի տեսնում, սրահի կենտրոնում։ Իսկ ձե՞րը։ Ո՞վ է ձեր կենտրոնում։"
         },
         "replies": [
           {
@@ -77,10 +97,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Nobody’s at the centre. The units go round the people. The centre is whoever’s carrying."
+              "en": "Nobody’s at the centre. The units go round the people. The centre is whoever’s carrying.",
+              "it": "Al centro non c’è nessuno. Gli elementi girano intorno alle persone. Il centro è chi sta portando.",
+              "hy": "Կենտրոնում ոչ ոք չկա։ Միավորները մարդկանց շուրջն են պտտվում։ Կենտրոնը նա է, ով տանում է։"
             },
             "react": {
-              "en": "Whoever is carrying. Yes. The centre moves. A hearth that walks. That is beautiful."
+              "en": "Whoever is carrying. Yes. The centre moves. A hearth that walks. That is beautiful.",
+              "it": "Chi sta portando. Sì. Il centro si sposta. Un focolare che cammina. È bellissimo.",
+              "hy": "Ով տանում է։ Այո։ Կենտրոնը շարժվում է։ Քայլող օջախ։ Գեղեցիկ է։"
             }
           },
           {
@@ -91,10 +115,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "A Cross, usually. It takes up most of the centre."
+              "en": "A Cross, usually. It takes up most of the centre.",
+              "it": "Una Croce, di solito. Occupa quasi tutto il centro.",
+              "hy": "Սովորաբար՝ Խաչը։ Կենտրոնի մեծ մասն է զբաղեցնում։"
             },
             "react": {
-              "en": "A Cross at the centre. Of course. And under it? Six students. Name them."
+              "en": "A Cross at the centre. Of course. And under it? Six students. Name them.",
+              "it": "Una Croce al centro. Certo. E sotto? Sei studenti. Diteci i nomi.",
+              "hy": "Խաչը՝ կենտրոնում։ Իհարկե։ Իսկ տա՞կը։ Վեց ուսանող։ Անունները տվեք։"
             }
           },
           {
@@ -104,20 +132,28 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "The students. They cast every unit. We just turn up for the photos."
+              "en": "The students. They cast every unit. We just turn up for the photos.",
+              "it": "Gli studenti. Gettano ogni elemento. Noi ci presentiamo per le foto.",
+              "hy": "Ուսանողները։ Ամեն միավոր նրանք են ձուլում։ Մենք միայն լուսանկարների համար ենք գալիս։"
             },
             "react": {
-              "en": "Turn up for the photos. Honest. Thank you, students. They should be in the photos."
+              "en": "Turn up for the photos. Honest. Thank you, students. They should be in the photos.",
+              "it": "Per le foto. Onesti. Grazie, studenti. Nelle foto dovrebbero esserci loro.",
+              "hy": "Լուսանկարների համար։ Ազնիվ է։ Շնորհակալություն, ուսանողներ։ Լուսանկարներում նրանք պետք է լինեն։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "A walk shows the work, not the working. Who mixed the plaster this morning? Who swept up? Who lifted first? Every one should be named. Every one."
+          "en": "A walk shows the work, not the working. Who mixed the plaster this morning? Who swept up? Who lifted first? Every one should be named. Every one.",
+          "it": "Una passeggiata mostra l’opera, non il lavoro. Chi ha impastato il gesso stamattina? Chi ha spazzato? Chi ha sollevato per primo? Vanno nominati tutti. Tutti.",
+          "hy": "Զբոսանքը ցույց է տալիս գործը, ոչ թե աշխատանքը։ Ո՞վ է այսօր առավոտյան գիպսը խառնել։ Ո՞վ է ավլել։ Ո՞վ է առաջինը բարձրացրել։ Ամեն մեկին պետք է անունով տալ։ Ամեն մեկին։"
         },
         "tell": {
-          "en": "They have begun reciting the pavilion’s artist list, quietly, in order."
+          "en": "They have begun reciting the pavilion’s artist list, quietly, in order.",
+          "it": "Hanno cominciato a recitare l’elenco degli artisti del padiglione, piano, in ordine.",
+          "hy": "Սկսել են թվարկել տաղավարի արվեստագետների անունները՝ կամացուկ, հերթով։"
         },
         "replies": [
           {
@@ -128,10 +164,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "A museum curator told us yours was the only room in Venice that thanked the cleaners."
+              "en": "A museum curator told us yours was the only room in Venice that thanked the cleaners.",
+              "it": "Chi cura un museo ci ha detto che la vostra è l’unica sala di Venezia che ringrazia chi fa le pulizie.",
+              "hy": "Թանգարանի մի համադրող ասաց, որ ձերը Վենետիկի միակ սրահն է, որ շնորհակալություն է հայտնում հավաքարարներին։"
             },
             "react": {
-              "en": "They noticed. Good. Which museum? We’d like to thank them too. And their cleaners."
+              "en": "They noticed. Good. Which museum? We’d like to thank them too. And their cleaners.",
+              "it": "Se n’è accorto qualcuno. Bene. Quale museo? Vorremmo ringraziare anche loro. E le loro pulizie.",
+              "hy": "Նկատել են։ Լավ է։ Ո՞ր թանգարանը։ Նրանց էլ ենք ուզում շնորհակալ լինել։ Ու նրանց հավաքարարներին։"
             }
           },
           {
@@ -141,10 +181,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Mixed: two students. Swept: nobody. Lifted first: whoever lost the argument."
+              "en": "Mixed: two students. Swept: nobody. Lifted first: whoever lost the argument.",
+              "it": "Impastato: due studenti. Spazzato: nessuno. Sollevato per primo: chi ha perso la discussione.",
+              "hy": "Խառնել են՝ երկու ուսանող։ Ավլել է՝ ոչ ոք։ Առաջինը բարձրացրել է՝ վեճը պարտվողը։"
             },
             "react": {
-              "en": "Thank you, two students. Thank you, whoever lost. Nobody swept? That is our next conversation."
+              "en": "Thank you, two students. Thank you, whoever lost. Nobody swept? That is our next conversation.",
+              "it": "Grazie, due studenti. Grazie, chi ha perso. Nessuno ha spazzato? Ne parliamo la prossima volta.",
+              "hy": "Շնորհակալություն, երկու ուսանող։ Շնորհակալություն, պարտվող։ Ոչ ո՞ք չի ավլել։ Դա մեր հաջորդ զրույցն է։"
             }
           },
           {
@@ -155,10 +199,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "It’s wonderful how thanking everyone means nobody’s name is very big."
+              "en": "It’s wonderful how thanking everyone means nobody’s name is very big.",
+              "it": "È splendido come ringraziare tutti faccia sì che nessun nome sia molto grande.",
+              "hy": "Հիասքանչ է, որ բոլորին շնորհակալ լինելուց ոչ մեկի անունը մեծ չի ստացվում։"
             },
             "react": {
-              "en": "Everyone is on the label. It is a long label. The longest in Cannaregio. Gladly."
+              "en": "Everyone is on the label. It is a long label. The longest in Cannaregio. Gladly.",
+              "it": "Ci sono tutti sulla didascalia. È una didascalia lunga. La più lunga di Cannaregio. Volentieri.",
+              "hy": "Բոլորը պիտակի վրա են։ Երկար պիտակ է։ Կաննարեջոյի ամենաերկարը։ Սիրով։"
             }
           },
           {
@@ -169,17 +217,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You’re reciting the artist list. Nobody asked for it."
+              "en": "You’re reciting the artist list. Nobody asked for it.",
+              "it": "State recitando l’elenco degli artisti. Nessuno l’ha chiesto.",
+              "hy": "Արվեստագետների ցուցակն եք թվարկում։ Ոչ ոք չի խնդրել։"
             },
             "react": {
-              "en": "Nobody ever asks. That is why we recite it. Seven names. Every time. Every day."
+              "en": "Nobody ever asks. That is why we recite it. Seven names. Every time. Every day.",
+              "it": "Nessuno lo chiede mai. Per questo lo recitiamo. Sette nomi. Ogni volta. Ogni giorno.",
+              "hy": "Ոչ ոք երբեք չի խնդրում։ Դրա համար էլ թվարկում ենք։ Յոթ անուն։ Ամեն անգամ։ Ամեն օր։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "You see, everyone? Seven artists, one hearth, every hand thanked. And out there, plaster on a walk. Lovely. But who made it? It just… appears, carried by smiling people."
+          "en": "You see, everyone? Seven artists, one hearth, every hand thanked. And out there, plaster on a walk. Lovely. But who made it? It just… appears, carried by smiling people.",
+          "it": "Visto, tutti? Sette artisti, un focolare, ogni mano ringraziata. E là fuori, gesso a passeggio. Bello. Ma chi l’ha fatto? Appare e basta, portato da gente sorridente.",
+          "hy": "Տեսնո՞ւմ եք, բոլորդ։ Յոթ արվեստագետ, մեկ օջախ, ամեն ձեռքին՝ շնորհակալություն։ Իսկ դրսում՝ զբոսնող գիպս։ Սիրուն է։ Բայց ո՞վ է սարքել։ Ուղղակի… հայտնվում է՝ ժպտացող մարդկանց ձեռքերում։"
         },
         "replies": [
           {
@@ -189,10 +243,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "You’re right. We never say the students’ names out loud. We should."
+              "en": "You’re right. We never say the students’ names out loud. We should.",
+              "it": "Avete ragione. I nomi degli studenti non li diciamo mai ad alta voce. Dovremmo.",
+              "hy": "Ճիշտ եք։ Ուսանողների անունները երբեք բարձրաձայն չենք ասում։ Պետք է ասենք։"
             },
             "react": {
-              "en": "Say them later. Slowly. They’ll remember that you did. They always remember."
+              "en": "Say them later. Slowly. They’ll remember that you did. They always remember.",
+              "it": "Diteli dopo. Piano. Si ricorderanno che l’avete fatto. Se lo ricordano sempre.",
+              "hy": "Հետո ասեք։ Կամաց։ Կհիշեն, որ ասել եք։ Միշտ հիշում են։"
             }
           },
           {
@@ -203,10 +261,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "A walk people follow for three kilometres. Your hearth stays home."
+              "en": "A walk people follow for three kilometres. Your hearth stays home.",
+              "it": "Una passeggiata seguita per tre chilometri. Il vostro focolare resta a casa.",
+              "hy": "Զբոսանք, որի հետևից երեք կիլոմետր են գնում։ Ձեր օջախը տանն է մնում։"
             },
             "react": {
-              "en": "A hearth is meant to stay home. That’s why people come back to it. Every evening."
+              "en": "A hearth is meant to stay home. That’s why people come back to it. Every evening.",
+              "it": "Il focolare deve restare a casa. Per questo la gente ci torna. Ogni sera.",
+              "hy": "Օջախը պետք է տանը մնա։ Դրա համար են մարդիկ վերադառնում։ Ամեն երեկո։"
             }
           },
           {
@@ -217,10 +279,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "And who installed your show? Are they in the wall text?"
+              "en": "And who installed your show? Are they in the wall text?",
+              "it": "E chi ha allestito la vostra mostra? È nel testo in sala?",
+              "hy": "Իսկ ո՞վ է ձեր ցուցադրությունը տեղադրել։ Պատի տեքստում կա՞։"
             },
             "react": {
-              "en": "Yes. At the bottom. Small letters. We wanted them bigger. The wall disagreed."
+              "en": "Yes. At the bottom. Small letters. We wanted them bigger. The wall disagreed.",
+              "it": "Sì. In fondo. Lettere piccole. Le volevamo più grandi. La parete non era d’accordo.",
+              "hy": "Այո։ Ներքևում։ Փոքր տառերով։ Ուզում էինք ավելի մեծ։ Պատը համաձայն չէր։"
             }
           }
         ]
@@ -230,7 +296,9 @@
       "move": "jab",
       "even": {
         "they": {
-          "en": "We love a walk. Hands, bodies, the street. But a walk is for the crowd. The real work happened earlier, at dawn, with nobody watching. Did anybody see that?"
+          "en": "We love a walk. Hands, bodies, the street. But a walk is for the crowd. The real work happened earlier, at dawn, with nobody watching. Did anybody see that?",
+          "it": "Ci piacciono le passeggiate. Mani, corpi, la strada. Ma la passeggiata è per la folla. Il vero lavoro è venuto prima, all’alba, senza nessuno a guardare. Qualcuno l’ha visto?",
+          "hy": "Զբոսանք սիրում ենք։ Ձեռքեր, մարմիններ, փողոց։ Բայց զբոսանքն ամբոխի համար է։ Իսկական աշխատանքը եղել է ավելի շուտ՝ արշալույսին, երբ ոչ ոք չէր նայում։ Որևէ մեկը տեսե՞լ է։"
         },
         "replies": [
           {
@@ -240,10 +308,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Nobody saw it. That’s why your room matters. It shows the bit before."
+              "en": "Nobody saw it. That’s why your room matters. It shows the bit before.",
+              "it": "Nessuno l’ha visto. Per questo la vostra sala conta. Mostra il prima.",
+              "hy": "Ոչ ոք չտեսավ։ Դրա համար է ձեր սրահը կարևոր։ Ցույց է տալիս «մինչևը»։"
             },
             "react": {
-              "en": "The bit before. Yes. That is the whole show. Thank you. Thank them, really."
+              "en": "The bit before. Yes. That is the whole show. Thank you. Thank them, really.",
+              "it": "Il prima. Sì. È tutta la mostra. Grazie. Anzi, grazie a loro.",
+              "hy": "«Մինչևը»։ Այո։ Ամբողջ ցուցադրությունը դա է։ Շնորհակալություն։ Իրականում՝ նրանց։"
             }
           },
           {
@@ -254,10 +326,14 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Your dawn had no audience either. The international critics never made it this far."
+              "en": "Your dawn had no audience either. The international critics never made it this far.",
+              "it": "Neanche la vostra alba ha avuto pubblico. La critica internazionale fin qui non c’è arrivata.",
+              "hy": "Ձեր արշալույսն էլ հանդիսատես չունեցավ։ Միջազգային քննադատները մինչև այստեղ չհասան։"
             },
             "react": {
-              "en": "They didn’t. The home press came, and the neighbours. That is an audience. A kinder one."
+              "en": "They didn’t. The home press came, and the neighbours. That is an audience. A kinder one.",
+              "it": "No. È venuta la stampa di casa, e i vicini. Anche quello è pubblico. Più gentile.",
+              "hy": "Չհասան։ Եկավ տեղական մամուլը, ու հարևանները։ Դա էլ է հանդիսատես։ Ավելի բարի։"
             }
           },
           {
@@ -267,20 +343,28 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "We saw it. We were asleep for most of it, but we saw it."
+              "en": "We saw it. We were asleep for most of it, but we saw it.",
+              "it": "L’abbiamo vista. Dormivamo quasi tutto il tempo, ma l’abbiamo vista.",
+              "hy": "Տեսանք։ Մեծ մասը քնած էինք, բայց տեսանք։"
             },
             "react": {
-              "en": "Asleep is honest. The ones who don’t sleep are the ones to thank. Thank them."
+              "en": "Asleep is honest. The ones who don’t sleep are the ones to thank. Thank them.",
+              "it": "Dormire è onesto. Ringraziate chi non dorme. Sempre.",
+              "hy": "Քնելը ազնիվ է։ Շնորհակալություն պետք է հայտնել նրանց, ովքեր չեն քնում։ Հայտնեք։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "Silence is not absence. It is restraint. It is resilience. A walk is so loud: applause, phones, a flag. Who is applauded? The carriers? Or the hands that cast?"
+          "en": "Silence is not absence. It is restraint. It is resilience. A walk is so loud: applause, phones, a flag. Who is applauded? The carriers? Or the hands that cast?",
+          "it": "Il silenzio non è assenza. È ritegno. È resilienza. Una passeggiata è così rumorosa: applausi, telefoni, una bandiera. Chi viene applaudito? Chi porta? O le mani che hanno gettato?",
+          "hy": "Լռությունը բացակայություն չէ։ Զսպվածություն է։ Տոկունություն է։ Զբոսանքն այնքան աղմկոտ է՝ ծափեր, հեռախոսներ, դրոշ։ Ո՞ւմ են ծափահարում։ Տանողների՞ն։ Թե՞ ձուլող ձեռքերին։"
         },
         "tell": {
-          "en": "Every compliment they receive, they pass straight on to someone else."
+          "en": "Every compliment they receive, they pass straight on to someone else.",
+          "it": "Ogni complimento che ricevono, lo girano subito a qualcun altro.",
+          "hy": "Ամեն գովասանք, որ ստանում են, անմիջապես փոխանցում են ուրիշին։"
         },
         "replies": [
           {
@@ -291,10 +375,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "The applause goes to the units. The units go back to the hands. It’s just a slow relay."
+              "en": "The applause goes to the units. The units go back to the hands. It’s just a slow relay.",
+              "it": "L’applauso va agli elementi. Gli elementi tornano alle mani. È solo una staffetta lenta.",
+              "hy": "Ծափերը միավորներին են։ Միավորները վերադառնում են ձեռքերին։ Պարզապես դանդաղ փոխանցումավազք է։"
             },
             "react": {
-              "en": "A slow relay. Yes. Like fire carried from house to house. We accept. On their behalf."
+              "en": "A slow relay. Yes. Like fire carried from house to house. We accept. On their behalf.",
+              "it": "Una staffetta lenta. Sì. Come il fuoco portato di casa in casa. Accettiamo. A nome loro.",
+              "hy": "Դանդաղ փոխանցումավազք։ Այո։ Ինչպես տնից տուն տարվող կրակը։ Ընդունում ենք։ Նրանց անունից։"
             }
           },
           {
@@ -304,10 +392,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "How do you credit seven artists equally? Our students fight over who signs the unit."
+              "en": "How do you credit seven artists equally? Our students fight over who signs the unit.",
+              "it": "Come si dà credito a sette artisti in parti uguali? I nostri studenti litigano su chi firma l’elemento.",
+              "hy": "Ինչպե՞ս եք յոթ արվեստագետի հավասար պատիվ տալիս։ Մեր ուսանողները վիճում են՝ ով ստորագրի միավորը։"
             },
             "react": {
-              "en": "Alphabetical. Then by age. Then nobody is happy, so it is fair. Write that down, students."
+              "en": "Alphabetical. Then by age. Then nobody is happy, so it is fair. Write that down, students.",
+              "it": "In ordine alfabetico. Poi per età. Poi nessuno è contento, quindi è giusto. Segnatevelo, studenti.",
+              "hy": "Այբբենական կարգով։ Հետո՝ ըստ տարիքի։ Հետո ոչ ոք գոհ չէ, ուրեմն արդար է։ Գրի առեք, ուսանողներ։"
             }
           },
           {
@@ -317,10 +409,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "The applause goes to the pigeons. They’re in every photo."
+              "en": "The applause goes to the pigeons. They’re in every photo.",
+              "it": "L’applauso va ai piccioni. Sono in tutte le foto.",
+              "hy": "Ծափերը աղավնիներին են։ Բոլոր լուսանկարներում են։"
             },
             "react": {
-              "en": "The pigeons. Fine. Thank you, pigeons. Somebody feeds them. Thank them too."
+              "en": "The pigeons. Fine. Thank you, pigeons. Somebody feeds them. Thank them too.",
+              "it": "I piccioni. E va bene. Grazie, piccioni. Qualcuno li nutre. Grazie anche a chi lo fa.",
+              "hy": "Աղավնիները։ Լավ։ Շնորհակալ ենք, աղավնիներ։ Մեկը նրանց կերակրում է։ Նրան էլ։"
             }
           },
           {
@@ -331,17 +427,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You just passed our compliment on to someone who isn’t here."
+              "en": "You just passed our compliment on to someone who isn’t here.",
+              "it": "Avete appena girato il nostro complimento a qualcuno che non c’è.",
+              "hy": "Դուք հենց նոր մեր գովասանքը փոխանցեցիք մեկին, ով այստեղ չէ։"
             },
             "react": {
-              "en": "They are always somewhere. That is the point. Thank you, though. On their behalf. Again."
+              "en": "They are always somewhere. That is the point. Thank you, though. On their behalf. Again.",
+              "it": "Da qualche parte ci sono sempre. È questo il punto. Grazie, comunque. A nome loro. Di nuovo.",
+              "hy": "Նրանք միշտ ինչ-որ տեղ են։ Դա է իմաստը։ Բայց շնորհակալություն։ Նրանց անունից։ Նորից։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "You see? They nod. A walk is lovely. A walk is what the crowd sees. The hearth is what the household sees, morning after morning. Nobody films a hearth."
+          "en": "You see? They nod. A walk is lovely. A walk is what the crowd sees. The hearth is what the household sees, morning after morning. Nobody films a hearth.",
+          "it": "Visto? Annuiscono. Una passeggiata è bella. È ciò che vede la folla. Il focolare è ciò che vede la casa, mattina dopo mattina. Nessuno filma un focolare.",
+          "hy": "Տեսա՞ք։ Գլխով են անում։ Զբոսանքը սիրուն է։ Զբոսանքն այն է, ինչ տեսնում է ամբոխը։ Օջախն այն է, ինչ տեսնում է տունը՝ առավոտ առ առավոտ։ Ոչ ոք օջախ չի նկարահանում։"
         },
         "replies": [
           {
@@ -352,10 +454,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "We filmed our students casting once. Nobody watched it. It’s the best thing we’ve made."
+              "en": "We filmed our students casting once. Nobody watched it. It’s the best thing we’ve made.",
+              "it": "Abbiamo filmato gli studenti al getto. Nessuno l’ha guardato. È il nostro lavoro migliore.",
+              "hy": "Մի անգամ նկարահանեցինք, թե ինչպես են ուսանողները ձուլում։ Ոչ ոք չնայեց։ Մեր արածներից լավագույնն է։"
             },
             "react": {
-              "en": "The best thing nobody watched. Yes. That is our whole pavilion. You understand."
+              "en": "The best thing nobody watched. Yes. That is our whole pavilion. You understand.",
+              "it": "La cosa migliore che nessuno ha guardato. Sì. È tutto il nostro padiglione. Avete capito.",
+              "hy": "Լավագույնը, որին ոչ ոք չնայեց։ Այո։ Մեր ամբողջ տաղավարը դա է։ Դուք հասկանում եք։"
             }
           },
           {
@@ -366,10 +472,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Nobody films a hearth. Nobody reviews one either, it seems."
+              "en": "Nobody films a hearth. Nobody reviews one either, it seems.",
+              "it": "Nessuno filma un focolare. E nessuno lo recensisce, a quanto pare.",
+              "hy": "Ոչ ոք օջախ չի նկարահանում։ Եվ ոչ ոք չի գրախոսում, ինչպես երևում է։"
             },
             "react": {
-              "en": "Not yet. The hearth is patient. Reviews come and go. Mornings don’t."
+              "en": "Not yet. The hearth is patient. Reviews come and go. Mornings don’t.",
+              "it": "Non ancora. Il focolare è paziente. Le recensioni vanno e vengono. Le mattine no.",
+              "hy": "Դեռ ոչ։ Օջախը համբերատար է։ Գրախոսականները գալիս-գնում են։ Առավոտները՝ ոչ։"
             }
           },
           {
@@ -379,10 +489,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "We’d film a hearth, but we haven’t got one. We’ve got a radiator."
+              "en": "We’d film a hearth, but we haven’t got one. We’ve got a radiator.",
+              "it": "Filmeremmo un focolare, ma non l’abbiamo. Abbiamo un termosifone.",
+              "hy": "Օջախ կնկարահանեինք, բայց չունենք։ Ռադիատոր ունենք։"
             },
             "react": {
-              "en": "A radiator is a hearth that gave up. Still. Somebody fixes it. Thank them."
+              "en": "A radiator is a hearth that gave up. Still. Somebody fixes it. Thank them.",
+              "it": "Un termosifone è un focolare che si è arreso. Qualcuno lo ripara. Ringraziate chi lo fa.",
+              "hy": "Ռադիատորը հանձնված օջախ է։ Այնուամենայնիվ։ Ինչ-որ մեկը նորոգում է։ Շնորհակալություն հայտնեք։"
             }
           }
         ]
@@ -392,7 +506,9 @@
       "move": "fish",
       "even": {
         "they": {
-          "en": "We hope the world comes to see these artists. Museums, critics from far away, a long review. You walk everywhere. Whom do you know? Whom should we thank in advance?"
+          "en": "We hope the world comes to see these artists. Museums, critics from far away, a long review. You walk everywhere. Whom do you know? Whom should we thank in advance?",
+          "it": "Speriamo che il mondo venga a vedere questi artisti. Musei, critica da lontano, una lunga recensione. Voi camminate ovunque. Chi conoscete? Chi dovremmo ringraziare in anticipo?",
+          "hy": "Հուսով ենք՝ աշխարհը կգա այս արվեստագետներին տեսնելու։ Թանգարաններ, հեռվից եկած քննադատներ, երկար գրախոսական։ Դուք ամենուր քայլում եք։ Ո՞ւմ եք ճանաչում։ Ո՞ւմ նախապես շնորհակալություն հայտնենք։"
         },
         "replies": [
           {
@@ -403,10 +519,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "A critic from New York asked about the fingerprint on amber. They said they’d come up."
+              "en": "A critic from New York asked about the fingerprint on amber. They said they’d come up.",
+              "it": "Un critico di New York ha chiesto dell’impronta sull’ambra. Ha detto che sarebbe passato.",
+              "hy": "Նյու Յորքից մի քննադատ սաթի վրայի մատնահետքի մասին էր հարցնում։ Ասաց՝ կգա։"
             },
             "react": {
-              "en": "They said so? Then we thank them, in advance. And again, if they come."
+              "en": "They said so? Then we thank them, in advance. And again, if they come.",
+              "it": "L’ha detto? Allora lo ringraziamo, in anticipo. E di nuovo, se viene.",
+              "hy": "Ասա՞ց։ Ուրեմն նախապես շնորհակալություն ենք հայտնում։ Ու նորից, եթե գա։"
             }
           },
           {
@@ -417,10 +537,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Mostly the vaporetto crews. They know everybody."
+              "en": "Mostly the vaporetto crews. They know everybody.",
+              "it": "Soprattutto gli equipaggi del vaporetto. Conoscono tutti.",
+              "hy": "Հիմնականում վապորետտոյի անձնակազմերին։ Բոլորին ճանաչում են։"
             },
             "react": {
-              "en": "The crews. Yes. They carry everyone and nobody thanks them. Thank them. Today."
+              "en": "The crews. Yes. They carry everyone and nobody thanks them. Thank them. Today.",
+              "it": "Gli equipaggi. Sì. Portano tutti e nessuno li ringrazia. Ringraziateli. Oggi.",
+              "hy": "Անձնակազմերը։ Այո։ Բոլորին տանում են, ու ոչ ոք շնորհակալություն չի հայտնում։ Հայտնեք։ Այսօր։"
             }
           },
           {
@@ -431,20 +555,28 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Critics will come. Eventually. When it’s on the way to somewhere."
+              "en": "Critics will come. Eventually. When it’s on the way to somewhere.",
+              "it": "La critica verrà. Prima o poi. Quando sarà di strada per qualche altro posto.",
+              "hy": "Քննադատները կգան։ Վաղ թե ուշ։ Երբ սա մի ուրիշ տեղ գնալու ճանապարհին լինի։"
             },
             "react": {
-              "en": "It is on the way to the lagoon. Not the usual way. The quieter one."
+              "en": "It is on the way to the lagoon. Not the usual way. The quieter one.",
+              "it": "È di strada per la laguna. Non la strada solita. Quella più quieta.",
+              "hy": "Ծովածոց տանող ճանապարհին է։ Ոչ սովորական ճանապարհին։ Ավելի հանգիստին։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "Critics from far away, yes. A review that names every artist. Seven names, spelled right. And yours? After Venice, who will remember the students’ names?"
+          "en": "Critics from far away, yes. A review that names every artist. Seven names, spelled right. And yours? After Venice, who will remember the students’ names?",
+          "it": "Critica da lontano, sì. Una recensione che nomina ogni artista. Sette nomi, scritti giusti. E voi? Dopo Venezia, chi si ricorderà i nomi degli studenti?",
+          "hy": "Հեռվից եկած քննադատներ, այո։ Գրախոսական, որ բոլոր արվեստագետների անունները տա։ Յոթ անուն՝ ճիշտ գրված։ Իսկ դո՞ւք։ Վենետիկից հետո ո՞վ կհիշի ուսանողների անունները։"
         },
         "tell": {
-          "en": "They go quiet and formal, as if reading the thanks at a dinner."
+          "en": "They go quiet and formal, as if reading the thanks at a dinner.",
+          "it": "Cala il silenzio, il tono si fa formale, come per i ringraziamenti a una cena.",
+          "hy": "Լռում են ու պաշտոնական դառնում, կարծես ընթրիքին շնորհակալական խոսք են կարդում։"
         },
         "replies": [
           {
@@ -454,10 +586,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Any review of your show will have to print seven names. That’s real institutional change."
+              "en": "Any review of your show will have to print seven names. That’s real institutional change.",
+              "it": "Qualsiasi recensione della vostra mostra dovrà stampare sette nomi. Questo sì che è cambiamento istituzionale.",
+              "hy": "Ձեր ցուցադրության ամեն գրախոսական ստիպված կլինի յոթ անուն տպել։ Սա է իսկական ինստիտուցիոնալ փոփոխությունը։"
             },
             "react": {
-              "en": "Seven names, spelled right, in a big magazine. That would be a revolution. A small, kind one."
+              "en": "Seven names, spelled right, in a big magazine. That would be a revolution. A small, kind one.",
+              "it": "Sette nomi, scritti giusti, su una grande rivista. Sarebbe una rivoluzione. Piccola, gentile.",
+              "hy": "Յոթ անուն՝ ճիշտ գրված, մեծ ամսագրում։ Դա հեղափոխություն կլիներ։ Փոքր, բարի։"
             }
           },
           {
@@ -467,10 +603,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Honestly? We remember the faces better than the names. We’re working on it."
+              "en": "Honestly? We remember the faces better than the names. We’re working on it.",
+              "it": "Sinceramente? Ricordiamo meglio le facce dei nomi. Ci stiamo lavorando.",
+              "hy": "Ուզո՞ւմ եք անկեղծ։ Դեմքերն անուններից լավ ենք հիշում։ Աշխատում ենք դրա վրա։"
             },
             "react": {
-              "en": "Faces first. Then names. Then the names stay. That is how a village remembers. Keep working."
+              "en": "Faces first. Then names. Then the names stay. That is how a village remembers. Keep working.",
+              "it": "Prima le facce. Poi i nomi. Poi i nomi restano. Così ricorda un villaggio. Continuate.",
+              "hy": "Նախ դեմքերը։ Հետո անունները։ Հետո անունները մնում են։ Այդպես է գյուղը հիշում։ Շարունակեք։"
             }
           },
           {
@@ -481,10 +621,14 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Names fade. The work stays. That’s rather the point of work."
+              "en": "Names fade. The work stays. That’s rather the point of work.",
+              "it": "I nomi sbiadiscono. L’opera resta. È un po’ il senso dell’opera.",
+              "hy": "Անունները մոռացվում են։ Գործը մնում է։ Գործի իմաստը մի քիչ դա է։"
             },
             "react": {
-              "en": "The work stays because someone remembers who made it. Without the names, it is just things."
+              "en": "The work stays because someone remembers who made it. Without the names, it is just things.",
+              "it": "L’opera resta perché qualcuno ricorda chi l’ha fatta. Senza i nomi, sono solo cose.",
+              "hy": "Գործը մնում է, որովհետև ինչ-որ մեկը հիշում է, թե ով է այն արել։ Առանց անունների՝ պարզապես իրեր են։"
             }
           },
           {
@@ -495,17 +639,23 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "You’ve gone very formal. Are we being thanked or toasted?"
+              "en": "You’ve gone very formal. Are we being thanked or toasted?",
+              "it": "Che formalità, d’un tratto. Ci state ringraziando o brindando?",
+              "hy": "Շատ պաշտոնական դարձաք։ Շնորհակալություն եք հայտնում, թե՞ կենաց խմում։"
             },
             "react": {
-              "en": "Both. Always both. Thank you. To your health. To your students. In that order."
+              "en": "Both. Always both. Thank you. To your health. To your students. In that order.",
+              "it": "Tutte e due. Sempre tutte e due. Grazie. Alla vostra salute. Ai vostri studenti. In quest’ordine.",
+              "hy": "Երկուսն էլ։ Միշտ երկուսն էլ։ Շնորհակալություն։ Ձեր կենացը։ Ձեր ուսանողների։ Այս հերթով։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "People ask us about the comal, the stone, the red cord. People ask Grenada about relation. And people ask the walkers… where the bathroom is?"
+          "en": "People ask us about the comal, the stone, the red cord. People ask Grenada about relation. And people ask the walkers… where the bathroom is?",
+          "it": "Ci chiedono del comal, della pietra, del cordone rosso. Chiedono a Grenada della relazione. E a chi cammina chiedono… dov’è il bagno?",
+          "hy": "Մեզ հարցնում են կոմալի, քարի, կարմիր պարանի մասին։ Գրենադային հարցնում են հարաբերության մասին։ Իսկ քայլողներին հարցնում են… որտե՞ղ է զուգարանը։"
         },
         "replies": [
           {
@@ -515,10 +665,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Who made it, mostly. We point to the students. They go red."
+              "en": "Who made it, mostly. We point to the students. They go red.",
+              "it": "Chi l’ha fatto, soprattutto. Indichiamo gli studenti. Diventano rossi.",
+              "hy": "Հիմնականում՝ ո՞վ է սարքել։ Ուսանողներին ենք ցույց տալիս։ Կարմրում են։"
             },
             "react": {
-              "en": "Good. Let them go red. It’s the colour of being seen. It suits everybody."
+              "en": "Good. Let them go red. It’s the colour of being seen. It suits everybody.",
+              "it": "Bene. Che diventino rossi. È il colore dell’essere visti. Sta bene a tutti.",
+              "hy": "Լավ է։ Թող կարմրեն։ Դա տեսանելի լինելու գույնն է։ Բոլորին սազում է։"
             }
           },
           {
@@ -529,10 +683,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "They ask who made it. We say: whoever’s carrying it right now."
+              "en": "They ask who made it. We say: whoever’s carrying it right now.",
+              "it": "Chiedono chi l’ha fatto. Diciamo: chi lo sta portando adesso.",
+              "hy": "Հարցնում են՝ ո՞վ է սարքել։ Ասում ենք՝ ով հիմա տանում է։"
             },
             "react": {
-              "en": "Whoever carries it. Hm. Carrying is making too. Yes. You make it again with every step."
+              "en": "Whoever carries it. Hm. Carrying is making too. Yes. You make it again with every step.",
+              "it": "Chi lo porta. Mm. Anche portare è fare. Sì. Lo rifate a ogni passo.",
+              "hy": "Ով տանում է։ Հմ։ Տանելն էլ է ստեղծել։ Այո։ Ամեն քայլով նորից եք ստեղծում։"
             }
           },
           {
@@ -543,10 +701,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "They ask what a unit costs. Nobody asks who swept the floor."
+              "en": "They ask what a unit costs. Nobody asks who swept the floor.",
+              "it": "Chiedono quanto costa un elemento. Mai chi ha spazzato il pavimento.",
+              "hy": "Հարցնում են՝ միավորն ինչ արժե։ Ոչ ոք չի հարցնում՝ ով է հատակն ավլել։"
             },
             "react": {
-              "en": "Exactly. Ask who swept. Then pay them. Then talk prices. In that order."
+              "en": "Exactly. Ask who swept. Then pay them. Then talk prices. In that order.",
+              "it": "Esatto. Chiedete chi ha spazzato. Pagate chi l’ha fatto. Poi i prezzi. In quest’ordine.",
+              "hy": "Ճիշտ։ Հարցրեք՝ ով է ավլել։ Հետո վճարեք։ Հետո խոսեք գներից։ Այս հերթականությամբ։"
             }
           }
         ]
@@ -556,7 +718,9 @@
       "move": "provoke",
       "even": {
         "they": {
-          "en": "A question for everyone. Who gets the credit for collective work? The name on the wall, or the hands? Your walk has many hands. Whose name is on it?"
+          "en": "A question for everyone. Who gets the credit for collective work? The name on the wall, or the hands? Your walk has many hands. Whose name is on it?",
+          "it": "Una domanda per tutti. A chi va il merito di un lavoro collettivo? Al nome sulla parete, o alle mani? La vostra passeggiata ha molte mani. Di chi è il nome?",
+          "hy": "Մի հարց բոլորին։ Ո՞ւմ է պատկանում կոլեկտիվ աշխատանքի պատիվը։ Պատի անվա՞նը, թե՞ ձեռքերին։ Ձեր զբոսանքը շատ ձեռքեր ունի։ Ո՞ւմ անունն է վրան։"
         },
         "replies": [
           {
@@ -567,10 +731,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "The city’s. Venice signs every walk. We just hold the pen."
+              "en": "The city’s. Venice signs every walk. We just hold the pen.",
+              "it": "Della città. Venezia firma ogni passeggiata. Noi teniamo solo la penna.",
+              "hy": "Քաղաքինը։ Վենետիկն է ստորագրում ամեն զբոսանք։ Մենք գրիչն ենք բռնում։"
             },
             "react": {
-              "en": "Venice signs. Yes. Venice signs everything. And nobody thanks Venice either."
+              "en": "Venice signs. Yes. Venice signs everything. And nobody thanks Venice either.",
+              "it": "Venezia firma. Sì. Venezia firma tutto. E nessuno ringrazia nemmeno Venezia.",
+              "hy": "Վենետիկն է ստորագրում։ Այո։ Ամեն ինչ է ստորագրում։ Ու Վենետիկին էլ ոչ ոք շնորհակալ չէ։"
             }
           },
           {
@@ -581,10 +749,14 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Zadik’s. That’s how pavilions work. You list two curators yourselves."
+              "en": "Zadik’s. That’s how pavilions work. You list two curators yourselves.",
+              "it": "Di Zadik. I padiglioni funzionano così. Anche voi mettete due nomi alla curatela.",
+              "hy": "Զադիկինը։ Տաղավարներն այդպես են աշխատում։ Դուք էլ եք երկու համադրող նշում։"
             },
             "react": {
-              "en": "Two curators, seven artists, many hands. We know how it works. That’s why we’d like to change it."
+              "en": "Two curators, seven artists, many hands. We know how it works. That’s why we’d like to change it.",
+              "it": "Due alla curatela, sette artisti, tante mani. Sappiamo come funziona. Per questo vorremmo cambiarlo.",
+              "hy": "Երկու համադրող, յոթ արվեստագետ, շատ ձեռքեր։ Գիտենք՝ ինչպես է աշխատում։ Դրա համար էլ ուզում ենք փոխել։"
             }
           },
           {
@@ -594,20 +766,28 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Our students read your wall text and asked to put their names on the units. We said yes."
+              "en": "Our students read your wall text and asked to put their names on the units. We said yes.",
+              "it": "I nostri studenti hanno letto il vostro testo e chiesto di firmare gli elementi. Abbiamo detto sì.",
+              "hy": "Մեր ուսանողները կարդացին ձեր պատի տեքստն ու խնդրեցին իրենց անունները գրել միավորներին։ Ասացինք՝ այո։"
             },
             "react": {
-              "en": "Yes! Good. Small letters are fine, as long as they are there. Thank you for saying yes."
+              "en": "Yes! Good. Small letters are fine, as long as they are there. Thank you for saying yes.",
+              "it": "Sì! Bene. Le lettere piccole vanno bene, purché ci siano. Grazie di aver detto sì.",
+              "hy": "Այո՜։ Լավ է։ Փոքր տառերը լավ են, միայն թե լինեն։ Շնորհակալություն, որ այո ասացիք։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "The hands. Always the hands. A name on a wall is easy; a name on the stone is hard. Fingerprints wear away; the community remains. And yours? Who remains?"
+          "en": "The hands. Always the hands. A name on a wall is easy; a name on the stone is hard. Fingerprints wear away; the community remains. And yours? Who remains?",
+          "it": "Le mani. Sempre le mani. Un nome su una parete è facile; un nome sulla pietra è difficile. Le impronte si consumano; la comunità resta. E voi? Chi resta?",
+          "hy": "Ձեռքերը։ Միշտ ձեռքերը։ Անունը պատին հեշտ է, անունը քարին՝ դժվար։ Մատնահետքերը մաշվում են, համայնքը մնում է։ Իսկ դո՞ւք։ Ո՞վ է մնում։"
         },
         "tell": {
-          "en": "They begin thanking people who aren’t here, one by one."
+          "en": "They begin thanking people who aren’t here, one by one.",
+          "it": "Cominciano a ringraziare persone che non sono qui, una per una.",
+          "hy": "Սկսում են շնորհակալություն հայտնել այստեղ չեղող մարդկանց՝ մեկ առ մեկ։"
         },
         "replies": [
           {
@@ -618,10 +798,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Honestly? We don’t know all their names. The ones who join halfway. We should ask."
+              "en": "Honestly? We don’t know all their names. The ones who join halfway. We should ask.",
+              "it": "Sinceramente? Non sappiamo tutti i nomi. Di chi si aggiunge a metà. Dovremmo chiedere.",
+              "hy": "Ուզո՞ւմ եք անկեղծ։ Բոլոր անունները չգիտենք։ Նրանց, ովքեր կեսից են միանում։ Պետք է հարցնենք։"
             },
             "react": {
-              "en": "Ask. Next time. Slowly. Write them down. A walk with a list of names is a different walk."
+              "en": "Ask. Next time. Slowly. Write them down. A walk with a list of names is a different walk.",
+              "it": "Chiedete. La prossima volta. Piano. Scriveteli. Una passeggiata con un elenco di nomi è un’altra passeggiata.",
+              "hy": "Հարցրեք։ Հաջորդ անգամ։ Կամաց։ Գրի առեք։ Անունների ցուցակով զբոսանքն այլ զբոսանք է։"
             }
           },
           {
@@ -631,10 +815,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "A collector asked us for the students’ names, to thank them by letter."
+              "en": "A collector asked us for the students’ names, to thank them by letter.",
+              "it": "Un collezionista ci ha chiesto i nomi degli studenti, per ringraziarli per lettera.",
+              "hy": "Մի կոլեկցիոներ մեզնից ուսանողների անուններն ուզեց՝ նամակով շնորհակալություն հայտնելու։"
             },
             "react": {
-              "en": "A collector who asks for names! Rare. Give them. And give them ours. Seven, in order."
+              "en": "A collector who asks for names! Rare. Give them. And give them ours. Seven, in order.",
+              "it": "Un collezionista che chiede i nomi! Raro. Dateglieli. E dategli i nostri. Sette, in ordine.",
+              "hy": "Անուններ հարցնող կոլեկցիոնե՜ր։ Հազվադեպ է։ Տվեք։ Մերոնցն էլ տվեք։ Յոթը՝ հերթով։"
             }
           },
           {
@@ -645,10 +833,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Who remains? Whoever’s still holding the Cross when the vaporetto leaves."
+              "en": "Who remains? Whoever’s still holding the Cross when the vaporetto leaves.",
+              "it": "Chi resta? Chi tiene ancora la Croce quando il vaporetto riparte.",
+              "hy": "Ո՞վ է մնում։ Ով դեռ Խաչն է բռնած, երբ վապորետտոն մեկնում է։"
             },
             "react": {
-              "en": "Then thank them twice. They held on. That is what remaining is."
+              "en": "Then thank them twice. They held on. That is what remaining is.",
+              "it": "Allora ringraziateli due volte. Hanno tenuto. È questo restare.",
+              "hy": "Ուրեմն երկու անգամ շնորհակալություն հայտնեք։ Դիմացել են։ Մնալը դա է։"
             }
           },
           {
@@ -659,17 +851,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You’re thanking people who aren’t here. They can’t hear you."
+              "en": "You’re thanking people who aren’t here. They can’t hear you.",
+              "it": "State ringraziando persone che non ci sono. Non vi sentono.",
+              "hy": "Շնորհակալություն եք հայտնում մարդկանց, որ այստեղ չեն։ Չեն լսում։"
             },
             "react": {
-              "en": "They don’t need to. That’s why we do it. Thank you, all of you, wherever you are."
+              "en": "They don’t need to. That’s why we do it. Thank you, all of you, wherever you are.",
+              "it": "Non serve. Per questo lo facciamo. Grazie, a tutti, ovunque siate.",
+              "hy": "Պետք էլ չէ։ Դրա համար ենք անում։ Շնորհակալություն բոլորիդ, որտեղ էլ լինեք։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "Let’s ask them. Who here knows the name of whoever made their breakfast? Hands. Ah. Few. And who knows who carried the Cross today? Ah. Also few."
+          "en": "Let’s ask them. Who here knows the name of whoever made their breakfast? Hands. Ah. Few. And who knows who carried the Cross today? Ah. Also few.",
+          "it": "Chiediamolo a loro. Chi sa il nome di chi gli ha preparato la colazione? Mani. Ah. Poche. E chi sa chi ha portato la Croce oggi? Ah. Poche anche qui.",
+          "hy": "Հարցնենք իրենց։ Ո՞վ գիտի նրա անունը, ով իր նախաճաշն է պատրաստել։ Ձեռքերը։ Ա՜։ Քիչ են։ Իսկ ո՞վ գիտի՝ այսօր ով է Խաչը տարել։ Ա՜։ Էլի քիչ։"
         },
         "replies": [
           {
@@ -680,10 +878,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Lovely. And who here knows the names of whoever hung your show?"
+              "en": "Lovely. And who here knows the names of whoever hung your show?",
+              "it": "Bello. E chi qui sa i nomi di chi ha allestito la vostra mostra?",
+              "hy": "Սիրուն է։ Իսկ ո՞վ գիտի ձեր ցուցադրությունը տեղադրողների անունները։"
             },
             "react": {
-              "en": "We do. All of them. Shall we say them? We will. It takes a minute. It’s worth the minute."
+              "en": "We do. All of them. Shall we say them? We will. It takes a minute. It’s worth the minute.",
+              "it": "Noi. Tutti. Li diciamo? Li diciamo. Ci vuole un minuto. Vale il minuto.",
+              "hy": "Մենք։ Բոլորի։ Ասե՞նք։ Կասենք։ Մի րոպե է տևում։ Արժե այդ րոպեն։"
             }
           },
           {
@@ -694,10 +896,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Hands down, everyone. A boat’s coming up the canal and you’ll want to wave."
+              "en": "Hands down, everyone. A boat’s coming up the canal and you’ll want to wave.",
+              "it": "Giù le mani, tutti. Arriva una barca dal canale e vorrete salutare.",
+              "hy": "Ձեռքերն իջեցրեք, բոլորդ։ Ջրանցքով նավակ է գալիս, ձեռքով անել կուզենաք։"
             },
             "react": {
-              "en": "Wave, yes. To the boatman. Somebody rows. Nobody waves. Wave."
+              "en": "Wave, yes. To the boatman. Somebody rows. Nobody waves. Wave.",
+              "it": "Salutate, sì. Chi rema. Qualcuno rema. Nessuno saluta. Salutate.",
+              "hy": "Այո, ձեռքով արեք։ Թիավարին։ Մեկը թիավարում է, ոչ ոք ձեռքով չի անում։ Արեք։"
             }
           },
           {
@@ -707,10 +913,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "A crowd that knows the installers’ names is every curator’s dream. Ask the one by the door."
+              "en": "A crowd that knows the installers’ names is every curator’s dream. Ask the one by the door.",
+              "it": "Un pubblico che sa i nomi di chi allestisce: il sogno di ogni curatela. Chiedete lì, alla porta.",
+              "hy": "Տեղադրողների անունները իմացող ամբոխը ամեն համադրողի երազանքն է։ Հարցրեք դռան մոտ կանգնածին։"
             },
             "react": {
-              "en": "The one by the door installed the show. Hello. Thank you. Everyone, applause. For them."
+              "en": "The one by the door installed the show. Hello. Thank you. Everyone, applause. For them.",
+              "it": "Lì alla porta c’è chi ha allestito la mostra. Salve. Grazie. Tutti, un applauso. Per questa persona.",
+              "hy": "Դռան մոտինը տեղադրել է ցուցադրությունը։ Բարև։ Շնորհակալություն։ Բոլորդ՝ ծափեր։ Նրա համար։"
             }
           }
         ]
@@ -720,7 +930,9 @@
       "move": "confide",
       "even": {
         "they": {
-          "en": "Between us. We share a door with Grenada: they write letters, we keep the hearth. The comal is heavy. And we have never been happier. Your hardest part?"
+          "en": "Between us. We share a door with Grenada: they write letters, we keep the hearth. The comal is heavy. And we have never been happier. Your hardest part?",
+          "it": "Tra noi. Dividiamo la porta con Grenada: loro scrivono lettere, noi teniamo il focolare. Il comal è pesante. E mai così felici. Il vostro lato più duro?",
+          "hy": "Մեր մեջ ասած։ Դուռը Գրենադայի հետ ենք կիսում՝ նրանք նամակ են գրում, մենք օջախն ենք պահում։ Կոմալը ծանր է։ Ու երբեք այսքան երջանիկ չենք եղել։ Իսկ ձեր ամենադժվար մա՞սը։"
         },
         "replies": [
           {
@@ -731,10 +943,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Washing up after casting. Nobody sees it. Nobody thanks anybody for it."
+              "en": "Washing up after casting. Nobody sees it. Nobody thanks anybody for it.",
+              "it": "Lavare tutto dopo il getto. Nessuno lo vede. Nessuno ringrazia nessuno.",
+              "hy": "Ձուլելուց հետո լվացքը։ Ոչ ոք չի տեսնում։ Ոչ ոք ոչ մեկին շնորհակալություն չի հայտնում։"
             },
             "react": {
-              "en": "Then we thank you. Now. For the washing up. That is the work. Thank you."
+              "en": "Then we thank you. Now. For the washing up. That is the work. Thank you.",
+              "it": "Allora vi ringraziamo noi. Ora. Per i piatti. Quello è il lavoro. Grazie.",
+              "hy": "Ուրեմն մենք ենք շնորհակալ։ Հիմա։ Լվացքի համար։ Դա է աշխատանքը։ Շնորհակալություն։"
             }
           },
           {
@@ -745,10 +961,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Going home to a studio where nobody thanks anyone. It feels so unambitious."
+              "en": "Going home to a studio where nobody thanks anyone. It feels so unambitious.",
+              "it": "Tornare in uno studio dove nessuno ringrazia nessuno. Sembra così poco ambizioso.",
+              "hy": "Վերադառնալ արվեստանոց, որտեղ ոչ ոք շնորհակալ չէ։ Այնքան անհավակնոտ է թվում։"
             },
             "react": {
-              "en": "Ha! Start tonight. One name. Then two. By November, a whole list. You’ll be like us."
+              "en": "Ha! Start tonight. One name. Then two. By November, a whole list. You’ll be like us.",
+              "it": "Ah! Cominciate stasera. Un nome. Poi due. Entro novembre, un elenco intero. Diventerete come noi.",
+              "hy": "Հա՜։ Այս երեկոյից սկսեք։ Մեկ անուն։ Հետո երկու։ Մինչև նոյեմբեր՝ մի ամբողջ ցուցակ։ Մեզ նման կդառնաք։"
             }
           },
           {
@@ -758,20 +978,28 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "There’s no hardest part. It’s art, not a thank-you note."
+              "en": "There’s no hardest part. It’s art, not a thank-you note.",
+              "it": "Non c’è un lato più duro. È arte, non un biglietto di ringraziamento.",
+              "hy": "Ամենադժվար մաս չկա։ Արվեստ է, ոչ թե շնորհակալական բացիկ։"
             },
             "react": {
-              "en": "Everything is a thank-you note. Art most of all. You just don’t sign yours."
+              "en": "Everything is a thank-you note. Art most of all. You just don’t sign yours.",
+              "it": "Tutto è un biglietto di ringraziamento. L’arte più di tutto. Voi il vostro non lo firmate.",
+              "hy": "Ամեն ինչ շնորհակալական բացիկ է։ Արվեստը՝ առաջին հերթին։ Պարզապես դուք ձերը չեք ստորագրում։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "Off the record. We share a door with Grenada and everyone thinks we’re one pavilion. The comal is heavy. We have never been happier. Your turn. The hardest part?"
+          "en": "Off the record. We share a door with Grenada and everyone thinks we’re one pavilion. The comal is heavy. We have never been happier. Your turn. The hardest part?",
+          "it": "Fuori verbale. Dividiamo la porta con Grenada e tutti credono che siamo un solo padiglione. Il comal è pesante. Mai così felici. Tocca a voi. Il lato più duro?",
+          "hy": "Մեր մեջ ասած։ Դուռը Գրենադայի հետ ենք կիսում, ու բոլորը կարծում են՝ մեկ տաղավար ենք։ Կոմալը ծանր է։ Երբեք այսքան երջանիկ չենք եղել։ Ձեր հերթն է։ Ամենադժվա՞րը։"
         },
         "tell": {
-          "en": "“Off the record,” they say, then thank the record for its patience."
+          "en": "“Off the record,” they say, then thank the record for its patience.",
+          "it": "«Fuori verbale», dicono, poi ringraziano il verbale per la pazienza.",
+          "hy": "«Մեր մեջ ասած»,— ասում են ու շնորհակալ լինում արձանագրությանը՝ համբերության համար։"
         },
         "replies": [
           {
@@ -782,10 +1010,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Getting home. The students are tired, the units are heavy, and nobody claps on the last bridge."
+              "en": "Getting home. The students are tired, the units are heavy, and nobody claps on the last bridge.",
+              "it": "Tornare a casa. Gli studenti sono stanchi, gli elementi pesanti, e sull’ultimo ponte nessuno applaude.",
+              "hy": "Տուն վերադառնալը։ Ուսանողները հոգնած են, միավորները՝ ծանր, ու վերջին կամրջին ոչ ոք չի ծափահարում։"
             },
             "react": {
-              "en": "Nobody claps at the end. That is when it matters most. We clap. Here. Now. For them."
+              "en": "Nobody claps at the end. That is when it matters most. We clap. Here. Now. For them.",
+              "it": "Alla fine nessuno applaude. È lì che conta di più. Applaudiamo noi. Qui. Ora. Per loro.",
+              "hy": "Վերջում ոչ ոք չի ծափահարում։ Հենց այդ ժամանակ է կարևոր։ Մենք ենք ծափահարում։ Այստեղ։ Հիմա։ Նրանց համար։"
             }
           },
           {
@@ -795,10 +1027,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "People think we’re the Italian pavilion. Because of the flag."
+              "en": "People think we’re the Italian pavilion. Because of the flag.",
+              "it": "La gente ci scambia per il Padiglione Italia. Per via della bandiera.",
+              "hy": "Մարդիկ մեզ Իտալիայի տաղավարի տեղ են դնում։ Դրոշի պատճառով։"
             },
             "react": {
-              "en": "Ha. And they think we’re Grenada, because of the door. In Venice, everyone is someone else."
+              "en": "Ha. And they think we’re Grenada, because of the door. In Venice, everyone is someone else.",
+              "it": "Ah. E noi ci scambiano per Grenada, per via della porta. A Venezia, tutti sono qualcun altro.",
+              "hy": "Հա։ Իսկ մեզ Գրենադայի տեղ են դնում՝ դռան պատճառով։ Վենետիկում բոլորը մեկ ուրիշն են։"
             }
           },
           {
@@ -809,10 +1045,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "We’ll never know what it’s like to share a doorbell. Must be so communal."
+              "en": "We’ll never know what it’s like to share a doorbell. Must be so communal.",
+              "it": "Non sapremo mai cosa vuol dire avere il campanello in comune. Dev’essere così comunitario.",
+              "hy": "Երբեք չենք իմանա, թե ինչ է ընդհանուր դռան զանգ ունենալը։ Երևի շատ համայնքային է։"
             },
             "react": {
-              "en": "It IS communal. They answer in writing; we answer in person. The bell has never been happier."
+              "en": "It IS communal. They answer in writing; we answer in person. The bell has never been happier.",
+              "it": "È DAVVERO comunitario. Loro rispondono per iscritto; noi di persona. Il campanello non è mai stato così felice.",
+              "hy": "ԻՍԿԱՊԵՍ համայնքային է։ Նրանք գրավոր են պատասխանում, մենք՝ անձամբ։ Զանգը երբեք այսքան երջանիկ չի եղել։"
             }
           },
           {
@@ -823,17 +1063,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You just thanked the record for being off."
+              "en": "You just thanked the record for being off.",
+              "it": "Avete appena ringraziato il verbale per essere fuori.",
+              "hy": "Արձանագրությանը շնորհակալ եղաք, որ դուրս է։"
             },
             "react": {
-              "en": "It has been very patient. Like everyone who carries things. Thank you, record."
+              "en": "It has been very patient. Like everyone who carries things. Thank you, record.",
+              "it": "È stato molto paziente. Come chiunque porti qualcosa. Grazie, verbale.",
+              "hy": "Շատ համբերատար էր։ Ինչպես բոլոր նրանք, ովքեր բան են տանում։ Շնորհակալություն, արձանագրություն։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "Since we are among friends: we share a door, the comal is heavy, and everyone is HERE, by the hearth. And you, walkers, out on the stones? Isn’t it lonely?"
+          "en": "Since we are among friends: we share a door, the comal is heavy, and everyone is HERE, by the hearth. And you, walkers, out on the stones? Isn’t it lonely?",
+          "it": "Visto che siamo tra amici: dividiamo una porta, il comal è pesante, e sono tutti QUI, vicino al focolare. E voi che camminate, là fuori sulle pietre? Non vi sentite soli?",
+          "hy": "Քանի որ ընկերների մեջ ենք՝ դուռը կիսում ենք, կոմալը ծանր է, ու բոլորն ԱՅՍՏԵՂ են՝ օջախի մոտ։ Իսկ դուք, քայլողներ, դրսում՝ քարերի վրա։ Միայնակ չե՞ք։"
         },
         "replies": [
           {
@@ -844,10 +1090,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Never. The students bring friends. The friends bring friends. By the end it’s a village."
+              "en": "Never. The students bring friends. The friends bring friends. By the end it’s a village.",
+              "it": "Mai. Gli studenti portano amici. Gli amici portano amici. Alla fine è un villaggio.",
+              "hy": "Երբեք։ Ուսանողները ընկերներ են բերում։ Ընկերները՝ ընկերներ։ Վերջում գյուղ է դառնում։"
             },
             "react": {
-              "en": "A village. Yes. That is not a walk, that is a community. We thank the friends of the friends."
+              "en": "A village. Yes. That is not a walk, that is a community. We thank the friends of the friends.",
+              "it": "Un villaggio. Sì. Non è una passeggiata, è una comunità. Ringraziamo gli amici degli amici.",
+              "hy": "Գյուղ։ Այո։ Դա զբոսանք չէ, համայնք է։ Շնորհակալություն ենք հայտնում ընկերների ընկերներին։"
             }
           },
           {
@@ -857,10 +1107,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Lonely? A collector walked the whole route with us yesterday. They carried a unit."
+              "en": "Lonely? A collector walked the whole route with us yesterday. They carried a unit.",
+              "it": "Soli? Ieri un collezionista ha fatto tutto il percorso con noi. Ha portato un elemento.",
+              "hy": "Միայնա՞կ։ Երեկ մի կոլեկցիոներ ամբողջ երթուղին մեզ հետ քայլեց։ Միավոր տարավ։"
             },
             "react": {
-              "en": "They carried? A collector? Then they are part of it. Write their name down. Thank them."
+              "en": "They carried? A collector? Then they are part of it. Write their name down. Thank them.",
+              "it": "Ha portato? Un collezionista? Allora ne fa parte. Scrivetevi il nome. Ringraziatelo.",
+              "hy": "Տարա՞վ։ Կոլեկցիոնե՞րը։ Ուրեմն մասնակից է։ Անունը գրի առեք։ Շնորհակալություն հայտնեք։"
             }
           },
           {
@@ -871,10 +1125,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Lonely’s fine. Nobody has ever had to thank us."
+              "en": "Lonely’s fine. Nobody has ever had to thank us.",
+              "it": "La solitudine va bene. Nessuno ha mai dovuto ringraziarci.",
+              "hy": "Մենակ լինելը լավ է։ Մեզ ոչ ոք երբեք պարտք չի մնացել։"
             },
             "react": {
-              "en": "That is… not the boast you think. Is it? Let us thank you. Now. Thank you. There."
+              "en": "That is… not the boast you think. Is it? Let us thank you. Now. Thank you. There.",
+              "it": "Questo… non è il vanto che credete. O sì? Lasciate che vi ringraziamo. Ora. Grazie. Ecco.",
+              "hy": "Դա… այն պարծանքը չէ, ինչ կարծում եք։ Թե՞ է։ Թույլ տվեք։ Հիմա։ Շնորհակալություն։ Ահա։"
             }
           }
         ]
@@ -883,22 +1141,34 @@
   ],
   "end": {
     "both": {
-      "en": "The crowd follows the Cross and they follow the crowd, thanking each carrier by name. A card for Aram: “Our curators. Tell them we said thank you.”"
+      "en": "The crowd follows the Cross and they follow the crowd, thanking each carrier by name. A card for Aram: “Our curators. Tell them we said thank you.”",
+      "it": "La folla segue la Croce e il Guatemala segue la folla, ringraziando per nome ogni portatore. Un biglietto per Aram: «La nostra curatela. Dite che vi mandiamo il nostro grazie.»",
+      "hy": "Ամբոխը հետևում է Խաչին, իսկ նրանք՝ ամբոխին՝ ամեն տանողին անունով շնորհակալություն հայտնելով։ Մի այցեքարտ Արամի համար՝ «Մեր համադրողները։ Ասեք, որ շնորհակալություն ենք հայտնել»։"
     },
     "friends": {
-      "en": "The crowd drifts back in to the comal. They don’t. “Come early one morning. We’ll introduce you to everyone who did the work.”"
+      "en": "The crowd drifts back in to the comal. They don’t. “Come early one morning. We’ll introduce you to everyone who did the work.”",
+      "it": "La folla rientra pian piano verso il comal. Il Guatemala no. «Venite presto una mattina. Vi presentiamo tutti quelli che hanno fatto il lavoro.»",
+      "hy": "Ամբոխը կամաց վերադառնում է կոմալի մոտ։ Նրանք՝ ոչ։ «Մի առավոտ շուտ եկեք։ Կծանոթացնենք բոլոր նրանց հետ, ովքեր արել են աշխատանքը»։"
     },
     "room": {
-      "en": "The crowd is yours. They watch it go, then thank everyone who stayed behind, by name. It takes a while."
+      "en": "The crowd is yours. They watch it go, then thank everyone who stayed behind, by name. It takes a while.",
+      "it": "La folla è vostra. Il Guatemala la guarda andare, poi ringrazia per nome chi è rimasto. Ci vuole un po’.",
+      "hy": "Ամբոխը ձերն է։ Նրանք նայում են նրա ետևից, հետո անունով շնորհակալություն հայտնում մնացածներին։ Մի քիչ երկար է տևում։"
     },
     "cold": {
-      "en": "They thank you, formally, for your time. Then the shared door closes. Grenada will probably write."
+      "en": "They thank you, formally, for your time. Then the shared door closes. Grenada will probably write.",
+      "it": "Il Guatemala vi ringrazia formalmente del tempo. Poi la porta comune si chiude. Grenada probabilmente scriverà.",
+      "hy": "Նրանք պաշտոնապես շնորհակալություն են հայտնում ձեր ժամանակի համար։ Հետո ընդհանուր դուռը փակվում է։ Գրենադան երևի կգրի։"
     },
     "lost": {
-      "en": "The amber disc glows through the window. All twelve go in, each one thanked by name at the door. The room is theirs."
+      "en": "The amber disc glows through the window. All twelve go in, each one thanked by name at the door. The room is theirs.",
+      "it": "Il disco d’ambra brilla dietro la finestra. Tutti e dodici entrano, ognuno ringraziato per nome sulla porta. La sala è del Guatemala.",
+      "hy": "Սաթե սկավառակը փայլում է պատուհանից։ Տասներկուսն էլ ներս են մտնում, ամեն մեկին դռան մոտ անունով շնորհակալություն են հայտնում։ Սրահը նրանցն է։"
     },
     "draw": {
-      "en": "Grenada rings the shared doorbell. Everyone turns. Nobody won; someone, somewhere, should be thanked for that."
+      "en": "Grenada rings the shared doorbell. Everyone turns. Nobody won; someone, somewhere, should be thanked for that.",
+      "it": "Grenada suona il campanello in comune. Tutti si voltano. Non ha vinto nessuno; qualcuno, da qualche parte, va ringraziato per questo.",
+      "hy": "Գրենադան սեղմում է ընդհանուր զանգը։ Բոլորը շրջվում են։ Ոչ ոք չհաղթեց՝ ինչ-որ մեկին, ինչ-որ տեղ, պետք է դրա համար շնորհակալ լինել։"
     }
   }
 }

@@ -3,10 +3,14 @@
   "version": 2,
   "note": "The spacetime sunset painter (Enock Placide): courtly and earnest, a scientist’s precision with a romantic’s adjectives; spacetime, manifold, ‘as Einstein would say’; never ‘just a pretty sunset’. Rattled, they cite 1915, get technical and offer the movable panel. Jokes stay on sunsets, the hexagon, the sphere and physics; never Haiti’s crisis, the artist’s age or past career, or who Yelena is.",
   "where": {
-    "en": "Outside the Haiti Pavilion, just off the Strada Nova"
+    "en": "Outside the Haiti Pavilion, just off the Strada Nova",
+    "it": "Davanti al Padiglione Haiti, appena fuori dalla Strada Nova",
+    "hy": "Հայիթիի տաղավարի դիմաց՝ Ստրադա Նովայից մի քայլ այն կողմ"
   },
   "intro": {
-    "en": "the Haiti Pavilion’s curator"
+    "en": "the Haiti Pavilion’s curator",
+    "it": "chi cura il Padiglione Haiti",
+    "hy": "Հայիթիի տաղավարի համադրողը"
   },
   "crowd": ["tourist","tourist","tourist","tourist","influencer","influencer","critic","critic","student","student","collector","curator"],
   "stages": [
@@ -14,7 +18,9 @@
       "move": "welcome",
       "even": {
         "they": {
-          "en": "Welcome, friends, welcome! You arrive at sunset, which in a curved universe is only a point of view. Come in. The hexagon is open. It is always open. Six sides."
+          "en": "Welcome, friends, welcome! You arrive at sunset, which in a curved universe is only a point of view. Come in. The hexagon is open. It is always open. Six sides.",
+          "it": "Benvenuti, amici, benvenuti! Arrivate al tramonto, che in un universo curvo è solo un punto di vista. Entrate. L’esagono è aperto. È sempre aperto. Sei lati.",
+          "hy": "Բարի գալուստ, բարեկամներ, բարի գալուստ։ Գալիս եք մայրամուտին, որը կոր տիեզերքում պարզապես տեսանկյուն է։ Ներս եկեք։ Վեցանկյունը բաց է։ Միշտ բաց է։ Վեց կողմ։"
         },
         "replies": [
           {
@@ -25,10 +31,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Your sunsets finally made us understand curved spacetime. Well. Nearly."
+              "en": "Your sunsets finally made us understand curved spacetime. Well. Nearly.",
+              "it": "I vostri tramonti ci hanno finalmente fatto capire lo spaziotempo curvo. Be’. Quasi.",
+              "hy": "Ձեր մայրամուտները վերջապես մեզ հասկացրին կոր տարածաժամանակը։ Դե։ Գրեթե։"
             },
             "react": {
-              "en": "Nearly is the honest measure. Einstein needed ten years, 1905 to 1915. You needed one room."
+              "en": "Nearly is the honest measure. Einstein needed ten years, 1905 to 1915. You needed one room.",
+              "it": "Quasi è la misura onesta. A Einstein servirono dieci anni, dal 1905 al 1915. A voi una sala.",
+              "hy": "«Գրեթեն» ազնիվ չափ է։ Այնշտայնին տասը տարի պետք եկավ՝ 1905-⁠ից 1915։ Ձեզ՝ մեկ սրահ։"
             }
           },
           {
@@ -39,10 +49,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "We’d come in, but the Cross is linear. It doesn’t do hexagons."
+              "en": "We’d come in, but the Cross is linear. It doesn’t do hexagons.",
+              "it": "Entreremmo, ma la Croce è lineare. Con gli esagoni non va d’accordo.",
+              "hy": "Կմտնեինք, բայց Խաչը գծային է։ Վեցանկյուններ չի սիրում։"
             },
             "react": {
-              "en": "Everything does hexagons, given time. Bees. Basalt. Saturn’s north pole. Your Cross will learn."
+              "en": "Everything does hexagons, given time. Bees. Basalt. Saturn’s north pole. Your Cross will learn.",
+              "it": "Col tempo, tutto diventa esagono. Le api. Il basalto. Il polo nord di Saturno. La vostra Croce imparerà.",
+              "hy": "Ժամանակի հետ ամեն ինչ վեցանկյուն է դառնում։ Մեղուները։ Բազալտը։ Սատուրնի հյուսիսային բևեռը։ Ձեր Խաչն էլ կսովորի։"
             }
           },
           {
@@ -53,10 +67,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "We saw the sunset already. Outside. For free."
+              "en": "We saw the sunset already. Outside. For free.",
+              "it": "Il tramonto l’abbiamo già visto. Fuori. Gratis.",
+              "hy": "Մայրամուտն արդեն տեսել ենք։ Դրսում։ Անվճար։"
             },
             "react": {
-              "en": "Outside, the viewpoint is fixed. Inside, the sphere turns it upside down. Also, ours is dry."
+              "en": "Outside, the viewpoint is fixed. Inside, the sphere turns it upside down. Also, ours is dry.",
+              "it": "Fuori, il punto di vista è fisso. Dentro, la sfera lo capovolge. E poi, il nostro è all’asciutto.",
+              "hy": "Դրսում տեսանկյունը ֆիքսված է։ Ներսում գունդը այն գլխիվայր է շրջում։ Եվ մերը չոր է։"
             }
           }
         ]
@@ -66,7 +84,9 @@
       "move": "flex",
       "even": {
         "they": {
-          "en": "An open hexagon, no fixed viewpoint. Sunsets for the everyday, round canvases for the cosmos, a glass sphere to make it all relative. And yours, friends? A… line?"
+          "en": "An open hexagon, no fixed viewpoint. Sunsets for the everyday, round canvases for the cosmos, a glass sphere to make it all relative. And yours, friends? A… line?",
+          "it": "Un esagono aperto, nessun punto di vista fisso. Tramonti per il quotidiano, tele rotonde per il cosmo, una sfera di vetro per rendere tutto relativo. E il vostro, amici? Una… linea?",
+          "hy": "Բաց վեցանկյուն, ոչ մի ֆիքսված տեսանկյուն։ Մայրամուտներ՝ առօրյայի համար, կլոր կտավներ՝ տիեզերքի, ապակե գունդ՝ ամեն ինչ հարաբերական դարձնելու։ Իսկ ձե՞րը, բարեկամներ։ Մի… գի՞ծ։"
         },
         "replies": [
           {
@@ -77,10 +97,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "A walk is a worldline. Ours just happens to pass the fish market."
+              "en": "A walk is a worldline. Ours just happens to pass the fish market.",
+              "it": "Una passeggiata è una linea d’universo. La nostra passa dal mercato del pesce.",
+              "hy": "Զբոսանքը համաշխարհային գիծ է։ Մերը պարզապես անցնում է ձկան շուկայի կողքով։"
             },
             "react": {
-              "en": "A worldline past the fish market! Oh, that is beautiful. Minkowski would have walked it. Twice."
+              "en": "A worldline past the fish market! Oh, that is beautiful. Minkowski would have walked it. Twice.",
+              "it": "Una linea d’universo davanti al mercato del pesce! Che bellezza. Minkowski l’avrebbe percorsa. Due volte.",
+              "hy": "Համաշխարհային գիծ՝ ձկան շուկայի կողքով։ Օ՜, գեղեցիկ է։ Մինկովսկին կքայլեր։ Երկու անգամ։"
             }
           },
           {
@@ -91,10 +115,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "A line people can follow. Nobody follows a hexagon. They go round it and leave."
+              "en": "A line people can follow. Nobody follows a hexagon. They go round it and leave.",
+              "it": "Una linea che la gente può seguire. Nessuno segue un esagono. Ci si gira intorno e si va via.",
+              "hy": "Գիծ, որի հետևից մարդիկ կարող են գնալ։ Վեցանկյան հետևից ոչ ոք չի գնում։ Շուրջը պտտվում են ու գնում։"
             },
             "react": {
-              "en": "Going round is following, in curved space. You simply haven’t noticed the curve. Yet."
+              "en": "Going round is following, in curved space. You simply haven’t noticed the curve. Yet.",
+              "it": "Girare intorno è seguire, nello spazio curvo. Solo che la curva non l’avete ancora notata.",
+              "hy": "Կոր տարածության մեջ շուրջը պտտվելը հետևել է։ Պարզապես կորությունը դեռ չեք նկատել։"
             }
           },
           {
@@ -104,20 +132,28 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "A line of students, bent at every bridge. So a curve, really."
+              "en": "A line of students, bent at every bridge. So a curve, really.",
+              "it": "Una fila di studenti, piegata a ogni ponte. Quindi una curva, in pratica.",
+              "hy": "Ուսանողների շարք, որ ամեն կամրջին թեքվում է։ Ուրեմն՝ կոր, իրականում։"
             },
             "react": {
-              "en": "A curve! Then you are in our geometry already. Welcome, students. Welcome to the manifold."
+              "en": "A curve! Then you are in our geometry already. Welcome, students. Welcome to the manifold.",
+              "it": "Una curva! Allora siete già nella nostra geometria. Benvenuti, studenti. Benvenuti nella varietà.",
+              "hy": "Կո՜ր։ Ուրեմն արդեն մեր երկրաչափության մեջ եք։ Բարի գալուստ, ուսանողներ։ Բարի գալուստ բազմաձևություն։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "Consider: General Relativity, 1915. Spacetime bends. Light bends. A sunset is starlight bent by the air, arriving late. And your units, friends… do they bend?"
+          "en": "Consider: General Relativity, 1915. Spacetime bends. Light bends. A sunset is starlight bent by the air, arriving late. And your units, friends… do they bend?",
+          "it": "Considerate: Relatività Generale, 1915. Lo spaziotempo si curva. La luce si curva. Un tramonto è luce di stelle piegata dall’aria, arrivata tardi. E i vostri elementi… si piegano?",
+          "hy": "Մտածեք՝ Հարաբերականության ընդհանուր տեսություն, 1915։ Տարածաժամանակը կորանում է։ Լույսը կորանում է։ Մայրամուտը օդից թեքված աստղալույս է, որ ուշացել է։ Իսկ ձեր միավորները… կորանո՞ւմ են։"
         },
         "tell": {
-          "en": "They have started drawing the curvature of spacetime in the air with one finger."
+          "en": "They have started drawing the curvature of spacetime in the air with one finger.",
+          "it": "Ha cominciato a disegnare nell’aria con un dito la curvatura dello spaziotempo.",
+          "hy": "Սկսել է մեկ մատով օդում գծել տարածաժամանակի կորությունը։"
         },
         "replies": [
           {
@@ -128,10 +164,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "A physicist stood at your black-hole canvas for twenty minutes. Didn’t say a word."
+              "en": "A physicist stood at your black-hole canvas for twenty minutes. Didn’t say a word.",
+              "it": "Un fisico è rimasto venti minuti davanti alla tela col buco nero. Senza dire una parola.",
+              "hy": "Մի ֆիզիկոս քսան րոպե կանգնեց սև խոռոչով կտավի առաջ։ Ոչ մի բառ չասաց։"
             },
             "react": {
-              "en": "Twenty minutes! Did they frown or smile? It matters enormously. …Which physicist?"
+              "en": "Twenty minutes! Did they frown or smile? It matters enormously. …Which physicist?",
+              "it": "Venti minuti! Accigliato o sorridente? Conta moltissimo. …Quale fisico?",
+              "hy": "Քսան րոպե՜։ Խոժոռվա՞ծ էր, թե՞ ժպտում էր։ Շատ կարևոր է։ …Ո՞ր ֆիզիկոսը։"
             }
           },
           {
@@ -141,10 +181,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "They bend. Then they snap. Then we cast another."
+              "en": "They bend. Then they snap. Then we cast another.",
+              "it": "Si piegano. Poi si spezzano. Poi ne gettiamo un altro.",
+              "hy": "Կորանում են։ Հետո կոտրվում։ Հետո նորն ենք ձուլում։"
             },
             "react": {
-              "en": "Snapping is a singularity too. Small. Domestic. I respect a domestic singularity."
+              "en": "Snapping is a singularity too. Small. Domestic. I respect a domestic singularity.",
+              "it": "Anche spezzarsi è una singolarità. Piccola. Domestica. Rispetto le singolarità domestiche.",
+              "hy": "Կոտրվելն էլ է եզակիություն։ Փոքր։ Կենցաղային։ Հարգում եմ կենցաղային եզակիությունները։"
             }
           },
           {
@@ -155,10 +199,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "It’s wonderful how much physics fits in a sunset. Proof pending, of course."
+              "en": "It’s wonderful how much physics fits in a sunset. Proof pending, of course.",
+              "it": "È splendido quanta fisica stia in un tramonto. Dimostrazione in sospeso, ovvio.",
+              "hy": "Հիասքանչ է, թե որքան ֆիզիկա է տեղավորվում մայրամուտի մեջ։ Ապացույցը՝ սպասման մեջ, իհարկե։"
             },
             "react": {
-              "en": "Half of physics is pending, my friend. The other half is pending in Geneva. Excellent company."
+              "en": "Half of physics is pending, my friend. The other half is pending in Geneva. Excellent company.",
+              "it": "Metà della fisica è in sospeso, amici miei. L’altra metà è in sospeso a Ginevra. Ottima compagnia.",
+              "hy": "Ֆիզիկայի կեսը սպասման մեջ է, բարեկամներ։ Մյուս կեսը սպասման մեջ է Ժնևում։ Գերազանց ընկերակցություն։"
             }
           },
           {
@@ -169,17 +217,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You’re drawing spacetime in the air. Somebody film it, it’s the real show."
+              "en": "You’re drawing spacetime in the air. Somebody film it, it’s the real show.",
+              "it": "State disegnando lo spaziotempo nell’aria. Qualcuno filmi, è questo lo spettacolo vero.",
+              "hy": "Օդում տարածաժամանակ եք գծում։ Թող մեկը տեսագրի, իսկական շոուն սա է։"
             },
             "react": {
-              "en": "It IS the real show. Every gesture curves. Film the finger. Then come in and film the sphere."
+              "en": "It IS the real show. Every gesture curves. Film the finger. Then come in and film the sphere.",
+              "it": "È ESATTAMENTE lo spettacolo vero. Ogni gesto curva. Filmate il dito. Poi entrate e filmate la sfera.",
+              "hy": "Իսկական շոուն ՀԵՆՑ սա է։ Ամեն շարժում կորացնում է։ Նկարեք մատը։ Հետո ներս եկեք ու նկարեք գունդը։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "You see, friends? A hexagon, a cosmos, the light of a thousand sunsets. And out there, plaster on a stroll. So Newtonian. Straight lines, fixed speeds. Classical."
+          "en": "You see, friends? A hexagon, a cosmos, the light of a thousand sunsets. And out there, plaster on a stroll. So Newtonian. Straight lines, fixed speeds. Classical.",
+          "it": "Visto, amici? Un esagono, un cosmo, la luce di mille tramonti. E là fuori, gesso a passeggio. Così newtoniano. Linee rette, velocità fisse. Classico.",
+          "hy": "Տեսնո՞ւմ եք, բարեկամներ։ Վեցանկյուն, տիեզերք, հազար մայրամուտի լույս։ Իսկ դրսում՝ զբոսնող գիպս։ Այնքան նյուտոնյան։ Ուղիղ գծեր, հաստատուն արագություններ։ Դասական։"
         },
         "replies": [
           {
@@ -189,10 +243,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Very Newtonian. Things fall off our trolley every time, at exactly 9.8 metres per second squared."
+              "en": "Very Newtonian. Things fall off our trolley every time, at exactly 9.8 metres per second squared.",
+              "it": "Molto newtoniano. Dal carrello cade sempre qualcosa, a esattamente 9,8 metri al secondo quadrato.",
+              "hy": "Շատ նյուտոնյան։ Սայլակից ամեն անգամ մի բան ընկնում է՝ ճիշտ 9,8 մետր վայրկյանի քառակուսում։"
             },
             "react": {
-              "en": "Exactly! Gravity, faithful as a dog. Newton is not wrong, my friend. Only local. Like you."
+              "en": "Exactly! Gravity, faithful as a dog. Newton is not wrong, my friend. Only local. Like you.",
+              "it": "Esatto! La gravità, fedele come un cane. Newton non sbaglia, amici. È solo locale. Come voi.",
+              "hy": "Ճի՛շտ։ Ձգողությունը՝ շան պես հավատարիմ։ Նյուտոնը սխալ չէ, բարեկամներ։ Պարզապես տեղական է։ Ձեզ պես։"
             }
           },
           {
@@ -203,10 +261,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Newtonian? Our Cross has more mass than your whole hexagon."
+              "en": "Newtonian? Our Cross has more mass than your whole hexagon.",
+              "it": "Newtoniano? La nostra Croce ha più massa di tutto il vostro esagono.",
+              "hy": "Նյուտոնյա՞ն։ Մեր Խաչն ավելի մեծ զանգված ունի, քան ձեր ամբողջ վեցանկյունը։"
             },
             "react": {
-              "en": "Mass curves spacetime! So your Cross bends Venice a little. Very little. Measurably little."
+              "en": "Mass curves spacetime! So your Cross bends Venice a little. Very little. Measurably little.",
+              "it": "La massa curva lo spaziotempo! Quindi la vostra Croce piega un po’ Venezia. Pochissimo. In modo misurabile.",
+              "hy": "Զանգվածը կորացնում է տարածաժամանակը։ Ուրեմն ձեր Խաչը մի քիչ կորացնում է Վենետիկը։ Շատ քիչ։ Չափելի քիչ։"
             }
           },
           {
@@ -217,10 +279,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Who decided on six sides? Why not five? Why not a walk?"
+              "en": "Who decided on six sides? Why not five? Why not a walk?",
+              "it": "Chi ha scelto sei lati? Perché non cinque? Perché non una passeggiata?",
+              "hy": "Ո՞վ որոշեց վեց կողմ։ Ինչո՞ւ ոչ հինգ։ Ինչո՞ւ ոչ զբոսանք։"
             },
             "react": {
-              "en": "Six is the most efficient way to tile a plane. The bees decided. We merely agreed."
+              "en": "Six is the most efficient way to tile a plane. The bees decided. We merely agreed.",
+              "it": "Sei è il modo più efficiente di tassellare un piano. Hanno deciso le api. Noi abbiamo solo approvato.",
+              "hy": "Վեցը հարթությունը ծածկելու ամենաարդյունավետ ձևն է։ Մեղուները որոշեցին։ Մենք միայն համաձայնեցինք։"
             }
           }
         ]
@@ -230,7 +296,9 @@
       "move": "jab",
       "even": {
         "they": {
-          "en": "I adore a walk. A worldline! But yours is so straight. Studio, campo, studio. Spacetime loops, my friends. Have you considered… a hexagon?"
+          "en": "I adore a walk. A worldline! But yours is so straight. Studio, campo, studio. Spacetime loops, my friends. Have you considered… a hexagon?",
+          "it": "Adoro le passeggiate. Una linea d’universo! Ma la vostra è così dritta. Studio, campo, studio. Lo spaziotempo fa anelli, amici. Avete mai pensato… a un esagono?",
+          "hy": "Զբոսանք պաշտում եմ։ Համաշխարհային գիծ։ Բայց ձերն այնքան ուղիղ է։ Արվեստանոց, հրապարակ, արվեստանոց։ Տարածաժամանակը օղակվում է, բարեկամներ։ Իսկ… վեցանկյո՞ւն։"
         },
         "replies": [
           {
@@ -240,10 +308,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Honestly? We’d love a hexagon. We’ve only got a rectangle and some very long ropes."
+              "en": "Honestly? We’d love a hexagon. We’ve only got a rectangle and some very long ropes.",
+              "it": "Sinceramente? Ci piacerebbe un esagono. Abbiamo solo un rettangolo e delle corde lunghissime.",
+              "hy": "Ուզո՞ւմ եք անկեղծ։ Սիրով վեցանկյուն կունենայինք։ Միայն ուղղանկյուն ունենք ու շատ երկար պարաններ։"
             },
             "react": {
-              "en": "A rectangle is a hexagon two sides short. You are two thirds of the way there. I mean it kindly."
+              "en": "A rectangle is a hexagon two sides short. You are two thirds of the way there. I mean it kindly.",
+              "it": "Un rettangolo è un esagono con due lati in meno. Siete a due terzi della strada. Lo dico con affetto.",
+              "hy": "Ուղղանկյունը երկու կողմ պակաս վեցանկյուն է։ Ճանապարհի երկու երրորդն անցել եք։ Բարի իմաստով։"
             }
           },
           {
@@ -254,10 +326,14 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "A hexagon you can rearrange is still a room. A walk rearranges the city."
+              "en": "A hexagon you can rearrange is still a room. A walk rearranges the city.",
+              "it": "Un esagono che puoi risistemare è sempre una stanza. Una passeggiata risistema la città.",
+              "hy": "Վերադասավորվող վեցանկյունն էլ սենյակ է։ Զբոսանքը քաղաքն է վերադասավորում։"
             },
             "react": {
-              "en": "The city? My friend, we rearrange the observer. That is the whole universe. Relatively."
+              "en": "The city? My friend, we rearrange the observer. That is the whole universe. Relatively.",
+              "it": "La città? Amici, noi risistemiamo l’osservatore. È l’universo intero. Relativamente.",
+              "hy": "Քաղա՞քը։ Բարեկամներ, մենք դիտորդին ենք վերադասավորում։ Դա ամբողջ տիեզերքն է։ Հարաբերականորեն։"
             }
           },
           {
@@ -267,20 +343,28 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "We loop. We just call it going home."
+              "en": "We loop. We just call it going home.",
+              "it": "Facciamo anelli. Lo chiamiamo tornare a casa.",
+              "hy": "Օղակվում ենք։ Ասում ենք՝ տուն գնալ։"
             },
             "react": {
-              "en": "Going home is a closed loop in spacetime. Beautiful. And you’re back for dinner."
+              "en": "Going home is a closed loop in spacetime. Beautiful. And you’re back for dinner.",
+              "it": "Tornare a casa è un anello chiuso nello spaziotempo. Bellissimo. E siete di ritorno per cena.",
+              "hy": "Տուն վերադառնալը փակ օղակ է տարածաժամանակում։ Գեղեցիկ է։ Ու ընթրիքին տանն եք։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "Someone wrote that our ideas still await rigorous proof. Of course they do! So did Einstein’s, until 1919, until the eclipse. We are simply… awaiting our eclipse."
+          "en": "Someone wrote that our ideas still await rigorous proof. Of course they do! So did Einstein’s, until 1919, until the eclipse. We are simply… awaiting our eclipse.",
+          "it": "Qualcuno ha scritto che le nostre idee attendono ancora una prova rigorosa. Certo! Anche quelle di Einstein, fino al 1919, fino all’eclissi. Noi stiamo solo… aspettando la nostra eclissi.",
+          "hy": "Մեկը գրել է, որ մեր գաղափարները դեռ խիստ ապացույցի են սպասում։ Իհարկե։ Այնշտայնինն էլ էին սպասում՝ մինչև 1919-⁠ը, մինչև խավարումը։ Մենք պարզապես… մեր խավարմանն ենք սպասում։"
         },
         "tell": {
-          "en": "They cite 1915 again, then 1919, then reach back for 1915."
+          "en": "They cite 1915 again, then 1919, then reach back for 1915.",
+          "it": "Cita di nuovo il 1915, poi il 1919, poi torna al 1915.",
+          "hy": "Նորից հիշատակում է 1915-⁠ը, հետո 1919-⁠ը, հետո նորից 1915-⁠ը։"
         },
         "replies": [
           {
@@ -291,10 +375,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Every good painting is a hypothesis. The viewers are the experiment."
+              "en": "Every good painting is a hypothesis. The viewers are the experiment.",
+              "it": "Ogni buon quadro è un’ipotesi. Il pubblico è l’esperimento.",
+              "hy": "Ամեն լավ նկար վարկած է։ Դիտողները փորձն են։"
             },
             "react": {
-              "en": "The viewers are the experiment! Yes. And the results are very encouraging. Mostly."
+              "en": "The viewers are the experiment! Yes. And the results are very encouraging. Mostly.",
+              "it": "Il pubblico è l’esperimento! Sì. E i risultati sono molto incoraggianti. Quasi sempre.",
+              "hy": "Դիտողները փորձն են։ Այո։ Ու արդյունքները շատ հուսադրող են։ Հիմնականում։"
             }
           },
           {
@@ -304,10 +392,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "How does the glass sphere work? Our students want one for the studio."
+              "en": "How does the glass sphere work? Our students want one for the studio.",
+              "it": "Come funziona la sfera di vetro? I nostri studenti ne vogliono una per lo studio.",
+              "hy": "Ինչպե՞ս է աշխատում ապակե գունդը։ Մեր ուսանողները մեկն ուզում են արվեստանոցի համար։"
             },
             "react": {
-              "en": "It inverts the room. Everything you know, upside down, in one glance. Excellent for students. Terrible for sleep."
+              "en": "It inverts the room. Everything you know, upside down, in one glance. Excellent for students. Terrible for sleep.",
+              "it": "Capovolge la sala. Tutto ciò che sai, sottosopra, in un colpo d’occhio. Ottima per gli studenti. Pessima per dormire.",
+              "hy": "Սենյակը գլխիվայր է շրջում։ Ամեն ինչ, ինչ գիտես, գլխիվայր՝ մեկ հայացքով։ Հիանալի է ուսանողների համար։ Սարսափելի՝ քնի։"
             }
           },
           {
@@ -317,10 +409,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Awaiting your eclipse? There’s one every time a vaporetto blocks the sun."
+              "en": "Awaiting your eclipse? There’s one every time a vaporetto blocks the sun.",
+              "it": "Aspettate l’eclissi? Ce n’è una ogni volta che un vaporetto copre il sole.",
+              "hy": "Խավարմա՞նն եք սպասում։ Ամեն անգամ, երբ վապորետտոն արևը փակում է, մեկն է լինում։"
             },
             "react": {
-              "en": "Ha! A vaporetto eclipse. Totality on the Grand Canal. Nine seconds. I have timed it."
+              "en": "Ha! A vaporetto eclipse. Totality on the Grand Canal. Nine seconds. I have timed it.",
+              "it": "Ah! L’eclissi da vaporetto. Totalità sul Canal Grande. Nove secondi. L’ho cronometrata.",
+              "hy": "Հա՜։ Վապորետտոյի խավարում։ Լրիվ խավարում Մեծ ջրանցքում։ Ինը վայրկյան։ Չափել եմ։"
             }
           },
           {
@@ -331,17 +427,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You’ve said 1915 three times. Is that the work or a password?"
+              "en": "You’ve said 1915 three times. Is that the work or a password?",
+              "it": "Avete detto 1915 tre volte. È l’opera o una password?",
+              "hy": "Երեք անգամ ասացիք 1915։ Դա գո՞րծն է, թե՞ գաղտնաբառ։"
             },
             "react": {
-              "en": "It is a date. The best date. …It is also my wifi password. Please forget that."
+              "en": "It is a date. The best date. …It is also my wifi password. Please forget that.",
+              "it": "È una data. La data migliore. …È anche la mia password del wifi. Dimenticatela, prego.",
+              "hy": "Ամսաթիվ է։ Լավագույն ամսաթիվը։ …Նաև իմ վայֆայի գաղտնաբառն է։ Խնդրում եմ, մոռացեք։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "You see? Everyone feels it. A walk is lovely. A walk is how you reach the hexagon. Then you stand in it. Then the sphere turns. Then the universe makes sense. Briefly."
+          "en": "You see? Everyone feels it. A walk is lovely. A walk is how you reach the hexagon. Then you stand in it. Then the sphere turns. Then the universe makes sense. Briefly.",
+          "it": "Visto? Lo sentono tutti. Una passeggiata è bella. È il modo per arrivare all’esagono. Poi ci si sta dentro. Poi la sfera gira. Poi l’universo ha senso. Per poco.",
+          "hy": "Տեսա՞ք։ Բոլորը զգում են։ Զբոսանքը սիրուն է։ Զբոսանքով են վեցանկյանը հասնում։ Հետո կանգնում ես ներսում։ Հետո գունդը պտտվում է։ Հետո տիեզերքը իմաստ է ստանում։ Կարճ ժամանակով։"
         },
         "replies": [
           {
@@ -352,10 +454,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "We stood in it once. A student looked into the sphere and said the Cross looks better upside down."
+              "en": "We stood in it once. A student looked into the sphere and said the Cross looks better upside down.",
+              "it": "Una volta ci siamo stati dentro. Uno studente ha guardato nella sfera e ha detto che la Croce è più bella capovolta.",
+              "hy": "Մի անգամ կանգնեցինք ներսում։ Մի ուսանող նայեց գնդի մեջ ու ասաց, որ Խաչը գլխիվայր ավելի լավն է։"
             },
             "react": {
-              "en": "Upside down! The student is right. Everything looks better from a second frame of reference."
+              "en": "Upside down! The student is right. Everything looks better from a second frame of reference.",
+              "it": "Capovolta! Ha ragione. Tutto è più bello da un secondo sistema di riferimento.",
+              "hy": "Գլխիվայր։ Ուսանողը ճիշտ է։ Երկրորդ հաշվարկման համակարգից ամեն ինչ ավելի լավ է երևում։"
             }
           },
           {
@@ -366,10 +472,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Walk, stand, enlightenment. Very efficient, for the cosmos."
+              "en": "Walk, stand, enlightenment. Very efficient, for the cosmos.",
+              "it": "Cammina, fermati, illuminazione. Molto efficiente, per il cosmo.",
+              "hy": "Քայլել, կանգնել, լուսավորվել։ Շատ արդյունավետ է՝ տիեզերքի համար։"
             },
             "react": {
-              "en": "The cosmos is efficient. Thirteen point eight billion years, and not one wasted sunset."
+              "en": "The cosmos is efficient. Thirteen point eight billion years, and not one wasted sunset.",
+              "it": "Il cosmo è efficiente. Tredici virgola otto miliardi di anni, e neanche un tramonto sprecato.",
+              "hy": "Տիեզերքը արդյունավետ է։ Տասներեք ամբողջ ութ տասնորդական միլիարդ տարի, ու ոչ մի վատնված մայրամուտ։"
             }
           },
           {
@@ -379,10 +489,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "We’d stand in it, but the units have a vaporetto at four."
+              "en": "We’d stand in it, but the units have a vaporetto at four.",
+              "it": "Ci staremmo dentro, ma gli elementi hanno il vaporetto alle quattro.",
+              "hy": "Կկանգնեինք, բայց միավորները ժամը չորսին վապորետտո ունեն։"
             },
             "react": {
-              "en": "Four! The golden hour approaches. Go. The sunset waits for nobody. Except, in theory, us."
+              "en": "Four! The golden hour approaches. Go. The sunset waits for nobody. Except, in theory, us.",
+              "it": "Le quattro! Si avvicina l’ora d’oro. Andate. Il tramonto non aspetta nessuno. Tranne, in teoria, noi.",
+              "hy": "Չո՜րսին։ Ոսկե ժամը մոտենում է։ Գնացեք։ Մայրամուտը ոչ ոքի չի սպասում։ Բացի, տեսականորեն, մեզանից։"
             }
           }
         ]
@@ -392,7 +506,9 @@
       "move": "fish",
       "even": {
         "they": {
-          "en": "After Venice, the hexagon must travel. A science museum, an observatory, a gallery with a high ceiling. You walk everywhere. Have you met any astronomers?"
+          "en": "After Venice, the hexagon must travel. A science museum, an observatory, a gallery with a high ceiling. You walk everywhere. Have you met any astronomers?",
+          "it": "Dopo Venezia l’esagono deve viaggiare. Un museo della scienza, un osservatorio, una galleria dal soffitto alto. Voi camminate ovunque. Avete conosciuto astronomi?",
+          "hy": "Վենետիկից հետո վեցանկյունը պետք է ճամփորդի։ Գիտության թանգարան, աստղադիտարան, բարձր առաստաղով պատկերասրահ։ Դուք ամենուր քայլում եք։ Աստղագետների հանդիպե՞լ եք։"
         },
         "replies": [
           {
@@ -403,10 +519,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "A planetarium director asked about you at dinner. They want the black-hole canvas for the dome."
+              "en": "A planetarium director asked about you at dinner. They want the black-hole canvas for the dome.",
+              "it": "Chi dirige un planetario ha chiesto di voi a cena. Vuole la tela col buco nero per la cupola.",
+              "hy": "Մի պլանետարիումի տնօրեն ընթրիքին ձեր մասին էր հարցնում։ Սև խոռոչով կտավն ուզում է գմբեթի համար։"
             },
             "react": {
-              "en": "For the dome! A black hole under a dome. Beautiful. That is… which planetarium?"
+              "en": "For the dome! A black hole under a dome. Beautiful. That is… which planetarium?",
+              "it": "Per la cupola! Un buco nero sotto una cupola. Bellissimo. Ed è… quale planetario?",
+              "hy": "Գմբեթի՜։ Սև խոռոչ՝ գմբեթի տակ։ Գեղեցիկ է։ Դա… ո՞ր պլանետարիումն է։"
             }
           },
           {
@@ -417,10 +537,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Mostly gondoliers. They know a lot about curves."
+              "en": "Mostly gondoliers. They know a lot about curves.",
+              "it": "Soprattutto gondolieri. Sulle curve ne sanno parecchio.",
+              "hy": "Հիմնականում գոնդոլավարների։ Կորերի մասին շատ բան գիտեն։"
             },
             "react": {
-              "en": "Gondoliers! The finest practical geometers in Europe. Every turn a geodesic. Introduce me."
+              "en": "Gondoliers! The finest practical geometers in Europe. Every turn a geodesic. Introduce me.",
+              "it": "I gondolieri! I migliori geometri pratici d’Europa. Ogni curva una geodetica. Presentatemeli.",
+              "hy": "Գոնդոլավարնե՜րը։ Եվրոպայի լավագույն գործնական երկրաչափները։ Ամեն շրջադարձ՝ գեոդեզիկ։ Ծանոթացրեք ինձ։"
             }
           },
           {
@@ -431,20 +555,28 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "A science museum would love it. They’d hang it by the gift shop."
+              "en": "A science museum would love it. They’d hang it by the gift shop.",
+              "it": "Un museo della scienza lo adorerebbe. Lo appenderebbero accanto al bookshop.",
+              "hy": "Գիտության թանգարանը կսիրեր։ Նվերների խանութի կողքին կկախեին։"
             },
             "react": {
-              "en": "The gift shop is the end of every worldline, my friend. Even yours. Especially yours."
+              "en": "The gift shop is the end of every worldline, my friend. Even yours. Especially yours.",
+              "it": "Il bookshop è la fine di ogni linea d’universo, amici. Anche della vostra. Soprattutto della vostra.",
+              "hy": "Նվերների խանութը ամեն համաշխարհային գծի վերջն է, բարեկամներ։ Ձերն էլ։ Հատկապես ձերը։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "A science museum! An observatory! Physicists and painters, side by side. And your units? After Venice, where do they go? Do they have an orbit, or just a… cupboard?"
+          "en": "A science museum! An observatory! Physicists and painters, side by side. And your units? After Venice, where do they go? Do they have an orbit, or just a… cupboard?",
+          "it": "Un museo della scienza! Un osservatorio! Fisici e pittori, fianco a fianco. E i vostri elementi? Dopo Venezia dove vanno? Hanno un’orbita, o solo un… armadio?",
+          "hy": "Գիտության թանգարա՜ն։ Աստղադիտարա՜ն։ Ֆիզիկոսներ ու նկարիչներ՝ կողք կողքի։ Իսկ ձեր միավորնե՞րը։ Վենետիկից հետո ո՞ւր են գնում։ Ուղեծիր ունե՞ն, թե՞ միայն… պահարան։"
         },
         "tell": {
-          "en": "They get more technical by the sentence. Somebody has said “Riemann tensor”."
+          "en": "They get more technical by the sentence. Somebody has said “Riemann tensor”.",
+          "it": "Il tono si fa più tecnico a ogni frase. Qualcuno ha detto «tensore di Riemann».",
+          "hy": "Ամեն նախադասության հետ ավելի տեխնիկական է դառնում։ Մեկն ասաց «Ռիմանի տենզոր»։"
         },
         "replies": [
           {
@@ -454,10 +586,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Any museum that takes it must put physicists and painters in one room. That’s real institutional change."
+              "en": "Any museum that takes it must put physicists and painters in one room. That’s real institutional change.",
+              "it": "Il museo che lo prende dovrà mettere fisici e pittori nella stessa sala. Questo sì che è cambiamento istituzionale.",
+              "hy": "Ով այն վերցնի, ստիպված կլինի ֆիզիկոսներին ու նկարիչներին մեկ սրահում դնել։ Սա է իսկական ինստիտուցիոնալ փոփոխությունը։"
             },
             "react": {
-              "en": "One room! The two cultures, sharing a coffee machine at last. That is my whole ambition. Thank you."
+              "en": "One room! The two cultures, sharing a coffee machine at last. That is my whole ambition. Thank you.",
+              "it": "Una sala! Le due culture, finalmente con la stessa macchinetta del caffè. È tutta la mia ambizione. Grazie.",
+              "hy": "Մեկ սրա՜հ։ Երկու մշակույթ՝ վերջապես մեկ սուրճի մեքենայով։ Դա է իմ ամբողջ հավակնությունը։ Շնորհակալություն։"
             }
           },
           {
@@ -467,10 +603,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Some go home with the people who carried them. That’s our orbit. Very elliptical."
+              "en": "Some go home with the people who carried them. That’s our orbit. Very elliptical.",
+              "it": "Alcuni vanno a casa con chi li ha portati. È la nostra orbita. Molto ellittica.",
+              "hy": "Որոշները տուն են գնում իրենց տանողների հետ։ Դա է մեր ուղեծիրը։ Շատ էլիպսաձև։"
             },
             "react": {
-              "en": "Elliptical! Kepler would be delighted. Your units have a perihelion. Probably a kitchen."
+              "en": "Elliptical! Kepler would be delighted. Your units have a perihelion. Probably a kitchen.",
+              "it": "Ellittica! Keplero ne sarebbe felice. I vostri elementi hanno un perielio. Probabilmente una cucina.",
+              "hy": "Էլիպսաձև։ Կեպլերը կհիանար։ Ձեր միավորները պերիհելիոն ունեն։ Հավանաբար՝ խոհանոց։"
             }
           },
           {
@@ -481,10 +621,14 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "A cupboard is fine. Not everything needs an orbit. Some things can just sit there."
+              "en": "A cupboard is fine. Not everything needs an orbit. Some things can just sit there.",
+              "it": "Un armadio va benissimo. Non tutto ha bisogno di un’orbita. Certe cose possono anche stare lì.",
+              "hy": "Պահարանը լավ է։ Ամեն ինչին ուղեծիր պետք չէ։ Որոշ բաներ կարող են պարզապես դրված լինել։"
             },
             "react": {
-              "en": "Nothing just sits there, my friend. Everything is falling. Even your cupboard. Slowly."
+              "en": "Nothing just sits there, my friend. Everything is falling. Even your cupboard. Slowly.",
+              "it": "Niente sta lì e basta, amici. Tutto sta cadendo. Anche il vostro armadio. Piano.",
+              "hy": "Ոչինչ պարզապես դրված չէ, բարեկամներ։ Ամեն ինչ ընկնում է։ Ձեր պահարանն էլ։ Դանդաղ։"
             }
           },
           {
@@ -495,17 +639,23 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "You just said “Riemann tensor” to a tourist."
+              "en": "You just said “Riemann tensor” to a tourist.",
+              "it": "Avete appena detto «tensore di Riemann» a un turista.",
+              "hy": "Դուք հենց նոր զբոսաշրջիկին ասացիք «Ռիմանի տենզոր»։"
             },
             "react": {
-              "en": "And they understood perfectly, in their own frame. Look how they nod. That is relativity."
+              "en": "And they understood perfectly, in their own frame. Look how they nod. That is relativity.",
+              "it": "E ha capito perfettamente, nel suo sistema di riferimento. Guardate come annuisce. Questa è relatività.",
+              "hy": "Ու նա հիանալի հասկացավ՝ իր հաշվարկման համակարգում։ Տեսեք՝ ինչպես է գլխով անում։ Դա է հարաբերականությունը։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "People ask us about black holes. They ask about the sphere, the flowers, the sunsets. And people ask the walkers? What? Where the sunset is?"
+          "en": "People ask us about black holes. They ask about the sphere, the flowers, the sunsets. And people ask the walkers? What? Where the sunset is?",
+          "it": "Ci chiedono dei buchi neri. Della sfera, dei fiori, dei tramonti. E a chi cammina? Cosa chiedono? Dov’è il tramonto?",
+          "hy": "Մեզ հարցնում են սև խոռոչների մասին։ Գնդի, ծաղիկների, մայրամուտների։ Իսկ քայլողների՞ն։ Ի՞նչ են հարցնում։ Որտե՞ղ է մայրամուտը։"
         },
         "replies": [
           {
@@ -515,10 +665,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Where the Strada Nova is, mostly. We point here and say: go in, it’s cooler."
+              "en": "Where the Strada Nova is, mostly. We point here and say: go in, it’s cooler.",
+              "it": "Soprattutto dov’è la Strada Nova. Indichiamo qui e diciamo: entrate, si sta più freschi.",
+              "hy": "Հիմնականում՝ որտե՞ղ է Ստրադա Նովան։ Այստեղ ենք ցույց տալիս ու ասում՝ մտեք, ներսում զով է։"
             },
             "react": {
-              "en": "Cooler! Thermodynamically true. Aesthetically, also true. Thank you, friends."
+              "en": "Cooler! Thermodynamically true. Aesthetically, also true. Thank you, friends.",
+              "it": "Più freschi! Termodinamicamente vero. Esteticamente, pure. Grazie, amici.",
+              "hy": "Զո՜վ։ Թերմոդինամիկորեն ճիշտ է։ Գեղագիտորեն էլ։ Շնորհակալություն, բարեկամներ։"
             }
           },
           {
@@ -529,10 +683,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "They ask where the work is. We say: wherever you’re standing. It’s relative."
+              "en": "They ask where the work is. We say: wherever you’re standing. It’s relative.",
+              "it": "Chiedono dov’è l’opera. Diciamo: ovunque voi siate. È relativo.",
+              "hy": "Հարցնում են՝ որտե՞ղ է գործը։ Ասում ենք՝ որտեղ էլ կանգնած լինեք։ Հարաբերական է։"
             },
             "react": {
-              "en": "Wherever you are standing! You’ve stolen our sphere. Very elegantly. I forgive you, relatively."
+              "en": "Wherever you are standing! You’ve stolen our sphere. Very elegantly. I forgive you, relatively.",
+              "it": "Ovunque voi siate! Ci avete rubato la sfera. Con grande eleganza. Vi perdono, relativamente.",
+              "hy": "Որտեղ էլ կանգնած լինեք։ Մեր գունդը գողացաք։ Շատ նրբագեղ։ Ներում եմ ձեզ՝ հարաբերականորեն։"
             }
           },
           {
@@ -543,10 +701,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "They ask what a unit costs. Nobody asks what a sunset costs."
+              "en": "They ask what a unit costs. Nobody asks what a sunset costs.",
+              "it": "Chiedono quanto costa un elemento. Nessuno chiede quanto costa un tramonto.",
+              "hy": "Հարցնում են՝ միավորն ինչ արժե։ Ոչ ոք չի հարցնում՝ մայրամուտն ինչ արժե։"
             },
             "react": {
-              "en": "A sunset is free. A painted sunset is… relative. Please speak to the frame of reference at the door."
+              "en": "A sunset is free. A painted sunset is… relative. Please speak to the frame of reference at the door.",
+              "it": "Un tramonto è gratis. Un tramonto dipinto è… relativo. Parlate pure col sistema di riferimento alla porta.",
+              "hy": "Մայրամուտն անվճար է։ Նկարված մայրամուտը… հարաբերական է։ Խնդրում եմ, խոսեք դռան մոտի հաշվարկման համակարգի հետ։"
             }
           }
         ]
@@ -556,7 +718,9 @@
       "move": "provoke",
       "even": {
         "they": {
-          "en": "A question, friends. Should visitors be allowed to rearrange an artwork? We let them move one panel. One. And yours? Can a visitor rearrange a walk?"
+          "en": "A question, friends. Should visitors be allowed to rearrange an artwork? We let them move one panel. One. And yours? Can a visitor rearrange a walk?",
+          "it": "Una domanda, amici. Il pubblico dovrebbe poter risistemare un’opera? Noi lasciamo spostare un pannello. Uno. E voi? Un visitatore può risistemare una passeggiata?",
+          "hy": "Մի հարց, բարեկամներ։ Այցելուներին պե՞տք է թույլ տալ վերադասավորել գործը։ Մենք թույլ ենք տալիս տեղաշարժել մեկ վահանակ։ Մեկ։ Իսկ դո՞ւք։ Այցելուն կարո՞ղ է զբոսանքը վերադասավորել։"
         },
         "replies": [
           {
@@ -567,10 +731,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "They rearrange it every time. They stop, they follow, they wander off. The walk is the panel."
+              "en": "They rearrange it every time. They stop, they follow, they wander off. The walk is the panel.",
+              "it": "La risistemano ogni volta. Si fermano, seguono, si allontanano. La passeggiata è il pannello.",
+              "hy": "Ամեն անգամ վերադասավորում են։ Կանգնում են, հետևում, մի կողմ գնում։ Զբոսանքն է վահանակը։"
             },
             "react": {
-              "en": "The walk is the panel! The city is the hexagon! We are the same work, at different scales."
+              "en": "The walk is the panel! The city is the hexagon! We are the same work, at different scales.",
+              "it": "La passeggiata è il pannello! La città è l’esagono! Siamo la stessa opera, a scale diverse.",
+              "hy": "Զբոսանքն է վահանակը։ Քաղաքն է վեցանկյունը։ Մենք նույն գործն ենք՝ տարբեր մասշտաբներով։"
             }
           },
           {
@@ -581,10 +749,14 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "One panel? We let people carry the whole thing. And drop it."
+              "en": "One panel? We let people carry the whole thing. And drop it.",
+              "it": "Un pannello? Noi facciamo portare tutto. E cadere.",
+              "hy": "Մեկ վահանա՞կ։ Մենք թույլ ենք տալիս ամբողջը տանել։ Ու գցել։"
             },
             "react": {
-              "en": "Dropping is a rearrangement. A very confident one. We prefer… one panel. Gently."
+              "en": "Dropping is a rearrangement. A very confident one. We prefer… one panel. Gently.",
+              "it": "Far cadere è una risistemazione. Molto sicura di sé. Noi preferiamo… un pannello. Con garbo.",
+              "hy": "Գցելն էլ է վերադասավորում։ Շատ ինքնավստահ։ Մենք նախընտրում ենք… մեկ վահանակ։ Նրբորեն։"
             }
           },
           {
@@ -594,20 +766,28 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Our students moved your panel for an hour. They said the room changed every time."
+              "en": "Our students moved your panel for an hour. They said the room changed every time.",
+              "it": "I nostri studenti hanno spostato il pannello per un’ora. La sala cambiava ogni volta, dicono.",
+              "hy": "Մեր ուսանողները մի ժամ տեղաշարժում էին ձեր վահանակը։ Ասում են՝ սրահն ամեն անգամ փոխվում էր։"
             },
             "react": {
-              "en": "Every time! That is the point. Relativity, in a room. Your students are physicists now."
+              "en": "Every time! That is the point. Relativity, in a room. Your students are physicists now.",
+              "it": "Ogni volta! È questo il punto. La relatività, in una sala. I vostri studenti ora sono fisici.",
+              "hy": "Ամեն անգա՜մ։ Դա է իմաստը։ Հարաբերականությունը՝ մեկ սրահում։ Ձեր ուսանողներն այժմ ֆիզիկոս են։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "One panel moves and the whole hexagon changes meaning. No fixed viewpoint! Every observer equal! As Einstein would say… Please. Come in. Rearrange the panel. Now."
+          "en": "One panel moves and the whole hexagon changes meaning. No fixed viewpoint! Every observer equal! As Einstein would say… Please. Come in. Rearrange the panel. Now.",
+          "it": "Un pannello si sposta e tutto l’esagono cambia significato. Nessun punto di vista fisso! Ogni osservatore uguale! Come direbbe Einstein… Prego. Entrate. Spostate il pannello. Ora.",
+          "hy": "Մեկ վահանակ է շարժվում, ու ամբողջ վեցանկյունը փոխում է իմաստը։ Ոչ մի ֆիքսված տեսանկյուն։ Բոլոր դիտորդները հավասար են։ Ինչպես Այնշտայնը կասեր… Խնդրում եմ։ Մտեք։ Տեղաշարժեք վահանակը։ Հիմա։"
         },
         "tell": {
-          "en": "They are inviting everyone to move the panel, to change the subject."
+          "en": "They are inviting everyone to move the panel, to change the subject.",
+          "it": "Invita tutti a spostare il pannello, per cambiare argomento.",
+          "hy": "Բոլորին հրավիրում է վահանակը տեղաշարժելու՝ թեման փոխելու համար։"
         },
         "replies": [
           {
@@ -618,10 +798,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Honestly? We don’t know what a walk means until somebody rearranges it."
+              "en": "Honestly? We don’t know what a walk means until somebody rearranges it.",
+              "it": "Sinceramente? Cosa significa una passeggiata lo sappiamo solo quando qualcuno la cambia.",
+              "hy": "Ուզո՞ւմ եք անկեղծ։ Չգիտենք, թե զբոսանքն ինչ է նշանակում, մինչև մեկը չվերադասավորի այն։"
             },
             "react": {
-              "en": "Exactly. Meaning is measured, not given. You are doing physics and calling it walking."
+              "en": "Exactly. Meaning is measured, not given. You are doing physics and calling it walking.",
+              "it": "Esatto. Il significato si misura, non si dà. State facendo fisica e la chiamate camminare.",
+              "hy": "Ճիշտ։ Իմաստը չափում են, ոչ թե տալիս։ Դուք ֆիզիկա եք անում ու այն քայլել անվանում։"
             }
           },
           {
@@ -631,10 +815,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "A collector moved your panel and asked if they could take that arrangement home."
+              "en": "A collector moved your panel and asked if they could take that arrangement home.",
+              "it": "Un collezionista ha spostato il pannello e ha chiesto se poteva portarsi a casa quella disposizione.",
+              "hy": "Մի կոլեկցիոներ տեղաշարժեց վահանակն ու հարցրեց՝ կարո՞ղ է այդ դասավորությունը տուն տանել։"
             },
             "react": {
-              "en": "That arrangement exists only in that moment, in that frame. …Which collector? We can discuss frames."
+              "en": "That arrangement exists only in that moment, in that frame. …Which collector? We can discuss frames.",
+              "it": "Quella disposizione esiste solo in quell’istante, in quel sistema. …Quale collezionista? Di sistemi si può parlare.",
+              "hy": "Այդ դասավորությունը կա միայն այդ պահին, այդ համակարգում։ …Ո՞ր կոլեկցիոները։ Համակարգերը կարելի է քննարկել։"
             }
           },
           {
@@ -645,10 +833,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "We’d move the panel, but the last thing we rearranged was a bridge."
+              "en": "We’d move the panel, but the last thing we rearranged was a bridge.",
+              "it": "Sposteremmo il pannello, ma l’ultima cosa che abbiamo risistemato era un ponte.",
+              "hy": "Կտեղաշարժեինք վահանակը, բայց մեր վերջին վերադասավորածը կամուրջ էր։"
             },
             "react": {
-              "en": "A bridge! You bent Venice slightly. We will have to notify the observatory."
+              "en": "A bridge! You bent Venice slightly. We will have to notify the observatory.",
+              "it": "Un ponte! Avete piegato un po’ Venezia. Dovremo avvisare l’osservatorio.",
+              "hy": "Կամու՜րջ։ Մի քիչ կորացրիք Վենետիկը։ Պետք է տեղեկացնենք աստղադիտարանին։"
             }
           },
           {
@@ -659,17 +851,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Every time we ask a question, you offer us the panel."
+              "en": "Every time we ask a question, you offer us the panel.",
+              "it": "A ogni nostra domanda, ci offrite il pannello.",
+              "hy": "Մեր ամեն հարցին ի պատասխան՝ վահանակն եք առաջարկում։"
             },
             "react": {
-              "en": "The panel IS the answer. Move it. You see? A different question. A much better question."
+              "en": "The panel IS the answer. Move it. You see? A different question. A much better question.",
+              "it": "Il pannello È la risposta. Spostatelo. Visto? Una domanda diversa. Una domanda molto migliore.",
+              "hy": "Վահանակն Է պատասխանը։ Տեղաշարժեք։ Տեսա՞ք։ Ուրիշ հարց։ Շատ ավելի լավ հարց։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "Let’s ask them! Who here moved the panel today? Hands. Wonderful. Observers, every one! And who followed a walk today? Ah. A fixed frame. Sweet."
+          "en": "Let’s ask them! Who here moved the panel today? Hands. Wonderful. Observers, every one! And who followed a walk today? Ah. A fixed frame. Sweet.",
+          "it": "Chiediamolo a loro! Chi ha spostato il pannello oggi? Mani. Meraviglioso. Osservatori, tutti! E chi oggi ha seguito una passeggiata? Ah. Un sistema fisso. Teneri.",
+          "hy": "Հարցնենք իրենց։ Ո՞վ այսօր տեղաշարժեց վահանակը։ Ձեռքերը։ Հրաշալի է։ Դիտորդներ, բոլորդ։ Իսկ ո՞վ այսօր զբոսանքի հետևից գնաց։ Ա՜։ Ֆիքսված համակարգ։ Քնքուշ է։"
         },
         "replies": [
           {
@@ -680,10 +878,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Lovely. And who here could explain loop quantum gravity? Without the wall text."
+              "en": "Lovely. And who here could explain loop quantum gravity? Without the wall text.",
+              "it": "Bello. E chi qui saprebbe spiegare la gravità quantistica a loop? Senza testo in sala.",
+              "hy": "Սիրուն է։ Իսկ ո՞վ կարող է բացատրել օղակային քվանտային ձգողականությունը։ Առանց պատի տեքստի։"
             },
             "react": {
-              "en": "Nobody. Including several physicists. That is why we painted it. Paint is an explanation too."
+              "en": "Nobody. Including several physicists. That is why we painted it. Paint is an explanation too.",
+              "it": "Nessuno. Compresi diversi fisici. Per questo l’abbiamo dipinta. Anche la pittura è una spiegazione.",
+              "hy": "Ոչ ոք։ Այդ թվում մի քանի ֆիզիկոս։ Դրա համար էլ նկարեցինք։ Ներկն էլ է բացատրություն։"
             }
           },
           {
@@ -694,10 +896,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Hands down, everyone. The sphere has you all upside down and you’ll want to hold on."
+              "en": "Hands down, everyone. The sphere has you all upside down and you’ll want to hold on.",
+              "it": "Giù le mani, tutti. La sfera vi ha capovolti e vorrete tenervi.",
+              "hy": "Ձեռքերն իջեցրեք, բոլորդ։ Գունդը ձեզ գլխիվայր է շրջել, բռնվելու կարիք կունենաք։"
             },
             "react": {
-              "en": "Hold on! In the sphere, gravity is only a suggestion. A strong one. Mind your phones."
+              "en": "Hold on! In the sphere, gravity is only a suggestion. A strong one. Mind your phones.",
+              "it": "Tenetevi! Nella sfera la gravità è solo un suggerimento. Forte, però. Attenti ai telefoni.",
+              "hy": "Բռնվե՜ք։ Գնդի մեջ ձգողությունը միայն առաջարկ է։ Ուժեղ առաջարկ։ Զգույշ՝ հեռախոսները։"
             }
           },
           {
@@ -707,10 +913,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "A crowd that rearranges the work is every curator’s dream. Ask the one by the fresco."
+              "en": "A crowd that rearranges the work is every curator’s dream. Ask the one by the fresco.",
+              "it": "Un pubblico che risistema l’opera: il sogno di ogni curatela. Chiedete lì, vicino all’affresco.",
+              "hy": "Գործը վերադասավորող ամբոխը ամեն համադրողի երազանքն է։ Հարցրեք որմնանկարի մոտ կանգնածին։"
             },
             "react": {
-              "en": "The one by the fresco has moved the panel six times. Hello! Six! Very fitting!"
+              "en": "The one by the fresco has moved the panel six times. Hello! Six! Very fitting!",
+              "it": "Lì vicino all’affresco hanno spostato il pannello sei volte. Salve! Sei! Perfetto!",
+              "hy": "Որմնանկարի մոտինը վեց անգամ տեղաշարժել է վահանակը։ Բարև՜։ Վեց։ Շատ տեղին է։"
             }
           }
         ]
@@ -720,7 +930,9 @@
       "move": "confide",
       "even": {
         "they": {
-          "en": "Between us. The sphere fogs. The panel squeaks. The salon is pink, which no theory predicted. And I have never been happier. What is the worst part of yours?"
+          "en": "Between us. The sphere fogs. The panel squeaks. The salon is pink, which no theory predicted. And I have never been happier. What is the worst part of yours?",
+          "it": "Tra noi. La sfera si appanna. Il pannello cigola. Il salone è rosa, cosa che nessuna teoria prevedeva. E mai, mai così felice. Il peggio del vostro?",
+          "hy": "Մեր մեջ ասած։ Գունդը քրտնում է։ Վահանակը ճռռում է։ Սրահը վարդագույն է, ինչը ոչ մի տեսություն չէր կանխատեսել։ Ու երբեք այսքան երջանիկ չեմ եղել։ Իսկ ձեր ամենավատ մա՞սը։"
         },
         "replies": [
           {
@@ -731,10 +943,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Rain. Plaster in the rain is chaos theory."
+              "en": "Rain. Plaster in the rain is chaos theory.",
+              "it": "La pioggia. Gesso sotto la pioggia: teoria del caos.",
+              "hy": "Անձրևը։ Անձրևի տակ գիպսը քաոսի տեսություն է։"
             },
             "react": {
-              "en": "Chaos theory! Small causes, enormous effects. One drop, one ruined unit. You are doing physics."
+              "en": "Chaos theory! Small causes, enormous effects. One drop, one ruined unit. You are doing physics.",
+              "it": "Teoria del caos! Piccole cause, effetti enormi. Una goccia, un elemento rovinato. State facendo fisica.",
+              "hy": "Քաոսի տեսությու՜ն։ Փոքր պատճառներ, հսկա հետևանքներ։ Մեկ կաթիլ՝ մեկ փչացած միավոր։ Դուք ֆիզիկա եք անում։"
             }
           },
           {
@@ -745,10 +961,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Going home to a studio with only four walls. It feels so unambitious."
+              "en": "Going home to a studio with only four walls. It feels so unambitious.",
+              "it": "Tornare in uno studio con solo quattro pareti. Sembra così poco ambizioso.",
+              "hy": "Վերադառնալ արվեստանոց, որ ընդամենը չորս պատ ունի։ Այնքան անհավակնոտ է թվում։"
             },
             "react": {
-              "en": "Ha! Add two. Become hexagonal. You will never look back. Or you will, upside down."
+              "en": "Ha! Add two. Become hexagonal. You will never look back. Or you will, upside down.",
+              "it": "Ah! Aggiungetene due. Diventate esagonali. Non vi volterete più indietro. O sì, ma capovolti.",
+              "hy": "Հա՜։ Երկու էլ ավելացրեք։ Վեցանկյուն դարձեք։ Այլևս ետ չեք նայի։ Կամ կնայեք՝ գլխիվայր։"
             }
           },
           {
@@ -758,20 +978,28 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "There’s no worst part. It’s art, not a physics exam."
+              "en": "There’s no worst part. It’s art, not a physics exam.",
+              "it": "Non c’è una parte peggiore. È arte, non un esame di fisica.",
+              "hy": "Ամենավատ մաս չկա։ Արվեստ է, ոչ թե ֆիզիկայի քննություն։"
             },
             "react": {
-              "en": "Everything is a physics exam. You simply passed this one without noticing. Barely."
+              "en": "Everything is a physics exam. You simply passed this one without noticing. Barely.",
+              "it": "Tutto è un esame di fisica. Questo l’avete passato senza accorgervene. Per un pelo.",
+              "hy": "Ամեն ինչ ֆիզիկայի քննություն է։ Այս մեկը պարզապես հանձնեցիք՝ առանց նկատելու։ Հազիվ։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "Off the record. The sphere fogs, the panel squeaks, the salon is pink, which no theory predicted. And I have never been happier. Never. Your turn. The worst part?"
+          "en": "Off the record. The sphere fogs, the panel squeaks, the salon is pink, which no theory predicted. And I have never been happier. Never. Your turn. The worst part?",
+          "it": "Fuori verbale. La sfera si appanna, il pannello cigola, il salone è rosa, cosa che nessuna teoria prevedeva. E mai così felice. Mai. Tocca a voi. Il peggio?",
+          "hy": "Մեր մեջ ասած։ Գունդը քրտնում է, վահանակը ճռռում է, սրահը վարդագույն է, ինչը ոչ մի տեսություն չէր կանխատեսել։ Ու երբեք այսքան երջանիկ չեմ եղել։ Երբեք։ Ձեր հերթն է։ Ամենավա՞տը։"
         },
         "tell": {
-          "en": "“Off the record,” they say, and note the time, to the second."
+          "en": "“Off the record,” they say, and note the time, to the second.",
+          "it": "«Fuori verbale», dice, e annota l’ora, al secondo.",
+          "hy": "«Մեր մեջ ասած»,— ասում է ու նշում ժամը՝ վայրկյանի ճշտությամբ։"
         },
         "replies": [
           {
@@ -782,10 +1010,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Not knowing if a unit will hold until we lift it. Schrödinger’s unit."
+              "en": "Not knowing if a unit will hold until we lift it. Schrödinger’s unit.",
+              "it": "Non sapere se un elemento regge finché non lo solleviamo. L’elemento di Schrödinger.",
+              "hy": "Չիմանալ՝ միավորը կդիմանա՞, մինչև չբարձրացնենք։ Շրյոդինգերի միավոր։"
             },
             "react": {
-              "en": "Schrödinger’s unit! Cracked and whole until observed. Never open the mould. No. Do. Do."
+              "en": "Schrödinger’s unit! Cracked and whole until observed. Never open the mould. No. Do. Do.",
+              "it": "L’elemento di Schrödinger! Crepato e intero finché non lo osservi. Non aprite mai lo stampo. No. Apritelo.",
+              "hy": "Շրյոդինգերի միավո՜ր։ Ճաքած ու ամբողջական, մինչև չնայես։ Երբեք մի բացեք կաղապարը։ Ոչ։ Բացեք։ Բացեք։"
             }
           },
           {
@@ -795,10 +1027,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "The worst part? Plaster is so Newtonian. It always falls down."
+              "en": "The worst part? Plaster is so Newtonian. It always falls down.",
+              "it": "Il peggio? Il gesso è così newtoniano. Cade sempre verso il basso.",
+              "hy": "Ամենավա՞տը։ Գիպսն այնքան նյուտոնյան է։ Միշտ ներքև է ընկնում։"
             },
             "react": {
-              "en": "Always down. Yes. A loyal material. Loyal to the Earth. We forgive it."
+              "en": "Always down. Yes. A loyal material. Loyal to the Earth. We forgive it.",
+              "it": "Sempre in basso. Sì. Un materiale fedele. Fedele alla Terra. Lo perdoniamo.",
+              "hy": "Միշտ ներքև։ Այո։ Հավատարիմ նյութ։ Երկրին հավատարիմ։ Ներում ենք։"
             }
           },
           {
@@ -809,10 +1045,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "We’ll never know how it feels to need a whole essay for a sunset. Must be thorough."
+              "en": "We’ll never know how it feels to need a whole essay for a sunset. Must be thorough.",
+              "it": "Non sapremo mai cosa vuol dire aver bisogno di un saggio intero per un tramonto. Dev’essere scrupoloso.",
+              "hy": "Երբեք չենք իմանա, թե ինչ է մայրամուտի համար մի ամբողջ էսսեի կարիք ունենալը։ Երևի մանրակրկիտ է։"
             },
             "react": {
-              "en": "It IS thorough. A sunset deserves an essay. Several. With footnotes."
+              "en": "It IS thorough. A sunset deserves an essay. Several. With footnotes.",
+              "it": "È DAVVERO scrupoloso. Un tramonto merita un saggio. Diversi. Con le note.",
+              "hy": "ԻՍԿԱՊԵՍ մանրակրկիտ է։ Մայրամուտն էսսեի արժանի է։ Մի քանիսի։ Ծանոթագրություններով։"
             }
           },
           {
@@ -823,17 +1063,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You noted the time to the second. For an off-the-record remark."
+              "en": "You noted the time to the second. For an off-the-record remark.",
+              "it": "Avete annotato l’ora al secondo. Per una frase fuori verbale.",
+              "hy": "Ժամը վայրկյանի ճշտությամբ նշեցիք։ «Մեր մեջ ասած» մի խոսքի համար։"
             },
             "react": {
-              "en": "Time is the fourth dimension, friend. Off the record is still somewhere in spacetime. I like to know where."
+              "en": "Time is the fourth dimension, friend. Off the record is still somewhere in spacetime. I like to know where.",
+              "it": "Il tempo è la quarta dimensione, amici. Anche il fuori verbale sta da qualche parte nello spaziotempo. Mi piace sapere dove.",
+              "hy": "Ժամանակը չորրորդ չափումն է, բարեկամներ։ «Մեր մեջ ասածն» էլ է ինչ-որ տեղ տարածաժամանակում։ Սիրում եմ իմանալ՝ որտեղ։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "Since we are among friends: the sphere fogs, the panel squeaks, and everyone is HERE, in the hexagon. And you, walkers, on your straight line? Isn’t it lonely?"
+          "en": "Since we are among friends: the sphere fogs, the panel squeaks, and everyone is HERE, in the hexagon. And you, walkers, on your straight line? Isn’t it lonely?",
+          "it": "Visto che siamo tra amici: la sfera si appanna, il pannello cigola, e sono tutti QUI, nell’esagono. E voi che camminate, sulla vostra retta? Non vi sentite soli?",
+          "hy": "Քանի որ ընկերների մեջ ենք՝ գունդը քրտնում է, վահանակը ճռռում է, ու բոլորն ԱՅՍՏԵՂ են՝ վեցանկյան մեջ։ Իսկ դուք, քայլողներ, ձեր ուղիղ գծի վրա։ Միայնակ չե՞ք։"
         },
         "replies": [
           {
@@ -844,10 +1090,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Never. On every bridge the students count the units out loud. Like a countdown."
+              "en": "Never. On every bridge the students count the units out loud. Like a countdown.",
+              "it": "Mai. Su ogni ponte gli studenti contano gli elementi ad alta voce. Come un conto alla rovescia.",
+              "hy": "Երբեք։ Ամեն կամրջի վրա ուսանողները բարձրաձայն հաշվում են միավորները։ Հետհաշվարկի պես։"
             },
             "react": {
-              "en": "A countdown! Every walk a launch. Beautiful. And you always have lift-off."
+              "en": "A countdown! Every walk a launch. Beautiful. And you always have lift-off.",
+              "it": "Un conto alla rovescia! Ogni passeggiata un lancio. Bellissimo. E il decollo c’è sempre.",
+              "hy": "Հետհաշվա՜րկ։ Ամեն զբոսանք՝ արձակում։ Գեղեցիկ է։ Ու միշտ թռիչք է լինում։"
             }
           },
           {
@@ -857,10 +1107,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Lonely? A collector walked the whole route with us yesterday. They asked about your black hole."
+              "en": "Lonely? A collector walked the whole route with us yesterday. They asked about your black hole.",
+              "it": "Soli? Ieri un collezionista ha fatto tutto il percorso con noi. Ha chiesto del vostro buco nero.",
+              "hy": "Միայնա՞կ։ Երեկ մի կոլեկցիոներ ամբողջ երթուղին մեզ հետ քայլեց։ Ձեր սև խոռոչի մասին էր հարցնում։"
             },
             "react": {
-              "en": "Our black hole! Tell them it is very welcoming. Like a good salon: everyone comes in, nobody leaves."
+              "en": "Our black hole! Tell them it is very welcoming. Like a good salon: everyone comes in, nobody leaves.",
+              "it": "Il nostro buco nero! Ditegli che è molto accogliente. Come un buon salotto: entrano tutti, non esce nessuno.",
+              "hy": "Մեր սև խոռո՜չը։ Ասեք՝ շատ հյուրընկալ է։ Լավ սալոնի պես՝ բոլորը մտնում են, ոչ ոք դուրս չի գալիս։"
             }
           },
           {
@@ -871,10 +1125,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Lonely’s fine. Nobody has to stand in a sphere to see us."
+              "en": "Lonely’s fine. Nobody has to stand in a sphere to see us.",
+              "it": "La solitudine va bene. Nessuno deve stare in una sfera per vederci.",
+              "hy": "Մենակ լինելը լավ է։ Մեզ տեսնելու համար ոչ ոք գնդի մեջ չի կանգնում։"
             },
             "react": {
-              "en": "That is… not the boast you think. Is it? Every viewpoint is relative. Even that one. Hm."
+              "en": "That is… not the boast you think. Is it? Every viewpoint is relative. Even that one. Hm.",
+              "it": "Questo… non è il vanto che credete. O sì? Ogni punto di vista è relativo. Anche questo. Mm.",
+              "hy": "Դա… այն պարծանքը չէ, ինչ կարծում եք։ Թե՞ է։ Ամեն տեսանկյուն հարաբերական է։ Սա էլ։ Հմ։"
             }
           }
         ]
@@ -883,22 +1141,34 @@
   ],
   "end": {
     "both": {
-      "en": "The crowd follows the Cross and they follow the crowd, plotting its worldline. A card for Aram: “Our curator. Tell them the hexagon sent you.”"
+      "en": "The crowd follows the Cross and they follow the crowd, plotting its worldline. A card for Aram: “Our curator. Tell them the hexagon sent you.”",
+      "it": "La folla segue la Croce e Haiti segue la folla, tracciandone la linea d’universo. Un biglietto per Aram: «La nostra curatela. Dite che vi manda l’esagono.»",
+      "hy": "Ամբոխը հետևում է Խաչին, իսկ նա՝ ամբոխին՝ գծելով նրա համաշխարհային գիծը։ Մի այցեքարտ Արամի համար՝ «Մեր համադրողը։ Ասեք, որ վեցանկյունն է ձեզ ուղարկել»։"
     },
     "friends": {
-      "en": "The crowd drifts back into the hexagon. They don’t. “Come back at sunset. I’ll let you move the panel. Twice.”"
+      "en": "The crowd drifts back into the hexagon. They don’t. “Come back at sunset. I’ll let you move the panel. Twice.”",
+      "it": "La folla rientra pian piano nell’esagono. Haiti no. «Tornate al tramonto. Vi lascio spostare il pannello. Due volte.»",
+      "hy": "Ամբոխը կամաց վերադառնում է վեցանկյուն։ Նա՝ ոչ։ «Մայրամուտին եկեք։ Թույլ կտամ վահանակը տեղաշարժել։ Երկու անգամ»։"
     },
     "room": {
-      "en": "The crowd is yours. They watch it go, then check the sphere: from in there, you lost. Relatively."
+      "en": "The crowd is yours. They watch it go, then check the sphere: from in there, you lost. Relatively.",
+      "it": "La folla è vostra. Haiti la guarda andare, poi controlla la sfera: da lì dentro, avete perso voi. Relativamente.",
+      "hy": "Ամբոխը ձերն է։ Նա նայում է նրա ետևից, հետո ստուգում գունդը՝ այնտեղից նայած՝ դուք եք պարտվել։ Հարաբերականորեն։"
     },
     "cold": {
-      "en": "“Very Newtonian,” they say, and close the palazzo door. In their frame of reference, you were never here."
+      "en": "“Very Newtonian,” they say, and close the palazzo door. In their frame of reference, you were never here.",
+      "it": "«Molto newtoniano», dice, e chiude la porta del palazzo. Nel suo sistema di riferimento, voi qui non ci siete mai stati.",
+      "hy": "«Շատ նյուտոնյան է»,— ասում է ու փակում պալացցոյի դուռը։ Իր հաշվարկման համակարգում դուք երբեք այստեղ չեք եղել։"
     },
     "lost": {
-      "en": "The sun sets in every canvas at once. All twelve go in to move the panel. The hexagon, briefly, holds them all."
+      "en": "The sun sets in every canvas at once. All twelve go in to move the panel. The hexagon, briefly, holds them all.",
+      "it": "Il sole tramonta in ogni tela insieme. Tutti e dodici entrano a spostare il pannello. L’esagono, per un attimo, li contiene tutti.",
+      "hy": "Արևը մայր է մտնում բոլոր կտավներում միասին։ Տասներկուսն էլ մտնում են վահանակը շարժելու։ Վեցանկյունը մի պահ տեղավորում է բոլորին։"
     },
     "draw": {
-      "en": "The sphere flips the room upside down. Everyone stares. Nobody won; in some frame of reference, everybody did."
+      "en": "The sphere flips the room upside down. Everyone stares. Nobody won; in some frame of reference, everybody did.",
+      "it": "La sfera capovolge la sala. Tutti restano a fissarla. Non ha vinto nessuno; in qualche sistema di riferimento, hanno vinto tutti.",
+      "hy": "Գունդը սրահը գլխիվայր է շրջում։ Բոլորը նայում են։ Ոչ ոք չհաղթեց՝ ինչ-որ հաշվարկման համակարգում բոլորը հաղթեցին։"
     }
   }
 }

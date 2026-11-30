@@ -2,279 +2,279 @@
   "id": "tanzania",
   "version": 2,
   "note": "Soft, unhurried, therapeutic listeners who ask how you’re feeling before answering, file every remark under Body, Gesture, Archive or Mind, and never say ‘statement’. Rattled, they ask again, move your point to another section and go quiet, calling it opacity. Jokes stay on the loofah, the listening, the stage and the four sections; never who is or isn’t from the nation.",
-  "where": { "en": "Outside the Tanzania Pavilion, on the Fondamenta della Sensa" },
-  "intro": { "en": "the Tanzania Pavilion’s curators" },
+  "where": { "en": "Outside the Tanzania Pavilion, on the Fondamenta della Sensa", "it": "Davanti al Padiglione Tanzania, sulla Fondamenta della Sensa", "hy": "Տանզանիայի տաղավարի մոտ՝ Ֆոնդամենտա դելլա Սենսայի վրա" },
+  "intro": { "en": "the Tanzania Pavilion’s curators", "it": "chi cura il Padiglione Tanzania", "hy": "Տանզանիայի տաղավարի համադրողները" },
   "crowd": ["tourist","tourist","influencer","influencer","critic","critic","student","student","student","collector","curator","curator"],
   "stages": [
     {
       "move": "welcome",
       "even": {
-        "they": { "en": "Welcome. Before anything: how are you feeling? Really. Take your time. We’re in no hurry. The fondamenta is listening. So are we." },
+        "they": { "en": "Welcome. Before anything: how are you feeling? Really. Take your time. We’re in no hurry. The fondamenta is listening. So are we.", "it": "Benvenuti. Prima di tutto: come vi sentite? Davvero. Prendetevi il vostro tempo. Non abbiamo fretta. La fondamenta ascolta. E anche noi.", "hy": "Բարի գալուստ։ Ամենից առաջ՝ ինչպե՞ս եք ձեզ զգում։ Իսկապես։ Ժամանակ վերցրեք։ Չենք շտապում։ Առափնյակը լսում է։ Մենք էլ։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
-            "text": { "en": "Better now. We heard your room from the canal. It sounded like it was listening back." },
-            "react": { "en": "It was. That’s the room’s job: a space that listens in return. You felt it. We’re so glad." } },
+            "text": { "en": "Better now. We heard your room from the canal. It sounded like it was listening back.", "it": "Meglio, adesso. Abbiamo sentito la vostra sala dal canale. Sembrava che ascoltasse anche lei.", "hy": "Հիմա ավելի լավ։ Ջրանցքից լսեցինք ձեր սրահը։ Թվում էր՝ ինքն էլ է լսում։" },
+            "react": { "en": "It was. That’s the room’s job: a space that listens in return. You felt it. We’re so glad.", "it": "Ascoltava. È il compito della sala: uno spazio che ascolta a sua volta. L’avete sentito. Che gioia.", "hy": "Լսում էր։ Դա է սրահի գործը՝ տարածք, որ փոխադարձաբար լսում է։ Զգացիք։ Ինչ ուրախ ենք։" } },
           { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
-            "text": { "en": "Honestly? Our arms feel like a Cross." },
-            "react": { "en": "Thank you for sharing that. We’ll file it under Body. Body is a very full drawer today." } },
+            "text": { "en": "Honestly? Our arms feel like a Cross.", "it": "Sinceramente? Le braccia ci sembrano una Croce.", "hy": "Անկեղծ ասա՞ծ։ Ձեռքներս կարծես Խաչ լինեն։" },
+            "react": { "en": "Thank you for sharing that. We’ll file it under Body. Body is a very full drawer today.", "it": "Grazie di averlo condiviso. Lo mettiamo sotto Corpo. Corpo oggi è un cassetto pienissimo.", "hy": "Շնորհակալություն, որ կիսվեցիք։ Կդնենք Մարմին բաժնում։ Այսօր Մարմինը շատ լիքը դարակ է։" } },
           { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
-            "text": { "en": "Fine." },
-            "react": { "en": "Fine. Hm. We hear a lot underneath ‘fine’. We’ll file it under Archive. For later." } }
+            "text": { "en": "Fine.", "it": "Bene.", "hy": "Լավ։" },
+            "react": { "en": "Fine. Hm. We hear a lot underneath ‘fine’. We’ll file it under Archive. For later.", "it": "Bene. Mm. Sentiamo molto, sotto quel «bene». Lo mettiamo sotto Archivio. Per dopo.", "hy": "Լավ։ Հըմ։ Այդ «լավ»-⁠ի տակ շատ բան ենք լսում։ Կդնենք Արխիվում։ Հետոյի համար։" } }
         ]
       }
     },
     {
       "move": "flex",
       "even": {
-        "they": { "en": "Four sections: Body, Gesture, Archive, Mind. A curtain of loofah grown in Morogoro. A sound archive of abandoned dreams. A far bigger space than last time. And you have…?" },
+        "they": { "en": "Four sections: Body, Gesture, Archive, Mind. A curtain of loofah grown in Morogoro. A sound archive of abandoned dreams. A far bigger space than last time. And you have…?", "it": "Quattro sezioni: Corpo, Gesto, Archivio, Mente. Una tenda di luffa coltivata a Morogoro. Un archivio sonoro di sogni abbandonati. Uno spazio molto più grande dell’ultima volta. E voi avete…?", "hy": "Չորս բաժին՝ Մարմին, Ժեստ, Արխիվ, Միտք։ Մորոգորոյում աճեցված լուֆայի վարագույր։ Լքված երազների ձայնային արխիվ։ Նախորդից շատ ավելի մեծ տարածք։ Իսկ դուք ունե՞ք…" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
-            "text": { "en": "A walk. Pure Gesture. We came to be filed." },
-            "react": { "en": "Pure Gesture! Oh, that’s lovely. Self-filing. That almost never happens. Gesture is on the left." } },
+            "text": { "en": "A walk. Pure Gesture. We came to be filed.", "it": "Una passeggiata. Gesto puro. Archiviateci pure.", "hy": "Զբոսանք։ Մաքուր Ժեստ։ Եկել ենք, որ մեզ դասակարգեք։" },
+            "react": { "en": "Pure Gesture! Oh, that’s lovely. Self-filing. That almost never happens. Gesture is on the left.", "it": "Gesto puro! Oh, che bello. Autoarchiviazione. Non succede quasi mai. Gesto è a sinistra.", "hy": "Մաքուր Ժե՜ստ։ Օ՜, հրաշալի է։ Ինքնադասակարգում։ Համարյա երբեք չի պատահում։ Ժեստը ձախ կողմում է։" } },
           { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "A loofah curtain. At last, a pavilion that can clean up after itself." },
-            "react": { "en": "Ha. It’s grown, dyed with earth pigments, stitched. It doesn’t clean. It holds. Very different." } },
+            "text": { "en": "A loofah curtain. At last, a pavilion that can clean up after itself.", "it": "Una tenda di luffa. Finalmente un padiglione che si pulisce da solo.", "hy": "Լուֆայի վարագույր։ Վերջապես տաղավար, որ ինքն իրեն է մաքրում։" },
+            "react": { "en": "Ha. It’s grown, dyed with earth pigments, stitched. It doesn’t clean. It holds. Very different.", "it": "Ah. È coltivata, tinta con pigmenti di terra, cucita. Non pulisce. Accoglie. È molto diverso.", "hy": "Հա։ Աճեցված է, հողային պիգմենտներով ներկված, կարված։ Չի մաքրում։ Գրկում է։ Շատ տարբեր է։" } },
           { "tac": "deflect", "plays": ["student"], "rapport": 0,
-            "text": { "en": "We brought students. Which drawer are they?" },
-            "react": { "en": "Students are Mind, mostly. Body after lunch. Archive, never. They forget everything." } }
+            "text": { "en": "We brought students. Which drawer are they?", "it": "Abbiamo portato gli studenti. In che cassetto vanno?", "hy": "Ուսանողներ ենք բերել։ Ո՞ր դարակում են։" },
+            "react": { "en": "Students are Mind, mostly. Body after lunch. Archive, never. They forget everything.", "it": "Gli studenti sono Mente, quasi sempre. Corpo dopo pranzo. Archivio, mai. Si scordano tutto.", "hy": "Ուսանողները հիմնականում Միտք են։ Ճաշից հետո՝ Մարմին։ Արխիվ՝ երբեք։ Ամեն ինչ մոռանում են։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They tilt their head ninety degrees and listen to you sideways." },
-        "they": { "en": "We don’t proclaim. We tune in, sideways, to the background noise. Your walk proclaims. A thirty-six-foot Cross is a very loud sentence. How does that feel?" },
+        "tell": { "en": "They tilt their head ninety degrees and listen to you sideways.", "it": "Inclinano la testa di novanta gradi e vi ascoltano di lato.", "hy": "Գլուխները իննսուն աստիճան թեքում են ու ձեզ լսում կողքից։" },
+        "they": { "en": "We don’t proclaim. We tune in, sideways, to the background noise. Your walk proclaims. A thirty-six-foot Cross is a very loud sentence. How does that feel?", "it": "Noi non proclamiamo. Ci sintonizziamo, di lato, sul rumore di fondo. La vostra passeggiata proclama. Una Croce di undici metri è una frase molto rumorosa. Come vi fa sentire?", "hy": "Մենք չենք հռչակում։ Կողքից լարվում ենք ֆոնային աղմուկին։ Ձեր զբոսանքը հռչակում է։ Տասնմեկ մետրանոց Խաչը շատ բարձրաձայն նախադասություն է։ Ի՞նչ եք զգում դրանից։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
-            "text": { "en": "A collector asked how your loofah is stitched. We said ask the curators. Gently." },
-            "react": { "en": "Gently is right. Grown by women in Morogoro, stitched square by square. Tell them that. Slowly." } },
+            "text": { "en": "A collector asked how your loofah is stitched. We said ask the curators. Gently.", "it": "Un collezionista chiede come è cucita la luffa. L’abbiamo mandato da voi. Con garbo.", "hy": "Մի կոլեկցիոներ հարցրեց՝ ինչպես է կարված ձեր լուֆան։ Ասացինք՝ հարցրեք համադրողներին։ Նրբորեն։" },
+            "react": { "en": "Gently is right. Grown by women in Morogoro, stitched square by square. Tell them that. Slowly.", "it": "Con dolcezza, giusto. Coltivata da donne a Morogoro, cucita quadrato per quadrato. Diteglielo. Piano.", "hy": "Նրբորեն՝ ճիշտ է։ Աճեցրել են Մորոգորոյի կանայք, կարել քառակուսի առ քառակուսի։ Ասեք նրան։ Դանդաղ։" } },
           { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
-            "text": { "en": "Heavy, mostly." },
-            "react": { "en": "Heavy. Thank you. That’s honest. We’ll put it under Body. Body can take it." } },
+            "text": { "en": "Heavy, mostly.", "it": "Pesanti, perlopiù.", "hy": "Ծանր, հիմնականում։" },
+            "react": { "en": "Heavy. Thank you. That’s honest. We’ll put it under Body. Body can take it.", "it": "Pesanti. Grazie. È onesto. Lo mettiamo sotto Corpo. Corpo regge.", "hy": "Ծանր։ Շնորհակալություն։ Անկեղծ է։ Կդնենք Մարմնում։ Մարմինը կդիմանա։" } },
           { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
-            "text": { "en": "It must be restful, never having to say anything out loud." },
-            "react": { "en": "Restful? Listening is exhausting. You try hearing a whole country’s background noise. Sideways." } },
+            "text": { "en": "It must be restful, never having to say anything out loud.", "it": "Dev’essere riposante non dover mai dire niente ad alta voce.", "hy": "Երևի հանգստացնող է՝ երբեք բարձրաձայն ոչինչ չասել։" },
+            "react": { "en": "Restful? Listening is exhausting. You try hearing a whole country’s background noise. Sideways.", "it": "Riposante? Ascoltare è sfiancante. Provate voi a sentire il rumore di fondo di un intero paese. Di lato.", "hy": "Հանգստացնո՞ղ։ Լսելը հյուծիչ է։ Փորձեք ամբողջ երկրի ֆոնային աղմուկը լսել։ Կողքից։" } },
           { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
-            "text": { "en": "You’re listening to us sideways. Is the left one your good ear?" },
-            "react": { "en": "There is no good ear. That’s the method. But yes. Left. Thank you for asking." } }
+            "text": { "en": "You’re listening to us sideways. Is the left one your good ear?", "it": "Ci ascoltate di lato. Il sinistro è l’orecchio buono?", "hy": "Մեզ կողքից եք լսում։ Ձա՞խն է ձեր լավ ականջը։" },
+            "react": { "en": "There is no good ear. That’s the method. But yes. Left. Thank you for asking.", "it": "Non c’è un orecchio buono. È il metodo. Ma sì. Il sinistro. Grazie di averlo chiesto.", "hy": "Լավ ականջ չկա։ Դա է մեթոդը։ Բայց այո։ Ձախը։ Շնորհակալություն, որ հարցրիք։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Look, everyone’s tilting their heads, listening laterally. You can feel the room soften. A walk is wonderful, but it talks. Who does it listen to?" },
+        "they": { "en": "Look, everyone’s tilting their heads, listening laterally. You can feel the room soften. A walk is wonderful, but it talks. Who does it listen to?", "it": "Guardate, inclinano tutti la testa, ascoltano di lato. Si sente la sala ammorbidirsi. Una passeggiata è meravigliosa, ma parla. Chi ascolta?", "hy": "Նայեք, բոլորը գլուխներն են թեքում, կողքից լսում։ Զգացվում է, թե ինչպես է սրահը մեղմանում։ Զբոսանքը հրաշալի է, բայց խոսում է։ Ո՞ւմ է լսում։" },
         "replies": [
           { "tac": "confess", "plays": ["student"], "rapport": 1,
-            "text": { "en": "The students. They tell us when we’re lost. Every few minutes." },
-            "react": { "en": "That’s listening. You’re doing it. We’ll file that under Mind. And maybe Gesture. Borderline." } },
+            "text": { "en": "The students. They tell us when we’re lost. Every few minutes.", "it": "Gli studenti. Ci dicono quando ci siamo persi. Ogni pochi minuti.", "hy": "Ուսանողներին։ Ասում են, երբ մոլորվում ենք։ Մի քանի րոպեն մեկ։" },
+            "react": { "en": "That’s listening. You’re doing it. We’ll file that under Mind. And maybe Gesture. Borderline.", "it": "Questo è ascoltare. Lo state facendo. Lo mettiamo sotto Mente. E forse Gesto. Al limite.", "hy": "Դա լսել է։ Անում եք։ Կդնենք Միտք բաժնում։ Ու գուցե Ժեստում։ Սահմանին։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "Venice talks back. Mostly in the form of a gondolier shouting." },
-            "react": { "en": "A gondolier shouting is a frequency. Very low. Very old. We’d archive it." } },
+            "text": { "en": "Venice talks back. Mostly in the form of a gondolier shouting.", "it": "Venezia risponde. Soprattutto sotto forma di gondoliere che urla.", "hy": "Վենետիկը պատասխանում է։ Հիմնականում՝ գոռացող գոնդոլավարի տեսքով։" },
+            "react": { "en": "A gondolier shouting is a frequency. Very low. Very old. We’d archive it.", "it": "Un gondoliere che urla è una frequenza. Molto bassa. Molto antica. La archivieremmo.", "hy": "Գոռացող գոնդոլավարը հաճախականություն է։ Շատ ցածր։ Շատ հին։ Կարխիվացնեինք։" } },
           { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
-            "text": { "en": "Can a pavilion listen instead of speak? How would we know it was listening?" },
-            "react": { "en": "You’d feel it. Like now. Notice your shoulders. They’ve dropped. That’s how." } }
+            "text": { "en": "Can a pavilion listen instead of speak? How would we know it was listening?", "it": "Un padiglione può ascoltare invece di parlare? Come sapremmo che ascolta?", "hy": "Տաղավարը կարո՞ղ է խոսելու փոխարեն լսել։ Ինչպե՞ս կիմանայինք, որ լսում է։" },
+            "react": { "en": "You’d feel it. Like now. Notice your shoulders. They’ve dropped. That’s how.", "it": "Lo sentireste. Come ora. Notate le spalle. Si sono abbassate. Ecco come.", "hy": "Կզգայիք։ Ինչպես հիմա։ Ուշադրություն դարձրեք ուսերին։ Իջել են։ Ահա այդպես։" } }
         ]
       }
     },
     {
       "move": "jab",
       "even": {
-        "they": { "en": "We love your walk, truly. It’s all Gesture. But where’s the Archive? Where’s the Mind? You’re missing three rooms. That’s a lot of rooms." },
+        "they": { "en": "We love your walk, truly. It’s all Gesture. But where’s the Archive? Where’s the Mind? You’re missing three rooms. That’s a lot of rooms.", "it": "Adoriamo la vostra passeggiata, davvero. È tutta Gesto. Ma dov’è l’Archivio? Dov’è la Mente? Vi mancano tre sale. Sono tante sale.", "hy": "Իսկապես սիրում ենք ձեր զբոսանքը։ Ամբողջը Ժեստ է։ Բայց ո՞ւր է Արխիվը։ Ո՞ւր է Միտքը։ Երեք սրահ է պակասում։ Շատ սրահ է։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "Your four rooms make us want to build three more. That’s the nicest kind of envy." },
-            "react": { "en": "Envy is a feeling. Thank you for naming it. We’ll file it under Mind. With care." } },
+            "text": { "en": "Your four rooms make us want to build three more. That’s the nicest kind of envy.", "it": "Le vostre quattro sale ci fanno venir voglia di costruirne altre tre. È il tipo di invidia più bello.", "hy": "Ձեր չորս սրահը մեզ ստիպում է ևս երեքը կառուցել ուզենալ։ Նախանձի ամենահաճելի տեսակն է։" },
+            "react": { "en": "Envy is a feeling. Thank you for naming it. We’ll file it under Mind. With care.", "it": "L’invidia è un sentimento. Grazie di averle dato un nome. La mettiamo sotto Mente. Con cura.", "hy": "Նախանձը զգացմունք է։ Շնորհակալություն, որ անվանեցիք։ Կդնենք Միտք բաժնում։ Հոգատարությամբ։" } },
           { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "Four drawers is very tidy. Real life doesn’t fit in four." },
-            "react": { "en": "No. It doesn’t. That’s why the drawers leak. That’s… actually the point. Thank you. It still stings." } },
+            "text": { "en": "Four drawers is very tidy. Real life doesn’t fit in four.", "it": "Quattro cassetti è molto ordinato. La vita vera in quattro non ci sta.", "hy": "Չորս դարակը շատ կոկիկ է։ Իրական կյանքը չորսի մեջ չի տեղավորվում։" },
+            "react": { "en": "No. It doesn’t. That’s why the drawers leak. That’s… actually the point. Thank you. It still stings.", "it": "No. Non ci sta. Per questo i cassetti perdono. È… in effetti il punto. Grazie. Brucia lo stesso.", "hy": "Ոչ։ Չի տեղավորվում։ Դրա համար են դարակները հոսում։ Դա… իրականում իմաստն է։ Շնորհակալություն։ Միևնույն է՝ ցավում է։" } },
           { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
-            "text": { "en": "Our Archive is the studio floor. It’s mostly plaster." },
-            "react": { "en": "A floor as archive. Every step remembered. Yes. A beautiful Archive. Dusty, but beautiful." } }
+            "text": { "en": "Our Archive is the studio floor. It’s mostly plaster.", "it": "Il nostro Archivio è il pavimento dello studio. È quasi tutto gesso.", "hy": "Մեր Արխիվն արվեստանոցի հատակն է։ Հիմնականում գիպս է։" },
+            "react": { "en": "A floor as archive. Every step remembered. Yes. A beautiful Archive. Dusty, but beautiful.", "it": "Un pavimento come archivio. Ogni passo ricordato. Sì. Un bellissimo Archivio. Polveroso, ma bellissimo.", "hy": "Հատակը՝ որպես արխիվ։ Ամեն քայլ հիշված։ Այո։ Գեղեցիկ Արխիվ։ Փոշոտ, բայց գեղեցիկ։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They move your last point to a different section, out loud." },
-        "they": { "en": "Hm. What you just said: we had it under Gesture. Now we’re moving it to Archive. It needs more time. How are you feeling about the move?" },
+        "tell": { "en": "They move your last point to a different section, out loud.", "it": "Spostano ad alta voce il vostro ultimo argomento in un’altra sezione.", "hy": "Բարձրաձայն ձեր վերջին միտքը տեղափոխում են այլ բաժին։" },
+        "they": { "en": "Hm. What you just said: we had it under Gesture. Now we’re moving it to Archive. It needs more time. How are you feeling about the move?", "it": "Mm. Quello che avete appena detto: l’avevamo sotto Gesto. Ora lo spostiamo in Archivio. Ha bisogno di più tempo. Come vi sentite per lo spostamento?", "hy": "Հըմ։ Ձեր հենց նոր ասածը Ժեստում էինք դրել։ Հիմա տեղափոխում ենք Արխիվ։ Ավելի շատ ժամանակ է պետք։ Ի՞նչ եք զգում տեղափոխության կապակցությամբ։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
-            "text": { "en": "Archive is fine. A walk is an archive kept in the feet." },
-            "react": { "en": "Kept in the feet. Oh. That’s Body and Archive at once. A new drawer. We may need a fifth room." } },
+            "text": { "en": "Archive is fine. A walk is an archive kept in the feet.", "it": "Archivio va bene. Una passeggiata è un archivio tenuto nei piedi.", "hy": "Արխիվը լավ է։ Զբոսանքը ոտքերում պահվող արխիվ է։" },
+            "react": { "en": "Kept in the feet. Oh. That’s Body and Archive at once. A new drawer. We may need a fifth room.", "it": "Tenuto nei piedi. Oh. È Corpo e Archivio insieme. Un nuovo cassetto. Forse ci serve una quinta sala.", "hy": "Ոտքերում պահվող։ Օ՜։ Միանգամից Մարմին ու Արխիվ է։ Նոր դարակ։ Գուցե հինգերորդ սրահ պետք լինի։" } },
           { "tac": "ask", "plays": ["student"], "rapport": 2,
-            "text": { "en": "How do you choose the drawer? Our students are trying to sort their portfolios." },
-            "react": { "en": "You listen to it until it tells you. It always does. Students: listen to your portfolios. Sideways." } },
+            "text": { "en": "How do you choose the drawer? Our students are trying to sort their portfolios.", "it": "Come si sceglie il cassetto? I nostri studenti cercano di ordinare i portfolio.", "hy": "Ինչպե՞ս եք դարակն ընտրում։ Մեր ուսանողները փորձում են իրենց պորտֆոլիոները դասավորել։" },
+            "react": { "en": "You listen to it until it tells you. It always does. Students: listen to your portfolios. Sideways.", "it": "Lo ascolti finché non te lo dice. Lo dice sempre. Studenti: ascoltate i vostri portfolio. Di lato.", "hy": "Լսում ես, մինչև ինքն ասի։ Միշտ ասում է։ Ուսանողներ, լսեք ձեր պորտֆոլիոներին։ Կողքից։" } },
           { "tac": "quip", "plays": ["tourist"], "rapport": -1,
-            "text": { "en": "We feel filed." },
-            "react": { "en": "Filed is safe. Filed is held. Not everyone gets a drawer. You got two." } },
+            "text": { "en": "We feel filed.", "it": "Siamo schedati.", "hy": "Դասակարգված ենք։" },
+            "react": { "en": "Filed is safe. Filed is held. Not everyone gets a drawer. You got two.", "it": "Schedati, cioè al sicuro. Accolti. Non tutti hanno un cassetto. Voi ne avete due.", "hy": "Դասակարգվածը ապահով է, գրկված։ Ոչ բոլորն են դարակ ստանում։ Դուք՝ երկու։" } },
           { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
-            "text": { "en": "You’ve moved us twice. Is there a drawer for being moved?" },
-            "react": { "en": "…There isn’t. You’ve found the edge of the system. Thank you. We’re… processing." } }
+            "text": { "en": "You’ve moved us twice. Is there a drawer for being moved?", "it": "Ci avete spostati due volte. C’è un cassetto per chi si sente spostato?", "hy": "Մեզ երկու անգամ տեղափոխեցիք։ Տեղափոխվածության համար դարակ կա՞։" },
+            "react": { "en": "…There isn’t. You’ve found the edge of the system. Thank you. We’re… processing.", "it": "…Non c’è. Avete trovato il bordo del sistema. Grazie. Stiamo… elaborando.", "hy": "…Չկա։ Համակարգի եզրը գտաք։ Շնորհակալություն։ Մենք… մարսում ենք։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Everyone feels held in here. Four rooms, one tuning fork, a curtain that breathes. Your walk is lovely, but where do people go to feel held?" },
+        "they": { "en": "Everyone feels held in here. Four rooms, one tuning fork, a curtain that breathes. Your walk is lovely, but where do people go to feel held?", "it": "Qui dentro tutti si sentono accolti. Quattro sale, un diapason, una tenda che respira. La vostra passeggiata è bella, ma dove va la gente a sentirsi accolta?", "hy": "Այստեղ բոլորն իրենց գրկված են զգում։ Չորս սրահ, մեկ կամերտոն, շնչող վարագույր։ Ձեր զբոսանքը հաճելի է, բայց ո՞ւր են մարդիկ գնում իրենց գրկված զգալու։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Under the Cross, honestly. When it rains, we all huddle beneath it." },
-            "react": { "en": "Huddling under the Cross. That’s held. That’s Body. That’s a whole room. You just carry it." } },
+            "text": { "en": "Under the Cross, honestly. When it rains, we all huddle beneath it.", "it": "Sotto la Croce, sinceramente. Quando piove, ci stringiamo tutti lì sotto.", "hy": "Խաչի տակ, անկեղծ ասած։ Երբ անձրև է գալիս, բոլորս կծկվում ենք նրա տակ։" },
+            "react": { "en": "Huddling under the Cross. That’s held. That’s Body. That’s a whole room. You just carry it.", "it": "Stretti sotto la Croce. Questo è accogliere. Questo è Corpo. È una sala intera. Solo che la portate.", "hy": "Կծկվել Խաչի տակ։ Դա գրկվածություն է։ Դա Մարմին է։ Մի ամբողջ սրահ։ Պարզապես տանում եք։" } },
           { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "Held, yes. Very soft furnishings." },
-            "react": { "en": "Soft furnishings. Ha. That’s… a fair note. The backdrops are bright. Brightness can hold too." } },
+            "text": { "en": "Held, yes. Very soft furnishings.", "it": "Accolti, sì. Molto arredo morbido.", "hy": "Գրկված, այո։ Շատ փափուկ կահույք։" },
+            "react": { "en": "Soft furnishings. Ha. That’s… a fair note. The backdrops are bright. Brightness can hold too.", "it": "Arredo morbido. Ah. È… un’osservazione giusta. I fondali sono vivaci. Anche la vivacità accoglie.", "hy": "Փափուկ կահույք։ Հա։ Դա… արդարացի դիտողություն է։ Ֆոները վառ են։ Վառությունն էլ կարող է գրկել։" } },
           { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
-            "text": { "en": "The bar on the corner. It holds very well." },
-            "react": { "en": "A bar is a room that listens. Most bartenders are lateral listeners. We’ve seen it." } }
+            "text": { "en": "The bar on the corner. It holds very well.", "it": "Il bar all’angolo. Accoglie benissimo.", "hy": "Անկյունի բարը։ Շատ լավ է գրկում։" },
+            "react": { "en": "A bar is a room that listens. Most bartenders are lateral listeners. We’ve seen it.", "it": "Un bar è una sala che ascolta. Quasi tutti i baristi ascoltano di lato. L’abbiamo visto.", "hy": "Բարը լսող սրահ է։ Բարմենների մեծ մասը կողքից լսող է։ Տեսել ենք։" } }
         ]
       }
     },
     {
       "move": "the-dinner",
       "even": {
-        "they": { "en": "There’s a dinner tonight. Small. People who listen. We’d love the right people at the table. Who do you know who listens? Truly listens?" },
+        "they": { "en": "There’s a dinner tonight. Small. People who listen. We’d love the right people at the table. Who do you know who listens? Truly listens?", "it": "Stasera c’è una cena. Piccola. Gente che ascolta. Ci piacerebbe avere le persone giuste a tavola. Chi conoscete che ascolta? Che ascolta davvero?", "hy": "Այսօր ընթրիք կա։ Փոքր։ Լսող մարդիկ։ Կուզեինք, որ սեղանի շուրջ ճիշտ մարդիկ լինեն։ Ո՞ւմ գիտեք, ով լսում է։ Իսկապես լսում է։" },
         "replies": [
           { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
-            "text": { "en": "A sound curator we know wants to hear your archive of abandoned dreams. All night." },
-            "react": { "en": "All night. Lovely. Bring them. The archive of abandoned dreams likes a long listener." } },
+            "text": { "en": "A sound curator we know wants to hear your archive of abandoned dreams. All night.", "it": "Un curatore del suono vuole ascoltare il vostro archivio di sogni abbandonati. Tutta la notte.", "hy": "Մեր ծանոթ ձայնային համադրողն ուզում է լսել ձեր լքված երազների արխիվը։ Ամբողջ գիշեր։" },
+            "react": { "en": "All night. Lovely. Bring them. The archive of abandoned dreams likes a long listener.", "it": "Tutta la notte. Bellissimo. Portatelo. L’archivio dei sogni abbandonati ama chi ascolta a lungo.", "hy": "Ամբողջ գիշեր։ Հրաշալի է։ Բերեք։ Լքված երազների արխիվը սիրում է երկար լսողներին։" } },
           { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
-            "text": { "en": "We know a pigeon. It listens to everything. Tells no one." },
-            "react": { "en": "A pigeon with opacity. Very Glissant. Seat it next to us." } },
+            "text": { "en": "We know a pigeon. It listens to everything. Tells no one.", "it": "Conosciamo un piccione. Ascolta tutto. Non lo dice a nessuno.", "hy": "Մի աղավնու գիտենք։ Ամեն ինչ լսում է։ Ոչ մեկին չի ասում։" },
+            "react": { "en": "A pigeon with opacity. Very Glissant. Seat it next to us.", "it": "Un piccione con opacità. Molto Glissant. Mettetelo accanto a noi.", "hy": "Անթափանց աղավնի։ Շատ Գլիսան է։ Նստեցրեք մեր կողքին։" } },
           { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
-            "text": { "en": "We know critics. They listen until dessert, then leave to write." },
-            "react": { "en": "That’s… a known pattern. We’ll serve dessert first. Then they’ll have to stay." } }
+            "text": { "en": "We know critics. They listen until dessert, then leave to write.", "it": "Conosciamo critici. Ascoltano fino al dolce, poi vanno a scrivere.", "hy": "Քննադատներ գիտենք։ Լսում են մինչև աղանդեր, հետո գնում են գրելու։" },
+            "react": { "en": "That’s… a known pattern. We’ll serve dessert first. Then they’ll have to stay.", "it": "È… uno schema noto. Serviremo prima il dolce. Così dovranno restare.", "hy": "Դա… հայտնի օրինաչափություն է։ Աղանդերը առաջինը կմատուցենք։ Այդ ժամանակ ստիպված կմնան։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They go very quiet for a long time, and call it opacity." },
-        "they": { "en": "…That silence was opacity. Everyone has a right to it. Not everything needs explaining at dinner. Your walk explains itself all the time. Is that tiring?" },
+        "tell": { "en": "They go very quiet for a long time, and call it opacity.", "it": "Restano in silenzio a lungo, e la chiamano opacità.", "hy": "Երկար լռում են ու դա անվանում անթափանցություն։" },
+        "they": { "en": "…That silence was opacity. Everyone has a right to it. Not everything needs explaining at dinner. Your walk explains itself all the time. Is that tiring?", "it": "…Quel silenzio era opacità. Tutti ne hanno diritto. Non tutto va spiegato a cena. La vostra passeggiata si spiega di continuo. È stancante?", "hy": "…Այդ լռությունն անթափանցություն էր։ Բոլորն ունեն դրա իրավունքը։ Ընթրիքին ամեն ինչ չէ, որ պետք է բացատրել։ Ձեր զբոսանքն անընդհատ ինքն իրեն է բացատրում։ Հոգնեցուցիչ չէ՞։" },
         "replies": [
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "Your silences are the best-curated thing on the fondamenta." },
-            "react": { "en": "Curated silence. Thank you. People usually ask if we’ve finished. We hadn’t. We were listening." } },
+            "text": { "en": "Your silences are the best-curated thing on the fondamenta.", "it": "I vostri silenzi sono la cosa curata meglio di tutta la fondamenta.", "hy": "Ձեր լռությունները առափնյակի ամենալավ համադրված բանն են։" },
+            "react": { "en": "Curated silence. Thank you. People usually ask if we’ve finished. We hadn’t. We were listening.", "it": "Silenzio curato. Grazie. Di solito ci chiedono se abbiamo finito. Non avevamo finito. Ascoltavamo.", "hy": "Համադրված լռություն։ Շնորհակալություն։ Սովորաբար հարցնում են՝ ավարտեցի՞նք։ Չէինք ավարտել։ Լսում էինք։" } },
           { "tac": "confess", "plays": ["student"], "rapport": 0,
-            "text": { "en": "Very. The students explain the Cross to everyone. Even gondoliers." },
-            "react": { "en": "Explaining to gondoliers is Gesture and Mind. A rare overlap. We’ll note it." } },
+            "text": { "en": "Very. The students explain the Cross to everyone. Even gondoliers.", "it": "Moltissimo. Gli studenti spiegano la Croce a tutti. Anche ai gondolieri.", "hy": "Շատ։ Ուսանողները Խաչը բոլորին են բացատրում։ Նույնիսկ գոնդոլավարներին։" },
+            "react": { "en": "Explaining to gondoliers is Gesture and Mind. A rare overlap. We’ll note it.", "it": "Spiegare ai gondolieri è Gesto e Mente. Una sovrapposizione rara. Ne prendiamo nota.", "hy": "Գոնդոլավարներին բացատրելը Ժեստ է ու Միտք։ Հազվագյուտ համընկնում։ Կնշենք։" } },
           { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
-            "text": { "en": "Opacity is a lovely word for not answering the question." },
-            "react": { "en": "…It is also a right. But yes. Sometimes it’s a lovely word for that. We’ll sit with it." } },
+            "text": { "en": "Opacity is a lovely word for not answering the question.", "it": "Opacità è una bella parola per non rispondere alla domanda.", "hy": "Անթափանցությունը հարցին չպատասխանելու գեղեցիկ բառ է։" },
+            "react": { "en": "…It is also a right. But yes. Sometimes it’s a lovely word for that. We’ll sit with it.", "it": "…È anche un diritto. Ma sì. A volte è una bella parola per quello. Ci staremo un po’ sopra.", "hy": "…Նաև իրավունք է։ Բայց այո։ Երբեմն դրա գեղեցիկ բառն է։ Կմտորենք։" } },
           { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "That silence was twenty seconds. Are we still at the table?" },
-            "react": { "en": "Still at the table. Silence doesn’t clear the plates. We were digesting. Laterally." } }
+            "text": { "en": "That silence was twenty seconds. Are we still at the table?", "it": "Quel silenzio è durato venti secondi. Siamo ancora a tavola?", "hy": "Այդ լռությունը քսան վայրկյան տևեց։ Դեռ սեղանի՞ շուրջ ենք։" },
+            "react": { "en": "Still at the table. Silence doesn’t clear the plates. We were digesting. Laterally.", "it": "Ancora a tavola. Il silenzio non sparecchia. Stavamo digerendo. Lateralmente.", "hy": "Դեռ սեղանի շուրջ։ Լռությունը սեղանը չի հավաքում։ Մարսում էինք։ Կողքից։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Our dinner is all listeners. Yours must be very loud: everyone talking about routes and bridges. Who listens at yours?" },
+        "they": { "en": "Our dinner is all listeners. Yours must be very loud: everyone talking about routes and bridges. Who listens at yours?", "it": "La nostra cena è tutta di ascoltatori. La vostra dev’essere rumorosissima: tutti a parlare di percorsi e ponti. Chi ascolta, alla vostra?", "hy": "Մեր ընթրիքը միայն լսողներից է։ Ձերը երևի շատ աղմկոտ է՝ բոլորը երթուղիների ու կամուրջների մասին են խոսում։ Ձերի ժամանակ ո՞վ է լսում։" },
         "replies": [
           { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
-            "text": { "en": "The waiter. We send the loud ones to you for dessert." },
-            "react": { "en": "Send them. We’ll ask how they’re feeling. Nobody stays loud after that question." } },
+            "text": { "en": "The waiter. We send the loud ones to you for dessert.", "it": "Il cameriere. I rumorosi li mandiamo da voi per il dolce.", "hy": "Մատուցողը։ Աղմկոտներին ձեզ մոտ ենք ուղարկում աղանդերի։" },
+            "react": { "en": "Send them. We’ll ask how they’re feeling. Nobody stays loud after that question.", "it": "Mandateli. Gli chiederemo come si sentono. Dopo quella domanda nessuno resta rumoroso.", "hy": "Ուղարկեք։ Կհարցնենք՝ ինչպես են իրենց զգում։ Այդ հարցից հետո ոչ ոք աղմկոտ չի մնում։" } },
           { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
-            "text": { "en": "At ours, the city listens. You can hear it go quiet when the Cross turns a corner." },
-            "react": { "en": "The city going quiet at a corner. That’s a frequency. You’ve been deep listening by accident." } },
+            "text": { "en": "At ours, the city listens. You can hear it go quiet when the Cross turns a corner.", "it": "Alla nostra ascolta la città. La senti zittirsi quando la Croce gira un angolo.", "hy": "Մերի ժամանակ քաղաքն է լսում։ Լսվում է, թե ինչպես է լռում, երբ Խաչը շրջվում է անկյունից։" },
+            "react": { "en": "The city going quiet at a corner. That’s a frequency. You’ve been deep listening by accident.", "it": "La città che si zittisce a un angolo. È una frequenza. Avete fatto ascolto profondo per sbaglio.", "hy": "Անկյունում լռող քաղաքը։ Դա հաճախականություն է։ Պատահաբար խոր լսողությամբ եք զբաղվել։" } },
           { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
-            "text": { "en": "The collectors listen. For prices." },
-            "react": { "en": "Prices are a frequency too. Low and constant. We file them under Archive. Far back." } }
+            "text": { "en": "The collectors listen. For prices.", "it": "Ascoltano i collezionisti. I prezzi.", "hy": "Կոլեկցիոներներն են լսում։ Գները։" },
+            "react": { "en": "Prices are a frequency too. Low and constant. We file them under Archive. Far back.", "it": "Anche i prezzi sono una frequenza. Bassa e costante. Li mettiamo sotto Archivio. In fondo.", "hy": "Գներն էլ են հաճախականություն։ Ցածր ու հաստատուն։ Դնում ենք Արխիվում։ Հեռու խորքում։" } }
         ]
       }
     },
     {
       "move": "provoke",
       "even": {
-        "they": { "en": "Our question. Is the minor more radical than the monumental? Small, intimate, background. Your Cross is thirty-six feet. Is that minor?" },
+        "they": { "en": "Our question. Is the minor more radical than the monumental? Small, intimate, background. Your Cross is thirty-six feet. Is that minor?", "it": "La nostra domanda. Il minore è più radicale del monumentale? Piccolo, intimo, di fondo. La vostra Croce è di undici metri. È minore?", "hy": "Մեր հարցը։ Փոքրը ավելի արմատակա՞ն է, քան մոնումենտալը։ Փոքր, մտերմիկ, ֆոնային։ Ձեր Խաչը տասնմեկ մետր է։ Դա փո՞քր է։" },
         "replies": [
           { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
-            "text": { "en": "Monumental, but carried by two people. That makes it minor very quickly." },
-            "react": { "en": "Monumental, carried, becomes minor. Oh. That’s exactly the tuning fork. File it under Mind." } },
+            "text": { "en": "Monumental, but carried by two people. That makes it minor very quickly.", "it": "Monumentale, ma portata da due persone. Così diventa minore molto in fretta.", "hy": "Մոնումենտալ, բայց երկու հոգի են տանում։ Դա այն շատ արագ փոքր է դարձնում։" },
+            "react": { "en": "Monumental, carried, becomes minor. Oh. That’s exactly the tuning fork. File it under Mind.", "it": "Monumentale, portato, diventa minore. Oh. È esattamente il diapason. Mettetelo sotto Mente.", "hy": "Մոնումենտալը, տարվելով, փոքր է դառնում։ Օ՜։ Ճիշտ կամերտոնն է։ Դրեք Միտք բաժնում։" } },
           { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
-            "text": { "en": "A minor key, on a very big stage, with very bright backdrops." },
-            "react": { "en": "The stage is so people can see the small things. That’s… the theory. The backdrops are… enthusiastic." } },
+            "text": { "en": "A minor key, on a very big stage, with very bright backdrops.", "it": "In tonalità minore, su un palco grandissimo, con fondali vivacissimi.", "hy": "Մինոր տոնայնությամբ, շատ մեծ բեմում, շատ վառ ֆոներով։" },
+            "react": { "en": "The stage is so people can see the small things. That’s… the theory. The backdrops are… enthusiastic.", "it": "Il palco serve a far vedere le cose piccole. Questa è… la teoria. I fondali sono… entusiasti.", "hy": "Բեմը նրա համար է, որ մարդիկ փոքր բաները տեսնեն։ Դա… տեսությունն է։ Ֆոները… խանդավառ են։" } },
           { "tac": "flatter", "plays": ["student"], "rapport": 2,
-            "text": { "en": "Our students sat by your loofah curtain for an hour, listening. They came out whispering." },
-            "react": { "en": "Whispering. That’s the minor reaching them. Bring them back. They’re ready for the Archive." } }
+            "text": { "en": "Our students sat by your loofah curtain for an hour, listening. They came out whispering.", "it": "I nostri studenti sono stati un’ora accanto alla vostra tenda di luffa, ad ascoltare. Sono usciti sussurrando.", "hy": "Մեր ուսանողները մեկ ժամ նստեցին ձեր լուֆայի վարագույրի մոտ՝ լսելով։ Դուրս եկան շշնջալով։" },
+            "react": { "en": "Whispering. That’s the minor reaching them. Bring them back. They’re ready for the Archive.", "it": "Sussurrando. È il minore che li raggiunge. Riportateli. Sono pronti per l’Archivio.", "hy": "Շշնջալով։ Դա փոքրն է, որ հասնում է նրանց։ Նորից բերեք։ Պատրաստ են Արխիվին։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They ask how you’re feeling. Again. Very kindly." },
-        "they": { "en": "And how are you feeling now? Really. Not the walk. You. Because the minor is intimate, and you keep answering with the monument." },
+        "tell": { "en": "They ask how you’re feeling. Again. Very kindly.", "it": "Vi chiedono come vi sentite. Di nuovo. Con grande gentilezza.", "hy": "Հարցնում են՝ ինչպես եք ձեզ զգում։ Նորից։ Շատ բարյացակամ։" },
+        "they": { "en": "And how are you feeling now? Really. Not the walk. You. Because the minor is intimate, and you keep answering with the monument.", "it": "E adesso come vi sentite? Davvero. Non la passeggiata. Voi. Perché il minore è intimo, e voi continuate a rispondere con il monumento.", "hy": "Իսկ հիմա ինչպե՞ս եք ձեզ զգում։ Իսկապես։ Ոչ թե զբոսանքը։ Դուք։ Որովհետև փոքրը մտերմիկ է, իսկ դուք շարունակում եք պատասխանել հուշարձանով։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
-            "text": { "en": "Tired. Happy. A bit lost. Mostly lost. That’s the minor, isn’t it?" },
-            "react": { "en": "Tired, happy, a bit lost. That’s the inner life of a walk. Thank you. That was very minor. Perfect." } },
+            "text": { "en": "Tired. Happy. A bit lost. Mostly lost. That’s the minor, isn’t it?", "it": "Stanchi. Felici. Un po’ persi. Soprattutto persi. È il minore, no?", "hy": "Հոգնած։ Երջանիկ։ Մի քիչ մոլորված։ Հիմնականում մոլորված։ Դա է փոքրը, չէ՞։" },
+            "react": { "en": "Tired, happy, a bit lost. That’s the inner life of a walk. Thank you. That was very minor. Perfect.", "it": "Stanchi, felici, un po’ persi. È la vita interiore di una passeggiata. Grazie. Era molto minore. Perfetto.", "hy": "Հոգնած, երջանիկ, մի քիչ մոլորված։ Դա զբոսանքի ներքին կյանքն է։ Շնորհակալություն։ Շատ փոքր էր։ Կատարյալ։" } },
           { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
-            "text": { "en": "A collector asked how the loofah feels. We said: ask the room." },
-            "react": { "en": "Ask the room. Yes. The room listens. And the loofah is softer than it looks. Tell them." } },
+            "text": { "en": "A collector asked how the loofah feels. We said: ask the room.", "it": "Un collezionista chiede com’è la luffa al tatto. Noi: chiedete alla sala.", "hy": "Մի կոլեկցիոներ հարցրեց՝ ինչպիսին է լուֆան հպելիս։ Ասացինք՝ հարցրեք սրահին։" },
+            "react": { "en": "Ask the room. Yes. The room listens. And the loofah is softer than it looks. Tell them.", "it": "Chiedete alla sala. Sì. La sala ascolta. E la luffa è più morbida di quanto sembri. Diteglielo.", "hy": "Հարցրեք սրահին։ Այո։ Սրահը լսում է։ Ու լուֆան ավելի փափուկ է, քան թվում է։ Ասեք նրան։" } },
           { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "We’re feeling asked how we’re feeling." },
-            "react": { "en": "Ha. That’s a feeling too. We’ll file it under Mind. Top shelf." } },
+            "text": { "en": "We’re feeling asked how we’re feeling.", "it": "Ci sentiamo interrogati su come ci sentiamo.", "hy": "Զգում ենք, որ մեզ հարցնում են՝ ինչ ենք զգում։" },
+            "react": { "en": "Ha. That’s a feeling too. We’ll file it under Mind. Top shelf.", "it": "Ah. Anche questa è una sensazione. La mettiamo sotto Mente. Ripiano alto.", "hy": "Հա։ Դա էլ է զգացմունք։ Կդնենք Միտք բաժնում։ Վերին դարակ։" } },
           { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
-            "text": { "en": "That’s the third time you’ve asked how we feel." },
-            "react": { "en": "And each time the answer changes. That’s why we keep asking. It’s… data. Lovely data." } }
+            "text": { "en": "That’s the third time you’ve asked how we feel.", "it": "È la terza volta che ci chiedete come ci sentiamo.", "hy": "Երրորդ անգամ եք հարցնում՝ ինչ ենք զգում։" },
+            "react": { "en": "And each time the answer changes. That’s why we keep asking. It’s… data. Lovely data.", "it": "E ogni volta la risposta cambia. Per questo continuiamo a chiederlo. Sono… dati. Bei dati.", "hy": "Ու ամեն անգամ պատասխանը փոխվում է։ Դրա համար ենք հարցնում։ Դա… տվյալ է։ Գեղեցիկ տվյալ։" } }
         ]
       },
       "behind": {
-        "they": { "en": "Let’s check in. Everyone: how is the room feeling? Soft? Held? Lovely. And who felt held by a walk today? One. Hmm. At arm’s length, perhaps." },
+        "they": { "en": "Let’s check in. Everyone: how is the room feeling? Soft? Held? Lovely. And who felt held by a walk today? One. Hmm. At arm’s length, perhaps.", "it": "Facciamo il punto. Tutti: come si sente la sala? Morbida? Accolta? Bene. E chi oggi si è sentito accolto da una passeggiata? Uno. Mm. A distanza di braccio, forse.", "hy": "Ստուգենք։ Բոլորդ՝ ինչպե՞ս է սրահն իրեն զգում։ Փափո՞ւկ։ Գրկվա՞ծ։ Հրաշալի։ Իսկ ո՞վ է այսօր իրեն զբոսանքից գրկված զգացել։ Մեկը։ Հըմ։ Մի ձեռքի հեռավորությամբ, գուցե։" },
         "replies": [
           { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
-            "text": { "en": "And who can name the four sections without looking?" },
-            "react": { "en": "Body, Gesture, Archive… everyone forgets Mind. That’s very telling. We’ll note it." } },
+            "text": { "en": "And who can name the four sections without looking?", "it": "E chi sa nominare le quattro sezioni senza guardare?", "hy": "Իսկ ո՞վ կարող է առանց նայելու թվարկել չորս բաժինները։" },
+            "react": { "en": "Body, Gesture, Archive… everyone forgets Mind. That’s very telling. We’ll note it.", "it": "Corpo, Gesto, Archivio… tutti si scordano la Mente. Molto eloquente. Ne prendiamo nota.", "hy": "Մարմին, Ժեստ, Արխիվ… բոլորը մոռանում են Միտքը։ Շատ խոսուն է։ Կնշենք։" } },
           { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
-            "text": { "en": "Everyone’s feeling hungry. That’s Body." },
-            "react": { "en": "Hungry is Body. Correct. Very good filing. There are biscuits by the Archive." } },
+            "text": { "en": "Everyone’s feeling hungry. That’s Body.", "it": "Tutti hanno fame. Questo è Corpo.", "hy": "Բոլորը սոված են։ Դա Մարմին է։" },
+            "react": { "en": "Hungry is Body. Correct. Very good filing. There are biscuits by the Archive.", "it": "La fame è Corpo. Esatto. Ottima archiviazione. Ci sono biscotti vicino all’Archivio.", "hy": "Քաղցը Մարմին է։ Ճիշտ է։ Շատ լավ դասակարգում։ Արխիվի մոտ թխվածքաբլիթներ կան։" } },
           { "tac": "flatter", "plays": ["curator"], "rapport": 2,
-            "text": { "en": "A whole room checking in with itself. We’ve never seen a calmer crowd in Venice." },
-            "react": { "en": "And it took no proclamation. Just a question. Asked often. Very often." } }
+            "text": { "en": "A whole room checking in with itself. We’ve never seen a calmer crowd in Venice.", "it": "Una sala intera che fa il punto con se stessa. A Venezia non abbiamo mai visto una folla più calma.", "hy": "Մի ամբողջ սրահ, որ ինքն իրեն է ստուգում։ Վենետիկում ավելի հանգիստ ամբոխ երբեք չենք տեսել։" },
+            "react": { "en": "And it took no proclamation. Just a question. Asked often. Very often.", "it": "E non è servito proclamare nulla. Solo una domanda. Fatta spesso. Molto spesso.", "hy": "Ու ոչ մի հռչակում պետք չեկավ։ Միայն մեկ հարց։ Հաճախ տրված։ Շատ հաճախ։" } }
         ]
       }
     },
     {
       "move": "confide",
       "even": {
-        "they": { "en": "Can we share something? The home press was proud. Abroad, silence. And silence is our medium, so we can’t even complain. How do you sit with silence?" },
+        "they": { "en": "Can we share something? The home press was proud. Abroad, silence. And silence is our medium, so we can’t even complain. How do you sit with silence?", "it": "Possiamo condividere una cosa? La stampa di casa era orgogliosa. All’estero, silenzio. E il silenzio è il nostro mezzo: non possiamo nemmeno lamentarci. Voi come vivete il silenzio?", "hy": "Կարո՞ղ ենք կիսվել։ Տեղական մամուլը հպարտ էր։ Արտասահմանում՝ լռություն։ Իսկ լռությունը մեր արտահայտչամիջոցն է, ուստի բողոքել էլ չենք կարող։ Ինչպե՞ս եք ապրում լռության հետ։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "Badly. We fill it with plaster. A new unit every night. That’s how we cope." },
-            "react": { "en": "Plaster as coping. Thank you for telling us. That’s Body and Archive. And a little Mind." } },
+            "text": { "en": "Badly. We fill it with plaster. A new unit every night. That’s how we cope.", "it": "Male. Lo riempiamo di gesso. Un elemento nuovo ogni notte. È così che reggiamo.", "hy": "Վատ։ Լցնում ենք գիպսով։ Ամեն գիշեր նոր միավոր։ Այդպես ենք դիմանում։" },
+            "react": { "en": "Plaster as coping. Thank you for telling us. That’s Body and Archive. And a little Mind.", "it": "Il gesso come cura di sé. Grazie di avercelo detto. È Corpo e Archivio. E un po’ di Mente.", "hy": "Գիպսը՝ որպես դիմակայում։ Շնորհակալություն, որ ասացիք։ Դա Մարմին է ու Արխիվ։ Ու մի քիչ Միտք։" } },
           { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
-            "text": { "en": "Silence is a gift. We get reviewed by every tourist on every bridge." },
-            "react": { "en": "Every bridge! Then you’re heard constantly. That must be very loud. Come in. It’s quiet." } },
+            "text": { "en": "Silence is a gift. We get reviewed by every tourist on every bridge.", "it": "Il silenzio è un regalo. Noi veniamo recensiti da ogni turista su ogni ponte.", "hy": "Լռությունը նվեր է։ Մեզ գրախոսում է ամեն զբոսաշրջիկ՝ ամեն կամրջի վրա։" },
+            "react": { "en": "Every bridge! Then you’re heard constantly. That must be very loud. Come in. It’s quiet.", "it": "Ogni ponte! Allora vi sentono di continuo. Dev’essere rumorosissimo. Entrate. Qui è quieto.", "hy": "Ամեն կամրջի՜։ Ուրեմն ձեզ անընդհատ լսում են։ Երևի շատ աղմկոտ է։ Ներս եկեք։ Այստեղ հանգիստ է։" } },
           { "tac": "counter", "plays": ["critic"], "rapport": -2,
-            "text": { "en": "Silence from the press isn’t opacity. It’s just silence." },
-            "react": { "en": "…Yes. It is just silence. We know. We hoped you wouldn’t say it. You said it kindly. Mostly." } }
+            "text": { "en": "Silence from the press isn’t opacity. It’s just silence.", "it": "Il silenzio della stampa non è opacità. È solo silenzio.", "hy": "Մամուլի լռությունն անթափանցություն չէ։ Պարզապես լռություն է։" },
+            "react": { "en": "…Yes. It is just silence. We know. We hoped you wouldn’t say it. You said it kindly. Mostly.", "it": "…Sì. È solo silenzio. Lo sappiamo. Speravamo che non lo diceste. L’avete detto con gentilezza. Quasi.", "hy": "…Այո։ Պարզապես լռություն է։ Գիտենք։ Հույս ունեինք, որ չեք ասի։ Բարյացակամ ասացիք։ Գրեթե։" } }
         ]
       },
       "ahead": {
-        "tell": { "en": "They lower their voices to the level of the background noise." },
-        "they": { "en": "Honestly? Sometimes we worry the backdrops are too bright and the minor gets drowned out. You walk so plainly. How do you stay audible?" },
+        "tell": { "en": "They lower their voices to the level of the background noise.", "it": "Abbassano la voce al livello del rumore di fondo.", "hy": "Ձայնն իջեցնում են մինչև ֆոնային աղմուկի մակարդակ։" },
+        "they": { "en": "Honestly? Sometimes we worry the backdrops are too bright and the minor gets drowned out. You walk so plainly. How do you stay audible?", "it": "Sinceramente? A volte temiamo che i fondali siano troppo vivaci e il minore venga sommerso. Voi camminate in modo così semplice. Come restate udibili?", "hy": "Անկեղծ ասա՞ծ։ Երբեմն վախենում ենք, որ ֆոները չափից վառ են, ու փոքրը խլացվում է։ Դուք այնքան պարզ եք քայլում։ Ինչպե՞ս եք լսելի մնում։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "We stop. When the Cross is down and everyone goes quiet, that’s when people hear us." },
-            "react": { "en": "When everyone goes quiet. Yes. That’s the minor. That’s it exactly. You found the frequency." } },
+            "text": { "en": "We stop. When the Cross is down and everyone goes quiet, that’s when people hear us.", "it": "Ci fermiamo. Quando la Croce è a terra e tutti tacciono, è lì che la gente ci sente.", "hy": "Կանգ ենք առնում։ Երբ Խաչը գետնին է, ու բոլորը լռում են, հենց այդ ժամանակ են մեզ լսում։" },
+            "react": { "en": "When everyone goes quiet. Yes. That’s the minor. That’s it exactly. You found the frequency.", "it": "Quando tutti tacciono. Sì. È il minore. È esattamente quello. Avete trovato la frequenza.", "hy": "Երբ բոլորը լռում են։ Այո։ Դա է փոքրը։ Ճիշտ դա։ Գտաք հաճախականությունը։" } },
           { "tac": "quip", "plays": ["tourist"], "rapport": 1,
-            "text": { "en": "Thirty-six feet helps." },
-            "react": { "en": "Ha. Yes. Size is a frequency too. A very low one. You feel it in your feet." } },
+            "text": { "en": "Thirty-six feet helps.", "it": "Undici metri aiutano.", "hy": "Տասնմեկ մետրն օգնում է։" },
+            "react": { "en": "Ha. Yes. Size is a frequency too. A very low one. You feel it in your feet.", "it": "Ah. Sì. Anche la taglia è una frequenza. Molto bassa. La senti nei piedi.", "hy": "Հա։ Այո։ Չափն էլ է հաճախականություն։ Շատ ցածր։ Ոտքերով ես զգում։" } },
           { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
-            "text": { "en": "Bright backdrops are fine. Some pavilions can’t be heard at all." },
-            "react": { "en": "Kind. And a little rough. Like a good loofah. We’ll take it." } },
+            "text": { "en": "Bright backdrops are fine. Some pavilions can’t be heard at all.", "it": "I fondali vivaci vanno bene. Certi padiglioni non si sentono proprio.", "hy": "Վառ ֆոները լավ են։ Որոշ տաղավարներ ընդհանրապես չեն լսվում։" },
+            "react": { "en": "Kind. And a little rough. Like a good loofah. We’ll take it.", "it": "Gentile. E un po’ ruvido. Come una buona luffa. Lo prendiamo.", "hy": "Բարի է։ Ու մի քիչ կոշտ։ Լավ լուֆայի պես։ Ընդունում ենք։" } },
           { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
-            "text": { "en": "You’ve gone so quiet we can hear the canal over you." },
-            "react": { "en": "The canal is part of the archive. We let it speak. That’s… the method. Also, we lost our place." } }
+            "text": { "en": "You’ve gone so quiet we can hear the canal over you.", "it": "Siete così silenziosi che sentiamo il canale sopra di voi.", "hy": "Այնքան լռեցիք, որ ձեր ձայնից բարձր ջրանցքն ենք լսում։" },
+            "react": { "en": "The canal is part of the archive. We let it speak. That’s… the method. Also, we lost our place.", "it": "Il canale fa parte dell’archivio. Lo lasciamo parlare. È… il metodo. E poi, abbiamo perso il filo.", "hy": "Ջրանցքն արխիվի մասն է։ Թողնում ենք, որ խոսի։ Դա… մեթոդն է։ Ու նաև թելը կորցրինք։" } }
         ]
       },
       "behind": {
-        "they": { "en": "We’re all listening together now. And you two, out walking in all that noise, nobody asking how you are. Who checks in on the walkers?" },
+        "they": { "en": "We’re all listening together now. And you two, out walking in all that noise, nobody asking how you are. Who checks in on the walkers?", "it": "Ora ascoltiamo tutti insieme. E voi due, fuori a camminare in tutto quel rumore, senza nessuno che vi chieda come state. Chi si prende cura di chi cammina?", "hy": "Հիմա բոլորս միասին ենք լսում։ Իսկ դուք երկուսդ դրսում եք քայլում այդ ամբողջ աղմուկի մեջ, ու ոչ ոք չի հարցնում՝ ինչպես եք։ Ո՞վ է հոգ տանում քայլողների մասին։" },
         "replies": [
           { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
-            "text": { "en": "The students. Every bridge: “How are your arms?” Every single bridge." },
-            "react": { "en": "Every bridge! Students who check in. That’s a lateral practice. You’ve trained them well." } },
+            "text": { "en": "The students. Every bridge: “How are your arms?” Every single bridge.", "it": "Gli studenti. A ogni ponte: «Come vanno le braccia?» A ogni singolo ponte.", "hy": "Ուսանողները։ Ամեն կամրջի վրա՝ «Ձեռքներդ ինչպե՞ս են»։ Ամեն մի կամրջի վրա։" },
+            "react": { "en": "Every bridge! Students who check in. That’s a lateral practice. You’ve trained them well.", "it": "A ogni ponte! Studenti che si informano. È una pratica laterale. Li avete educati bene.", "hy": "Ամեն կամրջի՜։ Հետաքրքրվող ուսանողներ։ Դա կողային պրակտիկա է։ Լավ եք դաստիարակել։" } },
           { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
-            "text": { "en": "A collector does. Every morning, by text. Mostly about the units." },
-            "react": { "en": "Mostly about the units. Still counts. Care can be practical. File it under Gesture." } },
+            "text": { "en": "A collector does. Every morning, by text. Mostly about the units.", "it": "Un collezionista. Ogni mattina, per messaggio. Soprattutto sugli elementi.", "hy": "Մի կոլեկցիոներ։ Ամեն առավոտ՝ հաղորդագրությամբ։ Հիմնականում՝ միավորների մասին։" },
+            "react": { "en": "Mostly about the units. Still counts. Care can be practical. File it under Gesture.", "it": "Soprattutto sugli elementi. Conta lo stesso. La cura può essere pratica. Mettetelo sotto Gesto.", "hy": "Հիմնականում՝ միավորների։ Միևնույն է՝ հաշվվում է։ Հոգատարությունը գործնական էլ է լինում։ Դրեք Ժեստում։" } },
           { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
-            "text": { "en": "Nobody. We prefer it." },
-            "react": { "en": "Hm. We hear that. We’ll gently note it. Under Archive. For a later conversation." } }
+            "text": { "en": "Nobody. We prefer it.", "it": "Nessuno. Preferiamo così.", "hy": "Ոչ ոք։ Այդպես ենք նախընտրում։" },
+            "react": { "en": "Hm. We hear that. We’ll gently note it. Under Archive. For a later conversation.", "it": "Mm. Lo sentiamo. Ne prendiamo nota, con delicatezza. Sotto Archivio. Per un’altra conversazione.", "hy": "Հըմ։ Լսում ենք։ Մեղմորեն կնշենք։ Արխիվում։ Հետագա զրույցի համար։" } }
         ]
       }
     }
   ],
   "end": {
-    "both": { "en": "The crowd follows the Cross and they follow too, asking everyone how they feel. Aram is filed, kindly, under Mind: “Come back. We’ll listen.”" },
-    "friends": { "en": "The crowd drifts in to the loofah. They stay with you on the fondamenta: “And how are you, really? Come back and tell us.”" },
-    "room": { "en": "The crowd is yours. They go inside and listen to the room, sideways, for a long while." },
-    "cold": { "en": "They go quiet and call it opacity, then go inside. You’ve been filed under Archive. Far back." },
-    "lost": { "en": "The crowd goes in to the loofah, heads tilted. Everyone feels held. The Cross waits on the fondamenta." },
-    "draw": { "en": "A boat goes by. Everyone tilts their head to listen. When they straighten up, nobody remembers who was winning." }
+    "both": { "en": "The crowd follows the Cross and they follow too, asking everyone how they feel. Aram is filed, kindly, under Mind: “Come back. We’ll listen.”", "it": "La folla segue la Croce e la Tanzania la segue anche lei, chiedendo a tutti come si sentono. Aram viene archiviato, con gentilezza, sotto Mente: «Tornate. Vi ascolteremo.»", "hy": "Ամբոխը հետևում է Խաչին, նրանք էլ են հետևում՝ բոլորին հարցնելով, թե ինչպես են իրենց զգում։ Արամին բարյացակամորեն դնում են Միտք բաժնում՝ «Վերադարձեք։ Կլսենք»։" },
+    "friends": { "en": "The crowd drifts in to the loofah. They stay with you on the fondamenta: “And how are you, really? Come back and tell us.”", "it": "La folla entra verso la luffa. La Tanzania resta con voi sulla fondamenta: «E voi come state, davvero? Tornate a dircelo.»", "hy": "Ամբոխը ներս է գնում լուֆայի մոտ։ Նրանք մնում են առափնյակում՝ ձեզ հետ՝ «Իսկ դուք իսկապես ինչպե՞ս եք։ Վերադարձեք ու պատմեք»։" },
+    "room": { "en": "The crowd is yours. They go inside and listen to the room, sideways, for a long while.", "it": "La folla è vostra. La Tanzania rientra e ascolta la sala, di lato, a lungo.", "hy": "Ամբոխը ձերն է։ Նրանք ներս են գնում ու երկար լսում սրահը՝ կողքից։" },
+    "cold": { "en": "They go quiet and call it opacity, then go inside. You’ve been filed under Archive. Far back.", "it": "La Tanzania tace e la chiama opacità, poi rientra. Siete stati archiviati sotto Archivio. In fondo.", "hy": "Նրանք լռում են ու դա անվանում անթափանցություն, հետո ներս գնում։ Ձեզ դրել են Արխիվում։ Հեռու խորքում։" },
+    "lost": { "en": "The crowd goes in to the loofah, heads tilted. Everyone feels held. The Cross waits on the fondamenta.", "it": "La folla entra verso la luffa, a testa inclinata. Tutti si sentono accolti. La Croce aspetta sulla fondamenta.", "hy": "Ամբոխը ներս է գնում լուֆայի մոտ՝ գլուխները թեքած։ Բոլորն իրենց գրկված են զգում։ Խաչը սպասում է առափնյակում։" },
+    "draw": { "en": "A boat goes by. Everyone tilts their head to listen. When they straighten up, nobody remembers who was winning.", "it": "Passa una barca. Tutti inclinano la testa per ascoltare. Quando si raddrizzano, nessuno ricorda chi stava vincendo.", "hy": "Մի նավակ է անցնում։ Բոլորը գլուխները թեքում են՝ լսելու։ Երբ ուղղվում են, ոչ ոք չի հիշում, թե ով էր հաղթում։" }
   }
 }

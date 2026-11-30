@@ -3,10 +3,14 @@
   "version": 2,
   "note": "A two-voiced duet (Tawna and Oscar Santillán), one soft and communal about dreams and rivers, one dry, in footnotes about meteorites and motherboards; they finish each other’s sentences and, rattled, argue in footnotes. Jokes stay on the sci-fi materials, ‘Alien DNA’, the curtains, the small room, the stools; never Indigenous identity, sexuality, the films’ subjects, or Ecuador’s security.",
   "where": {
-    "en": "Outside the Ecuador Pavilion, a small door near Via Garibaldi"
+    "en": "Outside the Ecuador Pavilion, a small door near Via Garibaldi",
+    "it": "Davanti al Padiglione Ecuador, una porticina vicino a Via Garibaldi",
+    "hy": "Էկվադորի տաղավարի դիմաց՝ փոքրիկ դուռ Վիա Գարիբալդիի մոտ"
   },
   "intro": {
-    "en": "the Ecuador Pavilion’s curator"
+    "en": "the Ecuador Pavilion’s curator",
+    "it": "chi cura il Padiglione Ecuador",
+    "hy": "Էկվադորի տաղավարի համադրողը"
   },
   "crowd": ["critic","critic","critic","student","student","student","curator","curator","tourist","tourist","influencer","collector"],
   "stages": [
@@ -14,7 +18,9 @@
       "move": "welcome",
       "even": {
         "they": {
-          "en": "Welcome. — Come in, it’s small. — Seventy square metres. — Two worlds. — Mind the curtain. — Both curtains. — We have a lot of curtains."
+          "en": "Welcome. — Come in, it’s small. — Seventy square metres. — Two worlds. — Mind the curtain. — Both curtains. — We have a lot of curtains.",
+          "it": "Benvenuti. — Entrate, è piccolo. — Settanta metri quadri. — Due mondi. — Attenti alla tenda. — Alle tende. — Abbiamo molte tende.",
+          "hy": "Բարի գալուստ։ — Ներս եկեք, փոքր է։ — Յոթանասուն քառակուսի մետր։ — Երկու աշխարհ։ — Զգույշ՝ վարագույրը։ — Երկու վարագույրն էլ։ — Շատ վարագույր ունենք։"
         },
         "replies": [
           {
@@ -25,10 +31,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "We came for five minutes and stayed for the whole film. Twenty-six minutes. No phones."
+              "en": "We came for five minutes and stayed for the whole film. Twenty-six minutes. No phones.",
+              "it": "Siamo venuti per cinque minuti e siamo rimasti tutto il film. Ventisei minuti. Niente telefoni.",
+              "hy": "Եկանք հինգ րոպեով ու մնացինք ամբողջ ֆիլմին։ Քսանվեց րոպե։ Առանց հեռախոսի։"
             },
             "react": {
-              "en": "Twenty-six! — The whole thing. — Did you hear that, critics? — It CAN be done."
+              "en": "Twenty-six! — The whole thing. — Did you hear that, critics? — It CAN be done.",
+              "it": "Ventisei! — Tutto quanto. — Avete sentito, critici? — Si PUÒ fare.",
+              "hy": "Քսանվե՜ց։ — Ամբողջը։ — Լսեցի՞ք, քննադատներ։ — ԿԱՐԵԼԻ Է։"
             }
           },
           {
@@ -39,10 +49,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "First room in Venice where the Cross would have to wait outside."
+              "en": "First room in Venice where the Cross would have to wait outside.",
+              "it": "La prima sala di Venezia dove la Croce dovrebbe aspettare fuori.",
+              "hy": "Վենետիկի առաջին սրահը, որտեղ Խաչը ստիպված կլիներ դրսում սպասել։"
             },
             "react": {
-              "en": "It could lie down. — Diagonally. — Footnote: it would still not fit."
+              "en": "It could lie down. — Diagonally. — Footnote: it would still not fit.",
+              "it": "Potrebbe sdraiarsi. — In diagonale. — Nota: non entrerebbe lo stesso.",
+              "hy": "Կարող էր պառկել։ — Անկյունագծով։ — Նշում՝ միևնույն է չէր տեղավորվի։"
             }
           },
           {
@@ -53,10 +67,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "We’ve seen bigger rooms. We’ve rarely seen darker ones."
+              "en": "We’ve seen bigger rooms. We’ve rarely seen darker ones.",
+              "it": "Abbiamo visto sale più grandi. Di rado più buie.",
+              "hy": "Ավելի մեծ սրահներ տեսել ենք։ Ավելի մութը՝ հազվադեպ։"
             },
             "react": {
-              "en": "Dark is attention. — Attention needs dark. — Also the projector needs dark. — Mostly the projector."
+              "en": "Dark is attention. — Attention needs dark. — Also the projector needs dark. — Mostly the projector.",
+              "it": "Il buio è attenzione. — L’attenzione vuole buio. — Anche il proiettore. — Soprattutto il proiettore.",
+              "hy": "Մութը ուշադրություն է։ — Ուշադրությանը մութ է պետք։ — Պրոյեկտորին էլ։ — Հատկապես պրոյեկտորին։"
             }
           }
         ]
@@ -66,7 +84,9 @@
       "move": "flex",
       "even": {
         "they": {
-          "en": "Our materials list: — meteorite, — motherboard, — bark cloth, — a dream or two, — and, footnote, “Alien DNA”. — And yours? — Plaster, and…?"
+          "en": "Our materials list: — meteorite, — motherboard, — bark cloth, — a dream or two, — and, footnote, “Alien DNA”. — And yours? — Plaster, and…?",
+          "it": "Elenco materiali: — meteorite, — scheda madre, — tessuto di corteccia, — un sogno o due, — e, nota, «DNA alieno». — E il vostro? — Gesso, e…?",
+          "hy": "Նյութերի ցուցակը՝ — երկնաքար, — մայրական սալիկ, — կեղևից կտոր, — մեկ-երկու երազ, — և, նշում, «այլմոլորակային ԴՆԹ»։ — Իսկ ձե՞րը։ — Գիպս ու ուրի՞շ…"
         },
         "replies": [
           {
@@ -77,10 +97,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Plaster is ground-up stone. Our units are from space too. Just a very long time ago."
+              "en": "Plaster is ground-up stone. Our units are from space too. Just a very long time ago.",
+              "it": "Il gesso è pietra macinata. Anche i nostri elementi vengono dallo spazio. Solo, tanto tempo fa.",
+              "hy": "Գիպսը աղացած քար է։ Մեր միավորներն էլ են տիեզերքից։ Պարզապես շատ վաղուց։"
             },
             "react": {
-              "en": "Oh. — Oh, that’s good. — Technically correct. — Everything is from space. — Hm."
+              "en": "Oh. — Oh, that’s good. — Technically correct. — Everything is from space. — Hm.",
+              "it": "Oh. — Oh, questa è buona. — Tecnicamente esatto. — Tutto viene dallo spazio. — Mm.",
+              "hy": "Օ՜։ — Օ՜, լավն է։ — Տեխնիկապես ճիշտ է։ — Ամեն ինչ տիեզերքից է։ — Հմ։"
             }
           },
           {
@@ -91,10 +115,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Ours fits on a list of one word."
+              "en": "Ours fits on a list of one word.",
+              "it": "Il nostro sta in un elenco di una parola.",
+              "hy": "Մերը տեղավորվում է մեկ բառանոց ցուցակում։"
             },
             "react": {
-              "en": "One word. — Brave. — Brief. — Footnote: suspiciously brief."
+              "en": "One word. — Brave. — Brief. — Footnote: suspiciously brief.",
+              "it": "Una parola. — Coraggioso. — Conciso. — Nota: sospettosamente conciso.",
+              "hy": "Մեկ բառ։ — Համարձակ է։ — Հակիրճ։ — Նշում՝ կասկածելի հակիրճ։"
             }
           },
           {
@@ -104,20 +132,28 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Plaster, pigment and twelve students. The students are the alien DNA."
+              "en": "Plaster, pigment and twelve students. The students are the alien DNA.",
+              "it": "Gesso, pigmento e dodici studenti. Il DNA alieno sono gli studenti.",
+              "hy": "Գիպս, պիգմենտ ու տասներկու ուսանող։ Այլմոլորակային ԴՆԹ-⁠ն ուսանողներն են։"
             },
             "react": {
-              "en": "Students, yes. — Unknown origin. — Unpredictable behaviour. — Very alien."
+              "en": "Students, yes. — Unknown origin. — Unpredictable behaviour. — Very alien.",
+              "it": "Gli studenti, sì. — Origine ignota. — Comportamento imprevedibile. — Molto alieni.",
+              "hy": "Ուսանողները, այո։ — Անհայտ ծագում։ — Անկանխատեսելի վարք։ — Շատ այլմոլորակային։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "Meteorite. — Motherboard. — Alien DNA. — The DNA is… — It’s on the label. — It’s on the label, it’s fine. — And plaster is… also on a label?"
+          "en": "Meteorite. — Motherboard. — Alien DNA. — The DNA is… — It’s on the label. — It’s on the label, it’s fine. — And plaster is… also on a label?",
+          "it": "Meteorite. — Scheda madre. — DNA alieno. — Il DNA è… — È in etichetta. — È in etichetta, va bene così. — E il gesso è… anche lui in etichetta?",
+          "hy": "Երկնաքար։ — Մայրական սալիկ։ — Այլմոլորակային ԴՆԹ։ — ԴՆԹ-⁠ն… — Պիտակի վրա է։ — Պիտակի վրա է, ամեն ինչ կարգին է։ — Իսկ գիպսը… նույնպես պիտակի՞ վրա է։"
         },
         "tell": {
-          "en": "The two voices begin to disagree about the footnotes."
+          "en": "The two voices begin to disagree about the footnotes.",
+          "it": "Le due voci cominciano a non essere d’accordo sulle note.",
+          "hy": "Երկու ձայները սկսում են վիճել ծանոթագրությունների շուրջ։"
         },
         "replies": [
           {
@@ -128,10 +164,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "A museum curator told us the meteorite shirt is the best mend in Venice."
+              "en": "A museum curator told us the meteorite shirt is the best mend in Venice.",
+              "it": "Un museo ci ha detto che la camicia col meteorite è il miglior rammendo di Venezia.",
+              "hy": "Թանգարանի մի համադրող ասաց, որ երկնաքարով վերնաշապիկը Վենետիկի լավագույն կարկատանն է։"
             },
             "react": {
-              "en": "Which museum? — Don’t ask which museum. — I’m asking. — We’re both asking."
+              "en": "Which museum? — Don’t ask which museum. — I’m asking. — We’re both asking.",
+              "it": "Quale museo? — Non chiedere quale museo. — Lo chiedo. — Lo chiediamo in coro.",
+              "hy": "Ո՞ր թանգարանը։ — Մի հարցրու՝ որ թանգարանը։ — Հարցնում եմ։ — Երկուսս էլ ենք հարցնում։"
             }
           },
           {
@@ -141,10 +181,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Plaster is on the bag. We kept the bag."
+              "en": "Plaster is on the bag. We kept the bag.",
+              "it": "Sul sacco c’è scritto. L’abbiamo tenuto.",
+              "hy": "Գիպսը պարկի վրա է գրված։ Պարկը պահել ենք։"
             },
             "react": {
-              "en": "The bag! — Provenance. — Primary source. — Keep it."
+              "en": "The bag! — Provenance. — Primary source. — Keep it.",
+              "it": "Il sacco! — Provenienza. — Fonte primaria. — Tenetelo.",
+              "hy": "Պարկը՜։ — Ծագում։ — Առաջնային աղբյուր։ — Պահեք։"
             }
           },
           {
@@ -155,10 +199,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "It’s wonderful that a shirt needed outer space to get interesting."
+              "en": "It’s wonderful that a shirt needed outer space to get interesting.",
+              "it": "È splendido che a una camicia sia servito lo spazio per diventare interessante.",
+              "hy": "Հիասքանչ է, որ վերնաշապիկին տիեզերք պետք եկավ՝ հետաքրքիր դառնալու համար։"
             },
             "react": {
-              "en": "The shirt WAS interesting. — The meteorite was… — An intervention. — A darning. — With a rock."
+              "en": "The shirt WAS interesting. — The meteorite was… — An intervention. — A darning. — With a rock.",
+              "it": "La camicia ERA interessante. — Il meteorite è stato… — Un intervento. — Un rammendo. — Con un sasso.",
+              "hy": "Վերնաշապիկը հետաքրքիր ԷՐ։ — Երկնաքարը… — Միջամտություն էր։ — Կարկատան։ — Քարով։"
             }
           },
           {
@@ -169,17 +217,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You’ve both said “Alien DNA” twice. Is it the DNA or the label doing the work?"
+              "en": "You’ve both said “Alien DNA” twice. Is it the DNA or the label doing the work?",
+              "it": "Avete detto «DNA alieno» due volte a testa. Lavora il DNA o l’etichetta?",
+              "hy": "Երկուսդ էլ երկու անգամ ասացիք «այլմոլորակային ԴՆԹ»։ Ո՞վ է աշխատում՝ ԴՆԹ-⁠ն, թե՞ պիտակը։"
             },
             "react": {
-              "en": "The label. — The DNA. — The label IS the work. — It’s a footnote! — It’s a big footnote."
+              "en": "The label. — The DNA. — The label IS the work. — It’s a footnote! — It’s a big footnote.",
+              "it": "L’etichetta. — Il DNA. — L’etichetta È l’opera. — È una nota! — È una nota grande.",
+              "hy": "Պիտակը։ — ԴՆԹ-⁠ն։ — Պիտակն Է գործը։ — Ծանոթագրություն է։ — Մեծ ծանոթագրություն։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "You see? Two cosmologies, one room. — Forest and meteorite. — And out there, plaster on a stroll. — Lovely. — Very… — Earthbound. — We mean it kindly."
+          "en": "You see? Two cosmologies, one room. — Forest and meteorite. — And out there, plaster on a stroll. — Lovely. — Very… — Earthbound. — We mean it kindly.",
+          "it": "Visto? Due cosmologie, una sala. — Foresta e meteorite. — E là fuori, gesso a passeggio. — Bello. — Molto… — Terrestre. — Con affetto.",
+          "hy": "Տեսա՞ք։ Երկու տիեզերաբանություն, մեկ սրահ։ — Անտառ ու երկնաքար։ — Իսկ դրսում՝ զբոսնող գիպս։ — Սիրուն է։ — Շատ… — Երկրային։ — Բարի իմաստով։"
         },
         "replies": [
           {
@@ -189,10 +243,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "We are earthbound. The Cross has never left the ground. Mostly because it’s heavy."
+              "en": "We are earthbound. The Cross has never left the ground. Mostly because it’s heavy.",
+              "it": "Terrestri sì. La Croce non si è mai staccata da terra. Soprattutto perché è pesante.",
+              "hy": "Երկրային ենք։ Խաչը երբեք գետնից չի կտրվել։ Հիմնականում, որովհետև ծանր է։"
             },
             "react": {
-              "en": "Gravity. — The oldest curator. — Decides what stays. — Always."
+              "en": "Gravity. — The oldest curator. — Decides what stays. — Always.",
+              "it": "La gravità. — La curatrice più antica. — Decide cosa resta. — Sempre.",
+              "hy": "Ձգողությունը։ — Ամենահին համադրողը։ — Որոշում է՝ ինչը մնա։ — Միշտ։"
             }
           },
           {
@@ -203,10 +261,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Earthbound, yes. But Venice fits us. You fit in seventy square metres."
+              "en": "Earthbound, yes. But Venice fits us. You fit in seventy square metres.",
+              "it": "Terrestri, sì. Ma Venezia ci contiene. Voi state in settanta metri quadri.",
+              "hy": "Երկրային, այո։ Բայց Վենետիկը մեզ տեղավորում է։ Դուք տեղավորվում եք յոթանասուն մետրում։"
             },
             "react": {
-              "en": "We fit worlds. — Two. — Small rooms concentrate. — Footnote: so do espresso cups."
+              "en": "We fit worlds. — Two. — Small rooms concentrate. — Footnote: so do espresso cups.",
+              "it": "Noi conteniamo mondi. — Due. — Le sale piccole concentrano. — Nota: anche le tazzine.",
+              "hy": "Մենք աշխարհներ ենք տեղավորում։ — Երկու։ — Փոքր սրահը խտացնում է։ — Նշում՝ սուրճի բաժակն էլ։"
             }
           },
           {
@@ -217,10 +279,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Two cosmologies in one room. Who gets the good wall?"
+              "en": "Two cosmologies in one room. Who gets the good wall?",
+              "it": "Due cosmologie in una sala. Chi si prende la parete buona?",
+              "hy": "Երկու տիեզերաբանություն, մեկ սրահ։ Լավ պատը ո՞ւմն է։"
             },
             "react": {
-              "en": "We share. — We alternate. — The meteorite took it. — The meteorite always takes it."
+              "en": "We share. — We alternate. — The meteorite took it. — The meteorite always takes it.",
+              "it": "Condividiamo. — A turno. — Se l’è presa il meteorite. — Se la prende sempre il meteorite.",
+              "hy": "Կիսում ենք։ — Հերթով։ — Երկնաքարը վերցրեց։ — Երկնաքարը միշտ վերցնում է։"
             }
           }
         ]
@@ -230,7 +296,9 @@
       "move": "jab",
       "even": {
         "they": {
-          "en": "We love a walk. — Bodies, rivers, a city. — But does plaster dream? — Does a unit have a story? — Ours has a shirt with a meteorite in it. — Just saying."
+          "en": "We love a walk. — Bodies, rivers, a city. — But does plaster dream? — Does a unit have a story? — Ours has a shirt with a meteorite in it. — Just saying.",
+          "it": "Adoriamo le passeggiate. — Corpi, fiumi, una città. — Ma il gesso sogna? — Un elemento ha una storia? — Il nostro ha una camicia col meteorite. — Così, per dire.",
+          "hy": "Զբոսանք սիրում ենք։ — Մարմիններ, գետեր, քաղաք։ — Բայց գիպսը երազո՞ւմ է։ — Միավորը պատմություն ունի՞։ — Մերը երկնաքարով վերնաշապիկ ունի։ — Ուղղակի ասում ենք։"
         },
         "replies": [
           {
@@ -240,10 +308,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Your room is all attention and listening, not a postcard. Ours is mostly a postcard with legs."
+              "en": "Your room is all attention and listening, not a postcard. Ours is mostly a postcard with legs.",
+              "it": "La vostra sala è attenzione e ascolto, non una cartolina. La nostra è una cartolina con le gambe.",
+              "hy": "Ձեր սրահը ուշադրություն ու լսել է, ոչ թե բացիկ։ Մերը հիմնականում ոտքերով բացիկ է։"
             },
             "react": {
-              "en": "A postcard with legs. — We’d frame it. — Small frame. — Our walls are small."
+              "en": "A postcard with legs. — We’d frame it. — Small frame. — Our walls are small.",
+              "it": "Una cartolina con le gambe. — La incorniceremmo. — Cornice piccola. — Le pareti sono piccole.",
+              "hy": "Ոտքերով բացիկ։ — Կշրջանակեինք։ — Փոքր շրջանակով։ — Մեր պատերը փոքր են։"
             }
           },
           {
@@ -254,10 +326,14 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Our units don’t need to dream. The people walking beside them do it for them."
+              "en": "Our units don’t need to dream. The people walking beside them do it for them.",
+              "it": "I nostri elementi non devono sognare. Lo fa per loro chi gli cammina accanto.",
+              "hy": "Մեր միավորները երազելու կարիք չունեն։ Կողքով քայլողներն են նրանց փոխարեն երազում։"
             },
             "react": {
-              "en": "Delegated dreaming. — Outsourced. — Very modern. — We were trying to get away from modern."
+              "en": "Delegated dreaming. — Outsourced. — Very modern. — We were trying to get away from modern.",
+              "it": "Sogno delegato. — Esternalizzato. — Molto moderno. — Cercavamo di scappare dal moderno.",
+              "hy": "Պատվիրակված երազ։ — Աութսորսինգով։ — Շատ ժամանակակից։ — Իսկ մենք փորձում էինք փախչել ժամանակակիցից։"
             }
           },
           {
@@ -267,20 +343,28 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Our units dream of being sat on. Mostly they are."
+              "en": "Our units dream of being sat on. Mostly they are.",
+              "it": "I nostri sognano che ci si sieda sopra. Di solito succede.",
+              "hy": "Մերոնք երազում են, որ իրենց վրա նստեն։ Հիմնականում նստում են։"
             },
             "react": {
-              "en": "Being sat on. — A humble dream. — The best kind. — Footnote: also a bench."
+              "en": "Being sat on. — A humble dream. — The best kind. — Footnote: also a bench.",
+              "it": "Farsi sedere sopra. — Un sogno umile. — Il migliore. — Nota: anche una panchina.",
+              "hy": "Որ վրան նստեն։ — Համեստ երազ։ — Լավագույն տեսակը։ — Նշում՝ նաև նստարան։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "A critic adored the film, then said they couldn’t care less for the paintings. — We cared. — We cared a lot. — Imagine what they’d say about plaster."
+          "en": "A critic adored the film, then said they couldn’t care less for the paintings. — We cared. — We cared a lot. — Imagine what they’d say about plaster.",
+          "it": "Un critico ha adorato il film, poi ha detto che dei dipinti non gli importava nulla. — A noi importava. — Molto. — Figuratevi cosa direbbe del gesso.",
+          "hy": "Մի քննադատ սիրահարվեց ֆիլմին, հետո ասաց, որ նկարներն իրեն բոլորովին չեն հետաքրքրում։ — Մեզ հետաքրքրում էին։ — Շատ։ — Պատկերացրեք՝ ինչ կասեր գիպսի մասին։"
         },
         "tell": {
-          "en": "The soft voice says “dream”; the footnote voice says “citation needed”."
+          "en": "The soft voice says “dream”; the footnote voice says “citation needed”.",
+          "it": "La voce dolce dice «sogno»; quella delle note dice «citazione necessaria».",
+          "hy": "Մեղմ ձայնն ասում է «երազ», ծանոթագրությունների ձայնը՝ «աղբյուր է պետք»։"
         },
         "replies": [
           {
@@ -291,10 +375,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "“Couldn’t care less” is still a feeling. Most paintings in Venice never get one."
+              "en": "“Couldn’t care less” is still a feeling. Most paintings in Venice never get one.",
+              "it": "«Non m’importa nulla» è pur sempre un sentimento. Quasi nessun dipinto a Venezia ne riceve uno.",
+              "hy": "«Ինձ չի հետաքրքրում»-ն էլ զգացմունք է։ Վենետիկի նկարների մեծ մասը այդքան էլ չի ստանում։"
             },
             "react": {
-              "en": "That is… — Consoling. — Weirdly consoling. — Footnote: still rude."
+              "en": "That is… — Consoling. — Weirdly consoling. — Footnote: still rude.",
+              "it": "Questo è… — Consolante. — Stranamente consolante. — Nota: comunque scortese.",
+              "hy": "Սա… — Մխիթարական է։ — Տարօրինակ մխիթարական։ — Նշում՝ միևնույն է կոպիտ էր։"
             }
           },
           {
@@ -304,10 +392,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "How do two practices share one small room without fighting? Our students fight over the hose."
+              "en": "How do two practices share one small room without fighting? Our students fight over the hose.",
+              "it": "Come fanno due pratiche a dividersi una sala piccola senza litigare? I nostri studenti litigano per la canna.",
+              "hy": "Ինչպե՞ս են երկու պրակտիկա մի փոքր սրահ կիսում առանց կռվի։ Մեր ուսանողները ճկափողի համար են կռվում։"
             },
             "react": {
-              "en": "We take turns. — We don’t. — We take turns not taking turns. — It works."
+              "en": "We take turns. — We don’t. — We take turns not taking turns. — It works.",
+              "it": "Facciamo a turno. — Non è vero. — Facciamo a turno a non fare a turno. — Funziona.",
+              "hy": "Հերթով ենք։ — Ոչ։ — Հերթով ենք հերթ չպահում։ — Աշխատում է։"
             }
           },
           {
@@ -317,10 +409,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "About plaster? Nothing. They never saw it. We’d already left."
+              "en": "About plaster? Nothing. They never saw it. We’d already left.",
+              "it": "Del gesso? Niente. Non l’ha mai visto. Eravamo già andati via.",
+              "hy": "Գիպսի մասի՞ն։ Ոչինչ։ Չտեսավ։ Մենք արդեն գնացել էինք։"
             },
             "react": {
-              "en": "Gone before the review. — Strategic. — Cowardly. — Strategic."
+              "en": "Gone before the review. — Strategic. — Cowardly. — Strategic.",
+              "it": "Via prima della recensione. — Strategico. — Vigliacco. — Strategico.",
+              "hy": "Գնացել էիք մինչև գրախոսականը։ — Ռազմավարական է։ — Վախկոտ։ — Ռազմավարական։"
             }
           },
           {
@@ -331,17 +427,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You two just disagreed in a footnote. Is that a cosmology or an argument?"
+              "en": "You two just disagreed in a footnote. Is that a cosmology or an argument?",
+              "it": "Avete appena litigato in una nota. È una cosmologia o una lite?",
+              "hy": "Դուք հենց նոր վիճեցիք ծանոթագրության մեջ։ Դա տիեզերաբանությո՞ւն է, թե՞ վեճ։"
             },
             "react": {
-              "en": "A cosmology. — An argument. — A cosmology IS an argument. — Write that down. — Don’t."
+              "en": "A cosmology. — An argument. — A cosmology IS an argument. — Write that down. — Don’t.",
+              "it": "Una cosmologia. — Una lite. — Una cosmologia È una lite. — Scrivetelo. — No.",
+              "hy": "Տիեզերաբանություն։ — Վեճ։ — Տիեզերաբանությունը ՀԵՆՑ վեճ է։ — Գրի առեք։ — Մի՛ առեք։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "You see? Everyone nodding. — A walk is lovely. — A walk is what you do BEFORE the film. — Then you sit. — Twenty-six minutes. — Then you understand."
+          "en": "You see? Everyone nodding. — A walk is lovely. — A walk is what you do BEFORE the film. — Then you sit. — Twenty-six minutes. — Then you understand.",
+          "it": "Visto? Annuiscono tutti. — Una passeggiata è bella. — È ciò che si fa PRIMA del film. — Poi ci si siede. — Ventisei minuti. — Poi si capisce.",
+          "hy": "Տեսա՞ք։ Բոլորը գլխով են անում։ — Զբոսանքը սիրուն է։ — Զբոսանքն այն է, ինչ անում ես ֆիլմից ԱՌԱՋ։ — Հետո նստում ես։ — Քսանվեց րոպե։ — Հետո հասկանում ես։"
         },
         "replies": [
           {
@@ -352,10 +454,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "We tried to sit through a whole film once. The Cross was double-parked outside."
+              "en": "We tried to sit through a whole film once. The Cross was double-parked outside.",
+              "it": "Una volta abbiamo provato a vedere un film intero. La Croce era in doppia fila.",
+              "hy": "Մի անգամ փորձեցինք ամբողջ ֆիլմը նայել։ Խաչը դրսում երկրորդ շարքում էր կայանված։"
             },
             "react": {
-              "en": "Double-parked! — In Castello. — Footnote: the Cross has no licence. — Nobody does."
+              "en": "Double-parked! — In Castello. — Footnote: the Cross has no licence. — Nobody does.",
+              "it": "In doppia fila! — A Castello. — Nota: la Croce non ha la patente. — Nessuno ce l’ha.",
+              "hy": "Երկրորդ շարքում։ — Կաստելլոյում։ — Նշում՝ Խաչը վարորդական չունի։ — Ոչ ոք չունի։"
             }
           },
           {
@@ -366,10 +472,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Twenty-six minutes on a plywood stool, in Venice, in summer. Brave of the stools."
+              "en": "Twenty-six minutes on a plywood stool, in Venice, in summer. Brave of the stools.",
+              "it": "Ventisei minuti su uno sgabello di compensato, a Venezia, d’estate. Coraggiosi, gli sgabelli.",
+              "hy": "Քսանվեց րոպե նրբատախտակե աթոռակին, Վենետիկում, ամռանը։ Աթոռակները քաջ են։"
             },
             "react": {
-              "en": "The stools are designed. — Plywood. — Cross-slot bases. — Footnote: no backs."
+              "en": "The stools are designed. — Plywood. — Cross-slot bases. — Footnote: no backs.",
+              "it": "Gli sgabelli sono di design. — Compensato. — Basi a incastro. — Nota: niente schienale.",
+              "hy": "Աթոռակները դիզայներական են։ — Նրբատախտակ։ — Խաչաձև հիմք։ — Նշում՝ առանց թիկնակի։"
             }
           },
           {
@@ -379,10 +489,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "We’d sit, but the units need walking twice a day. Like a dog."
+              "en": "We’d sit, but the units need walking twice a day. Like a dog.",
+              "it": "Ci sederemmo, ma gli elementi escono due volte al giorno. Come i cani.",
+              "hy": "Կնստեինք, բայց միավորներին օրը երկու անգամ պետք է զբոսանքի հանել։ Շան պես։"
             },
             "react": {
-              "en": "A dog. — A very heavy dog. — That dreams? — Of sitting."
+              "en": "A dog. — A very heavy dog. — That dreams? — Of sitting.",
+              "it": "Un cane. — Un cane pesantissimo. — Che sogna? — Di sedersi.",
+              "hy": "Շուն։ — Շատ ծանր շուն։ — Որ երազո՞ւմ է։ — Նստելու մասին։"
             }
           }
         ]
@@ -392,7 +506,9 @@
       "move": "fish",
       "even": {
         "they": {
-          "en": "Next? — The films go to festivals. — The sculptures, we hope, to museums. — And the walk? — Where does a walk go after Venice? — A podcast?"
+          "en": "Next? — The films go to festivals. — The sculptures, we hope, to museums. — And the walk? — Where does a walk go after Venice? — A podcast?",
+          "it": "E poi? — I film vanno ai festival. — Le sculture, speriamo, nei musei. — E la passeggiata? — Dove va una passeggiata dopo Venezia? — In un podcast?",
+          "hy": "Հետո՞։ — Ֆիլմերը՝ փառատոներ։ — Քանդակները, հուսով ենք՝ թանգարաններ։ — Իսկ զբոսա՞նքը։ — Վենետիկից հետո ո՞ւր է գնում զբոսանքը։ — Փոդքա՞սթ։"
         },
         "replies": [
           {
@@ -403,10 +519,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "A curator from São Paulo asked about you at lunch. They want the motherboard landscape."
+              "en": "A curator from São Paulo asked about you at lunch. They want the motherboard landscape.",
+              "it": "Chi cura mostre a San Paolo ha chiesto di voi a pranzo. Vuole il paesaggio di schede madri.",
+              "hy": "Սան Պաուլոյից մի համադրող ճաշին ձեր մասին էր հարցնում։ Մայրական սալիկների բնապատկերն է ուզում։"
             },
             "react": {
-              "en": "The motherboard! — Which curator? — Don’t ask. — I’m asking. — I’ll find out."
+              "en": "The motherboard! — Which curator? — Don’t ask. — I’m asking. — I’ll find out.",
+              "it": "La scheda madre! — Chi? — Non chiedere. — Lo chiedo. — Lo scoprirò.",
+              "hy": "Մայրական սալի՜կը։ — Ո՞ր համադրողը։ — Մի հարցրու։ — Հարցնում եմ։ — Կպարզեմ։"
             }
           },
           {
@@ -417,10 +537,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "It goes home to the studio. Then out again. It’s a loop, not a tour."
+              "en": "It goes home to the studio. Then out again. It’s a loop, not a tour.",
+              "it": "Torna a casa, in studio. Poi esce di nuovo. È un ciclo, non una tournée.",
+              "hy": "Տուն է գնում՝ արվեստանոց։ Հետո նորից դուրս։ Դա շրջան է, ոչ թե հյուրախաղ։"
             },
             "react": {
-              "en": "A loop. — Like a river. — Like a film. — Like a meteorite, footnote, eventually."
+              "en": "A loop. — Like a river. — Like a film. — Like a meteorite, footnote, eventually.",
+              "it": "Un ciclo. — Come un fiume. — Come un film. — Come un meteorite, nota, prima o poi.",
+              "hy": "Շրջան։ — Գետի պես։ — Ֆիլմի պես։ — Երկնաքարի պես, նշում, վաղ թե ուշ։"
             }
           },
           {
@@ -431,20 +555,28 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Festivals will love the films. The paintings could stay in Venice. Nobody would mind."
+              "en": "Festivals will love the films. The paintings could stay in Venice. Nobody would mind.",
+              "it": "Ai festival i film piaceranno. I dipinti potrebbero restare a Venezia. Nessuno se ne lamenterebbe.",
+              "hy": "Փառատոները ֆիլմերը կսիրեն։ Նկարները կարող են Վենետիկում մնալ։ Ոչ ոք դեմ չի լինի։"
             },
             "react": {
-              "en": "We would mind. — Very much. — Mostly I would mind. — Noted, critics. Noted."
+              "en": "We would mind. — Very much. — Mostly I would mind. — Noted, critics. Noted.",
+              "it": "Noi sì. — Moltissimo. — Soprattutto io. — Preso nota, critici. Preso nota.",
+              "hy": "Մենք դեմ կլինենք։ — Շատ։ — Հատկապես ես։ — Նշված է, քննադատներ։ Նշված է։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "Festivals! — Museums! — Solar boats, footnote, on the canals. — Every format. — And the walk? — Is there a second city? — Or only a second lap?"
+          "en": "Festivals! — Museums! — Solar boats, footnote, on the canals. — Every format. — And the walk? — Is there a second city? — Or only a second lap?",
+          "it": "Festival! — Musei! — Barche solari, nota, sui canali. — Ogni formato. — E la passeggiata? — C’è una seconda città? — O solo un secondo giro?",
+          "hy": "Փառատոնե՜ր։ — Թանգարաննե՜ր։ — Արևային նավակներ, նշում, ջրանցքներում։ — Ամեն ձևաչափ։ — Իսկ զբոսա՞նքը։ — Երկրորդ քաղաք կա՞։ — Թե՞ միայն երկրորդ շրջան։"
         },
         "tell": {
-          "en": "The footnotes are now longer than the sentences."
+          "en": "The footnotes are now longer than the sentences.",
+          "it": "Le note ormai sono più lunghe delle frasi.",
+          "hy": "Ծանոթագրություններն արդեն նախադասություններից երկար են։"
         },
         "replies": [
           {
@@ -454,10 +586,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Any museum that takes the meteorite will need a new category. That’s real institutional change."
+              "en": "Any museum that takes the meteorite will need a new category. That’s real institutional change.",
+              "it": "Il museo che prenderà il meteorite dovrà inventare una nuova categoria. Questo sì che è cambiamento istituzionale.",
+              "hy": "Ով երկնաքարը վերցնի, ստիպված կլինի նոր կատեգորիա ստեղծել։ Սա է իսկական ինստիտուցիոնալ փոփոխությունը։"
             },
             "react": {
-              "en": "A new category! — “From space, darned.” — The registrars will cry. — Good tears."
+              "en": "A new category! — “From space, darned.” — The registrars will cry. — Good tears.",
+              "it": "Una nuova categoria! — «Dallo spazio, rammendato.» — I registrar piangeranno. — Lacrime buone.",
+              "hy": "Նոր կատեգորիա՜։ — «Տիեզերքից, կարկատած»։ — Հաշվառողները կլացեն։ — Լավ արցունքներով։"
             }
           },
           {
@@ -467,10 +603,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Venice is the tour. We go round and round. It’s more of an orbit."
+              "en": "Venice is the tour. We go round and round. It’s more of an orbit.",
+              "it": "La tournée è Venezia. Giriamo e rigiriamo. È più un’orbita.",
+              "hy": "Հյուրախաղը Վենետիկն է։ Պտտվում ենք ու պտտվում։ Ավելի շուտ ուղեծիր է։"
             },
             "react": {
-              "en": "An orbit. — Oh, we like that. — Footnote: everything is an orbit if you wait."
+              "en": "An orbit. — Oh, we like that. — Footnote: everything is an orbit if you wait.",
+              "it": "Un’orbita. — Oh, ci piace. — Nota: tutto è un’orbita, se aspetti.",
+              "hy": "Ուղեծիր։ — Օ՜, դուր է գալիս։ — Նշում՝ ամեն ինչ ուղեծիր է, եթե սպասես։"
             }
           },
           {
@@ -481,10 +621,14 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Solar boats, lovely. The Cross goes by hand. It doesn’t need sun."
+              "en": "Solar boats, lovely. The Cross goes by hand. It doesn’t need sun.",
+              "it": "Barche solari, che belle. La Croce va a mano. Non le serve il sole.",
+              "hy": "Արևային նավակներ, սիրուն է։ Խաչը ձեռքով է գնում։ Արև պետք չէ։"
             },
             "react": {
-              "en": "Everything needs sun. — Boats. — Plants. — Plaster dries faster. — Footnote: we checked."
+              "en": "Everything needs sun. — Boats. — Plants. — Plaster dries faster. — Footnote: we checked.",
+              "it": "Tutto ha bisogno di sole. — Le barche. — Le piante. — Il gesso asciuga prima. — Nota: abbiamo controllato.",
+              "hy": "Ամեն ինչին արև է պետք։ — Նավակներին։ — Բույսերին։ — Գիպսն ավելի արագ է չորանում։ — Նշում՝ ստուգել ենք։"
             }
           },
           {
@@ -495,17 +639,23 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Your footnotes are longer than your sentences now."
+              "en": "Your footnotes are longer than your sentences now.",
+              "it": "Ormai le vostre note sono più lunghe delle frasi.",
+              "hy": "Ձեր ծանոթագրություններն արդեն նախադասություններից երկար են։"
             },
             "react": {
-              "en": "That’s scholarship. — That’s nerves. — Scholarship. — Footnote: nerves."
+              "en": "That’s scholarship. — That’s nerves. — Scholarship. — Footnote: nerves.",
+              "it": "È erudizione. — Sono nervi. — Erudizione. — Nota: nervi.",
+              "hy": "Գիտնականություն է։ — Նյարդեր են։ — Գիտնականություն։ — Նշում՝ նյարդեր։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "People ask us what Alien DNA is. — Constantly. — People ask the forest film to go on. — And people ask the walkers… — where they’re going?"
+          "en": "People ask us what Alien DNA is. — Constantly. — People ask the forest film to go on. — And people ask the walkers… — where they’re going?",
+          "it": "Ci chiedono cos’è il DNA alieno. — Di continuo. — Chiedono al film della foresta di non finire. — E a chi cammina chiedono… — dove sta andando?",
+          "hy": "Մեզ հարցնում են՝ ի՞նչ է այլմոլորակային ԴՆԹ-⁠ն։ — Անընդհատ։ — Խնդրում են, որ անտառի ֆիլմը շարունակվի։ — Իսկ քայլողներին հարցնում են… — ո՞ւր են գնում։"
         },
         "replies": [
           {
@@ -515,10 +665,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Whether they can touch the units. We say yes. Can they touch the meteorite?"
+              "en": "Whether they can touch the units. We say yes. Can they touch the meteorite?",
+              "it": "Se possono toccare gli elementi. Diciamo di sì. Si può toccare il meteorite?",
+              "hy": "Կարո՞ղ են միավորներին դիպչել։ Ասում ենք՝ այո։ Իսկ երկնաքարին կարելի՞ է։"
             },
             "react": {
-              "en": "No. — Absolutely not. — Footnote: forty people asked today. — Forty-one."
+              "en": "No. — Absolutely not. — Footnote: forty people asked today. — Forty-one.",
+              "it": "No. — Assolutamente no. — Nota: oggi l’hanno chiesto in quaranta. — Quarantuno.",
+              "hy": "Ոչ։ — Բացարձակապես ոչ։ — Նշում՝ այսօր քառասուն հոգի հարցրեց։ — Քառասունմեկ։"
             }
           },
           {
@@ -529,10 +683,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "They ask what the units are about. We say: about being carried."
+              "en": "They ask what the units are about. We say: about being carried.",
+              "it": "Chiedono di cosa parlano gli elementi. Diciamo: dell’essere portati.",
+              "hy": "Հարցնում են՝ միավորներն ինչի՞ մասին են։ Ասում ենք՝ տարվելու մասին։"
             },
             "react": {
-              "en": "Being carried. — Like a story. — Like a dream through a forest. — We’ll allow it."
+              "en": "Being carried. — Like a story. — Like a dream through a forest. — We’ll allow it.",
+              "it": "Essere portati. — Come una storia. — Come un sogno nella foresta. — Lo concediamo.",
+              "hy": "Տարվել։ — Պատմության պես։ — Անտառով անցնող երազի պես։ — Թույլ ենք տալիս։"
             }
           },
           {
@@ -543,10 +701,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "They ask what a unit costs. Nobody asks what a meteorite costs."
+              "en": "They ask what a unit costs. Nobody asks what a meteorite costs.",
+              "it": "Chiedono quanto costa un elemento. Nessuno chiede quanto costa un meteorite.",
+              "hy": "Հարցնում են՝ միավորն ինչ արժե։ Ոչ ոք չի հարցնում՝ երկնաքարն ինչ արժե։"
             },
             "react": {
-              "en": "A meteorite is priceless. — Footnote: it has a price per gram. — Don’t tell them. — Too late."
+              "en": "A meteorite is priceless. — Footnote: it has a price per gram. — Don’t tell them. — Too late.",
+              "it": "Un meteorite non ha prezzo. — Nota: ha un prezzo al grammo. — Non diteglielo. — Troppo tardi.",
+              "hy": "Երկնաքարն անգին է։ — Նշում՝ գրամի գին ունի։ — Մի ասեք։ — Ուշ է։"
             }
           }
         ]
@@ -556,7 +718,9 @@
       "move": "provoke",
       "even": {
         "they": {
-          "en": "A question for everyone. — Can science fiction be a kind of knowledge? — A dream, a fact? — And your walk: — fiction or nonfiction? — Choose."
+          "en": "A question for everyone. — Can science fiction be a kind of knowledge? — A dream, a fact? — And your walk: — fiction or nonfiction? — Choose.",
+          "it": "Una domanda per tutti. — La fantascienza può essere conoscenza? — Un sogno, un fatto? — E la vostra passeggiata: — finzione o saggistica? — Scegliete.",
+          "hy": "Մի հարց բոլորին։ — Կարո՞ղ է գիտաֆանտաստիկան գիտելիք լինել։ — Երազը՝ փաստ։ — Իսկ ձեր զբոսանքը՝ — գեղարվեստական, թե՞ վավերագրական։ — Ընտրեք։"
         },
         "replies": [
           {
@@ -567,10 +731,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Both. A walk is a fact while it happens and a story by dinner."
+              "en": "Both. A walk is a fact while it happens and a story by dinner.",
+              "it": "Entrambe. Una passeggiata è un fatto mentre succede e una storia per cena.",
+              "hy": "Երկուսն էլ։ Զբոսանքը փաստ է, քանի դեռ կատարվում է, ու պատմություն՝ ընթրիքին։"
             },
             "react": {
-              "en": "By dinner. — Exactly. — Every fact is a myth by dinner. — Footnote: in Venice, by lunch."
+              "en": "By dinner. — Exactly. — Every fact is a myth by dinner. — Footnote: in Venice, by lunch.",
+              "it": "Per cena. — Esatto. — Ogni fatto è un mito per cena. — Nota: a Venezia, per pranzo.",
+              "hy": "Ընթրիքին։ — Ճիշտ։ — Ամեն փաստ ընթրիքին առասպել է։ — Նշում՝ Վենետիկում՝ ճաշին։"
             }
           },
           {
@@ -581,10 +749,14 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "Nonfiction. The Cross is very heavy. Nobody made that up."
+              "en": "Nonfiction. The Cross is very heavy. Nobody made that up.",
+              "it": "Saggistica. La Croce è pesantissima. Nessuno se l’è inventato.",
+              "hy": "Վավերագրական։ Խաչը շատ ծանր է։ Ոչ ոք դա չի հորինել։"
             },
             "react": {
-              "en": "Heavy isn’t true. — Heavy is heavy. — Footnote: Newton disagrees. — Newton isn’t here."
+              "en": "Heavy isn’t true. — Heavy is heavy. — Footnote: Newton disagrees. — Newton isn’t here.",
+              "it": "Pesante non vuol dire vero. — Pesante è pesante. — Nota: Newton dissente. — Newton non c’è.",
+              "hy": "Ծանրը ճշմարիտ չի նշանակում։ — Ծանրը ծանր է։ — Նշում՝ Նյուտոնը դեմ է։ — Նյուտոնն այստեղ չէ։"
             }
           },
           {
@@ -594,20 +766,28 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Our students came out of your room and talked about dreams for an hour. In plaster dust."
+              "en": "Our students came out of your room and talked about dreams for an hour. In plaster dust.",
+              "it": "I nostri studenti sono usciti dalla vostra sala e hanno parlato di sogni per un’ora. Nella polvere di gesso.",
+              "hy": "Մեր ուսանողները ձեր սրահից դուրս եկան ու մի ժամ երազների մասին խոսեցին։ Գիպսի փոշու մեջ։"
             },
             "react": {
-              "en": "An hour! — In dust. — Dust is a good medium for dreams. — Footnote: also meteorites."
+              "en": "An hour! — In dust. — Dust is a good medium for dreams. — Footnote: also meteorites.",
+              "it": "Un’ora! — Nella polvere. — La polvere è un buon medium per i sogni. — Nota: anche per i meteoriti.",
+              "hy": "Մի ժա՜մ։ — Փոշու մեջ։ — Փոշին լավ միջավայր է երազների համար։ — Նշում՝ երկնաքարերի համար էլ։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "Fiction IS knowledge. — The forest knows. — The meteorite knows. — It fell, it knows. — And plaster? — Plaster knows… — Footnote: how to set."
+          "en": "Fiction IS knowledge. — The forest knows. — The meteorite knows. — It fell, it knows. — And plaster? — Plaster knows… — Footnote: how to set.",
+          "it": "La finzione È conoscenza. — La foresta sa. — Il meteorite sa. — È caduto, sa. — E il gesso? — Il gesso sa… — Nota: fare presa.",
+          "hy": "Գեղարվեստականը ՀԵՆՑ գիտելիք է։ — Անտառը գիտի։ — Երկնաքարը գիտի։ — Ընկել է, գիտի։ — Իսկ գի՞պսը։ — Գիպսը գիտի… — Նշում՝ ինչպես պնդանալ։"
         },
         "tell": {
-          "en": "The two voices are now finishing each other’s footnotes."
+          "en": "The two voices are now finishing each other’s footnotes.",
+          "it": "Ora le due voci si finiscono le note a vicenda.",
+          "hy": "Երկու ձայներն արդեն մեկը մյուսի ծանոթագրություններն են ավարտում։"
         },
         "replies": [
           {
@@ -618,10 +798,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Honestly? Plaster knows when we’re rushing. It cracks."
+              "en": "Honestly? Plaster knows when we’re rushing. It cracks.",
+              "it": "Sinceramente? Il gesso sa quando abbiamo fretta. Si crepa.",
+              "hy": "Ուզո՞ւմ եք անկեղծ։ Գիպսը գիտի, երբ շտապում ենք։ Ճաքում է։"
             },
             "react": {
-              "en": "Plaster has opinions. — Matter has opinions. — We knew it. — Footnote: we always knew."
+              "en": "Plaster has opinions. — Matter has opinions. — We knew it. — Footnote: we always knew.",
+              "it": "Il gesso ha opinioni. — La materia ha opinioni. — Lo sapevamo. — Nota: lo sapevamo da sempre.",
+              "hy": "Գիպսը կարծիք ունի։ — Մատերիան կարծիք ունի։ — Գիտեինք։ — Նշում՝ միշտ գիտեինք։"
             }
           },
           {
@@ -631,10 +815,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "A collector told us your room is the only quiet place in Venice. They meant it kindly."
+              "en": "A collector told us your room is the only quiet place in Venice. They meant it kindly.",
+              "it": "Un collezionista dice che la vostra è l’unica sala silenziosa di Venezia. In senso buono.",
+              "hy": "Մի կոլեկցիոներ ասաց, որ ձերը Վենետիկի միակ լուռ սրահն է։ Բարի մտքով։"
             },
             "react": {
-              "en": "Quiet is a technology. — Black curtains. — Thick ones. — Which collector?"
+              "en": "Quiet is a technology. — Black curtains. — Thick ones. — Which collector?",
+              "it": "Il silenzio è una tecnologia. — Tende nere. — Spesse. — Quale collezionista?",
+              "hy": "Լռությունը տեխնոլոգիա է։ — Սև վարագույրներ։ — Հաստ։ — Ո՞ր կոլեկցիոները։"
             }
           },
           {
@@ -645,10 +833,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "The meteorite knows things? Has it said anything about the vaporetto?"
+              "en": "The meteorite knows things? Has it said anything about the vaporetto?",
+              "it": "Il meteorite sa delle cose? Ha detto niente del vaporetto?",
+              "hy": "Երկնաքարը բաներ գիտի՞։ Վապորետտոյի մասին ոչինչ չի՞ ասել։"
             },
             "react": {
-              "en": "It says: wait. — Footnote: it waited four billion years. — It is very patient."
+              "en": "It says: wait. — Footnote: it waited four billion years. — It is very patient.",
+              "it": "Dice: aspettate. — Nota: ha aspettato quattro miliardi di anni. — È molto paziente.",
+              "hy": "Ասում է՝ սպասեք։ — Նշում՝ չորս միլիարդ տարի է սպասել։ — Շատ համբերատար է։"
             }
           },
           {
@@ -659,17 +851,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "You’re finishing each other’s footnotes. Who’s citing whom?"
+              "en": "You’re finishing each other’s footnotes. Who’s citing whom?",
+              "it": "Vi finite le note a vicenda. Chi cita chi?",
+              "hy": "Իրար ծանոթագրություններն եք ավարտում։ Ո՞վ ում է մեջբերում։"
             },
             "react": {
-              "en": "We cite each other. — Circularly. — It’s a method. — It’s a loop. — It’s peer review."
+              "en": "We cite each other. — Circularly. — It’s a method. — It’s a loop. — It’s peer review.",
+              "it": "Ci citiamo a vicenda. — In cerchio. — È un metodo. — È un loop. — È peer review.",
+              "hy": "Իրար ենք մեջբերում։ — Շրջանաձև։ — Մեթոդ է։ — Օղակ է։ — Գրախոսություն է։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "Let’s ask them! — Who here watched the whole film? — Hands. — Look at that. — And who followed a walk today? — Ah. — Sweet. — Very… — ambulatory."
+          "en": "Let’s ask them! — Who here watched the whole film? — Hands. — Look at that. — And who followed a walk today? — Ah. — Sweet. — Very… — ambulatory.",
+          "it": "Chiediamolo a loro! — Chi ha visto tutto il film? — Mani. — Guardate. — E chi oggi ha seguito una passeggiata? — Ah. — Teneri. — Molto… — deambulatori.",
+          "hy": "Հարցնենք իրենց։ — Ո՞վ նայեց ամբողջ ֆիլմը։ — Ձեռքերը։ — Տեսեք։ — Իսկ ո՞վ այսօր զբոսանքի հետևից գնաց։ — Ա՜։ — Քնքուշ է։ — Շատ… — ոտքով։"
         },
         "replies": [
           {
@@ -680,10 +878,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Lovely. And who can say what the meteorite is for? Without reading the label."
+              "en": "Lovely. And who can say what the meteorite is for? Without reading the label.",
+              "it": "Bello. E chi sa dire a cosa serve il meteorite? Senza leggere l’etichetta.",
+              "hy": "Սիրուն է։ Իսկ ո՞վ կասի՝ ինչի՞ համար է երկնաքարը։ Առանց պիտակը կարդալու։"
             },
             "react": {
-              "en": "For… — It’s for… — The label says… — Footnote: no label. — Hm."
+              "en": "For… — It’s for… — The label says… — Footnote: no label. — Hm.",
+              "it": "Serve a… — Serve per… — L’etichetta dice… — Nota: non c’è etichetta. — Mm.",
+              "hy": "Նրա համար է… — Որպեսզի… — Պիտակին գրված է… — Նշում՝ պիտակ չկա։ — Հմ։"
             }
           },
           {
@@ -694,10 +896,14 @@
             ],
             "rapport": 0,
             "text": {
-              "en": "Hands down, everyone. It’s dark in there and you’ll need them to find the door."
+              "en": "Hands down, everyone. It’s dark in there and you’ll need them to find the door.",
+              "it": "Giù le mani, tutti. Dentro è buio e vi serviranno per trovare la porta.",
+              "hy": "Ձեռքերն իջեցրեք, բոլորդ։ Ներսում մութ է, դուռը գտնելու համար պետք կգան։"
             },
             "react": {
-              "en": "It IS dark. — Very dark. — Somebody walked into the bark cloth. — It’s fine. — It’s art."
+              "en": "It IS dark. — Very dark. — Somebody walked into the bark cloth. — It’s fine. — It’s art.",
+              "it": "È buio DAVVERO. — Molto. — Qualcuno è finito nel tessuto di corteccia. — Va bene. — È arte.",
+              "hy": "ԻՍԿԱՊԵՍ մութ է։ — Շատ։ — Մեկը մտավ կեղևե կտորի մեջ։ — Ոչինչ։ — Արվեստ է։"
             }
           },
           {
@@ -707,10 +913,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "A crowd that watches to the end is every curator’s dream. Ask the one by the door."
+              "en": "A crowd that watches to the end is every curator’s dream. Ask the one by the door.",
+              "it": "Un pubblico che guarda fino alla fine: il sogno di ogni curatela. Chiedete lì, vicino alla porta.",
+              "hy": "Մինչև վերջ նայող ամբոխը ամեն համադրողի երազանքն է։ Հարցրեք դռան մոտ կանգնածին։"
             },
             "react": {
-              "en": "The one by the door wrote our wall text. — Hello! — Very proud. — Footnote: very proud."
+              "en": "The one by the door wrote our wall text. — Hello! — Very proud. — Footnote: very proud.",
+              "it": "Lì vicino alla porta c’è chi ha scritto il nostro testo in sala. — Ciao! — Fierissimi. — Nota: fierissimi.",
+              "hy": "Դռան մոտինը գրել է մեր պատի տեքստը։ — Բարև՜։ — Շատ հպարտ ենք։ — Նշում՝ շատ։"
             }
           }
         ]
@@ -720,7 +930,9 @@
       "move": "confide",
       "even": {
         "they": {
-          "en": "Between us? — The headphones tangle. — The curtains eat everything. — We once lost a stool. — In seventy square metres. — We’re so happy. — Your worst part?"
+          "en": "Between us? — The headphones tangle. — The curtains eat everything. — We once lost a stool. — In seventy square metres. — We’re so happy. — Your worst part?",
+          "it": "Tra noi? — Le cuffie si aggrovigliano. — Le tende si mangiano tutto. — Una volta abbiamo perso uno sgabello. — In settanta metri quadri. — Felicissimi. — Il vostro peggio?",
+          "hy": "Մեր մեջ ասա՞ծ։ — Ականջակալները խճճվում են։ — Վարագույրները ամեն ինչ ուտում են։ — Մի անգամ աթոռակ կորցրինք։ — Յոթանասուն մետրում։ — Շատ երջանիկ ենք։ — Ձեր ամենավա՞տը։"
         },
         "replies": [
           {
@@ -731,10 +943,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Rain. Plaster in the rain is a race. We lose most of them."
+              "en": "Rain. Plaster in the rain is a race. We lose most of them.",
+              "it": "La pioggia. Col gesso, è una gara. Ne perdiamo quasi tutte.",
+              "hy": "Անձրևը։ Անձրևի տակ գիպսը մրցավազք է։ Մեծ մասը պարտվում ենք։"
             },
             "react": {
-              "en": "A race against the sky. — Like a meteorite. — It lost too. — Beautifully."
+              "en": "A race against the sky. — Like a meteorite. — It lost too. — Beautifully.",
+              "it": "Una gara contro il cielo. — Come un meteorite. — Anche lui ha perso. — Splendidamente.",
+              "hy": "Մրցավազք երկնքի դեմ։ — Երկնաքարի պես։ — Նա էլ պարտվեց։ — Գեղեցիկ։"
             }
           },
           {
@@ -745,10 +961,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Going home to a studio with the lights on. It feels so unambitious."
+              "en": "Going home to a studio with the lights on. It feels so unambitious.",
+              "it": "Tornare in uno studio con le luci accese. Sembra così poco ambizioso.",
+              "hy": "Վերադառնալ արվեստանոց, որտեղ լույսերը վառ են։ Այնքան անհավակնոտ է թվում։"
             },
             "react": {
-              "en": "Ha! — Turn them off. — Hang a curtain. — Two curtains. — Black and green."
+              "en": "Ha! — Turn them off. — Hang a curtain. — Two curtains. — Black and green.",
+              "it": "Ah! — Spegnetele. — Appendete una tenda. — Due tende. — Nera e verde.",
+              "hy": "Հա՜։ — Անջատեք։ — Վարագույր կախեք։ — Երկու վարագույր։ — Սև ու կանաչ։"
             }
           },
           {
@@ -758,20 +978,28 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "There’s no worst part. It’s art, not a sleepover in a curtain."
+              "en": "There’s no worst part. It’s art, not a sleepover in a curtain.",
+              "it": "Non c’è una parte peggiore. È arte, non un pigiama party in una tenda.",
+              "hy": "Ամենավատ մաս չկա։ Արվեստ է, ոչ թե գիշերակաց վարագույրի մեջ։"
             },
             "react": {
-              "en": "It IS a sleepover in a curtain. — That’s the work. — Footnote: no sleeping. — Some sleeping."
+              "en": "It IS a sleepover in a curtain. — That’s the work. — Footnote: no sleeping. — Some sleeping.",
+              "it": "È un pigiama party in una tenda. — È l’opera. — Nota: niente dormire. — Un po’ di dormire.",
+              "hy": "ՀԵՆՑ գիշերակաց է վարագույրի մեջ։ — Դա է գործը։ — Նշում՝ առանց քնի։ — Մի քիչ քուն։"
             }
           }
         ]
       },
       "ahead": {
         "they": {
-          "en": "Off the record? — The headphones tangle. — The curtains eat sound. — We lost a stool for a day. — In SEVENTY square metres. — Your turn. — The worst part?"
+          "en": "Off the record? — The headphones tangle. — The curtains eat sound. — We lost a stool for a day. — In SEVENTY square metres. — Your turn. — The worst part?",
+          "it": "Fuori verbale? — Le cuffie si aggrovigliano. — Le tende si mangiano il suono. — Uno sgabello perso per un giorno. — In SETTANTA metri quadri. — A voi. — Il peggio?",
+          "hy": "Մեր մեջ ասա՞ծ։ — Ականջակալները խճճվում են։ — Վարագույրները ձայնն ուտում են։ — Մի օր աթոռակ էինք կորցրել։ — ՅՈԹԱՆԱՍՈՒՆ մետրում։ — Ձեր հերթն է։ — Ամենավա՞տը։"
         },
         "tell": {
-          "en": "“Off the record,” says one. “For the record,” says the other."
+          "en": "“Off the record,” says one. “For the record,” says the other.",
+          "it": "«Fuori verbale», dice una voce. «A verbale», dice l’altra.",
+          "hy": "«Մեր մեջ ասած»,— ասում է մեկը։ «Արձանագրության համար»,— ասում է մյուսը։"
         },
         "replies": [
           {
@@ -782,10 +1010,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "The minute before a walk, when nobody knows if the Cross will make the first corner."
+              "en": "The minute before a walk, when nobody knows if the Cross will make the first corner.",
+              "it": "Il minuto prima di una passeggiata, quando nessuno sa se la Croce passerà il primo angolo.",
+              "hy": "Զբոսանքից առաջ վերջին րոպեն, երբ ոչ ոք չգիտի՝ Խաչը կանցնի՞ առաջին անկյունը։"
             },
             "react": {
-              "en": "The first corner. — Every film has one. — Every meteorite too. — Atmosphere."
+              "en": "The first corner. — Every film has one. — Every meteorite too. — Atmosphere.",
+              "it": "Il primo angolo. — Ogni film ne ha uno. — Anche ogni meteorite. — L’atmosfera.",
+              "hy": "Առաջին անկյունը։ — Ամեն ֆիլմ ունի։ — Ամեն երկնաքար էլ։ — Մթնոլորտը։"
             }
           },
           {
@@ -795,10 +1027,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "We lose a student on every walk. They always turn up at the gelato."
+              "en": "We lose a student on every walk. They always turn up at the gelato.",
+              "it": "A ogni passeggiata perdiamo uno studente. Ricompare sempre dal gelataio.",
+              "hy": "Ամեն զբոսանքի ժամանակ մի ուսանող ենք կորցնում։ Միշտ գտնվում է պաղպաղակի մոտ։"
             },
             "react": {
-              "en": "Gelato is a cosmology. — Footnote: lemon. — Pistachio. — We disagree again."
+              "en": "Gelato is a cosmology. — Footnote: lemon. — Pistachio. — We disagree again.",
+              "it": "Il gelato è una cosmologia. — Nota: limone. — Pistacchio. — Di nuovo in disaccordo.",
+              "hy": "Պաղպաղակը տիեզերաբանություն է։ — Նշում՝ կիտրոն։ — Պիստակ։ — Նորից չենք համաձայնվում։"
             }
           },
           {
@@ -809,10 +1045,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "We’ll never know the thrill of losing a stool in seventy square metres."
+              "en": "We’ll never know the thrill of losing a stool in seventy square metres.",
+              "it": "Non conosceremo mai il brivido di perdere uno sgabello in settanta metri quadri.",
+              "hy": "Երբեք չենք իմանա՝ ինչ հուզիչ է յոթանասուն մետրում աթոռակ կորցնելը։"
             },
             "react": {
-              "en": "It WAS thrilling. — Two hours. — It was behind a curtain. — Everything is behind a curtain."
+              "en": "It WAS thrilling. — Two hours. — It was behind a curtain. — Everything is behind a curtain.",
+              "it": "È STATO emozionante. — Due ore. — Era dietro una tenda. — Tutto è dietro una tenda.",
+              "hy": "ՀՈՒԶԻՉ էր։ — Երկու ժամ։ — Վարագույրի ետևում էր։ — Ամեն ինչ վարագույրի ետևում է։"
             }
           },
           {
@@ -823,17 +1063,23 @@
             ],
             "rapport": -2,
             "text": {
-              "en": "One of you said “off the record”, the other “for the record”. Which is it?"
+              "en": "One of you said “off the record”, the other “for the record”. Which is it?",
+              "it": "Da una parte «fuori verbale», dall’altra «a verbale». Quale dei due?",
+              "hy": "Մեկդ ասաց «մեր մեջ ասած», մյուսը՝ «արձանագրության համար»։ Ո՞րն է։"
             },
             "react": {
-              "en": "Off. — For. — Both. — It’s a duet. — Footnote: we always do this."
+              "en": "Off. — For. — Both. — It’s a duet. — Footnote: we always do this.",
+              "it": "Fuori. — A. — Tutti e due. — È un duetto. — Nota: lo facciamo sempre.",
+              "hy": "Մեր մեջ։ — Արձանագրության։ — Երկուսն էլ։ — Զուգերգ է։ — Նշում՝ միշտ այսպես ենք։"
             }
           }
         ]
       },
       "behind": {
         "they": {
-          "en": "Since we’re among friends: — the headphones tangle, — the curtains eat sound, — and everyone stayed for the whole film. — And you? — Isn’t walking lonely?"
+          "en": "Since we’re among friends: — the headphones tangle, — the curtains eat sound, — and everyone stayed for the whole film. — And you? — Isn’t walking lonely?",
+          "it": "Visto che siamo tra amici: — le cuffie si aggrovigliano, — le tende si mangiano il suono, — e sono rimasti tutti fino alla fine del film. — E voi? — Camminare non è solitario?",
+          "hy": "Քանի որ ընկերների մեջ ենք՝ — ականջակալները խճճվում են, — վարագույրները ձայնն ուտում են, — ու բոլորը մնացին մինչև ֆիլմի վերջը։ — Իսկ դո՞ւք։ — Քայլելը միայնակ չէ՞։"
         },
         "replies": [
           {
@@ -844,10 +1090,14 @@
             ],
             "rapport": 2,
             "text": {
-              "en": "Never. The students sing to the units on bridges. Like a lullaby, but heavy."
+              "en": "Never. The students sing to the units on bridges. Like a lullaby, but heavy.",
+              "it": "Mai. Sui ponti gli studenti cantano agli elementi. Una ninna nanna, ma pesante.",
+              "hy": "Երբեք։ Կամուրջների վրա ուսանողները միավորներին երգում են։ Օրորոցային, բայց ծանր։"
             },
             "react": {
-              "en": "A heavy lullaby. — We love it. — Footnote: we want a recording. — For the curtains."
+              "en": "A heavy lullaby. — We love it. — Footnote: we want a recording. — For the curtains.",
+              "it": "Una ninna nanna pesante. — Ci piace. — Nota: ne vogliamo una registrazione. — Per le tende.",
+              "hy": "Ծանր օրորոցային։ — Սիրում ենք։ — Նշում՝ ձայնագրություն ենք ուզում։ — Վարագույրների համար։"
             }
           },
           {
@@ -857,10 +1107,14 @@
             ],
             "rapport": 1,
             "text": {
-              "en": "Lonely? Three collectors had dinner with us last night. Lonely would be peaceful."
+              "en": "Lonely? Three collectors had dinner with us last night. Lonely would be peaceful.",
+              "it": "Soli? Ieri sera abbiamo cenato con tre collezionisti. La solitudine sarebbe pace.",
+              "hy": "Միայնա՞կ։ Երեկ երեք կոլեկցիոներ մեզ հետ էին ընթրում։ Միայնությունը խաղաղություն կլիներ։"
             },
             "react": {
-              "en": "Three collectors! — And you walked? — Footnote: in this humidity. — Respect."
+              "en": "Three collectors! — And you walked? — Footnote: in this humidity. — Respect.",
+              "it": "Tre collezionisti! — E siete venuti a piedi? — Nota: con quest’umidità. — Rispetto.",
+              "hy": "Երեք կոլեկցիոնե՜ր։ — Ու ոտքո՞վ եկաք։ — Նշում՝ այս խոնավությանը։ — Հարգանք։"
             }
           },
           {
@@ -871,10 +1125,14 @@
             ],
             "rapport": -1,
             "text": {
-              "en": "Lonely’s fine. Nobody has ever lost a stool on a walk."
+              "en": "Lonely’s fine. Nobody has ever lost a stool on a walk.",
+              "it": "La solitudine va bene. Mai perso uno sgabello in passeggiata.",
+              "hy": "Միայնակ լինելը լավ է։ Զբոսանքի ժամանակ ոչ ոք աթոռակ չի կորցրել։"
             },
             "react": {
-              "en": "That’s… — not a boast. — Is it? — It might be. — Hm."
+              "en": "That’s… — not a boast. — Is it? — It might be. — Hm.",
+              "it": "Questo… — non è un vanto. — O sì? — Forse sì. — Mm.",
+              "hy": "Դա… — պարծանք չէ։ — Թե՞ է։ — Գուցե։ — Հմ։"
             }
           }
         ]
@@ -883,22 +1141,34 @@
   ],
   "end": {
     "both": {
-      "en": "The crowd follows the Cross and they follow the crowd, talking at once. A card for Aram: “Our curator. — Footnote: we sent you.”"
+      "en": "The crowd follows the Cross and they follow the crowd, talking at once. A card for Aram: “Our curator. — Footnote: we sent you.”",
+      "it": "La folla segue la Croce e l’Ecuador segue la folla, parlando a due voci. Un biglietto per Aram: «La nostra curatela. — Nota: vi mandiamo noi.»",
+      "hy": "Ամբոխը հետևում է Խաչին, իսկ նրանք՝ ամբոխին, միաժամանակ խոսելով։ Մի այցեքարտ Արամի համար՝ «Մեր համադրողը։ — Նշում՝ մենք ենք ձեզ ուղարկել»։"
     },
     "friends": {
-      "en": "The crowd slips back behind the curtain. They don’t. “Come for the whole film. — We’ll save you two stools. — If we find them.”"
+      "en": "The crowd slips back behind the curtain. They don’t. “Come for the whole film. — We’ll save you two stools. — If we find them.”",
+      "it": "La folla scivola di nuovo dietro la tenda. L’Ecuador no. «Venite per tutto il film. — Vi teniamo due sgabelli. — Se li troviamo.»",
+      "hy": "Ամբոխը նորից սահում է վարագույրի ետևը։ Նրանք՝ ոչ։ «Եկեք ամբողջ ֆիլմին։ — Երկու աթոռակ կպահենք։ — Եթե գտնենք»։"
     },
     "room": {
-      "en": "The crowd is yours. Behind you, two voices argue about whose footnote lost it."
+      "en": "The crowd is yours. Behind you, two voices argue about whose footnote lost it.",
+      "it": "La folla è vostra. Alle vostre spalle, due voci litigano su quale nota l’abbia persa.",
+      "hy": "Ամբոխը ձերն է։ Ձեր թիկունքում երկու ձայն վիճում են՝ ո՞ւմ ծանոթագրությունը տանուլ տվեց։"
     },
     "cold": {
-      "en": "“Earthbound,” says one. “Very,” says the other. The curtain swings shut. They’re annoyed with you, in harmony."
+      "en": "“Earthbound,” says one. “Very,” says the other. The curtain swings shut. They’re annoyed with you, in harmony.",
+      "it": "«Terrestri», dice una voce. «Molto», l’altra. La tenda si richiude. Ce l’hanno con voi, in armonia.",
+      "hy": "«Երկրային»,— ասում է մեկը։ «Շատ»,— ասում է մյուսը։ Վարագույրը փակվում է։ Նրանք ձեզնից նեղացած են՝ ներդաշնակ։"
     },
     "lost": {
-      "en": "The film starts again. All twelve slip behind the curtains. Seventy square metres, and somehow room for everyone."
+      "en": "The film starts again. All twelve slip behind the curtains. Seventy square metres, and somehow room for everyone.",
+      "it": "Il film ricomincia. Tutti e dodici scivolano dietro le tende. Settanta metri quadri, e chissà come c’è posto per tutti.",
+      "hy": "Ֆիլմը նորից է սկսվում։ Տասներկուսն էլ սահում են վարագույրների ետևը։ Յոթանասուն մետր, ու ինչ-որ կերպ տեղ կա բոլորի համար։"
     },
     "draw": {
-      "en": "Somebody inside trips over a stool. Everyone turns. Nobody won; the meteorite saw all of it and isn’t saying."
+      "en": "Somebody inside trips over a stool. Everyone turns. Nobody won; the meteorite saw all of it and isn’t saying.",
+      "it": "Dentro qualcuno inciampa in uno sgabello. Tutti si voltano. Non ha vinto nessuno; il meteorite ha visto tutto e tace.",
+      "hy": "Ներսում մեկը սայթաքում է աթոռակին։ Բոլորը շրջվում են։ Ոչ ոք չհաղթեց՝ երկնաքարն ամեն ինչ տեսավ ու լռում է։"
     }
   }
 }
