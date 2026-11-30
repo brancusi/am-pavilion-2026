@@ -1,0 +1,2180 @@
+[
+ {
+  "id": "belgium",
+  "stats": {
+   "spectacle": 5,
+   "theory": 2,
+   "craft": 4,
+   "charm": 4
+  },
+  "school": "Quietismo Rumoroso",
+  "claims": [
+   "Begli elementi. Gesso, come i nostri. Solo che i nostri si prendono una standing ovation prima di essere spaccati.",
+   "Voi portate il gesso con cura per tutta la città. Noi lo scagliamo a terra. Chi dei due si fida di più?",
+   "Una parola è finita solo quando va in frantumi. I vostri elementi, purtroppo, sono ancora interi."
+  ],
+  "concede": "E va bene. Teneteli interi. Getteremo una parola apposta, «intatto». Poi la spacchiamo.",
+  "sniff": "Ssst. Le gradinate hanno parlato. Attenti alla polvere, uscendo.",
+  "visit": "Polvere di gesso ovunque e nessuno che suona la batteria? Che fate qui tutto il giorno?",
+  "thanks": "Grazie per la tote bag. L’abbiamo riempita di parole rotte. Ora pesa una tonnellata. Che belle cuciture.",
+  "counter": "Il Belgio spacca ogni parola del vocabolario; l’Armenia sta ancora portando a spasso la prima",
+  "toast": "Ai colleghi del gesso! Che i vostri elementi non si rompano mai. I nostri sì, puntualissimi.",
+  "carry": "Pesante! Possiamo suonarci sopra? Una volta sola? Solo un pochino?",
+  "walk": "Largo, passa uno stadio di parole! Fate strada! Ssst! SSST!",
+  "standoff": "Potremmo spostarci. Oppure potremmo far cadere questo sul selciato. Decidete voi."
+ },
+ {
+  "id": "netherlands",
+  "stats": {
+   "spectacle": 4,
+   "theory": 4,
+   "craft": 3,
+   "charm": 2
+  },
+  "school": "Rietveldismo Death Metal",
+  "claims": [
+   "Che passeggiata deliziosa. Avete prenotato? Facciamo entrare cento persone, poi spegniamo il sole.",
+   "Voi portate l’arte alla luce del giorno. Noi abbiamo passato un anno a costruire la macchina che la toglie.",
+   "La luce del giorno è una bozza. Il buio è il montaggio finale."
+  ],
+  "concede": "E va bene. Tenetevi pure la luce del giorno. Tanto noi avevamo finito.",
+  "sniff": "Serrande giù. Sessione finita. Uscite dalle porte laterali, sbattendo le palpebre.",
+  "visit": "Quanta luce qui dentro. Avete mai pensato ai contrafforti?",
+  "thanks": "Grazie per la tote bag. L’abbiamo letta alla luce del giorno, brevemente, prima che calassero le serrande.",
+  "counter": "Il padiglione olandese spegne il sole sei volte al giorno; gli armeni lo usano ancora",
+  "toast": "Al Padiglione Armenia: luminoso, aperto, all’aria aperta. Proprio ciò che abbiamo rifatto il nostro per non essere più.",
+  "carry": "Grrrrr. No, è solo il nostro modo di sollevare le cose.",
+  "walk": "Largo alla fortezza! Attenti ai contrafforti! Si sta facendo buio!",
+  "standoff": "Noi non ci spostiamo. Siamo un bunker. I bunker, di solito, no."
+ },
+ {
+  "id": "spain",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 2,
+   "charm": 4
+  },
+  "school": "Antimuseismo da Souvenir",
+  "claims": [
+   "Salve! Siamo un edificio nuovo che finge di non essere un museo. Voi siete una passeggiata che finge di esserlo?",
+   "Ripetete un’immagine cinquantamila volte e smette di significare qualcosa. Voi a quante passeggiate siete arrivati?",
+   "Canaletto ha dipinto Venezia così spesso che è diventata una cartolina. Continuate a camminare, e toccherà anche a voi."
+  ],
+  "concede": "Bellissimo. Vi appenderemmo, ma qui non c’è gerarchia. Finireste accanto a una stella marina.",
+  "sniff": "Non abbiamo nulla da aggiungere. Ecco una cartolina di uno scoglio. Buona giornata.",
+  "visit": "Scaffali di elementi? Carini. Altre centocinquantamila cartoline sono ancora nel nostro furgone.",
+  "thanks": "Grazie per la tote bag. Vi manderemo una cartolina. Cioè, uno sconosciuto ve ne mostrerà una e se ne andrà.",
+  "counter": "Il padiglione spagnolo svela 50.000 immagini; il Padiglione Armenia ne svela una, ripetutamente, a piedi",
+  "toast": "Al Padiglione Armenia: assolutamente originale. Ne abbiamo appena tre cartoline.",
+  "carry": "Pesante. Le cartoline sono più leggere. Cinquantamila cartoline, più leggere. Mah, forse no.",
+  "walk": "Passano cinquantamila cartoline! Non guardatene nessuna in particolare!",
+  "standoff": "Questa scena l’abbiamo già vista. Cartolina da mercatino, 1962. Vi eravate spostati voi."
+ },
+ {
+  "id": "uruguay",
+  "stats": {
+   "spectacle": 2,
+   "theory": 3,
+   "craft": 4,
+   "charm": 3
+  },
+  "school": "Assemblaggio Pop-Finanziario",
+  "claims": [
+   "Che passeggiata delicata. Prego, insultateci. Diventiamo più forti. È nel titolo, e nel bestseller.",
+   "Voi proteggete gli elementi da ogni urto. Noi avvolgiamo vecchie macchine nella stoffa e speriamo nel peggio.",
+   "Ogni punto sbagliato è una funzione in più. La vostra passeggiata, quindi, è progettata benissimo."
+  ],
+  "concede": "Ahi. Perfetto. Era proprio lo stress che ci serviva. Grazie, davvero.",
+  "sniff": "Visto? Un dibattito e guardateci. Praticamente indistruttibili. Voi sembrate stanchi.",
+  "visit": "Quella è una betoniera rotta? Ce la date? La avvolgiamo noi.",
+  "thanks": "Grazie per la tote bag. Si è strappata sul vaporetto, quindi ora è più forte. Ci abbiamo avvolto un casco.",
+  "counter": "L’Uruguay prospera sotto pressione e ringrazia il comunicato armeno per la pressione",
+  "toast": "Ai nostri ospiti, e a ogni colpo di quest’anno. Soprattutto i vostri. Ora siamo molto più forti.",
+  "carry": "Fatelo cadere. No? Neanche una volta? Gli farebbe così bene.",
+  "walk": "Venite a sbatterci contro! Forza! Ogni colpo aiuta! Attenti ai caschi!",
+  "standoff": "Veniteci dritti addosso, prego. Sul serio. È tutto il concetto."
+ },
+ {
+  "id": "venezuela",
+  "stats": {
+   "spectacle": 1,
+   "theory": 1,
+   "craft": 3,
+   "charm": 3
+  },
+  "school": "Architettura a riposo",
+  "visit": "Che studio vivace. Il nostro quest’anno è silenzioso. Siamo venuti a sentire il lavoro che nasce.",
+  "thanks": "Grazie per la tote bag. La porteremo a casa, e la riporteremo quando riapriremo.",
+  "toast": "Ai nostri vicini dei Giardini. Teneteci vivo il patio. Torneremo."
+ },
+ {
+  "id": "switzerland",
+  "stats": {
+   "spectacle": 2,
+   "theory": 5,
+   "craft": 3,
+   "charm": 3
+  },
+  "school": "Realismo da Commissione",
+  "claims": [
+   "Benvenuti alla puntata di stasera. Il nostro primo ospite porta una Croce di mestiere. Un applauso, prego.",
+   "Voi avete deciso di camminare. A noi servono sei persone e un bando aperto per decidere qualsiasi cosa. Chi è più saggio?",
+   "L’arte è una conversazione. La vostra non si ferma mai abbastanza per una replica."
+  ],
+  "concede": "Si metta a verbale che la mozione passa. Di misura. Con astensioni.",
+  "sniff": "Ed è tutto per stasera. Grazie al pubblico in studio. Buonanotte.",
+  "visit": "Niente aria condizionata? Possiamo aprirvi una finestra nel muro. Abbiamo esperienza.",
+  "thanks": "Grazie per la tote bag. Dopo due giri di consultazione, abbiamo concordato che è una borsa.",
+  "counter": "Il padiglione svizzero dichiara sulla dichiarazione armena; seguirà dichiarazione dopo consultazione",
+  "toast": "Al Padiglione Armenia, all’unanimità. Be’, cinque a uno. L’uno spiegherà più tardi.",
+  "carry": "Dovremmo formare un gruppo di lavoro su quale sia il davanti.",
+  "walk": "In diretta dalle calli, ecco il padiglione svizzero! Il cartello applausi è acceso!",
+  "standoff": "Non decidiamolo adesso. Formiamo una commissione e ci riaggiorniamo nel 1984."
+ },
+ {
+  "id": "japan",
+  "stats": {
+   "spectacle": 4,
+   "theory": 3,
+   "craft": 2,
+   "charm": 5
+  },
+  "school": "Partecipazionismo della Poesia-Pannolino",
+  "claims": [
+   "Scusate, me lo tenete un secondo? Ah, avete già in braccio una Croce. Pesantina, per un primo figlio.",
+   "Voi portate il gesso per Venezia. Noi diamo ai visitatori qualcosa da tenere in braccio, e tornano cambiati. Pannolino compreso.",
+   "Ogni opera merita un compleanno, un QR code e un pannolino pulito. La vostra non ha avuto niente."
+  ],
+  "concede": "Va bene, avete vinto. Ecco, scansionate la bambola. In premio, una poesia sui pannolini.",
+  "sniff": "Ora della nanna. Abbiamo vinto. Abbassate piano la Croce, si sono appena addormentati.",
+  "visit": "Polvere di gesso, studenti, niente aria condizionata? Questo è un asilo nido. Chi fa il turno di notte?",
+  "thanks": "Grazie per la tote bag! Ci stanno esattamente un bebè, due pannolini e una poesia. Su misura.",
+  "counter": "Il padiglione giapponese festeggia 208 nascite; il Padiglione Armenia festeggia una lunga passeggiata",
+  "toast": "Ai nostri ospiti! Che le vostre opere dormano tutta la notte. Le nostre, finalmente, sì.",
+  "carry": "Sostenete la testa! Qual è la testa? Sostenete tutte e due!",
+  "walk": "Passano i bebè! Duecentootto! Nessuno tocchi i QR code!",
+  "standoff": "Abbiamo dei bebè. I bebè hanno la precedenza. Ovunque. Controllate."
+ },
+ {
+  "id": "korea",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 5,
+   "charm": 3
+  },
+  "school": "Agopuntura Architettonica",
+  "claims": [
+   "La vostra passeggiata ha un’energia splendida. Un po’ bloccata dalle parti di Rialto. Niente che un tubo di rame non risolva.",
+   "Voi muovete l’arte attraverso la città. Noi muoviamo la città attraverso l’arte. Con i tubi. Di rame, perlopiù.",
+   "Un edificio è un corpo. Il vostro è una passeggiata, quindi, sinceramente, ci servirebbero molti più aghi."
+  ],
+  "concede": "Ha colpito esattamente il punto giusto. L’abbiamo sentito fino nella tromba delle scale.",
+  "sniff": "Espirate. Ecco. La vostra energia scorre di nuovo, perlopiù verso di noi.",
+  "visit": "Bello studio. Tanta energia bloccata. Posso far passare un tubo da quel muro?",
+  "thanks": "Grazie per la tote bag. L’abbiamo cerata e aggiunta al nido. Squama numero quattromilauno.",
+  "counter": "Il padiglione coreano sblocca i Giardini; la passeggiata armena ora scorre dolcemente attraverso la siepe",
+  "toast": "Agli armeni: l’unico padiglione che non abbiamo dovuto trafiggere. Scorre già da sé.",
+  "carry": "Sollevate dal meridiano. Piano. Ora lasciatelo scorrere.",
+  "walk": "Attenti al tubo! Attenti all’altro tubo! Permesso, scorriamo!",
+  "standoff": "Nessuno deve spostarsi. Vi facciamo passare un tubo attraverso, e basta."
+ },
+ {
+  "id": "finland",
+  "stats": {
+   "spectacle": 3,
+   "theory": 3,
+   "craft": 3,
+   "charm": 5
+  },
+  "school": "Grammelot Meteorologico Pettinato",
+  "claims": [
+   "Che Croce tranquilla. Venezia ha cinque venti, sapete. A ognuno abbiamo dato una parrucca. E voi?",
+   "Voi portate l’opera controvento. Noi lasciamo che sia il vento a portarla. Meno fatica, piega migliore.",
+   "Il significato è solo meteo con un comunicato stampa. Frrrsshh. Potete citarci."
+  ],
+  "concede": "Ffff… ci avete spazzati via. È un complimento. Credo. Controlliamo i dati.",
+  "sniff": "Le previsioni ci avevano preso: deboli raffiche di teoria, poi voi, in bonaccia.",
+  "visit": "Niente aria condizionata? Aprite una porta. Vi mandiamo la Bora. Le fa bene muoversi.",
+  "thanks": "Grazie per la tote bag. Se l’è presa la Tramontana sulla Riva. Lassù sembra felicissima.",
+  "counter": "Il padiglione finlandese annuncia il vento; il Padiglione Armenia annuncia che ci cammina contro",
+  "toast": "Ai nostri ospiti! Che il vento vi sia sempre alle spalle. Abbiamo controllato: di solito no.",
+  "carry": "Si solleva al tre. Uno, due… scusate, una raffica. Di nuovo al tre.",
+  "walk": "Passa il vento! Cinque venti! Attenti alle parrucche! Attenti ai flauti!",
+  "standoff": "Noi non ci spostiamo. Siamo il meteo. Il meteo gira intorno, o passa attraverso. Scegliete."
+ },
+ {
+  "id": "nordic-countries",
+  "stats": {
+   "spectacle": 4,
+   "theory": 3,
+   "craft": 5,
+   "charm": 4
+  },
+  "school": "Grottesco da Bosco dei Troll",
+  "claims": [
+   "Benvenuti! Tre paesi, un tetto, alberi che lo attraversano. Voi un tetto proprio non l’avete? Coraggiosi.",
+   "Quanti angeli possono ballare su una Croce? Abbiamo contato. Nessuno. Ma diversi troll vorrebbero provarci.",
+   "La vera arte cresce attraverso il tetto. La vostra fa solo il giro dell’isolato."
+  ],
+  "concede": "E va bene. Un angelo sulla capocchia. Il vostro. Non montatevi la testa.",
+  "sniff": "I troll hanno votato. Tenetevi pure la Croce. Noi ci teniamo la ragione.",
+  "visit": "Ancora nessun albero che vi spunta dal tetto? Dategli una stagione umida.",
+  "thanks": "Grazie per la tote bag. L’abbiamo cucita addosso a uno dei nostri giganti. Soprattutto sulla manica sinistra.",
+  "counter": "Padiglione nordico: tre paesi, un tetto, zero bisogno di andare a piedi da nessuna parte",
+  "toast": "Ai nostri ospiti, che portano le opere come noi portiamo i troll: con amore, un po’ storti.",
+  "carry": "Nel bosco questo lo chiameremmo un tronco. Uno molto rosso.",
+  "walk": "Passa la città d’argilla! Si sgretola! È voluto! Continuate pure!",
+  "standoff": "Qui dietro abbiamo tre paesi. Voi avete una Croce. Fate i conti."
+ },
+ {
+  "id": "denmark",
+  "stats": {
+   "spectacle": 5,
+   "theory": 4,
+   "craft": 3,
+   "charm": 3
+  },
+  "school": "Futurismo Pop Clinico",
+  "claims": [
+   "Benvenuti in clinica. La vostra passeggiata ci è stata inviata dal medico. Avete un appuntamento, o solo una Croce?",
+   "Voi portate l’arte avanti un passo alla volta. Noi siamo saltati dritti al 2045. Lì è un musical.",
+   "Il futuro appartiene a chi ha la sala d’attesa migliore. La vostra è un marciapiede."
+  ],
+  "concede": "Splendido. Terremo la vostra cartella sotto ghiaccio fino al 2045. Clinicamente, è un complimento.",
+  "sniff": "Grazie. Il dottore ora non vi riceverà.",
+  "visit": "Oh, uno studio vero. Dov’è la reception? Chi distribuisce i numeri?",
+  "thanks": "Grazie per la tote bag. Bellissima, ma la prossima volta potrebbe essere gialla, illuminata, in una nicchia?",
+  "counter": "Il padiglione danese annuncia il futuro; il Padiglione Armenia ci sta ancora andando a piedi",
+  "toast": "Ai nostri ospiti! Abbiamo visto il futuro: ci siete anche voi. Con circa vent’anni di ritardo.",
+  "carry": "È catena del freddo? Dovrebbe essere catena del freddo. Qualcuno ha una scatola gialla?",
+  "walk": "Largo al futuro! Prendete il numero! Il musical comincia a mezzogiorno!",
+  "standoff": "Prendete il numero. Voi avete il quarantasette. Stiamo servendo il tre."
+ },
+ {
+  "id": "canada",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 3,
+   "charm": 4
+  },
+  "school": "Romanticismo da Serra",
+  "claims": [
+   "Bella passeggiata. La nostra ninfea non fa niente tutto il giorno e richiama comunque più gente. Così, per dire.",
+   "Voi esponete l’opera a ogni tempo. Noi le abbiamo costruito un clima tutto suo. Chi ama di più la propria arte?",
+   "Ogni artista crede di aver fatto l’opera. Qui la fa la ninfea. Noi teniamo l’asciugamano."
+  ],
+  "concede": "Bellissimo. Diremmo di più, ma l’artista è la ninfea. Ha annuito.",
+  "sniff": "Il crepuscolo, tra il cane e il lupo. Voi eravate il cane. Un bel cane, però.",
+  "visit": "Niente aria condizionata, molto umido, tutto che cresce? Avete fatto una serra. Benvenuti nel club.",
+  "thanks": "Grazie per la tote bag. Ora è un po’ umida. Come tutto. Ci teniamo i semi della ninfea.",
+  "counter": "La ninfea canadese fiorisce in una notte; gli elementi armeni non germogliano",
+  "toast": "Ai nostri ospiti, l’unico padiglione più umido del nostro. E all’aperto, per giunta. Rispetto.",
+  "carry": "Che secco qui fuori. Come sopravvivono le vostre opere senza nebulizzazione?",
+  "walk": "Passa il vapore! Ninfea a bordo! Nessuno apra una finestra!",
+  "standoff": "Non possiamo spostarci. Le ninfee non vanno di lato. Solo in su, piano."
+ },
+ {
+  "id": "germany",
+  "stats": {
+   "spectacle": 4,
+   "theory": 5,
+   "craft": 5,
+   "charm": 2
+  },
+  "school": "Mosaico Monumentale della Memoria",
+  "visit": "Uno studio dove tutto è fatto a mano. Tre milioni di tessere ci hanno insegnato a rispettarlo.",
+  "thanks": "Grazie per la tote bag. Ora custodisce le nostre tessere di scorta: il più grande onore che abbiamo.",
+  "toast": "A chi fa le cose a mano, pezzo dopo pezzo, e le porta nel mondo."
+ },
+ {
+  "id": "great-britain",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 4,
+   "charm": 3
+  },
+  "school": "Opera Interrogativa Cortese",
+  "claims": [
+   "Lietissimi. Entrate pure. Vi fermate a lungo, o è una delle vostre passeggiate?",
+   "La vostra passeggiata segue un percorso. La nostra mostra cambia trama a seconda del vostro. Chi è l’opera, qui?",
+   "Prevedere la storia è impossibile. Prevedere la vostra passeggiata è facile: sinistra, pioggia, campo, applausi."
+  ],
+  "concede": "Splendido. È la prima risposta che questo padiglione sente da maggio.",
+  "sniff": "Grazie. Fermatevi un momento. Il canto degli uccelli è registrato, ma la vittoria è vera.",
+  "visit": "Niente aria condizionata, pioggia sul tetto, mosche? Ah. Avete la vera estate inglese.",
+  "thanks": "Grazie per la tote bag. Ci si è posata una mosca. Lo consideriamo un sì.",
+  "counter": "Il padiglione britannico pone ventisei domande; il comunicato armeno non risponde a nessuna",
+  "toast": "Ai nostri ospiti! Ci dicono che fuori, sulle passeggiate, c’è un’estate splendida. La nostra è una colonna sonora.",
+  "carry": "È sempre così pesante? Non è una lamentela. È una domanda per il muro.",
+  "walk": "Passano i remi! Niente barca, pazienza! Uccellini accesi, tutti!",
+  "standoff": "Una domanda per il muro: chi si sposta? Discutetene. Noi aspettiamo."
+ },
+ {
+  "id": "france",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 5,
+   "charm": 2
+  },
+  "school": "Saturnismo a Lenta Dissolvenza",
+  "claims": [
+   "Un piacere. Il vostro cremisi è così… deciso. Il nostro preferisce restare contingente.",
+   "Voi fate l’opera aggiungendo gesso. Noi la facciamo lasciando che la stoffa venga mangiata. Appetiti diversi.",
+   "Ogni opera finisce mangiata: dalla luce, dalle tarme, da Saturno. La vostra, dai piccioni."
+  ],
+  "concede": "E va bene. Aggiungeremo il vostro argomento alla ruota delle regole. Da qualche parte in fondo.",
+  "sniff": "Piegheremo questo punto e lo terremo in un cassetto fino a novembre.",
+  "visit": "Gesso? Noi preferiamo le cose che si disfano piano. Avete mai pensato alla lana?",
+  "thanks": "Grazie per la tote bag. Ci abbiamo applicato il dévoré. Ora è soprattutto un bellissimo buco.",
+  "counter": "Il padiglione francese tira le tende sull’annuncio armeno, molto lentamente",
+  "toast": "Ai nostri ospiti, l’unico padiglione più veloce della propria settimana di preview. Rallentate, tesori.",
+  "carry": "Così rigida. Non le va di drappeggiarsi un po’? Anche solo un poco?",
+  "walk": "Passano le tende! Piano! Pianissimo! È una mostra lenta!",
+  "standoff": "Noi non ci spostiamo. Ci drappeggiamo di lato. Dateci tempo fino a novembre."
+ },
+ {
+  "id": "russia",
+  "stats": {
+   "spectacle": 2,
+   "theory": 1,
+   "craft": 3,
+   "charm": 2
+  },
+  "school": "Programma di Musica Popolare",
+  "visit": "Una stanza piena di persone che fanno cose. Qui la musica suonerebbe bene.",
+  "thanks": "Grazie per la tote bag. Siete molto gentili.",
+  "toast": "Alla musica, e a tutti quelli che hanno reso possibile questa cena."
+ },
+ {
+  "id": "united-states",
+  "stats": {
+   "spectacle": 3,
+   "theory": 2,
+   "craft": 4,
+   "charm": 2
+  },
+  "school": "Levigatismo Non Ancora Intitolato",
+  "claims": [
+   "Bella passeggiata. Davvero bella. Vi faremo sapere come si chiama.",
+   "Voi portate l’arte per una città. Noi lasciamo che la roccia si prenda il suo tempo. Qualche centinaio di milioni di anni, più o meno.",
+   "Il liscio è una decisione. Ogni spigolo che smussate è una discussione vinta."
+  ],
+  "concede": "Mh. È atterrata più morbida del bronzo. Che, da queste parti, è il complimento massimo.",
+  "sniff": "Liscio. L’avevamo detto. Alla fine vince sempre il liscio. Chiedete a un fiume.",
+  "visit": "Mh. Gesso. Quindi comincia morbido e finisce duro. Noi facciamo il contrario.",
+  "thanks": "Grazie per la tote bag. L’abbiamo lasciata una settimana nel cortile d’ingresso. Ora è molto più liscia.",
+  "counter": "Le sculture americane raggiungono la levigatezza perfetta; gli elementi armeni restano fieramente spigolosi",
+  "toast": "Ai nostri ospiti. Che begli spigoli vivi. Abbiamo un robot che potrebbe sistemarli.",
+  "carry": "Pesante. Pesante bene. Pesante bronzo. Va be’, non pesante bronzo.",
+  "walk": "Passa la roccia liscia! Non ancora intitolata! Con calma! Molta calma!",
+  "standoff": "Nessuna fretta. Abbiamo il tempo geologico. Spostatevi quando siete pronti."
+ },
+ {
+  "id": "czech-and-slovak-republics",
+  "stats": {
+   "spectacle": 2,
+   "theory": 3,
+   "craft": 4,
+   "charm": 3
+  },
+  "school": "Mumblecore Diplomatico Sotterraneo",
+  "claims": [
+   "Salve da quaggiù. Saliremmo, ma la luce del giorno fa male alla diplomazia.",
+   "Voi camminate per strada sotto gli occhi di tutti. La vera arte scava un tunnel e aspetta di essere trovata.",
+   "Lo strumento migliore è quello che ha smesso di suonare. La vostra passeggiata ci è quasi."
+  ],
+  "concede": "Mmf. Non diremo altro. Per ragioni diplomatiche. E perché avete vinto voi.",
+  "sniff": "Mmf. Era una vittoria. Se qualcuno ci cerca, siamo di nuovo sottoterra.",
+  "visit": "Quanta luce. E quanto rumore. Possiamo aspettare dentro quello scaffale?",
+  "thanks": "Grazie per la tote bag. Ci abbiamo foderato la tana. Due paesi, una borsa, molto diplomatico.",
+  "counter": "Il padiglione ceco e slovacco non rilascia commenti, congiuntamente, da sottoterra",
+  "toast": "Ai nostri ospiti! Siamo saliti in superficie apposta. Questo dice tutto.",
+  "carry": "È già buio? Possiamo portarlo dentro un tunnel da qualche parte?",
+  "walk": "Mmf… permesso… sotto di voi, a dire il vero… attenti al pavimento…",
+  "standoff": "Ci spostiamo noi. Verso il basso, tecnicamente. Dateci un minuto per scavare."
+ },
+ {
+  "id": "hungary",
+  "stats": {
+   "spectacle": 2,
+   "theory": 4,
+   "craft": 3,
+   "charm": 3
+  },
+  "school": "Scienza Speculativa della Ventilazione",
+  "claims": [
+   "Benvenuti. Studiamo l’aria da vent’anni. La vostra, francamente, è quasi tutta polvere di gesso.",
+   "Voi portate cose pesanti attraverso l’aria. Noi studiamo l’aria stessa. Non pesa niente e vince sempre.",
+   "Un sacchetto di plastica nel vento ha più coreografia della maggior parte delle passeggiate. Abbiamo i dati."
+  ],
+  "concede": "Ahh… una bella congettura. Non una prova, ma del resto nemmeno noi.",
+  "sniff": "Inspirate. Trattenete. E ora espirate, mentre vinciamo noi. Molto bene.",
+  "visit": "Ah. Aria ferma, polvere di gesso, venti studenti che respirano. Dobbiamo prelevare campioni.",
+  "thanks": "Grazie per la tote bag. L’abbiamo liberata sulla Riva e seguita per tre ore. Dati promettenti.",
+  "counter": "Il padiglione ungherese fa un respiro profondo prima di rispondere all’annuncio armeno",
+  "toast": "Ai nostri ospiti, il cui studio non ha aria condizionata. Mai avuto dati così ricchi.",
+  "carry": "Inspirate quando sollevate. Espirate al passo. Sospirate sul ponte.",
+  "walk": "Passano i condotti! Pieni di respiri! Non apriteli, è ricerca!",
+  "standoff": "Potremmo trattenere il fiato finché non vi spostate. Abbiamo un archivio in materia."
+ },
+ {
+  "id": "brazil",
+  "stats": {
+   "spectacle": 4,
+   "theory": 3,
+   "craft": 4,
+   "charm": 3
+  },
+  "school": "Barocco Trompe-l’Oeil",
+  "claims": [
+   "Che begli elementi in gesso. O no? Il nostro cemento è pittura, quindi chiediamo sempre.",
+   "Voi portate l’opera perché la gente la veda muoversi. Noi la appendiamo perché nessuno capisca dov’è il sopra.",
+   "Il materiale migliore è quello che fingi di usare. Il vostro gesso, purtroppo, è proprio gesso."
+  ],
+  "concede": "E va bene. Questo era vero. Qui dentro il vero si vede di rado. Complimenti.",
+  "sniff": "Grazie. Uscite pure da soli. L’uscita è dove l’abbiamo appesa.",
+  "visit": "Quei muri sembrano crepati. Crepe vere? Che carino. Alle nostre ci sono volute settimane di pittura.",
+  "thanks": "Grazie per la tote bag. L’abbiamo dipinta in modo che sembri cemento. Ora nessuno osa sollevarla.",
+  "counter": "Le piastrelle dipinte del Brasile surclassano il gesso armeno, dicono le piastrelle dipinte",
+  "toast": "Ai nostri ospiti, i cui elementi sono esattamente ciò che sembrano. Pensate che coraggio.",
+  "carry": "Questo è gesso vero? Pesante. Noi l’avremmo dipinto su tela.",
+  "walk": "Passa il cemento! Non è cemento vero! È pittura! Attenti comunque!",
+  "standoff": "Potremmo essere un muro, o il dipinto di un muro. Volete controllare?"
+ },
+ {
+  "id": "austria",
+  "stats": {
+   "spectacle": 5,
+   "theory": 3,
+   "craft": 3,
+   "charm": 4
+  },
+  "school": "Idraulica Sacra da Luna Park",
+  "claims": [
+   "Che passeggiatina carina. Volete fare una donazione? Chiunque ci visiti contribuisce.",
+   "Voi portate l’arte per Venezia. Noi abbiamo allagato il padiglione perché fosse Venezia a venire da noi.",
+   "Una vera opera è una macchina, una cappella e un depuratore. La vostra è solo una passeggiata."
+  ],
+  "concede": "E va bene. Potete saltare la coda. Una volta. Non ditelo alla coda.",
+  "sniff": "Due ore di coda, un’ora sulla campana, e voi avete perso in novanta secondi.",
+  "visit": "Niente acqua? Niente moto d’acqua? E i vostri visitatori dove fanno la donazione?",
+  "thanks": "Grazie per la tote bag. Ora è nella vasca. Tutto finisce nella vasca, prima o poi.",
+  "counter": "La coda austriaca ora è visibile dallo spazio; la passeggiata armena si mette in fondo",
+  "toast": "Ai nostri ospiti! La vostra passeggiata è la coda più corta di Venezia. Lo diciamo con affetto.",
+  "carry": "Leggera! Asciutta! Nessuno in moto d’acqua! È questa l’arte normale?",
+  "walk": "Passa la campana! Dietro c’è la moto d’acqua! Donazioni a sinistra!",
+  "standoff": "Ci sposteremmo, ma la nostra coda è proprio qui dietro e ha delle opinioni."
+ },
+ {
+  "id": "greece",
+  "stats": {
+   "spectacle": 5,
+   "theory": 4,
+   "craft": 2,
+   "charm": 4
+  },
+  "school": "Kitsch Post-Verità di Peluche",
+  "claims": [
+   "Benvenuti nella caverna. Non credete a niente di ciò che vedete. Soprattutto alla vostra passeggiata. Soprattutto a noi.",
+   "Voi portate la cosa vera per Venezia. Noi ne vendiamo il souvenir sbagliato. Chi è più onesto?",
+   "Tutto diventa un souvenir, prima o poi. La vostra Croce, per dire, sarebbe un delizioso portachiavi di peluche."
+  ],
+  "concede": "E va bene. Avete vinto. Faremo una versione di peluche del vostro argomento. Storta, ma sincera.",
+  "sniff": "Le nostre telecamere hanno filmato tutto. Di solito filmano se stesse, ma ci hanno beccati a vincere.",
+  "visit": "Niente pavimento rosso? Niente neon? Qui dentro fate lavoro onesto? Coraggiosi.",
+  "thanks": "Grazie per la tote bag. Ne abbiamo fatto una gigantesca versione di peluche per il chiosco. Nessuno riesce a portarla.",
+  "counter": "Il padiglione greco è evaso; il Padiglione Armenia non ha mai avuto muri da cui evadere",
+  "toast": "Ai nostri ospiti, l’unico padiglione uscito dall’edificio prima di noi.",
+  "carry": "Questo è solido? Cioè, per niente di peluche? Poveretti.",
+  "walk": "Passa l’escape room! Souvenir sbagliati! Non credete a una parola!",
+  "standoff": "Qui non ci sono regole. Tante direzioni. Sceglietene una. Qualunque, tranne la nostra."
+ },
+ {
+  "id": "romania",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 4,
+   "charm": 2
+  },
+  "school": "Acustica d’Archivio delle Maree",
+  "claims": [
+   "Benvenuti. Prima… ascoltiamo. Ah. La vostra passeggiata suona come la bassa marea. Piacevole. Poco profonda.",
+   "Voi portate l’opera attraverso una città. Noi l’abbiamo tirata su da duemila metri. Chi è andato più lontano?",
+   "Il marmo è superficiale. La vera scultura è il fango da 2.123 metri di profondità. Abbiamo i documenti."
+  ],
+  "concede": "Le boe suonano. Vuol dire sì. Di solito vuol dire una nave.",
+  "sniff": "Su quell’argomento la marea si è ritirata, e la marea eravamo noi.",
+  "visit": "Niente mare qui dentro? E allora quegli scaffali cosa ascoltano?",
+  "thanks": "Grazie per la tote bag. L’abbiamo calata in mare per sentire cosa ne pensa. Stiamo ancora aspettando.",
+  "counter": "Il padiglione rumeno diffonde un comunicato profondo da 2.123 metri; quello armeno resta in superficie",
+  "toast": "Ai nostri ospiti! La vostra passeggiata ha il ritmo del mare. Soprattutto quando è mosso.",
+  "carry": "Più pesante di una boa. Galleggia meno. Bel colore, però.",
+  "walk": "Passano le boe! Cinque mari! Ascoltatele passare! No, più vicino!",
+  "standoff": "Il mare non si sposta mai. Gliel’abbiamo chiesto. Da diversi anni, ormai."
+ },
+ {
+  "id": "serbia",
+  "stats": {
+   "spectacle": 2,
+   "theory": 3,
+   "craft": 3,
+   "charm": 2
+  },
+  "school": "Archivismo in Tonalità Minore",
+  "claims": [
+   "Benvenuti. Prima di cominciare, posso mostrarvi ancora una scatola d’archivio? È breve.",
+   "Voi fate cose nuove e ve le portate via. Noi ne conserviamo diciassettemila vecchie. Qualcuno deve restare.",
+   "Ogni passeggiata finisce. Un notturno va semplicemente in loop, piano, finché tutti gli altri sono tornati a casa."
+  ],
+  "concede": "Bello. Archiviamolo sotto ‘forte’. È una cartellina molto sottile.",
+  "sniff": "Grazie. Questo dibattito ora è archiviato, tra una mappa e la matrice di un biglietto.",
+  "visit": "Tutti questi elementi, e nessuna etichetta? Chi cataloga tutto questo? Posso?",
+  "thanks": "Grazie per la tote bag. È stata catalogata, fotografata e archiviata. Potete visitarla su appuntamento.",
+  "counter": "Il padiglione serbo risponde con diciassettemila immagini; il comunicato armeno ha una foto",
+  "toast": "Ai nostri ospiti, che fanno la storia ogni pomeriggio. Entro domattina sarà archiviata.",
+  "carry": "Prima lasciate che la fotografi. E questo lato. E l’etichetta. Un’altra.",
+  "walk": "Passa l’archivio! Diciassettemila pezzi! Nessuno starnutisca!",
+  "standoff": "Il nostro notturno va avanti per sempre. La vostra passeggiata no. Il tempo è dalla nostra."
+ },
+ {
+  "id": "egypt",
+  "stats": {
+   "spectacle": 2,
+   "theory": 3,
+   "craft": 4,
+   "charm": 4
+  },
+  "school": "Minimalismo Sereno di Granito",
+  "claims": [
+   "Benvenuti, amici. … … … Bello.",
+   "Voi portate l’arte alla gente. Noi chiediamo alla gente di entrare, sedersi e toccare la pietra. Piano.",
+   "Un dipinto di un milione di punti insegna la pazienza. La vostra passeggiata insegna… la velocità. Utile anche quella, pare."
+  ],
+  "concede": "… … Sì. Detto benissimo. Troppe parole, ma detto benissimo.",
+  "sniff": "… Vince il silenzio. Di solito vince lui. Tornate quando c’è più quiete.",
+  "visit": "Quanto rumore. Gesso, studenti, secchi. Eppure gli elementi sono calmissimi.",
+  "thanks": "Grazie per la tote bag. L’abbiamo messa nella terza sala e le abbiamo chiesto di fare silenzio.",
+  "counter": "Il padiglione egiziano diffonde un comunicato stampa senza alcuna parola",
+  "toast": "Ai nostri amici di Tesa 41. Beviamo in silenzio. Voi per primi. Più a lungo.",
+  "carry": "Piano… piano… ce l’ha insegnato il granito. Ogni passo è un punto.",
+  "walk": "Sst. Passa un monolite. Telefoni via, Venezia. Grazie.",
+  "standoff": "Restiamo qui in silenzio. Il primo che parla si sposta."
+ },
+ {
+  "id": "poland",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 2,
+   "charm": 3
+  },
+  "school": "Polifonia dove non si tocca",
+  "claims": [
+   "Che piacere incontrarvi all’asciutto. Quassù si sente tutto. Un filo volgare, no?",
+   "Voi portate l’opera. Noi la facciamo portare all’acqua. Meno facchini, più galleggiamento.",
+   "Il nostro coro si muove come un banco di pesci. La vostra passeggiata, come la fila per il vaporetto."
+  ],
+  "concede": "E va bene, bel tuffo. Fuori dalla vasca profonda non lo diciamo quasi mai.",
+  "sniff": "Tranquilli. Quasi tutte le idee affondano, all’inizio. Le nostre lo fanno apposta.",
+  "visit": "Niente piscina? Niente cloro? Solo polvere di gesso? Coraggiosi, a lavorare così all’asciutto.",
+  "thanks": "Grazie per la tote bag. Non è impermeabile. L’abbiamo testata a fondo, a Varsavia.",
+  "counter": "Il Padiglione polacco va più a fondo; la passeggiata armena resta in superficie",
+  "toast": "Ai nostri ospiti, che camminano lungo l’acqua. Qualcuno di noi preferisce entrarci.",
+  "carry": "Pesa. Sott’acqua non peserebbe niente. Dico solo. Tenete la sinistra, corsia due.",
+  "walk": "Largo! Arriva la vasca profonda! Vietato correre a bordo piscina!",
+  "standoff": "Corsie, prego. I lenti tengono la destra. Decidete voi cosa siete."
+ },
+ {
+  "id": "australia",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 2,
+   "charm": 3
+  },
+  "school": "Contemplazionismo ottagonale",
+  "claims": [
+   "Benvenuti alla conferenza. È una conferenza di una persona sola, ma una sedia per voi l’abbiamo tenuta.",
+   "Voi portate in giro l’opera per farvi vedere. Noi stiamo fermi e lasciamo camminare la luce.",
+   "Esponiamo ai Giardini e all’Arsenale insieme. Voi a stento riuscite a stare in una calle."
+  ],
+  "concede": "Bellissimo. Vorremmo proiettarlo su tutte e otto le tele e rifletterci sopra.",
+  "sniff": "Non siate tristi. Restateci dentro. La luce tornerà a passare.",
+  "visit": "Tutte le luci accese? Niente proiettore? Lasciate che il gesso si veda così, nudo? Audaci.",
+  "thanks": "Grazie per la tote bag. L’abbiamo appesa nell’ottagono. Ora è il nono lato.",
+  "counter": "L’Australia ora in due sedi insieme; la passeggiata armena ne cerca ancora una",
+  "toast": "A un padiglione che non sta mai fermo. Noi alziamo il calice piano, in cinquantaquattro minuti.",
+  "carry": "Possiamo fermarci un attimo? La riflessione riesce meglio da fermi.",
+  "walk": "Attenti alle tele! Otto lati, un proiettore, e non sappiamo dov’è avanti!",
+  "standoff": "Ci spostiamo. Prima o poi. Qui tutto dura circa cinquantaquattro minuti."
+ },
+ {
+  "id": "venice",
+  "stats": {
+   "spectacle": 2,
+   "theory": 2,
+   "craft": 3,
+   "charm": 2
+  },
+  "school": "Sedimentalismo da padrone di casa",
+  "claims": [
+   "Benvenuti a Venezia. Passeggiata splendida. Avete la carta da residente, o siete solo di passaggio?",
+   "Voi portate l’arte per la città. La città porta l’arte da mille anni. È stanca.",
+   "Le nostre sculture vengono dal fondo della laguna. Lasciate fuori le vostre unità abbastanza a lungo e saranno nostre."
+  ],
+  "concede": "Va bene, potete restare. I residenti tengono vivo il posto, e ne abbiamo così pochi.",
+  "sniff": "Tranquilli. Prima o poi tutti perdono contro Venezia. Di solito verso il terzo ponte.",
+  "visit": "Uno studio all’Arsenale? Che bello. Qui una volta costruivamo galee, sapete.",
+  "thanks": "Grazie per la tote bag. L’abbiamo prestata alla vetrina di un residente. Ora è patrimonio.",
+  "counter": "Venezia ricorda gentilmente ai padiglioni in visita che la città c’era prima",
+  "toast": "Ai nostri ospiti, che camminano così bene per le nostre calli. Occhio alla marea, tornando a casa.",
+  "carry": "A sinistra dopo il ponte, non a destra. A destra è un vicolo cieco. Tutto è un vicolo cieco.",
+  "walk": "Largo! Passano i residenti! È una parata corta.",
+  "standoff": "A Venezia il residente ha la precedenza. Mi mostri la carta."
+ },
+ {
+  "id": "qatar",
+  "stats": {
+   "spectacle": 4,
+   "theory": 2,
+   "craft": 2,
+   "charm": 5
+  },
+  "school": "Pre-architettura ospitale",
+  "claims": [
+   "Siete straordinari. Sta nel nostro titolo. Lo diciamo a tutti, ma a voi più di tutti.",
+   "Voi vi portate dietro il padiglione. Noi abbiamo piantato la tenda dove sorgerà l’edificio. Uno dei due è paziente.",
+   "L’arte è quello che succede quando la gente resta a cena. La vostra passeggiata se ne va prima della minestra."
+  ],
+  "concede": "Avete vinto. Portatevi a casa un piatto. La tanica insiste.",
+  "sniff": "Pazienza. Tornate quando aprirà l’edificio permanente. La minestra ci sarà ancora.",
+  "visit": "Che carino. Provvisorio, come noi. Ma il nostro edificio permanente arriva presto.",
+  "thanks": "Grazie per la tote bag. L’abbiamo riempita di pranzo e ve l’abbiamo rimandata. Mangiate qualcosa.",
+  "counter": "Il Qatar serve il pranzo a persone straordinarie; gli armeni, pare, ci sono passati davanti",
+  "toast": "Ai nostri straordinari ospiti. L’anno prossimo, cena da noi. Avremo i muri.",
+  "carry": "Ottimo allenamento. Ci fermiamo a mangiare? C’è sempre da mangiare.",
+  "walk": "Largo alla tanica! È vuota dentro, quindi, sinceramente, è facile!",
+  "standoff": "Prego, dopo di voi. No, insistiamo. Avete mangiato?"
+ },
+ {
+  "id": "italy",
+  "stats": {
+   "spectacle": 3,
+   "theory": 2,
+   "craft": 5,
+   "charm": 5
+  },
+  "school": "Terracottismo dei Penati",
+  "claims": [
+   "Benvenuti, benvenuti. Bella la bandiera italiana. La nostra resta a casa, certo, ma che bello che la vostra esca.",
+   "I nostri dèi sono fatti a mano, in argilla, e non si muovono. I vostri mai fermi. Devozione o irrequietezza?",
+   "Con te con tutto. La vostra passeggiata è con te un attimo, e poi via al campo dopo."
+  ],
+  "concede": "Bravi. I nostri dèi vi incoronano d’erba. Un grande onore. Pizzica un po’.",
+  "sniff": "Pazienza, cari. Venite al Disco Tornio. L’argilla perdona tutto.",
+  "visit": "Gesso? Non argilla? Va bene, facciamo finta di niente. Le sedie dove le tenete?",
+  "thanks": "Grazie per la tote bag. La indossano i nostri dèi. Uno alla volta. Fanno i turni.",
+  "counter": "Il Padiglione Italia offre sedie; nota che certi padiglioni non si siedono mai",
+  "toast": "Con te, con tutto: a voi, e a tutto. Soprattutto alla bandiera. La bandiera l’abbiamo notata.",
+  "carry": "Bello. Adesso portiamola fino a una sedia e stiamoci un po’ insieme.",
+  "walk": "Largo agli dèi! Tutti e ventiquattro! Di solito non lo fanno!",
+  "standoff": "Alle nostre spalle ci sono ventiquattro dèi. Per cortesia, decidete voi."
+ },
+ {
+  "id": "albania",
+  "stats": {
+   "spectacle": 3,
+   "theory": 5,
+   "craft": 3,
+   "charm": 2
+  },
+  "school": "Futurismo transmentale da marionetta",
+  "claims": [
+   "Benvenuti. Guardate bene: vi stiamo salutando su tre schermi, leggermente fuori sincrono.",
+   "La vostra passeggiata significa qualcosa. Che cosa antiquata. I nostri tre schermi non erano d’accordo su niente, e i critici li hanno adorati.",
+   "Il significato è una marionetta. Abbiamo tagliato i fili. Poi il re è caduto, e li abbiamo riannodati."
+  ],
+  "concede": "I nostri tre schermi, per una volta, concordano: avete vinto. Già si stanno sfasando di nuovo.",
+  "sniff": "Dyr bul shchyl. Più o meno: sarà per la prossima. Lo zaum non è mai preciso.",
+  "visit": "Luci accese? Unità divise per colore? Questo posto è pericolosamente coerente.",
+  "thanks": "Grazie per la tote bag. Abbiamo tradotto il vostro logo in zaum. Ora significa tutto, e niente.",
+  "counter": "L’Albania diffonde un comunicato tutto in zaum; per i critici è più chiaro di molti",
+  "toast": "Agli armeni, le cui passeggiate hanno perfettamente senso. Qualcuno deve pur farlo. Noi no.",
+  "carry": "Al tre si alza. O al due. In zaum sui numeri non ci siamo mai messi d’accordo.",
+  "walk": "Largo al re! È una marionetta! I fili sono la processione!",
+  "standoff": "Il nostro re si sposta, se qualcuno gli solleva i fili. Volontari?"
+ },
+ {
+  "id": "argentina",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 3,
+   "charm": 4
+  },
+  "school": "Disegno assistito da scarpe",
+  "claims": [
+   "Benvenuti! Pulitevi i piedi all’uscita, per favore, non all’entrata. Fate parte dell’opera.",
+   "Voi portate l’arte sopra la città. Noi lasciamo che la città cammini sopra l’arte. Meno spalle doloranti.",
+   "Abbiamo chiamato il padiglione Monitor e non abbiamo messo nessuno schermo. Il medium è la sicurezza di sé."
+  ],
+  "concede": "I sensori l’hanno registrato. La qualità dell’aria di Venezia è appena migliorata, un pochino.",
+  "sniff": "I nostri sensori hanno captato un sospiro. Era il vostro. Molto musicale.",
+  "visit": "Niente sale sotto i piedi? Il pavimento lo tenete… pulito? Scelta interessante.",
+  "thanks": "Grazie per la tote bag. L’abbiamo trascinata sul nostro pavimento. Ora è un disegno. Firmato.",
+  "counter": "L’Argentina fa camminare i visitatori sull’arte; l’Armenia gliela fa ancora portare",
+  "toast": "Ai nostri ospiti, le cui passeggiate lasciano tracce così belle. Sui pavimenti altrui, perlopiù.",
+  "carry": "Possiamo trascinarla un pochino? Lascerebbe una linea bellissima.",
+  "walk": "Largo! Attenti al pavimento! Il pavimento l’abbiamo portato noi! Calpestate pure!",
+  "standoff": "Prego, passateci sopra. Davvero. È così che il disegno si finisce."
+ },
+ {
+  "id": "chile",
+  "stats": {
+   "spectacle": 5,
+   "theory": 2,
+   "craft": 4,
+   "charm": 2
+  },
+  "school": "Massimalismo arenato",
+  "claims": [
+   "Vi parla il comandante. Siamo arenati, come previsto. Benvenuti nella sala più carica dell’Arsenale.",
+   "Voi portate una cosa sola. Noi abbiamo costruito tutto, l’abbiamo messo su uno scoglio e ci siamo fermati. Questo è impegno.",
+   "Il testo in sala prometteva tensione tra monumentale e poetico. Ha vinto il monumentale. Di solito vince lui."
+  ],
+  "concede": "Vi parla il comandante. Siamo stati superati. Restate seduti. Il falco sta bene.",
+  "sniff": "Qui il comandante. Piccolo cabotaggio, eravate avvisati. Grazie per aver volato con noi.",
+  "visit": "Niente traliccio? Niente falco? Nemmeno una scaletta d’imbarco? E la gente da dove sale?",
+  "thanks": "Grazie per la tote bag. L’abbiamo appesa al traliccio. Ci si è seduto dentro il falco.",
+  "counter": "Il Padiglione cileno resta arenato, monumentale e, confermano le fonti, a pieno carico",
+  "toast": "Ai nostri ospiti, che viaggiano leggeri come sempre. Li ammiriamo dall’alto del nostro scoglio.",
+  "carry": "Parla il comandante. Carico leggero, oggi. Di solito portiamo un edificio, uno scoglio e un falco.",
+  "walk": "Largo! Edificio, scoglio, traliccio, falco, arriviamo tutti! Scaletta in coda!",
+  "standoff": "Siamo arenati. Fisicamente non possiamo spostarci. Tocca a voi."
+ },
+ {
+  "id": "china",
+  "stats": {
+   "spectacle": 5,
+   "theory": 3,
+   "craft": 3,
+   "charm": 2
+  },
+  "school": "Massimalismo robo-calligrafico",
+  "claims": [
+   "Benvenuti. Il cielo sopra, l’umanità sotto, e in mezzo un robot. E voi avete portato… studenti?",
+   "Noi abbiamo ventidue artisti, un laboratorio e un robot. Voi una Croce e buone scarpe.",
+   "Un tratto, un respiro, un robot. Una grande passeggiata non lascia impronte, solo video sui telefoni."
+  ],
+  "concede": "Il robot ha scritto il vostro nome. Due volte. Lo fa solo per i maestri.",
+  "sniff": "La goccia scava la pietra. Il robot dipingerà questo momento per il pubblico.",
+  "visit": "Tutto fatto a mano? Audaci. Il nostro robot vorrebbe fare un giro. Prende appunti.",
+  "thanks": "Grazie per la tote bag. Il biglietto di ringraziamento l’ha scritto il robot, a pennellate perfette. Noi abbiamo solo firmato.",
+  "counter": "Un braccio robotico riscrive il comunicato armeno: più veloce, più pulito, inchiostro migliore",
+  "toast": "All’amicizia tra la mano e la macchina. Le vostre mani sono notevoli. Per essere mani.",
+  "carry": "Interessante. Pesante. Il robot avrebbe già finito, e qualcuno l’avrebbe filmato.",
+  "walk": "Largo! Ventidue artisti, un robot e una scimmia! In fila per uno, prego!",
+  "standoff": "Noi siamo ventidue, voi tre. Decida il robot."
+ },
+ {
+  "id": "india",
+  "stats": {
+   "spectacle": 4,
+   "theory": 2,
+   "craft": 5,
+   "charm": 5
+  },
+  "school": "Giardinismo pensile al chiuso",
+  "claims": [
+   "Complimenti per la passeggiata. Diremmo di più, ma i visitatori hanno già votato, ed è imbarazzante.",
+   "Pavoni e scimmie hanno lasciato le impronte nella nostra terra. Collaborano perfino gli animali. Voi con chi camminate?",
+   "Casa è il posto dove si torna. Voi continuate a partire con la vostra sulle spalle."
+  ],
+  "concede": "Bellissimo. Vi daremmo il nostro Leone, ma i visitatori se ne accorgerebbero.",
+  "sniff": "Non prendetevela. I visitatori sono stati molto chiari. Molto, molto chiari.",
+  "visit": "Niente impalcature? E allora come si capisce che è un cantiere in corso?",
+  "thanks": "Grazie per la tote bag. La terremo accanto al Leone. Vanno d’accordo.",
+  "counter": "Il vincitore del Leone del pubblico nota con garbo che esistono anche altri padiglioni",
+  "toast": "Ai nostri ospiti. Ogni voto conta, e il vostro è stato bellissimo. L’abbiamo contato.",
+  "carry": "Più leggera del bambù. Le costruiamo un’impalcatura intorno, per sicurezza?",
+  "walk": "Largo ai fiori! Attenti al bambù! Passa il Leone!",
+  "standoff": "Ci sposteremmo, ma i visitatori hanno votato perché andassimo avanti."
+ },
+ {
+  "id": "ireland",
+  "stats": {
+   "spectacle": 3,
+   "theory": 3,
+   "craft": 5,
+   "charm": 3
+  },
+  "school": "Tufting tipografico onirico",
+  "claims": [
+   "Benvenuti; entrate pure; attenti alla tenda d’acciaio; si chiama Oh!, che è quello che dicono tutti.",
+   "Portate la Croce dritta come un fuso. Avete mai pensato al corsivo? In corsivo pende tutto meglio.",
+   "Il nostro tipografo sogna buoni libri da cinquecento anni. In piedi non si sogna."
+  ],
+  "concede": "Oh! Era la tenda. E anche noi. Ci avete svegliato da un sogno.",
+  "sniff": "Su, su; tornate a dormire; vi svegliamo quando tocca a voi.",
+  "visit": "Scaffali di unità, tutte dritte. Nemmeno una in corsivo. Coraggiosi.",
+  "thanks": "Grazie per la tote bag; davvero; le abbiamo fatto una fodera, in lana; ora è molto più calda.",
+  "counter": "L’Irlanda restituisce il punto e virgola a Venezia; l’Armenia non l’ha ancora usato",
+  "toast": "Ai nostri ospiti; alle loro passeggiate; che ogni frase trovi il suo punto.",
+  "carry": "La portiamo in corsivo. Inclinate a destra. Così. Elegantissimo.",
+  "walk": "Largo! Passa l’arazzo peloso! Vietato accarezzare il Rinascimento!",
+  "standoff": "Uno di noi deve cedere; proponiamo un punto e virgola; prima voi."
+ },
+ {
+  "id": "israel",
+  "stats": {
+   "spectacle": 2,
+   "theory": 3,
+   "craft": 3,
+   "charm": 3
+  },
+  "school": "Riflesso d’acqua ferma",
+  "visit": "Quanto colore. Noi lavoriamo una goccia alla volta. Grazie dell’ospitalità.",
+  "thanks": "Grazie per la tote bag, e per l’accoglienza. La porteremo con cura.",
+  "toast": "Ai nostri ospiti, e alla quiete, di cui ogni passeggiata ha bisogno a fine giornata."
+ },
+ {
+  "id": "latvia",
+  "stats": {
+   "spectacle": 4,
+   "theory": 3,
+   "craft": 3,
+   "charm": 4
+  },
+  "school": "Afterpartismo da stender cromato",
+  "claims": [
+   "Tesoro, ciao, mwah. Hai visto una scarpa? Gigante, con la zeppa, scalciata via nel 1999?",
+   "La sfilata non è mai il punto, tesoro. Il backstage sì. La vostra passeggiata è tutta sfilata e niente stender.",
+   "L’utopia è uno stender senza più niente appeso. I vostri sono pieni. Molto pre-utopici."
+  ],
+  "concede": "Tesoro. Stupendo. Vi appenderemmo allo stender, se ci fosse posto.",
+  "sniff": "Pazienza, tesoro. Non tutti arrivano nel backstage.",
+  "visit": "Stender! Finalmente qualcuno con gli stender. Ma tesoro, sono pieni. Chi veste chi?",
+  "thanks": "Tesoro, la tote bag. Adorabile. Molto 2026. La metteremo per qualcosa di peggio.",
+  "counter": "Il Padiglione lettone conferma: l’after-party è stato meglio delle inaugurazioni altrui",
+  "toast": "Ai nostri ospiti, tesori. Passeggiata stupenda. La prossima volta lo styling fatelo fare a noi.",
+  "carry": "Tesoro, portala come se ti dovesse dei soldi. Spalle indietro. Sfila.",
+  "walk": "Sgomberate la calle, tesori! Passano gli stender! Qualcuno ha visto l’altra scarpa?",
+  "standoff": "Tesoro, noi non ci spostiamo. Facciamo un’entrata. Poi ci spostiamo."
+ },
+ {
+  "id": "lebanon",
+  "stats": {
+   "spectacle": 4,
+   "theory": 3,
+   "craft": 4,
+   "charm": 2
+  },
+  "school": "Fregismo cosmico sopraelevato",
+  "claims": [
+   "Non fraintendetemi, è una passeggiata deliziosa. Vista da laggiù, intendo.",
+   "Appendiamo l’arte a due metri d’altezza, così nessuno le si mette davanti. Voi la consegnate alla folla.",
+   "Non fraintendetemi: stelle marine, cedri, l’infinito. Voi avete una Croce. Un frattale aiuterebbe."
+  ],
+  "concede": "Non fraintendeteci. È stato bello. Davvero. Stavolta niente ma.",
+  "sniff": "Non fraintendeteci. Ci siete andati vicino. Un paio di metri sotto di noi.",
+  "visit": "Non fraintendetemi, bello studio. Ma perché è tutto ad altezza d’occhi?",
+  "thanks": "Non fraintendeteci, adoriamo la tote bag. L’abbiamo appesa a due metri d’altezza, dove deve stare.",
+  "counter": "Il Libano precisa: nessuno deve fraintenderlo, men che meno gli armeni",
+  "toast": "Non fraintendetemi: ai nostri ospiti! La cui passeggiata abbiamo guardato un po’ dall’alto.",
+  "carry": "Non fraintendetemi, aiuto volentieri. Possiamo sollevarla un po’ di più?",
+  "walk": "Guarda in su, Venezia! Passano quarantacinque metri di fregio! Non guardate giù!",
+  "standoff": "Non fraintendetemi, ci sposteremmo. Ma siamo lunghi quarantacinque metri."
+ },
+ {
+  "id": "luxembourg",
+  "stats": {
+   "spectacle": 4,
+   "theory": 4,
+   "craft": 2,
+   "charm": 3
+  },
+  "school": "Abiezione dalle maniere impeccabili",
+  "claims": [
+   "Enchanté. Passeggiata deliziosa. Lo diciamo di tutto, naturalmente. Siamo molto ben educati.",
+   "Il nostro eroe prende i mezzi pubblici. Il vostro va a piedi. Nessuno ha fatto alla Croce un abbonamento del vaporetto?",
+   "Siete venuti a vedere la merde. Guardate meglio: è uno specchio spia. Eravate voi, fin dall’inizio."
+  ],
+  "concede": "Merde alors. Avete vinto. Lo diciamo con il massimo rispetto, naturalmente.",
+  "sniff": "Pardon. Vi è andata male. Ve lo diciamo con maniere impeccabili.",
+  "visit": "Delizioso. Polvere di gesso ovunque. Sapete, è abietto quasi quanto il nostro.",
+  "thanks": "Merci per la tote bag. Non c’è scritto La Merde. L’abbiamo notato. Vi perdoniamo.",
+  "counter": "Il Lussemburgo ha ancora il titolo migliore di Venezia; agli altri si consiglia di arrendersi",
+  "toast": "Ai nostri ospiti, che non fingono mai. Abbiamo specchi spia, lo sapremmo. Santé.",
+  "carry": "Pesa. La nostra creatura di scarto prende l’autobus. Qualcuno ha guardato gli orari del vaporetto?",
+  "walk": "Largo, s’il vous plaît! Passa E.T.! Ha telefonato a casa. Casa ha detto di no.",
+  "standoff": "Après vous. Insistiamo. Poi diremo a tutti che non avete ceduto."
+ },
+ {
+  "id": "malta",
+  "stats": {
+   "spectacle": 2,
+   "theory": 5,
+   "craft": 2,
+   "charm": 2
+  },
+  "school": "Forse-ismo rigoroso",
+  "claims": [
+   "Piacere di conoscervi. Probabilmente. Lo sapremo per certo quando le monete cadranno.",
+   "Brillate tantissimo: colori, bandiere, una Croce cremisi. Il nostro titolo dice che non serve. Con garbo.",
+   "Nei film, Malta fa da controfigura a ogni altro posto. La vostra passeggiata fa da controfigura a un padiglione. Colleghi."
+  ],
+  "concede": "Abbiamo dubitato di voi. Abbiamo dubitato bene. Il dubbio si è concluso, forse, a vostro favore.",
+  "sniff": "Non diciamo di aver vinto. Non siamo sicuri di niente. Ma forse, sì.",
+  "visit": "Uno studio con muri e tetto? Che certezza. Che… definitivo.",
+  "thanks": "Grazie per la tote bag. Crediamo. Stiamo ancora decidendo se era un regalo.",
+  "counter": "Malta non conferma né smentisce l’esistenza del Padiglione armeno",
+  "toast": "Ai nostri ospiti. Forse il miglior padiglione qui. Diffidiamo dei superlativi, quindi: forse.",
+  "carry": "Siamo sicuri che sia di qua? Non siamo sicuri. Andate avanti. Forse.",
+  "walk": "Largo! O anche no! Portiamo le monete! Girano ancora! Probabilmente!",
+  "standoff": "Chi si sposta? Lanciamo una moneta. Vi facciamo sapere a novembre."
+ },
+ {
+  "id": "mexico",
+  "stats": {
+   "spectacle": 1,
+   "theory": 4,
+   "craft": 4,
+   "charm": 2
+  },
+  "school": "Punteggiatura salina lenta",
+  "claims": [
+   "Benvenuti… (respiro)… che piacere… (respiro)… vedervi. Scusate. Ci dosiamo.",
+   "I nostri atti invisibili sostengono l’universo. I vostri, cremisi, bloccano il traffico in calle.",
+   "Abbiamo tracciato una sola virgola in tutta la sala. Voi non vi fermate mai. Siete una frase senza punteggiatura."
+  ],
+  "concede": "Pausa… respiro… va bene. Era una frase che valeva la pena finire.",
+  "sniff": "Respirate. Perdere è solo una virgola. Persino i nostri uccellini d’argilla ci mettono pazienza.",
+  "visit": "Quanto movimento. Al nostro sale però piacerebbe, qui dentro. C’è un’umidità…",
+  "thanks": "Grazie per la tote bag. L’abbiamo lasciata vicino al sale per una notte. Ora è nostra.",
+  "counter": "Il Messico sostiene in silenzio l’universo; la passeggiata armena lo blocca per un attimo",
+  "toast": "Ai nostri ospiti… (pausa)… che non fanno mai pause. Salud. Con calma.",
+  "carry": "Più piano. Più piano. Respirate tra un passo e l’altro. Arriviamo per la chiusura.",
+  "walk": "Largo… piano… alla virgola… sta arrivando… quasi… eccola.",
+  "standoff": "Fermiamoci tutti e due. Chi respira per primo si sposta."
+ },
+ {
+  "id": "morocco",
+  "stats": {
+   "spectacle": 4,
+   "theory": 2,
+   "craft": 5,
+   "charm": 4
+  },
+  "school": "Tessitura monumentale della soglia",
+  "claims": [
+   "Benvenuti. Prima di cominciare, possiamo presentarvi i nostri 166 collaboratori? Per nome? Ci vuole un attimo.",
+   "La vostra opera poggia su poche spalle. La nostra su 166 paia di mani. Velocissime.",
+   "Il nostro titolo ha uno schwa e una lettera puntata. Il vostro lo scrive chiunque. Dov’è l’impegno?"
+  ],
+  "concede": "Argomentato benissimo. Lo tessiamo dentro. Vicino al bordo, ma dentro.",
+  "sniff": "Pazienza. Aggiungiamo il vostro argomento ai crediti. Nome numero 167.",
+  "visit": "Bello studio. Gli serve un maglione. Potremmo farne uno all’Arsenale; ci siamo allenati.",
+  "thanks": "Grazie per la tote bag. Tessuta a macchina, vediamo. Carina. Molto… rapida.",
+  "counter": "Il Marocco ringrazia per nome tutti i 166 artigiani; il comunicato è di undici pagine",
+  "toast": "Ai nostri ospiti, il cui padiglione non ha muri. Saremmo felici di tesservene qualcuno.",
+  "carry": "Siamo abituati a portare trecento metri quadri. Questo è un bel riscaldamento.",
+  "walk": "Largo! Trecento metri quadri di tessitura! Ci serve tutta la calle, scusate!",
+  "standoff": "Siamo trecento metri quadri. Spostatevi, o entrate e sedetevi."
+ },
+ {
+  "id": "oman",
+  "stats": {
+   "spectacle": 4,
+   "theory": 2,
+   "craft": 3,
+   "charm": 4
+  },
+  "school": "Cinetismo del visitatore adornato",
+  "claims": [
+   "Benvenuti. Muovetevi piano, per favore. Qui tutto tintinna se vi agitate, e vi siete già agitati due volte.",
+   "Noi adorniamo il visitatore. Voi gli mettete in mano un’unità di gesso e gli indicate Rialto.",
+   "Il nostro artista si è curato da solo. Niente discussioni. Voi in quanti siete a scegliere un percorso?"
+  ],
+  "concede": "Il baldacchino ha tintinnato tutto insieme. Non era mai successo. Ben giocato.",
+  "sniff": "Sss. Ascoltate. Il soffitto ride, pianissimo, in argento.",
+  "visit": "Che silenzio qui. Niente tintinna quando vi muovete. Come fate a sapere di essere adornati?",
+  "thanks": "Grazie per la tote bag. Non tintinnava. Ci abbiamo aggiunto dei campanelli. Prego.",
+  "counter": "Il baldacchino dell’Oman suona per ogni visitatore; le unità armene, stranamente, tacciono",
+  "toast": "Ai nostri ospiti, che adornano Venezia di colore. Noi abbiamo scelto l’argento. Belli tutti e due, davvero.",
+  "carry": "Pesa, e non tintinna. Ci appendiamo un campanello? Per dignità.",
+  "walk": "Largo! Passiamo tintinnando! Se sentite l’argento, spostatevi con grazia!",
+  "standoff": "Ascoltate. Se il baldacchino tintinna, vi spostate voi. Sta tintinnando."
+ },
+ {
+  "id": "peru",
+  "stats": {
+   "spectacle": 3,
+   "theory": 2,
+   "craft": 5,
+   "charm": 4
+  },
+  "school": "Massimalismo della linea continua",
+  "claims": [
+   "Benvenuti. La vostra bandiera cammina, l’abbiamo notato. La nostra sventola in un film. Meno faticoso per tutti.",
+   "Abbiamo dipinto la nostra opera più grande in quattro mesi, riposando il sabato. Le vostre unità quando riposano?",
+   "Le nostre linee non staccano mai la penna. La vostra passeggiata si ferma in ogni campo. Impegnatevi nella linea."
+  ],
+  "concede": "Bellissimo. Prendetevi libero il prossimo sabato. Ve lo siete meritato.",
+  "sniff": "Sss. Ascoltate. È il suono di una sala che ci dà ragione.",
+  "visit": "Niente zanzariere? Con questo caldo? Siete molto coraggiosi, o molto punti.",
+  "thanks": "Grazie per la tote bag. L’abbiamo dipinta tutta. Ora finalmente è finita.",
+  "counter": "Il Perù svela il dipinto più grande della stagione; la cosa più grande dell’Armenia resta una Croce",
+  "toast": "Ai nostri ospiti, che non stanno mai fermi. Noi il sabato riposiamo. Venite, una volta.",
+  "carry": "Più leggera di una tela, ma non si piega. Avete provato ad arrotolarla?",
+  "walk": "Largo alle zanzariere! Passiamo fluttuando! Zanzare, non è per voi!",
+  "standoff": "Le nostre linee non si interrompono mai. Quindi dovete girarci intorno. Con calma."
+ },
+ {
+  "id": "philippines",
+  "stats": {
+   "spectacle": 3,
+   "theory": 3,
+   "craft": 3,
+   "charm": 3
+  },
+  "school": "Orizzontismo containerizzato",
+  "claims": [
+   "Cara Armenia, vorremmo che fossi qui. Tempo: al chiuso. Orizzonte: venti pannelli. Baci, noi.",
+   "La nostra mostra sta in un container: logistica come poesia. La vostra in tre studenti: logistica come cardio.",
+   "Abbiamo costruito un orizzonte in una sala senza finestre. Voi passate davanti a quelli veri e non guardate."
+  ],
+  "concede": "Bellissimo. Ci attacchiamo a quest’idea, come una cozza. Ora non ci staccate più.",
+  "sniff": "Tranquilli. Le cozze filtrano tutto. Anche questo.",
+  "visit": "Ogni unità sul suo scaffale, e nessun container? Come fate a dormire la notte?",
+  "thanks": "Grazie per la tote bag. Ci sta nel container. Di misura. Prima o poi ci sta tutto.",
+  "counter": "L’intero Padiglione filippino torna a casa in una scatola; gli altri stanno ancora imballando",
+  "toast": "Ai nostri ospiti. Vorremmo che foste qui. Ah, ci siete. Che bello. Cin cin.",
+  "carry": "Ci sta in un container? A malapena. La rimisuriamo. Due volte.",
+  "walk": "Largo! Passa l’orizzonte, venti pannelli formato porta! Attenti alle cozze!",
+  "standoff": "Siamo larghi esattamente un container. Abbiamo misurato. Voi potete dire lo stesso?"
+ },
+ {
+  "id": "saudi-arabia",
+  "stats": {
+   "spectacle": 4,
+   "theory": 3,
+   "craft": 5,
+   "charm": 2
+  },
+  "school": "Mosaico d’argilla posato a mano",
+  "visit": "Gesso, colate, tante mani: questo tipo di studio lo conosciamo bene. Ci sentiamo a casa.",
+  "thanks": "Grazie per la tote bag. Andrà a casa con uno dei nostri trentadue artigiani.",
+  "toast": "A tutte le mani che quest’anno hanno fatto qualcosa, le vostre e le nostre."
+ },
+ {
+  "id": "singapore",
+  "stats": {
+   "spectacle": 1,
+   "theory": 4,
+   "craft": 3,
+   "charm": 5
+  },
+  "school": "Sdraiatismo agonistico",
+  "claims": [
+   "Benvenuti. Prego, sedetevi. No? Appoggiatevi? No? Siete ancora in piedi. Scelta interessante.",
+   "Portate monumenti in una città di monumenti. Noi abbiamo resistito alla monumentalità. È stato molto riposante.",
+   "Ventinove minuti di qualcuno che innaffia una pianta. Per competere, alla vostra passeggiata servirebbe un colpo di scena."
+  ],
+  "concede": "Avvincente. Ci sdraiamo per elaborarlo come si deve.",
+  "sniff": "Non alzatevi. Perdere è molto più facile da sdraiati.",
+  "visit": "Niente pedane? Dove si sdraiano i vostri visitatori? Ah. Per terra, col gesso.",
+  "thanks": "Grazie per la tote bag. La usiamo come cuscino. È un po’ bitorzoluta.",
+  "counter": "Il Padiglione di Singapore fa una pausa; quello armeno, chissà come, cammina ancora",
+  "toast": "Ai nostri ospiti. Ci alzeremmo, ma, sinceramente, capirete. Cin cin da quaggiù.",
+  "carry": "Bello. Adesso, possiamo portarla in orizzontale? In orizzontale è tutto meglio.",
+  "walk": "Largo… alla pausa. Ci fermeremo ogni pochi metri. Attendete, prego.",
+  "standoff": "Noi in pausa. Voi in pausa. Vince chi si sdraia per primo."
+ },
+ {
+  "id": "slovenia",
+  "stats": {
+   "spectacle": 1,
+   "theory": 5,
+   "craft": 2,
+   "charm": 2
+  },
+  "school": "Architettura d’ascolto riciclata",
+  "visit": "I vostri scarti, la vostra polvere di gesso: qui dentro sentiamo un intero padiglione futuro.",
+  "thanks": "Grazie per la tote bag. Verrà riutilizzata, come tutto ciò che amiamo.",
+  "toast": "Ai nostri ospiti, e a tutto ciò che resta utile molto dopo l’inaugurazione."
+ },
+ {
+  "id": "timor-leste",
+  "stats": {
+   "spectacle": 2,
+   "theory": 3,
+   "craft": 5,
+   "charm": 3
+  },
+  "school": "Tessitura a molte voci",
+  "visit": "Quante voci in un solo studio. Sembra proprio la nostra sala. Grazie.",
+  "thanks": "Grazie per la tote bag, e per essere passati in silenzio davanti alla nostra sala. Ha contato molto.",
+  "toast": "Ai nostri ospiti, in ogni lingua di questa tavola, e sono tante."
+ },
+ {
+  "id": "turkiye",
+  "stats": {
+   "spectacle": 4,
+   "theory": 3,
+   "craft": 4,
+   "charm": 4
+  },
+  "school": "Sublime a doppia cinghia",
+  "claims": [
+   "Le vostre unità stanno così dritte. Coraggiosi. Da noi tutto pende, si appoggia o fluttua. Molto meno faticoso.",
+   "Voi portate l’arte in giro per la città. Noi la leghiamo con cinghie e corde. Sennò scappa.",
+   "Una passeggiata è una lettera senza congedo. La nostra si chiude come si deve: vi bacio gli occhi."
+  ],
+  "concede": "E va bene, avete vinto. Allentiamo una cinghia, di un buco solo, in vostro onore.",
+  "sniff": "Sigillato con un bacio, chiuso con una cinghia. Più fortuna alla prossima passeggiata.",
+  "visit": "Polvere di gesso ovunque. Delizioso. Entro giovedì vi leghiamo tutto con le cinghie.",
+  "thanks": "Grazie per la tote bag. Le abbiamo aggiunto quattro cinghie: ora regge davvero qualcosa. Vi bacio gli occhi.",
+  "counter": "Il tempio locale è ancora in piedi; pende solo un po’, come previsto",
+  "toast": "Al Padiglione Armenia, sempre in piedi. Sedetevi, una volta. Vi bacio gli occhi.",
+  "carry": "Fermi un attimo. Una cinghia in vita e questa unità non va più da nessuna parte.",
+  "walk": "Attenti alla gonna! Sette metri di tempio, permesso, un po’ inclinati!",
+  "standoff": "Potremmo farci da parte, ma il nostro tempio sa solo pendere. Voi vi spostate, noi pendiamo."
+ },
+ {
+  "id": "united-arab-emirates",
+  "stats": {
+   "spectacle": 4,
+   "theory": 3,
+   "craft": 4,
+   "charm": 4
+  },
+  "school": "Relazionalismo sottovoce",
+  "claims": [
+   "Psst. Bella passeggiata. Lo dicono tutti. Be’, lo sussurrano. Soprattutto a proposito del rumore.",
+   "Voi portate l’arte perché la si veda. Noi la sussurriamo perché ci si avvicini. Avvicinarsi è partecipazione.",
+   "Un grido si sente una volta. Un sussurro lo ripetono tutti, per tutta la stagione. Passate parola."
+  ],
+  "concede": "E va bene, avete vinto. Lo sussurreremo a tutti. Pianissimo. Di continuo.",
+  "sniff": "Tranquilli, nessuno vi ha sentiti perdere. Be’. La panchina sì.",
+  "visit": "Psst. Chi è quella alla porta? Conosce tutti. Ci serve sulla nostra panchina.",
+  "thanks": "Grazie per la tote bag. Ci abbiamo sussurrato dentro il nostro grazie. Apritela piano: fa eco.",
+  "counter": "Fonti vicine alla panchina del pettegolezzo confermano: lo sapevano già tutti",
+  "toast": "Al Padiglione Armenia! Alzate i calici. Abbassate la voce. Soprattutto voi.",
+  "carry": "Sussurrate da che parte. No, più piano. I volti di legno ci guardano.",
+  "walk": "Psst! Permesso. Scusate. Pardon. Cinquantadue altoparlanti di passaggio, scusandosi strada facendo.",
+  "standoff": "Scusate, scusate. Ci spostiamo noi. Sussurrateci solo chi vi ha insegnato a camminare così forte."
+ },
+ {
+  "id": "uzbekistan",
+  "stats": {
+   "spectacle": 3,
+   "theory": 3,
+   "craft": 4,
+   "charm": 5
+  },
+  "school": "Oceanografia da sabbiera",
+  "claims": [
+   "Le vostre unità sono coloratissime. I nostri bambini ne farebbero di migliori nel sale, prima di pranzo.",
+   "Voi portate l’arte alla gente. Noi l’arte la facciamo fare ai bambini. Molta meno fatica.",
+   "Voi camminate per farvi vedere. Noi ronziamo, e la gente viene da noi. La marea vince sempre."
+  ],
+  "concede": "Avete vinto. Vi faremo modellare nel sale dai bambini. Il nostro onore più alto.",
+  "sniff": "Il sale conserva tutto. Anche questo risultato. Più fortuna con l’alta marea.",
+  "visit": "Gesso? Che bello. Avete provato col sale? I bambini dicono che perdona molto di più.",
+  "thanks": "Grazie per la tote bag. I bambini l’hanno riempita di sale e l’hanno chiamata mare. Perde.",
+  "counter": "Bambini di otto anni nella vasca di sale superano gli scultori professionisti, confermano le fonti",
+  "toast": "All’Armenia, che porta l’arte a piedi. Noi lasciamo fare alla marea. Cin cin.",
+  "carry": "Pesante! Da noi questa parte la fanno quelli di otto anni. I vostri dove sono?",
+  "walk": "Largo alle culle! Attenti alla testa: pendono basse e dondolano.",
+  "standoff": "Potremmo farci da parte, ma decide la marea. Chiedete alla marea."
+ },
+ {
+  "id": "azerbaijan",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 5,
+   "charm": 3
+  },
+  "school": "Scultura tessile contemplativa",
+  "visit": "Quante unità sulle rastrelliere. Ognuna merita un momento di piena attenzione.",
+  "thanks": "Grazie per la tote bag. Una bella trama. Abbiamo notato ogni punto.",
+  "toast": "All’attenzione, alle mani che fanno, e a chiunque rallenti per guardare."
+ },
+ {
+  "id": "bahamas",
+  "stats": {
+   "spectacle": 3,
+   "theory": 3,
+   "craft": 5,
+   "charm": 4
+  },
+  "school": "Scultura Junkanoo in cartone",
+  "visit": "Gesso e pigmento, fatti da tante mani. Il Junkanoo riconoscerebbe questo laboratorio.",
+  "thanks": "Grazie per la tote bag. Abbastanza robusta per i remi di cartone. La porteremo con orgoglio.",
+  "toast": "A tutto ciò che è fatto a mano, portato insieme e festeggiato a gran voce. Alla processione."
+ },
+ {
+  "id": "bosnia-and-herzegovina",
+  "stats": {
+   "spectacle": 2,
+   "theory": 4,
+   "craft": 3,
+   "charm": 4
+  },
+  "school": "Archivio domestico da toccare",
+  "visit": "Uno studio dove si fanno le cose insieme. Anche questa è una casa.",
+  "thanks": "Grazie per la tote bag. Sembra già appartenere a un luogo. La porteremo a casa.",
+  "toast": "A ogni casa che portiamo con noi, e agli amici che aprono la porta."
+ },
+ {
+  "id": "bulgaria",
+  "stats": {
+   "spectacle": 2,
+   "theory": 5,
+   "craft": 2,
+   "charm": 2
+  },
+  "school": "Burocrazia da laboratorio post-sovrano",
+  "claims": [
+   "Benvenuti, delegati. Nel nostro archivio la vostra passeggiata è una diceria. Graziosa, non verificata, piuttosto rumorosa.",
+   "Voi portate oggetti. Noi ricostruiamo la società con un joystick. Meno vesciche, più conseguenze.",
+   "Ogni pratica diventa minore, col tempo. Abbiamo controllato. Siamo nel 2080."
+  ],
+  "concede": "Preso atto. La federazione vota: la vostra passeggiata diventa festa nazionale. Con effetto retroattivo.",
+  "sniff": "Game over. Volete ricostruire il vostro argomento? Premete start.",
+  "visit": "Nel 2080 questo è un sito del patrimonio. Per favore, nessuno tocchi la polvere.",
+  "thanks": "Grazie per la tote bag. L’abbiamo archiviata come tecnologia di trasporto primitiva.",
+  "counter": "La federazione del futuro conferma la passeggiata armena; archiviata sotto «trasporti primitivi»",
+  "toast": "Al Padiglione Armenia, così avanti per i suoi tempi. Be’, per i vostri.",
+  "carry": "Un attimo: quale tasto la solleva? Niente tasti? Notevole. Molto analogico.",
+  "walk": "Largo alla federazione! Quattro film, un videogioco, prolunghe, permesso!",
+  "standoff": "Da protocollo di viabilità federale, la pratica più antica si fa da parte. Cioè voi."
+ },
+ {
+  "id": "cameroon",
+  "stats": {
+   "spectacle": 3,
+   "theory": 2,
+   "craft": 4,
+   "charm": 5
+  },
+  "school": "Guarigione a piedi nudi per frequenze",
+  "claims": [
+   "Benvenuti. Vi vedo tesi. Sono undici metri di Croce sulla spalla che parlano.",
+   "L’arte non dovrebbe aver bisogno di essere portata. La nostra resta ferma e la gente viene. E respira.",
+   "Voi uscite a cercare la gente. Noi apriamo una porta, e la gente trova se stessa."
+  ],
+  "concede": "La vostra frequenza è più forte del previsto. Un po’ stonata. Ma forte.",
+  "sniff": "Inspirate. Espirate. Avete perso. Inspirate di nuovo. Meglio?",
+  "visit": "Bello. Un po’ di sabbia vulcanica su questo pavimento e vi calmereste tutti.",
+  "thanks": "Grazie per la tote bag. L’abbiamo riempita di erbe medicinali. Apritela dopo ogni passeggiata, e respirate.",
+  "counter": "Il Padiglione Camerun apre dodici sale in due giorni; lo studio armeno sta ancora colando",
+  "toast": "Al Padiglione Armenia: che un giorno possiate posare tutto e sedervi, semplicemente.",
+  "carry": "Si solleva col respiro. Inspirate al campo. Espirate al ponte.",
+  "walk": "Permesso: sabbia vulcanica, piante medicinali e una stuoia intrecciata, tutto a piedi nudi!",
+  "standoff": "Nessuno deve spostarsi. Sediamoci tutti qui e meditiamoci sopra."
+ },
+ {
+  "id": "congo-democratic-republic",
+  "stats": {
+   "spectacle": 4,
+   "theory": 4,
+   "craft": 5,
+   "charm": 4
+  },
+  "school": "Pratica della forgia trasformativa",
+  "visit": "Un laboratorio di fuoco e gesso. Qui tutto si sta trasformando. Ci sentiamo a casa.",
+  "thanks": "Grazie per la tote bag. L’abbiamo portata alla forgia e ritorno. Ha retto benissimo.",
+  "toast": "Ai primi padiglioni, alle mani che fanno, e al fuoco che trasforma."
+ },
+ {
+  "id": "croatia",
+  "stats": {
+   "spectacle": 3,
+   "theory": 3,
+   "craft": 5,
+   "charm": 2
+  },
+  "school": "Scultura della campana muta",
+  "visit": "Quanto lavoro su queste rastrelliere, fatto con cura. Parla senza bisogno di didascalie.",
+  "thanks": "Grazie per la tote bag. La custodiremo con cura, senza una parola, come le nostre campane.",
+  "toast": "Alla bellezza che non ha bisogno di testi a parete, e agli amici che la vedono."
+ },
+ {
+  "id": "cuba",
+  "stats": {
+   "spectacle": 4,
+   "theory": 2,
+   "craft": 5,
+   "charm": 3
+  },
+  "school": "Monumentalismo a cucitura vista",
+  "claims": [
+   "Belle le vostre unità. Così lisce. Neanche una cicatrice. Sospetto.",
+   "Voi colate cose nuove ogni giorno. Noi recuperiamo quelle vecchie e lasciamo parlare le giunture.",
+   "Una cosa portata si ammira. Una cosa riparata ci si crede. Mostrateci una riparazione."
+  ],
+  "concede": "E va bene. Il vostro argomento è pieno di cuciture. A voi sta bene.",
+  "sniff": "Le nostre teste hanno seguito tutto il dibattito. Nessuna ha battuto ciglio. Voi sì.",
+  "visit": "Un’unità rotta in un angolo? Date qua. Ne facciamo una testa.",
+  "thanks": "Grazie per la tote bag. Era perfetta, così l’abbiamo tagliata e ricucita meglio.",
+  "counter": "Teste giganti guardano passare la passeggiata armena; restano impassibili, senza battere ciglio",
+  "toast": "Al Padiglione Armenia, impeccabile come sempre. Aspettiamo la prima crepa.",
+  "carry": "Questa unità è scheggiata. Non carteggiatela. È la parte migliore.",
+  "walk": "Attenti al muletto! Teste giganti in via Garibaldi, e vi fissano tutte!",
+  "standoff": "Le nostre teste non si girano. Non possono. Quindi, logicamente, vi spostate voi."
+ },
+ {
+  "id": "cyprus",
+  "stats": {
+   "spectacle": 2,
+   "theory": 4,
+   "craft": 4,
+   "charm": 4
+  },
+  "school": "Scultura d’archivio tenera",
+  "visit": "Quanto lavoro paziente. Il nostro passerotto starebbe bene qui, tra le mani al lavoro.",
+  "thanks": "Grazie per la tote bag. È bellissima. La terremo nel nostro archivio, con tutto il resto.",
+  "toast": "Alle canzoni che custodiamo, alle cose che facciamo, e agli amici che ascoltano."
+ },
+ {
+  "id": "ecuador",
+  "stats": {
+   "spectacle": 2,
+   "theory": 4,
+   "craft": 3,
+   "charm": 4
+  },
+  "school": "Duetto di geologia fantascientifica",
+  "claims": [
+   "Le vostre unità sono così solide. — Così terrestri. — Lo diciamo con affetto. — Quasi sempre.",
+   "Voi portate l’arte attraverso una città. — Noi un meteorite attraverso una galassia. — Più o meno.",
+   "Una passeggiata copre terreno. — Un’opera copre mondi. — Almeno due, in 70 metri quadri."
+  ],
+  "concede": "Siamo commossi. — Davvero. — Siamo d’accordo tutti e due: più raro di un meteorite.",
+  "sniff": "Bel tentativo. — Piccolo, ma bello. — Come la nostra galleria.",
+  "visit": "Quanto gesso. — C’è polvere di stelle dentro? — Fa niente, è delizioso.",
+  "thanks": "Grazie per la tote bag. — L’abbiamo foderata di scheda madre. — Ora pensa da sola.",
+  "counter": "Piccola galleria di Castello conferma contatto con lo spazio; la passeggiata armena resta locale",
+  "toast": "Ai nostri ospiti. — Alle loro unità. — Che un giorno escano dall’atmosfera.",
+  "carry": "Pesante. — Non pesante da meteorite. — Pesante da Terra. — Piacevolmente normale.",
+  "walk": "Permesso! Una camicia, una scheda madre, un sogno di foresta, su per via Garibaldi!",
+  "standoff": "Noi siamo due voci. — Voi una passeggiata. — La maggioranza dice: spostatevi."
+ },
+ {
+  "id": "el-salvador",
+  "stats": {
+   "spectacle": 3,
+   "theory": 3,
+   "craft": 4,
+   "charm": 3
+  },
+  "school": "Figurazione in cemento, col suo peso",
+  "visit": "Portare, insieme, a mano. Conosciamo questo peso. Grazie per averci mostrato il vostro lavoro.",
+  "thanks": "Grazie per la tote bag. Leggera da portare, data con gentilezza. Ricorderemo il vostro studio.",
+  "toast": "A una prima Biennale, e agli amici che ci hanno fatto sentire accolti."
+ },
+ {
+  "id": "equatorial-guinea",
+  "stats": {
+   "spectacle": 3,
+   "theory": 2,
+   "craft": 2,
+   "charm": 3
+  },
+  "school": "Immersionismo collettivo del sottobosco",
+  "claims": [
+   "Benvenuti nel sottobosco. Vi stringeremmo la mano, ma siamo in ventitré.",
+   "Voi portate l’arte in città. Noi la coltiviamo al chiuso, dove l’inconscio sta più al caldo.",
+   "Una Croce è una dichiarazione. Ventitré voci sono una foresta. Le foreste vincono sempre, prima o poi."
+  ],
+  "concede": "La foresta ne ha discusso. Tutti e ventitré concordano: avete vinto. Alcuni a malincuore.",
+  "sniff": "Ventitré a uno. La democrazia è bellissima, vero?",
+  "visit": "Solo una manciata di artisti? Ma come fate a decidere tutto così in fretta?",
+  "thanks": "Grazie per la tote bag. La divideremo tra ventitré artisti. I turni partono lunedì.",
+  "counter": "Ventitré artisti firmano una dichiarazione congiunta; ci sono voluti solo quattro mesi",
+  "toast": "Al Padiglione Armenia, da tutti e ventitré. A turno. Mettetevi comodi.",
+  "carry": "In ventitré potremmo portarla. Voi lo fate in così pochi?",
+  "walk": "Permesso, passa il sottobosco! Ventitré artisti, una foresta, non calpestate il marmo!",
+  "standoff": "Siamo una foresta. Le foreste non si spostano. Girateci intorno, come il vaporetto."
+ },
+ {
+  "id": "estonia",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 5,
+   "charm": 4
+  },
+  "school": "Durazionalismo a studio aperto",
+  "claims": [
+   "Voi ve ne andate col vostro lavoro ogni settimana. Noi restiamo e finiamo un quadro solo. Prima o poi.",
+   "Voi portate l’arte alla gente. Noi la facciamo veder nascere. Dal mercoledì alla domenica, eh.",
+   "Una passeggiata finisce entro cena. Un quadro non finisce mai. È proprio questo il punto."
+  ],
+  "concede": "E va bene. Vi dipingiamo da qualche parte. Vicino alla linea del tiro libero. Posto d’onore.",
+  "sniff": "Chiuso lunedì e martedì. Tornate mercoledì e perdete di nuovo.",
+  "visit": "Venticinquemila piastrelle ci hanno insegnato una cosa: al vostro pavimento serve uno straccio.",
+  "thanks": "Grazie per la tote bag. L’abbiamo piastrellata. Ora sono venticinquemila e una.",
+  "counter": "Il quadro estone cresce di un altro metro; la passeggiata armena lascia di nuovo la città",
+  "toast": "Al Padiglione Armenia: sempre in movimento. Qualcuno di noi ha un quadro da finire.",
+  "carry": "Attenti, è fresco. Ah, è gesso. Scusate, riflesso professionale.",
+  "walk": "Permesso! Ventidue metri di tela, ancora fresca, di passaggio! Attenti al cielo!",
+  "standoff": "Ci sposteremmo, ma questa tela è lunga ventidue metri. Fate voi i conti."
+ },
+ {
+  "id": "ethiopia",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 4,
+   "charm": 2
+  },
+  "school": "Astrazione contro il testo a parete",
+  "claims": [
+   "Benvenuti. Un caffè? Sedetevi. No, non spiegate la passeggiata. Preferiamo non saperlo.",
+   "Voi spiegate tutto mentre camminate. L’arte non ha bisogno di una guida turistica. Né di un megafono.",
+   "Le didascalie zittiscono l’arte. La vostra passeggiata è una lunga didascalia, in movimento."
+  ],
+  "concede": "…E va bene. Non abbiamo parole. Che, per noi, è un grande complimento.",
+  "sniff": "Non diremo che abbiamo vinto. Non diciamo mai niente. Ma abbiamo vinto.",
+  "visit": "Niente testi a parete qui? Bene. Allora, chi vuole un caffè?",
+  "thanks": "Grazie per la tote bag. Abbiamo tolto la scritta stampata. Ora è molto meglio.",
+  "counter": "Il Padiglione Etiopia oggi non rilascia dichiarazioni; la considera la sua più forte",
+  "toast": "Al Padiglione Armenia. Il brindisi è tutto qui. Certe cose non vanno spiegate.",
+  "carry": "Bello. Pesante. Portiamolo senza dire niente al riguardo, per una volta.",
+  "walk": "Permesso, in silenzio. Tele di quattro metri di passaggio. Niente commenti, grazie.",
+  "standoff": "Non diremo chi si sposta. Restiamo qui, in piedi, con aria significativa."
+ },
+ {
+  "id": "georgia",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 2,
+   "charm": 2
+  },
+  "school": "Mitologia del viaggio cifrato",
+  "claims": [
+   "Ahoy. Graziosa spedizione. Noi abbiamo attraversato mari per l’oro. Voi un ponte per un campo.",
+   "L’arte è un viaggio, e un viaggio ha bisogno di una nave. Al vostro bastano scarpe comode.",
+   "Ogni grande viaggio ha un vello alla fine. Alla fine del vostro cosa c’è? Il pranzo?"
+  ],
+  "concede": "E va bene. Avete trovato il vostro vello. È di gesso, ma con questa luce sembra d’oro.",
+  "sniff": "Decifrato: avete perso. L’abbiamo criptato in tre alfabeti, per delicatezza.",
+  "visit": "Un laboratorio per un viaggio! Dov’è la nave? Ah. Andate a piedi. Che coraggio.",
+  "thanks": "Grazie per la tote bag. Abbiamo cifrato la nostra gratitudine nei tre alfabeti georgiani. Buona fortuna.",
+  "counter": "Diciassette Argonauti decifrano il comunicato armeno; il messaggio: siamo andati a fare una passeggiata",
+  "toast": "Ai nostri amici armeni, esploratori di calli. Un giorno, chissà, una barca.",
+  "carry": "Issa! Carico a bordo! Da che parte, capitano? A sinistra al panificio? Epico.",
+  "walk": "Largo all’Argo! Diciassette artisti, un vello d’oro, zero remi!",
+  "standoff": "Gli Argonauti non tornano mai indietro. È nel mito. Controllate il mito."
+ },
+ {
+  "id": "grenada",
+  "stats": {
+   "spectacle": 2,
+   "theory": 4,
+   "craft": 2,
+   "charm": 3
+  },
+  "school": "Relazionalismo epistolare",
+  "claims": [
+   "Gentili colleghi, grazie della sosta. Abbiamo preparato una risposta alla vostra passeggiata. Dodici pagine.",
+   "Voi portate l’arte alla gente. Noi le scriviamo. Le lettere arrivano; le passeggiate… passano.",
+   "Per Glissant, tutto è relazione. Per Ingold, tutto è corrispondenza. Per noi: gentile riscontro."
+  ],
+  "concede": "Ricevuto, con gratitudine. Ci arrendiamo per iscritto, in triplice copia. In relazione, distinti saluti.",
+  "sniff": "Vi confermeremo la nostra vittoria per iscritto. Si prega di accusare ricevuta.",
+  "visit": "Bello studio. Dov’è la cassetta delle lettere? Come fa la gente a scrivervi?",
+  "thanks": "Spett.le Armenia, grazie per la tote bag. In allegato il nostro biglietto di ringraziamento, nella tote bag.",
+  "counter": "Grenada risponde al comunicato armeno prima di riceverlo. In relazione, distinti saluti",
+  "toast": "Ai nostri ospiti, a cui abbiamo scritto tante volte. Un giorno, una risposta.",
+  "carry": "Prendo io questa estremità? Bene. Vi scriverò un biglietto per confermarlo.",
+  "walk": "Permesso! Passa la corrispondenza! Glissant, Ingold e Doctor Bob, tutti in copia!",
+  "standoff": "Spett.le Armenia, oggetto: questa calle. Chi si sposta? In attesa di vostro riscontro. Cordialità."
+ },
+ {
+  "id": "guatemala",
+  "stats": {
+   "spectacle": 2,
+   "theory": 4,
+   "craft": 4,
+   "charm": 4
+  },
+  "school": "Pratica della memoria al focolare",
+  "claims": [
+   "Buongiorno. Mattinieri, eh. Come le persone che nessuno vede. Loro hanno cominciato prima.",
+   "Voi portate l’opera per le strade. E chi ha portato voi fin qui? Quello è il vero lavoro.",
+   "L’applauso dura un minuto. Le mani dietro l’opera restano per sempre. Guardate le mani."
+  ],
+  "concede": "D’accordo. Vedete l’invisibile. Vi faremo posto accanto al focolare.",
+  "sniff": "La prossima volta, cominciate all’alba. Tutto ciò che conta succede prima che arrivi la folla.",
+  "visit": "Ah, un vero laboratorio. Caldo, operoso, nessuno in posa. Ci sentiamo a casa.",
+  "thanks": "Grazie per la tote bag. Bella grafica. Ma chi l’ha stampata? Vorremmo ringraziare anche loro.",
+  "counter": "Il Padiglione Guatemala ringrazia, uno per uno, chi ha fatto il comunicato armeno",
+  "toast": "Al Padiglione Armenia, e a tutti quelli in cucina stasera. Sono loro i veri padroni di casa.",
+  "carry": "Porto volentieri. Il merito è di chi l’ha colata, non di chi la porta.",
+  "walk": "Permesso, con garbo. Portiamo ciò che nessuno vede. Pesa più di quanto sembri.",
+  "standoff": "Noi ci facciamo sempre da parte. È così che il lavoro invisibile si fa. Prego."
+ },
+ {
+  "id": "guinea",
+  "stats": {
+   "spectacle": 3,
+   "theory": 2,
+   "craft": 4,
+   "charm": 3
+  },
+  "school": "Arazzo ritmico insulare",
+  "claims": [
+   "Benvenuti a terra. Ah, non siete sbarcati. Siete in una strada. Che terraferma.",
+   "Voi portate l’arte alla folla. Noi facciamo prendere la barca alla folla. Selezione naturale.",
+   "L’arte ha ritmo. La vostra passeggiata ha passi. Quasi, ma i tamburini se ne sono accorti."
+  ],
+  "concede": "E va bene, vince il vostro ritmo. Sessantacinque artisti tengono il tempo. A malincuore.",
+  "sniff": "Più fortuna alla prossima traversata. La barca è in ritardo. C’è tempo per riflettere.",
+  "visit": "Niente barca per arrivare? Solo una porta? Comodissimo. Quasi sospetto.",
+  "thanks": "Grazie per la tote bag. Ha tenuto asciutte le nostre carte in traversata. Quasi. L’abbiamo firmata in sessantacinque.",
+  "counter": "La Guinea annuncia sessantacinque artisti; la passeggiata armena annuncia qualche studente",
+  "toast": "Al Padiglione Armenia, così facile da raggiungere. Alcuni di noi hanno dovuto prendere la barca.",
+  "carry": "Sull’isola questa la porteremmo a remi. La vostra barca? Niente barca? Ah.",
+  "walk": "Permesso! Arazzi in vista! Sessantacinque artisti, un’isola, ora a piedi! A ritmo!",
+  "standoff": "Siamo un’isola. Le isole non si spostano. Geografia elementare: girateci intorno."
+ },
+ {
+  "id": "haiti",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 2,
+   "charm": 4
+  },
+  "school": "Pittura del tramonto a gravità quantistica",
+  "claims": [
+   "Benvenuti nel giardino. La vostra passeggiata è bellissima al tramonto. A mezzogiorno, meno.",
+   "Voi muovete l’arte nello spazio. Noi lasciamo che lo spazio si muova nell’arte. Si suda molto meno.",
+   "Ogni punto di vista è relativo. Il nostro è semplicemente relativamente migliore."
+  ],
+  "concede": "Che generosi. In qualche sistema di riferimento avete appena vinto. In questo, a quanto pare.",
+  "sniff": "Relativamente parlando, siete andati bene. In termini assoluti, abbiamo vinto noi.",
+  "visit": "Rastrelliere quadrate, unità quadrate. Avete mai pensato a un esagono? Sei lati, infinite possibilità.",
+  "thanks": "Grazie per la tote bag. L’abbiamo messa al centro dell’esagono. Ha un che di cosmico.",
+  "counter": "Haiti misura il comunicato armeno sullo spaziotempo; lo trova piccolo",
+  "toast": "Al Padiglione Armenia: luminoso come un tramonto e, come ogni tramonto, breve.",
+  "carry": "Interessante. Nello spaziotempo questa unità non pesa niente. Su questo ponte, parecchio.",
+  "walk": "Permesso! Tramonti, una sfera di vetro, tutto lo spaziotempo! Curvate all’angolo!",
+  "standoff": "In un universo curvo nessuno si sposta. Ci giriamo intorno a vicenda."
+ },
+ {
+  "id": "holy-see",
+  "stats": {
+   "spectacle": 4,
+   "theory": 4,
+   "craft": 2,
+   "charm": 5
+  },
+  "school": "Ascolto in cuffia nell’orto",
+  "claims": [
+   "Che piacere vedervi. Scusate, non vi sentiamo. Cuffie. Sta succedendo qualcosa di molto ambient.",
+   "Voi portate l’arte per farla vedere. Noi la facciamo ascoltare tra le zucchine.",
+   "Voi recitate per l’occhio. Noi abbiamo composto per l’orecchio. L’orecchio resta più a lungo."
+  ],
+  "concede": "Detto benissimo. Le zucchine sono d’accordo, e sono difficilissime da impressionare.",
+  "sniff": "Non prendetevela. Eravate contro due dozzine di star e un’aiuola di erbe.",
+  "visit": "Uno studio senza cuffie? Coraggiosi. Si sente tutto. Persino il gesso che fa presa.",
+  "thanks": "Grazie per la tote bag. Ci sta esattamente un paio di cuffie. Su misura.",
+  "counter": "La Santa Sede risponde al comunicato armeno con sette minuti di silenzio ambient",
+  "toast": "Ai nostri ospiti. Diremmo di più, ma l’orto ci ha chiesto di abbassare la voce.",
+  "carry": "Si solleva al tre. Piano. Uno, due… troppo forte. Il basilico ha sentito.",
+  "walk": "Camminiamo lenti nell’orto… pardon, nella calle. Cuffie in testa, tutti. Sst.",
+  "standoff": "Scusate, non vi sentiamo. Cuffie. Restiamo qui ad ascoltare finché non passate."
+ },
+ {
+  "id": "iceland",
+  "stats": {
+   "spectacle": 4,
+   "theory": 2,
+   "craft": 3,
+   "charm": 5
+  },
+  "school": "Misticismo blu dei numeri fortunati",
+  "claims": [
+   "Benvenuti! Camminate di martedì? Audaci. Il martedì ha numeri pessimi.",
+   "Voi portate l’arte dove vi pare. Noi lasciamo decidere al caso. Pescate una carta: tornate a casa.",
+   "Ogni grande opera parte dalla prima roccia. Voi siete partiti dal gesso. Quasi."
+  ],
+  "concede": "Che fortuna! I dadi dicono che avete vinto. Coi dadi non si discute.",
+  "sniff": "Sfortuna! Non è colpa vostra, sono i numeri. Oggi non era la vostra data.",
+  "visit": "Quanti colori! Avete mai pensato al blu? Solo blu? Dappertutto?",
+  "thanks": "Grazie per la tote bag. Ora è nel nostro Museo della Nuova Fortuna. I visitatori la pescano come portafortuna.",
+  "counter": "Creature Zero trova la roccia originale; il Padiglione Armenia ne sta ancora colando di nuove",
+  "toast": "Al Padiglione Armenia! Un numero fortunato di unità. Le abbiamo contate. Non diciamo quale.",
+  "carry": "Sette passi, poi girate. Otto porta sfortuna. Nove va bene. Fidatevi.",
+  "walk": "Largo a Creature Zero! In cerca della prima roccia! Qualcuno ha visto una roccia?",
+  "standoff": "Tiriamo a sorte. Ah, vi è uscito «fatevi da parte». Peccato. L’universo ha parlato."
+ },
+ {
+  "id": "indonesia",
+  "stats": {
+   "spectacle": 3,
+   "theory": 5,
+   "craft": 5,
+   "charm": 2
+  },
+  "school": "Archivismo della scoperta rovesciata",
+  "claims": [
+   "Salve, gente del posto. La nostra flotta ha scoperto Venezia nel 1486. Abbiamo annotato la vostra passeggiata come usanza locale.",
+   "Voi portate un oggetto per la città. Noi lo stampiamo cento volte. Le tirature viaggiano più leggere.",
+   "La storia è di chi la scrive. In oro a sbalzo. Rilegata in pelle. Voi avete solo camminato."
+  ],
+  "concede": "D’accordo. Vi aggiungiamo al rapporto del 1486. Una nota a piè di pagina, in oro, piccolissima.",
+  "sniff": "Registrato in archivio: i visitatori hanno discusso, perso, e ricevuto un timbro.",
+  "visit": "Gesso? Delizioso. Il nostro archivista lo registrerà come rito locale della colata.",
+  "thanks": "Grazie per la tote bag. Protocollata, timbrata, impressa in oro e dichiarata alla dogana.",
+  "counter": "Il rapporto della flotta del 1486 parlava già della passeggiata armena; vedi pagina 212",
+  "toast": "Ai nostri ospiti, i graziosi abitanti di Castello, come direbbe il nostro archivista.",
+  "carry": "Un attimo, prima ne tiro una stampa. Per l’archivio.",
+  "walk": "Permesso! Un libro con fregi d’oro, quarantadue per cinquantaquattro, di passaggio! Attenti al monsone!",
+  "standoff": "Secondo le regole portuali del 1486, cede il passo chi arriva dopo. Noi siamo arrivati prima."
+ },
+ {
+  "id": "kazakhstan",
+  "stats": {
+   "spectacle": 2,
+   "theory": 4,
+   "craft": 4,
+   "charm": 3
+  },
+  "school": "Pastoralismo a bassa frequenza",
+  "claims": [
+   "Benvenuti. Da noi un dibattito è un duello di poesia. Improvvisate pure. Noi l’abbiamo già fatto.",
+   "Voi portate l’arte in città. Noi abbiamo portato la steppa al chiuso e abbiamo aspettato. L’erba non cammina.",
+   "Ascoltate. Sentite? Zoccoli lontani. La grande arte arriva così: da molto lontano, e piano."
+  ],
+  "concede": "Ci avete battuti a duello. Nella steppa faremmo un inchino. Qui abbassiamo gli zoccoli.",
+  "sniff": "Vince di nuovo il silenzio. Succede quasi sempre, se si aspetta abbastanza.",
+  "visit": "Una stanza bianca. Ottimo inizio. I cavalli dove li mettiamo?",
+  "thanks": "Grazie per la tote bag. L’abbiamo foderata di lana di cammello. Ora va molto meglio.",
+  "counter": "Il Padiglione Kazakhstan annuncia una giornata ancora più quieta: notatelo meno, per favore",
+  "toast": "Al Padiglione Armenia: vivace, coraggioso, sempre in movimento. Il prossimo brindisi quando vi sarete seduti.",
+  "carry": "Pesante. Non si potrebbe caricarlo su un cavallo? Anche di feltro?",
+  "walk": "Largo! Passano i cavalli di feltro! Attenti all’erba, è d’importazione!",
+  "standoff": "Nella steppa la mandria ha la precedenza. La mandria siamo noi."
+ },
+ {
+  "id": "kosovo",
+  "stats": {
+   "spectacle": 3,
+   "theory": 3,
+   "craft": 4,
+   "charm": 3
+  },
+  "school": "Pittura processionale",
+  "visit": "Scaffali di colore e studenti che colano il gesso. Grazie per averci lasciato guardarvi lavorare.",
+  "thanks": "Grazie per la tote bag. È venuta con noi in chiesa e ha aspettato con molta pazienza.",
+  "toast": "A tutti quelli che hanno aspettato questa sera, e agli amici che hanno reso l’attesa preziosa."
+ },
+ {
+  "id": "kyrgyz-republic",
+  "stats": {
+   "spectacle": 3,
+   "theory": 3,
+   "craft": 3,
+   "charm": 3
+  },
+  "school": "Idroromanticismo in terra cruda",
+  "claims": [
+   "Benvenuti. Prima di cominciare, posso recitare il nostro riferimento? Mezzo milione di versi. Mettetevi comodi.",
+   "Voi colate i vostri elementi duri e permanenti. La nostra argilla è cruda. Un bel temporale e torna paesaggio.",
+   "Un dono conta solo se pesa darlo. Proprio voi dovreste saperlo."
+  ],
+  "concede": "Va bene. La vostra passeggiata è un dono. Pesante, bagnato e un po’ scomodo, come i migliori.",
+  "sniff": "Un bicchiere ve lo versiamo comunque. Perdere mette sete.",
+  "visit": "L’argilla cruda qui starebbe benissimo. Niente aria condizionata, tanta umidità.",
+  "thanks": "Grazie per la tote bag. L’abbiamo riempita d’acqua di ghiacciaio. Ora è sul pavimento della chiesa.",
+  "counter": "Il Padiglione Kyrgyzstan arriva al verso 41.000 del suo riferimento: i visitatori restino seduti",
+  "toast": "Acqua, non vino, dalle nostre montagne. Al Padiglione Armenia: che il vostro gesso non abbia mai sete.",
+  "carry": "Più leggero di un centauro, più pesante dell’acqua. Avete trovato la via di mezzo.",
+  "walk": "Largo al centauro! È in terra cruda, niente movimenti bruschi!",
+  "standoff": "La nostra acqua, il vostro gesso. Se ci scontriamo qui, facciamo presa tutti e due. Spostatevi."
+ },
+ {
+  "id": "lithuania",
+  "stats": {
+   "spectacle": 2,
+   "theory": 4,
+   "craft": 2,
+   "charm": 3
+  },
+  "school": "Animismo matriarcale in fotocopia",
+  "claims": [
+   "Piacere di conoscervi. Risponderemo a tre voci insieme. Forse vorrete sceglierne una.",
+   "Voi portate la Croce dritta e ferma. Noi preferiamo tremare. Un oggetto sacro non dovrebbe mai sentirsi troppo sicuro.",
+   "L’anarchia ora si scrive in minuscolo. Urlare è roba da padiglioni con le maiuscole."
+  ],
+  "concede": "La sala è ammutolita. Nella nostra pratica il silenzio è la quarta voce. L’avete trovata.",
+  "sniff": "Abbiamo canticchiato un accordo di vittoria. In minore, naturalmente.",
+  "visit": "Dee di gesso! Ah, sono elementi. Comunque. Possiamo fotocopiarne una?",
+  "thanks": "Grazie per la tote bag. L’abbiamo fotocopiata due volte per il nostro altare. L’originale è al sicuro, da qualche parte.",
+  "counter": "il padiglione lituania risponde in minuscolo. è sempre anarchia.",
+  "toast": "Ai nostri ospiti, che camminano così saldi. Tremeremo noi al posto vostro. Salute, a tre voci.",
+  "carry": "Tremiamo. Tranquilli, è la coreografia, non il peso. Soprattutto il peso.",
+  "walk": "Permesso! Passano dee tremanti, con quaranta minuti di ritardo!",
+  "standoff": "Potremmo spostarci, ma ci vorrebbero quaranta minuti e tre voci."
+ },
+ {
+  "id": "moldova",
+  "stats": {
+   "spectacle": 4,
+   "theory": 3,
+   "craft": 3,
+   "charm": 4
+  },
+  "school": "Tessitura popolare a rotori",
+  "claims": [
+   "Benvenuti, amici del pianterreno. Saremo brevi. Dopo venti minuti i tappeti si agitano.",
+   "Voi portate l’arte sulle spalle. I nostri tappeti sono stati tessuti per farsi portare dall’aria.",
+   "Mille notti di racconti, e il più bello è un tappeto che si rifiuta di toccare terra."
+  ],
+  "concede": "Va bene. Siete rimasti con i piedi per terra e avete vinto. I tappeti vi sorvolano con rispetto.",
+  "sniff": "Non abbiamo altro da aggiungere. Lo diciamo dall’alto, dove si sta meglio.",
+  "visit": "Un pavimento! Con delle cose sopra! Che… tradizionale.",
+  "thanks": "Grazie per la tote bag. Abbiamo provato a farla volare. Preferisce farsi portare, come la vostra Croce.",
+  "counter": "I tappeti moldavi volano sopra la notizia del giorno. Letteralmente.",
+  "toast": "Al Padiglione Armenia, la cui arte è portata con amore. La nostra galleggia. Questione di gravità.",
+  "carry": "Pesante! Ecco perché nelle vecchie storie tutti volevano un tappeto volante.",
+  "walk": "Occhio alla testa! Tappeti di dote a bassa quota, passiamo dalla calle!",
+  "standoff": "Vi passiamo sopra. Niente di personale. I tappeti adesso fanno così."
+ },
+ {
+  "id": "mongolia",
+  "stats": {
+   "spectacle": 2,
+   "theory": 4,
+   "craft": 4,
+   "charm": 3
+  },
+  "school": "Groviglismo carovaniero",
+  "claims": [
+   "Benvenuti. Prima il tè, poi settecento anni di vie commerciali, poi la vostra domanda. Zucchero?",
+   "La vostra passeggiata passa cinque ponti. La nostra ha passato l’Eurasia. Anche la distanza è materia.",
+   "Abbiamo scritto la vostra passeggiata in binario. Quasi tutti uno. Molto dritta. Provate uno zero, ogni tanto."
+  ],
+  "concede": "Va bene. Le nostre connettività ora incrociano le vostre. È un groviglio. Siete in catalogo.",
+  "sniff": "Aggrovigliati e sconfitti. Prima o poi capita a tutti. Prendete un tè.",
+  "visit": "Gesso dappertutto e neanche un pezzo di feltro. Ma dove vi sedete?",
+  "thanks": "Grazie per la tote bag. Bel cotone. L’abbiamo infeltrita. Non la riconoscerete, ed è più calda.",
+  "counter": "Il Padiglione Mongolia aggiunge altri due punti: Entanglements: Connectivities: Across Borders",
+  "toast": "Agli amici dell’Arsenale: che le vostre strade siano lunghe e le vostre scarpe di feltro.",
+  "carry": "Un attimo, prima lo avvolgiamo nel feltro. Ecco. Molto meglio da portare.",
+  "walk": "Largo! Feltro e lapislazzuli in marcia! La vecchia via carovaniera, versione breve!",
+  "standoff": "Due carovane, una calle. La tradizione vuole uno scambio. Una tote bag per un po’ di feltro?"
+ },
+ {
+  "id": "montenegro",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 3,
+   "charm": 2
+  },
+  "school": "Serialismo domestico sotto vetro",
+  "claims": [
+   "Benvenuti. Attenti al pavimento di vetro. Tutti guardano la nostra opera dall’alto in basso. L’abbiamo voluto noi.",
+   "Voi portate l’opera in città. Noi abbiamo costruito una città da un solo appartamento e l’abbiamo messa sotto vetro.",
+   "«Out of the Blue, I’m Swept Away»: travolti all’improvviso. È il nostro titolo, e anche il modo in cui vorremmo uscire da qui."
+  ],
+  "concede": "Siamo stati travolti di nuovo. È nel titolo, quindi conta comunque come vittoria.",
+  "sniff": "Bel tentativo. Lo terremo sotto vetro, con gli altri piccoli tentativi identici.",
+  "visit": "Quante stanze in una tesa sola! Posso portarmi a casa una pianta?",
+  "thanks": "Grazie per la tote bag. È identica alla tote bag di tutti gli altri. La esporremo sotto vetro.",
+  "counter": "Il Montenegro diffonde un comunicato identico, sotto vetro, con rumore rosa",
+  "toast": "Al Padiglione Armenia, che all’improvviso ci travolge tutti. Per lo più in canale.",
+  "carry": "Più pesante di una mano che fluttua. Quelle si gestiscono molto meglio.",
+  "walk": "Attenzione! Passano minuscoli appartamenti identici! Tutti con la stessa pianta!",
+  "standoff": "I nostri appartamenti sono identici. I vostri tutti diversi. Si sposta il più interessante."
+ },
+ {
+  "id": "nauru",
+  "stats": {
+   "spectacle": 2,
+   "theory": 4,
+   "craft": 2,
+   "charm": 3
+  },
+  "school": "Futurismo collettivo ad acronimo",
+  "claims": [
+   "Benvenuti. Dateci un attimo per consultarci. Siamo dieci artisti e tre curatori.",
+   "Voi portate una Croce in tante mani. Noi appendiamo una mostra tra dieci artisti. Stessa fisica.",
+   "AIM sta per qualcosa. Ve lo spieghiamo dopo il dibattito. È nel catalogo, secondo volume."
+  ],
+  "concede": "D’accordo, all’unanimità. Con dieci artisti non succede mai. Prendetelo per il complimento che è.",
+  "sniff": "I nostri tre curatori hanno esaminato la vostra risposta. Il verdetto occupa un catalogo in due volumi.",
+  "visit": "Solo due artisti in tutta la tesa? E le riunioni dove le fate?",
+  "thanks": "Grazie per la tote bag. Una tote, dieci artisti, tre curatori. Stiamo organizzando i turni.",
+  "counter": "Il Padiglione Nauru diffonde una dichiarazione congiunta, firmata da tutti, in due volumi",
+  "toast": "Al Padiglione Armenia, da parte di tutti noi. Proprio tutti. Ci vuole un po’.",
+  "carry": "Dieci artisti su un elemento? Facile. Tre curatori per decidere da che parte si tiene.",
+  "walk": "Largo! Dieci artisti, tre curatori, una vela! Qualcuno tenga l’acronimo?",
+  "standoff": "Per spostarci serve una votazione. Dieci artisti, tre curatori. Mettetevi comodi."
+ },
+ {
+  "id": "new-zealand",
+  "stats": {
+   "spectacle": 3,
+   "theory": 3,
+   "craft": 4,
+   "charm": 4
+  },
+  "school": "Ritrattistica ornitologica monumentale",
+  "claims": [
+   "Benvenuti. Abbassate la voce, per favore. Diciassette uccelli ascoltano, e ne hanno sentite di migliori.",
+   "Voi portate l’opera all’altezza delle spalle. Noi la appendiamo dove bisogna alzare lo sguardo. Il rispetto è un’altezza.",
+   "Un ritratto chiede di stare fermi. Tutta la vostra pratica si rifiuta. Lo troviamo coraggioso. E sfiancante."
+  ],
+  "concede": "Il kākāpō ha sbattuto le palpebre. Per un ritratto, è una standing ovation.",
+  "sniff": "Mantenete la posa. Avete perso splendidamente. Vi incorniceremmo.",
+  "visit": "Gesso, polvere e neanche una cornice. Gli elementi non sognano mai di stare appesi in pace?",
+  "thanks": "Grazie per la tote bag. Ora è incorniciata e appesa così in alto che dovrete alzare lo sguardo.",
+  "counter": "Diciassette uccelli non commentano la passeggiata armena, e sono magnifici mentre lo fanno",
+  "toast": "Ai nostri ospiti, il colore più squillante di Venezia. I nostri uccelli approvano, in silenzio, dall’alto.",
+  "carry": "Pesante. I nostri uccelli stanno appesi, maestosi, e basta. Avevamo dimenticato cos’è la fatica.",
+  "walk": "Piano, per favore! Passano grandi ritratti! Non spaventate il gufo!",
+  "standoff": "Un ritratto non si sposta mai. Aspetta che gli giriate intorno."
+ },
+ {
+  "id": "north-macedonia",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 2,
+   "charm": 2
+  },
+  "school": "Monumentalismo provvisorio in lamina d’oro",
+  "claims": [
+   "Benvenuti. Siete arrivati fino a San Pietro di Castello. Questo sì che è impegno. O una svolta sbagliata.",
+   "Voi sollevate il monumento e lo portate. Noi lo avvolgiamo e lo lasciamo brillare. Entrambi fragili. Il nostro fruscia.",
+   "Un monumento vuole durare per sempre. Il nostro luccica e cambia a ogni spiffero. La permanenza è così secolo scorso."
+  ],
+  "concede": "Ci rifletteremo. Letteralmente. La lamina mostra la vostra tesi da ogni angolazione.",
+  "sniff": "Questa la ripieghiamo con cura. Lato oro in su.",
+  "visit": "Tanto gesso, così poco luccichio. Possiamo avvolgere qualcosa? Anche solo un elemento?",
+  "thanks": "Grazie per la tote bag. L’abbiamo foderata di lamina dorata. Ora fruscia, ma luccica.",
+  "counter": "La Macedonia del Nord diffonde un comunicato in lamina d’oro, che riflette sul vostro",
+  "toast": "Ai nostri ospiti: radiosi senza alcuna lamina. Immaginate con un po’ di lamina.",
+  "carry": "Attenzione. Tutto quello che portiamo, di solito prima lo avvolgiamo. Anche solo un angolo?",
+  "walk": "Occhio al fruscio! Passa la lamina d’oro! Tranquilli, è quasi tutto riflesso!",
+  "standoff": "Ci spostiamo. Piano. La lamina in una calle stretta è già un’opera sonora."
+ },
+ {
+  "id": "pakistan",
+  "stats": {
+   "spectacle": 3,
+   "theory": 3,
+   "craft": 5,
+   "charm": 4
+  },
+  "school": "Autorialità collettiva filata a mano",
+  "claims": [
+   "Benvenuti. Prima di rispondere, devo ringraziare tutti quelli che hanno reso possibile questo dibattito. Tutti.",
+   "Voi portate l’opera per la città. Noi tessiamo la città nell’opera. Cinque fiumi, un telaio.",
+   "Anche un filo è una passeggiata. Il nostro va sopra, sotto e torna indietro. Il vostro va solo avanti."
+  ],
+  "concede": "Intesseremo la vostra risposta. Con tanto di crediti. Angolo in basso, corpo piccolo.",
+  "sniff": "Bel tentativo. Ogni filo conta. Alcuni finiscono sul rovescio.",
+  "visit": "Gesso, polvere, studenti al lavoro. A chi va il merito di tutto questo? Ditemi che va a tutti.",
+  "thanks": "Grazie per la tote bag. Tessuta a macchina, abbiamo notato. Va bene. Non tutti sanno filare a mano.",
+  "counter": "Il Padiglione Pakistan dà credito a tutti, anche a voi. Soprattutto a chi ha portato qualcosa",
+  "toast": "Al Padiglione Armenia, e a ogni mano che lo porta. Anche alle mani che si lamentano.",
+  "carry": "Da noi, portare questo vi varrebbe il nome sul muro.",
+  "walk": "Largo! Passano cinque fiumi di cotone! Attenti alle frange!",
+  "standoff": "Nella tessitura un filo passa sopra e uno sotto. Voi quale siete?"
+ },
+ {
+  "id": "panama",
+  "stats": {
+   "spectacle": 4,
+   "theory": 3,
+   "craft": 4,
+   "charm": 4
+  },
+  "school": "Massimalismo indaco orizzontale",
+  "claims": [
+   "Ciao, vicini. Ci alzeremmo per salutarvi, ma stare in piedi non è proprio il nostro medium.",
+   "Voi portate fuori l’opera ogni mattina. La nostra resta. È appesa. Questo è impegno, vicini.",
+   "L’arte dovrebbe reggere voi, non il contrario. Ogni amaca lo sa."
+  ],
+  "concede": "Va bene, avete vinto. Lo accettiamo sdraiati, ma avete vinto.",
+  "sniff": "Non prendetevela. Venite qui accanto e sdraiatevi. Aiuta.",
+  "visit": "Ah, ecco com’è la Tesa 41 in verticale.",
+  "thanks": "Grazie per la tote bag, vicini. La usiamo come cuscino. È un po’ piatta.",
+  "counter": "La Tesa 42 conferma di essere ancora sdraiata. Nessun altro commento",
+  "toast": "Ai nostri vicini della Tesa 41: che un giorno possiate sedervi. Anche una volta sola.",
+  "carry": "Possiamo portarlo da sdraiati? Stiamo provando una cosa. Va bene, in piedi. Va bene.",
+  "walk": "Passa l’amaca! Sette metri! O venti! Qualcuno prenda l’altro capo!",
+  "standoff": "Vicini che si incontrano in una calle: si sposta chi abita alla Tesa 41. Regole di casa."
+ },
+ {
+  "id": "portugal",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 4,
+   "charm": 3
+  },
+  "school": "Romanticismo sismico da pesce gatto",
+  "claims": [
+   "Benvenuti. Il pesce gatto sapeva del vostro arrivo da ieri. Abbiamo preparato degli appunti.",
+   "Voi spostate l’opera incontro al mondo. Noi stiamo fermi ed è il mondo a muoverci. Si cammina molto meno.",
+   "L’arte dovrebbe sentire che cosa sta per arrivare. La vostra si porta il passato sulle spalle. Pesa, vero?"
+  ],
+  "concede": "È appena suonato il richiamo verde. Lo fa solo per le scosse vere. Complimenti.",
+  "sniff": "Il pesce gatto l’aveva previsto. A dire il vero, anche noi.",
+  "visit": "Polvere di gesso ovunque. Le Réplicas la odierebbero. Le loro vibrisse non si riprenderebbero più.",
+  "thanks": "Grazie per la tote bag. Le Réplicas hanno sussultato quando l’abbiamo aperta. Sussultano per tutto.",
+  "counter": "Le Réplicas portoghesi rilevano il comunicato armeno: letture inconcludenti",
+  "toast": "Al Padiglione Armenia! Che le vostre passeggiate scuotano la città, con dolcezza, intorno a magnitudo due.",
+  "carry": "Fermi. Fermi. Da qualche parte a Lima, una Réplica l’ha appena sentito.",
+  "walk": "Liberate la calle! Sentinelle in movimento! Se sussultano, sta arrivando qualcosa!",
+  "standoff": "Nessuno si muova. Deciderà il pesce gatto chi si sposta. Lo sa sempre prima."
+ },
+ {
+  "id": "san-marino",
+  "stats": {
+   "spectacle": 3,
+   "theory": 3,
+   "craft": 3,
+   "charm": 3
+  },
+  "school": "Astrazione udibile",
+  "claims": [
+   "Benvenuti. I vostri elementi sono deliziosi. Quello giallo è un po’ calante.",
+   "Voi portate il colore per le strade perché la gente lo veda. Noi lo appendiamo fermo e la gente lo sente.",
+   "La pittura fa più rumore del gesso. Chiedete a chiunque abbia la sinestesia. O chiedete all’arancione."
+  ],
+  "concede": "Risposta di puro oltremare. Non abbiamo nulla da aggiungere, in nessun colore.",
+  "sniff": "Grazie. Era un grigio delizioso. Molto riposante. Molto silenzioso.",
+  "visit": "Quanto gesso bianco! È come un respiro trattenuto. Quando parte la musica?",
+  "thanks": "Grazie per la tote bag. È color panna, quindi molto silenziosa. L’abbiamo appesa vicino all’arancione per bilanciare.",
+  "counter": "San Marino dipinge la sua risposta in blu elettrico; i vicini si lamentano del volume",
+  "toast": "Ai nostri ospiti, i colori più forti di Venezia. Al prossimo bis, a volume più basso.",
+  "carry": "Interessante. Portato a spalla, il cremisi suona più grave. Come un violoncello che scende le scale.",
+  "walk": "Tappi per le orecchie, tutti! Passa l’arancione!",
+  "standoff": "Due tavolozze rumorose, una calle stretta. Chi stona per primo si sposta."
+ },
+ {
+  "id": "senegal",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 4,
+   "charm": 3
+  },
+  "school": "Ottonistica orbitale con asterisco",
+  "claims": [
+   "Benvenuti. Abbiamo calcolato il vostro arrivo al secondo. Eravate in ritardo. In termini astronomici, va benissimo.",
+   "Voi trascinate una forma pesante per la città. Noi appendiamo sottili linee d’ottone e lasciamo camminare la luce.",
+   "Ogni grande opera ha bisogno di un asterisco. Alla vostra manca. Possiamo prestarvi il nostro."
+  ],
+  "concede": "Ricalcolato. Avevate ragione voi. Gli specchi concordano, da ogni angolazione.",
+  "sniff": "Tentativo elegante. Da qualche parte negli specchi, una versione di voi ha vinto.",
+  "visit": "Niente specchi? Avete un solo esemplare di ogni elemento? Come fate?",
+  "thanks": "Grazie per la tote bag. L’abbiamo appesa tra le nostre linee d’ottone. Ora è lei l’asterisco.",
+  "counter": "Il Senegal risponde* (*dettagli in nota, a qualche anno luce di distanza...)",
+  "toast": "Al Padiglione Armenia: luminoso, costante, quasi d’oro. Quasi.",
+  "carry": "Pesante. In termini gravitazionali, dovreste orbitarci intorno, non sollevarlo.",
+  "walk": "Attenti alle linee! Ottone sottile in arrivo a circa la velocità della luce!",
+  "standoff": "Due corpi, un’orbita stretta. La fisica dice che cede il più leggero. Cioè voi."
+ },
+ {
+  "id": "seychelles",
+  "stats": {
+   "spectacle": 2,
+   "theory": 2,
+   "craft": 4,
+   "charm": 3
+  },
+  "school": "Intaglio a ritmo d’isola",
+  "claims": [
+   "Benvenuti. Con calma. Su un’isola un dibattito può durare finché non cambia la marea.",
+   "I vostri elementi escono da uno stampo. Un intaglio esce da un albero, un colpo lento alla volta.",
+   "Voi andate verso la città. Noi stiamo fermi, ed è la città a venire sull’isola."
+  ],
+  "concede": "Va bene. Vi siete scavati un sentiero per Venezia. Più grezzo di come lo faremmo noi, ma è un sentiero.",
+  "sniff": "Nessuna fretta di darci ragione. Ci penserà la marea.",
+  "visit": "Stampi per tutto? Quanti esemplari identici. La nostra vecchia classe di biologia sarebbe entusiasta.",
+  "thanks": "Grazie per la tote bag. L’abbiamo portata a Palazzo Mora. È la cosa più calma là dentro.",
+  "counter": "Le Seychelles rispondono, senza fretta, forse la settimana prossima",
+  "toast": "Ai nostri ospiti, che non stanno mai fermi. Che un giorno possiate visitare un’isola, e restarci.",
+  "carry": "Più pesante di un legno di mare. Più leggero di un albero. Ottima scelta.",
+  "walk": "Nessuna fretta, gente! Ritmo d’isola! Al campo ci arriviamo quando ci arriviamo!",
+  "standoff": "Le isole non si spostano. Ci girate intorno. Lo fanno tutti."
+ },
+ {
+  "id": "sierra-leone",
+  "stats": {
+   "spectacle": 2,
+   "theory": 3,
+   "craft": 3,
+   "charm": 5
+  },
+  "school": "Ospitalità non gerarchica",
+  "claims": [
+   "Benvenuti, benvenuti. Sedetevi dove volete. Nel nostro padiglione nessun posto vale più di un altro.",
+   "Voi portate l’opera alla gente. Noi invitiamo la gente all’opera, e resta. Chiedetelo a loro.",
+   "Un buon padrone di casa prima ascolta. Vi abbiamo ascoltati. Ora può cominciare la lezione."
+  ],
+  "concede": "Bella risposta. Dieci e lode. Non ditelo agli altri studenti.",
+  "sniff": "Grazie della visita. Da padroni di casa non diciamo mai di aver vinto. E abbiamo vinto.",
+  "visit": "Studenti che colano il gesso! Anche noi stiamo in una scuola. Ci scambiamo l’orario?",
+  "thanks": "Grazie per la tote bag. L’abbiamo presentata a tutti. Ormai fa parte della mostra.",
+  "counter": "Il Padiglione Sierra Leone ospita il comunicato armeno e gli offre un tè e una sedia",
+  "toast": "Come vostri padroni di casa stasera… scusate, come vostri ospiti. Vecchia abitudine. Al Padiglione Armenia!",
+  "carry": "Felici di aiutare. Ma la prossima volta è la Croce che viene da noi e si siede.",
+  "walk": "Permesso! Liceo artistico in gita! Restate tutti con il gruppo!",
+  "standoff": "Qui i padroni di casa siamo noi. E i padroni di casa si spostano sempre. Prego, dopo di voi."
+ },
+ {
+  "id": "somalia",
+  "stats": {
+   "spectacle": 3,
+   "theory": 4,
+   "craft": 4,
+   "charm": 4
+  },
+  "school": "Poesia in terzine",
+  "visit": "Tre cose abbiamo notato: il colore, la polvere, la cura. Grazie.",
+  "thanks": "Grazie per la tote bag. Ha salito con noi tutti e tre i piani, e ha preferito l’ultimo.",
+  "toast": "Alla buona compagnia, alle buone poesie e ai buoni amici, sempre a tre a tre."
+ },
+ {
+  "id": "syria",
+  "stats": {
+   "spectacle": 5,
+   "theory": 3,
+   "craft": 4,
+   "charm": 3
+  },
+  "school": "Ricostruzione monumentale",
+  "visit": "Uno studio pieno di colore e di lavoro. Ci ricorda quanta fatica ci vuole per costruire.",
+  "thanks": "Grazie per la tote bag. Sta accanto alla porta della torre, e i visitatori continuano a chiederci dove trovarne una.",
+  "toast": "Alle mani che costruiscono, e agli amici che vengono a vedere."
+ },
+ {
+  "id": "tanzania",
+  "stats": {
+   "spectacle": 3,
+   "theory": 3,
+   "craft": 3,
+   "charm": 4
+  },
+  "school": "Scenotecnica dell’ascolto laterale",
+  "claims": [
+   "Benvenuti. Prima di cominciare: come vi sentite? Davvero. Abbiamo tempo. Abbiamo un palco.",
+   "La vostra passeggiata è Gesto. Il nostro padiglione ha anche Corpo, Archivio e Mente. Vi mancano tre stanze.",
+   "L’arte dovrebbe ascoltare a sua volta. La vostra Croce ascolta da tutto il giorno. Chiedetele cosa ha sentito."
+  ],
+  "concede": "Bellissimo. Vi archiviamo sotto Mente. È il nostro scaffale più alto.",
+  "sniff": "Vi abbiamo sentiti. Davvero. Poi vi abbiamo archiviati sotto Gesto.",
+  "visit": "Niente palco? Niente sipari? E il gesso dove va a sentirsi visto?",
+  "thanks": "Grazie per la tote bag. L’abbiamo appesa come fondale. Le servirebbe più colore.",
+  "counter": "La Tanzania risponde lateralmente: si consiglia di inclinare la testa di novanta gradi",
+  "toast": "Ai nostri ospiti! E come vi sentite, tutti? No, sul serio. Aspettiamo. Salute.",
+  "carry": "Portare è Corpo. Lamentarsi è Archivio. Facciamo entrambe le cose. Molto completo.",
+  "walk": "Largo! Corpo, Gesto, Archivio e Mente, tutti in una calle!",
+  "standoff": "Prima che qualcuno si sposti, facciamo un giro di condivisione. Come state, tutti?"
+ },
+ {
+  "id": "uganda",
+  "stats": {
+   "spectacle": 2,
+   "theory": 2,
+   "craft": 3,
+   "charm": 4
+  },
+  "school": "Ritrattistica civica caffeinata",
+  "claims": [
+   "Benvenuti! Caffè? Robusta o Arabica? Si discute dopo il caffè. È l’ordine civile delle cose.",
+   "Voi percorrete una città tutto il giorno. Noi ne abbiamo portata qui una intera, in maiuscolo, perché la notaste.",
+   "Un padiglione dovrebbe tenervi svegli. Il vostro è delizioso, ma in campo qualcuno ha sbadigliato."
+  ],
+  "concede": "Va bene. Avete vinto. Ci serve un altro caffè per digerirla.",
+  "sniff": "Bel tentativo. Il caffè lo offriamo noi. Caldo e forte, come la nostra tesi.",
+  "visit": "Polvere di gesso e niente macchinetta del caffè? Come fa a svegliarsi qualcuno in questa tesa?",
+  "thanks": "Grazie per la tote bag. Perfetta per un sacchetto di chicchi. L’abbiamo riempita.",
+  "counter": "KAMPALA RISPONDE. IN MAIUSCOLO. CON CAFFÈ.",
+  "toast": "Ai nostri ospiti, che camminano tutto il giorno senza caffè. Rispetto, e un po’ d’ansia.",
+  "carry": "Pesante. Meno male che prima di venire abbiamo preso un doppio.",
+  "walk": "Largo! Passa una città intera! Tutta in maiuscolo! Il caffè è in fondo!",
+  "standoff": "Passa per primo chi stamattina ha preso il caffè più forte. Cioè noi. Sempre."
+ },
+ {
+  "id": "ukraine",
+  "stats": {
+   "spectacle": 5,
+   "theory": 3,
+   "craft": 3,
+   "charm": 4
+  },
+  "school": "Scultura sospesa",
+  "visit": "Tanto lavoro accurato in una stanza sola. Si vede che qui tutto è fatto a mano.",
+  "thanks": "Grazie per la tote bag. È appesa accanto alle cinghie arancioni del Cervo, un colore vivace in più.",
+  "toast": "Agli amici che portano la loro arte a piedi per la città, e a chiunque si fermi a guardare."
+ },
+ {
+  "id": "viet-nam",
+  "stats": {
+   "spectacle": 3,
+   "theory": 2,
+   "craft": 5,
+   "charm": 3
+  },
+  "school": "Laccatismo a presa lenta",
+  "claims": [
+   "Benvenuti. Scusate l’odore, l’ultima mano si sta asciugando. Per favore, non appoggiatevi a niente.",
+   "Voi colate un elemento in un pomeriggio. La lacca insegna la pazienza: strato, attesa, carteggiatura, da capo. Per mesi.",
+   "La vostra superficie è gesso. La nostra è guscio d’uovo, foglia d’oro e madreperla. Si crepano entrambe. La nostra apposta."
+  ],
+  "concede": "Va bene. Il vostro argomento ha spessore. Abbiamo contato gli strati. Almeno nove.",
+  "sniff": "Una buona prima mano. Tornate dopo le prossime venti.",
+  "visit": "Tanto gesso e niente di lucidato? Vi prestiamo un panno. E un anno.",
+  "thanks": "Grazie per la tote bag. Le abbiamo dato tre mani di lacca. Ora sta in piedi da sola.",
+  "counter": "La risposta del Vietnam sta ancora asciugando: prevista poco dopo la chiusura della Biennale",
+  "toast": "Ai nostri ospiti, che finiscono le cose così in fretta. Lo ammiriamo. Noi non ci riusciremmo mai.",
+  "carry": "Attenti agli spigoli. Nel nostro lavoro, un colpo vuol dire un mese di carteggiatura.",
+  "walk": "Lacca fresca! Lacca fresca! Non toccate il palazzo, per favore!",
+  "standoff": "Non possiamo spostarci. Siamo ancora appiccicosi. Quello che tocchiamo, ce lo teniamo."
+ },
+ {
+  "id": "zimbabwe",
+  "stats": {
+   "spectacle": 2,
+   "theory": 4,
+   "craft": 3,
+   "charm": 3
+  },
+  "school": "Neuroplasticismo da seconda natura",
+  "claims": [
+   "Benvenuti! È la nostra ottava Biennale. Sappiamo dov’è tutto. Chiedeteci qualsiasi cosa. Soprattutto i bagni.",
+   "Ripetete la passeggiata finché diventa abitudine. Questa è neuroplasticità. Complimenti: ora siete la nostra tesi.",
+   "Quando la macchina diventa seconda natura, che cosa resta dell’umano? A giudicare dalla vostra passeggiata, polvere di gesso."
+  ],
+  "concede": "Ci ha toccati nel profondo. Ci penseremo per almeno otto Biennali.",
+  "sniff": "Tranquilli. Perdere è solo un’abitudine. Le abitudini si possono ricablare.",
+  "visit": "Gesso, studenti, niente aria condizionata. I vostri neuroni si staranno adattando splendidamente.",
+  "thanks": "Grazie per la tote bag. Ormai la prendiamo senza pensarci. Seconda natura. Purtroppo.",
+  "counter": "Il Padiglione Zimbabwe risponde | Secondo comunicato | Stesso giorno, ricablato",
+  "toast": "Ai nostri ospiti, che hanno insegnato a Venezia una nuova abitudine: farsi da parte per una Croce.",
+  "carry": "Fatelo ogni giorno e diventa seconda natura. Questa è la teoria, almeno.",
+  "walk": "Largo! Percorso nuovo, stesso padiglione! Ricabliamo la calle strada facendo!",
+  "standoff": "Ottava Biennale. Conosciamo la scorciatoia. Voi vi spostate, noi ve la mostriamo."
+ }
+]

@@ -1,0 +1,2236 @@
+// THE STUDIO: the art-style prototype of the city. One file for now; in the
+// game it splits into sim/, map/, render/ and ui/ (see game/DESIGN.md).
+import * as THREE from 'three';
+import { buildStudio } from './studio.js';
+import { createSound } from './sound.js';
+import { t, lines, locale, num, money, date } from './i18n.js';
+
+// Everything is looked up inside the game's root (stage.js mounts it), so the page around it can't collide.
+const ROOT = document.querySelector('.tsg') || document;
+const $ = id => ROOT.querySelector('#' + id);
+const stage = $('stage'), glCanvas = $('gl'), ui = $('ui'), ctx = ui.getContext('2d');
+const sound = createSound(stage);
+const mini = $('mini'), mctx = mini.getContext('2d');
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+let M;
+try { M = await (await fetch(new URL('venice.json', import.meta.url))).json(); }
+catch (e) { $('loading').textContent = t('stage.mapFailed'); throw e; }
+
+// ── The map ─────────────────────────────────────────────────────────────
+const W = M.w, H = M.h, K = M.kinds;
+const T = new Uint8Array(W * H);
+for (let i = 0, p = 0; i < M.rle.length; i += 2) { T.fill(M.rle[i], p, p + M.rle[i + 1]); p += M.rle[i + 1]; }
+// Tesa 41 stands in its own yard: houses within a cell and a half of the hall give way to paving.
+{
+  const o = M.tesa.outline, [a, b, c] = o, ang = Math.atan2(b[1] - a[1], b[0] - a[0]);
+  const cx = o.slice(0, 4).reduce((s, p) => s + p[0], 0) / 4, cy = o.slice(0, 4).reduce((s, p) => s + p[1], 0) / 4;
+  const hl = Math.hypot(b[0] - a[0], b[1] - a[1]) * 0.56 + 1.6, hw = Math.hypot(c[0] - b[0], c[1] - b[1]) * 0.6 + 1.5;
+  for (let y = Math.floor(cy - 6); y <= cy + 6; y++) for (let x = Math.floor(cx - 6); x <= cx + 6; x++) {
+    const dx = x + 0.5 - cx, dy = y + 0.5 - cy, u = dx * Math.cos(ang) + dy * Math.sin(ang), v = -dx * Math.sin(ang) + dy * Math.cos(ang);
+    const i = y * M.w + x;
+    if (Math.abs(u) < hl && Math.abs(v) < hw && [M.kinds.BLOCK, M.kinds.COURT, M.kinds.LAND].includes(T[i])) T[i] = M.kinds.CAMPO;
+  }
+}
+const kAt = (x, y) => (x < 0 || y < 0 || x >= W || y >= H) ? K.LAGOON : T[y * W + x];
+const COST = new Uint8Array(16);
+COST[K.MAIN] = 10; COST[K.CALLE] = 11; COST[K.CAMPO] = 10; COST[K.BRIDGE] = 16; COST[K.QUAY] = 10; COST[K.GRASS] = 13;
+const walk = (x, y) => COST[kAt(x, y)] > 0;
+const water = (x, y) => kAt(x, y) <= K.CANAL;
+const built = k => k === K.BLOCK || k === K.LANDMARK || k === K.PAVILION;
+const hash = (a, b = 0) => { let h = (a * 374761393 + b * 668265263) | 0; h = (h ^ (h >>> 13)) * 1274126177; return ((h ^ (h >>> 16)) >>> 0) / 4294967296; };
+let seed = 7; const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296);
+const pick = a => a[(rnd() * a.length) | 0];
+// Places the map file doesn't carry, snapped to the nearest walkable cell.
+const cellOf = (lon, lat) => {
+  const fx = (lon - M.origin[0]) * M.metresPerDegree[0] / M.cell, fy = (M.origin[1] - lat) * M.metresPerDegree[1] / M.cell;
+  const x0 = fx | 0, y0 = fy | 0;
+  for (let r = 0; r < 30; r++) for (let dy = -r; dy <= r; dy++) for (let dx = -r; dx <= r; dx++)
+    if (Math.max(Math.abs(dx), Math.abs(dy)) === r && walk(x0 + dx, y0 + dy)) return [x0 + dx, y0 + dy];
+  return [x0, y0];
+};
+M.pois.zanipolo = cellOf(12.34119, 45.439219);
+M.pois.vigna = cellOf(12.34750, 45.43830);
+M.pois.formosa = cellOf(12.34090, 45.43735);
+
+// ── Renderer ────────────────────────────────────────────────────────────
+THREE.ColorManagement.enabled = false;
+const renderer = new THREE.WebGLRenderer({ canvas: glCanvas, antialias: true, powerPreference: 'high-performance' });
+renderer.outputColorSpace = THREE.LinearSRGBColorSpace;
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(38, 16 / 9, 1, 3000);
+camera.up.set(0, 0, -1);
+const C = h => new THREE.Color(h);
+const hemi = new THREE.HemisphereLight(0xfff8ec, 0xb08a6a, 2.5);
+const sun = new THREE.DirectionalLight(0xfff0d6, 1.25); sun.position.set(-0.6, 2, -0.8);
+scene.add(hemi, sun);
+
+// Ground: one quad; the shader reads the cell kinds and paints water, stone,
+// campi, shadows, the flood and the lamps.
+const mapTex = new THREE.DataTexture(T, W, H, THREE.RedFormat, THREE.UnsignedByteType);
+mapTex.magFilter = mapTex.minFilter = THREE.NearestFilter; mapTex.unpackAlignment = 1; mapTex.needsUpdate = true;
+// Sunlit and bright: lagoon and canals in clear turquoise, warm stone, lush green.
+const PAL = ['#14a7bd', '#2cc7cf', '#fbefd5', '#d9774b', '#f6e7c8', '#fcf2dc', '#f3dfba', '#fffaf0', '#ead5ae', '#78c255', '#efd9b2', '#e9d6b0', '#f6e8cf', '#f1e2c7'].map(C);
+const U = {
+  uMap: { value: mapTex }, uSize: { value: new THREE.Vector2(W, H) }, uTime: { value: 0 }, uNight: { value: 0 },
+  uFlood: { value: 0 }, uFloodC: { value: new THREE.Vector2(M.pois.sanMarco[0] + 0.5, M.pois.sanMarco[1] + 0.5) },
+  uHeat: { value: 0 }, uPal: { value: PAL }, uDetail: { value: 0 },
+};
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(W + 1600, H + 1600), new THREE.ShaderMaterial({
+  uniforms: U,
+  vertexShader: `varying vec2 vP; void main(){ vec4 w = modelMatrix * vec4(position,1.0); vP = w.xz; gl_Position = projectionMatrix * viewMatrix * w; }`,
+  fragmentShader: `
+    uniform sampler2D uMap; uniform vec2 uSize; uniform float uTime, uNight, uFlood, uHeat, uDetail; uniform vec2 uFloodC; uniform vec3 uPal[14];
+    varying vec2 vP;
+    float kAt(vec2 c){ if (c.x < 0.0 || c.y < 0.0 || c.x >= uSize.x || c.y >= uSize.y) return 0.0; return floor(texture2D(uMap, (c + 0.5) / uSize).r * 255.0 + 0.5); }
+    bool isWater(float k){ return k < 1.5; }
+    bool isBuilt(float k){ return k == 3.0 || k == 11.0 || k == 12.0 || k == 13.0; }
+    float h21(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+    // Water coverage, interpolated between cell centres: thresholded, it turns the cells' staircases into
+    // canals that bend, with a stone rim that follows them.
+    vec2 cover(vec2 p){
+      vec2 q = p - 0.5, i = floor(q), t = fract(q);
+      float k00 = kAt(i), k10 = kAt(i + vec2(1.0, 0.0)), k01 = kAt(i + vec2(0.0, 1.0)), k11 = kAt(i + vec2(1.0, 1.0));
+      vec4 w = vec4(float(isWater(k00)), float(isWater(k10)), float(isWater(k01)), float(isWater(k11)));
+      vec4 l = vec4(float(k00 < 0.5), float(k10 < 0.5), float(k01 < 0.5), float(k11 < 0.5));
+      return vec2(mix(mix(w.x, w.y, t.x), mix(w.z, w.w, t.x), t.y), mix(mix(l.x, l.y, t.x), mix(l.z, l.w, t.x), t.y));
+    }
+    void main(){
+      vec2 c = floor(vP), f = fract(vP);
+      float k = kAt(c);
+      vec2 cv = cover(vP);
+      bool wet = cv.x > 0.46 && k != 7.0 && !isBuilt(k);
+      if (!wet && isWater(k)) k = 2.0;
+      vec3 col = uPal[int(k)];
+      float ripple = 0.0;
+      if (wet) {
+        col = mix(uPal[1], uPal[0], clamp(cv.y / max(cv.x, 0.01), 0.0, 1.0));
+        vec2 rp = vec2(vP.x * 0.5 + uTime * 0.25, vP.y * 2.2);
+        vec2 rc = floor(rp), rf = fract(rp);
+        float on = step(0.86, h21(rc)) * step(0.15, rf.x) * step(rf.x, 0.85) * step(0.35, rf.y) * step(rf.y, 0.6);
+        ripple = on * (0.6 + 0.4 * sin(uTime * 2.0 + h21(rc) * 6.28));
+        col = mix(col, vec3(0.78, 0.92, 0.91), ripple * 0.5);
+        col *= 0.9 + 0.1 * smoothstep(0.46, 0.75, cv.x);                 // shallower, darker by the walls
+        col = mix(col, vec3(0.2, 0.36, 0.36), (1.0 - smoothstep(0.46, 0.5, cv.x)) * 0.5);   // the waterline
+      } else {
+        float e = isBuilt(k) || k == 7.0 ? 0.0 : smoothstep(0.3, 0.42, cv.x);   // istrian stone along the water
+        // Close up: masegni (the grey trachyte paving) in a herringbone of slabs.
+        if (k == 4.0 || k == 5.0 || k == 6.0 || k == 8.0) {
+          vec2 g = vP * vec2(2.0, 3.0); vec2 gi = floor(g); g.x += mod(gi.y, 2.0) * 0.5; vec2 gf = fract(g);
+          float seam = 1.0 - step(0.06, gf.x) * step(0.06, gf.y);
+          col *= 1.0 - (0.05 * seam + 0.025 * h21(floor(g))) * uDetail;
+          if (k == 6.0) col *= 1.0 - 0.06 * min(step(fract(vP.x * 0.5), 0.03) + step(fract(vP.y * 0.5), 0.03), 1.0);
+        }
+        if (k == 7.0) { col *= 0.93 + 0.07 * step(0.5, fract((vP.x + vP.y) * 2.5)); }
+        if (k == 9.0) { col *= 0.94 + 0.06 * h21(floor(vP * 3.0)); }
+        col = mix(col, vec3(1.0, 0.99, 0.96), e * 0.85);
+        float sk = kAt(floor(vP - vec2(0.42, 0.42)));
+        if (isBuilt(sk) && !isBuilt(k)) col *= vec3(0.74, 0.74, 0.88);   // shadows go violet, not grey
+        if (uFlood > 0.0) {
+          float d = distance(vP, uFloodC);
+          float fl = (1.0 - smoothstep(16.0, 26.0, d)) * uFlood;
+          float a = sin(vP.x * 1.3 + vP.y * 0.8 + uTime * 0.6);
+          col = mix(col, vec3(0.38, 0.63, 0.66) + 0.04 * a, fl * 0.6);
+          if (fl > 0.5 && abs(fract(vP.y * 0.25) - 0.5) < 0.07 && k == 6.0) col = vec3(0.55, 0.42, 0.33);
+        }
+      }
+      col = mix(col, col * vec3(1.06, 1.0, 0.9) + vec3(0.03, 0.02, 0.0), uHeat);
+      vec3 night = col * vec3(0.22, 0.25, 0.38);
+      if (!wet && !isBuilt(k)) {
+        vec2 lc = floor(vP / 3.0); vec2 lp = (lc + vec2(0.2 + 0.6 * h21(lc), 0.2 + 0.6 * h21(lc + 7.3))) * 3.0;
+        night += vec3(0.95, 0.72, 0.35) * 0.45 * (1.0 - smoothstep(0.0, 1.5, distance(vP, lp))) * step(0.3, h21(lc + 3.1));
+      }
+      if (wet) night += vec3(0.9, 0.7, 0.4) * ripple * 0.06;
+      col = mix(col, night, uNight);
+      gl_FragColor = vec4(col, 1.0);
+    }`,
+}));
+ground.rotation.x = -Math.PI / 2; ground.position.set(W / 2, 0, H / 2);
+scene.add(ground);
+
+// ── Buildings: cast blocks ──────────────────────────────────────────────
+// Coppi in every shade of baked clay, and the plaster of Venice: salmon, ochre, Pompeian red, rosa, cream.
+// Mostly the warm Venetian range, turned up; a few Burano blues, greens and lilacs for fun.
+const ROOF = ['#e2673a', '#d85a30', '#ec7a45', '#c9502c', '#f08a52', '#dd6a3e', '#e5784a', '#c75836', '#d96f45', '#f29a62'];
+const WALL = ['#ff8fa3', '#ffc94a', '#f26b4f', '#ffe3b3', '#ffa25e', '#f7b6c8', '#e8574a', '#ffd98a', '#ffb48a', '#f4e1c1', '#ff7a6b', '#ffcf73',
+  '#7fcbe0', '#9fd8a8', '#c9a3e6', '#5fb3c9'];
+const PAV = ['#e8574a', '#3f7fd1', '#ffc94a', '#2cc7cf', '#ff8fa3', '#9fd8a8'].map(h => C(h).lerp(C('#fff8ea'), 0.3));
+const landmarkHeight = name => ({
+  'Campanile di San Marco': 98.6, 'Palazzo Ducale': 24, 'Basilica di San Marco': 14, 'Biblioteca Nazionale Marciana': 13,
+  'Santa Maria della Salute': 18, 'Procuratie Vecchie': 16, 'Procuratie Nuove': 16, 'Procuratie Nuovissime': 16,
+  'Loggetta del Sansovino': 9, 'Stazione Santa Lucia': 10, 'Fontego dei Tedeschi': 18, 'Palazzo dei Camerlenghi': 14, 'Fabbriche Nuove': 14,
+}[name] || 14);
+const comp = new Int32Array(W * H).fill(-1), comps = [];
+for (let i = 0; i < T.length; i++) {
+  if (!built(T[i]) || comp[i] >= 0) continue;
+  const kind = T[i], n = comps.length, q = [i]; comp[i] = n;
+  let sx = 0, sy = 0;
+  for (let c = 0; c < q.length; c++) {
+    const x = q[c] % W, y = (q[c] / W) | 0; sx += x; sy += y;
+    for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
+      const j = (y + dy) * W + x + dx;
+      if (x + dx >= 0 && x + dx < W && y + dy >= 0 && y + dy < H && T[j] === kind && comp[j] < 0) { comp[j] = n; q.push(j); }
+    }
+  }
+  const cx = sx / q.length, cy = sy / q.length;
+  let h, roof, wall, k = 0, name = null;
+  if (kind === K.BLOCK) { h = (2 + Math.floor(hash(n, 1) * 4)) * 0.42; roof = C(ROOF[(hash(n, 2) * ROOF.length) | 0]); wall = C(WALL[(hash(n, 3) * WALL.length) | 0]); }
+  else if (kind === K.PAVILION) { h = 0.8 + hash(n, 4) * 0.35; roof = C('#f3ecdd'); wall = PAV[n % PAV.length]; k = 1; }
+  else {
+    let best = 1e9;
+    for (const l of M.landmarks) { const d = Math.hypot(l.at[0] - cx, l.at[1] - cy); if (d < best) { best = d; name = l.name; } }
+    h = landmarkHeight(best < 8 ? name : '') / M.cell; roof = C('#eadbc0'); wall = C('#fdf3e1'); k = 2;
+  }
+  comps.push({ kind, h, roof, wall, k, name, cx, cy, n: q.length });
+}
+// Lots: the built cells cut into single houses, 2 × 2 cells (16 m) staggered like bricks, and palazzi twice as wide.
+const keyAt = new Float64Array(W * H).fill(-1);
+for (let i = 0; i < T.length; i++) if (comp[i] >= 0) {
+  const c = comps[comp[i]], x = i % W, y = (i / W) | 0;
+  if (c.kind !== K.BLOCK) { keyAt[i] = comp[i] * 1e6; continue; }
+  const ly = y >> 1, lx = (x + (ly & 1)) >> 1, wide = hash((lx >> 1) * 31 + comp[i], ly) < 0.26;
+  keyAt[i] = comp[i] * 1e6 + (wide ? 500 + (lx >> 1) : lx) * 1000 + ly;
+}
+const rects = [], seen = new Uint8Array(W * H);
+for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+  const i = y * W + x, key = keyAt[i];
+  if (key < 0 || seen[i]) continue;
+  let w = 1; while (x + w < W && keyAt[i + w] === key && !seen[i + w]) w++;
+  let h = 1;
+  grow: while (y + h < H) { for (let d = 0; d < w; d++) { const j = (y + h) * W + x + d; if (keyAt[j] !== key || seen[j]) break grow; } h++; }
+  for (let yy = 0; yy < h; yy++) for (let d = 0; d < w; d++) seen[(y + yy) * W + x + d] = 1;
+  const c = comps[Math.floor(key / 1e6)], hk = (key % 2147483647) | 0;
+  const floors = 3 + ((hash(hk, 9) * 2.6) | 0) + (w * h >= 6 ? 1 : 0);
+  const height = c.kind === K.BLOCK ? floors * 0.42 : Math.max(0.4, c.h);
+  rects.push({ x, y, w, h, key: hk, height, c });
+}
+const boxGeo = new THREE.BoxGeometry(1, 1, 1); boxGeo.translate(0, 0.5, 0);
+const bU = { uNight: { value: 0 }, uHeat: { value: 0 }, uDetail: { value: 0 } };
+const blockMat = new THREE.ShaderMaterial({
+  uniforms: bU,
+  vertexShader: `
+    attribute vec3 aRoof; attribute vec3 aWall; attribute vec2 aSeed;
+    varying vec3 vN, vL, vS, vW, vRoof, vWall; varying vec2 vSeed;
+    void main(){
+      vec4 w = modelMatrix * instanceMatrix * vec4(position, 1.0);
+      vS = vec3(length(instanceMatrix[0].xyz), length(instanceMatrix[1].xyz), length(instanceMatrix[2].xyz));
+      vL = position * vS; vN = normal; vW = w.xyz; vRoof = aRoof; vWall = aWall; vSeed = aSeed;
+      gl_Position = projectionMatrix * viewMatrix * w;
+    }`,
+  fragmentShader: `
+    uniform float uNight, uHeat, uDetail;
+    varying vec3 vN, vL, vS, vW, vRoof, vWall; varying vec2 vSeed;
+    float h21(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+    void main(){
+      vec3 col; float glow = 0.0;
+      if (vN.y > 0.5) {
+        vec2 p = vL.xz, hs = vS.xz * 0.5;
+        float edge = min(hs.x - abs(p.x), hs.y - abs(p.y));
+        bool alongX = vS.x > vS.z;
+        float along = alongX ? vW.z : vW.x, across = alongX ? vW.x : vW.z;
+        // Coppi: rows of curved tiles, staggered, with a ridge down the middle.
+        float rows = 0.5 + 0.5 * sin(along * 16.0);
+        float stag = step(0.5, fract(across * 3.0 + step(0.5, fract(along * 2.546)) * 0.5));
+        float tiles = vSeed.y < 0.5 ? rows * (0.85 + 0.15 * mix(1.0, stag, uDetail)) : 0.5;
+        col = vSeed.y < 0.5 ? vWall * 1.04 : vRoof * (0.92 + 0.08 * tiles);   // houses: the cornice band
+        float ridge = 1.0 - smoothstep(0.0, 0.05, abs(alongX ? p.y : p.x));
+        if (vSeed.y < 0.5) col *= 1.0 - 0.1 * ridge * uDetail;
+        col *= mix(0.8, 1.0, smoothstep(0.04, 0.13, edge));
+        // Lichen and patched tiles, close up.
+        col *= 1.0 - 0.06 * step(0.92, h21(floor(vW.xz * 4.0))) * uDetail;
+      } else {
+        float shade = vN.x > 0.5 ? 0.8 : vN.x < -0.5 ? 0.6 : vN.z > 0.5 ? 0.88 : 0.66;
+        col = vWall * shade;
+        float along = abs(vN.x) > 0.5 ? vW.z : vW.x;
+        float fy = fract(vW.y / 0.42), fx = fract(along * 2.0);
+        float win = step(0.42, fy) * step(fy, 0.78) * step(0.32, fx) * step(fx, 0.68) * step(0.35, vW.y) * step(vW.y, vS.y - 0.1);
+        float lit = step(0.5, h21(floor(vec2(along * 2.0, vW.y / 0.42)) + vSeed.x));
+        // Venetian green shutters on some windows; white stone sills.
+        float shut = step(0.6, h21(floor(vec2(along * 2.0, vW.y / 0.42)) + vSeed.x + 3.0)) * uDetail;
+        float sill = step(0.38, fy) * step(fy, 0.42) * step(0.28, fx) * step(fx, 0.72) * step(0.35, vW.y) * uDetail;
+        vec3 wcol = mix(col * 0.55, vec3(0.16, 0.58, 0.4), shut);
+        col = mix(col, wcol, win);
+        col = mix(col, vec3(0.95, 0.93, 0.88), sill * 0.8);
+        col *= mix(0.7, 1.0, smoothstep(0.0, 0.45, vW.y));
+        glow = win * lit * (1.0 - shut);
+      }
+      col = mix(col, col * vec3(1.05, 1.0, 0.9) + vec3(0.03, 0.02, 0.0), uHeat);
+      col = mix(col, col * vec3(0.2, 0.23, 0.36), uNight);
+      col = mix(col, vec3(0.96, 0.78, 0.36), glow * uNight * 0.95);
+      gl_FragColor = vec4(col, 1.0);
+    }`,
+});
+// Each house leans out over its calle (so a calle is 2–4 m between ragged walls, winding with it) and rises
+// straight out of the water on a canal; on a campo, a fondamenta or a wide street it keeps to its line.
+const CALLEISH = k => k === K.CALLE || k === K.COURT;
+function edge(r, side) {
+  let calle = 0, wet = 0, n = 0;
+  const len = side < 2 ? r.w : r.h;
+  for (let t = 0; t < len; t++) {
+    const x = side === 0 || side === 1 ? r.x + t : side === 2 ? r.x - 1 : r.x + r.w;
+    const y = side === 2 || side === 3 ? r.y + t : side === 0 ? r.y - 1 : r.y + r.h;
+    const k = kAt(x, y); n++;
+    if (CALLEISH(k)) calle++; else if (k <= K.CANAL) wet++;
+  }
+  if (calle * 2 >= n) return 0.2 + hash(r.key, 40 + side) * 0.16;
+  if (wet * 2 >= n) return 0.1;
+  return 0;
+}
+for (const r of rects) {
+  const e = r.c.kind === K.BLOCK ? [0, 1, 2, 3].map(sd => edge(r, sd)) : [0, 0, 0, 0];
+  r.x0 = r.x - e[2]; r.x1 = r.x + r.w + e[3]; r.z0 = r.y - e[0]; r.z1 = r.y + r.h + e[1];
+}
+const blocks = new THREE.InstancedMesh(boxGeo, blockMat, rects.length);
+{
+  const aRoof = new Float32Array(rects.length * 3), aWall = new Float32Array(rects.length * 3), aSeed = new Float32Array(rects.length * 2);
+  const m = new THREE.Matrix4(), q = new THREE.Quaternion(), s = new THREE.Vector3(), p = new THREE.Vector3();
+  rects.forEach((r, i) => {
+    m.compose(p.set((r.x0 + r.x1) / 2, 0, (r.z0 + r.z1) / 2), q, s.set(r.x1 - r.x0, r.height, r.z1 - r.z0));
+    blocks.setMatrixAt(i, m);
+    const roof = r.c.kind === K.BLOCK ? C(ROOF[(hash(r.key, 2) * ROOF.length) | 0]) : r.c.roof;
+    const wall = r.c.kind === K.BLOCK ? C(WALL[(hash(r.key, 3) * WALL.length) | 0]) : r.c.wall;
+    roof.toArray(aRoof, i * 3); wall.toArray(aWall, i * 3);
+    aSeed[i * 2] = hash(r.key, 6) * 100; aSeed[i * 2 + 1] = r.c.k;
+    r.roofCol = roof;
+  });
+  boxGeo.setAttribute('aRoof', new THREE.InstancedBufferAttribute(aRoof, 3));
+  boxGeo.setAttribute('aWall', new THREE.InstancedBufferAttribute(aWall, 3));
+  boxGeo.setAttribute('aSeed', new THREE.InstancedBufferAttribute(aSeed, 2));
+}
+scene.add(blocks);
+
+// Pitched roofs of coppi: a low hip roof on every house (ridge along its long side, eaves just past the walls),
+// lit by the sun so each slope reads; tiles run down the slope, ridges and old patches darker.
+const roofs = (() => {
+  const g = new THREE.BufferGeometry();
+  // Unit hip roof: footprint [-0.5, 0.5]², eaves at y = 0, ridge along x at y = 1 from -0.22 to 0.22.
+  const P = [[-0.5, 0, -0.5], [0.5, 0, -0.5], [0.5, 0, 0.5], [-0.5, 0, 0.5], [-0.22, 1, 0], [0.22, 1, 0]];
+  const F = [[0, 4, 5], [0, 5, 1], [3, 2, 5], [3, 5, 4], [0, 3, 4], [1, 5, 2]];
+  const pos = [];
+  for (const f of F) for (const v of f) pos.push(...P[v]);
+  g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.computeVertexNormals();
+  return g;
+})();
+const roofU = { uNight: bU.uNight, uDetail: bU.uDetail };
+const roofMat = new THREE.ShaderMaterial({
+  uniforms: roofU,
+  vertexShader: `
+    attribute vec3 aCol; attribute float aSeed;
+    varying vec3 vN, vW, vCol; varying float vSeed, vH;
+    void main(){
+      vec4 w = modelMatrix * instanceMatrix * vec4(position, 1.0);
+      vN = normalize(mat3(modelMatrix * instanceMatrix) * normal); vW = w.xyz; vCol = aCol; vSeed = aSeed; vH = position.y;
+      gl_Position = projectionMatrix * viewMatrix * w;
+    }`,
+  fragmentShader: `
+    uniform float uNight, uDetail;
+    varying vec3 vN, vW, vCol; varying float vSeed, vH;
+    float h21(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+    void main(){
+      vec3 n = normalize(vN);
+      float sun = 0.68 + 0.42 * max(dot(n, normalize(vec3(-0.45, 0.85, 0.35))), 0.0);
+      // Coppi: channels running down the slope, courses across it.
+      float across = abs(n.x) > abs(n.z) ? vW.z : vW.x;
+      float chan = 0.5 + 0.5 * sin(across * 34.0);
+      float course = smoothstep(0.0, 0.25, fract(vW.y * 9.0));
+      vec3 col = vCol * (0.86 + 0.14 * chan) * mix(1.0, 0.93 + 0.07 * course, uDetail);
+      // Weathering: patches of older, browner tiles and a little lichen.
+      float old = h21(floor(vW.xz * vec2(7.0, 5.0)) + vSeed);
+      col *= 1.0 - 0.07 * step(0.8, old) * uDetail - 0.04 * old;
+      col = mix(col, vec3(0.55, 0.52, 0.42), step(0.985, h21(floor(vW.xz * 12.0) + vSeed * 3.0)) * 0.3 * uDetail);
+      col *= 1.0 - 0.18 * smoothstep(0.93, 1.0, vH);     // the ridge
+      col *= sun;
+      col = mix(col, col * vec3(0.2, 0.23, 0.36), uNight);
+      gl_FragColor = vec4(col, 1.0);
+    }`,
+});
+// The palazzi of San Marco take coppi too; the Basilica, the Salute and the Campanile keep their domes and spire.
+const DOMED = M.landmarks.filter(l => /Campanile|Basilica|Salute|Loggetta/.test(l.name)).map(l => l.at);
+const domed = r => DOMED.some(([x, y]) => x > r.x - 2.5 && x < r.x + r.w + 2.5 && y > r.y - 2.5 && y < r.y + r.h + 2.5);
+const lots = rects.filter(r => r.c.kind === K.BLOCK || (r.c.kind === K.LANDMARK && r.height < 3.2 && !domed(r)));
+for (const r of lots) if (r.c.kind === K.LANDMARK) r.roofCol = C('#b9694a');
+{
+  const mesh = new THREE.InstancedMesh(roofs, roofMat, lots.length);
+  const aCol = new Float32Array(lots.length * 3), aSeed = new Float32Array(lots.length);
+  const m = new THREE.Matrix4(), q = new THREE.Quaternion(), s = new THREE.Vector3(), p = new THREE.Vector3(), Y = new THREE.Vector3(0, 1, 0);
+  lots.forEach((r, i) => {
+    // Inset, so the house's colour shows as a band (the cornice) around its roof from above.
+    const ins = r.c.kind === K.BLOCK ? 0.2 : 0.08, w = r.x1 - r.x0 - ins, d = r.z1 - r.z0 - ins, alongX = w >= d;
+    r.rise = Math.min(w, d) * 0.24;
+    q.setFromAxisAngle(Y, alongX ? 0 : Math.PI / 2);
+    mesh.setMatrixAt(i, m.compose(p.set((r.x0 + r.x1) / 2, r.height, (r.z0 + r.z1) / 2), q, alongX ? s.set(w, r.rise, d) : s.set(d, r.rise, w)));
+    r.roofCol.clone().multiplyScalar(0.94 + hash(r.key, 5) * 0.12).toArray(aCol, i * 3); aSeed[i] = hash(r.key, 7) * 50;
+  });
+  roofs.setAttribute('aCol', new THREE.InstancedBufferAttribute(aCol, 3));
+  roofs.setAttribute('aSeed', new THREE.InstancedBufferAttribute(aSeed, 1));
+  scene.add(mesh);
+}
+
+const nightMats = [];
+const lam = color => { const m = new THREE.MeshLambertMaterial({ color }); nightMats.push(m); return m; };
+// Many copies of one shape, placed once.
+function scatter(geo, mat, items) {
+  const mesh = new THREE.InstancedMesh(geo, mat, Math.max(1, items.length));
+  const m = new THREE.Matrix4(), q = new THREE.Quaternion(), s = new THREE.Vector3(), p = new THREE.Vector3(), col = new THREE.Color();
+  items.forEach(([x, y, z, sx, sy, sz, rot = 0, c], i) => {
+    q.setFromAxisAngle(new THREE.Vector3(0, 1, 0), rot);
+    mesh.setMatrixAt(i, m.compose(p.set(x, y, z), q, s.set(sx, sy, sz)));
+    if (c) mesh.setColorAt(i, col.set(c));
+  });
+  mesh.count = items.length;
+  scene.add(mesh); return mesh;
+}
+
+// ── Close-up detail ─────────────────────────────────────────────────────
+// Venetian chimneys (camini: a stack and a funnel), altane (wooden roof
+// terraces), bridge parapets, wellheads in the campi, bricole in the water,
+// washing across the calli.
+{
+  const stacks = [], funnels = [], altane = [], posts = [];
+  // Every house has its camini: tall stacks rising past the ridge from the walls, crowned by the funnel
+  // (fumaiolo) that kept sparks off the roofs. One house in six has an altana on its ridge.
+  for (const r of lots) {
+    const w = r.x1 - r.x0, d = r.z1 - r.z0, n = 1 + ((hash(r.key, 11) * (w * d > 5 ? 3 : 2)) | 0);
+    for (let k = 0; k < n; k++) {
+      const onX = hash(r.key, 17 + k) < 0.5, t = 0.18 + hash(r.key, 20 + k) * 0.64, side = hash(r.key, 30 + k) < 0.5 ? 0.12 : 0.88;
+      const x = r.x0 + (onX ? t : side) * w, z = r.z0 + (onX ? side : t) * d;
+      const top = r.height + r.rise + 0.25 + hash(r.key, 40 + k) * 0.25;
+      stacks.push([x, (r.height + top) / 2, z, 0.09, top - r.height, 0.09]);
+      funnels.push([x, top + 0.1, z, 1, 1, 1]);
+    }
+    if (w * d >= 3 && hash(r.key, 13) < 0.16) {
+      const along = w >= d, x = (r.x0 + r.x1) / 2, z = (r.z0 + r.z1) / 2, rot = along ? 0 : Math.PI / 2, y = r.height + r.rise + 0.18;
+      altane.push([x, y, z, 0.9, 0.05, 0.6, rot]);
+      for (const [dx, dz] of [[-0.4, -0.26], [0.4, -0.26], [-0.4, 0.26], [0.4, 0.26]]) {
+        const [rx, rz] = rot ? [dz, dx] : [dx, dz];
+        posts.push([x + rx, y - 0.1, z + rz, 0.05, 0.36, 0.05]);
+        posts.push([x + rx, y + 0.14, z + rz, 0.04, 0.26, 0.04]);
+      }
+    }
+  }
+  scatter(new THREE.BoxGeometry(1, 1, 1), lam('#c9a58a'), stacks);
+  scatter(new THREE.CylinderGeometry(0.085, 0.035, 0.12, 8), lam('#8c5a45'), funnels);
+  scatter(new THREE.BoxGeometry(1, 1, 1), lam('#8a6a4a'), altane);
+  scatter(new THREE.BoxGeometry(1, 1, 1), lam('#6e5440'), posts);
+
+  const parapets = [];
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+    if (kAt(x, y) !== K.BRIDGE) continue;
+    if (water(x, y - 1) && water(x, y + 1)) { parapets.push([x + 0.5, 0.2, y + 0.06, 1, 0.4, 0.1]); parapets.push([x + 0.5, 0.2, y + 0.94, 1, 0.4, 0.1]); }
+    else if (water(x - 1, y) && water(x + 1, y)) { parapets.push([x + 0.06, 0.2, y + 0.5, 0.1, 0.4, 1]); parapets.push([x + 0.94, 0.2, y + 0.5, 0.1, 0.4, 1]); }
+  }
+  scatter(new THREE.BoxGeometry(1, 1, 1), lam('#f1e9d8'), parapets);
+
+  const wells = M.campi.filter(c => c.cells >= 8).map(c => [c.at[0], 0.2, c.at[1], 1, 1, 1]);
+  scatter(new THREE.CylinderGeometry(0.32, 0.36, 0.4, 12), lam('#efe6d3'), wells);
+  scatter(new THREE.CylinderGeometry(0.2, 0.2, 0.02, 12), lam('#3d3a33'), wells.map(([x, , z]) => [x, 0.41, z, 1, 1, 1]));
+
+  const poles = [];
+  for (let y = 1; y < H - 1; y++) for (let x = 1; x < W - 1; x++) {
+    if (!water(x, y) || hash(x, y + 77) < 0.985) continue;
+    if (!(walk(x + 1, y) || walk(x - 1, y) || walk(x, y + 1) || walk(x, y - 1) || kAt(x + 1, y) === K.BLOCK || kAt(x, y + 1) === K.BLOCK)) continue;
+    for (let k = 0; k < 3; k++) poles.push([x + 0.3 + k * 0.18, 0.55, y + 0.5 + (k === 1 ? 0.12 : 0), 0.06, 1.1, 0.06]);
+  }
+  scatter(new THREE.CylinderGeometry(1, 1, 1, 6), lam('#5a4636'), poles);
+  scatter(new THREE.CylinderGeometry(1, 1, 1, 6), lam('#f1e9d8'), poles.map(([x, , z]) => [x, 1.12, z, 0.065, 0.06, 0.065]));
+
+  const washing = [], lines = [], WASH = ['#fffcf5', '#ec8e9a', '#4aaab0', '#eac54f', '#2d5287', '#f5f0e4', '#bf3b2f'];
+  for (let y = 1; y < H - 1; y++) for (let x = 1; x < W - 1; x++) {
+    if (kAt(x, y) !== K.CALLE || hash(x + 5, y) < 0.975) continue;
+    const ew = kAt(x - 1, y) === K.BLOCK && kAt(x + 1, y) === K.BLOCK, ns = kAt(x, y - 1) === K.BLOCK && kAt(x, y + 1) === K.BLOCK;
+    if (!ew && !ns) continue;
+    const z = 0.95 + hash(x, y + 3) * 0.3;
+    lines.push(ew ? [x + 0.5, z + 0.12, y + 0.5, 1.4, 0.015, 0.015] : [x + 0.5, z + 0.12, y + 0.5, 0.015, 0.015, 1.4]);
+    for (let k = 0; k < 4; k++) {
+      const t = -0.45 + k * 0.3, c = WASH[(hash(x + k, y) * WASH.length) | 0];
+      washing.push(ew ? [x + 0.5 + t, z, y + 0.5, 0.18, 0.22, 0.02, 0, c] : [x + 0.5, z, y + 0.5 + t, 0.02, 0.22, 0.18, 0, c]);
+    }
+  }
+  scatter(new THREE.BoxGeometry(1, 1, 1), lam('#5a544a'), lines);
+  scatter(new THREE.BoxGeometry(1, 1, 1), lam('#ffffff'), washing);
+}
+
+// Landmark tops: the Campanile's spire, the domes of San Marco and the Salute.
+const lead = lam('#a7aca6');
+const LM = Object.fromEntries(M.landmarks.map(l => [l.name, l.at]));
+if (LM['Campanile di San Marco']) {
+  const [x, y] = LM['Campanile di San Marco'];
+  const spire = new THREE.Mesh(new THREE.ConeGeometry(1.05, 3.2, 4), lam('#7f9b8e'));
+  spire.rotation.y = Math.PI / 4; spire.position.set(x + 0.5, 98.6 / M.cell + 1.6, y + 0.5); scene.add(spire);
+  const angel = new THREE.Mesh(new THREE.SphereGeometry(0.22, 8, 6), new THREE.MeshBasicMaterial({ color: '#eac54f' }));
+  angel.position.set(x + 0.5, 98.6 / M.cell + 3.35, y + 0.5); scene.add(angel);
+}
+const dome = (x, y, r, h) => { const d = new THREE.Mesh(new THREE.SphereGeometry(r, 18, 10, 0, Math.PI * 2, 0, Math.PI / 2), lead); d.position.set(x, h, y); scene.add(d); };
+if (LM['Basilica di San Marco']) { const [x, y] = LM['Basilica di San Marco']; [[0, 0], [-2.6, 0], [2.4, 0], [0, -2.4], [0, 2.4]].forEach(([dx, dy], i) => dome(x + 0.5 + dx, y + 0.5 + dy, i ? 1.05 : 1.3, 14 / M.cell)); }
+if (LM['Santa Maria della Salute']) { const [x, y] = LM['Santa Maria della Salute']; dome(x + 0.5, y + 0.2, 2.6, 18 / M.cell); dome(x + 3.6, y + 1.4, 1.3, 14 / M.cell); }
+
+// Tesa 41: the studio's HQ. An Arsenale tesa in brick, arched along its sides, with a pitched roof painted in the
+// studio's nine tiles (the letters on the slope facing the camera), standing in its own yard: the flag, pallets of
+// units in the nine colours, the skip, and the barge tied up at the water. A pin bobs over the door, and a ring
+// pulses on the ground, to say you can go in.
+const TILES = [['t', '#bf3b2f'], ['h', '#2d5287'], ['e', '#eac54f'], ['s', '#4aaab0'], ['t', '#bf3b2f'], ['u', '#ec8e9a'], ['d', '#a28670'], ['i', '#2d5287'], ['o', '#1b1a17']];
+const tesaMesh = (() => {
+  const o = M.tesa.outline, [a, b, c2] = o;
+  const len = Math.hypot(b[0] - a[0], b[1] - a[1]) * 1.12, wid = Math.hypot(c2[0] - b[0], c2[1] - b[1]) * 1.2;
+  const cx = o.slice(0, 4).reduce((s, p) => s + p[0], 0) / 4, cy = o.slice(0, 4).reduce((s, p) => s + p[1], 0) / 4;
+  const ang = Math.atan2(b[1] - a[1], b[0] - a[0]);
+  const G = new THREE.Group(); G.position.set(cx, 0, cy); G.rotation.y = -ang; scene.add(G);
+  const WALL = 1.55, RISE = 0.95, EAVE = 0.16, yR = WALL + RISE, L2 = len / 2 + EAVE, wz = wid / 2 + EAVE, yE = WALL - EAVE * RISE / (wid / 2);
+  const canvasTex = (w, h, paint) => {
+    const cv = document.createElement('canvas'); cv.width = w; cv.height = h;
+    const tex = new THREE.CanvasTexture(cv); tex.anisotropy = 4; tex.colorSpace = THREE.SRGBColorSpace;
+    const draw = () => { paint(cv.getContext('2d'), w, h); tex.needsUpdate = true; };
+    draw(); document.fonts?.ready.then(draw);
+    return tex;
+  };
+  // Brick, Istrian stone at the foot and the cornice, tall arches with green-grey glazing.
+  const bricks = (g, w, h, arches, door) => {
+    g.fillStyle = '#c8613d'; g.fillRect(0, 0, w, h);
+    g.fillStyle = 'rgba(120,40,20,.18)'; for (let y = 6; y < h; y += 8) g.fillRect(0, y, w, 1.5);
+    for (let k = 0; k < 140; k++) { g.fillStyle = `rgba(${k % 2 ? '255,190,150' : '110,40,20'},.12)`; g.fillRect((k * 97) % w, (k * 53) % h, 14, 6); }
+    g.fillStyle = '#f3ead8'; g.fillRect(0, h - 14, w, 14); g.fillRect(0, 0, w, 9);
+    for (let k = 0; k < arches; k++) {
+      const ax = (k + 0.5) * w / arches, aw = w / arches * 0.46, isDoor = k === door, top = isDoor ? 34 : 30, bot = h - (isDoor ? 14 : 30);
+      g.fillStyle = '#f3ead8'; g.beginPath(); g.moveTo(ax - aw / 2 - 5, bot); g.lineTo(ax - aw / 2 - 5, top + aw / 2); g.arc(ax, top + aw / 2, aw / 2 + 5, Math.PI, 0); g.lineTo(ax + aw / 2 + 5, bot); g.fill();
+      g.fillStyle = isDoor ? '#2f6f63' : '#3e5f66'; g.beginPath(); g.moveTo(ax - aw / 2, bot); g.lineTo(ax - aw / 2, top + aw / 2); g.arc(ax, top + aw / 2, aw / 2, Math.PI, 0); g.lineTo(ax + aw / 2, bot); g.fill();
+      if (!isDoor) { g.fillStyle = 'rgba(255,255,255,.35)'; g.fillRect(ax - 1, top + 4, 2, bot - top - 4); g.fillRect(ax - aw / 2, (top + bot) / 2 + 8, aw, 2); }
+    }
+  };
+  const sideTex = canvasTex(1024, 160, (g, w, h) => bricks(g, w, h, 7, 2));
+  const endTex = canvasTex(512, 160, (g, w, h) => bricks(g, w, h, 1, 0));
+  const brick = new THREE.MeshLambertMaterial({ map: sideTex }), brickEnd = new THREE.MeshLambertMaterial({ map: endTex }), plain = lam('#c8613d');
+  const walls = new THREE.Mesh(new THREE.BoxGeometry(len, WALL, wid), [brickEnd, brickEnd, plain, plain, brick, brick]);
+  walls.position.y = WALL / 2; G.add(walls);
+  // Gables, each with a round Istrian-stone oculus.
+  const gable = new THREE.Shape([new THREE.Vector2(-wid / 2, 0), new THREE.Vector2(wid / 2, 0), new THREE.Vector2(0, RISE)]);
+  for (const sx of [-1, 1]) {
+    const m = new THREE.Mesh(new THREE.ShapeGeometry(gable), plain); m.position.set(sx * len / 2, WALL, 0); m.rotation.y = sx * Math.PI / 2; G.add(m);
+    const ring = new THREE.Mesh(new THREE.RingGeometry(0.12, 0.2, 20), lam('#f3ead8')); ring.position.set(sx * (len / 2 + 0.01), WALL + RISE * 0.42, 0); ring.rotation.y = sx * Math.PI / 2; G.add(ring);
+  }
+  // The roof: two slopes in the nine tiles; the near slope carries the letters.
+  const roofTex = letters => canvasTex(1152, 256, (g, w, h) => {
+    const tw = w / 9;
+    TILES.forEach(([l, col], i) => {
+      g.fillStyle = col; g.fillRect(i * tw, 0, tw, h);
+      g.fillStyle = 'rgba(0,0,0,.10)'; for (let y = 10; y < h; y += 22) g.fillRect(i * tw, y, tw, 3);   // courses of tiles
+      g.fillStyle = '#fffcf5'; g.fillRect(i * tw, 0, 4, h);
+      if (letters) { g.font = '600 170px Jost, Futura, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#fffcf5'; g.fillText(l, i * tw + tw / 2, h / 2 + 8); }
+    });
+  });
+  const slope = (zE, tex, flip) => {
+    const geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.Float32BufferAttribute([-L2, yR, 0, L2, yR, 0, L2, yE, zE, -L2, yE, zE], 3));
+    geo.setAttribute('uv', new THREE.Float32BufferAttribute(flip ? [0, 0, 1, 0, 1, 1, 0, 1] : [0, 1, 1, 1, 1, 0, 0, 0], 2));
+    geo.setIndex(zE > 0 ? [0, 3, 2, 0, 2, 1] : [0, 2, 3, 0, 1, 2]); geo.computeVertexNormals();
+    G.add(new THREE.Mesh(geo, new THREE.MeshLambertMaterial({ map: tex, side: THREE.DoubleSide })));
+  };
+  slope(wz, roofTex(true), false); slope(-wz, roofTex(false), true);
+  const cap = new THREE.Mesh(new THREE.BoxGeometry(len + EAVE * 2 + 0.06, 0.1, 0.16), lam('#fffcf5')); cap.position.y = yR + 0.02; G.add(cap);
+  // The yard, in the hall's own frame: x along it, z across.
+  const at = (x, z, y = 0) => new THREE.Vector3(x, y, z);
+  const box = (w, h, d, col, p, rot = 0) => { const m = new THREE.Mesh(boxGeo, lam(col)); m.scale.set(w, h, d); m.position.copy(p); m.rotation.y = rot; G.add(m); return m; };
+  // Pallets of units, in the colours of the studio.
+  [[-len / 2 - 0.7, wid / 2 + 0.2], [-len / 2 - 0.7, -0.4], [-len / 2 + 0.6, wid / 2 + 0.8]].forEach(([x, z], k) => {
+    box(0.95, 0.08, 0.7, '#b48a5a', at(x, z));
+    for (let n = 0; n < 6; n++) box(0.26, 0.34, 0.26, TILES[(k * 3 + n) % 9][1], at(x - 0.32 + (n % 3) * 0.32, z - 0.15 + (n >> 1 & 1) * 0.3 * (n % 2 ? 1 : 0), 0.08 + ((n / 3) | 0) * 0.34));
+  });
+  box(1.1, 0.55, 0.6, '#3d6b4f', at(len / 2 - 0.6, wid / 2 + 0.55));        // the skip
+  box(0.95, 0.12, 0.5, '#bdb3a3', at(len / 2 - 0.6, wid / 2 + 0.55, 0.5));  // its rubble
+  // The flag: a pole at the west end, the nine tiles in a long pennant.
+  box(0.06, 3.2, 0.06, '#f3ead8', at(-len / 2 - 0.4, -wid / 2 - 0.3));
+  const flagTex = canvasTex(288, 64, (g, w, h) => TILES.forEach(([, col], i) => { g.fillStyle = col; g.fillRect(i * w / 9, 0, w / 9 + 1, h); }));
+  const flagGeo = new THREE.PlaneGeometry(1.5, 0.36, 12, 1); flagGeo.translate(0.75, 0, 0);
+  const flag = new THREE.Mesh(flagGeo, new THREE.MeshLambertMaterial({ map: flagTex, side: THREE.DoubleSide }));
+  flag.position.set(-len / 2 - 0.4, 2.95, -wid / 2 - 0.3); flag.rotation.x = -1.15; G.add(flag);   // tilted so it reads from above
+  const flagBase = flagGeo.attributes.position.array.slice();
+  // The barge at the water gate, loaded with plaster.
+  const barge = new THREE.Group(); barge.position.set(len / 2 + 1.25, 0, 0.2); G.add(barge);
+  { const hull = new THREE.Mesh(boxGeo, lam('#2b2925')); hull.scale.set(0.8, 0.22, 2.3); barge.add(hull);
+    const deck = new THREE.Mesh(boxGeo, lam('#7a5b3e')); deck.scale.set(0.66, 0.03, 2.1); deck.position.y = 0.22; barge.add(deck);
+    [[-0.12, -0.6], [0.14, -0.45], [-0.1, -0.1], [0.12, 0.15]].forEach(([x, z], n) => { const s = new THREE.Mesh(boxGeo, lam('#e8dfcc')); s.scale.set(0.24, 0.12, 0.3); s.position.set(x, 0.25, z); s.rotation.y = n * 0.4; barge.add(s); });
+    const cab = new THREE.Mesh(boxGeo, lam('#2d5287')); cab.scale.set(0.5, 0.3, 0.36); cab.position.set(0, 0.22, 0.8); barge.add(cab); }
+  // The pin over the door, and the ring on the ground.
+  const pin = new THREE.Group(); scene.add(pin);
+  { const head = new THREE.Mesh(new THREE.SphereGeometry(0.42, 20, 14), new THREE.MeshBasicMaterial({ color: '#bf3b2f' })); head.position.y = 0.62; pin.add(head);
+    const tip = new THREE.Mesh(new THREE.ConeGeometry(0.3, 0.7, 16), new THREE.MeshBasicMaterial({ color: '#bf3b2f' })); tip.rotation.x = Math.PI; tip.position.y = 0.2; pin.add(tip);
+    const dot = new THREE.Mesh(new THREE.CircleGeometry(0.17, 20), new THREE.MeshBasicMaterial({ color: '#fffcf5' })); dot.rotation.x = -Math.PI / 2; dot.position.y = 1.05; pin.add(dot); }
+  const ringMat = new THREE.MeshBasicMaterial({ color: '#bf3b2f', transparent: true, opacity: 0.5, depthWrite: false });
+  const ring = new THREE.Mesh(new THREE.RingGeometry(0.75, 0.95, 40), ringMat); ring.rotation.x = -Math.PI / 2; scene.add(ring);
+  const door = new THREE.Vector3(-len / 2 + (2.5 / 7) * len, 0, wid / 2 + 0.55).applyAxisAngle(new THREE.Vector3(0, 1, 0), -ang).add(G.position);
+  ring.position.set(door.x, 0.04, door.z);
+  function update(now) {
+    const s = now / 1000;
+    pin.position.set(door.x, 1.4 + Math.sin(s * 3) * 0.18, door.z + 0.3); pin.rotation.y = s * 0.8;
+    const k = (s * 0.6) % 1; ring.scale.setScalar(0.6 + k * 1.2); ringMat.opacity = 0.55 * (1 - k);
+    const pos = flagGeo.attributes.position;
+    for (let i = 0; i < pos.count; i++) { const x = flagBase[i * 3]; pos.array[i * 3 + 2] = Math.sin(x * 3.2 - s * 5) * 0.09 * (x / 1.5); }
+    pos.needsUpdate = true;
+    barge.position.y = Math.sin(s * 1.3) * 0.03;
+  }
+  return { G, cx, cy, len, wid, ang, yR, door, update };
+})();
+
+// Trees in the Giardini and the parks.
+{
+  const spots = [];
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) if (kAt(x, y) === K.GRASS && hash(x, y) > 0.72) spots.push([x, y]);
+  const TC = ['#5fb54a', '#6cc04f', '#4a9e44', '#86cb5a'];
+  scatter(new THREE.IcosahedronGeometry(1, 0), lam('#ffffff'), spots.map(([x, y]) => { const r = 0.45 + hash(x, y + 3) * 0.4; return [x + hash(x + 1, y), 0.6 + r * 0.5, y + hash(x, y + 1), r, r * 0.8, r, hash(y, x) * 6, TC[(hash(x, y + 9) * 4) | 0]]; }));
+}
+
+// ── Flow fields (in a worker): the cheapest way from every cell to a place ──
+const FIELD_KEYS = ['arsenaleGate', 'sanMarco', 'tesa41', 'viaGaribaldi', 'zanipolo', 'rialto', 'ferrovia', 'piazzaleRoma', 'accademia', 'santoStefano', 'santaMargherita', 'sanPolo', 'salute', 'giardini', 'stradaNova', 'fondamenteNove', 'zattere', 'vigna', 'formosa'];
+const fields = {};
+function fieldCompute(T, W, H, COST, sx, sy) {
+  const D = new Uint16Array(W * H).fill(65535), N = W * H;
+  const hi = new Int32Array(N), hd = new Uint16Array(N); let n = 0;
+  const push = (i, d) => { let k = n++; while (k > 0) { const p = (k - 1) >> 1; if (hd[p] <= d) break; hi[k] = hi[p]; hd[k] = hd[p]; k = p; } hi[k] = i; hd[k] = d; };
+  const pop = () => { const top = hi[0]; const li = hi[--n], ld = hd[n]; let k = 0; for (;;) { let c = 2 * k + 1; if (c >= n) break; if (c + 1 < n && hd[c + 1] < hd[c]) c++; if (hd[c] >= ld) break; hi[k] = hi[c]; hd[k] = hd[c]; k = c; } hi[k] = li; hd[k] = ld; return top; };
+  const s = sy * W + sx; D[s] = 0; push(s, 0);
+  const DIRS = [[1, 0, 10], [-1, 0, 10], [0, 1, 10], [0, -1, 10], [1, 1, 14], [1, -1, 14], [-1, 1, 14], [-1, -1, 14]];
+  while (n) {
+    const i = pop(), d = D[i], x = i % W, y = (i / W) | 0;
+    for (const [dx, dy, f] of DIRS) {
+      const nx = x + dx, ny = y + dy; if (nx < 0 || ny < 0 || nx >= W || ny >= H) continue;
+      const j = ny * W + nx, c = COST[T[j]]; if (!c) continue;
+      if (dx && dy && (!COST[T[y * W + nx]] || !COST[T[ny * W + x]])) continue;
+      const nd = d + ((c * f / 10) | 0); if (nd < D[j]) { D[j] = nd; push(j, nd); }
+    }
+  }
+  return D;
+}
+try {
+  const src = `const fieldCompute = ${fieldCompute.toString()};
+    onmessage = e => { const { T, W, H, COST, jobs } = e.data; for (const [k, x, y] of jobs) { const D = fieldCompute(T, W, H, COST, x, y); postMessage({ k, D }, [D.buffer]); } };`;
+  const worker = new Worker(URL.createObjectURL(new Blob([src], { type: 'text/javascript' })));
+  worker.onmessage = e => { fields[e.data.k] = e.data.D; };
+  worker.postMessage({ T, W, H, COST, jobs: FIELD_KEYS.map(k => [k, ...M.pois[k]]) });
+} catch (e) {
+  for (const k of FIELD_KEYS) fields[k] = fieldCompute(T, W, H, COST, ...M.pois[k]);
+}
+
+// ── People ──────────────────────────────────────────────────────────────
+const MAX = 2600;
+const bodyGeo = new THREE.SphereGeometry(1, 10, 6); bodyGeo.scale(0.34, 0.22, 0.26);
+const headGeo = new THREE.SphereGeometry(0.16, 10, 6);
+const unit = new THREE.BoxGeometry(1, 1, 1);
+const dyn = (geo, mat, n) => { const m = new THREE.InstancedMesh(geo, mat, n); m.instanceMatrix.setUsage(THREE.DynamicDrawUsage); m.frustumCulled = false; scene.add(m); return m; };
+const bodies = dyn(bodyGeo, lam('#ffffff'), MAX);
+const heads = dyn(headGeo, lam('#ffffff'), MAX);
+const umbs = dyn(new THREE.ConeGeometry(0.62, 0.2, 8), lam('#ffffff'), MAX);
+const props = dyn(unit, lam('#ffffff'), MAX);
+const works = dyn(unit, lam('#ffffff'), 80);
+const shadowMat = new THREE.MeshBasicMaterial({ color: 0x000000, transparent: true, opacity: 0.16, depthWrite: false });
+const shadowGeo = new THREE.CircleGeometry(0.36, 12); shadowGeo.rotateX(-Math.PI / 2);
+const shadows = dyn(shadowGeo, shadowMat, MAX);
+const pigeons = dyn(new THREE.BoxGeometry(0.14, 0.08, 0.1), lam('#8e9096'), 160);
+const SHIRTS = ['#ec8e9a', '#eac54f', '#4aaab0', '#f5f0e4', '#2d5287', '#bf3b2f', '#e3a7d6', '#a28670', '#ffffff', '#7fb0d6', '#e88d4f', '#9cc27a'].map(C);
+const HAIR = ['#3b2a20', '#1b1a17', '#7a5a3a', '#c9a46a', '#d8cfbd', '#5a3d2b'].map(C);
+const UMB = ['#bf3b2f', '#2d5287', '#eac54f', '#4aaab0', '#ec8e9a', '#1b1a17', '#f5f0e4'].map(C);
+const FLAGS = ['#bf3b2f', '#eac54f', '#4aaab0', '#ec8e9a', '#2d5287'];
+
+// Agents. kind: 0 tourist, 1 student, 2 vigile, 3 named (Julda, Zadik, Aram, Bibiana), 4 someone from another
+// pavilion (in its colour; rivals.js), 5 a spare, waiting off the map to be one (borrow/release).
+// type (tourists): 0 plain, 1 tour guide, 2 in a tour group, 3 selfie stick,
+// 4 wheeled suitcase, 5 art-world insider, 6 Venetian with a shopping trolley, 7 pigeon feeder.
+const A = {
+  n: 0, x: new Float32Array(MAX), y: new Float32Array(MAX), ang: new Float32Array(MAX), spd: new Float32Array(MAX),
+  ox: new Float32Array(MAX), oy: new Float32Array(MAX), tgt: new Array(MAX), dwell: new Float32Array(MAX), kind: new Uint8Array(MAX),
+  type: new Uint8Array(MAX), lead: new Int32Array(MAX), cool: new Float32Array(MAX), follow: new Float32Array(MAX),
+  op: new Uint8Array(MAX), bub: new Array(MAX).fill(null), bt: new Float32Array(MAX), shirt: new Uint8Array(MAX), hair: new Uint8Array(MAX),
+  watch: new Float32Array(MAX), phase: new Float32Array(MAX), name: new Array(MAX).fill(null),
+  col: new Array(MAX).fill(null), carry: new Array(MAX).fill(null),   // a guest's colour; what a rival's walker carries
+};
+const TOURIST_TARGETS = [['sanMarco', 10], ['rialto', 9], ['accademia', 5], ['ferrovia', 3], ['piazzaleRoma', 2], ['santoStefano', 3], ['santaMargherita', 2], ['sanPolo', 2], ['salute', 3], ['giardini', 5], ['stradaNova', 3], ['fondamenteNove', 1], ['zattere', 2], ['viaGaribaldi', 1], ['arsenaleGate', 3], ['zanipolo', 2]];
+const TW = TOURIST_TARGETS.reduce((s, t) => s + t[1], 0);
+const pickTarget = (type = 0) => {
+  if (type === 5 && rnd() < 0.6) return pick(['giardini', 'arsenaleGate', 'tesa41']);
+  if (type === 6) return pick(['rialto', 'stradaNova', 'sanPolo', 'santaMargherita', 'zanipolo']);
+  let r = rnd() * TW; for (const [k, w] of TOURIST_TARGETS) if ((r -= w) <= 0) return k; return 'sanMarco';
+};
+const walkCells = []; for (let i = 0; i < T.length; i++) if (COST[T[i]]) walkCells.push(i);
+function spawnSpot() {
+  if (rnd() < 0.55) {
+    const [k] = pick(TOURIST_TARGETS), [px, py] = M.pois[k];
+    for (let t = 0; t < 30; t++) { const x = px + ((rnd() - 0.5) * 50) | 0, y = py + ((rnd() - 0.5) * 50) | 0; if (walk(x, y)) return [x, y]; }
+  }
+  const i = pick(walkCells); return [i % W, (i / W) | 0];
+}
+function addAgent(kind, x, y, extra = {}) {
+  const i = A.n++;
+  A.kind[i] = kind; A.type[i] = extra.type || 0; A.lead[i] = extra.lead ?? -1;
+  A.x[i] = x + 0.5; A.y[i] = y + 0.5; A.ang[i] = rnd() * 6.28;
+  A.ox[i] = (rnd() - 0.5) * 0.6; A.oy[i] = (rnd() - 0.5) * 0.6; A.spd[i] = (A.type[i] === 6 ? 0.6 : 1.0) + rnd() * 0.5;
+  A.tgt[i] = extra.tgt || pickTarget(A.type[i]); A.dwell[i] = rnd() * 4; A.op[i] = 0; A.bub[i] = null; A.bt[i] = 0; A.cool[i] = 0; A.follow[i] = 0;
+  A.shirt[i] = (rnd() * SHIRTS.length) | 0; A.hair[i] = (rnd() * HAIR.length) | 0; A.watch[i] = 0; A.phase[i] = rnd() * 6.28; A.name[i] = extra.name || null;
+  A.col[i] = extra.col ? C(extra.col) : null; A.carry[i] = null;
+  return i;
+}
+const say = (i, text, secs = 3.2, tone = 'ink') => { A.bub[i] = { text, tone }; A.bt[i] = secs; voice(i); };
+// A spare person for another pavilion, in its colour; and back again.
+function borrow(col) { const i = S.spare?.pop(); if (i == null) return -1; A.kind[i] = 4; A.col[i] = col ? C(col) : null; A.carry[i] = null; A.bub[i] = null; A.watch[i] = 0; A.spd[i] = 1; A.hair[i] = (rnd() * HAIR.length) | 0; return i; }
+function release(i) { if (i < 0 || A.kind[i] !== 4) return; A.kind[i] = 5; A.x[i] = A.y[i] = 1.5; A.bub[i] = null; A.carry[i] = null; S.spare.push(i); }
+// A bubble near the middle of the view, with the camera close, sometimes comes with a voice (sound.js).
+function voice(i) {
+  if (view !== 'city' || cam.h > 140) return;
+  const [vw, vh] = viewSize(), [sx, sy, sz] = toScreen(A.x[i], A.y[i], 0.5, vw, vh);
+  if (sz >= 1 || sx < vw * 0.1 || sx > vw * 0.9 || sy < vh * 0.1 || sy > vh * 0.9) return;
+  sound.chatter(sx / vw, Math.max(0, Math.min(1, (140 - cam.h) / 100)), i * 7 + 3);
+}
+
+// ── Words ───────────────────────────────────────────────────────────────
+// The bubbles' lines, by group (lines.<group>.<n> in the catalogue), in the game's language.
+const LINES = new Proxy({}, { get: (_, k) => lines('lines.' + String(k)) });
+
+// ── Processions: from one person to thirty ──────────────────────────────
+const P12 = ['#bf3b2f', '#2d5287', '#eac54f', '#4aaab0', '#ec8e9a', '#a28670', '#1b1a17', '#fffcf5', '#bf3b2f', '#2d5287', '#eac54f', '#4aaab0'];
+// The carriers are Prof. Mazzoni's students, by first name (the studio's roster). Luisa and Lucia stay behind
+// to keep the casting going, so the studio is never empty.
+const CARRIERS = ['Giulio', 'Marianna', 'Riccardo', 'Alice', 'Leonardo', 'Amarildo', 'Lorenzo', 'Anna', 'Mina', 'Gabriele', 'Samuele', 'Cristian', 'Greta', 'Giuseppe', 'Marina', 'Vittoria', 'Maddalena', 'Arianna', 'Rebecca', 'Victoria', 'Elisa', 'Karina', 'Davide', 'Avigail', 'Gloria', 'Edoardo', 'Vittorio', 'Samuel', 'Alessandro', 'Sofia', 'Marco', 'Vlera', 'Letizia'];
+// Walking Italian Flag (Folio 2026-121): Italian green, white and red.
+const FLAG = ['#008C45', '#F1F0EB', '#CD212A'];
+// The Cross (Folio 2026-117) is 12 ft of Spartan Crimson; the card asks how far to scale it up.
+const CROSS_SIZES = { 12: { cross: 3, n: 8 }, 24: { cross: 6, n: 16 }, 36: { cross: 9, n: 30 } };
+const PRESETS = {
+  one: { get name() { return t('walk.one'); }, n: 1, works: [['#CD212A', 0.66, '#008C45']], bearer: 'Aram', walkers: ['Zadik'], plan: [['arsenaleGate', 0], ['viaGaribaldi', 10], ['tesa41', 0]], dest: 'Via Garibaldi', speed: 1.25, permit: 'approved', lines: 'wow' },
+  flag: { get name() { return t('walk.flag'); }, n: 3, works: FLAG.map(c => [c, 0.62]), walkers: ['Zadik', 'Aram'], plan: [['arsenaleGate', 0], ['vigna', 0], ['zanipolo', 14], ['formosa', 6], ['tesa41', 0]], dest: 'Campo Santi Giovanni e Paolo', speed: 1.15, permit: 'approved', lines: 'flag' },
+  finale: { get name() { return t('walk.finale'); }, n: 12, works: P12.map(c => [c, 0.56]), walkers: ['Zadik', 'Aram', 'Bibiana'], plan: [['arsenaleGate', 0], ['sanMarco', 20], ['viaGaribaldi', 0], ['tesa41', 0]], dest: 'Piazza San Marco', speed: 1.0, permit: 'refused', lines: 'wow', protestAt: 26 },
+  cross: { get name() { return t('walk.cross'); }, ft: 36, n: 30, cross: 9, walkers: ['Zadik', 'Aram', 'Bibiana'], plan: [['arsenaleGate', 0], ['sanMarco', 22], ['tesa41', 0]], dest: 'Piazza San Marco', speed: 0.72, permit: 'refused', lines: 'cross', protestAt: 14 },
+};
+const sizeCross = ft => Object.assign(PRESETS.cross, { ft }, CROSS_SIZES[ft], { speed: ft === 12 ? 0.95 : ft === 24 ? 0.82 : 0.72, protestAt: ft === 12 ? 30 : ft === 24 ? 20 : 14 });
+// The Biennale's other national pavilions, by their real names, in the order the game ranks them this season.
+// Russia is left out of the race (a choice, not a fact about the Biennale; easy to change).
+const RIVALS = ['japan', 'usa', 'britain', 'france', 'korea', 'germany', 'nordic', 'brazil', 'switzerland'];
+const rival = k => PV ? t('pav.' + PV.ranked[k].id) : t('rival.' + RIVALS[k]);
+const rivalsNamed = () => PV ? PV.ranked.length : RIVALS.length;
+
+// ── The season ──────────────────────────────────────────────────────────
+// One clock from 5 May to 22 November: day 0 to 201 (game/DESIGN.md, Win, lose, length). A studio day,
+// 08:00 to 20:00, passes in DAY_S seconds at 1×; while a walk is out the clock drops to a game minute a second,
+// so the walk plays at walking pace. The city's look follows the calendar: May and June bright, July to
+// September in the heat, October and November wet, at dusk, with the tide in.
+const OPEN = Date.UTC(2026, 4, 5), DAYS = 202, DAY_S = 12;
+const isoOf = d => new Date(OPEN + d * 864e5).toISOString().slice(0, 10);
+const bandOf = d => d <= 56 ? 'may' : d <= 148 ? 'aug' : 'nov';
+const SEASONS = {
+  may: { tourists: 1250, night: 0, heat: 0, flood: 0, rain: false },
+  aug: { tourists: 1800, night: 0, heat: 1, flood: 0, rain: false },
+  nov: { tourists: 800, night: 0.88, heat: 0, flood: 1, rain: true },
+};
+// The numbers the rules run on (DESIGN.md, Money and Materials; a few rounded for play).
+const RULES = {
+  start: 41350, wage: 72, running: 80, castRate: 0.5, pigmentPerUnit: 0.25,
+  order: { plaster: 20, pigment: 5, cost: 20 * 18 + 5 * 45 + 180, lead: 2 },
+  permit: 60, permitDays: 3, permitValid: 7, fine: 250, demo: 500, press: 150, evening: 1200, eveningEvery: 10,
+  students: [2, 34], cross: { 12: 600, 24: 1400, 36: 2600 }, crossDays: 3,
+};
+// What each walk takes out of the studio: units off the racks, and students free to carry them.
+const need = k => ({ one: { units: 1, students: 0 }, flag: { units: 3, students: 3 }, finale: { units: 12, students: 12 }, cross: { units: 0, students: PRESETS.cross.n } })[k];
+// Where a walk can go. Every route leaves by the Navy gate and comes home the same way; the busy places
+// draw the biggest crowds, and the vigili.
+const DESTS = {
+  viaGaribaldi: { name: 'Via Garibaldi', show: 12 },
+  giardini: { name: 'Giardini', show: 16 },
+  zanipolo: { name: 'Campo Santi Giovanni e Paolo', via: ['vigna'], show: 16 },
+  formosa: { name: 'Campo Santa Maria Formosa', show: 14 },
+  rialto: { name: 'Rialto', busy: true, show: 18 },
+  sanMarco: { name: 'Piazza San Marco', busy: true, show: 20 },
+};
+let season = 'may';
+let preset = 'one';
+let S;
+let speed = reduceMotion ? 0 : 1;
+let camMode = reduceMotion ? 'free' : 'follow';
+let view = 'city';
+const cam = { x: M.pois.tesa41[0], z: M.pois.tesa41[1], h: 40, tx: M.pois.tesa41[0], tz: M.pois.tesa41[1], th: 40 };
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+
+// The odds the Comune grants a walk's permit (DESIGN.md, Walks: 2).
+function permitOdds(k, dk) {
+  const dow = new Date(OPEN + S.day * 864e5).getUTCDay();
+  const p = 80 - 3 * PRESETS[k].n - (DESTS[dk].busy ? 15 : 0) - (dow === 0 || dow === 6 ? 10 : 0) - 5 * S.fines + (S.day - S.pressDay < 7 ? 5 : 0);
+  return clamp(Math.round(p), 5, 95);
+}
+// The other 99 national participations' scores over the season, best first (named from pavilions.json once it
+// is in, the top nine by RIVALS until then).
+const FIELD = Array.from({ length: 99 }, (_, j) => 16000 * Math.pow(0.955, j));
+const rivalAt = (j, d) => FIELD[j] * (0.12 + 0.88 * Math.pow(clamp(d / (DAYS - 1), 0, 1), 0.85));
+function standing() {
+  const d = S.day + clamp((S.clock - 480) / 720, 0, 1);
+  let rank = 1, above = -1;
+  for (let j = 0; j < FIELD.length; j++) if (rivalAt(j, d) > S.buzz) { rank++; above = j; }
+  return { rank, above, gap: above >= 0 ? rivalAt(above, d) - S.buzz : 0 };
+}
+
+// A new season: the money, the studio's stock and people, and Venice filled for May.
+function newGame() {
+  const [dx, dy] = M.pois.tesa41;
+  S = {
+    t: 0, day: 0, clock: 8 * 60, money: RULES.start, heard: 0, saw: 0, visits: 0, buzz: 150, tony: 54, events: new Set(),
+    units: 6, curing: 0, castFrac: 0, cast: 0, plaster: 10, pigment: 3, students: 6, casting: 2, orders: [], barge: 1,
+    permit: null, approved: null, fines: 0, bannedUntil: -1, walks: 0, bestSaw: 0, walked: new Set(), unlocked: new Set(['one']),
+    cross: null, press: false, pressDay: -99, eveningDay: -99, broke: 0, recent: 0, rank: 0, over: false, stolen: false,
+    taxi: { state: 'none', t: 0, s: 0 }, tonyNext: 6, walk: null, members: [], loose: [], walkNames: new Set(), away: new Set(), out: new Set(),
+    crowd: 0, held: 0, route: null, routeLen: 1, done: 0,
+    head: { x: dx + 0.5, y: dy + 0.5, ang: 0, step: 0, state: 'idle', t: 0, trail: [[dx + 0.5, dy + 0.5, 0]] },
+  };
+  cards.length = 0; hideCard();
+  $('toasts').replaceChildren(); $('ticker-items').replaceChildren();
+  populate('may');
+  queueCard({ kicker: t('card.intro.kicker'), title: t('card.intro.title'), body: t('card.intro.body', { money: money(RULES.start) }), tone: '#bf3b2f', art: artUnits(['#bf3b2f', '#2d5287', '#eac54f', '#4aaab0', '#bf3b2f', '#ec8e9a'], { w: 40, h: 56 }), actions: [[t('card.intro.go')]] });
+  queueCard({ kicker: t('card.unlocked'), title: t('card.frame.title'), tone: '#CD212A', body: t('card.frame.body'), art: artUnits(['#CD212A'], { w: 60, h: 76 }), actions: [[t('card.ok')]] });
+}
+
+// Fill the city for a season band: tourists (some already heard of us, more as the season goes on), the
+// pigeon feeders, Julda at the door and the vigili on their beats. Only between walks.
+function populate(band) {
+  season = band; S.bandPending = false;
+  const cfg = SEASONS[band];
+  seed = 7 + S.day; A.n = 0;
+  const pre = Math.min(0.35, 0.05 + S.heard / 30000);
+  while (A.n < cfg.tourists) {
+    const [x, y] = spawnSpot(), r = rnd();
+    if (r < 0.025 && A.n < cfg.tourists - 16) {
+      const g = addAgent(0, x, y, { type: 1 });
+      A.spd[g] = 0.9; A.shirt[g] = 0;
+      const n = 8 + ((rnd() * 8) | 0);
+      for (let k = 0; k < n; k++) { const m = addAgent(0, x, y, { type: 2, lead: g, tgt: A.tgt[g] }); A.x[m] += (rnd() - 0.5) * 1.6; A.y[m] += (rnd() - 0.5) * 1.6; }
+      continue;
+    }
+    const type = r < 0.08 ? 3 : r < 0.13 ? 4 : r < 0.2 ? 5 : r < 0.26 ? 6 : 0;
+    const a = addAgent(0, x, y, { type });
+    if (type === 5) { A.shirt[a] = 99; A.hair[a] = 1; }
+    if (rnd() < pre) A.op[a] = 1;
+  }
+  for (let k = 0; k < 14; k++) { const [px, py] = M.pois.sanMarco; addAgent(0, px - 3 + ((rnd() * 7) | 0), py - 2 + ((rnd() * 5) | 0), { type: 7, tgt: 'sanMarco' }); }
+  for (let i = 0; i < A.n; i++) if (!walk(A.x[i] | 0, A.y[i] | 0)) { const c = pick(walkCells); A.x[i] = c % W + 0.5; A.y[i] = ((c / W) | 0) + 0.5; }
+  const [dx, dy] = M.pois.tesa41;
+  S.julda = addAgent(3, dx, dy, { name: 'Julda', tgt: 'tesa41' });
+  S.vigili = [];
+  for (const k of ['sanMarco', 'rialto', 'sanMarco', 'accademia', 'stradaNova', 'sanMarco']) {
+    const [x, y] = M.pois[k];
+    const v = addAgent(2, x + ((rnd() - 0.5) * 8) | 0, y + ((rnd() - 0.5) * 8) | 0, { tgt: k });
+    if (!walk(A.x[v] | 0, A.y[v] | 0)) { A.x[v] = x + 0.5; A.y[v] = y + 0.5; }
+    S.vigili.push(v);
+  }
+  // Spares for the other pavilions' people (their artists, visitors, walks): kept off the map until borrowed.
+  S.spare = []; for (let k = 0; k < 28; k++) S.spare.push(addAgent(5, 1, 1, { tgt: 'tesa41' }));
+  R?.reset();
+  S.baseN = A.n;   // a walk's people are added after this, and taken off again when it is home
+  S.pigeons = Array.from({ length: 160 }, () => { const [px, py] = M.pois.sanMarco; return { x: px + (rnd() - 0.5) * 22, y: py + (rnd() - 0.5) * 9, fly: 0, vx: 0, vy: 0 }; })
+    .filter(p => walk(p.x | 0, p.y | 0));
+  U.uNight.value = bU.uNight.value = cfg.night; U.uHeat.value = bU.uHeat.value = cfg.heat * 0.6; U.uFlood.value = cfg.flood;
+  const nightK = 1 - cfg.night * 0.72;
+  hemi.intensity = 2.4 * nightK; sun.intensity = 1.1 * nightK;
+  hemi.color.set(cfg.night ? '#7c88b8' : '#ffffff');
+  studio?.reset(band);
+}
+
+// Why a walk can't go now, or null.
+function cantGo(k) {
+  const nd = need(k), free = S.students - S.casting;
+  if (S.walk) return t('card.plan.walkOut');
+  if (S.day <= S.bannedUntil) return t('task.banned', { date: date(isoOf(S.bannedUntil + 1)) });
+  if (k === 'cross' && (!S.cross || S.cross.ready > S.day)) return t('card.plan.crossBuilding', { date: date(isoOf(S.cross ? S.cross.ready : S.day)) });
+  if (S.units < nd.units) return t('card.plan.needUnits', { n: nd.units, have: S.units });
+  if (free < nd.students) return t('card.plan.needStudents', { n: nd.students, have: free });
+  return null;
+}
+
+// Out it goes: the procession is made from the studio's people, and the route is the one you planned.
+function startWalk(k, dk, permitted, refused = false) {
+  const why = cantGo(k);
+  if (why) { toast('julda', why, 'blue'); return; }
+  preset = k;
+  const P = PRESETS[k], D = DESTS[dk];
+  P.plan = [['arsenaleGate', 0], ...(D.via || []).map(v => [v, 0]), [dk, D.show], ['tesa41', 0]];
+  P.dest = D.name; P.permit = permitted ? 'approved' : 'refused';
+  if (S.approved && S.approved.k === k && S.approved.dk === dk) S.approved = null;
+  for (const e of ['stumble', 'toilet', 'crowdcard', 'vigili', 'held']) S.events.delete(e);
+  S.choice = null; S.placeAt = null;
+  A.n = S.baseN;
+  S.members = []; S.loose = [];
+  const [dx, dy] = M.pois.tesa41;
+  let who = 0;
+  const carrier = () => { const name = CARRIERS[who++ % CARRIERS.length]; return { i: addAgent(1, dx, dy, { name }), name }; };
+  if (P.cross) {
+    // Folio's Cross: an upright and a crossbar half its length, the bar a quarter of the way down from the head.
+    const L = P.cross, step = 6, red = '#9E1316', barAt = Math.max(1, Math.round(L * 0.27)), arms = Math.max(1, Math.round(L / 4));
+    for (let u = 0; u < L; u++) {
+      S.loose.push({ d: u * step, lat: 0, color: red, size: [0.92, 0.42, 0.5] });
+      for (const s of [-0.62, 0.62]) S.members.push({ ...carrier(), d: u * step, lat: s, carry: false });
+    }
+    for (const s of [-1, 1]) for (let k2 = 1; k2 <= arms; k2++) S.loose.push({ d: barAt * step, lat: s * k2 * 0.92, color: red, size: [0.5, 0.42, 0.92], bar: true });
+    for (const s of [-1, 1]) S.members.push({ ...carrier(), d: barAt * step - 4, lat: s * (arms + 0.2) * 0.92, carry: false });
+    while (S.members.length < P.n) { const m = S.members.length; S.members.push({ ...carrier(), d: (L + 1 + ((m % 6) >> 1)) * step, lat: (m % 2 ? 0.5 : -0.5), carry: false }); }
+  } else {
+    P.works.forEach(([color, size, band], m) => {
+      const c = P.bearer ? { i: addAgent(3, dx, dy, { name: P.bearer }), name: P.bearer } : carrier();
+      S.members.push({ ...c, d: m * 6, lat: 0, carry: true, color, size, band });
+    });
+  }
+  (P.walkers || []).forEach((name, m) => {
+    const i = addAgent(3, dx, dy, { name });
+    S.members.push({ i, d: name === 'Bibiana' ? 2 : 3 + m * 4, lat: name === 'Bibiana' ? 1.3 : m % 2 ? -0.85 : 0.85, carry: false, name, back: name === 'Bibiana' });
+  });
+  // A guest from another pavilion who said they'd carry one of ours.
+  R?.walkStart(e => addAgent(4, dx, dy, { col: e.pal[0] || '#bf3b2f', tgt: 'tesa41' }));
+  // Who is out of the studio while the walk is on, and which works went with them.
+  S.walkNames = new Set(S.members.map(m => m.name).filter(Boolean));
+  Object.assign(S.head, { x: dx + 0.5, y: dy + 0.5, ang: 0, step: 0, state: 'wait', t: 0, trail: [[dx + 0.5, dy + 0.5, 0]] });
+  S.route = null; S.routeLen = 1; S.done = 0; S.crowd = 0;
+  S.walk = { k, dk, permitted, protestAt: P.protestAt ? P.protestAt * (D.busy ? 1 : 2) : 0, press: S.press, pressK: S.pressK ?? 1, fined: false, tony: S.tony, snap: { saw: S.saw, heard: S.heard, visits: S.visits, buzz: S.buzz } };
+  S.press = false;
+  toast('julda', t(permitted ? 'toast.outApproved' : refused ? 'toast.outRefused' : 'toast.outNone', { name: P.name, n: P.n, dest: P.dest }), 'blue');
+  setCam('follow');
+}
+
+// A fine on the walk; the third in a row bans walks for two weeks.
+function fined(eur, key) {
+  const P = PRESETS[preset];
+  tick(-eur, t(key, { dest: P.dest })); sound.play('whistle', { gain: 0.7 });
+  S.tony -= 3; if (S.walk) S.walk.fined = true;
+  if (++S.fines >= 3) { S.fines = 0; S.bannedUntil = S.day + 14; toast('julda', t('toast.banned', { date: date(isoOf(S.bannedUntil + 1)) }), 'red'); }
+}
+
+// Home: who saw it, who heard, who came, and what it did for the score and for Tony.
+function endWalk() {
+  const w = S.walk, P = PRESETS[w.k];
+  const saw = S.saw - w.snap.saw, visits = S.visits - w.snap.visits;
+  if (w.press) { S.buzz += (S.buzz - w.snap.buzz) * 0.8 * w.pressK; S.heard += Math.round(saw * 0.6 * w.pressK); }
+  const heard = S.heard - w.snap.heard, gain = Math.round(S.buzz - w.snap.buzz);
+  S.tony = clamp(S.tony + Math.min(8, saw / 40), 0, 100);
+  const tonyD = Math.round(S.tony - w.tony);
+  S.walks++; S.walked.add(w.k); S.bestSaw = Math.max(S.bestSaw, saw); S.recent += heard;
+  R?.walkEnd();
+  for (let i = S.baseN; i < A.n; i++) A.bub[i] = null;
+  A.n = S.baseN; S.members = []; S.loose = []; S.walkNames = new Set();
+  S.walk = null; S.route = null; S.placeAt = null; S.head.state = 'idle';
+  if (saw > 120 && rnd() < 0.6) { const [a, k] = pick([[640, 'donVenice'], [300, 'deposit'], [150, 'donMilan'], [85, 'catalogues']]); tick(a, t('tick.' + k), 'yellow'); }
+  queueCard({
+    kicker: t('card.home.kicker'), title: P.name, tone: w.fined ? '#1f2b48' : '#bf3b2f', art: artWalk(w.k),
+    body: t('card.home.body', { saw, heard, visits, score: num(gain), tony: (tonyD < 0 ? '−' : '+') + Math.abs(tonyD) }),
+    actions: [[t('card.ok')]],
+  });
+  unlocks();
+  if (S.bandPending || bandOf(S.day) !== season) populate(bandOf(S.day));
+}
+
+// What you have done opens the next thing, the way a technology arrives in Civilization.
+function unlocks() {
+  if (S.walks >= 1 && !S.unlocked.has('flag')) {
+    S.unlocked.add('flag');
+    queueCard({ kicker: t('card.unlocked'), title: t('card.green.title'), tone: '#008C45', body: t('card.green.body'), art: artUnits(FLAG, { w: 60, h: 66 }), actions: [[t('card.ok')]] });
+  } else if (S.walked.has('flag') && !S.unlocked.has('finale')) {
+    S.unlocked.add('finale');
+    queueCard({ kicker: t('card.unlocked'), title: t('card.finale.title'), tone: '#eac54f', body: t('card.finale.body'), art: artUnits(P12, { w: 20, h: 50 }), actions: [[t('card.ok')]] });
+  }
+  if (S.bestSaw >= 300 && !S.events.has('crossOffer')) { S.events.add('crossOffer'); queueCard(crossCard()); }
+}
+function crossCard() {
+  return {
+    kicker: t('card.unlocked'), title: t('card.cross.title'), tone: '#9E1316', body: t('card.cross.body'), art: artCross(),
+    actions: [...[12, 24, 36].map(ft => [t('card.cross.size', { ft, n: CROSS_SIZES[ft].n }), () => buildCross(ft), { sub: t('card.cross.cost', { cost: money(RULES.cross[ft]), days: RULES.crossDays }), disabled: S.money < RULES.cross[ft] }]), [t('card.cross.later')]],
+  };
+}
+function buildCross(ft) {
+  tick(-RULES.cross[ft], t('tick.cross', { ft }));
+  sizeCross(ft); S.cross = { ft, ready: S.day + RULES.crossDays }; S.unlocked.add('cross');
+}
+
+// The end of a studio day: the casts cure, the barge lands, the money moves, the permits come back.
+function endOfDay() {
+  S.clock = 8 * 60 + Math.max(0, S.clock - 20 * 60); S.day++;
+  if (S.day >= DAYS) { S.day = DAYS - 1; return theEnd(); }
+  S.units += S.curing; S.curing = 0;
+  const rate = S.casting * RULES.castRate * (season === 'aug' ? 0.8 : 1);
+  S.castFrac += rate;
+  const want = Math.floor(S.castFrac), n = Math.min(want, Math.floor(S.plaster), Math.floor(S.pigment / RULES.pigmentPerUnit + 1e-6));
+  if (n < want) { S.castFrac = Math.min(S.castFrac, 1); if (!S.events.has('short')) { S.events.add('short'); toast('studio', t('toast.short'), 'red'); } }
+  else S.events.delete('short');
+  S.castFrac -= n; S.plaster -= n; S.pigment -= n * RULES.pigmentPerUnit; S.curing = n;
+  for (const o of [...S.orders]) {
+    if (S.day < o.eta) continue;
+    if (S.walk && S.casting < 2) { o.eta++; tick(-90, t('tick.missed')); toast('julda', t('toast.missed', { cost: money(90) }), 'blue'); continue; }
+    S.plaster += o.plaster; S.pigment += o.pigment; S.orders.splice(S.orders.indexOf(o), 1);
+    toast('julda', t('toast.barge'), 'blue'); sound.play('barge', { gain: 0.6 });
+  }
+  const stipend = S.tony >= 40 ? 1200 : S.tony >= 20 ? 600 : 0;
+  if (stipend) tick(stipend, t(stipend < 1200 ? 'tick.fundingHalf' : 'tick.fundingDay'), 'yellow');
+  if (stipend < 1200 && !S.events.has('stipend' + stipend)) { S.events.add('stipend' + stipend); toast('tony', t(stipend ? 'toast.stipendHalf' : 'toast.stipendNone'), 'ink'); }
+  if (stipend === 1200) { S.events.delete('stipend600'); S.events.delete('stipend0'); }
+  tick(-S.students * RULES.wage, t('tick.wages', { n: S.students }));
+  tick(-RULES.running, t('tick.running'));
+  const v = Math.round((10 + S.recent * 0.04) * (season === 'nov' ? 0.7 : season === 'aug' ? 1.2 : 1));
+  S.recent *= 0.85; S.visits += v; S.buzz += v * 1.2;
+  if (v) tick(v * 2, t('tick.box', { n: v }), 'yellow');
+  if ([28, 90, 150].includes(S.day)) tick(2000, t('tick.grant'), 'yellow');
+  S.tony = clamp(S.tony - 1 + v / 300, 0, 100);
+  if (S.permit && S.day >= S.permit.due) answerPermit();
+  if (S.cross && S.cross.ready === S.day) toast('studio', t('toast.crossReady', { ft: S.cross.ft, n: PRESETS.cross.n }), 'red');
+  if (S.money < 0) { if (++S.broke === 1) toast('julda', t('toast.broke'), 'red'); if (S.broke >= 5) return closed(); }
+  else S.broke = 0;
+  if (bandOf(S.day) !== season) { if (S.walk) S.bandPending = true; else populate(bandOf(S.day)); }
+  R?.day();
+}
+function answerPermit() {
+  const { k, dk, odds } = S.permit, P = PRESETS[k], D = DESTS[dk];
+  S.permit = null;
+  if (rnd() * 100 < odds) {
+    S.approved = { k, dk, until: S.day + RULES.permitValid };
+    sound.play('stamp', { gain: 0.8 });
+    queueCard({ kicker: t('card.permitYes.kicker'), title: t('card.permitYes.title'), tone: '#2d5287', art: artWalk(k), body: t('card.permitYes.body', { name: P.name, dest: D.name, date: date(isoOf(S.approved.until)) }), actions: [[t('card.permitYes.go'), () => startWalk(k, dk, true)], [t('card.later')]] });
+  } else {
+    queueCard({ kicker: t('card.permitNo.kicker'), title: t('card.permitNo.title'), tone: '#1f2b48', art: artWalk(k), body: t('card.permitNo.body', { name: P.name, dest: D.name }), actions: [[t('card.permitNo.go'), () => startWalk(k, dk, false, true)], [t('card.permitNo.drop')]] });
+  }
+}
+// 22 November: the jury.
+function theEnd() {
+  S.over = true; cards.length = 0;
+  const { rank } = standing(), k = rank === 1 ? 'lion' : rank <= 3 ? 'mention' : 'rank';
+  showCard({ kicker: t('card.end.kicker'), title: t('card.end.' + k, { rank, total: FIELD.length + 1 }), tone: rank === 1 ? '#eac54f' : '#bf3b2f', art: artUnits(P12, { w: 20, h: rank === 1 ? 70 : 44 }), body: t('card.end.body', { walks: S.walks, saw: S.saw, heard: S.heard, visits: S.visits }), actions: [[t('card.again'), newGame]] });
+}
+function closed() {
+  S.over = true; cards.length = 0;
+  showCard({ kicker: t('card.closed.kicker', { date: date(isoOf(S.day)) }), title: t('card.closed.title'), tone: '#1b1a17', body: t('card.closed.body', { walks: S.walks, heard: S.heard }), actions: [[t('card.again'), newGame]] });
+}
+
+// ── Planning a walk: the work, the place, the permit ────────────────────
+function planWalk() {
+  if (S.walk || S.over) return;
+  const free = S.students - S.casting;
+  const ks = ['one', 'flag', 'finale', 'cross'].filter(k => S.unlocked.has(k) || (k === 'cross' && S.events.has('crossOffer')));
+  showCard({
+    kicker: t('card.plan.kicker'), title: t('card.plan.title'), body: t('card.plan.body', { units: S.units, free }), menu: true, tone: '#bf3b2f',
+    actions: [...ks.map(k => {
+      const P = PRESETS[k], nd = need(k);
+      if (k === 'cross' && !S.cross) return [t('card.plan.buildCross'), () => showCard(crossCard()), { sub: t('card.plan.buildSub') }];
+      const why = cantGo(k);
+      return [t('card.plan.opt', { name: P.name, n: P.n }), () => pickPlace(k), { disabled: !!why, sub: why || t('card.plan.uses', { units: nd.units, students: nd.students }) }];
+    }), [t('card.cancel')]],
+  });
+}
+function pickPlace(k) {
+  const P = PRESETS[k];
+  showCard({
+    kicker: P.name, title: t('card.where.title'), body: t('card.where.body'), menu: true, tone: '#bf3b2f',
+    actions: [...Object.entries(DESTS).map(([dk, D]) => [D.name, () => permitStep(k, dk), { sub: t(D.busy ? 'card.where.busy' : 'card.where.quiet', { odds: permitOdds(k, dk) }) }]), [t('card.back'), planWalk]],
+  });
+}
+function permitStep(k, dk) {
+  const P = PRESETS[k], D = DESTS[dk], odds = permitOdds(k, dk);
+  const have = S.approved && S.approved.k === k && S.approved.dk === dk && S.approved.until >= S.day;
+  const actions = [];
+  if (have) actions.push([t('card.permit.goWith'), () => startWalk(k, dk, true)]);
+  else if (!S.permit) actions.push([t('card.permit.apply', { cost: money(RULES.permit) }), () => applyPermit(k, dk, odds), { sub: t('card.permit.applySub', { odds, date: date(isoOf(S.day + RULES.permitDays)) }) }]);
+  actions.push([t('card.permit.go'), () => startWalk(k, dk, false), { sub: t('card.permit.goSub') }]);
+  actions.push([t('card.back'), () => pickPlace(k)]);
+  showCard({
+    kicker: t('card.permit.kicker'), title: t('card.permit.title', { name: P.name, dest: D.name }), menu: true, tone: '#2d5287', art: artWalk(k),
+    body: t(have ? 'card.permit.bodyHave' : S.permit ? 'card.permit.bodyPending' : 'card.permit.body', { odds, cost: money(RULES.permit), date: date(isoOf(S.approved?.until ?? S.permit?.due ?? S.day)) }),
+    actions,
+  });
+}
+function applyPermit(k, dk, odds) {
+  tick(-RULES.permit, t('tick.permit'));
+  S.permit = { k, dk, odds, due: S.day + RULES.permitDays };
+  toast('julda', t('toast.permitSent', { name: PRESETS[k].name, dest: DESTS[dk].name, date: date(isoOf(S.permit.due)) }), 'blue');
+}
+
+// ── The studio's tasks: the panel's buttons ─────────────────────────────
+const ACTS = {
+  plan: planWalk,
+  'cast-': () => { S.casting = Math.max(0, S.casting - 1); },
+  'cast+': () => { S.casting = Math.min(S.students - (S.walk ? need(S.walk.k).students : 0), S.casting + 1); },
+  'stu-': () => { if (S.walk) return; S.students = Math.max(RULES.students[0], S.students - 2); S.casting = Math.min(S.casting, S.students); },
+  'stu+': () => { S.students = Math.min(RULES.students[1], S.students + 2); toast('studio', t('toast.hired', { n: S.students }), 'ink'); },
+  order: () => {
+    const o = RULES.order;
+    tick(-o.cost, t('tick.order', { plaster: o.plaster, pigment: o.pigment }));
+    S.orders.push({ plaster: o.plaster, pigment: o.pigment, at: S.day + clamp((S.clock - 480) / 720, 0, 1), eta: S.day + o.lead });
+  },
+  press: () => { tick(-RULES.press, t('tick.pressRelease')); S.press = true; S.pressDay = S.day; S.pressK = 1; R?.press(); },
+  // The evening: with the pavilions in, a seating plan and maybe a rival party the same night (rivals.js), which
+  // scale it (k) and set its buzz.
+  evening: () => {
+    tick(-RULES.evening, t('tick.evening')); S.eveningDay = S.day;
+    const apply = (k = 1, buzz = 250) => { S.tony = clamp(S.tony + 8 * k, 0, 100); S.heard += Math.round(150 * k); S.recent += 400 * k; S.buzz += buzz * k; toast('julda', t('toast.evening'), 'yellow'); };
+    if (R) R.evening(apply); else apply();
+  },
+};
+$('tasks').addEventListener('click', e => { const b = e.target.closest('button[data-act]'); if (b && !b.disabled && S && !S.over) { ACTS[b.dataset.act]?.(); hud(); } });
+stage.addEventListener('click', e => { if (e.target.closest('button') && e.target.closest('button').id !== 'sound') sound.play('click', { gain: 0.5, rate: 0.95 + Math.random() * 0.1 }); });
+{
+  const b = $('sound'), paintSound = () => { b.setAttribute('aria-pressed', String(sound.on)); b.dataset.on = sound.on ? 'on' : 'off'; };
+  b.addEventListener('click', () => { sound.on = !sound.on; paintSound(); });
+  paintSound();
+}
+$('panel-toggle')?.addEventListener('click', () => { const open = stage.dataset.panel !== 'open'; stage.dataset.panel = open ? 'open' : ''; $('panel-toggle').setAttribute('aria-expanded', String(open)); });
+
+// ── The interface ───────────────────────────────────────────────────────
+const light = hex => { const n = parseInt(hex.slice(1), 16); return ((n >> 16) * 299 + ((n >> 8) & 255) * 587 + (n & 255) * 114) / 1000 > 160; };
+const tones = { blue: '#2d5287', red: '#bf3b2f', yellow: '#eac54f', ink: '#1b1a17', turquoise: '#4aaab0', pink: '#ec8e9a' };
+function toast(key, text, tone = 'ink') {
+  const box = $('toasts'), who = typeof key === 'object' ? key.name : t('who.' + key), bg = typeof key === 'object' ? key.colour : tones[tone];
+  const el = document.createElement('div'); el.className = 'card toast';
+  el.innerHTML = `<span class="who" style="background:${bg};color:${tone === 'yellow' || (typeof key === 'object' && light(bg)) ? '#1b1a17' : '#fffcf5'}"></span><p><small></small></p>`;
+  el.querySelector('.who').textContent = who[0]; el.querySelector('small').textContent = who;
+  el.querySelector('p').append(text);
+  box.prepend(el);
+  while (box.children.length > (innerWidth < 720 ? 1 : 3)) box.lastChild.remove();
+  setTimeout(() => el.remove(), 11000);
+}
+// The ticker: money in and out, as it happens.
+function tick(eur, text, tone = 'ink') {
+  const box = $('ticker-items');
+  const el = document.createElement('span'); el.className = 'tick-item';
+  el.innerHTML = `<b style="color:${eur > 0 ? 'var(--tick-plus)' : 'var(--tick-minus)'}"></b> <span></span>`;
+  el.querySelector('b').textContent = money(eur, { sign: true }); el.querySelector('span').textContent = text;
+  box.prepend(el);
+  while (box.children.length > 6) box.lastChild.remove();
+  const v = eur;
+  if (S && !isNaN(v) && !S.quiet) S.money += v;
+  void tone;
+}
+// Coins in the box come in batches, so the ticker stays readable.
+let coins = 0, coinT = 0;
+const coin = () => { coins++; };
+function flushCoins(dt) { coinT += dt; if (coinT > 10 && coins) { tick(coins * 2, t('tick.coins', { n: coins }), 'yellow'); if (view === 'studio' || cam.h < 90) sound.play('coins', { gain: 0.45 }); coins = 0; coinT = 0; } }
+// Cards: unlocks, plans and decisions. While one is up the clock stops; a decision with a timer takes its
+// first answer when the time runs out (counted in real seconds, in frame()).
+let cardTimer = 0, cardDefault = null;
+const cards = [];
+function queueCard(c) { cards.push(c); if ($('card').hidden) nextCard(); }
+function nextCard() { const c = cards.shift(); if (c) showCard(c); }
+function showCard({ kicker, title, body, art, actions = [], timeout = 0, tone = '#bf3b2f', menu = false, extra = null }) {
+  const el = $('card');
+  sound.play('card', { gain: 0.55 });
+  el.hidden = false;
+  el.style.setProperty('--card-tone', tone);
+  el.querySelector('.card-kicker').textContent = kicker;
+  el.querySelector('.card-title').textContent = title;
+  const bodyEl = el.querySelector('.card-body');
+  if (Array.isArray(body)) bodyEl.replaceChildren(...body.filter(([, x]) => x).map(([lab, x]) => { const p = document.createElement('p'); if (lab) { const b = document.createElement('b'); b.textContent = lab + ' '; p.append(b); } p.append(x); return p; }));
+  else bodyEl.textContent = body;
+  bodyEl.hidden = !body;
+  const ex = el.querySelector('.card-extra'); ex.replaceChildren(...(extra ? [extra] : [])); ex.hidden = !extra;
+  el.scrollTop = 0;
+  const cv = el.querySelector('canvas'), g = cv.getContext('2d');
+  cv.hidden = !art;
+  g.setTransform(2, 0, 0, 2, 0, 0); g.clearRect(0, 0, 280, 96); art?.(g);
+  const row = el.querySelector('.card-actions'); row.replaceChildren();
+  row.classList.toggle('menu', menu);
+  actions.forEach(([label, fn, o = {}], k) => {
+    const b = document.createElement('button'); b.type = 'button'; b.append(label);
+    if (o.sub) { const s = document.createElement('small'); s.textContent = o.sub; b.append(s); }
+    if (k === 0 && !menu) b.className = 'primary';
+    b.disabled = !!o.disabled;
+    b.onclick = () => { hideCard(); fn?.(); if ($('card').hidden) nextCard(); hud(); };
+    row.append(b);
+  });
+  cardTimer = timeout; cardDefault = timeout ? actions[0]?.[1] || null : null;
+  row.querySelector('button:not(:disabled)')?.focus({ preventScroll: true });
+}
+function hideCard() { $('card').hidden = true; cardTimer = 0; cardDefault = null; }
+const artUnits = (cols, opts = {}) => g => {
+  g.fillStyle = 'rgba(27,26,23,.06)'; g.fillRect(0, 0, 280, 96);
+  cols.forEach((c, k) => {
+    const x = 20 + k * (opts.w || 44), w = (opts.w || 44) - 8, h = opts.h || 60, y = 82 - h;
+    g.fillStyle = c; g.fillRect(x, y, w, h); g.strokeStyle = '#1b1a17'; g.lineWidth = 1; g.strokeRect(x + 0.5, y + 0.5, w - 1, h - 1);
+  });
+};
+// Three sizes of Folio's Cross side by side, a person for scale beside each: 12, 24 and 36 ft.
+const artWalk = k => k === 'cross' ? artCross() : k === 'finale' ? artUnits(P12, { w: 20, h: 50 }) : k === 'flag' ? artUnits(FLAG, { w: 60, h: 66 }) : artUnits(['#CD212A'], { w: 60, h: 76 });
+const artCross = () => g => {
+  g.fillStyle = 'rgba(27,26,23,.06)'; g.fillRect(0, 0, 280, 96);
+  [[12, 50], [24, 130], [36, 220]].forEach(([ft, cx]) => {
+    const k = ft / 36 * 80, w = k * 18 / 144, top = 88 - k;
+    g.fillStyle = '#9E1316'; g.fillRect(cx - w / 2, top, w, k); g.fillRect(cx - k / 4, top + k * 30 / 144, k / 2, w);
+    g.fillStyle = '#1b1a17'; const p = 80 / 36 * 5.8; g.fillRect(cx + k / 4 + 5, 88 - p, 2.6, p * 0.7); g.beginPath(); g.arc(cx + k / 4 + 6.3, 88 - p - 1.2, 1.6, 0, 7); g.fill();
+    g.font = '500 8px "IBM Plex Mono", "Noto Sans Armenian", monospace'; g.textAlign = 'center'; g.fillText(t('card.ft', { ft }), cx, 95); g.textAlign = 'left';
+  });
+};
+const fmtMoney = v => money(Math.round(v));
+const setText = (id, v) => { const el = $(id); if (el.textContent !== v) el.textContent = v; };
+const clockOf = c => `${String(Math.floor(c / 60) % 24).padStart(2, '0')}:${String(Math.floor(c) % 60).padStart(2, '0')}`;
+const setBar = (id, p, c) => { const el = $(id); if (!el) return; el.style.setProperty('--p', (clamp(p, 0, 1) * 100).toFixed(0) + '%'); el.style.setProperty('--c', c); };
+const setAct = (act, disabled, label) => { const b = $('tasks').querySelector(`[data-act="${act}"]`); if (!b) return; b.disabled = disabled; if (label != null && b.textContent !== label) b.textContent = label; };
+function hud() {
+  setText('hud-clock', clockOf(S.clock));
+  setText('hud-money', fmtMoney(S.money));
+  $('hud-money').classList.toggle('neg', S.money < 0);
+  setText('hud-heard', num(S.heard));
+  setText('hud-date', date(isoOf(S.day))); setText('hud-weather', t('weather.' + season));
+  const { rank, above, gap } = standing();
+  setText('hud-rank', t('hud.rankOf', { rank, total: FIELD.length + 1 }));
+  setText('hud-rival', above < 0 ? '—' : above < rivalsNamed() ? rival(above) : t('hud.gap', { n: num(Math.ceil(gap)) }));
+  if (S.rank && rank < S.rank && rank - 1 < Math.min(50, rivalsNamed()) && S.day >= (S.passedDay ?? -99) + 7 && (S.passedDay = S.day, true)) toast('julda', t('toast.passed', { passed: rival(rank - 1), next: above >= 0 ? rival(above) : '—' }), 'yellow');
+  S.rank = rank;
+  const tony = Math.round(clamp(S.tony, 0, 100));
+  $('hud-tony').style.width = tony + '%'; setText('hud-tony-n', String(tony));
+  // The tasks: what is running, and the buttons that set it.
+  const h = S.head, free = S.students - S.casting;
+  if (S.walk) {
+    const P = PRESETS[S.walk.k];
+    const state = h.state === 'held' ? t('task.held') : h.state === 'show' ? t('task.showing', { n: S.crowd }) : h.step >= P.plan.length - 1 && h.state === 'walk' && h.step > 0 ? t('task.homeward') : t('task.onWay');
+    setText('tk-walk', t('task.walk', { name: P.name }));
+    setText('tk-walk-sub', t('task.walkSub', { n: P.n, permit: t(S.walk.permitted ? 'task.permitOk' : 'task.permitNo'), state }));
+    setBar('tk-walk-bar', S.done / S.routeLen, '#bf3b2f');
+  } else {
+    setText('tk-walk', t('task.walks', { n: S.walks }));
+    setText('tk-walk-sub', S.day <= S.bannedUntil ? t('task.banned', { date: date(isoOf(S.bannedUntil + 1)) })
+      : S.permit ? t('task.permitWait', { name: PRESETS[S.permit.k].name, dest: DESTS[S.permit.dk].name, date: date(isoOf(S.permit.due)) })
+      : S.approved ? t('task.permitHeld', { name: PRESETS[S.approved.k].name, dest: DESTS[S.approved.dk].name, date: date(isoOf(S.approved.until)) })
+      : t('task.walkReady'));
+    setBar('tk-walk-bar', S.permit ? 1 - (S.permit.due - S.day - clamp((S.clock - 480) / 720, 0, 1)) / RULES.permitDays : 0, '#2d5287');
+  }
+  setAct('plan', S.over); $('tasks').querySelector('[data-act="plan"]').hidden = !!S.walk;
+  const rate = S.casting * RULES.castRate * (season === 'aug' ? 0.8 : 1);
+  setText('tk-cast', t('task.cast', { n: S.casting }));
+  setText('tk-cast-sub', S.events.has('short') ? t('task.castShort') : t('task.castSub', { ready: S.units, curing: S.curing, rate: num(rate) }));
+  setAct('cast-', S.casting <= 0); setAct('cast+', S.casting >= S.students - (S.walk ? need(S.walk.k).students : 0));
+  const o = S.orders[0];
+  setText('tk-mat-sub', o ? t('task.matBarge', { date: date(isoOf(o.eta)), plaster: o.plaster, pigment: o.pigment })
+    : t('task.matSub', { plaster: Math.floor(S.plaster), pigment: num(Math.round(S.pigment * 4) / 4), units: Math.floor(Math.min(S.plaster, S.pigment / RULES.pigmentPerUnit + 1e-6)) }));
+  setBar('tk-mat-bar', o ? S.barge : Math.min(S.plaster, S.pigment * 4) / 40, o ? '#2d5287' : '#eac54f');
+  setAct('order', S.orders.length >= 2 || S.over, t('act.order', { cost: money(RULES.order.cost) }));
+  setText('tk-stu', t('task.students', { n: S.students }));
+  setText('tk-stu-sub', t('task.stuSub', { free, cost: money(S.students * RULES.wage) }));
+  setAct('stu-', !!S.walk || S.students <= RULES.students[0]); setAct('stu+', S.students >= RULES.students[1]);
+  setText('tk-pr-sub', S.press ? t('task.prReady') : t('task.prSub'));
+  setAct('press', S.press, t('act.press', { cost: money(RULES.press) }));
+  setAct('evening', S.day - S.eveningDay < RULES.eveningEvery, t('act.evening', { cost: money(RULES.evening) }));
+}
+
+// ── Simulation ──────────────────────────────────────────────────────────
+const density = new Uint8Array(W * H);
+const DIRS8 = [[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [1, -1], [-1, 1], [-1, -1]];
+// One step down a flow field; returns the distance left.
+function descend(x, y, F, ox = 0, oy = 0) {
+  const cx = x | 0, cy = y | 0;
+  if (!walk(cx, cy)) { for (const [dx, dy] of DIRS8) if (walk(cx + dx, cy + dy)) return { gx: cx + dx + 0.5, gy: cy + dy + 0.5, left: 1e9 }; return { gx: x, gy: y, left: 1e9 }; }
+  const cur = F[cy * W + cx];
+  let best = cur, bx = cx, by = cy;
+  for (const [dx, dy] of DIRS8) {
+    const nx = cx + dx, ny = cy + dy;
+    if (!walk(nx, ny) || (dx && dy && (!walk(cx + dx, cy) || !walk(cx, cy + dy)))) continue;
+    const v = F[ny * W + nx]; if (v < best) { best = v; bx = nx; by = ny; }
+  }
+  return { gx: bx + 0.5 + ox, gy: by + 0.5 + oy, left: cur };
+}
+function stepToward(i, F, dt, mult = 1) {
+  const { gx, gy, left } = descend(A.x[i], A.y[i], F, A.ox[i], A.oy[i]);
+  if (left === 1e9) { A.x[i] = gx; A.y[i] = gy; return left; }
+  moveTo(i, gx, gy, dt, mult);
+  return left;
+}
+function moveTo(i, gx, gy, dt, mult = 1) {
+  const x = A.x[i], y = A.y[i], ddx = gx - x, ddy = gy - y, d = Math.hypot(ddx, ddy);
+  const crowd = density[(y | 0) * W + (x | 0)];
+  const sp = A.spd[i] * mult * 1.6 * (crowd > 3 ? 3 / crowd : 1) * (kAt(x | 0, y | 0) === K.BRIDGE ? 0.7 : 1);
+  if (d > 0.01) {
+    const st = Math.min(d, sp * dt);
+    A.x[i] += ddx / d * st; A.y[i] += ddy / d * st;
+    const a = Math.atan2(ddy, ddx); let da = a - A.ang[i]; da = Math.atan2(Math.sin(da), Math.cos(da)); A.ang[i] += da * Math.min(1, dt * 8);
+  }
+}
+// The route the walk was planned on: drawn on the map before it sets off.
+function planRoute() {
+  const P = PRESETS[preset];
+  if (!P.plan.every(([k]) => fields[k])) return null;
+  let x = M.pois.tesa41[0] + 0.5, y = M.pois.tesa41[1] + 0.5;
+  const pts = [[x, y]], stops = [];
+  for (const [k, show] of P.plan) {
+    const F = fields[k];
+    for (let n = 0; n < 3000; n++) { const { gx, gy, left } = descend(x, y, F); if (left < 14 || left === 1e9) break; x = gx; y = gy; pts.push([x, y]); }
+    if (show) stops.push([x, y]);
+  }
+  let len = 0; for (let i = 1; i < pts.length; i++) len += Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]);
+  return { pts, stops, len };
+}
+// Where a member of the procession stands: d steps back along the trail, lat to the side.
+function trailAt(d, lat) {
+  const tr = S.head.trail, i = Math.max(0, tr.length - 1 - d), [x, y, a] = tr[i];
+  return [x - Math.sin(a) * lat, y + Math.cos(a) * lat, a];
+}
+const inHotspot = (x, y) => ['sanMarco', 'rialto', 'accademia', 'stradaNova', 'ferrovia'].some(k => Math.hypot(M.pois[k][0] - x, M.pois[k][1] - y) < 20);
+
+function sim(dt) {
+  S.t += dt;
+  // Studio time runs a day in DAY_S seconds; street time, while a walk is out, a minute a second. The day
+  // closes at 20:00, or when the walk is home if it is still out.
+  S.clock += dt * (S.walk ? 1 : 720 / DAY_S);
+  if (S.clock >= 20 * 60 && !S.walk) { endOfDay(); if (S.over) return; }
+  density.fill(0);
+  for (let i = 0; i < A.n; i++) density[(A.y[i] | 0) * W + (A.x[i] | 0)]++;
+  const P = PRESETS[preset], h = S.head;
+  const PA = S.walk?.protestAt || 0;   // the crowd that looks like a protest: twice as big away from the busy places
+  if (S.walk && !S.route) { S.route = planRoute(); if (S.route) S.routeLen = S.route.len; }
+  // A few points along the procession, for who sees it.
+  const probes = [[h.x, h.y]];
+  if (S.members.length > 2) { const last = S.members.reduce((a, m) => m.d > a.d ? m : a); probes.push(trailAt(last.d >> 1, 0), trailAt(last.d, 0)); }
+  const nearProc = (x, y) => { let d = 1e9; for (const [px, py] of probes) d = Math.min(d, Math.hypot(x - px, y - py)); return d; };
+  const scale = Math.sqrt(P.n);
+
+  // Tourists.
+  for (let i = 0; i < A.n; i++) {
+    if (A.bt[i] > 0) { A.bt[i] -= dt; if (A.bt[i] <= 0) A.bub[i] = null; }
+    if (A.kind[i] !== 0) continue;
+    const ty = A.type[i];
+    if (A.cool[i] > 0) A.cool[i] -= dt;
+    if (A.watch[i] > 0) {
+      A.watch[i] -= dt; A.ang[i] = Math.atan2(h.y - A.y[i], h.x - A.x[i]);
+      if (h.state === 'show' && S.crowd >= PA * 0.8 && PA && !A.bub[i] && rnd() < dt * 0.25) say(i, pick(LINES.protest), 3, 'yellow');
+      if (A.watch[i] <= 0) A.tgt[i] = A.op[i] >= 2 && rnd() < 0.5 ? 'tesa41' : pickTarget(ty);
+      continue;
+    }
+    // In a tour group: stay with the flag.
+    if (ty === 2) {
+      const g = A.lead[i], d = Math.hypot(A.x[g] - A.x[i], A.y[g] - A.y[i]);
+      A.tgt[i] = A.tgt[g];
+      if (d > 2.4 && fields[A.tgt[i]]) stepToward(i, fields[A.tgt[i]], dt, 1.15);
+      else if (d > 1.2) moveTo(i, A.x[g] + A.ox[i] * 2, A.y[g] + A.oy[i] * 2, dt, 0.8);
+      if (!A.bub[i] && rnd() < dt * 0.004) say(i, pick(LINES.group), 2.4);
+    } else if (ty === 7) { // pigeon feeders stay put
+      A.ang[i] += dt * 0.3;
+      if (!A.bub[i] && rnd() < dt * 0.03) say(i, pick(LINES.pigeon), 2.8);
+    } else {
+      const F = fields[A.tgt[i]];
+      if (!F) continue;
+      if (A.dwell[i] > 0) { A.dwell[i] -= dt; continue; }
+      const left = stepToward(i, F, dt, A.follow[i] > 0 ? 1.2 : 1);
+      if (A.follow[i] > 0) A.follow[i] -= dt;
+      // Selfie sticks stop on bridges.
+      if (ty === 3 && A.cool[i] <= 0 && kAt(A.x[i] | 0, A.y[i] | 0) === K.BRIDGE) { A.dwell[i] = 5; A.cool[i] = 30; say(i, pick(LINES.selfie), 4, 'pink'); }
+      if (ty === 6 && !A.bub[i] && density[(A.y[i] | 0) * W + (A.x[i] | 0)] > 2 && rnd() < dt * 0.3) say(i, pick(LINES.local), 2.4);
+      if (left < 25) {
+        if (A.tgt[i] === 'tesa41') {
+          S.visits++; A.op[i] = 3; say(i, pick(LINES.love), 4, 'red'); S.buzz += 3; S.tony += 0.05;
+          if (rnd() < 0.3) coin();
+          A.tgt[i] = pickTarget(ty); A.dwell[i] = 2;
+        } else {
+          A.dwell[i] = ty === 1 ? 6 + rnd() * 6 : 2 + rnd() * 8; A.tgt[i] = pickTarget(ty);
+          if (!A.bub[i] && rnd() < (ty === 1 ? 0.6 : 0.06)) say(i, pick(ty === 1 ? LINES.guide : ty === 5 ? LINES.insider : ty === 4 ? LINES.trolley : LINES[season]), 3);
+        }
+      }
+    }
+    // Seeing the procession.
+    const dl = nearProc(A.x[i], A.y[i]);
+    if (h.state === 'walk' && dl < 2.6 + scale * 0.5 && A.op[i] < 2 && rnd() < dt * 1.5) {
+      if (A.op[i] === 0) S.heard++; A.op[i] = 2; S.saw++; S.buzz += 1;
+      say(i, pick(rnd() < 0.5 ? LINES[P.lines] : LINES.wow), 3, 'yellow');
+      if (rnd() < 0.08 + P.n * 0.006 && ty !== 2) { A.follow[i] = 30; A.tgt[i] = P.plan[Math.min(h.step, P.plan.length - 1)][0]; }
+    }
+    if (h.state === 'show' && dl < 8 + scale && A.op[i] < 3 && rnd() < dt * 2) {
+      A.watch[i] = 8 + rnd() * 8; if (A.op[i] === 0) S.heard++; A.op[i] = Math.max(A.op[i], 2); S.saw++; S.buzz += 1;
+      if (rnd() < 0.3) say(i, pick(LINES[P.lines]), 3, 'yellow');
+    }
+    if (!A.bub[i] && rnd() < dt * 0.003) say(i, A.op[i] === 1 ? pick(LINES.heard) : ty === 5 ? pick(LINES.insider) : pick(LINES[season]), 2.6);
+  }
+
+  // Word of mouth: excited tourists and advocates tell those they pass.
+  if (((S.t * 4) | 0) !== ((S.t - dt) * 4 | 0)) {
+    const B = 3, BW = Math.ceil(W / B), BH = Math.ceil(H / B), head = new Int32Array(BW * BH).fill(-1), next = new Int32Array(A.n);
+    for (let i = 0; i < A.n; i++) { if (A.kind[i]) continue; const b = ((A.y[i] / B) | 0) * BW + ((A.x[i] / B) | 0); next[i] = head[b]; head[b] = i; }
+    S.crowd = 0;
+    for (let i = 0; i < A.n; i++) {
+      if (A.kind[i]) continue;
+      if (A.watch[i] > 0) S.crowd++;
+      if (A.op[i] < 2) continue;
+      const bx = (A.x[i] / B) | 0, by = (A.y[i] / B) | 0;
+      for (let yy = by - 1; yy <= by + 1; yy++) for (let xx = bx - 1; xx <= bx + 1; xx++) {
+        if (xx < 0 || yy < 0 || xx >= BW || yy >= BH) continue;
+        for (let j = head[yy * BW + xx]; j >= 0; j = next[j]) {
+          if (A.op[j] !== 0 || Math.hypot(A.x[i] - A.x[j], A.y[i] - A.y[j]) > 1.6) continue;
+          if (rnd() < 0.05) {
+            A.op[j] = 1; S.heard++; S.buzz += 0.5;
+            if (!A.bub[i]) say(i, A.op[i] === 3 ? pick(LINES.love) : t('say.tell'), 2.4, A.op[i] === 3 ? 'red' : 'ink');
+            say(j, pick(LINES.heard), 2.8);
+            if (rnd() < 0.18 && A.type[j] !== 2) A.tgt[j] = 'tesa41';
+          }
+        }
+      }
+    }
+  }
+
+  // The procession runs the plan.
+  if (h.state === 'idle') { /* nothing out: the studio's time */ }
+  else if (h.state === 'wait') { h.t += dt; if (h.t > 1.5 && fields[P.plan[0][0]]) h.state = 'walk'; }
+  else if (h.state === 'walk') {
+    const [k, show] = P.plan[h.step], F = fields[k];
+    if (F) {
+      const { gx, gy, left } = descend(h.x, h.y, F);
+      const crowd = density[(h.y | 0) * W + (h.x | 0)];
+      const sp = 1.6 * P.speed * (season === 'nov' ? 0.9 : 1) * (crowd > 4 ? 4 / crowd : 1) * (kAt(h.x | 0, h.y | 0) === K.BRIDGE ? 0.75 : 1);
+      const ddx = gx - h.x, ddy = gy - h.y, d = Math.hypot(ddx, ddy);
+      if (d > 0.01) {
+        const st = Math.min(d, sp * dt); h.x += ddx / d * st; h.y += ddy / d * st; S.done += st;
+        const a = Math.atan2(ddy, ddx); let da = a - h.ang; da = Math.atan2(Math.sin(da), Math.cos(da)); h.ang += da * Math.min(1, dt * 6);
+        const [lx, ly] = h.trail[h.trail.length - 1];
+        if (Math.hypot(h.x - lx, h.y - ly) >= 0.15) { h.trail.push([h.x, h.y, h.ang]); if (h.trail.length > 600) h.trail.shift(); }
+      }
+      if (left < 14) {
+        if (k === 'arsenaleGate' && !S.events.has('gate')) { S.events.add('gate'); toast('julda', t('toast.gate'), 'blue'); }
+        if (show) { h.state = 'show'; h.t = 0; S.placeAt = [h.x, h.y]; sound.play('ooh', { gain: 0.7 }); toast('aram', t(P.n >= 12 ? 'toast.crowdGathering' : 'toast.stopping', { dest: P.dest }), 'yellow'); }
+        else if (h.step === P.plan.length - 1) { h.state = 'home'; h.t = 0; }
+        else h.step++;
+      }
+      if (!S.events.has('stumble') && h.step === 1 && kAt(h.x | 0, h.y | 0) === K.BRIDGE && crowd > 1 && P.n > 1) {
+        S.events.add('stumble'); const m = S.members[Math.min(2, S.members.length - 1)]; say(m.i, t('say.whoa'), 2.5, 'red');
+        // Half the time the unit survives the stumble; otherwise it cracks and goes in the skip.
+        if (!P.cross && rnd() < 0.5) { S.units = Math.max(0, S.units - 1); toast('studio', t('toast.stumble', { name: m.name || t('who.aStudent') }), 'red'); }
+      }
+      if (!S.events.has('toilet') && S.t > 22 && P.n > 1) { S.events.add('toilet'); const m = S.members.find(q => !q.carry && CARRIERS.includes(q.name)) || S.members[S.members.length - 1]; tick(-1.5, t('tick.toilet', { name: m.name || t('who.student') })); say(m.i, t('say.toilet'), 3); }
+    }
+  }
+  // Without a permit, a vigile who sees the walk in a busy place, or showing anywhere, stops it.
+  if (S.walk && !S.walk.permitted && !S.events.has('held') && (h.state === 'show' || (h.state === 'walk' && inHotspot(h.x, h.y)))) {
+    for (const v of S.vigili) {
+      if (Math.hypot(A.x[v] - h.x, A.y[v] - h.y) > 7 || rnd() > dt * 0.9) continue;
+      S.events.add('held'); h.state = 'held'; h.t = 0; S.placeAt = S.placeAt || [h.x, h.y];
+      say(v, pick(LINES.vigili), 3, 'blue');
+      toast('vigili', t('toast.heldPermit', { dest: P.dest }), 'ink');
+      fined(RULES.fine, 'tick.finePermit');
+      break;
+    }
+  }
+  if (h.state === 'show') {
+    h.t += dt;
+    // A big crowd in a busy place looks like a demonstration.
+    if (PA && S.crowd >= PA && !S.events.has('crowdcard')) {
+      S.events.add('crowdcard');
+      showCard({
+        kicker: t('card.decide'), title: t('card.crowd.title'), tone: '#eac54f',
+        body: t('card.crowd.body', { crowd: S.crowd, name: P.name, dest: P.dest }),
+        art: g => { g.fillStyle = 'rgba(27,26,23,.06)'; g.fillRect(0, 0, 280, 96); for (let k = 0; k < 60; k++) { g.fillStyle = ['#ec8e9a', '#eac54f', '#4aaab0', '#2d5287', '#bf3b2f'][k % 5]; g.beginPath(); g.arc(140 + Math.cos(k * 2.4) * (12 + k * 0.9), 48 + Math.sin(k * 2.4) * (8 + k * 0.5), 3, 0, 7); g.fill(); } g.fillStyle = '#bf3b2f'; g.fillRect(132, 40, 16, 16); },
+        actions: [[t('card.crowd.keep'), () => { S.choice = 'keep'; }], [t('card.crowd.split'), () => { S.choice = 'split'; h.t = 999; S.buzz -= (S.buzz - S.walk.snap.buzz) * 0.5; toast('aram', t('toast.split'), 'ink'); }]],
+        timeout: 9,
+      });
+    }
+    if (PA && S.events.has('crowdcard') && S.choice !== 'split') {
+      // The vigili converge on the showing, wherever it is.
+      const here = P.plan[h.step][0];
+      if (!S.events.has('vigili')) { S.events.add('vigili'); for (const v of S.vigili) A.tgt[v] = here; }
+      let near = 0;
+      for (const v of S.vigili) {
+        const d = Math.hypot(A.x[v] - h.x, A.y[v] - h.y);
+        if (d < 2.2) near++;
+        else if (d < 14) moveTo(v, h.x + Math.cos(v) * 1.6, h.y + Math.sin(v) * 1.6, dt, 1.2);
+        else if (fields[here]) stepToward(v, fields[here], dt, 1.8);
+        if (d < 6 && !A.bub[v]) say(v, pick(LINES.vigili), 3, 'blue');
+      }
+      if (near >= 2 && !S.events.has('held')) {
+        S.events.add('held'); h.state = 'held'; h.t = 0;
+        toast('vigili', t('toast.held', { dest: P.dest }), 'ink');
+        fined(RULES.demo, 'tick.fine');
+      }
+    }
+    // The showing ends on time, unless the crowd holds it there; three times the time and it breaks up anyway.
+    if (h.state === 'show' && h.t > P.plan[h.step][1] && !R?.holds() && (!PA || S.choice === 'split' || S.events.has('held') || S.crowd < PA || h.t > P.plan[h.step][1] * 3)) { h.state = 'walk'; h.step++; S.placeAt = null; }
+  } else if (h.state === 'held') {
+    h.t += dt;
+    for (const v of S.vigili) { const d = Math.hypot(A.x[v] - h.x, A.y[v] - h.y); if (d > 2) moveTo(v, h.x + Math.cos(v) * 1.8, h.y + Math.sin(v) * 1.8, dt); }
+    if (h.t > 10) { h.state = 'walk'; h.step = P.plan.length - 1; S.placeAt = null; for (const v of S.vigili) A.tgt[v] = pick(['rialto', 'accademia', 'stradaNova', 'ferrovia']); }
+  } else if (h.state === 'home') {
+    h.t += dt; if (h.t > 1.5) endWalk();
+  }
+  // Members take their places along the trail; set down at a showing.
+  S.members.forEach((m, k) => {
+    const i = m.i;
+    if ((h.state === 'show' || h.state === 'held') && S.placeAt && !P.cross) {
+      const a = k / S.members.length * Math.PI * 2, r = 1.4 + S.members.length * 0.08;
+      A.x[i] += (S.placeAt[0] + Math.cos(a) * r - A.x[i]) * Math.min(1, dt * 2); A.y[i] += (S.placeAt[1] + Math.sin(a) * r - A.y[i]) * Math.min(1, dt * 2);
+      A.ang[i] = Math.atan2(S.placeAt[1] - A.y[i], S.placeAt[0] - A.x[i]); return;
+    }
+    const [x, y, a] = trailAt(m.d, m.lat); A.x[i] = x; A.y[i] = y; A.ang[i] = m.back ? a + Math.PI : a;
+  });
+  if (h.state === 'walk' && S.members.length && rnd() < dt * (season === 'aug' ? 0.12 : 0.05)) say(pick(S.members).i, season === 'aug' ? pick(LINES.hot) : pick(LINES.student), 2.5, season === 'aug' ? 'red' : 'ink');
+
+  // Vigili patrol.
+  for (const v of S.vigili) {
+    if (S.events.has('vigili') && (h.state === 'show' || h.state === 'held')) continue;
+    const F = fields[A.tgt[v]]; if (!F) continue;
+    if (A.dwell[v] > 0) { A.dwell[v] -= dt; continue; }
+    if (stepToward(v, F, dt, 0.6) < 30) { A.dwell[v] = 4 + rnd() * 6; A.tgt[v] = pick(['sanMarco', 'rialto', 'accademia', 'stradaNova', 'ferrovia']); }
+  }
+  { const j = S.julda, [tx, ty] = M.pois.tesa41; A.x[j] = tx + 0.5 + Math.sin(S.t * 0.7) * 0.4; A.y[j] = ty + 0.9; }
+
+  // Pigeons: peck, and burst up when anyone comes close.
+  for (const p of S.pigeons) {
+    const d = density[(p.y | 0) * W + (p.x | 0)] + (nearProc(p.x, p.y) < 3 ? 3 : 0);
+    if (p.fly <= 0 && d > 1 && rnd() < dt * 4) { p.fly = 1.6; const a = rnd() * 6.28; p.vx = Math.cos(a) * 3; p.vy = Math.sin(a) * 3; }
+    if (p.fly > 0) { p.fly -= dt; const nx = p.x + p.vx * dt, ny = p.y + p.vy * dt; if (walk(nx | 0, ny | 0)) { p.x = nx; p.y = ny; } }
+    else if (rnd() < dt) { p.x += (rnd() - 0.5) * 0.2; p.y += (rnd() - 0.5) * 0.2; if (!walk(p.x | 0, p.y | 0)) { p.x = M.pois.sanMarco[0]; p.y = M.pois.sanMarco[1]; } }
+  }
+
+  // Tony Shafrazi visits every two or three weeks, between walks. His water taxi gets lost, Julda talks it in
+  // from the phone (so nobody is on the desk), and how he finds the studio sets his mood and his gift.
+  const tx = S.taxi; tx.t += dt;
+  if (tx.state === 'none') { if (S.day >= S.tonyNext && !S.walk) { tx.state = 'lost'; tx.t = 0; } }
+  else if (tx.state === 'lost') {
+    if (tx.t > 2 && !S.events.has('taxi')) { S.events.add('taxi'); toast('julda', t('toast.taxi'), 'blue'); }
+    if (tx.t > 8 && ((tx.t * 10) | 0) % 50 === 0) say(S.julda, pick(LINES.phone), 3, 'blue');
+    if (tx.t > 16) { tx.state = 'in'; tx.t = 0; }
+  } else if (tx.state === 'in') {
+    tx.s = Math.min(1, tx.s + dt / 8);
+    if (tx.s >= 1 && !S.events.has('tony')) {
+      S.events.add('tony');
+      const gift = S.tony >= 60 ? 2500 : S.tony >= 40 ? 1000 : 0, full = S.units + S.curing >= 8;
+      if (gift) { toast('tony', t('toast.tony'), 'yellow'); tick(gift, t('tick.gift'), 'yellow'); sound.play('coins', { gain: 0.8 }); }
+      else toast('tony', t('toast.tonyCold'), 'ink');
+      if (!full) toast('tony', t('toast.tonyBare'), 'ink');
+      S.tony = clamp(S.tony + (full ? 5 : -4), 0, 100);
+    }
+    if (tx.s >= 1 && tx.t > 20 && !S.stolen && !S.events.has('theftRoll')) {
+      S.events.add('theftRoll');
+      if (rnd() < 0.35) { S.stolen = true; S.events.add('theft'); toast('studio', t('toast.theft'), 'red'); S.tony = clamp(S.tony - 4, 0, 100); }
+    }
+    if (tx.t > 40) { tx.state = 'none'; tx.t = 0; tx.s = 0; for (const e of ['taxi', 'tony', 'theftRoll']) S.events.delete(e); S.tonyNext = S.day + 14 + ((rnd() * 10) | 0); }
+  }
+  // What the studio view shows: racks fill with the stock; the barge comes up the canal as the order travels.
+  S.cast = Math.min(1, (S.units + S.curing) / 16);
+  const o = S.orders[0];
+  S.barge = o ? clamp((S.day + clamp((S.clock - 480) / 720, 0, 1) - o.at) / Math.max(0.5, o.eta - o.at), 0, 0.999) : 1;
+  flushCoins(dt);
+  // The studio reads who is out: the walkers, and the works they took.
+  const out = ['walk', 'show', 'held'].includes(S.head.state);
+  S.away = out ? S.walkNames : new Set(); S.out = out ? new Set([preset]) : new Set();
+  R?.sim(dt);
+}
+
+// ── Boats ───────────────────────────────────────────────────────────────
+function lane(pts) {
+  const seg = []; let len = 0;
+  for (let i = 1; i < pts.length; i++) { const l = Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]); seg.push(l); len += l; }
+  return { pts, seg, len, at(s) { s = ((s % (2 * len)) + 2 * len) % (2 * len); const back = s > len; if (back) s = 2 * len - s; let i = 0; while (i < seg.length - 1 && s > seg[i]) { s -= seg[i]; i++; } const a = pts[i], b = pts[i + 1], t = s / seg[i]; return [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, Math.atan2(b[1] - a[1], b[0] - a[0]) + (back ? Math.PI : 0)]; } };
+}
+const LANES = { gc: lane(M.routes.grandCanal), giud: lane(M.routes.giudecca), bac: lane(M.routes.bacino) };
+const boats = [];
+for (let i = 0; i < 7; i++) boats.push({ type: 'vap', lane: 'gc', s: i / 7 * LANES.gc.len * 2, v: 2.2 });
+for (let i = 0; i < 4; i++) boats.push({ type: 'vap', lane: 'giud', s: i / 4 * LANES.giud.len * 2, v: 2.6 });
+for (let i = 0; i < 3; i++) boats.push({ type: 'vap', lane: 'bac', s: i / 3 * LANES.bac.len * 2, v: 2.6 });
+for (let i = 0; i < 6; i++) boats.push({ type: 'taxi', lane: i % 2 ? 'gc' : 'bac', s: i * 47, v: 4 });
+const hullGeo = new THREE.BoxGeometry(1, 1, 1); hullGeo.translate(0, 0.5, 0);
+const hulls = dyn(hullGeo, lam('#ffffff'), boats.length + 1);
+const cabins = dyn(hullGeo, lam('#ffffff'), boats.length + 1);
+const BOAT = { vap: [[3.2, 0.3, 1.05], '#f3efe6', [2.1, 0.32, 0.8], '#3d3a33'], taxi: [[2.1, 0.26, 0.72], '#8a5a3b', [0.9, 0.26, 0.56], '#fffcf5'] };
+
+// ── Gondolas ────────────────────────────────────────────────────────────
+// A black hull rising to both ends, the silver ferro at the prow, a red seat, and the gondolier at the
+// stern in a straw hat, rowing. They wander the rii (routes walked along the canal cells, passing under
+// the bridges) and the Grand Canal; others lie moored under blue covers by striped paline.
+const GL = 2.2, GW = 0.36;                      // drawn about 1.6× life size, like the people
+const gondolaGeo = (() => {
+  const N = 18, pos = [], idx = [];
+  for (let i = 0; i <= N; i++) {
+    const u = i / N - 0.5, a = Math.abs(u) * 2;
+    const hw = 0.5 * Math.sqrt(Math.max(0, 1 - Math.pow(a, 2.4))), top = 0.32 + 0.68 * Math.pow(a, 5), lean = u > 0 ? 0.04 * a : 0;
+    pos.push(u, 0, -hw * 0.55 + lean, u, top, -hw + lean, u, top, hw + lean, u, 0, hw * 0.55 + lean);
+  }
+  for (let i = 0; i < N; i++) for (let j = 0; j < 4; j++) {
+    const a = i * 4 + j, b = i * 4 + (j + 1) % 4, c = a + 4, d = b + 4;
+    idx.push(a, c, b, b, c, d);
+  }
+  const g = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setIndex(idx); g.computeVertexNormals();
+  return g;
+})();
+const rioLanes = (() => {
+  // Walk along canal cells (and under bridges), keeping straight where it can; smooth the turns.
+  let sd = 41; const out = [], used = new Uint8Array(W * H), rnd = () => ((sd = (sd * 1664525 + 1013904223) >>> 0) / 4294967296);
+  const ok = (x, y) => kAt(x, y) === K.CANAL || kAt(x, y) === K.BRIDGE;
+  const cells = []; for (let i = 0; i < T.length; i++) if (T[i] === K.CANAL) cells.push(i);
+  for (let tries = 0; tries < 900 && out.length < 46; tries++) {
+    const i0 = cells[(rnd() * cells.length) | 0]; if (used[i0]) continue;
+    let x = i0 % W, y = (i0 / W) | 0, dir = (rnd() * 4) | 0;
+    const D = [[1, 0], [0, 1], [-1, 0], [0, -1]], pts = [[x + 0.5, y + 0.5]], seen = new Set([i0]);
+    for (let st = 0; st < 220; st++) {
+      const order = [dir, (dir + 1) % 4, (dir + 3) % 4].sort((a, b) => (a === dir ? -0.7 : 0) + rnd() - ((b === dir ? -0.7 : 0) + rnd()));
+      let moved = false;
+      for (const d of order) {
+        const nx = x + D[d][0], ny = y + D[d][1], j = ny * W + nx;
+        if (!ok(nx, ny) || seen.has(j) || (kAt(nx, ny) === K.BRIDGE && !ok(nx + D[d][0], ny + D[d][1]))) continue;
+        x = nx; y = ny; dir = d; seen.add(j); pts.push([x + 0.5, y + 0.5]); moved = true; break;
+      }
+      if (!moved) break;
+    }
+    if (pts.length < 30) continue;
+    for (const j of seen) used[j] = 1;
+    let p = pts;
+    for (let it = 0; it < 3; it++) { const q = [p[0]]; for (let i = 0; i < p.length - 1; i++) { const [a, b] = [p[i], p[i + 1]]; q.push([a[0] * 0.75 + b[0] * 0.25, a[1] * 0.75 + b[1] * 0.25], [a[0] * 0.25 + b[0] * 0.75, a[1] * 0.25 + b[1] * 0.75]); } q.push(p[p.length - 1]); p = q; }
+    out.push(lane(p));
+  }
+  return out;
+})();
+const gondolas = [];
+rioLanes.forEach((l, i) => { for (let k = 0; k < (l.len > 90 ? 2 : 1); k++) gondolas.push({ lane: l, s: hash(i, k + 3) * l.len * 2, v: 0.32 + hash(i, k + 5) * 0.2, ph: hash(i, k) * 6.28 }); });
+for (let i = 0; i < 12; i++) gondolas.push({ lane: LANES.gc, s: (0.5 + i * 0.04) * LANES.gc.len * (i % 2 ? 1 : 1.6), v: 0.45, ph: i });
+const gDyn = {
+  hull: dyn(gondolaGeo, Object.assign(lam('#17161a'), { side: THREE.DoubleSide }), gondolas.length),
+  ferro: dyn(unit, lam('#e9e6df'), gondolas.length),
+  seat: dyn(unit, lam('#a8322a'), gondolas.length),
+  body: dyn(unit, lam('#f4f1ea'), gondolas.length),
+  stripe: dyn(unit, lam('#24345e'), gondolas.length),
+  hat: dyn(new THREE.CylinderGeometry(0.17, 0.17, 0.03, 12), lam('#e2c46e'), gondolas.length),
+  band: dyn(new THREE.CylinderGeometry(0.105, 0.105, 0.06, 10), lam('#a8322a'), gondolas.length),
+  oar: dyn(unit, lam('#9a7a55'), gondolas.length),
+};
+const gQ = new THREE.Quaternion(), gE = new THREE.Euler();
+function drawGondolas(dt, time) {
+  let n = 0;
+  const part = (mesh, x, y, z, a, sx, sy, sz, lx = 0, lz = 0, roll = 0) => {
+    // (lx, lz): offset along and across the hull.
+    const c = Math.cos(a), s = Math.sin(a);
+    gE.set(roll, -a, 0, 'YXZ'); gQ.setFromEuler(gE);
+    mesh.setMatrixAt(n, m4.compose(p3.set(x + c * lx - s * lz, y, z + s * lx + c * lz), gQ, s3.set(sx, sy, sz)));
+  };
+  for (const g of gondolas) {
+    g.s += g.v * dt;
+    const [x, z, a] = g.lane.at(g.s);
+    const under = kAt(x | 0, z | 0) === K.BRIDGE, y = under ? -1.2 : 0;     // slipping under a bridge
+    const stroke = Math.sin(time * 1.6 + g.ph);
+    part(gDyn.hull, x, y - 0.04, z, a, GL, 0.34, GW);
+    part(gDyn.ferro, x, y + 0.22, z, a, 0.05, 0.26, 0.1, GL * 0.47);
+    part(gDyn.seat, x, y + 0.08, z, a, 0.36, 0.08, 0.24, 0.05);
+    part(gDyn.body, x, y + 0.27, z, a, 0.14, 0.28, 0.2, -GL * 0.37);
+    part(gDyn.stripe, x, y + 0.3, z, a, 0.145, 0.05, 0.205, -GL * 0.37);
+    part(gDyn.band, x, y + 0.45, z, a, 1, 1, 1, -GL * 0.37);
+    part(gDyn.hat, x, y + 0.48, z, a, 1, 1, 1, -GL * 0.37);
+    part(gDyn.oar, x, y + 0.2, z, a + 0.25 * stroke, 0.9, 0.035, 0.05, -GL * 0.3 + 0.1 * stroke, 0.26, 0.35);
+    n++;
+  }
+  for (const m of Object.values(gDyn)) { m.count = n; m.instanceMatrix.needsUpdate = true; }
+}
+// Moored: along the fondamente, bows to the quay at the Molo of San Marco, covered in blue canvas.
+{
+  const moored = [], covers = [], ferri = [], paline = [];
+  const near = (x, y, r) => Math.hypot(x - M.pois.sanMarco[0], y - M.pois.sanMarco[1]) < r;
+  for (let y = 2; y < H - 2; y++) for (let x = 2; x < W - 2; x++) {
+    const k = kAt(x, y); if (k > K.CANAL) continue;
+    const landN = walk(x, y - 1), landS = walk(x, y + 1), landW = walk(x - 1, y), landE = walk(x + 1, y);
+    if ((landN ? 1 : 0) + (landS ? 1 : 0) + (landW ? 1 : 0) + (landE ? 1 : 0) !== 1) continue;
+    const molo = near(x, y, 14) && k === K.LAGOON;
+    if (!molo && (k !== K.CANAL || hash(x * 7, y) > 0.045)) continue;
+    if (molo && hash(x, y * 3) > 0.7) continue;
+    const toLand = landN ? -Math.PI / 2 : landS ? Math.PI / 2 : landW ? Math.PI : 0;
+    const n = molo ? 3 : 1 + ((hash(x, y) * 2) | 0);
+    for (let i = 0; i < n; i++) {
+      const across = (i - (n - 1) / 2) * (molo ? 0.42 : 0.4), c = Math.cos(toLand), s = Math.sin(toLand);
+      // Molo: bows to the quay. Fondamenta: alongside it, tied up in a row.
+      const a = molo ? toLand + Math.PI : toLand + Math.PI / 2;
+      const cx = x + 0.5 + (molo ? -c * 0.55 - s * across : c * (0.22 - i * 0.4)), cz = y + 0.5 + (molo ? -s * 0.55 + c * across : s * (0.22 - i * 0.4));
+      const along = molo ? 0 : across * 2.6;
+      const px = cx + Math.cos(a) * along, pz = cz + Math.sin(a) * along;
+      moored.push([px, -0.04, pz, GL, 0.34, GW, -a]);
+      ferri.push([px + Math.cos(a) * GL * 0.47, 0.22, pz + Math.sin(a) * GL * 0.47, 0.05, 0.26, 0.1, -a]);
+      if (hash(x + i, y) < 0.55) covers.push([px, 0.1, pz, GL * 0.62, 0.06, GW * 0.8, -a]);
+      if (molo || i === 0) {
+        const bx = px - Math.cos(a) * GL * 0.55 + Math.sin(a) * 0.25, bz = pz - Math.sin(a) * GL * 0.55 - Math.cos(a) * 0.25, col = hash(x, y + 9) < 0.5 ? '#2d5287' : '#bf3b2f';
+        for (let b = 0; b < 4; b++) paline.push([bx, 0.15 + b * 0.3, bz, 0.06, 0.3, 0.06, 0, b % 2 ? '#f4f1ea' : col]);
+        paline.push([bx, 1.25, bz, 0.075, 0.08, 0.075, 0, '#d9b35a']);
+      }
+    }
+  }
+  const black = lam('#17161a'); black.side = THREE.DoubleSide;
+  scatter(gondolaGeo, black, moored);
+  scatter(new THREE.BoxGeometry(1, 1, 1), lam('#2b6cc4'), covers);
+  scatter(new THREE.BoxGeometry(1, 1, 1), lam('#e9e6df'), ferri);
+  scatter(new THREE.CylinderGeometry(0.5, 0.5, 1, 6), lam('#ffffff'), paline);
+}
+const lostAt = (() => {
+  const [gx, gy] = M.routes.galeazze ? M.routes.galeazze[0] : [477, 152];
+  for (let r = 6; r < 40; r++) for (let a = 0; a < 6.28; a += 0.4) {
+    const x = gx + Math.cos(a) * r, y = gy - 4 + Math.sin(a) * r;
+    let ok = true; for (let b = 0; b < 6.28; b += 0.5) if (!water((x + Math.cos(b) * 4) | 0, (y + Math.sin(b) * 4) | 0)) { ok = false; break; }
+    if (ok) return [x, y];
+  }
+  return [gx, gy - 12];
+})();
+const tonyLane = lane([lostAt, ...(M.routes.galeazze || [])]);
+function taxiPos() {
+  const tx = S.taxi;
+  if (tx.state === 'lost') { const a = S.t * 0.35; return [lostAt[0] + Math.cos(a) * 3.5, lostAt[1] + Math.sin(a) * 3.5, a + Math.PI / 2]; }
+  return tonyLane.at(Math.min(tx.s, 0.999) * tonyLane.len);
+}
+
+// ── Camera and input ────────────────────────────────────────────────────
+function viewSize() { const r = stage.getBoundingClientRect(); return [r.width, r.height]; }
+let pointers = new Map(), pinch0 = 0, h0 = 0, dragged = 0;
+glCanvas.addEventListener('pointerdown', e => { glCanvas.setPointerCapture(e.pointerId); pointers.set(e.pointerId, [e.clientX, e.clientY]); dragged = 0; if (pointers.size === 2) { const [a, b] = [...pointers.values()]; pinch0 = Math.hypot(a[0] - b[0], a[1] - b[1]); h0 = view === 'city' ? cam.th : studio.zoom; } });
+glCanvas.addEventListener('pointermove', e => {
+  if (!pointers.has(e.pointerId)) return;
+  const [px, py] = pointers.get(e.pointerId); pointers.set(e.pointerId, [e.clientX, e.clientY]);
+  if (pointers.size === 2) { const [a, b] = [...pointers.values()]; const d = Math.hypot(a[0] - b[0], a[1] - b[1]); if (pinch0) { if (view === 'city') cam.th = clampH(h0 * pinch0 / d); else studio.setZoom(h0 * pinch0 / d); } return; }
+  const dx = e.clientX - px, dy = e.clientY - py; dragged += Math.abs(dx) + Math.abs(dy);
+  if (view === 'studio') { studio.pan(dx, dy, viewSize()[1]); return; }
+  if (dragged > 3 && camMode !== 'free') setCam('free');
+  const wpp = 2 * cam.h * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)) / viewSize()[1];
+  cam.tx -= dx * wpp; cam.tz -= dy * wpp; cam.x = cam.tx; cam.z = cam.tz;
+});
+const endPointer = e => {
+  pointers.delete(e.pointerId); if (pointers.size < 2) pinch0 = 0;
+  // A tap on Tesa 41 goes inside.
+  if (view === 'city' && dragged < 4) {
+    const r = stage.getBoundingClientRect(), [vw, vh] = viewSize(), [sx, sy] = toScreen(tesaMesh.cx, tesaMesh.cy, 1.5, vw, vh);
+    if (atlas.on && PV) { if ($('card').hidden) atlasTap(e.clientX - r.left, e.clientY - r.top, vw, vh); }
+    else if (Math.hypot(e.clientX - r.left - sx, e.clientY - r.top - sy) < Math.max(28, 240 / cam.h * 6)) setView('studio');
+    else if (PV && $('card').hidden) {
+      const tx = e.clientX - r.left, ty = e.clientY - r.top;
+      let best = null, bd = Math.max(22, 240 / cam.h * 4);
+      for (const p of PV.all) { const [px, py, pz] = toScreen(p.at[0], p.at[1], 0.8, vw, vh); const d = Math.hypot(px - tx, py - ty); if (pz < 1 && d < bd) { bd = d; best = p; } }
+      if (best) openPavilion(best);
+    }
+  }
+};
+glCanvas.addEventListener('pointerup', endPointer); glCanvas.addEventListener('pointercancel', e => { pointers.delete(e.pointerId); });
+glCanvas.addEventListener('wheel', e => {
+  e.preventDefault();
+  if (view === 'studio') { studio.setZoom(studio.zoom * Math.exp(e.deltaY * 0.0012)); return; }
+  cam.th = clampH(cam.th * Math.exp(e.deltaY * 0.0012)); if (camMode === 'island') setCam('free');
+}, { passive: false });
+glCanvas.addEventListener('keydown', e => {
+  if (view === 'studio') { if (e.key === 'Escape') setView('city'); return; }
+  if (e.key === 'p' || e.key === 'P') { setAtlas(!atlas.on); return; }
+  if (e.key === 'Escape' && atlas.on) { setAtlas(false); return; }
+  const step = cam.h * 0.08, map = { ArrowLeft: [-step, 0], ArrowRight: [step, 0], ArrowUp: [0, -step], ArrowDown: [0, step], a: [-step, 0], d: [step, 0], w: [0, -step], s: [0, step] };
+  if (map[e.key]) { e.preventDefault(); if (camMode !== 'free') setCam('free'); cam.tx += map[e.key][0]; cam.tz += map[e.key][1]; }
+  if (e.key === '+' || e.key === '=') cam.th = clampH(cam.th * 0.85);
+  if (e.key === '-') cam.th = clampH(cam.th * 1.18);
+});
+const clampH = h => Math.max(9, Math.min(560, h));
+function setCam(mode) {
+  if (view !== 'city') setView('city');
+  camMode = mode;
+  ['follow', 'free', 'island'].forEach(m => $('cam-' + m).setAttribute('aria-pressed', String(m === mode)));
+  if (mode === 'island') { cam.tx = W / 2; cam.tz = H / 2 + 6; const [vw, vh] = viewSize(); const t = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)); cam.th = clampH(Math.max(H / (2 * t), W / (2 * t * (vw / vh))) * 1.02); }
+  if (mode === 'free') { cam.tx = cam.x; cam.tz = cam.z; }
+}
+function setView(v) {
+  if (v !== 'city' && atlas.on) setAtlas(false);
+  view = v;
+  $('view-city').setAttribute('aria-pressed', String(v === 'city')); $('view-studio').setAttribute('aria-pressed', String(v === 'studio'));
+  stage.dataset.view = v;
+}
+$('cam-follow').onclick = () => { if (atlas.on) setAtlas(false); setCam('follow'); };
+$('cam-free').onclick = () => setCam('free');
+$('cam-island').onclick = () => setCam('island');
+$('view-city').onclick = () => setView('city');
+$('view-studio').onclick = () => setView('studio');
+ROOT.querySelectorAll('[data-speed]').forEach(b => b.onclick = () => { speed = +b.dataset.speed; ROOT.querySelectorAll('[data-speed]').forEach(o => o.setAttribute('aria-pressed', String(o === b))); });
+mini.addEventListener('click', e => { const r = mini.getBoundingClientRect(); setCam('free'); cam.tx = (e.clientX - r.left) / r.width * W; cam.tz = (e.clientY - r.top) / r.height * H; });
+
+// ── Minimap ─────────────────────────────────────────────────────────────
+const miniBase = document.createElement('canvas'); miniBase.width = W; miniBase.height = H;
+{
+  const g = miniBase.getContext('2d'), img = g.createImageData(W, H);
+  const MC = { [K.LAGOON]: [20, 167, 189], [K.CANAL]: [44, 199, 207], [K.BLOCK]: [226, 103, 58], [K.LANDMARK]: [253, 243, 225], [K.PAVILION]: [243, 230, 207], [K.GRASS]: [120, 194, 85], [K.COURT]: [226, 103, 58], [K.TESA]: [191, 59, 47] };
+  for (let i = 0; i < T.length; i++) { const c = MC[T[i]] || [251, 239, 213]; img.data.set([...c, 255], i * 4); }
+  g.putImageData(img, 0, 0);
+}
+function drawMini() {
+  mctx.drawImage(miniBase, 0, 0, mini.width, mini.height);
+  const sx = mini.width / W, sy = mini.height / H, [vw, vh] = viewSize(), t = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+  if (S.route) { mctx.strokeStyle = '#bf3b2f'; mctx.lineWidth = 1.5; mctx.setLineDash([3, 2]); mctx.beginPath(); S.route.pts.forEach(([x, y], k) => k ? mctx.lineTo(x * sx, y * sy) : mctx.moveTo(x * sx, y * sy)); mctx.stroke(); mctx.setLineDash([]); }
+  const hh = cam.h * t, hw = hh * vw / vh;
+  mctx.strokeStyle = '#1b1a17'; mctx.lineWidth = 2; mctx.strokeRect((cam.x - hw) * sx, (cam.z - hh) * sy, 2 * hw * sx, 2 * hh * sy);
+  mctx.fillStyle = '#bf3b2f'; mctx.fillRect(S.head.x * sx - 3, S.head.y * sy - 3, 6, 6);
+}
+
+// ── Draw ────────────────────────────────────────────────────────────────
+const m4 = new THREE.Matrix4(), q4 = new THREE.Quaternion(), s3 = new THREE.Vector3(), p3 = new THREE.Vector3(), up = new THREE.Vector3(0, 1, 0), tmpC = new THREE.Color();
+const STUDENT = C('#1b1a17'), VIGILE = C('#1f2b48'), CAP = C('#fffcf5'), INSIDER = C('#1b1a17');
+const NAMED = { Julda: C('#2d5287'), Zadik: C('#3d3a33'), Aram: C('#5a544a'), Bibiana: C('#1b1a17') };
+const NAMED_HAIR = { Julda: C('#5a3d2b'), Zadik: C('#f1ece2'), Aram: C('#1b1a17'), Bibiana: C('#7a5a3a') };
+function drawAgents(time) {
+  const cfg = SEASONS[season];
+  let u = 0, pr = 0;
+  const prop = (x, y, z, sx, sy, sz, a, color) => { q4.setFromAxisAngle(up, -a); props.setMatrixAt(pr, m4.compose(p3.set(x, y, z), q4, s3.set(sx, sy, sz))); props.setColorAt(pr, tmpC.set(color)); pr++; };
+  for (let i = 0; i < A.n; i++) {
+    const k = A.kind[i], ty = A.type[i], a = A.ang[i], ca = Math.cos(a), sa = Math.sin(a);
+    if (k === 5) { m4.makeScale(0, 0, 0); bodies.setMatrixAt(i, m4); heads.setMatrixAt(i, m4); shadows.setMatrixAt(i, m4); continue; }
+    const moving = k === 0 ? A.dwell[i] <= 0 && A.watch[i] <= 0 : true;
+    const bob = moving ? Math.sin(time * 9 + A.phase[i]) * 0.05 : 0;
+    q4.setFromAxisAngle(up, -a);
+    bodies.setMatrixAt(i, m4.compose(p3.set(A.x[i], 0.22, A.y[i]), q4, s3.set(1 + bob, 1, 1 - bob)));
+    bodies.setColorAt(i, k === 0 ? (A.shirt[i] === 99 ? INSIDER : SHIRTS[A.shirt[i] % SHIRTS.length]) : k === 1 ? STUDENT : k === 2 ? VIGILE : k === 4 ? A.col[i] || STUDENT : NAMED[A.name[i]] || STUDENT);
+    heads.setMatrixAt(i, m4.compose(p3.set(A.x[i] + ca * 0.04, 0.42, A.y[i] + sa * 0.04), q4, s3.set(1, 1, 1)));
+    heads.setColorAt(i, k === 2 ? CAP : k === 3 ? NAMED_HAIR[A.name[i]] || HAIR[0] : k === 4 ? HAIR[A.hair[i] % HAIR.length] : A.type[i] === 6 ? C('#d8d4cc') : HAIR[A.hair[i]]);
+    shadows.setMatrixAt(i, m4.compose(p3.set(A.x[i] + 0.12, 0.02, A.y[i] + 0.12), q4.identity(), s3.set(1, 1, 1)));
+    if (cfg.rain && k === 0 && (i % 3) !== 0 && ty !== 1) {
+      umbs.setMatrixAt(u, m4.compose(p3.set(A.x[i], 0.78, A.y[i]), q4.setFromAxisAngle(up, -a), s3.set(1, 1, 1))); umbs.setColorAt(u, UMB[A.shirt[i] % UMB.length]); u++;
+    }
+    // What they carry: a guide's flag on a pole, a selfie stick, a suitcase, a shopping trolley.
+    if (ty === 1) { prop(A.x[i] + ca * 0.2, 0.95, A.y[i] + sa * 0.2, 0.04, 1.3, 0.04, a, '#5a544a'); prop(A.x[i] + ca * 0.2 + 0.18, 1.5, A.y[i] + sa * 0.2, 0.36, 0.24, 0.03, 0, FLAGS[i % FLAGS.length]); }
+    else if (ty === 3) { prop(A.x[i] + ca * 0.45, 0.62, A.y[i] + sa * 0.45, 0.6, 0.03, 0.03, a, '#5a544a'); prop(A.x[i] + ca * 0.76, 0.66, A.y[i] + sa * 0.76, 0.06, 0.14, 0.1, a, '#1b1a17'); }
+    else if (ty === 4) prop(A.x[i] - ca * 0.42, 0.16, A.y[i] - sa * 0.42, 0.26, 0.3, 0.34, a, ['#2d5287', '#bf3b2f', '#1b1a17', '#eac54f'][i % 4]);
+    else if (ty === 6) prop(A.x[i] + ca * 0.42, 0.18, A.y[i] + sa * 0.42, 0.26, 0.34, 0.26, a, '#3d5a4a');
+    else if (k === 2) prop(A.x[i], 0.5, A.y[i], 0.34, 0.04, 0.34, a, '#fffcf5');
+    else if (A.carry[i]) prop(A.x[i] + ca * 0.1, 0.78, A.y[i] + sa * 0.1, 0.5, 0.44, 0.5, a, A.carry[i]);   // a rival's work, on its walk
+    else if (A.name[i] === 'Bibiana') prop(A.x[i] + ca * 0.3, 0.55, A.y[i] + sa * 0.3, 0.22, 0.14, 0.14, a, '#1b1a17');
+  }
+  bodies.count = heads.count = shadows.count = A.n; umbs.count = u;
+  // The works: on frames on the carriers' backs, set down at a showing, or the Cross's beam.
+  const P = PRESETS[preset];
+  let w = 0;
+  if (P.cross) {
+    for (const L of S.loose) {
+      const [x, y, a] = trailAt(L.d, L.lat);
+      q4.setFromAxisAngle(up, -a);
+      const raised = S.head.state === 'show' || S.head.state === 'held';
+      works.setMatrixAt(w, m4.compose(p3.set(x, raised ? 0.3 : 0.78, y), q4, s3.set(...L.size))); works.setColorAt(w, tmpC.set(L.color)); w++;
+    }
+  } else {
+    S.members.forEach((m, k) => {
+      if (!m.carry) return;
+      const i = m.i, a = A.ang[i];
+      if (S.placeAt && (S.head.state === 'show' || S.head.state === 'held')) {
+        const cols = Math.ceil(Math.sqrt(P.n)), gx = k % cols, gy = (k / cols) | 0;
+        const x = S.placeAt[0] + (gx - (cols - 1) / 2) * 0.95, y = S.placeAt[1] + (gy - (cols - 1) / 2) * 0.95;
+        works.setMatrixAt(w, m4.compose(p3.set(x, m.size * 0.7, y), q4.identity(), s3.set(m.size * 0.9, m.size * 1.4, m.size * 0.9)));
+      } else {
+        q4.setFromAxisAngle(up, -a);
+        works.setMatrixAt(w, m4.compose(p3.set(A.x[i] - Math.cos(a) * 0.34, 0.7, A.y[i] - Math.sin(a) * 0.34), q4, s3.set(m.size * 0.7, m.size * 1.2, m.size * 1.1)));
+        prop(A.x[i] - Math.cos(a) * 0.2, 0.45, A.y[i] - Math.sin(a) * 0.2, 0.06, 0.5, m.size * 1.1, a, '#1b1a17'); // the frame
+        if (m.band) prop(A.x[i] - Math.cos(a) * 0.34, 0.7 - m.size * 0.55, A.y[i] - Math.sin(a) * 0.34, m.size * 0.72, m.size * 0.14, m.size * 1.12, a, m.band); // Carrying's green foot
+      }
+      works.setColorAt(w, tmpC.set(m.color)); w++;
+    });
+  }
+  works.count = w; props.count = pr;
+  let pg = 0;
+  for (const p of S.pigeons) { pigeons.setMatrixAt(pg, m4.compose(p3.set(p.x, p.fly > 0 ? 0.6 + Math.sin(p.fly * 3) * 0.3 : 0.05, p.y), q4.setFromAxisAngle(up, p.vx), s3.set(1, 1, 1))); pg++; }
+  pigeons.count = pg;
+  [bodies, heads, umbs, works, props, shadows, pigeons].forEach(m => { m.instanceMatrix.needsUpdate = true; if (m.instanceColor) m.instanceColor.needsUpdate = true; });
+}
+function drawBoats(dt) {
+  let i = 0;
+  const put = (x, y, a, type) => {
+    const [hs, hc, cs, cc] = BOAT[type];
+    q4.setFromAxisAngle(up, -a);
+    hulls.setMatrixAt(i, m4.compose(p3.set(x, 0, y), q4, s3.set(...hs))); hulls.setColorAt(i, tmpC.set(hc));
+    const off = type === 'gon' ? -0.8 : -0.25;
+    cabins.setMatrixAt(i, m4.compose(p3.set(x + Math.cos(a) * off, hs[1], y + Math.sin(a) * off), q4, s3.set(...cs))); cabins.setColorAt(i, tmpC.set(cc));
+    i++;
+  };
+  for (const b of boats) { b.s += b.v * dt; const [x, y, a] = LANES[b.lane].at(b.s); put(x, y, a, b.type); }
+  if (S.taxi.state !== 'none') { const [x, y, a] = taxiPos(); put(x, y, a, 'taxi'); }
+  hulls.count = cabins.count = i;
+  hulls.instanceMatrix.needsUpdate = cabins.instanceMatrix.needsUpdate = true;
+  hulls.instanceColor.needsUpdate = cabins.instanceColor.needsUpdate = true;
+}
+
+// Overlay: the planned route, bubbles, place names, rain.
+const v3 = new THREE.Vector3();
+function toScreen(x, y, z, vw, vh, cam3 = camera) { v3.set(x, z, y).project(cam3); return [(v3.x + 1) / 2 * vw, (1 - v3.y) / 2 * vh, v3.z]; }
+function bubble(x, y, text, tone) {
+  ctx.font = '500 13px Jost, "Noto Sans Armenian", Futura, sans-serif';
+  const isMark = text === 'Ա';
+  // A long line (a pavilion's) wraps onto up to three lines.
+  const rows = [];
+  if (!isMark && ctx.measureText(text).width > 212) { let cur = ''; for (const word of text.split(' ')) { const tr = cur ? cur + ' ' + word : word; if (ctx.measureText(tr).width > 212 && cur) { rows.push(cur); cur = word; } else cur = tr; } rows.push(cur); }
+  if (rows.length > 1) {
+    const lines3 = rows.slice(0, 3), w = Math.max(...lines3.map(r => ctx.measureText(r).width)) + 18, h = 8 + 16 * lines3.length;
+    const bx = Math.round(x - 10), by = Math.round(y - h - 16);
+    ctx.fillStyle = '#fffcf5'; ctx.strokeStyle = tone === 'blue' ? '#2d5287' : '#1b1a17'; ctx.lineWidth = 1.5;
+    ctx.beginPath(); ctx.roundRect(bx, by, w, h, 12); ctx.fill(); ctx.stroke();
+    ctx.beginPath(); ctx.arc(x - 2, y - 11, 3.2, 0, 7); ctx.fill(); ctx.stroke();
+    ctx.beginPath(); ctx.arc(x, y - 5, 1.8, 0, 7); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#1b1a17'; lines3.forEach((r, k) => ctx.fillText(r, bx + 9, by + 17 + k * 16));
+    return;
+  }
+  const w = isMark ? 26 : Math.min(230, ctx.measureText(text).width + 18 + (tone === 'yellow' ? 12 : 0)), h = 24;
+  const bx = Math.round(x - 10), by = Math.round(y - h - 16);
+  ctx.fillStyle = '#fffcf5'; ctx.strokeStyle = tone === 'red' ? '#bf3b2f' : tone === 'blue' ? '#2d5287' : tone === 'pink' ? '#c9677a' : '#1b1a17'; ctx.lineWidth = 1.5;
+  ctx.beginPath(); ctx.roundRect(bx, by, w, h, 12); ctx.fill(); ctx.stroke();
+  ctx.beginPath(); ctx.arc(x - 2, y - 11, 3.2, 0, 7); ctx.fill(); ctx.stroke();
+  ctx.beginPath(); ctx.arc(x, y - 5, 1.8, 0, 7); ctx.fill(); ctx.stroke();
+  if (tone === 'yellow') { ctx.fillStyle = '#eac54f'; ctx.fillRect(bx + 7, by + 8, 8, 8); ctx.fillStyle = '#1b1a17'; ctx.fillText(text, bx + 19, by + 16.5, w - 24); return; }
+  ctx.fillStyle = '#1b1a17'; ctx.fillText(text, bx + 9, by + 16.5, w - 14);
+}
+function label(x, y, text, big) {
+  ctx.font = big ? '600 15px Jost, "Noto Sans Armenian", Futura, sans-serif' : '500 11px "IBM Plex Mono", "Noto Sans Armenian", monospace';
+  const s = big || locale() === 'hy' ? text : text.toUpperCase();   // Armenian labels keep normal case, as on the site
+  ctx.lineWidth = 4; ctx.strokeStyle = 'rgba(255,252,245,.92)'; ctx.fillStyle = '#1b1a17';
+  ctx.textAlign = 'center'; ctx.strokeText(s, x, y); ctx.fillText(s, x, y); ctx.textAlign = 'left';
+}
+const PLACES = [['Piazza San Marco', 'sanMarco'], ['Rialto', 'rialto'], ['Ferrovia', 'ferrovia'], ['Piazzale Roma', 'piazzaleRoma'], ['Accademia', 'accademia'], ['Giardini', 'giardini'], ['Arsenale', 'arsenaleGate', 8, -16], ['Salute', 'salute'], ['Strada Nova', 'stradaNova'], ['Zanipolo', 'zanipolo']];
+function overlay(time) {
+  const [vw, vh] = viewSize();
+  ctx.setTransform(ui.width / vw, 0, 0, ui.height / vh, 0, 0);
+  ctx.clearRect(0, 0, vw, vh);
+  const cfg = SEASONS[season];
+  if (cfg.heat) { const g = ctx.createRadialGradient(vw / 2, vh / 2, vh * 0.3, vw / 2, vh / 2, vw * 0.7); g.addColorStop(0, 'rgba(234,197,79,0)'); g.addColorStop(1, 'rgba(234,150,60,.22)'); ctx.fillStyle = g; ctx.fillRect(0, 0, vw, vh); }
+  // The route as planned, with its stops.
+  if (S.route && cam.h < 320) {
+    const pts = S.route.pts;
+    ctx.lineJoin = 'round'; ctx.lineCap = 'round';
+    for (const [w, c] of [[6, 'rgba(255,252,245,.8)'], [2.5, '#bf3b2f']]) {
+      ctx.lineWidth = w; ctx.strokeStyle = c; ctx.setLineDash(w > 3 ? [] : [7, 6]); ctx.lineDashOffset = -time * 8;
+      ctx.beginPath(); pts.forEach(([x, y], k) => { const [sx, sy] = toScreen(x, y, 0.05, vw, vh); k ? ctx.lineTo(sx, sy) : ctx.moveTo(sx, sy); }); ctx.stroke();
+    }
+    ctx.setLineDash([]);
+    S.route.stops.forEach(([x, y], k) => { const [sx, sy] = toScreen(x, y, 0.05, vw, vh); ctx.fillStyle = '#bf3b2f'; ctx.fillRect(sx - 9, sy - 30, 18, 18); ctx.beginPath(); ctx.moveTo(sx - 5, sy - 12); ctx.lineTo(sx + 5, sy - 12); ctx.lineTo(sx, sy - 4); ctx.fill(); ctx.fillStyle = '#fffcf5'; ctx.font = '600 12px Jost, sans-serif'; ctx.textAlign = 'center'; ctx.fillText(String(k + 1), sx, sy - 17); ctx.textAlign = 'left'; });
+  }
+  if (cfg.rain) {
+    ctx.strokeStyle = 'rgba(220,230,240,.35)'; ctx.lineWidth = 1; ctx.beginPath();
+    for (let i = 0; i < 180; i++) { const x = (hash(i, 1) * vw + time * 40 * (1 + hash(i, 3))) % vw, y = (hash(i, 2) * vh + time * 520 * (0.7 + hash(i, 4))) % vh; ctx.moveTo(x, y); ctx.lineTo(x - 3, y + 12); }
+    ctx.stroke();
+  }
+  if (atlas.on && PV) drawAtlas(vw, vh);
+  else if (cam.h > 150) { for (const [n, k, dx = 0, dy = 0] of PLACES) { const [x, y] = M.pois[k]; const [sx, sy] = toScreen(x + dx, y + dy, 0, vw, vh); label(sx, sy, n); } }
+  else if (cam.h < 120 && PV) {
+    // Pavilion names, nearest the middle first; one that would cover another is left out.
+    const drawn = [], list = [];
+    for (const e of PV.all) { const [sx, sy, sz] = toScreen(e.at[0], e.at[1], 2, vw, vh); if (sz < 1 && sx > -40 && sx < vw + 40 && sy > -20 && sy < vh + 20) list.push([Math.hypot(sx - vw / 2, sy - vh / 2), sx, sy, e]); }
+    ctx.font = '500 11px "IBM Plex Mono", "Noto Sans Armenian", monospace';
+    for (const [, sx, sy, e] of list.sort((a, b) => a[0] - b[0])) {
+      const name = t('pav.' + e.id), w = ctx.measureText(name).width / 2 + 4, r = [sx - w, sy - 22, sx + w, sy - 8];
+      if (drawn.some(d => r[0] < d[2] && r[2] > d[0] && r[1] < d[3] && r[3] > d[1])) continue;
+      drawn.push(r); label(sx, sy - 10, name);
+    }
+  }
+  // Zoomed out, each pavilion is a small pin in its first colour.
+  if (cam.h >= 120 && PV && !atlas.on) for (const e of PV.all) {
+    const [sx, sy, sz] = toScreen(e.at[0], e.at[1], 0, vw, vh);
+    if (sz >= 1 || sx < -6 || sx > vw + 6 || sy < -6 || sy > vh + 6) continue;
+    ctx.fillStyle = e.pal[0] || '#bf3b2f'; ctx.strokeStyle = '#fffcf5'; ctx.lineWidth = 1.5;
+    ctx.beginPath(); ctx.moveTo(sx, sy - 9); ctx.lineTo(sx + 4.5, sy - 4.5); ctx.lineTo(sx, sy); ctx.lineTo(sx - 4.5, sy - 4.5); ctx.closePath(); ctx.fill(); ctx.stroke();
+  }
+  if (cam.h < 70) {
+    ctx.font = '500 10px "IBM Plex Mono", "Noto Sans Armenian", monospace'; ctx.textAlign = 'center'; ctx.lineWidth = 3;
+    const tags = [];
+    // Zadik, Aram and Bibiana first; a tag that would cover one already drawn is skipped.
+    for (const m of [...S.members].sort((a, b) => CARRIERS.includes(a.name) - CARRIERS.includes(b.name))) {
+      if (!m.name) continue;
+      const i = m.i, [sx, sy, sz] = toScreen(A.x[i], A.y[i], 0, vw, vh), t = m.name.toUpperCase();
+      if (sz >= 1) continue;
+      const w = ctx.measureText(t).width / 2 + 3, r = [sx - w, sy + 7, sx + w, sy + 19];
+      if (tags.some(d => r[0] < d[2] && r[2] > d[0] && r[1] < d[3] && r[3] > d[1])) continue;
+      tags.push(r);
+      ctx.strokeStyle = 'rgba(255,252,245,.9)'; ctx.strokeText(t, sx, sy + 16); ctx.fillStyle = CARRIERS.includes(m.name) ? '#5a544a' : '#1b1a17'; ctx.fillText(t, sx, sy + 16);
+    }
+    ctx.textAlign = 'left';
+  }
+  { const [sx, sy] = toScreen(tesaMesh.cx, tesaMesh.cy - tesaMesh.wid / 2 - 1.4, tesaMesh.yR, vw, vh); label(sx, sy - 16, 'Tesa 41', true); if (cam.h < 120) label(sx, sy, t('map.inside')); }
+  if (S.taxi.state === 'lost' && S.taxi.t > 8) { const [x, y] = taxiPos(); const [sx, sy] = toScreen(x, y, 0.6, vw, vh); bubble(sx, sy, t('say.gate'), 'blue'); }
+  if (cam.h < 240) {
+    const list = [];
+    for (let i = 0; i < A.n; i++) if (A.bub[i]) { const [sx, sy, sz] = toScreen(A.x[i], A.y[i], 0.5, vw, vh); if (sz < 1 && sx > 0 && sx < vw && sy > 30 && sy < vh) list.push([Math.hypot(sx - vw / 2, sy - vh / 2), sx, sy, A.bub[i]]); }
+    // Nearest the centre first; a bubble that would cover one already drawn waits its turn.
+    const drawn = [];
+    ctx.font = '500 13px Jost, "Noto Sans Armenian", Futura, sans-serif';
+    for (const [, x, y, b] of list.sort((a, b) => a[0] - b[0])) {
+      if (drawn.length >= (cam.h < 90 ? 28 : 16)) break;
+      const w = Math.min(230, ctx.measureText(b.text).width + 30), r = [x - 10, y - 40, x - 10 + w, y - 14];
+      if (drawn.some(d => r[0] < d[2] + 4 && r[2] > d[0] - 4 && r[1] < d[3] + 4 && r[3] > d[1] - 4)) continue;
+      drawn.push(r); bubble(x, y, b.text, b.tone);
+    }
+  }
+  // What the pavilions are saying, over the pavilions, on top of everyone else's.
+  for (const b of pvSaid) { const [sx, sy, sz] = toScreen(b.e.at[0], b.e.at[1], 2.2, vw, vh); if (sz < 1 && sx > 0 && sx < vw && sy > 40 && sy < vh) bubble(sx, sy - 14, b.text, 'blue'); }
+}
+
+// ── The studio, inside ──────────────────────────────────────────────────
+const studio = buildStudio({ THREE, lam: c => new THREE.MeshLambertMaterial({ color: c }), toast, tick, coin, bubble, label, ctx, rnd, pick, t, lines });
+
+// ── The other pavilions ─────────────────────────────────────────────────
+// Every national participation of the 2026 Biennale, from game/data/pavilions.json; the code (pavilions.js) and
+// the index load once the game is running and the browser has a moment, and each pavilion's words only when it
+// speaks (pavilions.js). Tap one for its card. When a walk passes close, its team comes out for a crit: a line
+// about the walk, and the player picks a comeback (keep walking, theory, or real praise); each pavilion has one
+// that lands. Between walks they gossip, about each other and about us.
+let PV = null, R = null;                            // R: the rivalry (rivals.js), loaded with the pavilions
+const pvSaid = [];                                  // lines over pavilions on the map: { e, text, t }
+function pvSay(e, text, secs = 5) { pvSaid.push({ e, text, t: secs }); if (pvSaid.length > 3) pvSaid.shift(); }
+function loadPavilions() {
+  if (loadPavilions.started) return; loadPavilions.started = true;
+  Promise.all([import('./pavilions.js'), import('./rivals.js'), fetch(new URL('pavilions.json', import.meta.url)).then(r => r.json())])
+    .then(([mod, rv, index]) => {
+      PV = mod.createPavilions({ THREE, scene, index, locale });
+      PV.ranked = index.filter(e => e.r != null).sort((a, b) => a.r - b.r);
+      R = rv.createRivals({
+        get S() { return S; }, get PV() { return PV; }, get preset() { return preset; }, A, M, PRESETS, CARRIERS, VENUE, fields, stage, sound,
+        t, lines, num, money, pick, rnd, clamp, toast, tick, showCard, queueCard, say, standing, borrow, release, stepToward, moveTo,
+        walkable: walk, cardHidden: () => $('card').hidden,
+        rankOf: e => e.r == null ? null : e.r + 1 + (e.r + 1 >= standing().rank ? 1 : 0),
+      });
+    })
+    .catch(() => {});
+}
+(window.requestIdleCallback || (f => setTimeout(f, 1500)))(loadPavilions, { timeout: 5000 });
+const VENUE = { g: 'giardini', a: 'arsenale', c: 'city', o: 'outside' };
+function openPavilion(e) {
+  if (R) { R.card(e); return; }
+  PV.load(e.id).then(w => {
+    if (!$('card').hidden) return;
+    showCard({
+      kicker: t('pv.kicker.' + VENUE[e.v]), title: t('pav.' + e.id), tone: e.pal[0], art: PV.art(e),
+      body: [['', w.title ? `«${w.title}»` + (w.who ? ' · ' + w.who : '') : w.who], ['', w.what], [t('pv.press'), w.press], [t('pv.onUs'), w['gossip.0'] && !e.q ? t('pv.quote', { line: w['gossip.0'] }) : null]],
+      actions: [[t('card.ok')]],
+    });
+  });
+}
+// ── The pavilion map ────────────────────────────────────────────────────
+// A mode that shows the whole Biennale: the city washed pale, every pavilion a numbered pin in its colour
+// (its place in the race), the Giardini and the Arsenale drawn round, and beside the map the race as a list.
+// Tap a row or a pin to fly there and open its card; tap a venue to go in close.
+const atlas = { on: false, venue: 'all', hot: null, back: null, num: new Map(), zones: [], refreshT: 0 };
+const ZONE = { g: 'giardini', a: 'arsenale', c: 'city' };
+const inVenue = e => atlas.venue === 'all' || e.v === atlas.venue;
+function atlasRoom() {
+  // The part of the stage the panels leave free (below the date, beside the list, or above it on phones),
+  // and how far its middle is from the stage's, in pixels.
+  const [vw, vh] = viewSize(), r = $('atlas').getBoundingClientRect(), s = stage.getBoundingClientRect(), hud = $('sp-0').getBoundingClientRect();
+  const y0 = hud.bottom - s.top + 34, sheet = r.width > vw * 0.6;
+  const x0 = 28, x1 = sheet ? vw - 28 : r.left - s.left - 28, y1 = sheet ? r.top - s.top - 8 : vh - 12;
+  return { w: x1 - x0, h: y1 - y0, dx: vw / 2 - (x0 + x1) / 2, dy: vh / 2 - (y0 + y1) / 2 };
+}
+function atlasFit(list) {
+  if (!list.length) return;
+  const xs = list.map(e => e.at[0]), ys = list.map(e => e.at[1]);
+  const pad = Math.max(8, (Math.max(...xs) - Math.min(...xs)) * 0.05);
+  const bw = Math.max(...xs) - Math.min(...xs) + pad * 2, bh = Math.max(...ys) - Math.min(...ys) + pad * 2 + 10;
+  const [, vh] = viewSize(), room = atlasRoom(), tn = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+  const th = Math.max(9, Math.min(2600, Math.max(bh * vh / (2 * tn * room.h), bw * vh / (2 * tn * room.w)))), wpp = 2 * th * tn / vh;
+  if (camMode !== 'free') setCam('free');
+  cam.th = th; cam.tx = (Math.min(...xs) + Math.max(...xs)) / 2 + room.dx * wpp; cam.tz = (Math.min(...ys) + Math.max(...ys)) / 2 + 5 + room.dy * wpp;
+}
+function atlasNumbers() {
+  const { rank } = standing();
+  atlas.num.clear(); atlas.rank = rank;
+  PV.ranked.forEach((e, k) => atlas.num.set(e.id, k + 1 + (k + 1 >= rank ? 1 : 0)));
+}
+function atlasList() {
+  atlasNumbers();
+  const ol = $('atlas-list'), rows = [], mk = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  const ranked = [...PV.index].filter(inVenue).sort((a, b) => (atlas.num.get(a.id) ?? 999) - (atlas.num.get(b.id) ?? 999));
+  let us = atlas.venue === 'all' || atlas.venue === 'a';
+  for (const e of ranked) {
+    const n = atlas.num.get(e.id);
+    if (us && n > atlas.rank) { rows.push(usRow()); us = false; }
+    const li = mk('li'), b = mk('button');
+    b.type = 'button'; b.dataset.id = e.id; b.style.setProperty('--c', e.pal[0] || '#bf3b2f');
+    b.append(mk('span', 'n num', n ?? '—'), mk('i'), mk('b', null, t('pav.' + e.id)));
+    if (R?.met(e.id)) b.classList.add('met');
+    if (atlas.venue === 'all' || e.v === 'o') b.append(mk('small', null, t(e.v === 'o' ? 'atlas.off' : 'atlas.' + ZONE[e.v])));
+    li.append(b); rows.push(li);
+  }
+  if (us) rows.push(usRow());
+  ol.replaceChildren(...rows);
+  $('atlas-count').textContent = t('atlas.title', { n: PV.index.length });
+  $('atlas-album').textContent = t('rv.album', { n: R?.metCount() || 0, total: PV.index.length });
+  function usRow() { const li = mk('li', 'us'); li.append(mk('span', 'n num', atlas.rank), mk('i'), mk('b', null, t('atlas.us'))); return li; }
+}
+function setAtlas(on) {
+  if (on && !PV) { loadPavilions(); const wait = setInterval(() => { if (PV) { clearInterval(wait); setAtlas(true); } }, 100); return; }
+  if (on === atlas.on) return;
+  atlas.on = on; stage.dataset.atlas = on ? 'on' : '';
+  $('atlas').hidden = !on; $('atlas-toggle').setAttribute('aria-pressed', String(on));
+  if (on) {
+    if (view !== 'city') setView('city');
+    atlas.back = { mode: camMode, x: cam.tx, z: cam.tz, h: cam.th };
+    atlasList(); atlasFit(PV.all.filter(inVenue));
+  } else if (atlas.back) {
+    atlas.hot = null;
+    setCam(atlas.back.mode); if (atlas.back.mode === 'free') { cam.tx = atlas.back.x; cam.tz = atlas.back.z; cam.th = atlas.back.h; }
+  }
+}
+function atlasGo(e) {
+  atlas.hot = e.id;
+  if (!e.at) { openPavilion(e); return; }
+  const [, vh] = viewSize(), room = atlasRoom(), th = 34, wpp = 2 * th * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)) / vh;
+  if (camMode !== 'free') setCam('free');
+  cam.tx = e.at[0] + room.dx * wpp; cam.tz = e.at[1] + room.dy * wpp; cam.th = th;
+  setTimeout(() => openPavilion(e), reduceMotion ? 0 : 650);
+}
+$('atlas-toggle').onclick = () => setAtlas(!atlas.on);
+$('atlas-close').onclick = () => setAtlas(false);
+$('atlas-tabs').addEventListener('click', ev => {
+  const b = ev.target.closest('[data-venue]'); if (!b) return;
+  atlas.venue = b.dataset.venue;
+  $('atlas-tabs').querySelectorAll('[data-venue]').forEach(o => o.setAttribute('aria-pressed', String(o === b)));
+  atlasList(); atlasFit(PV.all.filter(inVenue)); $('atlas-list').scrollTop = 0;
+});
+$('atlas-list').addEventListener('click', ev => { const b = ev.target.closest('[data-id]'); if (b) atlasGo(PV.byId(b.dataset.id)); });
+$('atlas-list').addEventListener('pointerover', ev => { const b = ev.target.closest('[data-id]'); atlas.hot = b ? b.dataset.id : null; });
+$('atlas-list').addEventListener('pointerleave', () => { atlas.hot = null; });
+// The map, in this mode: drawn over the 3D city by overlay().
+function drawAtlas(vw, vh) {
+  if ((atlas.refreshT -= 1 / 60) < 0) { atlas.refreshT = 3; const { rank } = standing(); if (rank !== atlas.rank) atlasList(); }
+  ctx.fillStyle = 'rgba(245,240,228,.62)'; ctx.fillRect(0, 0, vw, vh);
+  // The two venues, drawn round.
+  atlas.zones = [];
+  for (const v of ['g', 'a']) {
+    const ps = PV.all.filter(e => e.v === v); if (!ps.length) continue;
+    const pts = ps.map(e => toScreen(e.at[0], e.at[1], 0, vw, vh));
+    const x0 = Math.min(...pts.map(p => p[0])) - 16, x1 = Math.max(...pts.map(p => p[0])) + 16, y0 = Math.min(...pts.map(p => p[1])) - 26, y1 = Math.max(...pts.map(p => p[1])) + 12;
+    const dim = atlas.venue !== 'all' && atlas.venue !== v;
+    ctx.globalAlpha = dim ? 0.35 : 1;
+    ctx.fillStyle = 'rgba(255,252,245,.55)'; ctx.strokeStyle = '#1b1a17'; ctx.lineWidth = 1.2; ctx.setLineDash([5, 4]);
+    ctx.beginPath(); ctx.roundRect(x0, y0, x1 - x0, y1 - y0, 14); ctx.fill(); ctx.stroke(); ctx.setLineDash([]);
+    const name = t('atlas.zone', { venue: t('atlas.' + ZONE[v]), n: ps.length });
+    ctx.font = '600 13px Jost, "Noto Sans Armenian", sans-serif'; const w = ctx.measureText(name).width + 16;
+    ctx.fillStyle = '#1b1a17'; ctx.fillRect(x0, y0 - 22, w, 20); ctx.fillStyle = '#fffcf5'; ctx.fillText(name, x0 + 8, y0 - 7);
+    ctx.globalAlpha = 1;
+    atlas.zones.push({ v, r: [x0, y0 - 22, x1, y1], ps });
+  }
+  // Pins, the race's leaders on top; names where they fit.
+  const list = PV.all.map(e => { const [sx, sy, sz] = toScreen(e.at[0], e.at[1], 0, vw, vh); return { e, sx, sy, ok: sz < 1 && sx > -20 && sx < vw + 20 && sy > -20 && sy < vh + 20, n: atlas.num.get(e.id) ?? 999 }; }).filter(p => p.ok);
+  list.sort((a, b) => b.n - a.n);
+  const big = cam.h < 230, R = big ? 9 : 6;
+  for (const p of list) {
+    const live = inVenue(p.e), hot = atlas.hot === p.e.id, r = hot ? R + 4 : R;
+    ctx.globalAlpha = live ? 1 : 0.22;
+    ctx.fillStyle = p.e.pal[0] || '#bf3b2f'; ctx.strokeStyle = hot || light(p.e.pal[0] || '#bf3b2f') ? '#1b1a17' : '#fffcf5'; ctx.lineWidth = hot ? 2.5 : 1.5;
+    ctx.beginPath(); ctx.arc(p.sx, p.sy, r, 0, 7); ctx.fill(); ctx.stroke();
+    if (big && live && p.n < 999) {
+      ctx.font = `600 ${hot ? 12 : 10}px "IBM Plex Mono", monospace`; ctx.textAlign = 'center';
+      ctx.fillStyle = light(p.e.pal[0] || '#bf3b2f') ? '#1b1a17' : '#fffcf5'; ctx.fillText(String(p.n), p.sx, p.sy + (hot ? 4 : 3.5)); ctx.textAlign = 'left';
+    }
+  }
+  ctx.globalAlpha = 1;
+  const drawn = [];
+  for (const p of [...list].sort((a, b) => (b.e.id === atlas.hot) - (a.e.id === atlas.hot) || a.n - b.n)) {
+    if (!inVenue(p.e)) continue;
+    const name = t('pav.' + p.e.id); ctx.font = '500 11px "IBM Plex Mono", "Noto Sans Armenian", monospace';
+    const w = ctx.measureText(name).width / 2 + 4, y = p.sy - R - 6, rr = [p.sx - w, y - 11, p.sx + w, y + 3];
+    if (p.e.id !== atlas.hot && (drawn.some(d => rr[0] < d[2] && rr[2] > d[0] && rr[1] < d[3] && rr[3] > d[1]) || list.some(q => q !== p && Math.abs(q.sx - p.sx) < w && q.sy > rr[1] - R && q.sy - R < rr[3]))) continue;
+    drawn.push(rr); label(p.sx, y, name);
+  }
+  // Tesa 41: us.
+  const [tx, ty, tz] = toScreen(tesaMesh.cx, tesaMesh.cy, 0, vw, vh);
+  if (tz < 1) { ctx.fillStyle = '#bf3b2f'; ctx.strokeStyle = '#fffcf5'; ctx.lineWidth = 2; ctx.beginPath(); ctx.roundRect(tx - 12, ty + 4, 24, 24, 4); ctx.fill(); ctx.stroke(); ctx.fillStyle = '#fffcf5'; ctx.font = '600 15px "Noto Sans Armenian", sans-serif'; ctx.textAlign = 'center'; ctx.fillText('Ա', tx, ty + 21); ctx.textAlign = 'left'; }
+}
+// A tap in this mode: a pin opens it; elsewhere in a venue, goes in close.
+function atlasTap(x, y, vw, vh) {
+  let best = null, bd = 16;
+  for (const e of PV.all) { if (!inVenue(e)) continue; const [px, py, pz] = toScreen(e.at[0], e.at[1], 0, vw, vh); const d = Math.hypot(px - x, py - y); if (pz < 1 && d < bd) { bd = d; best = e; } }
+  if (best) { atlasGo(best); return true; }
+  const z = cam.h > 110 && atlas.zones.find(({ r }) => x > r[0] && x < r[2] && y > r[1] && y < r[3]);
+  if (z) { $('atlas-tabs').querySelector(`[data-venue="${z.v}"]`).click(); return true; }
+  return false;
+}
+glCanvas.addEventListener('pointermove', e => {
+  if (!atlas.on || pointers.size || e.pointerType !== 'mouse') return;
+  const r = stage.getBoundingClientRect(), [vw, vh] = viewSize(), x = e.clientX - r.left, y = e.clientY - r.top;
+  let best = null, bd = 16;
+  for (const p of PV.all) { if (!inVenue(p)) continue; const [px, py, pz] = toScreen(p.at[0], p.at[1], 0, vw, vh); const d = Math.hypot(px - x, py - y); if (pz < 1 && d < bd) { bd = d; best = p; } }
+  atlas.hot = best?.id || null; glCanvas.style.cursor = best ? 'pointer' : '';
+});
+// Crits: at most two a walk, and not one straight after another.
+const CRIT = ['deadpan', 'theory', 'generous'];
+function critCheck() {
+  const w = S.walk, h = S.head;
+  if (!PV || !w || h.state !== 'walk' || (w.crits ||= 0) >= 2 || S.t < (w.critAt || 0)) return;
+  const e = PV.nearest(h.x, h.y, 5, p => p.q || (w.met ||= new Set()).has(p.id));
+  if (!e) return;
+  w.met.add(e.id); w.critAt = S.t + 25;
+  PV.load(e.id).then(words => {
+    if (!words.crit || S.walk !== w) return;
+    w.crits++;
+    pvSay(e, words.crit, 6);
+    queueCard({
+      kicker: t('crit.kicker', { name: t('pav.' + e.id) }), title: t('pv.quote', { line: words.crit }), tone: e.pal[0], art: PV.art(e),
+      body: t('crit.body'), timeout: 10,
+      actions: CRIT.map(st => [t('crit.' + st), () => critAnswer(e, words, st), { sub: pick(lines('crit.say.' + st)) }]),
+    });
+  });
+}
+function critAnswer(e, words, st) {
+  const won = st === e.weak, name = t('pav.' + e.id);
+  R?.crit(e, won);
+  const aram = S.members.find(m => m.name === 'Aram');
+  if (aram && st !== 'deadpan') say(aram.i, pick(lines('crit.say.' + st)), 3.5, 'red');
+  if (won) { S.buzz += 60; S.heard += 40; S.recent += 120; pvSay(e, words.win, 5); toast({ name, colour: e.pal[0] }, t('crit.won', { line: words.win }), 'ink'); }
+  else if (st === 'generous') { S.buzz += 15; pvSay(e, words.lose, 5); }
+  else { S.buzz = Math.max(0, S.buzz - 25); S.tony = clamp(S.tony - 1, 0, 100); pvSay(e, words.lose, 5); toast({ name, colour: e.pal[0] }, t('crit.lost', { line: words.lose }), 'ink'); }
+}
+// Gossip: now and then a pavilion says something, nearer ones more often.
+let gossipT = 25;
+function gossip(dt) {
+  if (!PV || (gossipT -= dt) > 0) return;
+  gossipT = 40 + rnd() * 50;
+  const chatty = PV.index.filter(p => !p.q);
+  const near = PV.all.filter(p => !p.q && Math.hypot(p.at[0] - cam.x, p.at[1] - cam.z) < cam.h * 0.6);
+  const e = near.length && rnd() < 0.6 ? pick(near) : pick(chatty);
+  if (!e) return;
+  PV.load(e.id).then(w => {
+    const said = [0, 1, 2].map(k => w['gossip.' + k]).filter(Boolean);
+    if (!said.length) return;
+    const line = pick(said);
+    if (e.at && near.includes(e)) pvSay(e, line, 6);
+    toast({ name: t('pav.' + e.id), colour: e.pal[0] }, line, 'ink');
+  });
+}
+
+// ── Loop ────────────────────────────────────────────────────────────────
+function resize() {
+  const [w, h] = viewSize();
+  renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix();
+  studio.resize(w, h);
+  const dpr = Math.min(devicePixelRatio, 2); ui.width = Math.round(w * dpr); ui.height = Math.round(h * dpr);
+  if (camMode === 'island' && view === 'city') setCam('island');
+}
+new ResizeObserver(resize).observe(stage);
+let visible = true, last = performance.now(), hudT = 0, miniT = 0, time = 0, raf = 0;
+const wake = () => { if (visible && !document.hidden && !raf) { last = performance.now(); raf = requestAnimationFrame(frame); } };
+new IntersectionObserver(([e]) => { visible = e.isIntersecting; wake(); }).observe(stage);
+document.addEventListener('visibilitychange', wake);
+
+// What the camera hears: how many people and how much water there is around the middle of the view.
+let sndT = 0;
+const heard = { crowd: 0, water: 0 };
+function listen() {
+  const r = Math.max(10, cam.h * 0.45), r2 = r * r;
+  let n = 0;
+  for (let i = 0; i < A.n; i++) { const dx = A.x[i] - cam.x, dy = A.y[i] - cam.z; if (dx * dx + dy * dy < r2) n++; }
+  let w = 0;
+  for (let a = -3; a <= 3; a++) for (let b = -3; b <= 3; b++) if (water(Math.round(cam.x + a * r / 3), Math.round(cam.z + b * r / 3))) w++;
+  heard.crowd = Math.min(1, n / (r * 1.2)); heard.water = w / 49;
+}
+function frame(now) {
+  raf = 0;
+  if (!visible || document.hidden) return;
+  const dt = Math.min(0.05, (now - last) / 1000); last = now;
+  // A card on screen stops the clock; a decision's timer runs in real seconds.
+  const carded = !$('card').hidden;
+  R?.frame(dt, carded);
+  if (carded && cardTimer > 0) { cardTimer -= dt; if (cardTimer <= 0) { const f = cardDefault; hideCard(); f?.(); if ($('card').hidden) nextCard(); } }
+  const sdt = carded || S.over ? 0 : dt * speed; time += sdt;
+  if (sdt > 0) { const n = Math.ceil(sdt / 0.05); for (let i = 0; i < n && !S.over; i++) { sim(sdt / n); studio.sim(sdt / n, S); } }
+  if (view === 'city') {
+    if (camMode === 'follow') {
+      const h = S.head, showing = h.state === 'show' || h.state === 'held'; cam.tx = h.x; cam.tz = h.y + (showing ? 1 : 4);
+      cam.th = showing ? 26 + Math.sqrt(PRESETS[preset].n) * 2 : 32 + Math.sqrt(PRESETS[preset].n) * 3;
+    }
+    const k = 1 - Math.pow(0.0015, dt);
+    cam.x += (cam.tx - cam.x) * k; cam.z += (cam.tz - cam.z) * k; cam.h += (cam.th - cam.h) * k;
+    camera.position.set(cam.x, cam.h, cam.z); camera.lookAt(cam.x, 0, cam.z);
+    U.uTime.value = time;
+    U.uDetail.value = bU.uDetail.value = Math.max(0, Math.min(1, (60 - cam.h) / 30));
+    tesaMesh.update(now);
+    drawAgents(time); drawBoats(sdt); drawGondolas(sdt, time);
+    renderer.render(scene, camera);
+    overlay(time);
+    if ((miniT += dt) > 0.1) { miniT = 0; drawMini(); }
+  } else {
+    studio.draw(renderer, time, viewSize());
+  }
+  if ((hudT += dt) > 0.25) { hudT = 0; hud(); }
+  if ((sndT += dt) > 0.5) { sndT = 0; listen(); if (sdt > 0) critCheck(); }
+  for (let k = pvSaid.length - 1; k >= 0; k--) if ((pvSaid[k].t -= dt) <= 0) pvSaid.splice(k, 1);
+  if (sdt > 0 && !S.walk) gossip(dt);
+  sound.update(dt, { view, zoom: Math.max(0, Math.min(1, (160 - cam.h) / 130)), ...heard, rain: !!SEASONS[season].rain, carded, showing: S.head?.state === 'show' });
+  raf = requestAnimationFrame(frame);
+}
+
+newGame();
+setView('city');
+// ?debug: the state, for tests and balancing.
+if (new URLSearchParams(location.search).has('debug')) window.tsgDebug = { get S() { return S; }, get PV() { return PV; }, get R() { return R; }, cam, sound, openPavilion, standing, endOfDay, startWalk, get speed() { return speed; }, set speed(v) { speed = v; } };
+if (camMode === 'free') { cam.x = cam.tx = M.pois.sanMarco[0]; cam.z = cam.tz = M.pois.sanMarco[1]; cam.h = cam.th = 90; setCam('free'); }
+if (reduceMotion) { ROOT.querySelectorAll('[data-speed]').forEach(o => o.setAttribute('aria-pressed', String(o.dataset.speed === '0'))); toast('studio', t('toast.reduced'), 'ink'); }
+$('loading').remove();
+resize();
+raf = requestAnimationFrame(frame);

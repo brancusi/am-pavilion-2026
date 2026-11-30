@@ -4,7 +4,7 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "am-pavilion",
-  // Az@atd.dev's Account — owns the armenianpavilion.org and armenianpavilion2026.org zones
+  // Aram's Cloudflare account — owns the armenianpavilion.org and armenianpavilion2026.org zones
   "account_id": "badb2c07d9cd1effc4c60bc8b6e55826",
   "compatibility_date": "2026-10-01",
   // Link previews (in each page's language: /it/… and /hy/… run through it too, for lang

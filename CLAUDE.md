@@ -13,6 +13,12 @@ The map of the repo is in `README.md`; recent history in `CHANGELOG.md`. This fi
   (IntersectionObserver), and anything animated stops while off screen and under reduced motion.
 - **Media is immutable.** R2 images (`npm run media`) are cached for a year: replace by uploading under a
   new key. Films are Mux public playback ids; never change or delete an asset's playback settings.
+- **Public repo: no keys, no private details.** Keys live in Worker secrets (`wrangler secret put`), the
+  keychain or `~/.config`, never in a file here; no home-folder paths, personal emails or anything from the
+  staffing folder. `npm run qa:secrets` (gitleaks, rules in `.gitleaks.toml`) runs before every ship, as a
+  pre-commit hook (`git config core.hooksPath .githooks`, once per clone) and in the "Secrets" GitHub
+  workflow; GitHub secret scanning and push protection are on. Research and working notes that
+  shouldn't be public stay in Dropbox (e.g. the game's pavilion dossiers).
 - **Ship with the `push-to-production` skill**, after each round of fixes, not only at the end.
   Never stage dev output under `public/` (js, css, data, images, fonts, financial-reports); commit
   `release/` on its own as "Release build <hash>".

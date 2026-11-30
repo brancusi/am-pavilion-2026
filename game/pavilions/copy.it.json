@@ -1,0 +1,1843 @@
+[
+ {
+  "id": "belgium",
+  "name": "Belgio",
+  "quiet": false,
+  "weak": "deadpan",
+  "who": "Miet Warlop · a cura di Caroline Dumalin",
+  "title": "IT NEVER SSST",
+  "what": "Uno stadio di legno pieno di parole di gesso. Performer in nero le trascinano, ci suonano sopra, poi riducono in pezzi ogni «SSST», mentre uno scultore sul posto ne getta di nuove.",
+  "press": "Amatissimo: tra i migliori padiglioni per The Art Newspaper, e per la VRT belga il migliore della Biennale. E anche, va detto, un po’ tanto.",
+  "crit": "Ssst! Fate piano là fuori. Siamo impegnati a spaccare la parola silenzio.",
+  "win": "Giusto. Il silenzio è l’unica parola che non abbiamo mai gettato.",
+  "lose": "Niente risposta? Ve ne gettiamo una in gesso.",
+  "gossip": [
+   "Gli armeni portano la loro arte per Venezia. Noi la nostra la rompiamo ogni pomeriggio. Stesso cardio, finale diverso.",
+   "Tre padiglioni sul silenzio quest’anno: noi, l’Egitto e la talpa ceca. Solo uno richiede i tappi per le orecchie.",
+   "L’Austria ha la coda più lunga. La nostra è rimasta sotto la pioggia tutta la settimana d’apertura. Onore al popolo del gesso."
+  ],
+  "ours": "Qualcuno dia un aumento a quello scultore. E una scopa."
+ },
+ {
+  "id": "netherlands",
+  "name": "Paesi Bassi",
+  "quiet": false,
+  "weak": "deadpan",
+  "who": "Dries Verhoeven · a cura di Rieke Vos",
+  "title": "The Fortress",
+  "what": "La solare scatola di vetro di Rietveld, puntellata a bunker. Ogni ora calano con fragore saracinesche d’acciaio, i performer grugniscono in registri death metal e sparisce l’ultima striscia di luce.",
+  "press": "Efficace nel suo buio blindato, concordano i critici; per Apollo però più pesante dei vicini, più sottili.",
+  "crit": "Luci spente, telefoni spenti, Croce spenta. Regole della casa. Sta scritto sulla targa di ferro.",
+  "win": "Va bene. La Croce resta. Le saracinesche scendono lo stesso.",
+  "lose": "Troppo tardi. Saracinesche abbassate. Grugnite, se vi serve qualcosa.",
+  "gossip": [
+   "Il Padiglione Armenia non ha nemmeno una porta. Noi abbiamo saracinesche, contrafforti e una targa. Dilettanti.",
+   "Anche la Corea ha chiamato la sua mostra Fortress. Due bunker sullo stesso prato. I Giardini sono diventati molto difensivi.",
+   "Il martedì siamo chiusi, ma come scultura. Il giorno libero più bello di Venezia."
+  ],
+  "ours": "La scatola più solare di Rietveld, con gli occhiali da sole. Rispetto."
+ },
+ {
+  "id": "spain",
+  "name": "Spagna",
+  "quiet": false,
+  "weak": "generous",
+  "who": "Oriol Vilanova · a cura di Carles Guerra",
+  "title": "Los restos",
+  "what": "Il padiglione appena restaurato, tappezzato di circa 50.000 cartoline da mercatino: spiagge, stelle marine, scogli, ripetuti finché il cliché si sfalda. Da qualche parte un performer mostra in silenzio una cartolina e se ne va.",
+  "press": "Recensioni calorose per una lettura stratificata e originale del cliché, e un posto nella top ten dei padiglioni di METAL.",
+  "crit": "Quella passeggiata ce l’abbiamo già. In cartolina. In qualche migliaio di copie.",
+  "win": "Va bene, non siete un cliché. Per ora. Continuiamo a controllare al mercatino.",
+  "lose": "Saluti da Venezia. Tempo splendido. Passeggiata dimenticabile.",
+  "gossip": [
+   "La Croce degli armeni sarebbe una cartolina splendida. Un po’ alta per l’espositore.",
+   "Anche la Serbia ha coperto le pareti di immagini. Noi la chiamiamo tendenza. Loro, archivio.",
+   "Cinquantamila cartoline qui dentro e nessuna in vendita. La bancarella dei souvenir qui fuori è furiosa."
+  ],
+  "ours": "Lì dentro c’è una cartolina di noi. Me lo sento."
+ },
+ {
+  "id": "uruguay",
+  "name": "Uruguay",
+  "quiet": false,
+  "weak": "theory",
+  "who": "Margaret Whyte · a cura di Patricia Bentancur",
+  "title": "Antifrágil",
+  "what": "Un unico grande assemblaggio: tessuti consunti legati attorno a macchine obsolete, caschi da moto e rifiuti tecnologici. L’idea, presa da Taleb: le cose che sotto stress si rafforzano.",
+  "press": "Silenzio all’estero, calore in patria; Arte al Día ha apprezzato l’attrito tra stoffa morbida e vecchie macchine.",
+  "crit": "Dai, venite a sbatterci contro. Siamo antifragili. La vostra Croce, a occhio, no.",
+  "win": "Ahi, questa brucia. Grazie. Ora siamo più forti.",
+  "lose": "Visto? Ogni colpo ci migliora. Ne date un altro?",
+  "gossip": [
+   "Gli elementi armeni hanno preso pioggia tutta l’estate e sono ancora splendidi. Antifragili. Li cuciremmo dentro.",
+   "Il Belgio distrugge l’opera ogni giorno e la rigetta. Noi i cocci li teniamo. Meno gesso, più caschi.",
+   "Ogni colpo ci rafforza, quindi la settimana d’apertura, sinceramente, ci ha fatto benissimo."
+  ],
+  "ours": "Caschi avvolti nella stoffa. Finalmente qualcuno ha reso bella la sicurezza."
+ },
+ {
+  "id": "venezuela",
+  "name": "Venezuela",
+  "quiet": true,
+  "weak": null,
+  "who": "Padiglione di Carlo Scarpa, 1953–56",
+  "title": "Non partecipa quest’anno",
+  "what": "Il Venezuela non partecipa a questa edizione e il suo padiglione di Carlo Scarpa resta chiuso. Un piccolo cartello in tre lingue annuncia che rinascerà presto. L’architettura merita uno sguardo.",
+  "press": "Un’assenza discreta; Artribune l’ha notata e ne ha approfittato per lodare l’edificio di Scarpa.",
+  "crit": null,
+  "win": null,
+  "lose": null,
+  "gossip": [
+   "Torniamo presto, dice il nostro cartello. Intanto il tetto di Scarpa tiene fresco il patio per chi passa."
+  ],
+  "ours": null
+ },
+ {
+  "id": "switzerland",
+  "name": "Svizzera",
+  "quiet": false,
+  "weak": "deadpan",
+  "who": "Leonardi, Lithic Alliance, Tomatala, Wakeford, Andreetta, Beeler",
+  "title": "The Unfinished Business of Living Together",
+  "what": "Due dibattiti della TV svizzera, del 1978 e del 1984, rimontati e rimessi in scena su più schermi in una sala in penombra. Una finestra nuova di zecca lascia proseguire la conversazione in giardino.",
+  "press": "Molto apprezzato: nella top ten di METAL, lodato perché smonta la vecchia TV invece di farne nostalgia.",
+  "crit": "E ora una domanda dal pubblico in studio: chi ha approvato questa passeggiata?",
+  "win": "Mozione approvata. Mettiamo a verbale e ne riparliamo alla prossima Biennale.",
+  "lose": "Il pubblico in studio ha votato. Torniamo dopo la pubblicità, senza di voi.",
+  "gossip": [
+   "Gli armeni portano l’opera a spasso per la città. Noi abbiamo aperto una finestra nuova per far uscire anche la nostra.",
+   "Abbiamo un muro in comune con il padiglione di Scarpa del Venezuela. Edificio splendido. Vicino silenziosissimo. Ci mancano.",
+   "Punto sette: la coda dei Giardini. Punto otto: la coda dell’Austria. Punto nove: il pranzo. Rinviato."
+  ],
+  "ours": "Sei persone d’accordo su una sola mostra. Questo sì che è un miracolo."
+ },
+ {
+  "id": "japan",
+  "name": "Giappone",
+  "quiet": false,
+  "weak": "theory",
+  "who": "Ei Arakawa-Nash · a cura di Lisa Horikawa, Mizuki Takahashi",
+  "title": "Grass Babies, Moon Babies",
+  "what": "Ti consegnano una delle 208 bambole-neonato, peso reale, da portare in braccio per giardino e sale. L’uscita è un fasciatoio: pannolino pulito, QR code, poesia del pannolino.",
+  "press": "Tra i migliori padiglioni per The Art Newspaper e tra le mostre più gioiose; Apollo si è goduto il popolo dell’arte con la bambola in braccio.",
+  "crit": "Trentasei piedi di Croce e nessuno l’ha mai cambiata. Chi si prende cura di quest’opera?",
+  "win": "Va bene, va bene. Tenete, prendete in braccio il bimbo. Ve lo siete meritato.",
+  "lose": "Sst, li svegliate. Duecentootto, e nessuno piange.",
+  "gossip": [
+   "Anche gli armeni portano l’arte in giro per Venezia. La loro è più alta. La nostra va cambiata.",
+   "La Corea ha fatto passare un tubo nella nostra siepe, e ora alcuni dei nostri bebè stanno sul loro tetto. Vicini.",
+   "Il giorno dell’apertura un bebè vero ha usato il nostro fasciatoio. L’unico della Biennale. Cinque stelle."
+  ],
+  "ours": "Se Zadik torna con una bambola in braccio, è colpa del Giappone."
+ },
+ {
+  "id": "korea",
+  "name": "Corea",
+  "quiet": false,
+  "weak": "theory",
+  "who": "Goen Choi, Hyeree Ro · a cura di Binna Choi",
+  "title": "Liberation Space: Fortress/Nest",
+  "what": "Tubi di rame trafiggono muri, colonne e scale come aghi da agopuntura; uno scavalca perfino la siepe ed entra nel giardino del Giappone. Dentro, un nido quieto di circa 4.000 scaglie di organza cerata.",
+  "press": "Tra i migliori padiglioni per The Art Newspaper; il Korea Herald l’ha paragonato a un organismo vivente.",
+  "crit": "La vostra passeggiata blocca il flusso. State fermi, ve lo sblocchiamo noi.",
+  "win": "Giusto. Perfino i nostri tubi ci girerebbero intorno.",
+  "lose": "Ecco. Flusso riaperto. Potreste avvertire un leggero formicolio.",
+  "gossip": [
+   "Gli armeni percorrono la città come un meridiano. Approviamo. Attenti al tubo sulla siepe.",
+   "Anche i Paesi Bassi hanno chiamato la mostra Fortress. La loro grugnisce. La nostra ha un nido. Scegliete il bunker.",
+   "I bebè del Giappone continuano a spuntare sul nostro tetto. Noi gli abbiamo mandato un tubo. Scambio equo tra vicini."
+  ],
+  "ours": "Quattromila scaglie cerate. Io non riesco a far piegare un telone agli studenti."
+ },
+ {
+  "id": "finland",
+  "name": "Finlandia",
+  "quiet": false,
+  "weak": "generous",
+  "who": "Jenna Sutela · a cura di Stefanie Hessler",
+  "title": "Aeolian Suite",
+  "what": "Cinque sculture cinetiche con vaporose parrucche argentate stanno in cerchio, ognuna un vento veneziano, e borbottano parole senza senso su dati meteo, registrazioni di vento e un’orchestra di flauti dolci di bambini.",
+  "press": "Accolto con calore e in diverse liste da non perdere: giocosi venti-marionetta con un pensiero serio su rumore, dati e clima.",
+  "crit": "La vostra Croce ci ruba la Bora. Potreste camminare sottovento, per favore?",
+  "win": "Ma smettetela. Lo Scirocco arrossisce. Proseguite.",
+  "lose": "Fiuuu. Quella risposta è volata dritta in laguna.",
+  "gossip": [
+   "Quella Croce cremisi in fondo è una vela. Puntatela verso la Tramontana e sono a casa per pranzo.",
+   "Anche l’Ungheria fa arte con l’aria. Noi abbiamo i venti; loro i sospiri.",
+   "Gli Stati Uniti hanno intitolato la mostra Call Me the Breeze. Abbiamo chiamato. Hanno risposto cinque brezze."
+  ],
+  "ours": "Venti con il parrucchiere personale. Noi non ci possiamo permettere un portaombrelli."
+ },
+ {
+  "id": "nordic-countries",
+  "name": "Paesi Nordici",
+  "quiet": false,
+  "weak": "deadpan",
+  "who": "Kristalova, Orlow, Wrånes · a cura di Anna Mustonen",
+  "title": "How Many Angels Can Dance on the Head of a Pin?",
+  "what": "Alberi che crescono attraverso il tetto. Dentro: un tronco caduto brulicante di creature, un abete con gli stivali col tacco, una città d’argilla che si sgretola, figure giganti cucite con vecchie vele. Ogni ora suona una sirena da nebbia.",
+  "press": "Kunstkritikk è contento che abbia scelto il grottesco invece del kitsch mitologico; il pezzo migliore, secondo loro, è fuori.",
+  "crit": "La sirena dice che la vostra Croce sbanda a babordo. Correggete la rotta o risuoniamo.",
+  "win": "Va bene. Niente sirena. Fino alle tre.",
+  "lose": "Spiacenti, suona allo scoccare dell’ora. E comunque abbiamo vinto.",
+  "gossip": [
+   "Gli armeni portano una Croce cremisi con qualsiasi tempo. Gli presteremmo la sirena da nebbia, ma è occupata.",
+   "L’Austria suona una campana ogni ora, noi la sirena. I Giardini hanno decisamente troppi orologi.",
+   "La nostra città d’argilla si sgretola un po’ ogni settimana. A novembre somiglierà a ogni custode di sala."
+  ],
+  "ours": "Un abete con gli stivali col tacco. Una passeggiata migliore della nostra."
+ },
+ {
+  "id": "denmark",
+  "name": "Danimarca",
+  "quiet": false,
+  "weak": "generous",
+  "who": "Maja Malou Lyse, con DIS · a cura di Chus Martínez",
+  "title": "Things to Come",
+  "what": "Il padiglione diventa una clinica della fertilità di lusso: pavimento blu, panche d’acciaio da sala d’attesa, un film musicale in una banca del seme del 2045 e crio-box giallo canarino illuminati come borse firmate.",
+  "press": "Una delle mostre più discusse: settima nella lista di ARTnews; per altri abbagliante ma sovraccarica.",
+  "crit": "Non si accettano visite senza appuntamento. Prendete il numero. Il futuro vi riceve nel 2045.",
+  "win": "Oh. Potete saltare la sala d’attesa. Solo per stavolta.",
+  "lose": "Prego, accomodatevi. Il futuro oggi è in ritardo.",
+  "gossip": [
+   "Il nostro padiglione è una sala d’attesa. Quello armeno non smette mai di camminare. Qualcuno gli dia una panca.",
+   "L’Austria ha la coda più lunga dei Giardini. Noi la sala d’attesa più comoda. Mandateli da noi.",
+   "Le nostre scatole gialle sono gli accessori più fotografati di Venezia. No, non sono in vendita."
+  ],
+  "ours": "Quelle scatole gialle sono le borse più belle di Venezia, e la cosa mi irrita."
+ },
+ {
+  "id": "canada",
+  "name": "Canada",
+  "quiet": false,
+  "weak": "theory",
+  "who": "Abbas Akhavan · a cura di Kim Nguyen",
+  "title": "Entre chien et loup",
+  "what": "Il padiglione dalla facciata di vetro diventa una serra: ninfee giganti Victoria galleggiano in una vasca sotto le lampade da coltivazione, in un clima caldo e umido da Amazzonia che appanna i vetri.",
+  "press": "Tra i migliori padiglioni per The Art Newspaper: calmo, nebbioso e sommessamente toccante.",
+  "crit": "Chiudete la porta. Quella Croce ci sta facendo scappare tutta l’umidità.",
+  "win": "Va bene, questa era furba. Ci si sono appannati gli occhiali solo a sentirla.",
+  "lose": "Siete un po’ umidicci. Succede a tutti, qui dentro.",
+  "gossip": [
+   "Gli armeni lavorano sotto la pioggia, noi nel vapore. Nessuno ha una camicia asciutta.",
+   "Qui accanto la Gran Bretagna ha un muro di remi e nessuna barca. Noi uno stagno. Parliamone.",
+   "La nostra ninfea ha un contratto rigido: fiorire fino a novembre, poi i semi tornano a Padova."
+  ],
+  "ours": "L’unico padiglione dove mi si appannano gli occhiali prima ancora del testo di sala."
+ },
+ {
+  "id": "germany",
+  "name": "Germania",
+  "quiet": true,
+  "weak": null,
+  "who": "Henrike Naumann, Sung Tieu · a cura di Kathleen Reinhardt",
+  "title": "Ruin",
+  "what": "Sung Tieu riveste la grande facciata con un mosaico di oltre 3 milioni di tessere di marmo che raffigura un caseggiato di Berlino Est. Dentro, la sala verde menta di Henrike Naumann, circondata da sedie dimezzate.",
+  "press": "Il preferito della critica ai Giardini: primo nella lista dei padiglioni di ARTnews e, per Frieze, il più notevole, commovente e sorprendente.",
+  "crit": null,
+  "win": null,
+  "lose": null,
+  "gossip": [
+   "Tre milioni di tessere di marmo sulla nostra facciata, posate una a una. Passate piano, se potete."
+  ],
+  "ours": null
+ },
+ {
+  "id": "great-britain",
+  "name": "Gran Bretagna",
+  "quiet": false,
+  "weak": "deadpan",
+  "who": "Lubaina Himid · a cura di Ese Onojeruo",
+  "title": "Predicting History: Testing Translation",
+  "what": "Enormi dipinti dai colori accesi di architetti, sarti, cuochi, maestri d’ascia e giardinieri in piena conversazione, un muro di remi dipinti, domande stampate sulle pareti e la colonna sonora della perfetta estate inglese.",
+  "press": "Molto recensito e per lo più ammirato: tra i migliori per Frieze, decimo nella lista di ARTnews; per il Guardian bello ma inquieto.",
+  "crit": "Quella Croce è sempre utile? Abbiamo stampato la domanda. Rifletteteci, per favore.",
+  "win": "Nessuna risposta. Va bene, stampiamo anche questa sul muro.",
+  "lose": "Ventisei domande sulle nostre pareti, e non sapete rispondere a una.",
+  "gossip": [
+   "Noi abbiamo i remi e niente barca. Gli armeni una Croce e niente edificio. Anime gemelle.",
+   "Qui accanto il Canada ha uno stagno e niente barca. Noi abbiamo i remi. Qualcuno organizzi qualcosa.",
+   "Ventisei domande sulle nostre pareti, e la coda dell’Austria fa ancora la migliore: quanto manca?"
+  ],
+  "ours": "Un muro di remi. Finalmente qualcuno che pensa all’acqua alta."
+ },
+ {
+  "id": "france",
+  "name": "Francia",
+  "quiet": false,
+  "weak": "theory",
+  "who": "Yto Barrada · a cura di Myriam Ben Salah",
+  "title": "Comme Saturne",
+  "what": "Enormi drappi di lana tinti di giallo, rosa, rosso e viola, alcuni mossi da motori, che sbiadiscono alla luce per tutta la stagione. E poi un aquilone in pelle di capra, tessuti dévoré, una ruota di regole. Profuma di lana.",
+  "press": "Rispettato, nella lista dei migliori di The Art Newspaper, e lodato per la sua lentezza in una settimana di preview velocissima.",
+  "crit": "Quel cremisi è troppo fresco. Appendetelo alla nostra finestra fino a novembre.",
+  "win": "Va bene. Questa la intrecciamo nel glossario.",
+  "lose": "Visto? Esausti. Spenti. Proprio come i nostri bagni di tintura.",
+  "gossip": [
+   "La Croce degli armeni è al sole da maggio. Finalmente qualcuno che sbiadisce come si deve.",
+   "Gli olandesi abbassano saracinesche d’acciaio ogni ora. Noi tiriamo le tende. Molto più delicato.",
+   "A novembre i nostri colori sembreranno stanchi, come ogni custode dei Giardini. È proprio quello il punto."
+  ],
+  "ours": "Il padiglione francese lo trovi a occhi chiusi. Basta seguire l’odore di lana."
+ },
+ {
+  "id": "russia",
+  "name": "Russia",
+  "quiet": true,
+  "weak": null,
+  "who": "Circa 40 performer · a cura di Petr Musoev",
+  "title": "The tree is rooted in the sky",
+  "what": "Un programma di folklore e world music con circa 40 performer, in scena all’interno solo nei giorni di preview. Poi l’edificio è rimasto chiuso, con le registrazioni mostrate nelle finestre.",
+  "press": "Raccontato più come notizia che come arte; le esibizioni in sé non sono state recensite.",
+  "crit": null,
+  "win": null,
+  "lose": null,
+  "gossip": [],
+  "ours": null
+ },
+ {
+  "id": "united-states",
+  "name": "Stati Uniti",
+  "quiet": false,
+  "weak": "generous",
+  "who": "Alma Allen · a cura di Jeffrey Uslip",
+  "title": "Call Me the Breeze",
+  "what": "Sculture lisce e biomorfe in radica di noce, pietra vulcanica, marmo bianco del Colorado e bronzo che sembra colato, una fuori nel cortile d’ingresso. Ogni singola opera si intitola Not Yet Titled.",
+  "press": "Accoglienza fredda: per Hyperallergic insipido rispetto ai padiglioni americani più coraggiosi che l’hanno preceduto.",
+  "crit": "La vostra Croce è molto… appuntita. Avete provato a carteggiarla? Per dieci anni?",
+  "win": "Oh. Che gentili. Il titolo lo diamo dopo.",
+  "lose": "La vostra risposta è Not Yet Titled. E Not Yet Finished.",
+  "gossip": [
+   "Quegli elementi armeni hanno spigoli così vivi. Lasciateli in un fiume per qualche secolo.",
+   "La Finlandia ha fatto cinque venti con la parrucca. Noi ci siamo chiamati Breeze e basta. Meno capelli, stesso meteo.",
+   "Il nostro testo di sala ha inventato un’intera era geologica. Le rocce l’hanno presa con calma."
+  ],
+  "ours": "Bronzo che sembra liquido. E intanto i nostri elementi sembrano elementi."
+ },
+ {
+  "id": "czech-and-slovak-republics",
+  "name": "Rep. Ceca e Slovacca",
+  "quiet": false,
+  "weak": "generous",
+  "who": "Jakub Jansa, Selmeci Kocka Jusko · a cura di Peter Sit",
+  "title": "The Silence of the Mole",
+  "what": "Si entra nella tana del signor M., un attore che da decenni interpreta una talpa dei cartoni: cunicoli bui, oggetti silenziosi simili a strumenti, un gigantesco orecchio interno scolpito e un film.",
+  "press": "Poca critica internazionale finora; accoglienza calorosa in patria per il centenario, il restauro e la prima mostra congiunta in vent’anni.",
+  "crit": "Sst. Quaggiù sentiamo i vostri passi attraverso il terreno. Tutti quanti.",
+  "win": "Oh. Che gentili. Nessuno lo diceva al signor M. da decenni.",
+  "lose": "L’orecchio ha sentito. Non è rimasto colpito.",
+  "gossip": [
+   "Gli armeni passano la giornata in superficie, sotto la pioggia. Coraggiosi. Noi preferiamo i cunicoli e un orecchio gigante.",
+   "Il Belgio spacca la parola silenzio ogni pomeriggio. Lo sentiamo. L’orecchio sente tutto.",
+   "Anche l’Egitto ama il silenzio. Abbiamo fondato un club. Le riunioni sono brevissime."
+  ],
+  "ours": "Qualcuno mandi la talpa in vacanza. Anzi, mandateci anche noi."
+ },
+ {
+  "id": "hungary",
+  "name": "Ungheria",
+  "quiet": false,
+  "weak": "generous",
+  "who": "Endre Koronczi · a cura di Luca Cserhalmi",
+  "title": "pneuma cosmic",
+  "what": "Un progetto di ricerca immaginario sull’aria in movimento: condotti di ventilazione che conterrebbero i respiri di scienziati, un video di sospiri raccolti in quindici anni, una fumarola e una parete che respira.",
+  "press": "Poca visibilità internazionale; ArtReview ha pubblicato un’intervista all’artista anziché una recensione.",
+  "crit": "Abbiamo registrato la vostra passeggiata. Lettura: un lungo sospiro. Degli studenti che la portano.",
+  "win": "Ahh. Questo era un sospiro felice. Lo mettiamo in archivio.",
+  "lose": "Un altro sospiro per la collezione. In quindici anni, il più lungo.",
+  "gossip": [
+   "Gli studenti armeni sospirano ogni volta che sollevano la Croce. Ne abbiamo registrati diversi. Splendidi esemplari.",
+   "La Finlandia ha cinque venti in parrucca. Noi condotti e sospiri. I Giardini sono molto ben ventilati.",
+   "Ogni coda dei Giardini è una collezione di sospiri. Quella dell’Austria da sola riempirebbe un secondo padiglione."
+  ],
+  "ours": "Condotti di ventilazione come arte. Tesa 41 pagherebbe per averli in prestito."
+ },
+ {
+  "id": "brazil",
+  "name": "Brasile",
+  "quiet": false,
+  "weak": "deadpan",
+  "who": "Rosana Paulino, Adriana Varejão · a cura di Diane Lima",
+  "title": "Comigo ninguém pode",
+  "what": "Due star riempiono il padiglione modernista restaurato: i dipinti di Varejão che si fingono cemento, piastrelle e intaglio, le donne tessitrici di Paulino, appese fuori ordine. Il titolo è una pianta protettiva da appartamento.",
+  "press": "Molto atteso in Brasile e in America Latina; finora più tiepido sulle grandi testate internazionali.",
+  "crit": "Attenti alla pianta sulla porta. Comigo ninguém pode. Vale anche per la vostra Croce.",
+  "win": "Mh. Nemmeno la pianta ha saputo rispondere.",
+  "lose": "La pianta vince ancora. Vince sempre. Non toccate niente.",
+  "gossip": [
+   "Il Padiglione Armenia non ha una porta d’ingresso. Ma la pianta dove la mettono?",
+   "L’Uruguay dice che ogni colpo lo rafforza. La nostra pianta dice: provateci.",
+   "Siamo l’unico padiglione dei Giardini con un buttafuori da annaffiare."
+  ],
+  "ours": "Mai discutere con un padiglione che porta il nome di una pianta. Tira dritto."
+ },
+ {
+  "id": "austria",
+  "name": "Austria",
+  "quiet": false,
+  "weak": "deadpan",
+  "who": "Florentina Holzinger · a cura di Nora-Swantje Almes",
+  "title": "Seaworld Venice",
+  "what": "Venezia allagata: una campana recuperata dalla laguna, suonata da dentro ogni ora, una moto d’acqua che gira per la sala e bagni chimici dove la vostra donazione viene trattata e rimessa in circolo nello spettacolo.",
+  "press": "Il successo dell’anno, con la coda più lunga: entusiasmo da Monopol e The Art Newspaper, e un posto in liste dei migliori e dei peggiori.",
+  "crit": "Che carina la vostra folla. Solo la nostra coda è più lunga di tutta la vostra passeggiata.",
+  "win": "…Va bene. Suonate la campana per loro. Una volta sola.",
+  "lose": "Don. È scoccata l’ora. E abbiamo vinto noi.",
+  "gossip": [
+   "Gli armeni fanno arte portandola a spasso per Venezia. La nostra va a donazioni. Ognuno contribuisce con qualcosa.",
+   "La sirena nordica e la nostra campana suonano entrambe allo scoccare dell’ora. I gatti dei Giardini hanno traslocato.",
+   "Due ore di coda, dicono. L’unica fila di Venezia con un bagno in fondo."
+  ],
+  "ours": "Una moto d’acqua al chiuso. L’unico posto di Venezia dove è permessa."
+ },
+ {
+  "id": "greece",
+  "name": "Grecia",
+  "quiet": false,
+  "weak": "generous",
+  "who": "Andreas Angelidakis · a cura di George Bekirakis",
+  "title": "Escape Room",
+  "what": "Dietro una tenda nera: pavimenti a LED rossi, colonne di peluche afflosciate su cui sedersi, uno schermo di 21 metri di telecamere che si riprendono da sole, un chiosco al neon di souvenir sbilenchi e «Relax» in loop.",
+  "press": "Ammirato e fotografatissimo: camp, spiazzante, con un’idea precisa su come le nazioni si confezionano e si vendono.",
+  "crit": "Posate la Croce e rilassatevi. Le nostre colonne sono più morbide, e abbiamo una canzone.",
+  "win": "Va bene, questa era dolce. Andiamo ad abbracciare una colonna.",
+  "lose": "Relax. Don’t do it. Soprattutto non quella risposta.",
+  "gossip": [
+   "Gli armeni portano una Croce di 36 piedi tutto il giorno. Qualcuno gli dia una colonna di peluche e un pisolino.",
+   "L’Australia ha un loop di 54 minuti. Noi una canzone per sei mesi. Chi è il vero padiglione in loop?",
+   "I nostri custodi hanno sentito «Relax» circa centomila volte. Non sono rilassati."
+  ],
+  "ours": "Colonne su cui fare un pisolino. Perché non ci abbiamo pensato noi?"
+ },
+ {
+  "id": "romania",
+  "name": "Romania",
+  "quiet": false,
+  "weak": "theory",
+  "who": "Anca Benera, Arnold Estefán · a cura di Corina Oprea, Diana Marincu",
+  "title": "Black Seas – Scores for the Sonic Eye",
+  "what": "Una stanza buia, quasi sottomarina: boe consumate da cinque mari trasformate in sculture e strumenti, stampe sonar ricamate, una carota di sedimenti da 2.123 metri di profondità e una voce che segue le onde.",
+  "press": "Serio e lirico; raccontato da ArtReview e Kajet, più con le parole degli artisti che con vere recensioni.",
+  "crit": "Sst, il compositore sta lavorando. Il mare, intendo. I vostri passi vanno fuori tempo.",
+  "win": "Bellissimo. Le boe la stanno già canticchiando.",
+  "lose": "Il mare ha ascoltato, e preferisce non metterla in musica.",
+  "gossip": [
+   "La passeggiata degli armeni sarebbe un’ottima partitura. Soprattutto pioggia, qualche sospiro, una Croce lunghissima.",
+   "La Polonia è andata fino a una piscina di Varsavia per la sua acqua. Noi abbiamo portato boe da cinque mari.",
+   "Abbiamo una seconda sede a Cannaregio. Anche il Mar Nero ha bisogno dell’abbonamento al vaporetto."
+  ],
+  "ours": "Boe da cinque mari, spedite in una città che è quasi tutta mare."
+ },
+ {
+  "id": "serbia",
+  "name": "Serbia",
+  "quiet": false,
+  "weak": "theory",
+  "who": "Predrag Djaković · a cura di Tomáš Koudela",
+  "title": "Preko golgote do vaskrsa",
+  "what": "Una stanza quieta d’archivio: pannelli di fotografie, carte e mappe di una collezione di una vita, vecchi bauli e valigie, e un notturno per pianoforte in la minore dell’artista che attraversa tutto.",
+  "press": "Per Bonart tra i più forti e inquietanti dell’edizione; Domani l’ha accostato alla Spagna come muro di immagini.",
+  "crit": "Potreste camminare in la minore? Sta suonando il nostro notturno e voi siete in maggiore.",
+  "win": "Giusto. Era bello minore. Ve lo concediamo.",
+  "lose": "Tonalità sbagliata. Lo risuoniamo finché non la prendete.",
+  "gossip": [
+   "Il nostro notturno è in la minore. Anche la passeggiata armena è in tonalità minore: per lo più pioggerellina.",
+   "La Spagna colleziona cartoline, noi un secolo. Tra tutti e due, qui nessuno ha bisogno del rullino del telefono.",
+   "Il Belgio è rumoroso, l’Egitto silenzioso, noi in la minore. Qualcuno dica ai Giardini di accordarsi."
+  ],
+  "ours": "Qualcuno ha preso In Minor Keys alla lettera. Rispetto."
+ },
+ {
+  "id": "egypt",
+  "name": "Egitto",
+  "quiet": false,
+  "weak": "generous",
+  "who": "Armen Agop · a cura di Armen Agop",
+  "title": "Silence Pavilion: Between the Tangible and the Intangible",
+  "what": "Tre stanze silenziose, telefoni via. Monoliti di granito, uno dei quali si può toccare; due dipinti fatti di innumerevoli puntini a pennino; poi un sommesso pezzo sonoro e un lieve profumo di loto.",
+  "press": "Raccontato con calore dalla stampa araba, egiziana e armena, e citato in una lista francese di padiglioni da non perdere.",
+  "crit": "Un po’ rumorosi, amici. Posate piano la Croce e ascoltate il granito.",
+  "win": "Bellissimo. Ora, insieme, non diciamo niente per un minuto.",
+  "lose": "Sst. La pietra ha parlato. Non ha detto niente, e ha vinto.",
+  "gossip": [
+   "Il nostro artista è nato al Cairo, con radici armene. Quindi sì, salutiamo la passeggiata. In silenzio.",
+   "Il Belgio spacca la parola silenzio ogni pomeriggio. Lo perdoniamo. In silenzio.",
+   "Telefoni spenti alla porta: l’unico padiglione di Venezia senza selfie a provare che ci sei stato."
+  ],
+  "ours": "Le stanze di Armen: l’unico posto di Venezia dove finalmente smetto di parlare."
+ },
+ {
+  "id": "poland",
+  "name": "Polonia",
+  "quiet": false,
+  "weak": "theory",
+  "who": "Bogna Burska, Daniel Kotowski · a cura di Chomicka, Woszczenko",
+  "title": "Języki z wody",
+  "what": "Luce azzurra da piscina ovunque. Su due schermi, uno sopra la testa, un coro di performer sordi e udenti segna e canta sott’acqua in una piscina di Varsavia, mentre un basso da balena vibra nelle costole.",
+  "press": "Accolto con calore: Hyperallergic ha lodato l’accessibilità come il modo stesso di conoscere dell’opera; The Art Newspaper ha ammirato le riprese subacquee.",
+  "crit": "La vostra passeggiata è nel medium sbagliato. Avete provato a farla sott’acqua?",
+  "win": "Va bene. Questa è arrivata. L’abbiamo sentita nei bassi.",
+  "lose": "Blub. La risposta è affondata. Bel tentativo, però.",
+  "gossip": [
+   "Gli armeni camminano per Venezia sotto la pioggia. In pratica la nostra mostra, senza piscina.",
+   "Anche il padiglione di Venezia si apre con una vasca. La nostra piscina è arrivata direttamente da Varsavia.",
+   "Un gabbiano ha fatto il nido qui fuori e ha deposto tre uova. Recintato, adorato. La nostra star lavora gratis."
+  ],
+  "ours": "Bassi da balena nelle costole. Il miglior massaggio gratis dei Giardini."
+ },
+ {
+  "id": "australia",
+  "name": "Australia",
+  "quiet": false,
+  "weak": "generous",
+  "who": "Khaled Sabsabi · a cura di Michael Dagostino",
+  "title": "conference of one’s self",
+  "what": "Al buio, otto grandi tele astratte disposte a ottagono mentre i proiettori vi fanno scorrere sopra luce in movimento: un loop di 54 minuti, con un paesaggio sonoro di vita quotidiana su nastro analogico.",
+  "press": "Recensioni calorose per un cerchio di luce meditativo; gli organizzatori hanno contato oltre 286.000 visitatori.",
+  "crit": "Vi siete fermati otto secondi. Il loop dura cinquantaquattro minuti. Sedetevi.",
+  "win": "Oh, che bello. Restate. C’è un posto nel cerchio.",
+  "lose": "Ci arriverete al prossimo giro. Tra cinquantaquattro minuti.",
+  "gossip": [
+   "La passeggiata degli armeni starebbe benissimo nel nostro ottagono. Otto lati, una Croce, molta riflessione.",
+   "La Grecia suona una canzone per sei mesi. Il nostro loop ricomincia ogni cinquantaquattro minuti. Questa è varietà.",
+   "La mostra nasce da una poesia su uccelli in cerca. I piccioni dei Giardini l’hanno chiaramente letta."
+  ],
+  "ours": "Cinquantaquattro minuti. Torno quando gli studenti non avranno in mano la Croce."
+ },
+ {
+  "id": "venice",
+  "name": "Venezia",
+  "quiet": false,
+  "weak": "deadpan",
+  "who": "Dardust, Fantin, i Kabakov, Scodro · a cura di Giovanna Zabotti",
+  "title": "Note persistenti",
+  "what": "Il padiglione della città, disposto come una partitura: una vasca davanti, sculture fuse da sabbia di laguna e vetro, il brano di Dardust una volta all’ora e oggetti quotidiani dei veneziani in vetrina.",
+  "press": "Raccontato con calore dalla stampa italiana e locale; le grandi testate internazionali sono per lo più passate oltre.",
+  "crit": "Trasportate mobili per i Giardini? Ci vuole un permesso.",
+  "win": "…Va bene. Permesso accordato. Solo per stavolta, e attenti alla vasca.",
+  "lose": "Permesso negato. Riprovate tra un’ora, come la nostra musica.",
+  "gossip": [
+   "Gli armeni portano la loro arte a piedi per le nostre calli. Finalmente qualcuno che usa Venezia come si deve.",
+   "Bei padiglioni, tutti. Austria, cara: l’acqua va in laguna, non in sala.",
+   "Esponiamo oggetti prestati da veneziani veri. Ormai, i pezzi più rari in città."
+  ],
+  "ours": "Il padiglione del padrone di casa. Sorridi, e non nominare il vaporetto."
+ },
+ {
+  "id": "qatar",
+  "name": "Qatar",
+  "quiet": false,
+  "weak": "theory",
+  "who": "Tiravanija, Al-Maria, Atoui, Farid, Kattan · a cura di Eccles, Katrib",
+  "title": "untitled 2026 (a gathering of remarkable people)",
+  "what": "Il primo padiglione del Qatar ai Giardini: una tenda a traliccio color vinaccia di Rirkrit Tiravanija sul lotto del futuro edificio, attorno a una gigantesca tanica vuota, con concerti, un film e pasti condivisi.",
+  "press": "Calorosa copertura della stampa di design: la prima nuova presenza nazionale ai Giardini da circa trent’anni.",
+  "crit": "State passando davanti a un pranzo. Nessuno passa davanti a un pranzo. Sedetevi, mangiate, poi caricate.",
+  "win": "Geniale. Siete notevoli. Lo dice il nostro titolo.",
+  "lose": "Ve l’avevamo detto. Dovevate restare a pranzo.",
+  "gossip": [
+   "Nemmeno il Padiglione Armenia ha un edificio. Il nostro arriverà. Il loro, sospetto, preferisce camminare.",
+   "Il padiglione di Venezia ha una vasca davanti. Noi una tenda e il pranzo. Indovinate dove vanno i vicini.",
+   "Il nostro titolo dice che ogni visitatore è notevole. Lo pensiamo davvero, anche di quelli della settimana d’apertura."
+  ],
+  "ours": "L’unico padiglione che ti offre il pranzo. Noi ti offriamo una Croce da portare."
+ },
+ {
+  "id": "italy",
+  "name": "Italia",
+  "quiet": false,
+  "weak": "theory",
+  "who": "Chiara Camoni · a cura di Cecilia Canziani",
+  "title": "Con te con tutto",
+  "what": "Nella prima sala, in penombra, ventiquattro figure di terracotta più alte di te, coronate d’erbe e conchiglie. Accanto: casette dipinte, un tornio da vasaio a luci disco, sedie rivolte a un giardino.",
+  "press": "La prima personale di una donna in questo padiglione. La critica la trova calda, un posto dove restare; qualcuno ha trovato la prima sala troppo piena.",
+  "crit": "Posate quella roba e sedetevi. Abbiamo sedie, un giardino e ventiquattro dèi che aspettano.",
+  "win": "E va bene, la passeggiata è la sedia. I nostri dèi annuiscono, appena appena.",
+  "lose": "I nostri dèi stanno fermi da maggio. Voi non reggete quattro minuti seduti.",
+  "gossip": [
+   "Il Padiglione Armenia passa ogni giorno davanti alla nostra porta aperta. Abbiamo messo fuori una sedia. Nessuno si siede.",
+   "I bimbi dell’Uzbekistan modellano pesci nel sale; i nostri fanno vasi sotto le luci disco. Miglior asilo dell’Arsenale.",
+   "Il robot della Cina, qui accanto, dipinge tutto il giorno. I nostri dèi stanno fermi da maggio. Diverse etiche del lavoro."
+  ],
+  "ours": "Sedie rivolte a un giardino. Nessuno si sieda. Nessuno."
+ },
+ {
+  "id": "albania",
+  "name": "Albania",
+  "quiet": false,
+  "weak": "generous",
+  "who": "Genti Korini · a cura di Małgorzata Ludwisiak",
+  "title": "A Place in the Sun",
+  "what": "Una sala buia pesto chiamata A Place in the Sun: tre schermi, un re marionetta, maschere, danzatori folk e un deserto in CGI, che entrano ed escono dallo Zaum, la lingua senza grammatica dei futuristi.",
+  "press": "Un beniamino degli addetti ai lavori: Flash Art ne ha adorato il tempo tenero e frantumato su tre schermi; altri ne sono usciti piacevolmente spiazzati.",
+  "crit": "Quanto significato in una Croce sola. Il nostro re preferisce il nonsense, su tre schermi, fuori sincrono.",
+  "win": "Oh. Un complimento. Il re è commosso. Gli tremano i fili.",
+  "lose": "Brbl zhm kyr. Vuol dire che avete perso. Più o meno.",
+  "gossip": [
+   "Il Padiglione Armenia porta una Croce per Venezia. Il nostro re viaggia appeso ai fili dal 1916.",
+   "Singapore, in fondo alla sala, invita a sdraiarsi. I nostri visitatori lo fanno comunque: qui è buio pesto.",
+   "Il Lussemburgo si intitola La Merde. In Zaum sarebbe considerato fin troppo chiaro."
+  ],
+  "ours": "A Place in the Sun, al buio pesto. Rispetto."
+ },
+ {
+  "id": "argentina",
+  "name": "Argentina",
+  "quiet": false,
+  "weak": "theory",
+  "who": "Matías Duville · a cura di Josefina Barcia",
+  "title": "Monitor Yin Yang",
+  "what": "Qui si cammina sull’opera: un pavimento di sale bianco con montagne a carboncino, sbavate ogni giorno dalle scarpe di tutti, mentre il meteo e l’aria di Venezia suonano in diretta.",
+  "press": "Raccontato con affetto più che giudicato: il disegno spinto giù dal muro e sotto i piedi, che si rivela piano, come una partitura.",
+  "crit": "Passate e basta? Ogni passo sul nostro pavimento è un disegno. I vostri sono solo passi.",
+  "win": "Giusto. Venezia è un grande disegno, e voi lo sbavate magnificamente.",
+  "lose": "I sensori vi hanno sentiti. La prossima volta adagio: avete sbavato una montagna.",
+  "gossip": [
+   "Ci piacerebbe che la passeggiata armena attraversasse il nostro pavimento. Una Croce di undici metri farebbe una sbavatura stupenda.",
+   "Anche il Messico, in fondo alla sala, ha portato il sale. Insieme mettiamo sotto sale tutte le Sale d’Armi.",
+   "L’Oman ha spedito a Venezia sabbia del deserto; noi il sale. All’Arsenale manca solo un secchiello per la spiaggia."
+  ],
+  "ours": "Finalmente un padiglione che vuole le nostre impronte."
+ },
+ {
+  "id": "chile",
+  "name": "Cile",
+  "quiet": false,
+  "weak": "deadpan",
+  "who": "Norton Maza · a cura di Marisa Caichiolo, Dermis Pérez León",
+  "title": "Inter-Reality",
+  "what": "Un edificio piantato su una roccia, sormontato da un traliccio con generatori d’oro e un falco in cima. Da quattro oblò si spiano minuscoli paesaggi dipinti che si muovono e suonano.",
+  "press": "Inaugurato tra gli applausi e circa 5.200 visitatori il primo giorno, in una delle sale più affollate dell’Arsenale; accolto calorosamente in patria.",
+  "crit": "Noi abbiamo costruito una casa, una roccia, un traliccio d’oro e un falco. Voi avete portato una Croce?",
+  "win": "Niente da dire? Perfino il falco ha distolto lo sguardo per primo.",
+  "lose": "Il falco ha visto tutto da lassù. Era una passeggiatina.",
+  "gossip": [
+   "Il nostro falco avvista la passeggiata armena molto prima di tutti. Gli piacciono i colori. Non diteglielo.",
+   "L’India divide con noi l’Isolotto e ha vinto il Leone dei Visitatori. Il falco l’ha presa bene. È un professionista.",
+   "Quattro oblò, cinquemila visitatori il primo giorno. Fate i conti, poi portatevi un panino."
+  ],
+  "ours": "Una casa, una roccia, un traliccio, un falco. La sobrietà è sopravvalutata."
+ },
+ {
+  "id": "china",
+  "name": "Cina",
+  "quiet": false,
+  "weak": "deadpan",
+  "who": "Wang Dongling, Xu Jiang, Game Science… · a cura di Yu Xuhong",
+  "title": "梦溪",
+  "what": "Ventidue artisti e collettivi, da un libro di saggi dell’XI secolo: un braccio robotico che fa calligrafia per una folla di telefonini, il videogioco Black Myth: Wukong, girasoli, semi e gocce cinetiche.",
+  "press": "Pareri misti: per qualcuno uno showroom tecnologico, ma il robot calligrafo è stato la foto preferita di tutti.",
+  "crit": "Il nostro braccio robotico attira la folla senza muovere un passo. Voi avete camminato tutta la mattina.",
+  "win": "Il robot ha posato il pennello. Vuol dire rispetto.",
+  "lose": "Il robot ha dipinto la vostra passeggiata. Tutti hanno filmato il robot.",
+  "gossip": [
+   "Il Padiglione Armenia porta tutto a mano. Noi abbiamo un robot per questo. Non per portare, a dire il vero.",
+   "Gli dèi dell’Italia, qui accanto, sono modellati a mano nell’argilla. Il nostro robot si chiede come funzionino le mani.",
+   "Il Re Scimmia è finalmente entrato alla Biennale. Gli sono serviti cinquecento anni e uno studio di videogiochi."
+  ],
+  "ours": "Un braccio robotico. Potrebbe portare una Croce? Chiedo per gli studenti."
+ },
+ {
+  "id": "india",
+  "name": "India",
+  "quiet": false,
+  "weak": "theory",
+  "who": "Balasubramaniam, Singh, Shettar, Waqif, Tashi · a cura di Amin Jaffer",
+  "title": "Geographies of Distance: Remembering Home",
+  "what": "Cinque artisti sul tema della casa: enormi fiori intrecciati appesi al soffitto, una casa a grandezza naturale disegnata in filo bianco, terra crepata con tracce d’animali, un villaggio di cartapesta e una sterminata impalcatura di bambù.",
+  "press": "Ha vinto il Leone dei Visitatori. Per Hyperallergic contemplativo e profondo; un editoriale di ArtReview non si è lasciato convincere.",
+  "crit": "Serve un’impalcatura per quella Croce? La nostra è di bambù, ed è la cosa più grande della sala.",
+  "win": "Giusto. Perfino i nostri fiori appesi si sono girati a guardare.",
+  "lose": "Il pubblico ha votato. Ricordateci: per chi ha votato?",
+  "gossip": [
+   "Quando passa la passeggiata armena, i nostri fiori appesi ondeggiano. Lo contiamo come un voto.",
+   "Il Cile divide con noi l’Isolotto. Il loro falco fissa i nostri fiori tutto il giorno. Fiori, coraggio.",
+   "Il pubblico ci ha votati padiglione preferito. Vorremmo ringraziare personalmente ognuno di loro. Uno per uno."
+  ],
+  "ours": "Hanno vinto il Leone. Un piccolo inchino, passando, tutti."
+ },
+ {
+  "id": "ireland",
+  "name": "Irlanda",
+  "quiet": false,
+  "weak": "theory",
+  "who": "Isabel Nolan · a cura di Georgina Jackson",
+  "title": "Dreamshook",
+  "what": "Un sogno di Aldo Manuzio, il tipografo veneziano del corsivo e del punto e virgola: un enorme arazzo arruffato che lo ritrae addormentato sotto un piumone a quadri, soglie d’acciaio e minuscoli disegni fittissimi.",
+  "press": "Accolto con calore: un racconto in lana candido e rigoglioso, con i piccoli disegni come cuore silenzioso.",
+  "crit": "Aldo ha inventato il libro tascabile. Non potevate fare una Croce tascabile?",
+  "win": "E va bene; la passeggiata è un libro che si porta aperto; ci avete convinti.",
+  "lose": "Dovevate farla tascabile. Aldo l’avrebbe fatto.",
+  "gossip": [
+   "La passeggiata armena va avanti e avanti e avanti. Le serve disperatamente un punto e virgola.",
+   "Il Marocco, qui accanto, ha tessuto trecento metri quadri. Noi un piumone. Rispetto tra gente del filato.",
+   "La Lettonia, accanto, è tutta backstage e stender. Il nostro tipografo ha dormito per tutta la loro festa."
+  ],
+  "ours": "Un piumone rinascimentale arruffato. Vorrei sdraiarmici sopra. Non lo farò."
+ },
+ {
+  "id": "israel",
+  "name": "Israele",
+  "quiet": true,
+  "weak": "generous",
+  "who": "Belu-Simion Fainaru · a cura di Avital Bar-Shay, Sorin Heller",
+  "title": "Rose of Nothingness",
+  "what": "Da Paul Celan: in una sala di mattoni ad archi, acqua nera gocciola in una vasca che, quando si ferma, diventa uno specchio scuro. All’ingresso, una rosa nera sul ghiaccio.",
+  "press": "Poco recensito come opera; chi l’ha fatto ha letto la vasca scura e immobile come un luogo di commemorazione e raccoglimento.",
+  "crit": "",
+  "win": "",
+  "lose": "",
+  "gossip": [
+   "Quando la goccia si ferma, la vasca diventa uno specchio perfetto. Vale l’attesa."
+  ],
+  "ours": "Acqua nera, una goccia alla volta. Qui abbassiamo la voce."
+ },
+ {
+  "id": "latvia",
+  "name": "Lettonia",
+  "quiet": false,
+  "weak": "deadpan",
+  "who": "MAREUNROL’S, Bruno Birmanis · a cura di Inga Lāce, Adomas Narkevičius",
+  "title": "Untamed Assembly: Backstage of Utopia",
+  "what": "Un backstage subito dopo la sfilata: una torre aggrovigliata di stender cromati quasi vuoti, uccelli di metallo che reggono stoffe, zeppe giganti scalciate via e, dietro una tenda, film della moda da club della Riga anni ’90.",
+  "press": "Tra i cinque da vedere per Monocle; per un critico più utopico della mostra principale. Il pubblico ha adorato il tuffo negli anni ’90.",
+  "crit": "Tesoro, quella Croce non è pronta per la passerella. Chi l’ha vestita? Cinque minuti al sipario!",
+  "win": "Silenzio in passerella. Iconico. Siete assunti.",
+  "lose": "La sfilata è finita, tesori. L’avete mancata di ventisette anni.",
+  "gossip": [
+   "La passeggiata armena ha una bandiera italiana che cammina. Finalmente qualcuno a Venezia che capisce un costume.",
+   "L’Irlanda, qui accanto, ha un uomo che dorme sotto un piumone. Classico dopo-festa. Ci siamo passati tutti.",
+   "Le monete di Malta girano da maggio. Tesoro, scegli un outfit e basta."
+  ],
+  "ours": "Zeppe scalciate via. Idem, sinceramente, dopo il ponte di Rialto."
+ },
+ {
+  "id": "lebanon",
+  "name": "Libano",
+  "quiet": false,
+  "weak": "deadpan",
+  "who": "Nabil Nahas · a cura di Nada Ghandour",
+  "title": "Don’t Get Me Wrong",
+  "what": "Un unico fregio di 45 metri in 26 pannelli dipinti, appeso a due metri d’altezza perché ci si passi sotto: cedri, ulivi, palme, spirali, frattali luminosi e stelle marine, dal minuscolo al cosmico.",
+  "press": "In patria una grande storia d’orgoglio; lodato come luminoso e immersivo, un fregio in cui si entra più che guardarlo.",
+  "crit": "Non fraintendeteci, ma vista dal cosmo la vostra Croce è un puntino.",
+  "win": "Non fraintendeteci: quel silenzio era cosmico.",
+  "lose": "Non fraintendeteci. Avete perso.",
+  "gossip": [
+   "Non fraintendeteci, la passeggiata armena è deliziosa. Ma la Croce appendetela a due metri.",
+   "Le Filippine, accanto, hanno fatto un orizzonte con venti pannelli. Noi il cielo con ventisei.",
+   "Singapore, nelle Sale d’Armi, fa sdraiare la gente. I nostri visitatori ci vanno dritti, per la cervicale."
+  ],
+  "ours": "Guardate in alto, tutti. No, continuate a camminare. In alto, camminando."
+ },
+ {
+  "id": "luxembourg",
+  "name": "Lussemburgo",
+  "quiet": false,
+  "weak": "generous",
+  "who": "Aline Bouvy · a cura di Stilbé Schroeder",
+  "title": "La Merde",
+  "what": "Un muro curvo di specchi semiriflettenti davanti a E.T. The Excremential, un alieno a grandezza naturale che si fissa; oltre, un film su uno schermo di 4,5 metri segue una creatura di scarto tra aula, autobus e letto.",
+  "press": "Il titolo l’hanno citato tutti; la critica ha preso sul serio la vergogna e l’abiezione, non come una burla.",
+  "crit": "La nostra mostra si chiama La Merde, e perfino a noi la vostra passeggiata sembra troppo.",
+  "win": "Merde. Che signori. Arrossiamo, il che è molto in tema.",
+  "lose": "Guardatevi nel nostro specchio semiriflettente. Sì. Ecco com’era la passeggiata.",
+  "gossip": [
+   "Le nostre tote bag dicono solo La Merde. Il Padiglione Armenia ne ha chieste sei. Per la passeggiata.",
+   "L’Albania, in fondo alla sala, parla Zaum, una lingua senza significato. Il nostro titolo ne ha uno. Chiarissimo.",
+   "Ogni custode dell’Arsenale ha detto il nostro titolo alla radio. Il momento più fiero della stagione."
+  ],
+  "ours": "La Merde. Miglior titolo di Venezia. Non dite a Zadik che l’ho detto."
+ },
+ {
+  "id": "malta",
+  "name": "Malta",
+  "quiet": false,
+  "weak": "generous",
+  "who": "Abela, Cauchi, Vella · a cura di Margerita Pulè",
+  "title": "No Need To Sparkle; Experiments in Love and Revolution",
+  "what": "Tre videoinstallazioni sul «dubitare bene»: otto monete che girano all’infinito, una Malta da motore di gioco dietro una tenda, una variazione su Fellini e centinaia di disegni su un secolo di proteste.",
+  "press": "Descritto più che giudicato, il che si addice a un’artista che ammette di diffidare dei superlativi.",
+  "crit": "Quella è una passeggiata? Forse. Può darsi. Faremmo testa o croce, ma le nostre monete non cadono mai.",
+  "win": "Troppi superlativi. Siamo a disagio. Siamo anche, forse, commossi.",
+  "lose": "Testa, vinciamo noi. Croce… gira ancora. Diciamo che abbiamo vinto.",
+  "gossip": [
+   "Il Padiglione Armenia è solo una passeggiata. Niente muri, niente edificio. Ammiriamo la dedizione al dubbio.",
+   "La Lettonia, accanto, è tutta backstage e niente sfilata. Rispettiamo un padiglione che non si sbilancia.",
+   "La Biennale ci ha chiesto un riassunto in una riga. Ci stiamo facendo girare una moneta da maggio."
+  ],
+  "ours": "Monete che non cadono mai. Come noi, quando scegliamo un percorso."
+ },
+ {
+  "id": "mexico",
+  "name": "Messico",
+  "quiet": false,
+  "weak": "theory",
+  "who": "RojoNegro · a cura di Jessica Berlanga Taylor",
+  "title": "Actos invisibles para sostener el universo",
+  "what": "Una pianta di tabacco all’ingresso, poi una lunga virgola di sale sul pavimento, con uccelli d’argilla che il sale umido divora piano; dipinti a tinture naturali e una colonna sonora di respiri.",
+  "press": "Amato in patria: un curatore in visita l’ha definito bellissimo, una proposta di lentezza, nonostante un elicottero in volo tutto il giorno.",
+  "crit": "Rallentate. Al nostro sale serve tutta la stagione per mangiarsi un uccellino d’argilla.",
+  "win": "Respirate. Pausa. Va bene, era un’ottima virgola.",
+  "lose": "Avete saltato la virgola. L’universo se n’è accorto.",
+  "gossip": [
+   "La passeggiata armena è rumorosa, colorata e di fretta. Le abbiamo lasciato una lunga pausa comunque.",
+   "Anche l’Argentina, in fondo alla sala, ha portato il sale. Sul loro si cammina. Il nostro non si tocca. Galateo.",
+   "Gli Emirati, accanto, hanno una panchina del pettegolezzo. Sentiamo ogni parola attraverso il muro, tra un respiro e l’altro."
+  ],
+  "ours": "Una pianta di tabacco all’ingresso. Più sicurezza del nostro studio."
+ },
+ {
+  "id": "morocco",
+  "name": "Marocco",
+  "quiet": false,
+  "weak": "theory",
+  "who": "Amina Agueznay · a cura di Meriem Berrada",
+  "title": "Asǝṭṭa",
+  "what": "Una pelle tessuta di 300 metri quadri attraversa la sala d’artiglieria: strati di tessitura, rafia, perline e cesteria di 166 artigiani, per lo più donne. Ci si cammina dentro, ci si siede, si perde la porta.",
+  "press": "Annunciato ovunque come una pietra miliare, il primo padiglione del Marocco all’Arsenale; chi ne ha scritto ha amato attraversarlo come un passaggio.",
+  "crit": "Continuate a passare davanti alla nostra soglia. Entrate o uscite? Decidetevi, per favore.",
+  "win": "E va bene. Tutta la città è una soglia. Entrate, sedetevi.",
+  "lose": "Ancora sulla soglia. È lì che si fermano quasi tutti.",
+  "gossip": [
+   "La passeggiata armena si è fermata alla nostra porta per un’ora. Tecnicamente sono ancora sulla soglia.",
+   "L’Irlanda, accanto, ha fatto un grande piumone arruffato. Noi un soffitto intero. Tra gente del filato ci si saluta.",
+   "L’Oman, in fondo alla sala, ha fatto tintinnare il soffitto. Il nostro sta lì appeso, tessuto e tranquillo."
+  ],
+  "ours": "Trecento metri quadri di tessitura. E noi ci lamentiamo per una Croce."
+ },
+ {
+  "id": "oman",
+  "name": "Oman",
+  "quiet": false,
+  "weak": "generous",
+  "who": "Haitham Al Busafi · a cura di Haitham Al Busafi",
+  "title": "Zīnah (Adornment)",
+  "what": "Un passaggio in penombra porta su vera sabbia del deserto omanita, sotto un baldacchino di giganteschi gioielli d’argento per cavalli che oscillano e tintinnano quando ti muovi. Qui l’adornato sei tu.",
+  "press": "Lodato con garbo come quieto e partecipativo, un padiglione accordato sulla risonanza più che sullo spettacolo.",
+  "crit": "Abbiamo spedito vera sabbia del deserto a Venezia. Voi non riuscite nemmeno a tenervi i piedi asciutti.",
+  "win": "Oh, che gentili. Tutto il soffitto ha tintinnato. È un sì.",
+  "lose": "Il soffitto ha tintinnato. Una nota bassa. Sapete cosa vuol dire.",
+  "gossip": [
+   "La passeggiata armena passa sotto la pioggia. La nostra sabbia, al coperto, resta asciuttissima. Piccole vittorie.",
+   "L’Argentina ha portato il sale, noi la sabbia. Venezia ora ha due spiagge, tutte e due al chiuso.",
+   "Il soffitto del Marocco è tessuto, il nostro tintinna. I visitatori vagano dall’uno all’altro come una processione lentissima."
+  ],
+  "ours": "Gioielli d’argento per cavalli e nessun cavallo. Mi offro volontario."
+ },
+ {
+  "id": "peru",
+  "name": "Perù",
+  "quiet": false,
+  "weak": "theory",
+  "who": "Sara Flores · a cura di Issela Ccoyllo, Matteo Norzi",
+  "title": "Sara Flores. From Other Worlds",
+  "what": "Nuovi dipinti a tinture naturali su cotone grezzo, fitti di kené, il linguaggio geometrico shipibo-konibo, compreso il suo più grande di sempre; zanzariere dipinte fluttuano come fantasmi e in un film sventola una bandiera dipinta a mano.",
+  "press": "Il primo padiglione peruviano di un’artista indigena è finito in una lista dei migliori: calmo, e silenziosamente urgente.",
+  "crit": "Venezia d’estate e siete venuti senza zanzariera? Coraggiosi.",
+  "win": "E va bene. Coraggiosi davvero. Vi prestiamo una zanzariera.",
+  "lose": "Buone zanzare. Noi restiamo dentro, in silenzio.",
+  "gossip": [
+   "Noi zittiamo una sala intera con un fischio in una bottiglia. Alla passeggiata armena servirebbe un coro.",
+   "Singapore, accanto, ti chiede di sdraiarti. Noi ti chiediamo un minuto, finché i motivi smettono di muoversi.",
+   "L’Amazon Temple della Turchia, accanto, quasi tocca il soffitto. Le nostre zanzariere fluttuano. Il piano di sopra è arredato."
+  ],
+  "ours": "Zanzariere dipinte. La cosa più furba dell’Arsenale, a luglio."
+ },
+ {
+  "id": "philippines",
+  "name": "Filippine",
+  "quiet": false,
+  "weak": "generous",
+  "who": "Jon Cuyson · a cura di Mara Gladstone",
+  "title": "Sea of Love / Dagat ng Pag-ibig",
+  "what": "Venti pannelli dipinti metallici, ciascuno grande quanto la porta di un container, formano un orizzonte spezzato con schermi incassati; un film è narrato dalle cozze, e cozze di resina si raccolgono sotto i piedi.",
+  "press": "Un rifugio dalla Biennale affollata, secondo Tatler Asia; amato in patria, poco recensito all’estero.",
+  "crit": "Tutta la nostra mostra sta in un container. La vostra Croce no.",
+  "win": "Oh. Grazie. Ci aggrappiamo a questo, come una cozza.",
+  "lose": "La prossima volta spedite tutto smontato. Il container sta partendo.",
+  "gossip": [
+   "Il Padiglione Armenia porta la mostra a mano. La nostra sta in un container. Valide entrambe. La nostra è più asciutta.",
+   "Il Libano, accanto, ha appeso il cielo a due metri. Il nostro orizzonte è ad altezza d’occhi. Vicini adorabili.",
+   "L’Uzbekistan ha un arazzo di cozze zebrate; le nostre narrano un film. Le cozze stanno vivendo una gran Biennale."
+  ],
+  "ours": "Un film narrato dalle cozze. Finalmente una voce fuori campo di cui mi fido."
+ },
+ {
+  "id": "saudi-arabia",
+  "name": "Arabia Saudita",
+  "quiet": true,
+  "weak": "generous",
+  "who": "Dana Awartani · a cura di Antonia Carver",
+  "title": "May your tears never dry, you who weep over stones",
+  "what": "Un pavimento disposto come uno scavo: 29.221 mattoni d’argilla cotti al sole in quattro terre, fatti da 32 artigiani, posati come mosaici di 23 siti del patrimonio danneggiati o minacciati dalla guerra.",
+  "press": "Tra i migliori padiglioni per The Art Newspaper e amato dal pubblico; i recensori raccontano visitatori senza fiato, alcuni in lacrime.",
+  "crit": "",
+  "win": "",
+  "lose": "",
+  "gossip": [
+   "Ognuno dei nostri 29.221 mattoni è fatto a mano. Percorrete la ghiaia piano: ne vale la pena."
+  ],
+  "ours": "Ventinovemila mattoni, a mano. Qui si passa in silenzio, tutti."
+ },
+ {
+  "id": "singapore",
+  "name": "Singapore",
+  "quiet": false,
+  "weak": "theory",
+  "who": "Amanda Heng Liang Ngim · a cura di Selene Yap",
+  "title": "A Pause",
+  "what": "Pedane di larice color miele salgono fino ai davanzali, e sei invitato a sederti, appoggiarti o sdraiarti davanti a un film lento di persone che annaffiano piante, fanno colazione, guardano il cielo.",
+  "press": "Definito una delle mostre più toccanti della Biennale; noto come il padiglione dove ci si può sdraiare.",
+  "crit": "Quanto camminare. Avete pensato a una pausa? Abbiamo pedane di larice. Sdraiatevi.",
+  "win": "Una pausa che cammina? E va bene. Sedetevi e ne parliamo.",
+  "lose": "Lo sapevamo. Vi abbiamo tenuto un posto sulla pedana.",
+  "gossip": [
+   "Il Padiglione Armenia cammina tutto il giorno e non ha l’aria condizionata. Gli abbiamo riservato una pedana intera.",
+   "La Turchia, accanto, dice che da loro niente sta dritto. Lo stesso qui, verso le quattro del pomeriggio.",
+   "Il Libano ci manda visitatori col torcicollo a forza di guardare in alto. Noi li rimandiamo indietro in orizzontale."
+  ],
+  "ours": "Un padiglione dove ci si sdraia. Non ditelo agli studenti."
+ },
+ {
+  "id": "slovenia",
+  "name": "Slovenia",
+  "quiet": true,
+  "weak": "generous",
+  "who": "Nonument Group · a cura di Nataša Petrešin-Bachelez",
+  "title": "Soundtrack for an Invisible House",
+  "what": "Una pedana all’apparenza vuota, fatta coi resti della scorsa Biennale e moltiplicata dagli specchi in rovine infinite, con voci, richiami di pastori e acqua che scorre: il ritratto sonoro di una moschea di legno del 1917, scomparsa.",
+  "press": "Per ArtReview un sollievo riposante dallo sfarzo della Biennale; un altro critico l’ha trovato cupo, ma forse speranzoso.",
+  "crit": "",
+  "win": "",
+  "lose": "",
+  "gossip": [
+   "Il nostro pavimento è fatto con gli avanzi della scorsa Biennale. Qui non si spreca niente, nemmeno una pausa."
+  ],
+  "ours": "I padiglioni dell’anno scorso, riusati. Dovremmo chiedergli dei nostri scarti."
+ },
+ {
+  "id": "timor-leste",
+  "name": "Timor-Leste",
+  "quiet": true,
+  "weak": "generous",
+  "who": "Pereira Maia, Caminha, Madeira · a cura di Pazzini-Paracciani",
+  "title": "Across Words",
+  "what": "Al centro, Tais Don, un tais tessuto a mano con i 271 nomi delle persone uccise a Santa Cruz nel 1991; intorno, molte lingue in forma di suono e video di un paese che cambia in fretta.",
+  "press": "Tra gli highlight di ArtReview e i must-see di ArtAsiaPacific: potente, ben bilanciato, con le sue molte lingue che diventano polifonia.",
+  "crit": "",
+  "win": "",
+  "lose": "",
+  "gossip": [
+   "La nostra prima volta dentro l’Arsenale. Venite ad ascoltare; ogni voce nella sala è benvenuta."
+  ],
+  "ours": "Tante voci, una sala. Qui passiamo in silenzio."
+ },
+ {
+  "id": "turkiye",
+  "name": "Turchia",
+  "quiet": false,
+  "weak": "deadpan",
+  "who": "Nilbar Güreş · a cura di Başak Doğa Temür",
+  "title": "Gözlerinizden Öperim",
+  "what": "Una mostra coloratissima in una sala alta quasi otto metri, dominata da Amazon Temple, una torre di stoffa e cinghie di 7,8 metri con una gonna a paracadute; tutto il resto pende, si appoggia o fluttua.",
+  "press": "La stampa turca ne ha lodato la profonda forza della sottigliezza; i ritratti dell’artista ne parlano come di un’avventura sull’autonomia del corpo.",
+  "crit": "Undici metri? Al nostro Amazon Temple avanzano venti centimetri di soffitto. La vostra non ci starebbe. Baci.",
+  "win": "Neanche una parola, ed è comunque l’ingresso migliore. Vi bacio gli occhi.",
+  "lose": "Vi bacio gli occhi. Firmato, sigillato, e avete perso.",
+  "gossip": [
+   "Il nostro titolo chiude una lettera. La passeggiata armena chiude un campo intero, a gran voce.",
+   "Singapore, accanto, ha gente sdraiata. Anche da noi niente sta dritto. Un pavimento molto rilassato.",
+   "Il Perù, accanto, ha zanzariere fluttuanti; il nostro tempio, una gonna a paracadute. Il piano di sopra è in volo."
+  ],
+  "ours": "Venti centimetri di margine. Alla nostra Croce servirebbe un buco nel tetto."
+ },
+ {
+  "id": "united-arab-emirates",
+  "name": "Emirati Arabi Uniti",
+  "quiet": false,
+  "weak": "deadpan",
+  "who": "Al Qasimi, Makhacheva, Gargash, Albaik… · a cura di Bana Kattan",
+  "title": "Washwasha",
+  "what": "Tutto sul sussurro: una panchina del pettegolezzo all’ingresso, 52 altoparlanti appesi che leggono email di scuse, una cupola stellata di voci, calchi in vetro di bocche che parlano e volti di legno che ti seguono con gli occhi.",
+  "press": "Ammirato come rasserenante e preciso; un critico ha trovato le scuse deliziosamente terapeutiche, anche se a qualcuno è parso stanco.",
+  "crit": "Cinquantadue dei nostri altoparlanti si sono appena scusati per la vostra passeggiata. Spontaneamente.",
+  "win": "Silenzio? Oh, buono. Molto buono. Non ditelo a nessuno.",
+  "lose": "Lo diciamo a tutti. Sottovoce. Ma a tutti.",
+  "gossip": [
+   "Psst. Il Padiglione Armenia non ha l’aria condizionata. Portano tutto a mano. Sotto la pioggia. Non ripetetelo.",
+   "Psst: il Messico, accanto, ha del sale che si mangia i suoi uccellini d’argilla. Apposta. Ma pensa.",
+   "Psst. Cinquantadue altoparlanti, un segreto: l’eco delle Artiglierie è gratis. Acqua in bocca."
+  ],
+  "ours": "Una panchina del pettegolezzo come opera d’arte. Ce ne serve una a Tesa 41."
+ },
+ {
+  "id": "uzbekistan",
+  "name": "Uzbekistan",
+  "quiet": false,
+  "weak": "generous",
+  "who": "Bobokulov, Xin Liu, A.A. Murakami… · a cura di Kamila Mukhitdinova…",
+  "title": "The Aural Sea",
+  "what": "Sette artisti inventano nuovi miti per il prosciugato Lago d’Aral: bambini modellano creature marine in una vasca di sale, sculture di plastica si sciolgono piano in vasche di enzimi, culle pendono dall’alto e schiume aerografate brillano.",
+  "press": "ArtReview ha amato tutto, bambini nella vasca di sale compresi; il successo per famiglie dell’Arsenale.",
+  "crit": "Nelle nostre storie i pesci spada sfrecciano tra foreste nel deserto. La vostra passeggiata è un po’… pedestre.",
+  "win": "Che gentili. Da qualche parte è appena saltato un pesce spada. L’abbiamo sentito.",
+  "lose": "La nostra plastica si scioglie più in fretta della vostra replica.",
+  "gossip": [
+   "La passeggiata armena ha una Croce di undici metri. Nelle nostre storie è un pesce spada piccolino.",
+   "Gli dèi dell’Italia, accanto, sono d’argilla; i nostri di sale, fatti da bambini di otto anni. Amatissimi entrambi.",
+   "Il sale dell’Argentina è da calpestare, quello del Messico da guardare. Il nostro è per giocarci."
+  ],
+  "ours": "Plastica che si scioglie tutta la stagione. Come la nostra Croce sotto la pioggia."
+ },
+ {
+  "id": "azerbaijan",
+  "name": "Azerbaigian",
+  "quiet": true,
+  "weak": "generous",
+  "who": "Faig Ahmed · a cura di Gwendolyn Collaço",
+  "title": "The Attention",
+  "what": "Sette sale di tappeti di Faig Ahmed che si sciolgono, si pixelano e si piegano in una montagna di lana, guidati dai versi di Nasimi, fino a un altare dove un generatore quantistico di numeri casuali scrive poesia.",
+  "press": "Articoli e interviste affettuosi: un unico percorso immersivo più che opere separate, pensato per riflettere su di sé in silenzio.",
+  "crit": null,
+  "win": null,
+  "lose": null,
+  "gossip": [
+   "Un intero padiglione sull’attenzione. Posate il telefono: il tappeto aspetta da stamattina."
+  ],
+  "ours": null
+ },
+ {
+  "id": "bahamas",
+  "name": "Bahamas",
+  "quiet": true,
+  "weak": "generous",
+  "who": "John Beadle, Lavar Munroe · a cura di Krista Thompson",
+  "title": "In Another Man’s Yard",
+  "what": "Una gioiosa collaborazione postuma: remi, timoni e carriole di cartone di John Beadle accanto alla lunga processione Junkanoo di Lavar Munroe, rigata di pioggia, su tela libera. Le Bahamas tornano dopo 13 anni.",
+  "press": "Accolto con calore: The Art Newspaper l’ha definita una collaborazione postuma piena di gioia, tenera e festosa.",
+  "crit": null,
+  "win": null,
+  "lose": null,
+  "gossip": [
+   "Tredici anni di assenza. Siamo tornati con remi di cartone, nel caso il vaporetto tardi."
+  ],
+  "ours": "Remi di cartone, di fronte a un vero squero. Che faccia tosta. Adorabile."
+ },
+ {
+  "id": "bosnia-and-herzegovina",
+  "name": "Bosnia ed Erzegovina",
+  "quiet": true,
+  "weak": "generous",
+  "who": "Mladen Bundalo · a cura di Isidora Živković",
+  "title": "Domus Diasporica",
+  "what": "Film, fotografie, disegni e installazioni su cosa vuol dire casa una volta partiti, in un palazzo sul Canal Grande. Il raro padiglione dove si può toccare l’arte: libri fotografici dei salotti degli emigrati.",
+  "press": "The Art Newspaper l’ha messo tra i migliori padiglioni, perché chiede ai visitatori una cosa insolita: toccare.",
+  "crit": null,
+  "win": null,
+  "lose": null,
+  "gossip": [
+   "Ovunque il custode dice «non toccare». Qui il libro te lo porgiamo noi. Su, gira pagina."
+  ],
+  "ours": "L’unica sala di Venezia dove si può toccare. Mi sono comportato bene lo stesso."
+ },
+ {
+  "id": "bulgaria",
+  "name": "Bulgaria",
+  "quiet": false,
+  "weak": "generous",
+  "who": "Georgieva, Nalbantova, Teneva, Androva · a cura di Martina Yordanova",
+  "title": "The Federation of Minor Practices",
+  "what": "Il quartier generale del laboratorio di ricerca di una futura federazione post-sovrana, che ci guarda indietro: quattro film, dai telegiornali in grammelot da IA al canto di una palude, e un videogioco in cui ricostruisci la società.",
+  "press": "The Arts Desk: tre stelle, inquietante, uno splendido film sulla palude; il recensore non ha mai preso del tutto la mano col gioco.",
+  "crit": "Nota per gli storici del futuro: nel 2026 l’arte si portava a mano. Ancora non sappiamo perché.",
+  "win": "Rettifica d’archivio: «portata a mano, molto amata». La federazione arrossisce.",
+  "lose": "Archiviato sotto «Pratiche Minori». Molto minori. Una nota a piè di pagina, insomma.",
+  "gossip": [
+   "Gli storici del futuro hanno studiato «Seven Steps to Heaven!» dell’Armenia. Conclusione: l’ottavo gradino erano gli amici incontrati per strada.",
+   "L’Islanda ha trasformato i giochi da tavolo in scultura; noi abbiamo fatto un videogioco. La Biennale è ufficialmente serata giochi.",
+   "Studiamo i «siti fungo» in una città dove metà delle calli non ha campo. Il lavoro sul campo va a rilento."
+  ],
+  "ours": "Vengono dal futuro. Chiedetegli se qualcuno trova mai Tesa 41."
+ },
+ {
+  "id": "cameroon",
+  "name": "Camerun",
+  "quiet": false,
+  "weak": "theory",
+  "who": "Beya Gille Gacha, Zora Snake e altri · a cura di Beya Gille Gacha",
+  "title": "NZƎNDA – The Path Home",
+  "what": "Dodici stanze che sanno di terra, tra luce e buio: sabbia vulcanica, piante medicinali, «entità» scultoree, paesaggi sonori curativi e stuoie intrecciate per meditare. La squadra si è insediata quattro giorni prima dell’apertura.",
+  "press": "Poche recensioni sui grandi giornali; chi c’era ricorda il miracolo: uno spazio umido e spoglio trasformato da volontari in due giorni, poi un’apertura in festa.",
+  "crit": "Quanto portare. Posate la Croce, toglietevi le scarpe e sedetevi su una stuoia.",
+  "win": "Meditazione camminata. E va bene, vale. Attenti alle lucertole all’uscita.",
+  "lose": "Siete riallineati. Ancora non lo sentite. Alla terza settimana, sì.",
+  "gossip": [
+   "Noi abbiamo intonacato e dipinto un edificio in due giorni. L’Armenia ha passato sei mesi su un solo letto rosso.",
+   "Il centauro d’argilla del Kyrgyzstan abita poco più su, a Santa Caterina. Le nostre lucertole vorrebbero conoscerlo.",
+   "La guida ufficiale dice ancora Palazzo Canal. Noi siamo a Cannaregio. Seguite la mappa disegnata a mano, e fidatevi."
+  ],
+  "ours": "Sabbia vulcanica, frequenze curative, lucertole. Sinceramente, su quella stuoia mi siederei."
+ },
+ {
+  "id": "congo-democratic-republic",
+  "name": "RD del Congo",
+  "quiet": true,
+  "weak": "generous",
+  "who": "Sammy Baloji, Aimé Mpané e altri · a cura di Nadia Yala Kisukidi",
+  "title": "Simba Moto! Seize the Fire! Saisis le feu !",
+  "what": "Un «padiglione-forgia» in un refettorio quattrocentesco: la famiglia di fiammiferi di Aimé Mpané su un materasso ad aria che respira, l’arazzo di Sammy Baloji, dipinti col nerofumo, vetro soffiato con sabbia vulcanica.",
+  "press": "Un primo padiglione nazionale celebrato, nelle liste dei migliori di The Art Newspaper e Hyperallergic: «ambizioso e fiero».",
+  "crit": null,
+  "win": null,
+  "lose": null,
+  "gossip": [
+   "Un tempo qui i monaci mangiavano in silenzio. Ora è una forgia. Entrate, fa caldo."
+  ],
+  "ours": "Nove artisti, una forgia, un primo padiglione. Così si arriva."
+ },
+ {
+  "id": "croatia",
+  "name": "Croazia",
+  "quiet": true,
+  "weak": "generous",
+  "who": "Dubravka Lošić · a cura di Branko Franceschi",
+  "title": "Potaknuta strahom i ljepotom",
+  "what": "Quarant’anni di Dubravka Lošić in un cortile rinascimentale: campane di ferro arrugginite e spaccate che non possono suonare, rosari di bronzo e grandi dipinti piegati e legati in fasci fitti chiamati Squali. Nessun testo a parete.",
+  "press": "Raccontato soprattutto in patria: Novi list ha ammirato le campane arrugginite e gli «squali» legati con la corda, con una ponderata nota di cautela.",
+  "crit": null,
+  "win": null,
+  "lose": null,
+  "gossip": [
+   "Venezia suona una campana ogni quarto d’ora. Le nostre mantengono un dignitoso silenzio. Qualcuno deve pur farlo."
+  ],
+  "ours": "Campane che si rifiutano di suonare, nella città delle campane. Splendido."
+ },
+ {
+  "id": "cuba",
+  "name": "Cuba",
+  "quiet": false,
+  "weak": "theory",
+  "who": "Juan Roberto Diago · a cura di Nelson Ramirez de Arellano Conde",
+  "title": "Hombres Libres",
+  "what": "Una folla di teste giganti rattoppate con metallo arrugginito, legno di recupero e plastica, le cuciture a vista come cicatrici: un omaggio ai cimarroni e alla resilienza. Ti guardano tutte dritto negli occhi.",
+  "press": "Art Africa ha amato il recupero crudo e le giunture a vista: quasi tutti gli artisti le nasconderebbero; Diago ne fa scrittura sacra.",
+  "crit": "Carteggiato a puntino? Dove sono le cuciture? Il lavoro vero mostra le giunture.",
+  "win": "Cuciture invisibili, concettualmente visibili. E va bene. Continueremo a fissarvi comunque.",
+  "lose": "Liscio come un comunicato stampa. Tornate quando avrete rammendato qualcosa.",
+  "gossip": [
+   "La politica dell’Armenia sui rotti: cade un mattone, ne fanno un altro. La nostra: lo ricuci, e sfoggi la cucitura.",
+   "L’Estonia, girato l’angolo, dipinge tutto il giorno. Le nostre teste fissano e basta. Qualcuno deve pur sorvegliare.",
+   "L’Ecuador, su in via Garibaldi, ha rammendato una camicia con un meteorite. Bello. La prossima volta lasciate a vista la cucitura."
+  ],
+  "ours": "Quelle teste ci fissano da dietro l’angolo. Camminate più dritti, tutti."
+ },
+ {
+  "id": "cyprus",
+  "name": "Cipro",
+  "quiet": true,
+  "weak": "generous",
+  "who": "Marina Xenofontos · a cura di Kyle Dancewicz",
+  "title": "It rests to the bones",
+  "what": "Il soffitto di un night club di Varosha, muto dal 1974, rifatto in legno sopra canzoni dei parenti anziani dell’artista; cilindri di rame che girano ronzando; un passerotto di cartapesta che sbatte piano le ali.",
+  "press": "Un padiglione da critici: e-flux, CURA e Daily Lazy l’hanno letto da vicino; intimo senza sentimentalismi, una tonalità minore che risuona forte.",
+  "crit": null,
+  "win": null,
+  "lose": null,
+  "gossip": [
+   "Il nostro passerotto sbatte le ali ogni giorno da maggio. Siate gentili: ci sta mettendo tutto sé stesso."
+  ],
+  "ours": "Quel passero lavora più di tutta la nostra squadra. Rispetto."
+ },
+ {
+  "id": "ecuador",
+  "name": "Ecuador",
+  "quiet": false,
+  "weak": "generous",
+  "who": "Tawna, Oscar Santillán · a cura di Manuela Moscoso",
+  "title": "Tawna & Oscar",
+  "what": "Due mondi in 70 metri quadri: i film di Tawna su vite e sogni indigeni, proiettati su tessuto, e di Oscar Santillán una camicia rammendata col meteorite, paesaggi di schede madri, un’etichetta con «DNA alieno».",
+  "press": "Un preferito di Hyperallergic, «un’oasi di racconto e riflessione»; Art Africa ne ha lodato la misura e le sculture di Santillán.",
+  "crit": "Gesso e pigmento? Carini. Nella nostra lista dei materiali c’è «DNA alieno».",
+  "win": "Siamo commossi. Aggiungiamo «un complimento» alla lista dei materiali.",
+  "lose": "Proseguite pure. I terrestri di solito fanno così.",
+  "gossip": [
+   "Materiali dell’Armenia: gesso, pigmento, pazienza. I nostri: meteorite, schede madri, «DNA alieno». La dogana aveva delle domande.",
+   "Cuba, giù in via Garibaldi, mostra ogni cucitura. Noi abbiamo rammendato una camicia con un meteorite. Il rammendo va fortissimo.",
+   "Due cosmologie in 70 metri quadri. Gli alieni dicono che è accogliente."
+  ],
+  "ours": "Rammendo al meteorite. E noi che ci credevamo chic col pigmento nel gesso."
+ },
+ {
+  "id": "el-salvador",
+  "name": "El Salvador",
+  "quiet": true,
+  "weak": "generous",
+  "who": "José Oscar Molina · a cura di Alejandra Cabezas",
+  "title": "Cartographies of the Displaced",
+  "what": "Il primo padiglione nazionale di El Salvador: sculture della serie Children of the World di José Oscar Molina, figure dall’intimo al monumentale, gettate in cemento e materiali industriali, piegate sotto ciò che portano.",
+  "press": "Accolto come un debutto da Artforum e Hyperallergic; l’artista spera che coltivi pazienza e compassione verso chi arriva.",
+  "crit": null,
+  "win": null,
+  "lose": null,
+  "gossip": [
+   "Prima volta a Venezia, e già dividiamo Palazzo Mora con mezzo mondo. Coinquilini adorabili."
+  ],
+  "ours": "Il loro primo padiglione, e regge la sala. Benvenuti a Venezia."
+ },
+ {
+  "id": "equatorial-guinea",
+  "name": "Guinea Equatoriale",
+  "quiet": false,
+  "weak": "deadpan",
+  "who": "Fernando Nguema Madja e altri 22 · a cura di Joan Abelló",
+  "title": "The Forest The Undergrowth",
+  "what": "La prima Biennale della Guinea Equatoriale: 23 artisti fanno crescere un «sottobosco fiabesco» in un palazzo sulle Fondamente Nove, con figure in legno e terracotta, forme d’albero e di marmo, un’opera in pasta di manioca.",
+  "press": "Poca stampa oltre a elenchi e annunci: Finestre sull’Arte prometteva un sottobosco immersivo e fiabesco.",
+  "crit": "Sst, state calpestando l’inconscio. Abitate l’opera, non trascinatevela dietro.",
+  "win": "Silenzio. Molto sottobosco. Tutti e ventitré d’accordo, cosa mai successa.",
+  "lose": "Persi? È un sottobosco. Il senso è proprio quello.",
+  "gossip": [
+   "L’Armenia distanzia i suoi blocchi perché respirino. Ventitré artisti, un sottobosco: noi respiriamo a turno.",
+   "La Guinea ha portato sessantacinque artisti su un’isola. In ventitré ci sentiamo proprio intimi.",
+   "Alberi di marmo in una città quasi senza alberi. I piccioni sono entusiasti."
+  ],
+  "ours": "Ventitré artisti, una foresta. E noi litighiamo per un banco da lavoro."
+ },
+ {
+  "id": "estonia",
+  "name": "Estonia",
+  "quiet": false,
+  "weak": "theory",
+  "who": "Merike Estna · a cura di Natalia Sielewicz",
+  "title": "The House of Leaking Sky",
+  "what": "In un’ex chiesa diventata palestra, sotto un cielo affrescato, Merike Estna dipinge in pubblico per tutta la stagione un quadro di 22 metri, sopra un pavimento di 25.000 piastrelle dipinte a mano.",
+  "press": "Amato: per The Arts Desk la presentazione più poetica; chi ci tornava passava a vedere a che punto fosse il quadro.",
+  "crit": "Guardate il gesso asciugare? Carini. I nostri habitué guardano la vernice asciugare da maggio.",
+  "win": "E va bene. Il gesso fa presa, la vernice asciuga. Siamo entrambi in divenire.",
+  "lose": "Tornate a novembre. Magari sarà asciutto.",
+  "gossip": [
+   "L’Armenia guarda il gesso asciugare; noi la vernice. La rivalità più bella di Venezia. Nessuno sbatte le palpebre da maggio.",
+   "Le teste giganti di Cuba, girato l’angolo, fissano tutto il giorno. Finalmente uno spettatore che non se ne va mai.",
+   "Ci chiamiamo The House of Leaking Sky, il cielo che perde. A novembre Venezia l’ha preso alla lettera."
+  ],
+  "ours": "Guardare la vernice asciugare, cinque giorni su sette. Finalmente, gente come noi."
+ },
+ {
+  "id": "ethiopia",
+  "name": "Etiopia",
+  "quiet": false,
+  "weak": "deadpan",
+  "who": "Tegene Kunbi · a cura di Abebaw Ayalew",
+  "title": "Shapes of Silence",
+  "what": "Tele astratte grandi come pareti, fino a quattro metri, con tessuti lavorati dentro: la maglia della madre dell’artista, stoffa industriale, vesti sacre, fodera di materasso. Da guardare piano; niente testi a parete, grazie.",
+  "press": "Poca critica indipendente; Art Africa ha letto le tele come archivi stratificati in cui il silenzio prende forma materiale.",
+  "crit": "La vostra passeggiata ha una folla, una bandiera e una telecronaca. Avete provato col silenzio?",
+  "win": "…Quello era silenzio. Silenzio vero. Non abbiamo niente da aggiungere.",
+  "lose": "Quella pausa è durata tre secondi. Le nostre sono di tre metri per quattro.",
+  "gossip": [
+   "La scala dell’Armenia si chiama «Seven Steps to Heaven!». Col punto esclamativo. Lo troviamo molto rumoroso.",
+   "Anche l’Egitto ha fatto un Padiglione del Silenzio. Ne discuteremmo, ma nessuno dei due parlerà per primo.",
+   "Anche la talpa ceca e slovacca è silenziosa. Questa Biennale è soprattutto padiglioni che si zittiscono a vicenda."
+  ],
+  "ours": "In silenzio davanti all’Etiopia, tutti. Sì, anche la bandiera."
+ },
+ {
+  "id": "georgia",
+  "name": "Georgia",
+  "quiet": false,
+  "weak": "deadpan",
+  "who": "17 artisti · a cura di Shalva Khakhanashvili, Nino Metreveli",
+  "title": "Modern Argonauts – Georgian Crossroads",
+  "what": "Diciassette artisti navigano un palazzo di Dorsoduro dietro al Vello d’oro: muri che non riescono a dividere, suoni dal nulla e i tre alfabeti georgiani proiettati e rimescolati come un codice.",
+  "press": "Raccontato soprattutto in Georgia; un lungo saggio si è chiesto se opere così diverse facciano una proposta unica o illustrino solo un tema.",
+  "crit": "Noi siamo salpati per la Colchide in cerca del Vello d’oro. Voi avete portato una Croce al campo accanto?",
+  "win": "Nessuna risposta. Molto argonauta. Neanche Giasone si spiegava mai.",
+  "lose": "Chiamateci quando il vostro viaggio esce dal sestiere.",
+  "gossip": [
+   "Anche l’Armenia ha i suoi Argonauti: qualche studente d’arte, una Croce cremisi, nessuna barca.",
+   "L’Indonesia ha portato a Venezia una flotta immaginaria nel 1486. Noi siamo arrivati solo a Dorsoduro.",
+   "Il nostro suono non ha una fonte fissa. I visitatori hanno frugato ogni angolo in cerca della cassa."
+  ],
+  "ours": "Diciassette artisti su una sola Argo. Noi non ci mettiamo d’accordo su un percorso."
+ },
+ {
+  "id": "grenada",
+  "name": "Grenada",
+  "quiet": false,
+  "weak": "deadpan",
+  "who": "Edward Bowen e altri · a cura di Daniele Radini Tedeschi",
+  "title": "The Poetics of Correspondence",
+  "what": "Una collettiva da Glissant e Ingold, sulla vita come «un’unica lunga corrispondenza». Cercate A Walk in the Park with Doctor Bob di Edward Bowen, un albero cremisi in un giardino di sogno.",
+  "press": "In sordina: blog caraibici e segnalazioni italiane; una recensione lirica ha trovato che il colore di Bowen ricorda più che descrivere.",
+  "crit": "Spett.le Armenia, in merito alla Vs. passeggiata, come da ns. ultima, si prega di rallentare. In relazione, distinti saluti.",
+  "win": "Nessuna risposta? …Preso atto. Mormorato, anzi. Vi riscriveremo domani.",
+  "lose": "Ricevuto, grazie. La prossima volta rispondete a tutti: il Guatemala divide il nostro campanello.",
+  "gossip": [
+   "Abbiamo scritto all’Armenia a Tesa 41. La risposta è arrivata in taxi acqueo, una settimana dopo.",
+   "Il Guatemala divide con noi l’edificio: due paesi, un campanello, una corrispondenza infinita su chi va ad aprire.",
+   "A Walk in the Park with Doctor Bob. A Venezia. Stiamo ancora cercando il parco."
+  ],
+  "ours": "Dobbiamo una lettera a Grenada. Di nuovo. Qualcuno trovi un francobollo."
+ },
+ {
+  "id": "guatemala",
+  "name": "Guatemala",
+  "quiet": false,
+  "weak": "theory",
+  "who": "Sette artisti · a cura di Stefania Pieralice, Elsie Wunderlich",
+  "title": "Las Invisibles",
+  "what": "Una collettiva attorno al comal d’argilla e alla pietra per macinare: il lavoro quotidiano e invisibile delle donne maya. I collage di Ana Lorena Núñez, i disegni a china di Manuel Navichoc e altro.",
+  "press": "Copertura orgogliosa in patria e sulla stampa italiana; un curatore guatemalteco ha detto che ogni opera si regge sulle sue gambe.",
+  "crit": "Begli elementi. Ora nominate tutti quelli che hanno impastato il gesso. Ad alta voce. Uno per uno.",
+  "win": "E va bene, «autorialità distribuita». Però i nomi degli studenti ce li segniamo.",
+  "lose": "Avete dimenticato chi ha spazzato. C’è sempre qualcuno.",
+  "gossip": [
+   "L’Armenia intitola opere a Jasper Johns e Sol LeWitt. Bello. Ora una per chi carteggia i mattoni.",
+   "Grenada divide con noi il campanello e risponde a ogni lettera. Vicini ideali. Un filo prolissi.",
+   "Ogni padiglione si regge su persone invisibili. Noi siamo gli unici ad averle messe nel titolo."
+  ],
+  "ours": "Hanno ragione. Grazie a tutti quelli che hanno impastato oggi. Sì, anche a te."
+ },
+ {
+  "id": "guinea",
+  "name": "Guinea",
+  "quiet": false,
+  "weak": "deadpan",
+  "who": "Sékou Oumar Thiam, Bella Bah e altri · a cura di Carlo Stragapede",
+  "title": "Le Son de l’Art: l’Écho de la Matière",
+  "what": "Il primo padiglione nazionale della Guinea, sull’isola di San Servolo: arazzi sospesi in sale silenziose, sculture e dipinti a tecnica mista di circa 65 artisti, disposti secondo una logica «sonora e ritmica».",
+  "press": "Art Africa ha scritto un elogio lirico degli arazzi sospesi; MoMAA ha salutato il debutto, notando che per arrivarci serve il vaporetto.",
+  "crit": "Prossima fermata, San Servolo! Ah, andate a piedi? In laguna? Audaci.",
+  "win": "Silenziosi, costanti, a piedi. E va bene, è un ritmo.",
+  "lose": "L’hanno sentito sessantacinque artisti. L’eco dura fino a novembre.",
+  "gossip": [
+   "L’Armenia dice di essere il padiglione più difficile da trovare. Carini. Noi siamo su un’isola.",
+   "La Guinea Equatoriale chiama foresta 23 artisti. Noi ne abbiamo sessantacinque. È un arcipelago.",
+   "La Santa Sede ha Patti Smith in cuffia. La nostra colonna sonora è la sirena del vaporetto."
+  ],
+  "ours": "Un padiglione su un’isola. Finalmente qualcuno più difficile da raggiungere di noi."
+ },
+ {
+  "id": "haiti",
+  "name": "Haiti",
+  "quiet": false,
+  "weak": "generous",
+  "who": "Enock Placide · a cura di Mario Savini",
+  "title": "Yelena’s Garden 2025–2026",
+  "what": "Pannelli di tramonti e tele rotonde cosmiche in un esagono aperto, un pannello centrale da risistemare, una sfera di vetro che capovolge la sala e un video sulla gravità quantistica.",
+  "press": "Soprattutto stampa haitiana e segnalazioni; Arte al Día ha descritto l’esagono con affetto, notando che le sue idee aspettano ancora una prova scientifica.",
+  "crit": "La vostra passeggiata è così lineare. Lo spaziotempo gira in tondo. Provate un esagono.",
+  "win": "Oh, che gentili. Relativamente parlando. Venite a spostare il nostro pannello quando volete.",
+  "lose": "Nella nostra sfera di vetro, tutta la vostra passeggiata è a testa in giù. Relativamente.",
+  "gossip": [
+   "L’Armenia riallestisce tutta la sala ogni settimana. Noi lasciamo spostare un pannello. La misura è cosmica.",
+   "L’Islanda cerca la prima roccia della Terra. Noi abbiamo ristretto il campo allo spaziotempo.",
+   "Il nostro titolo ha un numero di versione, 2025–2026. Note di rilascio su richiesta."
+  ],
+  "ours": "Tramonti e gravità quantistica in una sala. Questa sì che è ambizione."
+ },
+ {
+  "id": "holy-see",
+  "name": "Santa Sede",
+  "quiet": false,
+  "weak": "deadpan",
+  "who": "Brian Eno, Patti Smith e altri · a cura di Obrist, Vickers",
+  "title": "L’orecchio è l’occhio dell’anima",
+  "what": "Una «preghiera sonora» da Ildegarda di Bingen: in un giardino carmelitano cintato, le cuffie suonano un’unica composizione mutevole di Eno, Patti Smith, Meredith Monk, FKA Twigs e altri, e suonano anche le piante.",
+  "press": "Amatissimo: per Whitewall la rivelazione silenziosa della Biennale; Frieze ha trovato il percorso molto suggestivo e commovente.",
+  "crit": "Sst! Patti Smith è a metà strofa nelle cuffie di tutti. La vostra passeggiata sferraglia.",
+  "win": "Siete passati in perfetto silenzio. Ildegarda approverebbe. Anche noi.",
+  "lose": "Troppo rumore. Le verdure hanno sentito, e suonano nella band.",
+  "gossip": [
+   "Il curatore dell’Armenia continua a chiedere dov’è l’opera. La nostra è tutta in cuffia. Lo capiamo.",
+   "L’Egitto chiede silenzio all’ingresso. Noi diamo le cuffie. Stessa idea, playlist migliore.",
+   "Il nostro silenzio è solo su prenotazione. Prenotate presto: la quiete va a ruba."
+  ],
+  "ours": "Patti Smith, Brian Eno e le verdure. La miglior formazione in città."
+ },
+ {
+  "id": "iceland",
+  "name": "Islanda",
+  "quiet": false,
+  "weak": "generous",
+  "who": "Ásta Fanney Sigurðardóttir · a cura di Áskelsdóttir e Auðarson",
+  "title": "Pocket Universe",
+  "what": "Un ex cantiere navale tappezzato di un blu da sogno: vasi e boe luminosi, sfere, giochi da tavolo diventati sculture, un «New Luck Museum» dove peschi un amuleto, e una barca bianca e blu ormeggiata fuori.",
+  "press": "Nelle liste dei must-see di DailyArt e Surface: giocoso, surreale, che ti porta altrove, un mondo mitico su speranza, fortuna e nuovi inizi.",
+  "crit": "Data sbagliata per una passeggiata. Provate l’11/11 alle 11. Tornate al via!",
+  "win": "Oh! Vi piace il nostro blu? Prendete un amuleto. Prendetene due.",
+  "lose": "Pescata sfortunata. Il New Luck Museum è aperto: riprovate.",
+  "gossip": [
+   "L’Armenia ha «Seven Steps to Heaven!». Numero fortunato. Noi l’avremmo inaugurata il 7/7 alle 7.",
+   "La Romania suona le sue boe come strumenti. Le nostre brillano e basta. Le boe, a quanto pare, hanno estensione.",
+   "Il nostro angelo si esibisce su una sedia vuota. Il miglior membro dello staff: non chiede mai un Aperol."
+  ],
+  "ours": "Là dentro è tutto blu. Anche i visitatori, alla fine."
+ },
+ {
+  "id": "indonesia",
+  "name": "Indonesia",
+  "quiet": false,
+  "weak": "deadpan",
+  "who": "Agus Suwage e altri · a cura di Aminudin TH Siregar",
+  "title": "Printing the Unprinted",
+  "what": "Di ritorno dopo sei anni, in una scuola di stampa veneziana in piena attività: stampe, disegni e ceramiche raccontano come una flotta immaginaria dell’arcipelago «scoprì» Venezia nel 1486, moduli doganali compresi, in un libro con fregi in oro.",
+  "press": "Grande notizia in patria per il ritorno; un articolo sponsorizzato di ArtAsiaPacific l’ha celebrato come storia sentita, messa in discussione e rifatta.",
+  "crit": "Alt. Dogana. Dichiarare la Croce: stazza, tavole dei monsoni, motivo del viaggio.",
+  "win": "Non dichiarata, eppure fatta passare. Archiviata tra le «meraviglie del porto».",
+  "lose": "I vostri documenti non sono in regola. Stampatene tre copie e attendete.",
+  "gossip": [
+   "Il nostro archivista del 1486 sull’Armenia: «Gli indigeni gettano mattoni ogni giorno. Porto difficile da trovare. Scala incompiuta.»",
+   "La Georgia insegue ancora il Vello d’oro. La nostra flotta ha attraccato nel 1486. Allora le pratiche erano più rapide.",
+   "Abitiamo in una vera scuola di stampa. Qualche opera è ancora fresca. Attenti alla tote bag."
+  ],
+  "ours": "La loro flotta ha trovato Venezia nel 1486. Certe mattine noi non troviamo Tesa 41."
+ },
+ {
+  "id": "kazakhstan",
+  "name": "Kazakhstan",
+  "quiet": false,
+  "weak": "generous",
+  "who": "Smail Bayaliyev, ADYR-ASPAN e altri · a cura di Syrlybek Bekbota",
+  "title": "Qoñyr: The Archive of Silence",
+  "what": "Sei sale al Museo Storico Navale costruite attorno a «qoñyr»: marrone, ma anche un suono basso e l’odore della terra. Cavalli di feltro sull’erba della steppa; zoccoli che risuonano nel cortile.",
+  "press": "designboom ha percorso le sei sale e ci ha trovato uno spazio quieto, calmo, potente; la stampa di casa ha lodato la selezione per open call.",
+  "crit": "Così vivace. Così primaria. La vostra passeggiata potrebbe essere un po’ più… marrone?",
+  "win": "Oh. Che calore. Molto marrone da parte vostra.",
+  "lose": "Troppo rossa. Tornate quando sarete maturati in ocra.",
+  "gossip": [
+   "L’Armenia ha scelto rosso, giallo e blu. Noi li abbiamo considerati tutti e tre, e abbiamo scelto il marrone.",
+   "San Marino dice che il colore si sente. Ovvio. Il marrone, per esempio, ronza parecchio basso.",
+   "Un padiglione della steppa in un museo navale. Le navi da guerra continuano a chiedere dei cavalli."
+  ],
+  "ours": "Cavalli di feltro in un museo navale. Ne voglio uno per lo studio."
+ },
+ {
+  "id": "kosovo",
+  "name": "Kosovo",
+  "quiet": true,
+  "weak": "generous",
+  "who": "Brilant Milazimi · a cura di José Esparza Chong Cuy",
+  "title": "Dhëmbë të Fortë",
+  "what": "Un dipinto di 17 metri in otto pannelli: figure dagli occhi sgranati in lunga fila su un paesaggio rosso, sorridenti a denti scoperti, montato su una struttura di legno in una chiesa ottagonale riaperta dopo decenni.",
+  "press": "In diverse liste dei must-see; Exibart l’ha definito uno dei padiglioni off-site più promettenti, e la riapertura della chiesa ha fatto notizia.",
+  "crit": null,
+  "win": null,
+  "lose": null,
+  "gossip": [
+   "Questa chiesa è rimasta chiusa per una cinquantina d’anni. Grazie di essere entrati. Guardate in alto."
+  ],
+  "ours": "Un dipinto di diciassette metri in una chiesa che nessuno vedeva da decenni. Wow."
+ },
+ {
+  "id": "kyrgyz-republic",
+  "name": "Kyrgyzstan",
+  "quiet": false,
+  "weak": "theory",
+  "who": "Alexey Morosov · a cura di Geraldine Leardi",
+  "title": "Belek",
+  "what": "«Belek» vuol dire dono, e il dono è l’acqua: video di ghiacciai e fiumi contro dighe e canali, un centauro d’argilla cruda e dipinti verdi e neri in una chiesa segnata da un vecchio incendio.",
+  "press": "Poca critica sui grandi giornali; The Times of Central Asia ha scritto un articolo riflessivo su acqua, nomadismo e una chiesa segnata dal fuoco.",
+  "crit": "Tutta quella fatica e niente acqua di ghiacciaio? La vostra passeggiata è gravemente disidratata.",
+  "win": "«Sete durazionale». E va bene. Il bicchiere però lo prendete.",
+  "lose": "Bevete. Perfino Venezia accetta più acqua ogni novembre.",
+  "gossip": [
+   "L’Armenia usa secchi d’acqua per il gesso. Noi avremmo mandato acqua di ghiacciaio, in confezione regalo.",
+   "Le lucertole del Camerun vengono sempre a trovare il nostro centauro. Vicini adorabili, a Santa Caterina.",
+   "Il Kazakhstan ha portato cavalli di feltro. Noi un centauro: metà cavallo, il doppio della conversazione."
+  ],
+  "ours": "Hanno portato a Venezia il dono dell’acqua. La laguna ringrazia."
+ },
+ {
+  "id": "lithuania",
+  "name": "Lituania",
+  "quiet": false,
+  "weak": "deadpan",
+  "who": "Eglė Budvytytė · a cura di Louise O’Kelly",
+  "title": "animism sings anarchy",
+  "what": "Tre schermi di film in 16mm, una quarantina di minuti: cantanti tremano in polifonia sulle rocce pugliesi e in un museo di Roma, accanto a dee neolitiche fresche di stampante 3D e fotocopiatrice.",
+  "press": "Nella lista dei padiglioni da scoprire di Aesthetica; Finestre sull’Arte vi ha visto l’archeologia trasformata in canto e gesto.",
+  "crit": "Bella passeggiata. Ora rifatela, tremando, a tre voci, per quaranta minuti.",
+  "win": "Va bene, vi tremavano le braccia. Lo contiamo come coreografia.",
+  "lose": "Stiamo canticchiando la replica. È a tre voci. Voi non siete in nessuna.",
+  "gossip": [
+   "Le nostre dee escono da una fotocopiatrice. La Croce del Padiglione Armenia è di 36 piedi e portata a mano. Esibizionisti.",
+   "Il Montenegro, dall’altra parte del campo, suona rumore rosa tutto il giorno. Ci armonizziamo. Ringraziamenti, finora, zero.",
+   "Nei giorni liberi cantiamo per i gatti dei Giardini. Pubblico difficile."
+  ],
+  "ours": "Quaranta minuti di tremori. A me basta un giro in vaporetto."
+ },
+ {
+  "id": "moldova",
+  "name": "Moldova",
+  "quiet": false,
+  "weak": "deadpan",
+  "who": "Pavel Brăila · a cura di Adelina Luft",
+  "title": "În a mia și a doua noapte",
+  "what": "Il primo padiglione della Moldova: tappeti di villaggio sospesi sotto la volta di una chiesa, tenuti in aria da ronzanti motori di drone. Il tappeto volante delle Mille e una notte, ora con i rotori.",
+  "press": "Recensioni calorose in patria e in Romania; l’immagine dei tappeti sospesi ha fatto il giro del mondo. Fragilità e tecnologia, secondo Radio Moldova.",
+  "crit": "Voi la Croce la portate? I nostri tappeti si portano da soli. Quasi. Batteria al quaranta per cento.",
+  "win": "Silenziosi e senza batteria. Va bene. Questo i nostri tappeti non lo sanno fare.",
+  "lose": "Proseguite pure. Noi restiamo quassù, sospesi, leggermente al di sopra di tutto.",
+  "gossip": [
+   "Il Padiglione Armenia ci ha chiesto se i nostri motori sollevano la Croce. Servirebbero tutte le batterie di Venezia.",
+   "Le tessiture del Pakistan sono bellissime. Stanno appese ai muri. Le nostre non stanno appese a niente. Così, per dire.",
+   "Notte milleduesima: la notte in cui il tappeto volante ebbe bisogno di un caricabatterie."
+  ],
+  "ours": "Un tappeto che fluttua sopra i banchi della chiesa. Zadik ne vuole uno per lo studio."
+ },
+ {
+  "id": "mongolia",
+  "name": "Mongolia",
+  "quiet": false,
+  "weak": "theory",
+  "who": "Gerelkhuu Ganbold + 3 · a cura di Uranchimeg Tsultem, Thomas Eller",
+  "title": "Entanglements: Connectivities Across Borders",
+  "what": "Quattro artisti in un vecchio cantiere navale di Castello: fitti dipinti Mongol Zurag, opere in feltro e tessuto con pigmento di lapislazzuli e lavori time-based su scritture e codice binario. Un cenno a Marco Polo.",
+  "press": "Caloroso e per lo più descrittivo: Artdaily elenca dipinti, feltro e codice; VernissageTV ha filmato una visita guidata.",
+  "crit": "La vostra Croce sembra infreddolita. Noi abbiamo il feltro. Tutto è meglio in feltro.",
+  "win": "Va bene. Una via carovaniera a piedi. Marco Polo approverebbe, prima o poi.",
+  "lose": "Tornate dopo l’acqua alta. Il feltro, allora, vi farà comodo.",
+  "gossip": [
+   "Il Padiglione Armenia è passato davanti al nostro cantiere con la Croce, sotto la pioggia. Offerto feltro. Rifiutato. Orgoglio.",
+   "I tappeti della Moldova volano. Il nostro feltro resta a terra come un tessile per bene. Qualcuno deve pur farlo.",
+   "Siamo in un cantiere navale. I visitatori chiedono della barca. La barca è concettuale."
+  ],
+  "ours": "Un cantiere pieno di feltro. Il posto migliore per aspettare che spiova."
+ },
+ {
+  "id": "montenegro",
+  "name": "Montenegro",
+  "quiet": false,
+  "weak": "generous",
+  "who": "Siniša Radulović · a cura di Svetlana Racanović",
+  "title": "Out of the Blue, I’m Swept Away",
+  "what": "Si guarda giù, attraverso il vetro, una griglia di cellette identiche, ricavata dalla pianta di casa dell’artista. Sopra fluttuano una mano e una ciocca di capelli. Ronza un rumore rosa.",
+  "press": "Per Finestre sull’Arte la griglia è «complessa e soffocante», quasi distopica, e le fotografie su lastra di vetro un salvataggio dell’unicità.",
+  "crit": "Begli elementi. Avete provato a farli tutti uguali e a metterli sotto vetro?",
+  "win": "Oh. Oh no. Ci avete travolti. Così, di punto in bianco.",
+  "lose": "A metà ci siamo appisolati. Qui è un complimento.",
+  "gossip": [
+   "Gli elementi del Padiglione Armenia sono di tutti i colori. I nostri hanno tutti la stessa pianta. Scuole diverse.",
+   "La Lituania, dall’altra parte del campo, canta a tre voci tutto il giorno. Il nostro rumore rosa fa del suo meglio.",
+   "Tutti chiedono dei fiori di ciliegio. È un vecchio ingranditore. È sempre stato un ingranditore."
+  ],
+  "ours": "Stanzette identiche sotto vetro. Comunque più ordinate del nostro studio."
+ },
+ {
+  "id": "nauru",
+  "name": "Nauru",
+  "quiet": false,
+  "weak": "generous",
+  "who": "Stefano Cagol, Kauw Tsitsi + 8 · a cura di Khaled Ramadan",
+  "title": "AIM Inundated: Imagining Life After Land",
+  "what": "Il primo padiglione di Nauru: dieci artisti e tre curatori in uno spazio a Castello, tra cui il video a due canali We Are All Nauru di Stefano Cagol, un’installazione di conchiglie e una vela fatta di frammenti.",
+  "press": "Aesthetica l’ha messo tra i padiglioni da scoprire come «un monito e una guida per un futuro condiviso»; Artdaily era entusiasta.",
+  "crit": "Due artisti e una Croce? Noi abbiamo portato dieci artisti e un acronimo.",
+  "win": "Che gentili. I nostri tre curatori stanno scrivendo un ringraziamento congiunto.",
+  "lose": "Preso nota. Tutti e dieci gli artisti ne hanno preso nota. Separatamente.",
+  "gossip": [
+   "Il Padiglione Armenia fa stare la squadra sotto una sola Croce. La nostra foto di gruppo richiede un grandangolo.",
+   "La Sierra Leone ha portato sedici artisti al debutto. Noi dieci. Rivincita nel 2028.",
+   "Dieci artisti, tre curatori. La Biennale ci ha chiesto se eravamo un padiglione o una chat di gruppo."
+  ],
+  "ours": "Un titolo in maiuscolo con un acronimo. Molto sicuro di sé. Mi piace."
+ },
+ {
+  "id": "new-zealand",
+  "name": "Nuova Zelanda",
+  "quiet": false,
+  "weak": "deadpan",
+  "who": "Fiona Pardington · a cura di Felicity Milburn, Chloe Cull",
+  "title": "Taharaki Skyside",
+  "what": "Diciassette ritratti giganteschi di uccelli nativi presi dai cassetti dei musei, alcuni estinti, altri in pericolo critico, restituiti a una natura immaginata. E a colori, dopo anni di bianco e nero.",
+  "press": "Anteprime calorose su The Art Newspaper e Designboom; la squadra di casa racconta un gran pubblico all’inaugurazione e visitatori profondamente commossi.",
+  "crit": "Sst. Diciassette uccelli stanno posando per il ritratto. Portate la Croce in punta di piedi.",
+  "win": "Neanche un pigolio. Gli uccelli l’hanno notato. Qui è il massimo onore.",
+  "lose": "Carino. La prossima volta mettetevi una cornice. Qui stanno tutti meglio incorniciati.",
+  "gossip": [
+   "Quest’anno siamo passati al colore. Poi è passato il Padiglione Armenia, in cremisi. Lezione di umiltà.",
+   "Lo Zimbabwe divide la Pietà con noi e parla di neuroplasticità a colazione. I nostri uccelli preferiscono il silenzio.",
+   "I visitatori si fermano sotto i nostri uccelli e bisbigliano. Gli uccelli apprezzano lo sforzo."
+  ],
+  "ours": "Uccelli giganti, finalmente a colori. Se potessi, passerei più piano."
+ },
+ {
+  "id": "north-macedonia",
+  "name": "Macedonia del Nord",
+  "quiet": false,
+  "weak": "theory",
+  "who": "Velimir Zernovski · a cura di Tihomir Topuzovski, Amanda Boetzkes",
+  "title": "Pietà in the Emergency Blankets",
+  "what": "In un’ex cappella vicino a San Pietro di Castello, una Pietà avvolta nella lamina dorata delle coperte d’emergenza. Figure appaiono e svaniscono nelle pieghe riflettenti. Luccica.",
+  "press": "Poca copertura internazionale; all’inaugurazione un segretario di Stato l’ha definita «una bellezza che fa male».",
+  "crit": "Sst. I vostri passi fanno più rumore della nostra lamina, e la nostra lamina è rumorosa.",
+  "win": "Giusto. Un monumento provvisorio, a piedi. Non possiamo obiettare: è la nostra tesi.",
+  "lose": "Lasciamo rispondere la lamina. Fruscia, delusa.",
+  "gossip": [
+   "Il Padiglione Armenia è passato con la Croce davanti alla nostra cappella. Abbiamo salutato. La lamina ha frusciato con noi.",
+   "Il feltro della Mongolia è a due calli da qui. Tra noi due, questo angolo di Castello è isolatissimo.",
+   "La gente cammina fino a San Pietro di Castello, ci trova e sembra sollevata."
+  ],
+  "ours": "Lamina d’oro in una cappella. Lo scintillio più discreto di Venezia."
+ },
+ {
+  "id": "pakistan",
+  "name": "Pakistan",
+  "quiet": false,
+  "weak": "theory",
+  "who": "Faiza Butt · a cura di Beatriz Cifuentes Feliciano",
+  "title": "Punj•AB – A Sublime Terrain",
+  "what": "Grandi pannelli tessuti in dhurrie, ikat, jacquard e cotone filato a mano, realizzati con artigiane che condividono i crediti, riempiono un’ex farmacia. Cinque fiumi, dalla valle dell’Indo a oggi.",
+  "press": "Lodato come riflessivo e corale, capace di trattare l’artigianato da arte seria; Butt ha detto ad ArtReview che è il Padiglione del Pakistan, non il suo.",
+  "crit": "Bella Croce. E gli studenti che la portano: sono nel testo di sala?",
+  "win": "Autorialità collettiva, a piedi. Va bene, vi mettiamo nei crediti.",
+  "lose": "Tornate quando i portatori avranno il nome in cartellone. Vi aspettiamo in farmacia.",
+  "gossip": [
+   "La Croce del Padiglione Armenia è di 36 piedi di cremisi. Immaginatela come un dhurrie. Noi l’abbiamo fatto.",
+   "La Moldova dice che le nostre tessiture stanno lì appese e basta. Esatto. Il cotone filato a mano non va ricaricato.",
+   "Siamo in una vecchia farmacia. I visitatori chiedono ancora qualcosa per i piedi da Biennale."
+  ],
+  "ours": "Cinque fiumi di cotone, e noi non riusciamo nemmeno a tenere asciutta la Croce."
+ },
+ {
+  "id": "panama",
+  "name": "Panama",
+  "quiet": false,
+  "weak": "generous",
+  "who": "Messengers of the Sun · a cura di Ana E. González, Mónica Kupfer",
+  "title": "Tropical Hyperstition",
+  "what": "Qui accanto, alla Tesa 42: un’amaca indaco colossale tesa attraverso una sala lavata d’indaco, tessuti stampati con collage di foto d’archivio delle città perdute del Canale e un paesaggio sonoro di acqua, macchine e voci.",
+  "press": "Per Finestre sull’Arte l’amaca è lunga venti metri (la Biennale dice sette) e la mostra è una rilettura critica della storia.",
+  "crit": "Tesa 41! Qui c’è chi sta in orizzontale. Potreste portare la Croce un po’ più piano?",
+  "win": "Oh, vicini. Va bene. Venite a sdraiarvi nell’amaca. Sette metri o venti, c’è posto.",
+  "lose": "Detto dalla tesa senza amaca. Godetevi le sedie pieghevoli, vicini.",
+  "gossip": [
+   "La Tesa 41 qui accanto è uscita all’alba con una Croce di 36 piedi, è tornata, è uscita di nuovo. Vicini.",
+   "I tappeti della Moldova fluttuano. La nostra amaca pende e basta. Stessa idea, migliore per il pisolino.",
+   "Sette metri o venti? La Biennale e la stampa non sono d’accordo. Noi non ci alziamo a misurare."
+  ],
+  "ours": "Ai vicini è toccata un’amaca. A noi una Croce e le spalle a pezzi."
+ },
+ {
+  "id": "portugal",
+  "name": "Portogallo",
+  "quiet": false,
+  "weak": "generous",
+  "who": "Alexandre Estrela · a cura di Ana Baliza, Ricardo Nicolau",
+  "title": "RedSkyFalls",
+  "what": "Un magazzino sul Canal Grande collegato ai terremoti del mondo: minuscole Réplicas luminose, assemblate con parti animali, sussultano in scanalature d’alluminio ogni volta che la Terra trema da qualche parte, e risuona un richiamo acuto.",
+  "press": "Artforum gli ha dedicato un articolo, «The Catfish Knows First»; per Artdaily le Réplicas sono sentinelle digitali che sembrano prevedere le scosse.",
+  "crit": "Vi abbiamo sentiti arrivare da tre calli di distanza. Le Réplicas hanno sussultato. Non è un complimento.",
+  "win": "Basta. Le Réplicas pulsano. O è un terremoto o stanno arrossendo.",
+  "lose": "I sensori hanno registrato la vostra passeggiata. Magnitudo: sotto uno.",
+  "gossip": [
+   "Le nostre Réplicas captano ogni passeggiata del Padiglione Armenia. Scossa lieve, cremisi, diretta verso un campo.",
+   "San Marino dipinge linee che sembrano sismogrammi. Carino. Le nostre sono in diretta.",
+   "Sedi in cinque città, da Lima a Lisbona. Siamo l’unico padiglione in franchising."
+  ],
+  "ours": "Creature che sussultano nell’alluminio. Come noi alla festa d’inaugurazione."
+ },
+ {
+  "id": "san-marino",
+  "name": "San Marino",
+  "quiet": false,
+  "weak": "generous",
+  "who": "Mark Francis · a cura di Luca Tommasi",
+  "title": "Sea of Sound",
+  "what": "Nuovi dipinti astratti e un’opera video in due sale sul Rio della Tana: campi di colore elettrici attraversati da sfere e linee pulsanti, tanto che il colore quasi si sente.",
+  "press": "Poco clamore: ingresso libero, una sede nuova e la Kerlin Gallery che loda dipinti «otticamente intensi» dai contrasti elettrici.",
+  "crit": "La vostra Croce è cremisi. La sentiamo da qui. Abbassate il volume.",
+  "win": "Ah. Quella risposta suonava molto giallo cadmio. Ci arrendiamo.",
+  "lose": "La vostra risposta era beige. Si sentiva appena.",
+  "gossip": [
+   "Gli elementi del Padiglione Armenia sono passati in tutti i colori. La cosa più rumorosa sulla Riva per tutta la settimana.",
+   "Il Portogallo dice che le nostre linee sembrano sismografi. Le loro sussultano davvero. Esibizionisti.",
+   "Un Sea of Sound, su un rio, in una laguna. Lo chiamiamo contesto."
+  ],
+  "ours": "Quadri che si sentono. I nostri li senti arrivare giù per la calle."
+ },
+ {
+  "id": "senegal",
+  "name": "Senegal",
+  "quiet": false,
+  "weak": "generous",
+  "who": "Caroline Gueye · a cura di Massamba Mbaye",
+  "title": "WURUS* – What the Earth provides us with...",
+  "what": "Sottili linee d’ottone sospese si incrociano nelle sale di Palazzo Navagero, moltiplicate da specchi e luce controllata. La meditazione di un’artista-astrofisica sull’oro, e su quanto costa alla Terra.",
+  "press": "Art Africa ne ha lodato la precisione e l’«intensità silenziosa»; Seneweb ha presentato l’artista-astrofisica e il peso simbolico dell’oro.",
+  "crit": "La vostra Croce è fuori piombo di due gradi. Noi lavoriamo in anni luce, e ce ne siamo accorti.",
+  "win": "Che gentili. I nostri specchi ci rifletteranno. Ripetutamente.",
+  "lose": "Calcolato: l’orbita della vostra risposta è decaduta in quattro secondi.",
+  "gossip": [
+   "Il Padiglione Armenia ha portato dentro la Croce. I nostri specchi ne hanno fatte sei. Caos.",
+   "L’Uganda divide con noi Palazzo Navagero. Oro qui, caffè di là. La colazione è sistemata.",
+   "Il nostro titolo ha un asterisco e dei puntini di sospensione. La nota a piè di pagina è portante."
+  ],
+  "ours": "Linee d’ottone negli specchi. Sono entrato e mi sono incontrato quattro volte."
+ },
+ {
+  "id": "seychelles",
+  "name": "Seychelles",
+  "quiet": false,
+  "weak": "theory",
+  "who": "Egbert Marday · a cura di Nina Comini",
+  "title": "SEYCHELLES - Existence on an island",
+  "what": "Egbert Marday, pioniere dell’arte contemporanea delle Seychelles, tra intaglio, scultura e pittura, a Palazzo Mora. Un’opera si intitola Spiritual Journey. L’esistenza su un’isola, mostrata su un’isola.",
+  "press": "Per Seychelles Nation un’altra tappa importante per la presenza culturale del paese all’estero.",
+  "crit": "Elementi gettati? Noi intagliamo. Tornate quando avrete scolpito qualcosa con il coltellino.",
+  "win": "Va bene. La passeggiata intaglia la città. Piano piano. Lo vediamo.",
+  "lose": "Nessuna fretta. Tornate con la prossima marea.",
+  "gossip": [
+   "Il Padiglione Armenia cammina per tutta Venezia. Noi restiamo fermi. Le isole sono pazienti.",
+   "Palazzo Mora è affollato. Noi siamo la stanza tranquilla con un’isola nel titolo."
+  ],
+  "ours": "Esistenza su un’isola, a Venezia. Site-specific per caso."
+ },
+ {
+  "id": "sierra-leone",
+  "name": "Sierra Leone",
+  "quiet": false,
+  "weak": "deadpan",
+  "who": "Hawa-Jane Bangura + 15 · a cura di S. Orlandi Stagl, W. Montini",
+  "title": "Mondi Presenti",
+  "what": "Il primo padiglione della Sierra Leone riempie un liceo artistico con sedici artisti di Sierra Leone, Africa occidentale e Italia, esposti senza gerarchie e pensati per l’ascolto. Tra le opere, The Black Athenas: African Medicine.",
+  "press": "Calorosa: Art Africa vi ha visto un contrappunto quieto ed etico allo spettacolo, da padrone di casa, non da esordiente; per MOMAA un’accoglienza «notevolmente calorosa».",
+  "crit": "Aspettate! Non avete ancora conosciuto tutti e sedici gli artisti. Posate la Croce.",
+  "win": "Ve ne andate a metà presentazioni? Va bene. Eravamo solo all’artista nove.",
+  "lose": "Troppo tardi: li avete conosciuti tutti. Benvenuti. Sedetevi. Ascoltate.",
+  "gossip": [
+   "Il Padiglione Armenia è una passeggiata. Noi siamo una scuola. Una lezione su come stare seduti gli farebbe bene.",
+   "Nauru ha portato dieci artisti al debutto. Noi sedici. Non è una gara. Sono solo sedici.",
+   "Un debutto in un liceo. I visitatori chiedono se c’è il compito in classe."
+  ],
+  "ours": "Un padiglione in un liceo artistico. I nostri studenti vogliono trasferirsi."
+ },
+ {
+  "id": "somalia",
+  "name": "Somalia",
+  "quiet": true,
+  "weak": null,
+  "who": "Ayan Farah, Asmaa Jama, Warsan Shire · a cura di Mire, Scrivanti",
+  "title": "Saddexleey",
+  "what": "Il primo padiglione della Somalia prende il nome da una forma poetica costruita per tre: tre artiste, tre piani. La poesia di Warsan Shire, il film di Asmaa Jama, poi i paesaggi tessili tinti con l’argilla di Ayan Farah.",
+  "press": "Per MOMAA il più compiuto, concettualmente, tra i debutti; Arab News: «La Somalia non si limita a partecipare. Parla.»",
+  "crit": null,
+  "win": null,
+  "lose": null,
+  "gossip": [
+   "Il Padiglione Armenia è passato in formazione da tre: Zadik, Aram e la Croce. Forma perfetta."
+  ],
+  "ours": "Tre piani, tre artiste. Vale ogni gradino."
+ },
+ {
+  "id": "syria",
+  "name": "Siria",
+  "quiet": true,
+  "weak": null,
+  "who": "Sara Shamma · a cura di Yuko Hasegawa",
+  "title": "The Tower Tomb of Palmyra",
+  "what": "La ricostruzione a grandezza reale di una torre funeraria di Palmira, circa 15 metri, nel cortile di un’università. Dentro, un’unica stanza a nove lati con i dipinti luminosi di Sara Shamma, suoni del deserto e un profumo fatto a Damasco.",
+  "press": "Accolto con calore: Art Africa vi ha visto «uno spazio tra archeologia e arte contemporanea»; Shamma è la prima donna a guidare il padiglione siriano.",
+  "crit": null,
+  "win": null,
+  "lose": null,
+  "gossip": [
+   "È passata la Croce di 36 piedi del Padiglione Armenia. Accanto alla nostra torre sembrava quasi modesta."
+  ],
+  "ours": "Quindici metri di torre in un cortile. Ci siamo fermati a guardare."
+ },
+ {
+  "id": "tanzania",
+  "name": "Tanzania",
+  "quiet": false,
+  "weak": "theory",
+  "who": "Amani Abeid + 34 · a cura di Lorna B. Mashiba, Martina Cavallarin",
+  "title": "Minor Frequencies: The Inner Life Of A Nation",
+  "what": "Una scena quasi teatrale di fondali in tessuti vivaci in un vecchio spazio industriale, con 35 artisti divisi in Corpo, Gesto, Archivio e Mente. Cercate la luffa ai pigmenti di terra di Turakella Editha Gyindo.",
+  "press": "Orgoglio della stampa di casa: per il Daily News gli artisti «impongono la loro autorità», per The Citizen brillano. Poca copertura internazionale.",
+  "crit": "Che cosa vi fa provare la Croce? Prendetevi il vostro tempo. Il nostro padiglione ascolta.",
+  "win": "Risposta molto laterale. L’abbiamo sentita di sbieco. Rispetto.",
+  "lose": "Preso nota. La vostra risposta ora è nel nostro archivio dei sogni abbandonati.",
+  "gossip": [
+   "Gli elementi del Padiglione Armenia starebbero benissimo sul nostro palco. Abbiamo chiesto. Se n’erano già andati a piedi.",
+   "La Sierra Leone presenta tutti e sedici gli artisti. Provateci con trentacinque. Portatevi uno spuntino.",
+   "La nostra luffa è cresciuta a Morogoro. La scultura più pulita di Venezia. Non l’abbiamo nemmeno strofinata."
+  ],
+  "ours": "Un palco, fondali di stoffa, trentacinque artisti. Noi: una Croce e buone scarpe."
+ },
+ {
+  "id": "uganda",
+  "name": "Uganda",
+  "quiet": false,
+  "weak": "deadpan",
+  "who": "Joseph Ntensibe + 6 · a cura di Taga Francis Nuwagaba",
+  "title": "KAMPALA",
+  "what": "Sette artisti raccontano Kampala, da riserva di caccia reale, la «collina degli impala», a meta d’arte e di caffè, attraverso cultura materiale, spiritualità e memoria. Stacey Gillian Abe espone seta ricamata e indaco.",
+  "press": "Ancora poca copertura: Venezia News elenca sette artisti ugandesi tra cultura materiale, spiritualità e memoria sociale.",
+  "crit": "Così lenti? Leggete il nostro testo di sala. È praticamente un doppio espresso.",
+  "win": "Silenziosi, costanti, senza caffeina. Notevole. Un po’ preoccupante.",
+  "lose": "Troppo lenti. Noi abbiamo girato tutta Kampala mentre voi giravate un angolo.",
+  "gossip": [
+   "Il Padiglione Armenia ha portato una Croce lungo la Riva prima del caffè. Coraggiosi.",
+   "Il Senegal divide con noi il palazzo: oro e specchi accanto. La sveglia la portiamo noi."
+  ],
+  "ours": "Un padiglione con il caffè nel testo di sala. L’ho letto due volte."
+ },
+ {
+  "id": "ukraine",
+  "name": "Ucraina",
+  "quiet": true,
+  "weak": null,
+  "who": "Zhanna Kadyrova · a cura di Ksenia Malykh, Leonid Marushchak",
+  "title": "Security Guarantees",
+  "what": "Il Cervo in cemento di Zhanna Kadyrova, circa 700 kg, pende da una gru su camion, in cinghie arancioni, vicino ai Giardini. Evacuato da un parco di Pokrovsk nel 2024, ha girato l’Europa in camion.",
+  "press": "Un’immagine centrale della Biennale: Hyperallergic ne ha seguito l’epico viaggio; Il Foglio ha raccontato di chi esprime un desiderio toccandolo.",
+  "crit": null,
+  "win": null,
+  "lose": null,
+  "gossip": [
+   "Il Padiglione Armenia si è fermato sotto il Cervo con la sua Croce ed è rimasto un po’."
+  ],
+  "ours": "Il Cervo ha fatto tanta strada. Ci fermiamo e ci togliamo il cappello."
+ },
+ {
+  "id": "viet-nam",
+  "name": "Vietnam",
+  "quiet": false,
+  "weak": "theory",
+  "who": "Lê Hữu Hiếu, Nguyen Thanh Chuong + 11 · a cura di Do Tuong Linh",
+  "title": "Viet Nam: Art in the Global Flow",
+  "what": "Il primo padiglione del Vietnam, in un palazzo gotico appena restaurato vicino a Rialto: lacca a strati lucidata a specchio con cinabro, foglia d’oro, madreperla e guscio d’uovo, e la monumentale installazione Tằm (Baco da seta) di Lê Hữu Hiếu.",
+  "press": "La stampa vietnamita ha salutato una tappa storica, con l’installazione di Hiếu come punto forte: la lacca come «un linguaggio artistico vivo». Poca attenzione internazionale.",
+  "crit": "Che fretta. La lacca vuole strato su strato. Alla vostra passeggiata serve un’altra mano.",
+  "win": "Mh. La passeggiata come superficie stratificata. Un’altra mano e siamo d’accordo.",
+  "lose": "Ancora appiccicosa. Lasciatela asciugare una notte e riprovate.",
+  "gossip": [
+   "La Croce del Padiglione Armenia è cremisi. Bella. In lacca di cinabro brillerebbe. Così, per dire.",
+   "La Mongolia ha portato il blu lapislazzuli; noi il rosso cinabro. Insieme, una vecchissima scatola di colori.",
+   "Siamo dietro l’angolo di Rialto. Metà dei visitatori si era persa. Sono rimasti."
+  ],
+  "ours": "Lacca così lucida che ci vedo quanto sono stanco."
+ },
+ {
+  "id": "zimbabwe",
+  "name": "Zimbabwe",
+  "quiet": false,
+  "weak": "generous",
+  "who": "Eva Raath, Felix Shumba + 3 · a cura di Fadzai Veronica Muchemwa",
+  "title": "Second Nature | Manyonga",
+  "what": "Cinque artisti prendono la neuroplasticità, la capacità del cervello di ricablarsi, come metafora e metodo, tra tessuti, incisione, installazione multimediale e scultura.",
+  "press": "Poche recensioni; Contemporary And ha annunciato il tema. Ottava Biennale consecutiva per lo Zimbabwe.",
+  "crit": "Di nuovo lo stesso percorso? Ricablatevi! Il cervello ce la fa; anche i piedi.",
+  "win": "Che gentili. Nuova connessione formata. Ora ci piacete per sempre.",
+  "lose": "Sono solo le vostre sinapsi che parlano. Sembrano stanche.",
+  "gossip": [
+   "Il Padiglione Armenia ha portato la stessa Croce per un percorso nuovo. Neuroplasticità da manuale.",
+   "Gli uccelli della Nuova Zelanda dividono la Pietà con noi. I vicini più calmi in otto Biennali.",
+   "Ottava Biennale consecutiva. Sappiamo quale vaporetto è sempre in ritardo."
+  ],
+  "ours": "Una mostra sul ricablare il cervello. Il mio si è ricablato al terzo campo."
+ }
+]

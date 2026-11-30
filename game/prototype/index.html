@@ -1,0 +1,449 @@
+<title>Tesa 41 Game Bible</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Jost:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+<style>
+/* Layout: the website's own system. Paper ground, ink type, the studio's nine
+   pigments as blocks with gaps between them; a label column and a text column. */
+:root {
+  --paper: #f5f0e4; --paper-raised: #fffcf5; --paper-sunk: #ebe4d4;
+  --ink: #1b1a17; --ink-muted: #5a544a; --rule: #d8cfbd;
+  --red: #bf3b2f; --blue: #2d5287; --blue-text: #2d5287; --yellow: #eac54f;
+  --turquoise: #4aaab0; --pink: #ec8e9a; --brick: #a28670; --night: #1b1a17; --on-night: #f5f0e4;
+  --on-pigment: #fffcf5; --stage-ground: #3f8f9b; --hud: rgba(255, 252, 245, 0.94); --hud-ink: #1b1a17;
+  --font-display: Jost, "Noto Sans Armenian", Futura, "Century Gothic", system-ui, sans-serif;
+  --font-text: Newsreader, Georgia, "Times New Roman", serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --gap: 6px; --wrap: 1240px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #171512; --paper-raised: #221f1b; --paper-sunk: #0f0e0c; --ink: #f3ecdd; --ink-muted: #b5ad9e;
+    --rule: #38332c; --blue-text: #93acde; --night: #0f0e0c; --on-night: #f3ecdd; --stage-ground: #0d2230;
+    --hud: rgba(34, 31, 27, 0.94); --hud-ink: #f3ecdd; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #171512; --paper-raised: #221f1b; --paper-sunk: #0f0e0c; --ink: #f3ecdd; --ink-muted: #b5ad9e;
+  --rule: #38332c; --blue-text: #93acde; --night: #0f0e0c; --on-night: #f3ecdd; --stage-ground: #0d2230;
+  --hud: rgba(34, 31, 27, 0.94); --hud-ink: #f3ecdd; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--paper); color: var(--ink); font-family: var(--font-text); font-size: 18px; line-height: 1.55; -webkit-font-smoothing: antialiased; margin: 0; }
+.wrap { max-width: var(--wrap); margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 500; text-wrap: balance; margin: 0; }
+p { margin: 0; }
+a { color: var(--blue-text); }
+:where(a, button, [tabindex]):focus-visible { outline: 2px solid var(--blue-text); outline-offset: 2px; }
+.label { font-family: var(--font-mono); font-size: 12px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-muted); }
+.caption { font-family: var(--font-mono); font-size: 13px; line-height: 1.45; color: var(--ink-muted); }
+.num { font-variant-numeric: tabular-nums; }
+
+/* ── Head ─────────────────────────────────────────────── */
+.head { padding-block: 40px 24px; display: grid; grid-template-columns: auto 1fr; gap: 24px 32px; align-items: end; }
+.mark { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; width: clamp(84px, 12vw, 132px); aspect-ratio: 1; }
+.mark span { display: grid; place-items: center; color: var(--on-pigment); font-family: var(--font-display); font-weight: 600; font-size: clamp(18px, 2.6vw, 30px); line-height: 1; padding-bottom: .12em; }
+.head h1 { font-size: clamp(56px, 11vw, 128px); line-height: .86; letter-spacing: -.03em; }
+.head .lede { grid-column: 1 / -1; font-size: clamp(20px, 2.4vw, 25px); line-height: 1.4; max-width: 46ch; }
+.head .label { grid-column: 1 / -1; margin-bottom: -8px; }
+@media (max-width: 560px) { .head { grid-template-columns: 1fr; } }
+
+/* ── Stage ────────────────────────────────────────────── */
+.stage-wrap { max-width: 1440px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+/* ── Bible ────────────────────────────────────────────── */
+.sec { padding-block: 56px; border-top: 1px solid var(--rule); }
+.sec:first-of-type { border-top: 0; }
+.grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); gap: 24px 48px; }
+.grid > * { min-width: 0; }
+@media (max-width: 860px) { .grid { grid-template-columns: minmax(0, 1fr); } }
+.sec h2 { font-size: clamp(30px, 4.4vw, 44px); line-height: 1.04; letter-spacing: -.01em; }
+.sec h3 { font-size: 21px; line-height: 1.2; }
+.body { display: flex; flex-direction: column; gap: 18px; max-width: 68ch; }
+.wide { max-width: none; }
+.body p { font-size: 19px; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: var(--gap); }
+.fact { background: var(--paper-sunk); padding: 16px; display: flex; flex-direction: column; gap: 6px; }
+.fact b { font-family: var(--font-display); font-weight: 500; font-size: 30px; line-height: 1; font-variant-numeric: tabular-nums; }
+.loop { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap); counter-reset: step; }
+.loop li { list-style: none; padding: 14px; color: var(--on-pigment); display: flex; flex-direction: column; gap: 6px; min-height: 132px; counter-increment: step; }
+.loop li::before { content: counter(step); font-family: var(--font-mono); font-size: 12px; opacity: .85; }
+.loop li b { font-family: var(--font-display); font-weight: 500; font-size: 22px; line-height: 1.05; }
+.loop li span { font-size: 15px; line-height: 1.35; }
+.loop .dark { color: var(--ink); }
+@media (max-width: 720px) { .loop { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.loop-back { font-family: var(--font-mono); font-size: 13px; color: var(--ink-muted); }
+.scroll { overflow-x: auto; }
+.year { min-width: 760px; display: grid; gap: 8px; }
+.year .bands { display: flex; height: 44px; gap: 2px; }
+.year .bands div { display: flex; align-items: end; padding: 6px 8px; font-family: var(--font-mono); font-size: 12px; color: var(--ink); }
+.year .ticks { position: relative; height: 150px; border-top: 1px solid var(--ink); }
+.year .tick { position: absolute; top: 0; width: 1px; background: var(--ink); }
+.year .tick span { position: absolute; left: 6px; white-space: nowrap; font-family: var(--font-mono); font-size: 12px; line-height: 1.3; color: var(--ink); }
+.year .tick span em { display: block; font-style: normal; color: var(--ink-muted); }
+.year .months { position: relative; height: 20px; }
+.year .months span { position: absolute; font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-muted); }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.legend span { display: inline-flex; align-items: center; gap: 8px; font-family: var(--font-mono); font-size: 13px; }
+.legend i { width: 14px; height: 14px; display: inline-block; }
+.systems { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--gap); }
+.sys { background: var(--paper-raised); border: 1px solid var(--rule); padding: 18px; display: flex; flex-direction: column; gap: 10px; }
+.sys header { display: flex; align-items: center; gap: 10px; }
+.sys header i { width: 14px; height: 14px; flex: none; }
+.sys p, .sys li { font-size: 16px; line-height: 1.45; }
+.sys ul { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th { font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-muted); font-weight: 500; text-align: left; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--ink); white-space: nowrap; }
+td { padding: 10px 12px 10px 0; border-bottom: 1px solid var(--rule); vertical-align: top; font-variant-numeric: tabular-nums; }
+td:first-child { font-family: var(--font-display); font-weight: 500; white-space: nowrap; }
+.tablebox { overflow-x: auto; }
+.tablebox table { min-width: 640px; }
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: var(--gap); }
+.sw { display: flex; flex-direction: column; gap: 6px; }
+.sw i { aspect-ratio: 1; display: block; }
+.sw b { font-family: var(--font-display); font-weight: 500; font-size: 16px; }
+.cast { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: var(--gap); }
+.who-card { background: var(--paper-sunk); padding: 16px; display: grid; grid-template-columns: 56px 1fr; gap: 14px; align-items: start; }
+.who-card canvas { width: 56px; height: 56px; background: var(--paper); }
+.who-card p { font-size: 15px; line-height: 1.4; }
+.bubbles { display: flex; flex-wrap: wrap; gap: 18px 14px; align-items: flex-end; }
+.bub { position: relative; background: #fffcf5; color: #1b1a17; border: 1.5px solid #1b1a17; border-radius: 14px; padding: 6px 11px; font-family: var(--font-display); font-weight: 500; font-size: 15px; line-height: 1.2; }
+.bub::after { content: ""; position: absolute; left: 14px; bottom: -9px; width: 7px; height: 7px; border-radius: 50%; background: #fffcf5; border: 1.5px solid #1b1a17; }
+.bub small { display: block; font-family: var(--font-mono); font-weight: 400; font-size: 10px; letter-spacing: .06em; text-transform: uppercase; color: #5a544a; }
+.rules { margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; counter-reset: r; }
+.rules li { list-style: none; display: grid; grid-template-columns: 34px 1fr; gap: 12px; font-size: 18px; }
+.rules li::before { counter-increment: r; content: counter(r); font-family: var(--font-display); font-weight: 600; font-size: 20px; width: 34px; height: 34px; display: grid; place-items: center; background: var(--ink); color: var(--paper); }
+.rules b { font-family: var(--font-display); font-weight: 500; }
+pre { font-family: var(--font-mono); font-size: 13px; line-height: 1.55; background: var(--paper-sunk); padding: 16px; margin: 0; overflow-x: auto; }
+code { font-family: var(--font-mono); font-size: .86em; }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+.two > div { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.ms { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--gap); }
+.ms div { border-top: 4px solid var(--ink); padding-top: 10px; display: flex; flex-direction: column; gap: 6px; }
+.ms b { font-family: var(--font-display); font-weight: 500; font-size: 19px; }
+.ms p { font-size: 15px; line-height: 1.4; }
+.qs { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 10px; }
+.qs li { font-size: 17px; }
+.foot { padding-block: 32px 56px; border-top: 1px solid var(--rule); }
+</style>
+
+<header class="wrap head">
+  <p class="label">Armenian Pavilion · a game for the website</p>
+  <div class="mark" aria-hidden="true">
+    <span style="background:var(--red)">t</span><span style="background:var(--blue)">h</span><span style="background:var(--yellow)">e</span>
+    <span style="background:var(--turquoise)">s</span><span style="background:var(--red)">t</span><span style="background:var(--pink)">u</span>
+    <span style="background:var(--brick)">d</span><span style="background:var(--blue)">i</span><span style="background:#1b1a17">o</span>
+  </div>
+  <h1>The Studio</h1>
+  <p class="lede">Run the studio in the Arsenale from 5 May to 22 November. Cast works with the students, walk them through Venice, and get the whole town talking before the Golden Lion is awarded.</p>
+</header>
+
+<div class="stage-wrap">
+<div class="stage-wrap" id="game-root"></div>
+
+<main>
+  <section class="sec wrap grid" id="pitch">
+    <p class="label">The game</p>
+    <div class="body">
+      <h2>A time-management game played on a map of Venice</h2>
+      <p>You run the Armenian Pavilion's studio, Tesa 41 in the Arsenale, for the whole Biennale. Order plaster, pigment, foam, wood and resin, and land the deliveries through a Navy gate. Cast works with the students. Then put the works on the students' backs and walk them through the city, so that tourists see them, talk about them, and come to the studio.</p>
+      <p>Everything costs money: the toilet, the vaporetto, the students' lunch, the permits, the fines. Tony Shafrazi pays for it while he hears good things around town and sees press. On 22 November the Golden Lion goes to the pavilion the town is talking about most.</p>
+      <div class="facts">
+        <div class="fact"><span class="label">Season</span><b class="num">202 days</b><span class="caption">5 May → 22 November, one clock</span></div>
+        <div class="fact"><span class="label">One run</span><b class="num">≈ 40 min</b><span class="caption">12 s a studio day, slower on the street</span></div>
+        <div class="fact"><span class="label">Rivals</span><b class="num">87</b><span class="caption">national participations, 30 on the map</span></div>
+        <div class="fact"><span class="label">Map</span><b class="num">660 × 394</b><span class="caption">8 m cells, the real island</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec wrap grid" id="loop">
+    <p class="label">The loop</p>
+    <div class="body wide">
+      <h2>One turn of the studio</h2>
+      <ol class="loop" style="padding:0;margin:0">
+        <li style="background:var(--red)"><b>Order</b><span>Materials from the mainland, by truck to Tronchetto, then by barge</span></li>
+        <li style="background:var(--blue)"><b>Land</b><span>Someone meets the barge at the water gate in its slot, or it leaves</span></li>
+        <li class="dark" style="background:var(--yellow)"><b>Make</b><span>Students build molds, cast, wait for the cure, finish</span></li>
+        <li class="dark" style="background:var(--turquoise)"><b>Walk</b><span>Plan a route, ask for a permit, carry the works out</span></li>
+        <li style="background:var(--red)"><b>Show</b><span>Set the works down in a campo; a crowd gathers</span></li>
+        <li class="dark" style="background:var(--pink)"><b>Talk</b><span>Tourists tell each other; bubbles carry the word</span></li>
+        <li style="background:var(--brick)"><b>Visit</b><span>Curious tourists, press, collectors and jurors come to Tesa 41</span></li>
+        <li style="background:#1b1a17"><b>Pay</b><span>Tony hears it, money keeps coming, and you order again</span></li>
+      </ol>
+      <p class="loop-back">↺ back to Order. Each turn competes for the same money, the same students and Julda's one pair of hands.</p>
+    </div>
+  </section>
+
+  <section class="sec wrap grid" id="year">
+    <p class="label">The year</p>
+    <div class="body wide">
+      <h2>Seasons change the rules</h2>
+      <p style="max-width:60ch">Heat in July and August wears out students on sunny routes; November brings rain, fog and acqua alta, which floods San Marco and narrows every route through it. Fixed dates block the Grand Canal or fill the city.</p>
+      <div class="scroll"><div class="year" id="year-chart"></div></div>
+      <p class="caption">Event dates for 2026 to be confirmed. The Golden Lion is awarded at the opening in real life; in the game it is the finale, on the last day.</p>
+    </div>
+  </section>
+
+  <section class="sec wrap grid" id="systems">
+    <p class="label">Systems</p>
+    <div class="body wide">
+      <h2>What the player juggles</h2>
+      <div class="legend" aria-label="Where each system plays out">
+        <span><i style="background:var(--red)"></i>Studio</span>
+        <span><i style="background:var(--turquoise)"></i>Street</span>
+        <span><i style="background:var(--yellow)"></i>Town</span>
+        <span><i style="background:var(--blue)"></i>People</span>
+      </div>
+      <div class="systems" id="systems-grid"></div>
+    </div>
+  </section>
+
+  <section class="sec wrap grid" id="resources">
+    <p class="label">Resources</p>
+    <div class="body wide">
+      <h2>Materials, works and prices</h2>
+      <h3>Materials</h3>
+      <div class="tablebox"><table>
+        <thead><tr><th>Material</th><th>Unit</th><th>Price</th><th>Lead time</th><th>Store</th><th>Catch</th></tr></thead>
+        <tbody>
+          <tr><td>Plaster</td><td>25 kg bag</td><td>€ 18</td><td>2 days</td><td>60 bags</td><td>Takes on water above 80% humidity: 5% of the stock a day by the door</td></tr>
+          <tr><td>Pigment</td><td>1 kg tin, 7 colours</td><td>€ 45</td><td>5 days</td><td>30 tins</td><td>Comes from Milan; red and blue sell out after a hit walk</td></tr>
+          <tr><td>Foam</td><td>2 × 1 m sheet</td><td>€ 22</td><td>3 days</td><td>20 sheets</td><td>Bulky: fills the barge and the floor</td></tr>
+          <tr><td>Wood</td><td>plywood sheet</td><td>€ 35</td><td>3 days</td><td>15 sheets</td><td>Molds wear out: 12 casts small, 6 medium, 3 large</td></tr>
+          <tr><td>Resin</td><td>10 kg pail</td><td>€ 95</td><td>4 days</td><td>12 pails</td><td>Pot life halves above 28 °C: summer casts fail more</td></tr>
+          <tr><td>Barge</td><td>one run, up to 1.5 t</td><td>€ 180</td><td>booked with the order</td><td>—</td><td>Missed slot: €90 and a day; no landings on Sundays or Navy exercise days</td></tr>
+        </tbody>
+      </table></div>
+      <h3>Works</h3>
+      <div class="tablebox"><table>
+        <thead><tr><th>Work</th><th>Recipe</th><th>Cure</th><th>Carriers</th><th>Pace</th><th>Fits through</th><th>Permit</th><th>Impact</th></tr></thead>
+        <tbody>
+          <tr><td>Unit (S)</td><td>1 plaster, ¼ pigment, ¼ resin</td><td>1 day</td><td>1</td><td>65 m/min</td><td>any calle, vaporetto</td><td>easy</td><td>1</td></tr>
+          <tr><td>Slab (M)</td><td>4 plaster, 1 pigment, 1 resin</td><td>2 days</td><td>2</td><td>50 m/min</td><td>calli over 2 m, water taxi</td><td>−10%</td><td>3</td></tr>
+          <tr><td>Column (L)</td><td>10 plaster, 2 pigment, 2 resin</td><td>4 days</td><td>4 + trolley</td><td>30 m/min</td><td>fondamente, rive, campi; bridges slowly</td><td>−25%</td><td>8</td></tr>
+          <tr><td>Wall (XL)</td><td>12 units on a pallet</td><td>—</td><td>boat only</td><td>topo</td><td>water</td><td>−40%</td><td>20</td></tr>
+        </tbody>
+      </table></div>
+      <p class="caption">Impact is multiplied by quality (0–100: student skill, less fatigue, heat and nerves). A colour set on show that spells the studio's nine tiles, t-h-e-s-t-u-d-i-o, adds 25%.</p>
+      <h3>Everything costs money</h3>
+      <div class="tablebox"><table>
+        <thead><tr><th>Cost</th><th>Price</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr><td>Public toilet</td><td>€ 1.50</td><td>Only at San Marco, Rialto, Accademia, the station and the Giardini. Routes matter.</td></tr>
+          <tr><td>Student</td><td>€ 60 a day</td><td>Plus lunch, € 12; a coffee break in a campo, € 3 each</td></tr>
+          <tr><td>Vaporetto</td><td>€ 9.50 a ride</td><td>Per person; units only, one each</td></tr>
+          <tr><td>Water taxi</td><td>€ 110 a ride</td><td>+€ 30 a stop; slabs fit</td></tr>
+          <tr><td>Topo (work boat)</td><td>€ 350 half day</td><td>Booked a day ahead; anything fits</td></tr>
+          <tr><td>Gondola showing</td><td>€ 180 for 30 min</td><td>Huge buzz, short reach</td></tr>
+          <tr><td>Permit</td><td>€ 60</td><td>3 days ahead; can be refused</td></tr>
+          <tr><td>Fine</td><td>€ 250–500</td><td>Plus 20–40 minutes held; three fines and walks are banned for two weeks</td></tr>
+          <tr><td>Medical visit</td><td>€ 150</td><td>Heatstroke or a fall; the student is off two days</td></tr>
+          <tr><td>Trash haul</td><td>€ 220 (Tuesdays € 140)</td><td>By boat, booked two days ahead</td></tr>
+          <tr><td>PR</td><td>€ 150–1,200</td><td>Press release, posters, social, an evening event</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </section>
+
+  <section class="sec wrap grid" id="art">
+    <p class="label">Art direction</p>
+    <div class="body wide">
+      <h2>Pigment Venice</h2>
+      <ol class="rules">
+        <li><span><b>The city is a cast.</b> Every building is a block like Zadik's units, and the calli are the gaps between them. Venice's shape is real; what is inside the shape is simplified.</span></li>
+        <li><span><b>Pure pigment means it matters.</b> The city wears the studio's colours softened with paper: terracotta roofs, pink and ochre plaster. The works, Tesa 41 and the things to act on are the only full pigments on screen.</span></li>
+        <li><span><b>The GTA 1 camera.</b> Straight down with real perspective, so towers lean out from the centre. It rises as the walk speeds up and drops close for a showing in a campo.</span></li>
+        <li><span><b>People are tokens.</b> An oval body in a bright colour and a dot for a head, three times life size so a crowd reads at a glance. Umbrellas in the rain, a white cap for the vigili.</span></li>
+        <li><span><b>Thought bubbles carry the word.</b> Paper, an ink line, a few words in Jost or a small picture. The spread of word of mouth is something you watch happen.</span></li>
+        <li><span><b>Night is the dark theme.</b> In dark mode the lagoon goes ink-blue, windows light up and lamps pool on the calli. The interface is the website's: paper cards, square corners, Jost, Newsreader and Plex Mono.</span></li>
+      </ol>
+      <h3>Palette</h3>
+      <div class="swatches" id="swatches"></div>
+      <h3>Close up</h3>
+      <p style="max-width:62ch;font-size:17px">Zoom in and the city fills in: herringbone masegni on the calli, rows of coppi on the roofs with a ridge down the middle, Venetian chimneys with their funnel tops, wooden altane, green shutters and white sills, parapets on the bridges, wellheads in the campi, bricole in the water, washing across the narrow calli, shadows under everyone, and pigeons in the Piazza that burst up when you walk through. Tour guides carry their flags, selfie sticks stick out, suitcases trail behind.</p>
+      <h3>Cast</h3>
+      <div class="cast" id="cast"></div>
+      <h3>Bubbles</h3>
+      <div class="bubbles">
+        <div class="bub">Blocks! In a campo?!</div>
+        <div class="bub"><small>heard</small>Have you seen the Armenian one?</div>
+        <div class="bub"><small>advocate</small>Go to Tesa 41. Trust me.</div>
+        <div class="bub">€1.50 for the toilet?</div>
+        <div class="bub"><small>vigile</small>Permesso?</div>
+        <div class="bub"><small>Julda, on the phone</small>Left at the Celestia, then straight.</div>
+        <div class="bub"><small>student</small>Too hot. Water.</div>
+        <div class="bub"><small>Tony</small>Where's the press?</div>
+        <div class="bub"><small>tour group 47</small>Was that Murano?</div>
+        <div class="bub"><small>selfie stick</small>Can you move? I'm filming.</div>
+        <div class="bub"><small>insider</small>It's giving Bauhaus.</div>
+        <div class="bub"><small>crowd</small>Is this a protest?</div>
+        <div class="bub"><small>crowd</small>Why are they doing something nationalistic?</div>
+        <div class="bub"><small>the Italian Flag</small>Forza Italia?</div>
+        <div class="bub"><small>the Cross</small>Who is getting married?</div>
+        <div class="bub"><small>August</small>My gelato is soup</div>
+        <div class="bub"><small>Venetian</small>Permesso!</div>
+        <div class="bub"><small>thief</small>Souvenir!</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec wrap grid" id="tech">
+    <p class="label">Build</p>
+    <div class="body wide">
+      <h2>A sub-module you can delete in one go</h2>
+      <div class="two">
+        <div>
+          <h3>Engine</h3>
+          <p class="caption" style="font-size:14px;color:var(--ink)">Three.js 0.182, already a dependency of the site, with a small engine of our own: a fixed 10 Hz simulation that knows nothing about the screen, and a renderer that draws it. The perspective camera gives the GTA 1 look for free, and instancing draws thousands of tourists and buildings in a handful of draw calls. The studio uses the same renderer with an orthographic camera for the iso look, so one engine serves both views. Phaser is 2D and would have to fake the leaning walls and the iso; at this scale Three.js runs as fast. Babylon and PlayCanvas would add a second 3D engine to the site.</p>
+          <h3>On the site</h3>
+          <p class="caption" style="font-size:14px;color:var(--ink)">A "Play" card on the landing page, with a fixed footprint, so the page has no layout shift. Nothing loads until the visitor presses it: then <code>/game/studio.js</code> is fetched, opens full screen over the page, and <code>StudioGame.mount(el, {locale})</code> runs. Esc or Close unmounts it and frees the GPU. The budget is 250 KB gzipped for the code and 40 KB for the map. Text lives in <code>game/i18n/{en,it,hy}.json</code> in the site's ICU format and is checked by <code>i18n:check</code>. Saves go to localStorage.</p>
+        </div>
+        <div>
+          <h3>Where it lives</h3>
+<pre>game/                  everything; delete to remove
+  DESIGN.md            the numbers
+  tools/bake-map.mjs   OSM → data/venice.json
+  data/venice.json     the map (163 KB, 30 KB gz)
+  src/
+    main.js            mount / unmount
+    sim/               clock, money, studio, students,
+                       walks, tourists, rivals, events
+    map/               grid, routing, flow fields
+    render/            city, people, boats, bubbles,
+                       studio (iso)
+    ui/                HUD, ticker, cards (DOM)
+  i18n/                en.json it.json hy.json
+  prototype/           this page: proto.js (the city),
+                       studio.js (inside)
+  test/                headless season runs (node)</pre>
+          <p class="caption">Outside <code>game/</code>: one card component on the landing page and its line in <code>page.cljs</code>, the card's three strings in <code>landing.json</code>, and two npm scripts (<code>game:dev</code>, <code>game:release</code>, built with esbuild into <code>public/game</code> and <code>release/game</code>).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec wrap grid" id="plan">
+    <p class="label">Milestones</p>
+    <div class="body wide">
+      <h2>From this page to the landing page</h2>
+      <div class="ms">
+        <div style="border-color:var(--red)"><span class="label">M0 · now</span><b>Design and look</b><p>This bible, the art-style prototype, the map baker.</p></div>
+        <div style="border-color:var(--blue)"><span class="label">M1</span><b>One walk, end to end</b><p>Plan a walk (route, size, stops), ask for the permit, let it run: crowds, the vigili, the word spreading, visitors arriving.</p></div>
+        <div style="border-color:var(--yellow)"><span class="label">M2</span><b>The studio</b><p>The studio view: orders and the barge, molds, casts and curing, students' jobs and breaks, the ticker.</p></div>
+        <div style="border-color:var(--turquoise)"><span class="label">M3</span><b>Pressure</b><p>Tony, Julda's tasks, VIPs and the water gate, theft, the Navy, fines, weather, trash.</p></div>
+        <div style="border-color:var(--pink)"><span class="label">M4</span><b>The Lion</b><p>Rival pavilions, press, the jury, the ending; balanced by running a thousand seasons headless.</p></div>
+        <div style="border-color:var(--brick)"><span class="label">M5</span><b>Ship</b><p>Landing card, Italian and Armenian, save and resume, touch controls, zero layout shift.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec wrap grid" id="questions">
+    <p class="label">For Aram</p>
+    <div class="body">
+      <h2>Questions for this round</h2>
+      <ol class="qs">
+        <li><b>Who carried which walk.</b> The carriers now have first names from the studio's roster (Giulio, Marianna and Riccardo carry the Flag), but the roster doesn't say who carried which real walk. Want the real line-ups?</li>
+        <li><b>The Cross.</b> Folio has the 12 ft drawings in Spartan Crimson, but no walk. The game asks "how big?" with 12, 24 or 36 ft and 8, 16 or 30 people. Was it walked, or is that still to come?</li>
+        <li><b>The protest lines.</b> "Why are they doing something nationalistic?" is in, as you said it. Keep it in Italian and Armenian as well?</li>
+        <li><b>Rivals.</b> Real names are in. Russia is left out of the race; say if you want it back.</li>
+        <li><b>Title.</b> "Tesa 41" for now. Alternatives: "The Studio", "Walking the Work", "Leone d'Oro".</li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot"><p class="caption">Tesa 41 is a working title. Game design for the Armenian Pavilion at the 61st International Art Exhibition – La Biennale di Venezia. Map data © OpenStreetMap contributors (ODbL).</p></footer>
+
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/", "intl-messageformat": "https://cdn.jsdelivr.net/npm/intl-messageformat@12.1.4/+esm" } }</script>
+
+<script>
+// ── The bible's own content (built here so the tables of the page stay short) ──
+(function () {
+  const pig = { studio: 'var(--red)', street: 'var(--turquoise)', town: 'var(--yellow)', people: 'var(--blue)' };
+  const systems = [
+    ['studio', 'Money', ['Start with €41,350 on 5 May.', 'Tony pays €1,200 a day while his mood is 40 or more, €600 from 20 to 40, nothing below.', 'Visitors leave about €2 each in the box.', 'Five days below zero and the studio closes: game over.']],
+    ['studio', 'Making', ['A mold (wood and foam) makes a fixed number of casts, then breaks.', 'Cast, cure, finish: a unit takes a day, a column four, longer when it is humid.', 'Quality comes from the student, their fatigue, the heat, and nerves when Tony is in.']],
+    ['studio', 'Theft', ['Small works on show can walk out: 2% a day each, more in a crowd.', 'Double while Julda is off the desk, half again while Tony distracts everyone.', 'Jasper Johns – The Seven is the prize: seven 5 × 9 in panels in a slotted base. A lost panel cuts every visit and Tony\'s mood.']],
+    ['studio', 'Trash', ['Every cast makes debris: 5 kg a unit, 50 kg a column.', 'A full skip makes the studio look worse; over the top, the Navy complains and fines.', 'Haul it by boat: €220, or €140 on Tuesdays if booked two days ahead.']],
+    ['street', 'Walks: set them up, then let them run', ['Pick the works, the people, the stops and the route; that route is what the permit covers. Then press Go. You never steer.', 'The walk runs itself: it slows in crowds and on bridges, stops for the toilet, shows in each campo for as long as you planned.', 'When something needs you, a card pauses the clock: a crowd forming, a vigile asking for papers, a student who can\'t go on.', 'Bigger works are slower and need wider ground: columns only on fondamente, rive and campi.']],
+    ['street', 'Processions: one person or thirty', ['From one student with one unit to thirty people carrying the Cross.', 'Size multiplies everything: who sees it (reach grows with the square root of the size), how many follow it, how slow it is, and how hard the permit is (−3% a person).', 'A big showing in a busy place draws a crowd. Past a threshold people ask "Is this a protest?", and the vigili come to stop it as an unauthorised demonstration: a fine, an hour held, Tony unhappy.', 'Choose: keep showing and risk it, or split up and go home with less buzz.']],
+    ['studio', 'Unlocks', ['New works, tools and transport arrive as cards, the way technologies do in Civilization.', 'Green pigment unlocks The Italian Flag. Hiking frames unlock walks. Boats unlock walks that start or end on the water.', 'The Cross asks how big: Folio\'s is 12 ft of Spartan Crimson (8 people); 24 ft takes 16, 36 ft takes 30. Seven Steps to Heaven needs the stair mold; Building Blocks needs 60 units cast.', 'Each unlock comes from something you did: a hit walk, a visit from press, a donation.']],
+    ['studio', 'The ticker', ['A strip at the top of the screen runs every euro in and out as it happens.', 'In: Tony\'s funding, deposits, community donations, coins in the box, a collector\'s gift.', 'Out: coffees, the toilet, barges, fines, trash hauls, the doctor.', 'Big swings are toasts too; the ticker is what lets you feel the money without opening a ledger.']],
+    ['studio', 'The studio, inside', ['Tap Tesa 41 to go in: the real hall in iso, 27 × 17 m, the doors to the fondamenta at one end and the water gate at the other, the four white islands along the long wall.', 'Every job is visible: molds on the bench, casting and pouring, units on the curing racks, the skip filling, two students unloading the barge.', 'Visitors walk the gallery and leave coins; Julda leaves the desk to talk a taxi in; Tony walks the hall with a gold ring around him and the students start dropping things.', 'Every work stands where the artist placed it in Folio\'s studio scene, at its real size and colour: Who\'s Afraid of Red, Yellow, and Blue?, Big Red, 7 Steps to Heaven, Leaning Slab Between Blocks, Two Blocks on Beams, Blue Pink Red Yellow, Small Red Cube, Italian Flag, Leaning. The Walking Flag\'s six units, Carrying\'s unit and the Cross leave the hall when a walk takes them.', 'Zadik and Aram work the hall together, from bench to work and back; both go out with the walks. Seven students run the jobs, by first name.', 'A thief walks out with a panel of Jasper Johns – The Seven, and the label changes to 6 of 7.']],
+    ['street', 'Permits and the vigili', ['Ask three days ahead. Refusals go up with size, weekends, past fines and the busy places on the route: San Marco, Rialto, Accademia, Strada Nova.', 'Refused? Go anyway, and stay out of the busy places. A vigile who catches you there fines you and holds you up to 40 minutes.']],
+    ['street', 'Boats', ['Vaporetto: cheap, slow, units only.', 'Water taxi: fast, €110, slabs fit.', 'Topo: anything fits, booked a day ahead.', 'Gondola: a showing on the water; big buzz, small reach.', 'The Regata Storica and the Vogalonga close the Grand Canal.']],
+    ['street', 'Weather', ['Heat builds on sunny routes; shaded calli are cooler. Too hot and a student needs a doctor (€150, two days off).', 'Rain spoils uncovered plaster; fog slows the boats; bora keeps them in.', 'Acqua alta floods San Marco: duckboards, boots, and no room for columns.']],
+    ['town', 'Tourists and word of mouth', ['Each tourist is unaware, heard, curious, visited, then an advocate, neutral or a detractor.', 'Advocates tell the people they pass: their bubbles show it.', 'The curious come to Tesa 41. What they see there decides what they tell the next ones.']],
+    ['town', 'Tourists, by type', ['Tour groups: fifteen people behind a guide\'s flag, who all stop when it stops. A whole group can be won over at once.', 'Selfie sticks: stop dead on bridges for content. Influencers spread the word fastest.', 'Wheeled suitcases: slow on every bridge, loud on the masegni.', 'Art-world insiders: black clothes, only go to the Giardini and the Arsenale, hard to impress, worth five tourists to the jury.', 'Venetians with shopping trolleys: in a hurry, unimpressed, "Permesso!".', 'Pigeon feeders in the Piazza: fined €200 before you are.']],
+    ['town', 'Rival pavilions', ['About thirty rivals with their own quality, PR and stunts.', 'Their buzz rises and decays like yours; the rank sits in the corner of the screen all season.']],
+    ['town', 'Press and PR', ['A press release, posters, social or an evening event, from €150 to €1,200.', 'PR fades by 10% a day. Time a walk inside a campaign and the walk counts almost double.', 'Journalists visit; a good visit becomes an article two to five days later.']],
+    ['town', 'The Golden Lion', ['Awarded on 22 November.', 'Five jurors visit at random through the season and watch the street on the way.', 'Score: 40% jury, 30% press, 30% word of mouth.', 'Runners-up take a special mention, or the public\'s favourite.']],
+    ['people', 'Students', ['Six to thirty, from Prof. Gianpaolo Mazzoni\'s sculpture class at the Accademia di Belle Arti, at €60 a day.', 'Energy, hunger, bladder, heat, nerves and skill.', 'They need lunch, breaks and toilets, and they get tired carrying things.']],
+    ['people', 'Julda', ['The studio director, and one person.', 'Front desk (better visits, less theft), permits office (more approvals), the gate (deliveries), the phone (lost boats), or leading a walk (sometimes talks the vigili out of a fine).', 'Where Julda is decides what goes wrong.']],
+    ['people', 'Aram and Zadik', ['Zadik Zadikian is the artist: he works in the studio, from the casting tables to the works, and goes out with the walks. A walk he leads counts for more.', 'Aram is his collaborator: beside him in the studio and on the walks, and the one who carried Carrying. He also runs PR and the money: press releases, posts, deposits on the ticker.', 'Bibiana Juritz films the walks; a filmed walk keeps making buzz for a week afterwards.']],
+    ['people', 'Tony Shafrazi', ['Mood from 0 to 100: up with good word around town, press and VIP visits; down with no press for a week, fines and thefts.', 'Comes by when the buzz jumps or a VIP visits. Visitors go up 30% while he is in; the students get nervous and make more mistakes.']],
+    ['people', 'VIPs and the Navy gate', ['Collectors, curators, press and jurors come by water taxi.', 'A boat at the Arsenale needs the Navy\'s permission a day ahead; without it a collector is turned away, angry.', 'Taxis can\'t find the water gate, so Julda talks them in by phone: a route puzzle against the clock, while nobody watches the gallery.']],
+  ];
+  const grid = document.getElementById('systems-grid');
+  grid.innerHTML = systems.map(([cat, title, items]) => `<article class="sys"><header><i style="background:${pig[cat]}"></i><h3>${title}</h3></header><ul>${items.map(i => `<li>${i}</li>`).join('')}</ul></article>`).join('');
+
+  // The year: May 5 → Nov 22.
+  const start = Date.UTC(2026, 4, 5), end = Date.UTC(2026, 10, 22), span = end - start;
+  const pct = (m, d) => ((Date.UTC(2026, m - 1, d) - start) / span * 100).toFixed(2) + '%';
+  const bands = [
+    ['Mild, showers · 18–24°', 5, 5, 6, 10, 'var(--paper-sunk)'],
+    ['Warm · 22–28°', 6, 10, 7, 1, 'color-mix(in srgb, var(--yellow) 35%, var(--paper))'],
+    ['Heat · 28–35°', 7, 1, 8, 31, 'color-mix(in srgb, var(--red) 35%, var(--paper))'],
+    ['Warm · 22–27°', 8, 31, 10, 1, 'color-mix(in srgb, var(--yellow) 35%, var(--paper))'],
+    ['Fog · 15–20°', 10, 1, 11, 1, 'var(--paper-sunk)'],
+    ['Rain, acqua alta · 8–14°', 11, 1, 11, 22, 'color-mix(in srgb, var(--turquoise) 40%, var(--paper))'],
+  ];
+  const events = [
+    [5, 5, 'Studio opens', 'Clock starts', 0], [5, 7, 'Vernissage', 'jury, press, VIPs', 1], [5, 17, 'Festa della Sensa', 'boats in the Bacino', 2],
+    [5, 24, 'Vogalonga', 'Grand Canal closed', 0], [7, 19, 'Redentore', 'crowds, bridge of boats', 1], [8, 27, 'Film festival', 'the press goes to the Lido', 2],
+    [9, 6, 'Regata Storica', 'Grand Canal closed', 0], [10, 25, 'Venicemarathon', 'ramps on the bridges', 1], [11, 21, 'Festa della Salute', 'votive bridge, crowds', 2], [11, 22, 'Golden Lion', 'the finale', 0],
+  ];
+  const months = [['May', 5, 5], ['Jun', 6, 1], ['Jul', 7, 1], ['Aug', 8, 1], ['Sep', 9, 1], ['Oct', 10, 1], ['Nov', 11, 1]];
+  document.getElementById('year-chart').innerHTML =
+    `<div class="months">${months.map(([n, m, d]) => `<span style="left:${pct(m, d)}">${n}</span>`).join('')}</div>` +
+    `<div class="bands">${bands.map(([t, m0, d0, m1, d1, c]) => `<div style="flex:${Date.UTC(2026, m1 - 1, d1) - Date.UTC(2026, m0 - 1, d0)};background:${c}">${t}</div>`).join('')}</div>` +
+    `<div class="ticks">${events.map(([m, d, t, s, row]) => `<div class="tick" style="left:${pct(m, d)};height:${18 + row * 44}px"><span style="top:${row * 44 + 4}px;${m === 11 ? 'left:auto;right:6px;text-align:right' : ''}">${d} ${months.find(x => x[1] === m)[0]} · ${t}<em>${s}</em></span></div>`).join('')}</div>`;
+
+  const sw = [
+    ['Red', '#bf3b2f', 'Works, Tesa 41, the walk marker'], ['Blue', '#2d5287', 'Works, links, the Navy'], ['Yellow', '#eac54f', 'Works, Tony\'s meter, lamplight'],
+    ['Turquoise', '#4aaab0', 'Canals by day'], ['Pink', '#ec8e9a', 'Works, plaster walls softened'], ['Brick', '#a28670', 'Roofs, the city\'s base'],
+    ['Night', '#1b1a17', 'Ink, outlines, the vigili'], ['Paper', '#f5f0e4', 'Calli, cards, bubbles'], ['Lagoon', '#3f8f9b', 'Open water by day'],
+  ];
+  document.getElementById('swatches').innerHTML = sw.map(([n, h, u]) => `<div class="sw"><i style="background:${h};${h === '#f5f0e4' ? 'outline:1px solid var(--rule);outline-offset:-1px' : ''}"></i><b>${n}</b><span class="caption">${h} · ${u}</span></div>`).join('');
+
+  const cast = [
+    ['Students', '#1b1a17', '#f5f0e4', '#bf3b2f', 'Ink overalls dusted with plaster, a pigment work on the back. Slow down with size, heat and crowds.'],
+    ['Julda', '#2d5287', '#f5f0e4', null, 'The studio director. Blue jacket; leaves the desk to talk lost boats in by phone.'],
+    ['Tony', '#f5f0e4', '#eac54f', null, 'The patron. A pale suit and a gold ring of light around him: everyone near him gets nervous.'],
+    ['Tourists', '#ec8e9a', '#5a544a', null, 'Any colour. In groups behind a guide\'s umbrella. Bubbles show what they have heard.'],
+    ['Vigili', '#1b1a17', '#fffcf5', null, 'Navy coat, white cap. Patrol the busy places; ask for the permit.'],
+    ['Jurors and press', '#4aaab0', '#1b1a17', null, 'Like tourists, but outlined in pigment, so you can spot them in a crowd.'],
+  ];
+  document.getElementById('cast').innerHTML = cast.map(([n], i) => `<div class="who-card"><canvas width="112" height="112" data-cast="${i}"></canvas><div><h3 style="font-size:18px">${n}</h3><p>${cast[i][4]}</p></div></div>`).join('');
+  document.querySelectorAll('[data-cast]').forEach(cv => {
+    const [, body, head, work] = cast[+cv.dataset.cast], g = cv.getContext('2d');
+    g.scale(2, 2);
+    const one = (x, y) => {
+      g.fillStyle = 'rgba(27,26,23,.18)'; g.beginPath(); g.ellipse(x + 2, y + 3, 11, 8, 0, 0, 7); g.fill();
+      g.fillStyle = body; g.beginPath(); g.ellipse(x, y, 11, 8, 0, 0, 7); g.fill();
+      g.strokeStyle = '#1b1a17'; g.lineWidth = 1; g.stroke();
+      if (work) { g.fillStyle = work; g.fillRect(x - 7, y + 2, 14, 10); g.strokeRect(x - 7, y + 2, 14, 10); }
+      g.fillStyle = head; g.beginPath(); g.arc(x, y - 1, 5, 0, 7); g.fill(); g.stroke();
+    };
+    const i = +cv.dataset.cast;
+    if (i === 2) { g.strokeStyle = '#eac54f'; g.lineWidth = 3; g.beginPath(); g.arc(28, 28, 20, 0, 7); g.stroke(); }
+    if (i === 3) { one(18, 34); one(38, 22); } else one(28, 28);
+    if (i === 3) { g.fillStyle = '#eac54f'; g.beginPath(); g.arc(40, 40, 9, 0, 7); g.fill(); g.strokeStyle = '#1b1a17'; g.stroke(); }
+    if (i === 5) { g.strokeStyle = '#bf3b2f'; g.lineWidth = 2; g.beginPath(); g.ellipse(28, 28, 14, 11, 0, 0, 7); g.stroke(); }
+  });
+})();
+</script>
+
+<script type="module">import { mount } from './stage.js'; mount(document.getElementById('game-root'), { locale: new URLSearchParams(location.search).get('lang') || 'en' });</script>

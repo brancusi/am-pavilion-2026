@@ -46,3 +46,7 @@ cljs-runtime
 
 # Walks: the OpenStreetMap download scripts/walks.mjs routes over
 /.cache/
+
+# THE STUDIO game: the pavilion research (working notes; kept in Dropbox the_studio/research_notes,
+# see game/tools/README.md)
+/game/pavilions/dossiers.json
