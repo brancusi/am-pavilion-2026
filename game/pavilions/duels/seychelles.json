@@ -1,0 +1,280 @@
+{
+  "id": "seychelles",
+  "version": 2,
+  "note": "An unhurried, gentle carver (Egbert Marday) with a biology teacher’s patience about wood and tides; plain words, warm, never rushes, never talks prices; rattled, they talk about how long the wood dried and say the tide will come back. Jokes stay on slowness, wood versus plaster, the busy palazzo and finding the room; the works on view are thinly documented, so no specific pieces, and never the Pompe Story, slavery or resistance, the artist’s age or person.",
+  "where": { "en": "Outside the Seychelles Pavilion, on the busy Strada Nova" },
+  "intro": { "en": "the Seychelles Pavilion’s artist" },
+  "crowd": ["tourist","tourist","tourist","tourist","influencer","influencer","influencer","critic","student","student","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": { "en": "Ah. You walked. Good. No rush. Sit, if you like. The Strada Nova goes past at its speed, we go at ours. The tide will come back." },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
+            "text": { "en": "We could tell which tree each piece came from." },
+            "react": { "en": "Then you looked properly. Most people look at the label. The wood was there first." } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "No rush? We have a Cross on a timetable." },
+            "react": { "en": "Timetables are for ferries. A Cross can wait. Wood waits years." } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": { "en": "We found you. It took two tries and a guard." },
+            "react": { "en": "Two tries is good. Some people find us on the third day. They stay longer." } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": { "en": "Everything in my room was a tree once. I know which, and how long each one dried before I cut it. Your units were… a bag? Last Tuesday?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": { "en": "A carving remembers a tree. A cast remembers a mould. Both remember something." },
+            "react": { "en": "A mould remembers. Yes. A short memory, but honest. I’ll give you that." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Last Tuesday is very contemporary. Your trees are older than the Biennale." },
+            "react": { "en": "The Biennale is young. The trees are patient with it. So am I." } },
+          { "tac": "deflect", "plays": ["student"], "rapport": 0,
+            "text": { "en": "The students know which bag. They write it on the bottom." },
+            "react": { "en": "Good. Write the species on the bottom of everything. That’s how a teacher knows you listened." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They begin telling you which tree each piece came from, slowly." },
+        "they": { "en": "Every piece dried for years before I touched it. You can’t hurry wood. You hurried plaster. I heard it set from the Strada Nova." },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
+            "text": { "en": "A collector told us your room is the only calm one in the palazzo." },
+            "react": { "en": "Then they stayed long enough. Tell them the wood is calm. I only stand next to it." } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "We did hurry it. It forgave us." },
+            "react": { "en": "Plaster forgives. Wood remembers. Both are good teachers." } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": { "en": "So patient of you, letting the wood do all the waiting." },
+            "react": { "en": "Patience is work too. Ask anyone who has waited for a tide." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "That’s every tree again. The influencers would like the short version." },
+            "react": { "en": "The short version is a tree. The long version is its life. The influencers can choose." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "See how slowly they walk round the carvings? That’s respect. Nobody walks slowly round a unit. They walk round it because it’s in the way." },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": { "en": "True. We once left one in a doorway. Twice." },
+            "react": { "en": "In a doorway, a thing becomes a threshold. An accident. But true." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "They walk slowly because it’s Palazzo Mora. Everyone in there is lost." },
+            "react": { "en": "Lost people are the best visitors. They don’t hurry. They find things." } },
+          { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
+            "text": { "en": "Is it respect, or the sign saying don’t touch?" },
+            "react": { "en": "Both. The sign is for the hands. The respect is for the tree." } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": { "en": "A question for your students. Is carving still alive? People call it old. I call it slow. Slow isn’t old. Slow is just slow." },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "Carving is the first subtraction. Everyone else is still adding." },
+            "react": { "en": "Subtraction. Yes. I take away until the tree agrees. You add until the students complain." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": { "en": "Slow, yes. We passed a snail on the way here. It looked busy by comparison." },
+            "react": { "en": "The snail has somewhere to be. I don’t. That’s the difference." } },
+          { "tac": "flatter", "plays": ["student"], "rapport": 2,
+            "text": { "en": "Our students left your room wanting to hold a chisel instead of a bucket." },
+            "react": { "en": "Good. Hold it lightly. Wood can tell when you’re in a hurry." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They mention that the tide will come back, though nobody mentioned the tide." },
+        "they": { "en": "People ask: must island art be about the island? I’m from an island, showing in a city of islands. Your art is about… walking? Is walking about anything?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": { "en": "Walking is about getting the Cross home before dark. Mostly." },
+            "react": { "en": "Then it’s about home. Most good work is. Even the slow work." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": { "en": "A collector asked if your work is about the island. We said ask the wood." },
+            "react": { "en": "Good answer. The wood will tell them. It takes a while. Collectors can wait." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "An island, in a city of islands. Site-specific by accident." },
+            "react": { "en": "Nothing here is an accident. Except the vaporetto timetable." } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "Nobody mentioned the tide. You did. Twice." },
+            "react": { "en": "It comes back. That’s why I mention it. Things come back. So will you." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Ask them. Who touched the wood? Nobody. Good. Who wanted to? Everyone. That’s carving. Now, who wanted to touch a unit?" },
+        "replies": [
+          { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
+            "text": { "en": "And who actually stayed? Not looked. Stayed." },
+            "react": { "en": "The ones who sat. There is a bench. Not everyone finds it. The ones who do, stay." } },
+          { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
+            "text": { "en": "Everyone touches a unit. They have to. They’re carrying it." },
+            "react": { "en": "Ha. That’s cheating. But it’s good cheating." } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "Your room is the calmest place on the Strada Nova." },
+            "react": { "en": "That isn’t difficult. But thank you. Calm takes work." } }
+        ]
+      }
+    },
+    {
+      "move": "recruit",
+      "even": {
+        "they": { "en": "Stay a week. I’ll teach your students to carve. One chisel each, one piece of wood, one week. They’ll make one small thing. It will be enough." },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": { "en": "Our curator would love that. They’ve asked for a workshop since May." },
+            "react": { "en": "Bring them. Every curator should hold a chisel once. It shortens the wall text." } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "A week. The Cross has a walk on Thursday." },
+            "react": { "en": "Then carve on Monday. Walk on Thursday. That’s a good week." } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "One small thing a week. Our students cast that before lunch." },
+            "react": { "en": "And by dinner you’ve forgotten it. Mine they’ll keep. That’s the difference." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They hold up an open hand, as if feeling the grain of the air." },
+        "they": { "en": "A week is nothing. A tree takes forty years. Then the drying. Your students would learn to wait. That’s the whole lesson. Waiting, with a chisel." },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "“Waiting, with a chisel.” That’s the best wall text we’ve heard all week." },
+            "react": { "en": "Then put it on yours. I don’t need it. I have the wood." } },
+          { "tac": "confess", "plays": ["student"], "rapport": 0,
+            "text": { "en": "Our students are very good at waiting. For the units to dry." },
+            "react": { "en": "Then they’re halfway. Plaster waits a night. Wood waits years. Same lesson, shorter." } },
+          { "tac": "counter", "plays": ["critic","tourist"], "rapport": -1,
+            "text": { "en": "Waiting is lovely. The Biennale closes in November." },
+            "react": { "en": "The Biennale closes. The tree doesn’t. You think in seasons. Think in trees." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": { "en": "You’re feeling the grain of the air. What’s it made of?" },
+            "react": { "en": "Lagoon, mostly. Damp. Bad for drying. Good for listening." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Everyone, picture it: the Armenian students, a week here, one small carving each. They want to. Look at their faces." },
+        "replies": [
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
+            "text": { "en": "They do. They’ve been eyeing your bench all afternoon." },
+            "react": { "en": "The bench is the first lesson. Sit. Then the chisel. Then the waiting." } },
+          { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
+            "text": { "en": "A cast is a carving the plaster did for us. We’re already halfway." },
+            "react": { "en": "Halfway is generous. A third. But you’re on the path. Slowly." } },
+          { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
+            "text": { "en": "They want to. But someone has to carry the Cross home." },
+            "react": { "en": "Leave it here. It can rest against the wall. It looks tired." } }
+        ]
+      }
+    },
+    {
+      "move": "the-dinner",
+      "even": {
+        "they": { "en": "There’s a dinner tonight upstairs. The whole palazzo. Too many people, too many speeches. Come. Sit next to me. We’ll leave early." },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": { "en": "We’ll come. We were at one last night with three collectors. We’d rather sit with you." },
+            "react": { "en": "Collectors talk about prices. I talk about trees. Sit on my left. The trees side." } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "We’ll bring the Cross. It never gets a seat." },
+            "react": { "en": "It can stand by the door, like the guard. It will hear everything." } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "Too many speeches. None of them about wood, presumably." },
+            "react": { "en": "Not one. I’ll make one. Short. Very short. About a tree." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They glance at the dinner table and estimate how long its wood dried." },
+        "they": { "en": "The table upstairs is pine, badly dried. It creaks under the speeches. A good table takes years. A good dinner, one evening. A good speech… never." },
+        "replies": [
+          { "tac": "flatter", "plays": ["collector"], "rapport": 2,
+            "text": { "en": "Yours would be the one speech worth hearing. We’ll tell the collectors to listen." },
+            "react": { "en": "Tell them nothing. Let them find out. Things you find last longer." } },
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": { "en": "Our speeches are worse. Aram once thanked the Cross." },
+            "react": { "en": "Thanking the Cross is the right instinct. Thank the material. I thank the wood every morning." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "You can hear the table creak? We can’t hear our own Cross over the vaporetto." },
+            "react": { "en": "Because you’re walking. Sit, and you hear everything. Even pine." } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "You’re dating the dinner table. The speeches haven’t even started." },
+            "react": { "en": "They have. Upstairs. I can hear the pine. It’s suffering." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "See? Everyone’s going upstairs. In this palazzo, every room ends in a dinner. You walk all day. When do you ever sit down to eat?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": { "en": "On the steps of a church, with the Cross across our knees." },
+            "react": { "en": "That’s a good table. Stone dries well. Come upstairs anyway." } },
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 0,
+            "text": { "en": "We eat walking. It’s a durational meal." },
+            "react": { "en": "A durational meal. Clever. I’ll still have mine sitting down." } },
+          { "tac": "namedrop", "plays": ["collector","tourist"], "rapport": -1,
+            "text": { "en": "When a collector invites us. They always want the small unit." },
+            "react": { "en": "They always want the small one. Give them a small one. Keep the big one for the city." } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": { "en": "Between us: this palazzo is very busy. People come up the stairs, see so many rooms, and miss mine. What do people miss about yours?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "The quiet part. The walk home, when nobody’s watching and we talk." },
+            "react": { "en": "That’s the work. The part nobody sees. Carving is all that part." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": 1,
+            "text": { "en": "The Cross, somehow. It’s thirty-six feet and people still ask where it is." },
+            "react": { "en": "People miss big things. They’re looking for small ones. It’s Venice." } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -2,
+            "text": { "en": "Maybe a bigger sign." },
+            "react": { "en": "A bigger sign is for people in a hurry. I make work for the ones who aren’t." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They say the tide will come back, again, gently." },
+        "they": { "en": "Off the record: at home, people know my work. Here, they walk past. It’s fine. The tide goes out, it comes back. Do you ever walk past yourselves?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Every day. Some days we walk past the studio and forget it’s ours." },
+            "react": { "en": "Then you live with it. Good. Work you can forget is work you trust." } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "Only in the mirrors at the Senegal Pavilion. Six times." },
+            "react": { "en": "Six of you. That’s a lot of people to walk past." } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "It must be peaceful, not being noticed." },
+            "react": { "en": "Peaceful, yes. I didn’t come for peace. But I’ll take it." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": { "en": "That’s the tide again. It came back. Like you said." },
+            "react": { "en": "There. You see. It always does. Even in an argument." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Since everyone’s listening: I want people to find the room and stay. Ten minutes, with the wood. And you? What do you want them to do?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Follow us for ten minutes. Then turn round and find your room." },
+            "react": { "en": "Ten minutes each way. Good. We’ll share them." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": { "en": "A collector told us they stayed an hour in your room and missed their dinner." },
+            "react": { "en": "Good. Dinners come back. Like the tide." } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Carry something." },
+            "react": { "en": "That’s a lot to ask of a visitor. I only ask them to stand still." } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": { "en": "The crowd follows the Cross and they walk with it, slowly, to the corner. A card for Aram: “Our curator. No rush. Call when the tide’s in.”" },
+    "friends": { "en": "The crowd drifts back into the palazzo. They don’t. “Come back on a quiet morning. Bring the students. Bring nothing else.”" },
+    "room": { "en": "The crowd is yours. They watch it go, unhurried. “It will come back,” they say, to no one in particular." },
+    "cold": { "en": "“No rush,” they say, and go back up the stairs. They mean it. You may be waiting a while." },
+    "lost": { "en": "All twelve go in and find the room first time. Nobody comes out for a long while. The Cross waits on the Strada Nova." },
+    "draw": { "en": "A tour group pours down the Strada Nova between you. When it’s gone, so is the question. Nobody won. Nobody rushed." }
+  }
+}

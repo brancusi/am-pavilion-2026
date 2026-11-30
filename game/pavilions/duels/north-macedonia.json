@@ -1,0 +1,916 @@
+{
+  "id": "north-macedonia",
+  "version": 2,
+  "note": "A compact, philosophical sculptor (Velimir Zernovski) of the provisional and the protean, mixing Michelangelo with rescue-kit words; rattled, they invoke Michelangelo, go very abstract and hand out foil. Jokes stay on the foil, the crinkle, Christo, wall-text words and the long walk to Castello 77; never the people the blankets stand for, never the Pietà’s figures.",
+  "where": {
+    "en": "Outside the North Macedonian Pavilion, at the far end of Castello"
+  },
+  "intro": {
+    "en": "the North Macedonian Pavilion’s artist"
+  },
+  "crowd": [
+    "tourist",
+    "tourist",
+    "influencer",
+    "critic",
+    "critic",
+    "critic",
+    "student",
+    "student",
+    "student",
+    "collector",
+    "curator",
+    "curator"
+  ],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "You walked all the way to Castello 77. Most people turn back at San Pietro. Welcome. Mind the foil inside, it’s louder than it looks."
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator",
+              "critic"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "From the door we thought it was gold leaf. Then we heard it breathe."
+            },
+            "react": {
+              "en": "It breathes when the door opens. You opened the door. So, thank you."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "We walk everywhere. Castello 77 is just a longer everywhere."
+            },
+            "react": {
+              "en": "A longer everywhere. Good. Distance is a material. We use a lot of it."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "We turned back at San Pietro too. The Cross didn’t."
+            },
+            "react": {
+              "en": "The Cross knew the way. Things that are carried often do."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Inside, a monument re-clothed in gold: foil made for space that reads as gilding, and changes with every draught. Your units are… what colour today? Still?"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Ours change too. Every bridge, a new crowd. Our draught is people."
+            },
+            "react": {
+              "en": "Your draught is people. Yes. A protean material. More protean than foil, I admit."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Yellow today. Yellow tomorrow. It saves on press releases."
+            },
+            "react": {
+              "en": "Consistency. A monument would envy you. I don’t. But a monument would."
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "The students painted one gold, to compete. It looked like a cheese."
+            },
+            "react": {
+              "en": "A cheese is also provisional. Very provisional. Especially in August."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They invoke Michelangelo, as if he were waiting just inside the door."
+        },
+        "they": {
+          "en": "Michelangelo carved for eternity. Marble. Polish. Forever. We said: no. Re-clothe it. Make it provisional. Make it shine for now. You, I think, carve for… Tuesday?"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector",
+              "curator"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A collector asked us if the foil comes off. They want to see underneath."
+            },
+            "react": {
+              "en": "Underneath is not the point. The folds are the point. The collector may have a fold."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Tuesday is a very good day. Nothing happens on a Tuesday. It’s permanent, in a way."
+            },
+            "react": {
+              "en": "Permanent Tuesday. Ha. All right. That I didn’t expect."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "student"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Remarkable how Michelangelo keeps turning up in other people’s statements."
+            },
+            "react": {
+              "en": "He turns up everywhere. Five hundred years of turning up. Someone had to answer him."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Twice now, Michelangelo. Is he coming out to join us?"
+            },
+            "react": {
+              "en": "He is always here. That is the trouble with masterpieces. They never leave the room."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See how they stay? Gold does that. And plaster… plaster is what you find when the gold comes off. Honest. A little grey."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "It is grey under the paint. The students call it ‘the before’."
+            },
+            "react": {
+              "en": "The before. Good. Every monument has one. Most of them hide it."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Grey is very this year. Ask the lagoon."
+            },
+            "react": {
+              "en": "The lagoon is grey with a little gold at six. We borrowed that."
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "When the show closes, does the foil come off? Or has the wrapping become the work?"
+            },
+            "react": {
+              "en": "The wrapping IS the work. The form underneath was always its guest."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "A question. Should a monument be permanent? Ours is wrapped for now. Yours is never allowed to settle. Are we both against monuments, or just against sitting down?"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Against sitting down. A monument is just a procession that got tired."
+            },
+            "react": {
+              "en": "A procession that got tired. That is better than half my catalogue. May I use it?"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Wrapping is a lovely gesture. Christo thought so too."
+            },
+            "react": {
+              "en": "Christo wrapped buildings so you’d look again. So do we. The difference is everything. And the budget."
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": [
+              "student"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Our students went quiet in your chapel. They still can’t say what they saw. That’s a monument."
+            },
+            "react": {
+              "en": "Can’t say what they saw. Good. A beginning, not a caption."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They go very abstract, and “protean” comes out twice in one breath."
+        },
+        "they": {
+          "en": "The provisional is protean. The protean is provisional. A monument that refuses to stay is a protean transformation. Yours, frankly, is just… commuting."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "True. We commute. Studio, bridge, campo, home. Our transformation is mostly sweat."
+            },
+            "react": {
+              "en": "Sweat is protean. It appears, it vanishes. Fine. You are accidentally theoretical."
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A collector asked us what protean means. We sent them to you."
+            },
+            "react": {
+              "en": "And I sent them to a dictionary. Then they bought the dictionary. Protean."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Commuting is protean. Ask anyone on the number one at eight."
+            },
+            "react": {
+              "en": "The vaporetto is not protean. The vaporetto is eternal. Like a bad monument."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "critic",
+              "student"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "That’s ‘protean’ twice in one breath. Is the word wrapped too?"
+            },
+            "react": {
+              "en": "Everything I say is wrapped. You have to wait for the draught. … Fine. Once more. Protean."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Friends, which is the monument? The one in the chapel you walked an hour to see, or the one that walks past you and leaves? … I think you know."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Honestly, the one in the chapel. We walked the hour too. Our feet remember."
+            },
+            "react": {
+              "en": "Then we agree. And your feet are a monument. Provisional. Like everything worth anything."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "The one you walked an hour to see. Distance is a wonderful curator."
+            },
+            "react": {
+              "en": "Distance is the only curator who never asks for a budget."
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "The one that leaves. It’s easier to photograph from behind."
+            },
+            "react": {
+              "en": "From behind. Everything is easier from behind. Monuments especially."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "wall-text",
+      "even": {
+        "they": {
+          "en": "Our curators write that the foil re-clothes the figure to generate new meanings, that the monumental gives way to the provisional. Your wall text, I assume, is shorter?"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Shorter, and much worse. Yours reads the way the foil looks. It catches the light."
+            },
+            "react": {
+              "en": "It does catch the light. We wrote it at night. Under a very provisional lamp."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic",
+              "student"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Ours says the same thing in one word: ‘Lift.’"
+            },
+            "react": {
+              "en": "‘Lift’ is a verb, not a wall text. Though I admit it’s a very good verb."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Much shorter. ‘Please don’t touch the Cross.’"
+            },
+            "react": {
+              "en": "We say the same about the foil. Nobody listens. It crinkles. They jump."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They take a square of gold foil from a pocket and hold it out to Aram."
+        },
+        "they": {
+          "en": "Here. For the Cross, on rainy days. Not a gesture. A sculpture. Wrap a unit, see what it becomes. Our curators would write a paragraph about it. Two."
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "A wrapped unit becomes a gift. A gift becomes a promise. You’d need three paragraphs."
+            },
+            "react": {
+              "en": "Three paragraphs. You’re thinking like a curator. Be careful. It’s contagious."
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": [
+              "student"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "How do you fold it so things appear and vanish? The students want to try it on a unit."
+            },
+            "react": {
+              "en": "Slowly. Fold, step back, fold again. Let the draught finish it. Students: patience."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Wrap the Cross? Then nobody would see the crimson. It’s our only marketing."
+            },
+            "react": {
+              "en": "Under foil, crimson glows through. That is the whole idea. Your marketing would improve."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You keep spare foil in your pocket. Is the gesture also provisional?"
+            },
+            "react": {
+              "en": "Everything is provisional. Even pockets. Take it. Please. It crinkles less when shared."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Read the room. Our text: re-clothing, transformation, beginnings. Yours: ‘Mind your heads’. One makes meaning. One makes way. Both are needed, of course."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "True. Most of our wall text is shouted from the front of the Cross. It’s mostly ‘sorry’."
+            },
+            "react": {
+              "en": "Sorry is a beginning too. A small one, repeated. That’s a practice."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Meaning is lovely. Making way is how we got here before you finished the paragraph."
+            },
+            "react": {
+              "en": "We finish paragraphs slowly. On purpose. Like folds."
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "‘Mind your heads’ is the most useful wall text in Venice."
+            },
+            "react": {
+              "en": "Useful. Yes. Ours is less useful. But it glints."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": {
+          "en": "Where does a provisional monument go next? A museum? A church? Somewhere people don’t have to walk to the end of Castello? And your walk, where does it go?"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "We had coffee with a museum director yesterday. They asked who was at the end of Castello."
+            },
+            "react": {
+              "en": "They asked? Which museum? No. Don’t say. Send them by boat. It’s quicker."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Ours goes back to Tesa 41 for dinner."
+            },
+            "react": {
+              "en": "Home for dinner. A provisional monument with a curfew. Very reasonable."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Somewhere with a bigger audience, we hope. For both of us."
+            },
+            "react": {
+              "en": "Bigger is not better. Bigger is just further from the door."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They begin to name possible hosts, softly, and stop at the third, embarrassed."
+        },
+        "they": {
+          "en": "A cathedral? The museum in Skopje? A biennial with a better ferry? We had almost no international press. Almost none. Who, honestly, writes about you?"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Not enough people. But we’d trade all our press for one visitor going quiet in your chapel."
+            },
+            "react": {
+              "en": "That trade I would make too. Though the press would be nice. Just once. One paragraph."
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Mostly us. In the group chat. With typos."
+            },
+            "react": {
+              "en": "Typos are provisional. The group chat is eternal. That is a monument."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Nobody writes about us. They just film the back of the Cross."
+            },
+            "react": {
+              "en": "Film is a kind of writing. Blurry. Vertical. Still writing."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You stopped at the third museum. Who’s the fourth?"
+            },
+            "react": {
+              "en": "The fourth is wrapped. You’ll find out when the draught comes."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Look at our crowd. They walked an hour to the end of Castello. Yours follows you a hundred metres, then stops for gelato. That is the difference."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "True. We lose people at every gelateria. We count it as hospitality."
+            },
+            "react": {
+              "en": "Hospitality. Then you are a provisional host. Unplanned, but generous."
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "One stopped for gelato with a collector, and now we’re in their foundation’s autumn programme."
+            },
+            "react": {
+              "en": "From gelato to a programme. Venice works in strange ways. Mostly through gelato."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "They walked an hour because they got lost. It’s also how they found you."
+            },
+            "react": {
+              "en": "Lost is a beginning. Everything here is a beginning."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Between us. The foil is loud. Every draught, every visitor, it crinkles. Silence is impossible in that chapel. What can’t YOU keep quiet?"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "The units. They knock together in the crate like crockery. Every bridge announces us."
+            },
+            "react": {
+              "en": "Every bridge announces you. A herald in plaster. Very old. Very loud."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Aram. He explains the walk to anyone who stands still for four seconds."
+            },
+            "react": {
+              "en": "Four seconds! Generous. In there, the foil explains itself in one."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Nothing. We’re quiet. It’s the city that’s loud."
+            },
+            "react": {
+              "en": "Blaming the city. Every artist’s last refuge. Before blaming the curator."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They hand the crowd a square of foil each. It crinkles in twelve directions."
+        },
+        "they": {
+          "en": "Honestly? People say wrapping a famous icon is easy. A gesture. Christo did it. I lie awake hearing that word. Gesture. Is your walk a gesture?"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Every day someone calls it one. We pick up the Cross again. Gestures don’t weigh this much."
+            },
+            "react": {
+              "en": "Gestures don’t weigh this much. Yes. My foil weighs nothing and it still took everything. Both are work."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Christo needed a whole Reichstag. You did it with one chapel. That’s efficiency."
+            },
+            "react": {
+              "en": "Efficiency. Ha. Nobody has ever praised me for efficiency. I’ll take it."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "A gesture with good lighting is still more than most pavilions manage."
+            },
+            "react": {
+              "en": "Thank you. I think. Was that a compliment? It crinkled like one."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You’ve handed out twelve squares of foil. The whole street is crinkling."
+            },
+            "react": {
+              "en": "Good. Now everyone is part of it. Provisionally. Fold, don’t crumple. Please."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we’re friends now. Inside, it glints and everyone stays. Out here, your Cross goes by and the street forgets. Doesn’t the leaving ache a little?"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "A little. But some days a kid runs after us for three bridges. That’s the monument."
+            },
+            "react": {
+              "en": "A child running for three bridges. That is a better monument than most in this city."
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "A collector followed us all the way to Tesa 41 once. It aches less with company."
+            },
+            "react": {
+              "en": "All the way to the Arsenale? That is dedication. Or a lost collector. Both are lovely."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "No. Leaving is the best part. The Cross gets lighter at the door."
+            },
+            "react": {
+              "en": "Lighter at the door. Hm. Foil gets lighter at the door too. It blows away."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross and they follow the crowd, crinkling. In Aram’s hand, a square of gold: “For a rainy day. Provisionally.”"
+    },
+    "friends": {
+      "en": "The crowd drifts back into the chapel. They don’t. “Come back at dusk. The gold is warmer then. Bring the students.”"
+    },
+    "room": {
+      "en": "The crowd is yours. They watch it go, very still, then fold the moment away carefully. Gold side up."
+    },
+    "cold": {
+      "en": "They go back inside. The foil crinkles once, disapprovingly. You’ve made a rival at the far end of Castello."
+    },
+    "lost": {
+      "en": "The chapel door opens. All twelve go in. A draught crosses the gold, and nobody comes back out to see you off."
+    },
+    "draw": {
+      "en": "A draught comes off the lagoon. Everyone turns. The conversation is over; nobody won, and the foil had the last word."
+    }
+  }
+}

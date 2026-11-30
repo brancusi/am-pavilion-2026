@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Dream Stream (China, 2026), as a paper cutout. In the red-lit Arsenale warehouse, under the sixteen-metre wall
+     of black cursive, the white robot at its desk dips the brush, strokes down-right and lifts; phones held up
+     beside the desk blink as they film it; the misty game landscape pans across the LED screen; red light ripples
+     along the roof trusses. One 12 s loop. -->
+<defs>
+  <filter id="cn-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#000" flood-opacity=".4"/></filter>
+  <pattern id="cn-br" width="14" height="7" patternUnits="userSpaceOnUse"><rect width="14" height="7" fill="#2e2322"/><path d="M0 .5h14M0 4h14M4 .5v3.5M11 4v3" stroke="#3b2e2c" stroke-width=".7"/></pattern>
+  <clipPath id="cn-led"><rect x="216" y="62" width="74" height="38"/></clipPath>
+  <style>
+    .cn-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .cn-up { transform-origin: 168px 92px; animation: cn-up 4s ease-in-out infinite; }
+    .cn-fo { transform-origin: 168px 106px; animation: cn-fo 4s ease-in-out infinite; }
+    .cn-ink { stroke-dasharray: 1; animation: cn-ink 4s linear infinite; }
+    .cn-ph { animation: cn-ph 3s steps(1) infinite; }
+    .cn-pan { animation: cn-pan 12s linear infinite; }
+    .cn-tr { animation: cn-tr 6s ease-in-out infinite; }
+    @keyframes cn-up { 0%, 100% { transform: rotate(-50deg); } 14% { transform: rotate(-124deg); } 30% { transform: rotate(-21deg); } 38% { transform: rotate(-15deg); } 62% { transform: rotate(-56deg); } 76% { transform: rotate(-110deg); } 92% { transform: rotate(-50deg); } }
+    @keyframes cn-fo { 0%, 100% { transform: rotate(3deg); } 14% { transform: rotate(102deg); } 30% { transform: rotate(114deg); } 38% { transform: rotate(83deg); } 62% { transform: rotate(75deg); } 76% { transform: rotate(120deg); } 92% { transform: rotate(3deg); } }
+    @keyframes cn-ink { 0%, 38% { stroke-dashoffset: 1; opacity: 1; } 62%, 90% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+    @keyframes cn-ph { 0% { fill: #fffcf5; } 50% { fill: #7fb6e8; } }
+    @keyframes cn-pan { from { transform: translateX(0); } to { transform: translateX(-74px); } }
+    @keyframes cn-tr { 0%, 100% { opacity: .25; } 30% { opacity: 1; } 60% { opacity: .25; } }
+    @media (prefers-reduced-motion: reduce) { .cn-up, .cn-fo, .cn-ink, .cn-ph, .cn-pan, .cn-tr { animation: none; } }
+  </style>
+</defs>
+<!-- back: dark brick, arched windows, the red-lit trusses -->
+<rect width="320" height="180" fill="url(#cn-br)"/>
+<g fill="#3a4a5a" class="cn-e"><path d="M6 70v-34a11 11 0 0 1 22 0v34z"/><path d="M292 70v-34a11 11 0 0 1 22 0v34z"/></g>
+<path d="M0 4l40 10 40-10 40 10 40-10 40 10 40-10 40 10 40-10" stroke="#5a1a1c" stroke-width="2.4" fill="none"/>
+<g stroke="#e0353a" stroke-width="2.4" fill="none" class="cn-tr"><path d="M0 4l40 10 40-10"/><path d="M160 4l40 10 40-10" style="animation-delay:-4s"/><path d="M80 4l40 10 40-10" style="animation-delay:-5s"/><path d="M240 4l40 10 40-10" style="animation-delay:-3s"/></g>
+<!-- the sixteen-metre calligraphy -->
+<g filter="url(#cn-p)"><rect x="34" y="20" width="252" height="50" fill="#f3ebdc" class="cn-e"/></g>
+<g stroke="#111" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M42 34q10-10 18-2t-6 16q-8 8 4 12 12 2 18-22" stroke-width="4.4"/>
+  <path d="M74 24q-2 14 10 16 14 0 10-12-4-6-12 4-6 12 6 24 10 6 20-6" stroke-width="2.6"/>
+  <path d="M112 30q8 20 20 8t4-14q-2 20 10 28 8 4 14-6" stroke-width="5.4"/>
+  <path d="M150 42q12-16 24-12 10 6 0 16t-2 12q12 2 22-18" stroke-width="3"/>
+  <path d="M196 26q-8 16 4 22t14-12q2 14 14 20" stroke-width="5"/>
+  <path d="M228 30q14-8 22 0t-2 16q-10 8 6 12t20-20" stroke-width="3.6"/>
+  <path d="M262 28q8 12 0 24" stroke-width="6"/>
+  <path d="M54 64q40-10 80-2t70 0 56-6" stroke-width="1.4"/>
+  <path d="M128 24l6 8M182 60l2 4M100 58l-4 4" stroke-width="2"/>
+</g>
+<!-- the floor -->
+<rect y="128" width="320" height="52" fill="#2b2b2e"/>
+<path d="M0 140h320M0 156h320" stroke="#333337" stroke-width="1"/>
+<!-- the curving title wall -->
+<g filter="url(#cn-p)">
+  <path d="M28 128V66q38-8 76 0v62z" fill="#f4f1ea" class="cn-e"/>
+  <rect x="44" y="96" width="44" height="3" fill="#2a4fa8"/>
+  <g font-family="Helvetica, Arial, sans-serif" text-anchor="middle" fill="#111"><text x="66" y="80" font-size="6.4" font-weight="700" letter-spacing=".6">DREAM STREAM</text><text x="66" y="92" font-size="9">梦溪</text></g>
+</g>
+<!-- the LED screen: a misty game landscape panning -->
+<g filter="url(#cn-p)"><rect x="216" y="62" width="74" height="38" fill="#b9c9c4" class="cn-e"/></g>
+<g clip-path="url(#cn-led)"><g class="cn-pan">
+  <path d="M216 100l10-18 8 8 12-22 14 20 8-10 12 22zM290 100l10-18 8 8 12-22 14 20 8-10 12 22z" fill="#6f8f88"/>
+  <path d="M216 100l14-10 10 6 16-12 14 10 10-4 10 10zM290 100l14-10 10 6 16-12 14 10 10-4 10 10z" fill="#3e7f74"/>
+  <path d="M240 74q8-3 16 0M314 74q8-3 16 0" stroke="#fffcf5" stroke-width="1.6" opacity=".7"/>
+</g></g>
+<!-- the verdigris disc of stacked rings -->
+<g filter="url(#cn-p)" class="cn-e" fill="#4f9a86"><ellipse cx="262" cy="126" rx="14" ry="3.6"/><ellipse cx="262" cy="123" rx="11" ry="3"/><ellipse cx="262" cy="120.5" rx="8" ry="2.4"/><ellipse cx="262" cy="118.5" rx="5" ry="1.8"/></g>
+<!-- the robot at its desk -->
+<g filter="url(#cn-p)"><g transform="translate(160 138) scale(1.25) translate(-160 -138)">
+  <path d="M150 112v-20q0-6 10-6t10 6v20z" fill="#f4f4f2" class="cn-e"/>
+  <path d="M155 94h10v6h-10z" fill="#d6d6d2"/>
+  <rect x="152" y="72" width="16" height="14" rx="6" fill="#f4f4f2" class="cn-e"/>
+  <rect x="154" y="75" width="12" height="7" rx="3" fill="#111"/><path d="M156 77.5h3" stroke="#3a7bd5" stroke-width="1.2"/>
+  <path d="M158 86h4v2h-4z" fill="#3a3a3a"/>
+  <path d="M152 94l-6 14h10" stroke="#f4f4f2" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- desk, paper, ink stone -->
+  <path d="M124 108h76l6 12h-88z" fill="#5a3a24" class="cn-e"/>
+  <path d="M118 120h88v6h-88zM122 126h4v12h-4zM198 126h4v12h-4z" fill="#3f2818" class="cn-e"/>
+  <path d="M144 109h40l2 10h-44z" fill="#fffcf5"/>
+  <path d="M147 112l3 1M149 111l-1 5 3 1" stroke="#111" stroke-width="1" fill="none" stroke-linecap="round"/>
+  <path d="M156 112q9 .5 18 4" pathLength="1" stroke="#111" stroke-width="2" fill="none" stroke-linecap="round" class="cn-ink"/>
+  <ellipse cx="193" cy="114" rx="4.4" ry="2" fill="#1c1c1c" class="cn-e"/>
+  <!-- the brush arm -->
+  <g class="cn-up">
+    <path d="M168 92v14" stroke="#f4f4f2" stroke-width="3.6" stroke-linecap="round"/>
+    <g class="cn-fo"><path d="M168 106v10" stroke="#f4f4f2" stroke-width="3.2" stroke-linecap="round"/><circle cx="168" cy="106" r="1.6" fill="#3a3a3a"/><path d="M168 114v6" stroke="#8a5a2a" stroke-width="1.4"/><path d="M168 120v3" stroke="#111" stroke-width="2" stroke-linecap="round"/></g>
+    <circle cx="168" cy="92" r="2.2" fill="#3a3a3a"/>
+  </g>
+</g></g>
+<!-- two visitors filming, phones up -->
+<g filter="url(#cn-p)">
+  <g transform="translate(-16 0)"><path d="M110 138l1-14-3-14q0-4 6-4t6 4l-3 14 1 14z" fill="#3a3a44" class="cn-e"/><circle cx="114" cy="101" r="3.6" fill="#c99a76" class="cn-e"/>
+  <path d="M117 110l4-8 2-6" stroke="#c99a76" stroke-width="1.8" fill="none" stroke-linecap="round"/><rect x="120" y="89" width="5" height="8" rx="1" fill="#1c1c1c"/><rect x="121" y="90" width="3" height="6" class="cn-ph"/></g>
+  <g transform="translate(12 0)"><path d="M216 138l1-14-3-14q0-4 6-4t6 4l-3 14 1 14z" fill="#d97a8c" class="cn-e"/><circle cx="220" cy="101" r="3.6" fill="#8a5a3c" class="cn-e"/>
+  <path d="M217 110l-4-8-2-6" stroke="#8a5a3c" stroke-width="1.8" fill="none" stroke-linecap="round"/><rect x="208" y="89" width="5" height="8" rx="1" fill="#1c1c1c"/><rect x="209" y="90" width="3" height="6" class="cn-ph" style="animation-delay:-1.5s"/></g>
+</g>
+</svg>

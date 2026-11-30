@@ -1,0 +1,1174 @@
+{
+  "id": "bulgaria",
+  "version": 2,
+  "note": "The Federation’s serene spokesperson from a kinder future (curator Martina Yordanova’s team): ‘delegates’, ‘indexes’, today in the past tense, hands you a tablet; rattled, they retreat into procedure and quote index scores. Jokes stay on the game, the copper ring, the curtains, the future tense, the mushroom hat; never weapons or the arms trade, Bulgarian politics or government, or gender.",
+  "where": {
+    "en": "Outside the Bulgarian Pavilion, in the wind on the Zattere",
+    "it": "Davanti al Padiglione Bulgaria, nel vento delle Zattere",
+    "hy": "Բուլղարիայի տաղավարի դիմաց՝ Ձատերեի քամու տակ"
+  },
+  "intro": {
+    "en": "the Bulgarian Pavilion’s curator",
+    "it": "chi cura il Padiglione Bulgaria",
+    "hy": "Բուլղարիայի տաղավարի համադրողը"
+  },
+  "crowd": ["student","student","student","critic","critic","critic","tourist","tourist","influencer","influencer","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Welcome, delegates. In the Federation’s archive, this afternoon already happened. You were early carriers. Very loud. Please, take a tablet.",
+          "it": "Benvenuti, delegati. Nell’archivio della Federazione, questo pomeriggio è già successo. Eravate portatori della prima ora. Molto rumorosi. Prego, un tablet.",
+          "hy": "Բարի գալուստ, պատվիրակներ։ Ֆեդերացիայի արխիվում այս կեսօրն արդեն եղել է։ Դուք առաջին կրողներից էիք։ Շատ աղմկոտ։ Խնդրեմ, վերցրեք պլանշետը։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator",
+              "critic"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "We heard yours was the most careful room in Venice. We came to be governed gently.",
+              "it": "Dicono che la vostra sia la sala più premurosa di Venezia. Veniamo a farci governare con garbo.",
+              "hy": "Լսել ենք՝ ձերը Վենետիկի ամենահոգատար սրահն է։ Եկել ենք, որ մեզ նրբորեն կառավարեն։"
+            },
+            "react": {
+              "en": "Gently governed. Yes. That will be your index. The Federation is touched, in the past tense.",
+              "it": "Governati con garbo. Sì. Sarà il vostro indice. La Federazione è commossa, al passato.",
+              "hy": "Նրբորեն կառավարված։ Այո։ Դա կլինի ձեր ինդեքսը։ Ֆեդերացիան հուզված է՝ անցյալ ժամանակով։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Does the archive say who won? We’d love to stop walking.",
+              "it": "L’archivio dice chi ha vinto? Smetteremmo volentieri di camminare.",
+              "hy": "Արխիվն ասո՞ւմ է, թե ով հաղթեց։ Սիրով կդադարեինք քայլել։"
+            },
+            "react": {
+              "en": "The archive is incomplete. Your side kept its records in plaster. Very hard to scroll.",
+              "it": "L’archivio è incompleto. La vostra parte teneva i registri in gesso. Difficilissimi da scorrere.",
+              "hy": "Արխիվը թերի է։ Ձեր կողմը գրառումները գիպսով էր պահում։ Շատ դժվար է սքրոլել։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "We don’t take tablets. We take the Cross. It has no battery either.",
+              "it": "Noi i tablet non li prendiamo. Prendiamo la Croce. Neanche lei ha la batteria.",
+              "hy": "Մենք պլանշետ չենք վերցնում։ Մենք Խաչն ենք վերցնում։ Այն էլ մարտկոց չունի։"
+            },
+            "react": {
+              "en": "No battery. Remarkable. The Federation files it under early renewables.",
+              "it": "Niente batteria. Notevole. La Federazione la archivia tra le prime rinnovabili.",
+              "hy": "Առանց մարտկոցի։ Ուշագրավ է։ Ֆեդերացիան դա դասում է վաղ վերականգնվողների շարքին։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Inside, delegates play a game of critical questions. Every choice moves an index: Care, Fear, Power. And a walk? What does a walk measure? Steps?",
+          "it": "Dentro, i delegati fanno un gioco di domande critiche. Ogni scelta muove un indice: Cura, Paura, Potere. E una passeggiata? Cosa misura? I passi?",
+          "hy": "Ներսում պատվիրակները քննադատական հարցերի խաղ են խաղում։ Ամեն ընտրություն ինդեքս է շարժում՝ Հոգատարություն, Վախ, Իշխանություն։ Իսկ զբոսա՞նքը։ Ի՞նչ է չափում։ Քայլե՞ր։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "A walk measures Venice. Every bridge is a question. The Cross answers by not fitting.",
+              "it": "Una passeggiata misura Venezia. Ogni ponte è una domanda. La Croce risponde non entrandoci.",
+              "hy": "Զբոսանքը Վենետիկն է չափում։ Ամեն կամուրջ հարց է։ Խաչը պատասխանում է՝ չտեղավորվելով։"
+            },
+            "react": {
+              "en": "Not fitting, as a form of answer. The Federation is writing that down. On a tablet. Sorry.",
+              "it": "Non entrarci, come forma di risposta. La Federazione se lo annota. Su un tablet. Scusate.",
+              "hy": "Չտեղավորվելը՝ որպես պատասխանի ձև։ Ֆեդերացիան գրի է առնում։ Պլանշետում։ Ներողություն։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Ours has no tutorial. You pick it up and carry it. Nobody has ever failed level one.",
+              "it": "Il nostro non ha tutorial. Lo sollevi e lo porti. Nessuno ha mai fallito il livello uno.",
+              "hy": "Մերը ուղեցույց չունի։ Բարձրացնում ես ու տանում։ Առաջին մակարդակը դեռ ոչ ոք չի տապալել։"
+            },
+            "react": {
+              "en": "Everybody fails level one. That is the minor practice. Failure, sustained over time.",
+              "it": "Tutti falliscono il livello uno. È questa la pratica minore. Il fallimento, sostenuto nel tempo.",
+              "hy": "Առաջին մակարդակը բոլորն են տապալում։ Դա է մինոր պրակտիկան։ Ձախողում՝ ժամանակի մեջ պահպանված։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "It measures students. Twelve go out, twelve come back, fewer blisters every week.",
+              "it": "Misura gli studenti. Ne escono dodici, ne tornano dodici, ogni settimana con meno vesciche.",
+              "hy": "Ուսանողներին է չափում։ Տասներկուսը գնում են, տասներկուսը վերադառնում, ամեն շաբաթ՝ քիչ բշտիկով։"
+            },
+            "react": {
+              "en": "Blisters are an index too. The Federation would have called it Care. Then Fear.",
+              "it": "Anche le vesciche sono un indice. La Federazione l’avrebbe chiamato Cura. Poi Paura.",
+              "hy": "Բշտիկներն էլ են ինդեքս։ Ֆեդերացիան դա կանվաներ Հոգատարություն։ Հետո՝ Վախ։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "Procedure, delegates. You enter. You choose. Your Care rises; your Fear falls; everything is recorded. And what does plaster record? Fingerprints?",
+          "it": "Procedura, delegati. Entrate. Scegliete. La Cura sale, la Paura scende, tutto viene registrato. E il gesso cosa registra? Le impronte?",
+          "hy": "Ընթացակարգ, պատվիրակներ։ Մտնում եք։ Ընտրում եք։ Հոգատարությունն աճում է, Վախը՝ նվազում, ամեն ինչ գրանցվում է։ Իսկ գիպսն ի՞նչ է գրանցում։ Մատնահետքե՞ր։"
+        },
+        "tell": {
+          "en": "They hold out a tablet, though nobody has asked a question.",
+          "it": "Porge un tablet, anche se nessuno ha fatto domande.",
+          "hy": "Պլանշետ է մեկնում, թեև ոչ ոք հարց չի տվել։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector",
+              "curator"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A collector told us your copper ring is the best table in Venice. They asked if it comes in walnut.",
+              "it": "Un collezionista dice che il vostro anello di rame è il tavolo più bello di Venezia. Chiedeva se c’è in noce.",
+              "hy": "Մի կոլեկցիոներ ասաց, որ ձեր պղնձե օղակը Վենետիկի լավագույն սեղանն է։ Հարցնում էր՝ ընկուզենուց էլ կա՞։"
+            },
+            "react": {
+              "en": "The council table is not furniture. It is governance. It is copper. …Which collector?",
+              "it": "Il tavolo del consiglio non è un mobile. È governance. È rame. …Quale collezionista?",
+              "hy": "Խորհրդի սեղանը կահույք չէ։ Դա կառավարում է։ Դա պղինձ է։ …Ո՞ր կոլեկցիոները։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Plaster records that it was carried. That’s the whole archive.",
+              "it": "Il gesso registra di essere stato portato. L’archivio è tutto lì.",
+              "hy": "Գիպսը գրանցում է, որ իրեն տարել են։ Ամբողջ արխիվը դա է։"
+            },
+            "react": {
+              "en": "A short archive. The Federation approves of brevity. It took us four films.",
+              "it": "Un archivio breve. La Federazione approva la brevità. A noi sono serviti quattro film.",
+              "hy": "Կարճ արխիվ։ Ֆեդերացիան հավանում է հակիրճությունը։ Մեզ չորս ֆիլմ պետք եկավ։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "It’s wonderful how much hardware it takes to arrive at care.",
+              "it": "È splendido quanto hardware serva per arrivare alla cura.",
+              "hy": "Հիասքանչ է, թե որքան սարքավորում է պետք՝ հոգատարության հասնելու համար։"
+            },
+            "react": {
+              "en": "Care is infrastructure. So are the extension cables. They were carried in. By hand, actually.",
+              "it": "La cura è infrastruttura. Anche le prolunghe. Sono entrate a mano, peraltro.",
+              "hy": "Հոգատարությունը ենթակառուցվածք է։ Երկարացման լարերն էլ։ Ներս են բերվել։ Ձեռքով, ի դեպ։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "student",
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You offered the tablet instead of an answer. Your Fear index just went up.",
+              "it": "Al posto di una risposta, un tablet. Il vostro indice di Paura è appena salito.",
+              "hy": "Պատասխանի փոխարեն պլանշետ մեկնեցիք։ Ձեր Վախի ինդեքսը հենց նոր բարձրացավ։"
+            },
+            "react": {
+              "en": "It did not. It… The Federation will recalibrate. Please, everyone, keep playing.",
+              "it": "Non è vero. Non… La Federazione ricalibrerà. Prego, continuate tutti a giocare.",
+              "hy": "Չի բարձրացել։ Չի… Ֆեդերացիան կվերաչափաբերի։ Խնդրում եմ, բոլորդ շարունակեք խաղալ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Look, delegates: the archive in motion. Four films, one game, a whole federation. And there, the carriers. Analogue. Sweet. Like a museum diorama.",
+          "it": "Guardate, delegati: l’archivio in movimento. Quattro film, un gioco, un’intera federazione. E là, i portatori. Analogici. Teneri. Come un diorama da museo.",
+          "hy": "Նայեք, պատվիրակներ՝ արխիվը շարժման մեջ։ Չորս ֆիլմ, մեկ խաղ, մի ամբողջ ֆեդերացիա։ Իսկ այնտեղ՝ կրողները։ Անալոգային։ Քնքուշ։ Ինչպես թանգարանային դիորամա։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "No screens, no cables, no wifi. Just students and a Cross that won’t turn corners.",
+              "it": "Niente schermi, cavi o wifi. Solo studenti e una Croce che non sa girare l’angolo.",
+              "hy": "Ոչ էկրան, ոչ լար, ոչ վայֆայ։ Միայն ուսանողներ ու Խաչ, որ անկյուններում չի թեքվում։"
+            },
+            "react": {
+              "en": "No wifi? Now THAT is post-sovereign. The Federation salutes the diorama.",
+              "it": "Niente wifi? QUESTO sì che è post-sovrano. La Federazione saluta il diorama.",
+              "hy": "Առանց վայֆայի՞։ ԱՀԱ սա է հետինքնիշխանը։ Ֆեդերացիան ողջունում է դիորամային։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "A diorama people follow for three kilometres. Nobody follows a tablet anywhere.",
+              "it": "Un diorama che la gente segue per tre chilometri. Nessuno segue un tablet da nessuna parte.",
+              "hy": "Դիորամա, որի հետևից մարդիկ երեք կիլոմետր քայլում են։ Պլանշետի հետևից ոչ ոք ոչ մի տեղ չի գնում։"
+            },
+            "react": {
+              "en": "Everybody follows a tablet everywhere. Look around you. Look at your hands.",
+              "it": "Tutti seguono un tablet ovunque. Guardatevi intorno. Guardatevi le mani.",
+              "hy": "Բոլորն ամենուր պլանշետի հետևից են գնում։ Նայեք շուրջներդ։ Նայեք ձեր ձեռքերին։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "And when the screens go dark in November, who keeps the indexes?",
+              "it": "E quando a novembre gli schermi si spengono, chi tiene gli indici?",
+              "hy": "Իսկ երբ նոյեմբերին էկրանները մարեն, ո՞վ կպահի ինդեքսները։"
+            },
+            "react": {
+              "en": "The Federation. Also whoever unplugs it. In a horizontal team, that is everyone.",
+              "it": "La Federazione. E chi stacca la spina. In una squadra orizzontale, cioè tutti.",
+              "hy": "Ֆեդերացիան։ Եվ նա, ով վարդակից կհանի։ Հորիզոնական թիմում դա բոլորն են։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": {
+          "en": "The Federation loves a walk. So sincere. So pre-digital. A critic called our ‘minor practices’ almost quaint. Imagine what they’d call carrying things.",
+          "it": "La Federazione adora le passeggiate. Così sincere. Così pre-digitali. Un critico ha detto che le nostre «pratiche minori» sono quasi pittoresche. Figuratevi il portare cose.",
+          "hy": "Ֆեդերացիան սիրում է զբոսանքը։ Այնքան անկեղծ։ Այնքան նախաթվային։ Մի քննադատ մեր «մինոր պրակտիկաները» գրեթե հնաոճ անվանեց։ Պատկերացրեք՝ ինչ կասեր բան տանելու մասին։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Quaint is what the present calls anything it can’t play. We played every level. Care beat Fear.",
+              "it": "Il presente chiama pittoresco ciò che non sa giocare. Finiti tutti i livelli: la Cura batte la Paura.",
+              "hy": "Ներկան հնաոճ է կոչում այն, ինչ չի կարողանում խաղալ։ Բոլոր մակարդակներն անցանք։ Հոգատարությունը հաղթեց Վախին։"
+            },
+            "react": {
+              "en": "Every level! The Federation is moved. You are the first delegates to finish since May.",
+              "it": "Tutti i livelli! La Federazione è commossa. Siete i primi delegati a finirlo da maggio.",
+              "hy": "Բոլոր մակարդակնե՜րը։ Ֆեդերացիան հուզված է։ Մայիսից ի վեր առաջին պատվիրակներն եք, որ ավարտեցիք։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "That critic couldn’t finish your game. We gave them a unit to carry. They finished that.",
+              "it": "Quel critico il vostro gioco non l’ha finito. Gli abbiamo dato un elemento da portare. Quello sì.",
+              "hy": "Այդ քննադատը ձեր խաղը չավարտեց։ Մենք նրան մի միավոր տվեցինք տանելու։ Այն ավարտեց։"
+            },
+            "react": {
+              "en": "The game is not difficult. It is… formative. The Federation regrets nothing. Mostly.",
+              "it": "Il gioco non è difficile. È… formativo. La Federazione non rimpiange nulla. Quasi.",
+              "hy": "Խաղը դժվար չէ։ Այն… կրթող է։ Ֆեդերացիան ոչնչի համար չի ափսոսում։ Գրեթե։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Carrying is very minor. We’re practising.",
+              "it": "Portare è una pratica minorissima. Ci esercitiamo.",
+              "hy": "Տանելը շատ մինոր է։ Դեռ վարժվում ենք։"
+            },
+            "react": {
+              "en": "Minor, sustained over time. You see? You are already in the Federation.",
+              "it": "Minore, sostenuto nel tempo. Visto? Siete già nella Federazione.",
+              "hy": "Մինոր՝ ժամանակի մեջ պահպանված։ Տեսնո՞ւմ եք։ Դուք արդեն Ֆեդերացիայում եք։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "A note from the future: carrying was retired in 2041. Too slow, too heavy, too visible. We tried it once, in the archive. Someone dropped the past.",
+          "it": "Nota dal futuro: il portare è stato dismesso nel 2041. Troppo lento, pesante, visibile. Ci abbiamo provato una volta, in archivio. Qualcuno ha fatto cadere il passato.",
+          "hy": "Գրություն ապագայից՝ տանելը վերացվեց 2041-⁠ին։ Չափազանց դանդաղ, ծանր, տեսանելի։ Մի անգամ փորձեցինք՝ արխիվում։ Ինչ-որ մեկը վայր գցեց անցյալը։"
+        },
+        "tell": {
+          "en": "They now speak only in the future perfect. Nobody can tell what tense this is.",
+          "it": "Ora parla solo al futuro anteriore. Nessuno capisce che tempo verbale sia.",
+          "hy": "Հիմա խոսում է միայն ապառնի կատարյալով։ Ոչ ոք չի հասկանում՝ սա որ ժամանակն է։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Slow, heavy, visible: you just described care. It’s your own wall text, read backwards.",
+              "it": "Lento, pesante, visibile: avete appena descritto la cura. È il vostro testo in sala, letto al contrario.",
+              "hy": "Դանդաղ, ծանր, տեսանելի՝ դուք հենց նոր նկարագրեցիք հոգատարությունը։ Ձեր իսկ պատի տեքստն է՝ հակառակից։"
+            },
+            "react": {
+              "en": "Read backwards. That is how the future reads everything. Annoyingly, you are correct.",
+              "it": "Letto al contrario. È così che il futuro legge tutto. E, che seccatura, avete ragione.",
+              "hy": "Հակառակից կարդացած։ Ապագան ամեն ինչ այդպես է կարդում։ Ցավոք, ճիշտ եք։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": [
+              "student"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "How do five people make one game with no boss? Our students can’t agree on lunch.",
+              "it": "Come fanno cinque persone a fare un gioco senza capo? I nostri studenti non si accordano sul pranzo.",
+              "hy": "Հինգ հոգով, առանց ղեկավարի, ինչպե՞ս եք խաղ սարքել։ Մեր ուսանողները ճաշի հարցում չեն համաձայնվում։"
+            },
+            "react": {
+              "en": "Horizontally. Many meetings. One shared document. The Federation is mostly a shared document.",
+              "it": "In orizzontale. Molte riunioni. Un documento condiviso. La Federazione è soprattutto un documento condiviso.",
+              "hy": "Հորիզոնական։ Շատ հանդիպումներ։ Մեկ ընդհանուր փաստաթուղթ։ Ֆեդերացիան հիմնականում ընդհանուր փաստաթուղթ է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Retired in 2041? Then who carries the tablets out in November?",
+              "it": "Dismesso nel 2041? Allora chi porta fuori i tablet a novembre?",
+              "hy": "Վերացվե՞լ է 2041-⁠ին։ Ուրեմն ո՞վ է նոյեմբերին պլանշետները դուրս տանելու։"
+            },
+            "react": {
+              "en": "Interns. That practice survived. Interns are the one constant of every future.",
+              "it": "Gli stagisti. Quella pratica è sopravvissuta. Gli stagisti sono la costante di ogni futuro.",
+              "hy": "Պրակտիկանտները։ Այդ պրակտիկան պահպանվեց։ Պրակտիկանտներն ամեն ապագայի միակ հաստատունն են։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "“Retired in 2041.” You keep checking the date on the tablet.",
+              "it": "«Dismesso nel 2041.» Continuate a controllare la data sul tablet.",
+              "hy": "«Վերացվել է 2041-⁠ին»։ Անընդհատ ստուգում եք պլանշետի ամսաթիվը։"
+            },
+            "react": {
+              "en": "The tablet is synced to the Federation. The Federation is… running slightly behind. Please hold.",
+              "it": "Il tablet è sincronizzato con la Federazione. La Federazione è… un po’ in ritardo. Restate in linea.",
+              "hy": "Պլանշետը համաժամեցված է Ֆեդերացիայի հետ։ Ֆեդերացիան… մի քիչ ուշանում է։ Սպասեք գծի վրա։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "You see, delegates? The future is nodding. A walk is lovely. A walk is what people did BEFORE they had indexes. Then they played. Then they knew.",
+          "it": "Visto, delegati? Il futuro annuisce. Una passeggiata è bella. È ciò che si faceva PRIMA degli indici. Poi si giocava. Poi si sapeva.",
+          "hy": "Տեսնո՞ւմ եք, պատվիրակներ։ Ապագան գլխով է անում։ Զբոսանքը սիրուն է։ Զբոսանքն այն է, ինչ անում էին ինդեքսներից ԱՌԱՋ։ Հետո խաղացին։ Հետո իմացան։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "We got lost once. The Cross went down the wrong calle and we had to back it out. No map, no level select.",
+              "it": "Una volta ci siamo persi: la Croce nella calle sbagliata, fuori in retromarcia. Niente mappa, niente scelta del livello.",
+              "hy": "Մի անգամ մոլորվեցինք։ Խաչը սխալ նրբանցք մտավ, ետ-ետ հանեցինք։ Ոչ քարտեզ, ոչ մակարդակի ընտրություն։"
+            },
+            "react": {
+              "en": "Backing out of the past. That is the whole Federation. Do it again, with a tablet.",
+              "it": "Uscire in retromarcia dal passato. È tutta la Federazione. Rifatelo, con un tablet.",
+              "hy": "Անցյալից ետ-ետ դուրս գալ։ Ամբողջ Ֆեդերացիան դա է։ Կրկնեք՝ պլանշետով։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Walk, play, know. Lovely funnel. The Federation must have a great marketing department.",
+              "it": "Cammina, gioca, sappi. Bel funnel. La Federazione avrà un ottimo ufficio marketing.",
+              "hy": "Քայլիր, խաղա, իմացիր։ Հիանալի ձագար։ Ֆեդերացիան երևի հրաշալի մարքեթինգի բաժին ունի։"
+            },
+            "react": {
+              "en": "The Federation has no departments. It has a council table. It is copper. It is round.",
+              "it": "La Federazione non ha uffici. Ha un tavolo del consiglio. È di rame. È rotondo.",
+              "hy": "Ֆեդերացիան բաժիններ չունի։ Խորհրդի սեղան ունի։ Պղնձե է։ Կլոր է։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "We play too. Find a bridge in Venice with no steps. Nobody has won yet.",
+              "it": "Anche noi giochiamo. Trova a Venezia un ponte senza gradini. Finora non ha vinto nessuno.",
+              "hy": "Մենք էլ ենք խաղում։ Գտեք Վենետիկում առանց աստիճանների կամուրջ։ Դեռ ոչ ոք չի հաղթել։"
+            },
+            "react": {
+              "en": "There are none. The Federation checked. Game over, delegates. Insert plaster.",
+              "it": "Non ce ne sono. La Federazione ha controllato. Game over, delegati. Inserire gesso.",
+              "hy": "Չկան։ Ֆեդերացիան ստուգել է։ Խաղն ավարտված է, պատվիրակներ։ Գիպս գցեք։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": {
+          "en": "The Federation wants a longer life: another city, a server somewhere, forever. And you? Where does a walk go after Venice? Is there a download?",
+          "it": "La Federazione vuole una vita più lunga: un’altra città, un server da qualche parte, per sempre. E voi? Dove va una passeggiata dopo Venezia? C’è un download?",
+          "hy": "Ֆեդերացիան ավելի երկար կյանք է ուզում՝ մեկ այլ քաղաք, ինչ-որ տեղ սերվեր, ընդմիշտ։ Իսկ դո՞ւք։ Վենետիկից հետո ո՞ւր է գնում զբոսանքը։ Ներբեռնում կա՞։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "A games curator asked about you at dinner. They want the copper ring for a show.",
+              "it": "Chi cura mostre di videogiochi ha chiesto di voi a cena. Vuole l’anello di rame per una mostra.",
+              "hy": "Ընթրիքին խաղերի մի համադրող ձեր մասին էր հարցնում։ Պղնձե օղակն ուզում է ցուցահանդեսի համար։"
+            },
+            "react": {
+              "en": "The ring does not travel. The ring is a council. …Which curator? No. The Federation will find out.",
+              "it": "L’anello non viaggia. L’anello è un consiglio. …Chi, di preciso? No. La Federazione lo scoprirà.",
+              "hy": "Օղակը չի ճամփորդում։ Օղակը խորհուրդ է։ …Ո՞ր համադրողը։ Ոչ։ Ֆեդերացիան ինքը կպարզի։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "No download. You have to be there. Like weather.",
+              "it": "Niente download. Bisogna esserci. Come il meteo.",
+              "hy": "Ներբեռնում չկա։ Պետք է այնտեղ լինել։ Ինչպես եղանակը։"
+            },
+            "react": {
+              "en": "Like weather. The Federation will make that a level. Level six. Nobody reaches level six.",
+              "it": "Come il meteo. La Federazione ne farà un livello. Livello sei. Nessuno arriva al livello sei.",
+              "hy": "Ինչպես եղանակը։ Ֆեդերացիան դրանից մակարդակ կսարքի։ Վեցերորդ։ Վեցերորդին ոչ ոք չի հասնում։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Make it an app. Then nobody has to walk all the way to the Zattere.",
+              "it": "Fatene un’app. Così nessuno deve camminare fino alle Zattere.",
+              "hy": "Հավելված սարքեք։ Այդ դեպքում ոչ ոք ստիպված չի լինի մինչև Ձատերե քայլել։"
+            },
+            "react": {
+              "en": "The Zattere is the loveliest quay in Venice. People come. Some even stay to the end.",
+              "it": "Le Zattere sono la riva più bella di Venezia. La gente viene. Qualcuno resta perfino fino alla fine.",
+              "hy": "Ձատերեն Վենետիկի ամենագեղեցիկ ափն է։ Մարդիկ գալիս են։ Ոմանք նույնիսկ մինչև վերջ են մնում։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "The Federation will tour! A server in every city, every delegate’s choice kept forever. And your walk? Is there a save file, or only your feet?",
+          "it": "La Federazione andrà in tournée! Un server in ogni città, ogni scelta di ogni delegato per sempre. E la vostra passeggiata? C’è un salvataggio, o solo i piedi?",
+          "hy": "Ֆեդերացիան հյուրախաղերի է գնալու։ Ամեն քաղաքում՝ սերվեր, ամեն պատվիրակի ընտրությունը՝ ընդմիշտ։ Իսկ ձեր զբոսա՞նքը։ Պահպանման ֆայլ կա՞, թե՞ միայն ոտքեր։"
+        },
+        "tell": {
+          "en": "They begin reading index scores aloud: Care 61, Fear 22, Power pending.",
+          "it": "Comincia a leggere i punteggi ad alta voce: Cura 61, Paura 22, Potere in sospeso.",
+          "hy": "Բարձրաձայն կարդում է ցուցանիշները՝ Հոգատարություն 61, Վախ 22, Իշխանություն՝ սպասվում։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Every museum that takes it will have to hold an assembly. That’s real institutional change.",
+              "it": "Ogni museo che lo accoglie dovrà tenere un’assemblea. Questo sì che è cambiamento istituzionale.",
+              "hy": "Ամեն թանգարան, որ այն ընդունի, ստիպված կլինի ժողով անցկացնել։ Սա է իսկական ինստիտուցիոնալ փոփոխությունը։"
+            },
+            "react": {
+              "en": "An assembly in every museum. Round table, no head. Directors will hate it. The Federation insists.",
+              "it": "Un’assemblea in ogni museo. Tavolo rotondo, niente capotavola. I direttori lo odieranno. La Federazione insiste.",
+              "hy": "Ժողով ամեն թանգարանում։ Կլոր սեղան, առանց գլխավորի։ Տնօրենները կատեն դա։ Ֆեդերացիան պնդում է։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "The units are the save file. If one breaks, we lose the level and cast it again.",
+              "it": "Gli elementi sono il salvataggio. Se uno si rompe, perdiamo il livello e lo rifondiamo.",
+              "hy": "Միավորներն են պահպանման ֆայլը։ Եթե մեկը կոտրվի, մակարդակը կորցնում ենք ու նորից ձուլում։"
+            },
+            "react": {
+              "en": "Respawning in plaster. Slow, but honest. The Federation respects a hard mode.",
+              "it": "Respawn in gesso. Lento, ma onesto. La Federazione rispetta la modalità difficile.",
+              "hy": "Վերածնունդ գիպսով։ Դանդաղ, բայց ազնիվ։ Ֆեդերացիան հարգում է դժվար ռեժիմը։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Same game, new city. That’s not a federation, that’s a franchise.",
+              "it": "Stesso gioco, nuova città. Non è una federazione, è un franchising.",
+              "hy": "Նույն խաղը, նոր քաղաք։ Դա ֆեդերացիա չէ, ֆրանշիզ է։"
+            },
+            "react": {
+              "en": "A franchise is centralised. We are a FEDERATION. The difference is in the bylaws. Page nine.",
+              "it": "Il franchising è centralizzato. Noi siamo una FEDERAZIONE. La differenza è nello statuto. Pagina nove.",
+              "hy": "Ֆրանշիզը կենտրոնացված է։ Մենք ՖԵԴԵՐԱՑԻԱ ենք։ Տարբերությունը կանոնադրության մեջ է։ Իններորդ էջ։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Care sixty-one, Fear twenty-two. Who are you reading that to?",
+              "it": "Cura sessantuno, Paura ventidue. A chi lo state leggendo?",
+              "hy": "Հոգատարություն վաթսունմեկ, Վախ քսաներկու։ Ո՞ւմ եք կարդում։"
+            },
+            "react": {
+              "en": "To the archive. The archive is always listening. Power is still… calculating.",
+              "it": "All’archivio. L’archivio ascolta sempre. Il Potere sta ancora… calcolando.",
+              "hy": "Արխիվին։ Արխիվը միշտ լսում է։ Իշխանությունը դեռ… հաշվարկվում է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Delegates ask us for the next level. Critics ask for a tutorial. Somebody asks where the Bahamas are. And people ask a walk for… directions?",
+          "it": "I delegati ci chiedono il livello successivo. I critici, un tutorial. Qualcuno chiede dove sono le Bahamas. E a una passeggiata cosa si chiede? Indicazioni?",
+          "hy": "Պատվիրակները հաջորդ մակարդակն են խնդրում։ Քննադատները՝ ուղեցույց։ Մեկը հարցնում է՝ որտեղ են Բահամները։ Իսկ զբոսանքից ի՞նչ են խնդրում։ Ճանապա՞րհը։"
+        },
+        "replies": [
+          {
+            "tac": "deflect",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Directions, mostly. We send them to you. They come back an hour later with an index.",
+              "it": "Indicazioni, soprattutto. Li mandiamo da voi. Tornano un’ora dopo con un indice.",
+              "hy": "Հիմնականում՝ ճանապարհը։ Ձեզ մոտ ենք ուղարկում։ Մեկ ժամ հետո վերադառնում են ինդեքսով։"
+            },
+            "react": {
+              "en": "Generous! They come back with Care, mostly. A little Fear, near the mushroom hat.",
+              "it": "Che generosi! Tornano con la Cura, quasi sempre. Un po’ di Paura, vicino al cappello a fungo.",
+              "hy": "Առատաձեռն է։ Հիմնականում վերադառնում են Հոգատարությամբ։ Մի քիչ էլ Վախով՝ սնկաձև գլխարկի մոտից։"
+            }
+          },
+          {
+            "tac": "elevate",
+            "plays": [
+              "curator",
+              "critic"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "They ask if they can carry something. That’s our only index: how many hands.",
+              "it": "Chiedono se possono portare qualcosa. È il nostro unico indice: quante mani.",
+              "hy": "Հարցնում են՝ կարո՞ղ են մի բան տանել։ Դա է մեր միակ ինդեքսը՝ քանի ձեռք։"
+            },
+            "react": {
+              "en": "Hands as an index. The Federation will add it. Grudgingly. With a footnote.",
+              "it": "Le mani come indice. La Federazione lo aggiungerà. A malincuore. Con una nota a piè di pagina.",
+              "hy": "Ձեռքերը՝ որպես ինդեքս։ Ֆեդերացիան կավելացնի։ Դժկամորեն։ Ծանոթագրությամբ։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "collector",
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "They ask what a unit costs. Nobody asks what a federation costs.",
+              "it": "Chiedono quanto costa un elemento. Nessuno chiede quanto costa una federazione.",
+              "hy": "Հարցնում են՝ միավորն ինչ արժե։ Ոչ ոք չի հարցնում՝ ֆեդերացիան ինչ արժե։"
+            },
+            "react": {
+              "en": "A federation cannot be bought. It can only be played. Twice, if the tablets hold.",
+              "it": "Una federazione non si compra. Si può solo giocare. Due volte, se i tablet reggono.",
+              "hy": "Ֆեդերացիան չի գնվում։ Այն միայն խաղում են։ Երկու անգամ, եթե պլանշետները դիմանան։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "A question for the delegates. Is a game an artwork or a tool? And a walk: if nobody chooses anything, is it action, or just exercise?",
+          "it": "Una domanda ai delegati. Un gioco è un’opera o uno strumento? E una passeggiata: se nessuno sceglie niente, è azione o solo ginnastica?",
+          "hy": "Մի հարց պատվիրակներին։ Խաղն արվեստի գո՞րծ է, թե՞ գործիք։ Իսկ զբոսանքը՝ եթե ոչ ոք ոչինչ չի ընտրում, դա գործողությո՞ւն է, թե՞ պարզապես մարզանք։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Choosing to follow is the oldest game there is. Processions never had a tutorial.",
+              "it": "Scegliere di seguire è il gioco più antico che ci sia. Le processioni non hanno mai avuto tutorial.",
+              "hy": "Հետևել ընտրելը ամենահին խաղն է։ Թափորները երբեք ուղեցույց չեն ունեցել։"
+            },
+            "react": {
+              "en": "Processions. A council in motion. The Federation is closer to you than it lets on, delegates.",
+              "it": "Le processioni. Un consiglio in movimento. La Federazione vi è più vicina di quanto ammetta, delegati.",
+              "hy": "Թափորներ։ Շարժվող խորհուրդ։ Ֆեդերացիան ձեզ ավելի մոտ է, քան խոստովանում է, պատվիրակներ։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Your game asks questions. Our walk asks for volunteers. Guess which one gets a crowd.",
+              "it": "Il vostro gioco fa domande. La nostra passeggiata chiede volontari. Indovinate chi raduna folla.",
+              "hy": "Ձեր խաղը հարցեր է տալիս։ Մեր զբոսանքը կամավորներ է խնդրում։ Գուշակեք՝ որն է ամբոխ հավաքում։"
+            },
+            "react": {
+              "en": "Volunteers are a queue with blisters. The Federation prefers its delegates seated.",
+              "it": "I volontari sono una coda con le vesciche. La Federazione preferisce i delegati seduti.",
+              "hy": "Կամավորները բշտիկներով հերթ են։ Ֆեդերացիան նախընտրում է նստած պատվիրակներ։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": [
+              "student"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Our students played your game for an hour. They called it the best seminar of the Biennale.",
+              "it": "I nostri studenti hanno giocato un’ora. L’hanno chiamato il miglior seminario della Biennale.",
+              "hy": "Մեր ուսանողները մեկ ժամ խաղացին ձեր խաղը։ Ասացին՝ Բիենալեի լավագույն սեմինարն էր։"
+            },
+            "react": {
+              "en": "A seminar with cushions. That was always the plan. Velvet is a pedagogy.",
+              "it": "Un seminario coi cuscini. Era il piano fin dall’inizio. Il velluto è una pedagogia.",
+              "hy": "Սեմինար՝ բարձերով։ Սկզբից այդպես էր ծրագրված։ Թավիշը մանկավարժություն է։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "Play IS action. Every tap moves an index; inside, your choice already changed the room. Out here, what does a walk change? The pigeons’ route?",
+          "it": "Giocare È azione. Ogni tocco muove un indice; dentro, la vostra scelta ha già cambiato la sala. Qui fuori, cosa cambia una passeggiata? La rotta dei piccioni?",
+          "hy": "Խաղալը ՀԵՆՑ գործողություն է։ Ամեն հպում ինդեքս է շարժում, ներսում ձեր ընտրությունն արդեն փոխել է սրահը։ Իսկ այստեղ ի՞նչ է փոխում զբոսանքը։ Աղավնիների երթուղի՞ն։"
+        },
+        "tell": {
+          "en": "They tap the tablet twice. The Care meter does not move.",
+          "it": "Tocca due volte il tablet. Il misuratore della Cura non si muove.",
+          "hy": "Երկու անգամ հպում է պլանշետին։ Հոգատարության ցուցիչը տեղից չի շարժվում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Honestly? We don’t know what it changes. We find out on the way home.",
+              "it": "Sinceramente? Non sappiamo cosa cambi. Lo scopriamo tornando a casa.",
+              "hy": "Ուզո՞ւմ եք անկեղծ։ Չգիտենք, թե ինչ է փոխում։ Պարզում ենք տուն վերադառնալիս։"
+            },
+            "react": {
+              "en": "Not knowing, sustained over time. That is a minor practice. The Federation would hire you.",
+              "it": "Non sapere, sostenuto nel tempo. Questa è una pratica minore. La Federazione vi assumerebbe.",
+              "hy": "Չիմանալ՝ ժամանակի մեջ պահպանված։ Դա մինոր պրակտիկա է։ Ֆեդերացիան ձեզ աշխատանքի կընդուներ։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A collector played your game twice. They said it was their first time governing anything.",
+              "it": "Un collezionista ha giocato due volte. Ha detto che era la prima volta che governava qualcosa.",
+              "hy": "Մի կոլեկցիոներ երկու անգամ խաղաց։ Ասաց՝ կյանքում առաջին անգամ է ինչ-որ բան կառավարում։"
+            },
+            "react": {
+              "en": "Governing is horizontal. Tell them it is horizontal. …Did they reach Care?",
+              "it": "Governare è orizzontale. Ditegli che è orizzontale. …Ha raggiunto la Cura?",
+              "hy": "Կառավարելը հորիզոնական է։ Ասեք նրան՝ հորիզոնական է։ …Հոգատարությանը հասա՞վ։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "The pigeons’ route is deeply political. Ask any pigeon on the Zattere.",
+              "it": "La rotta dei piccioni è profondamente politica. Chiedete a un piccione delle Zattere.",
+              "hy": "Աղավնիների երթուղին խորապես քաղաքական է։ Հարցրեք Ձատերեի ցանկացած աղավնու։"
+            },
+            "react": {
+              "en": "Pigeons are the most post-sovereign delegates in Venice. They sign nothing. They go everywhere.",
+              "it": "I piccioni sono i delegati più post-sovrani di Venezia. Non firmano niente. Vanno ovunque.",
+              "hy": "Աղավնիները Վենետիկի ամենահետինքնիշխան պատվիրակներն են։ Ոչինչ չեն ստորագրում։ Ամենուր գնում են։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You tapped twice and nothing moved. Maybe the game is playing you.",
+              "it": "Due tocchi e non si è mosso niente. Forse è il gioco che gioca con voi.",
+              "hy": "Երկու անգամ հպեցիք, ու ոչինչ չշարժվեց։ Գուցե խաղն է ձեզ հետ խաղում։"
+            },
+            "react": {
+              "en": "The game is formative. It is MEANT to resist. That is a feature, delegates. A feature.",
+              "it": "Il gioco è formativo. DEVE fare resistenza. Non è un bug, delegati. È una funzione.",
+              "hy": "Խաղը կրթող է։ Այն ՊԵՏՔ Է դիմադրի։ Դա բագ չէ, պատվիրակներ։ Դա ֆունկցիա է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Let’s ask them! Who here played to the end? Hands up. Look at that. And who followed a walk today? Ah. Sweet. The past, waving.",
+          "it": "Chiediamolo a loro! Chi ha giocato fino alla fine? Mani in alto. Guardate. E chi oggi ha seguito una passeggiata? Ah. Che dolci. Il passato che saluta.",
+          "hy": "Հարցնենք իրենց։ Ո՞վ խաղաց մինչև վերջ։ Ձեռքերը վեր։ Տեսեք։ Իսկ ո՞վ այսօր զբոսանքի հետևից գնաց։ Հա՜։ Քնքուշ է։ Անցյալը ձեռքով է անում։"
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": [
+              "critic",
+              "student"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Lovely. And who remembers their Care score? Not the screen. You.",
+              "it": "Bello. E chi si ricorda il suo punteggio di Cura? Non lo schermo. Voi.",
+              "hy": "Սիրուն է։ Իսկ ո՞վ է հիշում իր Հոգատարության ցուցանիշը։ Ոչ թե էկրանը։ Դուք։"
+            },
+            "react": {
+              "en": "Remembering is outsourced. The archive remembers. That is why we built one.",
+              "it": "La memoria è esternalizzata. L’archivio ricorda. Per questo ne abbiamo costruito uno.",
+              "hy": "Հիշողությունը աութսորսինգով է։ Արխիվն է հիշում։ Դրա համար էլ կառուցեցինք։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Hands down, everyone. The anchor’s back on and you’ll want both thumbs.",
+              "it": "Giù le mani, tutti. Il conduttore è ripartito e vi serviranno tutti e due i pollici.",
+              "hy": "Ձեռքերն իջեցրեք, բոլորդ։ Հաղորդավարը նորից խոսում է, ու երկու բութ մատներն էլ պետք կգան։"
+            },
+            "react": {
+              "en": "Ha. Yes. Two thumbs. The future is mostly thumbs. Velvet cushions on the right.",
+              "it": "Ah. Sì. Due pollici. Il futuro è fatto soprattutto di pollici. Cuscini di velluto a destra.",
+              "hy": "Հա։ Այո։ Երկու բութ մատ։ Ապագան հիմնականում բութ մատներ է։ Թավշե բարձերը՝ աջ կողմում։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "A crowd that plays to the end is every curator’s dream. Ask the one by the curtains.",
+              "it": "Un pubblico che gioca fino in fondo: il sogno di ogni curatela. Chiedete lì, vicino alle tende.",
+              "hy": "Մինչև վերջ խաղացող ամբոխը ամեն համադրողի երազանքն է։ Հարցրեք վարագույրների մոտ կանգնածին։"
+            },
+            "react": {
+              "en": "The one by the curtains has asked about the bylaws twice. Hello! They are online!",
+              "it": "Lì vicino alle tende hanno chiesto due volte dello statuto. Salve! È online!",
+              "hy": "Վարագույրների մոտինն արդեն երկու անգամ կանոնադրության մասին է հարցրել։ Բարև՜։ Այն առցանց է։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Off the record, as the archive says: the tablets freeze, the curtains drink the sound, and the mushroom hat needed its own fitting. Your worst part?",
+          "it": "Fuori verbale, come dice l’archivio: i tablet si bloccano, le tende si bevono il suono e il cappello a fungo ha voluto una prova tutta sua. E il vostro peggio?",
+          "hy": "Արձանագրությունից դուրս, ինչպես արխիվն է ասում՝ պլանշետները կախվում են, վարագույրները կուլ են տալիս ձայնը, սնկաձև գլխարկը առանձին փորձաձևում պահանջեց։ Ձեր ամենավատ մա՞սը։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Mornings. The units are still warm from casting and nobody knows yet if they’ll hold.",
+              "it": "Le mattine. Gli elementi sono ancora caldi di getto e nessuno sa se reggeranno.",
+              "hy": "Առավոտները։ Միավորները ձուլումից դեռ տաք են, ու ոչ ոք չգիտի՝ կդիմանա՞ն։"
+            },
+            "react": {
+              "en": "Not knowing if it holds. That is every level of our game. Same Fear. Same Care.",
+              "it": "Non sapere se regge. È ogni livello del nostro gioco. Stessa Paura. Stessa Cura.",
+              "hy": "Չիմանալ՝ կդիմանա՞։ Դա մեր խաղի ամեն մակարդակն է։ Նույն Վախը։ Նույն Հոգատարությունը։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Coming home to a pavilion with no screens. It feels so unambitious.",
+              "it": "Tornare a casa in un padiglione senza schermi. Sembra così poco ambizioso.",
+              "hy": "Վերադառնալ առանց էկրանների տաղավար։ Այնքան անհավակնոտ է թվում։"
+            },
+            "react": {
+              "en": "Ha! Come and plug in. Bring the students. Bring adapters. Bring the Cross, if it fits.",
+              "it": "Ah! Venite ad attaccarvi alla presa. Portate gli studenti. Gli adattatori. La Croce, se entra.",
+              "hy": "Հա՜։ Եկեք, միացեք։ Ուսանողներին բերեք։ Ադապտերներ բերեք։ Խաչն էլ բերեք, եթե տեղավորվի։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "There’s no worst part. It’s art, not a beta test.",
+              "it": "Non c’è una parte peggiore. È arte, non una beta.",
+              "hy": "Ամենավատ մաս չկա։ Արվեստ է, ոչ թե բետա թեստ։"
+            },
+            "react": {
+              "en": "Everything is a beta test. The Federation has been in beta since 2026. Proudly.",
+              "it": "Tutto è una beta. La Federazione è in beta dal 2026. Con orgoglio.",
+              "hy": "Ամեն ինչ բետա թեստ է։ Ֆեդերացիան 2026-⁠ից բետայում է։ Հպարտորեն։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "Off the record, delegates: the tablets freeze, some critics never pass level two, and the Federation is very, very happy. Your turn. The worst part?",
+          "it": "Fuori verbale, delegati: i tablet si bloccano, certi critici non passano mai il livello due e la Federazione è molto, molto felice. Tocca a voi. Il peggio?",
+          "hy": "Արձանագրությունից դուրս, պատվիրակներ՝ պլանշետները կախվում են, որոշ քննադատներ երկրորդ մակարդակը չեն անցնում, իսկ Ֆեդերացիան շատ-շատ երջանիկ է։ Ձեր հերթն է։ Ամենավա՞տը։"
+        },
+        "tell": {
+          "en": "“Off the record,” they say, and log it on the tablet.",
+          "it": "«Fuori verbale», dice, e lo registra sul tablet.",
+          "hy": "«Արձանագրությունից դուրս»,— ասում է ու գրանցում պլանշետում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Rain. A walk in the rain is half art, half laundry.",
+              "it": "La pioggia. Sotto la pioggia, è metà arte e metà bucato.",
+              "hy": "Անձրևը։ Անձրևի տակ զբոսանքը կես արվեստ է, կես լվացք։"
+            },
+            "react": {
+              "en": "Half laundry. The Federation would index that under Care. And Fear. Mostly Fear.",
+              "it": "Metà bucato. La Federazione lo indicizzerebbe sotto Cura. E Paura. Soprattutto Paura.",
+              "hy": "Կես լվացք։ Ֆեդերացիան դա կդներ Հոգատարության տակ։ Եվ Վախի։ Հիմնականում Վախի։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Level two? We lose people at the second bridge.",
+              "it": "Il livello due? Noi perdiamo gente al secondo ponte.",
+              "hy": "Երկրորդ մակարդա՞կ։ Մենք մարդ ենք կորցնում երկրորդ կամրջին։"
+            },
+            "react": {
+              "en": "Bridges are the hardest level in Venice. We should co-design. A crossover. Copper and plaster.",
+              "it": "I ponti sono il livello più difficile di Venezia. Dovremmo co-progettare. Un crossover. Rame e gesso.",
+              "hy": "Կամուրջները Վենետիկի ամենադժվար մակարդակն են։ Պետք է միասին նախագծենք։ Քրոսովեր։ Պղինձ ու գիպս։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "We’ll never know what it’s like to need a tutorial. Must be freeing.",
+              "it": "Non sapremo mai cosa vuol dire aver bisogno di un tutorial. Dev’essere liberatorio.",
+              "hy": "Մենք երբեք չենք իմանա, թե ինչ է ուղեցույցի կարիք ունենալը։ Երևի ազատագրող է։"
+            },
+            "react": {
+              "en": "It IS freeing. Nobody knows what to do. That is political imagination. That is the point.",
+              "it": "È DAVVERO liberatorio. Nessuno sa cosa fare. È immaginazione politica. È proprio questo il punto.",
+              "hy": "ԻՍԿԱՊԵՍ ազատագրող է։ Ոչ ոք չգիտի՝ ինչ անել։ Դա քաղաքական երևակայություն է։ Հենց դա է իմաստը։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You just logged “off the record” on the record.",
+              "it": "Avete appena messo a verbale il «fuori verbale».",
+              "hy": "Դուք հենց նոր արձանագրեցիք «արձանագրությունից դուրսը»։"
+            },
+            "react": {
+              "en": "The record is horizontal. Everything is on it. This too. Especially this.",
+              "it": "Il verbale è orizzontale. C’è tutto. Anche questo. Soprattutto questo.",
+              "hy": "Արձանագրությունը հորիզոնական է։ Ամեն ինչ այնտեղ է։ Սա էլ։ Հատկապես սա։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since the whole Federation is listening: the tablets freeze, the curtains are heavy, and everyone stayed to the end. And you, carriers? Isn’t the past lonely?",
+          "it": "Visto che tutta la Federazione ascolta: i tablet si bloccano, le tende sono pesanti e sono rimasti tutti fino alla fine. E voi, portatori? Non è solitario, il passato?",
+          "hy": "Քանի որ ամբողջ Ֆեդերացիան լսում է՝ պլանշետները կախվում են, վարագույրները ծանր են, ու բոլորը մնացին մինչև վերջ։ Իսկ դո՞ւք, կրողներ։ Անցյալում միայնակ չէ՞։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Never. On every bridge, a stranger grabs a corner of the Cross. We never ask. They just do.",
+              "it": "Mai. Su ogni ponte uno sconosciuto afferra un angolo della Croce. Non lo chiediamo mai. Lo fa e basta.",
+              "hy": "Երբեք։ Ամեն կամրջի վրա մի անծանոթ բռնում է Խաչի անկյունից։ Մենք չենք խնդրում։ Պարզապես բռնում է։"
+            },
+            "react": {
+              "en": "Help nobody asked for. That is the minor practice. The Federation will cite you. Footnote one.",
+              "it": "Aiuto che nessuno ha chiesto. È la pratica minore. La Federazione vi citerà. Nota uno.",
+              "hy": "Օգնություն, որ ոչ ոք չէր խնդրել։ Դա է մինոր պրակտիկան։ Ֆեդերացիան ձեզ կմեջբերի։ Ծանոթագրություն մեկ։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Lonely? Three collectors had dinner with us last night. Lonely would be restful.",
+              "it": "Solitario? Ieri sera abbiamo cenato con tre collezionisti. La solitudine sarebbe un riposo.",
+              "hy": "Միայնա՞կ։ Երեկ երեք կոլեկցիոներ մեզ հետ էին ընթրում։ Միայնությունը հանգիստ կլիներ։"
+            },
+            "react": {
+              "en": "Three collectors, and you WALKED here? That is a sustained gesture. The Federation is impressed.",
+              "it": "Tre collezionisti, e siete venuti A PIEDI? È un gesto sostenuto. La Federazione è colpita.",
+              "hy": "Երեք կոլեկցիոներ, ու դուք ՈՏՔՈ՞Վ եկաք։ Դա տևական ժեստ է։ Ֆեդերացիան տպավորված է։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "The past is fine. Nobody has ever needed a tutorial to follow us.",
+              "it": "Il passato sta bene. Nessuno ha mai avuto bisogno di un tutorial per seguirci.",
+              "hy": "Անցյալը լավ է։ Մեր հետևից գալու համար ոչ ոք երբեք ուղեցույցի կարիք չի ունեցել։"
+            },
+            "react": {
+              "en": "That is… not the boast you think it is. Is it? The Federation will discuss it. At length.",
+              "it": "Questo… non è il vanto che credete. O sì? La Federazione ne discuterà. A lungo.",
+              "hy": "Դա… այն պարծանքը չէ, ինչ կարծում եք։ Թե՞ է։ Ֆեդերացիան կքննարկի։ Երկար։"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross and they follow the crowd. A card for Aram: “Our curator. Tell them the Federation sent you.”",
+      "it": "La folla segue la Croce e la Bulgaria segue la folla. Un biglietto per Aram: «La nostra curatela. Dite che vi manda la Federazione.»",
+      "hy": "Ամբոխը հետևում է Խաչին, իսկ նա՝ ամբոխին։ Մի այցեքարտ Արամի համար՝ «Մեր համադրողը։ Ասեք, որ Ֆեդերացիան է ձեզ ուղարկել»։"
+    },
+    "friends": {
+      "en": "The crowd drifts back to the tablets. They don’t. “Come on a quiet morning. We’ll unlock level five for you.”",
+      "it": "La folla torna pian piano ai tablet. La Bulgaria no. «Venite in una mattina tranquilla. Vi sblocchiamo il livello cinque.»",
+      "hy": "Ամբոխը կամաց վերադառնում է պլանշետներին։ Նա՝ ոչ։ «Եկեք մի հանգիստ առավոտ։ Հինգերորդ մակարդակը կբացենք ձեզ համար»։"
+    },
+    "room": {
+      "en": "The crowd is yours. They log the result anyway: Care low, Fear high, and Power, for once, with the carriers.",
+      "it": "La folla è vostra. La Bulgaria registra comunque il risultato: Cura bassa, Paura alta e il Potere, per una volta, ai portatori.",
+      "hy": "Ամբոխը ձերն է։ Նա միևնույն է գրանցում է արդյունքը՝ Հոգատարությունը ցածր, Վախը բարձր, իսկ Իշխանությունը, մեկ անգամ էլ, կրողներինն է։"
+    },
+    "cold": {
+      "en": "“Archived,” they say, and draw the grey curtain. In 2080 you are a footnote, and not a kind one.",
+      "it": "«Archiviato», dice, e tira la tenda grigia. Nel 2080 siete una nota a piè di pagina, e non delle più gentili.",
+      "hy": "«Արխիվացված է»,— ասում է ու քաշում մոխրագույն վարագույրը։ 2080-⁠ին դուք ծանոթագրություն եք, ու ոչ բարյացակամ։"
+    },
+    "lost": {
+      "en": "The anchor starts talking again. All twelve go in to play, thumbs ready. The Federation gains twelve delegates.",
+      "it": "Il conduttore riprende a parlare. Tutti e dodici entrano a giocare, pollici pronti. La Federazione guadagna dodici delegati.",
+      "hy": "Հաղորդավարը նորից խոսում է։ Տասներկուսն էլ ներս են մտնում խաղալու՝ բութ մատները պատրաստ։ Ֆեդերացիան տասներկու պատվիրակ է ձեռք բերում։"
+    },
+    "draw": {
+      "en": "A vaporetto hoots on the Giudecca Canal. Everyone turns. Nobody won; the archive records a tie.",
+      "it": "Un vaporetto suona sul Canale della Giudecca. Tutti si voltano. Non ha vinto nessuno; l’archivio registra un pareggio.",
+      "hy": "Ջուդեկայի ջրանցքում վապորետտոն ազդանշան է տալիս։ Բոլորը շրջվում են։ Ոչ ոք չհաղթեց՝ արխիվը ոչ-ոքի է գրանցում։"
+    }
+  }
+}

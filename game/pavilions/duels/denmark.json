@@ -1,0 +1,820 @@
+{
+  "id": "denmark",
+  "version": 2,
+  "note": "Bright, fast, deadpan: a startup pitch crossed with a clinic receptionist; studies, ‘solutions’, numbers; never apologises, never explains the joke. Rattled, they cite a study, count photographs, laugh just before the punchline. Strictly clinical and PG: the waiting room, the numbers, the musical, the yellow cases; never bodies, never the film’s subject spelled out, never the artist’s past.",
+  "where": {
+    "en": "Outside the Danish Pavilion, in the waiting-room queue",
+    "it": "Davanti al Padiglione Danimarca, in coda per la sala d’attesa",
+    "hy": "Դանիայի տաղավարի դիմաց՝ սպասասրահի հերթում"
+  },
+  "intro": {
+    "en": "the Danish Pavilion’s curator",
+    "it": "chi cura il Padiglione Danimarca",
+    "hy": "Դանիայի տաղավարի համադրողը"
+  },
+  "crowd": ["tourist","tourist","influencer","influencer","influencer","influencer","critic","critic","student","collector","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Welcome to the clinic! Do you have an appointment? No? Walk-ins are… a choice. Take a number. You’re forty-seven. We’re now serving three.",
+          "it": "Benvenuti in clinica! Avete un appuntamento? No? Venire senza è… una scelta. Prendete il numero. Siete il quarantasette. Stiamo servendo il tre.",
+          "hy": "Բարի գալուստ կլինիկա։ Գրանցված ե՞ք։ Ո՞չ։ Առանց գրանցման գալը… ընտրություն է։ Համար վերցրեք։ Դուք քառասունյոթն եք։ Հիմա սպասարկում ենք երեքին։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","influencer"], "rapport": 2,
+            "text": {
+              "en": "We came for the yellow room. It’s the most precise image in Venice.",
+              "it": "Siamo venuti per la stanza gialla. È l’immagine più precisa di Venezia.",
+              "hy": "Եկել ենք դեղին սենյակի համար։ Վենետիկի ամենաճշգրիտ պատկերն է։"
+            },
+            "react": {
+              "en": "Correct. Statistically, also the most photographed. Please don’t lean on the wall. The wall is the work.",
+              "it": "Corretto. Statisticamente anche la più fotografata. Per favore, non appoggiatevi al muro. Il muro è l’opera.",
+              "hy": "Ճիշտ է։ Վիճակագրորեն՝ նաև ամենաշատ լուսանկարվածը։ Խնդրում եմ, պատին մի հենվեք։ Պատը գործն է։"
+            } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": {
+              "en": "Forty-seven? We’re fine. We’ve been waiting for a Cross to fit through a calle since May.",
+              "it": "Quarantasette? Tranquilli. Aspettiamo da maggio che una Croce passi per una calle.",
+              "hy": "Քառասունյո՞թ։ Ոչինչ։ Մայիսից սպասում ենք, որ Խաչը մի նրբանցքով անցնի։"
+            },
+            "react": {
+              "en": "Waiting is our whole aesthetic. Technically you’ve been in our pavilion since May.",
+              "it": "L’attesa è tutta la nostra estetica. Tecnicamente siete nel nostro padiglione da maggio.",
+              "hy": "Սպասելը մեր ամբողջ էսթետիկան է։ Տեխնիկապես դուք մայիսից մեր տաղավարում եք։"
+            } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": {
+              "en": "We’ve seen the yellow cases. On eleven thousand phones.",
+              "it": "Le teche gialle le abbiamo viste. Su undicimila telefoni.",
+              "hy": "Դեղին ցուցափեղկերը տեսել ենք։ Տասնմեկ հազար հեռախոսում։"
+            },
+            "react": {
+              "en": "Twelve thousand. We count. The phones are the waiting room’s waiting room.",
+              "it": "Dodicimila. Li contiamo. I telefoni sono la sala d’attesa della sala d’attesa.",
+              "hy": "Տասներկու հազար։ Հաշվում ենք։ Հեռախոսները սպասասրահի սպասասրահն են։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Our pavilion is a solution. Problem: the future. Solution: a clinic, a musical and a spotlit yellow wall. Yours is… a Cross. What problem does it solve?",
+          "it": "Il nostro padiglione è una soluzione. Problema: il futuro. Soluzione: una clinica, un musical e un muro giallo sotto i riflettori. Il vostro è… una Croce. Che problema risolve?",
+          "hy": "Մեր տաղավարը լուծում է։ Խնդիրը՝ ապագան։ Լուծումը՝ կլինիկա, մյուզիքլ և լուսարձակված դեղին պատ։ Ձերը… Խաչ է։ Ի՞նչ խնդիր է լուծում։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": {
+              "en": "It doesn’t solve. It interrupts. A Cross in a calle is a pause in the future.",
+              "it": "Non risolve. Interrompe. Una Croce in una calle è una pausa nel futuro.",
+              "hy": "Չի լուծում։ Ընդհատում է։ Խաչը նրբանցքում դադար է ապագայի մեջ։"
+            },
+            "react": {
+              "en": "A pause in the future. Ugh. That’s a slogan. Can we license it? For the jingle?",
+              "it": "Una pausa nel futuro. Uff. È uno slogan. Possiamo prenderlo in licenza? Per il jingle?",
+              "hy": "Դադար ապագայի մեջ։ Ուֆ։ Կարգախոս է։ Կարո՞ղ ենք լիցենզավորել։ Ջինգլի համար։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Problem: Venice. Solution: walk. No booking fee.",
+              "it": "Problema: Venezia. Soluzione: camminare. Prenotazione gratuita.",
+              "hy": "Խնդիրը՝ Վենետիկ։ Լուծումը՝ քայլել։ Առանց ամրագրման վճարի։"
+            },
+            "react": {
+              "en": "No booking fee is a business model. A bad one. We love a bad business model. Very art.",
+              "it": "La prenotazione gratuita è un modello di business. Pessimo. Adoriamo i modelli pessimi. Molto arte.",
+              "hy": "Առանց ամրագրման վճարի՝ բիզնես մոդել է։ Վատը։ Սիրում ենք վատ բիզնես մոդելներ։ Շատ արվեստային է։"
+            } },
+          { "tac": "deflect", "plays": ["student"], "rapport": 0,
+            "text": {
+              "en": "Problem: six students with nothing to do. Solved.",
+              "it": "Problema: sei studenti senza niente da fare. Risolto.",
+              "hy": "Խնդիրը՝ վեց ուսանող, որ անելիք չունեն։ Լուծված է։"
+            },
+            "react": {
+              "en": "Youth employment. Very solutions-based. ARTnews would give you a ranking.",
+              "it": "Occupazione giovanile. Molto orientato alle soluzioni. ARTnews vi metterebbe in classifica.",
+              "hy": "Երիտասարդների զբաղվածություն։ Շատ լուծումային է։ ARTnews-⁠ը ձեզ վարկանիշում կդներ։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They cite a study. Nobody asked for a study.",
+          "it": "Cita uno studio. Nessuno ha chiesto uno studio.",
+          "hy": "Հետազոտություն է մեջբերում։ Ոչ ոք չէր խնդրել։"
+        },
+        "they": {
+          "en": "There’s a study. There’s always a study. People spend four minutes in our waiting room and forty seconds with a painting. What’s your dwell time, walkers?",
+          "it": "C’è uno studio. C’è sempre uno studio. Si passano quattro minuti nella nostra sala d’attesa e quaranta secondi davanti a un quadro. E il vostro tempo di sosta?",
+          "hy": "Հետազոտություն կա։ Միշտ էլ կա։ Մարդիկ չորս րոպե են անցկացնում մեր սպասասրահում և քառասուն վայրկյան՝ նկարի առաջ։ Իսկ ձեզ մոտ ինչքա՞ն են կանգնում, քայլողներ։"
+        },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
+            "text": {
+              "en": "A collector wants a yellow case. To keep their other yellow cases in.",
+              "it": "Un collezionista vuole una teca gialla. Per metterci dentro le altre teche gialle.",
+              "hy": "Մի կոլեկցիոներ դեղին ցուցափեղկ է ուզում։ Որ մեջը պահի իր մյուս դեղին ցուցափեղկերը։"
+            },
+            "react": {
+              "en": "Not for sale. Talk to the museum. We’re in talks with a museum. We’re always in talks.",
+              "it": "Non è in vendita. Parlate col museo. Siamo in trattativa con un museo. Siamo sempre in trattativa.",
+              "hy": "Վաճառքի չէ։ Խոսեք թանգարանի հետ։ Մի թանգարանի հետ բանակցում ենք։ Միշտ բանակցում ենք։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
+            "text": {
+              "en": "Three hours. It’s the bridge. The Cross doesn’t fit.",
+              "it": "Tre ore. Colpa del ponte. La Croce non passa.",
+              "hy": "Երեք ժամ։ Կամուրջն է։ Խաչը չի տեղավորվում։"
+            },
+            "react": {
+              "en": "Three hours! Okay, that beats us. Can I put you in the study?",
+              "it": "Tre ore! Va bene, ci battete. Posso mettervi nello studio?",
+              "hy": "Երեք ժա՜մ։ Լավ, մեզ հաղթեցիք։ Կարո՞ղ եմ ձեզ հետազոտության մեջ ներառել։"
+            } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": {
+              "en": "Four minutes in a waiting room. That’s wonderful efficiency, for a clinic.",
+              "it": "Quattro minuti in sala d’attesa. Un’efficienza splendida, per una clinica.",
+              "hy": "Չորս րոպե սպասասրահում։ Կլինիկայի համար հրաշալի արդյունավետություն է։"
+            },
+            "react": {
+              "en": "Thank you. Efficiency is the new intimacy. That’s from the musical. Act two.",
+              "it": "Grazie. L’efficienza è la nuova intimità. È dal musical. Secondo atto.",
+              "hy": "Շնորհակալություն։ Արդյունավետությունը նոր մտերմությունն է։ Մյուզիքլից է։ Երկրորդ գործողություն։"
+            } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": {
+              "en": "There’s always a study. Is this one in the room, or in the press release?",
+              "it": "C’è sempre uno studio. Questo è in sala o nel comunicato stampa?",
+              "hy": "Միշտ էլ հետազոտություն կա։ Այս մեկը սրահո՞ւմ է, թե՞ մամուլի հաղորդագրությունում։"
+            },
+            "react": {
+              "en": "It’s… in the musical. Which is a study. Of studies. Next number, please.",
+              "it": "È… nel musical. Che è uno studio. Sugli studi. Prossimo numero, prego.",
+              "hy": "Այն… մյուզիքլում է։ Որը հետազոտություն է։ Հետազոտությունների մասին։ Հաջորդ համարը, խնդրեմ։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See, everyone? THIS is the debate. A future with a jingle, or some lovely objects on a stroll. Lovely! Vintage. Like a cassette.",
+          "it": "Visto, tutti? È QUESTO il dibattito. Un futuro con il jingle, o dei begli oggetti a passeggio. Belli! Vintage. Come una cassetta.",
+          "hy": "Տեսնո՞ւմ եք, բոլորդ։ ՍԱ է բանավեճը։ Ապագա՝ ջինգլով, թե՞ զբոսնող սիրուն առարկաներ։ Սիրու՜ն։ Վինտաժ։ Ինչպես ձայներիզ։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": {
+              "en": "We have no screens, no jingle, no yellow. Just plaster and a lot of steps.",
+              "it": "Niente schermi, niente jingle, niente giallo. Solo gesso e un sacco di gradini.",
+              "hy": "Ոչ էկրան ունենք, ոչ ջինգլ, ոչ դեղին։ Միայն գիպս ու շատ աստիճաններ։"
+            },
+            "react": {
+              "en": "No screens? That’s radical. Or a budget. Either way, analogue. Very hot right now.",
+              "it": "Niente schermi? Radicale. Oppure è il budget. Comunque, analogico. Molto di moda adesso.",
+              "hy": "Առանց էկրանի՞։ Արմատական է։ Կամ բյուջեն է։ Ամեն դեպքում՝ անալոգային։ Հիմա շատ մոդայիկ է։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "A cassette, yes. Rewind it and the walk goes home. Your musical just loops.",
+              "it": "Una cassetta, sì. Riavvolgi e la passeggiata torna a casa. Il vostro musical va solo in loop.",
+              "hy": "Ձայներիզ, այո։ Հետ փաթաթես՝ զբոսանքը տուն կգնա։ Ձեր մյուզիքլը պարզապես պտտվում է։"
+            },
+            "react": {
+              "en": "Loops are the future. Everything loops. You’ll see. In 2045.",
+              "it": "Il loop è il futuro. Tutto va in loop. Vedrete. Nel 2045.",
+              "hy": "Շրջապտույտն ապագան է։ Ամեն ինչ պտտվում է։ Կտեսնեք։ 2045-ին։"
+            } },
+          { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
+            "text": {
+              "en": "Is the future really a waiting room, or is that just the queue for it?",
+              "it": "Il futuro è davvero una sala d’attesa, o è solo la coda per entrarci?",
+              "hy": "Ապագան իսկապե՞ս սպասասրահ է, թե՞ դա պարզապես նրա հերթն է։"
+            },
+            "react": {
+              "en": "Both. The queue is the clinic. The clinic is the queue. Write it down. It’s a thesis.",
+              "it": "Entrambe. La coda è la clinica. La clinica è la coda. Scrivetelo. È una tesi.",
+              "hy": "Երկուսն էլ։ Հերթը կլինիկան է։ Կլինիկան հերթն է։ Գրի առեք։ Թեզ է։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": {
+          "en": "I adore the walk. Real weight, real sweat, no screens. So analogue. But who’s your sponsor? Every future needs a sponsor. Have you considered a jingle?",
+          "it": "Adoro la passeggiata. Peso vero, sudore vero, niente schermi. Così analogica. Ma chi è il vostro sponsor? Ogni futuro ha uno sponsor. Avete pensato a un jingle?",
+          "hy": "Պաշտում եմ զբոսանքը։ Իսկական քաշ, իսկական քրտինք, առանց էկրանների։ Այնքան անալոգային։ Բայց ո՞վ է ձեր հովանավորը։ Ամեն ապագա հովանավոր ունի։ Ջինգլի մասին մտածե՞լ եք։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "We’d steal your sponsor if we could. That room looks like the future paid for it.",
+              "it": "Vi ruberemmo lo sponsor, se potessimo. Quella sala sembra pagata dal futuro.",
+              "hy": "Կգողանայինք ձեր հովանավորին, եթե կարողանայինք։ Այդ սենյակը կարծես ապագան է վճարել։"
+            },
+            "react": {
+              "en": "It did. In instalments. The future is very generous if you sign early.",
+              "it": "Infatti. A rate. Il futuro è generosissimo, se firmi presto.",
+              "hy": "Այո։ Մաս-մաս։ Ապագան շատ առատաձեռն է, եթե շուտ ստորագրես։"
+            } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
+            "text": {
+              "en": "A jingle? Critics said your film already sings too many songs at once.",
+              "it": "Un jingle? I critici dicono che il vostro film canta già troppe canzoni insieme.",
+              "hy": "Ջի՞նգլ։ Քննադատներն ասում են՝ ձեր ֆիլմն առանց այն էլ չափից շատ երգ է միանգամից երգում։"
+            },
+            "react": {
+              "en": "Too many songs is a genre. It’s called a musical. Look it up. Act three.",
+              "it": "Troppe canzoni è un genere. Si chiama musical. Cercatelo. Terzo atto.",
+              "hy": "Չափից շատ երգը ժանր է։ Կոչվում է մյուզիքլ։ Փնտրեք։ Երրորդ գործողություն։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
+            "text": {
+              "en": "Our jingle is the vaporetto horn. Twice a day.",
+              "it": "Il nostro jingle è la sirena del vaporetto. Due volte al giorno.",
+              "hy": "Մեր ջինգլը վապորետտոյի շչակն է։ Օրը երկու անգամ։"
+            },
+            "react": {
+              "en": "A horn. Maritime. Loud. Repetitive. Very solutions-based. Licensing?",
+              "it": "Una sirena. Marittima. Forte. Ripetitiva. Molto orientata alle soluzioni. Licenza?",
+              "hy": "Շչակ։ Ծովային։ Բարձր։ Կրկնվող։ Շատ լուծումային։ Լիցենզիա՞։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They laugh, quickly, just before their own punchline.",
+          "it": "Ride, in fretta, appena prima della propria battuta.",
+          "hy": "Ծիծաղում է՝ արագ, հենց իր կատակի պուանտից առաջ։"
+        },
+        "they": {
+          "en": "Ha! Okay, here’s the thing. Ha. The Cross should be in a yellow case. Spotlit. Little screen. Then it’s a product. Then it’s the future.",
+          "it": "Ah! Ok, il punto è questo. Ah. La Croce dovrebbe stare in una teca gialla. Sotto un riflettore. Schermino. Allora è un prodotto. Allora è il futuro.",
+          "hy": "Հա՜։ Լավ, բանն այսպես է։ Հա։ Խաչը պետք է դեղին ցուցափեղկում լինի։ Լուսարձակի տակ։ Փոքրիկ էկրանով։ Այդ ժամանակ ապրանք է։ Այդ ժամանակ ապագա է։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": {
+              "en": "In a case, the future is a product. Carried through a calle, it’s still a question.",
+              "it": "In una teca il futuro è un prodotto. Portato per una calle, è ancora una domanda.",
+              "hy": "Ցուցափեղկում ապագան ապրանք է։ Նրբանցքով տարվելիս՝ դեռ հարց է։"
+            },
+            "react": {
+              "en": "A question with a carry handle. Fine. That’s good. Can it be yellow?",
+              "it": "Una domanda col manico. Va bene. È bella. Può essere gialla?",
+              "hy": "Բռնակով հարց։ Լավ։ Լավն է։ Կարո՞ղ է դեղին լինել։"
+            } },
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "How did you get the yellow exactly right? The students want to know.",
+              "it": "Come avete azzeccato il giallo esatto? Gli studenti vogliono saperlo.",
+              "hy": "Ինչպե՞ս գտաք հենց այդ դեղինը։ Ուսանողներն ուզում են իմանալ։"
+            },
+            "react": {
+              "en": "Swatches. Hundreds. Somebody cried. The exact yellow is a trade secret. It’s canary. Don’t tell.",
+              "it": "Campioni. Centinaia. Qualcuno ha pianto. Il giallo esatto è un segreto industriale. È canarino. Non ditelo.",
+              "hy": "Նմուշներ։ Հարյուրավոր։ Մեկը լաց եղավ։ Ճշգրիտ դեղինն առևտրային գաղտնիք է։ Դեղձանիկի դեղին է։ Մի ասեք։"
+            } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": -1,
+            "text": {
+              "en": "We tried a case. The Cross is 36 feet. The case would need its own vaporetto.",
+              "it": "Ci abbiamo provato, con una teca. La Croce è di 36 piedi. La teca vorrebbe un vaporetto tutto suo.",
+              "hy": "Փորձեցինք ցուցափեղկ։ Խաչը 36 ֆուտ է։ Ցուցափեղկին իր սեփական վապորետտոն պետք կլիներ։"
+            },
+            "react": {
+              "en": "Then the vaporetto is the case. Spotlight it. Boom. Solved.",
+              "it": "Allora la teca è il vaporetto. Riflettore. Bum. Risolto.",
+              "hy": "Ուրեմն վապորետտոն է ցուցափեղկը։ Լուսարձակեք։ Բում։ Լուծված է։"
+            } },
+          { "tac": "press", "plays": ["influencer","collector"], "rapport": -2,
+            "text": {
+              "en": "You laughed before the joke. The crowd is still waiting for it.",
+              "it": "Avete riso prima della battuta. La folla la sta ancora aspettando.",
+              "hy": "Կատակից առաջ ծիծաղեցիք։ Ամբոխը դեռ սպասում է դրան։"
+            },
+            "react": {
+              "en": "The joke is the future. It hasn’t arrived yet. That’s the joke. Take a number.",
+              "it": "La battuta è il futuro. Non è ancora arrivata. È quella la battuta. Prendete il numero.",
+              "hy": "Կատակն ապագան է։ Դեռ չի եկել։ Կատակը դա է։ Համար վերցրեք։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See? Everyone gets it. A walk is lovely: it’s how you get TO the clinic. Then you sit. Then you wait. Then the future calls your number.",
+          "it": "Visto? Lo capiscono tutti. La passeggiata è bella: è così che si arriva ALLA clinica. Poi ci si siede. Poi si aspetta. Poi il futuro chiama il tuo numero.",
+          "hy": "Տեսնո՞ւմ եք։ Բոլորը հասկանում են։ Զբոսանքը սիրուն է՝ այդպես են հասնում ՄԻՆՉԵՎ կլինիկա։ Հետո նստում ես։ Հետո սպասում ես։ Հետո ապագան կանչում է քո համարը։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "We sat on your benches for an hour. The students called it the best nap of the Biennale.",
+              "it": "Siamo stati un’ora sulle vostre panche. Per gli studenti, il miglior pisolino della Biennale.",
+              "hy": "Մի ժամ նստեցինք ձեր նստարաններին։ Ուսանողներն ասացին՝ Բիենալեի լավագույն ննջն էր։"
+            },
+            "react": {
+              "en": "Steel benches. Ergonomic. Precise. People sleep on them daily. It’s a sign of trust.",
+              "it": "Panche d’acciaio. Ergonomiche. Precise. La gente ci dorme ogni giorno. È un segno di fiducia.",
+              "hy": "Պողպատե նստարաններ։ Էրգոնոմիկ։ Ճշգրիտ։ Մարդիկ ամեն օր քնում են վրան։ Վստահության նշան է։"
+            } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": {
+              "en": "Sit, wait, get called. Like the press office, but lavender.",
+              "it": "Sedersi, aspettare, essere chiamati. Come l’ufficio stampa, ma color lavanda.",
+              "hy": "Նստել, սպասել, կանչվել։ Մամուլի ծառայության պես, բայց լավանդագույն։"
+            },
+            "react": {
+              "en": "The press office WISHES it were lavender. We chose that colour scientifically.",
+              "it": "L’ufficio stampa SOGNA di essere color lavanda. Quel colore l’abbiamo scelto scientificamente.",
+              "hy": "Մամուլի ծառայությունը ԵՐԱԶՈՒՄ է լավանդագույն լինել։ Այդ գույնը գիտականորեն ենք ընտրել։"
+            } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": {
+              "en": "We do sit. On the Cross, at every bridge. Outdoor waiting room.",
+              "it": "Noi ci sediamo, eccome. Sulla Croce, a ogni ponte. Sala d’attesa all’aperto.",
+              "hy": "Մենք էլ ենք նստում։ Խաչի վրա՝ ամեն կամրջի մոտ։ Բացօթյա սպասասրահ։"
+            },
+            "react": {
+              "en": "An outdoor waiting room. Ooh. A pop-up clinic. Pitch me later.",
+              "it": "Una sala d’attesa all’aperto. Ooh. Una clinica pop-up. Me ne parlate dopo.",
+              "hy": "Բացօթյա սպասասրահ։ Օ՜։ Փոփ-ափ կլինիկա։ Հետո կներկայացնեք։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": {
+          "en": "After Venice we want an institution. A big one. Lots of walls for the yellow cases. You know museums. Which ones take walk-ins?",
+          "it": "Dopo Venezia vogliamo un’istituzione. Grande. Tante pareti per le teche gialle. Voi conoscete i musei. Quali ricevono senza appuntamento?",
+          "hy": "Վենետիկից հետո հաստատություն ենք ուզում։ Մեծ։ Շատ պատերով՝ դեղին ցուցափեղկերի համար։ Դուք թանգարաններ գիտեք։ Որո՞նք են ընդունում առանց գրանցման։"
+        },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": {
+              "en": "A museum director stopped us on the Riva yesterday. Asked who did the yellow room.",
+              "it": "Ieri sulla Riva ci ha fermati la direzione di un museo. Voleva sapere chi ha fatto la stanza gialla.",
+              "hy": "Երեկ Ռիվայում մի թանգարանի տնօրեն մեզ կանգնեցրեց։ Հարցրեց՝ ով է արել դեղին սենյակը։"
+            },
+            "react": {
+              "en": "Which director? No, don’t tell me. Tell them we’re accepting appointments.",
+              "it": "Quale museo? No, non ditemelo. Ditegli che accettiamo appuntamenti.",
+              "hy": "Ո՞ր տնօրենը։ Ոչ, մի ասեք։ Ասեք, որ գրանցում ենք ընդունում։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": {
+              "en": "Museums don’t take walk-ins. We’ve tried. With a Cross.",
+              "it": "I musei non ricevono senza appuntamento. Ci abbiamo provato. Con una Croce.",
+              "hy": "Թանգարաններն առանց գրանցման չեն ընդունում։ Փորձել ենք։ Խաչով։"
+            },
+            "react": {
+              "en": "Bold. Wrong, but bold. You need a referral. And a yellow.",
+              "it": "Audace. Sbagliato, ma audace. Serve l’impegnativa. E un giallo.",
+              "hy": "Համարձակ է։ Սխալ, բայց համարձակ։ Ուղեգիր է պետք։ Եվ դեղին։"
+            } },
+          { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
+            "text": {
+              "en": "A museum will love it. They love anything already photographed twelve thousand times.",
+              "it": "Un museo lo adorerà. Adorano tutto ciò che è già stato fotografato dodicimila volte.",
+              "hy": "Թանգարանը կսիրի։ Նրանք սիրում են ամեն ինչ, որ արդեն տասներկու հազար անգամ լուսանկարվել է։"
+            },
+            "react": {
+              "en": "Photographed is the new provenance. Write that down. It’s practically a study.",
+              "it": "Fotografato è la nuova provenienza. Scrivetelo. È praticamente uno studio.",
+              "hy": "Լուսանկարվածը նոր ծագումն է։ Գրի առեք։ Գրեթե հետազոտություն է։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "Mid-sentence, they pivot to how many people photographed it today.",
+          "it": "A metà frase, vira su quante persone l’hanno fotografato oggi.",
+          "hy": "Նախադասության կեսին անցնում է նրան, թե այսօր քանի մարդ է այն լուսանկարել։"
+        },
+        "they": {
+          "en": "A big institution, big walls, by 2027. And today alone, nine hundred photos of the yellow wall. Nine hundred. How many people photograph the Cross?",
+          "it": "Una grande istituzione, grandi pareti, entro il 2027. E solo oggi, novecento foto del muro giallo. Novecento. Quante persone fotografano la Croce?",
+          "hy": "Մեծ հաստատություն, մեծ պատեր՝ մինչև 2027-ը։ Եվ միայն այսօր՝ դեղին պատի ինը հարյուր լուսանկար։ Ինը հարյուր։ Իսկ Խաչը քանի՞ մարդ է լուսանկարում։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","influencer"], "rapport": 2,
+            "text": {
+              "en": "Any museum that takes the yellow cases will have to repaint everything else.",
+              "it": "Il museo che prenderà le teche gialle dovrà ridipingere tutto il resto.",
+              "hy": "Թանգարանը, որ վերցնի դեղին ցուցափեղկերը, ստիպված կլինի մնացած ամեն ինչը վերաներկել։"
+            },
+            "react": {
+              "en": "Everything else in lavender. Yes. We’re basically rebranding the institution. As a clinic. It’s a service.",
+              "it": "Tutto il resto color lavanda. Sì. In pratica rifacciamo il brand all’istituzione. Come clinica. È un servizio.",
+              "hy": "Մնացածը՝ լավանդագույն։ Այո։ Ըստ էության, հաստատությունը վերաբրենդավորում ենք։ Որպես կլինիկա։ Ծառայություն է։"
+            } },
+          { "tac": "confess", "plays": ["student"], "rapport": 0,
+            "text": {
+              "en": "Not many. It’s hard to frame 36 feet of Cross. People get a corner.",
+              "it": "Poche. È difficile inquadrare 36 piedi di Croce. La gente prende un angolo.",
+              "hy": "Քչերը։ Դժվար է 36 ֆուտ Խաչը կադրում տեղավորել։ Մարդիկ մի անկյուն են նկարում։"
+            },
+            "react": {
+              "en": "A corner. Cropped. Very fashion. That’s actually more desirable. Scarcity.",
+              "it": "Un angolo. Tagliato. Molto moda. In realtà è più desiderabile. Scarsità.",
+              "hy": "Անկյուն։ Կտրված։ Շատ մոդայիկ։ Իրականում ավելի ցանկալի է։ Սակավություն։"
+            } },
+          { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
+            "text": {
+              "en": "Nine hundred photos of one wall is a lot of the same picture.",
+              "it": "Novecento foto di un muro sono un sacco di volte la stessa foto.",
+              "hy": "Մեկ պատի ինը հարյուր լուսանկարը նույն նկարի շատ կրկնություն է։"
+            },
+            "react": {
+              "en": "The same picture is called a brand. Every future has a logo. Ours is yellow.",
+              "it": "La stessa foto si chiama brand. Ogni futuro ha un logo. Il nostro è giallo.",
+              "hy": "Նույն նկարը կոչվում է բրենդ։ Ամեն ապագա լոգո ունի։ Մերը դեղին է։"
+            } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
+            "text": {
+              "en": "Nine hundred. Is that a statistic, or a mood?",
+              "it": "Novecento. È una statistica o uno stato d’animo?",
+              "hy": "Ինը հարյուր։ Դա վիճակագրությո՞ւն է, թե՞ տրամադրություն։"
+            },
+            "react": {
+              "en": "Statistics are moods with decimals. Nine hundred point… a lot. Next.",
+              "it": "Le statistiche sono stati d’animo con i decimali. Novecento virgola… tanto. Avanti.",
+              "hy": "Վիճակագրությունը տասնորդականներով տրամադրություն է։ Ինը հարյուր ամբողջ… շատ։ Հաջորդը։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "A museum asked for the yellow wall. A magazine asked for the benches. Everyone asks for the future. And what do people ask you for? A rest?",
+          "it": "Un museo ha chiesto il muro giallo. Una rivista ha chiesto le panche. Tutti chiedono il futuro. E a voi la gente cosa chiede? Una pausa?",
+          "hy": "Մի թանգարան դեղին պատը խնդրեց։ Մի ամսագիր՝ նստարանները։ Բոլորն ապագան են խնդրում։ Իսկ ձեզնից ի՞նչ են խնդրում մարդիկ։ Հանգի՞ստ։"
+        },
+        "replies": [
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
+            "text": {
+              "en": "They ask where the queue for Denmark ends. We point here.",
+              "it": "Chiedono dove finisce la coda per la Danimarca. Noi indichiamo qui.",
+              "hy": "Հարցնում են՝ որտեղ է վերջանում Դանիայի հերթը։ Մենք այստեղ ենք ցույց տալիս։"
+            },
+            "react": {
+              "en": "Generous. That’s referral culture. We’ll give you a loyalty card.",
+              "it": "Generosi. È la cultura dell’impegnativa. Vi diamo una carta fedeltà.",
+              "hy": "Առատաձեռն է։ Դա ուղեգրման մշակույթ է։ Ձեզ հավատարմության քարտ կտանք։"
+            } },
+          { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
+            "text": {
+              "en": "They ask where it’s going. We never know. The only honest future in the Giardini.",
+              "it": "Chiedono dove va. Non lo sappiamo mai. L’unico futuro onesto dei Giardini.",
+              "hy": "Հարցնում են՝ ուր է գնում։ Երբեք չգիտենք։ Ջարդինիի միակ ազնիվ ապագան։"
+            },
+            "react": {
+              "en": "Honest futures don’t sell. But fine. That’s good. Put it on a tote.",
+              "it": "I futuri onesti non vendono. Ma va bene. È bella. Mettetela su una shopper.",
+              "hy": "Ազնիվ ապագաները չեն վաճառվում։ Բայց լավ։ Լավն է։ Գրեք պայուսակի վրա։"
+            } },
+          { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
+            "text": {
+              "en": "They ask what a unit costs. Nobody asks what the future costs. Nobody can afford it.",
+              "it": "Chiedono quanto costa un elemento. Nessuno chiede quanto costa il futuro. Nessuno può permetterselo.",
+              "hy": "Հարցնում են՝ միավորն ինչ արժե։ Ոչ ոք չի հարցնում՝ ապագան ինչ արժե։ Ոչ ոքի գրպանով չէ։"
+            },
+            "react": {
+              "en": "The future isn’t for sale. It’s a subscription. Monthly.",
+              "it": "Il futuro non è in vendita. È un abbonamento. Mensile.",
+              "hy": "Ապագան վաճառքի չէ։ Բաժանորդագրություն է։ Ամսական։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "Real question. Can a spectacle be critical? Ours is glossy, catchy, photographed to death. And critical. Yours is humble. Is humble critical, or just cheap?",
+          "it": "Domanda vera. Uno spettacolo può essere critico? Il nostro è patinato, orecchiabile, fotografato a morte. E critico. Il vostro è umile. L’umile è critico, o solo economico?",
+          "hy": "Իսկական հարց։ Կարո՞ղ է շոուն քննադատական լինել։ Մերը փայլուն է, գրավիչ, մինչև վերջ լուսանկարված։ Եվ քննադատական։ Ձերը համեստ է։ Համեստը քննադատակա՞ն է, թե՞ պարզապես էժան։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": {
+              "en": "Glossy is critical when it makes you uneasy. Your waiting room did.",
+              "it": "Il patinato è critico quando ti mette a disagio. La vostra sala d’attesa c’è riuscita.",
+              "hy": "Փայլունը քննադատական է, երբ անհանգստացնում է։ Ձեր սպասասրահն անհանգստացրեց։"
+            },
+            "react": {
+              "en": "Uneasy is the brief. Glossy is the delivery. You read the brief. Thank you.",
+              "it": "Il disagio è il brief. Il patinato è la consegna. Avete letto il brief. Grazie.",
+              "hy": "Անհանգստությունն առաջադրանքն է։ Փայլը՝ կատարումը։ Դուք կարդացել եք առաջադրանքը։ Շնորհակալություն։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": {
+              "en": "Your spectacle is so critical it needed a sponsor to say so.",
+              "it": "Il vostro spettacolo è così critico che gli è servito uno sponsor per dirlo.",
+              "hy": "Ձեր շոուն այնքան քննադատական է, որ դա ասելու համար հովանավոր պետք եկավ։"
+            },
+            "react": {
+              "en": "The sponsor IS the critique. Read the credits. They’re very… long.",
+              "it": "Lo sponsor È la critica. Leggete i titoli di coda. Sono molto… lunghi.",
+              "hy": "Հովանավորը ՀԵՆՑ քննադատությունն է։ Կարդացեք տիտրերը։ Շատ… երկար են։"
+            } },
+          { "tac": "flatter", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "Yours taught the students a joke can carry an argument. They’re still arguing.",
+              "it": "Il vostro ha insegnato agli studenti che una battuta regge un argomento. Ne discutono ancora.",
+              "hy": "Ձերը ուսանողներին սովորեցրեց, որ կատակը կարող է փաստարկ կրել։ Դեռ վիճում են։"
+            },
+            "react": {
+              "en": "Good. A joke is a delivery system. Students, take a pamphlet. It’s yellow.",
+              "it": "Bene. Una battuta è un sistema di somministrazione. Studenti, prendete un opuscolo. È giallo.",
+              "hy": "Լավ է։ Կատակը առաքման համակարգ է։ Ուսանողներ, մի բուկլետ վերցրեք։ Դեղին է։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They cite a study, then a second study that contradicts the first.",
+          "it": "Cita uno studio, poi un secondo studio che contraddice il primo.",
+          "hy": "Մի հետազոտություն է մեջբերում, հետո՝ երկրորդը, որ հակասում է առաջինին։"
+        },
+        "they": {
+          "en": "Studies show spectacle reaches more people than critique. Another study shows the opposite. Either way, our room is full. And the Cross? Critical or decorative?",
+          "it": "Gli studi dicono che lo spettacolo raggiunge più persone della critica. Un altro studio dice il contrario. Comunque, la sala è piena. E la Croce? Critica o decorativa?",
+          "hy": "Հետազոտությունները ցույց են տալիս, որ շոուն ավելի շատ մարդու է հասնում, քան քննադատությունը։ Մեկ ուրիշը՝ հակառակը։ Ամեն դեպքում սրահը լիքն է։ Իսկ Խա՞չը։ Քննադատակա՞ն, թե՞ դեկորատիվ։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": {
+              "en": "Decorative on a sunny day. Critical on a bridge, with a gondolier shouting.",
+              "it": "Decorativa nei giorni di sole. Critica su un ponte, con un gondoliere che urla.",
+              "hy": "Դեկորատիվ՝ արևոտ օրը։ Քննադատական՝ կամրջի վրա, երբ գոնդոլավարը գոռում է։"
+            },
+            "react": {
+              "en": "The gondolier as critic. Ha. Better than most critics. Louder, certainly.",
+              "it": "Il gondoliere come critico. Ah. Meglio di quasi tutti i critici. Più rumoroso, di sicuro.",
+              "hy": "Գոնդոլավարը՝ որպես քննադատ։ Հա։ Քննադատների մեծ մասից լավն է։ Համենայն դեպս՝ ավելի բարձրաձայն։"
+            } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": {
+              "en": "A collector said your room made them feel like a product. Then bought the catalogue.",
+              "it": "Un collezionista si è sentito un prodotto, nella vostra sala. Poi ha comprato il catalogo.",
+              "hy": "Մի կոլեկցիոներ ասաց, որ ձեր սրահում իրեն ապրանք զգաց։ Հետո գնեց կատալոգը։"
+            },
+            "react": {
+              "en": "That’s the cycle. Feel like a product, become a customer. We call it closure.",
+              "it": "È il ciclo. Ti senti un prodotto, diventi un cliente. Noi la chiamiamo chiusura del cerchio.",
+              "hy": "Դա շրջապտույտն է։ Ապրանք ես զգում, դառնում ես հաճախորդ։ Մենք դա շրջանի փակում ենք անվանում։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Two studies that contradict each other. Very solutions-based.",
+              "it": "Due studi che si contraddicono. Molto orientato alle soluzioni.",
+              "hy": "Երկու հետազոտություն, որ հակասում են իրար։ Շատ լուծումային է։"
+            },
+            "react": {
+              "en": "That IS the solution. Contradiction is the product. Ha. Hold on, I laughed early.",
+              "it": "Quella È la soluzione. La contraddizione è il prodotto. Ah. Aspettate, ho riso troppo presto.",
+              "hy": "ՀԵՆՑ դա է լուծումը։ Հակասությունն է ապրանքը։ Հա։ Սպասեք, շուտ ծիծաղեցի։"
+            } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": {
+              "en": "Your two studies cancel out. Which one is the art?",
+              "it": "I vostri due studi si annullano. Quale dei due è l’arte?",
+              "hy": "Ձեր երկու հետազոտությունները չեզոքացնում են իրար։ Ո՞րն է արվեստը։"
+            },
+            "react": {
+              "en": "Both. Neither. The art is the citation. The clinic is fully booked, by the way.",
+              "it": "Entrambi. Nessuno. L’arte è la citazione. La clinica, comunque, è al completo.",
+              "hy": "Երկուսն էլ։ Ոչ մեկը։ Արվեստը մեջբերումն է։ Ի դեպ, կլինիկան ամբողջովին զբաղված է։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Let’s ask! Who here photographed our yellow wall today? Look at those phones. And who photographed a Cross today? Ah. One. Very… niche.",
+          "it": "Chiediamolo! Chi ha fotografato il nostro muro giallo oggi? Guardate quanti telefoni. E chi ha fotografato una Croce oggi? Ah. Uno. Molto… di nicchia.",
+          "hy": "Հարցնե՜նք։ Ո՞վ է այսօր լուսանկարել մեր դեղին պատը։ Տեսեք այդ հեռախոսները։ Իսկ ո՞վ է այսօր Խաչ լուսանկարել։ Ա՜։ Մեկը։ Շատ… նեղ լսարանի համար։"
+        },
+        "replies": [
+          { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
+            "text": {
+              "en": "And who can say what the film is about? Without the press release.",
+              "it": "E chi sa dire di cosa parla il film? Senza il comunicato stampa.",
+              "hy": "Իսկ ո՞վ կասի, թե ինչի մասին է ֆիլմը։ Առանց մամուլի հաղորդագրության։"
+            },
+            "react": {
+              "en": "…The future. Everything is about the future. Even the past. Especially the past.",
+              "it": "…Del futuro. Tutto parla del futuro. Anche il passato. Soprattutto il passato.",
+              "hy": "…Ապագայի։ Ամեն ինչ ապագայի մասին է։ Անցյալն էլ։ Հատկապես անցյալը։"
+            } },
+          { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
+            "text": {
+              "en": "Phones up. The yellow is about to change. It won’t, but post anyway.",
+              "it": "Telefoni in alto. Il giallo sta per cambiare. Non cambierà, ma postate lo stesso.",
+              "hy": "Հեռախոսները վեր։ Դեղինը հիմա կփոխվի։ Չի փոխվի, բայց միևնույն է՝ հրապարակեք։"
+            },
+            "react": {
+              "en": "HA. Yes. Phones up. The yellow never changes. That’s the point. That’s the brand.",
+              "it": "AH. Sì. Telefoni in alto. Il giallo non cambia mai. È questo il punto. È questo il brand.",
+              "hy": "ՀԱ։ Այո։ Հեռախոսները վեր։ Դեղինը երբեք չի փոխվում։ Էությունը դա է։ Բրենդը դա է։"
+            } },
+          { "tac": "flatter", "plays": ["curator","influencer"], "rapport": 2,
+            "text": {
+              "en": "Nine hundred photos of a wall. Your curator must be the happiest person in Venice.",
+              "it": "Novecento foto di un muro. Chi vi cura sarà la persona più felice di Venezia.",
+              "hy": "Պատի ինը հարյուր լուսանկար։ Ձեր համադրողը երևի Վենետիկի ամենաերջանիկ մարդն է։"
+            },
+            "react": {
+              "en": "They are. They sleep in the waiting room. Kidding. The benches are steel.",
+              "it": "Lo è. Dorme in sala d’attesa. Scherzo. Le panche sono d’acciaio.",
+              "hy": "Այո։ Քնում է սպասասրահում։ Կատակ եմ անում։ Նստարանները պողպատե են։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Off the record: there’s a song in the musical I can’t get out of my head. Every day, all day. What’s the part of yours you’d cut from the press release?",
+          "it": "Detto tra noi: c’è una canzone del musical che non mi esce dalla testa. Ogni giorno, tutto il giorno. Voi, cosa del vostro tagliereste dal comunicato?",
+          "hy": "Մեր մեջ ասած՝ մյուզիքլում մի երգ կա, որ գլխիցս դուրս չի գալիս։ Ամեն օր, ամբողջ օրը։ Ձերի ո՞ր մասը կկտրեիք մամուլի հաղորդագրությունից։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "The units take two nights to dry. Some mornings, they haven’t.",
+              "it": "Gli elementi asciugano in due notti. Certe mattine, non ancora.",
+              "hy": "Միավորները երկու գիշերում են չորանում։ Որոշ առավոտներ՝ չեն հասցնում։"
+            },
+            "react": {
+              "en": "Two nights? That’s a waiting room. You’ve had a clinic all along. Under plaster.",
+              "it": "Due notti? È una sala d’attesa. Avete sempre avuto una clinica. Sotto il gesso.",
+              "hy": "Երկու գիշե՞ր։ Սպասասրահ է։ Ամբողջ ժամանակ կլինիկա եք ունեցել։ Գիպսի տակ։"
+            } },
+          { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
+            "text": {
+              "en": "Honestly? Going home to a studio with no lavender. It feels so unbranded.",
+              "it": "Sinceramente? Tornare in uno studio senza lavanda. Sembra così privo di brand.",
+              "hy": "Անկեղծ ասա՞ծ։ Վերադառնալ արվեստանոց, որտեղ լավանդագույն չկա։ Այնքան անբրենդ է թվում։"
+            },
+            "react": {
+              "en": "We can fix that. Lavender is very affordable. Comparatively.",
+              "it": "Si può rimediare. La lavanda è molto accessibile. In proporzione.",
+              "hy": "Կարող ենք շտկել։ Լավանդագույնը շատ մատչելի է։ Համեմատաբար։"
+            } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -2,
+            "text": {
+              "en": "Nothing to cut. We don’t write press releases.",
+              "it": "Niente da tagliare. Noi non scriviamo comunicati stampa.",
+              "hy": "Կտրելու բան չկա։ Մենք մամուլի հաղորդագրություններ չենք գրում։"
+            },
+            "react": {
+              "en": "Everyone writes a press release. Saying that is a press release.",
+              "it": "Tutti scrivono comunicati stampa. Dirlo è un comunicato stampa.",
+              "hy": "Բոլորն են մամուլի հաղորդագրություն գրում։ Այդ ասելն էլ մամուլի հաղորդագրություն է։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "“Off the record,” they say, then check, by reflex, who is filming.",
+          "it": "«Detto tra noi», dice, e controlla d’istinto chi sta filmando.",
+          "hy": "«Մեր մեջ ասած»,— ասում է, հետո ռեֆլեքսով ստուգում, թե ով է տեսագրում։"
+        },
+        "they": {
+          "en": "Okay. Off the record. The little screens in the yellow cases? They crash. Daily. We reboot the future at eleven. Nobody knows. Your turn.",
+          "it": "Ok. Detto tra noi. Gli schermini nelle teche gialle? Si bloccano. Ogni giorno. Alle undici riavviamo il futuro. Nessuno lo sa. Tocca a voi.",
+          "hy": "Լավ։ Մեր մեջ ասած։ Դեղին ցուցափեղկերի փոքրիկ էկրանները։ Կախվում են։ Ամեն օր։ Ժամը տասնմեկին ապագան վերագործարկում ենք։ Ոչ ոք չգիտի։ Ձեր հերթն է։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "We reboot too. Every morning the students lift the Cross and see if it remembers the route.",
+              "it": "Anche noi riavviamo. Ogni mattina gli studenti sollevano la Croce e vedono se ricorda il percorso.",
+              "hy": "Մենք էլ ենք վերագործարկում։ Ամեն առավոտ ուսանողները բարձրացնում են Խաչը ու տեսնում՝ հիշո՞ւմ է երթուղին։"
+            },
+            "react": {
+              "en": "A daily reboot. Same. The future is just maintenance with good lighting.",
+              "it": "Un riavvio quotidiano. Uguale. Il futuro è solo manutenzione con una bella luce.",
+              "hy": "Ամենօրյա վերագործարկում։ Նույնը։ Ապագան պարզապես լավ լուսավորությամբ սպասարկում է։"
+            } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": 1,
+            "text": {
+              "en": "The worst part? Nobody ever gives us a number.",
+              "it": "La parte peggiore? Nessuno ci dà mai il numero.",
+              "hy": "Ամենավատ մա՞սը։ Ոչ ոք երբեք մեզ համար չի տալիս։"
+            },
+            "react": {
+              "en": "Ha. Have forty-seven. We’ll call you. Eventually.",
+              "it": "Ah. Prendete il quarantasette. Vi chiamiamo noi. Prima o poi.",
+              "hy": "Հա։ Վերցրեք քառասունյոթը։ Կկանչենք։ Վաղ թե ուշ։"
+            } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": {
+              "en": "Rebooting the future by eleven. Most of us can’t reboot before noon.",
+              "it": "Riavviare il futuro entro le undici. Noi, prima di mezzogiorno, non ci riavviamo.",
+              "hy": "Ապագան վերագործարկել մինչև տասնմեկը։ Մեզնից շատերը մինչև կեսօր չեն վերագործարկվում։"
+            },
+            "react": {
+              "en": "That’s why we’re seventh on a list and you’re on a pavement. Kidding. Partly.",
+              "it": "Per questo noi siamo settimi in classifica e voi sul marciapiede. Scherzo. In parte.",
+              "hy": "Դրա համար ենք մենք ցուցակում յոթերորդը, իսկ դուք՝ մայթին։ Կատակում եմ։ Մասամբ։"
+            } },
+          { "tac": "press", "plays": ["influencer","collector"], "rapport": -2,
+            "text": {
+              "en": "Off the record? You checked for cameras before you said it.",
+              "it": "Detto tra noi? Avete controllato le telecamere prima di dirlo.",
+              "hy": "Մեր մե՞ջ ասած։ Ասելուց առաջ տեսախցիկներն ստուգեցիք։"
+            },
+            "react": {
+              "en": "Habit. Everything here is on camera. Even this. Especially this. Smile.",
+              "it": "Abitudine. Qui è tutto ripreso. Anche questo. Soprattutto questo. Sorridete.",
+              "hy": "Սովորություն է։ Այստեղ ամեն ինչ տեսագրվում է։ Սա էլ։ Հատկապես սա։ Ժպտացեք։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we’re all friends: the room is full, the phones are up, the future is booked. And you, on the pavement every day? Does nobody give you a chair?",
+          "it": "Visto che siamo tutti amici: la sala è piena, i telefoni alzati, il futuro prenotato. E voi, ogni giorno sul marciapiede? Nessuno vi offre una sedia?",
+          "hy": "Քանի որ բոլորս ընկերներ ենք՝ սրահը լիքն է, հեռախոսները վեր են, ապագան ամրագրված է։ Իսկ դուք ամեն օր մայթի՞ն։ Ոչ ոք ձեզ աթոռ չի՞ տալիս։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "Never. The Cross is the chair. And the table. And the argument.",
+              "it": "Mai. La Croce è la sedia. E il tavolo. E l’argomento.",
+              "hy": "Երբեք։ Խաչն է աթոռը։ Եվ սեղանը։ Եվ փաստարկը։"
+            },
+            "react": {
+              "en": "Multi-use furniture. Okay. That’s actually a solution. I’m annoyed.",
+              "it": "Arredo multiuso. Ok. È davvero una soluzione. Che fastidio.",
+              "hy": "Բազմաֆունկցիոնալ կահույք։ Լավ։ Իրականում լուծում է։ Նյարդայնանում եմ։"
+            } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": {
+              "en": "A collector lent us a chair on the Zattere. Then sat in it.",
+              "it": "Un collezionista ci ha prestato una sedia alle Zattere. Poi ci si è seduto.",
+              "hy": "Մի կոլեկցիոներ Ձատտերեում մեզ աթոռ տվեց։ Հետո ինքը նստեց։"
+            },
+            "react": {
+              "en": "Classic. Collectors always end up in the chair. That’s what chairs are for.",
+              "it": "Classico. I collezionisti finiscono sempre sulla sedia. Le sedie servono a quello.",
+              "hy": "Դասական է։ Կոլեկցիոներները միշտ աթոռին են հայտնվում։ Աթոռները դրա համար են։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "We don’t need chairs. Nobody has ever had to wait for us.",
+              "it": "Non ci servono sedie. Nessuno ha mai dovuto aspettarci.",
+              "hy": "Աթոռ պետք չէ։ Ոչ ոք երբեք ստիպված չի եղել մեզ սպասել։"
+            },
+            "react": {
+              "en": "Nobody waits for you? Clinically, that’s a concern.",
+              "it": "Nessuno vi aspetta? Clinicamente, è preoccupante.",
+              "hy": "Ոչ ոք ձեզ չի՞ սպասում։ Կլինիկապես դա մտահոգիչ է։"
+            } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross; they follow the crowd, filming. A yellow card for Aram: “Our curator. You’ll be seen without an appointment.”",
+      "it": "La folla segue la Croce; la Danimarca segue la folla, filmando. Un biglietto giallo per Aram: «La nostra curatela. Vi riceveremo senza appuntamento.»",
+      "hy": "Ամբոխը հետևում է Խաչին, իսկ նա՝ ամբոխին՝ տեսագրելով։ Մի դեղին այցեքարտ Արամի համար՝ «Մեր համադրողը։ Ձեզ կընդունենք առանց գրանցման»։"
+    },
+    "friends": {
+      "en": "The crowd drifts back to the waiting room. They don’t. “Come Tuesday. I’ll bump you to number one.”",
+      "it": "La folla torna pian piano in sala d’attesa. La Danimarca no. «Venite martedì. Vi passo al numero uno.»",
+      "hy": "Ամբոխը կամաց վերադառնում է սպասասրահ։ Նա՝ ոչ։ «Եկեք երեքշաբթի։ Ձեզ առաջին համարը կտամ»։"
+    },
+    "room": {
+      "en": "The crowd is yours. They’re already citing a study about it, to nobody, quite fast.",
+      "it": "La folla è vostra. La Danimarca sta già citando uno studio in merito, a nessuno, piuttosto in fretta.",
+      "hy": "Ամբոխը ձերն է։ Նա արդեն այդ մասին մի հետազոտություն է մեջբերում՝ ոչ մեկին, բավական արագ։"
+    },
+    "cold": {
+      "en": "“Thank you. The doctor will not be seeing you now.” The lavender door closes, very precisely.",
+      "it": "«Grazie. Il medico ora non vi riceverà.» La porta color lavanda si chiude, con grande precisione.",
+      "hy": "«Շնորհակալություն։ Բժիշկն այժմ ձեզ չի ընդունի»։ Լավանդագույն դուռը փակվում է՝ շատ ճշգրիտ։"
+    },
+    "lost": {
+      "en": "Twelve people take a number and file into the waiting room. They wave from beside the yellow wall. You’re forty-seven.",
+      "it": "Dodici persone prendono il numero ed entrano in fila nella sala d’attesa. Salutano dal muro giallo. Voi siete il quarantasette.",
+      "hy": "Տասներկու մարդ համար է վերցնում ու շարքով մտնում սպասասրահ։ Ձեռքով են անում դեղին պատի մոտից։ Դուք քառասունյոթն եք։"
+    },
+    "draw": {
+      "en": "The little screens crash. Everyone turns to look. When the future reboots, nobody remembers who was winning.",
+      "it": "Gli schermini si bloccano. Tutti si voltano a guardare. Quando il futuro si riavvia, nessuno si ricorda chi stava vincendo.",
+      "hy": "Փոքրիկ էկրանները կախվում են։ Բոլորը շրջվում են։ Երբ ապագան վերագործարկվում է, ոչ ոք չի հիշում, թե ով էր հաղթում։"
+    }
+  }
+}

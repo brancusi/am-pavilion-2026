@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- The Aural Sea (Uzbekistan, 2026), as a paper cutout. The Quarta Tesa: brick and stone, the great tan shell-and-
+     fern tapestry, the glowing orange square 'Aura' on a white arch, the Beshik cradle boards under a black ring
+     rail on a sand island, crimson PVC sheets breathing over white plinths between lamp stands, glass tanks on mint
+     plinths, and the octagonal salt pit with its reed skirt where a child shapes a salt fish. The sheets rise and
+     fall; Aura pulses; the cradle boards rock; bubbles rise in the tanks; the child lifts the fish. One 12 s loop. -->
+<defs>
+  <filter id="uz-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <pattern id="uz-sh" width="10" height="8" patternUnits="userSpaceOnUse"><rect width="10" height="8" fill="#C9B07A"/><path d="M0 8a5 5 0 0 1 10 0" fill="#b98a5e" stroke="#F4F2EC" stroke-width=".8"/></pattern>
+  <radialGradient id="uz-au"><stop offset="0" stop-color="#ffd36a"/><stop offset=".45" stop-color="#ffa040"/><stop offset="1" stop-color="#F07A2A"/></radialGradient>
+  <style>
+    .uz-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .uz-pv { transform-origin: 0 120px; animation: uz-breathe 4s ease-in-out infinite; }
+    .uz-au { animation: uz-pulse 3s ease-in-out infinite; }
+    .uz-bd { animation: uz-rock 3s ease-in-out infinite alternate; }
+    .uz-bb { animation: uz-bub 2s ease-in infinite; }
+    .uz-arm { transform-origin: 176px 108px; animation: uz-lift 6s ease-in-out infinite; }
+    @keyframes uz-breathe { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(1.32); } }
+    @keyframes uz-pulse { 0%, 100% { opacity: .3; } 50% { opacity: .9; } }
+    @keyframes uz-rock { from { transform: rotate(-8deg); } to { transform: rotate(8deg); } }
+    @keyframes uz-bub { 0% { transform: translateY(0); opacity: 0; } 20% { opacity: 1; } 100% { transform: translateY(-16px); opacity: 0; } }
+    @keyframes uz-lift { 0%, 30%, 92%, 100% { transform: rotate(0); } 50%, 78% { transform: rotate(-125deg); } }
+    @media (prefers-reduced-motion: reduce) { .uz-pv, .uz-au, .uz-bd, .uz-bb, .uz-arm { animation: none; } }
+  </style>
+</defs>
+<!-- the hall: brick, stone columns, the light rail, the floor -->
+<rect width="320" height="180" fill="#8E6E5A"/>
+<path d="M0 22h320M0 40h320M0 58h320M0 76h320M0 94h320" stroke="#7e604d" stroke-width="1.2"/>
+<g filter="url(#uz-p)" fill="#d8cfc0" class="uz-e"><rect x="22" y="0" width="12" height="112"/><rect x="290" y="0" width="12" height="112"/></g>
+<rect x="0" y="5" width="320" height="2.4" fill="#111"/>
+<rect x="0" y="110" width="320" height="70" fill="#cfcbc4"/>
+<path d="M0 110h320" stroke="#bab6ae"/>
+<!-- the shell-and-fern tapestry -->
+<g filter="url(#uz-p)">
+  <rect x="64" y="12" width="104" height="66" fill="url(#uz-sh)" class="uz-e"/>
+  <path d="M90 16v58M116 16v58M142 16v58" stroke="#F4F2EC" stroke-width="1.6"/>
+  <path d="M90 22l-6 4m6 6l-6 4m6 6l-6 4m6 6l-6 4m6 6l-6 4M90 22l6 4m-6 6l6 4m-6 6l6 4m-6 6l6 4m-6 6l6 4M116 22l-6 4m6 6l-6 4m6 6l-6 4m6 6l-6 4m6 6l-6 4M116 22l6 4m-6 6l6 4m-6 6l6 4m-6 6l6 4m-6 6l6 4M142 22l-6 4m6 6l-6 4m6 6l-6 4m6 6l-6 4m6 6l-6 4M142 22l6 4m-6 6l6 4m-6 6l6 4m-6 6l6 4m-6 6l6 4" stroke="#F4F2EC" stroke-width="1"/>
+</g>
+<!-- the white arch and Aura -->
+<g filter="url(#uz-p)">
+  <path d="M184 112V36a36 26 0 0 1 72 0v76z" fill="#F4F2EC" class="uz-e"/>
+  <rect x="200" y="30" width="40" height="40" fill="url(#uz-au)" class="uz-e"/>
+</g>
+<rect class="uz-au" x="194" y="24" width="52" height="52" rx="8" fill="#ffb060" opacity=".5"/>
+<circle class="uz-au" cx="220" cy="50" r="9" fill="#fff0b0"/>
+<!-- Beshik: the ring rail, the rocking boards, the sand island and cradles -->
+<ellipse cx="60" cy="112" rx="32" ry="7" fill="#e2cfa4" class="uz-e" filter="url(#uz-p)"/>
+<g filter="url(#uz-p)">
+  <path d="M40 112c0-10 14-10 14 0zM62 112c0-14 20-14 20 0z" fill="#d9b98a" class="uz-e"/>
+  <path d="M60 104l-10 8h20z" fill="#b98a5e" class="uz-e"/>
+</g>
+<ellipse cx="60" cy="36" rx="28" ry="4" fill="none" stroke="#111" stroke-width="1.6"/>
+<path d="M44 0v32M76 0v32" stroke="#111" stroke-width=".6"/>
+<g filter="url(#uz-p)" fill="#d9b98a" class="uz-e">
+  <g transform="translate(42 38)"><path class="uz-bd" d="M-.3 0v26M-4 26h8v22h-8z"/></g>
+  <g transform="translate(60 40)"><path class="uz-bd" style="animation-delay:-1s" d="M-.3 0v20M-4 20h8v24h-8z"/></g>
+  <g transform="translate(78 38)"><path class="uz-bd" style="animation-delay:-2s" d="M-.3 0v28M-4 28h8v20h-8z"/></g>
+</g>
+<!-- Qi: lamp stands, white plinths, the breathing crimson sheets -->
+<path d="M98 120V64l8-4M170 120V64l-8-4" stroke="#8a8a8a" stroke-width="1.4" fill="none"/>
+<path d="M104 58l8 3-2 3-7-3zM164 58l-8 3 2 3 7-3z" fill="#e8e8e8"/>
+<g filter="url(#uz-p)" fill="#F4F2EC" class="uz-e"><rect x="104" y="104" width="26" height="16"/><rect x="136" y="100" width="28" height="20"/></g>
+<g class="uz-pv"><path d="M100 120c0-12 4-20 18-20s16 8 16 20z" fill="#9B1E2E" opacity=".78" class="uz-e"/><path d="M132 120c0-16 6-24 18-24s18 8 18 24z" fill="#9B1E2E" opacity=".78" class="uz-e"/><path d="M108 112c6-4 12-2 18 0M140 108c8-4 16-2 22 2" stroke="#d65a6a" stroke-width="1" fill="none"/></g>
+<!-- the glass tanks on mint plinths -->
+<g filter="url(#uz-p)">
+  <rect x="262" y="66" width="20" height="5" fill="#fffcf5"/>
+  <rect x="262" y="104" width="20" height="18" fill="#A8D5CC" class="uz-e"/>
+  <rect x="262" y="80" width="20" height="24" fill="#cfe8ec" opacity=".8" class="uz-e"/>
+  <path d="M266 100c2-6 6-6 8 0s4-6 6 0" stroke="#F07A2A" stroke-width="1.4" fill="none"/>
+</g>
+<g fill="#fff"><circle class="uz-bb" cx="268" cy="98" r="1"/><circle class="uz-bb" style="animation-delay:-.7s" cx="274" cy="98" r=".8"/><circle class="uz-bb" style="animation-delay:-1.4s" cx="278" cy="98" r="1"/></g>
+<!-- the salt pit, its reed skirt, the salt hills and creatures -->
+<g filter="url(#uz-p)">
+  <path d="M178 122v10l12 7h44l12-7v-10z" fill="#C9B07A" class="uz-e"/>
+  <path d="M182 124v10M188 124v13M194 124v14M200 124v14M206 124v14M212 124v14M218 124v14M224 124v14M230 124v14M236 124v13M242 124v10" stroke="#a88f5c" stroke-width="1"/>
+  <path d="M178 122l12-8h44l12 8-12 7h-44z" fill="#e0c99c" class="uz-e"/>
+  <path d="M184 122l8-5h40l8 5-8 4h-40z" fill="#F4F2EC"/>
+  <path d="M190 122c4-6 8-6 12 0M206 121c4-7 10-7 14 0M222 122c3-4 7-4 10 0" fill="#fff" stroke="#e4e0d6" stroke-width=".8"/>
+  <g><circle cx="198" cy="123" r="1.4" fill="#3a9a5a"/><circle cx="214" cy="124" r="1.4" fill="#d43a3a"/><circle cx="228" cy="123" r="1.4" fill="#F07A2A"/><path d="M220 119l3-1-1 2z" fill="#3a9a5a"/></g>
+</g>
+<!-- the child, kneeling, lifting a salt fish -->
+<g filter="url(#uz-p)"><g class="uz-e">
+  <path d="M166 122h14v5h-14z" fill="#3a4a6a"/>
+  <path d="M168 106h10l2 16h-12z" fill="#F07A2A"/>
+  <circle cx="173" cy="101" r="4.4" fill="#c99a76"/><path d="M169 99c0-4 8-4 8 0" fill="#3a2a1a"/>
+  <g class="uz-arm"><path d="M176 108l6 8" stroke="#c99a76" stroke-width="2.2" stroke-linecap="round"/><path d="M181 117l6-2 2 3-2 2-6-1z" fill="#fff"/></g>
+</g></g>
+</svg>

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- KAMPALA (Uganda, 2026), as a paper cutout. The ground-floor gallery in Palazzo Navagero (room layout a guess):
+     Stacey Gillian Abe's indigo-faced portrait at the centre, embroidered silk and barkcloth either side, a soap head
+     and a carved figure on a plinth, drone views of Kampala, and the coffee hour. The host's pot tips and pours into
+     three cups in turn and steam rises, the portrait's eyes slide sideways to watch, a paper drone zips over the red
+     roofs, and a vaporetto passes the open door. One 12 s loop. -->
+<defs>
+  <filter id="uga-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <clipPath id="uga-d"><rect x="4" y="34" width="28" height="92"/></clipPath>
+  <style>
+    .uga-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .uga-pot { animation: uga-pot 6s ease-in-out infinite; }
+    .uga-tip { transform-origin: 244px 86px; animation: uga-tip 2s ease-in-out infinite; }
+    .uga-arc { opacity: 0; animation: uga-arc 2s linear infinite; }
+    .uga-st { opacity: 0; animation: uga-st 6s ease-out infinite; }
+    .uga-eye { animation: uga-eye 6s ease-in-out infinite; }
+    .uga-drone { animation: uga-drone 12s linear infinite; }
+    .uga-boat { animation: uga-boat 12s linear infinite; }
+    .uga-rip { animation: uga-rip 2s ease-in-out infinite alternate; }
+    @keyframes uga-pot { 0%, 30% { transform: translateX(-16.5px); } 33%, 63% { transform: translateX(-5.5px); } 66%, 96% { transform: translateX(5.5px); } 100% { transform: translateX(-16.5px); } }
+    @keyframes uga-tip { 0%, 15%, 85%, 100% { transform: rotate(0); } 30%, 70% { transform: rotate(-38deg); } }
+    @keyframes uga-arc { 0%, 28% { opacity: 0; } 32%, 68% { opacity: 1; } 72%, 100% { opacity: 0; } }
+    @keyframes uga-st { 0% { transform: translateY(0); opacity: 0; } 10% { opacity: .9; } 40% { transform: translateY(-10px); opacity: 0; } 100% { opacity: 0; } }
+    @keyframes uga-eye { 0%, 30%, 75%, 100% { transform: translateX(0); } 40%, 65% { transform: translateX(-1.4px); } }
+    @keyframes uga-drone { 0%, 20% { transform: translateX(-30px); opacity: 0; } 22% { opacity: 1; } 42% { transform: translateX(62px); opacity: 1; } 44%, 100% { transform: translateX(62px); opacity: 0; } }
+    @keyframes uga-boat { 0%, 50% { transform: translateX(-40px); } 100% { transform: translateX(60px); } }
+    @keyframes uga-rip { from { transform: translateX(-2px); } to { transform: translateX(2px); } }
+    @media (prefers-reduced-motion: reduce) { .uga-pot, .uga-tip, .uga-arc, .uga-st, .uga-eye, .uga-drone, .uga-boat, .uga-rip { animation: none; } }
+  </style>
+</defs>
+<!-- back: the white gallery, track lights -->
+<rect width="320" height="180" fill="#F4F1EA"/>
+<path d="M0 7h320" stroke="#2b2b2b" stroke-width="2"/>
+<g fill="#2b2b2b"><path d="M58 7l-3 6h6zM158 7l-3 6h6zM162 7l3 6h-6zM226 7l-3 6h6zM262 7l-3 6h6zM92 7l-3 6h6z"/></g>
+<!-- far left: the door onto the Riva and the lagoon -->
+<g filter="url(#uga-p)"><rect x="2" y="32" width="32" height="96" fill="#e6dccc" class="uga-e"/></g>
+<rect x="4" y="34" width="28" height="92" fill="#cfe6ef"/>
+<g clip-path="url(#uga-d)">
+  <rect x="4" y="80" width="28" height="30" fill="#4f8fb0"/>
+  <path d="M0 88h40M0 96h40M0 104h40" stroke="#8cc0d8" stroke-width="1" class="uga-rip"/>
+  <g class="uga-boat"><path d="M-10 80h26l-3 6h-21z" fill="#fffcf5"/><rect x="-6" y="74" width="16" height="6" fill="#fffcf5"/><path d="M-4 76h12" stroke="#3a6a8a" stroke-width="1.4"/></g>
+  <rect x="4" y="110" width="28" height="16" fill="#cfc6b6"/>
+  <path d="M10 82v28M24 84v26" stroke="#5a4636" stroke-width="1.6"/>
+</g>
+<!-- left: embroidered silk -->
+<g filter="url(#uga-p)">
+  <path d="M42 28h30" stroke="#5a4636" stroke-width="1.6"/>
+  <rect x="44" y="29" width="26" height="64" fill="#2B2FB8" class="uga-e"/>
+  <path d="M48 36h18M48 44c6-4 12 4 18 0M48 54h18M48 62c6 4 12-4 18 0M48 72h18M48 82c6-4 12 4 18 0" stroke="#f4ecd8" stroke-width="1.2" fill="none" stroke-dasharray="2 1.4"/>
+</g>
+<!-- centre: the indigo portrait -->
+<g filter="url(#uga-p)">
+  <rect x="126" y="16" width="68" height="84" fill="#9AA0A6" class="uga-e"/>
+  <path d="M146 40c-2-12 6-18 14-18 10 0 18 6 16 20l-2 6h-26z" fill="#1b1b1b"/>
+  <path d="M148 40c0-8 6-14 13-14 8 0 13 6 13 14l-1 16c-1 7-6 12-12 12-7 0-12-5-13-12z" fill="#2B2FB8"/>
+  <path d="M152 66h16l4 16h-24z" fill="#2B2FB8"/>
+  <path d="M130 100c0-12 8-18 22-20l8 10 8-10c14 2 22 8 22 20z" fill="#D9C24A"/>
+  <path d="M134 92c4-2 6 2 10 0M174 90c4-2 6 2 10 0M136 98c4-2 6 2 10 0M170 98c4-2 6 2 10 0M180 96c3-2 5 2 8 0" stroke="#6b8a2a" stroke-width="1.4" fill="none"/>
+  <ellipse cx="155" cy="45" rx="3.6" ry="2.4" fill="#f4f1ea"/><ellipse cx="167" cy="43" rx="3.6" ry="2.4" fill="#f4f1ea"/>
+  <g class="uga-eye" fill="#1b1b1b"><circle cx="156.4" cy="45" r="1.5"/><circle cx="168.4" cy="43" r="1.5"/></g>
+  <path d="M151 40l7-1M164 38l7-1" stroke="#151878" stroke-width="1"/>
+  <ellipse cx="162" cy="58" rx="5" ry="2.6" fill="#3a2a3a"/>
+</g>
+<!-- right: drone views of Kampala, barkcloth -->
+<g filter="url(#uga-p)">
+  <rect x="202" y="46" width="14" height="14" fill="#6aa35a" class="uga-e"/><rect x="218" y="46" width="14" height="14" fill="#C76B5A" class="uga-e"/><rect x="234" y="46" width="14" height="14" fill="#6aa35a" class="uga-e"/>
+  <path d="M204 50h4v3h-4zM210 54h4v3h-4zM220 48h4v4h-4zM226 54h4v3h-4zM236 52h4v3h-4zM242 48h3v4h-3z" fill="#C76B5A"/>
+  <path d="M220 56h4v2h-4zM228 48h3v3h-3z" fill="#e9d8c4"/>
+  <rect x="254" y="30" width="26" height="60" fill="#A0522D" class="uga-e"/>
+  <rect x="257" y="33" width="20" height="54" fill="none" stroke="#e2c49a" stroke-width=".8" stroke-dasharray="2 1.6"/>
+  <path d="M260 44c6 2 10-2 14 0M260 66c6 2 10-2 14 0" stroke="#7d3f22" stroke-width="1" fill="none"/>
+</g>
+<g class="uga-drone"><ellipse cx="202" cy="58" rx="4" ry="1" fill="#1b1b1b" opacity=".25"/><path d="M198 42h8M196 41h3M205 41h3" stroke="#2b2b2b" stroke-width="1.2"/><rect x="200" y="42" width="4" height="2" fill="#2b2b2b"/></g>
+<!-- floor -->
+<rect y="126" width="320" height="54" fill="#d9b98a"/>
+<path d="M0 138h320M0 152h320M0 168h320" stroke="#c9a674" stroke-width="1"/>
+<!-- mid-left: soap head and carved figure on a plinth -->
+<g filter="url(#uga-p)">
+  <rect x="78" y="100" width="40" height="26" fill="#ebe6dc" class="uga-e"/>
+  <path d="M86 100c-2-4-2-10 2-14 4-3 10-3 13 1 3 4 2 10 0 13z" fill="#efe6cf" class="uga-e"/><path d="M92 92h2M97 92h2M94 96h3" stroke="#c9bb98" stroke-width="1"/>
+  <path d="M106 100l1-12c-2-1-2-5 0-6 1-2 4-2 5 0 2 1 2 5 0 6l1 12z" fill="#6F4E37" class="uga-e"/>
+</g>
+<!-- front right: the coffee hour -->
+<g class="uga-pot" filter="url(#uga-p)">
+  <!-- the host: a paper figure in a patterned shirt and apron -->
+  <rect x="250" y="80" width="14" height="28" rx="3" fill="#e08a2a" class="uga-e"/>
+  <path d="M252 84l3 3M258 84l3 3M252 92l3 3M258 92l3 3M252 100l3 3M258 100l3 3" stroke="#2B2FB8" stroke-width="1.2"/>
+  <rect x="253" y="90" width="8" height="16" fill="#f4f1ea"/>
+  <path d="M253 108v16M261 108v16" stroke="#2b2b2b" stroke-width="3"/>
+  <circle cx="257" cy="74" r="5" fill="#5a3522" class="uga-e"/>
+  <path d="M251 86l-6 0" stroke="#5a3522" stroke-width="2.6" stroke-linecap="round"/>
+  <g class="uga-tip">
+    <path d="M238 80h12v12h-12z" fill="#b8bcc2" class="uga-e"/><path d="M238 82l-5 -3" stroke="#b8bcc2" stroke-width="2.4" stroke-linecap="round"/><path d="M240 86l3 2" stroke="#8d9298" stroke-width="1"/>
+  </g>
+  <path d="M231 88c-1 3-1 7-1 10" stroke="#6F4E37" stroke-width="1.8" fill="none" class="uga-arc"/>
+</g>
+<g filter="url(#uga-p)">
+  <path d="M192 108c0-3 4-5 7-5s7 2 7 5v18h-14z" fill="#c9ad7a" class="uga-e"/><path d="M195 116l3-3 2 2 3-2-1 4-4 2z" fill="#6F4E37"/>
+  <rect x="206" y="104" width="38" height="4" fill="#6F4E37" class="uga-e"/><path d="M209 108v18M241 108v18" stroke="#6F4E37" stroke-width="2"/>
+  <path d="M210 98h7l-1 6h-5zM221 98h7l-1 6h-5zM232 98h7l-1 6h-5z" fill="#fffcf5" class="uga-e"/>
+</g>
+<g fill="none" stroke="#9AA0A6" stroke-width="1" stroke-linecap="round">
+  <path d="M213 96c-2-2 2-4 0-6M215 96c2-2-2-4 0-6" class="uga-st" style="animation-delay:1s"/>
+  <path d="M224 96c-2-2 2-4 0-6M226 96c2-2-2-4 0-6" class="uga-st" style="animation-delay:3s"/>
+  <path d="M235 96c-2-2 2-4 0-6M237 96c2-2-2-4 0-6" class="uga-st" style="animation-delay:5s"/>
+</g>
+</svg>

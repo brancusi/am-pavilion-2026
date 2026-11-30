@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- AIM Inundated: Imagining Life After Land (Nauru, 2026), as a paper cutout. The brick rooms of Spazio Castello:
+     Iv Toshain's flag of chains pooling on the floor, Tedo Rekhviashvili's painted seashell hanging on its wire (a calm
+     painted coastline), Patricia Jacomella Bonola's confetti patchwork sail spilling down the wall and across the floor,
+     Stefano Cagol's meadow and Greenland ice on two screens, tubes of sand on a shelf. The shell turns slowly on its
+     wire, the sail ripples top to tail, the chain flag sways and a link slides off the heap, the ice glints and the
+     grass waves. One 12 s loop. -->
+<defs>
+  <filter id="nru-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".35"/></filter>
+  <pattern id="nru-pc" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(10)">
+    <rect width="12" height="12" fill="#fffcf5"/>
+    <rect x=".5" y=".5" width="3.5" height="3.5" fill="#D23A2A"/><rect x="4.5" y=".5" width="3.5" height="3.5" fill="#F2C230"/><rect x="8.5" y=".5" width="3" height="3.5" fill="#3E8FD0"/>
+    <rect x=".5" y="4.5" width="3.5" height="3.5" fill="#5FA84A"/><rect x="4.5" y="4.5" width="3.5" height="3.5" fill="#e98ab4"/><rect x="8.5" y="4.5" width="3" height="3.5" fill="#D23A2A"/>
+    <rect x=".5" y="8.5" width="3.5" height="3" fill="#3E8FD0"/><rect x="4.5" y="8.5" width="3.5" height="3" fill="#fffcf5"/><rect x="8.5" y="8.5" width="3" height="3" fill="#F2C230"/>
+  </pattern>
+  <clipPath id="nru-sh"><path d="M146 40c-14 8-20 22-17 38 3 16 16 26 31 24 13-2 21-11 21-23 0-15-7-29-17-39z"/></clipPath>
+  <clipPath id="nru-sl"><path d="M198 24h32v94l20 30h-62l10-30z"/></clipPath>
+  <style>
+    .nru-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .nru-shell { transform-origin: 154px 20px; animation: nru-turn 12s ease-in-out infinite; }
+    .nru-paint { animation: nru-paint 12s ease-in-out infinite; }
+    .nru-wave { animation: nru-wave 3s linear infinite; }
+    .nru-sail { transform-box: fill-box; transform-origin: top center; animation: nru-sail 3s ease-in-out infinite; }
+    .nru-flag { transform-origin: 69px 20px; animation: nru-flag 6s ease-in-out infinite; }
+    .nru-link { animation: nru-link 6s ease-in infinite; }
+    .nru-glint { opacity: 0; animation: nru-glint 4s ease-in-out infinite; }
+    .nru-grass { animation: nru-grass 3s ease-in-out infinite alternate; }
+    @keyframes nru-turn { 0%, 100% { transform: scaleX(1); } 25%, 35% { transform: scaleX(.86) rotate(2deg); } 65%, 75% { transform: scaleX(.92) rotate(-2deg); } }
+    @keyframes nru-paint { 0%, 100% { transform: translateX(0); } 30% { transform: translateX(-12px); } 70% { transform: translateX(8px); } }
+    @keyframes nru-wave { from { transform: translateY(-30px); } to { transform: translateY(130px); } }
+    @keyframes nru-sail { 0%, 100% { transform: skewX(0); } 50% { transform: skewX(1.6deg); } }
+    @keyframes nru-flag { 0%, 100% { transform: rotate(-1deg); } 50% { transform: rotate(1deg); } }
+    @keyframes nru-link { 0%, 50% { transform: translate(0, 0); opacity: 1; } 70% { transform: translate(6px, 6px); opacity: 1; } 95% { transform: translate(8px, 7px); opacity: 1; } 100% { transform: translate(8px, 7px); opacity: 0; } }
+    @keyframes nru-glint { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
+    @keyframes nru-grass { from { transform: skewX(-6deg); } to { transform: skewX(6deg); } }
+    @media (prefers-reduced-motion: reduce) { .nru-shell, .nru-paint, .nru-wave, .nru-sail, .nru-flag, .nru-link, .nru-glint, .nru-grass { animation: none; } }
+  </style>
+</defs>
+<!-- back: exposed brick, dark beams, track lights -->
+<rect width="320" height="180" fill="#9C5B3A"/>
+<path d="M0 26h320M0 34h320M0 42h320M0 50h320M0 58h320M0 66h320M0 74h320M0 82h320M0 90h320M0 98h320M0 106h320M0 114h320" stroke="#83492d" stroke-width="1"/>
+<path d="M12 26v8M44 34v8M100 26v8M120 42v8M180 26v8M240 82v8M300 26v8M104 90v8M12 98v8M180 106v8M290 98v8M260 26v8" stroke="#83492d" stroke-width="1"/>
+<rect width="320" height="20" fill="#3a2618"/><path d="M0 6h320M0 14h320" stroke="#24170f" stroke-width="3"/>
+<path d="M110 20h90" stroke="#e9e5de" stroke-width="1.4"/><path d="M122 20l-2 5h4zM186 20l-2 5h4z" fill="#e9e5de"/>
+<!-- left: the flag of chains, pooling into a heap -->
+<g class="nru-flag" filter="url(#nru-p)">
+  <rect x="50" y="20" width="10" height="94" fill="#1F2A5C"/><rect x="60" y="20" width="10" height="94" fill="#e9e5de"/><rect x="70" y="20" width="9" height="94" fill="#1b1b1b"/><rect x="79" y="20" width="10" height="94" fill="#D23A2A"/>
+  <path d="M55 20v94M65 20v94M74.5 20v94M84 20v94" stroke="#fffcf5" stroke-width=".7" stroke-dasharray="2 1.5" opacity=".6"/>
+  <path d="M69 52l3 6 6-3-2 6 6 2-6 3 2 6-6-3-3 6-3-6-6 3 2-6-6-3 6-2-2-6 6 3z" fill="#F2C230"/>
+</g>
+<g filter="url(#nru-p)">
+  <path d="M40 124c4-8 12-12 20-12h22c8 0 16 4 22 12z" fill="#1b1b1b"/>
+  <path d="M46 122c6-4 12-6 18-5M70 118c8 0 14 2 20 6" stroke="#1F2A5C" stroke-width="3" fill="none"/><path d="M80 120c6 0 10 2 14 4" stroke="#D23A2A" stroke-width="3" fill="none"/><path d="M58 120c4-2 8-2 12-1" stroke="#F2C230" stroke-width="2" fill="none"/>
+  <circle cx="96" cy="118" r="2" fill="none" stroke="#D23A2A" stroke-width="1.4" class="nru-link"/>
+</g>
+<!-- a small shelf with tubes of sand -->
+<g filter="url(#nru-p)"><rect x="98" y="78" width="22" height="2" fill="#fffcf5"/><path d="M102 78v-10M109 78v-12M116 78v-9" stroke="#eaf4f8" stroke-width="3.4" stroke-linecap="round"/><path d="M102 78v-4M109 78v-5M116 78v-4" stroke="#f3ead6" stroke-width="3" stroke-linecap="round"/></g>
+<!-- right: the two screens, meadow and Greenland ice -->
+<g filter="url(#nru-p)">
+  <rect x="240" y="34" width="26" height="30" fill="#5FA84A" class="nru-e"/><rect x="241" y="35" width="24" height="10" fill="#a8cfe8"/>
+  <g class="nru-grass"><path d="M244 62v-6M248 62v-8M252 62v-5M256 62v-7M260 62v-6" stroke="#3d7a30" stroke-width="1.2"/></g>
+  <rect x="268" y="34" width="26" height="30" fill="#a8cfe8" class="nru-e"/><path d="M269 64v-12l8-6 6 4 6-6 4 3v17z" fill="#EAF4F8"/>
+  <path d="M280 52l3-3M286 50l2 2" stroke="#fffcf5" stroke-width="1.6" class="nru-glint"/>
+</g>
+<!-- the grey concrete floor -->
+<rect y="124" width="320" height="56" fill="#9a9a96"/>
+<path d="M0 124h320" stroke="#7d7d79" stroke-width="1.2"/>
+<!-- the patchwork sail, hung high and spilling across the floor -->
+<g filter="url(#nru-p)"><g class="nru-sail">
+  <path d="M198 24h32v94l20 30h-62l10-30z" fill="url(#nru-pc)" class="nru-e"/>
+</g></g>
+<g clip-path="url(#nru-sl)"><rect x="180" y="0" width="80" height="14" fill="#fffcf5" opacity=".35" class="nru-wave"/></g>
+<!-- the painted seashell on its wire: a calm coastline -->
+<path d="M155 20v4" stroke="#3a2618" stroke-width=".6"/>
+<g class="nru-shell" filter="url(#nru-p)">
+  <path d="M146 40c-14 8-20 22-17 38 3 16 16 26 31 24 13-2 21-11 21-23 0-15-7-29-17-39z" fill="#3E8FD0" class="nru-e"/>
+  <g clip-path="url(#nru-sh)"><g class="nru-paint">
+    <rect x="110" y="30" width="90" height="26" fill="#bfe0f2"/>
+    <path d="M126 46c2-3 7-3 9 0 2-2 6-1 6 1h-15zM160 42c2-3 7-3 9 0 2-2 6-1 6 1h-15zM112 50c2-2 5-2 7 0h-7z" fill="#fffcf5"/>
+    <path d="M110 70c10-8 22-10 32-4 10-8 24-10 34-2 8-4 18-2 24 2v24h-90z" fill="#5FA84A"/>
+    <path d="M110 86h90v30h-90z" fill="#2ab3b0"/>
+    <path d="M114 92c6-2 10 2 16 0M146 96c6-2 10 2 16 0M170 90c6-2 10 2 16 0" stroke="#bff0ec" stroke-width="1" fill="none"/>
+  </g></g>
+  <path d="M143 42l12-18 12 18z" fill="#f3ead6" class="nru-e"/>
+  <path d="M146 37l15-4M149 32l10-3M152 28l5-1" stroke="#c9bb98" stroke-width="1.2"/>
+  <g fill="#f3ead6" class="nru-e"><circle cx="141" cy="45" r="2.4"/><circle cx="150" cy="43" r="2.4"/><circle cx="160" cy="43" r="2.4"/><circle cx="168" cy="46" r="2.4"/></g>
+  <path d="M166 100c8-3 14-10 15-20 4 8 2 20-6 26-4 2-8 0-9-6z" fill="#f2c6b8" class="nru-e"/>
+  <path d="M170 98c4-4 7-9 8-14" stroke="#d99a88" stroke-width="1" fill="none"/>
+</g>
+</svg>

@@ -1,0 +1,1032 @@
+{
+  "id": "qatar",
+  "version": 2,
+  "note": "The hosts as a relaxed, generous collective ‘we’ who shrug at objects, answer questions with invitations and never let anyone leave hungry; rattled, they offer food mid-argument, list who came last night and say ‘untitled’. Tease the tent, the hollow jerrycan, the long table, the soup, the guest list, ‘untitled’. Handle with care: no state, money, soft power, the plot’s politics, Palestine or any national food.",
+  "where": {
+    "en": "Outside the Qatar Pavilion, in the maroon tent’s shade",
+    "it": "Davanti al Padiglione Qatar, all’ombra della tenda vinaccia",
+    "hy": "Կատարի տաղավարի դիմաց՝ բալագույն վրանի ստվերում"
+  },
+  "intro": {
+    "en": "the Qatar Pavilion’s hosts",
+    "it": "chi accoglie al Padiglione Qatar",
+    "hy": "Կատարի տաղավարի տանտերերը"
+  },
+  "crowd": ["tourist","tourist","tourist","influencer","influencer","influencer","collector","collector","critic","critic","curator","student"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Come in, come in! You’re just in time, there’s soup. No, sit, the Cross can lean on the jerrycan. Have you eaten? You haven’t eaten. Sit.",
+          "it": "Entrate, entrate! Arrivate giusti, c’è la zuppa. No, sedete, la Croce si appoggia alla tanica. Avete mangiato? Non avete mangiato. Sedete.",
+          "hy": "Ներս եկեք, ներս եկեք։ Ճիշտ ժամանակին եք, ապուր կա։ Չէ, նստեք, Խաչը կհենենք կանիստրին։ Կերե՞լ եք։ Չեք կերել։ Նստեք։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","critic"],
+            "rapport": 2,
+            "text": {
+              "en": "Last time we came for ten minutes and stayed for the soup, the concert and the film.",
+              "it": "L’ultima volta siamo venuti per dieci minuti e siamo rimasti per la zuppa, il concerto e il film.",
+              "hy": "Նախորդ անգամ եկանք տասը րոպեով ու մնացինք ապուրին, համերգին ու ֆիլմին։"
+            },
+            "react": {
+              "en": "That’s the work. That’s the whole work. The ten minutes is just the door. Sit, it’s starting again.",
+              "it": "Quella è l’opera. Tutta l’opera. I dieci minuti sono solo la porta. Sedete, ricomincia.",
+              "hy": "Դա է գործը։ Ամբողջ գործը։ Տասը րոպեն պարզապես դուռն է։ Նստեք, նորից սկսվում է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "A giant water jerrycan. In Venice. You really don’t trust the lagoon.",
+              "it": "Una tanica d’acqua gigante. A Venezia. Proprio non vi fidate della laguna.",
+              "hy": "Ջրի հսկա կանիստր։ Վենետիկում։ Ծովածոցին իսկապես չեք վստահում։"
+            },
+            "react": {
+              "en": "Ha! It’s hollow. Light as a thought. Unlike your Cross. Sit, there’s bread.",
+              "it": "Ha! È vuota. Leggera come un pensiero. Non come la vostra Croce. Sedete, c’è il pane.",
+              "hy": "Հա՜։ Ներսը դատարկ է։ Մտքի պես թեթև։ Ոչ ձեր Խաչի պես։ Նստեք, հաց կա։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["influencer","tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "We ate. On the walk. Standing up. Out of a bag.",
+              "it": "Mangiato. Camminando. In piedi. Da un sacchetto.",
+              "hy": "Կերել ենք։ Զբոսանքի ժամանակ։ Ոտքի վրա։ Տոպրակից։"
+            },
+            "react": {
+              "en": "Out of a BAG? Standing? No. No, no. That’s not eating, that’s refuelling. Sit. We’re fixing this.",
+              "it": "Da un SACCHETTO? In piedi? No. No, no. Quello non è mangiare, è fare benzina. Sedete. Rimediamo noi.",
+              "hy": "ՏՈՊՐԱԿԻ՞Ց։ Ոտքի՞ վրա։ Չէ։ Չէ, չէ։ Դա ուտել չէ, վառելիք լցնել է։ Նստեք։ Հիմա կուղղենք։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Objects, honestly, we shrug at. People matter. Who came, who stayed, who cooked. Your units are lovely objects. But do they… feed anyone?",
+          "it": "Agli oggetti, sinceramente, alziamo le spalle. Contano le persone: chi è venuto, chi è rimasto, chi ha cucinato. I vostri elementi sono bellissimi. Ma… sfamano qualcuno?",
+          "hy": "Իրերի առաջ, անկեղծ ասած, ուսներս ենք թոթվում։ Կարևորը մարդիկ են՝ ով եկավ, ով մնաց, ով եփեց։ Ձեր միավորները սիրուն իրեր են։ Բայց… որևէ մեկին կերակրո՞ւմ են։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "The units are a table nobody sits at. The walk is the meal. You just serve yours seated.",
+              "it": "Gli elementi sono una tavola a cui non siede nessuno. La passeggiata è il pasto. Voi lo servite seduti.",
+              "hy": "Միավորները սեղան են, որի շուրջ ոչ ոք չի նստում։ Զբոսանքն է ճաշը։ Դուք ձերը նստած եք մատուցում։"
+            },
+            "react": {
+              "en": "A meal, walking. A moveable feast. Somebody wrote that. Not us. We’re borrowing it. Like everything.",
+              "it": "Un pasto che cammina. Una festa mobile. L’ha scritto qualcuno. Non noi. Lo prendiamo in prestito. Come tutto.",
+              "hy": "Քայլող ճաշ։ «Տոն, որ միշտ քեզ հետ է»։ Ինչ-որ մեկը գրել է։ Ոչ մենք։ Փոխ ենք առնում։ Ինչպես ամեն ինչ։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "They feed nobody, true. But nobody’s ever left a walk with soup on their shirt.",
+              "it": "Non sfamano nessuno, vero. Ma nessuno è mai uscito da una passeggiata con la zuppa sulla camicia.",
+              "hy": "Ոչ ոքի չեն կերակրում, ճիշտ է։ Բայց ոչ ոք զբոսանքից ապուրոտ վերնաշապիկով չի վերադարձել։"
+            },
+            "react": {
+              "en": "Stains are memories! The soup is a souvenir. You can’t buy that one in the bookshop.",
+              "it": "Le macchie sono ricordi! La zuppa è un souvenir. Quello in libreria non lo trovate.",
+              "hy": "Բծերը հուշեր են։ Ապուրը հուշանվեր է։ Գրախանութում այդպիսին չեք գտնի։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "They feed the students. Mostly plaster dust. They say it’s filling.",
+              "it": "Sfamano gli studenti. Soprattutto di polvere di gesso. Dicono che sazia.",
+              "hy": "Ուսանողներին են կերակրում։ Հիմնականում գիպսի փոշով։ Ասում են՝ կշտացնում է։"
+            },
+            "react": {
+              "en": "Plaster is not food. Students, come here. Bowls. Now. This is a pavilion and also an intervention.",
+              "it": "Il gesso non è cibo. Studenti, venite qui. Ciotole. Subito. Questo è un padiglione, e anche un pronto soccorso.",
+              "hy": "Գիպսը սնունդ չէ։ Ուսանողներ, եկեք այստեղ։ Ամաններ։ Հիմա։ Սա տաղավար է, նաև շտապ օգնություն։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They hand you a bowl of soup, mid-sentence, with real urgency.",
+          "it": "Vi porgono una ciotola di zuppa, a metà frase, con vera urgenza.",
+          "hy": "Նախադասության կեսին ձեզ ապուրի աման են մեկնում՝ իսկական շտապողականությամբ։"
+        },
+        "they": {
+          "en": "Objects are… fine. Here, take a bowl. Objects. Yes, we put a giant one in the middle. But it’s hollow! Hollow on purpose. Have some bread. Where was I?",
+          "it": "Gli oggetti sono… va bene. Ecco, prendete una ciotola. Oggetti. Sì, ne abbiamo messo uno gigante in mezzo. Ma è vuoto! Vuoto apposta. Un po’ di pane. Di cosa parlavamo?",
+          "hy": "Իրերը… նորմալ են։ Ահա, աման վերցրեք։ Իրեր։ Այո, մի հսկայականը դրեցինք մեջտեղում։ Բայց դատարկ է։ Դիտմամբ դատարկ։ Հաց վերցրեք։ Ինչի՞ մասին էինք։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector asked if the jerrycan comes in a smaller size. For a dining room.",
+              "it": "Un collezionista ha chiesto se la tanica esiste in formato più piccolo. Per la sala da pranzo.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ կանիստրը փոքր չափսով կա՞։ Ճաշասենյակի համար։"
+            },
+            "react": {
+              "en": "A small one? For dinner parties? Tell them to call the artist. And to come to ours first.",
+              "it": "Piccola? Per le cene? Che chiami l’artista. E che venga prima alla nostra.",
+              "hy": "Փոքրի՞կ։ Ընթրիքների՞ համար։ Թող արվեստագետին զանգի։ Ու նախ մեր ընթրիքին գա։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "Hollow on purpose. We tried that once. The unit broke.",
+              "it": "Vuoto apposta. Ci abbiamo provato una volta. L’elemento si è rotto.",
+              "hy": "Դիտմամբ դատարկ։ Մի անգամ փորձել ենք։ Միավորը կոտրվեց։"
+            },
+            "react": {
+              "en": "Ha! Then yours are honest. Solid all the way through. Like a good soup. Bowl. Spoon. You. Good.",
+              "it": "Ha! Allora i vostri sono onesti. Pieni fino in fondo. Come una buona zuppa. Ciotola. Cucchiaio. Voi. Bene.",
+              "hy": "Հա՜։ Ուրեմն ձերոնք ազնիվ են։ Ամբողջովին լեցուն։ Լավ ապուրի պես։ Աման։ Գդալ։ Դուք։ Լավ է։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "A giant object in a pavilion that shrugs at objects. So generous of it to be hollow.",
+              "it": "Un oggetto gigante, in un padiglione che snobba gli oggetti. Che generoso, essere vuoto.",
+              "hy": "Հսկա իր՝ իրերի առաջ ուսերը թոթվող տաղավարում։ Որքա՜ն առատաձեռն է, որ դատարկ է։"
+            },
+            "react": {
+              "en": "Generous, yes! It has nothing inside so everything can be inside. That’s the thinking. Also, it’s light.",
+              "it": "Generoso, sì! Dentro non ha niente, così dentro può starci tutto. Questa è l’idea. E poi è leggero.",
+              "hy": "Առատաձեռն, այո։ Ներսում ոչինչ չկա, որ ամեն ինչ կարողանա ներսում լինել։ Դա է միտքը։ Նաև թեթև է։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "That’s the second bowl you’ve offered. Is the soup the argument?",
+              "it": "È la seconda ciotola che ci offrite. L’argomento è la zuppa?",
+              "hy": "Սա երկրորդ ամանն է, որ առաջարկում եք։ Ապո՞ւրն է փաստարկը։"
+            },
+            "react": {
+              "en": "The soup is always the argument. Nobody has ever lost an argument holding soup. Take it.",
+              "it": "La zuppa è sempre l’argomento. Nessuno ha mai perso una discussione con una zuppa in mano. Prendete.",
+              "hy": "Ապուրը միշտ է փաստարկը։ Ոչ ոք երբեք վեճ չի տանուլ տվել ապուրը ձեռքին։ Վերցրեք։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Look at everyone. Eating, talking, staying. That’s the art. A walk is lovely, but it leaves. Nobody ever followed a walk home for dinner.",
+          "it": "Guardate tutti. Mangiano, parlano, restano. Questa è l’arte. Una passeggiata è bella, ma se ne va. Nessuno ha mai seguito una passeggiata a casa per cena.",
+          "hy": "Նայեք բոլորին։ Ուտում են, խոսում, մնում։ Դա է արվեստը։ Զբոսանքը սիրուն է, բայց գնում է։ Ոչ ոք երբեք զբոսանքի հետևից տուն չի գնացել ընթրելու։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 1,
+            "text": {
+              "en": "True. We’ve never fed a crowd. We barely feed the students.",
+              "it": "Vero. Non abbiamo mai sfamato una folla. Gli studenti, a malapena.",
+              "hy": "Ճիշտ է։ Երբեք ամբոխ չենք կերակրել։ Ուսանողներին էլ՝ հազիվ։"
+            },
+            "react": {
+              "en": "Then bring them Thursday. Long table. Students sit at the front. That’s a rule. Our rule. Just made it.",
+              "it": "Allora portateli giovedì. Tavolata lunga. Gli studenti siedono davanti. È una regola. Nostra. Appena inventata.",
+              "hy": "Ուրեմն հինգշաբթի բերեք։ Երկար սեղան։ Ուսանողները նստում են առջևում։ Կանոն է։ Մեր կանոնը։ Հենց նոր հորինեցինք։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Staying is easy when there’s free soup. Try staying for plaster.",
+              "it": "Restare è facile quando la zuppa è gratis. Provate a restare per il gesso.",
+              "hy": "Մնալը հեշտ է, երբ ապուրն անվճար է։ Փորձեք գիպսի համար մնալ։"
+            },
+            "react": {
+              "en": "Free soup is the oldest art form there is. Plaster is younger. And much harder to digest.",
+              "it": "La zuppa gratis è la forma d’arte più antica che ci sia. Il gesso è più giovane. E molto più indigesto.",
+              "hy": "Անվճար ապուրը ամենահին արվեստի ձևն է։ Գիպսն ավելի երիտասարդ է։ Ու շատ ավելի դժվարամարս։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["critic","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "Is a shared meal an artwork, or is the artwork just the excuse for the meal?",
+              "it": "Un pasto condiviso è un’opera, o l’opera è solo la scusa per il pasto?",
+              "hy": "Ընդհանուր ճաշը արվեստի գո՞րծ է, թե՞ գործը պարզապես ճաշի պատրվակն է։"
+            },
+            "react": {
+              "en": "Yes. Both. We stopped deciding decades ago. Somewhere around the third pot.",
+              "it": "Sì. Entrambe. Abbiamo smesso di decidere decenni fa. Più o meno alla terza pentola.",
+              "hy": "Այո։ Երկուսն էլ։ Տասնամյակներ առաջ դադարեցինք որոշել։ Մոտավորապես երրորդ կաթսայի մոտ։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "wall-text",
+      "even": {
+        "they": {
+          "en": "Our title is ‘untitled’. Then, in brackets, we call everyone remarkable. That’s the whole wall text. And yours? Do you call your visitors anything?",
+          "it": "Il nostro titolo è «untitled». Senza titolo. Poi, tra parentesi, chiamiamo tutti notevoli. È tutto il pannello. E voi? Come chiamate i vostri visitatori?",
+          "hy": "Մեր վերնագիրն «untitled» է՝ անվերնագիր։ Հետո, փակագծերում, բոլորին ուշագրավ ենք կոչում։ Դա է ամբողջ պատի տեքստը։ Իսկ դո՞ւք։ Այցելուներին ինչ եք կոչում։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Calling everyone remarkable is the kindest wall text in Venice. We felt very remarkable.",
+              "it": "Chiamare tutti notevoli è il pannello più gentile di Venezia. Ci siamo sentiti notevolissimi.",
+              "hy": "Բոլորին ուշագրավ կոչելը Վենետիկի ամենաբարի պատի տեքստն է։ Մենք մեզ շատ ուշագրավ զգացինք։"
+            },
+            "react": {
+              "en": "You ARE remarkable. It’s in the title. Legally. Well, curatorially. Almost the same thing.",
+              "it": "Voi SIETE notevoli. Sta nel titolo. Per legge. Be’, per curatela. Quasi la stessa cosa.",
+              "hy": "Դուք ՀԵՆՑ ուշագրավ եք։ Վերնագրում է գրված։ Օրենքով։ Դե, համադրողի որոշմամբ։ Գրեթե նույն բանն է։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "If everyone’s remarkable, nobody is. That’s a lovely bracket round a big shrug.",
+              "it": "Se tutti sono notevoli, nessuno lo è. Una bella parentesi attorno a una grande alzata di spalle.",
+              "hy": "Եթե բոլորն են ուշագրավ, ոչ ոք ուշագրավ չէ։ Սիրուն փակագիծ՝ ուսերի մեծ թոթվման շուրջ։"
+            },
+            "react": {
+              "en": "Ooh. A big shrug, yes. We shrug professionally. It’s part of the method. Have some tea.",
+              "it": "Ooh. Un’alzata di spalle, sì. Alziamo le spalle per mestiere. Fa parte del metodo. Un po’ di tè?",
+              "hy": "Օ՜։ Ուսերի թոթվում, այո։ Մենք պրոֆեսիոնալ ենք թոթվում։ Մեթոդի մաս է։ Թեյ կխմե՞ք։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "We call ours ‘excuse me’. Usually from behind the Cross.",
+              "it": "Noi li chiamiamo «permesso». Di solito da dietro la Croce.",
+              "hy": "Մենք մերոնց «թույլ տվեք» ենք ասում։ Սովորաբար Խաչի հետևից։"
+            },
+            "react": {
+              "en": "‘Excuse me’ is also a welcome. Of a sort. A narrow sort. In a calle.",
+              "it": "«Permesso» è anche ciò che si dice entrando in casa. Una casa stretta. Una calle.",
+              "hy": "«Թույլ տվեք» ասելն էլ է ողջույն։ Մի տեսակ։ Նեղ տեսակ։ Նրբանցքում։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They say “untitled” as if it settled something.",
+          "it": "Dicono «senza titolo» come se chiudesse la questione.",
+          "hy": "«Անվերնագիր» են ասում, կարծես դա ինչ-որ բան լուծում է։"
+        },
+        "they": {
+          "en": "Untitled. That’s the point. No title, no hero object, no wall of names. Just people. Some critics said ‘lunch’. Untitled lunch, then. Fine. Untitled.",
+          "it": "Senza titolo. È il punto. Niente titolo, niente oggetto-eroe, niente muro di nomi. Solo persone. Qualche critico ha scritto «pranzo». Pranzo senza titolo. Va bene.",
+          "hy": "Անվերնագիր։ Դա է էականը։ Ոչ վերնագիր, ոչ հերոս իր, ոչ անունների պատ։ Միայն մարդիկ։ Մի քանի քննադատ գրեց՝ «ճաշ»։ Անվերնագիր ճաշ, ուրեմն։ Լավ։ Անվերնագիր։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "Untitled is the bravest title. It makes the critic do the work. Over lunch.",
+              "it": "Senza titolo è il titolo più coraggioso. Costringe il critico a lavorare. A pranzo.",
+              "hy": "Անվերնագիրը ամենահամարձակ վերնագիրն է։ Քննադատին աշխատել է ստիպում։ Ճաշի ժամին։"
+            },
+            "react": {
+              "en": "Over lunch, exactly. The critic eats, the critic thinks, the critic stays. That’s the review. Untitled.",
+              "it": "A pranzo, appunto. Il critico mangia, il critico pensa, il critico resta. Quella è la recensione. Senza titolo.",
+              "hy": "Ճաշի ժամին, հենց այդպես։ Քննադատն ուտում է, մտածում, մնում։ Դա է գրախոսականը։ Անվերնագիր։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "How do you plan a meal for people you’ve never met? The students want the recipe.",
+              "it": "Come si organizza un pasto per gente mai vista? Gli studenti vogliono la ricetta.",
+              "hy": "Ինչպե՞ս ես ճաշ պատրաստում անծանոթ մարդկանց համար։ Ուսանողները բաղադրատոմսն են ուզում։"
+            },
+            "react": {
+              "en": "You cook too much. Always too much. Then the right people arrive. Students: double everything.",
+              "it": "Cucinate troppo. Sempre troppo. Poi arrivano le persone giuste. Studenti: dosi doppie di tutto.",
+              "hy": "Շատ եփեք։ Միշտ շատ։ Հետո ճիշտ մարդիկ են գալիս։ Ուսանողներ՝ ամեն ինչ կրկնակի։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "Untitled lunch. Best review of the Biennale. We’d frame it.",
+              "it": "Pranzo senza titolo. Miglior recensione della Biennale. Da incorniciare.",
+              "hy": "Անվերնագիր ճաշ։ Բիենալեի լավագույն գրախոսականը։ Շրջանակի մեջ կդնեինք։"
+            },
+            "react": {
+              "en": "Frame it? No frames. Frames are objects. Put it on a plate. Then eat it.",
+              "it": "Incorniciare? Niente cornici. Sono oggetti. Mettetela nel piatto. Poi mangiatela.",
+              "hy": "Շրջանա՞կ։ Ոչ մի շրջանակ։ Շրջանակները իրեր են։ Դրեք ափսեի մեջ։ Հետո կերեք։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -2,
+            "text": {
+              "en": "That’s ‘untitled’ four times. It’s practically a title.",
+              "it": "Fanno quattro «senza titolo». È praticamente un titolo.",
+              "hy": "Չորս անգամ «անվերնագիր»։ Գրեթե վերնագիր է։"
+            },
+            "react": {
+              "en": "…Untitled is a title. Fine. We know. We’ve always known. More tea? Untitled tea.",
+              "it": "…Senza titolo è un titolo. Va bene. Lo sappiamo. Lo abbiamo sempre saputo. Altro tè? Tè senza titolo.",
+              "hy": "…Անվերնագիրը վերնագիր է։ Լավ։ Գիտենք։ Միշտ գիտեինք։ Էլի թե՞յ։ Անվերնագիր թեյ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See? Everyone’s at the table. Concerts, a film, the soup. A gathering. Who gathers at a walk? People who’ve been bumped by the Cross?",
+          "it": "Visto? Tutti a tavola. Concerti, un film, la zuppa. Un raduno. Chi si raduna attorno a una passeggiata? Chi è stato urtato dalla Croce?",
+          "hy": "Տեսնո՞ւմ եք։ Բոլորը սեղանի շուրջ են։ Համերգներ, ֆիլմ, ապուր։ Հավաք։ Իսկ զբոսանքին ո՞վ է հավաքվում։ Խաչից հրվածնե՞րը։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Honestly, a few. Then they help carry it. It’s how we recruit.",
+              "it": "Sinceramente, qualcuno. Poi aiuta a portarla. È così che reclutiamo.",
+              "hy": "Անկեղծ ասած՝ մի քանիսը։ Հետո օգնում են տանել։ Այդպես ենք հավաքագրում։"
+            },
+            "react": {
+              "en": "Recruiting by bump! That’s a gathering. Rough, but a gathering. Bring them here. We have ice. And soup.",
+              "it": "Reclutare a spintoni! Questo è un raduno. Ruvido, ma un raduno. Portateli qui. Abbiamo il ghiaccio. E la zuppa.",
+              "hy": "Հրելով հավաքագրե՜լ։ Դա հավաք է։ Կոպիտ, բայց հավաք։ Բերեք այստեղ։ Սառույց ունենք։ Ու ապուր։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "A gathering with a guest list, a programme and a tent. So spontaneous.",
+              "it": "Un raduno con lista ospiti, programma e tenda. Che spontaneità.",
+              "hy": "Հավաք՝ հյուրերի ցուցակով, ծրագրով ու վրանով։ Ինչքա՜ն ինքնաբուխ է։"
+            },
+            "react": {
+              "en": "Spontaneity takes planning. Lots. More than a dozen gatherings, and each one looks like an accident. That’s the art.",
+              "it": "La spontaneità richiede organizzazione. Tanta. Più di una dozzina di raduni, e ognuno sembra un caso. Questa è l’arte.",
+              "hy": "Ինքնաբխությունը պլանավորում է պահանջում։ Շատ։ Տասնյակից ավելի հավաքներ, ու ամեն մեկը պատահականության տեսք ունի։ Դա է արվեստը։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": ["tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "We gather at the bridges. They make everyone stop anyway.",
+              "it": "Noi ci raduniamo sui ponti. Tanto lì si fermano tutti.",
+              "hy": "Մենք կամուրջներին ենք հավաքվում։ Այնտեղ բոլորն առանց այդ էլ կանգնում են։"
+            },
+            "react": {
+              "en": "Bridges! Natural tables. Long, narrow, everyone facing each other. We’d set a bridge. Don’t tempt us.",
+              "it": "I ponti! Tavole naturali. Lunghe, strette, tutti faccia a faccia. Apparecchieremmo un ponte. Non tentateci.",
+              "hy": "Կամուրջնե՜ր։ Բնական սեղաններ։ Երկար, նեղ, բոլորը դեմ դիմաց։ Կամուրջի վրա սեղան կգցեինք։ Մի գայթակղեք։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "the-dinner",
+      "even": {
+        "they": {
+          "en": "There’s a dinner tonight. The chef, the musicians, friends, a museum or two. You must come. Who should we sit you next to? Who do you know?",
+          "it": "Stasera c’è una cena. Lo chef, i musicisti, amici, un museo o due. Dovete venire. Accanto a chi vi mettiamo? Chi conoscete?",
+          "hy": "Այսօր ընթրիք կա։ Խոհարարը, երաժիշտները, ընկերներ, մեկ-երկու թանգարան։ Պետք է գաք։ Ո՞ւմ կողքին նստեցնենք։ Ո՞ւմ եք ճանաչում։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Sit us next to the collector who carried a unit yesterday. They’ll want to meet you.",
+              "it": "Accanto al collezionista che ieri ha portato un elemento. Vorrà conoscervi.",
+              "hy": "Այն կոլեկցիոների կողքին, որ երեկ միավոր տարավ։ Կուզի ձեզ ճանաչել։"
+            },
+            "react": {
+              "en": "A collector who CARRIES? That’s rare. Next to you, then. And the soup next to them. We’ll talk.",
+              "it": "Un collezionista che PORTA? Raro. Accanto a voi, allora. E la zuppa lì accanto. Parleremo.",
+              "hy": "ՏԱՆՈՂ կոլեկցիոնե՞ր։ Հազվադեպ է։ Ուրեմն՝ ձեր կողքին։ Ապուրն էլ՝ նրա կողքին։ Կխոսենք։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "Sit us next to the Cross. It’s shy at dinners.",
+              "it": "Mettete noi accanto alla Croce. A cena è timida.",
+              "hy": "Մեզ Խաչի կողքին նստեցրեք։ Ընթրիքներին ամաչկոտ է։"
+            },
+            "react": {
+              "en": "The Cross can have the head of the table. It’s tall enough. We’ll lean it on the jerrycan. They’ll get on.",
+              "it": "La Croce può stare a capotavola. È alta abbastanza. La appoggiamo alla tanica. Andranno d’accordo.",
+              "hy": "Խաչը կարող է սեղանի գլխին նստել։ Բավական բարձր է։ Կհենենք կանիստրին։ Կընկերանան։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "Next to a critic, please. You don’t seem to get many.",
+              "it": "Accanto a un critico, grazie. Non sembra che ne abbiate molti.",
+              "hy": "Քննադատի կողքին, խնդրում ենք։ Կարծես շատ չեք ունենում։"
+            },
+            "react": {
+              "en": "Critics come! Then they eat, then they forget to write. That’s the trap. We set it lovingly.",
+              "it": "I critici vengono! Poi mangiano, poi si dimenticano di scrivere. È la trappola. La tendiamo con amore.",
+              "hy": "Քննադատները գալիս են։ Հետո ուտում են, հետո մոռանում գրել։ Դա է թակարդը։ Սիրով ենք լարում։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They begin listing who came last night, in order of arrival.",
+          "it": "Cominciano a elencare chi è venuto ieri sera, in ordine di arrivo.",
+          "hy": "Սկսում են թվարկել, թե ով եկավ երեկ երեկոյան՝ ըստ ժամանման կարգի։"
+        },
+        "they": {
+          "en": "Last night: the musicians, a choir, two directors, one very famous person I won’t name, who had seconds. Tonight could be bigger. Who are you bringing?",
+          "it": "Ieri sera: i musicisti, un coro, due registi, una persona famosissima che non nomino, che ha fatto il bis. Stasera potrebbe essere di più. Chi portate?",
+          "hy": "Երեկ երեկոյան՝ երաժիշտներ, երգչախումբ, երկու ռեժիսոր, մի շատ հայտնի մարդ, որին չեմ նշի, ու որը կրկնակի վերցրեց։ Այսօր կարող է ավելին լինել։ Ո՞ւմ եք բերում։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "We’re bringing our curator. They’ve been dreaming of your soup since May.",
+              "it": "Portiamo chi cura il nostro padiglione. Sogna la vostra zuppa da maggio.",
+              "hy": "Մեր համադրողին ենք բերում։ Մայիսից ձեր ապուրի մասին է երազում։"
+            },
+            "react": {
+              "en": "Since May! Bring them hungry. We’ll save the seat facing the jerrycan. The best seat. Well. All seats are the best.",
+              "it": "Da maggio! Che venga con appetito. Teniamo il posto di fronte alla tanica. Il migliore. Be’. Sono tutti i migliori.",
+              "hy": "Մայիսի՜ց։ Թող սոված գա։ Կանիստրի դիմացի տեղը կպահենք։ Լավագույնը։ Դե։ Բոլոր տեղերն են լավագույնը։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "We’re bringing nobody famous. We know a gondolier and three art students.",
+              "it": "Non portiamo nessuno di famoso. Conosciamo un gondoliere e tre studenti d’arte.",
+              "hy": "Ոչ մի հայտնի մարդու չենք բերում։ Մի գոնդոլավար ու երեք արվեստի ուսանող ենք ճանաչում։"
+            },
+            "react": {
+              "en": "A gondolier is famous on the canal. Three students are the future. A better table than last night.",
+              "it": "Un gondoliere è famoso sul canale. Tre studenti sono il futuro. Una tavola migliore di ieri sera.",
+              "hy": "Գոնդոլավարը ջրանցքում հայտնի է։ Երեք ուսանողը ապագան են։ Երեկվանից լավ սեղան է։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "A very famous person, unnamed. That’s a guest list doing a press release.",
+              "it": "Una persona famosissima, senza nome. È una lista ospiti che fa da comunicato stampa.",
+              "hy": "Մի շատ հայտնի մարդ՝ անանուն։ Դա հյուրերի ցուցակ է, որ մամլո հաղորդագրություն է դարձել։"
+            },
+            "react": {
+              "en": "It’s not a press release, it’s gossip. Gossip is older. Gossip is a meal too. Pass the bread.",
+              "it": "Non è un comunicato, è un pettegolezzo. Il pettegolezzo è più antico. Anche il pettegolezzo è un pasto. Passate il pane.",
+              "hy": "Հաղորդագրություն չէ, բամբասանք է։ Բամբասանքն ավելի հին է։ Բամբասանքն էլ է ճաշ։ Հացը փոխանցեք։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "You listed the arrivals in order. Do you keep a spreadsheet?",
+              "it": "Avete elencato gli arrivi in ordine. Tenete un foglio di calcolo?",
+              "hy": "Եկողներին հերթով թվարկեցիք։ Աղյուսակ վարո՞ւմ եք։"
+            },
+            "react": {
+              "en": "…A small one. For the soup quantities. Fine. It has a column for ‘stayed’. Most do.",
+              "it": "…Uno piccolo. Per le dosi di zuppa. Va bene. Ha una colonna «rimasti». Quasi tutti.",
+              "hy": "…Փոքրիկ մեկը։ Ապուրի քանակի համար։ Լավ։ «Մնաց» սյունակ ունի։ Մեծ մասը մնում է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Everyone comes to the table eventually. Designers, musicians, a whole architecture magazine. And at the walk? Who comes? Does anyone stay for dessert?",
+          "it": "Prima o poi vengono tutti a tavola. Designer, musicisti, un’intera rivista di architettura. E alla passeggiata? Chi viene? Qualcuno resta per il dolce?",
+          "hy": "Վերջիվերջո բոլորը սեղանի շուրջ են գալիս։ Դիզայներներ, երաժիշտներ, ճարտարապետական մի ամբողջ ամսագիր։ Իսկ զբոսանքի՞ն։ Ո՞վ է գալիս։ Աղանդերին մնացող լինո՞ւմ է։"
+        },
+        "replies": [
+          {
+            "tac": "deflect",
+            "plays": ["tourist"],
+            "rapport": 2,
+            "text": {
+              "en": "Dessert is gelato. We pass three shops. Everyone stays for that.",
+              "it": "Il dolce è il gelato. Passiamo davanti a tre gelaterie. Per quello restano tutti.",
+              "hy": "Աղանդերը պաղպաղակ է։ Երեք խանութի կողքով ենք անցնում։ Դրա համար բոլորը մնում են։"
+            },
+            "react": {
+              "en": "Gelato! Okay. That’s a gathering. Mobile. Cold. We accept it as a dessert course.",
+              "it": "Gelato! Va bene. Questo è un raduno. Mobile. Freddo. Lo accettiamo come dessert.",
+              "hy": "Պաղպաղա՜կ։ Լավ։ Դա հավաք է։ Շարժական։ Սառը։ Ընդունում ենք որպես աղանդեր։"
+            }
+          },
+          {
+            "tac": "elevate",
+            "plays": ["curator","critic"],
+            "rapport": 0,
+            "text": {
+              "en": "Nobody stays. That’s the walk. A gathering that disperses on purpose.",
+              "it": "Non resta nessuno. È la passeggiata. Un raduno che si scioglie apposta.",
+              "hy": "Ոչ ոք չի մնում։ Դա է զբոսանքը։ Հավաք, որ դիտմամբ է ցրվում։"
+            },
+            "react": {
+              "en": "Dispersing on purpose. Hmm. The best parties do that too. Around two. We’re still learning.",
+              "it": "Sciogliersi apposta. Mmm. Lo fanno anche le feste migliori. Verso le due. Stiamo ancora imparando.",
+              "hy": "Դիտմամբ ցրվել։ Հըմ։ Լավագույն խնջույքներն էլ են այդպես անում։ Ժամը երկուսի մոտ։ Դեռ սովորում ենք։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["collector","tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "Collectors stay. They follow us to the studio and ask the price. Soup never sells.",
+              "it": "I collezionisti restano. Ci seguono in studio e chiedono il prezzo. La zuppa non si vende mai.",
+              "hy": "Կոլեկցիոներները մնում են։ Մեր հետևից արվեստանոց են գալիս ու գինը հարցնում։ Ապուրը երբեք չի վաճառվում։"
+            },
+            "react": {
+              "en": "Soup doesn’t sell. It’s given. That’s the point. That’s the whole point. You’re very market, Armenia.",
+              "it": "La zuppa non si vende. Si offre. È questo il punto. Tutto il punto. Siete molto mercato, Armenia.",
+              "hy": "Ապուրը չի վաճառվում։ Հյուրասիրվում է։ Դա է էականը։ Ամբողջ էականը։ Շատ շուկայական եք, Հայաստան։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "A question for everyone. Who is the artist when a whole tent makes the work? The cook? The drummer? The guests? We say: whoever does the washing up.",
+          "it": "Una domanda per tutti. Chi è l’artista quando un’intera tenda fa l’opera? Chi cucina? Il batterista? Gli ospiti? Noi diciamo: chi lava i piatti.",
+          "hy": "Մի հարց բոլորին։ Ո՞վ է արվեստագետը, երբ ամբողջ վրանն է գործը ստեղծում։ Խոհարա՞րը։ Թմբկահա՞րը։ Հյուրե՞րը։ Մենք ասում ենք՝ նա, ով ամանները լվանում է։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "Then our art students are the artists of the walk. They wash the buckets.",
+              "it": "Allora gli artisti della passeggiata sono i nostri studenti d’arte. Lavano i secchi.",
+              "hy": "Ուրեմն զբոսանքի արվեստագետները մեր արվեստի ուսանողներն են։ Դույլերն են լվանում։"
+            },
+            "react": {
+              "en": "Bucket washers! Social sculpture. Beuys would have hugged them. Then made them do it again.",
+              "it": "Lavasecchi! Scultura sociale. Beuys li avrebbe abbracciati. Poi glieli avrebbe fatti rilavare.",
+              "hy": "Դույլ լվացողնե՜ր։ Սոցիալական քանդակ։ Բոյսը կգրկեր նրանց։ Հետո նորից լվանալ կտար։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "If everyone’s the artist, who collects the Lion? The dishwasher?",
+              "it": "Se l’artista sono tutti, chi ritira il Leone? Chi lava i piatti?",
+              "hy": "Եթե բոլորն են արվեստագետ, Առյուծն ո՞վ է ստանում։ Ամաններ լվացո՞ղը։"
+            },
+            "react": {
+              "en": "The dishwasher would share it. Which is more than some pavilions would. We won’t name them.",
+              "it": "Chi lava i piatti lo dividerebbe. Più di quanto farebbero certi padiglioni. Non facciamo nomi.",
+              "hy": "Ամաններ լվացողը կկիսվեր։ Որոշ տաղավարներից ավելին։ Անուններ չենք տա։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "Our students washed up here last week. They’re still talking about the drummer.",
+              "it": "I nostri studenti hanno lavato i piatti qui la settimana scorsa. Parlano ancora del batterista.",
+              "hy": "Մեր ուսանողները անցյալ շաբաթ այստեղ ամաններ լվացին։ Դեռ թմբկահարի մասին են խոսում։"
+            },
+            "react": {
+              "en": "Of course. The drummer plays through the washing up. It’s the best set. Nobody films it.",
+              "it": "Certo. Il batterista suona mentre si lavano i piatti. È il set migliore. Nessuno lo filma.",
+              "hy": "Իհարկե։ Թմբկահարը նվագում է լվացքի ժամանակ։ Լավագույն սեթն է։ Ոչ ոք չի նկարահանում։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They offer the whole crowd tea, all twelve, then sit back down.",
+          "it": "Offrono il tè a tutta la folla, a tutti e dodici, poi si risiedono.",
+          "hy": "Ամբողջ ամբոխին՝ բոլոր տասներկուսին, թեյ են առաջարկում, հետո նորից նստում։"
+        },
+        "they": {
+          "en": "Who’s the artist? Everyone! The cook, the drummer, the visitor, you, the jerrycan. Tea? Everyone, tea. Where was I. Yes. Everyone. Not one name. Everyone.",
+          "it": "Chi è l’artista? Tutti! Chi cucina, il batterista, chi visita, voi, la tanica. Tè? Tè per tutti. Dov’ero. Sì. Tutti. Nemmeno un nome. Tutti.",
+          "hy": "Ո՞վ է արվեստագետը։ Բոլորը։ Խոհարարը, թմբկահարը, այցելուն, դուք, կանիստրը։ Թե՞յ։ Բոլորին՝ թեյ։ Որտե՞ղ էի։ Այո։ Բոլորը։ Ոչ մի անուն։ Բոլորը։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "Our walk is the same. Zadik made it, the students carry it, Venice finishes it.",
+              "it": "La nostra passeggiata è uguale. L’ha fatta Zadik, la portano gli studenti, la finisce Venezia.",
+              "hy": "Մեր զբոսանքն էլ է այդպես։ Զադիկն է ստեղծել, ուսանողներն են տանում, Վենետիկն է ավարտում։"
+            },
+            "react": {
+              "en": "Venice finishes everything. Then it has lunch. That’s how it works here. You understand. Tea?",
+              "it": "Venezia finisce tutto. Poi va a pranzo. Qui funziona così. Voi capite. Tè?",
+              "hy": "Վենետիկն ամեն ինչ ավարտում է։ Հետո ճաշում է։ Այստեղ այդպես է։ Դուք հասկանում եք։ Թե՞յ։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector asked whose name goes on the invoice, if everyone made it.",
+              "it": "Un collezionista ha chiesto di chi è il nome in fattura, se l’hanno fatta tutti.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ հաշվի վրա ո՞ւմ անունն է, եթե բոլորն են ստեղծել։"
+            },
+            "react": {
+              "en": "There is no invoice. There is a dinner. They can come to the dinner. That is the invoice.",
+              "it": "Non c’è fattura. C’è una cena. Può venire a cena. La fattura è quella.",
+              "hy": "Հաշիվ չկա։ Ընթրիք կա։ Թող ընթրիքի գա։ Դա է հաշիվը։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Everyone’s the artist. Especially whoever holds the guest list.",
+              "it": "L’artista sono tutti. Specie chi tiene la lista ospiti.",
+              "hy": "Բոլորն են արվեստագետ։ Հատկապես նա, ով հյուրերի ցուցակն է պահում։"
+            },
+            "react": {
+              "en": "The guest list is open! Mostly open. It’s a door, not a wall. A door with a list on it.",
+              "it": "La lista è aperta! Quasi aperta. È una porta, non un muro. Una porta con una lista sopra.",
+              "hy": "Ցուցակը բաց է։ Գրեթե բաց։ Դուռ է, ոչ թե պատ։ Դուռ՝ վրան ցուցակ։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "Not one name? The press release lists seven.",
+              "it": "Nemmeno un nome? Il comunicato stampa ne elenca sette.",
+              "hy": "Ոչ մի անո՞ւն։ Մամլո հաղորդագրությունում յոթն է։"
+            },
+            "react": {
+              "en": "Seven names, and then everyone. Small print. You have to read to the end. Over lunch.",
+              "it": "Sette nomi, e poi tutti. In piccolo. Bisogna leggere fino in fondo. A pranzo.",
+              "hy": "Յոթ անուն, հետո՝ բոլորը։ Մանր տառերով։ Պետք է մինչև վերջ կարդալ։ Ճաշի ժամին։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Let’s ask them. Who here has eaten in our tent? Hands. Lovely. And who has eaten on a walk? … Standing? From a bag? Oh no. We need to talk.",
+          "it": "Chiediamolo a loro. Chi ha mangiato nella nostra tenda? Mani. Che bello. E chi ha mangiato durante una passeggiata? … In piedi? Da un sacchetto? Oh no. Dobbiamo parlare.",
+          "hy": "Հարցնենք նրանց։ Ո՞վ է կերել մեր վրանում։ Ձեռքերը։ Հրաշալի է։ Իսկ ո՞վ է կերել զբոսանքի ժամանակ։ … Ոտքի՞ վրա։ Տոպրակի՞ց։ Վա՜յ։ Պետք է խոսենք։"
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": ["critic","student"],
+            "rapport": -1,
+            "text": {
+              "en": "And who remembers what was on the walls? Anything besides lunch?",
+              "it": "E chi ricorda cosa c’era sulle pareti? Qualcosa oltre al pranzo?",
+              "hy": "Իսկ ո՞վ է հիշում՝ ինչ կար պատերին։ Ճաշից բացի որևէ բա՞ն։"
+            },
+            "react": {
+              "en": "There are no walls. There’s lattice. You look through it, at each other. That’s the art. Also lunch.",
+              "it": "Non ci sono pareti. C’è il traliccio. Ci si guarda attraverso, l’un l’altro. Questa è l’arte. E il pranzo.",
+              "hy": "Պատեր չկան։ Վանդակացանց կա։ Միջով իրար եք նայում։ Դա է արվեստը։ Նաև ճաշը։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["influencer","tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "From a bag, yes. A very artisanal bag.",
+              "it": "Da un sacchetto, sì. Molto artigianale.",
+              "hy": "Տոպրակից, այո։ Շատ ձեռագործ տոպրակ։"
+            },
+            "react": {
+              "en": "An artisanal bag is still a bag. Sit. We’ll find you a plate. We have plates. Hundreds.",
+              "it": "Un sacchetto artigianale resta un sacchetto. Sedete. Vi troviamo un piatto. Abbiamo piatti. Centinaia.",
+              "hy": "Ձեռագործ տոպրակը միևնույն է տոպրակ է։ Նստեք։ Ափսե կգտնենք։ Ափսեներ ունենք։ Հարյուրավոր։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "A tent where every visitor gets fed. A curator’s dream. Ask the one with the bowl.",
+              "it": "Una tenda dove ogni visitatore mangia. Il sogno di ogni curatela. Chiedete a chi ha la ciotola.",
+              "hy": "Վրան, որտեղ ամեն այցելու կերակրվում է։ Համադրողի երազանք։ Հարցրեք ամանով մարդուն։"
+            },
+            "react": {
+              "en": "The one with the bowl is on their third. Hello! Yes, there’s more. There’s always more.",
+              "it": "Chi ha la ciotola è alla terza. Ciao! Sì, ce n’è ancora. Ce n’è sempre.",
+              "hy": "Ամանով մարդն արդեն երրորդն է ուտում։ Բարև՜։ Այո, էլի կա։ Միշտ էլի կա։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Between us: we cook for hundreds, and the hardest part is the washing up. Nobody photographs the washing up. And yours? What’s the bit nobody sees?",
+          "it": "Tra noi: cuciniamo per centinaia, e la parte più dura sono i piatti. Nessuno fotografa i piatti da lavare. E voi? Qual è la parte che nessuno vede?",
+          "hy": "Մեր մեջ ասած՝ հարյուրավորների համար ենք եփում, ու ամենադժվարը ամաններ լվանալն է։ Ոչ ոք լվացքը չի լուսանկարում։ Իսկ դո՞ւք։ Ո՞ր մասը ոչ ոք չի տեսնում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "The buckets. Every night the students scrub plaster out of buckets. Nobody films that either.",
+              "it": "I secchi. Ogni sera gli studenti grattano il gesso dai secchi. Nemmeno quello lo filma nessuno.",
+              "hy": "Դույլերը։ Ամեն երեկո ուսանողները գիպսն են քերում դույլերից։ Դա էլ ոչ ոք չի նկարահանում։"
+            },
+            "react": {
+              "en": "Buckets and bowls. Same work, same water. Come and wash with us. Best conversation in the Giardini.",
+              "it": "Secchi e ciotole. Stesso lavoro, stessa acqua. Venite a lavare con noi. La conversazione migliore dei Giardini.",
+              "hy": "Դույլեր ու ամաններ։ Նույն աշխատանքը, նույն ջուրը։ Եկեք մեզ հետ լվանալու։ Ջարդինիի լավագույն զրույցը։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["tourist","influencer"],
+            "rapport": 1,
+            "text": {
+              "en": "The bit nobody sees is us eating. Standing up. From a bag. You’ve heard.",
+              "it": "La parte che nessuno vede siamo noi che mangiamo. In piedi. Da un sacchetto. Lo sapete.",
+              "hy": "Այն մասը, որ ոչ ոք չի տեսնում, մեր ուտելն է։ Ոտքի վրա։ Տոպրակից։ Լսել եք։"
+            },
+            "react": {
+              "en": "We’ve heard. We’re still upset. This is now an intervention. With soup.",
+              "it": "Lo sappiamo. Ci fa ancora male. Ora è un pronto soccorso. Con zuppa.",
+              "hy": "Լսել ենք։ Դեռ վրդովված ենք։ Հիմա սա շտապ օգնություն է։ Ապուրով։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -2,
+            "text": {
+              "en": "Nothing’s hidden. We don’t need a meal to make people stay.",
+              "it": "Non nascondiamo niente. Non ci serve un pasto per far restare la gente.",
+              "hy": "Ոչինչ թաքցված չէ։ Մարդկանց պահելու համար ճաշի կարիք չունենք։"
+            },
+            "react": {
+              "en": "Everybody needs something to make people stay. You have a Cross. It blocks the street. That’s a meal, in a way.",
+              "it": "A tutti serve qualcosa per far restare la gente. Voi avete una Croce. Blocca la strada. È un pasto, a modo suo.",
+              "hy": "Բոլորին էլ ինչ-որ բան է պետք՝ մարդկանց պահելու համար։ Դուք Խաչ ունեք։ Փողոցն է փակում։ Յուրովի ճաշ է։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They have stopped arguing and started setting places.",
+          "it": "Hanno smesso di discutere e cominciato ad apparecchiare.",
+          "hy": "Դադարել են վիճել ու սկսել սեղան գցել։"
+        },
+        "they": {
+          "en": "Off the record. We’re famous for cooking for people. This season we haven’t cooked once. The chef won’t let us near the stove. And you? What don’t they know?",
+          "it": "In confidenza. Siamo famosi perché cuciniamo per tutti. Quest’anno, mai una volta. Lo chef non ci fa avvicinare ai fornelli. E voi? Cosa non si sa?",
+          "hy": "Մեր մեջ։ Մենք հայտնի ենք նրանով, որ մարդկանց համար եփում ենք։ Այս սեզոն ոչ մի անգամ չենք եփել։ Խոհարարը վառարանին մոտ չի թողնում։ Իսկ դո՞ւք։ Ի՞նչ չգիտեն։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "We haven’t cast a unit ourselves in weeks. The students are faster. And neater.",
+              "it": "Da settimane non coliamo un elemento con le nostre mani. Gli studenti sono più veloci. E più ordinati.",
+              "hy": "Շաբաթներ է՝ ինքներս ոչ մի միավոր չենք ձուլել։ Ուսանողներն ավելի արագ են։ Ու ավելի կոկիկ։"
+            },
+            "react": {
+              "en": "Neater! Of course. That’s the secret. Find people better than you. Then feed them. We’d hire your students.",
+              "it": "Più ordinati! Ma certo. È il segreto. Trovare persone più brave di te. Poi sfamarle. Assumeremmo i vostri studenti.",
+              "hy": "Ավելի կոկի՜կ։ Իհարկե։ Դա է գաղտնիքը։ Գտիր քեզնից լավերին։ Հետո կերակրիր։ Ձեր ուսանողներին աշխատանքի կվերցնեինք։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "Never cooked? So the soup is a readymade.",
+              "it": "Mai cucinato? Allora la zuppa è un readymade.",
+              "hy": "Երբեք չե՞ք եփել։ Ուրեմն ապուրը ռեդիմեյդ է։"
+            },
+            "react": {
+              "en": "Ha! A readymade soup. Duchamp would have had seconds. Don’t tell the chef.",
+              "it": "Ha! Una zuppa readymade. Duchamp avrebbe fatto il bis. Non ditelo allo chef.",
+              "hy": "Հա՜։ Ռեդիմեյդ ապուր։ Դյուշանը երկրորդ ափսեն կուզեր։ Խոհարարին չասեք։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "Famous for cooking, and someone else cooks. The most art-world sentence we’ve heard.",
+              "it": "Famosi perché cucinano, e cucina qualcun altro. La frase più da mondo dell’arte mai sentita.",
+              "hy": "Հայտնի են եփելով, իսկ եփում է ուրիշը։ Արվեստի աշխարհի ամենաբնորոշ նախադասությունը։"
+            },
+            "react": {
+              "en": "It IS very art-world. We delegate. Like every painter with an assistant. Ours has a ladle.",
+              "it": "È MOLTO mondo dell’arte. Deleghiamo. Come ogni pittore con un assistente. Il nostro ha un mestolo.",
+              "hy": "ԻՍԿԱՊԵՍ արվեստի աշխարհ է։ Պատվիրակում ենք։ Ինչպես ամեն նկարիչ՝ օգնականով։ Մերը շերեփ ունի։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "Off the record? You said it next to the drummer’s microphone.",
+              "it": "In confidenza? L’avete detto accanto al microfono del batterista.",
+              "hy": "Մեր մե՞ջ։ Թմբկահարի խոսափողի կողքին ասացիք։"
+            },
+            "react": {
+              "en": "Then it’s a concert now. Tonight’s set: confession, with drums. Remarkable people, all of you.",
+              "it": "Allora adesso è un concerto. Il set di stasera: confessione, con batteria. Persone notevoli, tutti quanti.",
+              "hy": "Ուրեմն հիմա համերգ է։ Այսօրվա սեթը՝ խոստովանություն, թմբուկներով։ Ուշագրավ մարդիկ եք բոլորդ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since everyone’s fed: we’re happy. The tent is full, the jerrycan glows, nobody’s in a hurry. And you, walkers? Don’t you ever want to just sit and eat?",
+          "it": "Visto che hanno mangiato tutti: siamo felici. La tenda è piena, la tanica brilla, nessuno ha fretta. E voi della passeggiata? Mai voglia di sedervi e mangiare e basta?",
+          "hy": "Քանի որ բոլորը կուշտ են՝ երջանիկ ենք։ Վրանը լիքն է, կանիստրը շողում է, ոչ ոք չի շտապում։ Իսկ դուք, քայլողնե՞ր։ Երբեք չե՞ք ուզում պարզապես նստել ու ուտել։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Every day, around four. Then someone remembers the units are drying, and off we go.",
+              "it": "Ogni giorno, verso le quattro. Poi qualcuno si ricorda che gli elementi asciugano, e via.",
+              "hy": "Ամեն օր՝ ժամը չորսի մոտ։ Հետո մեկը հիշում է, որ միավորները չորանում են, ու գնում ենք։"
+            },
+            "react": {
+              "en": "Drying units. Like bread rising. Everything good needs time. Come back when they’re set. We’ll have set the table.",
+              "it": "Elementi che asciugano. Come il pane che lievita. Le cose buone vogliono tempo. Tornate quando hanno fatto presa. La tavola sarà pronta.",
+              "hy": "Չորացող միավորներ։ Ինչպես հացը, որ թթվում է։ Լավ բաները ժամանակ են պահանջում։ Եկեք, երբ պնդանան։ Սեղանը գցած կլինի։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 1,
+            "text": {
+              "en": "We do. Tonight, with a collector who’ll only talk about you.",
+              "it": "Sì. Stasera, con un collezionista che parlerà solo di voi.",
+              "hy": "Նստում ենք։ Այսօր՝ մի կոլեկցիոների հետ, որ միայն ձեր մասին է խոսելու։"
+            },
+            "react": {
+              "en": "About us? Bring them! No, bring them HERE. We’ll talk about us together. Over dinner. Better.",
+              "it": "Di noi? Portatelo! No, portatelo QUI. Parleremo di noi insieme. A cena. Meglio.",
+              "hy": "Մեր մասի՞ն։ Բերեք նրան։ Չէ, ԱՅՍՏԵՂ բերեք։ Միասին կխոսենք մեր մասին։ Ընթրիքին։ Ավելի լավ է։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Sit and eat? We’re a walk. Sitting is basically quitting.",
+              "it": "Sedersi a mangiare? Siamo una passeggiata. Sedersi è arrendersi.",
+              "hy": "Նստե՞լ ու ուտել։ Մենք զբոսանք ենք։ Նստելը գրեթե հանձնվել է։"
+            },
+            "react": {
+              "en": "Sitting is not quitting. Sitting is staying. You’ll understand at dessert.",
+              "it": "Sedersi non è arrendersi. Sedersi è restare. Lo capirete al dolce.",
+              "hy": "Նստելը հանձնվել չէ։ Նստելը մնալ է։ Աղանդերին կհասկանաք։"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross and they follow the crowd, with a pot. At the bridge, a card for Aram: “Thursday. Long table. Bring everyone.”",
+      "it": "La folla segue la Croce, e loro seguono la folla, con una pentola. Al ponte, un biglietto per Aram: «Giovedì. Tavolata lunga. Portate tutti.»",
+      "hy": "Ամբոխը հետևում է Խաչին, նրանք էլ՝ ամբոխին՝ կաթսան ձեռքին։ Կամրջի մոտ Արամին՝ մի քարտ՝ «Հինգշաբթի։ Երկար սեղան։ Բոլորին բերեք»։"
+    },
+    "friends": {
+      "en": "The crowd drifts back to the long table. They don’t. “Take a bowl for the road. Walking soup. We just invented it.”",
+      "it": "La folla torna pian piano alla tavolata. Loro no. «Prendete una ciotola per strada. Zuppa da passeggio. L’abbiamo appena inventata.»",
+      "hy": "Ամբոխը կամաց վերադառնում է երկար սեղանի մոտ։ Նրանք՝ ոչ։ «Ճամփի համար աման վերցրեք։ Քայլող ապուր։ Հենց նոր հորինեցինք»։"
+    },
+    "room": {
+      "en": "The crowd is yours. They watch it go and quietly clear twelve places. Then, out of habit, set twelve more.",
+      "it": "La folla è vostra. La guardano andare e sparecchiano in silenzio dodici posti. Poi, per abitudine, ne apparecchiano altri dodici.",
+      "hy": "Ամբոխը ձերն է։ Նայում են նրա հետևից ու լուռ հավաքում տասներկու տեղ։ Հետո, սովորությամբ, ևս տասներկու տեղ են գցում։"
+    },
+    "cold": {
+      "en": "“Untitled,” they say, and go back under the lattice. For the first time all season, nobody offers you soup.",
+      "it": "«Senza titolo», dicono, e tornano sotto il traliccio. Per la prima volta in tutta la stagione, nessuno vi offre la zuppa.",
+      "hy": "«Անվերնագիր»,— ասում են ու վերադառնում վանդակացանցի տակ։ Ամբողջ սեզոնում առաջին անգամ ոչ ոք ձեզ ապուր չի առաջարկում։"
+    },
+    "lost": {
+      "en": "All twelve sit at the long table. Bowls appear. The drummer starts. You’ve lost them to lunch, and lunch never loses.",
+      "it": "Tutti e dodici siedono alla tavolata. Spuntano le ciotole. Attacca il batterista. Li avete persi per il pranzo, e il pranzo non perde mai.",
+      "hy": "Տասներկուսն էլ նստում են երկար սեղանի շուրջ։ Ամաններ են հայտնվում։ Թմբկահարը սկսում է։ Նրանց ճաշին կորցրիք, իսկ ճաշը երբեք չի պարտվում։"
+    },
+    "draw": {
+      "en": "The drummer starts. Bowls go round. Nobody won, but everybody ate, which, they will tell you, is the same thing.",
+      "it": "Attacca il batterista. Girano le ciotole. Nessuno ha vinto, ma tutti hanno mangiato, che, vi diranno, è la stessa cosa.",
+      "hy": "Թմբկահարը սկսում է։ Ամանները շրջում են։ Ոչ ոք չհաղթեց, բայց բոլորը կերան, ինչը, կասեն ձեզ, նույն բանն է։"
+    }
+  }
+}

@@ -35,6 +35,9 @@ await build({
 for (const f of ['venice.json', 'tesa41.glb', 'pavilions.json']) cpSync(join(repo, 'game/data', f), join(out, f));
 mkdirSync(join(out, 'audio'));
 for (const f of readdirSync(join(repo, 'game/audio'))) if (f.endsWith('.mp3')) cpSync(join(repo, 'game/audio', f), join(out, 'audio', f));
+// The duels' shapes (baked by bake-pavilions.mjs), fetched when a duel opens.
+mkdirSync(join(out, 'duels'));
+for (const f of readdirSync(join(repo, 'game/data/duels'))) cpSync(join(repo, 'game/data/duels', f), join(out, 'duels', f));
 // The pavilions' artworks as paper-cutout scenes (game/scenes/<id>.svg), fetched when a duel opens.
 mkdirSync(join(out, 'scenes'));
 for (const f of readdirSync(join(repo, 'game/scenes'))) if (f.endsWith('.svg')) cpSync(join(repo, 'game/scenes', f), join(out, 'scenes', f));
@@ -48,4 +51,4 @@ for (const l of LOCALES) {
 mkdirSync(join(out, 'i18n'));
 for (const l of LOCALES) cpSync(catalog(l), join(out, 'i18n', `${l}.json`));
 
-for (const f of readdirSync(out).sort()) if (!['i18n', 'audio', 'pavilions', 'scenes'].includes(f)) console.log(`${(statSync(join(out, f)).size / 1024).toFixed(0).padStart(6)} KB  ${f}`);
+for (const f of readdirSync(out).sort()) if (!['i18n', 'audio', 'pavilions', 'scenes', 'duels'].includes(f)) console.log(`${(statSync(join(out, f)).size / 1024).toFixed(0).padStart(6)} KB  ${f}`);

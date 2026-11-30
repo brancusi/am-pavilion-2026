@@ -1,0 +1,1032 @@
+{
+  "id": "greece",
+  "version": 2,
+  "note": "A camp, quick, warm bouncer at a philosophy seminar who adores fakes: proud of the soft ruins, the red floor, the kiosk and the sign saying the country has escaped; rattled, they go full camp, turn the question into a souvenir and say ‘relax’. Never the plush shirts or anyone the show honours; no parties, no people, nothing from the persona’s sensitivities; PG.",
+  "where": {
+    "en": "Outside the Greek Pavilion, by the black curtain",
+    "it": "Davanti al Padiglione Grecia, alla tenda nera",
+    "hy": "Հունաստանի տաղավարի դիմաց՝ սև վարագույրի մոտ"
+  },
+  "intro": {
+    "en": "the Greek Pavilion’s curator",
+    "it": "chi cura il Padiglione Grecia",
+    "hy": "Հունաստանի տաղավարի համադրողը"
+  },
+  "crowd": ["tourist","tourist","tourist","influencer","influencer","influencer","critic","critic","critic","student","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Welcome to the cave! Don’t believe anything. Especially me. Especially the columns. Come in, sit on antiquity, it’s plush. You’ve walked SO far. Relax.",
+          "it": "Benvenuti nella caverna! Non credete a niente. Soprattutto a me. Soprattutto alle colonne. Entrate, sedetevi sull’antichità, è di peluche. Avete camminato TANTISSIMO. Relax.",
+          "hy": "Բարի գալուստ քարանձավ։ Ոչնչի մի հավատացեք։ Հատկապես ինձ։ Հատկապես սյուներին։ Ներս եկեք, նստեք հնադարի վրա, պլյուշե է։ ԱՅՆՔԱ՜Ն եք քայլել։ Ռելաքս։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["critic","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "We came for the photo, stayed an hour, and now we don’t trust a single column in Venice.",
+              "it": "Siamo venuti per la foto, siamo rimasti un’ora, e ora non ci fidiamo di nessuna colonna di Venezia.",
+              "hy": "Եկանք լուսանկարի համար, մնացինք մեկ ժամ, և հիմա Վենետիկի ոչ մի սյան չենք վստահում։"
+            },
+            "react": {
+              "en": "YES. That’s the review. Frame it. Fake frame. We sell those at the kiosk.",
+              "it": "SÌ. È questa la recensione. Incorniciatela. Cornice finta. Le vendiamo al chiosco.",
+              "hy": "ԱՅՈ։ Սա է գրախոսականը։ Շրջանակեք։ Կեղծ շրջանակով։ Կրպակում վաճառում ենք։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": 0,
+            "text": {
+              "en": "We can’t sit. If we sit, the Cross sits, and then nobody ever gets up.",
+              "it": "Non possiamo sederci. Se ci sediamo noi, si siede la Croce, e poi non si alza più nessuno.",
+              "hy": "Չենք կարող նստել։ Եթե մենք նստենք, Խաչն էլ կնստի, և հետո ոչ ոք այլևս վեր չի կենա։"
+            },
+            "react": {
+              "en": "Most beautiful sentence I’ve heard all week. A Cross napping on a column. Put it on a mug.",
+              "it": "La frase più bella della settimana. Una Croce che fa il pisolino su una colonna. Mettetela su una tazza.",
+              "hy": "Շաբաթվա ամենագեղեցիկ նախադասությունը։ Սյան վրա ննջող Խաչ։ Տպեք բաժակի վրա։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["influencer","tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "Plush antiquity. So, a beanbag.",
+              "it": "Antichità di peluche. Quindi, un pouf.",
+              "hy": "Պլյուշե հնադար։ Այսինքն՝ պուֆիկ։"
+            },
+            "react": {
+              "en": "A beanbag with a doctorate. Sit on it and say that.",
+              "it": "Un pouf con il dottorato. Sedetevici sopra e poi ditelo.",
+              "hy": "Գիտական աստիճանով պուֆիկ։ Նստեք վրան, հետո ասեք։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Our ruins are soft. You can nap on a column. Your Cross is… so solid. So sincere. Doesn’t it ever want to slump a little?",
+          "it": "Le nostre rovine sono morbide. Ci si fa il pisolino su una colonna. La vostra Croce è… così solida. Così sincera. Mai voglia di afflosciarsi un po’?",
+          "hy": "Մեր ավերակները փափուկ են։ Սյան վրա կարելի է ննջել։ Ձեր Խաչը… այնքան պինդ է։ Այնքան անկեղծ։ Երբեք չի՞ ուզում մի քիչ թուլանալ։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Solid is our soft. Thirty-six feet of sincerity, slumping one bridge at a time.",
+              "it": "Il solido è il nostro morbido. Trentasei piedi di sincerità, che si affloscia un ponte alla volta.",
+              "hy": "Պինդը մեր փափուկն է։ Երեսունվեց ֆուտ անկեղծություն՝ կամուրջ առ կամուրջ թուլացող։"
+            },
+            "react": {
+              "en": "Slumping sincerity! Okay, that’s good. That’s a plush. I’m making it.",
+              "it": "Sincerità afflosciata! Ok, questa è buona. È un peluche. Lo faccio.",
+              "hy": "Թուլացող անկեղծությո՜ւն։ Լավ, սա լավն է։ Սա պլյուշ է։ Կսարքեմ։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "Soft ruins, hard sell. Very good at the kiosk, I hear.",
+              "it": "Rovine morbide, vendita dura. Al chiosco vanno fortissimo, dicono.",
+              "hy": "Փափուկ ավերակներ, կոշտ վաճառք։ Ասում են՝ կրպակում լավ են գնում։"
+            },
+            "react": {
+              "en": "The kiosk IS the critique, darling. Buy a column, feel complicit, relax.",
+              "it": "Il chiosco È la critica, tesoro. Compra una colonna, sentiti complice, relax.",
+              "hy": "Կրպակը ՀԵՆՑ քննադատությունն է, ջանս։ Սյուն գնիր, մեղսակից զգա, ռելաքս։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 1,
+            "text": {
+              "en": "Honestly? The Cross would love a nap. It’s been standing since May.",
+              "it": "Sinceramente? La Croce adorerebbe un pisolino. È in piedi da maggio.",
+              "hy": "Անկեղծ ասա՞ծ։ Խաչը սիրով կննջեր։ Մայիսից ոտքի վրա է։"
+            },
+            "react": {
+              "en": "Bring it in. We have a red floor and one song. It’ll never want to leave.",
+              "it": "Portatela dentro. Abbiamo un pavimento rosso e una canzone. Non vorrà più andarsene.",
+              "hy": "Բերեք ներս։ Կարմիր հատակ ու մեկ երգ ունենք։ Այլևս չի ուզի գնալ։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They switch to full camp, presenting the chains like a game-show host.",
+          "it": "Passa al camp totale e presenta le catene come il conduttore di un quiz.",
+          "hy": "Անցնում է լրիվ քեմփի և շղթաները ներկայացնում հեռուստախաղի վարողի պես։"
+        },
+        "they": {
+          "en": "Chains! Plush! Red floor! Twenty-one metres of cameras filming themselves! Everything in here is a fake of a fake. Yours is real. How… exhausting. For you.",
+          "it": "Catene! Peluche! Pavimento rosso! Ventun metri di telecamere che si filmano da sole! Qui dentro tutto è il falso di un falso. Il vostro è vero. Che… fatica. Per voi.",
+          "hy": "Շղթաներ։ Պլյուշ։ Կարմիր հատակ։ Քսանմեկ մետր տեսախցիկ, որ ինքն իրեն է նկարում։ Այստեղ ամեն ինչ կեղծի կեղծն է։ Ձերն իսկական է։ Ի՜նչ… հոգնեցուցիչ է։ Ձեզ համար։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector asked us if the Cross comes in plush. We said ask the kiosk.",
+              "it": "Un collezionista ci ha chiesto se la Croce c’è in peluche. Gli abbiamo detto: chiedete al chiosco.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ Խաչը պլյուշե տարբերակ ունի՞։ Ասացինք՝ հարցրեք կրպակին։"
+            },
+            "react": {
+              "en": "We’d make it! Plush Cross, little chains, a keyring. Sold out by lunch. Wonky.",
+              "it": "La faremmo! Croce di peluche, catenelle, portachiavi. Esaurita per pranzo. Sbilenca.",
+              "hy": "Կսարքեինք։ Պլյուշե Խաչ, փոքրիկ շղթաներ, բանալու կախազարդ։ Մինչև ճաշ կսպառվի։ Ծուռումուռ։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "It is exhausting. That’s the only real thing about it.",
+              "it": "È faticoso. È l’unica cosa vera che ha.",
+              "hy": "Հոգնեցուցիչ է։ Միակ իսկական բանն է նրա մեջ։"
+            },
+            "react": {
+              "en": "Ha. Honest exhaustion. So rare. We’ll put it in a jar, next to the wonky figurines.",
+              "it": "Ah. Fatica onesta. Rarissima. La mettiamo in un barattolo, accanto alle statuine sbilenche.",
+              "hy": "Հա։ Ազնիվ հոգնածություն։ Շատ հազվադեպ է։ Կդնենք բանկայի մեջ՝ ծուռումուռ արձանիկների կողքին։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "So many cameras filming themselves. Finally, a pavilion with an audience.",
+              "it": "Tante telecamere che si filmano da sole. Finalmente un padiglione con un pubblico.",
+              "hy": "Այնքան տեսախցիկ, որ ինքն իրեն է նկարում։ Վերջապես հանդիսատեսով տաղավար։"
+            },
+            "react": {
+              "en": "The cameras are our most loyal visitors. They never leave. They never relax.",
+              "it": "Le telecamere sono i nostri visitatori più fedeli. Non se ne vanno mai. Non si rilassano mai.",
+              "hy": "Տեսախցիկները մեր ամենահավատարիմ այցելուներն են։ Երբեք չեն գնում։ Երբեք չեն հանգստանում։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -2,
+            "text": {
+              "en": "That was a game-show voice. Is that the critique or the dodge?",
+              "it": "Era una voce da quiz. È la critica o la scappatoia?",
+              "hy": "Դա հեռուստախաղի ձայն էր։ Քննադատությո՞ւն է, թե՞ խուսափում։"
+            },
+            "react": {
+              "en": "Both, babe. No rules, many directions. The dodge IS the critique. Relax.",
+              "it": "Tutte e due, tesoro. Niente regole, tante direzioni. La scappatoia È la critica. Relax.",
+              "hy": "Երկուսն էլ, ջանս։ Ոչ մի կանոն, շատ ուղղություններ։ Խուսափումը ՀԵՆՑ քննադատությունն է։ Ռելաքս։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Look at them, all on the red floor, all on their phones. Plato would faint. Then sell the cave. Your crowd follows a Cross. Mine follows the wifi.",
+          "it": "Guardateli, tutti sul pavimento rosso, tutti al telefono. Platone sverrebbe. Poi venderebbe la caverna. Il vostro pubblico segue una Croce. Il mio segue il wifi.",
+          "hy": "Նայեք նրանց՝ բոլորը կարմիր հատակին, բոլորը հեռախոսներում։ Պլատոնը ուշագնաց կլիներ։ Հետո կվաճառեր քարանձավը։ Ձեր ամբոխը Խաչի հետևից է գնում։ Իմը՝ վայֆայի։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Ours follows the gelato, honestly. The Cross just happens to walk past it.",
+              "it": "Il nostro segue il gelato, sinceramente. La Croce ci passa davanti per caso.",
+              "hy": "Մերը, անկեղծ ասած, պաղպաղակի հետևից է գնում։ Խաչը պարզապես պատահաբար կողքով է անցնում։"
+            },
+            "react": {
+              "en": "The gelato is the real procession. Everyone knows. The Cross is the float.",
+              "it": "La vera processione è il gelato. Lo sanno tutti. La Croce è il carro allegorico.",
+              "hy": "Իսկական թափորը պաղպաղակն է։ Բոլորը գիտեն։ Խաչը կառնավալային սայլն է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Follows the wifi? Then you’re a café with columns.",
+              "it": "Segue il wifi? Allora siete un bar con le colonne.",
+              "hy": "Վայֆայի՞ հետևից։ Ուրեմն սյուներով սրճարան եք։"
+            },
+            "react": {
+              "en": "A café with columns and one song. That’s every nation’s dream. Relax.",
+              "it": "Un bar con le colonne e una canzone sola. Il sogno di ogni nazione. Relax.",
+              "hy": "Սյուներով ու մեկ երգով սրճարան։ Ամեն ազգի երազանքը։ Ռելաքս։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["critic"],
+            "rapport": 0,
+            "text": {
+              "en": "If this is Plato’s cave, who’s outside seeing the real thing?",
+              "it": "Se questa è la caverna di Platone, chi è fuori a vedere la cosa vera?",
+              "hy": "Եթե սա Պլատոնի քարանձավն է, ո՞վ է դրսում իսկականը տեսնում։"
+            },
+            "react": {
+              "en": "You are. Right now. Look at all that daylight. Terrible. Come back in.",
+              "it": "Voi. Adesso. Guardate quanta luce. Terribile. Rientrate.",
+              "hy": "Դուք։ Հենց հիմա։ Նայեք այդքան լույսին։ Սարսափելի է։ Ետ եկեք։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "wall-text",
+      "even": {
+        "they": {
+          "en": "Did you read our sign? Dear Visitor, we regret… the country has escaped. A national pavilion that left the building! You left yours too. We’re twins!",
+          "it": "Avete letto il nostro cartello? Gentile visitatore, siamo spiacenti… il paese è fuggito. Un padiglione nazionale che ha lasciato l’edificio! Anche voi avete lasciato il vostro. Siamo gemelli!",
+          "hy": "Կարդացի՞ք մեր ցուցանակը։ Հարգելի այցելու, ցավոք… երկիրը փախել է։ Ազգային տաղավար, որ լքել է շենքը։ Դուք էլ ձերը լքեցիք։ Երկվորյակներ ենք։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","critic"],
+            "rapport": 2,
+            "text": {
+              "en": "Best wall text in the Giardini. One line, and the whole building’s gone.",
+              "it": "Il miglior testo a parete dei Giardini. Una riga, e sparisce l’intero edificio.",
+              "hy": "Ջարդինիի լավագույն պատի տեքստը։ Մեկ տող, և ամբողջ շենքը չկա։"
+            },
+            "react": {
+              "en": "One line, no building, one song. Minimalism, but make it a nightclub.",
+              "it": "Una riga, niente edificio, una canzone. Minimalismo, ma in versione discoteca.",
+              "hy": "Մեկ տող, առանց շենքի, մեկ երգ։ Մինիմալիզմ, բայց ակումբի տարբերակով։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "We never had a building to escape. We started outside.",
+              "it": "Noi un edificio da cui fuggire non l’abbiamo mai avuto. Partiti da fuori.",
+              "hy": "Մենք փախչելու շենք երբեք չենք ունեցել։ Դրսից ենք սկսել։"
+            },
+            "react": {
+              "en": "Show-off. You skipped the cave. Straight to the sun. No suffering at all.",
+              "it": "Sbruffoni. Avete saltato la caverna. Dritti al sole. Zero sofferenza.",
+              "hy": "Ցուցամոլներ։ Քարանձավը բաց թողեցիք։ Ուղիղ դեպի արև։ Ոչ մի տառապանք։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["influencer","critic"],
+            "rapport": -2,
+            "text": {
+              "en": "Escaped? It’s still here. We can see it. There’s a queue.",
+              "it": "Fuggito? È ancora qui. Lo vediamo. C’è la coda.",
+              "hy": "Փախե՞լ է։ Դեռ այստեղ է։ Տեսնում ենք։ Հերթ կա։"
+            },
+            "react": {
+              "en": "The queue is for the escape room. It’s a format. Everyone inside is escaping. Relax.",
+              "it": "La coda è per la escape room. È un format. Tutti quelli dentro stanno scappando. Relax.",
+              "hy": "Հերթը escape room-⁠ի համար է։ Ձևաչափ է։ Ներսում բոլորը փախչում են։ Ռելաքս։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They’ve started calling the sign “merch”.",
+          "it": "Ha cominciato a chiamare il cartello «merch».",
+          "hy": "Սկսել է ցուցանակն անվանել «մերչ»։"
+        },
+        "they": {
+          "en": "Honestly? The sign is my best work. I want it on a tote, a mug, a fridge magnet. Merch is the new manifesto. What’s on your merch? You have merch?",
+          "it": "Sinceramente? Il cartello è il mio lavoro migliore. Lo voglio su una tote, una tazza, una calamita. Il merch è il nuovo manifesto. Sul vostro merch cosa c’è? Ce l’avete, il merch?",
+          "hy": "Անկեղծ ասա՞ծ։ Ցուցանակն իմ լավագույն գործն է։ Ուզում եմ կտորե պայուսակի, բաժակի, մագնիսի վրա։ Մերչը նոր մանիֆեստն է։ Ձեր մերչի վրա ի՞նչ կա։ Մերչ ունե՞ք։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["collector","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "That sign would be the best tote of the Biennale. We’d carry it on a walk.",
+              "it": "Quel cartello sarebbe la tote migliore della Biennale. Lo porteremmo in passeggiata.",
+              "hy": "Այդ ցուցանակը Բիենալեի լավագույն պայուսակը կլիներ։ Զբոսանքի կտանեինք։"
+            },
+            "react": {
+              "en": "MY tote on YOUR walk. That’s a collaboration. Call my curator. Tonight.",
+              "it": "La MIA tote nella VOSTRA passeggiata. È una collaborazione. Chiamate chi mi cura. Stasera.",
+              "hy": "ԻՄ պայուսակը ՁԵՐ զբոսանքում։ Համագործակցություն է։ Զանգեք իմ համադրողին։ Այսօր երեկոյան։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "Our merch is plaster dust. Free with every walk.",
+              "it": "Il nostro merch è polvere di gesso. Gratis a ogni passeggiata.",
+              "hy": "Մեր մերչը գիպսի փոշին է։ Անվճար՝ ամեն զբոսանքի հետ։"
+            },
+            "react": {
+              "en": "Free dust. So generous. So un-merch. Give it a logo and I’ll stock it.",
+              "it": "Polvere gratis. Che generosi. Che poco merch. Dategli un logo e la metto in vendita.",
+              "hy": "Անվճար փոշի։ Ի՜նչ առատաձեռն։ Ի՜նչ ոչ մերչային։ Լոգո տվեք, ու կվաճառեմ։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "We have a tote. It says nothing. It’s very sincere.",
+              "it": "Abbiamo una tote. Non dice niente. È molto sincera.",
+              "hy": "Մենք պայուսակ ունենք։ Ոչինչ չի ասում։ Շատ անկեղծ է։"
+            },
+            "react": {
+              "en": "A sincere tote. Shocking. Bring it in. We’ll put it in the kiosk as a warning.",
+              "it": "Una tote sincera. Scandaloso. Portatela. La mettiamo al chiosco come avvertimento.",
+              "hy": "Անկեղծ պայուսակ։ Սկանդալ է։ Բերեք։ Կրպակում կդնենք՝ որպես նախազգուշացում։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "You called the sign merch. Is the escape also for sale?",
+              "it": "Avete chiamato il cartello merch. È in vendita anche la fuga?",
+              "hy": "Ցուցանակը մերչ անվանեցիք։ Փախուստն է՞լ է վաճառվում։"
+            },
+            "react": {
+              "en": "Everything is for sale. That’s the point. The sign, the escape, this chat. Very reasonable.",
+              "it": "È tutto in vendita. È questo il punto. Il cartello, la fuga, questa chiacchierata. Prezzi onestissimi.",
+              "hy": "Ամեն ինչ վաճառվում է։ Իմաստը դա է։ Ցուցանակը, փախուստը, այս զրույցը։ Շատ մատչելի։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Everyone took a selfie with the sign. Look: a hundred thousand countries escaping on a hundred thousand phones. And your sign says…?",
+          "it": "Hanno fatto tutti un selfie col cartello. Guardate: centomila paesi in fuga su centomila telefoni. E il vostro cartello dice…?",
+          "hy": "Բոլորը ցուցանակի հետ սելֆի արեցին։ Նայեք՝ հարյուր հազար երկիր փախչում է հարյուր հազար հեռախոսում։ Իսկ ձեր ցուցանակն ի՞նչ է ասում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Ours says “Mind the Cross.” A student holds it. They’ve escaped nothing.",
+              "it": "Il nostro dice «Attenzione alla Croce». Lo regge uno studente. Non è fuggito da niente.",
+              "hy": "Մերն ասում է՝ «Զգույշ՝ Խաչը»։ Մի ուսանող է բռնած։ Ոչնչից չի փախել։"
+            },
+            "react": {
+              "en": "Mind the Cross! Iconic. Honest. Put it in neon. Pink. I’ll lend you the neon.",
+              "it": "Attenzione alla Croce! Iconico. Onesto. Mettetelo al neon. Rosa. Il neon ve lo presto io.",
+              "hy": "Զգույշ՝ Խաչը։ Կուլտային է։ Ազնիվ։ Նեոնով արեք։ Վարդագույն։ Նեոնը ես կտամ։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Ours says “Excuse us.” Mostly to waiters.",
+              "it": "Il nostro dice «Permesso». Soprattutto ai camerieri.",
+              "hy": "Մերն ասում է՝ «Ներեցեք»։ Հիմնականում մատուցողներին։"
+            },
+            "react": {
+              "en": "Excuse us: the motto of every procession. Very cute. Very unescaped.",
+              "it": "Permesso: il motto di ogni processione. Carinissimo. Per niente in fuga.",
+              "hy": "«Ներեցեք»՝ ամեն թափորի նշանաբանը։ Շատ սիրունիկ։ Բոլորովին չփախած։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 0,
+            "text": {
+              "en": "Ours is in a collector’s kitchen. They say it’s the only honest thing in there.",
+              "it": "Il nostro è nella cucina di un collezionista. Dice che è l’unica cosa onesta lì dentro.",
+              "hy": "Մերը մի կոլեկցիոների խոհանոցում է։ Ասում է՝ այնտեղ միակ ազնիվ բանն է։"
+            },
+            "react": {
+              "en": "Honest, in a kitchen. That’s a fridge magnet waiting to happen.",
+              "it": "Onesto, in cucina. È una calamita da frigo che aspetta di nascere.",
+              "hy": "Ազնիվ՝ խոհանոցում։ Դա սառնարանի մագնիս է, որ ծնվելու է սպասում։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "Real question, babes. Can a party be political? We have a red floor, one song and a critique of the nation. Is that a rave or a seminar?",
+          "it": "Domanda seria, tesori. Una festa può essere politica? Abbiamo un pavimento rosso, una canzone e una critica della nazione. È un rave o un seminario?",
+          "hy": "Լուրջ հարց, ջանիկներ։ Խնջույքը կարո՞ղ է քաղաքական լինել։ Ունենք կարմիր հատակ, մեկ երգ և ազգի քննադատություն։ Սա ռեյվ է, թե՞ սեմինար։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "A party is a procession that forgot where it was going. So yes. So are we.",
+              "it": "Una festa è una processione che ha dimenticato dove andava. Quindi sì. Anche noi.",
+              "hy": "Խնջույքը թափոր է, որ մոռացել է՝ ուր էր գնում։ Ուրեմն՝ այո։ Մենք էլ։"
+            },
+            "react": {
+              "en": "A procession that forgot! Okay. You’re invited. You’re the procession now.",
+              "it": "Una processione che ha dimenticato! Ok. Siete invitati. Ora la processione siete voi.",
+              "hy": "Թափոր, որ մոռացե՜լ է։ Լավ։ Հրավիրված եք։ Հիմա թափորը դուք եք։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": 0,
+            "text": {
+              "en": "It’s a seminar. Nobody at a rave reads the wall text.",
+              "it": "È un seminario. A un rave nessuno legge il testo a parete.",
+              "hy": "Սեմինար է։ Ռեյվում ոչ ոք պատի տեքստը չի կարդում։"
+            },
+            "react": {
+              "en": "Nobody at a seminar dances. We fixed both. Nobody reads, everybody dances.",
+              "it": "A un seminario nessuno balla. Abbiamo risolto entrambe le cose. Nessuno legge, tutti ballano.",
+              "hy": "Սեմինարում ոչ ոք չի պարում։ Երկուսն էլ լուծեցինք։ Ոչ ոք չի կարդում, բոլորը պարում են։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","student"],
+            "rapport": -2,
+            "text": {
+              "en": "A party with a critique is still a party. The critique just gets the coat check.",
+              "it": "Una festa con una critica resta una festa. La critica finisce al guardaroba.",
+              "hy": "Քննադատությամբ խնջույքը միևնույն է խնջույք է։ Քննադատությունը պարզապես հանդերձարանում է մնում։"
+            },
+            "react": {
+              "en": "The coat check is where all critique lives. Have you SEEN the Giardini in May?",
+              "it": "Il guardaroba è dove vive ogni critica. Li avete VISTI i Giardini a maggio?",
+              "hy": "Ամեն քննադատություն հանդերձարանում է ապրում։ Դուք ՏԵՍԵ՞Լ եք Ջարդինին մայիսին։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They say “relax” to nobody in particular. Then again. To a column.",
+          "it": "Dice «relax» a nessuno in particolare. Poi di nuovo. A una colonna.",
+          "hy": "Ասում է «ռելաքս»՝ ոչ մեկին չդիմելով։ Հետո նորից։ Մի սյան։"
+        },
+        "they": {
+          "en": "Relax. The song says it. The columns say it. You’re… carrying a Cross over a bridge. That’s not relaxing. That’s a workout. Relax!",
+          "it": "Relax. Lo dice la canzone. Lo dicono le colonne. Voi state… portando una Croce su un ponte. Non è rilassante. È un allenamento. Relax!",
+          "hy": "Ռելաքս։ Երգն է ասում։ Սյուներն են ասում։ Դուք… Խաչ եք տանում կամրջի վրայով։ Դա հանգստացնող չէ։ Մարզանք է։ Ռելա՜քս։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "We can’t relax. If we relax, the Cross ends up in a canal.",
+              "it": "Non possiamo rilassarci. Se ci rilassiamo, la Croce finisce in un canale.",
+              "hy": "Չենք կարող հանգստանալ։ Եթե հանգստանանք, Խաչը ջրանցքում կհայտնվի։"
+            },
+            "react": {
+              "en": "A Cross in a canal is a ruin. Soft, eventually. Fine. Don’t relax. Gorgeous.",
+              "it": "Una Croce in un canale è una rovina. Morbida, prima o poi. Va bene. Niente relax. Splendido.",
+              "hy": "Ջրանցքում Խաչը ավերակ է։ Ժամանակի հետ՝ փափուկ։ Լավ։ Մի հանգստացեք։ Հրաշալի է։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector says your song has been stuck in their head since May.",
+              "it": "Un collezionista dice che la vostra canzone gli gira in testa da maggio.",
+              "hy": "Մի կոլեկցիոներ ասում է, որ ձեր երգը մայիսից գլխից դուրս չի գալիս։"
+            },
+            "react": {
+              "en": "Since May! That’s the durational part. The invigilators are on month seven.",
+              "it": "Da maggio! È la parte durazionale. I custodi sono al settimo mese.",
+              "hy": "Մայիսի՜ց։ Դա տևողական մասն է։ Հսկիչներն արդեն յոթերորդ ամսում են։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "We are relaxed. This is our relaxed face.",
+              "it": "Siamo rilassati. Questa è la nostra faccia rilassata.",
+              "hy": "Մենք հանգիստ ենք։ Սա մեր հանգիստ դեմքն է։"
+            },
+            "react": {
+              "en": "That’s a procession face. I know a procession face. Come and lie on the floor.",
+              "it": "Quella è una faccia da processione. Me ne intendo. Venite a sdraiarvi sul pavimento.",
+              "hy": "Դա թափորի դեմք է։ Թափորի դեմքը ճանաչում եմ։ Եկեք պառկեք հատակին։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "Four “relax” in a minute. Who are you telling, us or the column?",
+              "it": "Quattro «relax» in un minuto. A chi lo dite, a noi o alla colonna?",
+              "hy": "Մեկ րոպեում չորս «ռելաքս»։ Ո՞ւմ եք ասում՝ մե՞զ, թե՞ սյանը։"
+            },
+            "react": {
+              "en": "The column. The column is very tense. It’s been a ruin since 1934.",
+              "it": "Alla colonna. La colonna è tesissima. È una rovina dal 1934.",
+              "hy": "Սյանը։ Սյունը շատ լարված է։ 1934-⁠ից ի վեր ավերակ է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Everyone’s on the floor! Look! Lying on the soft ruins of a nation, phones up, totally relaxed. That’s politics now. And you lot are so… upright.",
+          "it": "Tutti sul pavimento! Guardate! Sdraiati sulle rovine morbide di una nazione, telefoni in alto, rilassatissimi. Ecco la politica, oggi. E voi, così… dritti.",
+          "hy": "Բոլորը հատակին են։ Նայեք։ Պառկած ազգի փափուկ ավերակների վրա, հեռախոսները վեր, լրիվ հանգիստ։ Ահա այսօրվա քաղաքականությունը։ Իսկ դուք այնքա՜ն… ուղիղ եք։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Upright is all we know. The Cross won’t lie down. We’ve asked.",
+              "it": "Dritti è tutto ciò che sappiamo fare. La Croce non si sdraia. Gliel’abbiamo chiesto.",
+              "hy": "Ուղիղ լինելն է միակը, որ գիտենք։ Խաչը չի պառկում։ Խնդրել ենք։"
+            },
+            "react": {
+              "en": "A Cross that won’t lie down. Very stubborn. Very procession. We respect it. From the floor.",
+              "it": "Una Croce che non si sdraia. Testarda. Molto processione. La rispettiamo. Dal pavimento.",
+              "hy": "Խաչ, որ չի պառկում։ Շատ համառ։ Շատ թափորային։ Հարգում ենք։ Հատակից։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Upright and moving. Yours is lying down and calling it politics.",
+              "it": "Dritti e in movimento. Il vostro sta sdraiato e la chiama politica.",
+              "hy": "Ուղիղ ու շարժման մեջ։ Ձերը պառկած է ու դա քաղաքականություն է անվանում։"
+            },
+            "react": {
+              "en": "Lying down IS politics. Ask anyone who has ever napped through a speech.",
+              "it": "Stare sdraiati È politica. Chiedete a chiunque abbia dormito durante un discorso.",
+              "hy": "Պառկելը ՀԵՆՑ քաղաքականություն է։ Հարցրեք նրան, ով երբևէ ճառի ժամանակ քնել է։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["critic"],
+            "rapport": 0,
+            "text": {
+              "en": "If everyone’s lying down, who’s watching the cameras?",
+              "it": "Se sono tutti sdraiati, chi guarda le telecamere?",
+              "hy": "Եթե բոլորը պառկած են, ո՞վ է հետևում տեսախցիկներին։"
+            },
+            "react": {
+              "en": "The cameras watch the cameras. Total surveillance, zero attention. Very modern.",
+              "it": "Le telecamere guardano le telecamere. Sorveglianza totale, attenzione zero. Modernissimo.",
+              "hy": "Տեսախցիկները հետևում են տեսախցիկներին։ Լիակատար հսկողություն, զրո ուշադրություն։ Շատ ժամանակակից։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "the-collector",
+      "even": {
+        "they": {
+          "en": "A collector wants a column. The plush one. For the living room. I said: it’s the soft ruin of a nation. They said: does it come in grey? It does.",
+          "it": "Un collezionista vuole una colonna. Quella di peluche. Per il salotto. Ho detto: è la rovina morbida di una nazione. Ha detto: c’è in grigio? C’è.",
+          "hy": "Մի կոլեկցիոներ սյուն է ուզում։ Պլյուշեն։ Հյուրասենյակի համար։ Ասացի՝ դա ազգի փափուկ ավերակն է։ Ասաց՝ մոխրագույն կա՞։ Կա։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Ours wanted a unit for the kitchen. We said it’s a walk. They said: a small walk?",
+              "it": "Il nostro voleva un elemento per la cucina. È una passeggiata, abbiamo detto. E lui: una piccola?",
+              "hy": "Մերը խոհանոցի համար միավոր էր ուզում։ Ասացինք՝ դա զբոսանք է։ Ասաց՝ փոքրիկ զբոսա՞նք։"
+            },
+            "react": {
+              "en": "A small walk! Everyone wants the small one. I’ll sell you a small ruin for your small walk.",
+              "it": "Una passeggiata piccola! Tutti vogliono quella piccola. Vi vendo una rovina piccola per la vostra passeggiata piccola.",
+              "hy": "Փոքրիկ զբոսա՜նք։ Բոլորը փոքրն են ուզում։ Ձեր փոքրիկ զբոսանքի համար փոքրիկ ավերակ կվաճառեմ։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "Grey. The colour of every ruin in every living room.",
+              "it": "Grigio. Il colore di ogni rovina in ogni salotto.",
+              "hy": "Մոխրագույն։ Ամեն հյուրասենյակի ամեն ավերակի գույնը։"
+            },
+            "react": {
+              "en": "Grey plush. The colour of a nation having a nap. Cute.",
+              "it": "Peluche grigio. Il colore di una nazione che fa il pisolino. Carino.",
+              "hy": "Մոխրագույն պլյուշ։ Ննջող ազգի գույնը։ Սիրունիկ է։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "A critique of souvenirs, sold as a souvenir. Very circular.",
+              "it": "Una critica dei souvenir, venduta come souvenir. Molto circolare.",
+              "hy": "Հուշանվերների քննադատություն՝ վաճառվող որպես հուշանվեր։ Շատ շրջանաձև է։"
+            },
+            "react": {
+              "en": "Circular is the point. It’s a loop. Like the song. Like the Biennale.",
+              "it": "Circolare è il punto. È un loop. Come la canzone. Come la Biennale.",
+              "hy": "Շրջանաձևը հենց իմաստն է։ Օղակ է։ Երգի պես։ Բիենալեի պես։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They start pricing the Cross as a keyring. Out loud.",
+          "it": "Comincia a prezzare la Croce come portachiavi. Ad alta voce.",
+          "hy": "Սկսում է Խաչը գնահատել որպես բանալու կախազարդ։ Բարձրաձայն։"
+        },
+        "they": {
+          "en": "Your Cross, though. As a keyring? Little plush chain? We’d sell thousands at the kiosk. Wonky. Slightly wrong. That’s how you know it’s “authentic”.",
+          "it": "Però, la vostra Croce. Come portachiavi? Catenella di peluche? Ne venderemmo migliaia al chiosco. Sbilenca. Un po’ sbagliata. Così si capisce che è «autentica».",
+          "hy": "Բայց ձեր Խաչը։ Որպես կախազա՞րդ։ Պլյուշե շղթայով։ Կրպակում հազարավոր կվաճառեինք։ Ծուռումուռ։ Մի քիչ սխալ։ Այդպես ես հասկանում, որ «իսկական» է։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","collector"],
+            "rapport": 2,
+            "text": {
+              "en": "If anyone makes the plush Cross, it should be you. You’d get it perfectly wrong.",
+              "it": "Se qualcuno fa la Croce di peluche, dovete essere voi. La sbagliereste alla perfezione.",
+              "hy": "Եթե մեկը պլյուշե Խաչ սարքի, դա պետք է դուք լինեք։ Կատարյալ սխալ կսարքեիք։"
+            },
+            "react": {
+              "en": "Perfectly wrong is my whole practice! Deal. Your Cross, my plush, our kiosk.",
+              "it": "Sbagliare alla perfezione è tutta la mia pratica! Affare fatto. Croce vostra, peluche mio, chiosco nostro.",
+              "hy": "Կատարյալ սխալը իմ ամբողջ պրակտիկան է։ Համաձայն եմ։ Ձեր Խաչը, իմ պլյուշը, մեր կրպակը։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "The students would make a tiny one. In plaster. It would weigh a kilo.",
+              "it": "Gli studenti ne farebbero una minuscola. In gesso. Peserebbe un chilo.",
+              "hy": "Ուսանողները մի փոքրիկը կսարքեին։ Գիպսից։ Մեկ կիլոգրամ կկշռեր։"
+            },
+            "react": {
+              "en": "A one-kilo keyring. That’s anti-merch. Very brave. Very heavy pocket.",
+              "it": "Un portachiavi da un chilo. È anti-merch. Coraggiosissimo. Tasca pesantissima.",
+              "hy": "Մեկ կիլոանոց կախազարդ։ Դա հակամերչ է։ Շատ համարձակ։ Շատ ծանր գրպան։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "A keyring? The Cross doesn’t even fit through a door.",
+              "it": "Un portachiavi? La Croce non passa nemmeno da una porta.",
+              "hy": "Կախազա՞րդ։ Խաչը նույնիսկ դռնով չի անցնում։"
+            },
+            "react": {
+              "en": "Neither does a nation. So we made it plush. Plush fits through anything.",
+              "it": "Nemmeno una nazione. Così l’abbiamo fatta di peluche. Il peluche passa ovunque.",
+              "hy": "Ազգն էլ չի անցնում։ Դրա համար պլյուշից սարքեցինք։ Պլյուշն ամենուր է անցնում։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "You said “authentic” with air quotes. Are we a souvenir now?",
+              "it": "Avete detto «autentica» tra virgolette. Ora siamo un souvenir?",
+              "hy": "«Իսկական» ասացիք չակերտներով։ Հիմա մենք հուշանվե՞ր ենք։"
+            },
+            "react": {
+              "en": "Everyone’s a souvenir eventually, babe. You’re just early. Gift shop’s on the left.",
+              "it": "Prima o poi siamo tutti souvenir, tesoro. Voi siete solo in anticipo. Il negozio è a sinistra.",
+              "hy": "Վաղ թե ուշ բոլորս հուշանվեր ենք, ջանս։ Դուք պարզապես շուտ եք։ Խանութը ձախ կողմում է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Everybody, come see the kiosk! Wonky statues! Plush books! A tiny column! Souvenirs of a country that escaped. What do people take home from you?",
+          "it": "Gente, venite a vedere il chiosco! Statue sbilenche! Libri di peluche! Una colonna minuscola! Souvenir di un paese fuggito. Da voi la gente cosa si porta a casa?",
+          "hy": "Բոլորդ, եկեք կրպակը տեսեք։ Ծուռումուռ արձաններ։ Պլյուշե գրքեր։ Փոքրիկ սյուն։ Փախած երկրի հուշանվերներ։ Իսկ ձեզնից մարդիկ ի՞նչ են տուն տանում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "A story about a Cross stuck on a bridge. That’s it. No kiosk.",
+              "it": "Una storia su una Croce incastrata su un ponte. Tutto qui. Niente chiosco.",
+              "hy": "Կամրջի վրա խրված Խաչի պատմությունը։ Վերջ։ Առանց կրպակի։"
+            },
+            "react": {
+              "en": "A story is the best souvenir. It goes wonky every time it’s told. You’re one of us.",
+              "it": "Una storia è il souvenir migliore. Si storce ogni volta che la racconti. Siete dei nostri.",
+              "hy": "Պատմությունը լավագույն հուշանվերն է։ Ամեն պատմելիս ծռվում է։ Դուք մերոնցից եք։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 1,
+            "text": {
+              "en": "A collector took home a unit. Called it the heaviest souvenir in Venice.",
+              "it": "Un collezionista si è portato a casa un elemento. Il souvenir più pesante di Venezia, dice.",
+              "hy": "Մի կոլեկցիոներ միավոր տարավ տուն։ Անվանեց Վենետիկի ամենածանր հուշանվերը։"
+            },
+            "react": {
+              "en": "Heavy souvenirs are the new soft ones. Give it a year. I’ll make it plush.",
+              "it": "I souvenir pesanti sono i nuovi morbidi. Dategli un anno. Lo faccio di peluche.",
+              "hy": "Ծանր հուշանվերները նոր փափուկներն են։ Մի տարի տվեք։ Պլյուշից կսարքեմ։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Something real. It’s rare round here.",
+              "it": "Qualcosa di vero. Da queste parti è raro.",
+              "hy": "Մի իսկական բան։ Այս կողմերում հազվադեպ է։"
+            },
+            "react": {
+              "en": "Real is a style, darling. Very retro. Very you. Still, cute.",
+              "it": "Il vero è uno stile, tesoro. Molto rétro. Molto voi. Comunque, carino.",
+              "hy": "Իսկականը ոճ է, ջանս։ Շատ ռետրո։ Շատ ձեզ բնորոշ։ Բայց և այնպես՝ սիրունիկ։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Okay, sincere for one second. One. People say it’s a great selfie and not much more. It stings. A little. Plush stings. What stings you?",
+          "it": "Ok, un secondo di sincerità. Uno. Dicono che è un gran selfie e poco più. Brucia. Un po’. Il peluche brucia. A voi cosa brucia?",
+          "hy": "Լավ, մի վայրկյան անկեղծ։ Մեկ։ Ասում են՝ լավ սելֆի է և ոչ ավելին։ Ցավում է։ Մի քիչ։ Պլյուշն էլ է ցավում։ Ձեզ ի՞նչն է ցավեցնում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "“A walk is not a pavilion.” We hear it every day. We keep walking.",
+              "it": "«Una passeggiata non è un padiglione.» Ce lo dicono ogni giorno. E camminiamo.",
+              "hy": "«Զբոսանքը տաղավար չէ»։ Ամեն օր լսում ենք։ Շարունակում ենք քայլել։"
+            },
+            "react": {
+              "en": "Ugh. That’s the sincere answer. I hate it. I love it. Second’s up. Relax.",
+              "it": "Uff. Questa è la risposta sincera. La odio. La adoro. Secondo scaduto. Relax.",
+              "hy": "Օֆ։ Սա է անկեղծ պատասխանը։ Ատում եմ։ Սիրում եմ։ Վայրկյանն անցավ։ Ռելաքս։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["critic"],
+            "rapport": 1,
+            "text": {
+              "en": "It’s a great selfie that makes you distrust selfies. That’s not nothing.",
+              "it": "È un gran selfie che ti fa diffidare dei selfie. Non è poco.",
+              "hy": "Լավ սելֆի է, որ ստիպում է սելֆիներին չվստահել։ Քիչ բան չէ։"
+            },
+            "react": {
+              "en": "Not nothing! That’s going on the sign. Under the escape. In small letters.",
+              "it": "Non è poco! Va sul cartello. Sotto la fuga. In piccolo.",
+              "hy": "Քիչ բան չէ՜։ Կգրենք ցուցանակին։ Փախուստի տակ։ Մանր տառերով։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Nothing stings us. We’re made of plaster.",
+              "it": "A noi non brucia niente. Siamo fatti di gesso.",
+              "hy": "Մեզ ոչինչ չի ցավեցնում։ Գիպսից ենք։"
+            },
+            "react": {
+              "en": "Plaster stings. Ask anyone who’s dropped it. Okay, sincerity over.",
+              "it": "Il gesso brucia. Chiedete a chi l’ha fatto cadere. Ok, sincerità finita.",
+              "hy": "Գիպսն էլ է ցավեցնում։ Հարցրեք նրան, ով գցել է։ Լավ, անկեղծությունն ավարտվեց։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They hold up a small plush column, as if it might answer for them.",
+          "it": "Solleva una piccola colonna di peluche, come se potesse rispondere al posto suo.",
+          "hy": "Բարձրացնում է մի փոքրիկ պլյուշե սյուն, կարծես սա կարող է իր փոխարեն պատասխանել։"
+        },
+        "they": {
+          "en": "Sincerely. For one second. I want it read as critique, not a party. Okay, second’s up. RELAX. Here, hold a column. Everyone, hold a column.",
+          "it": "Sinceramente. Per un secondo. Voglio che sia letta come critica, non come festa. Ok, secondo scaduto. RELAX. Ecco, tenete una colonna. Tutti, tenete una colonna.",
+          "hy": "Անկեղծ։ Մեկ վայրկյան։ Ուզում եմ, որ կարդան որպես քննադատություն, ոչ թե խնջույք։ Լավ, վայրկյանն անցավ։ ՌԵԼԱՔՍ։ Ահա, սյուն բռնեք։ Բոլորդ, սյուն բռնեք։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","critic"],
+            "rapport": 2,
+            "text": {
+              "en": "It’s critique. We came for the party and left suspicious of every pavilion. Yours too.",
+              "it": "È critica. Siamo venuti per la festa e ce ne siamo andati diffidando di ogni padiglione. Anche del vostro.",
+              "hy": "Քննադատություն է։ Եկանք խնջույքի համար ու գնացինք՝ ամեն տաղավարի չվստահելով։ Ձերին էլ։"
+            },
+            "react": {
+              "en": "Mine too! Perfect. Suspicion is the souvenir. Take two.",
+              "it": "Anche del mio! Perfetto. Il sospetto è il souvenir. Prendetene due.",
+              "hy": "Իմին է՜լ։ Կատարյալ է։ Կասկածն է հուշանվերը։ Երկուսը վերցրեք։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 1,
+            "text": {
+              "en": "Same. We want ours read as a pavilion, not a stroll. Nobody listens.",
+              "it": "Uguale. Vogliamo che il nostro sia letto come padiglione, non come gita. Nessuno ascolta.",
+              "hy": "Նույնը։ Ուզում ենք, որ մերը կարդան որպես տաղավար, ոչ թե զբոսանք։ Ոչ ոք չի լսում։"
+            },
+            "react": {
+              "en": "Then let’s not be listened to together. Over here. On the floor.",
+              "it": "Allora non facciamoci ascoltare insieme. Qui. Sul pavimento.",
+              "hy": "Ուրեմն միասին չլսվենք։ Այստեղ։ Հատակին։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "That was more than a second.",
+              "it": "Era più di un secondo.",
+              "hy": "Դա մեկ վայրկյանից ավելի էր։"
+            },
+            "react": {
+              "en": "Time is fake in here. Like everything. Like this column. Hold it.",
+              "it": "Il tempo qui dentro è finto. Come tutto. Come questa colonna. Tenetela.",
+              "hy": "Այստեղ ժամանակը կեղծ է։ Ամեն ինչի պես։ Այս սյան պես։ Բռնեք։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "You handed us a column to change the subject. It’s plush. We noticed.",
+              "it": "Ci avete passato una colonna per cambiare discorso. È di peluche. L’abbiamo notato.",
+              "hy": "Սյուն տվեցիք, որ թեման փոխեք։ Պլյուշե է։ Նկատեցինք։"
+            },
+            "react": {
+              "en": "Everything I hand you changes the subject. That’s the work. Relax. Keep the column.",
+              "it": "Tutto quello che vi passo cambia discorso. È questa l’opera. Relax. Tenetevi la colonna.",
+              "hy": "Ինչ էլ տամ՝ թեման փոխում է։ Գործը դա է։ Ռելաքս։ Սյունը պահեք։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Okay, babes, one sincere moment, then the song comes back. Everyone here will remember the red floor. What will they remember of the walk?",
+          "it": "Ok, tesori, un momento sincero, poi torna la canzone. Qui tutti si ricorderanno il pavimento rosso. Della passeggiata cosa ricorderanno?",
+          "hy": "Լավ, ջանիկներ, մի անկեղծ պահ, հետո երգը կվերադառնա։ Այստեղ բոլորը կհիշեն կարմիր հատակը։ Իսկ զբոսանքից ի՞նչ կհիշեն։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "The moment the Cross got stuck and a stranger lifted the other end.",
+              "it": "Il momento in cui la Croce si è incastrata e uno sconosciuto ha sollevato l’altro capo.",
+              "hy": "Այն պահը, երբ Խաչը խրվեց, ու մի անծանոթ բարձրացրեց մյուս ծայրը։"
+            },
+            "react": {
+              "en": "Ugh. A stranger lifting the other end. Stop. That’s my favourite fake thing, and it’s real.",
+              "it": "Uff. Uno sconosciuto che solleva l’altro capo. Basta. È la mia cosa finta preferita, ed è vera.",
+              "hy": "Օֆ։ Անծանոթը բարձրացնում է մյուս ծայրը։ Բավական է։ Իմ սիրելի կեղծ բանն է, ու իսկական է։"
+            }
+          },
+          {
+            "tac": "elevate",
+            "plays": ["critic"],
+            "rapport": 1,
+            "text": {
+              "en": "That it passed. Like everything in Venice. Like your song, eventually.",
+              "it": "Che è passata. Come tutto a Venezia. Come la vostra canzone, prima o poi.",
+              "hy": "Որ անցավ։ Ինչպես ամեն ինչ Վենետիկում։ Ինչպես ձեր երգը՝ վաղ թե ուշ։"
+            },
+            "react": {
+              "en": "My song never passes. It loops. That’s the difference between a walk and a nightclub.",
+              "it": "La mia canzone non passa mai. Va in loop. È la differenza tra una passeggiata e una discoteca.",
+              "hy": "Իմ երգը երբեք չի անցնում։ Օղակ է։ Դա է տարբերությունը զբոսանքի ու ակումբի միջև։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "That it didn’t play the same song for six months.",
+              "it": "Che non ha suonato la stessa canzone per sei mesi.",
+              "hy": "Որ վեց ամիս նույն երգը չնվագեց։"
+            },
+            "react": {
+              "en": "Six and a half. Respect the loop. The loop has suffered.",
+              "it": "Sei e mezzo. Rispetto per il loop. Il loop ha sofferto.",
+              "hy": "Վեցուկես։ Հարգանք օղակին։ Օղակը տառապել է։"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross, and so do they, as far as the first bridge, humming. A card: “Our curator. Tell them the cave sent you.”",
+      "it": "La folla segue la Croce, e la Grecia pure, fino al primo ponte, canticchiando. Un biglietto: «La nostra curatela. Dite che vi manda la caverna.»",
+      "hy": "Ամբոխը հետևում է Խաչին, նա էլ՝ մինչև առաջին կամուրջը, մռմռալով։ Այցեքարտ՝ «Մեր համադրողը։ Ասեք, որ քարանձավն է ձեզ ուղարկել»։"
+    },
+    "friends": {
+      "en": "The crowd goes back to the red floor. They stay outside. “Bring the Cross in. One nap. I’ll make it plush.”",
+      "it": "La folla torna sul pavimento rosso. La Grecia resta fuori. «Portate dentro la Croce. Un pisolino. La faccio di peluche.»",
+      "hy": "Ամբոխը վերադառնում է կարմիր հատակին։ Նա մնում է դրսում։ «Խաչը ներս բերեք։ Մեկ ննջի համար։ Պլյուշից կսարքեմ»։"
+    },
+    "room": {
+      "en": "The crowd is yours. They say “relax” as you go. Not to you. To themselves.",
+      "it": "La folla è vostra. Mentre andate, la Grecia dice «relax». Non a voi. A se stessa.",
+      "hy": "Ամբոխը ձերն է։ Երբ գնում եք, նա ասում է «ռելաքս»։ Ոչ թե ձեզ։ Ինքն իրեն։"
+    },
+    "cold": {
+      "en": "“Cute,” they say, and draw the black curtain. Inside, the song starts again from the top.",
+      "it": "«Carino», dice, e tira la tenda nera. Dentro, la canzone ricomincia dall’inizio.",
+      "hy": "«Սիրունիկ է»,— ասում է ու քաշում սև վարագույրը։ Ներսում երգը նորից սկզբից է սկսվում։"
+    },
+    "lost": {
+      "en": "The red floor pulses. All twelve go in, lie down on a column and film the ceiling. They wave from the floor: “Relax.”",
+      "it": "Il pavimento rosso pulsa. Tutti e dodici entrano, si sdraiano su una colonna e filmano il soffitto. Salutano dal pavimento: «Relax.»",
+      "hy": "Կարմիր հատակը բաբախում է։ Տասներկուսն էլ ներս են մտնում, պառկում սյան վրա ու նկարում առաստաղը։ Հատակից ձեռքով են անում՝ «Ռելաքս»։"
+    },
+    "draw": {
+      "en": "The song loops. Everyone hums it. Nobody wins. A plush column sways on its chains, keeping its own counsel.",
+      "it": "La canzone va in loop. Tutti la canticchiano. Non vince nessuno. Una colonna di peluche ondeggia sulle catene, senza dire la sua.",
+      "hy": "Երգը կրկնվում է։ Բոլորը մռմռում են։ Ոչ ոք չի հաղթում։ Պլյուշե սյունը օրորվում է իր շղթաների վրա՝ իր մտքերը պահելով իրեն։"
+    }
+  }
+}

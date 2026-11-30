@@ -1,0 +1,820 @@
+{
+  "id": "chile",
+  "version": 2,
+  "note": "Expansive, cinematic maximalist who piles image on image and never says less is more; proud of the critics’ ranking, gently competitive with the Visitors’ Lion next door. Rattled, they add one more element to every sentence. Jokes stay on the building, rock, gold pylon, hawk, ladder, portholes and socks; never the work’s themes (war, migration), the artist’s history or the Visitors’ Lions vote.",
+  "where": {
+    "en": "Outside the Chilean Pavilion, in the Isolotto, shoes in hand",
+    "it": "Davanti al Padiglione Cile, all’Isolotto, scarpe in mano",
+    "hy": "Չիլիի տաղավարի դիմաց՝ Իզոլոտտոյում, կոշիկները ձեռքին"
+  },
+  "intro": {
+    "en": "the Chilean Pavilion’s curators",
+    "it": "la curatela del Padiglione Cile",
+    "hy": "Չիլիի տաղավարի համադրողները"
+  },
+  "crowd": ["tourist","tourist","tourist","influencer","influencer","critic","critic","critic","student","collector","curator","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "The walkers! Shoes off, please, it’s a white floor. You brought the Cross? Leave it by the rock. The hawk has seen bigger. It lives on a pylon.",
+          "it": "Quelli della passeggiata! Scarpe via, per favore, il pavimento è bianco. Avete portato la Croce? Lasciatela vicino alla roccia. Il falco ne ha viste di più grandi. Vive su un traliccio.",
+          "hy": "Քայլողնե՜րը։ Կոշիկները հանեք, խնդրում եմ, հատակը սպիտակ է։ Խա՞չն եք բերել։ Թողեք ժայռի մոտ։ Բազեն ավելի մեծեր է տեսել։ Աշտարակի վրա է ապրում։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
+            "text": {
+              "en": "We stayed at the third porthole all afternoon. That storm sky is pure Friedrich.",
+              "it": "Siamo rimasti al terzo oblò tutto il pomeriggio. Quel cielo in tempesta è puro Friedrich.",
+              "hy": "Ամբողջ կեսօրը երրորդ իլյումինատորի մոտ մնացինք։ Այդ փոթորկոտ երկինքը մաքուր Ֆրիդրիխ է։"
+            },
+            "react": {
+              "en": "Friedrich! Somebody finally said Friedrich. You may keep your shoes on. No. Shoes off. But thank you.",
+              "it": "Friedrich! Finalmente qualcuno dice Friedrich. Potete tenere le scarpe. No. Scarpe via. Ma grazie.",
+              "hy": "Ֆրիդրի՜խ։ Վերջապես մեկն ասաց՝ Ֆրիդրիխ։ Կարող եք կոշիկներով մնալ։ Ոչ։ Հանեք։ Բայց շնորհակալություն։"
+            } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": {
+              "en": "Shoes off? We walked here from Tesa 41. Are you sure?",
+              "it": "Scarpe via? Siamo venuti a piedi dalla Tesa 41. Sicuri?",
+              "hy": "Կոշիկները հանե՞նք։ Tesa 41-⁠ից ոտքով ենք եկել։ Համոզվա՞ծ եք։"
+            },
+            "react": {
+              "en": "Very sure. The floor is white, the hawk is sensitive. Socks are fine. Socks are art.",
+              "it": "Sicurissimi. Il pavimento è bianco, il falco è sensibile. I calzini vanno bene. I calzini sono arte.",
+              "hy": "Միանգամայն։ Հատակը սպիտակ է, բազեն՝ զգայուն։ Գուլպաներով կարելի է։ Գուլպաներն արվեստ են։"
+            } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": {
+              "en": "We’d take our shoes off, but the Cross won’t fit through your door anyway.",
+              "it": "Ci toglieremmo le scarpe, ma tanto la Croce dalla vostra porta non passa.",
+              "hy": "Կոշիկները կհանեինք, բայց Խաչն, այսպես թե այնպես, ձեր դռնով չի անցնի։"
+            },
+            "react": {
+              "en": "Nothing fits through our door. We built it all inside. That’s the trick. Building, rock, pylon, hawk.",
+              "it": "Dalla nostra porta non passa niente. Abbiamo costruito tutto dentro. È questo il trucco. Edificio, roccia, traliccio, falco.",
+              "hy": "Մեր դռնով ոչինչ չի անցնում։ Ամեն ինչ ներսում ենք կառուցել։ Հնարքը դա է։ Շենք, ժայռ, աշտարակ, բազե։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Outside: a monument. A building run aground on a rock, a pylon, gold generators, a hawk. Inside: tiny painted worlds. And yours? Outside, a Cross. Inside, also a Cross?",
+          "it": "Fuori: un monumento. Un edificio arenato su una roccia, un traliccio, generatori d’oro, un falco. Dentro: minuscoli mondi dipinti. E il vostro? Fuori una Croce. Dentro, un’altra Croce?",
+          "hy": "Դրսում՝ հուշարձան։ Ժայռին նստած շենք, աշտարակ, ոսկե գեներատորներ, բազե։ Ներսում՝ փոքրիկ նկարված աշխարհներ։ Իսկ ձե՞րը։ Դրսում՝ Խաչ։ Ներսում էլ՝ Խա՞չ։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": {
+              "en": "Inside ours: the students. That’s the diorama. You just have to walk alongside to see in.",
+              "it": "Dentro il nostro: gli studenti. È quello il diorama. Basta camminarci accanto per guardarci dentro.",
+              "hy": "Մերի ներսում՝ ուսանողները։ Դիորաման դա է։ Պարզապես կողքով քայլեք, ու ներսը կտեսնեք։"
+            },
+            "react": {
+              "en": "A walking diorama. Hm. No porthole, though. You need a porthole. I could fit one in a unit.",
+              "it": "Un diorama che cammina. Mm. Senza oblò, però. Vi serve un oblò. Potrei incastrarne uno in un elemento.",
+              "hy": "Քայլող դիորամա։ Հմ։ Բայց առանց իլյումինատորի։ Ձեզ իլյումինատոր է պետք։ Կարող եմ մեկը միավորի մեջ տեղավորել։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Inside ours: nothing. But nobody needs a ladder to get in.",
+              "it": "Dentro il nostro: niente. Ma nessuno ha bisogno di una scala per entrare.",
+              "hy": "Մերի ներսում՝ ոչինչ։ Բայց ներս մտնելու համար ոչ ոքի սանդուղք պետք չէ։"
+            },
+            "react": {
+              "en": "No ladder! How do people come aboard? You’re a ship with no gangway. Very modest.",
+              "it": "Niente scala! E come si sale a bordo? Siete una nave senza passerella. Molto modesto.",
+              "hy": "Առանց սանդուղքի՜։ Իսկ ինչպե՞ս են նավ բարձրանում։ Նավ եք՝ առանց նավասանդուղքի։ Շատ համեստ է։"
+            } },
+          { "tac": "deflect", "plays": ["student"], "rapport": 0,
+            "text": {
+              "en": "Inside ours: plaster, all the way through. Honest material. No secrets.",
+              "it": "Dentro il nostro: gesso, da parte a parte. Materiale onesto. Niente segreti.",
+              "hy": "Մերի ներսում՝ գիպս, ծայրից ծայր։ Ազնիվ նյութ։ Գաղտնիքներ չկան։"
+            },
+            "react": {
+              "en": "No secrets. Brave. Every good monument has a secret. Ours has four, behind glass.",
+              "it": "Niente segreti. Coraggioso. Ogni buon monumento ha un segreto. Il nostro ne ha quattro, dietro un vetro.",
+              "hy": "Առանց գաղտնիքների։ Համարձակ է։ Ամեն լավ հուշարձան գաղտնիք ունի։ Մերը չորս ունի՝ ապակու հետևում։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They add a ladder to the sentence. Then a rock. Then, again, the hawk.",
+          "it": "Aggiunge una scala alla frase. Poi una roccia. Poi, di nuovo, il falco.",
+          "hy": "Նախադասությանը սանդուղք է ավելացնում։ Հետո՝ ժայռ։ Հետո՝ նորից բազեն։"
+        },
+        "they": {
+          "en": "Did I mention the ladder? A boarding ladder, so you climb up and look. And a figure. And the gold. And the rock. And the hawk. You have one thing. Is one thing enough?",
+          "it": "Ho già detto della scala? Una scala d’imbarco, per salire a guardare. E una figura. E l’oro. E la roccia. E il falco. Voi avete una cosa sola. Basta, una cosa sola?",
+          "hy": "Սանդուղքի մասին ասացի՞։ Նավասանդուղք, որ բարձրանաս ու նայես։ Եվ մի կերպար։ Եվ ոսկին։ Եվ ժայռը։ Եվ բազեն։ Դուք մեկ բան ունեք։ Մեկ բանը բավակա՞ն է։"
+        },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
+            "text": {
+              "en": "A museum asked us if your whole building travels. We said ask the rock.",
+              "it": "Un museo ci ha chiesto se il vostro edificio viaggia. Abbiamo detto: chiedete alla roccia.",
+              "hy": "Մի թանգարան հարցրեց՝ ձեր ամբողջ շենքը ճամփորդո՞ւմ է։ Ասացինք՝ ժայռին հարցրեք։"
+            },
+            "react": {
+              "en": "Everything travels. Slowly, in crates. The hawk goes first class.",
+              "it": "Tutto viaggia. Piano, nelle casse. Il falco va in prima classe.",
+              "hy": "Ամեն ինչ ճամփորդում է։ Դանդաղ, արկղերով։ Բազեն՝ առաջին կարգով։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
+            "text": {
+              "en": "One thing is enough if it’s thirty-six feet long.",
+              "it": "Una cosa sola basta, se è lunga undici metri.",
+              "hy": "Մեկ բանը բավական է, եթե երեսունվեց ֆուտ է։"
+            },
+            "react": {
+              "en": "Ha. Okay. Length is a kind of many. That one I’ll give you.",
+              "it": "Ah. Va bene. Anche la lunghezza è quantità. Questa ve la concedo.",
+              "hy": "Հա։ Լավ։ Երկարությունն էլ մի տեսակ շատություն է։ Այս մեկը ձեզ եմ զիջում։"
+            } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": {
+              "en": "It’s generous of you to give the critics so much to list.",
+              "it": "Che generosità, dare alla critica così tante cose da elencare.",
+              "hy": "Ինչ առատաձեռն եք՝ քննադատներին այսքան բան եք տալիս թվարկելու։"
+            },
+            "react": {
+              "en": "They listed us FIRST. So yes. Generosity pays. In medals.",
+              "it": "E infatti ci hanno messi PRIMI. Quindi sì. La generosità paga. In medaglie.",
+              "hy": "ԱՌԱՋԻՆԸ դասեցին։ Ուրեմն՝ այո։ Առատաձեռնությունը վճարվում է։ Մեդալներով։"
+            } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": {
+              "en": "You listed the hawk twice. We’re counting.",
+              "it": "Il falco l’avete nominato due volte. Stiamo contando.",
+              "hy": "Բազեին երկու անգամ նշեցիք։ Մենք հաշվում ենք։"
+            },
+            "react": {
+              "en": "The hawk deserves two mentions. The hawk is the only one who sees the whole thing.",
+              "it": "Il falco merita due citazioni. È l’unico che vede tutto quanto.",
+              "hy": "Բազեն արժանի է երկու հիշատակման։ Միայն նա է ամբողջը տեսնում։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See, everyone? This is the debate. A monument with whole worlds inside, or one object out for a stroll. Lovely! Light. Like hand luggage.",
+          "it": "Visto, tutti? È questo il dibattito. Un monumento con interi mondi dentro, o un oggetto solo a passeggio. Bello! Leggero. Come un bagaglio a mano.",
+          "hy": "Տեսնո՞ւմ եք, բոլորդ։ Սա է բանավեճը։ Հուշարձան՝ ներսում ամբողջ աշխարհներով, թե՞ մեկ առարկա զբոսանքի ելած։ Սիրու՜ն։ Թեթև։ Ձեռքի ուղեբեռի պես։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": {
+              "en": "It’s true, we travel light. The students wanted a hawk. Nobody would lend us one.",
+              "it": "È vero, viaggiamo leggeri. Gli studenti volevano un falco. Nessuno ce l’ha prestato.",
+              "hy": "Ճիշտ է, թեթև ենք ճամփորդում։ Ուսանողները բազե էին ուզում։ Ոչ ոք պարտքով չտվեց։"
+            },
+            "react": {
+              "en": "Nobody lends the hawk. The hawk is not for loan. Get a pigeon; Venice has spares.",
+              "it": "Il falco non si presta. Non è in prestito. Prendete un piccione: Venezia ne ha d’avanzo.",
+              "hy": "Բազեն պարտքով չեն տալիս։ Փոխառության համար չէ։ Աղավնի վերցրեք, Վենետիկում ավելորդ կան։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Hand luggage people follow over four bridges. Nobody follows a pylon.",
+              "it": "Un bagaglio a mano che la gente segue per quattro ponti. Nessuno segue un traliccio.",
+              "hy": "Ձեռքի ուղեբեռ, որի հետևից մարդիկ չորս կամուրջ են անցնում։ Աշտարակի հետևից ոչ ոք չի գնում։"
+            },
+            "react": {
+              "en": "A pylon doesn’t need following. People come to it. Five thousand on the first day. Just saying.",
+              "it": "Un traliccio non ha bisogno di essere seguito. È la gente che viene da lui. Cinquemila il primo giorno. Così, per dire.",
+              "hy": "Աշտարակին հետևել պետք չէ։ Մարդիկ իրենք են գալիս։ Առաջին օրը՝ հինգ հազար։ Ուղղակի ասում եմ։"
+            } },
+          { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
+            "text": {
+              "en": "And when it closes, which part do you keep? The hawk or the little worlds?",
+              "it": "E quando chiude, cosa tenete? Il falco o i piccoli mondi?",
+              "hy": "Իսկ երբ փակվի, ո՞ր մասը կպահեք։ Բազե՞ն, թե՞ փոքրիկ աշխարհները։"
+            },
+            "react": {
+              "en": "The worlds. Always the small ones. The monument goes in crates; the skies go in my pocket.",
+              "it": "I mondi. Sempre quelli piccoli. Il monumento va nelle casse; i cieli in tasca.",
+              "hy": "Աշխարհները։ Միշտ փոքրերը։ Հուշարձանը կգնա արկղերի մեջ, երկինքները՝ իմ գրպանը։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": {
+          "en": "Honestly, I like a walk. Light, simple, one thing. But the world isn’t one thing. It’s ten things at once. A Cross for ten things? It’s a little… calm.",
+          "it": "Sinceramente, una passeggiata mi piace. Leggera, semplice, una cosa sola. Ma il mondo non è una cosa sola. Sono dieci cose insieme. Una Croce per dieci cose? È un po’… calma.",
+          "hy": "Անկեղծ ասած, զբոսանքը դուր է գալիս։ Թեթև, պարզ, մեկ բան։ Բայց աշխարհը մեկ բան չէ։ Միաժամանակ տասը բան է։ Մեկ Խա՞չ՝ տասը բանի համար։ Մի քիչ… հանգիստ է։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "Honestly? Those painted skies are the best painting in the Arsenale. Each one the size of a plate.",
+              "it": "Sinceramente? Quei cieli dipinti sono la pittura migliore dell’Arsenale. Ognuno grande come un piatto.",
+              "hy": "Ուզո՞ւմ եք անկեղծ։ Այդ նկարված երկինքներն Արսենալեի լավագույն գեղանկարն են։ Ամեն մեկը՝ ափսեի չափ։"
+            },
+            "react": {
+              "en": "THANK you. Everyone talks about the hawk. The skies are the work. The hawk is the bait.",
+              "it": "GRAZIE. Tutti parlano del falco. L’opera sono i cieli. Il falco è l’esca.",
+              "hy": "ՇՆՈՐՀԱԿԱԼ եմ։ Բոլորը բազեի մասին են խոսում։ Գործը երկինքներն են։ Բազեն խայծն է։"
+            } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
+            "text": {
+              "en": "Ten things at once is how you lose the one that matters.",
+              "it": "Dieci cose insieme: il modo migliore per perdere quella che conta.",
+              "hy": "Միանգամից տասը բանը կարևորը կորցնելու լավագույն ձևն է։"
+            },
+            "react": {
+              "en": "Ouch. Which one? Tell me which and I’ll put it at the front. Behind the hawk.",
+              "it": "Ahi. Quale? Ditemi quale e la metto davanti. Dietro al falco.",
+              "hy": "Վա՜յ։ Ո՞րը։ Ասեք՝ որը, ու առաջ կդնեմ։ Բազեի հետևում։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
+            "text": {
+              "en": "Calm is hard to carry over a bridge.",
+              "it": "La calma è difficile da portare su per un ponte.",
+              "hy": "Հանգստությունը դժվար է կամրջի վրայով տանել։"
+            },
+            "react": {
+              "en": "Then you’re not calm. You’re balancing. Balancing is a monument too.",
+              "it": "Allora non siete calmi. State in equilibrio. Anche l’equilibrio è un monumento.",
+              "hy": "Ուրեմն հանգիստ չեք։ Հավասարակշռություն եք պահում։ Հավասարակշռությունն էլ է հուշարձան։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They point at things in the air: here the rock, here the pylon, up here the hawk.",
+          "it": "Indica cose nell’aria: qui la roccia, qui il traliccio, lassù il falco.",
+          "hy": "Օդում ցույց է տալիս՝ այստեղ ժայռը, այստեղ աշտարակը, վերևում՝ բազեն։"
+        },
+        "they": {
+          "en": "Not a criticism! I love a walk. But we ran aground on purpose. We stopped, so everything could be looked at. Your Cross never stops. When do people look?",
+          "it": "Non è una critica! Adoro le passeggiate. Ma noi ci siamo arenati apposta. Ci siamo fermati, così tutto si può guardare. La vostra Croce non si ferma mai. Quando la guarda, la gente?",
+          "hy": "Քննադատություն չէ՜։ Զբոսանք շատ եմ սիրում։ Բայց մենք դիտմամբ նստեցինք ծանծաղուտին։ Կանգ առանք, որ ամեն ինչին նայել լինի։ Ձեր Խաչը երբեք կանգ չի առնում։ Մարդիկ ե՞րբ են նայում։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": {
+              "en": "On the move. A thing in motion can’t be staged, so it can’t be faked.",
+              "it": "In movimento. Ciò che si muove non si può inscenare, quindi neanche falsificare.",
+              "hy": "Շարժման մեջ։ Շարժվող բանը չես բեմադրի, ուրեմն չես էլ կեղծի։"
+            },
+            "react": {
+              "en": "Can’t be faked. Mm. Our dioramas are fake on purpose, so you see how fake works. Truce.",
+              "it": "Non si può falsificare. Mm. I nostri diorami sono finti apposta, per mostrare come funziona il finto. Tregua.",
+              "hy": "Չես կեղծի։ Մմ։ Մեր դիորամաները դիտմամբ են կեղծ, որ տեսնես՝ կեղծն ինչպես է աշխատում։ Զինադադար։"
+            } },
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "How do you paint a sky that small? Our student wants to know which brush.",
+              "it": "Come si dipinge un cielo così piccolo? I nostri studenti vogliono sapere che pennello.",
+              "hy": "Ինչպե՞ս եք այդքան փոքր երկինք նկարում։ Մեր ուսանողն ուզում է իմանալ՝ ո՞ր վրձնով։"
+            },
+            "react": {
+              "en": "The smallest you can find, then cut it in half. Tell your student: illusion is labour.",
+              "it": "Il più piccolo che trovate, poi tagliatelo a metà. Dite agli studenti: l’illusione è fatica.",
+              "hy": "Գտեք ամենափոքրը, հետո կիսով կտրեք։ Ասեք ուսանողին՝ պատրանքը աշխատանք է։"
+            } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": -1,
+            "text": {
+              "en": "When the Cross gets stuck. Which is often. So, plenty of looking.",
+              "it": "Quando la Croce si incastra. Cioè spesso. Quindi, si guarda parecchio.",
+              "hy": "Երբ Խաչը խրվում է։ Իսկ դա հաճախ է լինում։ Ուրեմն նայում են շատ։"
+            },
+            "react": {
+              "en": "Stuck! Then you’re aground too. Welcome aboard. Bring a ladder.",
+              "it": "Incastrata! Allora siete arenati anche voi. Benvenuti a bordo. Portate una scala.",
+              "hy": "Խրվո՜ւմ է։ Ուրեմն դուք էլ եք ծանծաղուտին։ Բարի գալուստ նավ։ Սանդուղք բերեք։"
+            } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": {
+              "en": "You’ve just built the whole pavilion in the air with your hands.",
+              "it": "Avete appena costruito tutto il padiglione nell’aria, con le mani.",
+              "hy": "Հենց նոր ամբողջ տաղավարը ձեռքերով օդում կառուցեցիք։"
+            },
+            "react": {
+              "en": "Because it IS that big. Look: rock, here. Pylon, here. Hawk, up here. You can’t do it smaller.",
+              "it": "Perché È così grande. Guardate: la roccia, qui. Il traliccio, qui. Il falco, lassù. Più piccolo non si può.",
+              "hy": "Որովհետև այն ՀԵՆՑ այդքան մեծ է։ Նայեք՝ ժայռը՝ այստեղ։ Աշտարակը՝ այստեղ։ Բազեն՝ վերևում։ Ավելի փոքր չի լինի։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Everyone’s nodding. A walk is lovely. A walk is how you GET to the art. Then you take your shoes off, climb the ladder, look through a porthole, and you see.",
+          "it": "Annuiscono tutti. La passeggiata è bella. La passeggiata è il modo per ARRIVARE all’arte. Poi ti togli le scarpe, sali la scala, guardi da un oblò, e vedi.",
+          "hy": "Բոլորը գլխով են անում։ Զբոսանքը հրաշալի է։ Զբոսանքով ՀԱՍՆՈՒՄ ես արվեստին։ Հետո հանում ես կոշիկները, բարձրանում սանդուղքով, նայում իլյումինատորից ու տեսնում։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "We took our shoes off once, in acqua alta, holding the Cross. It was not a ladder moment.",
+              "it": "Una volta ci siamo tolti le scarpe, con l’acqua alta, reggendo la Croce. Non era un momento da scala.",
+              "hy": "Մի անգամ կոշիկները հանեցինք՝ մակընթացության ջրում, Խաչը ձեռքներիս։ Սանդուղքի պահ չէր։"
+            },
+            "react": {
+              "en": "Acqua alta, shoes off, Cross in the water. That’s a diorama. You should have built a porthole.",
+              "it": "Acqua alta, scarpe in mano, Croce in acqua. Quello è un diorama. Dovevate costruirci un oblò.",
+              "hy": "Մակընթացություն, ոտաբոբիկ, Խաչը ջրում։ Դա դիորամա է։ Պետք է իլյումինատոր սարքեիք։"
+            } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": {
+              "en": "Shoes off, ladder, porthole, then a feeling. Very well signposted.",
+              "it": "Scarpe via, scala, oblò, poi un’emozione. Percorso molto ben segnalato.",
+              "hy": "Կոշիկները հանել, սանդուղք, իլյումինատոր, հետո՝ զգացում։ Ճանապարհը շատ լավ է նշված։"
+            },
+            "react": {
+              "en": "Well signposted! Yes. Disorientation needs good signage, or people really do get lost.",
+              "it": "Ben segnalato! Sì. Lo spaesamento ha bisogno di una buona segnaletica, se no la gente si perde davvero.",
+              "hy": "Լավ նշվա՜ծ։ Այո։ Ապակողմնորոշմանը լավ ցուցանակներ են պետք, թե չէ մարդիկ իրոք կմոլորվեն։"
+            } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": {
+              "en": "We see too. Mostly the backs of tourists, but we see.",
+              "it": "Anche noi vediamo. Più che altro le spalle dei turisti, ma vediamo.",
+              "hy": "Մենք էլ ենք տեսնում։ Հիմնականում զբոսաշրջիկների մեջքերը, բայց տեսնում ենք։"
+            },
+            "react": {
+              "en": "The backs of tourists. That’s a landscape too. Paint it small and I’ll hang it.",
+              "it": "Le spalle dei turisti. Anche quello è un paesaggio. Dipingetelo piccolo e lo appendo.",
+              "hy": "Զբոսաշրջիկների մեջքեր։ Դա էլ է բնապատկեր։ Փոքր նկարեք, ու կկախեմ։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "the-Lion",
+      "even": {
+        "they": {
+          "en": "The critics ranked us first, you know. Each one, a list, independently. Our neighbour got the visitors. We got the critics. And who votes for a walk?",
+          "it": "La critica ci ha messi primi, sapete. Ognuno con la sua lista, in autonomia. I vicini si sono presi i visitatori. Noi la critica. E una passeggiata, chi la vota?",
+          "hy": "Քննադատները մեզ առաջինը դասեցին, գիտե՞ք։ Ամեն մեկն իր ցուցակով, անկախ։ Հարևաններին բաժին հասան այցելուները։ Մեզ՝ քննադատները։ Իսկ զբոսանքին ո՞վ է ձայն տալիս։"
+        },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": {
+              "en": "A critic on that list told us yours was the only pavilion they went back to.",
+              "it": "Da quella lista, qualcuno ci ha confidato che il vostro è l’unico padiglione rivisto due volte.",
+              "hy": "Այդ ցուցակի քննադատներից մեկն ասաց, որ ձերը միակ տաղավարն է, ուր վերադարձել է։"
+            },
+            "react": {
+              "en": "Went back! Which critic? No, don’t tell me. I’ll ask the medal. It never says.",
+              "it": "Rivisto! Chi era? No, non ditemelo. Lo chiederò alla medaglia. Non parla mai.",
+              "hy": "Վերադարձե՜լ է։ Ո՞ր քննադատը։ Ոչ, մի ասեք։ Մեդալին կհարցնեմ։ Նա երբեք չի ասում։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": {
+              "en": "The pigeons. Unanimously.",
+              "it": "I piccioni. All’unanimità.",
+              "hy": "Աղավնիները։ Միաձայն։"
+            },
+            "react": {
+              "en": "Pigeons are a crowd. We have critics. The hawk keeps an eye on the pigeons.",
+              "it": "I piccioni sono folla. Noi abbiamo la critica. E il falco tiene d’occhio i piccioni.",
+              "hy": "Աղավնիներն ամբոխ են։ Մենք քննադատներ ունենք։ Իսկ բազեն աղավնիներին աչքից չի թողնում։"
+            } },
+          { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
+            "text": {
+              "en": "Critics for you, crowds next door. You must hear the applause through the wall.",
+              "it": "A voi la critica, ai vicini la folla. Gli applausi li sentirete attraverso il muro.",
+              "hy": "Ձեզ՝ քննադատները, հարևաններին՝ ամբոխը։ Ծափերը երևի պատի միջով եք լսում։"
+            },
+            "react": {
+              "en": "We hear it. Through the bamboo. It’s nice. Critics clap more quietly. That’s how you know.",
+              "it": "Li sentiamo. Attraverso il bambù. È bello. La critica applaude più piano. Così si capisce.",
+              "hy": "Լսում ենք։ Բամբուկի միջով։ Հաճելի է։ Քննադատներն ավելի կամաց են ծափ տալիս։ Դրանով էլ հասկանում ես։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They mention the medal again, very casually, while adjusting nothing.",
+          "it": "Torna a citare la medaglia, molto en passant, sistemando il nulla.",
+          "hy": "Նորից, իբր պատահմամբ, հիշում է մեդալը ու ուղղում մի բան, որ չկա։"
+        },
+        "they": {
+          "en": "The critics ranked us first. Critics look properly: originality, coherence, vision. The visitors next door just… loved the flowers. Lovely flowers.",
+          "it": "La critica ci ha messi primi. La critica guarda come si deve: originalità, coerenza, visione. I visitatori qui accanto hanno… amato i fiori. Bei fiori.",
+          "hy": "Քննադատները մեզ առաջինը դասեցին։ Քննադատները նայում են ինչպես հարկն է՝ ինքնատիպություն, ամբողջականություն, տեսլական։ Իսկ կողքի այցելուները պարզապես… սիրեցին ծաղիկները։ Սիրուն ծաղիկներ։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "Coherence, with a rock, a pylon and a hawk. That’s the real achievement.",
+              "it": "Coerenza, con una roccia, un traliccio e un falco. Quella sì che è un’impresa.",
+              "hy": "Ամբողջականություն՝ ժայռով, աշտարակով ու բազեով։ Ահա իսկական նվաճումը։"
+            },
+            "react": {
+              "en": "THANK you. Loaded and coherent. Our curators said it couldn’t be both. They were wrong. Hi!",
+              "it": "GRAZIE. Carico e coerente. La nostra curatela diceva che non si poteva. Si sbagliava. Ciao!",
+              "hy": "ՇՆՈՐՀԱԿԱԼ եմ։ Բեռնված ու ամբողջական։ Մեր համադրողներն ասում էին՝ երկուսը միասին չի լինի։ Սխալվում էին։ Բարև՜։"
+            } },
+          { "tac": "confess", "plays": ["student"], "rapport": 0,
+            "text": {
+              "en": "Nobody has ranked us. A student made a list once. We came third. Of three.",
+              "it": "Nessuno ci ha mai messi in classifica. Una volta gli studenti ne hanno fatta una. Terzi. Su tre.",
+              "hy": "Մեզ ոչ ոք չի դասակարգել։ Մի անգամ մի ուսանող ցուցակ կազմեց։ Երրորդն էինք։ Երեքից։"
+            },
+            "react": {
+              "en": "Third of three is a podium. Never refuse a podium. Ask any critic.",
+              "it": "Terzi su tre è un podio. Mai rifiutare un podio. Chiedete a qualsiasi critico.",
+              "hy": "Երեքից երրորդը պատվանդան է։ Պատվանդանից երբեք մի հրաժարվեք։ Ցանկացած քննադատի հարցրեք։"
+            } },
+          { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
+            "text": {
+              "en": "A medal from the critics is lovely. It’s also a very small crowd.",
+              "it": "Una medaglia della critica è bellissima. È anche una folla molto piccola.",
+              "hy": "Քննադատների մեդալը հրաշալի է։ Բայց դա նաև շատ փոքր ամբոխ է։"
+            },
+            "react": {
+              "en": "Small crowd, big words. Vital. Compelling. Masterful. That was them, not me. Mostly.",
+              "it": "Folla piccola, parole grandi. Vitale. Avvincente. Magistrale. L’hanno detto loro, non io. Quasi sempre.",
+              "hy": "Փոքր ամբոխ, մեծ բառեր։ Կենսական։ Գրավիչ։ Վարպետորեն։ Դա իրենք ասացին, ոչ թե ես։ Հիմնականում։"
+            } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
+            "text": {
+              "en": "That’s the second time you’ve mentioned the medal.",
+              "it": "È la seconda volta che citate la medaglia.",
+              "hy": "Երկրորդ անգամ եք մեդալը հիշում։"
+            },
+            "react": {
+              "en": "Is it? It comes up. Medals are like hawks. They like to be seen.",
+              "it": "Davvero? Viene fuori da sé. Le medaglie sono come i falchi. Amano farsi vedere.",
+              "hy": "Իսկապե՞ս։ Ինքն իրեն է գալիս։ Մեդալները բազեների պես են։ Սիրում են երևալ։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Everyone? The critics ranked us first. The public chose our neighbour. And our walkers are ranked by… the vaporetto timetable? No offence!",
+          "it": "Tutti? La critica ci ha messi primi. Il pubblico ha scelto i vicini. E i nostri camminatori sono classificati in base… all’orario del vaporetto? Senza offesa!",
+          "hy": "Բոլորդ։ Քննադատները մեզ առաջինը դասեցին։ Հանրությունն ընտրեց հարևանին։ Իսկ մեր քայլողներին դասակարգում է… վապորետոյի չվացուցա՞կը։ Չնեղանա՜ք։"
+        },
+        "replies": [
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
+            "text": {
+              "en": "None taken. The vaporetto ranked us last. So we walked.",
+              "it": "Nessuna. Il vaporetto ci ha messi ultimi. Così, a piedi.",
+              "hy": "Չենք նեղանում։ Վապորետոն մեզ վերջինը դասեց։ Դրա համար քայլեցինք։"
+            },
+            "react": {
+              "en": "Walked! Fine. Last by vaporetto is first on foot. A different list. I like it.",
+              "it": "A piedi! Va bene. Ultimi in vaporetto è primi a piedi. Un’altra classifica. Mi piace.",
+              "hy": "Քայլեցի՜ք։ Լավ։ Վապորետոյով վերջինը ոտքով առաջինն է։ Ուրիշ ցուցակ։ Դուր է գալիս։"
+            } },
+          { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
+            "text": {
+              "en": "Critics or crowds. Our walk asks a third thing: who carries?",
+              "it": "Critica o folla. La nostra passeggiata fa una terza domanda: chi porta?",
+              "hy": "Քննադատներ, թե ամբոխ։ Մեր զբոսանքը երրորդ հարց է տալիս՝ ո՞վ է տանում։"
+            },
+            "react": {
+              "en": "Who carries. Hm. Critics don’t carry. Crowds carry phones. You carry. Okay. A third list.",
+              "it": "Chi porta. Mm. La critica non porta. La folla porta i telefoni. Voi portate. Va bene. Una terza classifica.",
+              "hy": "Ով է տանում։ Հմ։ Քննադատները չեն տանում։ Ամբոխը հեռախոսներ է տանում։ Դուք եք տանում։ Լավ։ Երրորդ ցուցակ։"
+            } },
+          { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
+            "text": {
+              "en": "Rankings are for pavilions that stay put. It’s hard to rank a moving target.",
+              "it": "Le classifiche sono per chi sta fermo. Un bersaglio mobile non si classifica.",
+              "hy": "Դասակարգումները տեղում մնացող տաղավարների համար են։ Շարժվող թիրախը դժվար է դասակարգել։"
+            },
+            "react": {
+              "en": "Moving targets. The hawk loves those. Ha. Fine. Unranked, but watched.",
+              "it": "Bersagli mobili. Il falco li adora. Ah. Va bene. Fuori classifica, ma sotto osservazione.",
+              "hy": "Շարժվող թիրախներ։ Բազեն դրանք պաշտում է։ Հա։ Լավ։ Առանց դասակարգման, բայց հսկողության տակ։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "The real question. Can a spectacle be critical? We say yes: you come for the hawk and you stay for the questions. And your walk? Spectacle or critique?",
+          "it": "La vera domanda. Uno spettacolo può essere critico? Noi diciamo sì: vieni per il falco e resti per le domande. E la vostra passeggiata? Spettacolo o critica?",
+          "hy": "Իսկական հարցը։ Կարո՞ղ է շոուն քննադատական լինել։ Մենք ասում ենք՝ այո, գալիս ես բազեի համար, մնում՝ հարցերի։ Իսկ ձեր զբոսա՞նքը։ Շո՞ւ, թե՞ քննադատություն։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": {
+              "en": "Both, depending on the bridge. On the Rialto it’s a spectacle. In a back calle it’s a question.",
+              "it": "Dipende dal ponte. Sul Rialto è spettacolo. In una calle secondaria è una domanda.",
+              "hy": "Կախված է կամրջից։ Ռիալտոյի վրա՝ շոու։ Հետնանցուղում՝ հարց։"
+            },
+            "react": {
+              "en": "Depending on the bridge. Like depending on the porthole. You see? We’re both about the window.",
+              "it": "Dipende dal ponte. Come dipende dall’oblò. Visto? Parliamo entrambi di finestre.",
+              "hy": "Կախված է կամրջից։ Ինչպես կախված է իլյումինատորից։ Տեսնո՞ւմ եք։ Երկուսս էլ պատուհանի մասին ենք։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": {
+              "en": "Come for the hawk, stay for the hawk. Be honest.",
+              "it": "Vieni per il falco, resti per il falco. Siate onesti.",
+              "hy": "Գալիս ես բազեի համար, մնում՝ բազեի։ Անկեղծ եղեք։"
+            },
+            "react": {
+              "en": "Okay, the hawk is popular. But a popular hawk on a gold pylon IS the critique. Think about it.",
+              "it": "Va bene, il falco piace. Ma un falco popolare su un traliccio d’oro È la critica. Pensateci.",
+              "hy": "Լավ, բազեն սիրված է։ Բայց սիրված բազեն ոսկե աշտարակի վրա ՀԵՆՑ քննադատությունն է։ Մտածեք։"
+            } },
+          { "tac": "flatter", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "Critique. Our student looked through the second porthole, laughed, then went back to queue again.",
+              "it": "Critica. I nostri studenti hanno guardato dal secondo oblò, hanno riso, poi si sono rimessi in coda.",
+              "hy": "Քննադատություն։ Մեր ուսանողը նայեց երկրորդ իլյումինատորից, ծիծաղեց, հետո նորից հերթ կանգնեց։"
+            },
+            "react": {
+              "en": "Laughed, then queued again. A perfect visit. Tell them the fourth porthole is the funny one.",
+              "it": "Riso, poi di nuovo in coda. Una visita perfetta. Ditegli che il quarto oblò è quello divertente.",
+              "hy": "Ծիծաղեց ու նորից հերթ կանգնեց։ Կատարյալ այց։ Ասեք, որ չորրորդ իլյումինատորն է զվարճալին։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "Each answer grows another element. Now there’s a weather vane. There is no weather vane.",
+          "it": "A ogni risposta spunta un elemento nuovo. Ora c’è una banderuola. Non c’è nessuna banderuola.",
+          "hy": "Ամեն պատասխանից մի նոր տարր է աճում։ Հիմա հողմացույց կա։ Հողմացույց չկա։"
+        },
+        "they": {
+          "en": "Can spectacle be critical? Yes! It’s the vehicle. The monument outside, the questions inside, the sound, the ladder, the gold, the hawk, and also the, the… weather vane.",
+          "it": "Lo spettacolo può essere critico? Sì! È il veicolo. Il monumento fuori, le domande dentro, il suono, la scala, l’oro, il falco, e poi la, la… banderuola.",
+          "hy": "Շոուն կարո՞ղ է քննադատական լինել։ Այո՜։ Այն փոխադրամիջոց է։ Դրսում՝ հուշարձանը, ներսում՝ հարցերը, ձայնը, սանդուղքը, ոսկին, բազեն, ու նաև, նաև… հողմացույցը։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": {
+              "en": "We envy it. We have one Cross and it’s already too much for most calli.",
+              "it": "La invidiamo. Noi abbiamo una Croce sola ed è già troppo per quasi tutte le calli.",
+              "hy": "Նախանձում ենք։ Մենք մեկ Խաչ ունենք, ու այն արդեն մեծ է նրբանցքների մեծ մասի համար։"
+            },
+            "react": {
+              "en": "Too much for the calli. Then you understand. Too much is the right amount.",
+              "it": "Troppo per le calli. Allora capite. Troppo è la dose giusta.",
+              "hy": "Մեծ է նրբանցքների համար։ Ուրեմն հասկանում եք։ Չափազանցը ճիշտ չափն է։"
+            } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": {
+              "en": "A collector says they’ll take the weather vane.",
+              "it": "Un collezionista dice che la banderuola la prende lui.",
+              "hy": "Մի կոլեկցիոներ ասում է՝ հողմացույցը կվերցնի։"
+            },
+            "react": {
+              "en": "There’s no weather vane. Tell them it’s coming. Second edition. Gold.",
+              "it": "Non c’è nessuna banderuola. Ditegli che arriva. Seconda edizione. In oro.",
+              "hy": "Հողմացույց չկա։ Ասեք՝ ճանապարհին է։ Երկրորդ տպաքանակ։ Ոսկե։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "We counted. There is no weather vane.",
+              "it": "Abbiamo contato. Non c’è nessuna banderuola.",
+              "hy": "Հաշվեցինք։ Հողմացույց չկա։"
+            },
+            "react": {
+              "en": "There should be. I’ll add one. You’ve improved the work. Don’t look so pleased.",
+              "it": "Dovrebbe esserci. Ne aggiungo una. Avete migliorato l’opera. Non fate quella faccia soddisfatta.",
+              "hy": "Պետք է լինի։ Կավելացնեմ։ Գործը լավացրիք։ Այդքան գոհ տեսք մի ընդունեք։"
+            } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": {
+              "en": "One more thing on that pylon and it’ll need its own pavilion.",
+              "it": "Ancora una cosa su quel traliccio e gli servirà un padiglione tutto suo.",
+              "hy": "Մի բան էլ այդ աշտարակին, ու իր սեփական տաղավարը պետք կլինի։"
+            },
+            "react": {
+              "en": "It HAS its own pavilion. The Isolotto. Restored, twice the size. We filled it. That’s the point.",
+              "it": "Ce l’HA, un padiglione tutto suo. L’Isolotto. Restaurato, grande il doppio. L’abbiamo riempito. È questo il punto.",
+              "hy": "Այն ՈՒՆԻ իր տաղավարը։ Իզոլոտտոն։ Վերանորոգված, կրկնակի մեծ։ Լցրեցինք։ Իմաստն էլ դա է։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Let’s ask! Who here came for the hawk? Hands. And who stayed for the questions? See? The same hands. And who followed a walk today? Ah. A few. Sweet.",
+          "it": "Chiediamolo! Chi è venuto per il falco? Mani in alto. E chi è rimasto per le domande? Visto? Le stesse mani. E chi ha seguito una passeggiata oggi? Ah. Qualcuno. Che carini.",
+          "hy": "Հարցնե՜նք։ Ո՞վ եկավ բազեի համար։ Ձեռքերը։ Իսկ ո՞վ մնաց հարցերի համար։ Տեսնո՞ւմ եք։ Նույն ձեռքերը։ Իսկ այսօր ո՞վ հետևեց զբոսանքին։ Ա՜։ Մի քանիսը։ Սիրելի է։"
+        },
+        "replies": [
+          { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
+            "text": {
+              "en": "And which question did the hawk answer?",
+              "it": "E a quale domanda ha risposto il falco?",
+              "hy": "Իսկ բազեն ո՞ր հարցին պատասխանեց։"
+            },
+            "react": {
+              "en": "None! It asks. Hawks ask. Very sharply. That’s why it’s on top.",
+              "it": "Nessuna! Le fa. I falchi chiedono. In modo molto tagliente. Per questo sta in cima.",
+              "hy": "Ոչ մեկի՜ն։ Նա հարցնում է։ Բազեները հարցնում են։ Շատ սուր։ Դրա համար է վերևում։"
+            } },
+          { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
+            "text": {
+              "en": "Hands down. The hawk is watching. It thinks you’re pigeons.",
+              "it": "Giù le mani. Il falco guarda. Vi ha presi per piccioni.",
+              "hy": "Ձեռքերն իջեցրեք։ Բազեն նայում է։ Կարծում է՝ աղավնիներ եք։"
+            },
+            "react": {
+              "en": "Ha! The hawk thinks everyone is pigeons. That IS the critique. Phones up, everyone.",
+              "it": "Ah! Il falco crede che siano tutti piccioni. È QUESTA la critica. Telefoni in alto, tutti.",
+              "hy": "Հա՜։ Բազեն բոլորին աղավնի է կարծում։ ՀԵՆՑ դա է քննադատությունը։ Հեռախոսները վեր, բոլորդ։"
+            } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "The same hands for spectacle and critique. That’s a curator’s dream. Two curators’, in fact.",
+              "it": "Le stesse mani per spettacolo e critica. Il sogno di ogni curatela. Di due, anzi.",
+              "hy": "Նույն ձեռքերը՝ և՛ շոուի, և՛ քննադատության համար։ Համադրողի երազանք։ Իրականում՝ երկու համադրողի։"
+            },
+            "react": {
+              "en": "Both of them are here somewhere. They argue at the second porthole. Wave to them.",
+              "it": "Sono qui da qualche parte, in coppia. Discutono al secondo oblò. Fate ciao.",
+              "hy": "Երկուսն էլ այստեղ են ինչ-որ տեղ։ Երկրորդ իլյումինատորի մոտ վիճում են։ Ձեռքով արեք։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Between us: every morning someone mops the white floor, polishes the gold and dusts the hawk. I love it. What’s the hardest part of yours?",
+          "it": "Tra noi: ogni mattina qualcuno lava il pavimento bianco, lucida l’oro e spolvera il falco. Lo adoro. Qual è la parte più dura del vostro?",
+          "hy": "Մեր մեջ ասած՝ ամեն առավոտ մեկը լվանում է սպիտակ հատակը, փայլեցնում ոսկին ու բազեի փոշին սրբում։ Պաշտում եմ դա։ Ձերի ամենադժվար մասն ո՞րն է։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "Taking it home. Every evening the Cross has to fit back into Tesa 41, and every evening it argues.",
+              "it": "Riportarla a casa. Ogni sera la Croce deve rientrare nella Tesa 41, e ogni sera discute.",
+              "hy": "Տուն տանելը։ Ամեն երեկո Խաչը պետք է նորից տեղավորվի Tesa 41-⁠ում, ու ամեն երեկո վիճում է։"
+            },
+            "react": {
+              "en": "It argues! Good. A monument should argue with the door. Ours argued for a month.",
+              "it": "Discute! Bene. Un monumento deve discutere con la porta. Il nostro l’ha fatto per un mese.",
+              "hy": "Վիճո՜ւմ է։ Լավ է։ Հուշարձանը պիտի դռան հետ վիճի։ Մերը մի ամիս վիճեց։"
+            } },
+          { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
+            "text": {
+              "en": "Being near pavilions with a ladder. We have no ladder. We feel small.",
+              "it": "Stare vicino ai padiglioni con la scala. Noi la scala non ce l’abbiamo. Ci sentiamo piccoli.",
+              "hy": "Սանդուղք ունեցող տաղավարների կողքին լինելը։ Մենք սանդուղք չունենք։ Մեզ փոքր ենք զգում։"
+            },
+            "react": {
+              "en": "Ha! Borrow the ladder. You won’t be taller. You’ll feel taller. That’s illusion.",
+              "it": "Ah! Prendete in prestito la scala. Non diventerete più alti. Vi sentirete più alti. È l’illusione.",
+              "hy": "Հա՜։ Սանդուղքը պարտքով վերցրեք։ Ավելի բարձր չեք դառնա։ Ավելի բարձր կզգաք։ Պատրանքը դա է։"
+            } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -2,
+            "text": {
+              "en": "There isn’t one. We don’t need a mop. The whole city is our floor.",
+              "it": "Non c’è. Non ci serve lo straccio. Tutta la città è il nostro pavimento.",
+              "hy": "Չկա։ Լաթի կարիք չունենք։ Ամբողջ քաղաքը մեր հատակն է։"
+            },
+            "react": {
+              "en": "A floor with no mop. We noticed. Our socks noticed. One of us has standards.",
+              "it": "Un pavimento senza straccio. L’abbiamo notato. I calzini l’hanno notato. Qualcuno qui ha degli standard.",
+              "hy": "Հատակ՝ առանց լաթի։ Նկատեցինք։ Մեր գուլպաները նկատեցին։ Մեզանից մեկը չափանիշներ ունի։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "“Between us,” they say, and add a hawk to the secret.",
+          "it": "«Tra noi», dice, e aggiunge un falco al segreto.",
+          "hy": "«Մեր մեջ ասած»,— ասում է ու գաղտնիքին մի բազե ավելացնում։"
+        },
+        "they": {
+          "en": "Between us, okay? Some said it’s too much. Too many symbols, every theme at once. They also ranked it first. So which is it? Tell me honestly.",
+          "it": "Tra noi, va bene? Qualcuno ha detto che è troppo. Troppi simboli, tutti i temi insieme. E poi ci ha messi primi. Allora, qual è? Ditemelo sinceramente.",
+          "hy": "Մեր մեջ ասած, լա՞վ։ Ոմանք ասացին՝ չափազանց է։ Չափից շատ խորհրդանիշներ, բոլոր թեմաները միանգամից։ Ու նույն մարդիկ մեզ առաջինը դասեցին։ Ուրեմն ո՞րն է։ Անկեղծ ասեք։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "Both. Too much and first. It’s the only way anyone gets first.",
+              "it": "Tutte e due. Troppo e primi. È l’unico modo per arrivare primi.",
+              "hy": "Երկուսն էլ։ Չափազանց ու առաջին։ Առաջին դառնալու միակ ձևն է։"
+            },
+            "react": {
+              "en": "Too much and first. That’s going on the medal. On the back. Small letters.",
+              "it": "Troppo e primi. Lo faccio incidere sulla medaglia. Sul retro. In piccolo.",
+              "hy": "Չափազանց ու առաջին։ Կփորագրենք մեդալի վրա։ Հետևի կողմում։ Մանր տառերով։"
+            } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": 1,
+            "text": {
+              "en": "Too much? We counted. One hawk. Seems fine.",
+              "it": "Troppo? Abbiamo contato. Un falco. Ci sembra giusto.",
+              "hy": "Չափազանց շա՞տ։ Հաշվեցինք։ Մեկ բազե։ Կարծես նորմալ է։"
+            },
+            "react": {
+              "en": "One hawk is fine! Thank you. Everyone counts the symbols. Nobody counts the hawks.",
+              "it": "Un falco va benissimo! Grazie. Tutti contano i simboli. Nessuno conta i falchi.",
+              "hy": "Մեկ բազեն լրիվ նորմա՜լ է։ Շնորհակալ եմ։ Բոլորը խորհրդանիշներն են հաշվում։ Ոչ ոք բազեները չի հաշվում։"
+            } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": {
+              "en": "First, clearly. Too much is just what second place calls it.",
+              "it": "Primi, chiaramente. «Troppo» è come lo chiama chi arriva secondo.",
+              "hy": "Առաջին, իհարկե։ «Չափազանց» է ասում նա, ով երկրորդն է։"
+            },
+            "react": {
+              "en": "Ha. Yes. Second place is very articulate. Third place writes the long reviews.",
+              "it": "Ah. Sì. Il secondo posto è molto eloquente. Il terzo scrive le recensioni lunghe.",
+              "hy": "Հա։ Այո։ Երկրորդ տեղը շատ պերճախոս է։ Երրորդը երկար գրախոսություններ է գրում։"
+            } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": {
+              "en": "You asked twice. Critics notice that.",
+              "it": "Chiesto due volte. La critica lo nota.",
+              "hy": "Երկու անգամ հարցրեցիք։ Քննադատները նկատում են։"
+            },
+            "react": {
+              "en": "Critics notice everything. That’s why they ranked us. Okay. Maybe one fewer ladder.",
+              "it": "La critica si accorge di tutto. Per questo ci ha messi primi. Va bene. Forse una scala in meno.",
+              "hy": "Քննադատներն ամեն ինչ նկատում են։ Դրա համար էլ մեզ առաջինը դասեցին։ Լավ։ Գուցե մեկ սանդուղք պակաս։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we’re all friends here in our socks: the floor is cold, the gold is heavy, and everyone is HERE. And you, out there, light as air? Don’t you miss weight?",
+          "it": "Visto che siamo tutti amici, qui in calzini: il pavimento è freddo, l’oro pesa, e ci sono tutti QUI. E voi, là fuori, leggeri come l’aria? Il peso non vi manca?",
+          "hy": "Քանի որ այստեղ բոլորս ընկերներ ենք ու գուլպաներով՝ հատակը սառն է, ոսկին ծանր է, ու բոլորը ԱՅՍՏԵՂ են։ Իսկ դուք, այնտեղ, օդի պես թեթև։ Ծանրությունը չե՞ք կարոտում։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "Never. The students feel the weight for us, then we all have dinner. It’s fair.",
+              "it": "Mai. Il peso lo sentono gli studenti per noi, poi ceniamo tutti insieme. È giusto.",
+              "hy": "Երբեք։ Ուսանողներն են մեր փոխարեն ծանրությունը զգում, հետո բոլորս միասին ընթրում ենք։ Արդար է։"
+            },
+            "react": {
+              "en": "Dinner! The real monument of the day. Fine. We’ll bring the hawk. It won’t eat.",
+              "it": "La cena! Il vero monumento della giornata. Va bene. Portiamo il falco. Non mangerà.",
+              "hy": "Ընթրի՜ք։ Օրվա իսկական հուշարձանը։ Լավ։ Բազեին կբերենք։ Չի ուտի։"
+            } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": {
+              "en": "A collector wants to hang a unit in their hallway, next to a Friedrich print.",
+              "it": "Un collezionista vuole appendere un elemento in corridoio, accanto a una stampa di Friedrich.",
+              "hy": "Մի կոլեկցիոներ ուզում է միավորը կախել միջանցքում՝ Ֆրիդրիխի վերատպության կողքին։"
+            },
+            "react": {
+              "en": "Next to Friedrich! Then you’re in our club. Romantic, small, a sky in a hallway.",
+              "it": "Accanto a Friedrich! Allora siete nel nostro club. Romantici, piccoli, un cielo in corridoio.",
+              "hy": "Ֆրիդրիխի կողքի՜ն։ Ուրեմն մեր ակումբում եք։ Ռոմանտիկ, փոքր, երկինք՝ միջանցքում։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "We carry thirty-six feet. You don’t move.",
+              "it": "Noi portiamo undici metri. Voi non vi muovete.",
+              "hy": "Մենք 36 ֆուտ ենք տանում։ Դուք տեղից չեք շարժվում։"
+            },
+            "react": {
+              "en": "Moving is overrated. Ask the rock. It hasn’t moved since May and it’s fine.",
+              "it": "Muoversi è sopravvalutato. Chiedete alla roccia. Non si muove da maggio e sta benissimo.",
+              "hy": "Շարժվելը գերագնահատված է։ Ժայռին հարցրեք։ Մայիսից տեղից չի շարժվել, ու լավ է։"
+            } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross, in socks. They follow the crowd, shoes in hand. A card: “Our curators. Tell them the hawk sent you.”",
+      "it": "La folla segue la Croce, in calzini. Il Cile segue la folla, scarpe in mano. Un biglietto: «La nostra curatela. Dite che vi manda il falco.»",
+      "hy": "Ամբոխը գուլպաներով հետևում է Խաչին։ Նրանք հետևում են ամբոխին՝ կոշիկները ձեռքներին։ Այցեքարտ՝ «Մեր համադրողները։ Ասեք, որ բազեն է ձեզ ուղարկել»։"
+    },
+    "friends": {
+      "en": "The crowd climbs the boarding ladder. They stay outside with you. “Come back for the third porthole. Quietly.”",
+      "it": "La folla sale la scala d’imbarco. Il Cile resta fuori con voi. «Tornate per il terzo oblò. In silenzio.»",
+      "hy": "Ամբոխը բարձրանում է նավասանդուղքով։ Նրանք մնում են դրսում՝ ձեզ հետ։ «Վերադարձեք երրորդ իլյումինատորի համար։ Կամացուկ»։"
+    },
+    "room": {
+      "en": "The crowd is yours. They’re already explaining the pylon to an empty Isolotto, element by element.",
+      "it": "La folla è vostra. Il Cile sta già spiegando il traliccio a un Isolotto vuoto, pezzo per pezzo.",
+      "hy": "Ամբոխը ձերն է։ Նրանք արդեն աշտարակը բացատրում են դատարկ Իզոլոտտոյին՝ տարր առ տարր։"
+    },
+    "cold": {
+      "en": "“This is your captain,” they say, and go back aboard. The hawk turns its head. You’ve made a rival with an excellent view.",
+      "it": "«Vi parla il comandante», dice, e torna a bordo. Il falco gira la testa. Ora avete una rivalità con una vista eccellente.",
+      "hy": "«Խոսում է ձեր նավապետը»,— ասում են ու վերադառնում նավ։ Բազեն գլուխը շրջում է։ Դուք գերազանց տեսարանով մրցակից ձեռք բերեցիք։"
+    },
+    "lost": {
+      "en": "All twelve take off their shoes and climb aboard. They wave from the ladder. The hawk looks down at you.",
+      "it": "Tutti e dodici si tolgono le scarpe e salgono a bordo. Il Cile saluta dalla scala. Il falco vi guarda dall’alto.",
+      "hy": "Տասներկուսն էլ հանում են կոշիկներն ու նավ բարձրանում։ Նրանք ձեռքով են անում սանդուղքից։ Բազեն ձեզ վերևից է նայում։"
+    },
+    "draw": {
+      "en": "The soundscape swells inside. Everyone turns to listen. Nobody won; the hawk saw all of it.",
+      "it": "Dentro, il paesaggio sonoro cresce. Tutti si voltano ad ascoltare. Non ha vinto nessuno; il falco ha visto tutto.",
+      "hy": "Ներսում ձայնային բնապատկերն ուժեղանում է։ Բոլորը շրջվում են լսելու։ Ոչ ոք չհաղթեց, իսկ բազեն ամեն ինչ տեսավ։"
+    }
+  }
+}

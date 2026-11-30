@@ -1,0 +1,1032 @@
+{
+  "id": "switzerland",
+  "version": 2,
+  "note": "A polite, procedural, quietly ironic six-person collective that hosts every exchange like a 1978 TV debate: passes the mic, takes questions from the studio audience, minutes everything, never decides alone; rattled, they hand the question on mid-sentence and propose a follow-up discussion. Jokes stay on the talk-show format, the committee, the title and the new window; never the archive’s subject or the people in it, national stereotypes, the 8 May closure or the Lions withdrawal.",
+  "where": {
+    "en": "Outside the Swiss Pavilion, by the new window",
+    "it": "Davanti al Padiglione Svizzera, alla finestra nuova",
+    "hy": "Շվեյցարիայի տաղավարի դիմաց՝ նոր պատուհանի մոտ"
+  },
+  "intro": {
+    "en": "the Swiss Pavilion’s curators",
+    "it": "chi cura il Padiglione Svizzera",
+    "hy": "Շվեյցարիայի տաղավարի համադրողները"
+  },
+  "crowd": ["critic","critic","critic","student","student","student","tourist","tourist","influencer","influencer","curator","collector"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Good evening and welcome! Tonight’s guests: a walk, a Cross and some plaster. A warm round of applause, please, studio audience. The applause sign is on.",
+          "it": "Buonasera e benvenuti! Ospiti di stasera: una passeggiata, una Croce e un po’ di gesso. Un caloroso applauso, pubblico in studio. La scritta «applausi» è accesa.",
+          "hy": "Բարի երեկո և բարի գալուստ։ Այսօրվա հյուրերն են՝ զբոսանք, Խաչ ու մի քիչ գիպս։ Ջերմ ծափեր, խնդրում ենք, ստուդիայի հանդիսատես։ «Ծափեր» ցուցանակը վառված է։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","critic"],
+            "rapport": 2,
+            "text": {
+              "en": "You made an old talk show feel like tonight’s news, without a drop of nostalgia.",
+              "it": "Avete fatto di un vecchio talk show il telegiornale di stasera, senza una goccia di nostalgia.",
+              "hy": "Հին թոք-շոուն դարձրիք այսօրվա լուրեր՝ առանց մի կաթիլ նոստալգիայի։"
+            },
+            "react": {
+              "en": "Thank you. Let the record show the guest was gracious. We’ll take it to the committee.",
+              "it": "Grazie. Si metta a verbale la gentilezza dell’ospite. Lo porteremo in commissione.",
+              "hy": "Շնորհակալություն։ Թող արձանագրվի, որ հյուրը բարեհամբույր էր։ Կներկայացնենք հանձնաժողովին։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "Thank you, thank you. Do guests get a mug?",
+              "it": "Grazie, grazie. Agli ospiti tocca una tazza?",
+              "hy": "Շնորհակալ ենք։ Հյուրերին գավաթ տալի՞ս են։"
+            },
+            "react": {
+              "en": "Guests get a mug. Mugs are subject to a vote. The vote is in March.",
+              "it": "Agli ospiti tocca una tazza. Le tazze sono soggette a votazione. Si vota a marzo.",
+              "hy": "Հյուրերին գավաթ են տալիս։ Գավաթները քվեարկության են դրվում։ Քվեարկությունը մարտին է։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "We’ve never been introduced by six people before. It took a while.",
+              "it": "Non ci avevano mai presentato in sei. Ci è voluto un po’.",
+              "hy": "Մեզ երբեք վեց հոգով չէին ներկայացրել։ Մի քիչ երկար տևեց։"
+            },
+            "react": {
+              "en": "Seven, technically. The microphone has a seat. It abstains.",
+              "it": "Sette, tecnicamente. Anche il microfono ha un seggio. Si astiene.",
+              "hy": "Յոթ, տեխնիկապես։ Խոսափողն էլ տեղ ունի։ Ձեռնպահ է։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "We were chosen by open call. A hundred and forty proposals, one jury, six of us. A collective. And your pavilion? One artist, or one artist and some people carrying?",
+          "it": "Ci ha scelti un bando aperto. Centoquaranta proposte, una giuria, noi sei. Un collettivo. E il vostro padiglione? Un artista, o un artista e qualcuno che porta?",
+          "hy": "Մեզ ընտրել են բաց մրցույթով։ Հարյուր քառասուն առաջարկ, մեկ ժյուրի, մենք վեցս։ Կոլեկտիվ։ Իսկ ձեր տաղավա՞րը։ Մեկ արվեստագե՞տ, թե՞ մեկ արվեստագետ ու մի քանի կրող։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "A walk is a collective that only exists while it moves. Stop, and it’s two people and some plaster.",
+              "it": "Una passeggiata è un collettivo che esiste solo finché si muove. Fermatevi, e sono due persone e del gesso.",
+              "hy": "Զբոսանքը կոլեկտիվ է, որ գոյություն ունի միայն շարժվելիս։ Կանգնեք, ու կմնան երկու մարդ ու մի քիչ գիպս։"
+            },
+            "react": {
+              "en": "Exists only in motion. That’s a very good question. Wait, it wasn’t a question. Minuted anyway.",
+              "it": "Esiste solo in movimento. Ottima domanda. Un attimo, non era una domanda. A verbale comunque.",
+              "hy": "Գոյություն ունի միայն շարժման մեջ։ Շատ լավ հարց է։ Սպասեք, հարց չէր։ Միևնույն է՝ արձանագրվեց։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Six people, one microphone. We have one Cross, and nobody argues about which end is the front.",
+              "it": "Sei persone, un microfono. Noi abbiamo una Croce, e nessuno litiga su quale sia il davanti.",
+              "hy": "Վեց հոգի, մեկ խոսափող։ Մենք մեկ Խաչ ունենք, ու ոչ ոք չի վիճում, թե որ ծայրն է առջևը։"
+            },
+            "react": {
+              "en": "Nobody argues? Then nobody has been consulted. We could help. It takes about a year.",
+              "it": "Nessuno litiga? Allora nessuno è stato consultato. Possiamo aiutarvi. Ci vuole circa un anno.",
+              "hy": "Ոչ ոք չի՞ վիճում։ Ուրեմն ոչ ոքի հետ չեն խորհրդակցել։ Կարող ենք օգնել։ Մոտ մեկ տարի կտևի։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "Some people carrying. Students, mostly. Also an open call. We called, they came.",
+              "it": "Qualcuno che porta. Studenti, più che altro. Anche noi a chiamata aperta: abbiamo chiamato, sono venuti.",
+              "hy": "Մի քանի կրող։ Հիմնականում ուսանողներ։ Մենք էլ բաց կանչ արեցինք՝ կանչեցինք, եկան։"
+            },
+            "react": {
+              "en": "An open call, answered in person. Very direct. Possibly too direct. Noted.",
+              "it": "Una chiamata aperta, con risposta di persona. Molto diretto. Forse troppo. Preso nota.",
+              "hy": "Բաց կանչ՝ անձամբ պատասխանված։ Շատ ուղիղ։ Գուցե չափազանց ուղիղ։ Նշված է։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "One of them passes the microphone to another, mid-sentence.",
+          "it": "Il microfono passa di mano, a metà frase.",
+          "hy": "Նրանցից մեկը խոսափողը փոխանցում է մյուսին՝ նախադասության կեսին։"
+        },
+        "they": {
+          "en": "Let me… actually, my colleague can… no, I’ll… right. The point is: a decision shared six ways is a better decision. Who decides on your walk? Where are the minutes?",
+          "it": "Lasciate che… anzi, chi lavora con me può… no, faccio io… ecco. Il punto: una decisione divisa per sei è migliore. Chi decide la vostra passeggiata? Dov’è il verbale?",
+          "hy": "Թույլ տվեք… իրականում, գործընկերս կարող է… ոչ, ես… լավ։ Բանն այն է՝ վեցի վրա կիսված որոշումն ավելի լավն է։ Ո՞վ է որոշում ձեր զբոսանքը։ Ո՞ւր է արձանագրությունը։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector asked which of the six of you to call. We said all of you, in order.",
+              "it": "Un collezionista ha chiesto chi di voi sei chiamare. Abbiamo detto: tutti, in ordine.",
+              "hy": "Մի կոլեկցիոներ հարցրեց, թե ձեր վեցից ում զանգի։ Ասացինք՝ բոլորին, հերթով։"
+            },
+            "react": {
+              "en": "Correct. Alphabetical, then by language, then lunch. They’ll hear back after consultation.",
+              "it": "Giusto. Ordine alfabetico, poi per lingua, poi il pranzo. Avrà risposta dopo la consultazione.",
+              "hy": "Ճիշտ է։ Այբբենական կարգով, հետո ըստ լեզվի, հետո՝ ճաշ։ Պատասխան կստանա խորհրդակցությունից հետո։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "Zadik decides. Then the bridge decides.",
+              "it": "Decide Zadik. Poi decide il ponte.",
+              "hy": "Որոշում է Զադիկը։ Հետո որոշում է կամուրջը։"
+            },
+            "react": {
+              "en": "The bridge as co-author. Interesting. We would need its signature.",
+              "it": "Il ponte come coautore. Interessante. Ci servirebbe la sua firma.",
+              "hy": "Կամուրջը՝ որպես համահեղինակ։ Հետաքրքիր է։ Նրա ստորագրությունը պետք կլինի։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "It’s impressive that six people agreed on anything. Even on that title.",
+              "it": "Notevole che sei persone si siano messe d’accordo su qualcosa. Persino su quel titolo.",
+              "hy": "Տպավորիչ է, որ վեց հոգի գոնե ինչ-որ բանում համաձայնեցին։ Նույնիսկ այդ վերնագրում։"
+            },
+            "react": {
+              "en": "The title took many meetings. It is unfinished. It says so. That was the compromise.",
+              "it": "Il titolo ha richiesto molte riunioni. È incompiuto. Lo dice. Quello è stato il compromesso.",
+              "hy": "Վերնագիրը շատ նիստեր խլեց։ Անավարտ է։ Այդպես էլ ասում է։ Դա էր փոխզիջումը։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -2,
+            "text": {
+              "en": "That’s the third time the microphone has moved. Who’s actually answering?",
+              "it": "È la terza volta che il microfono si sposta. Chi sta rispondendo, esattamente?",
+              "hy": "Խոսափողն արդեն երրորդ անգամ է տեղափոխվում։ Իրականում ո՞վ է պատասխանում։"
+            },
+            "react": {
+              "en": "That’s a very good question. We’ll take it as a group and come back to it after the break.",
+              "it": "Ottima domanda. La prendiamo in carico come gruppo e ci torniamo dopo la pubblicità.",
+              "hy": "Շատ լավ հարց է։ Խմբով կքննարկենք ու կանդրադառնանք գովազդից հետո։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "A show of hands, studio audience: one artist with a vision, or six people with a process? Look at that. Process. Every time. Shall we put it to the walkers?",
+          "it": "Alzata di mano, pubblico in studio: un artista con una visione, o sei persone con un processo? Guardate. Processo. Ogni volta. Lo chiediamo ai camminatori?",
+          "hy": "Ձեռքերը վեր, ստուդիայի հանդիսատես՝ մեկ արվեստագե՞տ՝ տեսլականով, թե՞ վեց հոգի՝ գործընթացով։ Նայեք։ Գործընթաց։ Ամեն անգամ։ Հարցնե՞նք քայլողներին։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 1,
+            "text": {
+              "en": "Honestly, our walks are a process too. Mostly arguing about the route at the first bridge.",
+              "it": "Sinceramente, anche le nostre passeggiate sono un processo. Più che altro liti sul percorso al primo ponte.",
+              "hy": "Անկեղծ ասած, մեր զբոսանքներն էլ են գործընթաց։ Հիմնականում՝ վեճ երթուղու շուրջ առաջին կամրջի մոտ։"
+            },
+            "react": {
+              "en": "So you’re a committee. Welcome. There is no way out. There are only follow-up meetings.",
+              "it": "Quindi siete una commissione. Benvenuti. Non c’è via d’uscita. Ci sono solo riunioni di aggiornamento.",
+              "hy": "Ուրեմն հանձնաժողով եք։ Բարի գալուստ։ Ելք չկա։ Կան միայն հաջորդ նիստեր։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "A show of hands? We need both hands. The Cross is heavy.",
+              "it": "Alzata di mano? Ci servono tutte e due. La Croce pesa.",
+              "hy": "Ձեռքերը վե՞ր։ Երկու ձեռքն էլ պետք է։ Խաչը ծանր է։"
+            },
+            "react": {
+              "en": "Then you abstain. Abstention is also a voice. A very quiet one.",
+              "it": "Allora vi astenete. Anche l’astensione è una voce. Molto sommessa.",
+              "hy": "Ուրեմն ձեռնպահ եք։ Ձեռնպահ մնալն էլ է ձայն։ Շատ կամացուկ։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["curator"],
+            "rapport": 0,
+            "text": {
+              "en": "And who wrote the question for the show of hands?",
+              "it": "E chi ha scritto la domanda per l’alzata di mano?",
+              "hy": "Իսկ ո՞վ է գրել ձեռք բարձրացնելու հարցը։"
+            },
+            "react": {
+              "en": "The question was written by consensus. That’s why it is so leading. Minuted.",
+              "it": "La domanda è stata scritta per consenso. Per questo è così tendenziosa. A verbale.",
+              "hy": "Հարցը գրվել է կոնսենսուսով։ Դրա համար էլ այդքան ուղղորդող է։ Արձանագրվեց։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": {
+          "en": "We love your walk. Truly. Public space, a crowd forming, people talking. It’s almost a talk show. Except nobody gets to respond. Shouldn’t a walk allow a rebuttal?",
+          "it": "Adoriamo la vostra passeggiata. Davvero. Spazio pubblico, una folla che si forma, gente che parla. Quasi un talk show. Solo che nessuno può ribattere. E il diritto di replica?",
+          "hy": "Մենք սիրում ենք ձեր զբոսանքը։ Իրոք։ Հանրային տարածք, ամբոխ, խոսող մարդիկ։ Համարյա թոք-շոու է։ Միայն թե ոչ ոք չի կարող պատասխանել։ Իսկ պատասխանի իրավո՞ւնքը։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Yours is the only pavilion that cut a new window just so the conversation could get out.",
+              "it": "Il vostro è l’unico padiglione che ha aperto una finestra nuova solo per far uscire la conversazione.",
+              "hy": "Ձերը միակ տաղավարն է, որ նոր պատուհան բացեց, միայն որ զրույցը դուրս գա։"
+            },
+            "react": {
+              "en": "Thank you. The window was a long discussion. The glass was the easy part.",
+              "it": "Grazie. La finestra è stata una lunga discussione. Il vetro era la parte facile.",
+              "hy": "Շնորհակալություն։ Պատուհանը երկար քննարկում էր։ Ապակին ամենահեշտ մասն էր։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "Anyone who stops us is the rebuttal. That’s more open than a studio audience.",
+              "it": "Chiunque ci fermi è la replica. È più aperto di un pubblico in studio.",
+              "hy": "Ով մեզ կանգնեցնում է, նա էլ պատասխանն է։ Դա ստուդիայի հանդիսատեսից ավելի բաց է։"
+            },
+            "react": {
+              "en": "Studio audiences are very open. They clap when the sign says. Mostly.",
+              "it": "Il pubblico in studio è apertissimo. Applaude quando lo dice la scritta. Quasi sempre.",
+              "hy": "Ստուդիայի հանդիսատեսը շատ բաց է։ Ծափ է տալիս, երբ ցուցանակն է ասում։ Հիմնականում։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "There’s a rebuttal. It’s usually a gondolier.",
+              "it": "Una replica c’è. Di solito è un gondoliere.",
+              "hy": "Պատասխան կա։ Սովորաբար՝ գոնդոլավարից։"
+            },
+            "react": {
+              "en": "The gondolier has the floor. Please keep it under two minutes.",
+              "it": "La parola al gondoliere. Per favore, entro i due minuti.",
+              "hy": "Խոսքը գոնդոլավարինն է։ Խնդրում ենք՝ երկու րոպեից ոչ ավել։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They propose a follow-up discussion. About the follow-up discussion.",
+          "it": "Propongono un approfondimento. Sull’approfondimento.",
+          "hy": "Առաջարկում են հաջորդ քննարկում։ Հաջորդ քննարկման մասին։"
+        },
+        "they": {
+          "en": "Our work restages a format: the sketch, then the debate, then the audience decides. Your walk skips the debate. Where does the public decide? At the gelato stand?",
+          "it": "La nostra opera rimette in scena un format: lo sketch, poi il dibattito, poi decide il pubblico. Voi saltate il dibattito. Dove decide il pubblico? Dal gelataio?",
+          "hy": "Մեր գործը վերաբեմադրում է մի ձևաչափ՝ սկետչ, հետո բանավեճ, հետո որոշում է հանդիսատեսը։ Դուք բանավեճը բաց եք թողնում։ Որտե՞ղ է հանրությունը որոշում։ Պաղպաղակի կրպակի մո՞տ։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "The public decides by following, or not. The oldest vote there is: feet.",
+              "it": "Il pubblico decide seguendoci, o no. Il voto più antico che ci sia: con i piedi.",
+              "hy": "Հանրությունը որոշում է՝ հետևելով կամ ոչ։ Ամենահին քվեարկությունը՝ ոտքերով։"
+            },
+            "react": {
+              "en": "Voting with feet. A very good format. We’d add a moderator. And a second moderator.",
+              "it": "Votare con i piedi. Ottimo format. Aggiungeremmo un moderatore. E un secondo moderatore.",
+              "hy": "Ոտքերով քվեարկություն։ Շատ լավ ձևաչափ է։ Մենք վարող կավելացնեինք։ Եվ երկրորդ վարող։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "How do you restage a debate without just repeating it? Our students would love the method.",
+              "it": "Come si rimette in scena un dibattito senza limitarsi a ripeterlo? I nostri studenti vorrebbero il metodo.",
+              "hy": "Ինչպե՞ս եք բանավեճը վերաբեմադրում՝ առանց պարզապես կրկնելու։ Մեր ուսանողները մեթոդը կուզեին։"
+            },
+            "react": {
+              "en": "Montage. Re-enactment. Images inside images. And rehearsal. Mostly rehearsal.",
+              "it": "Montaggio. Rievocazione. Immagini dentro immagini. E prove. Soprattutto prove.",
+              "hy": "Մոնտաժ։ Վերախաղարկում։ Պատկերներ պատկերների մեջ։ Եվ փորձեր։ Հիմնականում՝ փորձեր։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "At the gelato stand, yes. Pistachio wins every time.",
+              "it": "Dal gelataio, sì. Vince sempre il pistacchio.",
+              "hy": "Պաղպաղակի կրպակի մոտ, այո։ Միշտ պիստակն է հաղթում։"
+            },
+            "react": {
+              "en": "Pistachio, decided without consultation. That is exactly the problem we study.",
+              "it": "Pistacchio, deciso senza consultazione. È esattamente il problema che studiamo.",
+              "hy": "Պիստակ՝ առանց խորհրդակցության։ Հենց այդ խնդիրն էլ մենք ուսումնասիրում ենք։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -2,
+            "text": {
+              "en": "A follow-up to the follow-up. Is anyone ever going to decide anything?",
+              "it": "Un approfondimento dell’approfondimento. Qualcuno deciderà mai qualcosa?",
+              "hy": "Հաջորդ քննարկման հաջորդ քննարկում։ Երբևէ որևէ մեկը որևէ բան կորոշի՞։"
+            },
+            "react": {
+              "en": "The title says unfinished. We are being consistent. Consistency is a decision. Of sorts.",
+              "it": "Il titolo dice incompiuto. Siamo coerenti. La coerenza è una decisione. In un certo senso.",
+              "hy": "Վերնագիրն ասում է՝ անավարտ։ Մենք հետևողական ենք։ Հետևողականությունն էլ որոշում է։ Մի տեսակ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Studio audience, what do you think? A Cross carried through the streets: no moderator, no format. Is that a conversation, or a monologue in motion?",
+          "it": "Pubblico in studio, che ne pensate? Una Croce portata per le strade: niente moderatore, niente format. È una conversazione o un monologo in movimento?",
+          "hy": "Ստուդիայի հանդիսատես, ի՞նչ կարծիքի եք։ Փողոցներով տարվող Խաչ՝ առանց վարողի, առանց ձևաչափի։ Զրո՞ւյց է սա, թե՞ շարժվող մենախոսություն։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "A monologue, mostly. Then somebody asks what it is, and it’s a conversation. Briefly.",
+              "it": "Un monologo, quasi sempre. Poi qualcuno chiede cos’è, ed è una conversazione. Per poco.",
+              "hy": "Հիմնականում մենախոսություն։ Հետո մեկը հարցնում է, թե սա ինչ է, ու զրույց է դառնում։ Կարճ։"
+            },
+            "react": {
+              "en": "Briefly is how all conversations go. That’s the unfinished business. You’ve read the title.",
+              "it": "Per poco: così vanno tutte le conversazioni. È quella la faccenda incompiuta. Avete letto il titolo.",
+              "hy": "Կարճ՝ այդպես են բոլոր զրույցները։ Դա է անավարտ գործը։ Վերնագիրը կարդացել եք։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "A monologue in motion. Lovely phrase. You should form a working group around it.",
+              "it": "Un monologo in movimento. Bella espressione. Dovreste farci un gruppo di lavoro.",
+              "hy": "Շարժվող մենախոսություն։ Գեղեցիկ արտահայտություն է։ Դրա շուրջ աշխատանքային խումբ ստեղծեք։"
+            },
+            "react": {
+              "en": "We have. It meets on Thursdays. It has not yet agreed on Thursdays.",
+              "it": "Fatto. Si riunisce il giovedì. Non si è ancora messo d’accordo sul giovedì.",
+              "hy": "Ստեղծել ենք։ Հավաքվում է հինգշաբթի օրերին։ Դեռ չի համաձայնել հինգշաբթիի հարցում։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": ["tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "A monologue. But the audience keeps joining in. Mostly with directions.",
+              "it": "Un monologo. Ma il pubblico continua a intervenire. Soprattutto per dare indicazioni.",
+              "hy": "Մենախոսություն։ Բայց հանդիսատեսը շարունակ միանում է։ Հիմնականում՝ ճանապարհ ցույց տալով։"
+            },
+            "react": {
+              "en": "Directions are participation. Wrong ones especially. Minuted.",
+              "it": "Le indicazioni sono partecipazione. Soprattutto quelle sbagliate. A verbale.",
+              "hy": "Ճանապարհ ցույց տալը մասնակցություն է։ Հատկապես սխալ ճանապարհը։ Արձանագրվեց։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "A question from the studio audience, which we wrote. Does a pavilion owe its public a debate? We say yes. You say… you walk past?",
+          "it": "Una domanda dal pubblico in studio, scritta da noi. Un padiglione deve un dibattito al suo pubblico? Noi diciamo sì. Voi dite… tirate dritto?",
+          "hy": "Հարց ստուդիայի հանդիսատեսից, որը մենք ենք գրել։ Տաղավարը պարտավո՞ր է բանավեճ տալ իր հանրությանը։ Մենք ասում ենք՝ այո։ Դուք ասում եք… կողքով անցնե՞լ։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["curator"],
+            "rapport": 1,
+            "text": {
+              "en": "We owe them a detour. A debate you can only have if you follow us round the corner.",
+              "it": "Gli dobbiamo una deviazione. Un dibattito che si fa solo se ci seguite dietro l’angolo.",
+              "hy": "Մենք նրանց շրջանցում ենք պարտ։ Բանավեճ, որ հնարավոր է միայն, եթե մեզ հետևեք անկյունից այն կողմ։"
+            },
+            "react": {
+              "en": "A debate with a detour. A very good format. Could it fit in a garden?",
+              "it": "Un dibattito con deviazione. Ottimo format. Ci starebbe in un giardino?",
+              "hy": "Շրջանցումով բանավեճ։ Շատ լավ ձևաչափ է։ Այգում կտեղավորվի՞։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "A debate where you wrote the questions is called a press conference.",
+              "it": "Un dibattito in cui le domande le scrivete voi si chiama conferenza stampa.",
+              "hy": "Բանավեճը, որի հարցերը դուք եք գրել, կոչվում է մամուլի ասուլիս։"
+            },
+            "react": {
+              "en": "A press conference with re-enactments. Very different. Very much more expensive.",
+              "it": "Una conferenza stampa con rievocazioni. Tutt’altra cosa. Molto più costosa.",
+              "hy": "Վերախաղարկումներով մամուլի ասուլիս։ Բոլորովին այլ բան։ Շատ ավելի թանկ։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "Our students sat in your garden arguing for an hour. Best seminar in the Giardini.",
+              "it": "I nostri studenti hanno discusso per un’ora nel vostro giardino. Il miglior seminario dei Giardini.",
+              "hy": "Մեր ուսանողները մեկ ժամ վիճում էին ձեր այգում։ Ջարդինիի լավագույն սեմինարն էր։"
+            },
+            "react": {
+              "en": "The garden was designed for exactly that. And for the bees. The bees have not voted.",
+              "it": "Il giardino è pensato proprio per questo. E per le api. Le api non hanno votato.",
+              "hy": "Այգին հենց դրա համար է նախագծված։ Եվ մեղուների։ Մեղուները չեն քվեարկել։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They say “that’s a very good question” before anyone has asked one.",
+          "it": "Dicono «ottima domanda» prima che qualcuno ne abbia fatta una.",
+          "hy": "«Շատ լավ հարց է»,— ասում են, թեև դեռ ոչ ոք հարց չի տվել։"
+        },
+        "they": {
+          "en": "That’s a very good question. Which we asked. The point: a pavilion should be a public problem, discussed. Is your walk a problem? Has anyone discussed it?",
+          "it": "Ottima domanda. Che abbiamo fatto noi. Il punto: un padiglione dev’essere un problema pubblico, discusso. La vostra passeggiata è un problema? Qualcuno ne ha discusso?",
+          "hy": "Շատ լավ հարց է։ Որը մենք տվեցինք։ Բանն այն է՝ տաղավարը պետք է լինի քննարկվող հանրային խնդիր։ Ձեր զբոսանքը խնդի՞ր է։ Որևէ մեկը քննարկե՞լ է այն։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "The porters with the carts have. At length. We lost.",
+              "it": "I facchini con i carretti, sì. A lungo. Abbiamo perso.",
+              "hy": "Սայլակներով բեռնակիրները՝ այո։ Երկար։ Պարտվեցինք։"
+            },
+            "react": {
+              "en": "Then you’ve had a public debate. With porters. That’s more than most pavilions. Minuted.",
+              "it": "Allora avete avuto un dibattito pubblico. Coi facchini. Più della maggior parte dei padiglioni. A verbale.",
+              "hy": "Ուրեմն հանրային բանավեճ եք ունեցել։ Բեռնակիրների հետ։ Ավելին, քան տաղավարների մեծ մասը։ Արձանագրվեց։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector discussed it over dinner for an hour, and decided it was too long to buy.",
+              "it": "Un collezionista ne ha discusso a cena per un’ora, e ha deciso che era troppo lunga da comprare.",
+              "hy": "Մի կոլեկցիոներ ընթրիքին մեկ ժամ քննարկեց ու որոշեց, որ գնելու համար չափազանց երկար է։"
+            },
+            "react": {
+              "en": "Too long is a valid position. Put it on the agenda. Item nine. After lunch.",
+              "it": "Troppo lunga è una posizione legittima. Mettetela all’ordine del giorno. Punto nove. Dopo pranzo.",
+              "hy": "Չափազանց երկարն էլ դիրքորոշում է։ Մտցրեք օրակարգ։ Իններորդ կետ։ Ճաշից հետո։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "We’re a problem every time we turn a corner. Does that count?",
+              "it": "Siamo un problema ogni volta che giriamo un angolo. Conta?",
+              "hy": "Ամեն անգամ անկյունը թեքվելիս խնդիր ենք դառնում։ Հաշվվո՞ւմ է։"
+            },
+            "react": {
+              "en": "That isn’t a public problem. It’s a logistical one. We have a working group for those too.",
+              "it": "Quello non è un problema pubblico. È logistico. Abbiamo un gruppo di lavoro anche per quelli.",
+              "hy": "Դա հանրային խնդիր չէ։ Լոգիստիկ է։ Դրանց համար էլ աշխատանքային խումբ ունենք։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "You said “very good question”. Nobody asked one.",
+              "it": "Avete detto «ottima domanda». Nessuno ne ha fatta una.",
+              "hy": "Ասացիք՝ «շատ լավ հարց է»։ Ոչ ոք հարց չէր տվել։"
+            },
+            "react": {
+              "en": "We anticipate questions. It saves time. Time we then spend discussing the questions.",
+              "it": "Anticipiamo le domande. Fa risparmiare tempo. Tempo che poi passiamo a discutere le domande.",
+              "hy": "Մենք կանխատեսում ենք հարցերը։ Ժամանակ է խնայում։ Ժամանակ, որ հետո ծախսում ենք հարցերը քննարկելով։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Let’s take it to the floor. Who would like a debate tonight? All of you. Who’d like to follow a Cross down a calle with no debate at all? You see. The floor has spoken.",
+          "it": "Passiamo la parola alla sala. Chi vuole un dibattito stasera? Tutti. Chi vuole seguire una Croce giù per una calle senza nessun dibattito? Visto. La sala si è espressa.",
+          "hy": "Խոսքը տանք դահլիճին։ Ո՞վ է ուզում այսօր բանավեճ։ Բոլորը։ Իսկ ո՞վ է ուզում Խաչի հետևից նրբանցքով գնալ առանց որևէ բանավեճի։ Տեսա՞ք։ Դահլիճն իր խոսքն ասաց։"
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": ["critic","student"],
+            "rapport": -1,
+            "text": {
+              "en": "And who chose the floor?",
+              "it": "E la sala chi l’ha scelta?",
+              "hy": "Իսկ դահլիճն ո՞վ է ընտրել։"
+            },
+            "react": {
+              "en": "The floor was chosen by open call. A hundred and forty floors applied.",
+              "it": "La sala è stata scelta con un bando aperto. Si sono candidate centoquaranta sale.",
+              "hy": "Դահլիճն ընտրվել է բաց մրցույթով։ Հարյուր քառասուն դահլիճ էր դիմել։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["influencer","tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "The floor has spoken? In Venice the floor is mostly water. It said “glug”.",
+              "it": "La sala si è espressa? A Venezia le sale sono quasi sempre allagate. Ha detto «glu glu».",
+              "hy": "Դահլիճն իր խոսքն ասա՞ց։ Վենետիկում դահլիճները հիմնականում ջրի տակ են։ Ասաց՝ «բլթ-բլթ»։"
+            },
+            "react": {
+              "en": "Glug, minuted. Though the floor may not vote. It’s a building matter.",
+              "it": "«Glu glu», a verbale. Anche se la sala non può votare. È una questione edilizia.",
+              "hy": "«Բլթ-բլթ»՝ արձանագրվեց։ Թեև դահլիճը քվեարկելու իրավունք չունի։ Շինարարական հարց է։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "A crowd that asks for a debate. Your curators must have trained them well.",
+              "it": "Un pubblico che chiede un dibattito. La vostra curatela deve averlo addestrato bene.",
+              "hy": "Բանավեճ պահանջող ամբոխ։ Ձեր համադրողները երևի լավ են վարժեցրել։"
+            },
+            "react": {
+              "en": "Our curators ARE the crowd. Three of the six. One is also an artist. They clap twice.",
+              "it": "La nostra curatela È il pubblico. Tre su sei. Una persona è anche artista. Applaude due volte.",
+              "hy": "Մեր համադրողները ՀԵՆՑ ամբոխն են։ Վեցից երեքը։ Մեկն էլ արվեստագետ է։ Երկու անգամ է ծափ տալիս։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "the-dinner",
+      "even": {
+        "they": {
+          "en": "After this, a small dinner. Long table, six hosts, one agenda. Living together, over risotto. Would the walk like a seat, or does it eat standing up?",
+          "it": "Dopo, una piccola cena. Tavolata lunga, sei padroni di casa, un ordine del giorno. Convivenza davanti a un risotto. La passeggiata vuole un posto, o mangia in piedi?",
+          "hy": "Սրանից հետո՝ փոքրիկ ընթրիք։ Երկար սեղան, վեց հյուրընկալ, մեկ օրակարգ։ Միասին ապրել՝ ռիզոտտոյի շուրջ։ Զբոսանքին աթոռ պե՞տք է, թե՞ կանգնած է ուտում։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "We’d love to. We’re at a museum’s dinner first, but we’ll bring them along.",
+              "it": "Volentieri. Prima siamo a cena con un museo, ma lo portiamo con noi.",
+              "hy": "Սիրով։ Նախ մի թանգարանի ընթրիքին ենք, բայց նրանց էլ կբերենք։"
+            },
+            "react": {
+              "en": "Bring them. Every guest is a new voice. Every new voice is a longer dinner. Wonderful.",
+              "it": "Portatelo. Ogni ospite è una voce nuova. Ogni voce nuova è una cena più lunga. Meraviglioso.",
+              "hy": "Բերեք։ Ամեն հյուր նոր ձայն է։ Ամեն նոր ձայն՝ ավելի երկար ընթրիք։ Հրաշալի է։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "Standing up. The Cross doesn’t bend in the middle.",
+              "it": "In piedi. La Croce non si piega a metà.",
+              "hy": "Կանգնած։ Խաչը մեջտեղից չի ծալվում։"
+            },
+            "react": {
+              "en": "Then we’ll seat it at the end. Lengthwise. It can chair the meeting.",
+              "it": "Allora la mettiamo a capotavola. Per lungo. Può presiedere la riunione.",
+              "hy": "Ուրեմն սեղանի գլխին կնստեցնենք։ Երկայնքով։ Կարող է նիստը վարել։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "A dinner with an agenda. You must be thrilling at weddings.",
+              "it": "Una cena con l’ordine del giorno. Ai matrimoni sarete uno spasso.",
+              "hy": "Օրակարգով ընթրիք։ Հարսանիքներին երևի շատ զվարճալի եք։"
+            },
+            "react": {
+              "en": "We are. We minute the speeches. The couples always thank us later.",
+              "it": "Lo siamo. Mettiamo a verbale i discorsi. Gli sposi ci ringraziano sempre, dopo.",
+              "hy": "Այո։ Կենացներն արձանագրում ենք։ Նորապսակները հետո միշտ շնորհակալություն են հայտնում։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They propose a seating chart, then propose a vote on it.",
+          "it": "Propongono una mappa dei posti, poi di votarla.",
+          "hy": "Առաջարկում են նստատեղերի դասավորություն, հետո՝ քվեարկություն դրա շուրջ։"
+        },
+        "they": {
+          "en": "The dinner! Seated by language, then by medium, then by who has spoken least. You’d be at the far end. Walkers talk a lot. Is that all right? We could vote.",
+          "it": "La cena! Posti per lingua, poi per medium, poi per chi ha parlato meno. Voi sareste in fondo. I camminatori parlano tanto. Va bene? Possiamo votare.",
+          "hy": "Ընթրիքը՜։ Նստեցնում ենք ըստ լեզվի, հետո ըստ միջոցի, հետո ըստ նրա, թե ով է ամենաքիչը խոսել։ Դուք ծայրում կլինեք։ Քայլողները շատախոս են։ Լա՞վ է։ Կարող ենք քվեարկել։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Anywhere’s fine. A table where the quiet get the good seats is a work in itself.",
+              "it": "Va bene ovunque. Una tavola dove i silenziosi hanno i posti migliori è già un’opera.",
+              "hy": "Ամեն տեղ լավ է։ Սեղանը, որտեղ լավագույն տեղերը լուռերինն են, ինքնին գործ է։"
+            },
+            "react": {
+              "en": "It is, isn’t it? We hadn’t thought of it as a work. Now we have to. Thank you. Minuted.",
+              "it": "Vero? Non l’avevamo vista come un’opera. Ora ci tocca. Grazie. A verbale.",
+              "hy": "Չէ՞ որ այդպես է։ Գործ չէինք համարել։ Հիմա ստիպված ենք։ Շնորհակալություն։ Արձանագրվեց։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "Honestly, we’re terrible at dinners. We bring plaster dust and talk about moulds.",
+              "it": "Sinceramente, a cena siamo un disastro. Portiamo polvere di gesso e parliamo di stampi.",
+              "hy": "Անկեղծ ասած, ընթրիքներին սարսափելի ենք։ Գիպսի փոշի ենք բերում ու կաղապարների մասին խոսում։"
+            },
+            "react": {
+              "en": "Moulds are a perfectly good topic. The format can absorb them.",
+              "it": "Gli stampi sono un argomento più che valido. Il format li può assorbire.",
+              "hy": "Կաղապարները լիովին նորմալ թեմա են։ Ձևաչափը կկլանի։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "Seated by who spoke least? The six of you will be out by the kitchen door.",
+              "it": "Posti per chi ha parlato meno? Voi sei finirete vicino alla porta della cucina.",
+              "hy": "Ըստ քիչ խոսելո՞ւ։ Ուրեմն դուք վեցդ խոհանոցի դռան մոտ կնստեք։"
+            },
+            "react": {
+              "en": "That is, regrettably, consistent with the data. We will minute our own exile.",
+              "it": "Il che è, purtroppo, coerente con i dati. Metteremo a verbale il nostro esilio.",
+              "hy": "Դա, ցավոք, համապատասխանում է տվյալներին։ Մեր աքսորը կարձանագրենք։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "A vote on the seating chart. Is there a committee for dessert?",
+              "it": "Una votazione sui posti. C’è una commissione anche per il dolce?",
+              "hy": "Քվեարկություն նստատեղերի մասին։ Աղանդերի համար էլ հանձնաժողով կա՞։"
+            },
+            "react": {
+              "en": "There is. It’s deadlocked. Tiramisu versus abstention. Abstention is winning.",
+              "it": "C’è. È in stallo. Tiramisù contro astensione. Vince l’astensione.",
+              "hy": "Կա։ Փակուղում է։ Տիրամիսու՝ ընդդեմ ձեռնպահի։ Ձեռնպահն է հաղթում։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Everyone, you’re all invited. Long table, open format, anyone may speak. Except the walkers, who’ll be walking. Unless they’d like to sit down for once?",
+          "it": "Siete tutti invitati. Tavolata lunga, formato aperto, chiunque può parlare. Tranne i camminatori, che cammineranno. A meno che, per una volta, non vogliano sedersi?",
+          "hy": "Բոլորդ հրավիրված եք։ Երկար սեղան, բաց ձևաչափ, ամեն մեկը կարող է խոսել։ Բացի քայլողներից, որոնք քայլելու են։ Թե՞ գոնե մեկ անգամ կուզեն նստել։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "We’d love to sit. Our students have been asking since May.",
+              "it": "Ci sederemmo volentieri. I nostri studenti lo chiedono da maggio.",
+              "hy": "Սիրով կնստեինք։ Մեր ուսանողները մայիսից են խնդրում։"
+            },
+            "react": {
+              "en": "Then the students get the good seats. The format insists. The walkers may stand. Briefly.",
+              "it": "Allora i posti migliori agli studenti. Lo impone il format. I camminatori possono stare in piedi. Per poco.",
+              "hy": "Ուրեմն լավ տեղերը՝ ուսանողներին։ Ձևաչափն է պահանջում։ Քայլողները կարող են կանգնել։ Կարճ ժամանակ։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": 0,
+            "text": {
+              "en": "We’ll come. Seat the Cross by the window you cut. It’ll want the view.",
+              "it": "Veniamo. Mettete la Croce vicino alla finestra che avete aperto. Vorrà la vista.",
+              "hy": "Կգանք։ Խաչը նստեցրեք ձեր բացած պատուհանի մոտ։ Տեսարան կուզի։"
+            },
+            "react": {
+              "en": "The window was made for conversation. The Cross may look through it. Silently.",
+              "it": "La finestra è fatta per la conversazione. La Croce può guardarci attraverso. In silenzio.",
+              "hy": "Պատուհանը զրույցի համար է։ Խաչը կարող է նայել միջով։ Լուռ։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -1,
+            "text": {
+              "en": "An open table where you’ve already chosen who sits where. Very open.",
+              "it": "Una tavola aperta dove avete già deciso chi siede dove. Apertissima.",
+              "hy": "Բաց սեղան, որտեղ արդեն որոշել եք, թե ով որտեղ է նստում։ Շատ բաց է։"
+            },
+            "react": {
+              "en": "Open format, closed seating. That is the unfinished business. You understand us very well.",
+              "it": "Formato aperto, posti chiusi. È quella la faccenda incompiuta. Ci capite benissimo.",
+              "hy": "Բաց ձևաչափ, փակ նստատեղեր։ Դա է անավարտ գործը։ Դուք մեզ շատ լավ եք հասկանում։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Off the record, from the six of us: the hardest part isn’t the work. It’s agreeing. Every lunch is a session. What’s the hardest part of yours?",
+          "it": "Detto tra noi, a nome di tutti e sei: la parte più dura non è l’opera. È mettersi d’accordo. Ogni pranzo è una seduta. E per voi qual è la parte più dura?",
+          "hy": "Մեր մեջ ասած, վեցիս անունից՝ ամենադժվարը գործը չէ։ Համաձայնության գալն է։ Ամեն ճաշ նիստ է։ Իսկ ձեր գործի ամենադժվար մասն ո՞րն է։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Corners. The Cross is longer than most calli are wide. We negotiate every one.",
+              "it": "Gli angoli. Quasi ogni calle è più stretta della Croce. Li negoziamo uno a uno.",
+              "hy": "Անկյունները։ Նրբանցքների մեծ մասը Խաչից նեղ է։ Ամեն մեկի համար բանակցում ենք։"
+            },
+            "react": {
+              "en": "Every corner a negotiation. That’s a living-together problem. Welcome to our field.",
+              "it": "Ogni angolo un negoziato. È un problema di convivenza. Benvenuti nel nostro campo.",
+              "hy": "Ամեն անկյուն՝ բանակցություն։ Դա միասին ապրելու խնդիր է։ Բարի գալուստ մեր ոլորտ։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["tourist","influencer"],
+            "rapport": 1,
+            "text": {
+              "en": "Deciding alone. You’re so lucky. You never have to.",
+              "it": "Decidere da soli. Che fortuna avete. Voi non dovete mai.",
+              "hy": "Միայնակ որոշելը։ Ի՜նչ բախտավոր եք։ Ձեզ երբեք պետք չի լինում։"
+            },
+            "react": {
+              "en": "Lucky! We are. And never to blame. That is the real advantage of the format.",
+              "it": "Fortuna! È vero. E mai colpevoli. È quello il vero vantaggio del format.",
+              "hy": "Բախտավո՜ր։ Այո։ Ու երբեք մեղավոր չենք։ Դա է ձևաչափի իսկական առավելությունը։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -2,
+            "text": {
+              "en": "Agreeing is easy. You just let the loudest one hold the microphone.",
+              "it": "Mettersi d’accordo è facile. Basta dare il microfono a chi urla di più.",
+              "hy": "Համաձայնության գալը հեշտ է։ Պարզապես խոսափողը տալիս ես ամենաբարձրաձայնին։"
+            },
+            "react": {
+              "en": "We rotate the microphone. Strictly. There is a schedule. It is laminated.",
+              "it": "Il microfono gira. Rigorosamente. C’è un calendario. È plastificato.",
+              "hy": "Խոսափողը պտտվում է։ Խստորեն։ Գրաֆիկ կա։ Լամինացված է։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "One of them starts taking minutes of the off-the-record part.",
+          "it": "Qualcuno comincia a mettere a verbale la parte detta tra noi.",
+          "hy": "Նրանցից մեկը սկսում է արձանագրել «մեր մեջ ասածը»։"
+        },
+        "they": {
+          "en": "Off the record, which we will minute: six people, one show, one title, no winner. It’s exhausting and it’s beautiful. And you? Who do you argue with?",
+          "it": "Detto tra noi, e lo metteremo a verbale: sei persone, una mostra, un titolo, nessun vincitore. È sfiancante ed è bellissimo. E voi? Con chi litigate?",
+          "hy": "Մեր մեջ ասած, ինչը կարձանագրենք՝ վեց հոգի, մեկ ցուցադրություն, մեկ վերնագիր, ոչ մի հաղթող։ Հոգնեցուցիչ է ու գեղեցիկ։ Իսկ դո՞ւք։ Ո՞ւմ հետ եք վիճում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "The plaster. It sets when it wants. We just go along with it.",
+              "it": "Con il gesso. Fa presa quando vuole. Noi ci adeguiamo.",
+              "hy": "Գիպսի հետ։ Պնդանում է, երբ ուզում է։ Մենք հարմարվում ենք։"
+            },
+            "react": {
+              "en": "A collaborator who doesn’t vote. Enviable. We have six who do.",
+              "it": "Un collaboratore che non vota. Invidiabile. Noi ne abbiamo sei che votano.",
+              "hy": "Համահեղինակ, որ չի քվեարկում։ Նախանձելի է։ Մենք վեցն ունենք, որ քվեարկում են։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "Each other, on the bridges, about who’s holding the heavy end.",
+              "it": "Tra di noi, sui ponti, su chi tiene il lato pesante.",
+              "hy": "Իրար հետ, կամուրջների վրա, թե ով է բռնում ծանր ծայրը։"
+            },
+            "react": {
+              "en": "The heavy-end question. A classic. Our working group never solved it either.",
+              "it": "La questione del lato pesante. Un classico. Neanche il nostro gruppo di lavoro l’ha mai risolta.",
+              "hy": "Ծանր ծայրի հարցը։ Դասական է։ Մեր աշխատանքային խումբն էլ այդպես էլ չլուծեց։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "We’d argue more, but nobody minutes us.",
+              "it": "Litigheremmo di più, ma nessuno ci mette a verbale.",
+              "hy": "Ավելի շատ կվիճեինք, բայց ոչ ոք մեզ չի արձանագրում։"
+            },
+            "react": {
+              "en": "We could. Happily. Off the record, of course. In triplicate.",
+              "it": "Possiamo farlo noi. Con piacere. Detto tra noi, ovviamente. In triplice copia.",
+              "hy": "Կարող ենք մենք։ Սիրով։ Մեր մեջ ասած, իհարկե։ Եռօրինակ։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "You’re minuting the off-the-record part.",
+              "it": "State mettendo a verbale la parte detta tra noi.",
+              "hy": "Դուք արձանագրում եք «մեր մեջ ասածը»։"
+            },
+            "react": {
+              "en": "Of course. Otherwise how would we know what we said off the record? Next item.",
+              "it": "Certo. Sennò come sapremmo cosa ci siamo detti tra noi? Punto successivo.",
+              "hy": "Իհարկե։ Այլապես ինչպե՞ս կիմանայինք, թե ինչ ասացինք մեր մեջ։ Հաջորդ կետը։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we’re among friends, and a studio audience: living together is unfinished business. That’s the title, the dinner and the lunch. Is your walk ever finished?",
+          "it": "Visto che siamo tra amici, e c’è il pubblico in studio: vivere insieme è una faccenda incompiuta. È il titolo, la cena e il pranzo. La vostra passeggiata finisce mai?",
+          "hy": "Քանի որ ընկերների մեջ ենք, և ստուդիայի հանդիսատեսն էլ կա՝ միասին ապրելն անավարտ գործ է։ Դա և՛ վերնագիրն է, և՛ ընթրիքը, և՛ ճաշը։ Ձեր զբոսանքը երբևէ ավարտվո՞ւմ է։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Never. Every night we cast more units. Every morning there’s more to carry.",
+              "it": "Mai. Ogni notte gettiamo altri elementi. Ogni mattina c’è altro da portare.",
+              "hy": "Երբեք։ Ամեն գիշեր նոր միավորներ ենք ձուլում։ Ամեն առավոտ տանելու ավելի շատ բան կա։"
+            },
+            "react": {
+              "en": "Unfinished. Yes. You’re one of us. Welcome. There is a form.",
+              "it": "Incompiuta. Sì. Siete dei nostri. Benvenuti. C’è un modulo.",
+              "hy": "Անավարտ։ Այո։ Դուք մերոնցից եք։ Բարի գալուստ։ Մի ձևաթուղթ կա։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 1,
+            "text": {
+              "en": "A collector asked when it would be finished, so they could buy the end.",
+              "it": "Un collezionista ha chiesto quando sarà finita, per poterne comprare la fine.",
+              "hy": "Մի կոլեկցիոներ հարցրեց, թե երբ կավարտվի, որ վերջը գնի։"
+            },
+            "react": {
+              "en": "Tell them the end is deferred. Next Biennale. They can reserve it. Provisionally.",
+              "it": "Ditegli che la fine è rinviata. Alla prossima Biennale. Può prenotarla. Con riserva.",
+              "hy": "Ասեք՝ վերջը հետաձգված է։ Մինչև հաջորդ Բիենալե։ Կարող է ամրագրել։ Նախնական։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "It’s finished every evening at six. Then it starts again.",
+              "it": "Finisce ogni sera alle sei. Poi ricomincia.",
+              "hy": "Ամեն երեկո ժամը վեցին ավարտվում է։ Հետո նորից սկսվում։"
+            },
+            "react": {
+              "en": "That is a schedule, not a conclusion. Shall we discuss the difference? We have time.",
+              "it": "Quello è un orario, non una conclusione. Vogliamo discutere la differenza? Abbiamo tempo.",
+              "hy": "Դա ժամանակացույց է, ոչ թե եզրակացություն։ Քննարկե՞նք տարբերությունը։ Ժամանակ ունենք։"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the walk, and so do the six of them, in committee. A card in Aram’s hand: “Our curators. Motion carried, unanimously.”",
+      "it": "La folla segue la passeggiata, e la segue anche la Svizzera, in commissione. Un biglietto in mano ad Aram: «La nostra curatela. Mozione approvata all’unanimità.»",
+      "hy": "Ամբոխը հետևում է զբոսանքին, նրանք վեցն էլ՝ հանձնաժողովով։ Արամի ձեռքում մի այցեքարտ է՝ «Մեր համադրողները։ Առաջարկն ընդունված է միաձայն»։"
+    },
+    "friends": {
+      "en": "The crowd drifts in for the screening. They hold the door. “Come to the dinner. We’ll seat you by the window.”",
+      "it": "La folla entra per la proiezione. La Svizzera tiene la porta. «Venite alla cena. Vi mettiamo vicino alla finestra.»",
+      "hy": "Ամբոխը ներս է մտնում ցուցադրության։ Նրանք դուռը բաց են պահում։ «Եկեք ընթրիքին։ Պատուհանի մոտ կնստեցնենք»։"
+    },
+    "room": {
+      "en": "The crowd is yours. Behind you, they’re already drafting a statement about it. Further statement to follow.",
+      "it": "La folla è vostra. Alle vostre spalle, la Svizzera sta già redigendo un comunicato. Seguirà ulteriore comunicato.",
+      "hy": "Ամբոխը ձերն է։ Ձեր թիկունքում նրանք արդեն հայտարարություն են կազմում։ Հաջորդ հայտարարությունը կհետևի։"
+    },
+    "cold": {
+      "en": "“We’ll take that to the committee,” they say, and close the new window. A rival with six voices and excellent minutes.",
+      "it": "«Lo porteremo in commissione», dice la Svizzera, e chiude la finestra nuova. Una rivalità a sei voci, con verbali eccellenti.",
+      "hy": "«Կներկայացնենք հանձնաժողովին»,— ասում են ու փակում նոր պատուհանը։ Վեց ձայնով ու գերազանց արձանագրություններով մրցակից։"
+    },
+    "lost": {
+      "en": "“And that’s all we have time for.” The applause sign lights up. All twelve clap, and file in for the screening.",
+      "it": "«Ed è tutto per stasera.» Si accende la scritta «applausi». Tutti e dodici applaudono, ed entrano in fila per la proiezione.",
+      "hy": "«Մեր եթերաժամանակն այսքանն էր»։ «Ծափեր» ցուցանակը վառվում է։ Տասներկուսն էլ ծափ են տալիս ու շարքով ներս մտնում ցուցադրության։"
+    },
+    "draw": {
+      "en": "Inside, the old debate starts again on a television in the wall. Everyone turns. Nobody won; the matter is deferred.",
+      "it": "Dentro, il vecchio dibattito ricomincia su un televisore nel muro. Tutti si voltano. Non ha vinto nessuno: la questione è rinviata.",
+      "hy": "Ներսում հին բանավեճը նորից սկսվում է պատի մեջ ամրացված հեռուստացույցով։ Բոլորը շրջվում են։ Ոչ ոք չհաղթեց՝ հարցը հետաձգված է։"
+    }
+  }
+}

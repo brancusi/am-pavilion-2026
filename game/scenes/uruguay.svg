@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Antifragile / ANTIFRÁGIL (Uruguay, 2026), as a paper cutout. In the charcoal room the stitched rag sphere turns
+     slowly on its cord under one spotlight; gold threads glint in its three black openings in turn; dust drifts
+     down the light; a visitor leans in to peer and leans back. One 6 s loop. -->
+<defs>
+  <filter id="uy-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#000" flood-opacity=".45"/></filter>
+  <radialGradient id="uy-l" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f1ece2" stop-opacity=".22"/><stop offset="1" stop-color="#f1ece2" stop-opacity="0"/></radialGradient>
+  <style>
+    .uy-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .uy-turn { transform-origin: 160px 0; animation: uy-turn 6s ease-in-out infinite; }
+    .uy-sh { transform-origin: 160px 72px; animation: uy-sh 6s ease-in-out infinite; }
+    .uy-g { opacity: .25; animation: uy-g 6s linear infinite; }
+    .uy-m { animation: uy-m 3s linear infinite; }
+    .uy-lean { transform-origin: 232px 138px; animation: uy-lean 6s ease-in-out infinite; }
+    @keyframes uy-turn { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
+    @keyframes uy-sh { 0%, 100% { transform: translateX(3px) scaleX(.96); } 50% { transform: translateX(-3px) scaleX(1.02); } }
+    @keyframes uy-g { 0%, 100% { opacity: .25; } 6% { opacity: 1; } 14% { opacity: .25; } }
+    @keyframes uy-m { 0% { transform: translateY(-6px); opacity: 0; } 20% { opacity: .9; } 100% { transform: translateY(40px); opacity: 0; } }
+    @keyframes uy-lean { 0%, 20%, 90%, 100% { transform: rotate(0); } 40%, 70% { transform: rotate(-12deg); } }
+    @media (prefers-reduced-motion: reduce) { .uy-turn, .uy-sh, .uy-g, .uy-m, .uy-lean { animation: none; } }
+  </style>
+</defs>
+<!-- back: charcoal walls, a lighter ridge of shadow -->
+<rect width="320" height="180" fill="#2E2E30"/>
+<path d="M0 54c30-6 60 4 92-4 28-6 60 2 90-2 34-4 70 4 100-2 14-2 28 0 38 2V128H0z" fill="#38383b"/>
+<path d="M0 6h320" stroke="#3c3c40" stroke-width="2"/><path d="M60 6v4M120 6v4M200 6v4M260 6v4" stroke="#4a4a4e" stroke-width="3"/>
+<rect y="128" width="320" height="52" fill="#232325"/>
+<!-- the spotlight cone and its pool -->
+<path d="M152 0h16l62 136H90z" fill="#f1ece2" opacity=".07"/>
+<ellipse cx="160" cy="138" rx="78" ry="12" fill="url(#uy-l)"/>
+<!-- debris mounds on the floor -->
+<g filter="url(#uy-p)" class="uy-e" stroke-width=".8">
+  <path d="M14 140c4-10 12-14 22-12 6-6 16-6 22 0 8-2 16 2 20 12z" fill="#9A948A"/>
+  <path d="M236 140c6-8 14-12 22-8 6-8 18-6 24 0 8 0 14 4 18 8z" fill="#8a847a"/>
+  <path d="M100 136c4-6 10-6 14-2 4-3 10-2 12 2z" fill="#7e786f"/>
+</g>
+<path d="M24 136l6-3 4 3M44 134l4-2 3 3M250 136l5-3 3 2M270 134l4-2 4 2" stroke="#c9c2b4" stroke-width=".8" fill="none"/>
+<!-- the cord and the rag sphere -->
+<g class="uy-turn">
+  <path d="M160 0v40" stroke="#141414" stroke-width="1.4"/>
+  <g filter="url(#uy-p)"><g transform="translate(160 72) scale(1.25) translate(-160 -72)"><g class="uy-sh">
+    <path d="M127 74c-5 0-6 8-2 10l5-1z" fill="#6FA3D8" class="uy-e"/><path d="M184 46c3-4 9-3 9 1l-5 6z" fill="#F1ECE2" class="uy-e"/><path d="M168 100c1 4 7 5 10 2l-3-5z" fill="#C23B2A" class="uy-e"/><path d="M134 48c-4-6 2-12 8-10l2 6z" fill="#C9A13B" class="uy-e"/>
+    <path d="M128 70c-2-18 12-32 30-32 10-2 22 4 28 12 8 8 8 22 4 32-4 12-16 22-32 22-14 0-26-8-30-20-2-4-1-10 0-14z" fill="#9a5b3f" class="uy-e"/>
+    <path d="M132 58c6-12 18-18 28-16l-4 18-22 6z" fill="#C23B2A" class="uy-e"/>
+    <path d="M160 42c12 0 22 6 26 14l-14 10-10-6z" fill="#6FA3D8" class="uy-e"/>
+    <path d="M186 58c6 10 6 20 2 28l-16-6 2-14z" fill="#E7A1B5" class="uy-e"/>
+    <path d="M128 72l20-4 6 16-6 14c-10-4-18-12-20-26z" fill="#C9A13B" class="uy-e"/>
+    <path d="M148 98l8-14 18 0 14 4c-6 10-16 14-28 14-4 0-8-2-12-4z" fill="#F1ECE2" class="uy-e"/>
+    <path d="M156 62l16 4-2 14h-16z" fill="#6FA3D8" class="uy-e"/>
+    <!-- a helmet bound in -->
+    <path d="M176 92c0-6 4-10 9-10 2 0 4 2 4 4l-2 8z" fill="#C23B2A" class="uy-e"/><path d="M181 88h7" stroke="#141414" stroke-width="2"/>
+    <path d="M136 64l6 2M140 60l4 4M164 48l4 4M168 46l2 5M190 70l-5 2M134 82l5-1M164 94l2 4M170 92l1 5" stroke="#2a2520" stroke-width=".8"/>
+    <!-- three black openings with gold threads -->
+    <ellipse cx="146" cy="64" rx="7" ry="6.5" fill="#0f0f10"/><ellipse cx="176" cy="74" rx="6" ry="6" fill="#0f0f10"/><ellipse cx="156" cy="86" rx="5" ry="4.5" fill="#0f0f10"/>
+    <path class="uy-g" d="M140 60l12 8M141 67l10-6M146 58v12" stroke="#f2cf55" stroke-width="1.2"/>
+    <path class="uy-g" style="animation-delay:-4s" d="M171 70l10 8M171 77l10-6M176 68v12" stroke="#f2cf55" stroke-width="1.2"/>
+    <path class="uy-g" style="animation-delay:-2s" d="M152 83l8 6M152 89l8-6M156 82v9" stroke="#f2cf55" stroke-width="1.2"/>
+  </g></g></g>
+</g>
+<!-- dust in the light -->
+<g fill="#f1ece2"><circle class="uy-m" cx="146" cy="22" r=".9"/><circle class="uy-m" cx="172" cy="34" r=".8" style="animation-delay:-1s"/><circle class="uy-m" cx="136" cy="96" r=".9" style="animation-delay:-2s"/><circle class="uy-m" cx="184" cy="100" r=".7" style="animation-delay:-1.5s"/><circle class="uy-m" cx="160" cy="112" r=".8" style="animation-delay:-.5s"/></g>
+<!-- a visitor leaning in to peer -->
+<g class="uy-lean" filter="url(#uy-p)" fill="#121213">
+  <path d="M228 138l1-16h7l1 16z"/><path d="M226 124l2-18h9l2 18z"/><circle cx="232.5" cy="101" r="4.4"/>
+</g>
+</svg>

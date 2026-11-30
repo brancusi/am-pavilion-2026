@@ -1,0 +1,280 @@
+{
+  "id": "sierra-leone",
+  "version": 2,
+  "note": "Gracious, inclusive, slightly formal debut hosts (the curators, Sandro Orlandi Stagl and Willy Montini) who talk ‘vital processes’, ‘dialogue’, ‘non-hierarchical’ and never rank one work above another; rattled, they introduce another artist instead of answering and insist every seat is equal. Jokes stay on hosting, the art school, sixteen artists and the chairs; never the commissioner, the artists’ nationalities, or medicine and health.",
+  "where": { "en": "Outside the Sierra Leone Pavilion, at the art school by the Carmini" },
+  "intro": { "en": "the Sierra Leone Pavilion’s two curators" },
+  "crowd": ["tourist","tourist","tourist","influencer","influencer","critic","critic","student","student","student","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": { "en": "Welcome, welcome. Please, sit. Any chair. In this pavilion no seat is better than another. We are the hosts, you are our guests. So is the Cross." },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
+            "text": { "en": "It doesn’t feel like a debut. It feels like you’ve been hosting for years." },
+            "react": { "en": "Thank you. We arrived as hosts, not newcomers. It saves a great deal on nerves." } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "Any chair? Even the teacher’s?" },
+            "react": { "en": "Especially the teacher’s. It’s a school. Someone has to sit there and pretend." } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": { "en": "We’ll stand. The Cross doesn’t sit." },
+            "react": { "en": "Then it can lean. Leaning is a form of sitting. Non-hierarchical." } }
+        ]
+      }
+    },
+    {
+      "move": "introduce",
+      "even": {
+        "they": { "en": "Before anything, you must meet the artists. All sixteen. Three continents, one school. This is artist one. Artist two is by the window. Shall we begin?" },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": { "en": "Please. Our curator wants to meet all sixteen. They brought a notebook." },
+            "react": { "en": "Wonderful. Sixteen pages. One each. Equal margins." } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "We have a walk at four." },
+            "react": { "en": "Then we’ll go quickly. Sixteen artists in forty minutes. It’s a school. We have a bell." } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "Sixteen artists. At least nobody can say you played it safe." },
+            "react": { "en": "Safe would have been one. We are not interested in one. One is a hierarchy." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "Instead of answering, they introduce another artist." },
+        "they": { "en": "Sixteen artists, no hierarchy, every voice equal. And the Armenian Pavilion is… one artist? And a Cross? That’s very… vertical." },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
+            "text": { "en": "A collector told us they came here for one work and stayed for nine." },
+            "react": { "en": "Nine! Nearly all of them. Bring them back for the other seven. Fair is fair." } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "One artist, one collaborator, one Cross, many students. That’s four." },
+            "react": { "en": "Four is a beginning. Five is a group. Sixteen is a school. You’re on your way." } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": { "en": "It must take great discipline never to have a favourite." },
+            "react": { "en": "Discipline, and practice. We love all sixteen equally. Out loud. In alphabetical order." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "You just introduced artist ten instead of answering." },
+            "react": { "en": "Artist ten would like to answer, actually. Through texture. Please, go and look." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Look: everyone has a chair, everyone is listening. That is a pavilion. On a walk, everyone stands, everyone follows. Who is listening?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": { "en": "The students listen. Mostly for the word ‘lift’." },
+            "react": { "en": "That is listening. Very specific. Very attentive. Good students." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "They follow us because they can’t find a chair. You have all of them." },
+            "react": { "en": "We have enough for everyone. That isn’t a monopoly. That’s hospitality." } },
+          { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
+            "text": { "en": "Can sixteen artists really share a room with no centre?" },
+            "react": { "en": "There is a centre. It moves. Like your walk, actually. Only seated." } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": { "en": "A question for the students. Can a group show truly be non-hierarchical? Or does someone always end up by the window, in the good light?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "A walk is non-hierarchical. Whoever’s at the front changes at every bridge." },
+            "react": { "en": "Rotation. A host’s dream. Perhaps we should rotate the window." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": { "en": "Someone always gets the window. Ask whoever got the radiator." },
+            "react": { "en": "The radiator has its own dignity. We introduce it too." } },
+          { "tac": "flatter", "plays": ["student"], "rapport": 2,
+            "text": { "en": "Our students sat in your rooms for an hour and didn’t want to leave." },
+            "react": { "en": "Of course. It’s a school. They felt at home. Tell them there’s no test." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They insist, once more, that every seat is equal." },
+        "they": { "en": "Every seat equal. Every work equal. Every artist introduced, every visitor heard. A walk has a front and a back. Who decides who carries the front?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": { "en": "Whoever’s tallest. Which is a hierarchy. You’ve got us." },
+            "react": { "en": "Height is a hierarchy. But a kind one. Nobody wants the front of a Cross." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": { "en": "A collector asked us which of your works is the best. We said ask the hosts." },
+            "react": { "en": "We would say all of them. In order. Starting with artist one. Send them back." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Whoever loses the coin toss carries the front." },
+            "react": { "en": "A coin toss! Chance is the most non-hierarchical system there is. You’re almost us." } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "That’s three times every seat is equal. Is this one? It wobbles." },
+            "react": { "en": "A wobbling seat is equal. It simply expresses itself more. Sit. Please." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Ask them. Who felt they had to see one work first? Nobody. Good. Who felt the walk had a leader? Ah. Everyone. The Cross." },
+        "replies": [
+          { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
+            "text": { "en": "And who went home remembering one work more than the others?" },
+            "react": { "en": "Then they remember one, and come back for another. That’s a constellation." } },
+          { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
+            "text": { "en": "The Cross does lead. Mostly into walls." },
+            "react": { "en": "Then the wall is part of the dialogue. Everyone is welcome. Even walls." } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "Your hang is the most generous in Venice. Nobody gets the good wall. Everybody does." },
+            "react": { "en": "Thank you. That took a long time. And a great many chairs." } }
+        ]
+      }
+    },
+    {
+      "move": "wall-text",
+      "even": {
+        "they": { "en": "Our wall text says we are not a display of static objects but a constellation of vital processes. What does yours say? Be honest. We are listening." },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Ours says we’re a walk. Mostly we’re a display of very heavy objects." },
+            "react": { "en": "Heavy objects that move. That’s a vital process. You’re a constellation. A slow one." } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "A constellation of vital processes. In a school. So, a timetable." },
+            "react": { "en": "A timetable is a constellation with a bell. We accept the comparison. Graciously." } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "Ours says ‘walk’. Then it walks. Then it’s gone." },
+            "react": { "en": "A wall text that leaves. Very non-hierarchical. Nobody gets to read it first." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They mention the inner room for artists from across the region, again." },
+        "they": { "en": "Vital processes, not static objects. And at the heart, a room for artists from across the region. Your units are, forgive us, rather static. Unless carried." },
+        "replies": [
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": { "en": "How do you hang a show where no work is the centre? Our students want to know." },
+            "react": { "en": "Hang it twice. Once for the eye, once for the ear. Then step back and listen." } },
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "Static until carried. So are all of us. That’s the vital process." },
+            "react": { "en": "Static until carried. That’s very good. That goes on our wall. With your name. Equal size." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "They’re static until someone drops one. Then they’re very vital." },
+            "react": { "en": "A dropped unit is a vital process. Brief. Loud. Highly participatory." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": { "en": "That’s the inner room again. Is there an outer room we’re allowed in?" },
+            "react": { "en": "Every room is an inner room, depending where you come in. Please. Come in." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Everyone has read our wall text. ‘Vital processes.’ They’re nodding. They understand. Who has read the Armenian wall text? It was walking." },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "Yours is the only wall text in Venice that names everyone. That’s rare." },
+            "react": { "en": "It is long. It is fair. Fair is usually long." } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": { "en": "It’s generous of your wall text to explain which part is vital." },
+            "react": { "en": "Some processes need explaining. Most need listening. We do both. Politely." } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "Ours is with the students. They read it out at every bridge." },
+            "react": { "en": "A read-aloud wall text! That’s listening. That’s us. You’re basically a school." } }
+        ]
+      }
+    },
+    {
+      "move": "the-collector",
+      "even": {
+        "they": { "en": "A collector came yesterday and asked which work is the best. We introduced them to all sixteen. They left at six. Very happy. Very tired." },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": { "en": "Ours asked which unit is the best. We said the one you carry home yourself." },
+            "react": { "en": "A hosting answer. We would have said the same. Sixteen times." } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "Ours asked if the Cross comes with a chair." },
+            "react": { "en": "It should. Everything should come with a chair. That’s our whole position." } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "Sixteen introductions and they left at six. Very non-hierarchical of them." },
+            "react": { "en": "We don’t count what leaves. We count conversations. Sixteen. An excellent day." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They insist the collector’s chair was exactly like everyone else’s." },
+        "they": { "en": "We want collectors to follow all our artists, not one star. A constellation. Your collectors follow… one Cross. That’s a star." },
+        "replies": [
+          { "tac": "flatter", "plays": ["collector"], "rapport": 2,
+            "text": { "en": "Any collector who sits through all sixteen deserves a medal. And first pick." },
+            "react": { "en": "No first pick. Equal picks. But yes, a medal. A small one. Non-hierarchical." } },
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": { "en": "Ours follow the Cross until it gets stuck. Then they help." },
+            "react": { "en": "Then they’re participants, not collectors. That’s better. Ask them to come and sit." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "A constellation for collectors. So they can never decide." },
+            "react": { "en": "Deciding is overrated. Listening first, deciding at the end. Sometimes next year." } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "You keep saying the collector had the same chair. Did they ask for a better one?" },
+            "react": { "en": "They asked. We said every chair is equal. They sat. It was very moving." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Our collectors sit, listen and meet everyone. Yours chase a walk through the calli. Hosting, and chasing. Everyone can see the difference." },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": { "en": "They do chase. Mostly to ask where the toilets are." },
+            "react": { "en": "It’s a school, we have toilets. Send them. We’ll introduce them to the artists on the way." } },
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 0,
+            "text": { "en": "Chasing is hosting in reverse. The guest leads." },
+            "react": { "en": "The guest leads. Hm. Generous. We may have to rethink who hosts whom." } },
+          { "tac": "namedrop", "plays": ["collector","tourist"], "rapport": -1,
+            "text": { "en": "One of yours chased us yesterday. They said sixteen is a lot before lunch." },
+            "react": { "en": "Sixteen IS a lot before lunch. That’s why there is lunch." } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": { "en": "Between us: a first pavilion is a lot. Everyone asks if we’re nervous. We say we’re hosts. Hosts aren’t nervous. Hosts are busy. And you?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Nervous every morning. Then the Cross goes out of the door and we’re just busy." },
+            "react": { "en": "Then we’re the same. Busy is nervous with a job to do." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": 1,
+            "text": { "en": "On our first walk we forgot the Cross. We went back for it." },
+            "react": { "en": "Ha! Then you were hosts. You forgot yourselves first. Very correct." } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -2,
+            "text": { "en": "Hosts are always nervous. That’s why they keep introducing people." },
+            "react": { "en": "We introduce people because they should meet. Not because we’re nervous. Mostly." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They begin formally introducing the Cross to the crowd." },
+        "they": { "en": "Off the record: some say sixteen voices make a mixed bag, that the theory is bigger than the works. Have they said that about you? Be honest. Hosts listen." },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "They say a walk is not a pavilion. We still don’t have an answer. We keep walking." },
+            "react": { "en": "That is the answer. You keep walking, we keep hosting. Let them keep asking." } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "They say the Cross is bigger than our theory. It’s thirty-six feet. It’s bigger than everything." },
+            "react": { "en": "Then you’re our opposite. Good. We needed one. Sit. We’ll talk." } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "A mixed bag is still a bag. Some people love a bag." },
+            "react": { "en": "A bag holds everything and everyone. We accept. Graciously." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "You’re introducing the Cross to the crowd. They’ve met. It’s fine." },
+            "react": { "en": "Everyone should be introduced properly. Especially a Cross. It’s our guest." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Since everyone’s listening: next time, we want to host the whole region again, bigger. And you? What do you want next time? Don’t say a building." },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "To stop at every school on the way and let the students carry it a little." },
+            "react": { "en": "Then start with ours. We’ll swap timetables. You teach carrying. We teach sitting." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": { "en": "A collector offered us a building. We said only if it has sixteen chairs." },
+            "react": { "en": "Sixteen equal chairs. Then you’re ready. Call us. We’ll host the opening." } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "A building." },
+            "react": { "en": "We said don’t say a building. Everyone says a building. Even us, after six." } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": { "en": "The crowd follows the Cross and so do they, introducing it to everyone on the way. A note for Aram: “The school is open. Bring the students.”" },
+    "friends": { "en": "The crowd drifts back to the chairs. They don’t. “Next time, stop at the school. The students want to meet the Cross.”" },
+    "room": { "en": "The crowd is yours. They wave it off from the steps, like hosts. Then they introduce each other, just to be sure." },
+    "cold": { "en": "“Thank you for coming,” they say, very politely, and close the school door. A rival who will always be gracious about you." },
+    "lost": { "en": "All twelve take a chair. The introductions begin. You hear about artist nine through the window. The bell rings." },
+    "draw": { "en": "A school bell rings. Everyone looks for a timetable. Nobody won. Everybody was introduced." }
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "id": "san-marino",
+  "version": 2,
+  "note": "A calm, precise, dry painter (Mark Francis) who explains pigment chemistry, cites space sound data and calls the stripes ‘readings’; never says ‘decorative’ or ‘sound artist’. Jokes stay on hearing colour, the flat yellow unit, gallery collectors and the wall text; never nationality or where artists come from, and no prize jokes (they withdrew from the Visitors’ Lions).",
+  "where": { "en": "Outside the San Marino Pavilion, on the Rio della Tana" },
+  "intro": { "en": "the San Marino Pavilion’s artist" },
+  "crowd": ["tourist","tourist","tourist","influencer","influencer","critic","critic","critic","student","student","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": { "en": "Ah, the walkers. Your units are lovely colours. Though the yellow one is humming slightly flat. I could hear it from the fondamenta." },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
+            "text": { "en": "We swear the blue painting was louder than the red one." },
+            "react": { "en": "It is. Cobalt carries. Cadmium shouts, then stops. Good ears, for sculptors." } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "The yellow’s been flat since Tuesday. It got rained on." },
+            "react": { "en": "Water lowers the pitch. Basic. Let it dry in the sun. A semitone a day." } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": { "en": "We’ll tell the yellow." },
+            "react": { "en": "Tell it gently. Yellows are sensitive. All the cadmiums are." } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": { "en": "Inside: paintings you can hear. Every stripe dragged by hand, exact as a spectrogram. Out here: a Cross that sounds like… a Cross being carried." },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": { "en": "A stripe is a frequency held still. A walk is one that won’t sit down." },
+            "react": { "en": "Won’t sit down. Hm. A sustained note. Badly tuned, but sustained." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Paintings you can hear, in a room where everyone whispers." },
+            "react": { "en": "They whisper because the paintings are loud. That’s the work. Listen to the orange." } },
+          { "tac": "deflect", "plays": ["student"], "rapport": 0,
+            "text": { "en": "Our students hear the units too. Mostly when one drops." },
+            "react": { "en": "A dropped unit is a percussion piece. Short. Expensive. Very honest." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They begin explaining the chemistry of cadmium orange." },
+        "they": { "en": "Cadmium sulphoselenide, dragged wet over a dry ground, so the edge vibrates. That’s a reading. Your crimson is a reading too. Very loud. Slightly sharp." },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
+            "text": { "en": "A collector told us your red painting is louder than the vaporetto horn." },
+            "react": { "en": "It is. I estimated. Tell them the red is spoken for. The blue is still listening." } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "Our crimson doesn’t know any chemistry. It just turns up." },
+            "react": { "en": "The best kind. Untrained colour. Very raw. Very loud." } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": { "en": "So lucky to have chemistry do half the talking." },
+            "react": { "en": "Chemistry does ALL the talking. I just hold the brush still." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "Cadmium sulpho-what? Say it again, slowly, for the phones." },
+            "react": { "en": "Sulphoselenide. The most beautiful word in painting. Nobody can spell it. Including me." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "See how they tilt their heads at the canvases? Listening. Nobody tilts their head at a walk. They just step back to let it pass." },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": { "en": "True. Mostly they step back and then go the other way." },
+            "react": { "en": "That’s a reading too. Dispersal. A very soft colour, dispersal." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "They tilt their heads because the room’s dark and the stripes go down." },
+            "react": { "en": "Down is the direction sound travels in paint. Everyone knows that. Well. I know that." } },
+          { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
+            "text": { "en": "What does a painting sound like when nobody’s in the room?" },
+            "react": { "en": "Like a glaze drying. Very quietly. I can’t hear it either. I believe in it." } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": { "en": "A real question. A biennale of installations, films, hammocks, walks. Is painting still at the centre? Or just on the wall, being polite?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "Painting is the centre. Everything else is people walking around it." },
+            "react": { "en": "Exactly. Even your walk is people walking around a painting. A very distant one." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": { "en": "Painting’s still at the centre. Of the gift shop." },
+            "react": { "en": "The postcards ARE selling. I checked. The orange sells best. Of course it does." } },
+          { "tac": "flatter", "plays": ["student"], "rapport": 2,
+            "text": { "en": "Our students came out of your rooms wanting to paint. Not cast. Paint." },
+            "react": { "en": "Good. Casting is for bronze and teeth. Painting is for listening. Send them back with brushes." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They mention NASA’s space recordings, quietly, to no one." },
+        "they": { "en": "NASA turned plasma waves in space into sound, you know. I painted some of it. You can hear the universe in there. Can you hear it in plaster?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": { "en": "We can hear plaster crack. That’s our universe." },
+            "react": { "en": "A crack is a frequency. Very short. Very final. I’ve painted worse." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": { "en": "A collector told us they hang your blue next to a speaker. For the bass." },
+            "react": { "en": "A speaker! Next to a painting! Tell them to switch it off. The painting IS the speaker." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "The universe is very quiet in Castello today." },
+            "react": { "en": "Because the canvas is listening for you. Come in. Switch your phone off." } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "That’s twice you’ve mentioned NASA. Are they lending you the paintings?" },
+            "react": { "en": "NASA lends data. I lend the paint. The paintings are mine. Spiritually, the universe’s." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Let’s ask them. Everyone who heard the orange, raise a hand. Everyone who heard the walk? Ah. No. That was a vaporetto." },
+        "replies": [
+          { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
+            "text": { "en": "And who heard the orange, and who just wanted to raise a hand?" },
+            "react": { "en": "In a gallery those are the same people. Wanting to hear is most of hearing." } },
+          { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
+            "text": { "en": "To be fair, half our walk IS the vaporetto." },
+            "react": { "en": "Then you’re a sound piece. Diesel, mostly. Low register." } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "The orange is unbelievable. You can hear it from the Arsenale gate." },
+            "react": { "en": "You can. I tested it. Well, I asked someone at the gate. They nodded." } }
+        ]
+      }
+    },
+    {
+      "move": "the-collector",
+      "even": {
+        "they": { "en": "A collector came in, listened to the red painting for twenty minutes, then asked if it comes in a smaller size. A smaller size. Of a frequency." },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": { "en": "Ours asked for a unit, then asked if it comes in a quieter colour." },
+            "react": { "en": "A quieter colour! I like them already. Send them over. I have very discreet greys." } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "Ours asked if the Cross comes in a smaller Cross." },
+            "react": { "en": "And does it? No. Don’t answer. Never answer the smaller-size question." } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "A smaller frequency is just a quieter painting. They might be onto something." },
+            "react": { "en": "A quieter painting is a different painting. I don’t make quieter. I make readings." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They call the stripes ‘readings’ three times in one breath." },
+        "they": { "en": "My gallery’s collectors are flying in for the readings. Readings, not paintings. The big reading. The orange reading. And your collectors?" },
+        "replies": [
+          { "tac": "flatter", "plays": ["collector"], "rapport": 2,
+            "text": { "en": "Whoever flew in for the orange is the luckiest person in Castello this week." },
+            "react": { "en": "They are. They listened all morning. One of them was moved by the blue. Visibly." } },
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": { "en": "Ours ask where the work is. We point at the street. They look worried." },
+            "react": { "en": "Worry is a frequency. A low one. Collectors hum it constantly." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "A reading. So the collector has to do all the work." },
+            "react": { "en": "Listening IS work. Hard work. Most collectors only manage the price." } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "Readings, readings, readings. If it’s a reading, who wrote it?" },
+            "react": { "en": "The universe. I transcribed. With a brush. In cadmium. It counts." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "My collectors stand still and listen. Yours follow a Cross down a street. One of those is collecting. The other is a parade." },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": { "en": "Ours mostly follow us to the first bridge, then take a vaporetto." },
+            "react": { "en": "Honest. The vaporetto is where every collector ends up. Mine too." } },
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 0,
+            "text": { "en": "A parade is a painting that won’t hold still for its own portrait." },
+            "react": { "en": "Won’t hold still. That’s your whole problem. And your whole point. Annoying." } },
+          { "tac": "namedrop", "plays": ["collector","tourist"], "rapport": -1,
+            "text": { "en": "One of yours followed us yesterday. They said your room was too quiet." },
+            "react": { "en": "Too quiet? They weren’t listening. Tell them the orange is waiting." } }
+        ]
+      }
+    },
+    {
+      "move": "wall-text",
+      "even": {
+        "they": { "en": "Our wall text promises a multisensory encounter across the full range of frequencies. Long. But accurate. What does yours promise?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Ours promises a walk. Some days we deliver a wait." },
+            "react": { "en": "A wait is a rest. Rests count. Ask any composer. Ask me." } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "The full range of frequencies. It’s very quiet in there." },
+            "react": { "en": "It’s quiet because it’s FULL. White is every colour at once. Same principle. Look it up." } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "Ours is printed on the students. They’re the wall text." },
+            "react": { "en": "A wall text that walks. I’d need to hear it before I commented." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They correct the pitch of somebody’s ringtone." },
+        "they": { "en": "My wall text doesn’t say ‘decorative’. Not once. Nobody writes ‘nice stripes’. It says ENCOUNTER. And yours says what? ‘Walk’?" },
+        "replies": [
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": { "en": "How do you write a wall text for something you have to hear? Our students are stuck." },
+            "react": { "en": "You don’t. You write around it, like a frame. Then the orange does the rest." } },
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "Ours says ‘walk’. One word. The rest is in the city." },
+            "react": { "en": "One word. Hm. Agnes Martin would have approved. I resent it." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Nobody here said ‘nice stripes’. Just now. That was you." },
+            "react": { "en": "I was quoting. In advance. A painter has to hear the critic coming." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": { "en": "You just corrected a ringtone. Whose phone was that?" },
+            "react": { "en": "Someone’s phone was in B-flat in a room in A. I had no choice." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Everyone who read my wall text went in listening. Everyone who read yours went… where? Your wall text was on the move." },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "Yours is the best-written text on the Rio della Tana. We read it twice." },
+            "react": { "en": "Twice is right. Once for meaning, once for rhythm. You’re learning to listen." } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": { "en": "It’s generous of your wall text to explain what the paintings are doing." },
+            "react": { "en": "The paintings don’t need explaining. The visitors do. Gently." } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "To the bar. The bar is also on the move." },
+            "react": { "en": "The bar is a frequency. Lower in the afternoons." } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": { "en": "Between us: decades of painting, and people still walk in, nod and say ‘nice stripes’. What do they say to you that makes you want to sit down?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "“Is that it?” Every walk, someone asks. Every walk: yes, that’s it." },
+            "react": { "en": "I hear that weekly. It means they wanted more. That’s a compliment, inside out." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": 1,
+            "text": { "en": "“Can I touch it?” Then they help carry it for three hours." },
+            "react": { "en": "Ha. Don’t let them touch mine. Let them carry yours. Everyone wins." } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -2,
+            "text": { "en": "Nice stripes. To be fair, they are very nice stripes." },
+            "react": { "en": "They’re readings. ‘Nice’ is for weather. I’ll pretend I didn’t hear. I hear everything." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They hum a note, check it against the orange, and frown." },
+        "they": { "en": "Off the record: sometimes I’m not sure anyone hears them. They look, they nod, they leave. Do you ever think nobody really sees the walk?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Every day. Then a child follows us for three bridges, and that’s enough." },
+            "react": { "en": "One child, three bridges. That’s a full audience. I’d take that for the orange." } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "They see it. Just from behind, holding a gelato." },
+            "react": { "en": "Behind is a perspective. Gelato is a frequency. You have a public." } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "It must be lonely, being the only one who can hear them." },
+            "react": { "en": "Not lonely. Selective. The orange and I understand each other." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "You just hummed at a painting. Did it answer?" },
+            "react": { "en": "It answered in A. I was in A-flat. My fault. Not the painting’s." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Since everyone’s listening: I want painting taken seriously again, in a biennale full of hammocks and walks. And you? What do you want?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "The same, for walking. People keep thinking we’re on our way to the art." },
+            "react": { "en": "Then we want the same thing from opposite ends. Very abstract. I like it." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": { "en": "One of your collectors asked to join the walk. We said only if they bring the orange." },
+            "react": { "en": "The orange doesn’t walk. The orange is heard. But tell them yes. I’d like to hear that." } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "A bench." },
+            "react": { "en": "A bench is the best thing in any gallery. That’s where the listening happens. Fine." } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": { "en": "The crowd follows the Cross and they follow the crowd, humming. A card for Aram: “Our curator. Tell them the yellow’s back in tune.”" },
+    "friends": { "en": "The crowd drifts back to the canvases. They don’t. “Come at closing. The room is quieter. You’ll hear the blue.”" },
+    "room": { "en": "The crowd is yours. Inside, they stand in front of the orange, listening for something you said." },
+    "cold": { "en": "“Nice stripes,” they say, of the Cross, and go back inside. A rival with perfect pitch, and a long memory." },
+    "lost": { "en": "All twelve go in and tilt their heads at the orange. Nobody comes out. The yellow unit is still flat." },
+    "draw": { "en": "A boat goes by on the Rio della Tana. Everyone listens to it instead. Nobody won. Someone calls it sound art." }
+  }
+}

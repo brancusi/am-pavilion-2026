@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Call Me the Breeze (United States, 2026), as a paper cutout. Before the white portico and red-brick wings a
+     breeze passes: the tall bronze stalk sways like a reed and settles, the leaves flutter, the small headless
+     sheep turns one way then the other, and a highlight slides over the golden bronze puddle. Every label says
+     Not Yet Titled. One 6 s loop. -->
+<defs>
+  <filter id="us-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <pattern id="us-b" width="12" height="6" patternUnits="userSpaceOnUse"><rect width="12" height="6" fill="#A2523A"/><path d="M0 5.6h12M6 0v3M0 3h12M12 3v3M0 3v3" stroke="#c17a5e" stroke-width=".6"/></pattern>
+  <pattern id="us-v" width="10" height="5" patternUnits="userSpaceOnUse"><rect width="10" height="5" fill="#a9644b"/><path d="M0 4.7h10M5 0v5" stroke="#8d4f39" stroke-width=".6"/></pattern>
+  <clipPath id="us-c"><ellipse cx="112" cy="132" rx="16" ry="4"/></clipPath>
+  <style>
+    .us-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .us-stalk { transform-origin: 238px 124px; animation: us-sway 6s ease-in-out infinite; }
+    .us-leaf { transform-origin: 160px 0; animation: us-leaf 6s ease-in-out infinite; }
+    .us-sheep { transform-origin: 160px 0; animation: us-turn 6s ease-in-out infinite; }
+    .us-hl { animation: us-hl 6s linear infinite; }
+    @keyframes us-sway { 0%, 100% { transform: rotate(0); } 15% { transform: rotate(-4deg); } 30% { transform: rotate(3deg); } 45% { transform: rotate(-1.5deg); } 60% { transform: rotate(.5deg); } 70% { transform: rotate(0); } }
+    @keyframes us-leaf { 0%, 50%, 100% { transform: translateX(0) skewX(0); } 12% { transform: translateX(-2px) skewX(-3deg); } 24% { transform: translateX(1.5px) skewX(2deg); } 36% { transform: translateX(-1px) skewX(-1deg); } }
+    @keyframes us-turn { 0%, 20%, 100% { transform: scaleX(1); } 30%, 55% { transform: scaleX(-1); } 65%, 90% { transform: scaleX(-.8); } }
+    @keyframes us-hl { from { transform: translateX(-24px); } to { transform: translateX(24px); } }
+    @media (prefers-reduced-motion: reduce) { .us-stalk, .us-leaf, .us-sheep, .us-hl { animation: none; } }
+  </style>
+</defs>
+<!-- back: sky, trees -->
+<rect width="320" height="180" fill="#e6eef0"/>
+<g class="us-leaf" filter="url(#us-p)" fill="#5E7F63">
+  <path d="M-6 52c-2-16 10-26 22-20 2-14 20-20 30-8 8-12 28-12 34 2 10-8 26-2 26 10l-10 20H-6z" class="us-e"/>
+  <path d="M220 50c-2-14 12-24 24-18 4-12 22-16 30-4 10-8 28-4 30 8 10-4 20 4 18 14v14H220z" class="us-e"/>
+  <path d="M96 52c-2-12 8-20 18-16 4-10 18-12 24-4 8-8 22-6 26 2 8-6 22-2 24 6 8-2 16 4 16 12z" class="us-e"/>
+</g>
+<!-- mid: the dome, the portico and pediment, the brick wings -->
+<g filter="url(#us-p)">
+  <path d="M136 46c0-14 10-22 24-22s24 8 24 22z" fill="#d9d7d0" class="us-e"/>
+  <rect x="-4" y="54" width="120" height="72" fill="url(#us-b)" class="us-e"/><rect x="204" y="54" width="120" height="72" fill="url(#us-b)" class="us-e"/>
+  <path d="M-4 50h120v6H-4zM204 50h120v6H204z" fill="#F1EFEA" class="us-e"/>
+  <rect x="116" y="58" width="88" height="62" fill="#d9d6cf"/><path d="M150 120V84h20v36z" fill="#3b332d"/>
+  <path d="M108 50l52-24 52 24z" fill="#F1EFEA" class="us-e"/><path d="M124 47l36-16 36 16z" fill="#e6e3dc"/>
+  <rect x="108" y="50" width="104" height="8" fill="#F1EFEA" class="us-e"/>
+  <path d="M120 58h8v62h-8zM140 58h8v62h-8zM172 58h8v62h-8zM192 58h8v62h-8z" fill="#fbfaf7" class="us-e"/>
+  <path d="M104 120h112v4H104zM100 124h120v4H100z" fill="#e6e3dc" class="us-e"/>
+</g>
+<rect x="252" y="100" width="34" height="10" fill="#fffcf5" stroke="#d8d4cc" stroke-width=".5"/>
+<text x="269" y="106.6" font-family="Georgia, serif" font-style="italic" font-size="4.6" text-anchor="middle" fill="#2A2522">Not Yet Titled</text>
+<!-- front: wet brick paving -->
+<rect y="128" width="320" height="52" fill="url(#us-v)"/>
+<path d="M60 134h30M200 140h40M130 152h50M30 160h40M240 164h44" stroke="#cf9a84" stroke-width="1.6" stroke-linecap="round" opacity=".7"/>
+<!-- the black bronze lump with its curl -->
+<g filter="url(#us-p)">
+  <path d="M66 128c-4-14 0-30 8-36 2-6 8-8 12-6 8 0 12 10 12 20 2 8 2 16 0 22z" fill="#2A2522" class="us-e"/>
+  <path d="M80 86c-4-6 0-12 6-12 6 0 8 6 4 9-2 2-6 1-6-2" stroke="#2A2522" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M74 100c2-4 4-6 7-7" stroke="#5a504a" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+</g>
+<!-- the golden bronze puddle with its thin rod -->
+<g filter="url(#us-p)"><ellipse cx="112" cy="132" rx="16" ry="4" fill="#C9A24A" class="us-e"/><path d="M116 131l10-32" stroke="#a88634" stroke-width="1.2"/></g>
+<g clip-path="url(#us-c)"><path class="us-hl" d="M108 126h5l-3 12h-5z" fill="#fff4cf" opacity=".9"/></g>
+<!-- the small headless sheep -->
+<g filter="url(#us-p)"><g class="us-sheep">
+  <path d="M152 130v6M156 130v6M166 130v6M170 130v6" stroke="#2A2522" stroke-width="2"/>
+  <path d="M148 128c-2-6 2-10 6-10 2-3 8-3 10 0 3-2 8-1 9 2 3 1 4 5 2 8-2 3-6 3-8 2-2 2-8 2-10 0-3 2-8 1-9-2z" fill="#3a332e" class="us-e"/>
+  <path d="M152 122l2 2M158 120l1 3M164 121l1 3M170 123l-1 3M156 127l2-2M164 127l2-2" stroke="#5e554e" stroke-width=".9"/>
+  <path d="M175 124c3 0 4 2 4 4" stroke="#3a332e" stroke-width="2" fill="none" stroke-linecap="round"/>
+</g></g>
+<!-- the tall bronze stalk bending like a question mark out of its coil -->
+<g class="us-stalk" filter="url(#us-p)">
+  <path d="M238 124c0-30 2-56 4-70 2-14-2-22-10-22-8 0-12 8-10 14" stroke="#fffcf5" stroke-width="5.6" fill="none" stroke-linecap="round"/>
+  <path d="M238 124c0-30 2-56 4-70 2-14-2-22-10-22-8 0-12 8-10 14" stroke="#4a3322" stroke-width="3.6" fill="none" stroke-linecap="round"/>
+</g>
+<g filter="url(#us-p)"><path d="M226 128c-2-6 4-10 12-10s14 4 12 10z" fill="#4a3322" class="us-e"/><path d="M230 124c4-3 12-3 16 0" stroke="#6B4A2F" stroke-width="1.4" fill="none"/></g>
+</svg>

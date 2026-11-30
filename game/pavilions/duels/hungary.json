@@ -1,0 +1,1032 @@
+{
+  "id": "hungary",
+  "version": 2,
+  "note": "An earnest, meandering breath researcher and our closest cousin (they walked a year with a glass vessel in a backpack to catch one sigh): proud of the walk, the sigh and the Academy’s ducts; rattled, they sigh first, produce data and retreat to ‘a conjecture’. Jokes on air, ducts, sighs and walking; never politics, nothing from the persona’s sensitivities.",
+  "where": {
+    "en": "Outside the Hungarian Pavilion, by the breathing wall",
+    "it": "Davanti al Padiglione Ungheria, accanto alla parete che respira",
+    "hy": "Հունգարիայի տաղավարի դիմաց՝ շնչող պատի մոտ"
+  },
+  "intro": {
+    "en": "the Hungarian Pavilion’s curator",
+    "it": "chi cura il Padiglione Ungheria",
+    "hy": "Հունգարիայի տաղավարի համադրողը"
+  },
+  "crowd": ["tourist","tourist","tourist","influencer","influencer","critic","critic","student","student","student","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Ahh. Fellow walkers. I know the gait. I walked a whole year with a glass vessel on my back, looking for one sigh. And you? What are you looking for?",
+          "it": "Ahh. Colleghi camminatori. Riconosco l’andatura. Ho camminato un anno intero con un’ampolla di vetro sulla schiena, cercando un sospiro. E voi? Cosa cercate?",
+          "hy": "Ա՜հ։ Քայլող գործընկերներ։ Քայլվածքից եմ ճանաչում։ Մի ամբողջ տարի քայլել եմ մեջքիս ապակե անոթով՝ մեկ հառաչ փնտրելով։ Իսկ դո՞ւք։ Ի՞նչ եք փնտրում։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","critic"],
+            "rapport": 2,
+            "text": {
+              "en": "A year for one sigh. We walk an afternoon for a crowd. You make us look lazy.",
+              "it": "Un anno per un sospiro. Noi camminiamo un pomeriggio per una folla. Ci fate sembrare pigri.",
+              "hy": "Մեկ տարի՝ մեկ հառաչի համար։ Մենք մեկ կեսօր ենք քայլում՝ ամբոխի համար։ Ձեր կողքին ծույլ ենք երևում։"
+            },
+            "react": {
+              "en": "Not lazy. Efficient. An afternoon is a very dense sample. I’ve read the data.",
+              "it": "Non pigri. Efficienti. Un pomeriggio è un campione molto denso. Ho letto i dati.",
+              "hy": "Ոչ թե ծույլ, այլ արդյունավետ։ Մեկ կեսօրը շատ խիտ նմուշ է։ Տվյալները կարդացել եմ։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 1,
+            "text": {
+              "en": "Mostly a bridge low enough for the Cross.",
+              "it": "Soprattutto un ponte abbastanza basso per la Croce.",
+              "hy": "Հիմնականում՝ Խաչի համար բավական ցածր կամուրջ։"
+            },
+            "react": {
+              "en": "Ahh. Looking for an absence. Like me. The best research is for something that isn’t there.",
+              "it": "Ahh. Cercate un’assenza. Come me. La ricerca migliore è quella di qualcosa che non c’è.",
+              "hy": "Ա՜հ։ Բացակայություն եք փնտրում։ Ինձ պես։ Լավագույն հետազոտությունն այն բանի մասին է, ինչը չկա։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "We found a sigh. At the vaporetto stop. Every morning.",
+              "it": "Noi un sospiro l’abbiamo trovato. Al vaporetto. Ogni mattina.",
+              "hy": "Մենք հառաչ գտանք։ Վապորետտոյի կանգառում։ Ամեն առավոտ։"
+            },
+            "react": {
+              "en": "Ahh. Common sighs. Not the most important one. Those are… noisier. Less refined.",
+              "it": "Ahh. Sospiri comuni. Non quello più importante. Quelli sono… più rumorosi. Meno raffinati.",
+              "hy": "Ա՜հ։ Սովորական հառաչներ։ Ոչ ամենակարևորը։ Դրանք… ավելի աղմկոտ են։ Պակաս նրբագեղ։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "So. My walk: one year, one vessel, one sigh, twelve hours of video. Your walk: one afternoon, one Cross, many photos. Both walks. Different… density.",
+          "it": "Dunque. La mia passeggiata: un anno, un’ampolla, un sospiro, dodici ore di video. La vostra: un pomeriggio, una Croce, tante foto. Due passeggiate. Diversa… densità.",
+          "hy": "Այսպես։ Իմ զբոսանքը՝ մեկ տարի, մեկ անոթ, մեկ հառաչ, տասներկու ժամ տեսանյութ։ Ձերը՝ մեկ կեսօր, մեկ Խաչ, շատ լուսանկար։ Երկուսն էլ զբոսանք են։ Տարբեր… խտություն։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Yours collects. Ours spills. Between us we cover both halves of a breath.",
+              "it": "La vostra raccoglie. La nostra sparge. Insieme copriamo le due metà di un respiro.",
+              "hy": "Ձերը հավաքում է։ Մերը ցրում է։ Միասին ծածկում ենք շնչի երկու կեսը։"
+            },
+            "react": {
+              "en": "In and out. Hhh. Yes. We are a respiratory system. I’ll write it up as a conjecture.",
+              "it": "Dentro e fuori. Hhh. Sì. Siamo un apparato respiratorio. Lo scriverò come congettura.",
+              "hy": "Ներս ու դուրս։ Հհհ։ Այո։ Մենք շնչառական համակարգ ենք։ Կգրեմ որպես վարկած։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "Twelve hours of video of a walk. We just let people watch the walk.",
+              "it": "Dodici ore di video di una passeggiata. Noi la passeggiata la facciamo guardare e basta.",
+              "hy": "Տասներկու ժամ տեսանյութ՝ զբոսանքից։ Մենք ուղղակի թողնում ենք, որ զբոսանքը դիտեն։"
+            },
+            "react": {
+              "en": "Live is noisy. Video is a sample. You can’t loop a Cross. Well. You could. Don’t.",
+              "it": "Il dal vivo è rumoroso. Il video è un campione. Una Croce in loop non si fa. Cioè. Si può. Non fatelo.",
+              "hy": "Ուղիղը աղմկոտ է։ Տեսանյութը նմուշ է։ Խաչը չես կարող անվերջ կրկնել։ Ավելի ճիշտ՝ կարող ես։ Մի արեք։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["student"],
+            "rapport": 1,
+            "text": {
+              "en": "How did you know which sigh was the important one?",
+              "it": "Come avete capito quale sospiro era quello importante?",
+              "hy": "Ինչպե՞ս հասկացաք, որ հենց այդ հառաչն էր կարևորը։"
+            },
+            "react": {
+              "en": "You don’t know. You wait. Then one sounds… final. That one goes in the glass.",
+              "it": "Non lo capisci. Aspetti. Poi uno suona… definitivo. Quello va nel vetro.",
+              "hy": "Չես հասկանում։ Սպասում ես։ Հետո մեկը… վերջնական է հնչում։ Այդ մեկը գնում է ապակու մեջ։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They sigh before answering. A long one. Then a second, for the record.",
+          "it": "Sospira prima di rispondere. A lungo. Poi un secondo sospiro, per il verbale.",
+          "hy": "Պատասխանելուց առաջ հառաչում է։ Երկար։ Հետո՝ երկրորդ անգամ, արձանագրության համար։"
+        },
+        "they": {
+          "en": "Hhh. A year is about seven million breaths. One sigh selected. A hit rate of… very low. Very rigorous. And your hit rate, if I may?",
+          "it": "Hhh. Un anno sono circa sette milioni di respiri. Un sospiro selezionato. Una percentuale di successo… bassissima. Rigorosissima. E la vostra, se posso?",
+          "hy": "Հհհ։ Մեկ տարին մոտ յոթ միլիոն շունչ է։ Մեկ հառաչ է ընտրված։ Հաջողության տոկոսը… շատ ցածր։ Շատ խիստ։ Իսկ ձերը, եթե կարելի է։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "One in seven million. The most selective show in the Giardini.",
+              "it": "Uno su sette milioni. La mostra più selettiva dei Giardini.",
+              "hy": "Յոթ միլիոնից մեկը։ Ջարդինիի ամենախստաբարո ցուցադրությունը։"
+            },
+            "react": {
+              "en": "It is! Some shows take everyone. I took one sigh. Hhh.",
+              "it": "Lo è! Certe mostre prendono tutti. Io ho preso un sospiro. Hhh.",
+              "hy": "Այո՜։ Որոշ ցուցադրություններ բոլորին են վերցնում։ Ես՝ մեկ հառաչ։ Հհհ։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student","critic"],
+            "rapport": 0,
+            "text": {
+              "en": "Ours is worse. We carry everything. We’ve never selected anything in our lives.",
+              "it": "La nostra è peggio. Portiamo tutto. Non abbiamo mai selezionato niente in vita nostra.",
+              "hy": "Մերը վատ է։ Ամեն ինչ կրում ենք։ Կյանքում ոչինչ չենք ընտրել։"
+            },
+            "react": {
+              "en": "Ahh. Then you are the control group. Every study needs one. Thank you.",
+              "it": "Ahh. Allora siete il gruppo di controllo. Ogni studio ne ha bisogno. Grazie.",
+              "hy": "Ա՜հ։ Ուրեմն դուք ստուգիչ խումբն եք։ Ամեն հետազոտության պետք է։ Շնորհակալություն։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "Hit rate? One Cross. Every lamppost.",
+              "it": "Percentuale? Una Croce. Ogni lampione.",
+              "hy": "Տոկո՞ս։ Մեկ Խաչ։ Ամեն լապտերասյուն։"
+            },
+            "react": {
+              "en": "That is data. Bad data, but data. I’ll log the lampposts.",
+              "it": "Questi sono dati. Dati pessimi, ma dati. Registro i lampioni.",
+              "hy": "Սա տվյալ է։ Վատ տվյալ, բայց տվյալ։ Լապտերասյուները կգրանցեմ։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "That’s your second sigh. Is that one going in the vessel too?",
+              "it": "È il vostro secondo sospiro. Va nell’ampolla anche quello?",
+              "hy": "Սա ձեր երկրորդ հառաչն է։ Սա՞ էլ է գնում անոթի մեջ։"
+            },
+            "react": {
+              "en": "…It’s a working sigh. Not archival. You can tell by the… never mind.",
+              "it": "…È un sospiro di lavoro. Non d’archivio. Si capisce dal… lasciamo stare.",
+              "hy": "…Աշխատանքային հառաչ է։ Ոչ արխիվային։ Երևում է… ոչինչ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Ahh, look, they’re breathing with me. In. And out. That’s what a year of walking teaches. And your walk teaches… how to dodge a Cross?",
+          "it": "Ahh, guardate, respirano con me. Dentro. E fuori. Questo insegna un anno di cammino. E la vostra passeggiata insegna… a schivare una Croce?",
+          "hy": "Ա՜հ, նայեք, ինձ հետ են շնչում։ Ներս։ Ու դուրս։ Ահա թե ինչ է սովորեցնում մեկ տարվա քայլքը։ Իսկ ձեր զբոսանքը սովորեցնում է… Խաչից խուսափե՞լ։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Honestly, yes. And how to say sorry in four languages.",
+              "it": "Sinceramente, sì. E a chiedere scusa in quattro lingue.",
+              "hy": "Անկեղծ ասած՝ այո։ Եվ չորս լեզվով ներողություն խնդրել։"
+            },
+            "react": {
+              "en": "Four! Very good. Each apology is a different airflow. Sorry, scusi, pardon… all exhales.",
+              "it": "Quattro! Ottimo. Ogni scusa è un flusso d’aria diverso. Sorry, scusi, pardon… tutte espirazioni.",
+              "hy": "Չորս։ Շատ լավ է։ Ամեն ներողություն տարբեր օդային հոսք է։ Sorry, scusi, pardon… բոլորն արտաշնչում են։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "In and out. We do that too. We just do it carrying something.",
+              "it": "Dentro e fuori. Lo facciamo anche noi. Solo che lo facciamo portando qualcosa.",
+              "hy": "Ներս ու դուրս։ Մենք էլ ենք այդպես անում։ Ուղղակի ինչ-որ բան կրելով։"
+            },
+            "react": {
+              "en": "Carrying changes the breath. Hhh. That’s actually my next project. Can I borrow your students?",
+              "it": "Portare cambia il respiro. Hhh. In realtà è il mio prossimo progetto. Mi prestate gli studenti?",
+              "hy": "Կրելը փոխում է շնչառությունը։ Հհհ։ Իրականում դա իմ հաջորդ նախագիծն է։ Ուսանողներին կտա՞ք։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["critic"],
+            "rapport": 0,
+            "text": {
+              "en": "Who decided it was the most important one? Was there a committee?",
+              "it": "Chi ha deciso che era il più importante? C’era una commissione?",
+              "hy": "Ո՞վ որոշեց, որ ամենակարևորն էր։ Հանձնաժողով կա՞ր։"
+            },
+            "react": {
+              "en": "A committee of one. Me. And the vessel. The vessel abstained.",
+              "it": "Una commissione di uno. Io. E l’ampolla. L’ampolla si è astenuta.",
+              "hy": "Մեկ հոգանոց հանձնաժողով։ Ես։ Եվ անոթը։ Անոթը ձեռնպահ մնաց։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "A question for the students. My research is fictional. The ducts are real. The scientists’ breaths inside them are… a conjecture. Is that science, or art?",
+          "it": "Una domanda per gli studenti. La mia ricerca è immaginaria. I condotti sono veri. I respiri degli scienziati lì dentro sono… una congettura. È scienza, o arte?",
+          "hy": "Հարց ուսանողներին։ Իմ հետազոտությունը հորինված է։ Խողովակներն իրական են։ Գիտնականների շունչը դրանց մեջ… վարկած է։ Սա գիտությո՞ւն է, թե՞ արվեստ։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "The students say they breathed differently after your ducts.",
+              "it": "Gli studenti dicono che dopo i vostri condotti respiravano in un altro modo.",
+              "hy": "Ուսանողներն ասում են, որ ձեր խողովակներից հետո այլ կերպ էին շնչում։"
+            },
+            "react": {
+              "en": "Did they? Hhh. Then the data is in. The sample is small but very… sincere.",
+              "it": "Davvero? Hhh. Allora i dati ci sono. Il campione è piccolo ma molto… sincero.",
+              "hy": "Իրո՞ք։ Հհհ։ Ուրեմն տվյալներն ունենք։ Նմուշը փոքր է, բայց շատ… անկեղծ։"
+            }
+          },
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "It’s art that took the scientists’ breath away. Out of the building, into the Giardini.",
+              "it": "È arte che ha tolto il fiato agli scienziati. Fuori dall’edificio, dentro i Giardini.",
+              "hy": "Արվեստ է, որ գիտնականների շունչը կտրեց։ Շենքից դուրս՝ Ջարդինիի մեջ։"
+            },
+            "react": {
+              "en": "Ahh! Out of the building. A transfer of air. That’s exactly the conjecture.",
+              "it": "Ahh! Fuori dall’edificio. Un trasferimento d’aria. È proprio la congettura.",
+              "hy": "Ա՜հ։ Շենքից դուրս։ Օդի փոխանցում։ Հենց դա է վարկածը։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "Real ducts, imaginary breaths. In Venice we call that a palazzo.",
+              "it": "Condotti veri, respiri immaginari. A Venezia lo chiamiamo palazzo.",
+              "hy": "Իրական խողովակներ, երևակայական շունչ։ Վենետիկում դրան պալացցո են ասում։"
+            },
+            "react": {
+              "en": "A palazzo is an archive with bad ventilation. My ducts are curated. Very different.",
+              "it": "Un palazzo è un archivio con una pessima ventilazione. I miei condotti sono curati. Tutta un’altra cosa.",
+              "hy": "Պալացցոն վատ օդափոխությամբ արխիվ է։ Իմ խողովակները համադրված են։ Բոլորովին այլ բան է։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They produce a graph nobody asked for. It is mostly a wavy line.",
+          "it": "Tira fuori un grafico che nessuno ha chiesto. È soprattutto una linea ondulata.",
+          "hy": "Հանում է մի գրաֆիկ, որ ոչ ոք չէր խնդրել։ Հիմնականում ալիքաձև գիծ է։"
+        },
+        "they": {
+          "en": "Look. Airflow, here. Sighs, here. Scientists, roughly here. It’s not proof. I never say proof. It’s a conjecture with ductwork. Very serious ductwork.",
+          "it": "Guardate. Flusso d’aria, qui. Sospiri, qui. Scienziati, più o meno qui. Non è una prova. Non dico mai prova. È una congettura con condotti. Condotti serissimi.",
+          "hy": "Նայեք։ Օդի հոսքը՝ այստեղ։ Հառաչները՝ այստեղ։ Գիտնականները՝ մոտավորապես այստեղ։ Ապացույց չէ։ Ես երբեք «ապացույց» չեմ ասում։ Խողովակներով վարկած է։ Շատ լուրջ խողովակներով։"
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "Can the students see the raw data? They’d love a wavy line of their own.",
+              "it": "Gli studenti possono vedere i dati grezzi? Adorerebbero una linea ondulata tutta loro.",
+              "hy": "Ուսանողները կարո՞ղ են տեսնել չմշակված տվյալները։ Իրենց սեփական ալիքաձև գիծը կսիրեին։"
+            },
+            "react": {
+              "en": "Raw data is breath. You can’t see it. You can only… hhh… believe it. Come at nine.",
+              "it": "I dati grezzi sono respiro. Non si vedono. Si possono solo… hhh… credere. Venite alle nove.",
+              "hy": "Չմշակված տվյալը շունչ է։ Չես տեսնի։ Կարող ես միայն… հհհ… հավատալ։ Եկեք ժամը ինին։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["curator","collector"],
+            "rapport": 0,
+            "text": {
+              "en": "A curator told us your graph is the best drawing in the pavilion.",
+              "it": "Un curatore ci ha detto che il vostro grafico è il disegno migliore del padiglione.",
+              "hy": "Մի համադրող ասաց, որ ձեր գրաֆիկը տաղավարի լավագույն նկարն է։"
+            },
+            "react": {
+              "en": "It’s a graph! It’s a… well. It is quite a nice line. Don’t tell the scientists.",
+              "it": "È un grafico! È un… be’. È una linea piuttosto bella. Non ditelo agli scienziati.",
+              "hy": "Գրաֆիկ է։ Դա… դե։ Բավական գեղեցիկ գիծ է։ Գիտնականներին մի ասեք։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "That’s not a graph. That’s our route home.",
+              "it": "Quello non è un grafico. È la nostra strada di casa.",
+              "hy": "Դա գրաֆիկ չէ։ Դա մեր տուն տանող ճանապարհն է։"
+            },
+            "react": {
+              "en": "Ha. Then your route home is breathing. That would explain the bridges.",
+              "it": "Ah. Allora la vostra strada di casa respira. Spiegherebbe i ponti.",
+              "hy": "Հա։ Ուրեմն ձեր տուն տանող ճանապարհը շնչում է։ Դա կբացատրեր կամուրջները։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "A conjecture with ductwork is still a conjecture. Where’s the proof?",
+              "it": "Una congettura con condotti resta una congettura. Dov’è la prova?",
+              "hy": "Խողովակներով վարկածը միևնույն է վարկած է։ Ո՞ւր է ապացույցը։"
+            },
+            "react": {
+              "en": "I never say proof. Proof is when you stop walking. I don’t stop walking.",
+              "it": "Io non dico mai prova. La prova è quando smetti di camminare. Io non smetto di camminare.",
+              "hy": "Ես երբեք «ապացույց» չեմ ասում։ Ապացույցը այն է, երբ դադարում ես քայլել։ Ես չեմ դադարում։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See? They’re all breathing slower. The pavilion works. Fiction, done properly, is more rigorous than fact. Yours is very… factual. A lot of fact. Heavy fact.",
+          "it": "Visto? Respirano tutti più piano. Il padiglione funziona. La finzione, fatta bene, è più rigorosa dei fatti. La vostra è molto… fattuale. Tanti fatti. Fatti pesanti.",
+          "hy": "Տեսնո՞ւմ եք։ Բոլորն ավելի դանդաղ են շնչում։ Տաղավարն աշխատում է։ Ճիշտ արված հորինվածքն ավելի խիստ է, քան փաստը։ Ձերը շատ… փաստական է։ Շատ փաստ։ Ծանր փաստ։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Very heavy. We’d trade one unit for a single good conjecture.",
+              "it": "Pesantissimi. Daremmo un elemento per una sola buona congettura.",
+              "hy": "Շատ ծանր։ Մեկ միավորը կտայինք մեկ լավ վարկածի դիմաց։"
+            },
+            "react": {
+              "en": "Trade accepted. Hhh. I’ll give you the fumarole. It huffs. You’ll love it.",
+              "it": "Affare fatto. Hhh. Vi do la fumarola. Sbuffa. La adorerete.",
+              "hy": "Գործարքն ընդունված է։ Հհհ։ Ֆումարոլը կտամ ձեզ։ Փնչում է։ Կսիրեք։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": 0,
+            "text": {
+              "en": "Heavy fact. That’s our wall text.",
+              "it": "Fatti pesanti. È il nostro testo a parete.",
+              "hy": "Ծանր փաստ։ Դա մեր պատի տեքստն է։"
+            },
+            "react": {
+              "en": "Then your wall text is lifting things. Mine is sighing. Both workouts.",
+              "it": "Allora il vostro testo a parete solleva pesi. Il mio sospira. Due allenamenti.",
+              "hy": "Ուրեմն ձեր պատի տեքստը ծանրություն է բարձրացնում։ Իմը հառաչում է։ Երկուսն էլ մարզանք են։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -1,
+            "text": {
+              "en": "Fiction done properly is still a duct with a story.",
+              "it": "La finzione fatta bene resta un condotto con una storia.",
+              "hy": "Ճիշտ արված հորինվածքը միևնույն է պատմությամբ խողովակ է։"
+            },
+            "react": {
+              "en": "Every duct has a story. Most just don’t get a pavilion. These ones were lucky.",
+              "it": "Ogni condotto ha una storia. Quasi nessuno ha un padiglione. Questi sono stati fortunati.",
+              "hy": "Ամեն խողովակ պատմություն ունի։ Պարզապես շատերը տաղավար չեն ստանում։ Սրանց բախտը բերեց։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "the-collector",
+      "even": {
+        "they": {
+          "en": "A collector asked to buy the sigh. The most important one, in its glass. I said a sigh is not for sale. They sighed. Now I have two.",
+          "it": "Un collezionista voleva comprare il sospiro. Quello più importante, nel suo vetro. Ho detto che un sospiro non è in vendita. Ha sospirato. Ora ne ho due.",
+          "hy": "Մի կոլեկցիոներ ուզում էր հառաչը գնել։ Ամենակարևորը՝ իր ապակու մեջ։ Ասացի՝ հառաչը վաճառքի չէ։ Նա հառաչեց։ Հիմա երկուսն ունեմ։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Duchamp bottled Paris air. Manzoni sold balloons of breath. You’re in excellent company.",
+              "it": "Duchamp ha imbottigliato l’aria di Parigi. Manzoni vendeva palloncini di fiato. Siete in ottima compagnia.",
+              "hy": "Դյուշանը Փարիզի օդը շշալցրեց։ Մանձոնին շնչով փուչիկներ էր վաճառում։ Գերազանց ընկերակցության մեջ եք։"
+            },
+            "react": {
+              "en": "Excellent company. Expensive company. Hhh. Maybe a small sigh. A study.",
+              "it": "Ottima compagnia. Compagnia costosa. Hhh. Forse un sospiro piccolo. Uno studio.",
+              "hy": "Գերազանց ընկերակցություն։ Թանկ ընկերակցություն։ Հհհ։ Գուցե մի փոքրիկ հառաչ։ Էսքիզ։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "Sell the second one. Keep the first.",
+              "it": "Vendete il secondo. Tenete il primo.",
+              "hy": "Վաճառեք երկրորդը։ Առաջինը պահեք։"
+            },
+            "react": {
+              "en": "Ahh. A secondary market for sighs. That’s… actually what a biennale is.",
+              "it": "Ahh. Un mercato secondario dei sospiri. Che è… in effetti quello che è una biennale.",
+              "hy": "Ա՜հ։ Հառաչների երկրորդային շուկա։ Դա… իրականում հենց բիենալեն է։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "A sigh in a jar is a very collectable kind of nothing.",
+              "it": "Un sospiro in barattolo è un niente molto collezionabile.",
+              "hy": "Բանկայի մեջ հառաչը շատ հավաքելի ոչինչ է։"
+            },
+            "react": {
+              "en": "Not nothing. Air. Air is everything. It just doesn’t photograph well.",
+              "it": "Non niente. Aria. L’aria è tutto. Solo che in foto non rende.",
+              "hy": "Ոչ թե ոչինչ, այլ օդ։ Օդը ամեն ինչ է։ Ուղղակի լուսանկարում լավ չի երևում։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They begin pricing air by the litre, then catch themselves and inhale.",
+          "it": "Comincia a prezzare l’aria al litro, poi si trattiene e inspira.",
+          "hy": "Սկսում է օդը լիտրով գնահատել, հետո զսպում է իրեն ու ներշնչում։"
+        },
+        "they": {
+          "en": "Not for sale. Well. The vessel is lovely. A year in a backpack. The sigh inside is priceless, of course. The glass around it… we could discuss.",
+          "it": "Non è in vendita. Be’. L’ampolla è bellissima. Un anno in uno zaino. Il sospiro dentro non ha prezzo, ovviamente. Il vetro intorno… se ne può parlare.",
+          "hy": "Վաճառքի չէ։ Դե։ Անոթը հրաշալի է։ Մեկ տարի ուսապարկում։ Ներսի հառաչն, իհարկե, անգին է։ Իսկ շուրջը եղած ապակին… կարող ենք քննարկել։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "A museum should take both. A sigh like that needs a permanent home.",
+              "it": "Dovrebbe prenderli entrambi un museo. Un sospiro così vuole una casa permanente.",
+              "hy": "Թանգարանը պետք է երկուսն էլ վերցնի։ Նման հառաչին մշտական տուն է պետք։"
+            },
+            "react": {
+              "en": "Permanent. Hhh. In a museum a sigh lasts forever. Out here it lasts a second.",
+              "it": "Permanente. Hhh. In un museo un sospiro dura per sempre. Qui fuori dura un secondo.",
+              "hy": "Մշտական։ Հհհ։ Թանգարանում հառաչը հավերժ է տևում։ Այստեղ՝ դրսում, մեկ վայրկյան։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student","collector"],
+            "rapport": 0,
+            "text": {
+              "en": "Our collector only wants the small unit. We’ve cast forty small units.",
+              "it": "Il nostro collezionista vuole solo l’elemento piccolo. Ne abbiamo colati quaranta.",
+              "hy": "Մեր կոլեկցիոները միայն փոքր միավորն է ուզում։ Քառասուն փոքր միավոր ենք ձուլել։"
+            },
+            "react": {
+              "en": "Forty! That’s a dataset. Mine is one sigh. Very different businesses.",
+              "it": "Quaranta! È un dataset. Il mio è un sospiro. Mestieri molto diversi.",
+              "hy": "Քառասո՜ւն։ Դա տվյալների բազա է։ Իմը մեկ հառաչ է։ Շատ տարբեր բիզնեսներ են։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "The glass for sale, the air free. That’s every gift shop in Venice.",
+              "it": "Il vetro in vendita, l’aria gratis. È ogni negozio di souvenir di Venezia.",
+              "hy": "Ապակին՝ վաճառքի, օդը՝ անվճար։ Վենետիկի ցանկացած հուշանվերի խանութ։"
+            },
+            "react": {
+              "en": "Gift shops sell glass with nothing inside. Mine has a sigh. A very important nothing.",
+              "it": "I negozi di souvenir vendono vetro con niente dentro. Il mio ha un sospiro. Un niente importantissimo.",
+              "hy": "Հուշանվերի խանութները դատարկ ապակի են վաճառում։ Իմի մեջ հառաչ կա։ Շատ կարևոր ոչինչ։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "So the sigh is priceless and the jar has a price. Which one is the art?",
+              "it": "Quindi il sospiro non ha prezzo e il barattolo sì. Quale dei due è l’arte?",
+              "hy": "Ուրեմն հառաչն անգին է, իսկ բանկան գին ունի։ Ո՞րն է արվեստը։"
+            },
+            "react": {
+              "en": "…The relationship between them. Write that down. It’s a conjecture.",
+              "it": "…Il rapporto tra i due. Segnatevelo. È una congettura.",
+              "hy": "…Նրանց միջև կապը։ Գրի առեք։ Վարկած է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Everyone wants a souvenir. I tell them: breathe in, here, by the ducts. Take some home. Free. What do people take home from your walk? Plaster dust?",
+          "it": "Tutti vogliono un souvenir. Io dico: inspirate, qui, vicino ai condotti. Portatene un po’ a casa. Gratis. Cosa si porta a casa la gente dalla vostra passeggiata? Polvere di gesso?",
+          "hy": "Բոլորը հուշանվեր են ուզում։ Ես ասում եմ՝ ներշնչեք, այստեղ, խողովակների մոտ։ Մի քիչ տուն տարեք։ Անվճար։ Իսկ ձեր զբոսանքից մարդիկ ի՞նչ են տուն տանում։ Գիպսի փոշի՞։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Plaster dust, yes. On their shoes. We’ve dusted half of Castello.",
+              "it": "Polvere di gesso, sì. Sulle scarpe. Abbiamo impolverato mezzo Castello.",
+              "hy": "Այո, գիպսի փոշի։ Կոշիկների վրա։ Կաստելլոյի կեսը փոշոտել ենք։"
+            },
+            "react": {
+              "en": "Ahh! Particulate memory. Your walk is an emission. I’m going to measure Castello.",
+              "it": "Ahh! Memoria particolata. La vostra passeggiata è un’emissione. Vado a misurare Castello.",
+              "hy": "Ա՜հ։ Մասնիկային հիշողություն։ Ձեր զբոսանքն արտանետում է։ Գնում եմ Կաստելլոն չափելու։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 1,
+            "text": {
+              "en": "A collector took a unit home on the vaporetto. Under one arm. Very proud.",
+              "it": "Un collezionista si è portato a casa un elemento in vaporetto. Sottobraccio. Fierissimo.",
+              "hy": "Մի կոլեկցիոներ միավորը տուն տարավ վապորետտոյով։ Թևի տակ։ Շատ հպարտ։"
+            },
+            "react": {
+              "en": "On the vaporetto! The breath of every passenger, absorbed. That unit is research now.",
+              "it": "In vaporetto! Il respiro di ogni passeggero, assorbito. Ora quell’elemento è ricerca.",
+              "hy": "Վապորետտոյո՜վ։ Ամեն ուղևորի շունչը կլանված է։ Այդ միավորը հիմա հետազոտություն է։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "A story. Breath is free. Stories you have to carry.",
+              "it": "Una storia. Il respiro è gratis. Le storie bisogna portarle.",
+              "hy": "Պատմություն։ Շունչն անվճար է։ Պատմությունները պետք է կրել։"
+            },
+            "react": {
+              "en": "Stories are breath with structure. Hhh. Fine. That one goes in the archive.",
+              "it": "Le storie sono respiro con una struttura. Hhh. E va bene. Questa va in archivio.",
+              "hy": "Պատմությունները կառուցվածքով շունչ են։ Հհհ։ Լավ։ Սա գնում է արխիվ։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "recruit",
+      "even": {
+        "they": {
+          "en": "May I ask a favour? Let me sample your walk. A small vessel, on a student’s back. Every bridge, one breath. It’s for science. Fictional science.",
+          "it": "Posso chiedervi un favore? Fatemi campionare la vostra passeggiata. Una piccola ampolla, sulla schiena di uno studente. A ogni ponte, un respiro. Per la scienza. Immaginaria.",
+          "hy": "Կարո՞ղ եմ մի բան խնդրել։ Թույլ տվեք նմուշ վերցնել ձեր զբոսանքից։ Մի փոքր անոթ՝ ուսանողի մեջքին։ Ամեն կամրջին՝ մեկ շունչ։ Գիտության համար է։ Հորինված գիտության։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Yes. The students will fight over who carries the vessel instead of the Cross.",
+              "it": "Sì. Gli studenti litigheranno per portare l’ampolla invece della Croce.",
+              "hy": "Այո։ Ուսանողները կկռվեն, թե ով անոթը կտանի Խաչի փոխարեն։"
+            },
+            "react": {
+              "en": "Of course. Glass is lighter. Breath is lighter. Science is very light. That’s why we love it.",
+              "it": "Certo. Il vetro è più leggero. Il respiro è più leggero. La scienza è leggerissima. Per questo la amiamo.",
+              "hy": "Իհարկե։ Ապակին ավելի թեթև է։ Շունչն ավելի թեթև է։ Գիտությունը շատ թեթև է։ Դրա համար ենք սիրում։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": 0,
+            "text": {
+              "en": "There are four hundred bridges. You’ll need a van.",
+              "it": "Ci sono quattrocento ponti. Vi servirà un furgone.",
+              "hy": "Չորս հարյուր կամուրջ կա։ Ֆուրգոն պետք կգա։"
+            },
+            "react": {
+              "en": "A van is a very large vessel. Hhh. Don’t tempt me.",
+              "it": "Un furgone è un’ampolla molto grande. Hhh. Non tentatemi.",
+              "hy": "Ֆուրգոնը շատ մեծ անոթ է։ Հհհ։ Մի գայթակղեք։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -2,
+            "text": {
+              "en": "Our walk is the work. Bottle it, and it’s yours.",
+              "it": "La nostra passeggiata è l’opera. Imbottigliatela, ed è vostra.",
+              "hy": "Մեր զբոսանքն է գործը։ Շշալցրեք, և ձերը կլինի։"
+            },
+            "react": {
+              "en": "Not mine. Ours. Air belongs to everyone. That’s the whole pavilion. Fine. Keep your breath.",
+              "it": "Non mia. Nostra. L’aria è di tutti. È tutto il padiglione. E va bene. Tenetevi il fiato.",
+              "hy": "Ոչ թե իմը, այլ մերը։ Օդը բոլորինն է։ Ամբողջ տաղավարը դա է։ Լավ։ Պահեք ձեր շունչը։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They have already taken a sample. They are labelling it.",
+          "it": "Ha già prelevato un campione. Ci sta mettendo l’etichetta.",
+          "hy": "Արդեն նմուշ է վերցրել։ Պիտակ է փակցնում։"
+        },
+        "they": {
+          "en": "Ahh. Too late, actually. I sampled you at the last bridge. Label: Armenian walk, Tuesday, moderate sighing, high plaster content. Very promising.",
+          "it": "Ahh. Troppo tardi, in realtà. Vi ho campionati all’ultimo ponte. Etichetta: passeggiata armena, martedì, sospiri moderati, alto contenuto di gesso. Promettente.",
+          "hy": "Ա՜հ։ Իրականում արդեն ուշ է։ Վերջին կամրջին նմուշ վերցրի։ Պիտակ՝ հայկական զբոսանք, երեքշաբթի, չափավոր հառաչներ, գիպսի բարձր պարունակություն։ Շատ խոստումնալից է։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","critic"],
+            "rapport": 2,
+            "text": {
+              "en": "Then we’re in the archive, next to the scientists. Best review we’ve had.",
+              "it": "Allora siamo in archivio, accanto agli scienziati. La recensione migliore che abbiamo avuto.",
+              "hy": "Ուրեմն արխիվում ենք՝ գիտնականների կողքին։ Մեր լավագույն գրախոսականը։"
+            },
+            "react": {
+              "en": "Next to the scientists. Yes. They don’t know yet. They were busy. Two centuries busy.",
+              "it": "Accanto agli scienziati. Sì. Loro non lo sanno ancora. Erano occupati. Occupati da due secoli.",
+              "hy": "Գիտնականների կողքին։ Այո։ Նրանք դեռ չգիտեն։ Զբաղված էին։ Երկու դար զբաղված։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 1,
+            "text": {
+              "en": "The plaster content is mostly the students’ shoes.",
+              "it": "Il contenuto di gesso sono soprattutto le scarpe degli studenti.",
+              "hy": "Գիպսի պարունակությունը հիմնականում ուսանողների կոշիկներն են։"
+            },
+            "react": {
+              "en": "Ahh. Particles on the move. That’s a whole second study.",
+              "it": "Ahh. Particelle in movimento. È tutto un secondo studio.",
+              "hy": "Ա՜հ։ Շարժվող մասնիկներ։ Դա մի ամբողջ երկրորդ հետազոտություն է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Tuesday? It’s Thursday.",
+              "it": "Martedì? È giovedì.",
+              "hy": "Երեքշաբթի՞։ Այսօր հինգշաբթի է։"
+            },
+            "react": {
+              "en": "The breath is from Tuesday. The label is from today. Time lags in ductwork.",
+              "it": "Il respiro è di martedì. L’etichetta è di oggi. Nei condotti il tempo ritarda.",
+              "hy": "Շունչը երեքշաբթվանից է։ Պիտակը՝ այսօրվանից։ Խողովակներում ժամանակը ուշանում է։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "You sampled us without asking. Is that research or a heist?",
+              "it": "Ci avete campionati senza chiedere. È ricerca o una rapina?",
+              "hy": "Առանց հարցնելու նմուշ վերցրիք։ Հետազոտությո՞ւն է, թե՞ կողոպուտ։"
+            },
+            "react": {
+              "en": "Air is public. Hhh. Fine. It’s a heist. A gentle, airborne heist.",
+              "it": "L’aria è pubblica. Hhh. E va bene. È una rapina. Una rapina gentile, aerea.",
+              "hy": "Օդը հանրային է։ Հհհ։ Լավ։ Կողոպուտ է։ Նուրբ, օդային կողոպուտ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Everyone, these walkers are my control group. Same city, same bridges, but no vessel. Nothing collected. Everything… dispersed. Fascinating. Sad. Fascinating.",
+          "it": "Gente, questi camminatori sono il mio gruppo di controllo. Stessa città, stessi ponti, ma niente ampolla. Niente raccolto. Tutto… disperso. Affascinante. Triste. Affascinante.",
+          "hy": "Բոլորդ, այս քայլողները իմ ստուգիչ խումբն են։ Նույն քաղաքը, նույն կամուրջները, բայց առանց անոթի։ Ոչինչ հավաքված։ Ամեն ինչ… ցրված։ Հետաքրքիր է։ Տխուր է։ Հետաքրքիր է։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Dispersed is fair. Every walk, we leave a little colour on a wall.",
+              "it": "Dispersi, giusto. A ogni passeggiata lasciamo un po’ di colore su un muro.",
+              "hy": "Ցրված՝ արդարացի է։ Ամեն զբոսանքի մի քիչ գույն ենք թողնում պատին։"
+            },
+            "react": {
+              "en": "Leaving traces! That’s an emission, not a loss. You’re not a control group. You’re weather.",
+              "it": "Lasciare tracce! È un’emissione, non una perdita. Non siete un gruppo di controllo. Siete meteo.",
+              "hy": "Հետք թողնե՜լ։ Դա արտանետում է, ոչ թե կորուստ։ Դուք ստուգիչ խումբ չեք։ Դուք եղանակ եք։"
+            }
+          },
+          {
+            "tac": "elevate",
+            "plays": ["critic"],
+            "rapport": 1,
+            "text": {
+              "en": "We don’t collect the city. We let it collect us.",
+              "it": "Non raccogliamo la città. Lasciamo che sia lei a raccoglierci.",
+              "hy": "Մենք քաղաքը չենք հավաքում։ Թողնում ենք, որ քաղաքը մեզ հավաքի։"
+            },
+            "react": {
+              "en": "Hhh. That’s… beautiful. That’s Ploubuter Park. The plastic bags said the same.",
+              "it": "Hhh. È… bellissimo. È Ploubuter Park. Le buste di plastica dicevano lo stesso.",
+              "hy": "Հհհ։ Դա… հրաշալի է։ Դա Ploubuter Park-⁠ն է։ Պլաստիկ տոպրակներն էլ նույնն էին ասում։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Control group? We’ve never been in control of anything. Ask the Cross.",
+              "it": "Gruppo di controllo? Non abbiamo mai avuto il controllo di niente. Chiedete alla Croce.",
+              "hy": "Ստուգիչ խո՞ւմբ։ Մենք երբեք ոչինչ չենք ստուգել։ Հարցրեք Խաչին։"
+            },
+            "react": {
+              "en": "Uncontrolled. Even better. Uncontrolled walks have the best airflow.",
+              "it": "Fuori controllo. Ancora meglio. Le passeggiate fuori controllo hanno il flusso d’aria migliore.",
+              "hy": "Անվերահսկելի։ Ավելի լավ։ Անվերահսկելի զբոսանքներն ամենալավ օդային հոսքն ունեն։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Can I tell you something? The most important sigh… it was small. After a year. Barely a breath. Was it worth it? I sigh about it. Often.",
+          "it": "Posso dirvi una cosa? Il sospiro più importante… era piccolo. Dopo un anno. Appena un respiro. Ne valeva la pena? Ci sospiro sopra. Spesso.",
+          "hy": "Կարո՞ղ եմ մի բան ասել։ Ամենակարևոր հառաչը… փոքր էր։ Մեկ տարի անց։ Հազիվ շունչ։ Արժե՞ր։ Դրա մասին հառաչում եմ։ Հաճախ։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Our best walk had no crowd at all. Just us, the Cross and the rain.",
+              "it": "La nostra passeggiata migliore non aveva nessuno. Solo noi, la Croce e la pioggia.",
+              "hy": "Մեր լավագույն զբոսանքում ամբոխ ընդհանրապես չկար։ Միայն մենք, Խաչը և անձրևը։"
+            },
+            "react": {
+              "en": "Ahh. The small one is always the real one. Hhh. Thank you. That helped my breathing.",
+              "it": "Ahh. Quello piccolo è sempre quello vero. Hhh. Grazie. Mi ha aiutato a respirare.",
+              "hy": "Ա՜հ։ Փոքրը միշտ իսկականն է։ Հհհ։ Շնորհակալություն։ Շնչառությանս օգնեց։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["critic"],
+            "rapport": 1,
+            "text": {
+              "en": "A small sigh after a year is the most honest data point in the Biennale.",
+              "it": "Un sospiro piccolo dopo un anno è il dato più onesto della Biennale.",
+              "hy": "Մեկ տարի անց փոքրիկ հառաչը Բիենալեի ամենաազնիվ տվյալն է։"
+            },
+            "react": {
+              "en": "Honest. Yes. Everyone else rounded up. I didn’t. Hhh.",
+              "it": "Onesto. Sì. Gli altri hanno tutti arrotondato. Io no. Hhh.",
+              "hy": "Ազնիվ։ Այո։ Մնացած բոլորը կլորացրին վերև։ Ես՝ ոչ։ Հհհ։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Small? Put it in a bigger jar. It’ll look important.",
+              "it": "Piccolo? Mettetelo in un barattolo più grande. Sembrerà importante.",
+              "hy": "Փոքր է՞։ Ավելի մեծ բանկա դրեք։ Կարևոր տեսք կունենա։"
+            },
+            "react": {
+              "en": "That’s… marketing. Hhh. That’s exactly what a pavilion is. Don’t tell anyone.",
+              "it": "Questo è… marketing. Hhh. È esattamente quello che è un padiglione. Non ditelo a nessuno.",
+              "hy": "Դա… մարքեթինգ է։ Հհհ։ Տաղավարը հենց դա է։ Ոչ մեկին մի ասեք։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They sigh. By their own scale, quite an important one.",
+          "it": "Sospira. Sulla sua scala, un sospiro piuttosto importante.",
+          "hy": "Հառաչում է։ Իր չափանիշներով՝ բավական կարևոր հառաչ։"
+        },
+        "they": {
+          "en": "Hhh. Honestly? I’m not sure the sigh is still in the glass. It may have… escaped. Like the plastic bags. Like everything I study. Don’t tell anyone.",
+          "it": "Hhh. Sinceramente? Non so se il sospiro sia ancora nel vetro. Potrebbe essere… scappato. Come le buste di plastica. Come tutto ciò che studio. Acqua in bocca.",
+          "hy": "Հհհ։ Անկեղծ ասա՞ծ։ Վստահ չեմ, որ հառաչը դեռ ապակու մեջ է։ Գուցե… փախել է։ Պլաստիկ տոպրակների պես։ Ինչպես այն ամենը, ինչ ուսումնասիրում եմ։ Ոչ մեկին մի ասեք։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["curator","student"],
+            "rapport": 2,
+            "text": {
+              "en": "Our units crack on the way home sometimes. We never tell anyone either.",
+              "it": "Anche i nostri elementi a volte si crepano sulla via di casa. Neanche noi lo diciamo mai.",
+              "hy": "Մեր միավորներն էլ երբեմն ճաքում են տուն գնալիս։ Մենք էլ երբեք չենք ասում։"
+            },
+            "react": {
+              "en": "Then we keep each other’s secrets. Escaped sighs, cracked units. Very good company.",
+              "it": "Allora custodiamo i segreti a vicenda. Sospiri scappati, elementi crepati. Ottima compagnia.",
+              "hy": "Ուրեմն իրար գաղտնիքները պահում ենք։ Փախած հառաչներ, ճաքած միավորներ։ Շատ լավ ընկերակցություն։"
+            }
+          },
+          {
+            "tac": "elevate",
+            "plays": ["critic"],
+            "rapport": 1,
+            "text": {
+              "en": "An escaped sigh is still the work. It has just finished leaving.",
+              "it": "Un sospiro scappato è ancora l’opera. Ha solo finito di andarsene.",
+              "hy": "Փախած հառաչը միևնույն է գործն է։ Ուղղակի ավարտել է հեռանալը։"
+            },
+            "react": {
+              "en": "Finished leaving… Yes. A choreography of freedom. Like the plastic bags. You understand.",
+              "it": "Finito di andarsene… Sì. Una coreografia della libertà. Come le buste di plastica. Voi capite.",
+              "hy": "Ավարտել է հեռանալը… Այո։ Ազատության խորեոգրաֆիա։ Պլաստիկ տոպրակների պես։ Հասկանում եք։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "We won’t. We’ll only tell the twelve people standing here.",
+              "it": "Non lo diremo. Solo alle dodici persone qui presenti.",
+              "hy": "Չենք ասի։ Միայն այստեղ կանգնած տասներկու հոգուն։"
+            },
+            "react": {
+              "en": "Twelve! Twelve is a sample. Statistically, nobody heard. Hhh.",
+              "it": "Dodici! Dodici è un campione. Statisticamente, non ha sentito nessuno. Hhh.",
+              "hy": "Տասներկո՜ւ։ Տասներկուսը նմուշ է։ Վիճակագրորեն ոչ ոք չլսեց։ Հհհ։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "So the most important sigh might be gone. Is the vessel just empty glass?",
+              "it": "Quindi il sospiro più importante potrebbe non esserci più. L’ampolla è solo vetro vuoto?",
+              "hy": "Ուրեմն ամենակարևոր հառաչը գուցե այլևս չկա։ Անոթը պարզապես դատարկ ապակի՞ է։"
+            },
+            "react": {
+              "en": "Empty glass with a year inside. That’s not nothing. That’s… a conjecture. A very good one.",
+              "it": "Vetro vuoto con un anno dentro. Non è niente. È… una congettura. Ottima, peraltro.",
+              "hy": "Դատարկ ապակի՝ ներսում մեկ տարի։ Դա ոչինչ չէ։ Դա… վարկած է։ Շատ լավ վարկած։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Between walkers, then. Everyone thinks walking is easy. A year of it, for one sigh. And you, every day, the Cross. We know what a walk costs, don’t we?",
+          "it": "Tra camminatori, allora. Tutti pensano che camminare sia facile. Un anno, per un sospiro. E voi, ogni giorno, la Croce. Lo sappiamo quanto costa una passeggiata, no?",
+          "hy": "Ուրեմն՝ քայլողների մեջ ասած։ Բոլորը կարծում են՝ քայլելը հեշտ է։ Մեկ տարի՝ մեկ հառաչի համար։ Իսկ դուք ամեն օր՝ Խաչը։ Մենք գիտենք, թե զբոսանքն ինչ արժե, չէ՞։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "We know. One bridge at a time. Then a sigh at the top.",
+              "it": "Lo sappiamo. Un ponte alla volta. Poi un sospiro in cima.",
+              "hy": "Գիտենք։ Կամուրջ առ կամուրջ։ Հետո՝ հառաչ վերևում։"
+            },
+            "react": {
+              "en": "The sigh at the top! That’s the important one. Always. Bring me one. I’ll keep it safe.",
+              "it": "Il sospiro in cima! È quello importante. Sempre. Portatemene uno. Lo terrò al sicuro.",
+              "hy": "Հառաչը վերևու՜մ։ Դա է կարևորը։ Միշտ։ Մեկը բերեք ինձ։ Կպահեմ։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 1,
+            "text": {
+              "en": "A collector asked what a walk costs. We said: one sigh per bridge.",
+              "it": "Un collezionista ci ha chiesto quanto costa una passeggiata. Un sospiro a ponte, abbiamo detto.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ զբոսանքն ինչ արժե։ Ասացինք՝ ամեն կամրջին մեկ հառաչ։"
+            },
+            "react": {
+              "en": "That’s the price. Exactly. Tell them I sell at the same rate. Discount for walkers.",
+              "it": "È il prezzo. Esatto. Ditegli che vendo alla stessa tariffa. Sconto per camminatori.",
+              "hy": "Գինը դա է։ Ճիշտ։ Ասեք, որ նույն սակագնով եմ վաճառում։ Զեղչ՝ քայլողների համար։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "We know. Though ours comes with a crowd. Yours was mostly you and a backpack.",
+              "it": "Lo sappiamo. Però la nostra arriva con una folla. La vostra era soprattutto voi e uno zaino.",
+              "hy": "Գիտենք։ Չնայած մերը ամբոխով է գալիս։ Ձերը հիմնականում դուք էիք ու մի ուսապարկ։"
+            },
+            "react": {
+              "en": "And a very loyal backpack. Hhh. You’d be surprised how good the backpack was.",
+              "it": "E uno zaino fedelissimo. Hhh. Non immaginate quanto era bravo lo zaino.",
+              "hy": "Եվ շատ հավատարիմ ուսապարկ։ Հհհ։ Չեք պատկերացնի, թե որքան լավն էր ուսապարկը։"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross. They walk with you to the first bridge, breathing in time. A card: “Our curator. Sigh when you meet them.”",
+      "it": "La folla segue la Croce. L’Ungheria vi accompagna fino al primo ponte, respirando a tempo. Un biglietto: «La nostra curatela. Sospirate all’incontro.»",
+      "hy": "Ամբոխը հետևում է Խաչին։ Նա ձեզ ուղեկցում է մինչև առաջին կամուրջը՝ նույն ռիթմով շնչելով։ Այցեքարտ՝ «Մեր համադրողը։ Հանդիպելիս հառաչեք»։"
+    },
+    "friends": {
+      "en": "The crowd drifts back to the ducts. They don’t. “Walk with me on Sunday. You bring the Cross. I’ll bring the vessel.”",
+      "it": "La folla torna verso i condotti. L’Ungheria no. «Camminate con me domenica. Voi portate la Croce. Io porto l’ampolla.»",
+      "hy": "Ամբոխը վերադառնում է խողովակների մոտ։ Նա՝ ոչ։ «Կիրակի ինձ հետ քայլեք։ Դուք բերեք Խաչը։ Ես կբերեմ անոթը»։"
+    },
+    "room": {
+      "en": "The crowd is yours. They watch it go and sigh, a long one. Then they log it, carefully, in the archive.",
+      "it": "La folla è vostra. L’Ungheria la guarda andare e sospira, a lungo. Poi lo registra, con cura, in archivio.",
+      "hy": "Ամբոխը ձերն է։ Նա նայում է նրա հետևից ու երկար հառաչում։ Հետո խնամքով գրանցում է արխիվում։"
+    },
+    "cold": {
+      "en": "They inhale, say nothing, and go back to the ducts. You’ve made a rival who can hold their breath for a very long time.",
+      "it": "L’Ungheria inspira, non dice niente e torna ai condotti. Avete un rivale capace di trattenere il fiato molto, molto a lungo.",
+      "hy": "Նա ներշնչում է, ոչինչ չի ասում ու վերադառնում խողովակների մոտ։ Մրցակից ձեռք բերեցիք, որը կարող է շատ երկար պահել շունչը։"
+    },
+    "lost": {
+      "en": "The pavilion wall breathes, slowly. All twelve breathe with it, then follow them in. One last sigh at the door. Theirs.",
+      "it": "La parete del padiglione respira, piano. Tutti e dodici respirano con lei, poi entrano dietro l’Ungheria. Un ultimo sospiro sulla porta. Il suo.",
+      "hy": "Տաղավարի պատը դանդաղ շնչում է։ Տասներկուսն էլ շնչում են նրա հետ, հետո նրա հետևից ներս մտնում։ Մի վերջին հառաչ դռան մոտ։ Իրենը։"
+    },
+    "draw": {
+      "en": "A breeze crosses the Giardini. Everyone breathes. Nobody wins. Somewhere, a plastic bag dances off, very freely.",
+      "it": "Una brezza attraversa i Giardini. Tutti respirano. Non vince nessuno. Da qualche parte, una busta di plastica se ne va ballando, liberissima.",
+      "hy": "Ջարդինիով քամի է անցնում։ Բոլորը շնչում են։ Ոչ ոք չի հաղթում։ Ինչ-որ տեղ մի պլաստիկ տոպրակ պարելով հեռանում է՝ շատ ազատ։"
+    }
+  }
+}

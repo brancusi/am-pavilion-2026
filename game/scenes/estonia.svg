@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- The House of Leaking Sky (Estonia, 2026), as a paper cutout. The old basketball gym of Santa Maria Assunta under its
+     painted sky: Merike Estna, in the white ruffled dress, climbs two rungs of the ladder and drags a long candy-striped
+     stroke across the September canvas wall, then climbs down; the paint puddle spreads on the tiles, the trolley rolls,
+     the net sways, and one drop falls from the sky. One 10 s loop. -->
+<defs>
+  <filter id="est-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <style>
+    .est-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .est-climb { animation: est-climb 10s ease-in-out infinite; }
+    .est-arm { transform-origin: 124px 72px; animation: est-arm 10s ease-in-out infinite; }
+    .est-stroke { stroke-dasharray: 120; stroke-dashoffset: 120; animation: est-stroke 10s ease-in-out infinite; }
+    .est-pud { transform-origin: 136px 128px; animation: est-pud 10s ease-out infinite; }
+    .est-trol { animation: est-trol 5s ease-in-out infinite; }
+    .est-net { transform-origin: 300px 48px; animation: est-net 3s ease-in-out infinite alternate; }
+    .est-drop { opacity: 0; animation: est-drop 10s ease-in infinite; }
+    @keyframes est-climb { 0%, 8%, 74%, 100% { transform: translateY(0); } 20%, 62% { transform: translateY(-16px); } }
+    @keyframes est-arm { 0%, 22% { transform: rotate(40deg); } 30% { transform: rotate(-30deg); } 56% { transform: rotate(30deg); } 66%, 100% { transform: rotate(40deg); } }
+    @keyframes est-stroke { 0%, 28% { stroke-dashoffset: 120; opacity: 1; } 56%, 90% { stroke-dashoffset: 0; opacity: 1; } 98%, 100% { stroke-dashoffset: 0; opacity: 0; } }
+    @keyframes est-pud { 0% { transform: scale(.85); } 100% { transform: scale(1.12); } }
+    @keyframes est-trol { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(6px); } }
+    @keyframes est-net { from { transform: skewX(-6deg); } to { transform: skewX(6deg); } }
+    @keyframes est-drop { 0%, 70% { transform: translateY(0); opacity: 0; } 72% { opacity: 1; } 84% { transform: translateY(90px); opacity: 1; } 86%, 100% { transform: translateY(92px); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .est-climb, .est-arm, .est-stroke, .est-pud, .est-trol, .est-net, .est-drop { animation: none; } }
+  </style>
+</defs>
+<!-- the hall: Cherubini's inverted sky, gesso, ochre plywood -->
+<rect width="320" height="180" fill="#f3ede2"/>
+<rect width="320" height="22" fill="#8fb3d9"/>
+<path d="M-4 22c6-8 16-8 20-2 6-8 18-6 22 2zM70 22c4-10 18-12 24-4 6-6 18-4 20 4zM150 14c6-6 16-4 18 2 8-4 16 0 16 6h-36zM220 22c4-8 16-10 22-2 6-6 16-2 18 2zM280 18c6-6 16-4 20 2 6-2 12 0 14 2h-34z" fill="#f7f5f0"/>
+<path d="M120 6c6-2 12 0 14 4M40 8c4-2 10 0 12 2M250 6c6-2 10 0 12 4" stroke="#d9b77a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<rect x="0" y="60" width="320" height="56" fill="#d9b77a"/>
+<path d="M0 60h320M32 60v56M288 60v56" stroke="#c4a064" stroke-width="1"/>
+<!-- the hoop at the far end -->
+<g filter="url(#est-p)">
+  <rect x="284" y="28" width="32" height="20" fill="#fbfaf7" stroke="#1e1e1e" stroke-width="1"/>
+  <rect x="294" y="36" width="12" height="9" fill="none" stroke="#e0533a" stroke-width="1"/>
+  <rect x="293" y="47" width="14" height="2" fill="#e0533a"/>
+  <g class="est-net"><path d="M294 49l2 10h8l2-10M297 49l1 10M303 49l-1 10M295 53h10" stroke="#fbfaf7" stroke-width=".8" fill="none"/></g>
+</g>
+<!-- the canvas wall, September: smoke, the horse, candy ribbons, tulips, waves -->
+<g filter="url(#est-p)">
+  <rect x="40" y="26" width="240" height="90" fill="#cfd0cf" class="est-e"/>
+</g>
+<path d="M44 40c20-14 50-10 60 6s40 20 60 0 50-26 70-6 30 30 44 14v40c-14 10-30-6-44 4s-30 22-60 6-40-14-60-4-50 4-70-14z" fill="#2a2a2c"/>
+<path d="M60 50c16-6 30 8 50 2M150 44c20 8 30-12 54-2M200 70c16-8 30 6 50-2M90 76c20 6 30-8 48 0" stroke="#8a8c90" stroke-width="3" fill="none" stroke-linecap="round" opacity=".8"/>
+<path d="M210 60c4-6 12-8 18-6 4-4 8-4 10 0l-4 4c4 2 6 6 4 10M226 54c-2 8 4 14 2 22M214 66l-4 10M236 70l2 8M208 62c-6-2-10 0-12 4" stroke="#fbfaf7" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M44 34c6 4 2 10 8 12s2 10 8 10M50 70c6-2 6 6 12 4s4 8 10 6M42 54c4 2 8 0 10 4" stroke="#e98a6b" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<path d="M56 40c4 4 0 8 6 10M46 80c4-2 8 2 10 0" stroke="#f2d23c" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M170 98c0-20 10-30 6-50" stroke="#e0533a" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M170 98c0-20 10-30 6-50" stroke="#fbfaf7" stroke-width="4" stroke-dasharray="3 5" fill="none"/>
+<path d="M172 44c-4-6 0-10 4-8 4-2 8 2 4 8z" fill="#f08a2c"/>
+<path d="M254 96c-2-14 6-22 0-36" stroke="#2c6fb7" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+<path d="M254 96c-2-14 6-22 0-36" stroke="#fbfaf7" stroke-width="3.4" stroke-dasharray="3 5" fill="none"/>
+<path d="M252 58c-4-6 0-10 4-8 4-2 8 2 4 8z" fill="#f08a2c"/>
+<path d="M41 104c10-6 16 4 26 0s16-6 26 0 16 4 26 0 16-6 26 0 16 4 26 0 16-6 26 0 16 4 26 0 16-6 26 0 12 2 18 0v12h-238z" fill="#3fb8c4"/>
+<path d="M44 110c8-3 14 2 22 0s14-4 22 0 14 2 22 0" stroke="#e8f6f4" stroke-width="1.2" fill="none"/>
+<path d="M80 26v90M120 26v90M160 26v90M200 26v90M240 26v90M40 71h240" stroke="#1e1e1e" stroke-width="1"/>
+<!-- the new stroke the painter drags across -->
+<path class="est-stroke" d="M140 50c12-8 24 6 38-2s26-6 36 4" stroke="#e0533a" stroke-width="5" fill="none" stroke-linecap="round"/>
+<!-- the floor: cream tiles, a maroon tile eye, confetti, the puddle -->
+<rect x="0" y="116" width="320" height="64" fill="#efe7d6"/>
+<path d="M0 116h320M0 128h320M0 142h320M0 158h320M20 116l-8 64M60 116l-4 64M100 116v64M140 116l2 64M180 116l4 64M220 116l6 64M260 116l10 64M300 116l12 64" stroke="#ddd3bf" stroke-width=".8"/>
+<path d="M196 152c10-8 30-8 40 0-10 8-30 8-40 0z" fill="none" stroke="#7a2a2a" stroke-width="2.4" stroke-dasharray="2 1.6"/>
+<circle cx="216" cy="152" r="4" fill="#7a2a2a"/>
+<path d="M30 136h.1M74 150h.1M118 168h.1M162 146h.1M250 138h.1M290 152h.1M88 128h.1M262 170h.1" stroke="#3fb8c4" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M52 160h.1M136 152h.1M178 170h.1M240 166h.1M300 132h.1" stroke="#e0533a" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M106 140h.1M196 132h.1M276 160h.1M20 170h.1" stroke="#f2d23c" stroke-width="2.4" stroke-linecap="round"/>
+<g class="est-pud"><path d="M112 126c6-6 20-6 28-2 10-2 20 2 18 8-2 6-14 6-22 6-10 2-26 0-26-6z" fill="#e98a9b"/><path d="M115 127c6-4 18-4 25-1 8-1 16 2 15 6-2 4-12 4-19 4-8 1-22 0-21-5z" fill="#2a2a2c"/></g>
+<!-- the stepladder-scaffold and the painter -->
+<g filter="url(#est-p)">
+  <path d="M96 124l12-92M126 124l-6-92" stroke="#b9bec2" stroke-width="2.6"/>
+  <path d="M100 114h24M102 102h22M104 90h19M105 78h17M107 66h15M108 54h13M110 42h11" stroke="#b9bec2" stroke-width="1.8"/>
+</g>
+<g class="est-climb" filter="url(#est-p)">
+  <path d="M110 103v8h3v-8zM116 103v8h3v-8z" fill="#1e1e1e"/>
+  <path d="M106 104l3-22h12l3 22z" fill="#f7f5f0" class="est-e"/>
+  <path d="M108 96h14" stroke="#d8d3c8" stroke-width="1"/>
+  <ellipse cx="108" cy="80" rx="4" ry="3.6" fill="#f7f5f0" class="est-e"/>
+  <path d="M109 78c2-4 10-4 12 0l-6 3z" fill="#fbfaf7" class="est-e"/>
+  <circle cx="115" cy="72" r="5" fill="#a8483a" class="est-e"/>
+  <path d="M110 73h10v3h-10z" fill="#a8483a"/>
+  <g class="est-arm"><ellipse cx="124" cy="73" rx="4" ry="3.4" fill="#f7f5f0" class="est-e"/><path d="M125 73l11-5" stroke="#f7f5f0" stroke-width="2.6" stroke-linecap="round"/><path d="M135 68l7-6" stroke="#6b4a2b" stroke-width="1.4"/><path d="M141 62l3-3" stroke="#e0533a" stroke-width="2.4" stroke-linecap="round"/></g>
+</g>
+<!-- the trolley of buckets, the school table and red chairs -->
+<g class="est-trol" filter="url(#est-p)">
+  <rect x="150" y="104" width="30" height="3" fill="#b9bec2"/><rect x="150" y="116" width="30" height="3" fill="#b9bec2"/>
+  <path d="M152 104v18M178 104v18" stroke="#b9bec2" stroke-width="1.6"/>
+  <circle cx="153" cy="124" r="2" fill="#1e1e1e"/><circle cx="177" cy="124" r="2" fill="#1e1e1e"/>
+  <path d="M153 104l1-8h7l1 8zM164 104l1-8h7l1 8z" fill="#fbfaf7" class="est-e"/>
+  <rect x="155" y="111" width="4" height="5" fill="#3fb8c4"/><rect x="167" y="110" width="4" height="6" fill="#e98a6b"/>
+</g>
+<g filter="url(#est-p)">
+  <rect x="210" y="102" width="40" height="4" fill="#d9b77a" class="est-e"/>
+  <path d="M213 106v18M247 106v18" stroke="#4a8a4a" stroke-width="2"/>
+  <path d="M254 124v-12h10v12M254 112v-10" stroke="#c8202b" stroke-width="2" fill="none"/>
+  <rect x="253" y="110" width="12" height="3" fill="#c8202b"/>
+  <path d="M200 124v-12h-8v12M200 112v-10" stroke="#c8202b" stroke-width="2" fill="none"/>
+  <rect x="191" y="110" width="10" height="3" fill="#c8202b"/>
+  <path d="M266 118l1 7h9l1-7z" fill="#1e1e1e" class="est-e"/>
+</g>
+<!-- one drop from the painted sky -->
+<path class="est-drop" d="M188 24c-2 3-3 5-3 6a3 3 0 0 0 6 0c0-1-1-3-3-6z" fill="#3fb8c4"/>
+</svg>

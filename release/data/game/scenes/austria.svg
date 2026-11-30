@@ -9,17 +9,13 @@
     .au-bell { transform-origin: 160px 20px; animation: au-swing 9s ease-in-out infinite; }
     .au-hair { transform-origin: 160px 98px; animation: au-swing 9s ease-in-out -.25s infinite; }
     .au-clang { opacity: 0; animation: au-clang 9s linear infinite; }
-    .au-look { animation: au-look 9s ease-in-out infinite; }
-    .au-shuffle { animation: au-shuffle 9s steps(1) infinite; }
     .au-bub { animation: au-bub 3s ease-in infinite; }
     .au-mop { transform-origin: 268px 148px; animation: au-mop 2.4s ease-in-out infinite alternate; }
     @keyframes au-swing { 0%, 74%, 100% { transform: rotate(0); } 9% { transform: rotate(14deg); } 22% { transform: rotate(-15deg); } 35% { transform: rotate(15deg); } 48% { transform: rotate(-13deg); } 60% { transform: rotate(7deg); } 68% { transform: rotate(-3deg); } }
     @keyframes au-clang { 0%, 8%, 12%, 21%, 25%, 34%, 38%, 47%, 51%, 100% { opacity: 0; } 9%, 22%, 35%, 48% { opacity: 1; } }
-    @keyframes au-look { 0%, 6%, 56%, 100% { transform: translateY(0); } 9%, 50% { transform: translateY(-1.6px); } }
-    @keyframes au-shuffle { 0%, 80% { transform: translateX(0); } 81%, 100% { transform: translateX(3px); } }
     @keyframes au-bub { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: .9; } 100% { transform: translateY(-22px); opacity: 0; } }
     @keyframes au-mop { from { transform: rotate(-7deg); } to { transform: rotate(7deg); } }
-    @media (prefers-reduced-motion: reduce) { .au-bell, .au-hair, .au-clang, .au-look, .au-shuffle, .au-bub, .au-mop { animation: none; } }
+    @media (prefers-reduced-motion: reduce) { .au-bell, .au-hair, .au-clang, .au-bub, .au-mop { animation: none; } }
   </style>
 </defs>
 <!-- back: sky, crane mast, trees -->
@@ -82,17 +78,7 @@
 <!-- front: the paving, the queue, the sign, the cleaner -->
 <rect x="0" y="150" width="320" height="30" fill="#d9d6cf"/>
 <path d="M0 162h320M0 172h320M40 150v12M100 150v12M160 150v12M220 150v12M280 150v12M70 162v10M130 162v10M190 162v10M250 162v10" stroke="#c9c5bc" stroke-width=".8"/>
-<g class="au-shuffle"><g class="au-look" filter="url(#au-p)">
-  <g class="au-e"><ellipse cx="8" cy="168" rx="5" ry="7" fill="#ec8e9a"/><circle cx="8" cy="158" r="3.6" fill="#f1c9a5"/></g>
-  <g class="au-e"><ellipse cx="22" cy="166" rx="5" ry="7" fill="#2d5287"/><circle cx="22" cy="156" r="3.6" fill="#c99a76"/><rect x="25" y="150" width="3" height="5" fill="#1b1a17"/></g>
-  <g class="au-e"><ellipse cx="36" cy="168" rx="5" ry="7" fill="#eac54f"/><circle cx="36" cy="158" r="3.6" fill="#f1c9a5"/><path d="M31 155h10" stroke="#fffcf5" stroke-width="2"/></g>
-  <g class="au-e"><ellipse cx="50" cy="165" rx="5" ry="7" fill="#4aaab0"/><circle cx="50" cy="155" r="3.6" fill="#8a5a3c"/><rect x="53" y="149" width="3" height="5" fill="#1b1a17"/></g>
-  <g class="au-e"><ellipse cx="64" cy="167" rx="5" ry="7" fill="#bf3b2f"/><circle cx="64" cy="157" r="3.6" fill="#f1c9a5"/></g>
-  <g class="au-e"><ellipse cx="78" cy="164" rx="5" ry="7" fill="#a28670"/><circle cx="78" cy="154" r="3.6" fill="#c99a76"/><rect x="81" y="148" width="3" height="5" fill="#1b1a17"/></g>
-  <g class="au-e"><ellipse cx="92" cy="166" rx="5" ry="7" fill="#2d5287"/><circle cx="92" cy="156" r="3.6" fill="#f1c9a5"/></g>
-  <g class="au-e"><ellipse cx="106" cy="163" rx="5" ry="7" fill="#ec8e9a"/><circle cx="106" cy="153" r="3.6" fill="#8a5a3c"/><rect x="109" y="147" width="3" height="5" fill="#1b1a17"/></g>
-  <g class="au-e"><ellipse cx="120" cy="165" rx="5" ry="7" fill="#eac54f"/><circle cx="120" cy="155" r="3.6" fill="#f1c9a5"/></g>
-</g></g>
+
 <g filter="url(#au-p)">
   <path d="M236 168l7-18 7 18z" fill="#f5d000" class="au-e"/><path d="M243 156v6M243 164v1" stroke="#1b1a17" stroke-width="1.6" stroke-linecap="round"/>
   <g class="au-e"><rect x="262" y="146" width="10" height="16" rx="3" fill="#1e2f5a"/><circle cx="267" cy="141" r="3.6" fill="#c99a76"/><path d="M263 138h8v-2h-8z" fill="#fffcf5"/></g>

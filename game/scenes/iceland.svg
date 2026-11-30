@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Pocket Universe (Iceland, 2026), as a paper cutout. Ásta Fanney Sigurðardóttir's sky-blue boatyard at Docks
+     Cantieri Cucchini: the blue carpet island with its cork board of yellow buoy-vases, stones and glowing orbs; wool
+     tufts on barbed-wire staves; an empty chair for the angel; through the big door, the blue-and-white boat with its
+     yellow buoys. Shaggy Creature Zero pads across, lifts a stone and shakes it, and every buoy bobs at once; the orbs
+     pulse, the wool notes flutter one by one, and the angel's chair glows. One 12 s loop. -->
+<defs>
+  <filter id="isl-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <radialGradient id="isl-g"><stop offset="0" stop-color="#fff6c8"/><stop offset="1" stop-color="#fff6c8" stop-opacity="0"/></radialGradient>
+  <g id="isl-v"><path d="M0 0c-3 0-4 3-4 5s2 3 4 3 4-1 4-3-1-5-4-5zM-1 0v-3h2v3z" fill="#E9D86A" class="isl-e"/></g>
+  <style>
+    .isl-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .isl-bob { animation: isl-bob 12s ease-in-out infinite; }
+    .isl-orb { animation: isl-orb 4s ease-in-out infinite; }
+    .isl-note { transform-box: fill-box; transform-origin: top center; animation: isl-note 6s ease-in-out infinite; }
+    .isl-cz { animation: isl-cz 12s ease-in-out infinite; }
+    .isl-arm { transform-origin: 136px 92px; animation: isl-arm 12s ease-in-out infinite; }
+    .isl-ang { opacity: 0; animation: isl-ang 6s ease-in-out infinite; }
+    @keyframes isl-bob { 0%, 12%, 24%, 36%, 52%, 64%, 76%, 88%, 100% { transform: translateY(0); } 6%, 30%, 70%, 94% { transform: translateY(-1.4px); } 44% { transform: translateY(-4px); } 48% { transform: translateY(0); } 56% { transform: translateY(-3px); } 60% { transform: translateY(0); } }
+    @keyframes isl-orb { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
+    @keyframes isl-note { 0%, 14%, 100% { transform: rotate(0) scaleY(1); } 4% { transform: rotate(14deg) scaleY(1.2); } 9% { transform: rotate(-10deg); } }
+    @keyframes isl-cz { 0% { transform: translateX(-10px); } 30%, 62% { transform: translateX(14px); } 100% { transform: translateX(-10px); } }
+    @keyframes isl-arm { 0%, 32%, 60%, 100% { transform: rotate(0); } 38% { transform: rotate(-120deg); } 42% { transform: rotate(-100deg); } 45% { transform: rotate(-130deg); } 48% { transform: rotate(-100deg); } 52% { transform: rotate(-125deg); } }
+    @keyframes isl-ang { 0%, 100% { opacity: 0; } 50% { opacity: .9; } }
+    @media (prefers-reduced-motion: reduce) { .isl-bob, .isl-orb, .isl-note, .isl-cz, .isl-arm, .isl-ang { animation: none; } }
+  </style>
+</defs>
+<!-- back: the grey shed, ceiling duct, strip lights -->
+<rect width="320" height="180" fill="#c9cdcf"/>
+<rect width="320" height="18" fill="#a9aeb0"/>
+<g filter="url(#isl-p)"><rect x="0" y="6" width="320" height="8" rx="4" fill="#dfe3e6" class="isl-e"/></g>
+<path d="M40 10v4M100 10v4M160 10v4M220 10v4M280 10v4" stroke="#a9aeb0" stroke-width="1"/>
+<path d="M70 18h24M180 18h24" stroke="#fffcf5" stroke-width="2"/>
+<!-- left: the blue slab and the blue pillar -->
+<g filter="url(#isl-p)">
+  <rect x="34" y="24" width="48" height="88" fill="#5FA8E8" class="isl-e"/>
+  <path d="M40 34h30M40 38h34M40 42h26M40 46h32" stroke="#3f88cc" stroke-width="1"/>
+  <rect x="98" y="18" width="9" height="96" fill="#5FA8E8" class="isl-e"/>
+</g>
+<!-- right: blue wall with barbed-wire staves and wool notes, the old arched window, the big door onto the quay -->
+<g filter="url(#isl-p)">
+  <rect x="194" y="24" width="80" height="44" fill="#5FA8E8" class="isl-e"/>
+  <path d="M198 32h72M198 38h72M198 44h72M198 50h72M198 56h72" stroke="#6a6f72" stroke-width=".8"/>
+  <path d="M206 31l2 2M222 37l2 2M238 31l2 2M254 43l2 2M214 49l2 2M232 55l2 2M262 55l2 2M246 49l2 2" stroke="#6a6f72" stroke-width="1"/>
+  <g fill="#F5F3EE"><path class="isl-note" d="M206 32c-2 2-1 6 1 8 1-3 2-5-1-8z"/><path class="isl-note" style="animation-delay:1s" d="M218 38c-2 2-1 7 1 10 1-4 2-7-1-10z"/><path class="isl-note" style="animation-delay:2s" d="M230 44c-2 2-1 5 1 7 1-3 2-4-1-7z"/><path class="isl-note" style="animation-delay:3s" d="M242 32c-2 2-1 8 1 11 1-4 2-8-1-11z"/><path class="isl-note" style="animation-delay:4s" d="M254 50c-2 2-1 5 1 7 1-3 2-4-1-7z"/><path class="isl-note" style="animation-delay:5s" d="M264 38c-2 2-1 7 1 9 1-4 2-6-1-9z"/></g>
+  <path d="M280 48v-12c0-6 10-6 10 0v12z" fill="#6a5a3e" class="isl-e"/><path d="M285 30v18M280 40h10M281 34l8 8M289 34l-8 8" stroke="#E9D86A" stroke-width=".6"/>
+  <rect x="226" y="74" width="40" height="40" fill="#8E9496" class="isl-e"/>
+  <rect x="229" y="77" width="34" height="37" fill="#cfe4ee"/>
+  <rect x="229" y="98" width="34" height="16" fill="#3E7F72"/>
+  <path d="M236 98c6-8 18-10 27-10v10z" fill="#F5F3EE"/><path d="M240 94c6-4 14-5 23-5" stroke="#1E50C8" stroke-width="2.4" fill="none"/>
+  <g class="isl-bob"><use href="#isl-v" x="240" y="99"/><use href="#isl-v" x="250" y="100"/></g>
+</g>
+<!-- the concrete floor -->
+<rect y="112" width="320" height="68" fill="#b5b8b8"/>
+<path d="M0 128h320M0 150h320" stroke="#a6a9a9" stroke-width="1"/>
+<rect y="168" width="320" height="12" fill="#3E7F72"/>
+<!-- the angel's empty chair -->
+<ellipse cx="64" cy="104" rx="14" ry="20" fill="url(#isl-g)" class="isl-ang"/>
+<g filter="url(#isl-p)"><path d="M58 92h3v14h9v3h-12zM59 109v11M69 109v11" stroke="#6a5a3e" stroke-width="2" fill="none"/><rect x="60" y="96" width="5" height="3" fill="#F5F3EE"/></g>
+<!-- Creature Zero, shuffling behind the island -->
+<g class="isl-cz" filter="url(#isl-p)"><g transform="translate(140 114) scale(1.35) translate(-140 -114)">
+  <path d="M132 112c-2-6-2-14 0-20 1-6 4-10 8-10s7 4 8 10c2 6 2 14 0 20z" fill="#F5F3EE" class="isl-e"/>
+  <path d="M134 100l-2 4M138 96l-1 5M143 98l1 5M147 102l1 4M136 108l-1 4M144 108l1 4" stroke="#d6d3cc" stroke-width="1"/>
+  <circle cx="140" cy="78" r="6" fill="none" stroke="#F5F3EE" stroke-width="3.4"/>
+  <path d="M137 88h1.4M141.6 88h1.4" stroke="#3a3a3a" stroke-width="1.2"/>
+  <g class="isl-arm"><path d="M136 92c-4 4-6 8-6 12" stroke="#F5F3EE" stroke-width="4" stroke-linecap="round" fill="none"/><circle cx="130" cy="106" r="2.4" fill="#3a3a3a"/></g>
+</g></g>
+<!-- centre: the blue carpet island and the cork board of buoys, stones and orbs -->
+<g filter="url(#isl-p)">
+  <path d="M96 122c0-8 30-12 64-12s66 4 66 12-30 12-66 12-64-4-64-12z" fill="#5FA8E8" class="isl-e"/>
+  <path d="M124 118c4-4 14-6 22-4 6-4 20-4 26 0 8-2 20 0 22 6-2 4-12 6-22 4-8 3-20 3-28 0-8 2-18 0-20-6z" fill="#9C7A54" class="isl-e"/>
+  <g fill="#3a3a3a"><circle cx="136" cy="118" r="1.6"/><circle cx="168" cy="122" r="1.4"/><circle cx="186" cy="117" r="1.6"/><circle cx="110" cy="124" r="1.4"/><circle cx="210" cy="126" r="1.4"/></g>
+  <g fill="#fff6c8"><circle cx="150" cy="120" r="2" class="isl-orb"/><circle cx="178" cy="119" r="2" class="isl-orb" style="animation-delay:-2s"/></g>
+  <g class="isl-bob"><use href="#isl-v" x="132" y="112"/><use href="#isl-v" x="158" y="114"/><use href="#isl-v" x="192" y="113"/></g>
+  <g class="isl-bob" style="animation-delay:-.4s"><use href="#isl-v" x="144" y="110"/><use href="#isl-v" x="172" y="111"/><use href="#isl-v" x="116" y="120"/><use href="#isl-v" x="204" y="120"/></g>
+</g>
+</svg>

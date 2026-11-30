@@ -1,0 +1,820 @@
+{
+  "id": "singapore",
+  "version": 2,
+  "note": "An unhurried, frank, warm professional pauser: short sentences, everyday words, offers you a seat before answering, kindred about walking; rattled, they stand up and credit the platform’s architects and fabricators. Humour on the larch platforms, the slowness and the 29:40 loop; never the body, the photographs or the artist.",
+  "where": {
+    "en": "Outside the Singapore Pavilion, upstairs in the Sale d’Armi",
+    "it": "Davanti al Padiglione Singapore, al piano di sopra delle Sale d’Armi",
+    "hy": "Սինգապուրի տաղավարի դիմաց՝ Սալե դ’Արմիի վերին հարկում"
+  },
+  "intro": {
+    "en": "the Singapore Pavilion’s artist",
+    "it": "l’artista del Padiglione Singapore",
+    "hy": "Սինգապուրի տաղավարի արվեստագետը"
+  },
+  "crowd": ["tourist","tourist","tourist","influencer","influencer","influencer","critic","critic","student","student","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Hello, neighbours. Sit first, then we talk. No? Lean, then. You walked all the way from Tesa 41 to a pavilion about pausing. I love that. Sit.",
+          "it": "Ciao, vicini. Prima sedetevi, poi parliamo. No? Appoggiatevi, allora. Avete camminato da Tesa 41 fino a un padiglione sulla pausa. Che bello. Sedetevi.",
+          "hy": "Բարև, հարևաններ։ Նախ նստեք, հետո կխոսենք։ Ո՞չ։ Ուրեմն հենվեք։ Tesa 41-⁠ից քայլել եկել եք դադարի մասին տաղավար։ Հրաշալի է։ Նստեք։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
+            "text": {
+              "en": "We meant to stay five minutes. We lay down and watched the whole loop.",
+              "it": "Volevamo restare cinque minuti. Ci siamo sdraiati e abbiamo visto tutto il loop.",
+              "hy": "Ուզում էինք հինգ րոպե մնալ։ Պառկեցինք ու ամբողջ լուպը դիտեցինք։"
+            },
+            "react": {
+              "en": "Twenty-nine minutes forty. Everyone says five minutes. Everyone stays the loop. Good.",
+              "it": "Ventinove minuti e quaranta. Tutti dicono cinque minuti. Tutti restano per il loop. Bene.",
+              "hy": "Քսանինը րոպե քառասուն վայրկյան։ Բոլորն ասում են՝ հինգ րոպե։ Բոլորը մնում են ամբողջ լուպին։ Լավ է։"
+            } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": {
+              "en": "If we sit, the Cross sits. It takes four of us to get it up again.",
+              "it": "Se ci sediamo noi, si siede la Croce. Poi servono in quattro per rialzarla.",
+              "hy": "Եթե մենք նստենք, Խաչն էլ կնստի։ Հետո չորսով պիտի բարձրացնենք։"
+            },
+            "react": {
+              "en": "Then don’t get it up. Let it rest. It’s earned it.",
+              "it": "Allora non rialzatela. Lasciatela riposare. Se l’è guadagnato.",
+              "hy": "Ուրեմն մի բարձրացրեք։ Թող հանգստանա։ Վաստակել է։"
+            } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": {
+              "en": "We’ll stand. Someone has to.",
+              "it": "Noi stiamo in piedi. Qualcuno deve.",
+              "hy": "Մենք կկանգնենք։ Մեկը պետք է կանգնի։"
+            },
+            "react": {
+              "en": "Somebody always says that. They’re lying down by four. Everyone is, by four.",
+              "it": "Qualcuno lo dice sempre. Alle quattro è sdraiato. Alle quattro lo sono tutti.",
+              "hy": "Միշտ մեկն այդպես ասում է։ Ժամը չորսին արդեն պառկած է։ Չորսին բոլորն են պառկած։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Larch platforms, all the way up to the windowsills. People sit, lean, lie down. Nobody reads the wall text. That’s my favourite review.",
+          "it": "Pedane di larice, fino ai davanzali. La gente si siede, si appoggia, si sdraia. Nessuno legge il testo in sala. È la mia recensione preferita.",
+          "hy": "Խեժափայտե հարթակներ՝ մինչև պատուհանագոգերը։ Մարդիկ նստում են, հենվում, պառկում։ Ոչ ոք պատի տեքստը չի կարդում։ Դա իմ սիրելի գրախոսությունն է։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["critic"], "rapport": 2,
+            "text": {
+              "en": "The only room in Venice where lying down counts as close looking.",
+              "it": "L’unica sala di Venezia dove sdraiarsi vale come guardare da vicino.",
+              "hy": "Վենետիկի միակ սրահը, որտեղ պառկելը համարվում է ուշադիր դիտում։"
+            },
+            "react": {
+              "en": "It IS close looking. You see the ceiling. Nobody looks at the ceiling. Lovely ceiling.",
+              "it": "È guardare da vicino. Si vede il soffitto. Nessuno guarda il soffitto. Bel soffitto.",
+              "hy": "Դա ՀԵՆՑ ուշադիր դիտում է։ Առաստաղն ես տեսնում։ Ոչ ոք առաստաղին չի նայում։ Սիրուն առաստաղ է։"
+            } },
+          { "tac": "confess", "plays": ["student","tourist"], "rapport": 0,
+            "text": {
+              "en": "Our students would fall asleep up there. They’ve been carrying since eight.",
+              "it": "I nostri studenti lassù si addormenterebbero. Portano pesi dalle otto.",
+              "hy": "Մեր ուսանողները վերևում կքնեին։ Առավոտվա ութից բեռ են տանում։"
+            },
+            "react": {
+              "en": "Bring them. Sleeping is also attending. I won’t tell the curator.",
+              "it": "Portateli. Anche dormire è partecipare. Non lo dirò alla curatela.",
+              "hy": "Բերեք։ Քնելն էլ է մասնակցություն։ Համադրողին չեմ ասի։"
+            } },
+          { "tac": "counter", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": {
+              "en": "Stadium seating for watching nothing happen. Brilliant.",
+              "it": "Gradinate da stadio per guardare non succedere niente. Geniale.",
+              "hy": "Մարզադաշտի տրիբունա՝ դիտելու, թե ինչպես ոչինչ չի կատարվում։ Հանճարեղ է։"
+            },
+            "react": {
+              "en": "Something happens. Somebody waters a plant. You’d see it if you sat down.",
+              "it": "Qualcosa succede. Qualcuno annaffia una pianta. Lo vedreste, se vi sedeste.",
+              "hy": "Մի բան կատարվում է։ Մեկը բույս է ջրում։ Կտեսնեիք, եթե նստեիք։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They stand up and start crediting the platform’s architects and fabricators.",
+          "it": "Si alza e comincia a ringraziare gli architetti e i costruttori delle pedane.",
+          "hy": "Վեր է կենում ու սկսում թվարկել հարթակների ճարտարապետներին ու պատրաստողներին։"
+        },
+        "they": {
+          "en": "The platforms, by the way: architects in Bangkok, the larch, the fabricators, the engineers. Very careful people. Every step tested. Have yours been tested?",
+          "it": "Le pedane, a proposito: architetti a Bangkok, il larice, i costruttori, gli ingegneri. Gente attentissima. Ogni gradino collaudato. I vostri sono collaudati?",
+          "hy": "Հարթակները, ի դեպ՝ ճարտարապետներ Բանգկոկում, խեժափայտը, պատրաստողները, ինժեներները։ Շատ զգույշ մարդիկ։ Ամեն աստիճան փորձարկված է։ Ձերը փորձարկվա՞ծ են։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "We tested yours. Twenty minutes on the top step. Structurally sound.",
+              "it": "Abbiamo collaudato i vostri. Venti minuti sul gradino più alto. Struttura solida.",
+              "hy": "Ձերը մենք փորձարկեցինք։ Քսան րոպե վերին աստիճանին։ Կառուցվածքը ամուր է։"
+            },
+            "react": {
+              "en": "Twenty minutes. Thank you. Tell the engineers. They worry. Engineers always worry.",
+              "it": "Venti minuti. Grazie. Ditelo agli ingegneri. Si preoccupano. Gli ingegneri si preoccupano sempre.",
+              "hy": "Քսան րոպե։ Շնորհակալություն։ Ասեք ինժեներներին։ Անհանգստանում են։ Ինժեներները միշտ անհանգստանում են։"
+            } },
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": {
+              "en": "Our units get tested by being dropped. Gently. Mostly by accident.",
+              "it": "I nostri elementi li collaudiamo facendoli cadere. Piano. Per lo più per sbaglio.",
+              "hy": "Մեր միավորները փորձարկվում են ընկնելով։ Զգուշորեն։ Հիմնականում՝ պատահաբար։"
+            },
+            "react": {
+              "en": "That’s also a test. A very honest one. Sit down, and I’ll stop standing too.",
+              "it": "Anche quello è un collaudo. Molto onesto. Sedetevi, e smetto anch’io di stare in piedi.",
+              "hy": "Դա էլ է փորձարկում։ Շատ ազնիվ։ Նստեք, ես էլ կդադարեմ կանգնել։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Tested by every tired person in the Arsenale. That’s a stress test.",
+              "it": "Collaudati da ogni persona stanca dell’Arsenale. Questo è uno stress test.",
+              "hy": "Փորձարկված Արսենալեի ամեն հոգնած մարդու կողմից։ Ահա սթրես-թեստ։"
+            },
+            "react": {
+              "en": "Tired people are very heavy. Emotionally. Larch can take it.",
+              "it": "Le persone stanche pesano tantissimo. Emotivamente. Il larice regge.",
+              "hy": "Հոգնած մարդիկ շատ ծանր են։ Հուզականորեն։ Խեժափայտը կդիմանա։"
+            } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": {
+              "en": "You stood up. In the pause pavilion. Everybody saw.",
+              "it": "Vi siete alzati. Nel padiglione della pausa. Hanno visto tutti.",
+              "hy": "Վեր կացաք։ Դադարի տաղավարում։ Բոլորը տեսան։"
+            },
+            "react": {
+              "en": "…I’m stretching. Stretching is part of resting. Sit. Everyone sit. Please.",
+              "it": "…Mi stiracchio. Fa parte del riposo. Sedetevi. Tutti seduti. Per favore.",
+              "hy": "…Ձգվում եմ։ Ձգվելը հանգստի մասն է։ Նստեք։ Բոլորդ նստեք։ Խնդրում եմ։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See? Everyone’s sitting. Nobody has stood up since you arrived. A walk is lovely. But a walk never asks you to stay.",
+          "it": "Visto? Sono tutti seduti. Nessuno si è alzato da quando siete arrivati. Una passeggiata è bella. Ma una passeggiata non ti chiede mai di restare.",
+          "hy": "Տեսնո՞ւմ եք։ Բոլորը նստած են։ Ձեր գալուց հետո ոչ ոք վեր չի կացել։ Զբոսանքը հրաշալի է։ Բայց զբոսանքը երբեք չի խնդրում մնալ։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","tourist"], "rapport": 2,
+            "text": {
+              "en": "It doesn’t. It asks you to carry something. Some days that’s the same thing.",
+              "it": "È vero. Ti chiede di portare qualcosa. Certi giorni è la stessa cosa.",
+              "hy": "Չի խնդրում։ Խնդրում է ինչ-որ բան տանել։ Որոշ օրեր դա նույնն է։"
+            },
+            "react": {
+              "en": "Carrying and staying. Yes. You stay with the thing. I understand. Now sit.",
+              "it": "Portare e restare. Sì. Restate con la cosa. Capisco. Ora sedetevi.",
+              "hy": "Տանել ու մնալ։ Այո։ Մնում եք այդ բանի հետ։ Հասկանում եմ։ Հիմա նստեք։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Nobody has stood because nobody can get up. Those steps are very deep.",
+              "it": "Nessuno si è alzato perché nessuno ci riesce. Quei gradini sono profondissimi.",
+              "hy": "Ոչ ոք վեր չի կացել, որովհետև ոչ ոք չի կարողանում։ Այդ աստիճանները շատ խորն են։"
+            },
+            "react": {
+              "en": "They are deep. That’s generosity. A shallow step is a rushed step.",
+              "it": "Sono profondi. È generosità. Un gradino basso è un gradino frettoloso.",
+              "hy": "Խորն են։ Դա առատաձեռնություն է։ Ծանծաղ աստիճանը շտապ աստիճան է։"
+            } },
+          { "tac": "elevate", "plays": ["critic"], "rapport": 0,
+            "text": {
+              "en": "A walk asks you to stay with someone. The city is just what goes past.",
+              "it": "Una passeggiata ti chiede di restare con qualcuno. La città è solo ciò che passa.",
+              "hy": "Զբոսանքը խնդրում է մնալ ինչ-որ մեկի հետ։ Քաղաքը պարզապես կողքով անցնողն է։"
+            },
+            "react": {
+              "en": "That’s good. That’s very good. You see what happens when you slow down?",
+              "it": "Bello. Molto bello. Visto cosa succede quando si rallenta?",
+              "hy": "Լավ է։ Շատ լավ է։ Տեսնո՞ւմ եք՝ ինչ է լինում, երբ դանդաղում ես։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "A question. Can doing nothing be a work? I think so. Your walk does so much: bridges, Cross, flag. Is that the work, or the noise around it?",
+          "it": "Una domanda. Non fare niente può essere un’opera? Secondo me sì. La vostra passeggiata fa tantissimo: ponti, Croce, bandiera. È quella l’opera, o il rumore intorno?",
+          "hy": "Մի հարց։ Ոչինչ չանելը կարո՞ղ է գործ լինել։ Կարծում եմ՝ այո։ Ձեր զբոսանքը շատ բան է անում՝ կամուրջներ, Խաչ, դրոշ։ Գործը դա՞ է, թե շուրջը եղած աղմուկը։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": {
+              "en": "Doing nothing is the hardest thing to do in Venice in May. It counts.",
+              "it": "Non fare niente è la cosa più difficile da fare a Venezia a maggio. Vale.",
+              "hy": "Ոչինչ չանելը մայիսին Վենետիկում ամենադժվար բանն է։ Հաշվվում է։"
+            },
+            "react": {
+              "en": "In May! Yes. In May it’s practically endurance art.",
+              "it": "A maggio! Sì. A maggio è praticamente arte di resistenza.",
+              "hy": "Մայիսի՜ն։ Այո։ Մայիսին դա գրեթե տոկունության արվեստ է։"
+            } },
+          { "tac": "confess", "plays": ["student"], "rapport": 0,
+            "text": {
+              "en": "Honestly? Sometimes the best part is when we stop and nothing happens.",
+              "it": "Sinceramente? A volte il momento migliore è quando ci fermiamo e non succede niente.",
+              "hy": "Անկե՞ղծ։ Երբեմն լավագույն պահն այն է, երբ կանգ ենք առնում, ու ոչինչ չի կատարվում։"
+            },
+            "react": {
+              "en": "There. You see. Your work is my work, with more carrying.",
+              "it": "Ecco. Vedete. La vostra opera è la mia, con più cose da portare.",
+              "hy": "Ահա։ Տեսնո՞ւմ եք։ Ձեր գործն իմն է՝ ավելի շատ տանելով։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": {
+              "en": "Doing nothing is a work. It’s also what half the Biennale does after lunch.",
+              "it": "Non fare niente è un’opera. È anche quello che fa mezza Biennale dopo pranzo.",
+              "hy": "Ոչինչ չանելը գործ է։ Նաև այն է, ինչ Բիենալեի կեսն անում է ճաշից հետո։"
+            },
+            "react": {
+              "en": "And they’re right to. I just gave them platforms. And a film.",
+              "it": "E fanno bene. Io gli ho solo dato le pedane. E un film.",
+              "hy": "Ու ճիշտ են անում։ Ես նրանց միայն հարթակներ եմ տվել։ Ու ֆիլմ։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They sit down, stand up, then sit again, as if testing the larch.",
+          "it": "Si siede, si alza, poi si risiede, come per collaudare il larice.",
+          "hy": "Նստում է, վեր կենում, հետո նորից նստում, կարծես խեժափայտն է փորձարկում։"
+        },
+        "they": {
+          "en": "Doing nothing isn’t nothing. Sitting, waiting, watching. Your walk is all doing. Busy, busy. I worry about your units. They never get a pause.",
+          "it": "Non fare niente non è niente. Sedersi, aspettare, guardare. La vostra passeggiata è tutta azione. Daffare, daffare. Mi preoccupano i vostri elementi. Non hanno mai una pausa.",
+          "hy": "Ոչինչ չանելը ոչինչ չէ։ Նստել, սպասել, նայել։ Ձեր զբոսանքը միայն գործողություն է։ Զբաղված, զբաղված։ Անհանգստանում եմ ձեր միավորների համար։ Երբեք դադար չունեն։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "Your room is the first pause we’ve had since May. Thank you for worrying.",
+              "it": "La vostra sala è la prima pausa che abbiamo da maggio. Grazie della preoccupazione.",
+              "hy": "Ձեր սրահը մայիսից ի վեր մեր առաջին դադարն է։ Շնորհակալություն անհանգստանալու համար։"
+            },
+            "react": {
+              "en": "I worry about everyone. It’s the work. And my nature. Mostly the work.",
+              "it": "Mi preoccupo per tutti. È il lavoro. E la mia natura. Soprattutto il lavoro.",
+              "hy": "Բոլորի համար եմ անհանգստանում։ Դա գործն է։ Ու իմ բնավորությունը։ Հիմնականում՝ գործը։"
+            } },
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": {
+              "en": "They pause when we eat. Then they get carried again. Hard life, plaster.",
+              "it": "Si riposano quando mangiamo. Poi li riportiamo in giro. Vita dura, il gesso.",
+              "hy": "Դադար ունեն, երբ ուտում ենք։ Հետո նորից տանում ենք։ Դժվար կյանք է գիպսինը։"
+            },
+            "react": {
+              "en": "Then give them a platform. A small one. A plinth is just a platform with ambitions.",
+              "it": "Allora dategli una pedana. Piccola. Un piedistallo è solo una pedana con ambizioni.",
+              "hy": "Ուրեմն հարթակ տվեք նրանց։ Փոքրիկ։ Պատվանդանը պարզապես փառասեր հարթակ է։"
+            } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": -1,
+            "text": {
+              "en": "They’re plaster. Pausing is their whole personality.",
+              "it": "Sono di gesso. Stare fermi è tutta la loro personalità.",
+              "hy": "Գիպսից են։ Դադարն է նրանց ամբողջ բնավորությունը։"
+            },
+            "react": {
+              "en": "Ha. Then they’re very good at my work. Better than me, some days.",
+              "it": "Ah. Allora sono bravissimi nel mio lavoro. Più di me, certi giorni.",
+              "hy": "Հա։ Ուրեմն իմ գործում շատ լավն են։ Որոշ օրեր՝ ինձնից լավ։"
+            } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": {
+              "en": "You’ve stood up and sat down three times. Is that the pause?",
+              "it": "Vi siete alzati e seduti tre volte. È quella la pausa?",
+              "hy": "Երեք անգամ վեր կացաք ու նստեցիք։ Դադարը դա՞ է։"
+            },
+            "react": {
+              "en": "That’s… a pause with interruptions. Very realistic. Life has interruptions.",
+              "it": "È… una pausa con interruzioni. Molto realistica. La vita ha interruzioni.",
+              "hy": "Դա… ընդհատումներով դադար է։ Շատ իրատեսական։ Կյանքն էլ ընդհատումներ ունի։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "They agree. Look. Nobody wants to get up. Doing nothing, together. Isn’t that better than following a Cross in the sun?",
+          "it": "Sono d’accordo. Guardate. Nessuno vuole alzarsi. Non fare niente, insieme. Non è meglio che seguire una Croce sotto il sole?",
+          "hy": "Համաձայն են։ Նայեք։ Ոչ ոք չի ուզում վեր կենալ։ Ոչինչ չանել՝ միասին։ Ավելի լավ չէ՞, քան արևի տակ Խաչի հետևից գնալը։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["curator","tourist"], "rapport": 2,
+            "text": {
+              "en": "It is better. We’ll admit it here, lying down, where nobody can see us.",
+              "it": "È meglio. Lo ammettiamo qui, sdraiati, dove nessuno ci vede.",
+              "hy": "Ավելի լավ է։ Կխոստովանենք այստեղ՝ պառկած, որտեղ ոչ ոք մեզ չի տեսնում։"
+            },
+            "react": {
+              "en": "Everyone can see you. Everyone is lying down. It’s very democratic.",
+              "it": "Vi vedono tutti. Sono tutti sdraiati. È molto democratico.",
+              "hy": "Բոլորը ձեզ տեսնում են։ Բոլորը պառկած են։ Շատ ժողովրդավարական է։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Better? It’s twenty-nine minutes of somebody watering a plant.",
+              "it": "Meglio? Sono ventinove minuti di qualcuno che annaffia una pianta.",
+              "hy": "Ավելի լա՞վ։ Քսանինը րոպե, թե ինչպես է մեկը բույս ջրում։"
+            },
+            "react": {
+              "en": "Twenty-nine forty. And the plant is very happy. So is everyone who watched.",
+              "it": "Ventinove e quaranta. E la pianta è felicissima. Come chiunque l’abbia guardata.",
+              "hy": "Քսանինը քառասուն։ Ու բույսը շատ երջանիկ է։ Ինչպես բոլորը, ովքեր դիտել են։"
+            } },
+          { "tac": "deflect", "plays": ["student"], "rapport": 0,
+            "text": {
+              "en": "Following a Cross in the sun is also doing nothing. You just sweat more.",
+              "it": "Seguire una Croce sotto il sole è anche non fare niente. Solo, si suda di più.",
+              "hy": "Արևի տակ Խաչի հետևից գնալն էլ է ոչինչ չանել։ Ուղղակի ավելի շատ ես քրտնում։"
+            },
+            "react": {
+              "en": "Then follow it slower. Slower is cooler. Literally.",
+              "it": "Allora seguitela piano. Piano è più fresco. Letteralmente.",
+              "hy": "Ուրեմն ավելի դանդաղ գնացեք։ Դանդաղը զով է։ Բառացիորեն։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "wall-text",
+      "even": {
+        "they": {
+          "en": "Our text says slowness is a critical stance against an art world that keeps speeding up. A long sentence for “lie down”. The curator liked it. I said fine.",
+          "it": "Il nostro testo dice che la lentezza è una posizione critica contro un mondo dell’arte sempre più veloce. Una frase lunga per «sdraiati». Alla curatela piaceva. Ho detto va bene.",
+          "hy": "Մեր տեքստում ասվում է, որ դանդաղությունը քննադատական դիրքորոշում է անընդհատ արագացող արվեստի աշխարհի դեմ։ Երկար նախադասություն՝ «պառկիր» ասելու համար։ Համադրողին դուր եկավ։ Ասացի՝ լավ։"
+        },
+        "replies": [
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "How do you write a wall text for a room where nobody reads? The students want to know.",
+              "it": "Come si scrive un testo di sala per una sala dove nessuno legge? Gli studenti vogliono saperlo.",
+              "hy": "Ինչպե՞ս գրել պատի տեքստ մի սրահի համար, որտեղ ոչ ոք չի կարդում։ Ուսանողներն ուզում են իմանալ։"
+            },
+            "react": {
+              "en": "Short. Hang it low. Near the floor. People read on their way down.",
+              "it": "Corto. Appeso basso. Vicino al pavimento. La gente legge mentre si sdraia.",
+              "hy": "Կարճ։ Ցածր կախեք։ Հատակի մոտ։ Մարդիկ կարդում են պառկելու ճանապարհին։"
+            } },
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 0,
+            "text": {
+              "en": "A critical stance, lying down. The most comfortable position criticism has ever taken.",
+              "it": "Una presa di posizione critica, da sdraiati. La posizione più comoda che la critica abbia mai preso.",
+              "hy": "Քննադատական դիրքորոշում՝ պառկած։ Քննադատության երբևէ ընդունած ամենահարմար դիրքը։"
+            },
+            "react": {
+              "en": "Comfortable criticism. It sounds wrong. It feels right. Try it.",
+              "it": "Critica comoda. Suona sbagliato. Fa stare bene. Provate.",
+              "hy": "Հարմարավետ քննադատություն։ Սխալ է հնչում։ Ճիշտ է զգացվում։ Փորձեք։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Against the speeding art world? Half of it is asleep in your room.",
+              "it": "Contro il mondo dell’arte che accelera? Metà dorme nella vostra sala.",
+              "hy": "Արագացող արվեստի աշխարհի դե՞մ։ Դրա կեսը ձեր սրահում քնած է։"
+            },
+            "react": {
+              "en": "Then it worked. Don’t wake them. The art world needs this more than anyone.",
+              "it": "Allora ha funzionato. Non svegliateli. Il mondo dell’arte ne ha bisogno più di chiunque.",
+              "hy": "Ուրեմն ստացվեց։ Մի արթնացրեք։ Արվեստի աշխարհին սա բոլորից շատ է պետք։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They list everyone who worked on the room, standing very straight.",
+          "it": "Elenca chi ha lavorato alla sala, in piedi, con la schiena drittissima.",
+          "hy": "Թվարկում է բոլոր նրանց, ովքեր աշխատել են սրահի վրա՝ շատ ուղիղ կանգնած։"
+        },
+        "they": {
+          "en": "Slowness, yes. But it took a lot of fast people to make it slow. Architects, engineers, fabricators, the curator, the museum team. All very busy.",
+          "it": "La lentezza, sì. Ma ci è voluta tanta gente veloce per farla lenta. Architetti, ingegneri, costruttori, la curatela, la squadra del museo. Tutti indaffaratissimi.",
+          "hy": "Դանդաղություն, այո։ Բայց այն դանդաղ դարձնելու համար շատ արագ մարդիկ պետք եկան։ Ճարտարապետներ, ինժեներներ, պատրաստողներ, համադրողը, թանգարանի թիմը։ Բոլորը շատ զբաղված։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "The best kind of credit list: people who worked hard so everyone else could stop.",
+              "it": "Il miglior elenco di crediti: gente che ha lavorato sodo perché tutti gli altri potessero fermarsi.",
+              "hy": "Լավագույն տիտրերը՝ մարդիկ, որ քրտնաջան աշխատեցին, որպեսզի մնացածը կանգ առնեն։"
+            },
+            "react": {
+              "en": "Exactly that. I’ll steal it. You walked here. You’ve earned a seat. Take one.",
+              "it": "Proprio così. Me la rubo. Siete venuti a piedi. Vi siete guadagnati un posto. Prendetelo.",
+              "hy": "Հենց այդպես։ Գողանում եմ։ Քայլելով եք եկել։ Նստատեղ եք վաստակել։ Վերցրեք։"
+            } },
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": {
+              "en": "Same for us. Lots of students working fast so the walk can look slow.",
+              "it": "Anche da noi. Tanti studenti veloci perché la passeggiata sembri lenta.",
+              "hy": "Մեզ մոտ էլ։ Շատ ուսանողներ արագ են աշխատում, որ զբոսանքը դանդաղ երևա։"
+            },
+            "react": {
+              "en": "Fast to make slow. Every artist’s secret. Don’t put it on the wall.",
+              "it": "Veloci per fare lento. Il segreto di ogni artista. Non mettetelo sul muro.",
+              "hy": "Արագ՝ դանդաղ անելու համար։ Ամեն արվեստագետի գաղտնիքը։ Պատին մի գրեք։"
+            } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": {
+              "en": "So the slowest room in Venice had the fastest install. Very Biennale.",
+              "it": "La sala più lenta di Venezia, allestita in un lampo. Molto Biennale.",
+              "hy": "Ուրեմն Վենետիկի ամենադանդաղ սրահն ամենաարագն է մոնտաժվել։ Շատ բիենալեական է։"
+            },
+            "react": {
+              "en": "Everything in Venice has a fast install. Even the slow things. Especially the slow things.",
+              "it": "A Venezia tutto ha un allestimento veloce. Anche le cose lente. Soprattutto le cose lente.",
+              "hy": "Վենետիկում ամեն ինչ արագ է մոնտաժվում։ Նույնիսկ դանդաղ բաները։ Հատկապես դանդաղ բաները։"
+            } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": {
+              "en": "You’re standing very straight for someone in the pause pavilion.",
+              "it": "State molto dritti, per il padiglione della pausa.",
+              "hy": "Շատ ուղիղ եք կանգնած՝ դադարի տաղավարի համար։"
+            },
+            "react": {
+              "en": "Ha. Caught. I’ll sit. You sit too. That’s the deal.",
+              "it": "Ah. Beccati. Mi siedo. Sedetevi anche voi. Questo è il patto.",
+              "hy": "Հա։ Բռնեցիք։ Նստում եմ։ Դուք էլ նստեք։ Պայմանն այդ է։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Nobody has read our text, look, and everybody is lying down anyway. A wall text that works. Does anyone read yours?",
+          "it": "Nessuno ha letto il nostro testo, guardate, e sono tutti sdraiati lo stesso. Un testo di sala che funziona. Il vostro lo legge qualcuno?",
+          "hy": "Նայեք՝ ոչ ոք մեր տեքստը չի կարդացել, ու բոլորը միևնույն է պառկած են։ Աշխատող պատի տեքստ։ Ձերը մեկը կարդո՞ւմ է։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "Nobody. It’s on a leaflet. The leaflet got rained on. The rain read it.",
+              "it": "Nessuno. È su un volantino. Il volantino ha preso la pioggia. L’ha letto la pioggia.",
+              "hy": "Ոչ ոք։ Թռուցիկի վրա է։ Թռուցիկը անձրևի տակ մնաց։ Անձրևը կարդաց։"
+            },
+            "react": {
+              "en": "The rain read it. Lovely. The rain is a slow reader. Very thorough.",
+              "it": "L’ha letto la pioggia. Bello. La pioggia legge piano. Molto accurata.",
+              "hy": "Անձրևը կարդաց։ Սիրուն է։ Անձրևը դանդաղ ընթերցող է։ Շատ բծախնդիր։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Nobody reads ours either. But at least they’re awake when they don’t.",
+              "it": "Neanche il nostro lo legge nessuno. Ma almeno sono svegli mentre non lo leggono.",
+              "hy": "Մերն էլ ոչ ոք չի կարդում։ Բայց գոնե արթուն են, երբ չեն կարդում։"
+            },
+            "react": {
+              "en": "Awake is overrated. Half of art happens with the eyes closed. Ask a sculptor.",
+              "it": "Svegli è sopravvalutato. Metà dell’arte succede a occhi chiusi. Chiedete a uno scultore.",
+              "hy": "Արթուն լինելը գերագնահատված է։ Արվեստի կեսը փակ աչքերով է կատարվում։ Հարցրեք քանդակագործին։"
+            } },
+          { "tac": "deadpan", "plays": ["student"], "rapport": 0,
+            "text": {
+              "en": "We read it out loud. On bridges. Nobody stops.",
+              "it": "Lo leggiamo ad alta voce. Sui ponti. Nessuno si ferma.",
+              "hy": "Բարձրաձայն ենք կարդում։ Կամուրջին։ Ոչ ոք չի կանգնում։"
+            },
+            "react": {
+              "en": "Then read it lying down. People stop for that.",
+              "it": "Allora leggetelo sdraiati. Per quello la gente si ferma.",
+              "hy": "Ուրեմն պառկած կարդացեք։ Դրա համար մարդիկ կանգ են առնում։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "the-Lion",
+      "even": {
+        "they": {
+          "en": "People ask if I want the Lion. Honestly? I want them to stay the whole loop. If a juror lies down for twenty-nine minutes, fine. If not, also fine.",
+          "it": "Mi chiedono se voglio il Leone. Sinceramente? Voglio che restino per tutto il loop. Se un giurato si sdraia per ventinove minuti, bene. Se no, bene lo stesso.",
+          "hy": "Հարցնում են՝ Առյուծն ուզո՞ւմ եմ։ Անկեղծ՝ ուզում եմ, որ ամբողջ լուպին մնան։ Եթե ժյուրիի անդամը քսանինը րոպե պառկի՝ լավ։ Եթե ոչ՝ նույնպես լավ։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["critic"], "rapport": 2,
+            "text": {
+              "en": "A juror lying down for the whole loop would be the most honest vote of the Biennale.",
+              "it": "Un giurato sdraiato per tutto il loop sarebbe il voto più onesto della Biennale.",
+              "hy": "Ամբողջ լուպը պառկած ժյուրիի անդամը Բիենալեի ամենաազնիվ ձայնը կլիներ։"
+            },
+            "react": {
+              "en": "Honest, and rested. The two rarest things on a jury.",
+              "it": "Onesto, e riposato. Le due cose più rare in una giuria.",
+              "hy": "Ազնիվ ու հանգստացած։ Ժյուրիում ամենահազվագյուտ երկու բանը։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": 0,
+            "text": {
+              "en": "Lions sleep twenty hours a day. You’re basically the favourite.",
+              "it": "I leoni dormono venti ore al giorno. Siete praticamente i favoriti.",
+              "hy": "Առյուծներն օրը քսան ժամ են քնում։ Դուք գրեթե ֆավորիտ եք։"
+            },
+            "react": {
+              "en": "Twenty hours! Then I need a longer loop.",
+              "it": "Venti ore! Allora mi serve un loop più lungo.",
+              "hy": "Քսան ժա՜մ։ Ուրեմն ավելի երկար լուպ է պետք։"
+            } },
+          { "tac": "counter", "plays": ["student","critic"], "rapport": -1,
+            "text": {
+              "en": "Juries don’t lie down. They do forty pavilions before lunch.",
+              "it": "Le giurie non si sdraiano. Fanno quaranta padiglioni prima di pranzo.",
+              "hy": "Ժյուրիները չեն պառկում։ Ճաշից առաջ քառասուն տաղավար են անցնում։"
+            },
+            "react": {
+              "en": "That’s a problem with juries. Not with lying down.",
+              "it": "Quello è un problema delle giurie. Non dello sdraiarsi.",
+              "hy": "Դա ժյուրիների խնդիրն է։ Ոչ թե պառկելու։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They get up to plump a cushion that isn’t there.",
+          "it": "Si alza a sprimacciare un cuscino che non c’è.",
+          "hy": "Վեր է կենում՝ մի բարձ փափկացնելու, որը չկա։"
+        },
+        "they": {
+          "en": "I don’t care about the Lion. Really. Although a juror did sit down for eleven minutes. Not the whole loop. But eleven. I timed it. Not that I was timing.",
+          "it": "Il Leone non m’interessa. Davvero. Anche se un giurato si è seduto per undici minuti. Non tutto il loop. Ma undici. Ho cronometrato. Non che stessi cronometrando.",
+          "hy": "Առյուծն ինձ չի հետաքրքրում։ Իրոք։ Թեև ժյուրիի մի անդամ տասնմեկ րոպե նստեց։ Ոչ ամբողջ լուպը։ Բայց տասնմեկ։ Ժամանակը չափեցի։ Ոչ թե չափում էի։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "Eleven minutes from a juror is a standing ovation. A lying-down ovation.",
+              "it": "Undici minuti da un giurato sono una standing ovation. Anzi, una lying ovation.",
+              "hy": "Ժյուրիի անդամից տասնմեկ րոպեն ոտնկայս ծափահարություն է։ Ավելի ճիշտ՝ պառկած։"
+            },
+            "react": {
+              "en": "A lying-down ovation. Yes. The only kind I accept.",
+              "it": "Un’ovazione da sdraiati. Sì. L’unica che accetto.",
+              "hy": "Պառկած ծափահարություն։ Այո։ Միակը, որ ընդունում եմ։"
+            } },
+          { "tac": "confess", "plays": ["student"], "rapport": 0,
+            "text": {
+              "en": "A juror passed our walk for eleven seconds. We timed it too.",
+              "it": "Un giurato ha guardato la passeggiata undici secondi. Li abbiamo contati.",
+              "hy": "Ժյուրիի մի անդամ տասնմեկ վայրկյան անցավ մեր զբոսանքի կողքով։ Մենք էլ չափեցինք։"
+            },
+            "react": {
+              "en": "Eleven seconds. Well. It was a moving work. They were moving too.",
+              "it": "Undici secondi. Be’. Era un’opera in movimento. Anche il giurato.",
+              "hy": "Տասնմեկ վայրկյան։ Դե։ Շարժվող գործ էր։ Ժյուրին էլ էր շարժվում։"
+            } },
+          { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Eleven minutes. Practically a nap. So nice they found it restful.",
+              "it": "Undici minuti. Praticamente un pisolino. Che bello che l’abbia trovato riposante.",
+              "hy": "Տասնմեկ րոպե։ Գրեթե ցերեկային քուն։ Ինչ լավ է, որ հանգստացնող գտավ։"
+            },
+            "react": {
+              "en": "Restful is the point. A nap is a review. A very short one.",
+              "it": "Riposante è il punto. Un pisolino è una recensione. Cortissima.",
+              "hy": "Հանգստացնելն է իմաստը։ Ցերեկային քունը գրախոսություն է։ Շատ կարճ։"
+            } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": {
+              "en": "You timed the jury. In the pavilion about not rushing.",
+              "it": "Avete cronometrato la giuria. Nel padiglione sul non avere fretta.",
+              "hy": "Ժյուրիի ժամանակը չափեցիք։ Չշտապելու մասին տաղավարում։"
+            },
+            "react": {
+              "en": "I timed it slowly. Very slowly. With love. That counts.",
+              "it": "Ho cronometrato piano. Pianissimo. Con amore. Vale.",
+              "hy": "Դանդաղ եմ չափել։ Շատ դանդաղ։ Սիրով։ Հաշվվում է։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "They’d give me the Lion, look, if they could stand up. That’s the joke. My audience can’t vote. They’re all lying down.",
+          "it": "Mi darebbero il Leone, guardate, se riuscissero ad alzarsi. È questo il bello. Il mio pubblico non può votare. È tutto sdraiato.",
+          "hy": "Նայեք՝ Առյուծը կտային, եթե կարողանային վեր կենալ։ Կատակն էլ դա է։ Իմ հանդիսատեսը չի կարող քվեարկել։ Բոլորը պառկած են։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","influencer"], "rapport": 2,
+            "text": {
+              "en": "Ours can’t vote either. Their hands are full.",
+              "it": "Neanche il nostro può votare. Ha le mani occupate.",
+              "hy": "Մերն էլ չի կարող։ Ձեռքերը զբաղված են։"
+            },
+            "react": {
+              "en": "Then we’re even. Two pavilions with no hands free. Very minor key.",
+              "it": "Allora siamo pari. Due padiglioni senza mani libere. Molto in tono minore.",
+              "hy": "Ուրեմն հավասար ենք։ Երկու տաղավար՝ առանց ազատ ձեռքերի։ Շատ մինոր։"
+            } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": {
+              "en": "A collector told us the Lion gets decided at dinner, not in the pavilions. They’d know.",
+              "it": "Un collezionista ci ha detto che il Leone si decide a cena, non nei padiglioni. Ne saprà qualcosa.",
+              "hy": "Մի կոլեկցիոներ ասաց, որ Առյուծը որոշվում է ընթրիքին, ոչ թե տաղավարներում։ Նա կիմանա։"
+            },
+            "react": {
+              "en": "Then I’ll lie down at dinner. Under the table. Very visible.",
+              "it": "Allora mi sdraio a cena. Sotto il tavolo. Molto visibile.",
+              "hy": "Ուրեմն ընթրիքին կպառկեմ։ Սեղանի տակ։ Շատ տեսանելի։"
+            } },
+          { "tac": "counter", "plays": ["influencer","critic"], "rapport": -1,
+            "text": {
+              "en": "Nobody gives a Lion to a nap. Even a very good nap.",
+              "it": "Nessuno dà un Leone a un pisolino. Neanche al migliore.",
+              "hy": "Ոչ ոք Առյուծ չի տալիս ցերեկային քնին։ Նույնիսկ շատ լավ քնին։"
+            },
+            "react": {
+              "en": "Not yet. Give it a few Biennales. Rest is coming. Slowly.",
+              "it": "Non ancora. Date tempo a qualche Biennale. Il riposo arriva. Piano.",
+              "hy": "Դեռ ոչ։ Մի քանի Բիենալե սպասեք։ Հանգիստը գալիս է։ Դանդաղ։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Off the record: I’ve been walking for decades. Small walks, with a friend, talking. Why carry so much? A walk needs a body and a companion. That’s all.",
+          "it": "Detto tra noi: cammino da decenni. Piccole passeggiate, con un’amicizia, parlando. Perché portare tanto? A una passeggiata bastano un corpo e qualcuno accanto. Tutto qui.",
+          "hy": "Մեր մեջ ասած՝ տասնամյակներ է քայլում եմ։ Փոքր զբոսանքներ՝ ընկերոջ հետ, զրուցելով։ Ինչո՞ւ եք այդքան բան տանում։ Զբոսանքին պետք է մարմին ու ուղեկից։ Վերջ։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","tourist"], "rapport": 2,
+            "text": {
+              "en": "Because the students wanted something to hold. Honestly, so did we.",
+              "it": "Perché gli studenti volevano qualcosa da tenere in mano. Sinceramente, anche noi.",
+              "hy": "Որովհետև ուսանողներն ուզում էին մի բան բռնել։ Անկեղծ ասած՝ մենք էլ։"
+            },
+            "react": {
+              "en": "Something to hold. Yes. That I understand. A hand is better. But plaster is fine.",
+              "it": "Qualcosa da tenere. Sì. Questo lo capisco. Una mano è meglio. Ma il gesso va bene.",
+              "hy": "Մի բան՝ բռնելու։ Այո։ Դա հասկանում եմ։ Ձեռքն ավելի լավ է։ Բայց գիպսն էլ լավ է։"
+            } },
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 0,
+            "text": {
+              "en": "The units are the companions. They just don’t talk back.",
+              "it": "Gli elementi sono i compagni. Solo che non rispondono.",
+              "hy": "Միավորներն են ուղեկիցները։ Ուղղակի հետ չեն խոսում։"
+            },
+            "react": {
+              "en": "Companions who don’t talk back. Very restful. Maybe I’ll try one.",
+              "it": "Compagni che non rispondono. Molto riposante. Forse ne provo uno.",
+              "hy": "Ուղեկիցներ, որ հետ չեն խոսում։ Շատ հանգստացնող է։ Գուցե մեկը փորձեմ։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "A body and a companion is a stroll. We wanted a procession.",
+              "it": "Corpo e compagnia fanno una passeggiatina. Noi volevamo una processione.",
+              "hy": "Մարմին ու ուղեկից՝ դա զբոսանք է։ Մենք թափոր էինք ուզում։"
+            },
+            "react": {
+              "en": "A procession is a stroll that invited too many people. I say it lovingly.",
+              "it": "Una processione è una passeggiatina che ha invitato troppa gente. Lo dico con affetto.",
+              "hy": "Թափորը զբոսանք է, որ չափից շատ մարդ է հրավիրել։ Սիրով եմ ասում։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They’ve stopped offering anyone a seat. People notice.",
+          "it": "Ha smesso di offrire una sedia a chiunque. La gente se ne accorge.",
+          "hy": "Այլևս ոչ մեկին նստել չի առաջարկում։ Մարդիկ նկատում են։"
+        },
+        "they": {
+          "en": "Off the record: I walk too. Decades of it, long before Venice. Yours just has more… luggage. And more people watching. Many more.",
+          "it": "Detto tra noi: cammino anch’io. Da decenni, molto prima di Venezia. La vostra ha solo più… bagagli. E più gente che guarda. Molta di più.",
+          "hy": "Մեր մեջ ասած՝ ես էլ եմ քայլում։ Տասնամյակներ, Վենետիկից շատ առաջ։ Ձերը պարզապես ավելի շատ… ուղեբեռ ունի։ Ու ավելի շատ դիտողներ։ Շատ ավելի։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "Then you walked first. We just walk louder.",
+              "it": "Prima di noi, allora. Noi camminiamo più rumorosi.",
+              "hy": "Ուրեմն դուք առաջինն էիք։ Մենք պարզապես ավելի աղմկոտ ենք։"
+            },
+            "react": {
+              "en": "Louder, yes. Not better, not worse. Louder. I’ll take that.",
+              "it": "Più rumorosi, sì. Non meglio, non peggio. Più rumorosi. Lo accetto.",
+              "hy": "Ավելի աղմկոտ, այո։ Ոչ ավելի լավ, ոչ ավելի վատ։ Ավելի աղմկոտ։ Ընդունում եմ։"
+            } },
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": {
+              "en": "The luggage is the point. Without it we’d be four people arguing about directions.",
+              "it": "I bagagli sono il punto. Senza, saremmo quattro persone che litigano sulla strada.",
+              "hy": "Ուղեբեռն է իմաստը։ Առանց դրա չորս հոգի կլինեինք, որ վիճում են՝ որ կողմ գնալ։"
+            },
+            "react": {
+              "en": "That’s a lovely work too. Arguing about directions. I’ve made worse.",
+              "it": "Anche quella è una bella opera. Litigare sulla strada. Ho fatto di peggio.",
+              "hy": "Դա էլ է լավ գործ։ Վիճել՝ որ կողմ գնալ։ Ավելի վատն էլ եմ արել։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": -1,
+            "text": {
+              "en": "More people watching. Fewer lying down.",
+              "it": "Più gente che guarda. Meno gente sdraiata.",
+              "hy": "Ավելի շատ դիտողներ։ Ավելի քիչ պառկածներ։"
+            },
+            "react": {
+              "en": "Fewer lying down. That’s your problem. Not mine.",
+              "it": "Meno gente sdraiata. Questo è un problema vostro. Non mio.",
+              "hy": "Ավելի քիչ պառկածներ։ Դա ձեր խնդիրն է։ Ոչ թե իմը։"
+            } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": {
+              "en": "You stopped offering us a seat. Five minutes ago.",
+              "it": "Avete smesso di offrirci una sedia. Cinque minuti fa.",
+              "hy": "Դադարեցիք մեզ նստել առաջարկել։ Հինգ րոպե առաջ։"
+            },
+            "react": {
+              "en": "…Sit. Please. I forgot. That’s what happens when you stand too long.",
+              "it": "…Sedetevi. Per favore. Mi era passato di mente. Succede, a stare troppo in piedi.",
+              "hy": "…Նստեք։ Խնդրում եմ։ Մոռացա։ Այդպես է լինում, երբ շատ ես կանգնում։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "We’re all lying down now. Nice, isn’t it? Off the record: your walk is lovely. But one day, carry a chair. Just in case.",
+          "it": "Ora siamo tutti sdraiati. Bello, no? Detto tra noi: la vostra passeggiata è bellissima. Ma un giorno portate una sedia. Non si sa mai.",
+          "hy": "Հիմա բոլորս պառկած ենք։ Լավ է, չէ՞։ Մեր մեջ ասած՝ ձեր զբոսանքը հրաշալի է։ Բայց մի օր աթոռ էլ վերցրեք։ Ամեն դեպքում։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","tourist"], "rapport": 2,
+            "text": {
+              "en": "We will. The students will fight over who gets to carry it.",
+              "it": "Lo faremo. Gli studenti litigheranno per portarla.",
+              "hy": "Կվերցնենք։ Ուսանողները կվիճեն, թե ով տանի։"
+            },
+            "react": {
+              "en": "Then carry two. One for you, one for whoever looks tired. There’s always someone.",
+              "it": "Allora portatene due. Una per voi, una per chi ha l’aria stanca. C’è sempre qualcuno.",
+              "hy": "Ուրեմն երկու վերցրեք։ Մեկը ձեզ համար, մեկը՝ նրա, ով հոգնած տեսք ունի։ Միշտ մեկը կա։"
+            } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": {
+              "en": "We have a chair. It’s called the Cross, when it’s lying down.",
+              "it": "Una sedia ce l’abbiamo. Si chiama Croce, quando è sdraiata.",
+              "hy": "Աթոռ ունենք։ Խաչ է կոչվում, երբ պառկած է։"
+            },
+            "react": {
+              "en": "A Cross lying down is a bench. Lovely. Put larch on it.",
+              "it": "Una Croce sdraiata è una panca. Bello. Metteteci sopra del larice.",
+              "hy": "Պառկած Խաչը նստարան է։ Սիրուն է։ Խեժափայտ դրեք վրան։"
+            } },
+          { "tac": "counter", "plays": ["influencer","critic"], "rapport": -1,
+            "text": {
+              "en": "A chair? Then we’d be you.",
+              "it": "Una sedia? Allora saremmo voi.",
+              "hy": "Աթո՞ռ։ Այդ դեպքում դուք կլինեինք։"
+            },
+            "react": {
+              "en": "Not quite. You’d be you, sitting. That’s different. Better, honestly.",
+              "it": "Non proprio. Sareste voi, seduti. È diverso. Meglio, sinceramente.",
+              "hy": "Ոչ այնքան։ Դուք կլինեիք դուք՝ նստած։ Դա ուրիշ է։ Ավելի լավ, անկեղծ ասած։"
+            } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the walk, and they come too, very slowly, as far as the stairs. A card for Aram: “My curator. No rush. Call when you’ve sat down.”",
+      "it": "La folla segue la passeggiata, e l’artista viene anche, pianissimo, fino alle scale. Un biglietto per Aram: «La mia curatela. Nessuna fretta. Chiamate quando vi sarete seduti.»",
+      "hy": "Ամբոխը գնում է զբոսանքի հետևից, ու նա էլ է գալիս՝ շատ դանդաղ, մինչև աստիճանները։ Մի այցեքարտ Արամին՝ «Իմ համադրողը։ Մի շտապեք։ Զանգեք, երբ նստեք»։"
+    },
+    "friends": {
+      "en": "The crowd stays on the larch. They see you to the stairs. “Come back at four o’clock. Everyone’s lying down by four.”",
+      "it": "La folla resta sul larice. L’artista vi accompagna alle scale. «Tornate alle quattro. Alle quattro sono tutti sdraiati.»",
+      "hy": "Ամբոխը մնում է խեժափայտի վրա։ Նա ձեզ ուղեկցում է մինչև աստիճանները։ «Եկեք ժամը չորսին։ Չորսին բոլորը պառկած են»։"
+    },
+    "room": {
+      "en": "The crowd is yours. Behind you they’ve stood up and are thanking the engineers, one by one.",
+      "it": "La folla è vostra. Alle vostre spalle l’artista è in piedi e ringrazia gli ingegneri, uno per uno.",
+      "hy": "Ամբոխը ձերն է։ Ձեր թիկունքում նա վեր է կացել ու մեկ առ մեկ շնորհակալություն հայտնում ինժեներներին։"
+    },
+    "cold": {
+      "en": "“Take your time,” they say, and lie back down. They don’t look up again. A very complete pause.",
+      "it": "«Fate con calma», dice, e torna a sdraiarsi. Non alza più gli occhi. Una pausa molto completa.",
+      "hy": "«Մի շտապեք»,— ասում է ու նորից պառկում։ Այլևս վեր չի նայում։ Շատ ամբողջական դադար։"
+    },
+    "lost": {
+      "en": "All twelve climb the platforms and lie down. Nobody follows the walk. They wave from the top step, horizontally.",
+      "it": "Tutti e dodici salgono sulle pedane e si sdraiano. Nessuno segue la passeggiata. Salutano dal gradino più alto, in orizzontale.",
+      "hy": "Տասներկուսն էլ բարձրանում են հարթակներին ու պառկում։ Ոչ ոք զբոսանքին չի հետևում։ Վերին աստիճանից ձեռքով են անում՝ հորիզոնական։"
+    },
+    "draw": {
+      "en": "The loop starts again: someone waters a plant. Everyone watches. Twenty-nine minutes later, nobody remembers the question.",
+      "it": "Il loop ricomincia: qualcuno annaffia una pianta. Tutti guardano. Ventinove minuti dopo, nessuno ricorda la domanda.",
+      "hy": "Լուպը նորից սկսվում է՝ մեկը բույս է ջրում։ Բոլորը նայում են։ Քսանինը րոպե անց ոչ ոք չի հիշում հարցը։"
+    }
+  }
+}

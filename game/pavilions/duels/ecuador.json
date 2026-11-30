@@ -1,0 +1,904 @@
+{
+  "id": "ecuador",
+  "version": 2,
+  "note": "A two-voiced duet (Tawna and Oscar Santillán), one soft and communal about dreams and rivers, one dry, in footnotes about meteorites and motherboards; they finish each other’s sentences and, rattled, argue in footnotes. Jokes stay on the sci-fi materials, ‘Alien DNA’, the curtains, the small room, the stools; never Indigenous identity, sexuality, the films’ subjects, or Ecuador’s security.",
+  "where": {
+    "en": "Outside the Ecuador Pavilion, a small door near Via Garibaldi"
+  },
+  "intro": {
+    "en": "the Ecuador Pavilion’s curator"
+  },
+  "crowd": ["critic","critic","critic","student","student","student","curator","curator","tourist","tourist","influencer","collector"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Welcome. — Come in, it’s small. — Seventy square metres. — Two worlds. — Mind the curtain. — Both curtains. — We have a lot of curtains."
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator",
+              "critic"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "We came for five minutes and stayed for the whole film. Twenty-six minutes. No phones."
+            },
+            "react": {
+              "en": "Twenty-six! — The whole thing. — Did you hear that, critics? — It CAN be done."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "First room in Venice where the Cross would have to wait outside."
+            },
+            "react": {
+              "en": "It could lie down. — Diagonally. — Footnote: it would still not fit."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "We’ve seen bigger rooms. We’ve rarely seen darker ones."
+            },
+            "react": {
+              "en": "Dark is attention. — Attention needs dark. — Also the projector needs dark. — Mostly the projector."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Our materials list: — meteorite, — motherboard, — bark cloth, — a dream or two, — and, footnote, “Alien DNA”. — And yours? — Plaster, and…?"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Plaster is ground-up stone. Our units are from space too. Just a very long time ago."
+            },
+            "react": {
+              "en": "Oh. — Oh, that’s good. — Technically correct. — Everything is from space. — Hm."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Ours fits on a list of one word."
+            },
+            "react": {
+              "en": "One word. — Brave. — Brief. — Footnote: suspiciously brief."
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Plaster, pigment and twelve students. The students are the alien DNA."
+            },
+            "react": {
+              "en": "Students, yes. — Unknown origin. — Unpredictable behaviour. — Very alien."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "Meteorite. — Motherboard. — Alien DNA. — The DNA is… — It’s on the label. — It’s on the label, it’s fine. — And plaster is… also on a label?"
+        },
+        "tell": {
+          "en": "The two voices begin to disagree about the footnotes."
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector",
+              "curator"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A museum curator told us the meteorite shirt is the best mend in Venice."
+            },
+            "react": {
+              "en": "Which museum? — Don’t ask which museum. — I’m asking. — We’re both asking."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Plaster is on the bag. We kept the bag."
+            },
+            "react": {
+              "en": "The bag! — Provenance. — Primary source. — Keep it."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "student"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "It’s wonderful that a shirt needed outer space to get interesting."
+            },
+            "react": {
+              "en": "The shirt WAS interesting. — The meteorite was… — An intervention. — A darning. — With a rock."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You’ve both said “Alien DNA” twice. Is it the DNA or the label doing the work?"
+            },
+            "react": {
+              "en": "The label. — The DNA. — The label IS the work. — It’s a footnote! — It’s a big footnote."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "You see? Two cosmologies, one room. — Forest and meteorite. — And out there, plaster on a stroll. — Lovely. — Very… — Earthbound. — We mean it kindly."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "We are earthbound. The Cross has never left the ground. Mostly because it’s heavy."
+            },
+            "react": {
+              "en": "Gravity. — The oldest curator. — Decides what stays. — Always."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Earthbound, yes. But Venice fits us. You fit in seventy square metres."
+            },
+            "react": {
+              "en": "We fit worlds. — Two. — Small rooms concentrate. — Footnote: so do espresso cups."
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Two cosmologies in one room. Who gets the good wall?"
+            },
+            "react": {
+              "en": "We share. — We alternate. — The meteorite took it. — The meteorite always takes it."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": {
+          "en": "We love a walk. — Bodies, rivers, a city. — But does plaster dream? — Does a unit have a story? — Ours has a shirt with a meteorite in it. — Just saying."
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Your room is all attention and listening, not a postcard. Ours is mostly a postcard with legs."
+            },
+            "react": {
+              "en": "A postcard with legs. — We’d frame it. — Small frame. — Our walls are small."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic",
+              "student"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Our units don’t need to dream. The people walking beside them do it for them."
+            },
+            "react": {
+              "en": "Delegated dreaming. — Outsourced. — Very modern. — We were trying to get away from modern."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Our units dream of being sat on. Mostly they are."
+            },
+            "react": {
+              "en": "Being sat on. — A humble dream. — The best kind. — Footnote: also a bench."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "A critic adored the film, then said they couldn’t care less for the paintings. — We cared. — We cared a lot. — Imagine what they’d say about plaster."
+        },
+        "tell": {
+          "en": "The soft voice says “dream”; the footnote voice says “citation needed”."
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "“Couldn’t care less” is still a feeling. Most paintings in Venice never get one."
+            },
+            "react": {
+              "en": "That is… — Consoling. — Weirdly consoling. — Footnote: still rude."
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": [
+              "student"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "How do two practices share one small room without fighting? Our students fight over the hose."
+            },
+            "react": {
+              "en": "We take turns. — We don’t. — We take turns not taking turns. — It works."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "About plaster? Nothing. They never saw it. We’d already left."
+            },
+            "react": {
+              "en": "Gone before the review. — Strategic. — Cowardly. — Strategic."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You two just disagreed in a footnote. Is that a cosmology or an argument?"
+            },
+            "react": {
+              "en": "A cosmology. — An argument. — A cosmology IS an argument. — Write that down. — Don’t."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "You see? Everyone nodding. — A walk is lovely. — A walk is what you do BEFORE the film. — Then you sit. — Twenty-six minutes. — Then you understand."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "We tried to sit through a whole film once. The Cross was double-parked outside."
+            },
+            "react": {
+              "en": "Double-parked! — In Castello. — Footnote: the Cross has no licence. — Nobody does."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Twenty-six minutes on a plywood stool, in Venice, in summer. Brave of the stools."
+            },
+            "react": {
+              "en": "The stools are designed. — Plywood. — Cross-slot bases. — Footnote: no backs."
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "We’d sit, but the units need walking twice a day. Like a dog."
+            },
+            "react": {
+              "en": "A dog. — A very heavy dog. — That dreams? — Of sitting."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": {
+          "en": "Next? — The films go to festivals. — The sculptures, we hope, to museums. — And the walk? — Where does a walk go after Venice? — A podcast?"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "A curator from São Paulo asked about you at lunch. They want the motherboard landscape."
+            },
+            "react": {
+              "en": "The motherboard! — Which curator? — Don’t ask. — I’m asking. — I’ll find out."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "It goes home to the studio. Then out again. It’s a loop, not a tour."
+            },
+            "react": {
+              "en": "A loop. — Like a river. — Like a film. — Like a meteorite, footnote, eventually."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Festivals will love the films. The paintings could stay in Venice. Nobody would mind."
+            },
+            "react": {
+              "en": "We would mind. — Very much. — Mostly I would mind. — Noted, critics. Noted."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "Festivals! — Museums! — Solar boats, footnote, on the canals. — Every format. — And the walk? — Is there a second city? — Or only a second lap?"
+        },
+        "tell": {
+          "en": "The footnotes are now longer than the sentences."
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Any museum that takes the meteorite will need a new category. That’s real institutional change."
+            },
+            "react": {
+              "en": "A new category! — “From space, darned.” — The registrars will cry. — Good tears."
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Venice is the tour. We go round and round. It’s more of an orbit."
+            },
+            "react": {
+              "en": "An orbit. — Oh, we like that. — Footnote: everything is an orbit if you wait."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Solar boats, lovely. The Cross goes by hand. It doesn’t need sun."
+            },
+            "react": {
+              "en": "Everything needs sun. — Boats. — Plants. — Plaster dries faster. — Footnote: we checked."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Your footnotes are longer than your sentences now."
+            },
+            "react": {
+              "en": "That’s scholarship. — That’s nerves. — Scholarship. — Footnote: nerves."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "People ask us what Alien DNA is. — Constantly. — People ask the forest film to go on. — And people ask the walkers… — where they’re going?"
+        },
+        "replies": [
+          {
+            "tac": "deflect",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Whether they can touch the units. We say yes. Can they touch the meteorite?"
+            },
+            "react": {
+              "en": "No. — Absolutely not. — Footnote: forty people asked today. — Forty-one."
+            }
+          },
+          {
+            "tac": "elevate",
+            "plays": [
+              "curator",
+              "critic"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "They ask what the units are about. We say: about being carried."
+            },
+            "react": {
+              "en": "Being carried. — Like a story. — Like a dream through a forest. — We’ll allow it."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "collector",
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "They ask what a unit costs. Nobody asks what a meteorite costs."
+            },
+            "react": {
+              "en": "A meteorite is priceless. — Footnote: it has a price per gram. — Don’t tell them. — Too late."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "A question for everyone. — Can science fiction be a kind of knowledge? — A dream, a fact? — And your walk: — fiction or nonfiction? — Choose."
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Both. A walk is a fact while it happens and a story by dinner."
+            },
+            "react": {
+              "en": "By dinner. — Exactly. — Every fact is a myth by dinner. — Footnote: in Venice, by lunch."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Nonfiction. The Cross is very heavy. Nobody made that up."
+            },
+            "react": {
+              "en": "Heavy isn’t true. — Heavy is heavy. — Footnote: Newton disagrees. — Newton isn’t here."
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": [
+              "student"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Our students came out of your room and talked about dreams for an hour. In plaster dust."
+            },
+            "react": {
+              "en": "An hour! — In dust. — Dust is a good medium for dreams. — Footnote: also meteorites."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "Fiction IS knowledge. — The forest knows. — The meteorite knows. — It fell, it knows. — And plaster? — Plaster knows… — Footnote: how to set."
+        },
+        "tell": {
+          "en": "The two voices are now finishing each other’s footnotes."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Honestly? Plaster knows when we’re rushing. It cracks."
+            },
+            "react": {
+              "en": "Plaster has opinions. — Matter has opinions. — We knew it. — Footnote: we always knew."
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A collector told us your room is the only quiet place in Venice. They meant it kindly."
+            },
+            "react": {
+              "en": "Quiet is a technology. — Black curtains. — Thick ones. — Which collector?"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "The meteorite knows things? Has it said anything about the vaporetto?"
+            },
+            "react": {
+              "en": "It says: wait. — Footnote: it waited four billion years. — It is very patient."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You’re finishing each other’s footnotes. Who’s citing whom?"
+            },
+            "react": {
+              "en": "We cite each other. — Circularly. — It’s a method. — It’s a loop. — It’s peer review."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Let’s ask them! — Who here watched the whole film? — Hands. — Look at that. — And who followed a walk today? — Ah. — Sweet. — Very… — ambulatory."
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": [
+              "critic",
+              "student"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Lovely. And who can say what the meteorite is for? Without reading the label."
+            },
+            "react": {
+              "en": "For… — It’s for… — The label says… — Footnote: no label. — Hm."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Hands down, everyone. It’s dark in there and you’ll need them to find the door."
+            },
+            "react": {
+              "en": "It IS dark. — Very dark. — Somebody walked into the bark cloth. — It’s fine. — It’s art."
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "A crowd that watches to the end is every curator’s dream. Ask the one by the door."
+            },
+            "react": {
+              "en": "The one by the door wrote our wall text. — Hello! — Very proud. — Footnote: very proud."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Between us? — The headphones tangle. — The curtains eat everything. — We once lost a stool. — In seventy square metres. — We’re so happy. — Your worst part?"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Rain. Plaster in the rain is a race. We lose most of them."
+            },
+            "react": {
+              "en": "A race against the sky. — Like a meteorite. — It lost too. — Beautifully."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Going home to a studio with the lights on. It feels so unambitious."
+            },
+            "react": {
+              "en": "Ha! — Turn them off. — Hang a curtain. — Two curtains. — Black and green."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "There’s no worst part. It’s art, not a sleepover in a curtain."
+            },
+            "react": {
+              "en": "It IS a sleepover in a curtain. — That’s the work. — Footnote: no sleeping. — Some sleeping."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "they": {
+          "en": "Off the record? — The headphones tangle. — The curtains eat sound. — We lost a stool for a day. — In SEVENTY square metres. — Your turn. — The worst part?"
+        },
+        "tell": {
+          "en": "“Off the record,” says one. “For the record,” says the other."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "The minute before a walk, when nobody knows if the Cross will make the first corner."
+            },
+            "react": {
+              "en": "The first corner. — Every film has one. — Every meteorite too. — Atmosphere."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "We lose a student on every walk. They always turn up at the gelato."
+            },
+            "react": {
+              "en": "Gelato is a cosmology. — Footnote: lemon. — Pistachio. — We disagree again."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "We’ll never know the thrill of losing a stool in seventy square metres."
+            },
+            "react": {
+              "en": "It WAS thrilling. — Two hours. — It was behind a curtain. — Everything is behind a curtain."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "One of you said “off the record”, the other “for the record”. Which is it?"
+            },
+            "react": {
+              "en": "Off. — For. — Both. — It’s a duet. — Footnote: we always do this."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we’re among friends: — the headphones tangle, — the curtains eat sound, — and everyone stayed for the whole film. — And you? — Isn’t walking lonely?"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Never. The students sing to the units on bridges. Like a lullaby, but heavy."
+            },
+            "react": {
+              "en": "A heavy lullaby. — We love it. — Footnote: we want a recording. — For the curtains."
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Lonely? Three collectors had dinner with us last night. Lonely would be peaceful."
+            },
+            "react": {
+              "en": "Three collectors! — And you walked? — Footnote: in this humidity. — Respect."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Lonely’s fine. Nobody has ever lost a stool on a walk."
+            },
+            "react": {
+              "en": "That’s… — not a boast. — Is it? — It might be. — Hm."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross and they follow the crowd, talking at once. A card for Aram: “Our curator. — Footnote: we sent you.”"
+    },
+    "friends": {
+      "en": "The crowd slips back behind the curtain. They don’t. “Come for the whole film. — We’ll save you two stools. — If we find them.”"
+    },
+    "room": {
+      "en": "The crowd is yours. Behind you, two voices argue about whose footnote lost it."
+    },
+    "cold": {
+      "en": "“Earthbound,” says one. “Very,” says the other. The curtain swings shut. They’re annoyed with you, in harmony."
+    },
+    "lost": {
+      "en": "The film starts again. All twelve slip behind the curtains. Seventy square metres, and somehow room for everyone."
+    },
+    "draw": {
+      "en": "Somebody inside trips over a stool. Everyone turns. Nobody won; the meteorite saw all of it and isn’t saying."
+    }
+  }
+}

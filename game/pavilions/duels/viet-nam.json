@@ -1,0 +1,280 @@
+{
+  "id": "viet-nam",
+  "version": 2,
+  "note": "A slow, courteous, exacting lacquer master: coats, sanding, curing, time; living material, labour, transformation; gently corrects ‘varnish’ to ‘lacquer’ and never says ‘quick’. Rattled, they count coats, say ‘one more layer’ and steer to the workshops. Jokes stay on coats, curing, the restored palazzo and the (living) silkworms; never government, history or war, and the work named after the patriotic poem stays out.",
+  "where": { "en": "Outside the Viet Nam Pavilion, in Calle delle Acque near Rialto" },
+  "intro": { "en": "the Viet Nam Pavilion’s curator" },
+  "crowd": ["tourist","tourist","tourist","influencer","influencer","critic","critic","student","student","collector","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": { "en": "Welcome. Please, don’t lean on the door; the last coat is still curing. Ah, you came on foot, in the rain, with plaster. How… brave. Come in slowly." },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
+            "text": { "en": "We looked into your black lacquer and it looked back. Nine layers deep." },
+            "react": { "en": "More than nine. But you saw depth. Most people only see the shine. Thank you." } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "We’re slow too. The Cross takes a whole afternoon to get round Rialto." },
+            "react": { "en": "An afternoon is not slow. An afternoon is one coat. Come back in three months." } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": { "en": "We varnished a unit once. It was fine." },
+            "react": { "en": "Lacquer. Not varnish. Varnish is… a different conversation. A shorter one." } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": { "en": "Lacquer: a living material. Cinnabar, gold leaf, mother-of-pearl, eggshell. Layer, wait, sand, reveal. For months. And your units? Cast in an afternoon?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": { "en": "Cast in an afternoon, carried for months. Our layers are the walks." },
+            "react": { "en": "Layers as walks. Hm. Each walk a coat, then the city sands it. Yes. That is acceptable." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Months for a surface. We just let the rain finish ours." },
+            "react": { "en": "Rain is not a finish. Rain is a… review. A harsh one." } },
+          { "tac": "deflect", "plays": ["student"], "rapport": 0,
+            "text": { "en": "Our students would love to try lacquer. They have no patience. That’s the appeal." },
+            "react": { "en": "No patience is where every lacquer artist begins. The workshops run all day. Bring them. Slowly." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They start counting coats under their breath." },
+        "they": { "en": "First coat, sand. Second coat, wait. Cure it in the damp, sand again. Fifteen, twenty coats. Then the gold. And what happens to your unit after it dries?" },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
+            "text": { "en": "A collector asked if your big panel would fit their hallway. We said measure twice." },
+            "react": { "en": "Measure twice, hang once. And never in direct sun. Tell them. Lacquer has opinions about windows." } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "It goes for a walk." },
+            "react": { "en": "A walk. Ha. That’s honest. Lacquer goes nowhere for months. Perhaps it envies you. Slightly." } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": { "en": "Twenty coats. It must be lovely never having to decide when it’s done." },
+            "react": { "en": "We decide. With the hand. You feel when it’s done. You… probably decide with a bell." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "You’ve counted to fourteen under your breath." },
+            "react": { "en": "Fifteen. I lost one. Now I must start again. This is why we never rush. You see?" } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "You see, the crowd understands. Time, labour, transformation: a surface that holds a year of work. A walk holds… an afternoon. A lovely afternoon." },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": { "en": "An afternoon, a hundred times. The students have started counting walks like coats." },
+            "react": { "en": "Counting walks like coats. Good. That is the beginning of lacquer thinking. Keep counting." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "A year in one surface. Ours holds a year of rain. Same idea." },
+            "react": { "en": "Not the same idea. Rain does not sand. Rain does not reveal. Rain just… arrives." } },
+          { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
+            "text": { "en": "Is a traditional craft a contemporary medium? Or does it need a wall text to become one?" },
+            "react": { "en": "It needs time, not a wall text. But yes. The wall text helps the critics. The time helps the lacquer." } }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": { "en": "Your crimson Cross is very beautiful. But it is painted, yes? One coat? In cinnabar lacquer it would gleam like a mirror. Just saying. Gently." },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "Your cinnabar makes our crimson look like a first draft." },
+            "react": { "en": "A first draft is honest. Cinnabar is the twentieth draft. Thank you. That was precise." } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "A mirror-gloss Cross would just show everyone their own selfie." },
+            "react": { "en": "…That is the risk of all lacquer. People see themselves. Then they look deeper. Sometimes." } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "It would also weigh twice as much." },
+            "react": { "en": "Ha. True. Beauty is heavy. That is why we don’t carry ours anywhere." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They say “one more layer”, about nothing in particular." },
+        "they": { "en": "One more layer. That is the answer to everything. A thin argument? One more layer. A hurried walk? One more layer. How many layers does your walk have?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "Every walk lays down another. The city sands us back each night. Then we start again." },
+            "react": { "en": "The city sands you. Yes. Venice is a very fine sandpaper. That is… actually right." } },
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": { "en": "How do you know when to stop sanding? Our students sand everything to dust." },
+            "react": { "en": "You stop when the layer below shows through. Not before. Students: you’ll ruin many. That’s the lesson." } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": -1,
+            "text": { "en": "Two. Plaster and sunscreen." },
+            "react": { "en": "Plaster and sunscreen. Hm. A very thin lacquer. A Venetian summer lacquer." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": { "en": "That’s the third “one more layer”. Is the argument still curing?" },
+            "react": { "en": "Everything is still curing. Arguments too. Especially arguments. Give it overnight." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Everyone sees it now. Patience. The surface remembers what you put under it. A walk leaves no surface. It just… goes past. Pleasant. Like weather." },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "The students say the Cross remembers every bridge. It has the scratches to prove it." },
+            "react": { "en": "Scratches are a record. In lacquer we would sand them in, then gild them. Bring it to the workshop." } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "Weather is free. Lacquer, I imagine, isn’t." },
+            "react": { "en": "Nothing that takes a year is free. But the workshops are. Bring patience. That’s the fee." } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "We’re very weathered. That’s our finish." },
+            "react": { "en": "A weathered finish. Yes. That is honest. Not lacquer. But honest." } }
+        ]
+      }
+    },
+    {
+      "move": "the-collector",
+      "even": {
+        "they": { "en": "Collectors keep asking whether lacquer is craft or contemporary art. As if it must be one. And what do your collectors call your units: sculpture, or… souvenirs?" },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": { "en": "Two collectors on our walk said your panels were the most contemporary things near Rialto." },
+            "react": { "en": "Near Rialto, where everything is a souvenir. Thank you. In context, that is a strong compliment." } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "They call them heavy." },
+            "react": { "en": "Heavy is honest. Lacquer is light. People are always surprised. Then they lift it." } },
+          { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
+            "text": { "en": "They call them art. They’ve never had to ask." },
+            "react": { "en": "…Neither should we. And yet. Every day. Yes. That one I felt through every layer." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They steer the conversation, gently, to the workshops." },
+        "they": { "en": "The workshops run all day. You sand, you polish, you watch your face come up out of the black. Then you understand it is not decoration. Will you come?" },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "Workshops where people learn by hand. That’s the best answer to ‘decoration’ there is." },
+            "react": { "en": "Thank you. Hands are the best critics. They don’t write reviews. They just learn." } },
+          { "tac": "confess", "plays": ["student"], "rapport": 0,
+            "text": { "en": "We’ll come. We need to learn patience. And polish." },
+            "react": { "en": "Patience first. Polish second. Always that order. Bring old clothes. Lacquer remembers clothes too." } },
+          { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
+            "text": { "en": "If it needs a workshop to stop being decoration, it’s a very good workshop." },
+            "react": { "en": "…That was a sanding. Fine. A workshop is also an argument. Come. Argue with a brush." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "You’ve described the workshop twice. Is there a third?" },
+            "react": { "en": "There is always another workshop. Like another layer. You see the pattern now." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Our collectors ask for the gold, the cinnabar, the eggshell. And collectors of a walk ask… for directions? For a smaller Cross?" },
+        "replies": [
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
+            "text": { "en": "Whether it’s finished. We say never. We learned that from you." },
+            "react": { "en": "Never finished. Good. The correct answer. Lacquer is never finished. Only paused." } },
+          { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
+            "text": { "en": "For the walk itself. The one thing we can’t sell them." },
+            "react": { "en": "The thing you can’t sell is the thing that took time. Lacquer agrees. Lacquer is very expensive time." } },
+          { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
+            "text": { "en": "For a unit, ready the same day. Nobody waits a year." },
+            "react": { "en": "The ones who wait a year are the ones who keep it. Ask anyone with lacquer at home." } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": { "en": "A question. Does slowness still count in a fast Biennale? Everyone runs from pavilion to pavilion. Lacquer asks you to stop. Your walk asks people to… keep up." },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "Our walk is slow too. Thirty-six feet of Cross cannot hurry down a calle." },
+            "react": { "en": "Cannot hurry. Yes. The material decides the speed. That is lacquer thinking. You have it." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": { "en": "Slowness counts. It just doesn’t get filmed." },
+            "react": { "en": "Lacquer films beautifully. Slowly. It’s the phones that are impatient." } },
+          { "tac": "flatter", "plays": ["student"], "rapport": 2,
+            "text": { "en": "Our students sat at your workshop table for an hour without looking at a phone." },
+            "react": { "en": "An hour! That is a whole coat of attention. Bring them back. The second coat is better." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They speak more slowly with every sentence. It’s working on the crowd." },
+        "they": { "en": "The silkworms on the sculptures. Living material. They spin, and spin, and the silk grows over the figures. Nobody can hurry a silkworm. Can anyone hurry you?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": { "en": "Everyone tries. The vaporetto, the guards, the rain. The Cross ignores them all." },
+            "react": { "en": "The Cross is a silkworm. Ha. Patient against everything. I accept this comparison. Gently." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": { "en": "A collector watched your silkworms for twenty minutes and missed a dinner." },
+            "react": { "en": "Missed a dinner! The highest praise in Venice. Tell them the silkworms noticed." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Silkworms are slow. Our students are slower." },
+            "react": { "en": "Ha. Then your students are a living material too. We’ll put them on a sculpture." } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "You’re talking slower and slower. Are we being cured?" },
+            "react": { "en": "Yes. Overnight, in the damp. You’ll come out with a shine. Tomorrow. Not today." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Let’s ask. Who watched the silkworms today? Hands. And who stopped to watch a walk go by? One hand. Hm. A first coat. It’s a start." },
+        "replies": [
+          { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
+            "text": { "en": "And who could tell lacquer from varnish, honestly?" },
+            "react": { "en": "Honestly, few. That is why we correct people. Gently. All day. Every day. Lacquer." } },
+          { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
+            "text": { "en": "Hands down. Don’t touch anything. It’s curing." },
+            "react": { "en": "Correct! Thank you. Someone was listening. Hands down, phones up, no leaning." } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "A crowd that stops near Rialto. That’s rarer than gold leaf." },
+            "react": { "en": "Rarer than gold leaf. Yes. Near Rialto nobody stops. It took a year of coats. Worth it." } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": { "en": "Between us: the home press was proud. Abroad, they call it craft. As if craft were small. What do people call your work when they want to make it small?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "“Just a walk.” They say it like weather. We’ve started agreeing, very slowly." },
+            "react": { "en": "Agreeing slowly. That’s lacquer. Let the insult cure. In a year, it shines." } },
+          { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
+            "text": { "en": "Craft? Lucky you. People call ours exercise." },
+            "react": { "en": "Exercise! Ha. That is worse. Come to the workshop. We’ll call it sanding. More dignified." } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -2,
+            "text": { "en": "Craft isn’t small. But ‘a living language’ every time is a lot of coats." },
+            "react": { "en": "…A lot of coats. Yes. Perhaps one fewer. No. One more. Always one more." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "For the first time, they stop counting." },
+        "they": { "en": "Honestly. A year of coats, a palazzo restored, live silkworms, and the world says: pretty. How do you make people look under the surface?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "We can’t. We keep walking until somebody follows and asks what’s underneath." },
+            "react": { "en": "Until someone asks. Yes. That is sanding. You sand with time until someone sees the layer below." } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "Give it a mirror finish. They’ll look, and see themselves underneath." },
+            "react": { "en": "Ha! That is exactly what lacquer does. You made our whole method a joke. It still works." } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "Pretty is a start. Some pavilions don’t even get pretty." },
+            "react": { "en": "Pretty is a first coat. You’re right. And sharp. Like the blade we cut eggshell with." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "You stopped counting. We noticed." },
+            "react": { "en": "…I did. Twenty-two. There. Counting again. Everything is fine. Curing nicely." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "We’re all patient people now, aren’t we? And you two, out in the rain every day, the same Cross, never resting. Don’t you long for one more layer?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Every night. Then we cast new units and they’ve set by morning. That’s our one more layer." },
+            "react": { "en": "Set by morning. Too fast for lacquer, but a layer. Yes. One more layer, every night. Good." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": { "en": "One collector says the units need a coat of lacquer. They’ve offered to pay for the cinnabar." },
+            "react": { "en": "Cinnabar on plaster. Hm. Bring a unit. We’ll try one coat. Only one. Then we’ll see." } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "We’re one layer. That’s enough." },
+            "react": { "en": "One layer is a start. Never enough. But a start. Come back when you’re three." } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": { "en": "The crowd follows the Cross and they follow slowly, counting coats. Aram is handed a small chip of red lacquer: “For the Cross. One more layer.”" },
+    "friends": { "en": "The crowd goes in to the silkworms. They stay at the door with you: “Come to a workshop. Bring the Cross. And patience.”" },
+    "room": { "en": "The crowd is yours. They go back inside and begin a twenty-third coat, very slowly, on nothing in particular." },
+    "cold": { "en": "“Varnish,” they murmur, the worst word they know, and go in to sand. You’ve been left to cure overnight." },
+    "lost": { "en": "Twelve people sit at the workshop table, sanding, until their faces come up out of the black. The Cross waits in the calle, unlacquered." },
+    "draw": { "en": "A gleam slides across the lacquer inside. Everyone turns to it. Nobody won; it needs one more layer." }
+  }
+}

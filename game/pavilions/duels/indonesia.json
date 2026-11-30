@@ -1,0 +1,1186 @@
+{
+  "id": "indonesia",
+  "version": 2,
+  "note": "A courteous, deadpan, footnoted curator (Aminudin TH Siregar), half ship’s log, half customs officer: dates, tonnages, wind tables, page numbers; rattled, they cite pages that don’t exist, stamp things and recite monsoon tables. Jokes stay on customs paperwork, printing, the big book and the drying ink; never Batak heritage, colonial history or the ministry.",
+  "where": {
+    "en": "Outside the Indonesian Pavilion, at the green door of number 1798",
+    "it": "Davanti al Padiglione Indonesia, alla porta verde del civico 1798",
+    "hy": "Ինդոնեզիայի տաղավարի դիմաց՝ 1798 համարի կանաչ դռան մոտ"
+  },
+  "intro": {
+    "en": "the Indonesian Pavilion’s curator",
+    "it": "chi cura il Padiglione Indonesia",
+    "hy": "Ինդոնեզիայի տաղավարի համադրողը"
+  },
+  "crowd": [
+    "tourist",
+    "tourist",
+    "influencer",
+    "critic",
+    "critic",
+    "critic",
+    "student",
+    "student",
+    "student",
+    "collector",
+    "curator",
+    "curator"
+  ],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Welcome to Cannaregio 1798. Please note: our fleet reached Venice in 1486, so technically we welcome YOU. Purpose of visit? Anything to declare?",
+          "it": "Benvenuti a Cannaregio 1798. Prego notare: la nostra flotta è arrivata a Venezia nel 1486, quindi tecnicamente siamo noi ad accogliere VOI. Motivo della visita? Niente da dichiarare?",
+          "hy": "Բարի գալուստ Կաննարեջո 1798։ Խնդրում ենք նկատի ունենալ՝ մեր նավատորմը Վենետիկ հասավ 1486-⁠ին, այնպես որ տեխնիկապես մենք ենք ՁԵԶ ընդունում։ Այցի նպատա՞կը։ Հայտարարելու բան ունե՞ք։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator",
+              "critic"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Only admiration. And a Cross, thirty-six feet, lightly used.",
+              "it": "Solo ammirazione. E una Croce, trentasei piedi, poco usata.",
+              "hy": "Միայն հիացմունք։ Եվ մի Խաչ՝ տասնմեկ մետր, քիչ օգտագործված։"
+            },
+            "react": {
+              "en": "Declared and admired. Logged on page twelve: ‘visitors arrive bearing one very long object’.",
+              "it": "Dichiarato e ammirato. Registrato a pagina dodici: «i visitatori arrivano portando un oggetto lunghissimo».",
+              "hy": "Հայտարարված է ու հիացված։ Գրանցված է տասներկուերորդ էջում՝ «այցելուները ժամանում են մի շատ երկար առարկայով»։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Purpose of visit? We got lost. It’s how everyone finds you.",
+              "it": "Motivo della visita? Ci siamo persi. È così che vi trovano tutti.",
+              "hy": "Այցի նպատա՞կը։ Մոլորվեցինք։ Բոլորն այդպես են ձեզ գտնում։"
+            },
+            "react": {
+              "en": "Recorded: ‘discovered by accident’. A fine Venetian tradition, we’re told. We did it on purpose.",
+              "it": "Registrato: «scoperti per caso». Una bella tradizione veneziana, ci dicono. Noi l’abbiamo fatto apposta.",
+              "hy": "Գրանցված է՝ «հայտնաբերվել են պատահաբար»։ Ասում են՝ վենետիկյան գեղեցիկ ավանդույթ է։ Մենք դիտմամբ արեցինք։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "We discovered you just now. On a map app.",
+              "it": "Vi abbiamo scoperti adesso. Su un’app di mappe.",
+              "hy": "Ձեզ հենց նոր հայտնաբերեցինք։ Քարտեզի հավելվածով։"
+            },
+            "react": {
+              "en": "Then you are five centuries late, and the map is wrong. We have corrected it. In print.",
+              "it": "Allora siete in ritardo di cinque secoli, e la mappa è sbagliata. L’abbiamo corretta. A stampa.",
+              "hy": "Ուրեմն հինգ դար ուշացել եք, և քարտեզը սխալ է։ Մենք ուղղել ենք։ Տպագիր։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Two months’ residency in a working print shop. Twenty-one etchings, seven hands, one gold-embossed book, forty-two by fifty-four. And you cast… units?",
+          "it": "Due mesi di residenza in una stamperia vera. Ventuno acqueforti, sette mani, un libro con fregi in oro, quarantadue per cinquantaquattro. E voi colate… elementi?",
+          "hy": "Երկու ամիս ռեզիդենցիա գործող տպարանում։ Քսանմեկ օֆորտ, յոթ ձեռք, մեկ ոսկեդրոշմ գիրք՝ քառասուներկուսը հիսունչորսի։ Իսկ դուք ձուլում եք… միավորնե՞ր։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "A unit is a print in three dimensions. We pull it from a mould instead of a press.",
+              "it": "Un elemento è una stampa in tre dimensioni. Lo tiriamo da uno stampo invece che da un torchio.",
+              "hy": "Միավորը եռաչափ տպանկար է։ Այն հանում ենք կաղապարից, ոչ թե մամլիչից։"
+            },
+            "react": {
+              "en": "A three-dimensional proof. Hm. We may have to reclassify you. Paperwork. Delightful.",
+              "it": "Una prova tridimensionale. Mm. Potremmo dovervi riclassificare. Scartoffie. Delizioso.",
+              "hy": "Եռաչափ փորձատիպ։ Հըմ։ Գուցե ստիպված լինենք ձեզ վերադասակարգել։ Թղթաբանություն։ Հաճելի է։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Your book is heavy. Our Cross is heavier, and it goes outside.",
+              "it": "Il vostro libro è pesante. La nostra Croce è più pesante, ed esce all’aperto.",
+              "hy": "Ձեր գիրքը ծանր է։ Մեր Խաչն ավելի ծանր է, ու դուրս է գալիս։"
+            },
+            "react": {
+              "en": "Outside? In this humidity? Some of us respect paper.",
+              "it": "All’aperto? Con quest’umidità? C’è chi la carta la rispetta.",
+              "hy": "Դու՞րս։ Այս խոնավությա՞ն մեջ։ Ոմանք թուղթը հարգում են։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Our students cast at night. Yours print at night. Same coffee, different smell.",
+              "it": "I nostri studenti colano di notte. I vostri stampano di notte. Stesso caffè, odore diverso.",
+              "hy": "Մեր ուսանողները գիշերով են ձուլում, ձերը՝ գիշերով տպում։ Նույն սուրճը, տարբեր հոտը։"
+            },
+            "react": {
+              "en": "Ink and plaster. The two smells of a real studio. Write that down. In pencil, please.",
+              "it": "Inchiostro e gesso. I due odori di un vero laboratorio. Segnatevelo. A matita, prego.",
+              "hy": "Թանաք ու գիպս։ Իսկական արվեստանոցի երկու հոտը։ Գրի առեք։ Մատիտով, խնդրում եմ։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They begin stamping the air, as if passing invisible paperwork.",
+          "it": "Comincia a timbrare l’aria, come se passasse documenti invisibili.",
+          "hy": "Սկսում է կնքել օդը, կարծես անտեսանելի փաստաթղթեր է փոխանցում։"
+        },
+        "they": {
+          "en": "Etching, woodcut, ceramic, all MADE here, in Venice. Proofs pulled on this very street. Your units dry in the Arsenale, yes? Under which jurisdiction?",
+          "it": "Acquaforte, xilografia, ceramica, tutto FATTO qui, a Venezia. Prove tirate in questa stessa via. I vostri elementi asciugano all’Arsenale, giusto? Sotto quale giurisdizione?",
+          "hy": "Օֆորտ, փորագրանկար, կերամիկա՝ ամենը ԱՐՎԱԾ է այստեղ՝ Վենետիկում։ Փորձատիպերը հանվել են հենց այս փողոցում։ Ձեր միավորները Արսենալեում են չորանում, չէ՞։ Ո՞ր իրավազորության ներքո։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector",
+              "curator"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A collector asked us if your big book comes in paperback.",
+              "it": "Un collezionista chiede se il vostro librone esce in tascabile.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ ձեր մեծ գիրքը փափուկ կազմով կա՞։"
+            },
+            "react": {
+              "en": "Paperback! No. There is one edition. It is red. It is leather. Tell them to visit.",
+              "it": "Tascabile! No. C’è un’unica edizione. È rossa. È in pelle. Ditegli di venire a vederla.",
+              "hy": "Փափուկ կազմո՞վ։ Ոչ։ Մեկ հրատարակություն կա։ Կարմիր է։ Կաշվե է։ Ասեք՝ թող գա տեսնի։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Under the jurisdiction of whoever’s holding the hose.",
+              "it": "Sotto la giurisdizione di chi tiene la canna dell’acqua.",
+              "hy": "Նրա իրավազորության ներքո, ով ջրի փողրակն է բռնած։"
+            },
+            "react": {
+              "en": "Ha. Recorded: ‘local law, the hose decides’. Very Venetian. Footnote seven.",
+              "it": "Ah. Registrato: «diritto locale, decide la canna dell’acqua». Molto veneziano. Nota sette.",
+              "hy": "Հա։ Գրանցված է՝ «տեղական օրենք, որոշում է փողրակը»։ Շատ վենետիկյան։ Ծանոթագրություն յոթ։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "student"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Amazing how much paperwork a voyage needs once it’s been invented.",
+              "it": "Incredibile quante scartoffie servano a un viaggio, una volta inventato.",
+              "hy": "Զարմանալի է, թե որքան թղթաբանություն է պետք ճամփորդությանը, երբ արդեն հորինված է։"
+            },
+            "react": {
+              "en": "Invented voyages need MORE paperwork. Real ones got away with a flag.",
+              "it": "I viaggi inventati richiedono PIÙ scartoffie. A quelli veri bastava una bandiera.",
+              "hy": "Հորինված ճամփորդությանը ԱՎԵԼԻ շատ թղթեր են պետք։ Իսկականներին մի դրոշը բավական էր։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You’re stamping the air. Is that an edition too?",
+              "it": "State timbrando l’aria. È un’edizione anche quella?",
+              "hy": "Օդն եք կնքում։ Դա է՞լ է հրատարակություն։"
+            },
+            "react": {
+              "en": "Every stamp is an edition. Of one. Very rare. You are holding nothing, and it is signed.",
+              "it": "Ogni timbro è un’edizione. In esemplare unico. Rarissima. Avete in mano il nulla, ed è firmato.",
+              "hy": "Ամեն կնիք հրատարակություն է։ Մեկ օրինակով։ Շատ հազվագյուտ։ Ձեր ձեռքում ոչինչ կա, ու այն ստորագրված է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "You see, colleagues? A print can travel the world in a folder. A walk travels round the block. Charming. Unrecorded. Like most of history, sadly.",
+          "it": "Vedete, colleghi? Una stampa può girare il mondo in una cartellina. Una passeggiata gira l’isolato. Deliziosa. Non documentata. Come gran parte della storia, purtroppo.",
+          "hy": "Տեսնո՞ւմ եք, գործընկերներ։ Տպանկարը թղթապանակի մեջ կարող է աշխարհով մեկ ճամփորդել։ Զբոսանքը թաղամասն է պտտվում։ Սիրուն է։ Չգրանցված։ Ինչպես պատմության մեծ մասը, ավաղ։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "We don’t record much. We forget which calle we took. The students keep a map on a napkin.",
+              "it": "Non documentiamo molto. Dimentichiamo che calle abbiamo preso. Gli studenti tengono una mappa su un tovagliolo.",
+              "hy": "Շատ բան չենք գրանցում։ Մոռանում ենք, թե որ նրբանցքով գնացինք։ Ուսանողները քարտեզը անձեռոցիկի վրա են պահում։"
+            },
+            "react": {
+              "en": "A napkin map! That is a primary source. Do not throw it away. We will print it.",
+              "it": "Una mappa su tovagliolo! È una fonte primaria. Non buttatela. La stamperemo.",
+              "hy": "Անձեռոցիկի քարտե՜զ։ Դա առաջնային աղբյուր է։ Չնետեք։ Կտպենք։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "critic"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Round the block twice is still more ground than your fleet covered this year.",
+              "it": "Due giri dell’isolato sono comunque più strada di quanta ne abbia fatta la vostra flotta quest’anno.",
+              "hy": "Թաղամասի երկու պտույտն էլ ավելի շատ ճանապարհ է, քան ձեր նավատորմն այս տարի անցավ։"
+            },
+            "react": {
+              "en": "Our fleet crossed an ocean in 1486. Please consult the wind tables. Page nine.",
+              "it": "La nostra flotta ha attraversato un oceano nel 1486. Consultate le tavole dei venti. Pagina nove.",
+              "hy": "Մեր նավատորմը 1486-⁠ին օվկիանոս է անցել։ Խնդրում ենք նայել քամիների աղյուսակները։ Իններորդ էջ։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "And who decides which history gets printed? The printer or the paper?",
+              "it": "E chi decide quale storia va in stampa? Lo stampatore o la carta?",
+              "hy": "Իսկ ո՞վ է որոշում, թե որ պատմությունը տպվի։ Տպագրի՞չը, թե՞ թուղթը։"
+            },
+            "react": {
+              "en": "The printer. Always the printer. That is rather the point. The paper merely agrees.",
+              "it": "Lo stampatore. Sempre lo stampatore. È proprio quello il punto. La carta si limita ad acconsentire.",
+              "hy": "Տպագրիչը։ Միշտ տպագրիչը։ Ամբողջ իմաստն էլ դա է։ Թուղթը պարզապես համաձայնում է։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "wall-text",
+      "even": {
+        "they": {
+          "en": "Our text says printing re-records memory and makes the invisible visible. Your text we could not find. Is it invisible? Shall we print it for you?",
+          "it": "Il nostro testo dice che la stampa riscrive la memoria e rende visibile l’invisibile. Il vostro non l’abbiamo trovato. È invisibile? Ve lo stampiamo noi?",
+          "hy": "Մեր տեքստն ասում է, որ տպագրությունը վերագրում է հիշողությունը և անտեսանելին տեսանելի դարձնում։ Ձեր տեքստը չգտանք։ Անտեսանելի՞ է։ Տպե՞նք ձեզ համար։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Please do. Nobody’s ever made us visible on purpose. Gold-embossed, if possible.",
+              "it": "Prego. Nessuno ci ha mai resi visibili apposta. Con fregi in oro, se possibile.",
+              "hy": "Խնդրում ենք։ Մեզ երբեք ոչ ոք դիտմամբ տեսանելի չի դարձրել։ Ոսկեդրոշմով, եթե կարելի է։"
+            },
+            "react": {
+              "en": "Gold-embossed. Naturally. A small edition. Very small. You will need a magnifying glass.",
+              "it": "Con fregi in oro. Naturalmente. Una piccola tiratura. Piccolissima. Vi servirà una lente.",
+              "hy": "Ոսկեդրոշմով։ Իհարկե։ Փոքր տպաքանակ։ Շատ փոքր։ Խոշորացույց պետք կգա։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic",
+              "student"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Ours is carried, not printed. You can’t misspell a walk.",
+              "it": "Il nostro si porta, non si stampa. Una passeggiata non ha refusi.",
+              "hy": "Մերը տանում են, ոչ թե տպում։ Զբոսանքի մեջ վրիպակ չի լինում։"
+            },
+            "react": {
+              "en": "You can mis-route one. We have read your route. It goes into a canal on page three.",
+              "it": "Ma si può sbagliare strada. Abbiamo letto il vostro percorso. A pagina tre finisce in un canale.",
+              "hy": "Բայց կարելի է ճանապարհը սխալել։ Կարդացել ենք ձեր երթուղին։ Երրորդ էջում այն ջրանցք է մտնում։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "It’s in the studio. Still drying.",
+              "it": "È in studio. Si sta ancora asciugando.",
+              "hy": "Արվեստանոցում է։ Դեռ չորանում է։"
+            },
+            "react": {
+              "en": "Ah. Wet text. We have plenty of that. Do not lean on the walls.",
+              "it": "Ah. Testo bagnato. Ne abbiamo in quantità. Non appoggiatevi ai muri.",
+              "hy": "Ա՜։ Թաց տեքստ։ Դրանից շատ ունենք։ Պատերին մի հենվեք։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They cite page 212 of a book that has, at most, a few dozen pages.",
+          "it": "Cita pagina 212 di un libro che ne ha, al massimo, qualche decina.",
+          "hy": "Մեջբերում է մի գրքի 212-⁠րդ էջը, որն ունի առավելագույնը մի քանի տասնյակ էջ։"
+        },
+        "they": {
+          "en": "As noted on page 212, the archipelago fleet found the Venetians friendly, damp and fond of processions. Are YOU a procession? For the record.",
+          "it": "Come annotato a pagina 212, la flotta dell’arcipelago trovò i veneziani cordiali, umidi e appassionati di processioni. VOI siete una processione? Per il verbale.",
+          "hy": "Ինչպես նշված է 212-⁠րդ էջում, արշիպելագի նավատորմը վենետիկցիներին գտավ ընկերասեր, խոնավ և թափորների սիրահար։ ԴՈՒՔ թափո՞ր եք։ Արձանագրության համար։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "A procession is a book you read with your feet. Every calle is a page.",
+              "it": "Una processione è un libro che si legge con i piedi. Ogni calle è una pagina.",
+              "hy": "Թափորը գիրք է, որ կարդում ես ոտքերով։ Ամեն նրբանցք մի էջ է։"
+            },
+            "react": {
+              "en": "A book you read with your feet. Hm. Then you have dog-eared half of Castello.",
+              "it": "Un libro che si legge con i piedi. Mm. Allora avete fatto le orecchie a mezzo Castello.",
+              "hy": "Ոտքերով կարդացվող գիրք։ Հըմ։ Ուրեմն Կաստելլոյի կեսի էջերը ծալել եք։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Friendly, damp and fond of processions. That’s us. You can stamp it.",
+              "it": "Cordiali, umidi e appassionati di processioni. Siamo noi. Potete timbrarlo.",
+              "hy": "Ընկերասեր, խոնավ և թափորների սիրահար։ Մենք ենք։ Կարող եք կնքել։"
+            },
+            "react": {
+              "en": "Stamped. ‘Locals confirm report.’ A historian’s dream. Thank you.",
+              "it": "Timbrato. «I locali confermano il resoconto.» Il sogno di ogni storico. Grazie.",
+              "hy": "Կնքված է։ «Տեղացիները հաստատում են»։ Պատմաբանի երազանքը։ Շնորհակալություն։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "student"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Lovely to be footnoted by a voyage that never happened.",
+              "it": "Che bello finire in nota a un viaggio mai avvenuto.",
+              "hy": "Ինչ հաճելի է ծանոթագրություն դառնալ երբեք չկայացած ճամփորդության մեջ։"
+            },
+            "react": {
+              "en": "It happened in print. Which, historically, is where most voyages happened.",
+              "it": "È avvenuto a stampa. Che, storicamente, è dove è avvenuta la maggior parte dei viaggi.",
+              "hy": "Կայացել է տպագրության մեջ։ Իսկ պատմականորեն ճամփորդությունների մեծ մասն այնտեղ է կայացել։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "For the record: page 212? We counted. The big book stops well before that.",
+              "it": "Per il verbale: pagina 212? Abbiamo contato. Il librone finisce molto prima.",
+              "hy": "Արձանագրության համար՝ 212-⁠րդ է՞ջ։ Հաշվեցինք։ Մեծ գիրքը շատ ավելի շուտ է ավարտվում։"
+            },
+            "react": {
+              "en": "The rest is UNPRINTED. That is the title. Please keep up.",
+              "it": "Il resto è NON STAMPATO. È il titolo. Cercate di stare al passo.",
+              "hy": "Մնացածը ՉՏՊՎԱԾ է։ Վերնագիրն էլ դա է։ Խնդրում եմ, հետ մի մնացեք։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Colleagues, a show of hands. Who read our wall text? Good. Who read the Armenian one? Nobody. It isn’t there. History, I’m afraid, is a printed thing.",
+          "it": "Colleghi, alzata di mano. Chi ha letto il nostro testo in sala? Bene. Chi ha letto quello armeno? Nessuno. Non c’è. La storia, temo, è una cosa stampata.",
+          "hy": "Գործընկերներ, ձեռք բարձրացրեք։ Ո՞վ է կարդացել մեր պատի տեքստը։ Լավ։ Իսկ հայկականը ո՞վ։ Ոչ ոք։ Չկա։ Պատմությունը, ավաղ, տպագիր բան է։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "True. Our wall text is Aram explaining it on a bridge. Slightly differently every time.",
+              "it": "Vero. Il nostro testo è Aram che lo spiega su un ponte. Ogni volta un po’ diverso.",
+              "hy": "Ճիշտ է։ Մեր պատի տեքստը Արամն է, որ կամրջի վրա բացատրում է։ Ամեն անգամ մի քիչ այլ կերպ։"
+            },
+            "react": {
+              "en": "An oral tradition! With variants! Do you know how rare that is? We must record him.",
+              "it": "Una tradizione orale! Con varianti! Sapete quanto è raro? Dobbiamo registrarlo.",
+              "hy": "Բանավո՜ր ավանդույթ։ Տարբերակներո՜վ։ Գիտե՞ք՝ որքան հազվադեպ է։ Պետք է նրան ձայնագրենք։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "And history’s first draft, apparently, is a customs form.",
+              "it": "E la prima bozza della storia, a quanto pare, è un modulo doganale.",
+              "hy": "Իսկ պատմության առաջին սևագիրը, պարզվում է, մաքսային ձևաթուղթ է։"
+            },
+            "react": {
+              "en": "All history is a customs form. Somebody declares, somebody stamps.",
+              "it": "Tutta la storia è un modulo doganale. Qualcuno dichiara, qualcuno timbra.",
+              "hy": "Ամբողջ պատմությունը մաքսային ձևաթուղթ է։ Մեկը հայտարարում է, մյուսը կնքում։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Our wall text is at the bar. Ask for Aram. Bring an Aperol.",
+              "it": "Il nostro testo è al bar. Chiedete di Aram. Portate uno spritz.",
+              "hy": "Մեր պատի տեքստը բարում է։ Արամին հարցրեք։ Մի ապերոլ բերեք։"
+            },
+            "react": {
+              "en": "An oral archive with a drinks list. Recorded. Footnote: ‘bring ice’.",
+              "it": "Un archivio orale con lista dei drink. Registrato. Nota: «portare ghiaccio».",
+              "hy": "Բանավոր արխիվ՝ խմիչքների ցանկով։ Գրանցված է։ Ծանոթագրություն՝ «սառույց բերել»։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "A question for the room. Should a pavilion be MADE in Venice, not shipped in a crate? We print here. You cast here. So: allies, or rival workshops?",
+          "it": "Una domanda per la sala. Un padiglione va FATTO a Venezia, non spedito in una cassa? Noi stampiamo qui. Voi colate qui. Quindi: alleati, o botteghe rivali?",
+          "hy": "Հարց դահլիճին։ Արդյո՞ք տաղավարը պետք է ԱՐՎԻ Վենետիկում, ոչ թե արկղով բերվի։ Մենք այստեղ ենք տպում։ Դուք այստեղ եք ձուլում։ Ուրեմն՝ դաշնակիցնե՞ր, թե՞ մրցակից արհեստանոցներ։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Both. A workshop is a port. Things come in raw and leave as art.",
+              "it": "Entrambe le cose. Una bottega è un porto. Le cose entrano grezze ed escono arte.",
+              "hy": "Երկուսն էլ։ Արհեստանոցը նավահանգիստ է։ Ներս է մտնում հումք, դուրս գալիս՝ արվեստ։"
+            },
+            "react": {
+              "en": "A workshop is a port. That is page one of our next book. You’ll be credited. In a footnote.",
+              "it": "Una bottega è un porto. È la prima pagina del nostro prossimo libro. Avrete il credito. In nota.",
+              "hy": "Արհեստանոցը նավահանգիստ է։ Մեր հաջորդ գրքի առաջին էջն է։ Ձեր անունը կնշվի։ Ծանոթագրությունում։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "tourist",
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Allies. Except you print what didn’t happen, and we carry what does.",
+              "it": "Alleati. Solo che voi stampate ciò che non è successo, e noi portiamo ciò che succede.",
+              "hy": "Դաշնակիցներ։ Միայն թե դուք տպում եք չեղածը, իսկ մենք տանում ենք եղածը։"
+            },
+            "react": {
+              "en": "What happens is just whatever gets printed first. We got there first. 1486.",
+              "it": "Ciò che succede è solo ciò che va in stampa per primo. Noi ci siamo arrivati prima. 1486.",
+              "hy": "Լինում է այն, ինչ առաջինն է տպվում։ Մենք առաջինը հասանք։ 1486։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": [
+              "student"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Allies. Our students keep sneaking over to watch your printers ink.",
+              "it": "Alleati. I nostri studenti vengono di nascosto a guardare i vostri stampatori.",
+              "hy": "Դաշնակիցներ։ Մեր ուսանողները գաղտագողի գալիս են ձեր տպագրիչներին նայելու։"
+            },
+            "react": {
+              "en": "We know. Inky fingerprints on the door. Tell them to come in and pull a proof.",
+              "it": "Lo sappiamo. Impronte d’inchiostro sulla porta. Ditegli di entrare e tirare una prova.",
+              "hy": "Գիտենք։ Դռան վրա թանաքոտ մատնահետքեր կան։ Ասեք՝ թող ներս մտնեն ու մի փորձատիպ հանեն։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They retreat into the monsoon wind tables, reciting months and knots.",
+          "it": "Si rifugia nelle tavole dei monsoni, recitando mesi e nodi.",
+          "hy": "Ապաստան է գտնում մուսոնային քամիների աղյուսակներում՝ թվարկելով ամիսներ ու հանգույցներ։"
+        },
+        "they": {
+          "en": "Made in Venice, by hand, under the 1486 rules. West monsoon, December. East monsoon, June. Your Cross, I note, travels against all known winds.",
+          "it": "Fatto a Venezia, a mano, secondo le regole del 1486. Monsone di ponente, dicembre. Monsone di levante, giugno. La vostra Croce, noto, viaggia contro tutti i venti noti.",
+          "hy": "Արված է Վենետիկում, ձեռքով, 1486-⁠ի կանոններով։ Արևմտյան մուսոն՝ դեկտեմբեր։ Արևելյան մուսոն՝ հունիս։ Ձեր Խաչը, նկատում եմ, ճամփորդում է բոլոր հայտնի քամիների դեմ։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "It does. We tack round corners like a ship. Badly. The students do the shouting.",
+              "it": "È così. Viriamo agli angoli come una nave. Male. Gli studenti si occupano delle urla.",
+              "hy": "Այո։ Անկյուններում նավի պես ենք թեքվում։ Վատ։ Գոռալը ուսանողների գործն է։"
+            },
+            "react": {
+              "en": "Tacking. Good. Then you are a vessel, and a vessel needs a log. We can print one.",
+              "it": "Virare. Bene. Allora siete una nave, e una nave vuole un giornale di bordo. Ve lo stampiamo.",
+              "hy": "Թեքվել։ Լավ։ Ուրեմն նավ եք, իսկ նավին նավամատյան է պետք։ Կարող ենք տպել։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A collector asked if your fleet sails to Basel. They want it on a stand.",
+              "it": "Un collezionista chiede se la vostra flotta salpa per Basilea. La vuole in uno stand.",
+              "hy": "Մի կոլեկցիոներ հարցնում է՝ ձեր նավատորմը Բազել կնավարկի՞։ Ուզում է ստենդում դնել։"
+            },
+            "react": {
+              "en": "The fleet does not sail to fairs. The fleet sails to archives. Tell them: libraries only.",
+              "it": "La flotta non salpa per le fiere. La flotta salpa per gli archivi. Diteglielo: solo biblioteche.",
+              "hy": "Նավատորմը տոնավաճառներ չի նավարկում։ Նավատորմը արխիվներ է նավարկում։ Ասեք՝ միայն գրադարաններ։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "The wind’s fine. It’s the vaporetto wake that gets us.",
+              "it": "Il vento va bene. È la scia del vaporetto che ci frega.",
+              "hy": "Քամին խնդիր չէ։ Վապորետտոյի ալիքն է մեզ խփում։"
+            },
+            "react": {
+              "en": "The vaporetto wake is not recorded in 1486. A modern hazard. We’ll add an appendix.",
+              "it": "La scia del vaporetto non è registrata nel 1486. Un rischio moderno. Aggiungeremo un’appendice.",
+              "hy": "Վապորետտոյի ալիքը 1486-⁠ին գրանցված չէ։ Ժամանակակից վտանգ է։ Հավելված կավելացնենք։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "critic",
+              "student"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You’re reciting wind tables in a calle. Is that the residency?",
+              "it": "Recitate tavole dei venti in una calle. È questa la residenza?",
+              "hy": "Նրբանցքում քամիների աղյուսակներ եք արտասանում։ Ռեզիդենցիան սա՞ է։"
+            },
+            "react": {
+              "en": "It is the method. Wind first, history second. Everyone else gets it backwards.",
+              "it": "È il metodo. Prima il vento, poi la storia. Tutti gli altri fanno il contrario.",
+              "hy": "Սա մեթոդ է։ Նախ քամին, հետո պատմությունը։ Մնացած բոլորը հակառակն են անում։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Look at them, colleagues. Proof, paper, edition, all made right here. And the walk? Made here too. Then carried away. Like so much, historically.",
+          "it": "Guardateli, colleghi. Prova, carta, tiratura, tutto fatto qui. E la passeggiata? Fatta qui anche lei. Poi portata via. Come tante cose, storicamente.",
+          "hy": "Նայեք նրանց, գործընկերներ։ Փորձատիպ, թուղթ, տպաքանակ՝ ամենն արված է հենց այստեղ։ Իսկ զբոսա՞նքը։ Այն էլ է այստեղ արված։ Հետո տարված։ Ինչպես շատ բան, պատմականորեն։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Carried away and brought back by six. We always bring things back. Ask the studio.",
+              "it": "Portata via e riportata entro le sei. Noi le cose le riportiamo sempre. Chiedete allo studio.",
+              "hy": "Տարված ու վեցին հետ բերված։ Մենք միշտ հետ ենք բերում։ Հարցրեք արվեստանոցին։"
+            },
+            "react": {
+              "en": "Brought back. Unlike most explorers. You are already ahead of history.",
+              "it": "Riportata. A differenza di molti esploratori. Siete già un passo avanti alla storia.",
+              "hy": "Հետ բերված։ Ի տարբերություն շատ հետազոտողների։ Դուք արդեն պատմությունից առաջ եք։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Says the pavilion whose fleet ‘discovered’ a city that was already here.",
+              "it": "Detto dal padiglione la cui flotta ha «scoperto» una città che c’era già.",
+              "hy": "Ասում է այն տաղավարը, որի նավատորմը «հայտնաբերեց» արդեն գոյություն ունեցող քաղաքը։"
+            },
+            "react": {
+              "en": "Exactly. That’s the joke. We were wondering when somebody would get the joke.",
+              "it": "Esatto. È quello lo scherzo. Ci chiedevamo quando qualcuno l’avrebbe capito.",
+              "hy": "Ճիշտ այդպես։ Կատակն էլ դա է։ Մտածում էինք՝ երբ է վերջապես մեկը կատակը հասկանալու։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "We bring souvenirs back too. Mostly plaster dust, on tourists.",
+              "it": "Anche noi riportiamo souvenir. Soprattutto polvere di gesso, sui turisti.",
+              "hy": "Մենք էլ ենք հուշանվերներ բերում։ Հիմնականում գիպսի փոշի՝ զբոսաշրջիկների վրա։"
+            },
+            "react": {
+              "en": "Plaster dust on a tourist. A drypoint edition. Very contemporary.",
+              "it": "Polvere di gesso su un turista. Una puntasecca in tiratura. Molto contemporaneo.",
+              "hy": "Գիպսի փոշի զբոսաշրջիկի վրա։ Չոր ասեղի տպաքանակ։ Շատ ժամանակակից։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "the-collector",
+      "even": {
+        "they": {
+          "en": "A practical question. Do you edition the units? Numbered, signed, certificate? A collector at our door asked. We said Armenia does not do paperwork. Correct?",
+          "it": "Una domanda pratica. Numerate gli elementi? Numero, firma, certificato? Un collezionista alla nostra porta lo chiedeva. Abbiamo detto che l’Armenia non fa scartoffie. Giusto?",
+          "hy": "Գործնական հարց։ Միավորները համարակալո՞ւմ եք։ Համար, ստորագրություն, վկայական։ Մեր դռան մոտ մի կոլեկցիոներ հարցրեց։ Ասացինք՝ Հայաստանը թղթաբանությամբ չի զբաղվում։ Ճի՞շտ է։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "That collector came to us next. They bought a unit and asked about your book.",
+              "it": "Poi quel collezionista è venuto da noi. Ha comprato un elemento e ha chiesto del vostro libro.",
+              "hy": "Այդ կոլեկցիոները հետո մեզ մոտ եկավ։ Մի միավոր գնեց ու ձեր գրքի մասին հարցրեց։"
+            },
+            "react": {
+              "en": "Of course they did. A unit AND the book. That is a collection. Tell them page forty.",
+              "it": "Ovvio. Un elemento E il libro. Questa è una collezione. Ditegli pagina quaranta.",
+              "hy": "Իհարկե։ Միավոր ՈՒ գիրքը։ Սա արդեն հավաքածու է։ Ասեք՝ քառասուներորդ էջ։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "No paperwork. The students sign them with a fingertip while the plaster’s wet.",
+              "it": "Niente scartoffie. Gli studenti li firmano con un polpastrello, finché il gesso è fresco.",
+              "hy": "Թղթաբանություն չկա։ Ուսանողները ստորագրում են մատի ծայրով, քանի դեռ գիպսը թաց է։"
+            },
+            "react": {
+              "en": "A fingerprint edition! Unrepeatable. Each one a proof. We are almost jealous. Almost.",
+              "it": "Un’edizione a impronta digitale! Irripetibile. Ogni pezzo una prova. Siamo quasi gelosi. Quasi.",
+              "hy": "Մատնահետքային հրատարակությո՜ւն։ Անկրկնելի։ Ամեն մեկը՝ փորձատիպ։ Գրեթե նախանձում ենք։ Գրեթե։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "We don’t edition. Once it’s numbered, it stops walking.",
+              "it": "Non numeriamo. Una volta numerato, smette di camminare.",
+              "hy": "Չենք համարակալում։ Համարակալվածը դադարում է քայլել։"
+            },
+            "react": {
+              "en": "Once it’s numbered, it gets remembered. You should try it.",
+              "it": "Una volta numerato, viene ricordato. Dovreste provare.",
+              "hy": "Համարակալվածը հիշվում է։ Փորձեք։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They produce an ink pad and a numbering stamp, just in case.",
+          "it": "Tira fuori un tampone e un numeratore, non si sa mai.",
+          "hy": "Հանում է թանաքաբարձիկ ու համարակալող կնիք՝ ամեն դեպքում։"
+        },
+        "they": {
+          "en": "We editioned EVERYTHING. Twenty-one etchings, numbered, signed, catalogued. Ask any collector: what is a unit worth without a number?",
+          "it": "Noi abbiamo numerato TUTTO. Ventuno acqueforti, numerate, firmate, catalogate. Chiedete a un collezionista: quanto vale un elemento senza numero?",
+          "hy": "Մենք ԱՄԵՆ ԻՆՉ համարակալել ենք։ Քսանմեկ օֆորտ՝ համարակալված, ստորագրված, ցուցակագրված։ Հարցրեք ցանկացած կոլեկցիոների՝ ինչ արժե միավորն առանց համարի։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Less than your book. Nothing in Venice is worth more than your book.",
+              "it": "Meno del vostro libro. Niente a Venezia vale più del vostro libro.",
+              "hy": "Ձեր գրքից պակաս։ Վենետիկում ոչինչ ձեր գրքից թանկ չէ։"
+            },
+            "react": {
+              "en": "Correct. Red leather, gold border, one copy. Worth AND heft. Very rare.",
+              "it": "Esatto. Pelle rossa, bordo d’oro, una copia. Valore E peso. Rarissimo.",
+              "hy": "Ճիշտ է։ Կարմիր կաշի, ոսկե եզր, մեկ օրինակ։ Արժեք ՈՒ կշիռ։ Շատ հազվագյուտ։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "We don’t know yet. The students haven’t finished counting them.",
+              "it": "Non lo sappiamo ancora. Gli studenti non hanno finito di contarli.",
+              "hy": "Դեռ չգիտենք։ Ուսանողները դեռ չեն վերջացրել հաշվելը։"
+            },
+            "react": {
+              "en": "Then nobody owns them. Dangerous. Wonderful. Mostly dangerous.",
+              "it": "Allora non sono di nessuno. Pericoloso. Meraviglioso. Soprattutto pericoloso.",
+              "hy": "Ուրեմն ոչ մեկինը չեն։ Վտանգավոր է։ Հրաշալի։ Հիմնականում վտանգավոր։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Without a number? Light enough to carry.",
+              "it": "Senza numero? Abbastanza leggero da portarlo.",
+              "hy": "Առանց համարի՞։ Այնքան թեթև, որ կարելի է տանել։"
+            },
+            "react": {
+              "en": "Light is easy. Paper is light. And paper lasts five hundred years.",
+              "it": "Leggero è facile. La carta è leggera. E la carta dura cinquecento anni.",
+              "hy": "Թեթևը հեշտ է։ Թուղթն էլ է թեթև։ Եվ թուղթը հինգ հարյուր տարի է դիմանում։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "collector",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You’re holding a numbering stamp over our plaster. Is that a residency or a takeover?",
+              "it": "Tenete un numeratore sopra il nostro gesso. Residenza o acquisizione?",
+              "hy": "Համարակալող կնիքը պահել եք մեր գիպսի վրա։ Ռեզիդենցիա՞ է, թե՞ զավթում։"
+            },
+            "react": {
+              "en": "A COLLABORATION. Very fashionable this year. You may sign below the stamp.",
+              "it": "Una COLLABORAZIONE. Molto di moda quest’anno. Potete firmare sotto il timbro.",
+              "hy": "ՀԱՄԱԳՈՐԾԱԿՑՈՒԹՅՈՒՆ։ Այս տարի շատ մոդայիկ է։ Կարող եք ստորագրել կնիքի տակ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Friends, look: the collector is nodding. Numbered, signed, embossed: that is how art survives. The walk is lovely. But who owns a walk?",
+          "it": "Amici, guardate: il collezionista annuisce. Numerato, firmato, in rilievo: così l’arte sopravvive. La passeggiata è deliziosa. Ma di chi è una passeggiata?",
+          "hy": "Բարեկամներ, նայեք՝ կոլեկցիոները գլխով է անում։ Համարակալված, ստորագրված, դրոշմված՝ արվեստն այսպես է գոյատևում։ Զբոսանքը սիրուն է։ Բայց ո՞ւմն է զբոսանքը։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Nobody. That’s why the students keep coming back. Nobody can buy them out.",
+              "it": "Di nessuno. Per questo gli studenti continuano a tornare. Nessuno può comprarli.",
+              "hy": "Ոչ մեկինը։ Դրա համար էլ ուսանողները անընդհատ վերադառնում են։ Ոչ ոք չի կարող նրանց գնել։"
+            },
+            "react": {
+              "en": "Unbuyable students. The real treasure of 1486. Write that down, if you have paper.",
+              "it": "Studenti non acquistabili. Il vero tesoro del 1486. Segnatevelo, se avete carta.",
+              "hy": "Չգնվող ուսանողներ։ 1486-⁠ի իսկական գանձը։ Գրի առեք, եթե թուղթ ունեք։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "The collector who’s nodding just asked us to walk past their palazzo.",
+              "it": "Il collezionista che annuisce ci ha appena chiesto di passare sotto il suo palazzo.",
+              "hy": "Գլխով անող կոլեկցիոները հենց նոր խնդրեց անցնել իր պալացցոյի մոտով։"
+            },
+            "react": {
+              "en": "A private procession? Then you must edition it. Walk one of ten.",
+              "it": "Una processione privata? Allora va numerata. Passeggiata uno di dieci.",
+              "hy": "Մասնավոր թափո՞ր։ Ուրեմն պետք է համարակալել։ Զբոսանք՝ տասից առաջինը։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Whoever’s carrying it that day.",
+              "it": "Di chi la porta quel giorno.",
+              "hy": "Նրանը, ով այդ օրը տանում է։"
+            },
+            "react": {
+              "en": "That isn’t ownership. That is portering. Footnote.",
+              "it": "Quella non è proprietà. È facchinaggio. Nota.",
+              "hy": "Դա սեփականություն չէ։ Բեռնակրություն է։ Ծանոթագրություն։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Off the record. In Venice, ink never dries. The damp. We have prints from May still tacky. What is the thing that never finishes, for you?",
+          "it": "Fuori verbale. A Venezia l’inchiostro non asciuga mai. L’umidità. Abbiamo stampe di maggio ancora appiccicose. Per voi, cos’è che non finisce mai?",
+          "hy": "Արձանագրությունից դուրս։ Վենետիկում թանաքը երբեք չի չորանում։ Խոնավությունը։ Մայիսյան տպանկարները դեռ կպչուն են։ Իսկ ձեզ մոտ ի՞նչն է, որ երբեք չի ավարտվում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "The corners. Every one is a negotiation with the Cross. We’ve never won one cleanly.",
+              "it": "Gli angoli. Ognuno è una trattativa con la Croce. Non ne abbiamo mai vinta una pulita.",
+              "hy": "Անկյունները։ Ամեն մեկը բանակցություն է Խաչի հետ։ Ոչ մեկում մաքուր չենք հաղթել։"
+            },
+            "react": {
+              "en": "A negotiation at every corner. Like a customs house. We understand you completely.",
+              "it": "Una trattativa a ogni angolo. Come una dogana. Vi capiamo perfettamente.",
+              "hy": "Ամեն անկյունում՝ բանակցություն։ Մաքսատան պես։ Լիովին հասկանում ենք ձեզ։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "The questions. ‘Where’s the pavilion?’ You must get that too, behind a green door.",
+              "it": "Le domande. «Dov’è il padiglione?» Capiterà anche a voi, dietro una porta verde.",
+              "hy": "Հարցերը։ «Որտե՞ղ է տաղավարը»։ Ձեզ էլ երևի հարցնում են՝ կանաչ դռան հետևում։"
+            },
+            "react": {
+              "en": "Every day. ‘Is this a shop?’ No. It is a SCHOOL. And it is 1486.",
+              "it": "Ogni giorno. «È un negozio?» No. È una SCUOLA. Ed è il 1486.",
+              "hy": "Ամեն օր։ «Սա խանո՞ւթ է»։ Ոչ։ Սա ԴՊՐՈՑ է։ Ու հիմա 1486 թիվն է։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Nothing’s endless for us. We finish the walk and go home.",
+              "it": "Per noi niente è infinito. Finiamo la passeggiata e andiamo a casa.",
+              "hy": "Մեզ մոտ ոչինչ անվերջ չէ։ Ավարտում ենք զբոսանքն ու գնում տուն։"
+            },
+            "react": {
+              "en": "Then you have never edited an archive. Lucky. Very lucky.",
+              "it": "Allora non avete mai curato un archivio. Fortunati. Molto fortunati.",
+              "hy": "Ուրեմն երբեք արխիվ չեք խմբագրել։ Բախտավոր եք։ Շատ բախտավոր։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They test the ink on a print with one fingertip. Still tacky. A sigh.",
+          "it": "Prova l’inchiostro su una stampa con un polpastrello. Ancora appiccicoso. Un sospiro.",
+          "hy": "Մատի ծայրով ստուգում է տպանկարի թանաքը։ Դեռ կպչուն է։ Հառաչում է։"
+        },
+        "they": {
+          "en": "Truly, off the record. A critic called us a hidden gem. A gem, lovely. But hidden? We are behind a green door at 1798. What hides YOU?",
+          "it": "Davvero, fuori verbale. Un critico ci ha chiamati una gemma nascosta. Gemma, bello. Ma nascosta? Siamo dietro una porta verde al 1798. VOI chi vi nasconde?",
+          "hy": "Իսկապես, արձանագրությունից դուրս։ Մի քննադատ մեզ թաքնված գոհար անվանեց։ Գոհարը՝ լավ։ Բայց թաքնվա՞ծ։ Մենք 1798 համարի կանաչ դռան հետևում ենք։ Իսկ ՁԵԶ ի՞նչն է թաքցնում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Venice. Most people only see a red thing passing at the end of a calle.",
+              "it": "Venezia. Quasi tutti vedono solo una cosa rossa che passa in fondo a una calle.",
+              "hy": "Վենետիկը։ Մարդկանց մեծ մասը տեսնում է միայն նրբանցքի ծայրով անցնող մի կարմիր բան։"
+            },
+            "react": {
+              "en": "Seen only in passing. Like the fleet from the shore. Ah. We are the same, you and us.",
+              "it": "Visti solo di passaggio. Come la flotta dalla riva. Ah. Siamo uguali, voi e noi.",
+              "hy": "Միայն անցողակի տեսնված։ Ինչպես նավատորմը՝ ափից։ Ա՜։ Մենք նույնն ենք, դուք ու մենք։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "A hidden gem is just a gem with a better story. Ask Venice.",
+              "it": "Una gemma nascosta è una gemma con una storia migliore. Chiedete a Venezia.",
+              "hy": "Թաքնված գոհարը պարզապես ավելի լավ պատմությամբ գոհար է։ Հարցրեք Վենետիկին։"
+            },
+            "react": {
+              "en": "Ha. A better story. That is our entire method. Recorded.",
+              "it": "Ah. Una storia migliore. È tutto il nostro metodo. Registrato.",
+              "hy": "Հա։ Ավելի լավ պատմություն։ Մեր ամբողջ մեթոդը դա է։ Գրանցված է։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Hidden is good. It’s the one thing in Venice you can’t queue for.",
+              "it": "Nascosti va bene. È l’unica cosa a Venezia per cui non c’è la coda.",
+              "hy": "Թաքնվածը լավ է։ Վենետիկում միակ բանն է, որի համար հերթ չկա։"
+            },
+            "react": {
+              "en": "We would LIKE a queue. A small one. Polite. Holding proofs.",
+              "it": "Noi la VORREMMO una coda. Piccola. Educata. Con le prove in mano.",
+              "hy": "Մենք ԿՈՒԶԵՆԱՅԻՆՔ հերթ։ Փոքր։ Քաղաքավարի։ Փորձատիպերը ձեռքներին։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Off the record? Your printers heard every word through the door.",
+              "it": "Fuori verbale? I vostri stampatori hanno sentito tutto attraverso la porta.",
+              "hy": "Արձանագրությունից դո՞ւրս։ Ձեր տպագրիչները դռան հետևից ամեն բառ լսեցին։"
+            },
+            "react": {
+              "en": "Printers hear everything. That is how history gets printed. Badly, then well.",
+              "it": "Gli stampatori sentono tutto. È così che la storia va in stampa. Prima male, poi bene.",
+              "hy": "Տպագրիչները ամեն ինչ լսում են։ Պատմությունն այդպես է տպվում։ Նախ վատ, հետո լավ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we are among scholars: we printed a voyage, and the crowd believes it. You walk a real route every day. And yet… does anyone believe you were there?",
+          "it": "Visto che siamo tra studiosi: noi abbiamo stampato un viaggio, e il pubblico ci crede. Voi percorrete un itinerario vero ogni giorno. Eppure… qualcuno crede che c’eravate?",
+          "hy": "Քանի որ գիտնականների մեջ ենք՝ մենք մի ճամփորդություն տպեցինք, ու հանդիսատեսը հավատում է։ Դուք ամեն օր իսկական երթուղի եք քայլում։ Եվ այնուամենայնիվ… որևէ մեկը հավատո՞ւմ է, որ այնտեղ էիք։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Some days even we’re not sure. The students check the plaster on their shoes.",
+              "it": "Certi giorni neanche noi ne siamo sicuri. Gli studenti controllano il gesso sulle scarpe.",
+              "hy": "Որոշ օրեր մենք էլ վստահ չենք։ Ուսանողները ստուգում են կոշիկների գիպսը։"
+            },
+            "react": {
+              "en": "Plaster on the shoes. Physical evidence. Better than most archives. Keep the shoes.",
+              "it": "Gesso sulle scarpe. Prova materiale. Meglio della maggior parte degli archivi. Tenetevi le scarpe.",
+              "hy": "Գիպս կոշիկներին։ Իրեղեն ապացույց։ Շատ արխիվներից լավ է։ Կոշիկները պահեք։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "A collector filmed the whole walk yesterday. It’s in their vault now, apparently.",
+              "it": "Ieri un collezionista ha filmato tutta la passeggiata. Ora è nel suo caveau, pare.",
+              "hy": "Երեկ մի կոլեկցիոներ ամբողջ զբոսանքը տեսագրեց։ Հիմա, ասում են, իր պահոցում է։"
+            },
+            "react": {
+              "en": "In a vault! Then you exist. Officially. Congratulations on becoming history.",
+              "it": "In un caveau! Allora esistete. Ufficialmente. Congratulazioni, siete diventati storia.",
+              "hy": "Պահոցու՜մ։ Ուրեմն գոյություն ունեք։ Պաշտոնապես։ Շնորհավորում ենք, պատմություն դարձաք։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "We were there. The pigeons can confirm.",
+              "it": "C’eravamo. I piccioni possono confermare.",
+              "hy": "Այնտեղ էինք։ Աղավնիները կհաստատեն։"
+            },
+            "react": {
+              "en": "Pigeons are unreliable witnesses. We tried them in 1486.",
+              "it": "I piccioni sono testimoni inaffidabili. Ci abbiamo provato nel 1486.",
+              "hy": "Աղավնիները անվստահելի վկաներ են։ Փորձել ենք 1486-⁠ին։"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross and they follow the crowd, stamping as they go. A card in Aram’s hand: “Our curator. Edition of one.”",
+      "it": "La folla segue la Croce e l’Indonesia segue la folla, timbrando strada facendo. Un biglietto in mano ad Aram: «La nostra curatela. Esemplare unico.»",
+      "hy": "Ամբոխը հետևում է Խաչին, իսկ նա՝ ամբոխին՝ ճանապարհին կնքելով։ Արամի ձեռքում մի այցեքարտ է՝ «Մեր համադրողը։ Մեկ օրինակ»։"
+    },
+    "friends": {
+      "en": "The crowd drifts back through the green door. They don’t. “Come and pull a proof tomorrow. Bring a student. Bring the napkin map.”",
+      "it": "La folla rientra pian piano dalla porta verde. L’Indonesia no. «Venite a tirare una prova domani. Portate uno studente. Portate la mappa sul tovagliolo.»",
+      "hy": "Ամբոխը կամաց վերադառնում է կանաչ դռնով։ Նա՝ ոչ։ «Վաղը եկեք փորձատիպ հանելու։ Մի ուսանող բերեք։ Անձեռոցիկի քարտեզը բերեք»։"
+    },
+    "room": {
+      "en": "The crowd is yours. They log it in pencil, page 212: ‘Locals depart with visitors. Cause unknown. Further study needed.’",
+      "it": "La folla è vostra. L’Indonesia lo annota a matita, pagina 212: «Locali partono con i visitatori. Causa ignota. Servono ulteriori studi.»",
+      "hy": "Ամբոխը ձերն է։ Նա մատիտով գրանցում է 212-⁠րդ էջում՝ «Տեղացիները հեռանում են այցելուների հետ։ Պատճառն անհայտ է։ Անհրաժեշտ է հետագա ուսումնասիրություն»։"
+    },
+    "cold": {
+      "en": "They stamp your hand ‘REFUSED’ and close the green door. You’ve made a rival with excellent records.",
+      "it": "L’Indonesia vi timbra la mano «RESPINTO» e chiude la porta verde. Ora avete una rivalità con archivi impeccabili.",
+      "hy": "Նա ձեր ձեռքին կնքում է «ՄԵՐԺՎԱԾ» ու փակում կանաչ դուռը։ Դուք անթերի արխիվներով մրցակից ձեռք բերեցիք։"
+    },
+    "lost": {
+      "en": "The green door opens and all twelve go in to watch a printer ink a plate. They stamp the head count on the door frame.",
+      "it": "La porta verde si apre e tutti e dodici entrano a guardare uno stampatore inchiostrare una lastra. L’Indonesia timbra il conteggio sullo stipite.",
+      "hy": "Կանաչ դուռը բացվում է, ու տասներկուսն էլ ներս են մտնում՝ տեսնելու, թե ինչպես է տպագրիչը թանաքոտում թիթեղը։ Նա մարդկանց թիվը կնքում է դռան շրջանակին։"
+    },
+    "draw": {
+      "en": "Inside, a roller runs back and forth through the ink. Everyone watches. The conversation is over; nobody won, but it is on record.",
+      "it": "Dentro, un rullo passa avanti e indietro nell’inchiostro. Tutti guardano. La conversazione è finita: non ha vinto nessuno, ma è agli atti.",
+      "hy": "Ներսում գլանը ետ ու առաջ է գլորվում թանաքի մեջ։ Բոլորը նայում են։ Զրույցն ավարտվեց՝ ոչ ոք չհաղթեց, բայց ամեն ինչ արձանագրված է։"
+    }
+  }
+}

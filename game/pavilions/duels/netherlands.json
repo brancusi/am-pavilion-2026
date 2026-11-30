@@ -1,0 +1,1032 @@
+{
+  "id": "netherlands",
+  "version": 2,
+  "note": "A calm, articulate bunker moralist who drops into a growl: proud of the shutters, the buttresses, the darkness and the no-phones plaque; distrusts sunshine, comfort and “care”; rattled, they say “a portrait, not a critique” and growl. Jokes stay on the shutters, buttresses, darkness, growling and plaque; never Israel, Gaza, European politics, the royals or the 8 May closure.",
+  "where": {
+    "en": "Outside the Dutch Pavilion, ten minutes before the hour",
+    "it": "Davanti al Padiglione Paesi Bassi, dieci minuti prima dell’ora",
+    "hy": "Նիդեռլանդների տաղավարի դիմաց՝ ժամը խփելուց տասը րոպե առաջ"
+  },
+  "intro": {
+    "en": "the Dutch Pavilion’s curator",
+    "it": "chi cura il Padiglione Paesi Bassi",
+    "hy": "Նիդեռլանդների տաղավարի համադրողը"
+  },
+  "crowd": ["critic","critic","critic","tourist","tourist","tourist","influencer","influencer","student","student","curator","collector"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Ah. The walkers. The next session is on the hour. Phones off, lights off, no talking. It’s on the plaque. You can read it now, while there’s still light.",
+          "it": "Ah. Quelli della passeggiata. La prossima sessione è allo scoccare dell’ora. Telefoni spenti, luci spente, niente chiacchiere. Sta sulla targa. Leggetela ora, finché c’è luce.",
+          "hy": "Ա՜։ Քայլողները։ Հաջորդ սեանսը ժամը խփելուն է։ Հեռախոսներն անջատած, լույսերն անջատած, խոսել չի կարելի։ Գրված է ցուցանակին։ Կարդացեք հիմա, քանի դեռ լույս կա։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","critic"],
+            "rapport": 2,
+            "text": {
+              "en": "We read it. Best wall text in the Giardini: short, metal, and it says no.",
+              "it": "L’abbiamo letta. Miglior didascalia dei Giardini: breve, di metallo, e dice no.",
+              "hy": "Կարդացինք։ Ջարդինիի լավագույն պատի տեքստը՝ կարճ, մետաղե, ու ասում է՝ ոչ։"
+            },
+            "react": {
+              "en": "Thank you. A wall text should be a door, not a hug. Ours is also, literally, a door.",
+              "it": "Grazie. Una didascalia è una porta, non un abbraccio. La nostra lo è anche alla lettera.",
+              "hy": "Շնորհակալություն։ Պատի տեքստը պետք է դուռ լինի, ոչ թե գիրկ։ Մերը, բառացիորեն, նաև դուռ է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "Lights off? We came all this way in daylight. It took ages.",
+              "it": "Luci spente? Siamo arrivati col sole. Ci abbiamo messo una vita.",
+              "hy": "Լույսերն անջատա՞ծ։ Ամբողջ ճանապարհը ցերեկով եկանք։ Մի հավերժություն տևեց։"
+            },
+            "react": {
+              "en": "Daylight is a draft. Enjoy it. It leaves at the top of the hour.",
+              "it": "La luce del giorno è una bozza. Godetevela. Se ne va allo scoccare dell’ora.",
+              "hy": "Ցերեկային լույսը սևագիր է։ Վայելեք։ Ժամը խփելուն գնում է։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["influencer","tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "No phones? Then how will anyone know they went?",
+              "it": "Niente telefoni? E come farà la gente a sapere che c’è stata?",
+              "hy": "Առանց հեռախոսի՞։ Բա մարդիկ ոնց կիմանան, որ եղել են այստեղ։"
+            },
+            "react": {
+              "en": "Exactly. A Biennale where nobody can prove they were there. Terrifying. Good.",
+              "it": "Appunto. Una Biennale in cui nessuno può dimostrare di esserci stato. Terrificante. Bene.",
+              "hy": "Հենց այդ է։ Բիենալե, որտեղ ոչ ոք չի կարող ապացուցել, որ եղել է։ Սարսափելի է։ Լավ է։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Rietveld built this as a promise: light, glass, optimism. We buttressed it, shuttered it, and every hour we take the sun away. And you? You carry art INTO the sun.",
+          "it": "Rietveld l’ha costruito come una promessa: luce, vetro, ottimismo. Noi l’abbiamo puntellato, sbarrato, e ogni ora togliamo il sole. E voi? Voi portate l’arte DENTRO il sole.",
+          "hy": "Rietveld-⁠ը սա կառուցել է որպես խոստում՝ լույս, ապակի, լավատեսություն։ Մենք հենապատեր դրեցինք, փեղկեցինք, ու ամեն ժամ արևը տանում ենք։ Իսկ դո՞ւք։ Դուք արվեստը ԴԵՊԻ արևն եք տանում։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "You take the sun away, we take the work out of the building. We both distrust the white cube.",
+              "it": "Voi togliete il sole, noi portiamo l’opera fuori dall’edificio. Diffidiamo entrambi del white cube.",
+              "hy": "Դուք արևն եք տանում, մենք՝ գործը շենքից դուրս։ Երկուսս էլ չենք վստահում սպիտակ խորանարդին։"
+            },
+            "react": {
+              "en": "Distrust. Yes. Better than hate. Hate is too sunny. Sit with that.",
+              "it": "Diffidenza. Sì. Meglio dell’odio. L’odio è troppo solare. Rifletteteci.",
+              "hy": "Անվստահություն։ Այո։ Ատելությունից լավ է։ Ատելությունը շատ արևոտ է։ Մտածեք։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Taking the sun away in a Venetian August? That’s not art, that’s a public service.",
+              "it": "Togliere il sole in un agosto veneziano? Non è arte, è un servizio pubblico.",
+              "hy": "Վենետիկյան օգոստոսին արևը տանե՞լ։ Դա արվեստ չէ, հանրային ծառայություն է։"
+            },
+            "react": {
+              "en": "Ha. A public service. Don’t tell the funders. They think it’s a nightmare.",
+              "it": "Ah. Un servizio pubblico. Non ditelo ai finanziatori. Credono che sia un incubo.",
+              "hy": "Հա։ Հանրային ծառայություն։ Հովանավորներին մի ասեք։ Նրանք կարծում են՝ մղձավանջ է։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "Into the sun, yes. The units need it. Plaster won’t set in a bunker.",
+              "it": "Dentro il sole, sì. Agli elementi serve. Il gesso in un bunker non fa presa.",
+              "hy": "Դեպի արևը, այո։ Միավորներին պետք է։ Բունկերում գիպսը չի պնդանում։"
+            },
+            "react": {
+              "en": "Nothing sets in a bunker. That’s rather the point. Nothing settles.",
+              "it": "In un bunker non fa presa niente. È un po’ questo il punto. Niente si assesta.",
+              "hy": "Բունկերում ոչինչ չի պնդանում։ Իմաստն էլ հենց դա է։ Ոչինչ տեղը չի ընկնում։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "Their voice drops half an octave, towards a growl.",
+          "it": "La voce scende di mezz’ottava, verso un ringhio.",
+          "hy": "Ձայնը կես օկտավա իջնում է՝ մռնչյունի մոտենալով։"
+        },
+        "they": {
+          "en": "You think daylight is innocent. It isn’t. Daylight is a sales pitch. We need images of the nightmare, not only the dream. Which nightmare does a walk give anyone?",
+          "it": "Credete che la luce del giorno sia innocente. Non lo è. La luce è una televendita. Servono immagini dell’incubo, non solo del sogno. Quale incubo regala una passeggiata?",
+          "hy": "Կարծում եք՝ ցերեկային լույսն անմեղ է։ Անմեղ չէ։ Լույսը գովազդ է։ Մեզ պետք են մղձավանջի պատկերներ, ոչ միայն երազի։ Զբոսանքն ո՞ր մղձավանջն է որևէ մեկին տալիս։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector told us your darkness was the only quiet twenty-five minutes of their week.",
+              "it": "Un collezionista ci ha detto: il vostro buio, i suoi unici 25 minuti di quiete in tutta la settimana.",
+              "hy": "Մի կոլեկցիոներ ասաց, որ ձեր մութը նրա շաբաթվա միակ հանգիստ քսանհինգ րոպեն էր։"
+            },
+            "react": {
+              "en": "Quiet? It isn’t meant to be quiet. It’s meant to… Fine. Tell them the shutters aren’t for sale.",
+              "it": "Quiete? Non dovrebbe esserci quiete. Dovrebbe… Va bene. Ditegli che le saracinesche non sono in vendita.",
+              "hy": "Հանգի՞ստ։ Այն հանգիստ չպիտի լինի։ Այն պիտի… Լավ։ Ասեք, որ փեղկերը վաճառքի չեն։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "A 36-foot Cross over the Rialto at noon. Ask the gondoliers about nightmares.",
+              "it": "Una Croce di undici metri sul Rialto a mezzogiorno. Chiedete ai gondolieri, di incubi.",
+              "hy": "Տասնմեկ մետրանոց Խաչ Ռիալտոյի վրա՝ կեսօրին։ Մղձավանջների մասին հարցրեք գոնդոլավարներին։"
+            },
+            "react": {
+              "en": "Ha. All right. That is a nightmare. A sunny one. Those are the worst kind.",
+              "it": "Ah. D’accordo. Quello è un incubo. Un incubo solare. I peggiori.",
+              "hy": "Հա։ Լավ։ Դա մղձավանջ է։ Արևոտ մղձավանջ։ Ամենավատ տեսակը։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "It’s impressive how much steel it takes to make one metaphor.",
+              "it": "È notevole quanto acciaio serva per fare una metafora.",
+              "hy": "Տպավորիչ է, թե որքան պողպատ է պետք մեկ փոխաբերության համար։"
+            },
+            "react": {
+              "en": "Heavy-handed, you mean. I read Apollo too. The steel was the subtle part.",
+              "it": "Con la mano pesante, intendete. Anch’io leggo Apollo. L’acciaio era la parte sottile.",
+              "hy": "Այսինքն՝ ծանր ձեռքով։ Ես էլ եմ Apollo կարդում։ Պողպատը նուրբ մասն էր։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -2,
+            "text": {
+              "en": "That growl. Do it again. That’s the whole show in one breath.",
+              "it": "Quel ringhio. Rifatelo. È tutto lo spettacolo in un respiro.",
+              "hy": "Այդ մռնչյունը։ Նորից արեք։ Ամբողջ ներկայացումը՝ մի շնչում։"
+            },
+            "react": {
+              "en": "It isn’t a growl. It’s a portrait. Of a growl. …Grrr. Fine.",
+              "it": "Non è un ringhio. È un ritratto. Di un ringhio. …Grrr. E va bene.",
+              "hy": "Մռնչյուն չէ։ Դիմանկար է։ Մռնչյունի դիմանկար։ …Ըռռռ։ Լավ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Look around. A hundred people an hour choose the dark. Nobody chooses a stroll. They stumble into one. That’s the difference between a work and an anecdote.",
+          "it": "Guardatevi intorno. Cento persone all’ora scelgono il buio. Nessuno sceglie una passeggiata. Ci inciampa. Ecco la differenza tra un’opera e un aneddoto.",
+          "hy": "Նայեք շուրջներդ։ Ժամում հարյուր մարդ մութն է ընտրում։ Զբոսանք ոչ ոք չի ընտրում, պատահաբար է ընկնում մեջը։ Ահա գործի ու անեկդոտի տարբերությունը։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 1,
+            "text": {
+              "en": "True. Most people join us by accident. Some of them end up holding the Cross.",
+              "it": "Vero. Quasi tutti si uniscono per caso. Alcuni finiscono a reggere la Croce.",
+              "hy": "Ճիշտ է։ Մեծ մասը մեզ միանում է պատահաբար։ Ոմանք վերջում Խաչն են բռնած լինում։"
+            },
+            "react": {
+              "en": "Accidental participation. The worst kind. Somehow also the most honest. Annoying.",
+              "it": "Partecipazione accidentale. La peggiore. Eppure, chissà come, la più onesta. Che fastidio.",
+              "hy": "Պատահական մասնակցություն։ Ամենավատ տեսակը։ Ու չգիտես ինչու՝ ամենաազնիվը։ Նյարդայնացնող է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "A hundred people an hour, in the dark, no phones. Sounds like the vaporetto at eight.",
+              "it": "Cento persone all’ora, al buio, senza telefoni. Sembra il vaporetto delle otto.",
+              "hy": "Ժամում հարյուր մարդ, մթության մեջ, առանց հեռախոսի։ Ժամը ութի վապորետտոյի նման է։"
+            },
+            "react": {
+              "en": "The vaporetto has no performers. Well. It has some. Untrained.",
+              "it": "Il vaporetto non ha performer. Be’. Qualcuno sì. Non addestrato.",
+              "hy": "Վապորետտոն կատարողներ չունի։ Դե։ Մի քանիսն ունի։ Չվարժեցված։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["critic","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "And on Tuesdays, when it’s closed and shown as a sculpture, who decides it’s art?",
+              "it": "E il martedì, quando è chiuso ed esposto come scultura, chi decide che è arte?",
+              "hy": "Իսկ երեքշաբթի օրերին, երբ փակ է ու ցուցադրվում է որպես քանդակ, ո՞վ է որոշում, որ արվեստ է։"
+            },
+            "react": {
+              "en": "The plaque. The plaque decides everything. It is very calm about it.",
+              "it": "La targa. La targa decide tutto. Con grande calma.",
+              "hy": "Ցուցանակը։ Ցուցանակն է ամեն ինչ որոշում։ Շատ հանգիստ։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": {
+          "en": "Can I be honest? Your walk is lovely. Bright units, a cheerful flag, everyone smiling. It feels… comfortable. Art shouldn’t comfort. It should breathe down your neck.",
+          "it": "Posso dirvelo sinceramente? La vostra passeggiata è deliziosa. Elementi vivaci, una bandiera allegra, tutti sorridenti. Sembra… comoda. L’arte non deve consolare. Deve alitarti sul collo.",
+          "hy": "Կարո՞ղ եմ անկեղծ լինել։ Ձեր զբոսանքը սիրուն է։ Վառ միավորներ, ուրախ դրոշ, բոլորը ժպտում են։ Մի տեսակ… հարմարավետ է։ Արվեստը չպիտի մխիթարի։ Պիտի վզիդ շնչի։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Twenty-five minutes in your dark and I still can’t shake it. No wall text needed.",
+              "it": "Venticinque minuti nel vostro buio e ancora non me lo scrollo di dosso. Senza bisogno di didascalie.",
+              "hy": "Քսանհինգ րոպե ձեր մթության մեջ, ու դեռ չեմ կարողանում թոթափել։ Պատի տեքստի կարիք չկա։"
+            },
+            "react": {
+              "en": "Good. Don’t shake it. Carry it around. You’re good at carrying things.",
+              "it": "Bene. Non scrollatevelo. Portatevelo in giro. Siete bravi a portare le cose.",
+              "hy": "Լավ։ Մի թոթափեք։ Տարեք ձեզ հետ։ Դուք լավ եք բաներ տանում։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "Carry the Cross over a bridge in a crowd. Comfortable isn’t the word anyone uses.",
+              "it": "Portate la Croce su un ponte tra la folla. «Comodo» non lo dice nessuno.",
+              "hy": "Խաչը ամբոխի միջով կամրջի վրայով տարեք։ «Հարմարավետ» բառը ոչ ոք չի ասում։"
+            },
+            "react": {
+              "en": "Danger by accident isn’t art. It’s logistics. …Good logistics, I admit.",
+              "it": "Il pericolo per caso non è arte. È logistica. …Buona logistica, lo ammetto.",
+              "hy": "Պատահական վտանգն արվեստ չէ։ Լոգիստիկա է։ …Լավ լոգիստիկա, ընդունում եմ։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "Breathe down your neck? Ours mostly breathes plaster dust on Aram.",
+              "it": "Alitarti sul collo? Il nostro, più che altro, alita polvere di gesso su Aram.",
+              "hy": "Վզիդ շնչե՞լ։ Մերը հիմնականում գիպսի փոշի է շնչում Արամի վրա։"
+            },
+            "react": {
+              "en": "Dust is a beginning. Everything ends in dust. Including, eventually, optimism.",
+              "it": "La polvere è un inizio. Tutto finisce in polvere. Compreso, prima o poi, l’ottimismo.",
+              "hy": "Փոշին սկիզբ է։ Ամեն ինչ փոշի է դառնում։ Վերջիվերջո՝ նաև լավատեսությունը։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "“I don’t call it a critique,” they say. “I call it a portrait.” Nobody asked.",
+          "it": "«Non la chiamo critica», dice. «La chiamo ritratto.» Nessuno l’ha chiesto.",
+          "hy": "«Քննադատություն չէ»,— ասում է։ «Դիմանկար է»։ Ոչ ոք չէր հարցրել։"
+        },
+        "they": {
+          "en": "Not a critique. A portrait. Of comfort. Of all of us, smiling as the light goes. Your flag, your colours, your cheerful plaster. That’s a portrait too. Of denial.",
+          "it": "Non una critica. Un ritratto. Del comfort. Di tutti noi, sorridenti mentre la luce se ne va. La vostra bandiera, i vostri colori, il vostro gesso allegro. Anche quello è un ritratto. Della negazione.",
+          "hy": "Ոչ թե քննադատություն։ Դիմանկար։ Հարմարավետության։ Բոլորիս՝ ժպտալիս, մինչ լույսը հեռանում է։ Ձեր դրոշը, ձեր գույները, ձեր ուրախ գիպսը։ Դա էլ է դիմանկար։ Ժխտման։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "Then we’re both portraitists. You paint it in the dark, we paint it walking.",
+              "it": "Allora siamo ritrattisti tutti e due. Voi dipingete al buio, noi camminando.",
+              "hy": "Ուրեմն երկուսս էլ դիմանկարիչ ենք։ Դուք նկարում եք մթության մեջ, մենք՝ քայլելով։"
+            },
+            "react": {
+              "en": "A walking portrait. Hm. Too sunny. Too… good. I’ll allow it once.",
+              "it": "Un ritratto che cammina. Mh. Troppo solare. Troppo… buono. Ve lo concedo una volta.",
+              "hy": "Քայլող դիմանկար։ Հըմ։ Չափազանց արևոտ։ Չափազանց… լավ։ Մեկ անգամ թույլ կտամ։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "How do the performers keep their voices, six sessions a day? Our students want to know.",
+              "it": "Come fanno i performer a tenere la voce, sei sessioni al giorno? I nostri studenti vogliono saperlo.",
+              "hy": "Ինչպե՞ս են կատարողները ձայնը պահում՝ օրական վեց սեանս։ Մեր ուսանողներն ուզում են իմանալ։"
+            },
+            "react": {
+              "en": "Honey, rest and fury. Mostly fury. Students, write that down.",
+              "it": "Miele, riposo e furia. Soprattutto furia. Studenti, segnatevelo.",
+              "hy": "Մեղր, հանգիստ ու կատաղություն։ Հիմնականում՝ կատաղություն։ Ուսանողներ, գրի առեք։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "Denial? We carry a Cross that doesn’t fit down the street. We know exactly where we are.",
+              "it": "Negazione? Portiamo una Croce che non entra nelle calli. Sappiamo benissimo dove siamo.",
+              "hy": "Ժխտո՞ւմ։ Մենք տանում ենք Խաչ, որ փողոցում չի տեղավորվում։ Լավ գիտենք, թե որտեղ ենք։"
+            },
+            "react": {
+              "en": "Lost, mostly, I would guess. Lost is good. Lost is a beginning.",
+              "it": "Persi, per lo più, direi. Perdersi va bene. Perdersi è un inizio.",
+              "hy": "Հիմնականում՝ մոլորված, կարծում եմ։ Մոլորվելը լավ է։ Մոլորվելը սկիզբ է։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -2,
+            "text": {
+              "en": "You said portrait twice. Is that on the plaque too?",
+              "it": "Avete detto ritratto due volte. Sta scritto anche sulla targa?",
+              "hy": "Երկու անգամ ասացիք՝ դիմանկար։ Դա է՞լ է ցուցանակին գրված։"
+            },
+            "react": {
+              "en": "It should be. Rule six: it is a portrait. Rule seven: it is not a critique. Rule eight: grrr.",
+              "it": "Dovrebbe. Regola sei: è un ritratto. Regola sette: non è una critica. Regola otto: grrr.",
+              "hy": "Պետք է որ լինի։ Կանոն վեց՝ սա դիմանկար է։ Կանոն յոթ՝ սա քննադատություն չէ։ Կանոն ութ՝ ըռռռ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See them nodding? Everyone’s tired of being comforted. Wellness, healing, care, safe spaces. A walk is a hug. Nobody came to Venice to be hugged.",
+          "it": "Vedete come annuiscono? Sono tutti stanchi di essere consolati. Benessere, guarigione, cura, spazi sicuri. Una passeggiata è un abbraccio. Nessuno viene a Venezia per farsi abbracciare.",
+          "hy": "Տեսնո՞ւմ եք՝ գլխով են անում։ Բոլորը հոգնել են մխիթարվելուց։ Ինքնախնամք, բուժում, հոգատարություն, անվտանգ տարածքներ։ Զբոսանքը գրկախառնություն է։ Վենետիկ ոչ ոք չի գալիս գրկվելու։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Honestly? Some days the walk is a hug. For us. The units are heavy and Venice is long.",
+              "it": "Sinceramente? Certi giorni la passeggiata è un abbraccio. Per noi. Gli elementi pesano e Venezia è lunga.",
+              "hy": "Անկեղծ ասա՞ծ։ Որոշ օրեր զբոսանքն իսկապես գրկախառնություն է։ Մեզ համար։ Միավորները ծանր են, Վենետիկը՝ երկար։"
+            },
+            "react": {
+              "en": "That’s honest. I distrust it. I like it. Don’t tell anyone.",
+              "it": "Questa è sincerità. Ne diffido. Mi piace. Non ditelo a nessuno.",
+              "hy": "Ազնիվ է։ Չեմ վստահում։ Դուր է գալիս։ Ոչ ոքի մի ասեք։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "Nobody came to be hugged, so you built a bunker. Very proportionate.",
+              "it": "Nessuno voleva un abbraccio, e voi avete costruito un bunker. Molto proporzionato.",
+              "hy": "Ոչ ոք գրկախառնություն չէր ուզում, ու դուք բունկեր կառուցեցիք։ Շատ համաչափ է։"
+            },
+            "react": {
+              "en": "Proportion is for architects. Rietveld had proportion. We have buttresses.",
+              "it": "La proporzione è roba da architetti. Rietveld aveva le proporzioni. Noi abbiamo i contrafforti.",
+              "hy": "Համաչափությունը ճարտարապետների գործն է։ Rietveld-⁠ն ուներ համաչափություն։ Մենք հենապատեր ունենք։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": ["tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "We don’t hug. The Cross is too long. People just wave.",
+              "it": "Noi non abbracciamo. La Croce è troppo lunga. Si saluta e basta.",
+              "hy": "Մենք չենք գրկում։ Խաչը շատ երկար է։ Մարդիկ ուղղակի ձեռքով են անում։"
+            },
+            "react": {
+              "en": "Waving. From a distance. Yes. That is the correct amount of contact.",
+              "it": "Salutare. Da lontano. Sì. È la giusta quantità di contatto.",
+              "hy": "Ձեռքով անել։ Հեռվից։ Այո։ Դա շփման ճիշտ չափն է։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "The real question. If nobody can film it, did it happen? Inside: no phones. Your walk lives entirely on other people’s phones. Who owns your work, really?",
+          "it": "La vera domanda. Se nessuno può filmarlo, è successo davvero? Dentro: niente telefoni. La vostra passeggiata vive solo nei telefoni degli altri. Di chi è davvero la vostra opera?",
+          "hy": "Իսկական հարցը։ Եթե ոչ ոք չի կարող տեսագրել, դա եղե՞լ է։ Ներսում՝ առանց հեռախոսի։ Ձեր զբոսանքն ապրում է միայն ուրիշների հեռախոսներում։ Իրականում ո՞ւմն է ձեր գործը։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "The street owns it. You lock the door, we leave it open. Same question, different hinge.",
+              "it": "Della strada. Voi chiudete la porta, noi la lasciamo aperta. Stessa domanda, cardine diverso.",
+              "hy": "Փողոցինն է։ Դուք դուռը փակում եք, մենք՝ բաց թողնում։ Նույն հարցը, ուրիշ ծխնի։"
+            },
+            "react": {
+              "en": "Different hinge. I like that. Ours are very heavy hinges. Rated for darkness.",
+              "it": "Cardine diverso. Mi piace. I nostri sono cardini molto pesanti. Omologati per il buio.",
+              "hy": "Ուրիշ ծխնի։ Դուր է գալիս։ Մերոնք շատ ծանր ծխնիներ են։ Մթության համար հաշվարկված։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "Unfilmed, it happened to a hundred people. Filmed, it happened to Venice.",
+              "it": "Non filmato, è successo a cento persone. Filmato, è successo a Venezia.",
+              "hy": "Չտեսագրված՝ եղել է հարյուր մարդու հետ։ Տեսագրված՝ եղել է Վենետիկի հետ։"
+            },
+            "react": {
+              "en": "Venice has had quite enough happen to it. Some things should happen to a hundred people, then stop.",
+              "it": "A Venezia ne sono successe già abbastanza. Certe cose devono succedere a cento persone, e poi basta.",
+              "hy": "Վենետիկի գլխով արդեն բավական բան է եկել։ Որոշ բաներ պիտի պատահեն հարյուր մարդու հետ, ու վերջ։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "Our students went in without phones and came out talking for an hour. Best seminar all week.",
+              "it": "I nostri studenti sono entrati senza telefono e sono usciti parlando per un’ora. Miglior seminario della settimana.",
+              "hy": "Մեր ուսանողները ներս մտան առանց հեռախոսի ու դուրս եկան՝ մի ժամ խոսելով։ Շաբաթվա լավագույն սեմինարը։"
+            },
+            "react": {
+              "en": "That is the work. The talking after. The dark is just the waiting room.",
+              "it": "Quella è l’opera. Le chiacchiere dopo. Il buio è solo la sala d’attesa.",
+              "hy": "Դա է գործը։ Հետո խոսելը։ Մութը պարզապես սպասասրահն է։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They glance at the shutters, as if checking the time.",
+          "it": "Lancia un’occhiata alle saracinesche, come per controllare l’ora.",
+          "hy": "Հայացք է գցում փեղկերին, ասես ժամը ստուգելով։"
+        },
+        "they": {
+          "en": "Phones off isn’t a rule, it’s a gift. Twenty-five minutes without your feed. Without the sun. Without yourselves. And your walk? Constantly filmed. Constantly fed.",
+          "it": "Telefoni spenti non è una regola, è un regalo. Venticinque minuti senza feed. Senza sole. Senza voi stessi. E la vostra passeggiata? Sempre filmata. Sempre in pasto al feed.",
+          "hy": "Հեռախոսներն անջատելը կանոն չէ, նվեր է։ Քսանհինգ րոպե առանց լրահոսի։ Առանց արևի։ Առանց ինքներդ ձեզ։ Իսկ ձեր զբոսա՞նքը։ Անընդհատ տեսագրված։ Անընդհատ լրահոսում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "True. We’ve been filmed more than we’ve been looked at. Your dark is the one place we haven’t been.",
+              "it": "Vero. Ci hanno filmato più di quanto ci abbiano guardato. Il vostro buio è l’unico posto dove non siamo stati.",
+              "hy": "Ճիշտ է։ Մեզ ավելի շատ տեսագրել են, քան նայել։ Ձեր մութը միակ տեղն է, ուր դեռ չենք եղել։"
+            },
+            "react": {
+              "en": "Then come in at four. Leave the Cross outside. It can wait with the buttresses.",
+              "it": "Allora entrate alle quattro. Lasciate fuori la Croce. Può aspettare con i contrafforti.",
+              "hy": "Ուրեմն եկեք ժամը չորսին։ Խաչը դրսում թողեք։ Թող հենապատերի հետ սպասի։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector wanted to buy a session. Twenty-five minutes, private, no phones.",
+              "it": "Un collezionista voleva comprare una sessione. Venticinque minuti, privata, niente telefoni.",
+              "hy": "Մի կոլեկցիոներ ուզում էր սեանս գնել։ Քսանհինգ րոպե, մասնավոր, առանց հեռախոսի։"
+            },
+            "react": {
+              "en": "Not for sale. Well. Talk to the curator. Darkness has paperwork.",
+              "it": "Non è in vendita. Be’. Parlatene con la curatela. Il buio ha le sue scartoffie.",
+              "hy": "Վաճառքի չէ։ Դե։ Խոսեք համադրողի հետ։ Մութն էլ իր թղթաբանությունն ունի։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Without my feed? Your performers growl motivational quotes. That IS my feed.",
+              "it": "Senza feed? I vostri performer ringhiano frasi motivazionali. Quello È il mio feed.",
+              "hy": "Առանց լրահոսի՞։ Ձեր կատարողները մոտիվացիոն մեջբերումներ են մռնչում։ ՀԵՆՑ դա է իմ լրահոսը։"
+            },
+            "react": {
+              "en": "Exactly. Your feed, in a death-metal voice. Finally it sounds like what it is.",
+              "it": "Esatto. Il vostro feed, con voce death metal. Finalmente suona per quello che è.",
+              "hy": "Ճիշտ այդպես։ Ձեր լրահոսը՝ դեթ-մետալի ձայնով։ Վերջապես հնչում է այնպես, ինչպես կա։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "You keep checking the shutters. Late for your own darkness?",
+              "it": "Continuate a guardare le saracinesche. In ritardo per il vostro stesso buio?",
+              "hy": "Անընդհատ նայում եք փեղկերին։ Ձեր իսկ մթությանն ուշանո՞ւմ եք։"
+            },
+            "react": {
+              "en": "Darkness starts on the hour. I am never late. I am, occasionally, early. Grrr.",
+              "it": "Il buio comincia allo scoccare dell’ora. Non sono mai in ritardo. Ogni tanto, in anticipo. Grrr.",
+              "hy": "Մութը սկսվում է ժամը խփելուն։ Ես երբեք չեմ ուշանում։ Երբեմն՝ շուտ եմ գալիս։ Ըռռռ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Ask anyone coming out what they felt. They can’t say. They can’t post it. That is the work. Ask the walk’s crowd what they felt. They’ll show you a reel.",
+          "it": "Chiedete a chi esce cosa ha provato. Non lo sa dire. Non lo può postare. Quella è l’opera. Chiedete alla folla della passeggiata cosa ha provato. Vi mostrerà un reel.",
+          "hy": "Հարցրեք դուրս եկողներին՝ ինչ զգացին։ Չեն կարող ասել։ Չեն կարող հրապարակել։ Դա է գործը։ Հարցրեք զբոսանքի ամբոխին՝ ինչ զգացին։ Ռիլս ցույց կտան։"
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": ["critic","student"],
+            "rapport": -1,
+            "text": {
+              "en": "And if nobody can say what they felt, how do you know it worked?",
+              "it": "E se nessuno sa dire cosa ha provato, come sapete che ha funzionato?",
+              "hy": "Իսկ եթե ոչ ոք չի կարող ասել, թե ինչ զգաց, որտեղի՞ց գիտեք, որ ստացվեց։"
+            },
+            "react": {
+              "en": "Because nobody can say. That’s how. You measure it in silence.",
+              "it": "Perché nessuno lo sa dire. Ecco come. Si misura in silenzio.",
+              "hy": "Որովհետև ոչ ոք չի կարող ասել։ Ահա թե որտեղից։ Լռությամբ է չափվում։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["influencer","tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "We’d show you the reel, but the Cross is in every frame. It’s more of a cameo.",
+              "it": "Vi mostreremmo il reel, ma c’è la Croce in ogni inquadratura. È più un cameo.",
+              "hy": "Ռիլսը ցույց կտայինք, բայց Խաչն ամեն կադրում է։ Ավելի շուտ կամեո է։"
+            },
+            "react": {
+              "en": "Ha. The Cross photobombs its own walk. That’s almost a nightmare. Almost.",
+              "it": "Ah. La Croce fa photobombing alla sua stessa passeggiata. È quasi un incubo. Quasi.",
+              "hy": "Հա։ Խաչն իր իսկ զբոսանքի ամեն կադր է խցկվում։ Համարյա մղձավանջ է։ Համարյա։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Leaving the Biennale speechless for twenty-five minutes. Your curator must be very proud.",
+              "it": "Lasciare la Biennale senza parole per venticinque minuti. La vostra curatela sarà fierissima.",
+              "hy": "Բիենալեն քսանհինգ րոպեով անխոս թողնել։ Ձեր համադրողը երևի շատ հպարտ է։"
+            },
+            "react": {
+              "en": "My curator is outside, blinking. Everyone comes out blinking. It’s the house style.",
+              "it": "Chi cura la mostra è fuori, a sbattere le palpebre. Escono tutti così. È lo stile della casa.",
+              "hy": "Իմ համադրողը դրսում է՝ աչքերը թարթելով։ Բոլորը դուրս են գալիս աչքերը թարթելով։ Տան ոճն է։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": {
+          "en": "In November the buttresses come off and Rietveld gets his sun back. And your walk, when the Biennale ends? Where does it go? Into a crate?",
+          "it": "A novembre via i contrafforti e Rietveld si riprende il sole. E la vostra passeggiata, a Biennale finita? Dove va? In una cassa?",
+          "hy": "Նոյեմբերին հենապատերը կհանեն, ու Rietveld-⁠ը հետ կստանա իր արևը։ Իսկ ձեր զբոսանքը ո՞ւր է գնում, երբ Բիենալեն ավարտվի։ Արկղի՞ մեջ։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "A museum in Rotterdam asked us that over lunch. They asked about you, too.",
+              "it": "Un museo di Rotterdam ce l’ha chiesto a pranzo. Hanno chiesto anche di voi.",
+              "hy": "Ռոտերդամի մի թանգարան ճաշի ժամանակ հենց դա հարցրեց։ Ձեր մասին էլ էին հարցնում։"
+            },
+            "react": {
+              "en": "Did they. Which museum? No. Don’t tell me. I’ll find out. In the dark.",
+              "it": "Ah sì? Quale museo? No. Non ditemelo. Lo scoprirò. Al buio.",
+              "hy": "Իրո՞ք։ Ո՞ր թանգարանը։ Ոչ։ Մի ասեք։ Ինքս կպարզեմ։ Մթության մեջ։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "Into a crate. Then the crate goes for a walk.",
+              "it": "In una cassa. Poi la cassa va a fare una passeggiata.",
+              "hy": "Արկղի մեջ։ Հետո արկղը զբոսանքի է գնում։"
+            },
+            "react": {
+              "en": "A crate, walking. Bleak. I approve. It needs buttresses.",
+              "it": "Una cassa che cammina. Desolante. Approvo. Le servono dei contrafforti.",
+              "hy": "Քայլող արկղ։ Մռայլ է։ Հավանում եմ։ Հենապատեր է պետք։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "Rietveld gets his sun back. He’s been very patient about it.",
+              "it": "Rietveld si riprende il sole. È stato molto paziente.",
+              "hy": "Rietveld-⁠ը հետ կստանա իր արևը։ Շատ համբերատար է եղել։"
+            },
+            "react": {
+              "en": "Rietveld understood chairs nobody could sit in. He would understand this.",
+              "it": "Rietveld capiva le sedie su cui nessuno riusciva a sedersi. Capirebbe anche questo.",
+              "hy": "Rietveld-⁠ը հասկանում էր աթոռներ, որոնց վրա ոչ ոք չէր կարող նստել։ Սա էլ կհասկանար։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They start counting down the minutes to the hour, under their breath.",
+          "it": "Comincia a contare sottovoce i minuti che mancano all’ora.",
+          "hy": "Սկսում է կամացուկ հաշվել ժամին մնացած րոպեները։"
+        },
+        "they": {
+          "en": "A walk ends, and then what? A photo of some smiling people. The Fortress stays in your head for a week. Ask anyone. Does a walk leave even one image?",
+          "it": "Una passeggiata finisce, e poi? Una foto di gente sorridente. The Fortress ti resta in testa una settimana. Chiedete a chiunque. Una passeggiata lascia almeno un’immagine?",
+          "hy": "Զբոսանքն ավարտվում է, իսկ հետո՞։ Ժպտացող մարդկանց մի լուսանկար։ The Fortress-⁠ը մի շաբաթ մնում է գլխումդ։ Հարցրեք ում ուզեք։ Զբոսանքը գոնե մեկ պատկեր թողնո՞ւմ է։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Yours left one: the last strip of sun on the wall. Everyone still talks about it.",
+              "it": "La vostra ne ha lasciata una: l’ultima striscia di sole sul muro. Ne parlano ancora tutti.",
+              "hy": "Ձերը մեկը թողեց՝ արևի վերջին շերտը պատին։ Բոլորը մինչև հիմա խոսում են դրա մասին։"
+            },
+            "react": {
+              "en": "The strip of sun. Yes. The one thing in the building I couldn’t make darker. Thank you.",
+              "it": "La striscia di sole. Sì. L’unica cosa dell’edificio impossibile da oscurare di più. Grazie.",
+              "hy": "Արևի շերտը։ Այո։ Շենքի միակ բանը, որ չկարողացա ավելի մթնեցնել։ Շնորհակալություն։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "It leaves sore shoulders and a lot of students who know every bridge by name.",
+              "it": "Lascia spalle doloranti e un mucchio di studenti che conoscono ogni ponte per nome.",
+              "hy": "Թողնում է ցավող ուսեր ու մի խումբ ուսանողներ, որ ամեն կամուրջ անունով գիտեն։"
+            },
+            "react": {
+              "en": "Sore. Good. That’s an image. A felt one. The best kind.",
+              "it": "Doloranti. Bene. Quella è un’immagine. Sentita. La migliore.",
+              "hy": "Ցավող։ Լավ է։ Դա պատկեր է։ Զգացված պատկեր։ Լավագույն տեսակը։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "A 36-foot red Cross on a bridge at sunset. You’d need a lot of steel to block that out.",
+              "it": "Una Croce rossa di undici metri su un ponte al tramonto. Servirebbe parecchio acciaio per oscurarla.",
+              "hy": "Տասնմեկ մետրանոց կարմիր Խաչ կամրջի վրա՝ մայրամուտին։ Շատ պողպատ է պետք այն փակելու համար։"
+            },
+            "react": {
+              "en": "We have a lot of steel. Don’t tempt me.",
+              "it": "Di acciaio ne abbiamo parecchio. Non tentatemi.",
+              "hy": "Պողպատ շատ ունենք։ Մի գայթակղեք։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "You’re counting down under your breath. Is that part of the show?",
+              "it": "State facendo il conto alla rovescia sottovoce. Fa parte dello spettacolo?",
+              "hy": "Կամացուկ հետհաշվարկ եք անում։ Դա էլ ներկայացման մա՞սն է։"
+            },
+            "react": {
+              "en": "Everything here is part of the show. Including you. Especially you. Four minutes.",
+              "it": "Qui tutto fa parte dello spettacolo. Anche voi. Soprattutto voi. Quattro minuti.",
+              "hy": "Այստեղ ամեն ինչ ներկայացման մասն է։ Դուք էլ։ Հատկապես դուք։ Չորս րոպե։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Everyone remembers the moment the last light goes. Nobody remembers which bridge they saw a cart of plaster on. Be honest, friends. Which bridge was it? You see?",
+          "it": "Tutti ricordano il momento in cui se ne va l’ultima luce. Nessuno ricorda su che ponte ha visto un carretto di gesso. Siate sinceri, amici. Che ponte era? Visto?",
+          "hy": "Բոլորը հիշում են վերջին լույսի մարելու պահը։ Ոչ ոք չի հիշում, թե որ կամրջին տեսավ գիպսով սայլակը։ Անկեղծ եղեք, ընկերներ։ Ո՞ր կամուրջն էր։ Տեսա՞ք։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Fair. Even we forget which bridge. The students made a map. It has coffee on it.",
+              "it": "Giusto. Anche noi ce lo scordiamo. Gli studenti hanno fatto una mappa. Ha una macchia di caffè.",
+              "hy": "Արդարացի է։ Մենք էլ ենք մոռանում, թե որ կամուրջն էր։ Ուսանողները քարտեզ են կազմել։ Վրան սուրճ է թափված։"
+            },
+            "react": {
+              "en": "A map with coffee on it. That is an image. Annoyingly human. I’ll remember it.",
+              "it": "Una mappa macchiata di caffè. Quella è un’immagine. Fastidiosamente umana. Me la ricorderò.",
+              "hy": "Սուրճոտ քարտեզ։ Դա պատկեր է։ Նյարդայնացնող մարդկային։ Կհիշեմ։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": 0,
+            "text": {
+              "en": "The Accademia. It’s always the Accademia.",
+              "it": "L’Accademia. È sempre l’Accademia.",
+              "hy": "Ակադեմիայի կամուրջը։ Միշտ Ակադեմիայինն է։"
+            },
+            "react": {
+              "en": "And every photo of it looks the same. That’s what daylight does. Sameness, everywhere.",
+              "it": "E ogni foto sembra uguale. Ecco cosa fa la luce del giorno. Uniformità, ovunque.",
+              "hy": "Ու դրա ամեն լուսանկարը նույնն է։ Ահա թե ինչ է անում ցերեկային լույսը։ Միօրինակություն՝ ամենուր։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -1,
+            "text": {
+              "en": "People remember the dark because they were told to. On a plaque.",
+              "it": "La gente ricorda il buio perché gliel’hanno detto. Su una targa.",
+              "hy": "Մարդիկ մութը հիշում են, որովհետև իրենց այդպես են ասել։ Ցուցանակի վրա։"
+            },
+            "react": {
+              "en": "The plaque doesn’t tell. It informs. In metal. Very calmly.",
+              "it": "La targa non dice. Informa. In metallo. Con molta calma.",
+              "hy": "Ցուցանակը չի ասում։ Տեղեկացնում է։ Մետաղով։ Շատ հանգիստ։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Off the record, in the half-light: six sessions a day is a lot of darkness. Some evenings I miss the sun. What do you miss, out there, walking?",
+          "it": "Detto tra noi, nella penombra: sei sessioni al giorno sono un sacco di buio. Certe sere il sole mi manca. A voi cosa manca, là fuori, camminando?",
+          "hy": "Մեր մեջ ասած, կիսամութում՝ օրական վեց սեանսը շատ մութ է։ Որոշ երեկոներ արևը կարոտում եմ։ Իսկ դուք ի՞նչ եք կարոտում այնտեղ՝ քայլելիս։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Doors. A room we could close, just once, and sit in the dark like you.",
+              "it": "Le porte. Una stanza da chiudere, almeno una volta, per sederci al buio come voi.",
+              "hy": "Դռներ։ Մի սենյակ, որ կարողանայինք փակել, գոնե մեկ անգամ, ու ձեզ պես նստել մթության մեջ։"
+            },
+            "react": {
+              "en": "Come at five. Last session. I’ll save you two places by the wall.",
+              "it": "Venite alle cinque. Ultima sessione. Vi tengo due posti vicino al muro.",
+              "hy": "Եկեք ժամը հինգին։ Վերջին սեանսն է։ Պատի մոտ երկու տեղ կպահեմ ձեզ համար։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["tourist","influencer"],
+            "rapport": 1,
+            "text": {
+              "en": "Nothing. But we’re glad somebody in the Giardini keeps the dark in good repair.",
+              "it": "Niente. Ma siamo contenti che qualcuno ai Giardini tenga il buio in buono stato.",
+              "hy": "Ոչինչ։ Բայց ուրախ ենք, որ Ջարդինիում մեկը մութը լավ վիճակում է պահում։"
+            },
+            "react": {
+              "en": "Somebody has to. The rest of them are all skylights and good news.",
+              "it": "Qualcuno deve farlo. Gli altri sono tutti lucernari e buone notizie.",
+              "hy": "Ինչ-որ մեկը պիտի պահի։ Մնացածը միայն լուսամուտներ են ու լավ լուրեր։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -2,
+            "text": {
+              "en": "Missing the sun is a choice. You could just open the shutters.",
+              "it": "Il sole vi manca per scelta. Potreste semplicemente alzare le saracinesche.",
+              "hy": "Արևը կարոտելը ընտրություն է։ Կարող եք ուղղակի փեղկերը բացել։"
+            },
+            "react": {
+              "en": "I could. I won’t. That’s the work. Choosing not to. Every hour.",
+              "it": "Potrei. Non lo farò. Quella è l’opera. Scegliere di no. Ogni ora.",
+              "hy": "Կարող եմ։ Չեմ բացի։ Դա է գործը։ Ընտրել՝ ոչ։ Ամեն ժամ։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "“Off the record,” they say, then growl it, just in case.",
+          "it": "«Detto tra noi», dice, poi lo ringhia, per sicurezza.",
+          "hy": "«Մեր մեջ ասած»,— ասում է, հետո նաև մռնչում՝ ամեն դեպքում։"
+        },
+        "they": {
+          "en": "Off the record: thirteen performers, six times a day, darkness on the hour. I haven’t seen a sunset since May. I don’t miss it. I don’t. What’s the worst part of yours?",
+          "it": "Detto tra noi: tredici performer, sei volte al giorno, buio allo scoccare dell’ora. Non vedo un tramonto da maggio. Non mi manca. Per niente. Qual è la parte peggiore della vostra?",
+          "hy": "Մեր մեջ ասած՝ տասներեք կատարող, օրը վեց անգամ, ամեն ժամ՝ մութ։ Մայիսից մայրամուտ չեմ տեսել։ Չեմ կարոտում։ Իրոք։ Իսկ ձեր գործի ամենավատ կողմն ո՞րն է։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "The end of every walk. The crowd goes home and the units go back in the dark.",
+              "it": "La fine di ogni passeggiata. La folla torna a casa e gli elementi tornano al buio.",
+              "hy": "Ամեն զբոսանքի ավարտը։ Ամբոխը տուն է գնում, իսկ միավորները՝ նորից մթության մեջ։"
+            },
+            "react": {
+              "en": "Back in the dark. See? You understand. Everything good goes back in the dark.",
+              "it": "Di nuovo al buio. Visto? Capite. Tutto ciò che è buono torna al buio.",
+              "hy": "Նորից մթության մեջ։ Տեսա՞ք։ Հասկանում եք։ Ամեն լավ բան վերադառնում է մթության մեջ։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "The worst part? Being this cheerful in front of you.",
+              "it": "La parte peggiore? Essere così allegri davanti a voi.",
+              "hy": "Ամենավա՞տը։ Ձեր առաջ այսքան ուրախ լինելը։"
+            },
+            "react": {
+              "en": "Ha. Yes. Cheerfulness is exhausting near me. I’ve been told.",
+              "it": "Ah. Sì. L’allegria, vicino a me, sfinisce. Me l’hanno detto.",
+              "hy": "Հա։ Այո։ Իմ կողքին ուրախ լինելը հոգնեցնում է։ Ինձ ասել են։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "We’ll never know the sting of “heavy-handed” in Apollo. Must linger.",
+              "it": "Non sapremo mai quanto brucia un «mano pesante» su Apollo. Dev’essere dura da scordare.",
+              "hy": "Երբեք չենք իմանա, թե ինչ է Apollo-⁠ում «ծանր ձեռքով» կոչվելը։ Երևի դժվար է մոռանալ։"
+            },
+            "react": {
+              "en": "It stung for a day. Then I put it behind a shutter. A very heavy shutter. Not handed.",
+              "it": "Ha bruciato per un giorno. Poi l’ho messo dietro una saracinesca. Pesantissima. Ma senza mano.",
+              "hy": "Մի օր այրեց։ Հետո դրեցի փեղկի ետևը։ Շատ ծանր փեղկի։ Առանց ձեռքի։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "You growled “off the record”. Three people recorded it.",
+              "it": "Avete ringhiato «detto tra noi». Tre persone l’hanno registrato.",
+              "hy": "Մռնչալով ասացիք՝ «մեր մեջ ասած»։ Երեք հոգի ձայնագրեց։"
+            },
+            "react": {
+              "en": "No phones. NO PHONES. It’s on the plaque. …Send it to me.",
+              "it": "Niente telefoni. NIENTE TELEFONI. Sta sulla targa. …Mandatemelo.",
+              "hy": "Առանց հեռախոսի։ ԱՌԱՆՑ ՀԵՌԱԽՈՍԻ։ Գրված է ցուցանակին։ …Ինձ ուղարկեք։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since everyone’s listening: the darkness is real, the voices are real, the discomfort is real. And yours? Doesn’t a walk in the sunshine get a little… easy?",
+          "it": "Visto che ascoltano tutti: il buio è vero, le voci sono vere, il disagio è vero. E il vostro? Una passeggiata al sole non diventa un po’… facile?",
+          "hy": "Քանի որ բոլորը լսում են՝ մութն իրական է, ձայներն իրական են, անհարմարությունն իրական է։ Իսկ ձե՞րը։ Արևի տակ զբոսանքը մի քիչ… հեշտ չի՞ դառնում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Easy? Some days the Cross won’t turn a corner and we stand there for an hour. That’s our dark.",
+              "it": "Facile? Certi giorni la Croce non gira l’angolo e restiamo lì un’ora. Quello è il nostro buio.",
+              "hy": "Հե՞շտ։ Որոշ օրեր Խաչը անկյունը չի թեքվում, ու մի ժամ կանգնած ենք մնում։ Դա է մեր մութը։"
+            },
+            "react": {
+              "en": "An hour, stuck, in public. That is discomfort. Real discomfort. I’m almost jealous.",
+              "it": "Un’ora, bloccati, in pubblico. Quello è disagio. Disagio vero. Quasi vi invidio.",
+              "hy": "Մի ժամ, խրված, հանրության առաջ։ Դա անհարմարություն է։ Իսկական։ Համարյա նախանձում եմ։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 1,
+            "text": {
+              "en": "Easy? A collector followed us for an hour, then asked if the Cross comes smaller.",
+              "it": "Facile? Un collezionista ci ha seguiti per un’ora, poi ha chiesto se la Croce c’è più piccola.",
+              "hy": "Հե՞շտ։ Մի կոլեկցիոներ մի ժամ հետևեց մեզ, հետո հարցրեց՝ Խաչը փոքր չափսի կա՞։"
+            },
+            "react": {
+              "en": "They always want it smaller. Darkness doesn’t come smaller. That’s why I chose it.",
+              "it": "La vogliono sempre più piccola. Il buio non esiste in formato ridotto. Per questo l’ho scelto.",
+              "hy": "Միշտ ավելի փոքրն են ուզում։ Մութը փոքր չափսի չի լինում։ Դրա համար էլ ընտրեցի։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "It is easy. That’s the trouble. Everyone’s smiling and nobody’s growling.",
+              "it": "È facile. È questo il problema. Sorridono tutti e nessuno ringhia.",
+              "hy": "Հեշտ է։ Հենց դա է խնդիրը։ Բոլորը ժպտում են, ու ոչ ոք չի մռնչում։"
+            },
+            "react": {
+              "en": "Nobody’s growling YET. Give it a month. Venice makes everyone growl.",
+              "it": "Nessuno ringhia, PER ORA. Dategli un mese. Venezia fa ringhiare tutti.",
+              "hy": "Ոչ ոք չի մռնչում ԴԵՌ։ Մի ամիս տվեք։ Վենետիկը բոլորին մռնչացնում է։"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the walk into the sun, and they follow too, squinting. A card in Aram’s hand: “Our curator. Tell them the dark sent you.”",
+      "it": "La folla segue la passeggiata verso il sole e i Paesi Bassi la seguono, strizzando gli occhi. Un biglietto in mano ad Aram: «La nostra curatela. Dite che vi manda il buio.»",
+      "hy": "Ամբոխը զբոսանքի հետևից գնում է դեպի արևը, նա էլ՝ աչքերը կկոցած։ Արամի ձեռքում մի այցեքարտ է՝ «Մեր համադրողը։ Ասեք, որ մութն է ձեզ ուղարկել»։"
+    },
+    "friends": {
+      "en": "The crowd files in for the four o’clock. They hold the door a second longer. “Next time, come in. Leave the Cross with the buttresses.”",
+      "it": "La folla entra per la sessione delle quattro. I Paesi Bassi tengono la porta un secondo in più. «La prossima volta entrate. Lasciate la Croce ai contrafforti.»",
+      "hy": "Ամբոխը ներս է մտնում ժամը չորսի սեանսին։ Նա դուռը մի վայրկյան ավելի է պահում։ «Հաջորդ անգամ ներս եկեք։ Խաչը թողեք հենապատերի մոտ»։"
+    },
+    "room": {
+      "en": "The crowd is yours. Behind you the shutters come down early, and somebody inside is growling. It isn’t the performers.",
+      "it": "La folla è vostra. Alle vostre spalle le saracinesche calano in anticipo e qualcuno dentro ringhia. Non sono i performer.",
+      "hy": "Ամբոխը ձերն է։ Ձեր թիկունքում փեղկերը շուտ են իջնում, ու ներսում ինչ-որ մեկը մռնչում է։ Կատարողները չեն։"
+    },
+    "cold": {
+      "en": "“Heavy-handed,” they say, of you, and go inside. The shutters close. You’ve made a rival with excellent steel.",
+      "it": "«Mano pesante», dicono di voi i Paesi Bassi, e rientrano. Le saracinesche si chiudono. Ora avete una rivalità con un acciaio eccellente.",
+      "hy": "«Ծանր ձեռքով»,— ասում է ձեր մասին ու ներս գնում։ Փեղկերը փակվում են։ Դուք գերազանց պողպատով մրցակից ձեռք բերեցիք։"
+    },
+    "lost": {
+      "en": "The hour strikes. All twelve hand in their phones and file into the dark. The shutters close on Zadik, politely.",
+      "it": "Scocca l’ora. Tutti e dodici consegnano il telefono ed entrano nel buio. Le saracinesche si chiudono su Zadik, con garbo.",
+      "hy": "Ժամը խփում է։ Տասներկուսն էլ հանձնում են հեռախոսները ու մտնում մթության մեջ։ Փեղկերը քաղաքավարի փակվում են Զադիկի առաջ։"
+    },
+    "draw": {
+      "en": "The shutters start to come down. Everyone looks up. The conversation is over; nobody won, and it’s getting dark.",
+      "it": "Le saracinesche cominciano a calare. Tutti alzano lo sguardo. La conversazione è finita: non ha vinto nessuno, e si fa buio.",
+      "hy": "Փեղկերը սկսում են իջնել։ Բոլորը գլուխները բարձրացնում են։ Զրույցն ավարտվեց՝ ոչ ոք չհաղթեց, ու մթնում է։"
+    }
+  }
+}

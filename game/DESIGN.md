@@ -21,7 +21,10 @@ pauses the clock (see Cards). The fun is in the planning, and in watching the pl
 
 - **Win:** the Golden Lion on 22 November, to the pavilion with the best score (below). Runners-up:
   a special mention (2nd–3rd), or the public's favourite (most advocates).
-- **Lose:** cash below zero for 5 days in a row (the studio closes), or a third strike from the Navy.
+- **Lose:** run out of money twice. Three days below zero and the bank calls: close for a week, once (no wages,
+  no visitors, the rent drops to €100 and the bank waits; Tony still pays, but cools), or a one-off rescue (Tony's advance €8,000, Tony −15; an Instagram fundraiser from the
+  followers; a unit sold cheap to a dealer). After a closure, five more days below zero and the Armenian
+  Pavilion closes for good. Or a third strike from the Navy.
 - **Length:** 202 days on one clock, about 40 minutes a run.
   - *Studio time:* a day (08:00–20:00) takes 12 s at 1×.
   - *Street time:* while a walk, a delivery or a VIP boat is out, the clock drops to one game minute
@@ -36,8 +39,8 @@ money, the same students and Julda's one pair of hands.
 
 | | |
 |---|---|
-| Start | €41,350 on 5 May |
-| Tony's stipend | €1,200/day at mood ≥ 40; €600 at 20–39; nothing below 20 |
+| Start | €34,000 on 5 May |
+| Tony's stipend | €650/day at mood ≥ 60; €325 at 35–59; nothing below 35. Mood starts at 64; −1/day, −2 after a week without press (from the second week), −3 while closed |
 | Donation box | ≈ €2 per visitor, more from advocates |
 | Students | €60/day each, lunch €12, coffee break €3 |
 | Public toilet | €1.50 (San Marco, Rialto, Accademia, the station, the Giardini only) |
@@ -50,7 +53,13 @@ money, the same students and Julda's one pair of hands.
 | Medical visit | €150; the student is off 2 days |
 | Trash haul | €220, or €140 on the Tuesday round if booked 2 days ahead |
 | PR | press release €150, social €250/day, posters €400 (5 days), evening event €1,200 |
-| Studio running costs | €80/day |
+| Studio running costs | €300/day (rent share, insurance, invigilators, utilities) |
+| Sales | collectors (see Collectors), Tony's gallery takes half |
+
+The money is tuned with `npm run game:sim:money` (`tools/sim-economy.mjs`): an idle studio closes around
+early July; a casual one closes about half the time; a steady one (a walk every few days, weekly
+press, an evening a month) survives with a couple of thousand to spare; hiring big without cutting back
+closes by mid-June. Julda warns when the money will last three weeks or less.
 
 ## Materials and deliveries
 
@@ -322,20 +331,34 @@ for the Lion. Less clicking, more reading people and reacting.
 - Order of work: personas (Giardini, Arsenale) → one full prototype (Austria: scene, persona, a written
   duel) → the duel engine → writers for the rest → collectors.
 
-### The battle of wits, first pavilion (built 2026-11-30: Austria)
+### The battle of wits (v2, 2026-11-30)
 - **Talk shop** is the first button on a pavilion's card once it has a duel (not the quiet ones; once a day).
   It opens `prototype/duel.js` (its own chunk): their work as a paper-cutout scene (`scenes/<id>.svg`, inline SVG
-  with CSS loops, PG, stopped under reduced motion), six exchanges, two meters.
-- **Rapport** (−5…5, do they like us) and **the Room** (0…100, who the crowd is with) pull against each other:
-  the cutting reply wins the crowd and costs their regard. The result has two halves: the room gives buzz and a
-  win or loss on the record; their regard moves their standing one step; rapport 3+ earns an introduction
-  (kept in `S.rv.intros` for the collector and curator chapters). Their weakness is known afterwards.
-- Replies are shuffled. A **quick** reply burns out in a few seconds. When they're losing the room (60+), a
-  **tell** shows and a **press the point** reply appears. Keys 1–5 answer; Escape walks away with nothing.
-- Writing one: `pavilions/duels/<id>.json` (beats: move, they, tell, replies {tac, fx [rapport, room], quick,
-  text, react}, press; end texts; intro; every text in en/it/hy). `bake-pavilions.mjs` puts the shape in
-  `pavilions.json` (`d`) and the words in `game-pavilions.json` (`<id>.duel.*`). Personas to write from are in
-  Dropbox (research_notes, `personas-*.json`).
+  with CSS loops, PG, stopped under reduced motion) and **twelve visitors** in front of it (tourists,
+  influencers, critics, students, a collector, a curator), each leaning ours, theirs or nowhere, with thought
+  bubbles. The crowd is the gauge: the room meter counts them.
+- Six exchanges. Each reply is a tactic that plays to one or two kinds of visitor: up to two of each step our
+  way; whoever we ignored, they play to. A sharp reply works the crowd harder and costs their regard
+  (rapport −5…5). Their next line depends on who has the crowd: even, **ahead** (they're rattled: a tell and a
+  "press the point" reply) or **behind** (smug). Hesitate and visitors drift off (one every 7 s), but speed is
+  not the game.
+- The result has two halves: the room (we need a lead of 4 on their doorstep; they need 2) and their regard
+  (warm at 3+, cold at −3). Both, room, friends, cold, lost, draw. Won influencers and tourists bring
+  **followers**; a won critic in a won room is **organic press** (a card); a won collector is a **lead** (a
+  call a few days later, see Collectors); warm regard is an introduction.
+- The rules live in `prototype/duel-rules.js`, shared with `tools/sim-duels.mjs` (`npm run game:sim`), which
+  checks each duel's structure and plays it thousands of times with different players; it must say
+  **Balanced.** before a bake. Writing one: `pavilions/duels/<id>.json` (version 2; the brief is DUELS.md in
+  Dropbox research_notes, the scene brief SCENES.md; check a scene with `tools/preview-scene.mjs`).
+  `bake-pavilions.mjs` writes the shape to `data/duels/<id>.json` and the words to `game-pavilions.json`.
+
+### Collectors (2026-11-30, `prototype/collectors.js`)
+- **Red alerts** when the money comes to town (8 May, 18 June, 12 September, 20 October, 16 November): a
+  collector archetype (never a real person) is in Venice for three days and nobody shares a collector. Lunch
+  at the studio (€180), ask Tony (mood 50+), or let them find us. The odds follow our rank, followers, a
+  lead from a duel, a walk while they're in town. Miss, and a rival above us or one we fell out with gets them.
+- **The offer**: a price that follows our rank; Tony's gallery takes half. Sell, hold out (buzz; they may
+  come back 30% higher) or ask for double (40%: Tony loves it; otherwise they walk).
 
 ### The start (2026-11-30)
 A splash opens the instant Play is pressed on the site: the Studio's mark, a line on what the game is and

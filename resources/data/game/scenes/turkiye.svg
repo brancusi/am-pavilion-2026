@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- A Kiss on the Eyes / Gözlerinizden Öperim (Türkiye, 2026), as a paper cutout. Nilbar Güreş in the Sale d'Armi:
+     the towering knotted net gown pooling on the planks, 'Land' (fabric leaves and tentacles round a little red
+     fringed house over a mound of soil) before the three deep-blue arched windows, and 'Amazon Temple', the column
+     of stacked skirts with its hot-pink parachute and white threads running to a pale-blue pool. The leaves turn on
+     their wires; the red fringe ripples; a glint runs along the threads; the gown sways. One 6 s loop. -->
+<defs>
+  <filter id="tr-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <pattern id="tr-net" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#e98bb5"/><path d="M0 0l6 6M6 0L0 6" stroke="#fbd3e4" stroke-width=".7"/><circle cx="3" cy="3" r=".9" fill="#D6327A"/></pattern>
+  <pattern id="tr-leo" width="8" height="6" patternUnits="userSpaceOnUse"><rect width="8" height="6" fill="#d9a85c"/><path d="M1 1c1-1 3 0 2 2s-3 0-2-2zM5 3.5c1-1 2.6 0 1.8 1.6s-2.6 0-1.8-1.6z" fill="#3a2a1a"/></pattern>
+  <style>
+    .tr-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .tr-lf { animation: tr-sway 3s ease-in-out infinite alternate; }
+    .tr-fr { transform-origin: 160px 92px; animation: tr-fringe 1.5s ease-in-out infinite alternate; }
+    .tr-th { stroke-dasharray: 8 92; animation: tr-glint 2s linear infinite; }
+    .tr-gw { transform-origin: 78px 0; animation: tr-gown 6s ease-in-out infinite; }
+    @keyframes tr-sway { from { transform: rotate(-10deg); } to { transform: rotate(10deg); } }
+    @keyframes tr-fringe { from { transform: skewX(-12deg); } to { transform: skewX(12deg); } }
+    @keyframes tr-glint { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+    @keyframes tr-gown { 0%, 100% { transform: rotate(-.8deg); } 50% { transform: rotate(.8deg); } }
+    @media (prefers-reduced-motion: reduce) { .tr-lf, .tr-fr, .tr-th, .tr-gw { animation: none; } }
+  </style>
+</defs>
+<!-- the hall: brick, dark beams and spots, the three blue arched windows, the planks -->
+<rect width="320" height="180" fill="#8B6E5C"/>
+<path d="M0 30h320M0 50h320M0 70h320M0 90h320" stroke="#7c604f" stroke-width="1.2"/>
+<rect width="320" height="16" fill="#3a2a20"/>
+<path d="M0 6h320M0 12h320" stroke="#2a1e16" stroke-width="2"/>
+<g fill="#fff3d0"><circle cx="40" cy="16" r="1.3"/><circle cx="120" cy="16" r="1.3"/><circle cx="200" cy="16" r="1.3"/><circle cx="280" cy="16" r="1.3"/></g>
+<g filter="url(#tr-p)" fill="#2B4FA8" class="tr-e"><path d="M128 92V52a9 9 0 0 1 18 0v40z"/><path d="M151 92V48a9 9 0 0 1 18 0v44z"/><path d="M174 92V52a9 9 0 0 1 18 0v40z"/></g>
+<path d="M137 50v42M128 70h18M160 46v46M151 68h18M183 50v42M174 70h18" stroke="#1e3a80" stroke-width="1"/>
+<rect x="0" y="112" width="320" height="68" fill="#cdb894"/>
+<path d="M0 112h320M0 122h320M0 136h320M0 154h320M60 112l-40 68M120 112l-20 68M180 112l10 68M240 112l40 68" stroke="#b9a37c" stroke-width="1"/>
+<!-- Land: soil, the little red fringed house, the hanging leaves -->
+<g filter="url(#tr-p)">
+  <path d="M132 118c6-10 50-10 56 0z" fill="#6b4a32" class="tr-e"/>
+  <path d="M150 76l10-8 10 8v16h-20z" fill="#D7262B" class="tr-e"/>
+  <path d="M156 84h8v8h-8z" fill="#8c1418"/>
+  <g class="tr-fr"><path d="M151 92v8M153 92v9M155 92v8M157 92v9M159 92v8M161 92v9M163 92v8M165 92v9M167 92v8M169 92v9" stroke="#D7262B" stroke-width="1.2"/></g>
+</g>
+<path d="M160 16v52M136 16v20M146 16v14M174 16v16M186 16v22M128 16v40M194 16v36M140 16v42M182 16v44M152 16v8M168 16v6" stroke="#3a2a20" stroke-width=".5"/>
+<g filter="url(#tr-p)" class="tr-e">
+  <g transform="translate(136 36)"><path class="tr-lf" d="M0 0c6 6 6 18 0 26-6-8-6-20 0-26z" fill="#7b3fa0"/></g>
+  <g transform="translate(146 30)"><path class="tr-lf" style="animation-delay:-1s" d="M0 0c4 4 4 12 0 18-4-6-4-14 0-18z" fill="#f08a24"/></g>
+  <g transform="translate(174 32)"><path class="tr-lf" style="animation-delay:-2s" d="M0 0c5 5 5 14 0 20-5-6-5-15 0-20z" fill="#2ab3b0"/></g>
+  <g transform="translate(186 38)"><path class="tr-lf" style="animation-delay:-.5s" d="M0 0c6 6 6 18 0 26-6-8-6-20 0-26z" fill="#D6327A"/></g>
+  <g transform="translate(128 56)"><path class="tr-lf" style="animation-delay:-1.6s" d="M0 0c-3 8 4 14 0 22s3 12 0 18" fill="none" stroke="#2ab3b0" stroke-width="3" stroke-linecap="round"/></g>
+  <g transform="translate(194 52)"><path class="tr-lf" style="animation-delay:-2.4s" d="M0 0c3 8-4 14 0 22s-3 12 0 18" fill="none" stroke="#7b3fa0" stroke-width="3" stroke-linecap="round"/></g>
+  <g transform="translate(140 58)"><path class="tr-lf" style="animation-delay:-.8s" d="M0 0c5 5 5 14 0 22-5-8-5-17 0-22z" fill="#f08a24"/></g>
+  <g transform="translate(182 60)"><path class="tr-lf" style="animation-delay:-1.8s" d="M0 0c5 5 5 14 0 22-5-8-5-17 0-22z" fill="#7b3fa0"/></g>
+  <g transform="translate(152 24)"><path class="tr-lf" style="animation-delay:-2.7s" d="M0 0c6 6 6 16 0 24-6-8-6-18 0-24z" fill="#D6327A"/></g>
+  <g transform="translate(168 22)"><path class="tr-lf" style="animation-delay:-1.3s" d="M0 0c-3 8 4 14 0 22s3 12 0 16" fill="none" stroke="#f08a24" stroke-width="3" stroke-linecap="round"/></g>
+</g>
+<!-- Amazon Temple: the column of skirts, the pink parachute, the threads and the pool -->
+<ellipse cx="190" cy="128" rx="16" ry="4" fill="#9fc6e0" class="tr-e"/>
+<path d="M234 118C220 122 206 124 194 127M240 120c-14 6-30 8-44 8" fill="none" stroke="#fffcf5" stroke-width=".8"/>
+<path class="tr-th" pathLength="100" d="M234 118C220 122 206 124 194 127" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+<g filter="url(#tr-p)">
+  <path d="M232 92h20l34 32c-20 8-70 8-88 0z" fill="#D6327A" class="tr-e"/>
+  <path d="M242 94l-20 30M242 94l0 34M242 94l22 32" stroke="#b01f60" stroke-width="1"/>
+  <path d="M226 72h32l-4 22h-24z" fill="#6FA4C8" class="tr-e"/><path d="M230 72l1 22M236 72v22M242 72v22M248 72v22M254 72l-1 22" stroke="#4f86ad" stroke-width="1"/>
+  <path d="M230 52h24l4 20h-32z" fill="#8c949b" class="tr-e"/><path d="M234 52l-2 20M240 52v20M246 52v20M251 52l2 20" stroke="#6e767d" stroke-width="1"/>
+  <path d="M226 40c4-4 28-4 32 0 2 6-2 12-4 12h-24c-2 0-6-6-4-12z" fill="#B9C0C6" class="tr-e"/>
+  <path d="M232 16h20l4 26h-28z" fill="url(#tr-leo)" class="tr-e"/>
+</g>
+<!-- the knotted net gown, from the ceiling to the planks -->
+<g class="tr-gw" filter="url(#tr-p)">
+  <path d="M78 0v8" stroke="#3a2a20" stroke-width=".8"/>
+  <path d="M74 8h8l2 10c-2 4-10 4-12 0z" fill="#e98bb5" class="tr-e"/>
+  <path d="M73 20c-6 30-20 70-34 110 10 8 68 8 78 0-14-40-28-80-34-110z" fill="url(#tr-net)" class="tr-e"/>
+  <path d="M60 70c10 4 26 4 36 0M52 96c14 5 38 5 52 0M44 120c18 6 50 6 68 0" fill="none" stroke="#f6c84a" stroke-width="1.6"/>
+  <path d="M56 86c10 3 34 3 44 0M48 110c16 4 44 4 60 0" fill="none" stroke="#2ab3b0" stroke-width="1.2"/>
+</g>
+</svg>

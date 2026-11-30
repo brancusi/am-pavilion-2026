@@ -646,7 +646,7 @@ const FLAGS = ['#bf3b2f', '#eac54f', '#4aaab0', '#ec8e9a', '#2d5287'];
 const A = {
   n: 0, x: new Float32Array(MAX), y: new Float32Array(MAX), ang: new Float32Array(MAX), spd: new Float32Array(MAX),
   ox: new Float32Array(MAX), oy: new Float32Array(MAX), tgt: new Array(MAX), dwell: new Float32Array(MAX), kind: new Uint8Array(MAX),
-  type: new Uint8Array(MAX), lead: new Int32Array(MAX), cool: new Float32Array(MAX), follow: new Float32Array(MAX),
+  type: new Uint8Array(MAX), pitch: new Array(MAX).fill(null), lead: new Int32Array(MAX), cool: new Float32Array(MAX), follow: new Float32Array(MAX),
   op: new Uint8Array(MAX), bub: new Array(MAX).fill(null), bt: new Float32Array(MAX), shirt: new Uint8Array(MAX), hair: new Uint8Array(MAX),
   watch: new Float32Array(MAX), phase: new Float32Array(MAX), name: new Array(MAX).fill(null),
   col: new Array(MAX).fill(null), carry: new Array(MAX).fill(null),   // a guest's colour; what a rival's walker carries
@@ -676,7 +676,23 @@ function addAgent(kind, x, y, extra = {}) {
   A.col[i] = extra.col ? C(extra.col) : null; A.carry[i] = null;
   return i;
 }
-const say = (i, text, secs = 3.2, tone = 'ink') => { A.bub[i] = { text, tone }; A.bt[i] = secs; voice(i); };
+const say = (i, text, secs = 3.2, tone = 'ink', sub = null) => { A.bub[i] = { text, tone, sub }; A.bt[i] = secs; voice(i); };
+// The city's crowd lines (game/city/lines.json, baked by tools/bake-city.mjs). A tourist's pool mixes the old lines
+// with the dictionary's behaviours; a Venetian speaks dialect, with a subtitle in the player's language.
+const poolCache = new Map();
+const pool = (...keys) => { const k = keys.join('|'); let p = poolCache.get(k); if (!p) { p = keys.flatMap(x => x.includes('.') ? lines(x) : LINES[x]); poolCache.set(k, p); } return p; };
+const TOURIST = { 0: ['city.tourist.lost', 'city.tourist.gondola', 'city.tourist.spritz', 'city.tourist.mask', 'city.tourist.steps', 'city.tourist.san_marco', 'city.tourist.phone', 'city.tourist.influencer'] };
+function venetian(who) {
+  const n = lines('city.local.' + who).length; if (!n) return null;
+  const k = (rnd() * n) | 0; return [t(`city.local.${who}.${k}`), t(`city.local.${who}.${k}.sub`)];
+}
+let vendors = 0;
+const vendorN = () => vendors || (vendors = (() => { let n = 0; while (t(`city.vendor.${n}.pitch`) !== `city.vendor.${n}.pitch`) n++; return n; })());
+const sayVen = (i, who, secs = 4, tone = 'ink') => { const v = venetian(who); if (v) say(i, v[0], secs, tone, v[1]); return !!v; };
+// Selfies on bridges: whoever stops for one blocks it for a few seconds; everyone near slows down (our procession
+// too), and the Venetians on the bridge let them know.
+const jams = [];
+const blockedAt = (x, y) => { for (const b of jams) if (Math.abs(b.x - x) < 3 && Math.abs(b.y - y) < 3) return b; return null; };
 // A spare person for another pavilion, in its colour; and back again.
 function borrow(col) { const i = S.spare?.pop(); if (i == null) return -1; A.kind[i] = 4; A.col[i] = col ? C(col) : null; A.carry[i] = null; A.bub[i] = null; A.watch[i] = 0; A.spd[i] = 1; A.hair[i] = (rnd() * HAIR.length) | 0; return i; }
 function release(i) { if (i < 0 || A.kind[i] !== 4) return; A.kind[i] = 5; A.x[i] = A.y[i] = 1.5; A.bub[i] = null; A.carry[i] = null; S.spare.push(i); }
@@ -729,7 +745,11 @@ const SEASONS = {
 };
 // The numbers the rules run on (DESIGN.md, Money and Materials; a few rounded for play).
 const RULES = {
-  start: 41350, wage: 72, running: 80, castRate: 0.5, pigmentPerUnit: 0.25,
+  start: 34000, wage: 72, running: 300, castRate: 0.5, pigmentPerUnit: 0.25,
+  // Tony's funding by mood (≥ hi: full; ≥ lo: half; below: nothing). Money trouble: below zero for `shut` days
+  // and the pavilion closes for `shutDays` (unless we're rescued); below zero for `end` more days after that and
+  // it closes for good.
+  stipend: { hi: 60, lo: 35, full: 650 }, runningShut: 100, shut: 3, shutDays: 7, end: 5, advance: 8000, dealer: 3000,
   order: { plaster: 20, pigment: 5, cost: 20 * 18 + 5 * 45 + 180, lead: 2 },
   permit: 60, permitDays: 3, permitValid: 7, fine: 250, demo: 500, press: 150, evening: 1200, eveningEvery: 10,
   students: [2, 34], cross: { 12: 600, 24: 1400, 36: 2600 }, crossDays: 3,
@@ -776,7 +796,7 @@ function standing() {
 function newGame() {
   const [dx, dy] = M.pois.tesa41;
   S = {
-    t: 0, day: 0, clock: 8 * 60, money: RULES.start, heard: 0, saw: 0, visits: 0, buzz: 150, tony: 54, events: new Set(),
+    t: 0, day: 0, clock: 8 * 60, money: RULES.start, heard: 0, followers: 0, saw: 0, visits: 0, buzz: 150, tony: 64, events: new Set(),
     units: 6, curing: 0, castFrac: 0, cast: 0, plaster: 10, pigment: 3, students: 6, casting: 2, orders: [], barge: 1,
     permit: null, approved: null, fines: 0, bannedUntil: -1, walks: 0, bestSaw: 0, walked: new Set(), unlocked: new Set(['one']),
     cross: null, press: false, pressDay: -99, eveningDay: -99, broke: 0, recent: 0, rank: 0, over: false, stolen: false,
@@ -813,6 +833,8 @@ function populate(band) {
     if (rnd() < pre) A.op[a] = 1;
   }
   for (let k = 0; k < 14; k++) { const [px, py] = M.pois.sanMarco; addAgent(0, px - 3 + ((rnd() * 7) | 0), py - 2 + ((rnd() * 5) | 0), { type: 7, tgt: 'sanMarco' }); }
+  // The Rialto's stalls: four vendors at the foot of the bridge.
+  for (let k = 0; k < 4; k++) { const [px, py] = M.pois.rialto; const a = addAgent(0, px - 2 + k * 1.4, py + (k % 2 ? 1.6 : -1.6), { type: 8, tgt: 'rialto' }); A.shirt[a] = 99; A.spd[a] = 0; A.cool[a] = k * 4; }
   for (let i = 0; i < A.n; i++) if (!walk(A.x[i] | 0, A.y[i] | 0)) { const c = pick(walkCells); A.x[i] = c % W + 0.5; A.y[i] = ((c / W) | 0) + 0.5; }
   const [dx, dy] = M.pois.tesa41;
   S.julda = addAgent(3, dx, dy, { name: 'Julda', tgt: 'tesa41' });
@@ -911,7 +933,7 @@ function endWalk() {
   const heard = S.heard - w.snap.heard, gain = Math.round(S.buzz - w.snap.buzz);
   S.tony = clamp(S.tony + Math.min(8, saw / 40), 0, 100);
   const tonyD = Math.round(S.tony - w.tony);
-  S.walks++; S.walked.add(w.k); S.bestSaw = Math.max(S.bestSaw, saw); S.recent += heard;
+  S.walks++; S.lastWalk = S.day; studio.react('walkHome', 2); S.walked.add(w.k); S.bestSaw = Math.max(S.bestSaw, saw); S.recent += heard;
   R?.walkEnd();
   for (let i = S.baseN; i < A.n; i++) A.bub[i] = null;
   A.n = S.baseN; S.members = []; S.loose = []; S.walkNames = new Set();
@@ -965,27 +987,29 @@ function endOfDay() {
     S.plaster += o.plaster; S.pigment += o.pigment; S.orders.splice(S.orders.indexOf(o), 1);
     toast('julda', t('toast.barge'), 'blue'); sound.play('barge', { gain: 0.6 });
   }
-  const stipend = S.tony >= 40 ? 1200 : S.tony >= 20 ? 600 : 0;
-  if (stipend) tick(stipend, t(stipend < 1200 ? 'tick.fundingHalf' : 'tick.fundingDay'), 'yellow');
-  if (stipend < 1200 && !S.events.has('stipend' + stipend)) { S.events.add('stipend' + stipend); toast('tony', t(stipend ? 'toast.stipendHalf' : 'toast.stipendNone'), 'ink'); }
-  if (stipend === 1200) { S.events.delete('stipend600'); S.events.delete('stipend0'); }
-  tick(-S.students * RULES.wage, t('tick.wages', { n: S.students }));
-  tick(-RULES.running, t('tick.running'));
-  const v = Math.round((10 + S.recent * 0.04) * (season === 'nov' ? 0.7 : season === 'aug' ? 1.2 : 1));
+  const ST = RULES.stipend, stipend = S.tony >= ST.hi ? ST.full : S.tony >= ST.lo ? ST.full / 2 : 0;
+  if (stipend) tick(stipend, t(stipend < ST.full ? 'tick.fundingHalf' : 'tick.fundingDay'), 'yellow');
+  if (!S.shut && stipend < ST.full && !S.events.has('stipend' + stipend)) { S.events.add('stipend' + stipend); toast('tony', t(stipend ? 'toast.stipendHalf' : 'toast.stipendNone'), 'ink'); }
+  if (stipend === ST.full) { S.events.delete('stipend' + ST.full / 2); S.events.delete('stipend0'); }
+  // Closed, the students go home (no wages) and nobody comes (no box); the bills don't stop.
+  if (!S.shut) tick(-S.students * RULES.wage, t('tick.wages', { n: S.students }));
+  tick(-(S.shut ? RULES.runningShut : RULES.running), t('tick.running'));
+  const v = S.shut ? 0 : Math.round((10 + S.recent * 0.04) * (season === 'nov' ? 0.7 : season === 'aug' ? 1.2 : 1));
   S.recent *= 0.85; S.visits += v; S.buzz += v * 1.2;
+  if (S.shut) S.buzz *= 0.97;
   if (v) tick(v * 2, t('tick.box', { n: v }), 'yellow');
   if ([28, 90, 150].includes(S.day)) tick(2000, t('tick.grant'), 'yellow');
-  S.tony = clamp(S.tony - 1 + v / 300, 0, 100);
+  // Tony cools a point a day, two after a week without press, three while we're closed.
+  S.tony = clamp(S.tony - 1 - (S.day > 7 && S.day - S.pressDay > 7 ? 1 : 0) - (S.shut ? 1 : 0) + v / 300, 0, 100);
   if (S.permit && S.day >= S.permit.due) answerPermit();
   if (S.cross && S.cross.ready === S.day) toast('studio', t('toast.crossReady', { ft: S.cross.ft, n: PRESETS.cross.n }), 'red');
-  if (S.money < 0) { if (++S.broke === 1) toast('julda', t('toast.broke'), 'red'); if (S.broke >= 5) return closed(); }
-  else S.broke = 0;
+  if (funds() === false) return;
   if (bandOf(S.day) !== season) { if (S.walk) S.bandPending = true; else populate(bandOf(S.day)); }
   R?.day();
 }
 function answerPermit() {
   const { k, dk, odds } = S.permit, P = PRESETS[k], D = DESTS[dk];
-  S.permit = null;
+  S.permit = null; studio.react('permit');
   if (rnd() * 100 < odds) {
     S.approved = { k, dk, until: S.day + RULES.permitValid };
     sound.play('stamp', { gain: 0.8 });
@@ -999,6 +1023,39 @@ function theEnd() {
   S.over = true; cards.length = 0;
   const { rank } = standing(), k = rank === 1 ? 'lion' : rank <= 3 ? 'mention' : 'rank';
   showCard({ kicker: t('card.end.kicker'), title: t('card.end.' + k, { rank, total: FIELD.length + 1 }), tone: rank === 1 ? '#eac54f' : '#bf3b2f', art: artUnits(P12, { w: 20, h: rank === 1 ? 70 : 44 }), body: t('card.end.body', { walks: S.walks, saw: S.saw, heard: S.heard, visits: S.visits }), actions: [[t('card.again'), newGame]] });
+}
+// Money trouble. Below zero: Julda warns; three days of it and the bank calls (a rescue card: Tony's advance,
+// a fundraiser, a dealer's offer, or closing for a week); after a closure, five more days below zero and the
+// Armenian Pavilion closes for good. Above zero, Julda counts the days we have left when the money is draining.
+function funds() {
+  if (S.shut && S.day >= S.shut.until) { S.shut = null; toast('julda', t('toast.reopen'), 'blue'); }
+  if (S.money >= 0) {
+    S.broke = 0;
+    const burn = (S.shut ? 0 : S.students * RULES.wage) + (S.shut ? RULES.runningShut : RULES.running) - (S.tony >= RULES.stipend.hi ? RULES.stipend.full : S.tony >= RULES.stipend.lo ? RULES.stipend.full / 2 : 0);
+    const left = burn > 0 ? Math.floor(S.money / burn) : Infinity;
+    if (left <= 21 && !S.events.has('runway')) { S.events.add('runway'); toast('julda', t('toast.runway', { days: left, burn: money(burn) }), 'red'); }
+    else if (left > 35) S.events.delete('runway');
+    return true;
+  }
+  if (S.shut) return true;          // closed: the bank waits for the doors to open again
+  S.broke++;
+  if (S.broke === 1) { toast('julda', t('toast.broke'), 'red'); studio.react('money'); }
+  if (S.shuts && !S.shut && S.broke >= RULES.end) { closed(); return false; }
+  if (S.broke === RULES.shut && !S.shut) rescue();
+  return true;
+}
+function rescue() {
+  const fund = Math.max(500, Math.round((S.followers || 0) * 0.4 / 50) * 50);
+  const shut = () => { S.shut = { until: S.day + RULES.shutDays }; S.shuts = (S.shuts || 0) + 1; S.broke = 0; toast('julda', t('toast.shut', { days: RULES.shutDays }), 'red'); };
+  queueCard({
+    kicker: t('card.rescue.kicker'), title: t('card.rescue.title'), tone: '#1b1a17', body: t('card.rescue.body', { money: money(S.money) }),
+    actions: [
+      [t('card.rescue.shut', { days: RULES.shutDays }), shut, { sub: t('card.rescue.shutSub'), disabled: !!S.shuts }],   // once: the second time is for good
+      [t('card.rescue.advance', { amount: money(RULES.advance) }), () => { S.advanced = true; tick(RULES.advance, t('tick.advance'), 'yellow'); S.tony = clamp(S.tony - 15, 0, 100); S.broke = 0; }, { sub: t('card.rescue.advanceSub'), disabled: S.advanced || S.tony < 20 }],
+      [t('card.rescue.fund', { amount: money(fund) }), () => { S.fundraised = true; tick(fund, t('tick.fund'), 'yellow'); S.buzz = Math.max(0, S.buzz - 60); S.broke = Math.max(0, S.broke - 2); }, { sub: t('card.rescue.fundSub'), disabled: S.fundraised }],
+      [t('card.rescue.sell', { amount: money(RULES.dealer) }), () => { S.units--; tick(RULES.dealer, t('tick.dealer'), 'yellow'); S.buzz = Math.max(0, S.buzz - 40); S.tony = clamp(S.tony + 3, 0, 100); S.broke = Math.max(0, S.broke - 2); }, { sub: t('card.rescue.sellSub'), disabled: S.units < 1 }],
+    ],
+  });
 }
 function closed() {
   S.over = true; cards.length = 0;
@@ -1059,7 +1116,7 @@ const ACTS = {
     tick(-o.cost, t('tick.order', { plaster: o.plaster, pigment: o.pigment }));
     S.orders.push({ plaster: o.plaster, pigment: o.pigment, at: S.day + clamp((S.clock - 480) / 720, 0, 1), eta: S.day + o.lead });
   },
-  press: () => { tick(-RULES.press, t('tick.pressRelease')); S.press = true; S.pressDay = S.day; S.pressK = 1; R?.press(); },
+  press: () => { tick(-RULES.press, t('tick.pressRelease')); S.press = true; S.pressDay = S.day; S.pressK = 1; R?.press(); studio.react('press'); },
   // The evening: with the pavilions in, a seating plan and maybe a rival party the same night (rivals.js), which
   // scale it (k) and set its buzz.
   evening: () => {
@@ -1171,6 +1228,7 @@ function hud() {
   setText('hud-money', fmtMoney(S.money));
   $('hud-money').classList.toggle('neg', S.money < 0);
   setText('hud-heard', num(S.heard));
+  setText('hud-followers', num(S.followers || 0));
   setText('hud-date', date(isoOf(S.day))); setText('hud-weather', t('weather.' + season));
   const { rank, above, gap } = standing();
   setText('hud-rank', t('hud.rankOf', { rank, total: FIELD.length + 1 }));
@@ -1238,7 +1296,7 @@ function stepToward(i, F, dt, mult = 1) {
 function moveTo(i, gx, gy, dt, mult = 1) {
   const x = A.x[i], y = A.y[i], ddx = gx - x, ddy = gy - y, d = Math.hypot(ddx, ddy);
   const crowd = density[(y | 0) * W + (x | 0)];
-  const sp = A.spd[i] * mult * 1.6 * (crowd > 3 ? 3 / crowd : 1) * (kAt(x | 0, y | 0) === K.BRIDGE ? 0.7 : 1);
+  const sp = A.spd[i] * mult * 1.6 * (crowd > 3 ? 3 / crowd : 1) * (kAt(x | 0, y | 0) === K.BRIDGE ? (jams.length && blockedAt(x, y) ? 0.3 : 0.7) : 1);
   if (d > 0.01) {
     const st = Math.min(d, sp * dt);
     A.x[i] += ddx / d * st; A.y[i] += ddy / d * st;
@@ -1301,10 +1359,17 @@ function sim(dt) {
       A.tgt[i] = A.tgt[g];
       if (d > 2.4 && fields[A.tgt[i]]) stepToward(i, fields[A.tgt[i]], dt, 1.15);
       else if (d > 1.2) moveTo(i, A.x[g] + A.ox[i] * 2, A.y[g] + A.oy[i] * 2, dt, 0.8);
-      if (!A.bub[i] && rnd() < dt * 0.004) say(i, pick(LINES.group), 2.4);
+      if (!A.bub[i] && rnd() < dt * 0.004) say(i, pick(pool('group', 'city.tourist.cruise')), 2.4);
     } else if (ty === 7) { // pigeon feeders stay put
       A.ang[i] += dt * 0.3;
-      if (!A.bub[i] && rnd() < dt * 0.03) say(i, pick(LINES.pigeon), 2.8);
+      if (!A.bub[i] && rnd() < dt * 0.03) say(i, pick(pool('pigeon', 'city.tourist.pigeons')), 2.8);
+    } else if (ty === 8) { // Rialto vendors: a grumble about the tourists, then the smile and the pitch
+      A.ang[i] = Math.sin(S.t * 0.4 + i) * 0.6;
+      if (A.cool[i] <= 0 && !A.bub[i] && density[(A.y[i] | 0) * W + (A.x[i] | 0)] + density[((A.y[i] | 0) + 1) * W + (A.x[i] | 0)] > 1 && rnd() < dt * 0.25) {
+        const k = `city.vendor.${(rnd() * vendorN()) | 0}`;
+        A.cool[i] = 14 + rnd() * 10; say(i, t(k + '.aside'), 3.2, 'ink', t(k + '.aside.sub')); A.pitch[i] = k;
+      }
+      if (A.pitch[i] && A.bt[i] > 0 && A.bt[i] < 0.15) { say(i, t(A.pitch[i] + '.pitch'), 3, 'pink'); A.pitch[i] = null; }
     } else {
       const F = fields[A.tgt[i]];
       if (!F) continue;
@@ -1312,8 +1377,10 @@ function sim(dt) {
       const left = stepToward(i, F, dt, A.follow[i] > 0 ? 1.2 : 1);
       if (A.follow[i] > 0) A.follow[i] -= dt;
       // Selfie sticks stop on bridges.
-      if (ty === 3 && A.cool[i] <= 0 && kAt(A.x[i] | 0, A.y[i] | 0) === K.BRIDGE) { A.dwell[i] = 5; A.cool[i] = 30; say(i, pick(LINES.selfie), 4, 'pink'); }
-      if (ty === 6 && !A.bub[i] && density[(A.y[i] | 0) * W + (A.x[i] | 0)] > 2 && rnd() < dt * 0.3) say(i, pick(LINES.local), 2.4);
+      if (ty === 3 && A.cool[i] <= 0 && kAt(A.x[i] | 0, A.y[i] | 0) === K.BRIDGE) { A.dwell[i] = 5; A.cool[i] = 30; say(i, pick(pool('selfie', 'city.tourist.selfie', 'city.tourist.bridge')), 4, 'pink'); if (jams.length < 12) jams.push({ x: A.x[i], y: A.y[i], t: 5, grumbled: false }); }
+      // Venetians: a grumble when someone blocks their bridge, otherwise now and then, in dialect.
+      if (ty === 6 && !A.bub[i] && jams.length) { const b = blockedAt(A.x[i], A.y[i]); if (b && !b.grumbled) { b.grumbled = true; sayVen(i, pick(['porter', 'passerby', 'passerby']), 4, 'blue'); } }
+      if (ty === 6 && !A.bub[i] && density[(A.y[i] | 0) * W + (A.x[i] | 0)] > 2 && rnd() < dt * 0.3) { if (rnd() < 0.6) sayVen(i, pick(['passerby', 'old_timer', 'nonna', 'waiter', 'gondolier', 'vaporetto']), 4); else say(i, pick(LINES.local), 2.4); }
       if (left < 25) {
         if (A.tgt[i] === 'tesa41') {
           S.visits++; A.op[i] = 3; say(i, pick(LINES.love), 4, 'red'); S.buzz += 3; S.tony += 0.05;
@@ -1321,7 +1388,7 @@ function sim(dt) {
           A.tgt[i] = pickTarget(ty); A.dwell[i] = 2;
         } else {
           A.dwell[i] = ty === 1 ? 6 + rnd() * 6 : 2 + rnd() * 8; A.tgt[i] = pickTarget(ty);
-          if (!A.bub[i] && rnd() < (ty === 1 ? 0.6 : 0.06)) say(i, pick(ty === 1 ? LINES.guide : ty === 5 ? LINES.insider : ty === 4 ? LINES.trolley : LINES[season]), 3);
+          if (!A.bub[i] && rnd() < (ty === 1 ? 0.6 : 0.1)) say(i, pick(ty === 1 ? LINES.guide : ty === 5 ? pool('insider', 'city.tourist.insider', 'city.tourist.biennale') : ty === 4 ? pool('trolley', 'city.tourist.suitcase') : rnd() < 0.5 ? LINES[season] : pool(...TOURIST[0])), 3);
         }
       }
     }
@@ -1329,14 +1396,15 @@ function sim(dt) {
     const dl = nearProc(A.x[i], A.y[i]);
     if (h.state === 'walk' && dl < 2.6 + scale * 0.5 && A.op[i] < 2 && rnd() < dt * 1.5) {
       if (A.op[i] === 0) S.heard++; A.op[i] = 2; S.saw++; S.buzz += 1;
-      say(i, pick(rnd() < 0.5 ? LINES[P.lines] : LINES.wow), 3, 'yellow');
+      if (ty === 6 && rnd() < 0.6) { const n = lines('city.us.local').length, k = (rnd() * n) | 0; if (n) say(i, t(`city.us.local.${k}`), 4, 'yellow', t(`city.us.local.${k}.sub`)); }
+      else say(i, pick(rnd() < 0.4 ? LINES[P.lines] : rnd() < 0.5 ? LINES.wow : pool('city.us.tourist')), 3, 'yellow');
       if (rnd() < 0.08 + P.n * 0.006 && ty !== 2) { A.follow[i] = 30; A.tgt[i] = P.plan[Math.min(h.step, P.plan.length - 1)][0]; }
     }
     if (h.state === 'show' && dl < 8 + scale && A.op[i] < 3 && rnd() < dt * 2) {
       A.watch[i] = 8 + rnd() * 8; if (A.op[i] === 0) S.heard++; A.op[i] = Math.max(A.op[i], 2); S.saw++; S.buzz += 1;
       if (rnd() < 0.3) say(i, pick(LINES[P.lines]), 3, 'yellow');
     }
-    if (!A.bub[i] && rnd() < dt * 0.003) say(i, A.op[i] === 1 ? pick(LINES.heard) : ty === 5 ? pick(LINES.insider) : pick(LINES[season]), 2.6);
+    if (!A.bub[i] && rnd() < dt * 0.003) say(i, A.op[i] === 1 ? pick(LINES.heard) : ty === 5 ? pick(pool('insider', 'city.tourist.insider')) : rnd() < 0.5 ? pick(LINES[season]) : pick(pool(...TOURIST[0])), 2.6);
   }
 
   // Word of mouth: excited tourists and advocates tell those they pass.
@@ -1372,7 +1440,9 @@ function sim(dt) {
     if (F) {
       const { gx, gy, left } = descend(h.x, h.y, F);
       const crowd = density[(h.y | 0) * W + (h.x | 0)];
-      const sp = 1.6 * P.speed * (season === 'nov' ? 0.9 : 1) * (crowd > 4 ? 4 / crowd : 1) * (kAt(h.x | 0, h.y | 0) === K.BRIDGE ? 0.75 : 1);
+      const jam = kAt(h.x | 0, h.y | 0) === K.BRIDGE && jams.length ? blockedAt(h.x, h.y) : null;
+      if (jam && !jam.us) { jam.us = true; const m = S.members.length ? pick(S.members).i : -1; if (m >= 0) say(m, pick(lines('studio.students.carry').length ? lines('studio.students.carry') : LINES.student), 2.6); }
+      const sp = 1.6 * P.speed * (season === 'nov' ? 0.9 : 1) * (crowd > 4 ? 4 / crowd : 1) * (kAt(h.x | 0, h.y | 0) === K.BRIDGE ? (jam ? 0.4 : 0.75) : 1);
       const ddx = gx - h.x, ddy = gy - h.y, d = Math.hypot(ddx, ddy);
       if (d > 0.01) {
         const st = Math.min(d, sp * dt); h.x += ddx / d * st; h.y += ddy / d * st; S.done += st;
@@ -1721,6 +1791,11 @@ function setView(v) {
   view = v;
   $('view-city').setAttribute('aria-pressed', String(v === 'city')); $('view-studio').setAttribute('aria-pressed', String(v === 'studio'));
   stage.dataset.view = v;
+  // The first time in: our own wall text, and what we really think of it.
+  if (v === 'studio' && S && !S.over && !S.events.has('wall')) {
+    S.events.add('wall');
+    queueCard({ kicker: t('card.wall.kicker'), title: t('card.wall.title'), tone: '#bf3b2f', body: [[t('pv.said'), t('ours.said')], [t('pv.aside'), t('ours.aside')]], actions: [[t('card.ok')]] });
+  }
 }
 $('cam-follow').onclick = () => { if (atlas.on) setAtlas(false); setCam('follow'); };
 $('cam-free').onclick = () => setCam('free');
@@ -1833,9 +1908,23 @@ function drawBoats(dt) {
 // Overlay: the planned route, bubbles, place names, rain.
 const v3 = new THREE.Vector3();
 function toScreen(x, y, z, vw, vh, cam3 = camera) { v3.set(x, z, y).project(cam3); return [(v3.x + 1) / 2 * vw, (1 - v3.y) / 2 * vh, v3.z]; }
-function bubble(x, y, text, tone) {
+function bubble(x, y, text, tone, sub) {
   ctx.font = '500 13px Jost, "Noto Sans Armenian", Futura, sans-serif';
   const isMark = text === 'Ա';
+  // A Venetian's line: the dialect, and the subtitle under it, smaller.
+  if (sub) {
+    const SUB = '400 11.5px Jost, "Noto Sans Armenian", Futura, sans-serif', MAIN = 'italic 500 13px Jost, "Noto Sans Armenian", Futura, sans-serif';
+    ctx.font = MAIN; const w1 = ctx.measureText(text).width; ctx.font = SUB; const w2 = ctx.measureText(sub).width;
+    const w = Math.min(300, Math.max(w1, w2) + 18), h = 40, bx = Math.round(x - 10), by = Math.round(y - h - 16);
+    ctx.fillStyle = '#fffcf5'; ctx.strokeStyle = tone === 'blue' ? '#2d5287' : tone === 'yellow' ? '#b08a1e' : '#1b1a17'; ctx.lineWidth = 1.5;
+    ctx.beginPath(); ctx.roundRect(bx, by, w, h, 12); ctx.fill(); ctx.stroke();
+    ctx.beginPath(); ctx.arc(x - 2, y - 11, 3.2, 0, 7); ctx.fill(); ctx.stroke();
+    ctx.beginPath(); ctx.arc(x, y - 5, 1.8, 0, 7); ctx.fill(); ctx.stroke();
+    ctx.font = MAIN; ctx.fillStyle = '#1b1a17'; ctx.fillText(text, bx + 9, by + 16, w - 14);
+    ctx.font = SUB; ctx.fillStyle = '#5a544a'; ctx.fillText(sub, bx + 9, by + 32, w - 14);
+    ctx.font = '500 13px Jost, "Noto Sans Armenian", Futura, sans-serif';
+    return;
+  }
   // A long line (a pavilion's) wraps onto up to three lines.
   const rows = [];
   if (!isMark && ctx.measureText(text).width > 212) { let cur = ''; for (const word of text.split(' ')) { const tr = cur ? cur + ' ' + word : word; if (ctx.measureText(tr).width > 212 && cur) { rows.push(cur); cur = word; } else cur = tr; } rows.push(cur); }
@@ -1933,9 +2022,9 @@ function overlay(time) {
     ctx.font = '500 13px Jost, "Noto Sans Armenian", Futura, sans-serif';
     for (const [, x, y, b] of list.sort((a, b) => a[0] - b[0])) {
       if (drawn.length >= (cam.h < 90 ? 28 : 16)) break;
-      const w = Math.min(230, ctx.measureText(b.text).width + 30), r = [x - 10, y - 40, x - 10 + w, y - 14];
+      const w = Math.min(250, ctx.measureText(b.text).width + 30), r = [x - 10, y - (b.sub ? 56 : 40), x - 10 + w, y - 14];
       if (drawn.some(d => r[0] < d[2] + 4 && r[2] > d[0] - 4 && r[1] < d[3] + 4 && r[3] > d[1] - 4)) continue;
-      drawn.push(r); bubble(x, y, b.text, b.tone);
+      drawn.push(r); bubble(x, y, b.text, b.tone, b.sub);
     }
   }
   // What the pavilions are saying, over the pavilions, on top of everyone else's.
@@ -1964,7 +2053,7 @@ function loadPavilions() {
       R = rv.createRivals({
         get S() { return S; }, get PV() { return PV; }, get preset() { return preset; }, A, M, PRESETS, CARRIERS, VENUE, fields, stage, sound,
         t, lines, num, money, pick, rnd, clamp, toast, tick, showCard, queueCard, say, standing, borrow, release, stepToward, moveTo,
-        walkable: walk, cardHidden: () => $('card').hidden, nextCard,
+        walkable: walk, cardHidden: () => $('card').hidden, nextCard, react: (ev, d) => studio.react(ev, d),
         rankOf: e => e.r == null ? null : e.r + 1 + (e.r + 1 >= standing().rank ? 1 : 0),
       });
     })
@@ -1978,7 +2067,7 @@ function openPavilion(e) {
     if (!$('card').hidden) return;
     showCard({
       kicker: t('pv.kicker.' + VENUE[e.v]), title: t('pav.' + e.id), tone: e.pal[0], art: PV.art(e),
-      body: [['', w.title ? `«${w.title}»` + (w.who ? ' · ' + w.who : '') : w.who], ['', w.what], [t('pv.press'), w.press], [t('pv.onUs'), w['gossip.0'] && !e.q ? t('pv.quote', { line: w['gossip.0'] }) : null]],
+      body: [['', w.title ? `«${w.title}»` + (w.who ? ' · ' + w.who : '') : w.who], ['', w.what], [t('pv.said'), w.said], [t('pv.aside'), !e.q ? w.aside : null], [t('pv.press'), w.press], [t('pv.onUs'), w['gossip.0'] && !e.q ? t('pv.quote', { line: w['gossip.0'] }) : null]],
       actions: [[t('card.ok')]],
     });
   });
@@ -2154,9 +2243,9 @@ function critAnswer(e, words, st) {
   R?.crit(e, won);
   const aram = S.members.find(m => m.name === 'Aram');
   if (aram && st !== 'deadpan') say(aram.i, pick(lines('crit.say.' + st)), 3.5, 'red');
-  if (won) { S.buzz += 60; S.heard += 40; S.recent += 120; pvSay(e, words.win, 5); toast({ name, colour: e.pal[0] }, t('crit.won', { line: words.win }), 'ink'); }
+  if (won) { studio.react('review'); S.buzz += 60; S.heard += 40; S.recent += 120; pvSay(e, words.win, 5); toast({ name, colour: e.pal[0] }, t('crit.won', { line: words.win }), 'ink'); }
   else if (st === 'generous') { S.buzz += 15; pvSay(e, words.lose, 5); }
-  else { S.buzz = Math.max(0, S.buzz - 25); S.tony = clamp(S.tony - 1, 0, 100); pvSay(e, words.lose, 5); toast({ name, colour: e.pal[0] }, t('crit.lost', { line: words.lose }), 'ink'); }
+  else { studio.react('badReview'); S.buzz = Math.max(0, S.buzz - 25); S.tony = clamp(S.tony - 1, 0, 100); pvSay(e, words.lose, 5); toast({ name, colour: e.pal[0] }, t('crit.lost', { line: words.lose }), 'ink'); }
 }
 // Gossip: now and then a pavilion says something, nearer ones more often.
 let gossipT = 25;
@@ -2297,6 +2386,7 @@ function frame(now) {
   if ((hudT += dt) > 0.25) { hudT = 0; hud(); }
   if ((sndT += dt) > 0.5) { sndT = 0; listen(); if (sdt > 0) critCheck(); }
   for (let k = pvSaid.length - 1; k >= 0; k--) if ((pvSaid[k].t -= dt) <= 0) pvSaid.splice(k, 1);
+  for (let k = jams.length - 1; k >= 0; k--) if ((jams[k].t -= dt) <= 0) jams.splice(k, 1);
   if (sdt > 0 && !S.walk) gossip(dt);
   sound.update(dt, { view, zoom: Math.max(0, Math.min(1, (160 - cam.h) / 130)), ...heard, rain: !!SEASONS[season].rain, carded, showing: S.head?.state === 'show' });
   raf = requestAnimationFrame(frame);
@@ -2305,7 +2395,7 @@ function frame(now) {
 newGame();
 setView('city');
 // ?debug: the state, for tests and balancing.
-if (new URLSearchParams(location.search).has('debug')) window.tsgDebug = { get S() { return S; }, get PV() { return PV; }, get R() { return R; }, cam, sound, openPavilion, standing, endOfDay, startWalk, get speed() { return speed; }, set speed(v) { speed = v; } };
+if (new URLSearchParams(location.search).has('debug')) window.tsgDebug = { get S() { return S; }, get A() { return A; }, jams, say, venetian, setView, studio, rialto: M.pois.rialto, get PV() { return PV; }, get R() { return R; }, cam, sound, openPavilion, standing, endOfDay, startWalk, get speed() { return speed; }, set speed(v) { speed = v; } };
 if (camMode === 'free') { cam.x = cam.tx = M.pois.sanMarco[0]; cam.z = cam.tz = M.pois.sanMarco[1]; cam.h = cam.th = 90; setCam('free'); }
 if (reduceMotion) { ROOT.querySelectorAll('[data-speed]').forEach(o => o.setAttribute('aria-pressed', String(o.dataset.speed === '0'))); toast('studio', t('toast.reduced'), 'ink'); }
 await breathe(0.92, 'warm');

@@ -1,0 +1,1032 @@
+{
+  "id": "malta",
+  "version": 2,
+  "note": "Adrian MM Abela, Charlie Cauchi, Raphael Vella and curator Margerita Pulè as rigorous doubters who qualify everything (perhaps, in a way, we’re not sure), wry and film-literate, allergic to superlatives; never ‘the best’ or ‘iconic’; rattled, the hedging vanishes and they quote the critics’ top ten. No protest, Maltese politics, Lions or strikes: keep to coins, curtain, gladiator, Woolf and film sets.",
+  "where": {
+    "en": "Outside the Malta Pavilion, where most people walk straight past",
+    "it": "Davanti al Padiglione Malta, dove quasi tutti tirano dritto",
+    "hy": "Մալթայի տաղավարի դիմաց, որի կողքով գրեթե բոլորն անցնում են"
+  },
+  "intro": {
+    "en": "the Malta Pavilion’s three artists and curator",
+    "it": "il trio d’artisti e la curatela del Padiglione Malta",
+    "hy": "Մալթայի տաղավարի երեք արվեստագետներն ու համադրողը"
+  },
+  "crowd": ["tourist","tourist","tourist","influencer","critic","critic","critic","student","student","collector","curator","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Oh. Hello. You stopped. Most people don’t; that’s, perhaps, the idea. Come in, or don’t. We’re not sure it matters. It probably does.",
+          "it": "Oh. Salve. Vi siete fermati. Quasi nessuno lo fa; è, forse, l’idea. Entrate, o no. Non siamo sicuri che conti. Probabilmente sì.",
+          "hy": "Օ՜։ Բարև։ Կանգ առաք։ Շատերը չեն առնում․ դա, գուցե, հենց իմաստն է։ Ներս եկեք, կամ մի՛ եկեք։ Վստահ չենք, որ կարևոր է։ Հավանաբար կարևոր է։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","critic"],
+            "rapport": 2,
+            "text": {
+              "en": "We almost walked past the coins. Then we couldn’t leave.",
+              "it": "Stavamo per saltare le monete. Poi non ce ne siamo più andati.",
+              "hy": "Քիչ էր մնում՝ մետաղադրամների կողքով անցնեինք։ Հետո չկարողացանք հեռանալ։"
+            },
+            "react": {
+              "en": "That’s… we’d call it the nicest thing anyone’s said, but we distrust superlatives. It’s up there.",
+              "it": "È… la diremmo la cosa più carina che ci abbiano detto, ma diffidiamo dei superlativi. È tra le prime.",
+              "hy": "Դա… կասեինք՝ մեզ ասված ամենահաճելի բանն է, բայց գերադրականներին չենք վստահում։ Առաջիններից է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "We know the feeling. Most people walk past us too. We’re a walk.",
+              "it": "Conosciamo la sensazione. Anche davanti a noi tirano dritto. Siamo una passeggiata.",
+              "hy": "Ծանոթ զգացում է։ Մեր կողքով էլ են անցնում։ Մենք զբոսանք ենք։"
+            },
+            "react": {
+              "en": "Then we’re both easy to miss. Perhaps that’s a movement. A small one.",
+              "it": "Allora passiamo inosservati tutti e due. Forse è un movimento. Piccolo.",
+              "hy": "Ուրեմն երկուսս էլ հեշտ է չնկատել։ Գուցե սա շարժում է։ Փոքրիկ մի շարժում։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["influencer","tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "We nearly didn’t. Then we saw a gold gladiator.",
+              "it": "Per poco no. Poi abbiamo visto un gladiatore d’oro.",
+              "hy": "Քիչ էր մնում՝ չմտնեինք։ Հետո ոսկե գլադիատոր տեսանք։"
+            },
+            "react": {
+              "en": "Yes, the gladiator does a lot of the work. We’re not proud. We’re a bit proud.",
+              "it": "Sì, il gladiatore fa gran parte del lavoro. Non ne andiamo fieri. Un po’ sì.",
+              "hy": "Այո, աշխատանքի մեծ մասը գլադիատորն է անում։ Չենք հպարտանում։ Մի քիչ հպարտանում ենք։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "wall-text",
+      "even": {
+        "they": {
+          "en": "Our title is Woolf: no need to sparkle. You have a crimson Cross, a walking flag, units in every colour. That’s a lot of sparkle. Gently: is it needed?",
+          "it": "Il nostro titolo è Woolf: No Need To Sparkle, non serve brillare. Voi avete una Croce cremisi, una bandiera che cammina, elementi di ogni colore. Quanto brillare. Con garbo: serve?",
+          "hy": "Մեր վերնագիրը Վուլֆն է՝ No Need To Sparkle, փայլելու կարիք չկա։ Դուք ունեք ալ կարմիր Խաչ, քայլող դրոշ, ամեն գույնի միավորներ։ Շատ փայլ է։ Նրբորեն հարցնենք՝ պե՞տք է։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Woolf also says no need to hurry. We walk. That’s the not-hurrying half.",
+              "it": "Woolf dice anche: non serve affrettarsi. Noi camminiamo. È la metà senza fretta.",
+              "hy": "Վուլֆն ասում է նաև՝ շտապելու կարիք չկա։ Մենք քայլում ենք։ Սա չշտապելու կեսն է։"
+            },
+            "react": {
+              "en": "Oh. You read the whole sentence. Nobody reads the whole sentence. We’re, perhaps, moved.",
+              "it": "Oh. Avete letto tutta la frase. Nessuno legge tutta la frase. Ci avete, forse, commosso.",
+              "hy": "Օ՜։ Ամբողջ նախադասությունը կարդացել եք։ Ոչ ոք ամբողջը չի կարդում։ Մենք, գուցե, հուզված ենք։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["student","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "You have spinning coins and a gold gladiator. That’s sparkle with a library card.",
+              "it": "Voi avete monete che girano e un gladiatore d’oro. È brillare con la tessera della biblioteca.",
+              "hy": "Դուք ունեք պտտվող մետաղադրամներ ու ոսկե գլադիատոր։ Դա գրադարանի քարտով փայլ է։"
+            },
+            "react": {
+              "en": "Fair. The gladiator sparkles. We asked it not to. Bronze is very hard to direct.",
+              "it": "Giusto. Il gladiatore brilla. Gli abbiamo chiesto di non farlo. Il bronzo è difficilissimo da dirigere.",
+              "hy": "Ճիշտ է։ Գլադիատորը փայլում է։ Խնդրեցինք՝ չփայլի։ Բրոնզը ռեժիսորին վատ է ենթարկվում։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": ["tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "The colours are the students’ fault. We asked for grey; they mixed pink.",
+              "it": "I colori sono colpa degli studenti. Avevamo chiesto grigio; hanno mescolato rosa.",
+              "hy": "Գույները ուսանողների մեղքն են։ Մոխրագույն խնդրեցինք, վարդագույն խառնեցին։"
+            },
+            "react": {
+              "en": "Students always mix pink. It’s a phase. Perhaps the right phase.",
+              "it": "Gli studenti mescolano sempre il rosa. È una fase. Forse quella giusta.",
+              "hy": "Ուսանողները միշտ վարդագույն են խառնում։ Փուլ է։ Գուցե՝ ճիշտ փուլը։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "The hedging has gone. Suddenly, they are very sure.",
+          "it": "Spariti i forse. Di colpo, nessun dubbio.",
+          "hy": "Վերապահումները չքացան։ Հանկարծ շատ վստահ են։"
+        },
+        "they": {
+          "en": "No, actually, we’re certain: a pavilion that doesn’t sparkle gets noticed by the right people. Critics ranked us tenth, you know. Out of everyone. Tenth.",
+          "it": "No, anzi, ne siamo certi: un padiglione che non brilla lo notano le persone giuste. La critica ci ha messo al decimo posto, sapete. Su tutti. Al decimo.",
+          "hy": "Ոչ, իրականում վստահ ենք՝ չփայլող տաղավարը նկատում են ճիշտ մարդիկ։ Քննադատները մեզ տասներորդը դասեցին, գիտե՞ք։ Բոլորից։ Տասներորդ։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector asked if the coins ever stop. We said only for the right offer.",
+              "it": "Un collezionista ha chiesto se le monete si fermano mai. Abbiamo detto: solo per l’offerta giusta.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ մետաղադրամները երբևէ կանգնո՞ւմ են։ Ասացինք՝ միայն ճիշտ առաջարկի դեպքում։"
+            },
+            "react": {
+              "en": "They don’t stop. That’s the work. Tell the collector we’re… thinking. Tell them we’re not sure.",
+              "it": "Non si fermano. È quella l’opera. Dite al collezionista che ci stiamo… pensando. Che abbiamo dei dubbi.",
+              "hy": "Չեն կանգնում։ Գործը դա է։ Կոլեկցիոներին ասեք, որ… մտածում ենք։ Ասեք՝ վստահ չենք։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "Tenth. That’s very precise, for people who doubt everything.",
+              "it": "Al decimo posto. Che precisione, per chi dubita di tutto.",
+              "hy": "Տասներորդ։ Շատ ճշգրիտ է ամեն ինչում կասկածող մարդկանց համար։"
+            },
+            "react": {
+              "en": "Ha. Yes. We doubt everything except the list. Even doubt needs a hobby.",
+              "it": "Ah. Sì. Dubitiamo di tutto tranne che della classifica. Anche il dubbio ha bisogno di un hobby.",
+              "hy": "Հա։ Այո։ Ամեն ինչում կասկածում ենք, բացի ցուցակից։ Կասկածին էլ է հոբբի պետք։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","student"],
+            "rapport": -1,
+            "text": {
+              "en": "Tenth. It’s brave to be so sure about not sparkling.",
+              "it": "Decimo posto. Ci vuole coraggio per tanta certezza sul non brillare.",
+              "hy": "Տասներորդ։ Համարձակ է այդքան վստահ լինել, որ չեք փայլում։"
+            },
+            "react": {
+              "en": "We’re not sure. We were, for a moment. It passed. Thank you for noticing.",
+              "it": "Non ne siamo sicuri. Lo eravamo, per un attimo. È passata. Grazie di averlo notato.",
+              "hy": "Վստահ չենք։ Մի պահ վստահ էինք։ Անցավ։ Շնորհակալ ենք, որ նկատեցիք։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "You’ve stopped saying perhaps. Is the coin about to land?",
+              "it": "Non dite più forse. La moneta sta per cadere?",
+              "hy": "Այլևս «գուցե» չեք ասում։ Մետաղադրամը վայր է ընկնո՞ւմ։"
+            },
+            "react": {
+              "en": "It never lands. It— perhaps— wobbled. Just then. Very slightly.",
+              "it": "Non cade mai. Ha— forse— vacillato. Proprio ora. Pochissimo.",
+              "hy": "Երբեք վայր չի ընկնում։ Այն— գուցե— երերաց։ Հենց հիմա։ Շատ թեթևակի։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See? Nobody here needed fireworks. They found the coins on their own. Your walk is… well, people could spot it from space. We’re not sure that’s a compliment.",
+          "it": "Visto? Qui nessuno ha avuto bisogno di fuochi d’artificio. Le monete le hanno trovate da sé. La vostra passeggiata è… be’, si vede dallo spazio. Non siamo sicuri sia un complimento.",
+          "hy": "Տեսա՞ք։ Այստեղ ոչ ոքի հրավառություն պետք չեղավ։ Մետաղադրամներն իրենք գտան։ Ձեր զբոսանքը… դե, տիեզերքից էլ կերևա։ Վստահ չենք, որ դա հաճոյախոսություն է։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 1,
+            "text": {
+              "en": "It isn’t. From space, the Cross looks like a typo.",
+              "it": "Non lo è. Dallo spazio, la Croce sembra un refuso.",
+              "hy": "Չէ։ Տիեզերքից Խաչը վրիպակի է նման։"
+            },
+            "react": {
+              "en": "A typo across Venice. That’s rather lovely, actually. Perhaps.",
+              "it": "Un refuso attraverso Venezia. In realtà è piuttosto bello. Forse.",
+              "hy": "Վրիպակ ամբողջ Վենետիկով մեկ։ Իրականում բավական գեղեցիկ է։ Գուցե։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "From space your coins look like nothing at all. That’s commitment.",
+              "it": "Dallo spazio le vostre monete non si vedono affatto. Questa sì che è dedizione.",
+              "hy": "Տիեզերքից ձեր մետաղադրամները բոլորովին չեն երևում։ Ահա նվիրվածություն։"
+            },
+            "react": {
+              "en": "Thank you. Nothing at all is very hard to achieve in Venice.",
+              "it": "Grazie. A Venezia, il nulla è difficilissimo da ottenere.",
+              "hy": "Շնորհակալություն։ Վենետիկում չերևալը շատ դժվար բան է։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["critic","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "If nobody notices a work, does it still count for the archive?",
+              "it": "Se nessuno nota un’opera, conta lo stesso per l’archivio?",
+              "hy": "Եթե գործը ոչ ոք չի նկատում, արխիվի համար հաշվվո՞ւմ է։"
+            },
+            "react": {
+              "en": "The archive notices everything. It’s people who don’t. That’s rather the point.",
+              "it": "L’archivio nota tutto. Sono le persone che non notano. È un po’ questo il punto.",
+              "hy": "Արխիվն ամեն ինչ նկատում է։ Մարդիկ են, որ չեն նկատում։ Բանն էլ հենց դա է։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "A question we can’t settle. Who gets to play a place on film? Our island has stood in for half the ancient world. Your walk stars in Venice. Did Venice audition?",
+          "it": "Una questione aperta: chi può interpretare un luogo al cinema? La nostra isola ha fatto da controfigura a mezzo mondo antico. La vostra passeggiata recita a Venezia. Venezia ha fatto il provino?",
+          "hy": "Հարց, որ չենք կարողանում լուծել։ Ո՞վ իրավունք ունի ֆիլմում վայր խաղալու։ Մեր կղզին խաղացել է հին աշխարհի կեսի դերը։ Ձեր զբոսանքը նկարվում է Վենետիկում։ Վենետիկը քասթինգ անցե՞լ է։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "Venice auditions everyone. It just never calls back.",
+              "it": "Venezia fa il provino a tutti. Solo che non richiama mai.",
+              "hy": "Վենետիկը բոլորին է քասթինգի կանչում։ Պարզապես երբեք հետ չի զանգում։"
+            },
+            "react": {
+              "en": "That’s… quite good. Fellini would have cast that line. Possibly as an extra.",
+              "it": "Questa è… piuttosto buona. Fellini l’avrebbe scritturata. Forse come comparsa.",
+              "hy": "Սա… բավական լավն է։ Ֆելինին այդ տողին դեր կտար։ Թերևս՝ մասսովկայում։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["student","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "A film about places nobody looks at, in a pavilion people walk past. Very meta.",
+              "it": "Un film su luoghi che nessuno guarda, in un padiglione che la gente salta. Molto meta.",
+              "hy": "Ֆիլմ վայրերի մասին, որոնց ոչ ոք չի նայում, մի տաղավարում, որի կողքով անցնում են։ Շատ մետա է։"
+            },
+            "react": {
+              "en": "Very meta. We know. We doubted it for a year. Then we shot it anyway.",
+              "it": "Molto meta. Lo sappiamo. Ne abbiamo dubitato per un anno. Poi l’abbiamo girato lo stesso.",
+              "hy": "Շատ մետա։ Գիտենք։ Մի տարի կասկածում էինք։ Հետո միևնույն է նկարեցինք։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["tourist"],
+            "rapport": 2,
+            "text": {
+              "en": "We sat through your café scene twice. We forgot which country we were in.",
+              "it": "Ci siamo visti la scena del caffè due volte. Abbiamo scordato in che paese eravamo.",
+              "hy": "Ձեր սրճարանի տեսարանը երկու անգամ նայեցինք։ Մոռացանք՝ որ երկրում ենք։"
+            },
+            "react": {
+              "en": "Then the film worked, and the place didn’t get a credit. That’s the whole problem. Thank you, though.",
+              "it": "Allora il film ha funzionato, e il luogo non è finito nei titoli. È tutto lì il problema. Grazie, comunque.",
+              "hy": "Ուրեմն ֆիլմն աշխատեց, իսկ վայրը տիտրերում չհայտնվեց։ Ամբողջ խնդիրը դա է։ Բայց շնորհակալություն։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They’re quoting Fellini with alarming certainty.",
+          "it": "Citano Fellini con una sicurezza allarmante.",
+          "hy": "Ֆելինի են մեջբերում տագնապալի վստահությամբ։"
+        },
+        "they": {
+          "en": "Certainly: every film set is an illusion machine, and we expose the machinery. The sunglasses, the tablecloths, the extras pretending to be elsewhere. Definitely.",
+          "it": "Certamente: ogni set è una macchina d’illusioni, e noi ne mostriamo gli ingranaggi. Gli occhiali da sole, le tovaglie, le comparse che fingono di essere altrove. Decisamente.",
+          "hy": "Անշուշտ՝ ամեն նկարահանման հրապարակ պատրանքների մեքենա է, իսկ մենք բացում ենք մեխանիզմը։ Արևային ակնոցներ, սփռոցներ, մասսովկա, որ ձևացնում է, թե այլ տեղ է։ Միանշանակ։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "We’re extras too. Half our crowd thinks the Cross is a film prop.",
+              "it": "Anche noi siamo comparse. Per metà del pubblico la Croce è un oggetto di scena.",
+              "hy": "Մենք էլ ենք մասսովկա։ Մեր ամբոխի կեսը կարծում է, թե Խաչը կինոռեկվիզիտ է։"
+            },
+            "react": {
+              "en": "Then you’re in a film. Everyone in Venice is an extra in someone else’s. Perhaps that’s fine.",
+              "it": "Allora siete in un film. A Venezia tutti fanno la comparsa nel film di qualcun altro. Forse va bene così.",
+              "hy": "Ուրեմն ֆիլմում եք։ Վենետիկում բոլորը մասսովկա են ուրիշի ֆիլմում։ Գուցե դա նորմալ է։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 0,
+            "text": {
+              "en": "A producer asked if they could shoot a scene at your coin table. We said ask the coins.",
+              "it": "Una produzione voleva girare una scena al vostro tavolo delle monete. Abbiamo detto: chiedete alle monete.",
+              "hy": "Մի պրոդյուսեր հարցրեց՝ կարո՞ղ է տեսարան նկարել ձեր մետաղադրամների սեղանի մոտ։ Ասացինք՝ հարցրեք մետաղադրամներին։"
+            },
+            "react": {
+              "en": "The coins don’t do cameos. The coins are… we’re not sure what the coins are. Still spinning.",
+              "it": "Le monete non fanno cameo. Le monete sono… non sappiamo bene cosa siano. Girano ancora.",
+              "hy": "Մետաղադրամները կամեո չեն անում։ Մետաղադրամները… վստահ չենք, թե ինչ են։ Դեռ պտտվում են։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Exposing the machinery. Ours is a trolley and a student.",
+              "it": "Mostrare gli ingranaggi. I nostri: un carrello e una matricola.",
+              "hy": "Մեխանիզմը բացել։ Մերը սայլակ է ու մի ուսանող։"
+            },
+            "react": {
+              "en": "A trolley and a student is a film crew. A small one. Perhaps the right size.",
+              "it": "Un carrello e una matricola sono una troupe. Piccola. Forse della misura giusta.",
+              "hy": "Սայլակն ու ուսանողը նկարահանող խումբ են։ Փոքրիկ։ Գուցե՝ ճիշտ չափի։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","student"],
+            "rapport": -2,
+            "text": {
+              "en": "‘Definitely’? That’s the first definitely all season.",
+              "it": "«Decisamente»? È il primo decisamente di tutta la stagione.",
+              "hy": "«Միանշանա՞կ»։ Ամբողջ սեզոնի առաջին «միանշանակն» է։"
+            },
+            "react": {
+              "en": "Did we say definitely? We meant possibly. We take it back. Gently.",
+              "it": "Abbiamo detto decisamente? Intendevamo forse. Lo ritiriamo. Con garbo.",
+              "hy": "Միանշանա՞կ ասացինք։ Նկատի ունեինք՝ հնարավոր է։ Հետ ենք վերցնում։ Մեղմորեն։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Hands up who knew our island was a film set? Look. Everyone. And who knew the walk was art? Some. Perhaps. We’re not counting. We counted.",
+          "it": "Alzi la mano chi sapeva che la nostra isola è un set. Guardate. Tutti. E chi sapeva che la passeggiata è arte? Alcuni. Forse. Non contiamo. Abbiamo contato.",
+          "hy": "Ձեռք բարձրացրեք՝ ով գիտեր, որ մեր կղզին կինոհրապարակ է։ Նայեք։ Բոլորը։ Իսկ ո՞վ գիտեր, որ զբոսանքն արվեստ է։ Մի քանիսը։ Գուցե։ Չենք հաշվում։ Հաշվեցինք։"
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": ["critic","student"],
+            "rapport": -1,
+            "text": {
+              "en": "Hands up who can say what your three works have in common.",
+              "it": "Alzi la mano chi sa dire cosa hanno in comune le vostre tre opere.",
+              "hy": "Ձեռք բարձրացրեք՝ ով կասի, թե ինչն է ընդհանուր ձեր երեք գործերում։"
+            },
+            "react": {
+              "en": "Doubt. They have doubt in common. That’s… we’ll write it down. Thank you. Sincerely, perhaps.",
+              "it": "Il dubbio. Hanno in comune il dubbio. Questa… ce la segniamo. Grazie. Sinceramente, forse.",
+              "hy": "Կասկածը։ Նրանց ընդհանուրը կասկածն է։ Սա… կգրենք։ Շնորհակալություն։ Անկեղծորեն, գուցե։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["influencer","tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "We counted too. The flag wasn’t sure, so it waved both ways.",
+              "it": "Contato anche noi. La bandiera, incerta, sventolava di qua e di là.",
+              "hy": "Մենք էլ հաշվեցինք։ Դրոշը վստահ չէր, դրա համար երկու կողմ էլ ծածանվեց։"
+            },
+            "react": {
+              "en": "The flag doubts well. We’d like it on our side of the room.",
+              "it": "La bandiera dubita bene. La vorremmo dalla nostra parte della sala.",
+              "hy": "Դրոշը լավ է կասկածում։ Կուզեինք, որ դահլիճի մեր կողմում լիներ։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Three works, one room, nobody shouting. Every curator wants that and almost nobody manages it.",
+              "it": "Tre opere, una sala, nessuno che urla. Chiunque curi una mostra lo sogna, e quasi nessuno ci riesce.",
+              "hy": "Երեք գործ, մեկ դահլիճ, ոչ ոք չի գոռում։ Բոլոր համադրողներն են դա ուզում, ու գրեթե ոչ ոքի չի հաջողվում։"
+            },
+            "react": {
+              "en": "Almost nobody. Not nobody. Thank you for the almost; we like an almost.",
+              "it": "Quasi nessuno. Non nessuno. Grazie per il quasi; ci piacciono i quasi.",
+              "hy": "Գրեթե ոչ ոքի։ Ոչ թե ոչ ոքի։ Շնորհակալություն «գրեթե»-ի համար․ գրեթեներ սիրում ենք։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": {
+          "en": "Tell us: who comes to see you? We get the people who stop. Mostly critics. Sometimes a lost tourist. Once a collector, we think. We’re not sure what they wanted.",
+          "it": "Diteci: chi viene a vedervi? Da noi arriva chi si ferma. Per lo più critici. A volte un turista smarrito. Una volta, crediamo, un collezionista. Non sappiamo cosa volesse.",
+          "hy": "Ասեք՝ ո՞վ է գալիս ձեզ մոտ։ Մեզ մոտ գալիս են նրանք, ովքեր կանգ են առնում։ Հիմնականում քննադատներ։ Երբեմն՝ մոլորված զբոսաշրջիկ։ Մի անգամ, կարծես, կոլեկցիոներ։ Վստահ չենք՝ ինչ էր ուզում։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "That collector came to us next. They said your coins were the one thing they couldn’t buy.",
+              "it": "Quel collezionista poi è venuto da noi. Ha detto che le vostre monete sono l’unica cosa che non poteva comprare.",
+              "hy": "Այդ կոլեկցիոները հետո մեզ մոտ եկավ։ Ասաց՝ ձեր մետաղադրամները միակ բանն են, որ չկարողացավ գնել։"
+            },
+            "react": {
+              "en": "Good. That’s… good. We’re trying not to enjoy that. We’re failing, slightly.",
+              "it": "Bene. È… bene. Cerchiamo di non godercela. Non ci riusciamo, un pochino.",
+              "hy": "Լավ է։ Դա… լավ է։ Փորձում ենք չվայելել։ Չի ստացվում, մի քիչ։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "We get people who were going somewhere else.",
+              "it": "Da noi arriva chi stava andando da un’altra parte.",
+              "hy": "Մեզ մոտ գալիս են նրանք, ովքեր ուրիշ տեղ էին գնում։"
+            },
+            "react": {
+              "en": "So do we. Perhaps everyone in the Arsenale is going somewhere else.",
+              "it": "Anche da noi. Forse all’Arsenale tutti stanno andando da un’altra parte.",
+              "hy": "Մեզ մոտ էլ։ Գուցե Արսենալեում բոլորն էլ ուրիշ տեղ են գնում։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","student"],
+            "rapport": -2,
+            "text": {
+              "en": "Lovely, having a crowd so small you can learn all their names.",
+              "it": "Che bello, un pubblico così piccolo da poterne imparare tutti i nomi.",
+              "hy": "Ինչ հաճելի է՝ այնքան փոքր ամբոխ, որ բոլորի անունները կարող եք սովորել։"
+            },
+            "react": {
+              "en": "We do know their names. It’s, perhaps, a better kind of crowd. Smaller. Better. Perhaps.",
+              "it": "I loro nomi li sappiamo davvero. È, forse, un pubblico migliore. Più piccolo. Migliore. Forse.",
+              "hy": "Մենք իսկապես գիտենք նրանց անունները։ Դա, գուցե, ավելի լավ ամբոխ է։ Փոքր։ Լավ։ Գուցե։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They mention the top-ten list again. Unprompted.",
+          "it": "Tirano di nuovo in ballo la top ten. Senza che nessuno chieda.",
+          "hy": "Նորից հիշատակում են լավագույն տասնյակը։ Առանց հարցնելու։"
+        },
+        "they": {
+          "en": "Our visitors stay. That’s documented. The critics put us in their ten; we’ve mentioned it; we won’t again. Yours, we imagine, follow you for a block, then get lunch?",
+          "it": "I nostri visitatori restano. È documentato. La critica ci ha messo nella sua top ten; l’abbiamo detto; non lo ripeteremo. I vostri, immaginiamo, vi seguono per un isolato e poi vanno a pranzo?",
+          "hy": "Մեր այցելուները մնում են։ Փաստագրված է։ Քննադատները մեզ դասեցին իրենց տասնյակում․ ասել ենք․ էլ չենք ասի։ Ձերոնք, կարծում ենք, մի թաղամաս հետևում են, հետո գնում ճաշելո՞ւ։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Yours stay because the coins never let them finish a thought. That’s real attention.",
+              "it": "I vostri restano perché le monete non lasciano mai finire un pensiero. Questa è attenzione vera.",
+              "hy": "Ձերոնք մնում են, որովհետև մետաղադրամները թույլ չեն տալիս միտքն ավարտել։ Սա է իսկական ուշադրություն։"
+            },
+            "react": {
+              "en": "Real attention. Yes. Without a single firework. Thank you. We won’t call it a superlative.",
+              "it": "Attenzione vera. Sì. Senza un solo fuoco d’artificio. Grazie. Non lo chiameremo un superlativo.",
+              "hy": "Իսկական ուշադրություն։ Այո։ Առանց մի հատ հրավառության։ Շնորհակալություն։ Գերադրական չենք անվանի։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "They do get lunch. Then they come back and carry something.",
+              "it": "Vanno a pranzo, sì. Poi tornano e portano qualcosa.",
+              "hy": "Այո, գնում են ճաշելու։ Հետո վերադառնում են ու մի բան տանում։"
+            },
+            "react": {
+              "en": "That’s participation with a sandwich. Perhaps the most honest kind.",
+              "it": "È partecipazione con panino. Forse la più onesta.",
+              "hy": "Դա մասնակցություն է՝ սենդվիչով։ Գուցե ամենաազնիվ տեսակը։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "Twice now, the list. That’s quite a lot of sparkle for a doubtful pavilion.",
+              "it": "E sono due volte, la classifica. Parecchio brillare, per un padiglione dubbioso.",
+              "hy": "Արդեն երկրորդ անգամ՝ ցուցակը։ Բավական շատ փայլ է կասկածամիտ տաղավարի համար։"
+            },
+            "react": {
+              "en": "It’s not sparkle. It’s a footnote. A shiny footnote. We’ll stop.",
+              "it": "Non è brillare. È una nota a piè di pagina. Lucida. La smettiamo.",
+              "hy": "Փայլ չէ։ Ծանոթագրություն է։ Փայլուն ծանոթագրություն։ Կդադարենք։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["student","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "Third mention of the top ten. Shall we flip a coin on whether it’s the last?",
+              "it": "Terza volta la top ten. Facciamo testa o croce se sia l’ultima?",
+              "hy": "Լավագույն տասնյակը երրորդ անգամ։ Մետաղադրամ նետե՞նք՝ վերջինն է, թե ոչ։"
+            },
+            "react": {
+              "en": "Our coins never land, so: no. It may never be the last. That’s honest, at least.",
+              "it": "Le nostre monete non cadono mai, quindi: no. Potrebbe non essere mai l’ultima. Almeno è onesto.",
+              "hy": "Մեր մետաղադրամները երբեք վայր չեն ընկնում, ուրեմն՝ ոչ։ Գուցե երբեք վերջինը չլինի։ Գոնե ազնիվ է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Everyone wants something from a pavilion. The press want a headline, the public want a selfie. We give neither. What does everyone want from a walk?",
+          "it": "Tutti vogliono qualcosa da un padiglione. La stampa un titolo, il pubblico un selfie. Noi non diamo né l’uno né l’altro. E da una passeggiata, cosa vogliono tutti?",
+          "hy": "Բոլորը տաղավարից ինչ-որ բան են ուզում։ Մամուլը՝ վերնագիր, հանրությունը՝ սելֆի։ Մենք ոչ մեկն ենք տալիս, ոչ մյուսը։ Իսկ զբոսանքից ի՞նչ են ուզում բոլորը։"
+        },
+        "replies": [
+          {
+            "tac": "deflect",
+            "plays": ["tourist"],
+            "rapport": 2,
+            "text": {
+              "en": "Directions to yours, mostly. We send them. Most walk past.",
+              "it": "Indicazioni per voi, perlopiù. Le diamo. Tirano tutti dritto.",
+              "hy": "Հիմնականում՝ ձեր հասցեն։ Ուղարկում ենք։ Մեծ մասն անցնում է կողքով։"
+            },
+            "react": {
+              "en": "Perfect. That’s exactly how it’s meant to work. The ones who stop are ours.",
+              "it": "Perfetto. È esattamente così che deve funzionare. Chi si ferma è dei nostri.",
+              "hy": "Կատարյալ է։ Հենց այդպես էլ պիտի աշխատի։ Ով կանգ է առնում, մերն է։"
+            }
+          },
+          {
+            "tac": "elevate",
+            "plays": ["curator","critic"],
+            "rapport": 0,
+            "text": {
+              "en": "To join in. We let them. Then nobody’s sure whose walk it is.",
+              "it": "Unirsi. Lasciamo fare. Poi nessuno sa più di chi sia la passeggiata.",
+              "hy": "Միանալ։ Թույլ ենք տալիս։ Հետո ոչ ոք վստահ չէ՝ ում զբոսանքն է։"
+            },
+            "react": {
+              "en": "Whose walk it is. That’s a good doubt. We’d frame it, but framing is a kind of certainty.",
+              "it": "Di chi sia la passeggiata. Bel dubbio. Lo incorniceremmo, ma la cornice è una forma di certezza.",
+              "hy": "Ո՞ւմ զբոսանքն է։ Լավ կասկած է։ Շրջանակի մեջ կդնեինք, բայց շրջանակը վստահության տեսակ է։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["collector","tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "A unit. Nobody can take a doubt home.",
+              "it": "Un elemento. Un dubbio non te lo porti a casa.",
+              "hy": "Միավոր։ Կասկածը ոչ ոք տուն չի տանի։"
+            },
+            "react": {
+              "en": "People take doubt home all the time. They just don’t pay for it. That’s the trouble with doubt.",
+              "it": "La gente si porta a casa dubbi di continuo. Solo che non li paga. È il guaio del dubbio.",
+              "hy": "Մարդիկ միշտ էլ կասկած են տուն տանում։ Պարզապես չեն վճարում։ Կասկածի խնդիրը դա է։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Honestly? Every morning we worry the coins have landed overnight. They never have. We still worry. And yours? The part nobody sees?",
+          "it": "Sinceramente? Ogni mattina temiamo che le monete siano cadute nella notte. Non è mai successo. Lo temiamo lo stesso. E voi? La parte che nessuno vede?",
+          "hy": "Անկեղծ՝ ամեն առավոտ վախենում ենք, որ գիշերը դրամներն ընկել են։ Երբեք չեն ընկել։ Էլի վախենում ենք։ Իսկ ձե՞րը։ Այն մասը, որ ոչ ոք չի տեսնում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Drying. Every unit dries before it walks. We spend half the season watching plaster.",
+              "it": "L’asciugatura. Ogni elemento si asciuga prima di camminare. Passiamo mezza stagione a guardare il gesso.",
+              "hy": "Չորանալը։ Ամեն միավոր չորանում է, նախքան քայլելը։ Սեզոնի կեսը գիպսին ենք նայում։"
+            },
+            "react": {
+              "en": "Watching plaster dry. That’s cinema, really. Slow cinema. We approve. Probably.",
+              "it": "Guardare il gesso che asciuga. È cinema, in fondo. Slow cinema. Approviamo. Probabilmente.",
+              "hy": "Նայել, թե ինչպես է գիպսը չորանում։ Դա կինո է, իրականում։ Դանդաղ կինո։ Հավանում ենք։ Հավանաբար։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["tourist","influencer"],
+            "rapport": 1,
+            "text": {
+              "en": "The part nobody sees is the walk. Everyone sees the Cross.",
+              "it": "La parte che nessuno vede è la passeggiata. La Croce la vedono tutti.",
+              "hy": "Այն մասը, որ ոչ ոք չի տեսնում, զբոսանքն է։ Խաչը բոլորն են տեսնում։"
+            },
+            "react": {
+              "en": "Ha. You manage to be missed despite the Cross. That’s… almost a talent.",
+              "it": "Ah. Riuscite a passare inosservati nonostante la Croce. È… quasi un talento.",
+              "hy": "Հա։ Խաչով հանդերձ կարողանում եք աննկատ մնալ։ Դա… համարյա տաղանդ է։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -2,
+            "text": {
+              "en": "We don’t worry. We walk. Doubt’s a luxury when you’re carrying eleven metres.",
+              "it": "Noi non ci preoccupiamo. Camminiamo. Il dubbio è un lusso quando porti undici metri.",
+              "hy": "Մենք չենք անհանգստանում։ Քայլում ենք։ Կասկածը շքեղություն է, երբ տասնմեկ մետր ես տանում։"
+            },
+            "react": {
+              "en": "Doubt isn’t a luxury. It’s a method. You just haven’t had a free hand to use it.",
+              "it": "Il dubbio non è un lusso. È un metodo. Solo che non avete avuto una mano libera per usarlo.",
+              "hy": "Կասկածը շքեղություն չէ։ Մեթոդ է։ Պարզապես ազատ ձեռք չեք ունեցել այն կիրառելու։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They’ve said “definitely” twice, and look alarmed about it.",
+          "it": "Hanno detto «decisamente» due volte, e ne sembrano allarmati.",
+          "hy": "Երկու անգամ «միանշանակ» ասացին ու կարծես իրենք էլ վախեցան։"
+        },
+        "they": {
+          "en": "Off the record, we’re definitely proud. Definitely. The gladiator says let’s just whisper, and we’ve whispered all season, and it works. It definitely works.",
+          "it": "Fuori verbale, ne andiamo decisamente fieri. Decisamente. Il gladiatore dice: limitiamoci a sussurrare, e abbiamo sussurrato tutta la stagione, e funziona. Funziona decisamente.",
+          "hy": "Մեր մեջ ասած՝ միանշանակ հպարտ ենք։ Միանշանակ։ Գլադիատորն ասում է՝ եկեք ուղղակի շշնջանք, ու ամբողջ սեզոն շշնջացել ենք, ու դա աշխատում է։ Միանշանակ աշխատում է։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "We’d love to whisper. The Cross scrapes. The flag flaps. The students sing.",
+              "it": "Ci piacerebbe sussurrare. La Croce stride. La bandiera sbatte. Gli studenti cantano.",
+              "hy": "Կուզեինք շշնջալ։ Խաչը քսվում է։ Դրոշը թպրտում է։ Ուսանողները երգում են։"
+            },
+            "react": {
+              "en": "Then whisper in here. You and us. The gladiator will keep watch.",
+              "it": "Allora sussurrate qui dentro. Voi e noi. Il gladiatore farà la guardia.",
+              "hy": "Ուրեմն ներսում շշնջացեք։ Դուք ու մենք։ Գլադիատորը կհսկի։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "Your gladiator whispers. Ours would shout ‘mind the Cross’.",
+              "it": "Il vostro gladiatore sussurra. Il nostro urlerebbe «attenti alla Croce».",
+              "hy": "Ձեր գլադիատորը շշնջում է։ Մերը կգոռար՝ «զգույշ, Խա՛չը»։"
+            },
+            "react": {
+              "en": "Ha. A shouting gladiator. That’s… perhaps another pavilion.",
+              "it": "Ah. Un gladiatore che urla. Quello è… forse un altro padiglione.",
+              "hy": "Հա։ Գոռացող գլադիատոր։ Դա… գուցե ուրիշ տաղավար է։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "It’s lovely how loudly you’re saying you whisper.",
+              "it": "Che bello sentirvi dire a voce così alta che sussurrate.",
+              "hy": "Ինչ հաճելի է, թե որքան բարձր եք ասում, որ շշնջում եք։"
+            },
+            "react": {
+              "en": "Yes. We heard it too. We’ll take that back, quietly.",
+              "it": "Sì. L’abbiamo sentito anche noi. Lo ritiriamo, in silenzio.",
+              "hy": "Այո։ Մենք էլ լսեցինք։ Հետ ենք վերցնում, կամացուկ։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "That’s three ‘definitely’s. The coins are watching you.",
+              "it": "Siamo a tre «decisamente». Le monete vi tengono d’occhio.",
+              "hy": "Արդեն երեք «միանշանակ»։ Մետաղադրամները ձեզ են նայում։"
+            },
+            "react": {
+              "en": "The coins are spinning. They can’t stop long enough to judge anyone.",
+              "it": "Le monete girano. Non riescono a fermarsi abbastanza da giudicare nessuno.",
+              "hy": "Մետաղադրամները պտտվում են։ Այնքան չեն կանգնում, որ որևէ մեկին դատեն։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we’re among friends: we’re four people who couldn’t agree on a title, so it has a semicolon. Doesn’t a walk get crowded? Who decides where to go?",
+          "it": "Siamo tra amici: siamo in quattro, sul titolo niente accordo, quindi c’è un punto e virgola. In una passeggiata non si sta stretti? Chi decide dove andare?",
+          "hy": "Ընկերների մեջ ենք, ասենք՝ չորս հոգի ենք, վերնագրի շուրջ չհամաձայնեցինք, դրա համար կետ-ստորակետ ունի։ Զբոսանքում նեղ չի՞ լինում։ Ո՞վ է որոշում՝ ուր գնալ։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Nobody decides. The Cross decides. Whichever calle it fits down.",
+              "it": "Non decide nessuno. Decide la Croce. Qualunque calle in cui entri.",
+              "hy": "Ոչ ոք չի որոշում։ Խաչն է որոշում։ Որ նրբանցքում տեղավորվի, այնտեղով։"
+            },
+            "react": {
+              "en": "A curator eleven metres long. Honestly, we’ve had worse.",
+              "it": "Una curatela lunga undici metri. Sinceramente, abbiamo visto di peggio.",
+              "hy": "Տասնմեկ մետրանոց համադրող։ Անկեղծ ասած՝ ավելի վատերն էլ ենք ունեցել։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 1,
+            "text": {
+              "en": "A collector walked with us yesterday and chose the route. We’ve been lost ever since.",
+              "it": "Ieri un collezionista ha camminato con noi e ha scelto il percorso. Da allora non ci ritroviamo.",
+              "hy": "Երեկ մի կոլեկցիոներ քայլեց մեզ հետ ու ինքն ընտրեց երթուղին։ Այդ օրվանից մոլորված ենք։"
+            },
+            "react": {
+              "en": "The most honest thing a collector has ever done. Lost, on purpose.",
+              "it": "La cosa più onesta che un collezionista abbia mai fatto. Perdersi, apposta.",
+              "hy": "Կոլեկցիոների արած ամենաազնիվ բանը։ Մոլորվել՝ դիտմամբ։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "We had a semicolon once. The flag tripped on it.",
+              "it": "Avevamo un punto e virgola. La bandiera ci è inciampata.",
+              "hy": "Մի անգամ մենք էլ կետ-ստորակետ ունեինք։ Դրոշը սայթաքեց վրան։"
+            },
+            "react": {
+              "en": "That’s the risk with semicolons. Ireland would tell you. Ireland would tell you for an hour.",
+              "it": "È il rischio dei punti e virgola. L’Irlanda ve lo direbbe. Ve lo direbbe per un’ora.",
+              "hy": "Կետ-ստորակետների վտանգն այդ է։ Իռլանդիան կասեր ձեզ։ Մի ամբողջ ժամ կասեր։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "recruit",
+      "even": {
+        "they": {
+          "en": "Come behind the curtain, if you like. There’s a digital character in there. It turns to face whoever opens it. It might like you. We’re not sure. It doesn’t do opinions.",
+          "it": "Venite dietro la tenda, se volete. C’è un personaggio digitale. Si gira verso chiunque la apra. Forse gli piacerete. Non ne siamo sicuri. Non ha opinioni.",
+          "hy": "Եկեք վարագույրի հետև, եթե ուզում եք։ Այնտեղ թվային կերպար կա։ Շրջվում է դեպի նա, ով բացում է այն։ Գուցե ձեզ հավանի։ Վստահ չենք։ Կարծիքներ չունի։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","student"],
+            "rapport": 2,
+            "text": {
+              "en": "Only if you come. We’d rather be looked at by you than by an avatar.",
+              "it": "Solo se venite anche voi. Meglio farci guardare da voi che da un avatar.",
+              "hy": "Միայն եթե դուք էլ գաք։ Կնախընտրեինք, որ դուք նայեք մեզ, ոչ թե ավատարը։"
+            },
+            "react": {
+              "en": "That’s… rather sweet. We’ll come. Perhaps. Yes. We’ll come.",
+              "it": "Questo è… piuttosto dolce. Veniamo. Forse. Sì. Veniamo.",
+              "hy": "Սա… բավական քաղցր է։ Կգանք։ Գուցե։ Այո։ Կգանք։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": 0,
+            "text": {
+              "en": "Our Cross can’t get behind a curtain. It can’t get behind most things.",
+              "it": "La nostra Croce dietro una tenda non ci passa. Del resto non passa quasi da nessuna parte.",
+              "hy": "Մեր Խաչը վարագույրի հետև չի մտնի։ Գրեթե ոչ մի բանի հետև չի մտնում։"
+            },
+            "react": {
+              "en": "Then the curator will open it for you. That’s, perhaps, what curators are for.",
+              "it": "Allora ve la apre chi cura la mostra. È, forse, a questo che serve.",
+              "hy": "Ուրեմն համադրողը ձեզ համար կբացի։ Գուցե համադրողները հենց դրա համար են։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -2,
+            "text": {
+              "en": "A character with no opinions. That’s the safest pavilion in the Arsenale.",
+              "it": "Un personaggio senza opinioni. È il padiglione più prudente dell’Arsenale.",
+              "hy": "Կերպար՝ առանց կարծիքի։ Դա Արսենալեի ամենաանվտանգ տաղավարն է։"
+            },
+            "react": {
+              "en": "Quiet isn’t the same as safe. But we take the point. Gently, we take it.",
+              "it": "Silenzioso non vuol dire prudente. Ma il punto lo accettiamo. Con garbo, lo accettiamo.",
+              "hy": "Լուռը չի նշանակում անվտանգ։ Բայց միտքը հասկացանք։ Մեղմորեն ընդունում ենք։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "One of them is holding the curtain open, very decisively.",
+          "it": "Qualcuno di loro tiene aperta la tenda, con molta decisione.",
+          "hy": "Նրանցից մեկը վարագույրը բաց է պահում, շատ վճռականորեն։"
+        },
+        "they": {
+          "en": "Here, in. Absolutely. It turns, you see yourself in a game engine, the coins spin. Three parts, one experience. It coheres. It definitely coheres.",
+          "it": "Ecco, dentro. Assolutamente. Si gira, vi vedete in un motore di gioco, le monete girano. Tre parti, un’unica esperienza. È coerente. Decisamente coerente.",
+          "hy": "Ահա, ներս։ Անպայման։ Շրջվում է, դուք ձեզ տեսնում եք խաղային շարժիչում, դրամները պտտվում են։ Երեք մաս, մեկ ապրում։ Ամբողջական է։ Միանշանակ ամբողջական։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "It coheres. We came out of there unsure of everything. That’s coherence.",
+              "it": "È coerente. Ne siamo usciti senza più una certezza. Questa è coerenza.",
+              "hy": "Ամբողջական է։ Այնտեղից դուրս եկանք՝ ոչ մի բանում վստահ չլինելով։ Ահա ամբողջականություն։"
+            },
+            "react": {
+              "en": "Then it worked. You’re doubting well. Welcome. Perhaps.",
+              "it": "Allora ha funzionato. State dubitando bene. Benvenuti. Forse.",
+              "hy": "Ուրեմն աշխատեց։ Լավ եք կասկածում։ Բարի գալուստ։ Գուցե։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "If it turns to face whoever opens the curtain, it’s seen a lot of tourists today.",
+              "it": "Se si gira verso chiunque apra la tenda, oggi ha visto un sacco di turisti.",
+              "hy": "Եթե շրջվում է դեպի վարագույրը բացողը, այսօր շատ զբոսաշրջիկ է տեսել։"
+            },
+            "react": {
+              "en": "It has. It’s very tired. It doesn’t say so. It doesn’t say anything.",
+              "it": "Sì. È stanchissimo. Non lo dice. Non dice niente.",
+              "hy": "Այո։ Շատ է հոգնել։ Չի ասում։ Ոչինչ չի ասում։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "Three parts that cohere. You said it twice, so it must be true.",
+              "it": "Tre parti coerenti. L’avete detto due volte, quindi dev’essere vero.",
+              "hy": "Երեք մաս, որ ամբողջական են։ Երկու անգամ ասացիք, ուրեմն ճիշտ կլինի։"
+            },
+            "react": {
+              "en": "We said it twice so we’d believe it. That’s the doubt. You see? It’s working.",
+              "it": "L’abbiamo detto due volte per crederci. È questo il dubbio. Vedete? Funziona.",
+              "hy": "Երկու անգամ ասացինք, որ հավատանք։ Կասկածը դա է։ Տեսնո՞ւմ եք։ Աշխատում է։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "You’re holding that curtain open with both hands. You’re sure now.",
+              "it": "Tenete aperta quella tenda con due mani. Adesso la certezza ce l’avete.",
+              "hy": "Երկու ձեռքով բաց եք պահում վարագույրը։ Հիմա վստահ եք։"
+            },
+            "react": {
+              "en": "We’re… holding a curtain. That’s all. Certainty is a temporary condition.",
+              "it": "Stiamo… tenendo una tenda. Tutto qui. La certezza è una condizione temporanea.",
+              "hy": "Մենք… վարագույր ենք պահում։ Վերջ։ Վստահությունը ժամանակավոր վիճակ է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Who wants to go behind the curtain? Look. Everyone. That’s doubt, really: wanting to know what’s behind the thing. And you, walkers? What’s behind the walk?",
+          "it": "Chi vuole andare dietro la tenda? Guardate. Tutti. È questo il dubbio, in fondo: voler sapere cosa c’è dietro. E voi della passeggiata? Cosa c’è dietro la passeggiata?",
+          "hy": "Ո՞վ է ուզում վարագույրի հետև գնալ։ Նայեք։ Բոլորը։ Կասկածը հենց դա է՝ ուզել իմանալ, թե ինչ կա հետևում։ Իսկ դուք, քայլողնե՞ր։ Ի՞նչ կա զբոսանքի հետևում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Tesa 41. A kettle. A lot of drying plaster.",
+              "it": "Tesa 41. Un bollitore. Tanto gesso che asciuga.",
+              "hy": "Tesa 41։ Թեյնիկ։ Շատ չորացող գիպս։"
+            },
+            "react": {
+              "en": "The most honest backstage in Venice. We doubt anyone has a better one. We genuinely doubt it.",
+              "it": "Il backstage più onesto di Venezia. Dubitiamo che qualcuno ne abbia uno migliore. Ne dubitiamo sul serio.",
+              "hy": "Վենետիկի ամենաազնիվ կուլիսները։ Կասկածում ենք, որ որևէ մեկն ավելի լավն ունի։ Իսկապես կասկածում ենք։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 1,
+            "text": {
+              "en": "A collector who keeps asking whether the Cross folds.",
+              "it": "Un collezionista che continua a chiedere se la Croce si ripiega.",
+              "hy": "Մի կոլեկցիոներ, որ անընդհատ հարցնում է՝ Խաչը ծալվո՞ւմ է։"
+            },
+            "react": {
+              "en": "Does it? No? Then it’s a doubt that can’t be shipped. That’s rare.",
+              "it": "Si ripiega? No? Allora è un dubbio che non si può spedire. È raro.",
+              "hy": "Ծալվո՞ւմ է։ Ո՞չ։ Ուրեմն կասկած է, որ չի ուղարկվում։ Հազվադեպ է։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Nothing. It’s a walk. There’s no curtain.",
+              "it": "Niente. È una passeggiata. Non c’è nessuna tenda.",
+              "hy": "Ոչինչ։ Զբոսանք է։ Վարագույր չկա։"
+            },
+            "react": {
+              "en": "Then perhaps you are the curtain. That’s either profound or nothing. We’re not sure.",
+              "it": "Allora forse la tenda siete voi. È profondissimo oppure niente. Non siamo sicuri.",
+              "hy": "Ուրեմն գուցե վարագույրը դուք եք։ Սա կա՛մ խորն է, կա՛մ ոչինչ։ Վստահ չենք։"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the walk; so do they, a few steps behind, arguing kindly. “Possibly the best walk here,” one says. The others let it go.",
+      "it": "La folla segue la passeggiata; Malta pure, qualche passo indietro, discutendo con garbo. «Forse la passeggiata migliore qui», dice una voce. Le altre lasciano correre.",
+      "hy": "Ամբոխը հետևում է զբոսանքին, նրանք էլ՝ մի քանի քայլ հետևից, սիրալիր վիճելով։ «Հավանաբար այստեղի լավագույն զբոսանքը»,— ասում է մեկը։ Մյուսները չեն առարկում։"
+    },
+    "friends": {
+      "en": "The crowd goes in to the coins. They stay out with you: “Come back. Perhaps on a quiet day. Every day is a quiet day.”",
+      "it": "La folla entra dalle monete. Malta resta fuori con voi: «Tornate. Magari in un giorno tranquillo. Ogni giorno è un giorno tranquillo.»",
+      "hy": "Ամբոխը ներս է մտնում մետաղադրամների մոտ։ Նրանք ձեզ հետ դրսում են մնում՝ «Եկեք նորից։ Գուցե՝ հանգիստ օրով։ Ամեն օրն էլ հանգիստ է»։"
+    },
+    "room": {
+      "en": "The crowd is yours. They watch it go, not sure how they feel about it. The coins keep spinning.",
+      "it": "La folla è vostra. Malta la guarda andare via, senza sapere bene cosa provare. Le monete continuano a girare.",
+      "hy": "Ամբոխը ձերն է։ Նրանք նայում են, թե ինչպես է հեռանում, ու վստահ չեն՝ ինչ են զգում։ Մետաղադրամները շարունակում են պտտվել։"
+    },
+    "cold": {
+      "en": "“Perhaps,” they say, meaning no. The curtain swings shut. The gladiator whispers nothing at all.",
+      "it": "«Forse», dicono, e vuol dire no. La tenda si richiude. Il gladiatore non sussurra proprio niente.",
+      "hy": "«Գուցե»,— ասում են, այսինքն՝ ոչ։ Վարագույրը փակվում է։ Գլադիատորը ոչինչ չի շշնջում։"
+    },
+    "lost": {
+      "en": "All twelve go in and stop at the coins. Nobody can leave. You leave. The coins are still spinning.",
+      "it": "Entrano tutti e dodici e si fermano davanti alle monete. Nessuno riesce ad andarsene. Voi ve ne andate. Le monete girano ancora.",
+      "hy": "Տասներկուսն էլ մտնում ու կանգնում են դրամների մոտ։ Ոչ ոք չի կարողանում գնալ։ Դուք գնում եք։ Դրամները դեռ պտտվում են։"
+    },
+    "draw": {
+      "en": "A coin wobbles. Everyone leans in. It doesn’t land. Nobody won; nobody’s sure; that’s, perhaps, the point.",
+      "it": "Una moneta vacilla. Tutti si sporgono. Non cade. Nessuno ha vinto; nessuno è sicuro; è, forse, questo il punto.",
+      "hy": "Մի մետաղադրամ երերում է։ Բոլորը կռանում են։ Վայր չի ընկնում։ Ոչ ոք չհաղթեց․ ոչ ոք վստահ չէ․ գուցե հենց դա է իմաստը։"
+    }
+  }
+}

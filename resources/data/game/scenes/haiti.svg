@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Yelena's Garden 2025–2026 (Haiti, 2026), as a paper cutout. Enock Placide's cross of sunset canvases on a starry
+     night ground, in the mint-and-pink stucco salon of Palazzo Albrizzi-Capello under its old fresco: the sun sinks and
+     rises as the sky turns gold, orange, violet; golden orbs spiral into the black hole; the flowers sway; the cobalt
+     sphere's reflection wobbles. One 8 s loop. -->
+<defs>
+  <filter id="hti-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <clipPath id="hti-s"><rect x="102" y="46" width="80" height="46"/></clipPath>
+  <style>
+    .hti-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .hti-sky { animation: hti-sky 8s ease-in-out infinite; }
+    .hti-sun { animation: hti-sun 8s ease-in-out infinite; }
+    .hti-orbs { transform-origin: 244px 50px; animation: hti-orbs 4s linear infinite; }
+    .hti-fl { transform-box: fill-box; transform-origin: 50% 100%; animation: hti-fl 3s ease-in-out infinite alternate; }
+    .hti-refl { transform-origin: 248px 98px; animation: hti-refl 4s ease-in-out infinite; }
+    .hti-tw { animation: hti-tw 2s ease-in-out infinite alternate; }
+    @keyframes hti-sky { 0%, 100% { fill: #f2b632; } 35% { fill: #f28c28; } 60% { fill: #8e6bb0; } }
+    @keyframes hti-sun { 0%, 100% { transform: translateY(0); } 50%, 60% { transform: translateY(26px); } }
+    @keyframes hti-orbs { 0% { transform: rotate(0) scale(1); opacity: 1; } 85% { opacity: 1; } 100% { transform: rotate(300deg) scale(.1); opacity: 0; } }
+    @keyframes hti-fl { from { transform: rotate(-6deg); } to { transform: rotate(6deg); } }
+    @keyframes hti-refl { 0%, 100% { transform: skewX(0) scaleX(1); } 30% { transform: skewX(10deg) scaleX(1.1); } 60% { transform: skewX(-8deg) scaleX(.95); } }
+    @keyframes hti-tw { from { opacity: .3; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .hti-sky, .hti-sun, .hti-orbs, .hti-fl, .hti-refl, .hti-tw { animation: none; } }
+  </style>
+</defs>
+<!-- the salon: mint stucco, pink panels in white mouldings, the old fresco high up -->
+<rect width="320" height="180" fill="#cfe3d4"/>
+<g filter="url(#hti-p)">
+  <rect x="56" y="-4" width="208" height="26" fill="#c9b48a" class="hti-e"/>
+</g>
+<path d="M56 22h208" stroke="#fffcf5" stroke-width="3"/>
+<path d="M56 4c30-4 60 4 100 0s70 2 108-2v6h-208z" fill="#9fb4a8" opacity=".6"/>
+<g fill="#a8483a"><path d="M72 22l3-13h8l3 13zM118 22l3-14h8l3 14zM166 22l3-13h8l3 13zM214 22l3-14h8l3 14z"/></g>
+<g fill="#c9862e"><path d="M92 22l3-12h7l3 12zM140 22l4-15h8l4 15zM190 22l3-12h7l3 12zM236 22l3-13h8l3 13z"/></g>
+<g fill="#d9a882"><circle cx="79" cy="6" r="2.6"/><circle cx="98.5" cy="7" r="2.4"/><circle cx="125" cy="5" r="2.6"/><circle cx="148" cy="4" r="2.6"/><circle cx="173" cy="6" r="2.6"/><circle cx="196.5" cy="7" r="2.4"/><circle cx="221" cy="5" r="2.6"/><circle cx="243" cy="6" r="2.6"/></g>
+<path d="M84 13l6-3M130 12l8 2M156 12l6-4M182 13l6-2M228 12l6 2" stroke="#d9a882" stroke-width="1.6" stroke-linecap="round"/>
+<g fill="#e7b8b8" stroke="#fffcf5" stroke-width="2"><rect x="4" y="106" width="56" height="18"/><rect x="66" y="106" width="56" height="18"/><rect x="128" y="106" width="64" height="18"/><rect x="198" y="106" width="56" height="18"/><rect x="260" y="106" width="56" height="18"/></g>
+<path d="M14 30h28v66h-28zM278 30h28v66h-28z" fill="none" stroke="#fffcf5" stroke-width="2"/>
+<!-- the night ground in a cross -->
+<g filter="url(#hti-p)">
+  <path d="M66 30l58-4h40l56 4 4 40-4 42h-150l-6-42z" fill="#0e1426" class="hti-e"/>
+</g>
+<g fill="#fffcf5" class="hti-tw"><circle cx="80" cy="54" r=".8"/><circle cx="116" cy="34" r=".8"/><circle cx="168" cy="36" r="1"/><circle cx="206" cy="52" r=".8"/><circle cx="94" cy="86" r=".8"/><circle cx="196" cy="88" r="1"/></g>
+<g fill="#fffcf5" class="hti-tw" style="animation-delay:-1s"><circle cx="110" cy="40" r="1"/><circle cx="180" cy="44" r=".8"/><circle cx="86" cy="80" r="1"/><circle cx="208" cy="84" r=".8"/></g>
+<path d="M164 32c6-2 14 0 18 4" stroke="#9fb4e0" stroke-width="1.2" fill="none" opacity=".7"/>
+<g fill="#f2b632"><circle cx="108" cy="36" r="2"/><circle cx="196" cy="48" r="1.8"/><circle cx="82" cy="84" r="1.6"/></g>
+<!-- the small sunset panels above and either side -->
+<g filter="url(#hti-p)">
+  <rect x="128" y="30" width="28" height="14" fill="#f28c28" class="hti-e"/>
+  <rect x="76" y="58" width="24" height="18" fill="#f2b632" class="hti-e"/>
+  <rect x="184" y="58" width="24" height="18" fill="#f2b632" class="hti-e"/>
+</g>
+<path d="M128 40l8-4 6 2 8-4 6 4v6h-28zM76 70l8-4 8 3 8-3v10h-24zM184 70l8-4 8 3 8-3v10h-24z" fill="#8e6bb0"/>
+<path d="M128 34h28M76 62h24M184 62h24" stroke="#c0392b" stroke-width="1.4"/>
+<!-- the big landscape: the sun sets and rises -->
+<g filter="url(#hti-p)"><rect x="100" y="44" width="84" height="50" fill="#fffcf5"/></g>
+<g clip-path="url(#hti-s)">
+  <rect class="hti-sky" x="102" y="46" width="80" height="46" fill="#f2b632"/>
+  <path d="M102 58c20-4 30 4 50 0s22 2 30 0" stroke="#c0392b" stroke-width="2" fill="none" opacity=".5"/>
+  <g class="hti-sun"><circle cx="142" cy="66" r="7" fill="#fffcf5"/><path d="M142 54v-4M142 78v4M130 66h-4M154 66h4M134 58l-3-3M150 58l3-3" stroke="#fffcf5" stroke-width="1.4"/></g>
+  <path d="M102 76l12-8 10 4 14-10 12 8 10-6 22 12v8h-80z" fill="#8e6bb0"/>
+  <path d="M102 80h80v12h-80z" fill="#3f8a4a"/>
+  <ellipse cx="132" cy="84" rx="5" ry="2" fill="#2e6a38"/><ellipse cx="160" cy="86" rx="4" ry="1.6" fill="#2e6a38"/>
+</g>
+<!-- flowers along the bottom of the night ground -->
+<g filter="url(#hti-p)">
+  <g class="hti-fl"><path d="M104 108v-12" stroke="#3f8a4a" stroke-width="1.4"/><circle cx="104" cy="95" r="3.4" fill="#c0392b"/><circle cx="104" cy="95" r="1.2" fill="#f2b632"/></g>
+  <g class="hti-fl" style="animation-delay:-1s"><path d="M118 108v-8" stroke="#3f8a4a" stroke-width="1.4"/><circle cx="118" cy="99" r="3.8" fill="#f2d23c"/><circle cx="118" cy="99" r="1.2" fill="#c97a1e"/></g>
+  <g class="hti-fl" style="animation-delay:-2s"><path d="M134 108v-11" stroke="#3f8a4a" stroke-width="1.4"/><circle cx="134" cy="96" r="3.4" fill="#c0392b"/><circle cx="134" cy="96" r="1.2" fill="#f2b632"/></g>
+  <g class="hti-fl" style="animation-delay:-.5s"><path d="M150 108v-9" stroke="#3f8a4a" stroke-width="1.4"/><circle cx="150" cy="98" r="3.8" fill="#f2d23c"/><circle cx="150" cy="98" r="1.2" fill="#c97a1e"/></g>
+  <g class="hti-fl" style="animation-delay:-1.5s"><path d="M166 108v-12" stroke="#3f8a4a" stroke-width="1.4"/><circle cx="166" cy="95" r="3.4" fill="#c0392b"/><circle cx="166" cy="95" r="1.2" fill="#f2b632"/></g>
+  <g class="hti-fl" style="animation-delay:-2.5s"><path d="M180 108v-9" stroke="#3f8a4a" stroke-width="1.4"/><circle cx="180" cy="98" r="3.8" fill="#f2d23c"/><circle cx="180" cy="98" r="1.2" fill="#c97a1e"/></g>
+  <path d="M110 106c-4-2-6-6-4-8 2 2 4 4 4 8zM126 106c4-2 6-6 4-8-2 2-4 4-4 8zM158 106c-4-2-6-6-4-8 2 2 4 4 4 8zM174 106c4-2 6-6 4-8-2 2-4 4-4 8z" fill="#3f8a4a"/>
+</g>
+<!-- the round canvas: a black hole ringed by golden dots over yellow flowers -->
+<g filter="url(#hti-p)">
+  <circle cx="244" cy="50" r="21" fill="#1b2f7a" class="hti-e"/>
+  <path d="M226 60c4 2 6 8 4 10M262 60c-4 2-6 8-4 10" stroke="#3f8a4a" stroke-width="1.4" fill="none"/>
+  <circle cx="232" cy="64" r="3" fill="#f2d23c"/><circle cx="244" cy="67" r="3.2" fill="#f2d23c"/><circle cx="256" cy="64" r="3" fill="#f2d23c"/>
+  <circle cx="244" cy="50" r="6" fill="#05060c"/>
+  <circle cx="244" cy="50" r="7.5" fill="none" stroke="#f2b632" stroke-width=".8"/>
+</g>
+<g class="hti-orbs" fill="#f2b632"><circle cx="258" cy="50" r="1.3"/><circle cx="244" cy="36" r="1.3"/><circle cx="230" cy="50" r="1.3"/><circle cx="244" cy="64" r="1.3"/><circle cx="254" cy="40" r="1"/><circle cx="234" cy="60" r="1"/></g>
+<g class="hti-orbs" fill="#f2b632" style="animation-delay:-2s"><circle cx="256" cy="44" r="1.2"/><circle cx="238" cy="38" r="1.2"/><circle cx="232" cy="56" r="1.2"/><circle cx="250" cy="62" r="1.2"/></g>
+<!-- dark floor -->
+<rect x="0" y="124" width="320" height="56" fill="#2a2622"/>
+<rect x="0" y="124" width="320" height="2" fill="#4a423a"/>
+<!-- the little swirl canvas on its black easel -->
+<g filter="url(#hti-p)">
+  <path d="M62 132l6-40 6 40M68 92v38" stroke="#111" stroke-width="1.6" fill="none"/>
+  <circle cx="68" cy="94" r="11" fill="#fffcf5" class="hti-e"/>
+  <path d="M60 90c4-4 10-2 10 2s-6 4-6 0M66 100c4 2 8 0 10-4M58 96c2 2 4 2 6 0" stroke="#2c6fb7" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+  <circle cx="72" cy="90" r="1.6" fill="#f2b632"/>
+</g>
+<!-- the cobalt glass sphere on its black plinth -->
+<g filter="url(#hti-p)">
+  <rect x="236" y="110" width="24" height="22" fill="#151515" class="hti-e"/>
+  <circle cx="248" cy="98" r="12" fill="#1b2f7a" class="hti-e"/>
+</g>
+<g class="hti-refl"><path d="M241 98c2 5 12 5 14 0v-3h-14z" fill="#3a56b0"/><path d="M243 96h10" stroke="#cfe3d4" stroke-width=".8" opacity=".6"/></g>
+<path d="M242 91c1-2 3-3 5-3" stroke="#e8eefc" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+</svg>

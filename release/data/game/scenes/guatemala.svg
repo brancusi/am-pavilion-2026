@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- The Invisible Ones / Las Invisibles (Guatemala, 2026), as a paper cutout. Spazio Berlendis, the white room built
+     around the clay comal: on the hot amber tondo the black fingerprint slowly fades and returns while heat shimmers off
+     the disc; the knotted red cord sways down the wall to the floor; the yellow spiral in the gold-framed painting turns.
+     One 8 s loop. -->
+<defs>
+  <filter id="gtm-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <clipPath id="gtm-c"><circle cx="168" cy="64" r="34"/></clipPath>
+  <style>
+    .gtm-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .gtm-print { animation: gtm-fade 8s ease-in-out infinite; }
+    .gtm-heat { opacity: 0; animation: gtm-heat 2.67s ease-out infinite; }
+    .gtm-cord { transform-origin: 176px 74px; animation: gtm-cord 4s ease-in-out infinite alternate; }
+    .gtm-spiral { transform-origin: 258px 58px; animation: gtm-spin 8s linear infinite; }
+    @keyframes gtm-fade { 0%, 10%, 90%, 100% { opacity: 1; } 45%, 55% { opacity: .08; } }
+    @keyframes gtm-heat { 0% { transform: translateY(0); opacity: 0; } 30% { opacity: .7; } 100% { transform: translateY(-14px); opacity: 0; } }
+    @keyframes gtm-cord { from { transform: rotate(-2deg) scaleY(.97); } to { transform: rotate(2.5deg) scaleY(1.03); } }
+    @keyframes gtm-spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .gtm-print, .gtm-heat, .gtm-cord, .gtm-spiral { animation: none; } }
+  </style>
+</defs>
+<!-- the white room: skylight slot, track lights, a bare brick pillar -->
+<rect width="320" height="180" fill="#f4f2ee"/>
+<rect width="320" height="9" fill="#e6e3dc"/>
+<rect x="110" y="2" width="100" height="5" fill="#fffcf5" stroke="#d6d2c8" stroke-width=".6"/>
+<path d="M0 12h320" stroke="#1e1a18" stroke-width="1"/>
+<path d="M70 12v4M140 12v4M210 12v4M270 12v4" stroke="#1e1a18" stroke-width="2.4"/>
+<g filter="url(#gtm-p)">
+  <rect x="14" y="0" width="24" height="126" fill="#a8563a" class="gtm-e"/>
+  <path d="M14 10h24M14 22h24M14 34h24M14 46h24M14 58h24M14 70h24M14 82h24M14 94h24M14 106h24M14 118h24M26 0v10M20 10v12M30 22v12M24 34v12M32 46v12M22 58v12M28 70v12M20 82v12M30 94v12M24 106v12" stroke="#7d3c26" stroke-width=".7"/>
+</g>
+<!-- the framed drawing: a red heart-or-shield with grey blades -->
+<g filter="url(#gtm-p)">
+  <rect x="58" y="38" width="38" height="48" fill="#1e1a18" class="gtm-e"/>
+  <rect x="61" y="41" width="32" height="42" fill="#f1e8d6"/>
+  <path d="M77 48l10 8c2 10-4 18-10 22-6-4-12-12-10-22z" fill="#c8202b"/>
+  <path d="M77 50v26M70 58l14 8M84 58l-14 8" stroke="#8b1a1a" stroke-width=".7"/>
+  <path d="M64 50l10 4M90 50l-10 4M66 76l8-4M88 76l-8-4" stroke="#9aa0a4" stroke-width="1.4"/>
+  <path d="M63 46h28M64 80h26" stroke="#c8202b" stroke-width=".5"/>
+</g>
+<rect x="104" y="60" width="8" height="5" fill="#fffcf5" stroke="#d6d2c8" stroke-width=".5"/><circle cx="110" cy="61.5" r=".8" fill="#c8202b"/>
+<!-- the hot comal tondo -->
+<g filter="url(#gtm-p)">
+  <circle cx="168" cy="64" r="36" fill="#8b4a2b" class="gtm-e"/>
+  <circle cx="168" cy="64" r="32" fill="#d99a3e"/>
+</g>
+<g clip-path="url(#gtm-c)">
+  <circle cx="168" cy="64" r="22" fill="#e3b25a"/>
+  <path d="M144 92c6-10 12-14 16-12M180 46c6 6 4 16-2 22M150 84c4-2 8 0 10 4" stroke="#8b4a2b" stroke-width=".7" fill="none" opacity=".6"/>
+  <g class="gtm-print" fill="none" stroke="#1e1a18" stroke-width="1.6">
+    <path d="M152 54a8 9 0 0 1 16 0M149 55a11 12 0 0 1 22 -1M146 56a14 15 0 0 1 28 -2M143 58a17 18 0 0 1 34 -3M155 55a5 5 0 0 1 10 0v4M158 55a2 2 0 0 1 4 0v6M146 56v8M149 55v10M171 54v8M174 54v6"/>
+  </g>
+</g>
+<g class="gtm-heat" stroke="#d99a3e" stroke-width="1.2" fill="none" stroke-linecap="round">
+  <path d="M152 24c-2-3 2-5 0-8M168 22c-2-3 2-5 0-8M184 24c-2-3 2-5 0-8"/>
+</g>
+<g class="gtm-heat" stroke="#d99a3e" stroke-width="1.2" fill="none" stroke-linecap="round" style="animation-delay:-1.33s">
+  <path d="M160 24c-2-3 2-5 0-8M176 24c-2-3 2-5 0-8"/>
+</g>
+<rect x="214" y="78" width="8" height="5" fill="#fffcf5" stroke="#d6d2c8" stroke-width=".5"/><circle cx="220" cy="79.5" r=".8" fill="#c8202b"/>
+<!-- the gold-framed painting with its yellow spiral -->
+<g filter="url(#gtm-p)">
+  <rect x="234" y="32" width="50" height="58" fill="#c9a13b" class="gtm-e"/>
+  <rect x="238" y="36" width="42" height="50" fill="#2f4a2e"/>
+  <path d="M238 70c10-6 20 4 30-4s10 6 12 8v12h-42z" fill="#1e1a18"/>
+  <path d="M262 38c6 6 14 2 18 10v-12z" fill="#6a3a8a"/>
+  <g class="gtm-spiral"><circle cx="258" cy="58" r="10" fill="#f2d23c"/><path d="M258 58c2 0 3 2 1 3s-5 0-5-3 3-6 7-5 6 6 4 9-8 6-11 3" stroke="#c9a13b" stroke-width="1.2" fill="none"/></g>
+</g>
+<!-- the grey floor with its pale slabs -->
+<rect x="0" y="124" width="320" height="56" fill="#a9a9a6"/>
+<rect x="0" y="124" width="320" height="2" fill="#8f8f8c"/>
+<path d="M70 140h40l4 14h-46zM180 150h44l6 18h-52z" fill="#c8c6c0"/>
+<!-- the knotted red cord spilling down the wall onto the floor -->
+<g class="gtm-cord" stroke="#c8202b" stroke-width="1.5" fill="none" stroke-linejoin="round">
+  <path d="M166 64l10 10 8 12 4 14 2 16 -2 12 4 10M172 66l10 14 2 14 6 12 4 12 0 12M176 74l-2 14 6 10-2 14 6 10-2 14M160 62l14 14"/>
+  <path d="M176 86l8 -2M178 96l10 0M180 106l10 2M184 118l10 -2M186 128l8 2"/>
+  <path d="M178 120l8 4M180 130l10-2M186 138c6 2 12 0 18 2M184 140c4 2 10 4 16 2M190 136l6 6M198 138l-4 4" stroke-width="1.4"/>
+</g>
+<!-- the smooth pale-gold sculpture on its white plinth -->
+<g filter="url(#gtm-p)">
+  <rect x="104" y="104" width="26" height="32" fill="#fbfaf7" class="gtm-e"/>
+  <path d="M106 104c-2-8 2-16 8-18 2 4 4 4 6 0 6 2 10 10 8 18z" fill="#e3c77a" class="gtm-e"/>
+  <path d="M110 96c1-4 3-6 5-7" stroke="#f4e2aa" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+</g>
+</svg>

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Pietà in the Emergency Blankets (North Macedonia, 2026), as a paper cutout. The white chapel of the Buon Pastore in
+     far Castello: the hooded seated figure in crumpled gold foil, the second figure across its lap only a shape in the
+     folds, drawn quietly. A draught crosses the chapel: the foil skirt ripples in a slow wave with small crinkle marks,
+     glints slide along the creases, and gold light spots drift over the white walls. One 10 s loop. -->
+<defs>
+  <filter id="mkd-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <pattern id="mkd-fl" width="16" height="10" patternUnits="userSpaceOnUse"><rect width="16" height="10" fill="#e6d9c3"/><path d="M8 0l8 5-8 5-8-5z" fill="#5a4636"/></pattern>
+  <style>
+    .mkd-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .mkd-skirt { transform-origin: 160px 136px; animation: mkd-skirt 5s ease-in-out infinite; }
+    .mkd-glint { opacity: 0; animation: mkd-glint 2.5s ease-in-out infinite; }
+    .mkd-spot { animation: mkd-spot 10s ease-in-out infinite alternate; }
+    .mkd-crk { transform-box: fill-box; transform-origin: 50% 50%; opacity: 0; animation: mkd-crk 5s ease-out infinite; }
+    @keyframes mkd-skirt { 0%, 100% { transform: scaleY(1) skewX(0); } 30% { transform: scaleY(1.08) skewX(-3deg); } 60% { transform: scaleY(.97) skewX(2deg); } }
+    @keyframes mkd-glint { 0%, 100% { opacity: 0; transform: translate(0, 0); } 30% { opacity: 1; } 60% { opacity: 0; transform: translate(5px, 3px); } }
+    @keyframes mkd-spot { from { transform: translate(0, 0); } to { transform: translate(18px, -6px); } }
+    @keyframes mkd-crk { 0%, 22% { opacity: 0; transform: scale(.4); } 30% { opacity: 1; transform: scale(1); } 45%, 100% { opacity: 0; transform: scale(1.2); } }
+    @media (prefers-reduced-motion: reduce) { .mkd-skirt, .mkd-glint, .mkd-spot, .mkd-crk { animation: none; } }
+  </style>
+</defs>
+<!-- the plain white chapel -->
+<rect width="320" height="180" fill="#f4f1ea"/>
+<rect width="320" height="18" fill="#fbfaf7"/>
+<path d="M0 18h320M0 21h320" stroke="#e0d9cc" stroke-width="1.4"/>
+<!-- the arched stained-glass window, high on the right -->
+<g filter="url(#mkd-p)">
+  <path d="M240 76V44a14 14 0 0 1 28 0v32z" fill="#6b4a2b" class="mkd-e"/>
+  <path d="M243 74V45a11 11 0 0 1 22 0v29z" fill="#3b6ea5"/>
+  <path d="M243 56h22v8h-22zM249 34h10v6h-10z" fill="#e0a040"/>
+  <path d="M254 34v40M243 48h22M243 64h22" stroke="#2a2a2a" stroke-width=".8"/>
+</g>
+<!-- the carved wooden altar cabinet, the red fire-hose box -->
+<g filter="url(#mkd-p)">
+  <rect x="44" y="70" width="36" height="56" fill="#6b4a2b" class="mkd-e"/>
+  <path d="M40 70h44l-4-8h-36z" fill="#5a3c22" class="mkd-e"/>
+  <path d="M50 78h24v20h-24zM50 104h24v16h-24z" fill="none" stroke="#3a2a1a" stroke-width="1.2"/>
+  <circle cx="62" cy="88" r="4" fill="none" stroke="#c9a14a" stroke-width="1"/>
+  <rect x="284" y="78" width="14" height="16" fill="#c8202b" class="mkd-e"/>
+  <rect x="287" y="81" width="8" height="8" fill="#f4f1ea" opacity=".5"/>
+</g>
+<!-- gold light spots drifting on the walls -->
+<g class="mkd-spot" fill="#f3e3a0" opacity=".55">
+  <ellipse cx="100" cy="40" rx="5" ry="3"/><ellipse cx="214" cy="30" rx="4" ry="2.4"/><ellipse cx="226" cy="92" rx="6" ry="3"/><ellipse cx="96" cy="100" rx="4" ry="2.4"/>
+</g>
+<!-- the checkerboard floor -->
+<rect x="0" y="124" width="320" height="56" fill="url(#mkd-fl)"/>
+<rect x="0" y="124" width="320" height="2" fill="#3a2f28"/>
+<!-- the foil Pietà -->
+<g filter="url(#mkd-p)">
+  <g class="mkd-skirt">
+    <path d="M78 136c10-12 34-18 56-20h56c24 2 44 8 56 20-32 6-136 6-168 0z" fill="#d4a017" class="mkd-e"/>
+    <path d="M92 132c14-6 30-8 44-6M150 128c14-4 30-2 44 2M200 126c14 0 28 4 38 8" stroke="#f3e3a0" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    <path d="M110 134c10-4 22-4 30 0M176 134c12-4 24-2 32 0" stroke="#6e5a1e" stroke-width="1.2" fill="none"/>
+  </g>
+  <!-- the knees and seated mass -->
+  <path d="M106 128c-4-16 4-30 18-34l78 2c16 4 28 20 32 32z" fill="#c9971a" class="mkd-e"/>
+  <path d="M120 120c10-4 24-6 36-4M180 118c12 0 24 4 34 10" stroke="#f3e3a0" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+  <!-- the torso and shoulders -->
+  <path d="M126 98c-4-16-2-32 8-40h34c10 8 14 24 12 40z" fill="#d4a017" class="mkd-e"/>
+  <path d="M124 68c6-10 16-14 28-12h4c12-2 22 2 28 12l-6 4c-6-6-14-8-24-6-10-2-18 0-24 6z" fill="#e0b22a"/>
+  <path d="M140 76l2 14M164 74l-2 16M152 70v20" stroke="#6e5a1e" stroke-width="1" fill="none"/>
+  <!-- the hood, bowed -->
+  <path d="M136 60c-2-14 4-32 16-38 10 6 16 22 14 38-8 4-22 4-30 0z" fill="#e0b22a" class="mkd-e"/>
+  <path d="M140 54c1-10 6-16 12-16 4 4 4 12 0 20z" fill="#6e5a1e"/>
+  <path d="M146 30c2-3 4-5 6-7M158 30c3 6 5 14 5 24" stroke="#f3e3a0" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+  <!-- the arm beneath, and the figure across the lap: only a shape in the folds -->
+  <path d="M130 70c-10 6-16 14-18 22h8c2-8 8-14 14-18z" fill="#d4a017"/>
+  <path d="M104 96c0-8 8-12 16-10 20 4 50 2 76 4 10 2 18 8 22 18 4 10 2 18-2 22h-6c0-10-4-20-12-26-28 0-58-2-78-2-8 0-16 0-16-6z" fill="#e8c040" class="mkd-e"/>
+  <path d="M112 94c20 2 50 2 78 2M196 98c8 4 12 12 14 22" stroke="#f3e3a0" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+  <path d="M122 100c20 0 46 0 66 0M204 108c2 6 4 12 4 18" stroke="#6e5a1e" stroke-width="1.1" fill="none"/>
+</g>
+<!-- glints sliding along the creases -->
+<g fill="#fffcf5">
+  <path class="mkd-glint" d="M146 28l1.4 2.4 2.6 1-2.6 1-1.4 2.4-1.4-2.4-2.6-1 2.6-1z"/>
+  <path class="mkd-glint" d="M186 80l1.2 2 2.2.8-2.2.8-1.2 2-1.2-2-2.2-.8 2.2-.8z" style="animation-delay:-.8s"/>
+  <path class="mkd-glint" d="M128 104l1.2 2 2.2.8-2.2.8-1.2 2-1.2-2-2.2-.8 2.2-.8z" style="animation-delay:-1.6s"/>
+  <path class="mkd-glint" d="M214 128l1.2 2 2.2.8-2.2.8-1.2 2-1.2-2-2.2-.8 2.2-.8z" style="animation-delay:-1.2s"/>
+</g>
+<!-- crinkle marks on each ripple -->
+<g stroke="#6e5a1e" stroke-width="1" fill="none" stroke-linecap="round">
+  <path class="mkd-crk" d="M68 128l3-3 2 3 3-3 2 3"/>
+  <path class="mkd-crk" d="M244 126l3-3 2 3 3-3 2 3" style="animation-delay:.3s"/>
+  <path class="mkd-crk" d="M226 112l2-3 2 3 2-3" style="animation-delay:.15s"/>
+</g>
+</svg>

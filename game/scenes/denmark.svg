@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Things to Come (Denmark, 2026), as a paper cutout. The clinic: a lavender wall with a lit niche of sixteen
+     canary-yellow cases (Stars in my Pocket), tiny dots racing across their screens while the spotlights brighten
+     one after another; on the gallery screen beyond, giant lips sing; over the steel bench the ticket number
+     ticks up. One 8 s loop. -->
+<defs>
+  <filter id="dk-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <pattern id="dk-c" width="12.4" height="16" patternUnits="userSpaceOnUse" x="61" y="59"><path d="M.6 1.4l2-1.2h5.2l2 1.2V15H.6z" fill="#F5D000" stroke="#fffcf5" stroke-width=".8"/><rect x="2.2" y="2.6" width="6" height="4" rx=".6" fill="#2b2a3c"/><path d="M3 10h4.4" stroke="#d9b800" stroke-width=".8"/></pattern>
+  <pattern id="dk-d" width="12.4" height="4" patternUnits="userSpaceOnUse" x="63.6" y="62"><circle cx=".6" cy="2.6" r=".7" fill="#fff"/><circle cx="2.6" cy="1.8" r=".5" fill="#9fd0ff"/></pattern>
+  <linearGradient id="dk-g" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <clipPath id="dk-n"><rect x="58" y="52" width="204" height="26"/></clipPath>
+  <style>
+    .dk-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .dk-dots { animation: dk-dots 2s linear infinite; }
+    .dk-spot { animation: dk-spot 4s linear infinite; }
+    .dk-lip { transform-origin: 292px 72px; animation: dk-lip 2s ease-in-out infinite; }
+    .dk-n1 { animation: dk-n1 8s steps(1) infinite; }
+    .dk-n2 { opacity: 0; animation: dk-n2 8s steps(1) infinite; }
+    @keyframes dk-dots { from { transform: translateX(0); } to { transform: translateX(5px); } }
+    @keyframes dk-spot { from { transform: translateX(-40px); } to { transform: translateX(220px); } }
+    @keyframes dk-lip { 0%, 100% { transform: translateY(0); } 30%, 60% { transform: translateY(7px); } }
+    @keyframes dk-n1 { 0% { opacity: 1; } 50% { opacity: 0; } }
+    @keyframes dk-n2 { 0% { opacity: 0; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .dk-dots, .dk-spot, .dk-lip, .dk-n1, .dk-n2 { animation: none; } }
+  </style>
+</defs>
+<!-- back: the lavender clinic room, lit ceiling grid -->
+<rect width="320" height="180" fill="#E8E4F2"/>
+<rect width="320" height="14" fill="#f6f5fb"/><path d="M0 14h320M40 0v14M80 0v14M120 0v14M160 0v14M200 0v14M240 0v14M280 0v14" stroke="#d8d3e8" stroke-width="1"/>
+<path d="M0 14h26v104H0z" fill="#d6d0e6"/><path d="M26 14c-2 0-2 2-2 4v100" stroke="#c9c2dd" stroke-width="2" fill="none"/>
+<!-- the gallery doorway: a screen of singing lips -->
+<g filter="url(#dk-p)">
+  <rect x="270" y="30" width="46" height="88" fill="#f6f5fb" class="dk-e"/>
+  <rect x="274" y="40" width="40" height="64" fill="#E7B7C8"/>
+  <ellipse cx="292" cy="73" rx="12" ry="7" fill="#5a1c22"/><path d="M285 70h14v3h-14z" fill="#fffcf5"/>
+  <path d="M278 68c6-6 10-4 14-1 4-3 8-5 14 1-8 4-20 4-28 0z" fill="#C8302B"/>
+  <path class="dk-lip" d="M278 72c8 0 20 0 28 0-4 8-24 8-28 0z" fill="#C8302B"/>
+  <path d="M284 66.5c3-1 6-1 8 .5" stroke="#f3c2cc" stroke-width="1" fill="none"/>
+</g>
+<!-- the niche and its yellow cases -->
+<rect x="54" y="48" width="212" height="32" rx="3" fill="#cfc7e4"/>
+<rect x="56" y="50" width="208" height="28" rx="2" fill="#efecf7"/>
+<g filter="url(#dk-p)"><rect x="61" y="59" width="199" height="16" fill="url(#dk-c)"/></g>
+<rect class="dk-dots" x="63.6" y="62" width="192" height="4" fill="url(#dk-d)"/>
+<g clip-path="url(#dk-n)"><rect class="dk-spot" x="56" y="50" width="40" height="28" fill="url(#dk-g)"/></g>
+<path d="M66 50v2M92 50v2M118 50v2M144 50v2M170 50v2M196 50v2M222 50v2M248 50v2" stroke="#2b2a3c" stroke-width="2" stroke-linecap="round"/>
+<!-- the glossy royal-blue floor, the cases reflected -->
+<rect y="118" width="320" height="62" fill="#2F6FD6"/>
+<path d="M0 118h320" stroke="#c9c2dd" stroke-width="1.4"/>
+<path d="M61 121h198v5H61z" fill="#fff" opacity=".16"/><path d="M20 140h60M200 150h90M90 162h70" stroke="#5c8fe2" stroke-width="2" stroke-linecap="round"/>
+<!-- the steel bench and the ticket number above it -->
+<g filter="url(#dk-p)">
+  <path d="M44 100c0-4 2-6 6-6h44c4 0 6 2 6 6" stroke="#A9AEB4" stroke-width="2.4" fill="none"/>
+  <path d="M42 108h60v4H42z" fill="#c4c8cd" class="dk-e"/>
+  <path d="M48 112v12M96 112v12" stroke="#A9AEB4" stroke-width="2.4"/>
+  <rect x="58" y="26" width="28" height="14" rx="2" fill="#2b2a3c" class="dk-e"/>
+</g>
+<g font-family="Arial, sans-serif" font-weight="900" font-size="10" fill="#C8302B" text-anchor="middle"><text class="dk-n1" x="72" y="37">41</text><text class="dk-n2" x="72" y="37">42</text></g>
+</svg>

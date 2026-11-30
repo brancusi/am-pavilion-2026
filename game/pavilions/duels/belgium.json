@@ -1,0 +1,1032 @@
+{
+  "id": "belgium",
+  "version": 2,
+  "note": "A loud, chanting, table-drumming plaster demolisher who insists it’s visual art, not theatre: proud of the dust, the daily recasting and the queue; rattled, they drum, chant your last word back and get louder. Jokes stay on the plaster, the noise, the bleachers and the dust; never performers’ bodies, the 8 May closure or the Lions withdrawal.",
+  "where": {
+    "en": "Outside the Belgian Pavilion, a little dusty",
+    "it": "Davanti al Padiglione Belgio, un po’ impolverati",
+    "hy": "Բելգիայի տաղավարի դիմաց՝ մի քիչ փոշոտ"
+  },
+  "intro": {
+    "en": "the Belgian Pavilion’s curator",
+    "it": "chi cura il Padiglione Belgio",
+    "hy": "Բելգիայի տաղավարի համադրողը"
+  },
+  "crowd": ["tourist","tourist","tourist","influencer","influencer","influencer","critic","critic","student","student","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Plaster people! Come in, mind the dust. Mind the WORDS. Mind the dust on the words. You walked here? With plaster? Still in one piece? Brave.",
+          "it": "Gente del gesso! Entrate, attenti alla polvere. Attenti alle PAROLE. Attenti alla polvere sulle parole. A piedi? Col gesso? Ancora tutti interi? Coraggiosi.",
+          "hy": "Գիպսի մարդի՜կ։ Ներս եկեք, զգույշ՝ փոշի է։ Զգույշ՝ ԲԱՌԵՐ են։ Զգույշ՝ բառերի փոշին։ Ոտքո՞վ եկաք։ Գիպսո՞վ։ Դեռ ամբողջակա՞ն եք։ Համարձակ է։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","critic"],
+            "rapport": 2,
+            "text": {
+              "en": "Your bleachers are the most sculptural thing in the Giardini. The performance is just how they get made.",
+              "it": "Le vostre gradinate sono la cosa più scultorea dei Giardini. La performance è solo il modo in cui nascono.",
+              "hy": "Ձեր տրիբունաները Ջարդինիի ամենաքանդակային բանն են։ Պերֆորմանսը պարզապես դրանց ծնվելու ձևն է։"
+            },
+            "react": {
+              "en": "Say it again. Sculpture. SCULPTURE. Sculpture. Sorry, that’s a chant now. It happens.",
+              "it": "Ripetetelo. Scultura. SCULTURA. Scultura. Scusate, ormai è un coro da stadio. Succede.",
+              "hy": "Կրկնեք։ Քանդակ։ ՔԱՆԴԱԿ։ Քանդակ։ Ներողություն, արդեն վանկարկում է դարձել։ Պատահում է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "One piece so far. The day is young and the bridges are steep.",
+              "it": "Interi, per ora. La giornata è lunga e i ponti sono ripidi.",
+              "hy": "Առայժմ ամբողջական։ Օրը դեռ երկար է, կամուրջները՝ զառիթափ։"
+            },
+            "react": {
+              "en": "Ha! Drop one on the Accademia. We’ll come and drum on the bits.",
+              "it": "Ah! Fatene cadere uno sul ponte dell’Accademia. Veniamo a suonare sui cocci.",
+              "hy": "Հա՜։ Մեկը գցեք Ակադեմիայի կամրջին։ Կգանք ու բեկորների վրա թմբուկ կզարկենք։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["influencer","tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "We could hear you shushing from the Arsenale.",
+              "it": "Vi sentivamo zittire tutti fin dall’Arsenale.",
+              "hy": "Ձեր սսստացնելը մինչև Արսենալե էր լսվում։"
+            },
+            "react": {
+              "en": "SSST is the loudest word there is. That’s why we break it. Ssst. SSST.",
+              "it": "SSST è la parola più rumorosa che esista. Per questo la rompiamo. Ssst. SSST.",
+              "hy": "Աշխարհի ամենաաղմկոտ բառը ՍՍՍՏ-ն է։ Դրա համար էլ ջարդում ենք։ Սսստ։ ՍՍՍՏ։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Every day we cast the words, carry them, throw them, break them. Every day! Then the sculptor casts them again. And yours? You cast them once and… keep them?",
+          "it": "Ogni giorno gettiamo le parole, le portiamo, le lanciamo, le rompiamo. Ogni giorno! Poi lo scultore le getta di nuovo. E voi? Le gettate una volta e… ve le tenete?",
+          "hy": "Ամեն օր բառերը ձուլում ենք, տանում, նետում, ջարդում։ Ամեն օ՜ր։ Հետո քանդակագործը նորից է ձուլում։ Իսկ դո՞ւք։ Մի անգամ ձուլում եք ու… պահո՞ւմ։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "We keep them so they can age. A unit that survives a summer in Venice has a CV.",
+              "it": "Li teniamo perché invecchino. Un elemento che sopravvive a un’estate a Venezia ha un curriculum.",
+              "hy": "Պահում ենք, որ ծերանան։ Վենետիկում ամառը վերապրած միավորն արդեն ռեզյումե ունի։"
+            },
+            "react": {
+              "en": "Plaster with a CV. Fine. Ours have very short careers and a great finale.",
+              "it": "Gesso con curriculum. Va bene. I nostri hanno carriere brevissime e un gran finale.",
+              "hy": "Ռեզյումեով գիպս։ Լավ։ Մերոնց կարիերան շատ կարճ է, բայց ֆինալը՝ փայլուն։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Casting the same words every morning? That’s not sculpture, that’s a bakery.",
+              "it": "Gettare le stesse parole ogni mattina? Non è scultura, è un forno.",
+              "hy": "Ամեն առավոտ նույն բառերը ձուլե՞լ։ Դա քանդակ չէ, փուռ է։"
+            },
+            "react": {
+              "en": "A bakery! Yes! Fresh words daily! Put it on the door. People would queue. People DO queue.",
+              "it": "Un forno! Sì! Parole fresche ogni giorno! Scrivetelo sulla porta. La gente farebbe la coda. La gente la FA, la coda.",
+              "hy": "Փո՜ւռ։ Այո՜։ Ամեն օր թարմ բառեր։ Գրեք դռան վրա։ Մարդիկ հերթ կկանգնեին։ Մարդիկ ԱՐԴԵՆ հերթ են կանգնում։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "Our students cast them at night at Tesa 41. Do yours ever sleep?",
+              "it": "I nostri studenti li gettano di notte alla Tesa 41. I vostri dormono mai?",
+              "hy": "Մեր ուսանողները գիշերով են ձուլում՝ Tesa 41-⁠ում։ Ձերոնք երբևէ քնո՞ւմ են։"
+            },
+            "react": {
+              "en": "Sleep is a word. We cast it once. It broke. Long story.",
+              "it": "«Sonno» è una parola. Gettata una volta. Si è rotta. Lunga storia.",
+              "hy": "«Քունը» բառ է։ Մի անգամ ձուլեցինք։ Ջարդվեց։ Երկար պատմություն է։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They’re drumming on the nearest bench. Then on Aram’s unit.",
+          "it": "Tamburella sulla panchina più vicina. Poi sull’elemento di Aram.",
+          "hy": "Թմբկահարում է մոտակա նստարանին։ Հետո՝ Արամի միավորին։"
+        },
+        "they": {
+          "en": "Break, break, BREAK. That’s the work. A word is finished when it shatters. Yours are still in one piece, which is, sorry, a bit… unfinished?",
+          "it": "Rompi, rompi, ROMPI. Questa è l’opera. Una parola è finita quando va in frantumi. Le vostre sono ancora intere, quindi, scusate, un po’… non finite?",
+          "hy": "Ջարդե՛լ, ջարդե՛լ, ՋԱՐԴԵԼ։ Սա է գործը։ Բառն ավարտված է, երբ փշրվում է։ Ձերոնք դեռ ամբողջական են, ուրեմն, ներողություն, մի քիչ… անավա՞րտ են։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector asked us which of your tablets survive. They want an unbroken SSST.",
+              "it": "Un collezionista ci ha chiesto quali delle vostre tavolette sopravvivono. Vuole un SSST intatto.",
+              "hy": "Մի կոլեկցիոներ հարցրեց, թե ձեր սալիկներից որոնք են ողջ մնում։ Անվնաս SSST է ուզում։"
+            },
+            "react": {
+              "en": "There are none. NONE. Tell them to come at four with a bucket. Talk to the gallery about the bucket.",
+              "it": "Nessuna. NESSUNA. Ditegli di venire alle quattro con un secchio. Per il secchio, parlate con la galleria.",
+              "hy": "Ոչ մեկը։ ՈՉ ՄԵԿԸ։ Ասեք՝ ժամը չորսին դույլով գա։ Դույլի մասին խոսեք պատկերասրահի հետ։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "Mind the unit. It has a walk at five.",
+              "it": "Occhio all’elemento. Alle cinque esce.",
+              "hy": "Զգույշ միավորի հետ։ Ժամը հինգին զբոսանք ունի։"
+            },
+            "react": {
+              "en": "Ha. Okay. Hands off. It’s on duty. Respect the shift.",
+              "it": "Ah. Va bene. Giù le mani. È in servizio. Rispetto per il turno.",
+              "hy": "Հա։ Լավ։ Ձեռքերս հեռու։ Հերթապահում է։ Հարգանք հերթափոխին։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "It’s brave, making a show nobody can buy in one piece.",
+              "it": "Che coraggio, fare una mostra che nessuno può comprare tutta intera.",
+              "hy": "Համարձակ է՝ ցուցադրություն անել, որ ոչ ոք չի կարող ամբողջությամբ գնել։"
+            },
+            "react": {
+              "en": "Pieces are the POINT. Many pieces. Very many. Ask the cleaners.",
+              "it": "I pezzi sono il PUNTO. Tanti pezzi. Tantissimi. Chiedete a chi fa le pulizie.",
+              "hy": "Բեկորներն են ԻՄԱՍՏԸ։ Շատ բեկորներ։ Շա՜տ։ Հարցրեք հավաքարարներին։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "You’re drumming on our sculpture. Somebody film it, it’s your best performance yet.",
+              "it": "State tamburellando sulla nostra scultura. Qualcuno filmi, è la vostra performance migliore finora.",
+              "hy": "Մեր քանդակի վրա եք թմբկահարում։ Թող մեկը տեսագրի, ձեր լավագույն պերֆորմանսն է։"
+            },
+            "react": {
+              "en": "It IS a good beat. Okay. It’s a good beat. Somebody get the drummer, the real one.",
+              "it": "È DAVVERO un bel ritmo. Va bene. È un bel ritmo. Qualcuno chiami il batterista, quello vero.",
+              "hy": "Ռիթմը ԻՐՈՔ լավն է։ Լավ։ Լավ ռիթմ է։ Մեկը թմբկահարին կանչի, իսկականին։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Everyone! Who here has been hit by flying plaster today? Hands up! See? THAT is an audience. And who has been carefully walked past? Ah.",
+          "it": "Tutti! Chi è stato colpito oggi da gesso volante? Mani in alto! Visto? QUESTO è un pubblico. E a chi è passata accanto, con garbo, una passeggiata? Ah.",
+          "hy": "Բոլո՛րդ։ Ո՞ւմ է այսօր թռչող գիպս կպել։ Ձեռքերը վեր։ Տեսա՞ք։ ՍԱ է հանդիսատեսը։ Իսկ ո՞ւմ կողքով են զգուշորեն անցել։ Ա՜։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 1,
+            "text": {
+              "en": "We drop one sometimes. On a bridge. We pretend it was the plan.",
+              "it": "Ogni tanto ne cade uno. Su un ponte. Facciamo finta che fosse previsto.",
+              "hy": "Երբեմն մեկն ընկնում է։ Կամրջի վրա։ Ձևացնում ենք, թե այդպես էր նախատեսված։"
+            },
+            "react": {
+              "en": "It WAS the plan. It’s always the plan. Welcome to the dust, Armenia.",
+              "it": "ERA previsto. È sempre previsto. Benvenuta nella polvere, Armenia.",
+              "hy": "ՀԵՆՑ այդպես էր նախատեսված։ Միշտ է այդպես նախատեսված։ Բարի գալուստ փոշի, Հայաստան։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Hit with plaster, after queuing in the rain for it. Your audience needs a hug.",
+              "it": "Colpiti dal gesso, dopo la coda sotto la pioggia. Il vostro pubblico ha bisogno di un abbraccio.",
+              "hy": "Անձրևի տակ հերթ կանգնել՝ գիպսի հարված ստանալու համար։ Ձեր հանդիսատեսին գրկել է պետք։"
+            },
+            "react": {
+              "en": "They get a blanket. A blue one. At the end. It’s in the score.",
+              "it": "Ricevono una coperta. Blu. Alla fine. È nella partitura.",
+              "hy": "Վերմակ են ստանում։ Կապույտ։ Վերջում։ Պարտիտուրում գրված է։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["critic","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "And when the plaster stops flying, what’s left? Asking for whoever keeps the bleachers.",
+              "it": "E quando il gesso smette di volare, cosa resta? Lo chiediamo per chi si terrà le gradinate.",
+              "hy": "Իսկ երբ գիպսը դադարի թռչել, ի՞նչ կմնա։ Հարցնում ենք նրա համար, ով տրիբունաները կպահի։"
+            },
+            "react": {
+              "en": "The bleachers go to Brussels. The words go in the bin. And the bin, honestly, is quite moving.",
+              "it": "Le gradinate vanno a Bruxelles. Le parole nel cassonetto. E il cassonetto, sinceramente, è piuttosto commovente.",
+              "hy": "Տրիբունաները գնում են Բրյուսել։ Բառերը՝ աղբարկղ։ Իսկ աղբարկղը, անկեղծ ասած, բավական հուզիչ է։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": {
+          "en": "I love your walk, truly. Gentle. Polite. Plaster on a little stroll. But when does the real piece start? When somebody finally DROPS one?",
+          "it": "Adoro la vostra passeggiata, davvero. Gentile. Educata. Gesso a spasso. Ma quando comincia l’opera vera? Quando a qualcuno finalmente ne CADE uno?",
+          "hy": "Ձեր զբոսանքն իրոք սիրում եմ։ Մեղմ։ Քաղաքավարի։ Գիպսը զբոսնում է։ Բայց ե՞րբ է սկսվում իսկական գործը։ Երբ մեկը վերջապես ՎԱՅՐ ԳՑԻ՞։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","student"],
+            "rapport": 2,
+            "text": {
+              "en": "Honestly? Your sculptor on site is the hardest-working artist in the Giardini.",
+              "it": "Sinceramente? Il vostro scultore sul posto è l’artista che lavora di più in tutti i Giardini.",
+              "hy": "Ուզո՞ւմ եք անկեղծ։ Տեղում աշխատող ձեր քանդակագործը Ջարդինիի ամենաաշխատասեր արվեստագետն է։"
+            },
+            "react": {
+              "en": "THANK you. Nobody sees the sculptor. All those words a day, and the applause goes to the hammer.",
+              "it": "GRAZIE. Nessuno vede lo scultore. Tutte quelle parole al giorno, e gli applausi vanno al martello.",
+              "hy": "ՇՆՈՐՀԱԿԱԼ եմ։ Քանդակագործին ոչ ոք չի տեսնում։ Օրական այդքան բառ, իսկ ծափերը մուրճին են։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "We’re not waiting for the drop. You’re just waiting for the applause.",
+              "it": "Noi non aspettiamo la caduta. Voi aspettate solo l’applauso.",
+              "hy": "Մենք անկմանը չենք սպասում։ Դուք պարզապես ծափերին եք սպասում։"
+            },
+            "react": {
+              "en": "Applause is noise. Noise is meaning. So that was a compliment. Thank you.",
+              "it": "L’applauso è rumore. Il rumore è significato. Quindi era un complimento. Grazie.",
+              "hy": "Ծափը աղմուկ է։ Աղմուկը իմաստ է։ Ուրեմն հաճոյախոսություն էր։ Շնորհակալություն։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "Zadik doesn’t drop things. He sets them down.",
+              "it": "Zadik non fa cadere le cose. Le posa.",
+              "hy": "Զադիկը բաները վայր չի գցում։ Դնում է։"
+            },
+            "react": {
+              "en": "Setting down is just dropping with manners. Very slowly. We see you.",
+              "it": "Posare è solo far cadere con buone maniere. Molto lentamente. Vi abbiamo scoperti.",
+              "hy": "Դնելը պարզապես քաղաքավարի գցելն է։ Շատ դանդաղ։ Մենք ձեզ տեսնում ենք։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They repeat Aram’s last word three times, like a chant.",
+          "it": "Ripete tre volte l’ultima parola di Aram, come un coro da stadio.",
+          "hy": "Երեք անգամ կրկնում է Արամի վերջին բառը՝ վանկարկելով։"
+        },
+        "they": {
+          "en": "Drop, drop, DROP. Not an insult! I LOVE a careful thing. But careful is a mood, not a medium. Plaster wants to fly. Plaster is a drama queen.",
+          "it": "Cadere, cadere, CADERE. Non è un insulto! ADORO le cose fatte con cura. Ma la cura è uno stato d’animo, non un medium. Il gesso vuole volare. Il gesso è una diva.",
+          "hy": "Գցել, գցել, ԳՑԵԼ։ Վիրավորանք չէ՜։ ՍԻՐՈՒՄ եմ զգույշ բաները։ Բայց զգուշությունը տրամադրություն է, ոչ թե միջոց։ Գիպսն ուզում է թռչել։ Գիպսը դրամայի թագուհի է։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "Plaster is a drama queen. That’s why we give it a walk, not a stage.",
+              "it": "Il gesso è una diva. Per questo gli diamo una passeggiata, non un palco.",
+              "hy": "Գիպսը դրամայի թագուհի է։ Դրա համար էլ նրան զբոսանք ենք տալիս, ոչ թե բեմ։"
+            },
+            "react": {
+              "en": "A walk, not a stage. Okay. That’s a good line. Too good. Is it on your wall text?",
+              "it": "Una passeggiata, non un palco. Va bene. Bella frase. Troppo bella. È nel vostro testo in sala?",
+              "hy": "Զբոսանք, ոչ թե բեմ։ Լավ։ Լավ տող է։ Չափազանց լավ։ Ձեր պատի տեքստո՞ւմ է։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["student","critic"],
+            "rapport": 2,
+            "text": {
+              "en": "Half an hour of hauling. How do your performers train? Our students want tips.",
+              "it": "Mezz’ora di trasporto. Come si allenano i vostri performer? I nostri studenti vogliono dei consigli.",
+              "hy": "Կես ժամ քարշ տալ։ Ձեր կատարողներն ինչպե՞ս են մարզվում։ Մեր ուսանողները խորհուրդներ են ուզում։"
+            },
+            "react": {
+              "en": "Squats. Patience. Blankets. And never cast a word you can’t lift. Write that down.",
+              "it": "Squat. Pazienza. Coperte. E mai gettare una parola che non riesci a sollevare. Segnatevelo.",
+              "hy": "Կքանիստեր։ Համբերություն։ Վերմակներ։ Եվ երբեք մի ձուլեք բառ, որը չեք կարող բարձրացնել։ Գրի առեք։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "Drop plaster in Venice and it isn’t art, it’s a fine.",
+              "it": "Fai cadere del gesso a Venezia e non è arte, è una multa.",
+              "hy": "Վենետիկում գիպս գցես՝ արվեստ չէ, տուգանք է։"
+            },
+            "react": {
+              "en": "Ha! A fine is just a review with a stamp. We have a few.",
+              "it": "Ah! Una multa è solo una recensione col timbro. Ne abbiamo qualcuna.",
+              "hy": "Հա՜։ Տուգանքը պարզապես կնքված գրախոսություն է։ Մի քանիսն ունենք։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -2,
+            "text": {
+              "en": "Say it again. A fourth time. We’re nearly at a song.",
+              "it": "Ripetetelo. Una quarta volta. Siamo quasi a una canzone.",
+              "hy": "Կրկնեք։ Չորրորդ անգամ։ Քիչ է մնացել՝ երգ դառնա։"
+            },
+            "react": {
+              "en": "It IS a song. Everything is a song. Drop. Drop. …Okay. I hear it.",
+              "it": "È GIÀ una canzone. Tutto è una canzone. Cadere. Cadere. …Va bene. La sento.",
+              "hy": "ԱՐԴԵՆ երգ է։ Ամեն ինչ երգ է։ Գցել։ Գցել։ …Լավ։ Լսում եմ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Look, they’re nodding. Everyone loves a nice walk. Then they come in here, get dusted, get deafened, and go home changed. Ask them!",
+          "it": "Guardate, annuiscono. A tutti piace una bella passeggiata. Poi entrano qui, si impolverano, si assordano e tornano a casa cambiati. Chiedeteglielo!",
+          "hy": "Նայեք, գլխով են անում։ Բոլորը սիրում են լավ զբոսանք։ Հետո գալիս են այստեղ, փոշոտվում, խլանում ու տուն գնում փոխված։ Հարցրե՛ք իրենց։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "We did drop one once. A blue one, by San Zaccaria. The students held a little funeral.",
+              "it": "Una volta ne è caduto uno. Blu, vicino a San Zaccaria. Gli studenti gli hanno fatto il funerale.",
+              "hy": "Մի անգամ իրոք գցեցինք։ Կապույտը՝ Սան Զաքարիայի մոտ։ Ուսանողները փոքրիկ հուղարկավորություն արեցին։"
+            },
+            "react": {
+              "en": "A funeral! For plaster! See, you ARE one of us. Cast it again tomorrow.",
+              "it": "Un funerale! Per il gesso! Visto, SIETE dei nostri. Rigettatelo domani.",
+              "hy": "Հուղարկավորությո՜ւն։ Գիպսի՜ համար։ Տեսա՞ք, դուք ՄԵՐՈՆՑԻՑ եք։ Վաղը նորից ձուլեք։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "Home changed, and dusty. The dry cleaners of Castello must adore you.",
+              "it": "A casa cambiati, e impolverati. Le tintorie di Castello vi adoreranno.",
+              "hy": "Տուն՝ փոխված ու փոշոտ։ Կաստելլոյի քիմմաքրման կետերը երևի ձեզ պաշտում են։"
+            },
+            "react": {
+              "en": "They do. We’re their biggest client. Black is very hard to keep.",
+              "it": "Infatti. Siamo il loro cliente migliore. Il nero è difficilissimo da tenere.",
+              "hy": "Պաշտում են։ Մենք նրանց ամենամեծ հաճախորդն ենք։ Սևը շատ դժվար է պահել։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": ["tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "We get dusted too. Every night at Tesa 41. We just don’t sell tickets to it.",
+              "it": "Anche noi ci impolveriamo. Ogni notte alla Tesa 41. Solo che non vendiamo i biglietti.",
+              "hy": "Մենք էլ ենք փոշոտվում։ Ամեն գիշեր՝ Tesa 41-⁠ում։ Ուղղակի տոմս չենք վաճառում։"
+            },
+            "react": {
+              "en": "No tickets? You should. Dust is the most honest souvenir.",
+              "it": "Niente biglietti? Dovreste. La polvere è il souvenir più onesto.",
+              "hy": "Տոմս չկա՞։ Պետք է վաճառեք։ Փոշին ամենաազնիվ հուշանվերն է։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "Real question. Should a sculpture survive its own exhibition? Ours dies every afternoon. Yours will outlive the Biennale. Isn’t that a bit… cowardly?",
+          "it": "Domanda seria. Una scultura deve sopravvivere alla propria mostra? La nostra muore ogni pomeriggio. La vostra sopravviverà alla Biennale. Non è un po’… vigliacco?",
+          "hy": "Լուրջ հարց։ Քանդակը պե՞տք է վերապրի սեփական ցուցահանդեսը։ Մերը մեռնում է ամեն կեսօրից հետո։ Ձերը Բիենալեից երկար կապրի։ Մի քիչ… վախկոտություն չէ՞։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "Breaking is easy. Getting plaster home through acqua alta every night, that’s the endurance piece.",
+              "it": "Rompere è facile. Riportare il gesso a casa ogni sera nell’acqua alta: quella è resistenza.",
+              "hy": "Ջարդելը հեշտ է։ Ամեն երեկո գիպսը մակընթացության ջրերով տուն հասցնելը՝ ահա տոկունության գործը։"
+            },
+            "react": {
+              "en": "Endurance. Okay. You get one point. A dry point. A dusty point.",
+              "it": "Resistenza. Va bene. Vi do un punto. Un punto asciutto. Un punto impolverato.",
+              "hy": "Տոկունություն։ Լավ։ Մեկ միավոր ձեզ։ Չոր միավոր։ Փոշոտ միավոր։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "Yours dies every afternoon and comes back every morning. That’s not death, that’s a matinee.",
+              "it": "La vostra muore ogni pomeriggio e risorge ogni mattina. Non è morte, è una matinée.",
+              "hy": "Ձերը մեռնում է ամեն կեսօրին ու վերադառնում ամեն առավոտ։ Դա մահ չէ, ցերեկային ներկայացում է։"
+            },
+            "react": {
+              "en": "A MATINEE? It is visual art. VISUAL. I cast it, I break it. That is sculpture with a pulse.",
+              "it": "Una MATINÉE? È arte visiva. VISIVA. La getto, la rompo. È scultura con il battito.",
+              "hy": "ՆԵՐԿԱՅԱՑՈ՞ՒՄ։ Սա վիզուալ արվեստ է։ ՎԻԶՈՒԱԼ։ Ձուլում եմ, ջարդում եմ։ Դա զարկերակով քանդակ է։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "Our students sat on your bleachers twice. They said it was the best plaster lesson all year.",
+              "it": "I nostri studenti si sono seduti due volte sulle vostre gradinate. La miglior lezione sul gesso dell’anno, dicono.",
+              "hy": "Մեր ուսանողները երկու անգամ նստել են ձեր տրիբունաներին։ Ասացին՝ տարվա լավագույն գիպսի դասն էր։"
+            },
+            "react": {
+              "en": "Plaster is the best teacher. It tells you exactly when you’ve failed. Loudly.",
+              "it": "Il gesso è il miglior maestro. Ti dice esattamente quando hai fallito. Ad alta voce.",
+              "hy": "Գիպսը լավագույն ուսուցիչն է։ Ճիշտ ասում է, թե երբ ես ձախողվել։ Բարձրաձայն։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They knock a fist on the nearest wall in time with every word.",
+          "it": "Batte il pugno sul muro più vicino, a tempo con ogni parola.",
+          "hy": "Բռունցքով խփում է մոտակա պատին՝ ամեն բառի տակտով։"
+        },
+        "they": {
+          "en": "Cowardly, yes, I said it! A sculpture should be brave enough to break! Every day! Ours breaks at four! What time does yours break? Never? NEVER?",
+          "it": "Vigliacco, sì, l’ho detto! Una scultura deve avere il coraggio di rompersi! Ogni giorno! La nostra si rompe alle quattro! La vostra a che ora? Mai? MAI?",
+          "hy": "Վախկոտություն, այո, ասացի՜։ Քանդակը պետք է ջարդվելու քաջություն ունենա՜։ Ամեն օր։ Մերը ջարդվում է ժամը չորսին։ Ձերը՝ քանիսի՞ն։ Երբե՞ք։ ԵՐԲԵ՞Ք։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "Never, so far. Some evenings we’d love one to. We could go home early.",
+              "it": "Mai, finora. Certe sere ci piacerebbe. Potremmo tornare a casa prima.",
+              "hy": "Առայժմ՝ երբեք։ Որոշ երեկոներ կուզեինք, որ ջարդվեր։ Շուտ տուն կգնայինք։"
+            },
+            "react": {
+              "en": "Ha. There it is. The secret wish. Every sculptor has it. Let it fall, Armenia.",
+              "it": "Ah. Eccolo. Il desiderio segreto. Ce l’hanno tutti gli scultori. Lasciatelo cadere, Armenia.",
+              "hy": "Հա։ Ահա՛։ Գաղտնի ցանկությունը։ Ամեն քանդակագործ ունի։ Թող ընկնի, Հայաստան։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector said they’d buy one of yours if it would stay whole for a week.",
+              "it": "Un collezionista ne comprerebbe una delle vostre, se restasse intera una settimana.",
+              "hy": "Մի կոլեկցիոներ ասաց, որ ձերից մեկը կգներ, եթե մի շաբաթ ամբողջական մնար։"
+            },
+            "react": {
+              "en": "A week! It’s not a sofa. Tell them the bleachers stay whole. The bleachers are very loyal.",
+              "it": "Una settimana! Non è un divano. Ditegli che le gradinate restano intere. Le gradinate sono molto fedeli.",
+              "hy": "Մի շաբա՜թ։ Բազմոց չէ։ Ասեք՝ տրիբունաներն ամբողջական են մնում։ Տրիբունաները շատ հավատարիմ են։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Ours breaks exactly when yours does. Right when people start filming.",
+              "it": "La nostra si rompe esattamente quando la vostra. Appena la gente comincia a filmare.",
+              "hy": "Մերը ջարդվում է ճիշտ այն պահին, ինչ ձերը։ Երբ մարդիկ սկսում են տեսագրել։"
+            },
+            "react": {
+              "en": "Ha! Every phone is a hammer. That’s… actually a good line. I hate that.",
+              "it": "Ah! Ogni telefono è un martello. È… in effetti una bella frase. Che rabbia.",
+              "hy": "Հա՜։ Ամեն հեռախոս մուրճ է։ Դա… իրականում լավ տող է։ Ատում եմ դա։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "Careful with the knocking. That wall might be sculpture.",
+              "it": "Piano con i pugni. Quel muro potrebbe essere una scultura.",
+              "hy": "Զգույշ խփեք։ Այդ պատը կարող է քանդակ լինել։"
+            },
+            "react": {
+              "en": "Everything here is sculpture. The wall, the knock, the knuckle. Fine. The knuckle hurts.",
+              "it": "Qui tutto è scultura. Il muro, il colpo, la nocca. Va bene. La nocca fa male.",
+              "hy": "Այստեղ ամեն ինչ քանդակ է։ Պատը, հարվածը, մատի հոդը։ Լավ։ Հոդը ցավում է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Let’s vote! Who wants a sculpture that lives forever? Two hands. And who wants to see one smash at four? Look at that. A democracy of dust.",
+          "it": "Votiamo! Chi vuole una scultura che viva per sempre? Due mani. E chi vuole vederla andare in pezzi alle quattro? Guardate qua. Una democrazia della polvere.",
+          "hy": "Քվեարկե՜նք։ Ո՞վ է ուզում հավերժ ապրող քանդակ։ Երկու ձեռք։ Իսկ ո՞վ է ուզում տեսնել, թե ինչպես է ժամը չորսին փշրվում։ Նայեք։ Փոշու ժողովրդավարություն։"
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": ["critic","student"],
+            "rapport": -1,
+            "text": {
+              "en": "Lovely. And what did the words say, before they smashed? Anyone?",
+              "it": "Bello. E cosa dicevano le parole, prima di andare in pezzi? Qualcuno?",
+              "hy": "Հրաշալի է։ Իսկ ի՞նչ էին ասում բառերը, մինչև փշրվելը։ Ո՞վ գիտի։"
+            },
+            "react": {
+              "en": "Nobody knows! That’s the beauty. Meaning is overrated. Feeling is underpaid.",
+              "it": "Nessuno lo sa! È questo il bello. Il significato è sopravvalutato. Il sentimento è sottopagato.",
+              "hy": "Ոչ ոք չգիտի՜։ Դա է գեղեցիկը։ Իմաստը գերագնահատված է։ Զգացմունքը թերվարձատրված է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["influencer","tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "Four o’clock, everyone. Set an alarm. We’ll keep the units out of range.",
+              "it": "Alle quattro, tutti. Mettete la sveglia. Noi terremo gli elementi fuori tiro.",
+              "hy": "Ժամը չորսին, բոլորդ։ Զարթուցիչ դրեք։ Մենք միավորները հեռու կպահենք հարվածից։"
+            },
+            "react": {
+              "en": "Out of range! Smart. Stand behind the curator. Curators never get hit.",
+              "it": "Fuori tiro! Furbi. Mettetevi dietro ai curatori. I curatori non vengono mai colpiti.",
+              "hy": "Հարվածից հեռո՜ւ։ Խելացի է։ Կանգնեք համադրողի հետևում։ Համադրողներին երբեք չի կպնում։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "A crowd that wants to be hit with words. Your curator must have worked miracles.",
+              "it": "Un pubblico che vuole essere colpito dalle parole. Dietro dev’esserci una curatela miracolosa.",
+              "hy": "Ամբոխ, որ ուզում է բառերով հարված ստանալ։ Ձեր համադրողը երևի հրաշքներ է գործել։"
+            },
+            "react": {
+              "en": "The curator found the blankets. People forget the blankets. Never forget the blankets.",
+              "it": "La curatela ha trovato le coperte. Tutti si dimenticano delle coperte. Mai dimenticare le coperte.",
+              "hy": "Համադրողը գտավ վերմակները։ Մարդիկ մոռանում են վերմակները։ Երբեք մի մոռացեք վերմակները։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "wall-text",
+      "even": {
+        "they": {
+          "en": "Our wall text says the tiers are a prayer wall. Or a karaoke machine from a lost civilisation. Which is your walk? A prayer, or a karaoke?",
+          "it": "Il nostro testo in sala dice che le gradinate sono un muro della preghiera. O un karaoke di una civiltà perduta. E la vostra passeggiata? Preghiera o karaoke?",
+          "hy": "Մեր պատի տեքստն ասում է, որ աստիճանները աղոթքի պատ են։ Կամ կորած քաղաքակրթության կարաոկե սարք։ Իսկ ձեր զբոսանքն ի՞նչ է։ Աղոթք, թե՞ կարաոկե։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "A procession. The oldest karaoke there is. Everyone knows the words, nobody sings in tune.",
+              "it": "Una processione. Il karaoke più antico che ci sia. Tutti sanno le parole, nessuno è intonato.",
+              "hy": "Թափոր։ Աշխարհի ամենահին կարաոկեն։ Բոլորը բառերը գիտեն, ոչ ոք ճիշտ չի երգում։"
+            },
+            "react": {
+              "en": "A procession. Ha. Okay. Same thing, better shoes.",
+              "it": "Una processione. Ah. Va bene. Stessa cosa, scarpe migliori.",
+              "hy": "Թափոր։ Հա։ Լավ։ Նույն բանն է, ավելի լավ կոշիկներով։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "Karaoke. The Cross does a beautiful Volare.",
+              "it": "Karaoke. La Croce canta Volare divinamente.",
+              "hy": "Կարաոկե։ Խաչը հրաշալի կատարում է «Volare» երգը։"
+            },
+            "react": {
+              "en": "Of course it does. Everything does Volare in Venice. It’s the law.",
+              "it": "Ovvio. A Venezia tutto canta Volare. È la legge.",
+              "hy": "Իհարկե։ Վենետիկում ամեն ինչ «Volare» է երգում։ Օրենք է։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "A karaoke machine from a lost civilisation. Lovely line. The wall text must be very proud.",
+              "it": "Un karaoke di una civiltà perduta. Bella frase. Il testo in sala sarà molto fiero di sé.",
+              "hy": "Կորած քաղաքակրթության կարաոկե սարք։ Հիանալի տող է։ Պատի տեքստը երևի շատ հպարտ է։"
+            },
+            "react": {
+              "en": "The wall text IS proud. It’s the only word in the building we haven’t smashed.",
+              "it": "Il testo in sala È fiero. È l’unica parola nell’edificio che non abbiamo spaccato.",
+              "hy": "Պատի տեքստը ԻՐՈՔ հպարտ է։ Շենքում միակ բառն է, որ դեռ չենք ջարդել։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They read the wall text aloud, then shout the last word.",
+          "it": "Legge ad alta voce il testo in sala, poi urla l’ultima parola.",
+          "hy": "Բարձրաձայն կարդում է պատի տեքստը, հետո գոռում վերջին բառը։"
+        },
+        "they": {
+          "en": "Words, music and a whole crowd losing its bearings, all COLLIDING. That’s our text. Collide! And what does yours say? “Some plaster went for a walk”?",
+          "it": "Parole, musica e un’intera folla che perde l’orientamento, tutto in COLLISIONE. È il nostro testo. Collisione! E il vostro? «Un po’ di gesso è andato a spasso»?",
+          "hy": "Բառեր, երաժշտություն ու կողմնորոշումը կորցրած մի ամբողջ ամբոխ, և բոլորը ԲԱԽՎՈՒՄ են։ Սա է մեր տեքստը։ Բախվե՛լ։ Իսկ ձերն ի՞նչ է ասում։ «Գիպսը գնաց զբոսնելո՞ւ»։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","critic"],
+            "rapport": 2,
+            "text": {
+              "en": "Yours is the only wall text in the Giardini you can actually hear.",
+              "it": "Il vostro è l’unico testo in sala dei Giardini che si sente davvero.",
+              "hy": "Ձերը Ջարդինիի միակ պատի տեքստն է, որ իսկապես լսվում է։"
+            },
+            "react": {
+              "en": "Because we SHOUT it. Wall texts should be shouted. Tell the other pavilions.",
+              "it": "Perché lo URLIAMO. I testi in sala andrebbero urlati. Ditelo agli altri padiglioni.",
+              "hy": "Որովհետև ԳՈՌՈՒՄ ենք։ Պատի տեքստերը պետք է գոռալ։ Ասեք մյուս տաղավարներին։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "Ours says less. We’re still arguing about the commas.",
+              "it": "Il nostro dice meno. Stiamo ancora litigando sulle virgole.",
+              "hy": "Մերը քիչ է ասում։ Դեռ ստորակետերի շուրջ ենք վիճում։"
+            },
+            "react": {
+              "en": "Smash the commas. Cast new ones. Commas are drama queens.",
+              "it": "Spaccate le virgole. Gettatene di nuove. Le virgole sono delle dive.",
+              "hy": "Ջարդեք ստորակետերը։ Նորերը ձուլեք։ Ստորակետերը դրամայի թագուհիներ են։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "Losing your bearings in Venice? We managed that without a wall text.",
+              "it": "Perdere l’orientamento a Venezia? Ci siamo riusciti senza testo in sala.",
+              "hy": "Վենետիկում կողմնորոշումը կորցնե՞լ։ Մենք դա արեցինք առանց պատի տեքստի։"
+            },
+            "react": {
+              "en": "Without a wall text you’re just lost. With one, you’re disorientated. Big difference. Expensive difference.",
+              "it": "Senza testo in sala siete solo persi. Con il testo, siete disorientati. Grande differenza. Costosa differenza.",
+              "hy": "Առանց պատի տեքստի պարզապես մոլորված եք։ Տեքստով՝ ապակողմնորոշված։ Մեծ տարբերություն է։ Թանկ տարբերություն։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "You just shouted a footnote. Most theatrical thing we’ve seen all week.",
+              "it": "Avete appena urlato una nota a piè di pagina. La cosa più teatrale della settimana.",
+              "hy": "Դուք հենց նոր ծանոթագրություն գոռացիք։ Ամբողջ շաբաթվա ամենաթատերական բանն էր։"
+            },
+            "react": {
+              "en": "NOT theatre. Visual art. VISUAL. Loud visual. …Okay, a little theatre. One per cent.",
+              "it": "NON è teatro. Arte visiva. VISIVA. Visiva ad alto volume. …Va bene, un po’ di teatro. L’uno per cento.",
+              "hy": "Թատրոն ՉԷ։ Վիզուալ արվեստ։ ՎԻԶՈՒԱԼ։ Բարձրաձայն վիզուալ։ …Լավ, մի քիչ թատրոն։ Մեկ տոկոս։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Listen, everyone, our wall text: a karaoke machine from a lost civilisation. And theirs? Ask them. I bet it has the word “gesture” in it.",
+          "it": "Ascoltate, tutti, il nostro testo in sala: un karaoke di una civiltà perduta. E il loro? Chiedeteglielo. Scommetto che c’è la parola «gesto».",
+          "hy": "Լսեք, բոլորդ, մեր պատի տեքստը՝ կորած քաղաքակրթության կարաոկե սարք։ Իսկ իրենցն ի՞նչ է ասում։ Հարցրեք։ Գրազ կգամ՝ մեջը «ժեստ» բառը կա։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "It does. Twice. We cut one and it grew back.",
+              "it": "C’è. Due volte. Ne abbiamo tagliata una ed è ricresciuta.",
+              "hy": "Կա։ Երկու անգամ։ Մեկը ջնջեցինք, նորից բուսավ։"
+            },
+            "react": {
+              "en": "Words do that! We smash them and the sculptor casts them again. You’re one of us now.",
+              "it": "Le parole fanno così! Noi le spacchiamo e lo scultore le rigetta. Ormai siete dei nostri.",
+              "hy": "Բառերն այդպես են անում։ Մենք ջարդում ենք, քանդակագործը նորից ձուլում։ Հիմա դուք մերոնցից եք։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": 0,
+            "text": {
+              "en": "Ours is short. “Please don’t touch.” Then we hand you the Cross.",
+              "it": "Il nostro è breve. «Si prega di non toccare.» Poi vi passiamo la Croce.",
+              "hy": "Մերը կարճ է՝ «Խնդրում ենք չդիպչել»։ Հետո Խաչը ձեր ձեռքն ենք տալիս։"
+            },
+            "react": {
+              "en": "Ha! Okay. That’s good. That’s karaoke too. A duet with a Cross.",
+              "it": "Ah! Va bene. Buona. Anche quello è karaoke. Un duetto con una Croce.",
+              "hy": "Հա՜։ Լավ։ Լավն է։ Դա էլ է կարաոկե։ Դուետ Խաչի հետ։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -1,
+            "text": {
+              "en": "At least our gesture doesn’t need a broom.",
+              "it": "Almeno il nostro gesto non ha bisogno della scopa.",
+              "hy": "Գոնե մեր ժեստին ավել պետք չէ։"
+            },
+            "react": {
+              "en": "The broom is part of the work. The broom has the best job in here.",
+              "it": "La scopa fa parte dell’opera. La scopa ha il lavoro più bello, qui dentro.",
+              "hy": "Ավելը գործի մասն է։ Այստեղ ամենալավ աշխատանքն ավելինն է։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Between us: the plaster is heavy, the drums are loud, I sleep like a stone. What’s the hardest part of yours? Be honest. It’s quiet out here. Relatively.",
+          "it": "Detto tra noi: il gesso pesa, i tamburi sono forti, dormo come un sasso. Qual è la parte più dura del vostro? Siate sinceri. Qui fuori è tranquillo. Relativamente.",
+          "hy": "Մեր մեջ ասած՝ գիպսը ծանր է, թմբուկները՝ աղմկոտ, քնում եմ քարի պես։ Իսկ ձեր գործի ամենադժվար մասն ո՞րն է։ Անկեղծ։ Դրսում հանգիստ է։ Համեմատաբար։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "The units dry overnight. Every morning we open the moulds and pray.",
+              "it": "Gli elementi asciugano di notte. Ogni mattina apriamo gli stampi e preghiamo.",
+              "hy": "Միավորները գիշերը չորանում են։ Ամեն առավոտ բացում ենք կաղապարներն ու աղոթում։"
+            },
+            "react": {
+              "en": "We pray too. Out loud. With drums. Same prayer, really. “Please don’t crack. Yet.”",
+              "it": "Anche noi preghiamo. A voce alta. Coi tamburi. Stessa preghiera. «Non creparti. Non ancora.»",
+              "hy": "Մենք էլ ենք աղոթում։ Բարձրաձայն։ Թմբուկներով։ Նույն աղոթքն է, ըստ էության։ «Խնդրում եմ, մի՛ ճաքիր։ Դեռ»։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["tourist","influencer"],
+            "rapport": 1,
+            "text": {
+              "en": "Going home clean. After your pavilion it feels like we’re not trying.",
+              "it": "Tornare a casa puliti. Dopo il vostro padiglione sembra di non impegnarsi.",
+              "hy": "Տուն գնալ մաքուր։ Ձեր տաղավարից հետո թվում է, թե չենք ջանում։"
+            },
+            "react": {
+              "en": "Ha! Come back at four. We’ll fix that. Wear black.",
+              "it": "Ah! Tornate alle quattro. Ci pensiamo noi. Vestitevi di nero.",
+              "hy": "Հա՜։ Ժամը չորսին եկեք։ Կուղղենք։ Սև հագեք։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -2,
+            "text": {
+              "en": "There’s no hard part. We don’t make art to get tired.",
+              "it": "Non c’è una parte dura. Non facciamo arte per stancarci.",
+              "hy": "Դժվար մաս չկա։ Մենք արվեստ չենք անում, որ հոգնենք։"
+            },
+            "react": {
+              "en": "Ooh. Everybody gets tired. Some of us just get a standing ovation for it.",
+              "it": "Oh. Si stancano tutti. Solo che alcuni si prendono una standing ovation.",
+              "hy": "Օ՜։ Բոլորն են հոգնում։ Ուղղակի ոմանք դրա համար հոտնկայս ծափեր են ստանում։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "“Between us,” they say, at drum volume.",
+          "it": "«Detto tra noi», dice, a volume di tamburo.",
+          "hy": "«Մեր մեջ ասած»,— ասում է թմբուկի ձայնով։"
+        },
+        "they": {
+          "en": "Between us, okay? The plaster is HEAVY. The drums are LOUD. I have never slept better. Never! Your turn. What keeps you up at night?",
+          "it": "Detto tra noi, va bene? Il gesso è PESANTE. I tamburi sono FORTISSIMI. Non ho mai dormito meglio. Mai! Tocca a voi. Cosa vi tiene svegli la notte?",
+          "hy": "Մեր մեջ ասած, լա՞վ։ Գիպսը ԾԱՆՐ է։ Թմբուկները ԱՂՄԿՈՏ են։ Երբեք այսքան լավ չեմ քնել։ Երբե՜ք։ Ձեր հերթն է։ Ի՞նչն է ձեզ գիշերը քնել չտալիս։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Rain. The units set overnight at Tesa 41, and one wet night can undo a week.",
+              "it": "La pioggia. Gli elementi fanno presa di notte alla Tesa 41: una notte umida rovina una settimana.",
+              "hy": "Անձրևը։ Միավորները գիշերը պնդանում են Tesa 41-⁠ում, և մեկ խոնավ գիշերը մի շաբաթ է փչացնում։"
+            },
+            "react": {
+              "en": "Water and plaster, the oldest enemies. We get dust, you get soup. Same heartbreak.",
+              "it": "Acqua e gesso, i nemici più antichi. Noi abbiamo la polvere, voi la minestra. Stesso crepacuore.",
+              "hy": "Ջուրն ու գիպսը՝ ամենահին թշնամիները։ Մենք փոշի ենք ստանում, դուք՝ ապուր։ Նույն սրտացավը։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "Your drums. We’re in the Arsenale. We can still hear them.",
+              "it": "I vostri tamburi. Siamo all’Arsenale. Li sentiamo lo stesso.",
+              "hy": "Ձեր թմբուկները։ Մենք Արսենալեում ենք։ Միևնույն է՝ լսում ենք։"
+            },
+            "react": {
+              "en": "GOOD. Then it works. Tell the Arsenale it’s visual art. Loud visual art.",
+              "it": "BENE. Allora funziona. Dite all’Arsenale che è arte visiva. Arte visiva ad alto volume.",
+              "hy": "ԼԱՎ։ Ուրեմն աշխատում է։ Ասեք Արսենալեին, որ վիզուալ արվեստ է։ Բարձրաձայն վիզուալ արվեստ։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "We’ll never know what it’s like to be called “a lot”. Must be exhausting.",
+              "it": "Non sapremo mai cosa si prova a sentirsi dire «un po’ troppo». Dev’essere sfiancante.",
+              "hy": "Երբեք չենք իմանա, թե ինչ է լսել, որ «չափից շատ» ես։ Երևի հոգնեցուցիչ է։"
+            },
+            "react": {
+              "en": "It IS a lot. That’s the work. A lot of work. Literally. Write that down.",
+              "it": "È DAVVERO tanto. È quella, l’opera. Un sacco di lavoro. Letteralmente. Segnatevelo.",
+              "hy": "ԻՐՈՔ շատ է։ Գործը դա է։ Շատ գործ։ Բառացիորեն։ Գրի առեք։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "Between us? The whole Giardini can hear this.",
+              "it": "Detto tra noi? Vi stanno sentendo in tutti i Giardini.",
+              "hy": "Մեր մե՞ջ ասած։ Ամբողջ Ջարդինին է լսում։"
+            },
+            "react": {
+              "en": "GOOD. Secrets are for small pavilions. We have bleachers.",
+              "it": "BENE. I segreti sono per i padiglioni piccoli. Noi abbiamo le gradinate.",
+              "hy": "ԼԱՎ։ Գաղտնիքները փոքր տաղավարների համար են։ Մենք տրիբունաներ ունենք։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we’re all dusty friends now: we break, we cast, we break again, and everyone is HERE. And you? Doesn’t it get quiet out there, just walking?",
+          "it": "Visto che ormai siamo tutti amici impolverati: rompiamo, gettiamo, rompiamo di nuovo, e ci sono tutti QUI. E voi? Non è silenzioso là fuori, a camminare e basta?",
+          "hy": "Քանի որ հիմա բոլորս փոշոտ ընկերներ ենք՝ ջարդում ենք, ձուլում, նորից ջարդում, ու բոլորը ԱՅՍՏԵՂ են։ Իսկ դո՞ւք։ Այնտեղ, միայն քայլելով, շատ լուռ չէ՞։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Quiet is the point. The units only speak when somebody picks one up.",
+              "it": "Il silenzio è il punto. Gli elementi parlano solo quando qualcuno ne solleva uno.",
+              "hy": "Լռությունն է իմաստը։ Միավորները խոսում են միայն, երբ մեկը դրանցից մեկը վերցնում է։"
+            },
+            "react": {
+              "en": "Ssst. Oh. I said it. Fine. Quiet has its moments. One. Short.",
+              "it": "Ssst. Oh. L’ho detto. Va bene. Il silenzio ha i suoi momenti. Uno. Breve.",
+              "hy": "Սսստ։ Օ՜։ Ասացի։ Լավ։ Լռությունն էլ իր պահերն ունի։ Մեկ։ Կարճ։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 1,
+            "text": {
+              "en": "Quiet? We had dinner with two collectors last night. They never stopped talking.",
+              "it": "Silenzioso? Ieri sera abbiamo cenato con due collezionisti. Non hanno smesso un attimo di parlare.",
+              "hy": "Լո՞ւռ։ Երեկ երեկոյան երկու կոլեկցիոների հետ ընթրեցինք։ Բերանները չէին փակում։"
+            },
+            "react": {
+              "en": "Two collectors and you WALKED home? Put that on a tablet. We’ll break it gently.",
+              "it": "Due collezionisti e siete tornati A PIEDI? Scrivetelo su una tavoletta. La romperemo piano.",
+              "hy": "Երկու կոլեկցիոներ, ու տուն ՈՏՔՈ՞Վ գնացիք։ Դա սալիկի վրա գրեք։ Նրբորեն կջարդենք։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Quiet’s fine. Nobody’s ever needed earplugs to see us.",
+              "it": "Il silenzio va bene. Per vederci non servono i tappi.",
+              "hy": "Լռությունը նորմալ է։ Մեզ տեսնելու համար ականջի խցան պետք չէ։"
+            },
+            "react": {
+              "en": "Earplugs are optional. OPTIONAL. Some people just like to feel the words.",
+              "it": "I tappi sono facoltativi. FACOLTATIVI. C’è chi ama sentirsi le parole addosso.",
+              "hy": "Խցանները պարտադիր չեն։ ՊԱՐՏԱԴԻՐ ՉԵՆ։ Ոմանք պարզապես սիրում են բառերը մաշկով զգալ։"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the units and they follow the crowd, still dusty. A card in Aram’s hand, slightly cracked: “Our curator. Say the plaster sent you.”",
+      "it": "La folla segue gli elementi e il Belgio segue la folla, ancora impolverato. Un biglietto in mano ad Aram, un po’ crepato: «La nostra curatela. Dite che vi manda il gesso.»",
+      "hy": "Ամբոխը հետևում է միավորներին, իսկ նա՝ ամբոխին, դեռ փոշոտ։ Արամի ձեռքում մի թեթևակի ճաքած այցեքարտ է՝ «Մեր համադրողը։ Ասեք, որ գիպսն է ձեզ ուղարկել»։"
+    },
+    "friends": {
+      "en": "The crowd drifts back to the bleachers. They don’t. “Come at four. Front row. Wear black.”",
+      "it": "La folla torna pian piano alle gradinate. Il Belgio no. «Venite alle quattro. Prima fila. Vestitevi di nero.»",
+      "hy": "Ամբոխը կամաց վերադառնում է տրիբունաներին։ Նա՝ ոչ։ «Եկեք ժամը չորսին։ Առաջին շարք։ Սև հագեք»։"
+    },
+    "room": {
+      "en": "The crowd is yours. Behind you, they’re chanting your last word back at you, three times, louder each time.",
+      "it": "La folla è vostra. Alle vostre spalle, il Belgio vi rimanda in coro la vostra ultima parola, tre volte, sempre più forte.",
+      "hy": "Ամբոխը ձերն է։ Ձեր թիկունքում նա վանկարկում է ձեր վերջին բառը՝ երեք անգամ, ամեն անգամ ավելի բարձր։"
+    },
+    "cold": {
+      "en": "“It’s a lot,” they say, which is a lot, coming from them. You’ve made a rival with a drum kit and a long memory.",
+      "it": "«È un po’ troppo», dice il Belgio. Detto da loro, è tutto dire. Ora avete una rivalità con batteria e memoria lunga.",
+      "hy": "«Չափից շատ է»,— ասում է նա, և նրա բերանից դա իսկապես շատ է։ Դուք թմբուկներով ու երկար հիշողությամբ մրցակից ձեռք բերեցիք։"
+    },
+    "lost": {
+      "en": "Four o’clock. A tablet smashes. All twelve turn, phones up, and file in. The dust settles gently on Aram’s unit.",
+      "it": "Le quattro. Una tavoletta va in pezzi. Tutti e dodici si voltano, telefoni in alto, ed entrano. La polvere si posa piano sull’elemento di Aram.",
+      "hy": "Ժամը չորսն է։ Մի սալիկ փշրվում է։ Տասներկուսն էլ շրջվում են՝ հեռախոսները վեր, ու շարքով ներս մտնում։ Փոշին կամաց նստում է Արամի միավորին։"
+    },
+    "draw": {
+      "en": "A tablet smashes inside. Everyone jumps. The conversation is over; nobody won, and everybody is a little dustier.",
+      "it": "Dentro va in pezzi una tavoletta. Tutti sobbalzano. La conversazione è finita: non ha vinto nessuno, e sono tutti un po’ più impolverati.",
+      "hy": "Ներսում մի սալիկ փշրվում է։ Բոլորը ցնցվում են։ Զրույցն ավարտվեց՝ ոչ ոք չհաղթեց, և բոլորը մի քիչ ավելի փոշոտ են։"
+    }
+  }
+}

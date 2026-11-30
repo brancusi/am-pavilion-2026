@@ -1,0 +1,1187 @@
+{
+  "id": "holy-see",
+  "version": 2,
+  "note": "Two soft-spoken star curators of a headphone garden (Obrist and Vickers): whisper, list the line-up alphabetically, hand out spare headphones; rattled, they go alphabetical and slower. Jokes stay on headphones, bookings, the line-up and the curators’ clout; never faith, prayer, clergy, the nuns, the Carmelites, the Madonna or the cardinal.",
+  "where": {
+    "en": "Outside the Holy See Pavilion, by the Scalzi steps at the station",
+    "it": "Davanti al Padiglione della Santa Sede, sui gradini degli Scalzi in stazione",
+    "hy": "Սուրբ Աթոռի տաղավարի դիմաց՝ կայարանի մոտ, Սկալցիի աստիճաններին"
+  },
+  "intro": {
+    "en": "the Holy See Pavilion’s curators",
+    "it": "chi cura il Padiglione della Santa Sede",
+    "hy": "Սուրբ Աթոռի տաղավարի համադրողները"
+  },
+  "crowd": [
+    "tourist",
+    "tourist",
+    "tourist",
+    "influencer",
+    "influencer",
+    "influencer",
+    "critic",
+    "critic",
+    "student",
+    "collector",
+    "curator",
+    "curator"
+  ],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Armenia. Welcome. Shh, gently. Inside, two dozen artists are becoming one sound. Out here, you are becoming… quite a clatter. Headphones?",
+          "it": "Armenia. Benvenuti. Sst, piano. Dentro, due dozzine di artisti stanno diventando un solo suono. Qui fuori, voi state diventando… un bel baccano. Cuffie?",
+          "hy": "Հայաստան։ Բարի գալուստ։ Սսս, կամաց։ Ներսում երկու տասնյակ արվեստագետ դառնում են մեկ ձայն։ Իսկ այստեղ դուք դառնում եք… բավական աղմուկ։ Ականջակալնե՞ր։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator",
+              "critic"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "We stood by your gate and heard bees. We’re told they’re in the line-up.",
+              "it": "Eravamo al vostro cancello e abbiamo sentito le api. Dicono che siano in cartellone.",
+              "hy": "Կանգնած էինք ձեր դարպասի մոտ ու մեղուներ լսեցինք։ Ասում են՝ դրանք էլ են ծրագրում։"
+            },
+            "react": {
+              "en": "They are. Billed between the basil and Brian Eno. Alphabetically, it works.",
+              "it": "Ci sono. Subito prima del basilico e di Brian Eno. In ordine alfabetico, torna.",
+              "hy": "Այո։ Ծրագրում են՝ մամուռի ու Մերեդիթ Մոնքի միջև։ Այբբենական կարգով ստացվում է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Headphones? We’re carrying a 36-foot Cross. We need our ears for the corners.",
+              "it": "Cuffie? Portiamo una Croce di trentasei piedi. Ci servono le orecchie per gli angoli.",
+              "hy": "Ականջակա՞լ։ Տասնմեկ մետրանոց Խաչ ենք տանում։ Ականջներս անկյունների համար են պետք։"
+            },
+            "react": {
+              "en": "Of course. Listening to corners. That’s practically Pauline Oliveros. Deep Listening, with lifting.",
+              "it": "Certo. Ascoltare gli angoli. È praticamente Pauline Oliveros. Deep Listening, con sollevamento.",
+              "hy": "Իհարկե։ Անկյուններ լսել։ Գրեթե Փոլին Օլիվերոս է։ Deep Listening՝ բեռ բարձրացնելով։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "We tried to book. The quiet was sold out till August.",
+              "it": "Abbiamo provato a prenotare. Il silenzio era esaurito fino ad agosto.",
+              "hy": "Փորձեցինք ամրագրել։ Լռությունը մինչև օգոստոս սպառված էր։"
+            },
+            "react": {
+              "en": "Silence is very popular this year. We release more slots at nine. Gently.",
+              "it": "Il silenzio va molto quest’anno. Apriamo altri posti alle nove. Con calma.",
+              "hy": "Լռությունն այս տարի շատ պահանջված է։ Նոր տեղեր բացում ենք ժամը ինսին։ Կամաց։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Eno, Patti Smith, Meredith Monk, FKA twigs, Terry Riley, and the plants. A garden of two dozen voices. And yours is… a procession of two?",
+          "it": "Eno, Patti Smith, Meredith Monk, FKA twigs, Terry Riley, e le piante. Un giardino di due dozzine di voci. E il vostro è… una processione di due?",
+          "hy": "Ինո, Պատի Սմիթ, Մերեդիթ Մոնք, FKA twigs, Թերի Ռայլի և բույսերը։ Երկու տասնյակ ձայների պարտեզ։ Իսկ ձերը… երկու հոգու թափո՞ր է։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Two who walk, and a city that hums along. The calli are our headphones.",
+              "it": "Due che camminano, e una città che canticchia insieme. Le calli sono le nostre cuffie.",
+              "hy": "Երկու քայլող և մի քաղաք, որ նրանց հետ մրմնջում է։ Նրբանցքներն են մեր ականջակալները։"
+            },
+            "react": {
+              "en": "The calli are our headphones. Oh. We’d like that for the catalogue. With credit. Small.",
+              "it": "Le calli sono le nostre cuffie. Oh. Ci piacerebbe per il catalogo. Con i crediti. Piccoli.",
+              "hy": "Նրբանցքներն են մեր ականջակալները։ Օ՜։ Կուզեինք կատալոգի համար։ Հեղինակի նշումով։ Փոքրիկ։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Two dozen stars, one pair of headphones each. You can hear ours from the vaporetto.",
+              "it": "Due dozzine di star, un paio di cuffie a testa. Noi ci sentono anche dal vaporetto.",
+              "hy": "Երկու տասնյակ աստղ, ամեն մեկին մի զույգ ականջակալ։ Մեզ վապորետտոյից էլ են լսում։"
+            },
+            "react": {
+              "en": "Hearing from the vaporetto isn’t listening, dear. It’s just arriving loudly.",
+              "it": "Sentire dal vaporetto non è ascoltare, tesoro. È solo arrivare facendo rumore.",
+              "hy": "Վապորետտոյից լսելը ունկնդրել չէ, սիրելիս։ Պարզապես աղմուկով ժամանել է։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Our students are a choir too. They mostly sing ‘mind the step’.",
+              "it": "Anche i nostri studenti sono un coro. Cantano soprattutto «occhio al gradino».",
+              "hy": "Մեր ուսանողներն էլ են երգչախումբ։ Հիմնականում երգում են՝ «զգույշ, աստիճան»։"
+            },
+            "react": {
+              "en": "Mind the step. Two notes. Meredith Monk could do an hour on that. A beautiful hour.",
+              "it": "Occhio al gradino. Due note. Meredith Monk ci farebbe un’ora. Un’ora bellissima.",
+              "hy": "Զգույշ, աստիճան։ Երկու նոտա։ Մերեդիթ Մոնքը դրանից մի ժամ կսարքեր։ Հրաշալի մի ժամ։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They begin listing the line-up alphabetically, softly, starting with Alexander Kluge.",
+          "it": "Cominciano a elencare il cartellone in ordine alfabetico, sottovoce, da Alexander Kluge.",
+          "hy": "Սկսում են կամացուկ ծրագիրը թվարկել այբբենական կարգով՝ Ալեքսանդր Կլուգեից սկսած։"
+        },
+        "they": {
+          "en": "Alexander Kluge, Bhanu Kapil, Brian Eno, Carminho, Caterina Barbieri… sorry. When we’re nervous we go alphabetical. How many artists have YOU got?",
+          "it": "Alexander Kluge, Bhanu Kapil, Brian Eno, Carminho, Caterina Barbieri… scusate. Quando siamo nervosi andiamo in ordine alfabetico. VOI quanti artisti avete?",
+          "hy": "Ալեքսանդր Կլուգե, Բհանու Կապիլ, Բրայան Ինո… ներողություն։ Երբ լարված ենք, այբբենական կարգով ենք գնում։ Իսկ ԴՈՒՔ քանի՞ արվեստագետ ունեք։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector",
+              "curator"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A collector asked us which headphones you use. They’d like to buy the garden.",
+              "it": "Un collezionista ci ha chiesto che cuffie usate. Vorrebbe comprare il giardino.",
+              "hy": "Մի կոլեկցիոներ հարցրեց, թե ինչ ականջակալներ եք օգտագործում։ Ուզում է պարտեզը գնել։"
+            },
+            "react": {
+              "en": "The garden isn’t for sale. It’s barely for visiting. There are two slots left on Thursday.",
+              "it": "Il giardino non è in vendita. È a malapena visitabile. Restano due posti giovedì.",
+              "hy": "Պարտեզը վաճառքի չէ։ Այցելելն էլ հազիվ է հնարավոր։ Հինգշաբթի օրը երկու տեղ է մնացել։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Two. And a Cross that’s longer than both of us put together.",
+              "it": "Due. E una Croce più lunga di noi due messi insieme.",
+              "hy": "Երկու։ Եվ մի Խաչ, որ երկուսիցս միասին էլ երկար է։"
+            },
+            "react": {
+              "en": "Two. A duet. Laraaji does duets. Fine, that was charming. We’ll allow two.",
+              "it": "Due. Un duetto. Laraaji fa duetti. Va bene, era delizioso. Due ve li concediamo.",
+              "hy": "Երկու։ Դուետ։ Լարաաջին դուետներ է անում։ Լավ, սիրուն էր։ Երկուսը թույլատրում ենք։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Two dozen stars in one garden. So generous of the stars to share.",
+              "it": "Due dozzine di star in un solo giardino. Che generose, le star, a condividere.",
+              "hy": "Երկու տասնյակ աստղ մեկ պարտեզում։ Ինչ առատաձեռն են աստղերը, որ կիսվում են։"
+            },
+            "react": {
+              "en": "They didn’t share. They blended. Nobody can tell where one ends. That was the brief. Mostly.",
+              "it": "Non hanno condiviso. Si sono fuse. Nessuno capisce dove finisce l’uno. Era quella la consegna. Più o meno.",
+              "hy": "Չեն կիսվել։ Միաձուլվել են։ Ոչ ոք չի հասկանում, թե որտեղ է մեկն ավարտվում։ Այդպես էր առաջադրանքը։ Մոտավորապես։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You’re on C. Keep going, everyone’s waiting for Patti Smith.",
+              "it": "Siete alla C. Andate avanti, tutti aspettano Patti Smith.",
+              "hy": "Դեռ Բ-ի վրա եք։ Շարունակեք, բոլորը Պատի Սմիթին են սպասում։"
+            },
+            "react": {
+              "en": "She’s under P. We never skip to P. The whole point is that you wait for P.",
+              "it": "È alla P. Non saltiamo mai alla P. Il bello è proprio aspettare la P.",
+              "hy": "Նա Պ-ի տակ է։ Մենք երբեք չենք թռչում Պ-ին։ Ամբողջ իմաստը Պ-ին սպասելն է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Listen, everyone. Hear that? Bees, Eno, a little wind. Now listen to the walk. Hear that? Plaster. Plaster is not a frequency, dear friends.",
+          "it": "Ascoltate, tutti. Sentite? Api, Eno, un filo di vento. Ora ascoltate la passeggiata. Sentite? Gesso. Il gesso non è una frequenza, cari amici.",
+          "hy": "Լսեք, բոլորդ։ Լսո՞ւմ եք։ Մեղուներ, Ինո, մի քիչ քամի։ Հիմա լսեք զբոսանքը։ Լսո՞ւմ եք։ Գիպս։ Գիպսը հաճախականություն չէ, սիրելի բարեկամներ։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "It isn’t. It’s a thud. The students tune the units by dropping them. Gently.",
+              "it": "No. È un tonfo. Gli studenti accordano gli elementi lasciandoli cadere. Con delicatezza.",
+              "hy": "Չէ։ Դա դղրդյուն է։ Ուսանողները միավորները լարում են՝ վայր գցելով։ Կամաց։"
+            },
+            "react": {
+              "en": "Tuning by dropping. That’s practically John Cage. Students, write that down. Softly.",
+              "it": "Accordare lasciando cadere. È praticamente John Cage. Studenti, prendete nota. Piano.",
+              "hy": "Լարել՝ վայր գցելով։ Գրեթե Ջոն Քեյջ է։ Ուսանողներ, գրի առեք։ Կամացուկ։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Plaster is a frequency. You just have to book it in advance.",
+              "it": "Il gesso è una frequenza. Bisogna solo prenotarla in anticipo.",
+              "hy": "Գիպսը հաճախականություն է։ Պարզապես պետք է նախապես ամրագրել։"
+            },
+            "react": {
+              "en": "Ha. Booking is a form of attention. Ask anyone who got in.",
+              "it": "Ah. Prenotare è una forma di attenzione. Chiedete a chi è entrato.",
+              "hy": "Հա։ Ամրագրելը ուշադրության ձև է։ Հարցրեք նրանց, ովքեր ներս են ընկել։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "And if someone takes the headphones off, is that still the show?",
+              "it": "E se uno si toglie le cuffie, è ancora la mostra?",
+              "hy": "Իսկ եթե մեկը հանի ականջակալները, դա դեռ ցուցահա՞նդես է։"
+            },
+            "react": {
+              "en": "Then it’s the garden. Which is also the show. There’s no off switch for viriditas.",
+              "it": "Allora è il giardino. Che è anche la mostra. La viriditas non ha l’interruttore.",
+              "hy": "Այդ դեպքում դա պարտեզն է։ Որն էլ ցուցահանդես է։ Viriditas-⁠ը անջատիչ չունի։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "wall-text",
+      "even": {
+        "they": {
+          "en": "Our text speaks of deep listening, seven garden rooms, a slow attunement. And your wall text? Or is the wall the bit you walk past?",
+          "it": "Il nostro testo parla di ascolto profondo, sette stanze nel giardino, una lenta sintonia. E la vostra didascalia? O il muro è la parte davanti a cui si passa?",
+          "hy": "Մեր տեքստը խոսում է խորը ունկնդրման, պարտեզի յոթ սենյակների, դանդաղ ներդաշնակման մասին։ Իսկ ձե՞ր պատի տեքստը։ Թե՞ պատն այն է, ինչի կողքով անցնում եք։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Seven rooms in a garden with no ceiling. That’s a wall text we’d queue for.",
+              "it": "Sette stanze in un giardino senza soffitto. Per una didascalia così faremmo la coda.",
+              "hy": "Յոթ սենյակ՝ առանց առաստաղի պարտեզում։ Այդպիսի պատի տեքստի համար հերթ կկանգնեինք։"
+            },
+            "react": {
+              "en": "No ceiling. One very long ochre wall. But thank you. We’ll whisper that to the press.",
+              "it": "Niente soffitto. Un solo muro ocra, lunghissimo. Ma grazie. Lo sussurreremo alla stampa.",
+              "hy": "Առաստաղ չկա։ Մի շատ երկար օխրա պատ կա։ Բայց շնորհակալություն։ Մամուլին կշշնջանք։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Our wall text is the city. Nobody needs headphones to read it.",
+              "it": "La nostra didascalia è la città. Per leggerla non servono cuffie.",
+              "hy": "Մեր պատի տեքստը քաղաքն է։ Կարդալու համար ականջակալ պետք չէ։"
+            },
+            "react": {
+              "en": "Nobody reads a city, dear. They walk past it. As you said.",
+              "it": "Nessuno legge una città, tesoro. Ci passa davanti. L’avete detto voi.",
+              "hy": "Քաղաքը ոչ ոք չի կարդում, սիրելիս։ Կողքով են անցնում։ Ինքներդ ասացիք։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "We had one. It blew into a canal.",
+              "it": "Ne avevamo una. È volata in un canale.",
+              "hy": "Ունեինք։ Քամին տարավ ջրանցքը։"
+            },
+            "react": {
+              "en": "Then the canal is reading it. That’s a deep listening exercise. We’ll allow it.",
+              "it": "Allora la sta leggendo il canale. È un esercizio di ascolto profondo. Lo accettiamo.",
+              "hy": "Ուրեմն ջրանցքն է կարդում։ Դա խորը ունկնդրման վարժություն է։ Թույլատրում ենք։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They drop to a whisper, then lower, until only the front row can hear.",
+          "it": "Abbassano la voce a un sussurro, poi ancora più giù, finché sente solo la prima fila.",
+          "hy": "Իջնում են շշուկի, հետո ավելի ցածր, մինչև միայն առաջին շարքն է լսում։"
+        },
+        "they": {
+          "en": "Deep listening is a practice. Oliveros gave her life to it. You can’t just… stride through it carrying a crimson Cross. Can you? Is that allowed?",
+          "it": "L’ascolto profondo è una pratica. Oliveros ci ha dedicato la vita. Non si può… attraversarlo a grandi passi con una Croce cremisi. O sì? È consentito?",
+          "hy": "Խորը ունկնդրումը պրակտիկա է։ Օլիվերոսն իր կյանքը նվիրեց դրան։ Չի կարելի պարզապես… մեծ քայլերով անցնել միջով՝ ալ Խաչը ձեռքին։ Թե՞ կարելի է։ Թույլատրվա՞ծ է։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "A walk is listening with your feet. Every step asks the city a question.",
+              "it": "Camminare è ascoltare con i piedi. Ogni passo fa una domanda alla città.",
+              "hy": "Քայլելը ոտքերով ունկնդրել է։ Ամեն քայլ քաղաքին մի հարց է տալիս։"
+            },
+            "react": {
+              "en": "Listening with your feet. Fine. We’ll consider an eighth room. Shoes off, obviously.",
+              "it": "Ascoltare con i piedi. Va bene. Valuteremo un’ottava stanza. Scalzi, ovviamente.",
+              "hy": "Ոտքերով ունկնդրել։ Լավ։ Կմտածենք ութերորդ սենյակի մասին։ Բոբիկ, իհարկե։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": [
+              "student"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "How do you teach it? Our students hear everything and listen to nothing.",
+              "it": "Come si insegna? I nostri studenti sentono tutto e non ascoltano niente.",
+              "hy": "Ինչպե՞ս են դա սովորեցնում։ Մեր ուսանողները ամեն ինչ լսում են, բայց ոչինչ չեն ունկնդրում։"
+            },
+            "react": {
+              "en": "Close your eyes, slow down, count the bees. Then admit you lost count. That’s day one.",
+              "it": "Chiudete gli occhi, rallentate, contate le api. Poi ammettete di aver perso il conto. È il primo giorno.",
+              "hy": "Փակեք աչքերը, դանդաղեք, մեղուներին հաշվեք։ Հետո խոստովանեք, որ հաշիվը կորցրիք։ Սա առաջին օրն է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "We can’t whisper. The Cross is so long the back end can’t hear the front.",
+              "it": "Noi non sappiamo sussurrare. La Croce è così lunga che la coda non sente la testa.",
+              "hy": "Մենք չենք կարող շշնջալ։ Խաչն այնքան երկար է, որ հետևի ծայրը չի լսում առջևի ծայրին։"
+            },
+            "react": {
+              "en": "Then it’s antiphonal. Front calls, back answers. Very old music. Very good music.",
+              "it": "Allora è antifonale. La testa chiama, la coda risponde. Musica molto antica. Musica molto buona.",
+              "hy": "Ուրեմն կանչ ու պատասխան է։ Առջևը կանչում է, հետևը՝ արձագանքում։ Շատ հին ու շատ լավ երաժշտություն։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Sorry, could you say that louder? The bees are drowning you out.",
+              "it": "Scusate, potete parlare più forte? Le api vi coprono.",
+              "hy": "Ներողություն, կարո՞ղ եք ավելի բարձր ասել։ Մեղուները խլացնում են ձեզ։"
+            },
+            "react": {
+              "en": "We will NOT say it louder. That’s the whole… oh. That was louder. Well done.",
+              "it": "NON lo diremo più forte. Il punto è proprio… oh. Questo era più forte. Complimenti.",
+              "hy": "ԲԱՐՁՐ ՉԵՆՔ ասի։ Ամբողջ իմաստը… օ՜։ Սա ավելի բարձր էր։ Ապրեք։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Hands up if you booked. Lovely. Booked, listened, stayed an hour. And who booked the walk? Ah. You can’t book a walk. It just… happens to you.",
+          "it": "Alzi la mano chi ha prenotato. Bene. Prenotato, ascoltato, restato un’ora. E chi ha prenotato la passeggiata? Ah. Una passeggiata non si prenota. Ti… capita.",
+          "hy": "Ով ամրագրել է, ձեռք բարձրացնի։ Հրաշալի է։ Ամրագրել, ունկնդրել, մնացել մի ժամ։ Իսկ ո՞վ է զբոսանքն ամրագրել։ Ա՜։ Զբոսանքը չես ամրագրում։ Այն պարզապես… պատահում է քեզ հետ։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "True. Nobody books us. They just get stuck behind the Cross on a bridge.",
+              "it": "Vero. Nessuno ci prenota. Restano solo bloccati dietro la Croce su un ponte.",
+              "hy": "Ճիշտ է։ Մեզ ոչ ոք չի ամրագրում։ Պարզապես մնում են կամրջի վրա՝ Խաչի հետևում խրված։"
+            },
+            "react": {
+              "en": "Stuck behind a procession, made to slow down. That’s our whole statement. You do it by accident.",
+              "it": "Bloccati dietro una processione, costretti a rallentare. È tutta la nostra dichiarazione. Voi lo fate per caso.",
+              "hy": "Թափորի հետևում խրված, ստիպված դանդաղելու։ Սա է մեր ամբողջ ասելիքը։ Դուք դա պատահաբար եք անում։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "So exclusive. Even the silence has a guest list.",
+              "it": "Che esclusiva. Anche il silenzio ha la lista degli invitati.",
+              "hy": "Ինչ էքսկլյուզիվ է։ Նույնիսկ լռությունը հյուրերի ցուցակ ունի։"
+            },
+            "react": {
+              "en": "A guest list for silence is the only fair one. Everybody gets the same nothing.",
+              "it": "Una lista invitati per il silenzio è l’unica equa. A tutti tocca lo stesso niente.",
+              "hy": "Լռության հյուրացուցակը միակ արդարն է։ Բոլորին նույն ոչինչն է բաժին հասնում։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "You can book us. Just stand somewhere in Venice. We’ll pass eventually.",
+              "it": "Potete prenotarci anche voi. Basta stare da qualche parte a Venezia. Prima o poi passiamo.",
+              "hy": "Մեզ կարելի է ամրագրել։ Պարզապես կանգնեք Վենետիկում որևէ տեղ։ Վաղ թե ուշ կանցնենք։"
+            },
+            "react": {
+              "en": "Eventually. That’s a time slot, technically. A very generous one.",
+              "it": "Prima o poi. Tecnicamente è una fascia oraria. Molto generosa.",
+              "hy": "Վաղ թե ուշ։ Տեխնիկապես դա ժամային միջակայք է։ Շատ առատաձեռն։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "name-drop",
+      "even": {
+        "they": {
+          "en": "We had breakfast with Brian. He asked if your units hum. We said we’d find out. Do they hum? Brian would want to know.",
+          "it": "Colazione con Brian. Ha chiesto se i vostri elementi ronzano. Abbiamo detto che ci saremmo informati. Ronzano? Brian vorrebbe saperlo.",
+          "hy": "Բրայանի հետ նախաճաշեցինք։ Հարցրեց՝ ձեր միավորները բզզո՞ւմ են։ Ասացինք՝ կպարզենք։ Բզզո՞ւմ են։ Բրայանը կուզեր իմանալ։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Tell him they hum while they dry. A curator from Seoul already recorded it.",
+              "it": "Ditegli che ronzano mentre asciugano. Un museo di Seul li ha già registrati.",
+              "hy": "Ասեք նրան, որ բզզում են չորանալիս։ Սեուլից մի համադրող արդեն ձայնագրել է։"
+            },
+            "react": {
+              "en": "Seoul? Who? No, don’t tell us. We’ll find out. We always find out. Gently.",
+              "it": "Seul? Chi? No, non diteci. Lo scopriremo. Scopriamo sempre tutto. Con calma.",
+              "hy": "Սեու՞լ։ Ո՞վ։ Ոչ, մի ասեք։ Կպարզենք։ Մենք միշտ պարզում ենք։ Կամաց։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "They thud. Tell Brian they thud.",
+              "it": "Fanno tonfo. Dite a Brian che fanno tonfo.",
+              "hy": "Դղրդում են։ Բրայանին ասեք՝ դղրդում են։"
+            },
+            "react": {
+              "en": "A thud is a very honest frequency. Brian loves an honest frequency.",
+              "it": "Il tonfo è una frequenza molto onesta. Brian adora le frequenze oneste.",
+              "hy": "Դղրդյունը շատ ազնիվ հաճախականություն է։ Բրայանը սիրում է ազնիվ հաճախականություններ։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "We had breakfast with Aram. He asked if your garden walks.",
+              "it": "Noi a colazione eravamo con Aram. Chiede se il vostro giardino cammina.",
+              "hy": "Իսկ մենք Արամի հետ նախաճաշեցինք։ Հարցրեց՝ ձեր պարտեզը քայլո՞ւմ է։"
+            },
+            "react": {
+              "en": "It doesn’t walk. It grows. Much slower. Much more seriously.",
+              "it": "Non cammina. Cresce. Molto più lentamente. Molto più seriamente.",
+              "hy": "Չի քայլում։ Աճում է։ Շատ ավելի դանդաղ։ Շատ ավելի լուրջ։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They hand Aram a spare pair of headphones, still in the plastic.",
+          "it": "Porgono ad Aram un paio di cuffie di riserva, ancora nella plastica.",
+          "hy": "Արամին տալիս են մի զույգ պահեստային ականջակալ՝ դեռ տոպրակի մեջ։"
+        },
+        "they": {
+          "en": "Brian, Patti, Meredith, Terry, Laraaji, Jim Jarmusch, all in one garden. Who’s in YOURS? Asking gently. Here, take a pair. We have spares.",
+          "it": "Brian, Patti, Meredith, Terry, Laraaji, Jim Jarmusch, tutti in un giardino. Chi c’è nel VOSTRO? Lo chiediamo con garbo. Tenete, un paio. Ne abbiamo di scorta.",
+          "hy": "Բրայան, Պատի, Մերեդիթ, Թերի, Լարաաջի, Ջիմ Ջարմուշ՝ բոլորը մեկ պարտեզում։ Իսկ ՁԵՐՈՒՄ ո՞վ է։ Մեղմորեն ենք հարցնում։ Ահա, մի զույգ վերցրեք։ Պահեստային ունենք։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Honestly? We walked here to hear you list them. The list is a work in itself.",
+              "it": "Sinceramente? Siamo venuti a piedi per sentirvi elencarli. L’elenco è un’opera in sé.",
+              "hy": "Անկեղծ ասա՞ծ։ Եկել ենք լսելու, թե ինչպես եք թվարկում։ Ցուցակն ինքնին գործ է։"
+            },
+            "react": {
+              "en": "The list IS a work. We’ve always said so. Nobody else says so. Thank you.",
+              "it": "L’elenco È un’opera. L’abbiamo sempre detto. Non lo dice nessun altro. Grazie.",
+              "hy": "Ցուցակը ՀԵՆՑ գործ է։ Միշտ ասել ենք։ Ուրիշ ոչ ոք չի ասում։ Շնորհակալություն։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Art students. Twelve of them. Unsigned. Paid in lunch.",
+              "it": "Studenti d’arte. Dodici. Senza contratto. Pagati in pranzi.",
+              "hy": "Արվեստի ուսանողներ։ Տասներկու հոգի։ Անանուն։ Վարձատրվում են ճաշով։"
+            },
+            "react": {
+              "en": "Unsigned voices, in a choir. Hildegard would have had them singing by Thursday.",
+              "it": "Voci senza contratto, in coro. Ildegarda li avrebbe fatti cantare entro giovedì.",
+              "hy": "Անանուն ձայներ՝ երգչախմբում։ Հիլդեգարդը մինչև հինգշաբթի նրանց կերգեցներ։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "A pigeon. It’s followed us from Tesa 41 all summer. Very loyal. Terrible pitch.",
+              "it": "Un piccione. Ci segue da Tesa 41 tutta l’estate. Fedelissimo. Intonazione pessima.",
+              "hy": "Մի աղավնի։ Ամբողջ ամառ Tesa 41-⁠ից մեր հետևից է գալիս։ Շատ հավատարիմ։ Սարսափելի լսողություն։"
+            },
+            "react": {
+              "en": "A pigeon. The plants have more range. But loyalty is rare. Keep it.",
+              "it": "Un piccione. Le piante hanno più estensione. Ma la fedeltà è rara. Tenetevelo.",
+              "hy": "Աղավնի։ Բույսերի ձայնն ավելի ընդգրկուն է։ Բայց հավատարմությունը հազվադեպ է։ Պահեք։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Thanks for the headphones. Is there a track where you don’t name-drop?",
+              "it": "Grazie per le cuffie. C’è una traccia in cui non fate nomi?",
+              "hy": "Շնորհակալ ենք ականջակալների համար։ Կա՞ մի թրեք, որտեղ անուններ չեք տալիս։"
+            },
+            "react": {
+              "en": "That track doesn’t exist. We looked. Two dozen artists, and nobody recorded it.",
+              "it": "Quella traccia non esiste. Abbiamo controllato. Due dozzine di artisti, e nessuno l’ha registrata.",
+              "hy": "Այդ թրեքը գոյություն չունի։ Ստուգել ենք։ Երկու տասնյակ արվեստագետ, ու ոչ ոք չձայնագրեց։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Everyone knows our line-up. Who knows theirs? Nobody? Don’t be shy, Armenia, say a name. Any name. We’ll wait. We’re very good at waiting.",
+          "it": "Tutti conoscono il nostro cartellone. Chi conosce il loro? Nessuno? Non siate timidi, Armenia, dite un nome. Uno qualsiasi. Aspettiamo. Siamo bravissimi ad aspettare.",
+          "hy": "Բոլորը գիտեն մեր ծրագիրը։ Իսկ նրանցը ո՞վ գիտի։ Ոչ ո՞ք։ Մի ամաչեք, Հայաստան, մի անուն ասեք։ Ցանկացած։ Կսպասենք։ Մենք շատ լավ ենք սպասում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Zadik. Aram. The students. And whoever’s holding the back of the Cross today.",
+              "it": "Zadik. Aram. Gli studenti. E chiunque oggi regga il fondo della Croce.",
+              "hy": "Զադիկ։ Արամ։ Ուսանողները։ Եվ ով էլ որ այսօր Խաչի հետևի ծայրն է պահում։"
+            },
+            "react": {
+              "en": "Whoever’s holding the back. Oh, that’s lovely. Anonymous and essential. Like the bees.",
+              "it": "Chiunque regga il fondo. Oh, che bello. Anonimo ed essenziale. Come le api.",
+              "hy": "Ով էլ որ հետևի ծայրն է պահում։ Օ՜, ինչ սիրուն է։ Անանուն ու անփոխարինելի։ Մեղուների պես։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "A collector who left your garden early. They said the quiet was too loud.",
+              "it": "Un collezionista uscito presto dal vostro giardino. Diceva che il silenzio era troppo forte.",
+              "hy": "Մի կոլեկցիոներ, որ ձեր պարտեզից շուտ դուրս եկավ։ Ասաց՝ լռությունը չափից բարձր էր։"
+            },
+            "react": {
+              "en": "Too loud! Tell them to come back. Tuesday. Bring their own silence.",
+              "it": "Troppo forte! Ditegli di tornare. Martedì. Con il proprio silenzio.",
+              "hy": "Չափից բա՜րձր։ Ասեք՝ թող վերադառնա։ Երեքշաբթի։ Իր լռությունը թող բերի։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Venice. It’s in the show.",
+              "it": "Venezia. È nella mostra.",
+              "hy": "Վենետիկը։ Նա էլ է ցուցահանդեսում։"
+            },
+            "react": {
+              "en": "Venice is in EVERYONE’S show, dear. Ours just turned the volume down.",
+              "it": "Venezia è nella mostra di TUTTI, tesoro. Noi abbiamo solo abbassato il volume.",
+              "hy": "Վենետիկը ԲՈԼՈՐԻ ցուցահանդեսում է, սիրելիս։ Մենք պարզապես ձայնն իջեցրինք։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "A real question. We call our garden a sound walk. You call your walk a pavilion. Is a walk an exhibition? Or is it just… getting somewhere?",
+          "it": "Una domanda vera. Noi chiamiamo il giardino passeggiata sonora. Voi chiamate la passeggiata padiglione. Una passeggiata è una mostra? O è solo… andare da qualche parte?",
+          "hy": "Մի իսկական հարց։ Մենք մեր պարտեզը ձայնային զբոսանք ենք անվանում։ Դուք ձեր զբոսանքը տաղավար եք անվանում։ Զբոսանքը ցուցահանդե՞ս է։ Թե՞ պարզապես… ինչ-որ տեղ հասնել։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "An exhibition is anywhere people slow down. You found a garden. We found a bridge.",
+              "it": "Una mostra è ovunque la gente rallenti. Voi avete trovato un giardino. Noi un ponte.",
+              "hy": "Ցուցահանդեսն այնտեղ է, որտեղ մարդիկ դանդաղում են։ Դուք պարտեզ գտաք։ Մենք՝ կամուրջ։"
+            },
+            "react": {
+              "en": "A bridge. Hm. Nobody slows down on a bridge in Venice. Except behind you, apparently.",
+              "it": "Un ponte. Mm. A Venezia nessuno rallenta su un ponte. Tranne dietro di voi, a quanto pare.",
+              "hy": "Կամուրջ։ Հըմ։ Վենետիկում կամրջի վրա ոչ ոք չի դանդաղում։ Բացի ձեր հետևից, ըստ երևույթին։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Yours is a walk you book, in a garden nobody can find. Ours finds you.",
+              "it": "La vostra si prenota, in un giardino che nessuno trova. La nostra vi trova da sé.",
+              "hy": "Ձերը ամրագրվող զբոսանք է՝ մի պարտեզում, որը ոչ ոք չի գտնում։ Մերը ինքն է քեզ գտնում։"
+            },
+            "react": {
+              "en": "Finding people who didn’t ask isn’t a walk, dear. It’s a parade.",
+              "it": "Trovare chi non l’ha chiesto non è una passeggiata, tesoro. È una parata.",
+              "hy": "Գտնել նրանց, ովքեր չեն խնդրել, զբոսանք չէ, սիրելիս։ Շքերթ է։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": [
+              "student"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Yours is the first show where our students went quiet without being asked.",
+              "it": "Con voi, per la prima volta, i nostri studenti hanno taciuto senza che glielo chiedessimo.",
+              "hy": "Ձերը առաջին ցուցահանդեսն է, որտեղ մեր ուսանողները լռեցին՝ առանց խնդրելու։"
+            },
+            "react": {
+              "en": "That’s the garden. It does that. They’re welcome back. With a booking. Gently.",
+              "it": "È il giardino. Fa così. Possono tornare. Con prenotazione. Con calma.",
+              "hy": "Դա պարտեզն է։ Այդպես է անում։ Թող նորից գան։ Ամրագրումով։ Կամաց։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They slow their speech to one word a second, at garden pace.",
+          "it": "Rallentano a una parola al secondo, al passo del giardino.",
+          "hy": "Դանդաղեցնում են խոսքը՝ վայրկյանում մեկ բառ, պարտեզի տեմպով։"
+        },
+        "they": {
+          "en": "A walk… is not… an exhibition… unless… it slows you… down. Ours slows you down. Yours moves the crowd. Along. Quickly. Away.",
+          "it": "Una passeggiata… non è… una mostra… a meno che… non ti faccia… rallentare. La nostra ti fa rallentare. La vostra porta via la folla. Di corsa. Lontano.",
+          "hy": "Զբոսանքը… ցուցահանդես… չէ… եթե… քեզ… չի դանդաղեցնում։ Մերը դանդաղեցնում է։ Ձերը ամբոխին տանում է։ Արագ։ Հեռու։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "True. We’re fast. The Cross is heavy and the bridges are steep. Slow is a luxury.",
+              "it": "Vero. Siamo veloci. La Croce pesa e i ponti sono ripidi. La lentezza è un lusso.",
+              "hy": "Ճիշտ է։ Մենք արագ ենք։ Խաչը ծանր է, կամուրջները՝ զառիթափ։ Դանդաղությունը շքեղություն է։"
+            },
+            "react": {
+              "en": "A luxury. Hm. We hadn’t thought of it as a luxury. We’d thought of it as a booking.",
+              "it": "Un lusso. Mm. Non ci avevamo pensato come a un lusso. Ci avevamo pensato come a una prenotazione.",
+              "hy": "Շքեղություն։ Հըմ։ Չէինք մտածել դրա մասին որպես շքեղության։ Մտածել էինք որպես ամրագրման։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A collector stayed in your garden two hours and missed their own dinner. They blame you.",
+              "it": "Un collezionista è rimasto due ore nel vostro giardino e ha saltato la sua cena. Dà la colpa a voi.",
+              "hy": "Մի կոլեկցիոներ երկու ժամ մնաց ձեր պարտեզում ու բաց թողեց իր իսկ ընթրիքը։ Ձեզ է մեղադրում։"
+            },
+            "react": {
+              "en": "Best review we’ve had. Dinners happen every night. Bees don’t.",
+              "it": "La recensione migliore mai avuta. Le cene ci sono ogni sera. Le api no.",
+              "hy": "Մեր լավագույն գրախոսականն է։ Ընթրիք ամեն երեկո կա։ Մեղուներ՝ ոչ։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Your garden’s so slow the vines have overtaken the tour.",
+              "it": "Il vostro giardino è così lento che l’edera ha superato la visita.",
+              "hy": "Ձեր պարտեզն այնքան դանդաղ է, որ բաղեղն էքսկուրսիային առաջ է անցել։"
+            },
+            "react": {
+              "en": "The vines are SUPPOSED to be ahead of the tour. That’s rather the point. Greening.",
+              "it": "L’edera DEVE stare davanti alla visita. È proprio quello il punto. Rinverdire.",
+              "hy": "Բաղեղը ՊԵՏՔ Է էքսկուրսիայից առաջ լինի։ Ամբողջ իմաստը դա է։ Կանաչելը։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You’re slowing down mid-sentence. Is this part of the show?",
+              "it": "State rallentando a metà frase. Fa parte della mostra?",
+              "hy": "Նախադասության կեսին դանդաղում եք։ Սա էլ ցուցահանդեսի մա՞սն է։"
+            },
+            "react": {
+              "en": "Everything… is part… of the… oh, that was quick. You’re very quick. Too quick.",
+              "it": "Tutto… fa parte… della… oh, che rapidità. Siete rapidissimi. Troppo.",
+              "hy": "Ամեն ինչ… մասն է… այն… օ՜, ինչ արագ էր։ Շատ արագ եք։ Չափից արագ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Shall we ask? Who here stayed an hour in our garden? So many. And who stayed an hour with a walk? That’s all right. It’s hard to stay with something that’s leaving.",
+          "it": "Chiediamo? Chi qui è rimasto un’ora nel nostro giardino? Tantissimi. E chi è rimasto un’ora con una passeggiata? Non importa. È difficile restare con qualcosa che se ne va.",
+          "hy": "Հարցնե՞նք։ Ո՞վ է մեր պարտեզում մի ժամ մնացել։ Շատերը։ Իսկ ո՞վ է մի ժամ մնացել զբոսանքի հետ։ Ոչինչ։ Դժվար է մնալ մի բանի հետ, որ հեռանում է։"
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": [
+              "critic",
+              "student"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "And who remembers what they heard? Not the names. The sound.",
+              "it": "E chi si ricorda cosa ha sentito? Non i nomi. Il suono.",
+              "hy": "Իսկ ո՞վ է հիշում, թե ինչ լսեց։ Ոչ թե անունները։ Ձայնը։"
+            },
+            "react": {
+              "en": "The sound was the bees. And Eno. And the bees. It blends. That’s the point.",
+              "it": "Il suono erano le api. E Eno. E le api. Si fonde. È quello il punto.",
+              "hy": "Ձայնը մեղուներն էին։ Ու Ինոն։ Ու մեղուները։ Միաձուլվում է։ Իմաստն էլ դա է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Stayed an hour? It took an hour to find the gate.",
+              "it": "Restare un’ora? Ci è voluta un’ora per trovare il cancello.",
+              "hy": "Մի ժամ մնա՞լ։ Մի ժամ պահանջվեց դարպասը գտնելու համար։"
+            },
+            "react": {
+              "en": "The gate is behind the church, by the station. It’s hard to find. That’s a feature.",
+              "it": "Il cancello è dietro la chiesa, vicino alla stazione. Difficile da trovare. È voluto.",
+              "hy": "Դարպասը եկեղեցու հետևում է, կայարանի մոտ։ Դժվար է գտնել։ Դա թերություն չէ, առանձնահատկություն է։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "An hour in your garden beats a week in the Giardini. Ask the curator in the corner.",
+              "it": "Un’ora nel vostro giardino vale una settimana ai Giardini. Chiedete a chi cura mostre, lì nell’angolo.",
+              "hy": "Մի ժամը ձեր պարտեզում ավելին է, քան մի շաբաթը Ջարդինիում։ Հարցրեք անկյունում կանգնած համադրողին։"
+            },
+            "react": {
+              "en": "The curator in the corner has asked us for a slot twice. Hello. Thursday. Gently.",
+              "it": "Chi è nell’angolo ci ha chiesto un posto due volte. Salve. Giovedì. Con calma.",
+              "hy": "Անկյունի համադրողը երկու անգամ տեղ է խնդրել մեզնից։ Բարև։ Հինգշաբթի։ Կամաց։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Between us: we never take the headphones off. Not at dinner. Not at the press preview. What’s the thing YOU can never put down?",
+          "it": "Detto tra noi: non ci togliamo mai le cuffie. Né a cena. Né all’anteprima stampa. Qual è la cosa che VOI non riuscite mai a mettere giù?",
+          "hy": "Մեր մեջ ասած՝ մենք երբեք չենք հանում ականջակալները։ Ոչ ընթրիքին, ոչ մամուլի նախադիտմանը։ Իսկ ԴՈՒՔ ի՞նչը երբեք չեք կարողանում վայր դնել։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "The Cross. Literally. If we put it down in a calle, it blocks the calle.",
+              "it": "La Croce. Letteralmente. Se la posiamo in una calle, la calle è bloccata.",
+              "hy": "Խաչը։ Բառացիորեն։ Եթե նրբանցքում վայր դնենք, նրբանցքը կփակվի։"
+            },
+            "react": {
+              "en": "That’s the best sentence we’ve heard all season. May we whisper it to someone?",
+              "it": "È la frase più bella che abbiamo sentito in tutta la stagione. Possiamo sussurrarla a qualcuno?",
+              "hy": "Ամբողջ սեզոնի լսած լավագույն նախադասությունն է։ Կարո՞ղ ենք մեկին շշնջալ։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Our phones. Someone has to film the things you can only hear.",
+              "it": "I telefoni. Qualcuno deve filmare le cose che si possono solo sentire.",
+              "hy": "Հեռախոսները։ Մեկը պետք է տեսագրի այն, ինչ կարելի է միայն լսել։"
+            },
+            "react": {
+              "en": "Film the garden all you like. It sounds terrible on a phone. That’s the point.",
+              "it": "Filmate il giardino quanto volete. Al telefono suona malissimo. È questo il punto.",
+              "hy": "Պարտեզը որքան ուզեք տեսագրեք։ Հեռախոսով սարսափելի է հնչում։ Իմաստը հենց դա է։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "We put everything down. It’s called a studio.",
+              "it": "Noi mettiamo giù tutto. Si chiama studio.",
+              "hy": "Մենք ամեն ինչ վայր ենք դնում։ Դա կոչվում է արվեստանոց։"
+            },
+            "react": {
+              "en": "A studio. With the radio on, we imagine. Loudly. Dear.",
+              "it": "Uno studio. Con la radio accesa, immaginiamo. A palla. Tesoro.",
+              "hy": "Արվեստանոց։ Ռադիոն միացրած, պատկերացնում ենք։ Բարձր։ Սիրելիս։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They lift one ear-cup, listen to Venice for a second, and wince.",
+          "it": "Sollevano un lato della cuffia, ascoltano Venezia un secondo e fanno una smorfia.",
+          "hy": "Բարձրացնում են ականջակալի մի կողմը, մի պահ լսում Վենետիկը ու ծամածռվում։"
+        },
+        "they": {
+          "en": "Off the record: the garden is booked out till closing, and even we can’t get a slot. What’s the worst part of yours? Whisper it.",
+          "it": "Fuori dai denti: il giardino è pieno fino alla chiusura, e nemmeno noi troviamo un posto. Qual è la parte peggiore della vostra? Sussurratela.",
+          "hy": "Մեր մեջ մնա՝ պարտեզը մինչև փակումն ամրագրված է, ու նույնիսկ մենք տեղ չենք գտնում։ Իսկ ձերի ամենավատ կողմը ո՞րն է։ Շշնջացեք։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Getting the Cross round the corner at the Scalzi bridge. We did it once. Nobody saw how.",
+              "it": "Far girare la Croce all’angolo del ponte degli Scalzi. Ci siamo riusciti una volta. Nessuno ha visto come.",
+              "hy": "Սկալցիի կամրջի մոտ Խաչը անկյունից պտտեցնելը։ Մի անգամ հաջողվեց։ Ոչ ոք չտեսավ՝ ինչպես։"
+            },
+            "react": {
+              "en": "Nobody saw how. Beautiful. Keep it that way. Unrecorded is the new exclusive.",
+              "it": "Nessuno ha visto come. Splendido. Che resti così. Non registrato è il nuovo esclusivo.",
+              "hy": "Ոչ ոք չտեսավ՝ ինչպես։ Հրաշալի է։ Թող այդպես մնա։ Չձայնագրվածն է նոր էքսկլյուզիվը։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "The worst part? We can’t hear the bees over the Cross.",
+              "it": "La parte peggiore? Con la Croce non sentiamo le api.",
+              "hy": "Ամենավա՞տ կողմը։ Խաչի պատճառով մեղուներին չենք լսում։"
+            },
+            "react": {
+              "en": "Ha. Then come in. Leave the Cross at the gate. We’ll lend you a pair.",
+              "it": "Ah. Allora entrate. Lasciate la Croce al cancello. Vi prestiamo un paio di cuffie.",
+              "hy": "Հա։ Ուրեմն ներս եկեք։ Խաչը դարպասի մոտ թողեք։ Մի զույգ ականջակալ կտանք։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Booked out till closing. It must be exhausting, being the quiet everyone wants.",
+              "it": "Pieno fino alla chiusura. Dev’essere sfiancante, essere il silenzio che vogliono tutti.",
+              "hy": "Ամրագրված մինչև փակում։ Երևի հոգնեցուցիչ է լինել այն լռությունը, որ բոլորն են ուզում։"
+            },
+            "react": {
+              "en": "It IS exhausting. Thousands of people wanting silence. We hand it out by the hour.",
+              "it": "È sfiancante, SÌ. Migliaia di persone che vogliono silenzio. Lo distribuiamo a ore.",
+              "hy": "ՀՈԳՆԵՑՈՒՑԻՉ է։ Հազարավոր մարդիկ լռություն են ուզում։ Մենք այն ժամերով ենք բաժանում։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Off the record? Your plants are wired for sound.",
+              "it": "Fuori dai denti? Le vostre piante sono microfonate.",
+              "hy": "Մեր մեջ մնա՞։ Ձեր բույսերին միկրոֆոններ են միացված։"
+            },
+            "react": {
+              "en": "The plants are very discreet. Mostly. The basil talks.",
+              "it": "Le piante sono molto discrete. Quasi sempre. Il basilico parla.",
+              "hy": "Բույսերը շատ զուսպ են։ Հիմնականում։ Ռեհանը բերանը չի պահում։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we’re among friends: the garden is full, the bees are happy, and everyone is HERE. And out there, walkers? Doesn’t it get loud?",
+          "it": "Visto che siamo tra amici: il giardino è pieno, le api sono felici, e tutti sono QUI. E là fuori, camminatori? Non diventa rumoroso?",
+          "hy": "Քանի որ ընկերների մեջ ենք՝ պարտեզը լիքն է, մեղուները գոհ են, և բոլորը ԱՅՍՏԵՂ են։ Իսկ այնտեղ, քայլողնե՞ր։ Աղմկոտ չի՞ լինում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Very. But some nights the units dry in silence, and the studio is the quietest room in Venice.",
+              "it": "Molto. Ma certe notti gli elementi asciugano in silenzio, e lo studio è la stanza più quieta di Venezia.",
+              "hy": "Շատ։ Բայց որոշ գիշերներ միավորները լռության մեջ են չորանում, և արվեստանոցը Վենետիկի ամենալուռ սենյակն է։"
+            },
+            "react": {
+              "en": "Drying in silence. That’s a sound work. Don’t tell Brian. He’ll want to record it.",
+              "it": "Asciugare in silenzio. Questa è un’opera sonora. Non ditelo a Brian. Vorrà registrarla.",
+              "hy": "Չորանալ լռության մեջ։ Սա ձայնային գործ է։ Բրայանին մի ասեք։ Կուզենա ձայնագրել։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "A collector asked us to walk past their palazzo, slowly, every Sunday. Loud pays.",
+              "it": "Un collezionista ci ha chiesto di passare sotto il suo palazzo, piano, ogni domenica. Il rumore paga.",
+              "hy": "Մի կոլեկցիոներ խնդրեց ամեն կիրակի դանդաղ անցնել իր պալացցոյի մոտով։ Աղմուկը վճարում է։"
+            },
+            "react": {
+              "en": "Every Sunday? That’s a residency. We’d have called it a residency. And booked it.",
+              "it": "Ogni domenica? È una residenza. Noi l’avremmo chiamata residenza. E prenotata.",
+              "hy": "Ամեն կիրակի՞։ Դա ռեզիդենցիա է։ Մենք ռեզիդենցիա կանվանեինք։ Ու կամրագրեինք։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Loud is fine. Nobody’s ever had to book to hear us.",
+              "it": "Il rumore va bene. Nessuno ha mai dovuto prenotare per sentirci.",
+              "hy": "Աղմուկը նորմալ է։ Մեզ լսելու համար ոչ ոք երբեք ամրագրում չի արել։"
+            },
+            "react": {
+              "en": "That’s… not the boast you think it is. Is it? We’ll listen to it again later.",
+              "it": "Questo… non è il vanto che credete. O sì? Lo riascolteremo più tardi.",
+              "hy": "Սա… այն պարծանքը չէ, ինչ կարծում եք։ Թե՞ է։ Հետո նորից կլսենք։"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross and they follow the crowd, slowly. A spare pair of headphones in Aram’s hand: “For the studio. Thursdays are best.”",
+      "it": "La folla segue la Croce e la Santa Sede segue la folla, piano. Un paio di cuffie di riserva in mano ad Aram: «Per lo studio. Il giovedì è il giorno migliore.»",
+      "hy": "Ամբոխը հետևում է Խաչին, իսկ նրանք՝ ամբոխին, դանդաղ։ Արամի ձեռքում մի զույգ պահեստային ականջակալ է՝ «Արվեստանոցի համար։ Հինգշաբթին լավագույն օրն է»։"
+    },
+    "friends": {
+      "en": "The crowd drifts back to the gate. They don’t. “Come at closing. We’ll let you in without a slot. Shh.”",
+      "it": "La folla torna pian piano al cancello. La Santa Sede no. «Venite alla chiusura. Vi facciamo entrare senza prenotazione. Sst.»",
+      "hy": "Ամբոխը կամաց վերադառնում է դարպասի մոտ։ Նրանք՝ ոչ։ «Եկեք փակվելու ժամին։ Առանց ամրագրման ներս կթողնենք։ Սսս»։"
+    },
+    "room": {
+      "en": "The crowd is yours. They lift one ear-cup, listen to it go, and start a list of who left. Alphabetically.",
+      "it": "La folla è vostra. La Santa Sede alza un lato della cuffia, la sente andare e fa la lista di chi è uscito. In ordine alfabetico.",
+      "hy": "Ամբոխը ձերն է։ Նրանք բարձրացնում են ականջակալի մի կողմը, լսում են, թե ինչպես է հեռանում, ու կազմում գնացողների ցուցակը։ Այբբենական կարգով։"
+    },
+    "cold": {
+      "en": "They put their headphones back on, both ears. You’ve made a rival who can’t hear you, on purpose.",
+      "it": "La Santa Sede si rimette le cuffie, su tutte e due le orecchie. Ora avete una rivalità che non vi sente, di proposito.",
+      "hy": "Նրանք նորից դնում են ականջակալները՝ երկու ականջին էլ։ Դուք մրցակից ձեռք բերեցիք, որ ձեզ չի լսում։ Դիտմամբ։"
+    },
+    "lost": {
+      "en": "The gate opens. All twelve are handed headphones. Nobody says goodbye; nobody would have heard it.",
+      "it": "Il cancello si apre. A tutti e dodici vengono date le cuffie. Nessuno saluta; non l’avrebbe sentito nessuno.",
+      "hy": "Դարպասը բացվում է։ Տասներկուսին էլ ականջակալներ են տալիս։ Ոչ ոք հրաժեշտ չի տալիս՝ միևնույն է, ոչ ոք չէր լսի։"
+    },
+    "draw": {
+      "en": "A train from the station, a vaporetto, a bee. Everyone stops to listen. The conversation is over; nobody won, and it sounded lovely.",
+      "it": "Un treno dalla stazione, un vaporetto, un’ape. Tutti si fermano ad ascoltare. La conversazione è finita: non ha vinto nessuno, e suonava benissimo.",
+      "hy": "Գնացք կայարանից, վապորետտո, մի մեղու։ Բոլորը կանգ են առնում ու լսում։ Զրույցն ավարտվեց՝ ոչ ոք չհաղթեց, և շատ գեղեցիկ էր հնչում։"
+    }
+  }
+}

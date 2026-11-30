@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- How Many Angels Can Dance on the Head of a Pin? (Nordic Countries, 2026), as a paper cutout. Under Fehn's
+     concrete beams a padded figure shimmies up a living tree trunk; the red apple on the fallen trunk grins wider;
+     the foghorn blares, rings pulse across the garden and the leaves shake, while the cracked bronze head on its
+     stilts keeps staring. One 12 s loop. -->
+<defs>
+  <filter id="nc-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <style>
+    .nc-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .nc-ring { opacity: 0; transform-origin: 300px 70px; animation: nc-ring 12s ease-out infinite; }
+    .nc-leaf { transform-origin: 262px 60px; animation: nc-leaf 12s linear infinite; }
+    .nc-climb { animation: nc-climb 6s ease-in-out infinite; }
+    .nc-grin { transform-origin: 122px 99px; animation: nc-grin 3s ease-in-out infinite alternate; }
+    @keyframes nc-ring { 0% { opacity: 0; transform: scale(.1); } 2% { opacity: 1; } 22% { opacity: 0; transform: scale(2.2); } 100% { opacity: 0; transform: scale(2.2); } }
+    @keyframes nc-leaf { 0%, 24%, 100% { transform: translate(0, 0) rotate(0); } 3% { transform: translate(-2px, 0) rotate(-2deg); } 6% { transform: translate(2px, -1px) rotate(2deg); } 9% { transform: translate(-2px, 0) rotate(-1.5deg); } 12% { transform: translate(1.5px, 0) rotate(1deg); } 16% { transform: translate(-1px, 0) rotate(-.5deg); } }
+    @keyframes nc-climb { 0%, 100% { transform: translateY(0); } 15% { transform: translateY(-6px); } 22% { transform: translateY(-6px); } 37% { transform: translateY(-14px); } 44% { transform: translateY(-14px); } 58% { transform: translateY(-24px); } 66% { transform: translateY(-24px); } }
+    @keyframes nc-grin { from { transform: scaleX(.7); } to { transform: scaleX(1.25); } }
+    @media (prefers-reduced-motion: reduce) { .nc-ring, .nc-leaf, .nc-climb, .nc-grin { animation: none; } }
+  </style>
+</defs>
+<!-- back: pale walls, the glass wall onto the garden -->
+<rect width="320" height="180" fill="#E4E2DC"/>
+<rect x="212" y="46" width="108" height="82" fill="#d8e6c8"/>
+<g class="nc-leaf" filter="url(#nc-p)" fill="#6E8F4E">
+  <path d="M206 92c-4-14 6-26 18-22 2-14 20-18 28-6 8-10 26-8 30 4 10-6 24 0 24 12 10 2 16 10 14 18z" class="nc-e"/>
+  <path d="M232 70c2-8 10-10 16-6M278 66c4-6 12-6 16 0" stroke="#4f6f38" stroke-width="1.4" fill="none"/>
+</g>
+<rect x="212" y="100" width="108" height="28" fill="#cfd7b8"/>
+<!-- the cracked bronze head on three stilts, sandbags at its feet -->
+<g filter="url(#nc-p)">
+  <path d="M248 128L262 74M276 128L262 74M262 128V74" stroke="#9aa0a5" stroke-width="1.8"/>
+  <path d="M244 124h10v5h-10zM257 124h10v5h-10zM271 124h10v5h-10z" fill="#F4F1E8" class="nc-e"/>
+  <path d="M249 66c0-10 6-16 13-16s14 6 14 16c0 8-5 14-14 14s-13-6-13-14z" fill="#8C6A3F" class="nc-e"/>
+  <ellipse cx="257" cy="63" rx="2.2" ry="2.6" fill="#2a1d12"/><ellipse cx="268" cy="63" rx="2.2" ry="2.6" fill="#2a1d12"/>
+  <path d="M262 52l-2 8 3 4-2 6M270 56l-3 6M258 72h8" stroke="#5a4226" stroke-width=".8" fill="none"/>
+</g>
+<path d="M212 46v82M248 46v82M284 46v82" stroke="#c9c6be" stroke-width="2"/>
+<!-- the concrete beam ceiling -->
+<rect width="320" height="46" fill="#d4d1c9"/>
+<path d="M0 3h320M0 10h320M0 16h320M0 22h320M0 27.5h320M0 32.5h320M0 37h320M0 41h320M0 44.5h320" stroke="#f3f1ec" stroke-width="2.6"/>
+<path d="M0 46h320" stroke="#b8b4aa" stroke-width="1.4"/>
+<!-- the foghorn's rings -->
+<g fill="none" stroke="#5B5853" stroke-width="1.6" opacity=".8"><circle class="nc-ring" cx="300" cy="70" r="30"/><circle class="nc-ring" cx="300" cy="70" r="30" style="animation-delay:.5s"/><circle class="nc-ring" cx="300" cy="70" r="30" style="animation-delay:1s"/></g>
+<!-- floor -->
+<rect y="128" width="320" height="52" fill="#ecebe6"/><path d="M0 128h320" stroke="#c9c6be" stroke-width="1"/>
+<g fill="#d6d3cb"><circle cx="70" cy="136" r="1"/><circle cx="160" cy="134" r="1"/><circle cx="240" cy="138" r="1"/><circle cx="110" cy="146" r="1"/><circle cx="200" cy="150" r="1"/></g>
+<!-- a headless sail-cloth giant with bronze hands -->
+<g filter="url(#nc-p)">
+  <path d="M28 128l2-36h8l1 36zM42 128l-1-36h8l2 36z" fill="#F4F1E8" class="nc-e"/>
+  <path d="M26 54h28l4 40H22z" fill="#F4F1E8" class="nc-e"/><path d="M30 60v30M40 56v36M50 60v30" stroke="#dcd6c8" stroke-width=".8"/>
+  <path d="M24 58l-6 36M56 58l6 36" stroke="#F4F1E8" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="18" cy="96" r="3" fill="#8C6A3F"/><circle cx="62" cy="96" r="3" fill="#8C6A3F"/>
+</g>
+<!-- the living tree trunk through the roof, and its climber -->
+<g filter="url(#nc-p)"><path d="M186 0h14v128h-14z" fill="#7a6a58" class="nc-e"/></g>
+<path d="M190 10v20M196 40v26M189 76v18M195 104v18" stroke="#5e5040" stroke-width="1"/>
+<g class="nc-climb" filter="url(#nc-p)">
+  <ellipse cx="193" cy="104" rx="8" ry="12" fill="#5B5853" class="nc-e"/>
+  <circle cx="193" cy="89" r="5.4" fill="#5B5853" class="nc-e"/>
+  <path d="M186 98c4-3 10-3 14 0M186 104c4 3 10 3 14 0M187 114l-2 10M199 114l2 10" stroke="#4a4744" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+</g>
+<!-- the fallen trunk with its creatures, antlers and the grinning apple -->
+<g transform="translate(-12 0)">
+<g filter="url(#nc-p)">
+  <path d="M70 92l-6-16 6 4-2-12 6 10 2-8 2 10M152 92l2-18-6-6 8 4 2-10 2 12 6-4-6 10" stroke="#4A3526" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M52 100c30-6 90-8 126-4 6 0 10 4 10 10s-4 10-10 10c-40 4-96 2-126-2-4 0-6-4-6-7s2-7 6-7z" fill="#4A3526" class="nc-e"/>
+  <path d="M60 104h40M108 108h50M70 112h30" stroke="#6a4d36" stroke-width="1"/>
+  <g fill="#1d1a17"><path d="M84 99l1-8h5l1 8z"/><circle cx="87.5" cy="89" r="3"/><circle cx="85" cy="86.4" r="1.4"/><circle cx="90" cy="86.4" r="1.4"/><path d="M140 98l1-6h4l1 6z"/><circle cx="143" cy="90" r="2.4"/><path d="M100 99l2-4 3 4z"/></g>
+  <circle cx="122" cy="94" r="7" fill="#C8302B" class="nc-e"/><path d="M122 87c0-3 2-4 3-5" stroke="#4A3526" stroke-width="1.2" fill="none"/>
+</g>
+<path class="nc-grin" d="M118 96c2 3 6 3 8 0" stroke="#fffcf5" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+<g fill="#fffcf5"><circle cx="119.5" cy="92" r=".9"/><circle cx="124.5" cy="92" r=".9"/></g>
+</g>
+</svg>

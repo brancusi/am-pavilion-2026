@@ -1,0 +1,1032 @@
+{
+  "id": "serbia",
+  "version": 2,
+  "note": "A soft-spoken, courteous archivist who talks in dates, hums the A-minor nocturne and always has ‘just one more’ photograph; rattled, they reach for another box, answer with a date and hum louder. Jokes stay on filing, boxes, the nocturne and ‘accumulation’; never the suitcases, the title, the selection, the artist’s person or the history the archive holds.",
+  "where": {
+    "en": "Outside the Serbian Pavilion, the nocturne playing again",
+    "it": "Davanti al Padiglione Serbia, mentre riparte il notturno",
+    "hy": "Սերբիայի տաղավարի դիմաց, երբ նոկտյուրնը նորից է հնչում"
+  },
+  "intro": {
+    "en": "the Serbian Pavilion’s artist",
+    "it": "l’artista del Padiglione Serbia",
+    "hy": "Սերբիայի տաղավարի արվեստագետը"
+  },
+  "crowd": ["critic","critic","critic","tourist","tourist","tourist","influencer","influencer","student","student","curator","collector"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Ah, the walkers. Welcome. Come in from the light. May I show you one photograph first? Just one. It’s a short one. 1923.",
+          "it": "Ah, quelli della passeggiata. Benvenuti. Entrate, via dalla luce. Posso mostrarvi prima una fotografia? Una sola. È breve. 1923.",
+          "hy": "Ա՜հ, քայլողները։ Բարի գալուստ։ Ներս եկեք, լույսից հեռու։ Կարո՞ղ եմ նախ մի լուսանկար ցույց տալ։ Միայն մեկը։ Կարճ է։ Տարին՝ 1923։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","critic"],
+            "rapport": 2,
+            "text": {
+              "en": "We stayed for the whole nocturne, and found a photograph we can’t forget.",
+              "it": "Siamo rimasti per tutto il notturno, e abbiamo trovato una foto che non dimenticheremo.",
+              "hy": "Մնացինք մինչև նոկտյուրնի վերջը ու մի լուսանկար գտանք, որ չենք մոռանա։"
+            },
+            "react": {
+              "en": "Then it has found its archive. In you. That is the only shelf I truly trust.",
+              "it": "Allora ha trovato il suo archivio. In voi. È l’unico scaffale di cui mi fido davvero.",
+              "hy": "Ուրեմն այն գտավ իր արխիվը։ Ձեր մեջ։ Միակ դարակն է, որին իսկապես վստահում եմ։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "Just one? We’ve heard that from every archive in Venice.",
+              "it": "Una sola? L’abbiamo sentito da ogni archivio di Venezia.",
+              "hy": "Միայն մե՞կը։ Վենետիկի բոլոր արխիվներից էլ դա ենք լսել։"
+            },
+            "react": {
+              "en": "And did they stop at one? No. Nor shall I. But I warned you, which is courteous.",
+              "it": "E si sono fermati a una? No. Nemmeno io. Ma vi ho avvisato, il che è cortese.",
+              "hy": "Եվ մեկի վրա կանգ առա՞ն։ Ոչ։ Ես էլ չեմ առնի։ Բայց զգուշացրի, ինչը քաղաքավարի է։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["influencer","tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "We’d love to. Can we photograph your photograph?",
+              "it": "Volentieri. Possiamo fotografare la vostra fotografia?",
+              "hy": "Սիրով։ Կարո՞ղ ենք ձեր լուսանկարը լուսանկարել։"
+            },
+            "react": {
+              "en": "A photograph of a photograph. Then it is two items. You are helping. I will file it.",
+              "it": "La foto di una foto. Allora sono due pezzi. Mi state aiutando. La archivio.",
+              "hy": "Լուսանկարի լուսանկար։ Ուրեմն արդեն երկու նմուշ է։ Օգնում եք։ Կարխիվացնեմ։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Seventeen thousand images and objects, from more than eighty countries. A lifetime, gathered. And your units, walkers: how many? Do you keep them, or let them go?",
+          "it": "Diciassettemila immagini e oggetti, da più di ottanta paesi. Una vita, raccolta. E i vostri elementi, camminatori: quanti sono? Li conservate, o li lasciate andare?",
+          "hy": "Տասնյոթ հազար պատկեր ու առարկա՝ ավելի քան ութսուն երկրից։ Մի ամբողջ կյանք՝ հավաքված։ Իսկ ձեր միավորները, քայլողներ, քանի՞սն են։ Պահո՞ւմ եք, թե բաց թողնում։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "We let them go. A walk is an archive that refuses to be filed.",
+              "it": "Li lasciamo andare. Una passeggiata è un archivio che non si fa archiviare.",
+              "hy": "Բաց ենք թողնում։ Զբոսանքն արխիվ է, որ հրաժարվում է դասակարգվել։"
+            },
+            "react": {
+              "en": "An archive that refuses filing. That is a cry for help. I can help. I have folders.",
+              "it": "Un archivio che rifiuta l’archiviazione. È una richiesta d’aiuto. Posso aiutare. Ho le cartelline.",
+              "hy": "Արխիվ, որ հրաժարվում է դասակարգվել։ Դա օգնության կանչ է։ Կարող եմ օգնել։ Թղթապանակներ ունեմ։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Seventeen thousand. We have about a hundred, and we know every one by colour.",
+              "it": "Diciassettemila. Noi ne abbiamo un centinaio, e li conosciamo tutti per colore.",
+              "hy": "Տասնյոթ հազար։ Մենք մոտ հարյուր ունենք ու բոլորին գույնով ենք ճանաչում։"
+            },
+            "react": {
+              "en": "By colour! I know mine by date. Colours fade. Dates persist. Which is your oldest? Dated?",
+              "it": "Per colore! Io i miei li conosco per data. I colori sbiadiscono. Le date restano. Qual è il più vecchio? Datato?",
+              "hy": "Գույնո՜վ։ Ես իմոնք ամսաթվով եմ ճանաչում։ Գույները խամրում են։ Ամսաթվերը մնում են։ Ո՞րն է ամենահինը։ Ամսաթիվ ունի՞։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "The students keep them. In their rooms. Their landlords are less keen.",
+              "it": "Li tengono gli studenti. In camera loro. I padroni di casa sono meno entusiasti.",
+              "hy": "Ուսանողներն են պահում։ Իրենց սենյակներում։ Տանտերերն այնքան էլ ոգևորված չեն։"
+            },
+            "react": {
+              "en": "Landlords have ended more archives than damp. Tell the students: acid-free boxes. Always.",
+              "it": "I padroni di casa hanno distrutto più archivi dell’umidità. Ditelo agli studenti: scatole senza acidi. Sempre.",
+              "hy": "Տանտերերն ավելի շատ արխիվ են ոչնչացրել, քան խոնավությունը։ Ասեք ուսանողներին՝ առանց թթվի տուփեր։ Միշտ։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They reach for another archive box. It is the wrong box. They open it anyway.",
+          "it": "Prende un’altra scatola d’archivio. È quella sbagliata. La apre lo stesso.",
+          "hy": "Մեկ ուրիշ արխիվային տուփ է վերցնում։ Սխալ տուփն է։ Միևնույն է՝ բացում է։"
+        },
+        "they": {
+          "en": "Let me show you. 1931. No, this is 1932. Same street, a year on. You see? Nothing happened. And yet. THAT is the work. Can a walk do ‘and yet’?",
+          "it": "Vi faccio vedere. 1931. No, questa è del 1932. Stessa strada, un anno dopo. Vedete? Non è successo niente. Eppure. QUESTA è l’opera. Una passeggiata sa fare «eppure»?",
+          "hy": "Ցույց տամ։ 1931։ Ոչ, սա 1932 թվականից է։ Նույն փողոցը՝ մեկ տարի անց։ Տեսնո՞ւմ եք։ Ոչինչ չի պատահել։ Եվ այնուամենայնիվ։ ՍԱ է գործը։ Զբոսանքը կարո՞ղ է «այնուամենայնիվ» անել։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "A museum director asked us at dinner where your archive goes after Venice. We said, ask them.",
+              "it": "A cena un direttore di museo ci ha chiesto dove andrà il vostro archivio dopo Venezia. Abbiamo detto: lo chieda a voi.",
+              "hy": "Ընթրիքին մի թանգարանի տնօրեն հարցրեց, թե Վենետիկից հետո ուր է գնալու ձեր արխիվը։ Ասացինք՝ ձեզ հարցնի։"
+            },
+            "react": {
+              "en": "After Venice. Yes. That is what I hum about. Which museum? No, write it down. On the back of this.",
+              "it": "Dopo Venezia. Sì. È su questo che canticchio. Quale museo? No, scrivetelo. Sul retro di questa.",
+              "hy": "Վենետիկից հետո։ Այո։ Հենց դրա մասին եմ մռմռում։ Ո՞ր թանգարանը։ Ոչ, գրեք։ Սրա հետևի կողմին։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "The walk is mostly ‘and yet’. Then a bridge.",
+              "it": "La passeggiata è quasi tutta «eppure». Poi un ponte.",
+              "hy": "Զբոսանքը հիմնականում «այնուամենայնիվ» է։ Հետո՝ կամուրջ։"
+            },
+            "react": {
+              "en": "Ha. A bridge. Yes. Every good fragment ends at a bridge. I have several hundred bridges.",
+              "it": "Ah. Un ponte. Sì. Ogni buon frammento finisce su un ponte. Di ponti ne ho diverse centinaia.",
+              "hy": "Հա։ Կամուրջ։ Այո։ Ամեն լավ բեկոր կամրջի վրա է ավարտվում։ Ես մի քանի հարյուր կամուրջ ունեմ։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "It’s lovely to see someone take ‘In Minor Keys’ so literally.",
+              "it": "Che bello vedere qualcuno prendere In Minor Keys così alla lettera.",
+              "hy": "Հաճելի է տեսնել, որ մեկը In Minor Keys-⁠ը այդքան բառացի է ընդունել։"
+            },
+            "react": {
+              "en": "Literally, yes. A minor. The brief gave a key. I played it. Somebody had to read the brief.",
+              "it": "Alla lettera, sì. La minore. Il bando dava una tonalità. L’ho suonata. Qualcuno doveva pur leggere il bando.",
+              "hy": "Բառացի՝ այո։ Լա մինոր։ Առաջադրանքը տոնայնություն էր տալիս։ Ես նվագեցի։ Մեկը պետք է կարդար առաջադրանքը։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "That’s the third box. Is there a box that’s just for the boxes?",
+              "it": "È la terza scatola. C’è una scatola solo per le scatole?",
+              "hy": "Սա երրորդ տուփն է։ Տուփերի համար առանձին տուփ կա՞։"
+            },
+            "react": {
+              "en": "…There is. It is very well organised. I will not be showing it to you. It is too personal.",
+              "it": "…C’è. È ordinatissima. Non ve la mostrerò. È troppo personale.",
+              "hy": "…Կա։ Շատ կարգին է դասավորված։ Ձեզ ցույց չեմ տա։ Չափազանց անձնական է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "You see how they lean in? An archive is patient. A walk is over by six. Lovely! Like a postcard. I have eleven hundred postcards. Shall I find yours?",
+          "it": "Vedete come si sporgono? Un archivio è paziente. Una passeggiata finisce alle sei. Deliziosa! Come una cartolina. Ho millecento cartoline. Cerco la vostra?",
+          "hy": "Տեսնո՞ւմ եք՝ ինչպես են առաջ թեքվում։ Արխիվը համբերատար է։ Զբոսանքն ավարտվում է վեցին։ Սքանչելի՜ է։ Բացիկի պես։ Հազար հարյուր բացիկ ունեմ։ Ձերը գտնե՞մ։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 1,
+            "text": {
+              "en": "We’re done by six because the students have class. Also the Cross is heavy.",
+              "it": "Finiamo alle sei perché gli studenti hanno lezione. E la Croce pesa.",
+              "hy": "Վեցին ավարտում ենք, որովհետև ուսանողները դաս ունեն։ Եվ Խաչը ծանր է։"
+            },
+            "react": {
+              "en": "Class! Of course. And weight. Every archive is heavy. Mine needed a lorry. Yours needs students.",
+              "it": "Lezione! Certo. E il peso. Ogni archivio pesa. Al mio serviva un camion. Al vostro, gli studenti.",
+              "hy": "Դա՜ս։ Իհարկե։ Եվ ծանրությունը։ Ամեն արխիվ ծանր է։ Իմին բեռնատար էր պետք։ Ձերին՝ ուսանողներ։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "A postcard of us would be lovely. Nobody’s ever managed to file the Cross.",
+              "it": "Una cartolina di noi sarebbe bellissima. Nessuno è mai riuscito ad archiviare la Croce.",
+              "hy": "Մեր բացիկը հրաշալի կլիներ։ Խաչը դեռ ոչ ոք չի կարողացել արխիվացնել։"
+            },
+            "react": {
+              "en": "Thirty-six feet. It would need its own drawer. I have built the drawer, mentally. It is oak.",
+              "it": "Undici metri. Servirebbe un cassetto apposta. L’ho già costruito, mentalmente. È di rovere.",
+              "hy": "Տասնմեկ մետր։ Առանձին դարակ կպահանջի։ Մտքումս արդեն սարքել եմ։ Կաղնուց է։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["critic","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "When does a collection become a work? Asking for every collector in Venice.",
+              "it": "Quando una collezione diventa un’opera? Lo chiediamo per ogni collezionista di Venezia.",
+              "hy": "Ե՞րբ է հավաքածուն գործ դառնում։ Հարցնում ենք Վենետիկի բոլոր կոլեկցիոներների համար։"
+            },
+            "react": {
+              "en": "When it hums. Mine hums in A minor. Theirs mostly hum in insurance values. Forgive me.",
+              "it": "Quando canticchia. La mia canticchia in la minore. Le loro, per lo più, in valori assicurativi. Perdonatemi.",
+              "hy": "Երբ մռմռում է։ Իմը մռմռում է լա մինորով։ Նրանցը՝ հիմնականում ապահովագրական արժեքներով։ Ներեցեք։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": {
+          "en": "I don’t mean to be unkind. A walk is lovely. But it leaves nothing. No photograph, no paper, no map. What will the next century find of you? A blister?",
+          "it": "Non voglio essere scortese. Una passeggiata è deliziosa. Ma non lascia niente. Né foto, né carte, né mappe. Cosa troverà di voi il prossimo secolo? Una vescica?",
+          "hy": "Չեմ ուզում անբարյացակամ լինել։ Զբոսանքը սքանչելի է։ Բայց ոչինչ չի թողնում։ Ոչ լուսանկար, ոչ թուղթ, ոչ քարտեզ։ Հաջորդ դարը ձեզնից ի՞նչ կգտնի։ Բշտի՞կ։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "The next century will find your pavilion first. You’re the one who kept the receipts.",
+              "it": "Il prossimo secolo troverà prima il vostro padiglione. Siete voi quelli che tengono gli scontrini.",
+              "hy": "Հաջորդ դարը նախ ձեր տաղավարը կգտնի։ Անդորրագրերը դուք եք պահել։"
+            },
+            "react": {
+              "en": "Receipts, tram tickets, a menu, a dance programme from 1926. Yes. Somebody must.",
+              "it": "Scontrini, biglietti del tram, un menù, il programma di un ballo del 1926. Sì. Qualcuno deve pur farlo.",
+              "hy": "Անդորրագրեր, տրամվայի տոմսեր, մի ճաշացանկ, 1926 թվականի պարահանդեսի ծրագիր։ Այո։ Ինչ-որ մեկը պետք է պահի։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "One review said a wall of images is just accumulation. We’d rather leave nothing.",
+              "it": "Una recensione diceva che un muro di immagini è solo accumulo. Noi preferiamo non lasciare niente.",
+              "hy": "Մի գրախոսություն ասում էր՝ պատկերների պատը պարզապես կուտակում է։ Մենք նախընտրում ենք ոչինչ չթողնել։"
+            },
+            "react": {
+              "en": "Accumulation. Yes, I read it. They put me with Spain. Spain has postcards. I have a century.",
+              "it": "Accumulo. Sì, l’ho letto. Mi hanno messo accanto alla Spagna. La Spagna ha cartoline. Io ho un secolo.",
+              "hy": "Կուտակում։ Այո, կարդացել եմ։ Ինձ Իսպանիայի կողքին դրեցին։ Իսպանիան բացիկներ ունի։ Ես՝ մի դար։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "A blister, yes. Fully documented.",
+              "it": "Una vescica, sì. Documentata in pieno.",
+              "hy": "Բշտիկ՝ այո։ Ամբողջությամբ փաստագրված։"
+            },
+            "react": {
+              "en": "Then bring it. Dated, please. And captioned. Blisters fade. Captions persist.",
+              "it": "Allora portatela. Datata, prego. Con didascalia. Le vesciche passano. Le didascalie restano.",
+              "hy": "Ուրեմն բերեք։ Ամսաթվով, խնդրեմ։ Մակագրությամբ։ Բշտիկներն անցնում են։ Մակագրությունները՝ մնում։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They answer the next question with a date. Nobody asked a question.",
+          "it": "Risponde alla domanda successiva con una data. Nessuno ha fatto domande.",
+          "hy": "Հաջորդ հարցին ամսաթվով է պատասխանում։ Ոչ ոք հարց չէր տվել։"
+        },
+        "they": {
+          "en": "1957. Yes. That is my answer. Some critic said ‘accumulation’, as if a century were a heap. It is a constellation of fragments. Say it with me. Constellation.",
+          "it": "1957. Sì. È la mia risposta. Un critico ha scritto «accumulo», come se un secolo fosse un mucchio. È una costellazione di frammenti. Ditelo con me. Costellazione.",
+          "hy": "1957։ Այո։ Դա է իմ պատասխանը։ Ինչ-որ քննադատ գրեց «կուտակում», կարծես դարը կույտ լինի։ Դա բեկորների համաստեղություն է։ Ասեք ինձ հետ։ Համաստեղություն։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "A constellation is accumulation with a good curator. And yours wrote the wall a poem.",
+              "it": "Una costellazione è un accumulo con una buona curatela. E la vostra ha dedicato al muro una poesia.",
+              "hy": "Համաստեղությունը լավ համադրողով կուտակում է։ Իսկ ձերը պատին բանաստեղծություն է նվիրել։"
+            },
+            "react": {
+              "en": "In many languages. Yes. You are right. I will tell my curator you said so. They will hum.",
+              "it": "In molte lingue. Sì. Avete ragione. Dirò alla curatela che l’avete detto voi. Canticchierà.",
+              "hy": "Շատ լեզուներով։ Այո։ Ճիշտ եք։ Համադրողիս կասեմ, որ դուք եք ասել։ Կմռմռա։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "How do you decide which fragment hangs next to which? The students want the rule.",
+              "it": "Come decidete quale frammento va accanto a quale? Gli studenti vogliono la regola.",
+              "hy": "Ինչպե՞ս եք որոշում, թե որ բեկորը որի կողքին կախել։ Ուսանողները կանոնն են ուզում։"
+            },
+            "react": {
+              "en": "You don’t decide. You listen. Two photographs hum, and you put them side by side. Students, it takes forty years.",
+              "it": "Non si decide. Si ascolta. Due foto canticchiano, e le metti vicine. Studenti, ci vogliono quarant’anni.",
+              "hy": "Չես որոշում։ Լսում ես։ Երկու լուսանկար մռմռում են, ու դնում ես կողք կողքի։ Ուսանողներ, քառասուն տարի է պետք։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "Constellation, accumulation. Either way, it’s a lot of things on a wall.",
+              "it": "Costellazione, accumulo. In ogni caso, sono tante cose su un muro.",
+              "hy": "Համաստեղություն, կուտակում։ Ամեն դեպքում՝ շատ բաներ մի պատի վրա։"
+            },
+            "react": {
+              "en": "So is the sky. Nobody calls the sky ‘accumulation’. Well. Not in print.",
+              "it": "Anche il cielo. Nessuno chiama il cielo «accumulo». Be’. Non per iscritto.",
+              "hy": "Երկինքն էլ։ Ոչ ոք երկինքը «կուտակում» չի անվանում։ Դե։ Գոնե տպագիր՝ ոչ։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -2,
+            "text": {
+              "en": "You’ve said ‘constellation’ four times. That’s accumulation.",
+              "it": "Avete detto «costellazione» quattro volte. Questo è accumulo.",
+              "hy": "«Համաստեղություն» չորս անգամ ասացիք։ Սա արդեն կուտակում է։"
+            },
+            "react": {
+              "en": "…Four is a fragment. Fourteen would be accumulation. I shall stop at four.",
+              "it": "…Quattro è un frammento. Quattordici sarebbe accumulo. Mi fermo a quattro.",
+              "hy": "…Չորսը բեկոր է։ Տասնչորսը կուտակում կլիներ։ Չորսի վրա կկանգնեմ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See, everyone? You walk, they walk, by evening it’s gone. I keep. Somebody has to stay. Shall I play the nocturne again? Yes. Again.",
+          "it": "Visto, tutti? Voi camminate, loro camminano, a sera è tutto sparito. Io conservo. Qualcuno deve restare. Rimetto il notturno? Sì. Di nuovo.",
+          "hy": "Տեսնո՞ւմ եք, բոլորդ։ Դուք քայլում եք, նրանք քայլում են, երեկոյան ամեն ինչ անհետանում է։ Ես պահում եմ։ Ինչ-որ մեկը պետք է մնա։ Նոկտյուրնը նորից միացնե՞մ։ Այո։ Նորից։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "We keep too, secretly. Aram photographs every walk. Thousands. Never sorted.",
+              "it": "Anche noi conserviamo, di nascosto. Aram fotografa ogni passeggiata. Migliaia di foto. Mai ordinate.",
+              "hy": "Մենք էլ ենք պահում՝ գաղտնի։ Արամը լուսանկարում է ամեն զբոսանք։ Հազարավոր։ Երբեք չդասավորված։"
+            },
+            "react": {
+              "en": "Thousands, unsorted? Bring them. I will sort them. It will take some years. It will make me very happy.",
+              "it": "Migliaia, in disordine? Portatele. Le ordino io. Ci vorrà qualche anno. Sarà una gioia immensa.",
+              "hy": "Հազարավո՞ր, չդասավորված։ Բերեք։ Ես կդասավորեմ։ Մի քանի տարի կտևի։ Շատ երջանիկ կլինեմ։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "Again, wonderful. The most-heard nocturne in Venice. By the guards.",
+              "it": "Di nuovo, che meraviglia. Il notturno più ascoltato di Venezia. Dai custodi.",
+              "hy": "Նորից, հրաշալի է։ Վենետիկի ամենալսված նոկտյուրնը։ Պահակների կողմից։"
+            },
+            "react": {
+              "en": "The guards hum it now. In A minor. That is reception. That is a review, of sorts.",
+              "it": "Ora i custodi lo canticchiano. In la minore. Questa è ricezione. È una recensione, in un certo senso.",
+              "hy": "Պահակներն արդեն մռմռում են։ Լա մինորով։ Սա է ընկալումը։ Մի տեսակ գրախոսություն է։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": ["tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "Please, again. We’ll walk in time with it. Slowly. In A minor.",
+              "it": "Sì, di nuovo. Cammineremo a tempo. Piano. In la minore.",
+              "hy": "Խնդրում ենք, նորից։ Կքայլենք դրա տակտով։ Դանդաղ։ Լա մինորով։"
+            },
+            "react": {
+              "en": "Ha. A minor walk. You took the title of the Biennale literally too. We are colleagues.",
+              "it": "Ah. Una passeggiata in minore. Anche voi avete preso alla lettera il titolo della Biennale. Siamo colleghi.",
+              "hy": "Հա։ Մինորային զբոսանք։ Դուք էլ բիենալեի վերնագիրը բառացի ընդունեցիք։ Գործընկերներ ենք։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": {
+          "en": "Tell me. You know people in museums. Which one would take seventeen thousand items, out of order, with a piano? Asking for an archive.",
+          "it": "Ditemi. Voi conoscete gente nei musei. Quale prenderebbe diciassettemila pezzi, in disordine, con un pianoforte? Lo chiedo per un archivio.",
+          "hy": "Ասեք։ Թանգարաններում մարդկանց ճանաչում եք։ Ո՞րը կվերցներ տասնյոթ հազար նմուշ՝ խառը, դաշնամուրով։ Հարցնում եմ մի արխիվի համար։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "A museum in Lyon asked about you last night. Very keen on pianos.",
+              "it": "Ieri sera un museo di Lione ha chiesto di voi. Molto appassionato di pianoforti.",
+              "hy": "Երեկ երեկոյան Լիոնի մի թանգարան ձեր մասին էր հարցնում։ Դաշնամուրների մեծ սիրահար է։"
+            },
+            "react": {
+              "en": "Lyon. Silk, archives, two rivers. Which museum? No. I’ll find out. I have a postcard of every museum.",
+              "it": "Lione. Seta, archivi, due fiumi. Quale museo? No. Lo scoprirò. Ho una cartolina di ogni museo.",
+              "hy": "Լիոն։ Մետաքս, արխիվներ, երկու գետ։ Ո՞ր թանգարանը։ Ոչ։ Ինքս կպարզեմ։ Ամեն թանգարանից բացիկ ունեմ։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "We know a museum with plenty of space. It’s called Venice.",
+              "it": "Conosciamo un museo con un sacco di spazio. Si chiama Venezia.",
+              "hy": "Մի թանգարան գիտենք՝ շատ տեղով։ Կոչվում է Վենետիկ։"
+            },
+            "react": {
+              "en": "Venice is already an archive. It isn’t accepting donations. It is still cataloguing the last thousand years.",
+              "it": "Venezia è già un archivio. Non accetta donazioni. Sta ancora catalogando gli ultimi mille anni.",
+              "hy": "Վենետիկն արդեն արխիվ է։ Նվիրատվություններ չի ընդունում։ Դեռ վերջին հազար տարին է ցուցակագրում։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "Any museum would be thrilled. Once they’ve seen the shelving.",
+              "it": "Qualsiasi museo ne sarebbe entusiasta. Dopo aver visto le scaffalature.",
+              "hy": "Ցանկացած թանգարան ոգևորված կլիներ։ Երբ դարակաշարերը տեսներ։"
+            },
+            "react": {
+              "en": "The shelving is excellent. Oak. 1960s. You are not taking the shelving seriously, and that is your loss.",
+              "it": "Le scaffalature sono ottime. Rovere. Anni Sessanta. Non le state prendendo sul serio, e ci perdete voi.",
+              "hy": "Դարակաշարերը հիանալի են։ Կաղնի։ Վաթսունականներ։ Դրանք լուրջ չեք ընդունում, ու դա ձեր կորուստն է։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They hum the nocturne a little louder. Somewhere around bar nine.",
+          "it": "Canticchia il notturno un po’ più forte. Più o meno alla battuta nove.",
+          "hy": "Նոկտյուրնը մի քիչ ավելի բարձր է մռմռում։ Մոտավորապես իններորդ տակտում։"
+        },
+        "they": {
+          "en": "I don’t need a museum. Well. I would like one. Small, with a piano, a reading room and very low light on the photographs. Do you know one? Anyone?",
+          "it": "Non mi serve un museo. Be’. Ne vorrei uno. Piccolo, con un pianoforte, una sala di lettura e luce bassissima sulle foto. Ne conoscete uno? Qualcuno?",
+          "hy": "Թանգարան պետք չէ։ Դե։ Կուզեի մեկը։ Փոքր՝ դաշնամուրով, ընթերցասրահով ու լուսանկարների վրա շատ աղոտ լույսով։ Գիտե՞ք այդպիսին։ Որևէ մե՞կը։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "That museum should exist. Our curator will start the paperwork. They love paperwork.",
+              "it": "Quel museo deve esistere. La nostra curatela avvierà le pratiche. Adora le pratiche.",
+              "hy": "Այդ թանգարանը պետք է լինի։ Մեր համադրողը թղթերը կսկսի։ Թղթաբանություն է սիրում։"
+            },
+            "react": {
+              "en": "Paperwork! At last, someone speaks my language. Fill it in twice. I will keep the copy.",
+              "it": "Le pratiche! Finalmente qualcuno che parla la mia lingua. Compilate in duplice copia. La copia la tengo io.",
+              "hy": "Թղթաբանությո՜ւն։ Վերջապես մեկն իմ լեզվով է խոսում։ Լրացրեք երկու օրինակից։ Պատճենը ես կպահեմ։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "We don’t even have a building. We have a calle and a Cross.",
+              "it": "Noi non abbiamo nemmeno un edificio. Abbiamo una calle e una Croce.",
+              "hy": "Մենք նույնիսկ շենք չունենք։ Մի նրբանցք ունենք ու մի Խաչ։"
+            },
+            "react": {
+              "en": "A calle is a long reading room with no roof. I will lend you a lamp.",
+              "it": "Una calle è una lunga sala di lettura senza tetto. Vi presto una lampada.",
+              "hy": "Նրբանցքը երկար ընթերցասրահ է՝ առանց տանիքի։ Ձեզ լամպ կտամ։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "Low light, a piano, a lot of boxes. That’s a storeroom with a recital.",
+              "it": "Luce bassa, un pianoforte, tante scatole. È un magazzino con recital.",
+              "hy": "Աղոտ լույս, դաշնամուր, շատ տուփեր։ Դա պահեստ է՝ ռեսիտալով։"
+            },
+            "react": {
+              "en": "…A storeroom with a recital is my dream, yes. You have described my dream as an insult. Well done.",
+              "it": "…Un magazzino con recital è il mio sogno, sì. Avete descritto il mio sogno come un insulto. Complimenti.",
+              "hy": "…Ռեսիտալով պահեստն իմ երազանքն է, այո։ Իմ երազանքը վիրավորանքի պես նկարագրեցիք։ Ապրեք։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "Bar nine again? You hum it when you want something.",
+              "it": "Di nuovo la battuta nove? La canticchiate quando volete qualcosa.",
+              "hy": "Նորից իններո՞րդ տակտը։ Մռմռում եք, երբ ինչ-որ բան եք ուզում։"
+            },
+            "react": {
+              "en": "I hum it when I am thinking. I am thinking about wanting something. It is different. Slightly.",
+              "it": "La canticchio quando penso. Sto pensando a volere qualcosa. È diverso. Un po’.",
+              "hy": "Մռմռում եմ, երբ մտածում եմ։ Մտածում եմ ինչ-որ բան ուզելու մասին։ Տարբեր է։ Մի քիչ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Museums write to me, you know. Archives. Universities. Everyone wants a look. And you? Who asks after a walk? Apart from the gondoliers?",
+          "it": "Mi scrivono i musei, sapete. Archivi. Università. Tutti vogliono dare un’occhiata. E voi? Chi chiede di una passeggiata? A parte i gondolieri?",
+          "hy": "Գիտե՞ք, ինձ թանգարաններ են գրում։ Արխիվներ։ Համալսարաններ։ Բոլորն ուզում են նայել։ Իսկ դո՞ւք։ Ո՞վ է զբոսանքի մասին հարցնում։ Բացի գոնդոլավարներից։"
+        },
+        "replies": [
+          {
+            "tac": "deflect",
+            "plays": ["tourist"],
+            "rapport": 2,
+            "text": {
+              "en": "The gondoliers, yes. They say ‘move’. We file it.",
+              "it": "I gondolieri, sì. Dicono «spostarse». Lo archiviamo.",
+              "hy": "Այո, գոնդոլավարները։ Ասում են՝ «Քաշվեք»։ Արխիվացնում ենք։"
+            },
+            "react": {
+              "en": "‘Move.’ A one-word document. Perfect. Undated, but I can date it. Today, roughly four.",
+              "it": "«Spostarse.» Un documento di una parola. Perfetto. Senza data, ma posso datarlo. Oggi, verso le quattro.",
+              "hy": "«Քաշվեք»։ Մեկ բառանոց փաստաթուղթ։ Կատարյալ է։ Առանց ամսաթվի, բայց կթվագրեմ։ Այսօր, մոտ ժամը չորսին։"
+            }
+          },
+          {
+            "tac": "elevate",
+            "plays": ["curator","critic"],
+            "rapport": 0,
+            "text": {
+              "en": "Nobody asks for a walk. That’s why it’s free. An archive with no lending policy.",
+              "it": "Nessuno chiede di una passeggiata. Per questo è gratis. Un archivio senza regole di prestito.",
+              "hy": "Զբոսանքի մասին ոչ ոք չի հարցնում։ Դրա համար էլ անվճար է։ Արխիվ՝ առանց տրամադրման կանոնների։"
+            },
+            "react": {
+              "en": "No lending policy. That is anarchy. That is also… almost beautiful. Almost.",
+              "it": "Senza regole di prestito. È anarchia. È anche… quasi bello. Quasi.",
+              "hy": "Առանց տրամադրման կանոնների։ Դա անարխիա է։ Նաև… գրեթե գեղեցիկ է։ Գրեթե։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["collector","tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "A collector asked to buy a unit. Nobody’s asked to buy seventeen thousand photographs.",
+              "it": "Un collezionista voleva comprare un elemento. Nessuno ha mai chiesto di comprare diciassettemila foto.",
+              "hy": "Մի կոլեկցիոներ մեր միավորներից մեկն էր ուզում գնել։ Տասնյոթ հազար լուսանկար գնել ոչ ոք չի ուզել։"
+            },
+            "react": {
+              "en": "They should not buy. They should look after. I am not selling. I am… choosing a guardian.",
+              "it": "Non devono comprare. Devono prendersene cura. Io non vendo. Io… scelgo un custode.",
+              "hy": "Գնել պետք չէ։ Պետք է խնամել։ Ես չեմ վաճառում։ Ես… խնամակալ եմ ընտրում։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "A question, for everyone. Without the nocturne, my room is a wall. With it, a life. Can music hold a memory together? Or is that cheating?",
+          "it": "Una domanda, per tutti. Senza il notturno, la mia sala è un muro. Con il notturno, una vita. La musica può tenere insieme un ricordo? O è barare?",
+          "hy": "Մի հարց՝ բոլորին։ Առանց նոկտյուրնի իմ սենյակը պատ է։ Նոկտյուրնով՝ կյանք։ Երաժշտությունը կարո՞ղ է հիշողությունը միասին պահել։ Թե՞ դա խաբեություն է։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "It’s glue. Every archive needs glue. Yours happens to be in A minor.",
+              "it": "È colla. Ogni archivio ha bisogno di colla. La vostra, guarda caso, è in la minore.",
+              "hy": "Դա սոսինձ է։ Ամեն արխիվի սոսինձ է պետք։ Ձերը պատահաբար լա մինոր է։"
+            },
+            "react": {
+              "en": "Glue in A minor. Satie would have liked that. He would have said it shorter.",
+              "it": "Colla in la minore. A Satie sarebbe piaciuta. L’avrebbe detto più in breve.",
+              "hy": "Սոսինձ՝ լա մինորով։ Սատիին դուր կգար։ Նա ավելի կարճ կասեր։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "Music holds anything together. That’s why shops play it.",
+              "it": "La musica tiene insieme tutto. Per questo la mettono nei negozi.",
+              "hy": "Երաժշտությունն ամեն ինչ միացնում է։ Դրա համար էլ խանութներում են դնում։"
+            },
+            "react": {
+              "en": "Shops play major keys. To sell. I play minor. To keep. That is the whole difference, you see.",
+              "it": "I negozi suonano in maggiore. Per vendere. Io suono in minore. Per conservare. Tutta la differenza è lì, vedete.",
+              "hy": "Խանութները մաժոր են միացնում՝ վաճառելու համար։ Ես մինոր եմ նվագում՝ պահելու։ Ամբողջ տարբերությունը դա է։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "Our students hummed it all down Via Garibaldi. You’re in their archive now.",
+              "it": "I nostri studenti l’hanno canticchiato per tutta Via Garibaldi. Ora siete nel loro archivio.",
+              "hy": "Մեր ուսանողներն այն մռմռացին ամբողջ Վիա Գարիբալդիով։ Հիմա դուք նրանց արխիվում եք։"
+            },
+            "react": {
+              "en": "Then I am filed in them. Good. Students are the only archive that walks.",
+              "it": "Allora sto nel loro archivio. Bene. Gli studenti sono l’unico archivio che cammina.",
+              "hy": "Ուրեմն ես նրանց մեջ եմ արխիվացված։ Լավ է։ Ուսանողները միակ արխիվն են, որ քայլում է։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They begin to hum again, notice, and hum more quietly.",
+          "it": "Ricomincia a canticchiare, se ne accorge, e canticchia più piano.",
+          "hy": "Նորից սկսում է մռմռալ, նկատում է ու ավելի կամաց մռմռում։"
+        },
+        "they": {
+          "en": "Cheating? No. Every old house kept the photographs near the piano. That is all I did. With seventeen thousand. Am I going on? I am going on.",
+          "it": "Barare? No. Ogni vecchia casa teneva le foto vicino al pianoforte. Ho fatto solo questo. Con diciassettemila. Mi sto dilungando? Mi sto dilungando.",
+          "hy": "Խաբեությո՞ւն։ Ոչ։ Ամեն հին տուն լուսանկարները դաշնամուրի մոտ էր պահում։ Ես միայն դա արեցի։ Տասնյոթ հազարով։ Երկարացնո՞ւմ եմ։ Երկարացնում եմ։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "Our walk has no music. Just a wheelbarrow of plaster on stone.",
+              "it": "La nostra passeggiata non ha musica. Solo una carriola di gesso sulla pietra.",
+              "hy": "Մեր զբոսանքը երաժշտություն չունի։ Միայն գիպսով լի ձեռնասայլակ՝ քարի վրա։"
+            },
+            "react": {
+              "en": "A wheelbarrow on stone. That is percussion. Minor, I suspect. Let me listen. Yes. Minor.",
+              "it": "Una carriola sulla pietra. È percussione. In minore, sospetto. Fatemi ascoltare. Sì. Minore.",
+              "hy": "Ձեռնասայլակ՝ քարի վրա։ Դա հարվածային է։ Մինոր, կասկածում եմ։ Թողեք լսեմ։ Այո։ Մինոր։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector says the nocturne should be on vinyl, with the archive as liner notes.",
+              "it": "Un collezionista dice che il notturno dovrebbe uscire in vinile, con l’archivio come note di copertina.",
+              "hy": "Մի կոլեկցիոներ ասում է՝ նոկտյուրնը պետք է վինիլով թողարկել, իսկ արխիվը՝ որպես շապիկի տեքստ։"
+            },
+            "react": {
+              "en": "Seventeen thousand liner notes. A long sleeve. Tell them yes. Tell them slowly.",
+              "it": "Diciassettemila note di copertina. Una busta lunga. Ditegli di sì. Diteglielo piano.",
+              "hy": "Տասնյոթ հազար էջ շապիկի տեքստ։ Երկար շապիկ։ Ասեք՝ այո։ Ասեք դանդաղ։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "You’re going on, but in A minor, so it’s fine.",
+              "it": "Vi state dilungando, ma in la minore, quindi va bene.",
+              "hy": "Երկարացնում եք, բայց լա մինորով, ուրեմն նորմալ է։"
+            },
+            "react": {
+              "en": "Thank you. Everything is forgiven in A minor. That is why I chose it.",
+              "it": "Grazie. In la minore si perdona tutto. Per questo l’ho scelto.",
+              "hy": "Շնորհակալ եմ։ Լա մինորով ամեն ինչ ներվում է։ Դրա համար էլ ընտրեցի։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "If the music holds it together, is the archive the backing track?",
+              "it": "Se la musica tiene tutto insieme, l’archivio è la base?",
+              "hy": "Եթե երաժշտությունն է ամեն ինչ միասին պահում, արխիվը նվագակցությո՞ւնն է։"
+            },
+            "react": {
+              "en": "…The archive is the score. The music is the… no. Let me think. Play it again. I will tell you after.",
+              "it": "…L’archivio è la partitura. La musica è la… no. Fatemi pensare. Rimettetela. Ve lo dico dopo.",
+              "hy": "…Արխիվը պարտիտուրն է։ Երաժշտությունը… ոչ։ Թողեք մտածեմ։ Նորից միացրեք։ Հետո կասեմ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Let us ask them. Who stayed for the whole nocturne today? Hands. Look. And who stayed for the whole walk? … Ah. Well. It is a long walk.",
+          "it": "Chiediamolo a loro. Chi è rimasto per tutto il notturno, oggi? Mani. Guardate. E chi è rimasto per tutta la passeggiata? … Ah. Be’. È una passeggiata lunga.",
+          "hy": "Հարցնենք նրանց։ Այսօր ո՞վ մնաց մինչև նոկտյուրնի վերջը։ Ձեռքերը։ Նայեք։ Իսկ ո՞վ մնաց մինչև զբոսանքի վերջը։ … Ա՜հ։ Դե։ Երկար զբոսանք է։"
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": ["critic","student"],
+            "rapport": -1,
+            "text": {
+              "en": "And who could name one photograph they saw? Not the piano. A photograph.",
+              "it": "E chi saprebbe nominare una foto che ha visto? Non il pianoforte. Una foto.",
+              "hy": "Իսկ ո՞վ կարող է տեսած մեկ լուսանկար նշել։ Ոչ դաշնամուրը։ Լուսանկար։"
+            },
+            "react": {
+              "en": "…Fair. They are many. One is lost among many. That is history. Also my hanging.",
+              "it": "…Giusto. Sono tante. Una si perde tra tante. È la storia. E anche il mio allestimento.",
+              "hy": "…Արդարացի է։ Շատ են։ Մեկը կորչում է շատերի մեջ։ Դա պատմություն է։ Նաև իմ ցուցադրությունը։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["influencer","tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "A long walk, yes. But it has an interval. It’s called gelato.",
+              "it": "Una passeggiata lunga, sì. Ma ha un intervallo. Si chiama gelato.",
+              "hy": "Երկար՝ այո։ Բայց ընդմիջում ունի։ Կոչվում է պաղպաղակ։"
+            },
+            "react": {
+              "en": "Ha! An interval. My nocturne has none. Perhaps it should. Perhaps that is the gelato’s point.",
+              "it": "Ah! Un intervallo. Il mio notturno non ne ha. Forse dovrebbe. Forse è questo il senso del gelato.",
+              "hy": "Հա՜։ Ընդմիջում։ Իմ նոկտյուրնը չունի։ Գուցե պետք է ունենա։ Գուցե պաղպաղակի իմաստը դա է։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "A whole room staying for a nocturne. Every curator dreams of that.",
+              "it": "Una sala intera che resta per un notturno. Lo sogna chiunque curi una mostra.",
+              "hy": "Մի ամբողջ սենյակ, որ մնում է նոկտյուրնի համար։ Ամեն համադրող դրա մասին է երազում։"
+            },
+            "react": {
+              "en": "There is one at the back who has stayed since bar one. Hello. You look like someone with shelving.",
+              "it": "In fondo c’è qualcuno che resta dalla prima battuta. Salve. Avete l’aria di chi ha delle scaffalature.",
+              "hy": "Վերջում մեկը կա, որ առաջին տակտից է մնացել։ Բարև։ Դարակաշարեր ունեցողի տեսք ունեք։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "May I tell you something? Off the record. Seventeen thousand items, and the one I love most is a bus ticket. What do you love most in yours?",
+          "it": "Posso dirvi una cosa? In confidenza. Diciassettemila pezzi, e quello che amo di più è un biglietto dell’autobus. Voi cosa amate di più del vostro?",
+          "hy": "Կարո՞ղ եմ մի բան ասել։ Մեր մեջ։ Տասնյոթ հազար նմուշ, իսկ ամենաշատը սիրում եմ ավտոբուսի մի տոմս։ Իսկ դուք ձերի մեջ ի՞նչն եք ամենաշատը սիրում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "The moment the Cross fits round a corner it shouldn’t. Everyone cheers. Nobody files it.",
+              "it": "Quando la Croce gira un angolo dove non dovrebbe passare. Tutti esultano. Nessuno lo archivia.",
+              "hy": "Երբ Խաչը շրջվում է մի անկյունով, որտեղ չպետք է տեղավորվեր։ Բոլորը ծափ են տալիս։ Ոչ ոք չի արխիվացնում։"
+            },
+            "react": {
+              "en": "Unfiled cheering. My favourite category. I have none of it. You must give me some.",
+              "it": "Esultanze non archiviate. La mia categoria preferita. Non ne ho nemmeno una. Dovete darmene un po’.",
+              "hy": "Չարխիվացված ծափեր։ Իմ սիրելի կատեգորիան։ Ոչ մեկը չունեմ։ Պետք է ինձ մի քանիսը տաք։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["tourist","influencer"],
+            "rapport": 1,
+            "text": {
+              "en": "That nobody has ever asked to catalogue it. It’s very relaxing.",
+              "it": "Che nessuno abbia mai chiesto di catalogarla. È molto rilassante.",
+              "hy": "Որ ոչ ոք երբեք չի խնդրել այն ցուցակագրել։ Շատ հանգստացնող է։"
+            },
+            "react": {
+              "en": "Relaxing! Uncatalogued! I would not sleep. You must teach me. No. Don’t.",
+              "it": "Rilassante! Non catalogata! Non dormirei. Dovete insegnarmi. No. Non fatelo.",
+              "hy": "Հանգստացնո՜ղ։ Չցուցակագրվա՜ծ։ Ես չէի քնի։ Պետք է սովորեցնեք ինձ։ Ոչ։ Պետք չէ։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -2,
+            "text": {
+              "en": "We don’t love one thing more. That’s what makes it a work, not a collection.",
+              "it": "Non amiamo una cosa più delle altre. È questo che la rende un’opera, non una collezione.",
+              "hy": "Մենք մի բան մյուսներից ավելի չենք սիրում։ Դա է այն դարձնում գործ, ոչ թե հավաքածու։"
+            },
+            "react": {
+              "en": "…That is the word that keeps me awake. Collection. I hum it away. It comes back. Like a nocturne.",
+              "it": "…È la parola che non mi fa dormire. Collezione. La scaccio canticchiando. Torna. Come un notturno.",
+              "hy": "…Հենց այդ բառն է ինձ քնել չտալիս։ Հավաքածու։ Մռմռալով վանում եմ։ Հետ է գալիս։ Նոկտյուրնի պես։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They take out a single bus ticket and hold it up to the skylight.",
+          "it": "Tira fuori un solo biglietto dell’autobus e lo alza verso il lucernario.",
+          "hy": "Հանում է ավտոբուսի մի տոմս ու բարձրացնում երդիկի լույսին։"
+        },
+        "they": {
+          "en": "Off the record. Truly. A bus ticket, 1964, a Tuesday. I love it more than all the maps. That is the secret. And yours? What’s the worst part?",
+          "it": "In confidenza. Davvero. Un biglietto dell’autobus, 1964, un martedì. Lo amo più di tutte le mappe. È questo il segreto. E voi? Qual è la parte peggiore?",
+          "hy": "Մեր մեջ։ Իրոք։ Ավտոբուսի տոմս, 1964, երեքշաբթի։ Բոլոր քարտեզներից ավելի եմ սիրում։ Դա է գաղտնիքը։ Իսկ դո՞ւք։ Ո՞րն է ամենավատը։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "The night before. Units drying, students asleep, Zadik counting them. Like you, without dates.",
+              "it": "La notte prima. Gli elementi che asciugano, gli studenti che dormono, Zadik che li conta. Come voi, ma senza date.",
+              "hy": "Նախորդ գիշերը։ Միավորները չորանում են, ուսանողները քնած են, Զադիկը հաշվում է դրանք։ Ձեզ պես, առանց ամսաթվերի։"
+            },
+            "react": {
+              "en": "Counting by night. Yes. I count by night too. It is how an archive sleeps. You are one of us.",
+              "it": "Contare di notte. Sì. Anch’io conto di notte. È così che dorme un archivio. Siete dei nostri.",
+              "hy": "Գիշերով հաշվել։ Այո։ Ես էլ եմ գիշերով հաշվում։ Արխիվն այդպես է քնում։ Դուք մերոնցից եք։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "Worst part? We never get a ticket. We walk.",
+              "it": "La peggiore? Non abbiamo mai un biglietto. Camminiamo.",
+              "hy": "Ամենավա՞տը։ Մենք երբեք տոմս չենք ունենում։ Քայլում ենք։"
+            },
+            "react": {
+              "en": "Ha. Walkers leave no ticket. That is a gap in my archive. A very large gap. Shaped like you.",
+              "it": "Ah. Chi cammina non lascia biglietti. È un vuoto nel mio archivio. Un vuoto enorme. Con la vostra forma.",
+              "hy": "Հա։ Քայլողները տոմս չեն թողնում։ Դա բաց է իմ արխիվում։ Շատ մեծ բաց։ Ձեր ձևով։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "Seventeen thousand items and the star is a bus ticket. Very humble of the other 16,999.",
+              "it": "Diciassettemila pezzi e la star è un biglietto dell’autobus. Che umiltà, gli altri 16.999.",
+              "hy": "Տասնյոթ հազար նմուշ, ու աստղը ավտոբուսի տոմսն է։ Մնացած 16 999-⁠ը շատ համեստ են։"
+            },
+            "react": {
+              "en": "They don’t mind. They are patient. Some have waited a century. They can wait for you.",
+              "it": "Non se la prendono. Sono pazienti. Alcuni aspettano da un secolo. Possono aspettare voi.",
+              "hy": "Չեն նեղանում։ Համբերատար են։ Ոմանք մի դար են սպասել։ Ձեզ էլ կսպասեն։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "Off the record? You’re holding it up to the skylight for the whole room.",
+              "it": "In confidenza? Lo state alzando verso il lucernario davanti a tutta la sala.",
+              "hy": "Մեր մե՞ջ։ Ամբողջ սենյակի աչքի առաջ երդիկի լույսին եք բռնել։"
+            },
+            "react": {
+              "en": "The skylight is the best light in the Giardini. Of course I hold it up. It is a bus ticket. It deserves light.",
+              "it": "Il lucernario è la luce migliore dei Giardini. Certo che lo alzo. È un biglietto dell’autobus. Si merita la luce.",
+              "hy": "Երդիկի լույսը Ջարդինիի լավագույն լույսն է։ Իհարկե բարձրացնում եմ։ Ավտոբուսի տոմս է։ Լույսի արժանի է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we’re all friends now: I am very happy. The room is full, the piano plays, nobody hurries. And you, walkers? Don’t you ever want to just… stay?",
+          "it": "Visto che ora siamo amici: sono felice. La sala è piena, il pianoforte suona, nessuno ha fretta. E voi, camminatori? Non vi viene mai voglia di… restare?",
+          "hy": "Քանի որ հիմա ընկերներ ենք՝ շատ երջանիկ եմ։ Սենյակը լիքն է, դաշնամուրը նվագում է, ոչ ոք չի շտապում։ Իսկ դուք, քայլողներ։ Երբեք չե՞ք ուզում պարզապես… մնալ։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Every evening. Then the students say ‘same route tomorrow?’ and we go again.",
+              "it": "Ogni sera. Poi gli studenti chiedono «stesso giro domani?» e si riparte.",
+              "hy": "Ամեն երեկո։ Հետո ուսանողները հարցնում են՝ «Վաղը նույն երթուղի՞ն», ու նորից գնում ենք։"
+            },
+            "react": {
+              "en": "Same route, every day. That is a loop. That is my nocturne. We are the same, you and I. In different shoes.",
+              "it": "Stesso giro, ogni giorno. È un loop. È il mio notturno. Siamo uguali, voi e io. Con scarpe diverse.",
+              "hy": "Նույն երթուղին՝ ամեն օր։ Դա լուպ է։ Դա իմ նոկտյուրնն է։ Մենք նույնն ենք՝ դուք ու ես։ Տարբեր կոշիկներով։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 1,
+            "text": {
+              "en": "We stay for dinner, sometimes. With collectors. They ask about you.",
+              "it": "A volte restiamo a cena. Con i collezionisti. Chiedono di voi.",
+              "hy": "Երբեմն մնում ենք ընթրիքի։ Կոլեկցիոներների հետ։ Ձեր մասին են հարցնում։"
+            },
+            "react": {
+              "en": "About me? Which ones? No. Tell them the archive is not for sale. Tell them the ticket might be. No. It isn’t.",
+              "it": "Di me? Quali? No. Ditegli che l’archivio non è in vendita. Ditegli che il biglietto forse sì. No. Non lo è.",
+              "hy": "Իմ մասի՞ն։ Որո՞նք։ Ոչ։ Ասեք, որ արխիվը վաճառքի չէ։ Ասեք, որ տոմսը գուցե։ Ոչ։ Վաճառքի չէ։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Stay? And become a wall? No offence to the wall.",
+              "it": "Restare? E diventare un muro? Senza offesa per il muro.",
+              "hy": "Մնա՞լ։ Ու պատ դառնա՞լ։ Պատը թող չնեղանա։"
+            },
+            "react": {
+              "en": "The wall takes no offence. The wall has seen the whole century. Twice. In two hangings.",
+              "it": "Il muro non si offende. Il muro ha visto tutto il secolo. Due volte. In due allestimenti.",
+              "hy": "Պատը չի նեղանում։ Պատն ամբողջ դարը տեսել է։ Երկու անգամ։ Երկու ցուցադրությամբ։"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross, and they follow too, humming in A minor. A card in Aram’s hand, dated: “Bring your photographs. All of them.”",
+      "it": "La folla segue la Croce, e l’artista la segue, canticchiando in la minore. Un biglietto in mano ad Aram, datato: «Portate le vostre foto. Tutte.»",
+      "hy": "Ամբոխը հետևում է Խաչին, նա էլ՝ ամբոխին՝ լա մինորով մռմռալով։ Արամի ձեռքում ամսաթվով մի քարտ է՝ «Բերեք ձեր լուսանկարները։ Բոլորը»։"
+    },
+    "friends": {
+      "en": "The crowd drifts back to the nocturne. They don’t. “Come by after hours. I’ll show you just one more. A short one.”",
+      "it": "La folla torna pian piano al notturno. L’artista no. «Passate dopo la chiusura. Ve ne mostro solo un’altra. Una breve.»",
+      "hy": "Ամբոխը կամաց վերադառնում է նոկտյուրնին։ Նա՝ ոչ։ «Եկեք փակվելուց հետո։ Ցույց կտամ ևս մեկը։ Կարճը»։"
+    },
+    "room": {
+      "en": "The crowd goes with you. They stay in the doorway and note the time, the date and the number of people who left.",
+      "it": "La folla viene con voi. L’artista resta sulla soglia e annota l’ora, la data e quante persone se ne sono andate.",
+      "hy": "Ամբոխը ձեզ հետ է գնում։ Նա մնում է շեմին ու գրի առնում ժամը, ամսաթիվը և հեռացողների թիվը։"
+    },
+    "cold": {
+      "en": "“Filed under ‘walkers’,” they say, and go back inside. The nocturne starts again, a shade more minor.",
+      "it": "«Archiviato alla voce “camminatori”», dice, e rientra. Il notturno ricomincia, un filo più minore.",
+      "hy": "«Դասակարգված է՝ քայլողներ»,— ասում է ու ներս գնում։ Նոկտյուրնը նորից սկսվում է՝ մի երանգ ավելի մինոր։"
+    },
+    "lost": {
+      "en": "All twelve drift in under the skylight. The nocturne begins again. They offer just one more photograph. It is not one.",
+      "it": "Tutti e dodici scivolano sotto il lucernario. Il notturno ricomincia. L’artista offre solo un’altra foto. Non è una.",
+      "hy": "Տասներկուսն էլ սահում են երդիկի տակ։ Նոկտյուրնը նորից սկսվում է։ Նա առաջարկում է ևս մեկ լուսանկար։ Մեկը չէ։"
+    },
+    "draw": {
+      "en": "The nocturne ends, then begins again. Nobody won. The afternoon is archived, undated, between two postcards.",
+      "it": "Il notturno finisce, poi ricomincia. Non ha vinto nessuno. Il pomeriggio è archiviato, senza data, tra due cartoline.",
+      "hy": "Նոկտյուրնն ավարտվում է, հետո նորից սկսվում։ Ոչ ոք չհաղթեց։ Կեսօրն արխիվացված է՝ առանց ամսաթվի, երկու բացիկի միջև։"
+    }
+  }
+}

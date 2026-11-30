@@ -1,0 +1,280 @@
+{
+  "id": "lithuania",
+  "version": 2,
+  "note": "A soft, collective animist who always says ‘we’ and speaks in lower case (their lines are lower case on purpose): multitudes, unlearning, trembling, gesture; winces at ‘represent’. Rattled, they hum under their own sentences and turn your question into a desire to unlearn. Jokes stay on the trembling, the lower case, the photocopied goddesses and the forty minutes; never Russia, governments or Biennale politics.",
+  "where": { "en": "In Campo San Lorenzo, outside the Lithuanian Pavilion" },
+  "intro": { "en": "the Lithuanian Pavilion’s artist" },
+  "crowd": ["tourist","tourist","influencer","critic","critic","critic","student","student","student","collector","curator","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": { "en": "hello. we are many voices, so forgive us if we answer in three parts. you’re carrying something upright and very sure. we noticed. we always notice." },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
+            "text": { "en": "We heard your singing across the campo. It made the church front sound finished." },
+            "react": { "en": "oh. that’s kind. the church has been unfinished for centuries. we only tremble for forty minutes." } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "Sure? It wobbles on every bridge." },
+            "react": { "en": "a wobble is the beginning of a tremble. we’re so proud of you. keep going." } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": { "en": "We’re not sure. We’re just tall." },
+            "react": { "en": "tall is a kind of certainty. we are unlearning tall. it takes a while." } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": { "en": "three screens of real 16mm, forty minutes. singers trembling on apulian rocks, goddesses fresh off the photocopier, a lower-case title. and you have… capital letters?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": { "en": "Lower case is the bravest typography at the Biennale. Everyone else is shouting." },
+            "react": { "en": "everyone else is shouting. yes. we hum instead. humming carries further, if you let it." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Forty minutes of trembling. We tremble after the first bridge, for free." },
+            "react": { "en": "free trembling is still trembling. we don’t charge. we only ask that you stay." } },
+          { "tac": "deflect", "plays": ["student"], "rapport": 0,
+            "text": { "en": "Our students photocopy everything too. Mostly the reading list." },
+            "react": { "en": "a photocopied reading list is a goddess in waiting. keep copying. something will start to sing." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They begin to hum, very quietly, under every sentence." },
+        "they": { "en": "we don’t represent. we— sorry. that word. we host multitudes. the cross is one shape, carried one way. couldn’t it host a little doubt? just a tremor?" },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
+            "text": { "en": "A collector asked if your photocopied goddesses come in an edition." },
+            "react": { "en": "they are an edition. a very humble one. the photocopier is our foundry. tell them to bring paper." } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "It trembles. It’s thirty-six feet long and there are four arms under it." },
+            "react": { "en": "four arms, one cross, a tremor. that’s choreography. you’re in the film now. quietly." } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": { "en": "Doubt is lovely. It must be restful, never having to be sure of anything." },
+            "react": { "en": "restful? unlearning certainty is the hardest work there is. ask the goddesses. they’ve been at it for millennia." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "You’re humming under your own sentences. Which voice is answering?" },
+            "react": { "en": "all three. you asked one question and got a chord. that’s how we answer. hm-mm-mm." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "you see? the campo understands. a procession wants to be seen. we are unlearning the wish to be seen. it’s much quieter. and, honestly, cheaper." },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": { "en": "We want to be seen a little. The students mostly want to be seen by their families." },
+            "react": { "en": "that’s a lovely wish. we won’t make them unlearn that one. families are a polyphony too." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Unlearning to be seen. On three screens. In Venice. In May." },
+            "react": { "en": "yes. it’s a contradiction. we hold it gently. contradictions tremble too." } },
+          { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
+            "text": { "en": "If a pavilion refuses to represent a nation, what does it represent?" },
+            "react": { "en": "…that word. a multitude. a rock. a song in three parts. anything but one shape." } }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": { "en": "we love your walk. bodies carrying a shape through public space, many hands. but it’s so upright. so steady. does the cross ever tremble? it should, a little." },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "Your singers trembling on the rock are the steadiest thing we’ve seen all week." },
+            "react": { "en": "oh. the steadiest trembling. yes. that’s the paradox we hoped someone would see." } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "Trembling for forty minutes is a very steady way to make a point." },
+            "react": { "en": "…that’s true, and we don’t like it. we’ll hum about it later." } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "It trembles in acqua alta. Ask the students." },
+            "react": { "en": "water is a great teacher of trembling. the lagoon has been unlearning land for centuries." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They answer in “we” so firmly that the “we” starts to tremble." },
+        "they": { "en": "glissant says trembling thought is the thought that holds the world. not certainty. a tremor. your units are so solid. what would it take to make them shake?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "A bridge, a crowd and a student who sneezes. They shake daily. We just don’t film it on 16mm." },
+            "react": { "en": "you should. 16mm is very forgiving to shaking. digital is so… sure of itself." } },
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": { "en": "How do you teach trembling? Our students want to try it in the studio." },
+            "react": { "en": "you don’t teach it. you unlearn standing still. start with the knees. then the voice. then the opinions." } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": -1,
+            "text": { "en": "A vaporetto wake. Takes four seconds." },
+            "react": { "en": "four seconds is a sketch. forty minutes is a practice. but yes. the wake is very good." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": { "en": "Your “we” is trembling now." },
+            "react": { "en": "it is. we noticed. thank you. that’s the work working. please don’t film it." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "everyone is nodding, softly. upright things are a little old-fashioned, aren’t they? the goddesses were never upright. they were round, and they sang." },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "When the Cross gets stuck we lay it down and the students hum to it in three parts. Two, really." },
+            "react": { "en": "two parts is a beginning. every polyphony started somewhere. lay it down more often. it likes it." } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "Round and singing. Gimbutas would be thrilled. Most archaeologists, less so." },
+            "react": { "en": "archaeologists can tremble too. some of them do. we’ve met them. in museums. at night." } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "Upright is just how it fits the calle. Sideways it takes the whole street." },
+            "react": { "en": "sideways is very anarchic. we’d love to see it. we’d hum along." } }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": { "en": "we don’t need to be seen. but… if someone wanted to see the whole forty minutes. a curator, perhaps. who do you know who stays?" },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": { "en": "A film curator we know watched yours twice. To the end, both times." },
+            "react": { "en": "twice, to the end. that’s love. which museum? no. don’t say. let it be a rumour. rumours tremble beautifully." } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "Everyone we know leaves after the second bridge." },
+            "react": { "en": "the second bridge is where the trembling starts. they’ll come back. people always come back to the tremble." } },
+          { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
+            "text": { "en": "We know critics who loved it. The first ten minutes, anyway." },
+            "react": { "en": "ten minutes is a third of a voice. fine. we’ll take a third. polyphony is generous." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They hum one held note the whole time you’re speaking." },
+        "they": { "en": "visibility is a trap, isn’t it? lists, likes, lions. we prefer a dark room where people tremble with us. you work in daylight, so visibly. aren’t you tired of being seen?" },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "Your dark room did what daylight can’t. We came out quieter." },
+            "react": { "en": "quieter. yes. that’s all we hoped for. come back. bring nobody. that’s best." } },
+          { "tac": "confess", "plays": ["student"], "rapport": 0,
+            "text": { "en": "Exhausted. The students would love a dark room. Mostly for a nap." },
+            "react": { "en": "a nap is a very anarchic act in a pavilion. we would never stop them." } },
+          { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
+            "text": { "en": "A dark room is a stage too. It just hides the audience." },
+            "react": { "en": "…it does. we didn’t want to know that. we’ll unlearn it later." } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "You’re holding a note while we talk. We can’t tell if it’s a yes." },
+            "react": { "en": "it’s a yes and a no and a maybe. three parts. you heard all three. you just picked one." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "people ask us about the goddesses, the song, the rocks. nobody asks how to get past. does anyone ever ask your walk anything but the way?" },
+        "replies": [
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
+            "text": { "en": "Mostly the way. We send them to you. “Follow the humming,” we say." },
+            "react": { "en": "follow the humming. yes. that’s the best wayfinding in castello. thank you." } },
+          { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
+            "text": { "en": "They ask where it’s going. Nobody knows. That’s our trembling." },
+            "react": { "en": "oh. you tremble by not knowing. that’s glissant. you’re in the bibliography now. lower case." } },
+          { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
+            "text": { "en": "They ask what a unit costs. Nobody asks what a tremble costs." },
+            "react": { "en": "a tremble is free. and it can’t be collected. we hope. the goddesses… we’re discussing." } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": { "en": "a question for everyone, softly. is trembling a way of knowing? not shaking from fear. trembling with the world. does a body know more when it isn’t sure?" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "Carrying a thirty-six-foot Cross down a calle is all uncertainty. Our arms know a lot." },
+            "react": { "en": "your arms know a lot. yes. the body as research. that’s our whole bibliography in one sentence." } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": { "en": "Not being sure is easy to film. Knowing is harder to show." },
+            "react": { "en": "…that one landed in the knees. we’re trembling. that counts as agreeing, in our method." } },
+          { "tac": "flatter", "plays": ["student"], "rapport": 2,
+            "text": { "en": "Our students watched all forty minutes and walked home shaking a little. In a good way." },
+            "react": { "en": "in a good way. the only way. bring them back. they’re ready for the second chord." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They hum, stop, then hum the same note a third lower." },
+        "they": { "en": "we unlearn certainty. you seem so certain. a cross, a route, a time. where’s the anarchy? the anarchy is in the tremble, you see. and you don’t tremble." },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": { "en": "We tremble every morning, waiting to see if the units have set. That’s our anarchy." },
+            "react": { "en": "waiting to see if it holds. yes. that’s a tremble. we do the same, waiting for the film to come back." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": { "en": "A collector said your goddesses are the best value at the Biennale. Photocopied." },
+            "react": { "en": "best value. ha. the photocopier will be so pleased. tell them the originals are older than money." } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Anarchy, in lower case. Very polite anarchy." },
+            "react": { "en": "the politest anarchy. that’s the hardest kind. you have to mean it quietly." } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "That was the same note, a third lower. Is that a no?" },
+            "react": { "en": "it’s a harmony. you just haven’t sung the top line. try. no? fine. the third holds." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "let’s ask, gently. who stayed all forty minutes? hands. so many. and who followed a walk for forty minutes? oh. one hand. that’s still a voice." },
+        "replies": [
+          { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
+            "text": { "en": "Lovely. Now, who could hum one of the three parts back?" },
+            "react": { "en": "nobody yet. that’s fine. the song stays in the body. it comes out later. in the shower, mostly." } },
+          { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
+            "text": { "en": "Hands down, everyone. Your arms are trembling." },
+            "react": { "en": "they are. that’s the work spreading. very contagious. sorry. not sorry." } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "A whole campo staying for forty minutes of film. Ask any curator: that never happens." },
+            "react": { "en": "it never happens. and we didn’t even want to be seen. funny how that works." } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": { "en": "a small confession. we worry forty minutes asks too much. people come in, tremble for five, leave. what do you worry people won’t give you?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Their attention past the first campo. Then one stays to the end and we forget the rest." },
+            "react": { "en": "one who stays. yes. one is a voice. one is enough to begin a song." } },
+          { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
+            "text": { "en": "Five minutes? Most people give us five seconds and a photo." },
+            "react": { "en": "five seconds is still a gesture. we’d count it. we’re very generous with counting." } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -2,
+            "text": { "en": "You’re right to worry. Forty minutes is a long time to be humble." },
+            "react": { "en": "…ouch. long humility. that’s a good line. we’ll unlearn it. might take forty minutes." } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They gently reframe your question as a desire that needs unlearning." },
+        "they": { "en": "you want to be seen. we hear it. that’s a desire, and desires can be unlearned. we chose a dark room, lower case, hardly a word on the wall. how do you bear the light?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "We don’t. We hide behind the Cross. It’s very good for hiding behind." },
+            "react": { "en": "hiding in plain sight behind something thirty-six feet tall. that’s anarchy. that’s perfect." } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "We’re not easy to find. We’re just hard to miss." },
+            "react": { "en": "hard to miss. ha. that’s different. we’re easy to miss. we’re working on it. slowly." } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "Hidden is a luxury. Some of us have to be seen to get the next show." },
+            "react": { "en": "…yes. we know. we’re not unaware. we tremble about that too." } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "You’ve turned our question into a desire again." },
+            "react": { "en": "we have. it’s a habit. a desire to unlearn desires. we see the problem. we’re humming about it." } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "we’re one chorus now, aren’t we? and you two walk in daylight: one route, one shape. doesn’t it get lonely, singing in one part?" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Never. The students talk the whole way. Three conversations at once." },
+            "react": { "en": "three conversations at once. that is polyphony. you’ve been singing in parts and didn’t know." } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": { "en": "Lonely? A collector asked to sing the third part. We said carry first." },
+            "react": { "en": "carry first, then sing. the right order. a very expensive voice. bring them. let them sit in the dark." } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "We’re loud enough in one part." },
+            "react": { "en": "…you are. we heard you from inside the film. we forgive you. in three parts." } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": { "en": "The crowd follows the Cross; they follow too, humming the low part. Aram is handed a photocopied goddess: “for the studio. tremble a little.”" },
+    "friends": { "en": "The crowd goes in for the forty minutes. They stay outside with you, humming: “come back. bring nobody. stay to the end.”" },
+    "room": { "en": "The crowd is yours. They go back into the dark and hum at the screens, in lower case." },
+    "cold": { "en": "They say nothing at all, in three parts, and go back into the dark. The door trembles shut." },
+    "lost": { "en": "The whole crowd goes in and stays all forty minutes. You can hear them humming from across the campo." },
+    "draw": { "en": "The church of San Lorenzo stays unfinished. So does the argument. Everyone hums a little and drifts away." }
+  }
+}

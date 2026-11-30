@@ -1,0 +1,820 @@
+{
+  "id": "italy",
+  "version": 2,
+  "note": "A warm, plural, unhurried host who offers a chair before every argument and never says monument or concept; rattled, they say ‘I’ instead of ‘we’ and straighten crowns. Jokes stay on clay, crowns, chairs, shadows and the disco wheel; nothing about Italy, the government, the sponsor or the Visitors’ Lions vote.",
+  "where": {
+    "en": "Outside the Italian Pavilion, by the Giardino delle Vergini",
+    "it": "Davanti al Padiglione Italia, accanto al Giardino delle Vergini",
+    "hy": "Իտալիայի տաղավարի դիմաց՝ Ջարդինո դելլե Վերջինի այգու մոտ"
+  },
+  "intro": {
+    "en": "the Italian Pavilion’s curator",
+    "it": "chi cura il Padiglione Italia",
+    "hy": "Իտալիայի տաղավարի համադրողը"
+  },
+  "crowd": ["tourist","tourist","tourist","influencer","critic","critic","student","student","student","collector","curator","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Come in, come in, sit. We have chairs. Twenty-four gods, a garden, and nobody has to carry anything. You look like people who have been carrying things.",
+          "it": "Entrate, entrate, sedetevi. Le sedie ci sono. Ventiquattro dèi, un giardino, e nessuno deve portare niente. Avete l’aria di chi ha portato parecchio.",
+          "hy": "Ներս եկեք, ներս եկեք, նստեք։ Աթոռներ ունենք։ Քսանչորս աստված, պարտեզ, ու ոչ ոք ոչինչ տանելու կարիք չունի։ Ձեր տեսքից երևում է, որ շատ բան եք տարել։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
+            "text": {
+              "en": "We sat in your little agora for an hour. Nobody checked a phone. Not even Aram.",
+              "it": "Siamo stati un’ora seduti nella vostra piccola agorà. Nessuno ha guardato il telefono. Nemmeno Aram.",
+              "hy": "Մի ժամ նստեցինք ձեր փոքրիկ ագորայում։ Ոչ ոք հեռախոսին չնայեց։ Նույնիսկ Արամը։"
+            },
+            "react": {
+              "en": "Then it works. The garden takes the phones. We give them back at closing. Mostly.",
+              "it": "Allora funziona. Il giardino si prende i telefoni. Li restituiamo alla chiusura. Quasi sempre.",
+              "hy": "Ուրեմն աշխատում է։ Պարտեզը վերցնում է հեռախոսները։ Փակվելիս ետ ենք տալիս։ Հիմնականում։"
+            } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": {
+              "en": "If we sit, the Cross lies down, and it takes all the students to stand it up again.",
+              "it": "Se ci sediamo noi, la Croce si sdraia, e poi servono tutti gli studenti per rimetterla in piedi.",
+              "hy": "Եթե մենք նստենք, Խաչն էլ կպառկի, ու բոլոր ուսանողները պետք կգան՝ նորից կանգնեցնելու համար։"
+            },
+            "react": {
+              "en": "Then the students should sit too. Everybody sits. That’s the work, really.",
+              "it": "Allora si siedano anche gli studenti. Ci si siede tutti. L’opera è questa, in fondo.",
+              "hy": "Ուրեմն ուսանողներն էլ թող նստեն։ Բոլորը նստում են։ Գործն իրականում դա է։"
+            } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": {
+              "en": "We’ll stand. Chairs are a commitment.",
+              "it": "Restiamo in piedi. Una sedia è un impegno.",
+              "hy": "Կանգնած կմնանք։ Աթոռը պարտավորություն է։"
+            },
+            "react": {
+              "en": "So are gods. Ours have been standing since May. In solidarity with you, I suppose.",
+              "it": "Anche gli dèi. I nostri sono in piedi da maggio. Per solidarietà con voi, immagino.",
+              "hy": "Աստվածներն էլ։ Մերոնք մայիսից կանգնած են։ Ձեզ հետ համերաշխությունից, երևի։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Our figures are made the slow way, coil by coil, then crowned with whatever the path gave us: a grass, a shell, a bottle cap. And yours are… poured?",
+          "it": "Le nostre figure nascono piano, colombino dopo colombino, poi le incoroniamo con quello che il sentiero ci ha dato: un’erba, una conchiglia, un tappo. E le vostre sono… colate?",
+          "hy": "Մեր արձանները դանդաղ են ծնվում, օղակ առ օղակ, հետո պսակում ենք նրանով, ինչ արահետը տվել է՝ խոտ, խեցի, շշի կափարիչ։ Իսկ ձերը… ձուլվա՞ծ են։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": {
+              "en": "Poured by twenty students at once. Your coils, our pours: the same gathering at a different speed.",
+              "it": "Colate da venti studenti insieme. I vostri colombini, le nostre colate: lo stesso radunarsi, a un’altra velocità.",
+              "hy": "Քսան ուսանող միաժամանակ է ձուլում։ Ձեր օղակները, մեր ձուլումները՝ նույն հավաքը, ուրիշ արագությամբ։"
+            },
+            "react": {
+              "en": "A different speed. Yes. Ours is the speed of somebody who stayed for lunch.",
+              "it": "Un’altra velocità. Sì. La nostra è quella di chi si è fermato a pranzo.",
+              "hy": "Ուրիշ արագությամբ։ Այո։ Մերը նրա արագությունն է, ով մնաց ճաշի։"
+            } },
+          { "tac": "counter", "plays": ["tourist","student"], "rapport": -1,
+            "text": {
+              "en": "Poured, set and out the door by noon. Your gods haven’t left that room since May.",
+              "it": "Colate, indurite e fuori dalla porta entro mezzogiorno. I vostri dèi non escono da quella sala da maggio.",
+              "hy": "Ձուլված, պնդացած ու կեսօրին արդեն դռնից դուրս։ Ձեր աստվածները մայիսից այդ սրահից դուրս չեն եկել։"
+            },
+            "react": {
+              "en": "And nobody has asked them to leave. That’s called hospitality. You should try it.",
+              "it": "E nessuno gli ha chiesto di andarsene. Si chiama ospitalità. Provateci.",
+              "hy": "Ու ոչ ոք նրանց չի խնդրել գնալ։ Դա կոչվում է հյուրընկալություն։ Փորձեք մի օր։"
+            } },
+          { "tac": "deflect", "plays": ["influencer"], "rapport": 0,
+            "text": {
+              "en": "Poured in a cloud of dust at Tesa 41. Come and see. Bring a chair, we haven’t got any.",
+              "it": "Colate in una nuvola di polvere alla Tesa 41. Venite a vedere. Portatevi una sedia, noi non ne abbiamo.",
+              "hy": "Tesa 41-⁠ում ենք ձուլում՝ փոշու ամպի մեջ։ Եկեք, տեսեք։ Աթոռ բերեք, մենք չունենք։"
+            },
+            "react": {
+              "en": "No chairs! In a studio! I’ll bring four. And a garden, if it fits through the door.",
+              "it": "Niente sedie! In uno studio! Ne porto quattro. E un giardino, se passa dalla porta.",
+              "hy": "Առանց աթոռների՜։ Արվեստանոցում։ Չորս հատ կբերեմ։ Ու մի պարտեզ, եթե դռնով անցնի։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They start straightening the tulips on the nearest figure.",
+          "it": "Comincia a sistemare i tulipani sulla figura più vicina.",
+          "hy": "Սկսում է ուղղել մոտակա արձանի կակաչները։"
+        },
+        "they": {
+          "en": "I gather. We gather, I mean. Clay, weeds, a shell from the path, a friend’s old plate. Everything here was found. Was anything in your walk found? Besides the route?",
+          "it": "Io raccolgo. Noi raccogliamo, volevo dire. Argilla, erbacce, una conchiglia dal sentiero, un vecchio piatto regalato. Qui è tutto trovato. Nella vostra passeggiata c’è qualcosa di trovato? A parte il percorso?",
+          "hy": "Ես հավաքում եմ։ Մենք ենք հավաքում, ուզում էի ասել։ Կավ, մոլախոտ, արահետից մի խեցի, ընկերոջ հին ափսեն։ Այստեղ ամեն ինչ գտնված է։ Ձեր զբոսանքում որևէ բան գտնվա՞ծ է։ Բացի երթուղուց։"
+        },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
+            "text": {
+              "en": "A collector noticed one of your Sisters is wearing two Melotti plates. They asked if the plates are for sale.",
+              "it": "Un collezionista ha notato che una delle vostre Sorelle porta due piatti di Melotti. Ha chiesto se i piatti sono in vendita.",
+              "hy": "Մի կոլեկցիոներ նկատեց, որ ձեր «Քույրերից» մեկը Մելոտտիի երկու ափսե է կրում։ Հարցրեց՝ ափսեները վաճառվո՞ւմ են։"
+            },
+            "react": {
+              "en": "The plates are on loan to the goddess. Indefinitely. Tell your collector to sit down and look.",
+              "it": "I piatti sono in prestito alla dea. A tempo indeterminato. Dite al vostro collezionista di sedersi e guardare.",
+              "hy": "Ափսեները աստվածուհուն փոխառությամբ են տրված։ Անժամկետ։ Ասեք ձեր կոլեկցիոներին՝ թող նստի ու նայի։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
+            "text": {
+              "en": "The Cross found us. It was in the way.",
+              "it": "La Croce ha trovato noi. Era in mezzo ai piedi.",
+              "hy": "Խաչն ինքը մեզ գտավ։ Ճամփին էր, խանգարում էր։"
+            },
+            "react": {
+              "en": "In the way. That’s how all the best things are found. Ask the shell.",
+              "it": "In mezzo ai piedi. È così che si trovano le cose migliori. Chiedete alla conchiglia.",
+              "hy": "Խանգարում էր։ Ամենալավ բաները հենց այդպես են գտնվում։ Հարցրեք խեցուն։"
+            } },
+          { "tac": "backhand", "plays": ["critic","student"], "rapport": -1,
+            "text": {
+              "en": "A lovely excavation. Which century did you dig it up from?",
+              "it": "Uno scavo delizioso. Da che secolo l’avete tirato fuori?",
+              "hy": "Հրաշալի պեղում է։ Ո՞ր դարից եք հանել։"
+            },
+            "react": {
+              "en": "This one. The plastic gives it away. Look closely, there’s a bottle cap in that crown.",
+              "it": "Da questo. La plastica ci tradisce. Guardate bene, in quella corona c’è un tappo.",
+              "hy": "Այս դարից։ Պլաստիկը մատնում է։ Ուշադիր նայեք՝ այն պսակի մեջ շշի կափարիչ կա։"
+            } },
+          { "tac": "press", "plays": ["tourist","student"], "rapport": -2,
+            "text": {
+              "en": "You just said ‘I’. Everyone heard. The gods heard.",
+              "it": "Avete appena detto «io». L’hanno sentito tutti. Anche gli dèi.",
+              "hy": "Հենց նոր «ես» ասացիք։ Բոլորը լսեցին։ Աստվածներն էլ լսեցին։"
+            },
+            "react": {
+              "en": "WE said I. Collectively. It happens in a big room. Sit down, all of you, please.",
+              "it": "«Io» l’abbiamo detto NOI. Collettivamente. Capita, in una sala grande. Sedetevi tutti, per favore.",
+              "hy": "ՄԵՆՔ ասացինք «ես»։ Համատեղ։ Մեծ սրահում պատահում է։ Նստեք, բոլորդ, խնդրում ենք։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Look how everyone’s sitting! That’s the agora working. You can’t sit in a walk. You can only follow it, and then you’re tired, and then you come here.",
+          "it": "Guardate come stanno tutti seduti! È l’agorà che funziona. In una passeggiata non ci si siede. La si può solo seguire, poi si è stanchi, e poi si viene qui.",
+          "hy": "Տեսեք՝ բոլորը նստած են։ Ագորան է աշխատում։ Զբոսանքի մեջ չես կարող նստել։ Կարող ես միայն հետևել, հետո հոգնում ես, հետո գալիս ես այստեղ։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": {
+              "en": "The students asked for a bench last week. We gave them a unit. It’s not the same.",
+              "it": "Gli studenti volevano una panca. Gli abbiamo dato un elemento. Non è la stessa cosa.",
+              "hy": "Անցյալ շաբաթ ուսանողները նստարան խնդրեցին։ Մի միավոր տվեցինք։ Նույնը չէ։"
+            },
+            "react": {
+              "en": "It’s not. Send them here. We have a work called Bench. It does what it says.",
+              "it": "No, infatti. Mandateli qui. Abbiamo un’opera che si chiama Panca. Fa esattamente quello che dice.",
+              "hy": "Նույնը չէ, իհարկե։ Ուղարկեք այստեղ։ Մենք «Նստարան» անունով գործ ունենք։ Անունն արդարացնում է։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "We send them here. That’s our gift shop: tired people.",
+              "it": "Li mandiamo da voi. Il nostro gift shop è questo: gente stanca.",
+              "hy": "Մենք ենք ուղարկում։ Դա մեր նվերների խանութն է՝ հոգնած մարդիկ։"
+            },
+            "react": {
+              "en": "Then thank you for the visitors. They arrive limp. They leave crowned.",
+              "it": "Allora grazie per i visitatori. Arrivano sfatti. Ripartono incoronati.",
+              "hy": "Ուրեմն շնորհակալ ենք այցելուների համար։ Գալիս են ուժասպառ։ Գնում են պսակված։"
+            } },
+          { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
+            "text": {
+              "en": "And once they’ve sat, then what? Does a chair ever become a question?",
+              "it": "E una volta seduti, poi? Una sedia diventa mai una domanda?",
+              "hy": "Իսկ նստելուց հետո՞։ Աթոռը երբևէ հարց դառնո՞ւմ է։"
+            },
+            "react": {
+              "en": "A chair is already a question: will you stay? Most say no. Some say yes. That’s the show.",
+              "it": "Una sedia è già una domanda: resti? I più dicono di no. Qualcuno dice sì. La mostra è questa.",
+              "hy": "Աթոռն արդեն հարց է՝ կմնա՞ս։ Մեծ մասն ասում է՝ ոչ։ Ոմանք՝ այո։ Ցուցադրությունը դա է։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": {
+          "en": "We make things at body height, so you can look them in the eye. Your Cross is thirty-six feet. Whose eye is it looking in?",
+          "it": "Noi facciamo le cose ad altezza di corpo, così le guardi negli occhi. La vostra Croce è alta undici metri. Lei chi guarda negli occhi?",
+          "hy": "Մենք ամեն ինչ մարդու հասակով ենք սարքում, որ կարողանաս աչքերին նայել։ Ձեր Խաչը երեսունվեց ֆուտ է։ Ո՞ւմ աչքերին է նա նայում։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "Honestly? Your shadows are the best thing in the Arsenale. They mingle with the visitors’.",
+              "it": "Sinceramente? Le vostre ombre sono la cosa più bella dell’Arsenale. Si mescolano a quelle dei visitatori.",
+              "hy": "Ուզո՞ւմ եք անկեղծ։ Ձեր ստվերներն Արսենալեի ամենալավ բանն են։ Խառնվում են այցելուների ստվերներին։"
+            },
+            "react": {
+              "en": "THANK you. Nobody mentions the shadows. That’s where the gods come closer to us.",
+              "it": "GRAZIE. Nessuno parla mai delle ombre. È lì che gli dèi si avvicinano a noi.",
+              "hy": "ՇՆՈՐՀԱԿԱԼ ենք։ Ստվերների մասին ոչ ոք չի խոսում։ Հենց այնտեղ են աստվածները մեզ մոտենում։"
+            } },
+          { "tac": "counter", "plays": ["tourist","student"], "rapport": -2,
+            "text": {
+              "en": "Twenty-four figures taller than us, under spotlights. Anti-monumental, in bulk.",
+              "it": "Ventiquattro figure più alte di noi, sotto i faretti. Antimonumentale, all’ingrosso.",
+              "hy": "Քսանչորս արձան՝ մեզնից բարձր, լուսարձակների տակ։ Հակամոնումենտալ՝ մեծածախ։"
+            },
+            "react": {
+              "en": "Taller by a head! A head is a conversation. Thirty-six feet is a skyline.",
+              "it": "Più alte di una testa! Una testa è una conversazione. Undici metri sono uno skyline.",
+              "hy": "Ընդամենը մի գլխո՜վ։ Մի գլուխը զրույց է։ Երեսունվեց ֆուտը՝ քաղաքի ուրվագիծ։"
+            } },
+          { "tac": "deadpan", "plays": ["influencer"], "rapport": 0,
+            "text": {
+              "en": "The pigeons’, mostly.",
+              "it": "Dei piccioni, perlopiù.",
+              "hy": "Հիմնականում՝ աղավնիների։"
+            },
+            "react": {
+              "en": "Then it’s at THEIR body height. Fair. Somebody should make something for pigeons.",
+              "it": "Allora è ad altezza del LORO corpo. Giusto. Qualcuno dovrebbe fare qualcosa per i piccioni.",
+              "hy": "Ուրեմն ՆՐԱՆՑ հասակով է։ Արդար է։ Մեկը պիտի աղավնիների համար էլ մի բան սարքի։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "‘We’ has slipped into ‘I’ again. They’re fixing a crown that wasn’t crooked.",
+          "it": "Il «noi» è scivolato di nuovo in «io». Sistema una corona che non era storta.",
+          "hy": "Նորից «մենք» չէ, «ես» է ասում։ Ուղղում է մի պսակ, որ ծուռ էլ չէր։"
+        },
+        "they": {
+          "en": "Not a criticism! We love scale. But ours are only a little taller than you, so they meet you. Yours meets the rooftops. Who invited the rooftops?",
+          "it": "Non è una critica! Adoriamo la scala. Ma i nostri sono solo un po’ più alti di voi, così vi vengono incontro. La vostra incontra i tetti. Chi ha invitato i tetti?",
+          "hy": "Քննադատություն չէ՜։ Մասշտաբ սիրում ենք։ Բայց մերոնք ձեզնից ընդամենը մի քիչ բարձր են, որ հանդիպեն ձեզ։ Ձերը հանդիպում է տանիքներին։ Տանիքներին ո՞վ է հրավիրել։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": {
+              "en": "Venice did. The rooftops are the only audience that never leaves early.",
+              "it": "Venezia. I tetti sono l’unico pubblico che non se ne va mai prima della fine.",
+              "hy": "Վենետիկը։ Տանիքները միակ հանդիսատեսն են, որ երբեք շուտ չեն գնում։"
+            },
+            "react": {
+              "en": "Never leaves. Hm. That’s what we want from people. You got it from roofs.",
+              "it": "Non se ne va mai. Mh. È quello che vogliamo dalle persone. Voi l’avete ottenuto dai tetti.",
+              "hy": "Երբեք չի գնում։ Հմ։ Մենք դա ենք ուզում մարդկանցից։ Դուք ստացաք տանիքներից։"
+            } },
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "How do you decide how tall a god should be? Our students keep asking how tall a unit should be.",
+              "it": "Come decidete quanto deve essere alto un dio? I nostri studenti chiedono sempre quanto deve essere alto un elemento.",
+              "hy": "Ինչպե՞ս եք որոշում՝ աստվածն ինչ բարձրության լինի։ Մեր ուսանողներն անընդհատ հարցնում են՝ միավորն ինչ բարձրության լինի։"
+            },
+            "react": {
+              "en": "As tall as whoever made it, plus a crown. Write that down. That’s the whole method.",
+              "it": "Alto quanto chi l’ha fatto, più la corona. Segnatevelo. Il metodo è tutto qui.",
+              "hy": "Այնքան, որքան իրեն սարքողը, գումարած պսակը։ Գրի առեք։ Ամբողջ մեթոդը դա է։"
+            } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": -1,
+            "text": {
+              "en": "Body height is easy indoors. Try it on a bridge in the wind.",
+              "it": "L’altezza di corpo è facile al chiuso. Provateci su un ponte, col vento.",
+              "hy": "Մարդու հասակը ներսում հեշտ է։ Փորձեք կամրջի վրա՝ քամու տակ։"
+            },
+            "react": {
+              "en": "We tried a garden. The wind took two crowns. We let it. The wind is a collaborator.",
+              "it": "Noi abbiamo provato col giardino. Il vento si è preso due corone. L’abbiamo lasciato fare. Il vento collabora.",
+              "hy": "Մենք փորձեցինք պարտեզում։ Քամին երկու պսակ տարավ։ Թույլ տվեցինք։ Քամին համահեղինակ է։"
+            } },
+          { "tac": "press", "plays": ["student","tourist"], "rapport": -2,
+            "text": {
+              "en": "That’s the third ‘I’. It’s fine. The gods won’t tell.",
+              "it": "Siamo al terzo «io». Tranquilli. Gli dèi non fanno la spia.",
+              "hy": "Երրորդ անգամ «ես» ասացիք։ Ոչինչ։ Աստվածները չեն մատնի։"
+            },
+            "react": {
+              "en": "One name on the wall, a hundred hands in the clay. Count the hands, not the pronouns.",
+              "it": "Un nome sul muro, cento mani nell’argilla. Contate le mani, non i pronomi.",
+              "hy": "Մեկ անուն պատին, հարյուր ձեռք կավի մեջ։ Ձեռքերը հաշվեք, ոչ թե դերանունները։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See, everyone’s looking at the gods, not up at the sky. That’s body height. A thirty-six-foot Cross makes everyone look up. And then, a stiff neck.",
+          "it": "Vedete, tutti guardano gli dèi, non il cielo. Questa è l’altezza di corpo. Una Croce di undici metri fa guardare tutti in su. E poi, torcicollo.",
+          "hy": "Տեսեք՝ բոլորը նայում են աստվածներին, ոչ թե երկնքին։ Սա է մարդու հասակը։ Երեսունվեց ֆուտանոց Խաչը բոլորին ստիպում է վեր նայել։ Հետո՝ պարանոցի ցավ։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "It’s true. Carrying it, we never see the top. Only the students’ faces underneath.",
+              "it": "È vero. Mentre la portiamo, la cima non la vediamo mai. Solo le facce degli studenti, là sotto.",
+              "hy": "Ճիշտ է։ Տանելիս գագաթը երբեք չենք տեսնում։ Միայն ներքևում՝ ուսանողների դեմքերը։"
+            },
+            "react": {
+              "en": "The faces underneath. That’s the work. Now you’re talking at body height.",
+              "it": "Le facce là sotto. L’opera è quella. Adesso sì che parlate ad altezza di corpo.",
+              "hy": "Ներքևի դեմքերը։ Գործը դա է։ Ահա հիմա մարդու հասակով եք խոսում։"
+            } },
+          { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -1,
+            "text": {
+              "en": "A stiff neck is still more than most pavilions give people.",
+              "it": "Un torcicollo è già più di quanto diano alla gente quasi tutti i padiglioni.",
+              "hy": "Պարանոցի ցավն էլ ավելին է, քան տաղավարների մեծ մասն է տալիս մարդկանց։"
+            },
+            "react": {
+              "en": "We give them a chair, a garden and a disco. The neck is fine. The neck is grateful.",
+              "it": "Noi gli diamo una sedia, un giardino e una discoteca. Il collo sta bene. Il collo ringrazia.",
+              "hy": "Մենք տալիս ենք աթոռ, պարտեզ ու դիսկո։ Պարանոցը լավ է։ Պարանոցը շնորհակալ է։"
+            } },
+          { "tac": "deflect", "plays": ["influencer"], "rapport": 0,
+            "text": {
+              "en": "Mostly they look at their phones. We’re used to being looked past.",
+              "it": "Perlopiù guardano il telefono. Siamo abituati a sguardi che ci passano oltre.",
+              "hy": "Հիմնականում հեռախոսներին են նայում։ Մենք սովոր ենք, որ մեր կողքով են նայում։"
+            },
+            "react": {
+              "en": "Here they look at the gods, and the gods look back. Phones are not allowed to look back.",
+              "it": "Qui guardano gli dèi, e gli dèi ricambiano lo sguardo. Ai telefoni non è permesso ricambiare.",
+              "hy": "Այստեղ նայում են աստվածներին, ու աստվածներն էլ են նայում։ Հեռախոսներին ետ նայել չի թույլատրվում։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "name-drop",
+      "even": {
+        "they": {
+          "en": "Next door we have Melotti, Martini, Marisa Merz, all in dialogue. Who is your walk in dialogue with? Besides the people asking for directions?",
+          "it": "Qui accanto abbiamo Melotti, Martini, Marisa Merz, tutti in dialogo. La vostra passeggiata con chi dialoga? A parte chi vi chiede indicazioni?",
+          "hy": "Կողքի սրահում Մելոտտին է, Մարտինին, Մարիզա Մերցը՝ բոլորը երկխոսության մեջ։ Իսկ ձեր զբոսանքը ո՞ւմ հետ է երկխոսում։ Բացի ճանապարհ հարցնողներից։"
+        },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": {
+              "en": "A museum director asked about your little houses. They want one for the café.",
+              "it": "Chi dirige un museo ci ha chiesto delle vostre Casette. Ne vorrebbe una per la caffetteria.",
+              "hy": "Մի թանգարանի տնօրեն հարցնում էր ձեր տնակների մասին։ Մեկն ուզում է սրճարանի համար։"
+            },
+            "react": {
+              "en": "A café! The Casette would love that. They’re furniture that got ideas.",
+              "it": "Una caffetteria! Le Casette ne sarebbero felici. Sono mobili che si sono montati la testa.",
+              "hy": "Սրճարա՜ն։ Տնակները կուրախանային։ Դրանք կահույք են, որ սկսել են մտածել։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": {
+              "en": "The Cross talks to the bridges. The bridges answer by being too low.",
+              "it": "La Croce parla coi ponti. I ponti rispondono essendo troppo bassi.",
+              "hy": "Խաչը խոսում է կամուրջների հետ։ Կամուրջները պատասխանում են՝ չափազանց ցածր լինելով։"
+            },
+            "react": {
+              "en": "That’s a dialogue. Melotti would have drawn it. Very thin. Very funny.",
+              "it": "Questo è un dialogo. Melotti l’avrebbe disegnato. Sottilissimo. Divertentissimo.",
+              "hy": "Ահա երկխոսություն։ Մելոտտին կնկարեր։ Շատ բարակ։ Շատ զվարճալի։"
+            } },
+          { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
+            "text": {
+              "en": "Melotti, Martini, Merz. It’s brave, hanging your heroes next door to yourself.",
+              "it": "Melotti, Martini, Merz. Ci vuole coraggio ad appendere i propri miti nella stanza accanto.",
+              "hy": "Մելոտտի, Մարտինի, Մերց։ Համարձակ է՝ քո հերոսներին կախել քո կողքի սենյակում։"
+            },
+            "react": {
+              "en": "Not hanging. Inviting. They’re guests. Guests are never competition. Mostly.",
+              "it": "Non appesi. Invitati. Sono ospiti. Gli ospiti non sono mai concorrenza. Quasi mai.",
+              "hy": "Ոչ թե կախել, այլ հրավիրել։ Նրանք հյուրեր են։ Հյուրերը երբեք մրցակից չեն։ Համարյա։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They hand a chair to someone who didn’t ask for one.",
+          "it": "Porge una sedia a qualcuno che non l’aveva chiesta.",
+          "hy": "Աթոռ է մեկնում մեկին, ով չէր խնդրել։"
+        },
+        "they": {
+          "en": "In the next room: Melotti, Martini, Marisa Merz, a film by Alice Rohrwacher, an amphora older than Venice. Who sits at your table? Besides plaster?",
+          "it": "Nella sala accanto: Melotti, Martini, Marisa Merz, un film di Alice Rohrwacher, un’anfora più vecchia di Venezia. Al vostro tavolo chi siede? A parte il gesso?",
+          "hy": "Կողքի սրահում՝ Մելոտտի, Մարտինի, Մարիզա Մերց, Ալիչե Ռորվախերի ֆիլմը, Վենետիկից հին մի ամֆորա։ Ձեր սեղանի շուրջ ո՞վ է նստած։ Բացի գիպսից։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "An amphora beside a film. That room is the best hang in the Arsenale. Who put it together?",
+              "it": "Un’anfora accanto a un film. Quella sala è l’allestimento migliore dell’Arsenale. Chi l’ha messa insieme?",
+              "hy": "Ամֆորա՝ ֆիլմի կողքին։ Այդ սրահն Արսենալեի լավագույն ցուցադրությունն է։ Ո՞վ է կազմել։"
+            },
+            "react": {
+              "en": "Our curator. You must meet our curator. They’ll make you sit down, though.",
+              "it": "La curatela. Ve la dobbiamo presentare. Però vi farà sedere.",
+              "hy": "Մեր համադրողը։ Անպայման պիտի ծանոթանաք։ Բայց կստիպի, որ նստեք։"
+            } },
+          { "tac": "confess", "plays": ["student"], "rapport": 0,
+            "text": {
+              "en": "At our table? Twenty students and a bag of pigment. Some nights they’re the only guests.",
+              "it": "Al nostro tavolo? Venti studenti e un sacco di pigmento. Certe sere sono gli unici ospiti.",
+              "hy": "Մեր սեղանի՞ շուրջ։ Քսան ուսանող ու մի պարկ պիգմենտ։ Որոշ երեկոներ նրանք միակ հյուրերն են։"
+            },
+            "react": {
+              "en": "That’s the best table. Students don’t need a dialogue. They ARE the dialogue.",
+              "it": "È il tavolo migliore. Gli studenti non hanno bisogno di un dialogo. Il dialogo SONO loro.",
+              "hy": "Լավագույն սեղանն է։ Ուսանողներին երկխոսություն պետք չէ։ Նրանք ԻՐԵՆՔ են երկխոսությունը։"
+            } },
+          { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
+            "text": {
+              "en": "Lovely guest list. Do the guests ever get a word in, or just stand near you?",
+              "it": "Che bella lista di invitati. Gli ospiti riescono mai a dire una parola, o vi stanno solo accanto?",
+              "hy": "Հրաշալի հյուրացուցակ։ Հյուրերին երբևէ խոսք տալի՞ս եք, թե՞ ուղղակի կանգնում են ձեր կողքին։"
+            },
+            "react": {
+              "en": "They stand near each other. That’s what talking looks like, in a gathering. You’d know if you sat.",
+              "it": "Stanno accanto l’uno all’altro. In un raduno, parlare è così. Lo sapreste, se vi sedeste.",
+              "hy": "Իրար կողքի են կանգնում։ Հավաքի մեջ խոսելն այդպես է լինում։ Կիմանայիք, եթե նստեիք։"
+            } },
+          { "tac": "press", "plays": ["tourist","student"], "rapport": -1,
+            "text": {
+              "en": "You’ve handed out three chairs while we talked. Is the agora nervous?",
+              "it": "Mentre parlavamo avete distribuito tre sedie. L’agorà è nervosa?",
+              "hy": "Մինչ խոսում էինք, երեք աթոռ բաժանեցիք։ Ագորան լարվա՞ծ է։"
+            },
+            "react": {
+              "en": "The agora is never nervous. The agora is FULL. Sit. Please. Anyone.",
+              "it": "L’agorà non è mai nervosa. L’agorà è PIENA. Sedetevi. Per favore. Chiunque.",
+              "hy": "Ագորան երբեք լարված չէ։ Ագորան ԼԻՔՆ է։ Նստեք։ Խնդրում ենք։ Որևէ մեկը։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Everyone, see the Dialogues later: Melotti, Merz, Martini, an amphora. And our walkers have a flag that walks. Lovely. Does the flag ever get a dialogue?",
+          "it": "Tutti quanti, dopo andate a vedere i Dialoghi: Melotti, Merz, Martini, un’anfora. E i nostri camminatori hanno una bandiera che cammina. Che bello. E la bandiera, dialoga mai?",
+          "hy": "Բոլորդ, հետո անպայման տեսեք «Երկխոսությունները»՝ Մելոտտի, Մերց, Մարտինի, մի ամֆորա։ Իսկ մեր քայլողներն ունեն քայլող դրոշ։ Սիրու՜ն է։ Դրոշը երբևէ երկխոսո՞ւմ է։"
+        },
+        "replies": [
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
+            "text": {
+              "en": "The flag talks to everyone. Mostly they ask it for directions.",
+              "it": "La bandiera parla con tutti. Perlopiù le chiedono indicazioni.",
+              "hy": "Դրոշը բոլորի հետ է խոսում։ Հիմնականում ճանապարհ են հարցնում։"
+            },
+            "react": {
+              "en": "Ha! Bring it in. The gods would love to meet a flag that won’t stand still.",
+              "it": "Ah! Portatela dentro. Gli dèi vorrebbero tanto conoscere una bandiera che non sta mai ferma.",
+              "hy": "Հա՜։ Ներս բերեք։ Աստվածները շատ կուզեին ծանոթանալ մի դրոշի, որ տեղում չի կանգնում։"
+            } },
+          { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
+            "text": {
+              "en": "A flag that walks is in dialogue with every street. Your Dialogues have walls.",
+              "it": "Una bandiera che cammina dialoga con ogni calle. I vostri Dialoghi hanno i muri.",
+              "hy": "Քայլող դրոշը երկխոսում է ամեն փողոցի հետ։ Ձեր «Երկխոսությունները» պատեր ունեն։"
+            },
+            "react": {
+              "en": "Walls with a door open to the garden. We’re not so different. We just let the garden in.",
+              "it": "Muri con una porta aperta sul giardino. Non siamo così diversi. Noi il giardino lo facciamo entrare.",
+              "hy": "Պատեր՝ դեպի պարտեզ բաց դռնով։ Այդքան էլ տարբեր չենք։ Մենք պարզապես պարտեզը ներս ենք թողնում։"
+            } },
+          { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
+            "text": {
+              "en": "Your amphora hasn’t moved in months. Our units have seen more of Venice than most collectors.",
+              "it": "La vostra anfora non si muove da mesi. I nostri elementi hanno visto più Venezia della maggior parte dei collezionisti.",
+              "hy": "Ձեր ամֆորան ամիսներով տեղից չի շարժվել։ Մեր միավորներն ավելի շատ Վենետիկ են տեսել, քան կոլեկցիոներների մեծ մասը։"
+            },
+            "react": {
+              "en": "Collectors see plenty. Mostly the inside of a water taxi. Ours came on foot. Once.",
+              "it": "I collezionisti vedono molto. Soprattutto l’interno dei taxi. Il nostro è venuto a piedi. Una volta.",
+              "hy": "Կոլեկցիոներները շատ բան են տեսնում։ Հիմնականում՝ ջրային տաքսու ներսը։ Մերը ոտքով եկավ։ Մի անգամ։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "Here’s what I wonder. Hundreds of hands made this clay: workshops, friends, children at the wheel. Whose work is it? And your students cast your units. Whose are those?",
+          "it": "Ecco cosa mi chiedo. Centinaia di mani hanno fatto quest’argilla: laboratori, amici, bambini al tornio. Di chi è l’opera? E i vostri elementi li colano i vostri studenti. Di chi sono, quelli?",
+          "hy": "Ահա թե ինչ եմ մտածում։ Այս կավը հարյուրավոր ձեռքեր են սարքել՝ աշխատարաններ, ընկերներ, երեխաներ՝ անիվի մոտ։ Ո՞ւմ գործն է սա։ Իսկ ձեր միավորները ձեր ուսանողներն են ձուլում։ Դրանք ո՞ւմն են։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": {
+              "en": "The units belong to whoever is carrying them at the time. Authorship by shift.",
+              "it": "Gli elementi sono di chi li sta portando in quel momento. Autorialità a turni.",
+              "hy": "Միավորները պատկանում են նրան, ով տվյալ պահին տանում է։ Հեղինակություն՝ հերթափոխով։"
+            },
+            "react": {
+              "en": "Authorship by shift. Hm. We’d say by lunch. Whoever stayed for lunch made it.",
+              "it": "Autorialità a turni. Mh. Noi diremmo a pranzo. L’ha fatta chi è rimasto a pranzo.",
+              "hy": "Հեղինակություն՝ հերթափոխով։ Հմ։ Մենք կասեինք՝ ճաշով։ Ով մնաց ճաշի, նա էլ սարքեց։"
+            } },
+          { "tac": "counter", "plays": ["tourist","student"], "rapport": -2,
+            "text": {
+              "en": "It’s easy to share authorship when the wall text still has one name on it.",
+              "it": "È facile condividere l’autorialità quando sul pannello di sala c’è ancora un nome solo.",
+              "hy": "Հեշտ է հեղինակությունը կիսել, երբ պատի տեքստին դեռ մեկ անուն է գրված։"
+            },
+            "react": {
+              "en": "One name, a hundred hands, and the hands get the workshops. The wall gets the name. Fair trade.",
+              "it": "Un nome, cento mani, e alle mani vanno i laboratori. Al muro va il nome. Scambio equo.",
+              "hy": "Մեկ անուն, հարյուր ձեռք, ու ձեռքերին՝ աշխատարանները։ Պատին՝ անունը։ Արդար փոխանակում։"
+            } },
+          { "tac": "flatter", "plays": ["collector"], "rapport": 2,
+            "text": {
+              "en": "Whose? The children’s at your wheel. One of ours went in and came out a potter.",
+              "it": "Di chi? Dei bambini al vostro tornio. Uno dei nostri è entrato ed è uscito vasaio.",
+              "hy": "Ո՞ւմ։ Ձեր անիվի մոտի երեխաներինը։ Մերոնցից մեկը ներս մտավ ու բրուտ դուրս եկավ։"
+            },
+            "react": {
+              "en": "That’s the best review we’ve had. Better than the papers. Tell them the wheel misses them.",
+              "it": "È la recensione più bella che abbiamo avuto. Meglio dei giornali. Ditegli che al tornio manca.",
+              "hy": "Մեր ստացած լավագույն գրախոսությունն է։ Թերթերից լավ։ Ասեք, որ անիվը կարոտում է իրեն։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They straighten a crown, then the one next to it, then the first one again.",
+          "it": "Raddrizza una corona, poi quella accanto, poi di nuovo la prima.",
+          "hy": "Ուղղում է մի պսակ, հետո կողքինը, հետո նորից առաջինը։"
+        },
+        "they": {
+          "en": "Who made all this? Everyone! Every crown came from a walk round the studio: a grass, a shell. So we walk too. We just walk once, and then we STAY. With everything.",
+          "it": "Chi ha fatto tutto questo? Tutti! Ogni corona viene da una passeggiata intorno allo studio: un’erba, una conchiglia. Quindi camminiamo anche noi. Solo che camminiamo una volta, e poi RESTIAMO. Con tutto.",
+          "hy": "Ո՞վ է այս ամենը սարքել։ Բոլորը՜։ Ամեն պսակ արվեստանոցի շուրջ մի զբոսանքից է՝ խոտ, խեցի։ Ուրեմն մենք էլ ենք քայլում։ Պարզապես մեկ անգամ ենք քայլում, հետո ՄՆՈՒՄ ենք։ Ամեն ինչով։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": {
+              "en": "We envy that. We walk every day and still haven’t found where to stay.",
+              "it": "Vi invidiamo. Camminiamo tutti i giorni e ancora non abbiamo trovato dove restare.",
+              "hy": "Նախանձում ենք։ Ամեն օր քայլում ենք ու դեռ չենք գտել, թե որտեղ մնանք։"
+            },
+            "react": {
+              "en": "Here. Stay here. That’s the whole title. With you, with everything. Even plaster.",
+              "it": "Qui. Restate qui. È tutto il titolo. Con te, con tutto. Anche col gesso.",
+              "hy": "Այստեղ։ Մնացեք այստեղ։ Ամբողջ վերնագիրը դա է՝ քեզ հետ, ամեն ինչով։ Նույնիսկ գիպսով։"
+            } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": {
+              "en": "A collector asked us to walk to their palazzo next. They have chairs. Very old ones.",
+              "it": "Un collezionista ci ha chiesto di passare dal suo palazzo, la prossima volta. Ha delle sedie. Molto antiche.",
+              "hy": "Մի կոլեկցիոներ խնդրեց, որ հաջորդ անգամ քայլենք մինչև իր պալացցոն։ Աթոռներ ունի։ Շատ հին։"
+            },
+            "react": {
+              "en": "Old chairs are the best chairs. They’ve heard everything already. Send them our way after.",
+              "it": "Le sedie antiche sono le migliori. Hanno già sentito tutto. Poi mandatecelo.",
+              "hy": "Հին աթոռները լավագույն աթոռներն են։ Արդեն ամեն ինչ լսել են։ Հետո նրան մեզ մոտ ուղարկեք։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "So you walk to collect and we walk to deliver. You’re the shop, we’re the courier.",
+              "it": "Quindi voi camminate per raccogliere e noi per consegnare. Voi siete il negozio, noi il corriere.",
+              "hy": "Ուրեմն դուք քայլում եք հավաքելու, մենք՝ առաքելու։ Դուք խանութն եք, մենք՝ առաքիչը։"
+            },
+            "react": {
+              "en": "The shop! Ha. A shop where nothing’s for sale and everyone sits down. Strange shop.",
+              "it": "Il negozio! Ah. Un negozio dove non si vende niente e tutti si siedono. Strano negozio.",
+              "hy": "Խանո՜ւթ։ Հա։ Խանութ, որտեղ ոչինչ չի վաճառվում, ու բոլորը նստում են։ Տարօրինակ խանութ է։"
+            } },
+          { "tac": "press", "plays": ["critic","tourist"], "rapport": -2,
+            "text": {
+              "en": "That crown wasn’t crooked. Neither was the one before.",
+              "it": "Quella corona non era storta. E nemmeno quella di prima.",
+              "hy": "Այդ պսակը ծուռ չէր։ Նախորդն էլ չէր։"
+            },
+            "react": {
+              "en": "Crowns drift. Clay breathes. Everything here is a little alive. You make me nervous, that’s all.",
+              "it": "Le corone si spostano. L’argilla respira. Qui è tutto un po’ vivo. Voi mi mettete agitazione, tutto qui.",
+              "hy": "Պսակները սահում են։ Կավը շնչում է։ Այստեղ ամեն ինչ մի քիչ կենդանի է։ Դուք ինձ նյարդայնացնում եք, ուրիշ ոչինչ։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Ask anyone here who made a pot at the Disco Tornio. Hands up! See? Authors, all of them. And who here cast a plaster unit today? Ah. Just the students.",
+          "it": "Chi qui ha fatto un vaso al Disco Tornio? Alzate la mano! Visto? Autori, tutti quanti. E chi oggi ha colato un elemento di gesso? Ah. Solo gli studenti.",
+          "hy": "Ո՞վ է այստեղ Disco Tornio-⁠ում աման սարքել։ Ձեռքերը վեր։ Տեսնո՞ւմ եք։ Բոլորը հեղինակներ են։ Իսկ այսօր ո՞վ է գիպսե միավոր ձուլել։ Ա՜։ Միայն ուսանողները։"
+        },
+        "replies": [
+          { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
+            "text": {
+              "en": "Lovely. And which of those pots is in the show tomorrow?",
+              "it": "Che bello. E quale di quei vasi sarà in mostra domani?",
+              "hy": "Հրաշալի է։ Իսկ այդ ամաններից ո՞րն է վաղը ցուցադրվելու։"
+            },
+            "react": {
+              "en": "All of them. None of them. They change. The show is a kitchen, not a cupboard.",
+              "it": "Tutti. Nessuno. Cambiano. La mostra è una cucina, non una credenza.",
+              "hy": "Բոլորը։ Ոչ մեկը։ Փոխվում են։ Ցուցադրությունը խոհանոց է, ոչ թե պահարան։"
+            } },
+          { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
+            "text": {
+              "en": "Hands down. Disco lights are better for photos. We admit it.",
+              "it": "Alziamo le mani anche noi. Le luci disco vengono meglio in foto. Lo ammettiamo.",
+              "hy": "Ձեռքերս վեր՝ հանձնվում ենք։ Դիսկո լույսերն ավելի լավ են լուսանկարվում։"
+            },
+            "react": {
+              "en": "They ARE. Red, green, blue on terracotta. Even the gods turn round for it.",
+              "it": "Eccome se vengono MEGLIO. Rosso, verde, blu sulla terracotta. Si voltano perfino gli dèi.",
+              "hy": "ԻՀԱՐԿԵ։ Կարմիր, կանաչ, կապույտ՝ թրծակավի վրա։ Նույնիսկ աստվածներն են շրջվում նայելու։"
+            } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "A room where every visitor is an author. Any curator here would trade their wall text for it.",
+              "it": "Una sala dove ogni visitatore è autore. Chiunque curi mostre, qui, darebbe il proprio testo di sala per averla.",
+              "hy": "Սրահ, որտեղ ամեն այցելու հեղինակ է։ Այստեղ ցանկացած համադրող իր պատի տեքստը կտար դրա համար։"
+            },
+            "react": {
+              "en": "Ours nearly did. Then wrote a very long one anyway. Curators.",
+              "it": "Da noi c’è mancato poco. Poi è uscito un testo lunghissimo lo stesso. Curatori.",
+              "hy": "Մերը քիչ էր մնում տար։ Հետո միևնույն է մի շատ երկարը գրեց։ Համադրողներ են, էլի։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Between us: the clay cracks, the grasses dry, and the crowns need tending like a garden. I love it. What’s the hardest part of yours?",
+          "it": "Tra noi: l’argilla si crepa, le erbe seccano, e le corone vanno curate come un giardino. Mi piace da morire. E per voi, qual è la parte più difficile?",
+          "hy": "Մեր մեջ ասած՝ կավը ճաքում է, խոտերը չորանում են, իսկ պսակները պարտեզի պես խնամք են ուզում։ Սիրում եմ դա։ Իսկ ձեզ համար ո՞րն է ամենադժվարը։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "Leaving. Every walk, we leave a campo just as it starts to feel like ours.",
+              "it": "Andarsene. A ogni passeggiata lasciamo un campo proprio quando comincia a sembrare nostro.",
+              "hy": "Հեռանալը։ Ամեն զբոսանքի ժամանակ կամպոն թողնում ենք հենց այն պահին, երբ սկսում է մերը թվալ։"
+            },
+            "react": {
+              "en": "That’s why we stay. You leave just as it gets good. Come back and sit. Just once.",
+              "it": "Ecco perché noi restiamo. Voi ve ne andate proprio sul più bello. Tornate e sedetevi. Una volta sola.",
+              "hy": "Դրա համար էլ մենք մնում ենք։ Դուք գնում եք ամենահետաքրքիր պահին։ Վերադարձեք ու նստեք։ Գոնե մեկ անգամ։"
+            } },
+          { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
+            "text": {
+              "en": "Being upstaged by a pottery wheel with disco lights. We haven’t got over it.",
+              "it": "Farci rubare la scena da un tornio con le luci disco. Non ci siamo ancora ripresi.",
+              "hy": "Որ մեզ ստվերում թողեց դիսկո լույսերով բրուտի անիվը։ Դեռ չենք ուշքի եկել։"
+            },
+            "react": {
+              "en": "Nobody gets over the Disco Tornio. The gods haven’t. They’ve been tapping their feet since May.",
+              "it": "Dal Disco Tornio non si riprende nessuno. Gli dèi no di certo. Battono il piede a tempo da maggio.",
+              "hy": "Disco Tornio-⁠ից ոչ ոք ուշքի չի գալիս։ Աստվածներն էլ չեն եկել։ Մայիսից ոտքով տակտ են խփում։"
+            } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -2,
+            "text": {
+              "en": "There isn’t one. We don’t wait for things to dry; we carry them while they do.",
+              "it": "Non c’è. Non aspettiamo che le cose asciughino: le portiamo in giro intanto che asciugano.",
+              "hy": "Չկա։ Չենք սպասում, որ չորանան՝ տանում ենք, մինչ չորանում են։"
+            },
+            "react": {
+              "en": "Then you never see them finished. A pity. Finished is when they start to listen.",
+              "it": "Allora non le vedete mai finite. Peccato. Finite è quando cominciano ad ascoltare.",
+              "hy": "Ուրեմն երբեք ավարտված չեք տեսնում։ Ափսոս։ Ավարտվելուց հետո են սկսում լսել։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "“Between us,” they say, already pulling up a chair for the whole crowd.",
+          "it": "«Tra noi», dice, e intanto avvicina una sedia per tutta la folla.",
+          "hy": "«Մեր մեջ ասած»,— ասում է՝ արդեն ամբողջ ամբոխի համար աթոռ քաշելով։"
+        },
+        "they": {
+          "en": "Between us, then. The crowns dry out, the dancers come and go, and we keep wondering if the first room is too much. Is it too much? Tell me honestly.",
+          "it": "Tra noi, allora. Le corone seccano, i danzatori vanno e vengono, e continuiamo a chiederci se la prima sala sia troppo. È troppo? Ditemelo sinceramente.",
+          "hy": "Ուրեմն՝ մեր մեջ ասած։ Պսակները չորանում են, պարողները գալիս-գնում են, ու մենք անընդհատ մտածում ենք՝ առաջին սրահը չափազանց չէ՞։ Չափազա՞նց է։ Ասեք անկեղծ։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "Honestly? Our Cross is too much for every calle in Venice. Too much is where the good part starts.",
+              "it": "Sinceramente? La nostra Croce è troppo per ogni calle di Venezia. Il bello comincia dal troppo.",
+              "hy": "Անկե՞ղծ։ Մեր Խաչը չափազանց է Վենետիկի ամեն նրբանցքի համար։ Լավը սկսվում է հենց չափազանցից։"
+            },
+            "react": {
+              "en": "Too much is where the good part starts. I’m putting that on a crown. Grazie.",
+              "it": "Il bello comincia dal troppo. Lo scrivo su una corona. Grazie.",
+              "hy": "Լավը սկսվում է չափազանցից։ Սա պսակի վրա եմ գրելու։ Grazie։"
+            } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": 1,
+            "text": {
+              "en": "Too much? Twenty-four gods in the dark is a normal Tuesday in the Arsenale.",
+              "it": "Troppo? Ventiquattro dèi al buio, all’Arsenale, è un martedì qualunque.",
+              "hy": "Չափազա՞նց։ Քսանչորս աստված մթության մեջ Արսենալեում սովորական երեքշաբթի է։"
+            },
+            "react": {
+              "en": "Ha! A normal Tuesday. Fine. We’re normal. With crowns.",
+              "it": "Ah! Un martedì qualunque. Va bene. Siamo normali. Con la corona.",
+              "hy": "Հա՜։ Սովորական երեքշաբթի։ Լավ։ Նորմալ ենք։ Պսակներով։"
+            } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": {
+              "en": "Not too much. Just enough for someone to write ‘overload’.",
+              "it": "Non troppo. Quanto basta perché qualcuno scriva «sovraccarico».",
+              "hy": "Չափազանց չէ։ Ճիշտ այնքան, որ մեկը գրի «ծանրաբեռնված»։"
+            },
+            "react": {
+              "en": "Ah, you read that one. Everybody read that one. The second room was stronger, they said. Sit there, then.",
+              "it": "Ah, l’avete letta. L’hanno letta tutti. La seconda sala era più forte, diceva. Allora sedetevi lì.",
+              "hy": "Ա՜, կարդացել եք։ Բոլորն են կարդացել։ Ասում էր՝ երկրորդ սրահն ավելի ուժեղ է։ Ուրեմն այնտեղ նստեք։"
+            } },
+          { "tac": "press", "plays": ["tourist","student"], "rapport": -2,
+            "text": {
+              "en": "You asked twice. That’s usually a yes.",
+              "it": "L’avete chiesto due volte. Di solito vuol dire sì.",
+              "hy": "Երկու անգամ հարցրիք։ Սովորաբար դա նշանակում է՝ այո։"
+            },
+            "react": {
+              "en": "It’s a GATHERING. Gatherings are full. Empty is a museum. Fine. Maybe one fewer crown.",
+              "it": "È un RADUNO. I raduni sono pieni. Vuoto è un museo. Va bene. Forse una corona in meno.",
+              "hy": "Սա ՀԱՎԱՔ է։ Հավաքները լեփ-լեցուն են լինում։ Դատարկը թանգարան է։ Լավ։ Գուցե մի պսակ պակաս։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we’re all sitting now: the clay cracks, the grass dries, and everyone is HERE. And you, walking all day? Don’t your sculptures ever want to sit down?",
+          "it": "Visto che ora siamo tutti seduti: l’argilla si crepa, l’erba secca, e sono tutti QUI. E voi, che camminate tutto il giorno? Le vostre sculture non hanno mai voglia di sedersi?",
+          "hy": "Քանի որ հիմա բոլորս նստած ենք՝ կավը ճաքում է, խոտը չորանում է, ու բոլորը ԱՅՍՏԵՂ են։ Իսկ դո՞ւք, որ ամբողջ օրը քայլում եք։ Ձեր քանդակները երբեք չե՞ն ուզում նստել։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "Every evening. We line them up against the wall at Tesa 41 and let them rest. It’s their agora.",
+              "it": "Ogni sera. Le mettiamo in fila contro il muro della Tesa 41 e le lasciamo riposare. È la loro agorà.",
+              "hy": "Ամեն երեկո։ Tesa 41-⁠ում շարում ենք պատի տակ ու թողնում, որ հանգստանան։ Դա նրանց ագորան է։"
+            },
+            "react": {
+              "en": "A wall agora! That’s beautiful. See, everyone? Even plaster needs a chair.",
+              "it": "Un’agorà contro il muro! Che bello. Visto, tutti? Anche il gesso ha bisogno di una sedia.",
+              "hy": "Պատի ագորա՜։ Ինչ գեղեցիկ է։ Տեսնո՞ւմ եք, բոլորդ։ Նույնիսկ գիպսին է աթոռ պետք։"
+            } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": {
+              "en": "A collector offered them a hallway with underfloor heating. They’re considering it.",
+              "it": "Un collezionista ha offerto loro un ingresso col riscaldamento a pavimento. Ci stanno pensando.",
+              "hy": "Մի կոլեկցիոներ նրանց հատակային ջեռուցմամբ միջանցք առաջարկեց։ Մտածում են։"
+            },
+            "react": {
+              "en": "Heating! Our gods have a draught and a garden. They prefer the garden. Tell the hallway.",
+              "it": "Il riscaldamento! I nostri dèi hanno uno spiffero e un giardino. Preferiscono il giardino. Ditelo all’ingresso.",
+              "hy": "Ջեռուցո՜ւմ։ Մեր աստվածներն ունեն միջանցիկ քամի ու պարտեզ։ Պարտեզն են նախընտրում։ Ասեք միջանցքին։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "They can sit when they’re sold.",
+              "it": "Si siederanno quando saranno vendute.",
+              "hy": "Կնստեն, երբ վաճառվեն։"
+            },
+            "react": {
+              "en": "Oh, that’s sad. Stay a minute. We’ll sit with you until it passes.",
+              "it": "Oh, che tristezza. Restate un minuto. Ci sediamo con voi finché non passa.",
+              "hy": "Օ՜, տխուր է։ Մի րոպե մնացեք։ Ձեզ հետ կնստենք, մինչև անցնի։"
+            } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd sits down in a ring round the Cross, and so do they. A note pressed into a clay chip: “Our curator. Tell them the gods sent you.”",
+      "it": "La folla si siede in cerchio intorno alla Croce, e anche il Padiglione Italia. Un biglietto infilato in un coccio: «La nostra curatela. Dite che vi mandano gli dèi.»",
+      "hy": "Ամբոխը շրջան կազմած նստում է Խաչի շուրջ, նա էլ։ Կավե բեկորի մեջ խրված գրություն՝ «Մեր համադրողը։ Ասեք, որ աստվածներն են ձեզ ուղարկել»։"
+    },
+    "friends": {
+      "en": "The crowd drifts in to the disco wheel. They stay out with you on two chairs from the agora, for one whole minute. Then the Cross needs lifting.",
+      "it": "La folla scivola dentro, verso il tornio disco. Il Padiglione Italia resta fuori con voi su due sedie dell’agorà, per un minuto intero. Poi c’è da sollevare la Croce.",
+      "hy": "Ամբոխը կամաց ներս է հոսում՝ դեպի դիսկո անիվը։ Նա մնում է դրսում՝ ձեզ հետ, ագորայի երկու աթոռին, մի ամբողջ րոպե։ Հետո Խաչը պետք է բարձրացնել։"
+    },
+    "room": {
+      "en": "The crowd follows the Cross. They go back in and straighten every crown in the hall, saying ‘we’ very firmly.",
+      "it": "La folla segue la Croce. Il Padiglione Italia rientra e raddrizza ogni corona della sala, dicendo «noi» con grande fermezza.",
+      "hy": "Ամբոխը գնում է Խաչի հետևից։ Նա վերադառնում է ներս ու ուղղում սրահի բոլոր պսակները՝ շատ հաստատուն ասելով «մենք»։"
+    },
+    "cold": {
+      "en": "“Grazie,” they say, and go back in to the gods. The agora has one chair fewer, pointedly.",
+      "it": "«Grazie», dice, e torna dentro dagli dèi. L’agorà, guarda caso, ha una sedia in meno.",
+      "hy": "«Grazie»,— ասում է ու վերադառնում աստվածների մոտ։ Ագորայում մի աթոռ պակաս է։ Դիտմամբ։"
+    },
+    "lost": {
+      "en": "Twelve people take twelve chairs facing the garden. They wave from the door. Nobody, it’s clear, is getting up.",
+      "it": "Dodici persone prendono dodici sedie rivolte al giardino. Dalla porta, un saluto con la mano. Nessuno, è chiaro, si alzerà più.",
+      "hy": "Տասներկու հոգի զբաղեցնում են պարտեզին նայող տասներկու աթոռ։ Նա դռնից ձեռքով է անում։ Պարզ է՝ ոչ ոք վեր կենալու մտադրություն չունի։"
+    },
+    "draw": {
+      "en": "Somebody switches on the Disco Tornio. Everyone turns to look. Nobody won; everyone’s sitting down.",
+      "it": "Qualcuno accende il Disco Tornio. Tutti si voltano a guardare. Non ha vinto nessuno; sono tutti seduti.",
+      "hy": "Ինչ-որ մեկը միացնում է Disco Tornio-⁠ն։ Բոլորը շրջվում են նայելու։ Ոչ ոք չհաղթեց՝ բոլորը նստած են։"
+    }
+  }
+}

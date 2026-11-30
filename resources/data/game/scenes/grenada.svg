@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- The Poetics of Correspondence (Grenada, 2026), as a paper cutout. The long white gallery of Spazio Berlendis, the old
+     boatyard workshop, looking down to its window on the Rio dei Mendicanti: a boat glides past the window; the pink
+     foliage of the crimson-tree painting (A Walk in the Park with Doctor Bob) sways; the steel-mesh sphere turns on its
+     plinth; skylight reflections on the cement brighten and dim. One 12 s loop. -->
+<defs>
+  <filter id="grd-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <clipPath id="grd-w"><rect x="142" y="58" width="36" height="46"/></clipPath>
+  <clipPath id="grd-t"><path d="M216 56L292 46v72l-76-20z"/></clipPath>
+  <style>
+    .grd-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .grd-boat { animation: grd-boat 12s linear infinite; }
+    .grd-pink { transform-box: fill-box; transform-origin: 50% 0; animation: grd-pink 4s ease-in-out infinite alternate; }
+    .grd-mer { transform-box: fill-box; transform-origin: 50% 50%; animation: grd-turn 6s linear infinite; }
+    .grd-refl { animation: grd-refl 6s ease-in-out infinite; }
+    @keyframes grd-boat { 0% { transform: translateX(-56px); } 55%, 100% { transform: translateX(58px); } }
+    @keyframes grd-pink { from { transform: skewX(-7deg); } to { transform: skewX(7deg); } }
+    @keyframes grd-turn { 0% { transform: scaleX(1); } 25% { transform: scaleX(0); } 50% { transform: scaleX(-1); } 75% { transform: scaleX(0); } 100% { transform: scaleX(1); } }
+    @keyframes grd-refl { 0%, 100% { opacity: .25; } 50% { opacity: .75; } }
+    @media (prefers-reduced-motion: reduce) { .grd-boat, .grd-pink, .grd-mer, .grd-refl { animation: none; } }
+  </style>
+</defs>
+<!-- the long white room in perspective: pitched ceiling with skylights, side walls, the end wall -->
+<rect width="320" height="180" fill="#f4f4f2"/>
+<path d="M0 0h320l-120 40h-80z" fill="#e6e6e3"/>
+<path d="M0 0l120 40v78L0 180z" fill="#ececea"/>
+<path d="M320 0l-120 40v78l120 62z" fill="#e2e2df"/>
+<path d="M118 4h84l-6 9h-72zM130 19h60l-4 6h-52zM139 30h42l-2 4h-38z" fill="#fffcf5" stroke="#d6d6d2" stroke-width=".8"/>
+<path d="M40 8l92 31M280 8l-92 31" stroke="#1c1c1c" stroke-width="1.2"/>
+<path d="M58 14v3M82 22v3M104 29v3M262 14v3M238 22v3M216 29v3" stroke="#1c1c1c" stroke-width="2"/>
+<!-- the end window on the canal -->
+<g filter="url(#grd-p)">
+  <rect x="138" y="54" width="44" height="54" fill="#8b4a2b" class="grd-e"/>
+</g>
+<g clip-path="url(#grd-w)">
+  <rect x="142" y="58" width="36" height="46" fill="#f4f2ee"/>
+  <path d="M146 62h6v8h-6zM158 62h6v8h-6zM170 62h6v8h-6zM146 76h6v8h-6zM170 76h6v8h-6z" fill="#8b1e1e"/>
+  <path d="M148 62v8M150 62v8M160 62v8M162 62v8M172 62v8M174 62v8M148 76v8M150 76v8M172 76v8M174 76v8" stroke="#2a1a1a" stroke-width=".5"/>
+  <rect x="142" y="88" width="36" height="16" fill="#3a7a6a"/>
+  <path d="M146 94h6M160 98h8M150 101h6" stroke="#8fc4b4" stroke-width=".8"/>
+  <g class="grd-boat"><path d="M150 92h22l-3 5h-17z" fill="#f4f4f2" stroke="#6b4a2b" stroke-width=".6"/><path d="M152 92v-3h8v3z" fill="#a8743c"/><path d="M151 95h20" stroke="#a8743c" stroke-width="1"/></g>
+</g>
+<path d="M160 58v46" stroke="#8b4a2b" stroke-width="1.4"/>
+<!-- a bare brick pillar -->
+<g filter="url(#grd-p)">
+  <path d="M206 37l10-3v94l-10-5z" fill="#a8563a" class="grd-e"/>
+  <path d="M206 46l10-2M206 58l10-2M206 70l10-2M206 82l10-2M206 94l10-2M206 106l10-1M206 118l10 1" stroke="#7d3c26" stroke-width=".7"/>
+</g>
+<!-- left wall: the olive and rust abstract, small grey-white panels -->
+<g filter="url(#grd-p)">
+  <path d="M34 49L100 57v43l-66 17z" fill="#c8b48a" class="grd-e"/>
+  <path d="M38 56L96 62v34l-58 14z" fill="#6f6a2e"/>
+  <path d="M44 66c10-6 20 4 34-2s14 4 18 2M40 90c14-8 30 2 54-6M52 60l-4 40M70 74c6 6 2 14 10 18" stroke="#a5532c" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M48 78c8 2 16-4 26 0" stroke="#d8c08a" stroke-width="1.6" fill="none"/>
+  <path d="M104 62l8 1v8l-8 1zM104 78l8 0v8l-8 1z" fill="#dcdcd6" class="grd-e"/>
+</g>
+<!-- right wall: the crimson tree, its pink foliage like a curtain -->
+<g filter="url(#grd-p)"><path d="M214 54L294 44v76l-80-20z" fill="#f4f4f2" class="grd-e"/></g>
+<g clip-path="url(#grd-t)">
+  <rect x="210" y="40" width="90" height="84" fill="#2f6b3a"/>
+  <path d="M210 92c20-4 40 8 60 2s20 4 30 4v30h-90z" fill="#1f4e9c"/>
+  <path d="M216 98c10-3 20 3 30 0M240 104c12-3 24 3 36 0" stroke="#5b8fd0" stroke-width="1.2" fill="none"/>
+  <circle cx="258" cy="66" r="16" fill="#b3122e"/>
+  <path d="M256 80v14" stroke="#4a2a1a" stroke-width="2.6"/>
+  <g class="grd-pink" fill="#e87ba8"><path d="M222 46c4 10 2 20-2 30 6 2 8-10 10-18 2 10 0 18-2 24 6-2 8-14 8-22 2 8 2 14 0 20 6-4 6-18 2-34z"/></g>
+  <g class="grd-pink" fill="#f4a3c4" style="animation-delay:-2s"><path d="M272 44c2 12 0 24-4 32 6 0 8-12 10-20 2 10 0 18-2 26 6-4 8-16 6-24 2 6 4 12 2 18 6-6 4-20-2-34z"/></g>
+</g>
+<!-- the grey cement floor with skylight reflections -->
+<path d="M0 180l120-62h80l120 62z" fill="#9aa0a4"/>
+<path d="M120 118h80" stroke="#7d8286" stroke-width="1"/>
+<g class="grd-refl" fill="#e8ecee"><path d="M148 124h24l2 6h-28zM142 140h36l3 9h-42zM130 162h60l4 14h-68z"/></g>
+<!-- the plinth and the turning steel-mesh sphere -->
+<g transform="translate(-36 4)">
+<g filter="url(#grd-p)">
+  <path d="M150 104h20v30h-20z" fill="#8e9296" class="grd-e"/>
+  <path d="M150 104h20l-2-3h-16z" fill="#b2b6b9" class="grd-e"/>
+  <circle cx="160" cy="90" r="11" fill="#2a2c2e" fill-opacity=".15" stroke="#1c1c1c" stroke-width="1.4"/>
+</g>
+<g stroke="#1c1c1c" stroke-width=".9" fill="none">
+  <ellipse cx="160" cy="90" rx="11" ry="3.6"/><ellipse cx="160" cy="84" rx="9.4" ry="2.6"/><ellipse cx="160" cy="96" rx="9.4" ry="2.6"/>
+  <ellipse class="grd-mer" cx="160" cy="90" rx="11" ry="11"/>
+  <ellipse class="grd-mer" cx="160" cy="90" rx="11" ry="11" style="animation-delay:-1.5s"/>
+  <ellipse class="grd-mer" cx="160" cy="90" rx="11" ry="11" style="animation-delay:-3s"/>
+  <ellipse class="grd-mer" cx="160" cy="90" rx="11" ry="11" style="animation-delay:-4.5s"/>
+</g>
+<path d="M156 83c1-2 3-3 5-3" stroke="#fffcf5" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+</g>
+</svg>

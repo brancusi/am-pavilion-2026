@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Silence Pavilion: Between the Tangible and the Intangible (Egypt, 2026), as a paper cutout. In the hushed grey
+     room the spotlight pools breathe; a visitor lays a palm on the granite arch and the ember on the dark oval glows
+     once; dots twinkle on the violet painting; a thread of scent curls up. The guard keeps a finger to his lips.
+     One 12 s loop. -->
+<defs>
+  <filter id="eg-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#0c0c0d" flood-opacity=".45"/></filter>
+  <filter id="eg-b" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.4"/></filter>
+  <linearGradient id="eg-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a2bb8"/><stop offset=".55" stop-color="#3a2aa8"/><stop offset="1" stop-color="#1E3BB8"/></linearGradient>
+  <pattern id="eg-d" width="4" height="5" patternUnits="userSpaceOnUse"><path d="M1.2 .8v2.6M3.2 3v1.6" stroke="#c9bdf5" stroke-width=".8" stroke-opacity=".45"/></pattern>
+  <style>
+    .eg-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .eg-sp { animation: eg-sp 6s ease-in-out infinite; }
+    .eg-em { animation: eg-em 12s ease-in-out infinite; }
+    .eg-tw { opacity: 0; animation: eg-tw 3s ease-in-out infinite; }
+    .eg-arm { transform-origin: 74px 101px; animation: eg-arm 12s ease-in-out infinite; }
+    .eg-sc { animation: eg-sc 6s ease-out infinite; }
+    @keyframes eg-sp { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+    @keyframes eg-em { 0%, 36%, 72%, 100% { opacity: .2; } 48% { opacity: 1; } }
+    @keyframes eg-tw { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
+    @keyframes eg-arm { 0%, 20%, 80%, 100% { transform: rotate(76deg); } 36%, 64% { transform: rotate(0); } }
+    @keyframes eg-sc { 0% { transform: translateY(6px); opacity: 0; } 25% { opacity: .55; } 100% { transform: translateY(-14px); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .eg-sp, .eg-em, .eg-tw, .eg-arm, .eg-sc { animation: none; } }
+  </style>
+</defs>
+<!-- back: the grey room, ceiling pin spots, the floor -->
+<rect width="320" height="180" fill="#45454b"/>
+<rect y="0" width="320" height="8" fill="#2c2c30"/>
+<path d="M106 8v2M161 8v2M222 8v2" stroke="#F2EFEA" stroke-width="3" stroke-linecap="round"/>
+<rect y="134" width="320" height="46" fill="#1C1C1E"/>
+<path d="M0 134h320" stroke="#5a5a60" stroke-width="1"/>
+<!-- spotlight cones and pools, breathing -->
+<g class="eg-sp" fill="#F2EFEA">
+  <path d="M104 10h4l28 124h-60z" opacity=".07"/><path d="M159 10h4l24 124h-52z" opacity=".09"/><path d="M220 10h4l30 124h-64z" opacity=".07"/>
+  <ellipse cx="106" cy="138" rx="34" ry="5" opacity=".16"/><ellipse cx="161" cy="138" rx="30" ry="5" opacity=".2"/><ellipse cx="222" cy="138" rx="34" ry="5" opacity=".16"/>
+</g>
+<!-- the dot painting and the wall lettering -->
+<g filter="url(#eg-p)">
+  <rect x="66" y="18" width="58" height="66" fill="url(#eg-g)" class="eg-e"/>
+  <rect x="66" y="18" width="58" height="66" fill="url(#eg-d)"/>
+</g>
+<g fill="#e6defc">
+  <circle cx="76" cy="32" r=".9" class="eg-tw"/><circle cx="101" cy="44" r=".9" class="eg-tw" style="animation-delay:-.5s"/><circle cx="88" cy="58" r=".9" class="eg-tw" style="animation-delay:-1s"/>
+  <circle cx="114" cy="30" r=".9" class="eg-tw" style="animation-delay:-1.5s"/><circle cx="72" cy="76" r=".9" class="eg-tw" style="animation-delay:-2s"/><circle cx="109" cy="70" r=".9" class="eg-tw" style="animation-delay:-2.5s"/>
+</g>
+<text x="112" y="93" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="4" letter-spacing=".9" fill="#F2EFEA">PLEASE TOUCH</text>
+<!-- the dark oval and its ember -->
+<g filter="url(#eg-p)"><ellipse cx="222" cy="54" rx="27" ry="21" fill="#1f1f22" class="eg-e"/></g>
+<path d="M204 44c4-6 10-9 16-10" stroke="#3a3b40" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+<g class="eg-em"><circle cx="232" cy="49" r="5" fill="#ff7a4a" filter="url(#eg-b)"/><circle cx="232" cy="49" r="1.8" fill="#C2573A"/></g>
+<!-- mid: the plinth and arch, the monolith, the cone -->
+<g filter="url(#eg-p)">
+  <rect x="86" y="114" width="50" height="20" fill="#F2EFEA" class="eg-e"/>
+  <path d="M89 114C93 93 125 89 133 114h-8C119 102 102 102 97 114z" fill="#1C1C1E" class="eg-e"/>
+  <path d="M150 134V52c0-18 6-30 11-30s11 12 11 30v82z" fill="#1C1C1E" class="eg-e"/>
+  <path d="M193 134l20-18q9-6 18 0l20 18z" fill="#1C1C1E" class="eg-e"/>
+</g>
+<path d="M97 101c8-5 20-6 28 0M154 120V54c0-12 3-22 6-26M211 120q10-6 20 0" stroke="#5e5e64" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+<!-- the visitor, eyes closed, palm to the stone -->
+<g filter="url(#eg-p)">
+  <path d="M67 134v-16h12v16z" fill="#3a3a4a" class="eg-e"/>
+  <path d="M66 119l1-18q6-3 12 0l1 18z" fill="#9fae9a" class="eg-e"/>
+  <circle cx="73" cy="93" r="5.2" fill="#c99a76" class="eg-e"/>
+  <path d="M68 91q5-6 10 0" fill="#3b2a20"/>
+  <g class="eg-arm"><path d="M74 101l18-1" stroke="#9fae9a" stroke-width="3.4" stroke-linecap="round"/><circle cx="93.5" cy="99.8" r="2" fill="#c99a76"/></g>
+</g>
+<path d="M74.6 93.6h2" stroke="#3b2a20" stroke-width=".6" stroke-linecap="round"/>
+<!-- the guard, finger to his lips -->
+<g filter="url(#eg-p)">
+  <path d="M262 134v-36q6-3 12 0v36z" fill="#202024" class="eg-e"/>
+  <circle cx="268" cy="91" r="5" fill="#a8775a" class="eg-e"/>
+  <path d="M263 106l2-7 3-4" stroke="#202024" stroke-width="3.2" fill="none" stroke-linecap="round"/><path d="M268.6 90v3.6" stroke="#a8775a" stroke-width="1.3" stroke-linecap="round"/>
+</g>
+<!-- a thread of scent -->
+<path class="eg-sc" d="M188 130c-4-5 4-8 0-13s4-8 0-13" stroke="#F2EFEA" stroke-width=".9" fill="none" stroke-linecap="round"/>
+</svg>

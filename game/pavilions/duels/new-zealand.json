@@ -1,0 +1,915 @@
+{
+  "id": "new-zealand",
+  "version": 2,
+  "note": "A warm, reverent, intense portraitist (Fiona Pardington) who introduces each bird by name and never hurries; rattled, they recite names and frame colours and go very quiet. Jokes stay on the frames, Dante’s palette, the height, the dark room and our walk; never Māori belief, mana, the pounamu, extinction or taxidermy, and no prize jokes (they withdrew from the Visitors’ Lion).",
+  "where": {
+    "en": "Outside the New Zealand Pavilion, at the Pietà’s iron gate"
+  },
+  "intro": {
+    "en": "the New Zealand Pavilion’s artist"
+  },
+  "crowd": [
+    "tourist",
+    "tourist",
+    "tourist",
+    "tourist",
+    "influencer",
+    "influencer",
+    "critic",
+    "critic",
+    "student",
+    "collector",
+    "collector",
+    "curator"
+  ],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Kia ora, walkers. Come, but softly. Seventeen birds are sitting for their portraits in there, each two metres tall, and they prefer it quiet."
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator",
+              "critic"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Halfway round we noticed the landscapes in their eyes, and had to start again."
+            },
+            "react": {
+              "en": "Then you met them properly. Most people only meet the frames. The frames are very pink."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Softly? We’re carrying eleven metres of crimson. Softly is relative."
+            },
+            "react": {
+              "en": "Crimson the birds understand. The takahē has a red beak. You’ll get on."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "We’ll whisper. The Cross won’t."
+            },
+            "react": {
+              "en": "Then the Cross can wait at the gate. Patience is good for tall things."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Seventeen portraits, each taller than you, each framed in Dante’s colours: rose, teal, the blues of two hemispheres’ skies. And your colours? Where are they from?"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Ours are from the Arsenale at dawn. Dante got Paradise. We got the paint shop."
+            },
+            "react": {
+              "en": "Paradise is overrated as a palette. The paint shop is more honest. I like that."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "From the hardware shop on Via Garibaldi. It also cuts keys."
+            },
+            "react": {
+              "en": "A hardware shop. That’s a colour story too. Not Dante’s. But a story."
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "From the students. They mixed them. Some on purpose."
+            },
+            "react": {
+              "en": "Accidents are how colour starts. Mine started after years of black and white."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They begin naming each bird in turn, and the museum it came from."
+        },
+        "they": {
+          "en": "The huia. The kākāpō. The albatross. The takahē. Each a portrait, each with its own name, each from its own museum. Each one TWO METRES. And yours?"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector",
+              "curator"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A collector asked us if they come smaller. For a hallway."
+            },
+            "react": {
+              "en": "A hallway! No. They are two metres so they can look down at us. Respect is a height."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Ours are about thirty centimetres. But there are a lot of them."
+            },
+            "react": {
+              "en": "A flock, then. Small, bright, many. I’ll allow it."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "collector"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Two metres each. The room must be very tall, or very crowded."
+            },
+            "react": {
+              "en": "It is very dark. That’s how a room gets taller. Try it in your studio."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You’ve said two metres twice. Is the height the subject?"
+            },
+            "react": {
+              "en": "The gaze is the subject. The height makes sure you can’t avoid it."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Come and see, everyone. Seventeen faces looking at you out of the dark. And out here: plaster, moving. It’s hard to look a unit in the eye. It won’t stay still."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "True. Our units have no eyes. The students drew some on once. Zadik made them sand it off."
+            },
+            "react": {
+              "en": "Zadik was right. Eyes are a commitment. Once it looks at you, you’re responsible."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "A unit doesn’t look you in the eye. It looks you in the shin. Usually on a bridge."
+            },
+            "react": {
+              "en": "Shins are a kind of gaze. A low one. Very honest."
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "When the birds look at us, who’s doing the looking? You, or them?"
+            },
+            "react": {
+              "en": "Them. I only opened the drawer. They did the rest."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "wall-text",
+      "even": {
+        "they": {
+          "en": "Our curators call the works portraiture, not documentation. A portrait, not a record. And your walk: a portrait, or a record?"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "A portrait of Venice, we hope. But yours look back. Venice mostly looks at its phone."
+            },
+            "react": {
+              "en": "Venice looks at its phone. My birds look at Venice. Someone has to."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "A record. We count every bridge. Portraits are what you make when you stop walking."
+            },
+            "react": {
+              "en": "Portraits are what you make when you start paying attention. Keep walking. You’ll get there."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A record. Mostly of near misses with the Cross."
+            },
+            "react": {
+              "en": "Then it’s a portrait of Venice’s corners. Very detailed. Very bruised."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They lower their voice, as if the frieze might overhear them from inside."
+        },
+        "they": {
+          "en": "Our curators say that in the room you meet the birds eye to eye. Eye to eye! Can a walk look anyone in the eye? Or does it only… pass by?"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Passing by is a gaze too. Brief, but everyone gets one."
+            },
+            "react": {
+              "en": "Brief, and for everyone. Hm. Like a bird overhead. I’ll give you that."
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": [
+              "student"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "How do you make a portrait look back? Our students only ever get the backs of heads."
+            },
+            "react": {
+              "en": "Light the eye last. Wait until it answers. Then stop. The waiting is the portrait."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Eye to eye with a two-metre bird? We’d need a ladder."
+            },
+            "react": {
+              "en": "That’s why the room is dark. In the dark, everyone is the same height."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You’re whispering in the street so the birds won’t hear. They’re two rooms away."
+            },
+            "react": {
+              "en": "Two rooms is nothing. They’ve come from the other side of the world. They hear."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See how they lean in when I talk about the eyes? Everyone does. A gaze is the oldest wall text. And yours? Ah. A sign that says ‘Mind the Cross’."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "We don’t have a sign. Aram walks backwards in front and says sorry a lot."
+            },
+            "react": {
+              "en": "Sorry is a good wall text. Most of us should use it more."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "influencer",
+              "critic"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "The oldest wall text. So you didn’t really need the curators to write one."
+            },
+            "react": {
+              "en": "Of course we did. Even a gaze needs a caption. For the people at the back."
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Our sign is the Cross. It says ‘go round’."
+            },
+            "react": {
+              "en": "Go round. Like a frieze. You walk round us too. We’re all going round."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "Here’s the question I keep asking. A portrait asks you to stand still. Your practice refuses to. Can anything that moves ever be a portrait?"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": [
+              "critic",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "A portrait of a city has to move. Venice won’t sit still either."
+            },
+            "react": {
+              "en": "Venice sits very still. It’s the water that moves. And the tourists. You’re in good company."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Can anything in a frame ever really be free?"
+            },
+            "react": {
+              "en": "That’s exactly what I keep asking the frames. They’re still thinking."
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": [
+              "student"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Our students stood still in your room for forty minutes. That has never happened in their lives."
+            },
+            "react": {
+              "en": "Forty minutes still. That’s the kākāpō. It does that to people. It does that to me."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They begin introducing the birds one by one, by name, very slowly."
+        },
+        "they": {
+          "en": "This is the kākāpō. Moss green, an owl’s face, the patience of a mountain. And the takahē, blue as deep sky. They hold still. You. Never. Hold. Still."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "True. If we stop, we start explaining. Walking is how we avoid wall texts."
+            },
+            "react": {
+              "en": "Walking to avoid explaining. I know that feeling. I made a dark room for it."
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "A collector told us the takahē outstared them for ten minutes. They never lose staring contests."
+            },
+            "react": {
+              "en": "The takahē never blinks first. Tell them it’s an honour to lose to a takahē."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "We’d hold still, but there’s a gondola behind us and it isn’t patient."
+            },
+            "react": {
+              "en": "Gondolas are not patient. Birds are. Choose your company."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Two birds introduced and we’re still in the street. Are we meeting all seventeen?"
+            },
+            "react": {
+              "en": "Yes. Slowly. Each one. That is the work. … Fine. Five. We’ll meet five."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Shall we ask? Who here stood a whole minute in front of one bird? Lovely. And who stood a whole minute in front of the walk? Ah. It had already gone."
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": [
+              "critic",
+              "student"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "And who remembers which bird? Not the frame colour. The bird."
+            },
+            "react": {
+              "en": "The frame colour was chosen for its bird. Try again. Hint: pink."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "It had gone. That’s the trick. You remember what leaves."
+            },
+            "react": {
+              "en": "Then come back slowly next time. We’ll all remember better."
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "A whole minute with one bird. Every curator in Venice dreams of that dwell time."
+            },
+            "react": {
+              "en": "Dwell time. Such a museum word. The birds would say you stayed because you were welcome."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "introduce",
+      "even": {
+        "they": {
+          "en": "You must meet our neighbours. We share the Pietà with Zimbabwe. They talk neuroplasticity at breakfast. Lovely. Very lively. Do you have neighbours?"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "We share the Arsenale with everyone. A curator there asked us to introduce you, actually."
+            },
+            "react": {
+              "en": "To me? Which one? No, tell me later. Softly. In the dark room."
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "Our neighbours are a boatyard. They talk about varnish at breakfast."
+            },
+            "react": {
+              "en": "Varnish is a lovely subject. Very glossy. Very patient."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "We don’t do breakfast. We’re out by seven, while your birds are still sitting."
+            },
+            "react": {
+              "en": "The birds are ALWAYS sitting. That is portraiture. You make it sound lazy."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They start explaining every frame colour, from the first rose to the last teal."
+        },
+        "they": {
+          "en": "And you must meet the frames. The rose is from Dante’s Paradise. The teal, a southern sky. The blue, a northern one. Two hemispheres, one room."
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": [
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Two hemispheres in one room. We can’t even get two units through one door."
+            },
+            "react": {
+              "en": "It took a great deal of planning. And a great deal of dark."
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": [
+              "student"
+            ],
+            "rapport": 0,
+            "text": {
+              "en": "We only have one hemisphere. And it’s mostly the Arsenale."
+            },
+            "react": {
+              "en": "One hemisphere is enough to start with. I started with black and white."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "Dante’s pink? We thought it was flamingo."
+            },
+            "react": {
+              "en": "The flamingo is a fine bird. Not one of ours. But a fine bird."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "collector"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "We came to meet the birds and you’re introducing the frames."
+            },
+            "react": {
+              "en": "You’re right. Forgive me. The frames are for us. The birds don’t need them."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "You see? Everyone wants to meet the birds. I could introduce you, walkers. They’re very good with visitors. They just need you to be still."
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "We’d love that. We’ll leave the Cross at the gate. It can be still on its own."
+            },
+            "react": {
+              "en": "Good. A Cross at the gate, resting. That’s a portrait too. I might photograph it."
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "A collector already introduced us. They said the kākāpō has better posture than their board."
+            },
+            "react": {
+              "en": "Every bird has better posture than a board. That’s why I photograph birds."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "We can be still. We just can’t stay."
+            },
+            "react": {
+              "en": "Still, but not staying. Like a migration. I know a few birds like that."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Between us. The room is so dark that people go round the wrong way and meet the last bird first. It’s fine. Birds don’t mind. What do people get wrong with you?"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "They think the walk is over when we stop for coffee. It isn’t. Coffee is a chapter."
+            },
+            "react": {
+              "en": "Coffee is a chapter. I like that. Every long story needs somewhere to sit."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "They think the Cross is the queue for the Pietà. They follow us for twenty minutes."
+            },
+            "react": {
+              "en": "Then you bring me visitors. Very kind. Accidentally. Thank you."
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": [
+              "critic"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "Nothing. A walk is very hard to get wrong."
+            },
+            "react": {
+              "en": "Oh, people get walking wrong all the time. You’re doing it with a very big Cross."
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "Their voice drops to the room’s hush, though the room is a block away."
+        },
+        "they": {
+          "en": "Honestly? People say it’s beautiful, like a catalogue. A gorgeous catalogue. As if gorgeous meant safe. Has anyone ever called your walk… safe?"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Never. Somebody always nearly loses a toe. Safe would be lovely."
+            },
+            "react": {
+              "en": "Ha. Let’s swap. One week. You get safe, I get the toe."
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": [
+              "tourist"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "Gorgeous is never safe. Ask anyone who’s tried to photograph a gondolier."
+            },
+            "react": {
+              "en": "Ha. Gondoliers. They look straight back at you too. Very birdlike."
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": [
+              "critic",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "A gorgeous catalogue. Most of us only get a stapled one."
+            },
+            "react": {
+              "en": "Stapled is honest. Gorgeous is work. Both are paper. Both are fine."
+            }
+          },
+          {
+            "tac": "press",
+            "plays": [
+              "influencer",
+              "tourist"
+            ],
+            "rapport": -2,
+            "text": {
+              "en": "You said ‘gorgeous’ like an accusation. Who said it?"
+            },
+            "react": {
+              "en": "A friend. A good friend. I’ve forgiven them. Mostly."
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we’re all friends here. They’re inside, in the dark, being looked at. You’re out here, in the sun, being looked at. Which is harder, do you think?"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": [
+              "student",
+              "curator"
+            ],
+            "rapport": 2,
+            "text": {
+              "en": "Ours, honestly. In the dark nobody sees the plaster dust on us."
+            },
+            "react": {
+              "en": "In the dark, everyone is dusty. That’s the kindness of a dark room."
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": [
+              "collector"
+            ],
+            "rapport": 1,
+            "text": {
+              "en": "A collector asked if the Cross could stand in their hallway. We said only if it can look back."
+            },
+            "react": {
+              "en": "Only if it can look back. Good. That’s my one rule too."
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": [
+              "tourist",
+              "influencer"
+            ],
+            "rapport": -1,
+            "text": {
+              "en": "The sun. Your birds don’t need sunscreen."
+            },
+            "react": {
+              "en": "They need darkness, which is much harder to buy. Believe me."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross and they follow the crowd, at a bird’s pace. To Aram: “Come and meet them. Bring the students. Bring no noise.”"
+    },
+    "friends": {
+      "en": "The crowd drifts back through the iron gate. They don’t. “Come at closing. The frames glow longer then. I’ll introduce you.”"
+    },
+    "room": {
+      "en": "The crowd is yours. They watch it go from the gate, perfectly still, like a two-metre portrait of mild annoyance."
+    },
+    "cold": {
+      "en": "They go back into the dark without a word. You’ve made a rival who never blinks first."
+    },
+    "lost": {
+      "en": "They lead all twelve through the gate into the dark, where seventeen birds look back at them. Nobody looks back at you."
+    },
+    "draw": {
+      "en": "A vaporetto pulls in at San Zaccaria. Everyone turns. The conversation is over; nobody won, and nobody stood still."
+    }
+  }
+}

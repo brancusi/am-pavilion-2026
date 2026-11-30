@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Invisible acts to sustain the universe (Mexico, 2026), as a paper cutout. The dark Sale d'Armi hall: brown brick
+     and black steel, translucent screens hanging in the gloom (one with the performer, a plain covered paper
+     silhouette), the winding salt path in its clay kerbs curling like a speech scroll, the clay bird vessels, the
+     tobacco plant at the door. The performer crouches and rises; a shimmer of light runs along the salt; the screens
+     swing in the draught; the light pools breathe. One 8 s loop. -->
+<defs>
+  <filter id="mx-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#000" flood-opacity=".5"/></filter>
+  <radialGradient id="mx-lp"><stop offset="0" stop-color="#fff3dc" stop-opacity=".5"/><stop offset="1" stop-color="#fff3dc" stop-opacity="0"/></radialGradient>
+  <style>
+    .mx-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .mx-k { fill: none; stroke: #B79A7E; stroke-width: 12; stroke-linecap: round; }
+    .mx-s { fill: none; stroke: #F1EEE6; stroke-width: 7; stroke-linecap: round; }
+    .mx-g { fill: none; stroke: #fff; stroke-width: 4; stroke-linecap: round; stroke-dasharray: 7 93; animation: mx-glint 4s linear infinite; }
+    .mx-pf { transform-origin: 133px 74px; animation: mx-crouch 8s ease-in-out infinite; }
+    .mx-sc { transform-origin: 133px 8px; animation: mx-swing 4s ease-in-out infinite alternate; }
+    .mx-lp { animation: mx-breathe 4s ease-in-out infinite; }
+    @keyframes mx-glint { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+    @keyframes mx-crouch { 0%, 20%, 90%, 100% { transform: scale(1, 1); } 45%, 60% { transform: scale(1.12, .66); } }
+    @keyframes mx-swing { from { transform: rotate(-1.6deg); } to { transform: rotate(1.6deg); } }
+    @keyframes mx-breathe { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .mx-g, .mx-pf, .mx-sc, .mx-lp { animation: none; } .mx-g { stroke-dashoffset: 100; } }
+  </style>
+</defs>
+<!-- the dark hall: brick, steel, charcoal floor -->
+<rect width="320" height="180" fill="#5A3F33"/>
+<path d="M0 12h320M0 26h320M0 40h320M0 54h320M0 68h320M0 82h320" stroke="#4c352b" stroke-width="1.4"/>
+<rect width="320" height="8" fill="#1C1A1A"/>
+<rect x="0" y="92" width="320" height="88" fill="#1C1A1A"/>
+<g fill="#111" filter="url(#mx-p)"><rect x="28" y="0" width="7" height="94"/><rect x="88" y="0" width="6" height="94"/><rect x="226" y="0" width="6" height="94"/><rect x="286" y="0" width="7" height="94"/></g>
+<!-- natural-dye paintings in the gloom -->
+<g filter="url(#mx-p)" class="mx-e"><rect x="246" y="30" width="16" height="26" fill="#A8705A"/><rect x="264" y="34" width="14" height="20" fill="#7E9A5A" opacity=".8"/></g>
+<!-- the hanging screens and the performer -->
+<g class="mx-sc">
+  <path d="M106 0v10M160 0v10M114 0v10M152 0v10" stroke="#111" stroke-width=".6"/>
+  <rect x="96" y="10" width="18" height="70" fill="#d8d6d0" opacity=".22" class="mx-e"/>
+  <rect x="152" y="10" width="18" height="70" fill="#d8d6d0" opacity=".22" class="mx-e"/>
+  <rect x="117" y="10" width="32" height="70" fill="#d8d6d0" opacity=".45" class="mx-e"/>
+  <g class="mx-pf" fill="#f0d9c6">
+    <circle cx="133" cy="28" r="3.6"/><circle cx="133" cy="23.4" r="1.8"/>
+    <path d="M129 33h8l1 18h-10z"/><path d="M129 34l-5 14M137 34l5 14" stroke="#f0d9c6" stroke-width="2" stroke-linecap="round"/>
+    <path d="M130 50l-1 24M136 50l1 24" stroke="#f0d9c6" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+</g>
+<!-- the light pools on the salt -->
+<g class="mx-lp"><ellipse cx="70" cy="110" rx="34" ry="10" fill="url(#mx-lp)"/><ellipse cx="200" cy="104" rx="38" ry="10" fill="url(#mx-lp)"/><ellipse cx="150" cy="130" rx="40" ry="9" fill="url(#mx-lp)"/></g>
+<!-- the salt path in its clay kerbs, curling like a speech scroll -->
+<g filter="url(#mx-p)">
+  <path class="mx-k" d="M8 104c40-8 76 8 112 2s56-12 82-4 40 10 58 2c14-5 24 4 16 11-6 5-13-1-7-5"/>
+  <path class="mx-s" d="M8 104c40-8 76 8 112 2s56-12 82-4 40 10 58 2c14-5 24 4 16 11-6 5-13-1-7-5"/>
+  <path class="mx-k" d="M312 132c-46 4-74-10-104-6s-50 10-82 4-40-10-48-2c-6 7 2 14 9 10 5-3 1-9-4-6"/>
+  <path class="mx-s" d="M312 132c-46 4-74-10-104-6s-50 10-82 4-40-10-48-2c-6 7 2 14 9 10 5-3 1-9-4-6"/>
+</g>
+<path class="mx-g" pathLength="100" d="M8 104c40-8 76 8 112 2s56-12 82-4 40 10 58 2c14-5 24 4 16 11-6 5-13-1-7-5"/>
+<path class="mx-g" pathLength="100" style="animation-delay:-2s" d="M312 132c-46 4-74-10-104-6s-50 10-82 4-40-10-48-2c-6 7 2 14 9 10 5-3 1-9-4-6"/>
+<!-- the clay vessels: bird pots, a spiky jar, a pear bottle -->
+<g filter="url(#mx-p)">
+  <g class="mx-e" fill="#6E6F62"><ellipse cx="96" cy="100" rx="8" ry="7"/><circle cx="101" cy="90" r="3.4"/></g><path d="M104 89l5 1-5 2z" fill="#A8705A"/>
+  <g class="mx-e" fill="#7E9A5A"><path d="M140 104c-6 0-7-14 0-16s7 16 0 16z" transform="translate(0 -2)"/></g>
+  <path d="M137 92h.1M142 94h.1M137 98h.1M142 99h.1M139 95.5h.1" stroke="#c7d6a8" stroke-width="1.6" stroke-linecap="round"/>
+  <g class="mx-e" fill="#A8705A"><path d="M182 102c-8 0-8-10-2-12v-6h4v6c6 2 6 12-2 12z"/></g>
+  <g class="mx-e" fill="#A8705A"><ellipse cx="226" cy="100" rx="7" ry="6"/><circle cx="222" cy="91" r="3"/></g><path d="M219 90l-5 1 5 2z" fill="#6E6F62"/>
+  <g class="mx-e" fill="#6E6F62"><path d="M110 128c-8 0-9-12 0-13s8 13 0 13z"/></g><path d="M110 115v-4" stroke="#6E6F62" stroke-width="2.4"/>
+  <g class="mx-e" fill="#7E9A5A"><ellipse cx="174" cy="124" rx="8" ry="7"/><circle cx="179" cy="114" r="3.4"/></g><path d="M182 113l5 1-5 2z" fill="#A8705A"/>
+  <g class="mx-e" fill="#A8705A"><path d="M244 128c-7 0-8-12-1-13l1-4 1 4c7 1 6 13-1 13z"/></g>
+</g>
+<!-- the tobacco plant at the door -->
+<g filter="url(#mx-p)">
+  <path d="M50 136h14l-2-8H52z" fill="#A8705A" class="mx-e"/>
+  <g fill="#a9c98a" class="mx-e"><path d="M57 128c-14-2-18-14-10-18 6 4 10 10 10 18z"/><path d="M57 128c14-4 16-16 8-20-6 4-9 10-8 20z"/><path d="M57 126c-2-12 0-20 4-24 4 6 2 16-4 24z"/></g>
+</g>
+</svg>

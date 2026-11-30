@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- The Unfinished Business of Living Together (Switzerland, 2026), as a paper cutout. Behind the glass the
+     colour-bar tile wall glows with a wave of light; on the white board-marked wall the old silver CRT replays
+     TELEARENA, scan line rolling and its tiny studio audience clapping; above it the shark head chomps and the
+     dangling legs kick. One 8 s loop. -->
+<defs>
+  <filter id="ch-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <pattern id="ch-t" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 .3h6M.3 0v6" stroke="#fff" stroke-width=".6" opacity=".45"/></pattern>
+  <clipPath id="ch-c"><rect x="0" y="10" width="320" height="118"/></clipPath>
+  <clipPath id="ch-s"><rect x="193" y="87" width="38" height="30" rx="4"/></clipPath>
+  <style>
+    .ch-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .ch-wave { animation: ch-wave 4s linear infinite; }
+    .ch-scan { animation: ch-scan 1s linear infinite; }
+    .ch-flk { animation: ch-flk 2s steps(1) infinite; }
+    .ch-clap { animation: ch-clap .4s steps(1) infinite; }
+    .ch-jaw { transform-origin: 244px 48px; animation: ch-jaw 4s ease-in-out infinite; }
+    .ch-legs { transform-origin: 210px 46px; animation: ch-kick 4s ease-in-out infinite; }
+    @keyframes ch-wave { from { transform: translateX(-70px); } to { transform: translateX(390px); } }
+    @keyframes ch-scan { from { transform: translateY(0); } to { transform: translateY(32px); } }
+    @keyframes ch-flk { 0%, 100% { opacity: 1; } 47% { opacity: .75; } 52% { opacity: 1; } 80% { opacity: .85; } }
+    @keyframes ch-clap { 0% { transform: translateY(0); } 50% { transform: translateY(-1.4px); } }
+    @keyframes ch-jaw { 0%, 30%, 100% { transform: rotate(10deg); } 38% { transform: rotate(0); } 46% { transform: rotate(12deg); } }
+    @keyframes ch-kick { 0%, 36%, 100% { transform: rotate(0); } 42% { transform: rotate(14deg); } 50% { transform: rotate(-8deg); } 58% { transform: rotate(4deg); } 66% { transform: rotate(0); } }
+    @media (prefers-reduced-motion: reduce) { .ch-wave, .ch-scan, .ch-flk, .ch-clap, .ch-jaw, .ch-legs { animation: none; } }
+  </style>
+</defs>
+<!-- back: the colour-bar tile wall behind the glass -->
+<rect width="320" height="180" fill="#E8E4DA"/>
+<g clip-path="url(#ch-c)">
+  <path d="M0 10h54v118H0z" fill="#F2D43A"/><path d="M54 10h53v118H54z" fill="#3FC1D9"/><path d="M107 10h53v118h-53z" fill="#3BA04A"/>
+  <path d="M160 10h53v118h-53z" fill="#D93A8C"/><path d="M213 10h54v118h-54z" fill="#D8352A"/><path d="M267 10h53v118h-53z" fill="#2F5FB5"/>
+  <rect y="10" width="320" height="118" fill="url(#ch-t)"/>
+  <path class="ch-wave" d="M0 10h30l-20 118h-30z" fill="#fff" opacity=".4"/>
+</g>
+<!-- the glass wall's steel frame -->
+<g filter="url(#ch-p)"><path d="M0 6h320v6H0zM0 62h320v3H0z" fill="#b8bcc0" class="ch-e"/><path d="M78 10h4v118h-4zM158 10h4v118h-4zM238 10h4v118h-4z" fill="#b8bcc0" class="ch-e"/></g>
+<!-- the floor -->
+<rect y="128" width="320" height="52" fill="#b9a58f"/><path d="M0 128h320M0 146h320M0 164h320M30 128v18M90 128v18M150 128v18M210 128v18M270 128v18M60 146v18M120 146v18M180 146v18M240 146v18M300 146v18" stroke="#a48f78" stroke-width=".8"/>
+<!-- mid: white board-marked walls -->
+<g filter="url(#ch-p)">
+  <rect x="66" y="40" width="50" height="88" fill="#f4f2ec" class="ch-e"/>
+  <rect x="176" y="24" width="80" height="104" fill="#f4f2ec" class="ch-e"/>
+</g>
+<path d="M66 52h50M66 64h50M66 76h50M66 88h50M66 100h50M66 112h50M176 36h80M176 48h80M176 60h80M176 72h80M176 84h80M176 96h80M176 108h80M176 120h80" stroke="#dedad0" stroke-width=".7"/>
+<!-- the crossword panel -->
+<g filter="url(#ch-p)"><rect x="74" y="56" width="34" height="34" fill="#fffcf5" stroke="#1b1a17" stroke-width="1.2"/></g>
+<path d="M74 61.7h34M74 67.3h34M74 73h34M74 78.7h34M74 84.3h34M79.7 56v34M85.3 56v34M91 56v34M96.7 56v34M102.3 56v34" stroke="#1b1a17" stroke-width=".6"/>
+<path d="M79.7 56h5.6v5.7h-5.6zM96.7 61.7h5.6v5.6h-5.6zM74 73h5.7v5.7H74zM91 67.3h5.7v5.7H91zM85.3 78.7h5.7v5.6h-5.7zM102.3 84.3h5.7V90h-5.7zM74 84.3h5.7V90H74zM96.7 73h5.6v5.7h-5.6z" fill="#1b1a17"/>
+<!-- the TV niche and the silver CRT -->
+<rect x="184" y="78" width="64" height="48" fill="#d6d2c8"/>
+<g filter="url(#ch-p)">
+  <rect x="188" y="82" width="56" height="42" rx="5" fill="#c9ccd0" class="ch-e"/>
+  <rect x="193" y="87" width="38" height="30" rx="4" fill="#3a3a3a"/>
+  <circle cx="238" cy="94" r="2.2" fill="#5a5d61"/><circle cx="238" cy="102" r="2.2" fill="#5a5d61"/><path d="M235 110h6M235 113h6" stroke="#8e9195" stroke-width="1"/>
+</g>
+<g clip-path="url(#ch-s)">
+  <g class="ch-flk">
+    <rect x="193" y="87" width="38" height="30" fill="#9a9a9a"/>
+    <rect x="193" y="87" width="38" height="7" fill="#d8d8d8"/>
+    <text x="212" y="92.6" font-family="Arial, sans-serif" font-weight="900" font-size="4.2" text-anchor="middle" fill="#3a3a3a">TELEARENA</text>
+    <g fill="#5a5a5a"><circle cx="198" cy="102" r="2"/><circle cx="205" cy="101" r="2"/><circle cx="212" cy="102" r="2"/><circle cx="219" cy="101" r="2"/><circle cx="226" cy="102" r="2"/></g>
+    <g fill="#e4e4e4"><path d="M195 106h6v11h-6zM202 105h6v12h-6zM209 106h6v11h-6zM216 105h6v12h-6zM223 106h6v11h-6z"/></g>
+    <g fill="#2e2e2e"><circle cx="201.5" cy="110" r="2.2"/><circle cx="208.5" cy="111" r="2.2"/><circle cx="215.5" cy="110" r="2.2"/><circle cx="222.5" cy="111" r="2.2"/></g>
+    <g class="ch-clap" stroke="#f4f4f4" stroke-width="1.1" stroke-linecap="round"><path d="M197 100v-3M204 99v-3M218 99v-3M225 100v-3"/></g>
+  </g>
+  <rect class="ch-scan" x="193" y="84" width="38" height="2" fill="#fff" opacity=".45"/>
+</g>
+<!-- the shark head and the dangling legs -->
+<g filter="url(#ch-p)">
+  <g class="ch-legs">
+    <path d="M207 44l-2 26h5l2-26zM213 44l1 26h5l-1-26z" fill="#4a4f5c" class="ch-e"/>
+    <path d="M203 70h8v3h-10zM214 70h8l2 3h-10z" fill="#3a2418"/>
+  </g>
+  <path d="M244 48h-40c6 6 18 10 30 10 4 0 8-1 10-2z" fill="#8fa3b0" class="ch-e ch-jaw"/>
+  <path d="M244 30c-14-4-34-2-48 12l4 4 44 0z" fill="#8fa3b0" class="ch-e"/>
+  <path d="M244 30v-8l-12 6z" fill="#7a8f9c" class="ch-e"/>
+  <path d="M202 46l3 3 3-3 3 3 3-3 3 3 3-3 3 3 3-3" fill="#fffcf5" stroke="#d0cabd" stroke-width=".4"/>
+  <circle cx="214" cy="38" r="2.2" fill="#fffcf5"/><circle cx="213.6" cy="38" r="1.2" fill="#1b1a17"/>
+  <rect x="244" y="26" width="6" height="34" rx="1" fill="#8a6a46" class="ch-e"/>
+</g>
+</svg>

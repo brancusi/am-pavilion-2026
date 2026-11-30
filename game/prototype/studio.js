@@ -172,8 +172,51 @@ export function buildStudio({ THREE, lam, toast, tick, coin, bubble, label, ctx,
     if (extra.ring) { const r = new THREE.Mesh(ringGeo, new THREE.MeshBasicMaterial({ color: '#eac54f' })); r.position.y = 0.02; g.add(r); }
     g.scale.setScalar(PS); g.position.set(x, 0, z); G.add(g);
     const p = { kind, g, body, head, x, z, path: [], speed: 1.9 + rnd() * 0.4, state: 'idle', t: 0, bub: null, bt: 0, phase: rnd() * 6, carry: null, ...extra };
+    if (CAST[kind]) dress(p, CAST[kind]);
     people.push(p); return p;
   }
+  // The cast, from the press photos (Dropbox research_notes/characters (game)/CHARACTERS.md): one silhouette
+  // feature and one colour that read at fit zoom, a few details for close up. Zadik: the cream mane and beard,
+  // ochre trousers, red sneakers. Aram: tallest, a black cap with a gold square, the camera. Julda: the navy
+  // blazer, red lanyard, phone. Tony: cream all over, glasses and a navy tie, the gold ring at his feet.
+  const CAST = {
+    zadik: { top: '#1f1d1b', legs: '#b8893a', shoes: '#c8352b', skin: '#b5835f', hair: '#efe9dc', mane: true, beard: true },
+    aram: { top: '#1b1a17', legs: '#7a5a3a', shoes: '#1b1a17', skin: '#e2bf9f', hair: '#cdb98f', cap: true, camera: true, tall: 1.1, thin: 0.88 },
+    julda: { top: '#2d5287', legs: '#1f1d1b', shoes: '#f6f2ea', skin: '#d9ab86', hair: '#4a3122', tee: '#f6f2ea', lanyard: true, pony: true, phone: true, thin: 0.92 },
+    tony: { top: '#e9dfc8', legs: '#e4dcc6', shoes: '#5a3d2b', skin: '#e3c0a2', hair: '#ecebe6', tee: '#9fcfd8', tie: '#1d2233', glasses: true, swept: true, wide: 1.12 },
+  };
+  const bx = (w, h, d, c, x, y, z, parent) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), lam(c)); m.position.set(x, y, z); parent.add(m); return m; };
+  function dress(p, c) {
+    const { g, body, head } = p;
+    body.material = lam(c.top); body.scale.set(c.wide || c.thin || 1, 1, c.wide || c.thin || 1);
+    // Trousers and shoes: the lower third of the body in the trouser colour, two shoes in front.
+    const legs = new THREE.Mesh(new THREE.CylinderGeometry(0.235, 0.25, 0.24, 10), lam(c.legs)); legs.position.y = 0.12; legs.scale.copy(body.scale); g.add(legs);
+    for (const sx of [-0.09, 0.09]) bx(0.1, 0.05, 0.16, c.shoes, sx, 0.025, 0.1, g);
+    head.material = lam(c.skin); head.scale.setScalar(0.9);
+    if (c.tee) bx(0.12, 0.2, 0.04, c.tee, 0, 0.5, 0.2 * (c.wide || 1), g);
+    if (c.tie) bx(0.035, 0.18, 0.02, c.tie, 0, 0.47, 0.225 * (c.wide || 1), g);
+    if (c.lanyard) { bx(0.025, 0.2, 0.02, '#bf3b2f', 0, 0.48, 0.2, g); bx(0.07, 0.09, 0.02, '#f6f2ea', 0, 0.36, 0.21, g); }
+    const hair = new THREE.Mesh(headGeo, lam(c.hair)); g.add(hair);
+    if (c.mane) { hair.scale.set(1.2, 0.95, 1.15); hair.position.set(0, 0.86, -0.03); const beard = new THREE.Mesh(new THREE.ConeGeometry(0.12, 0.16, 8), lam(c.hair)); beard.rotation.x = Math.PI; beard.position.set(0, 0.7, 0.07); g.add(beard); }
+    else if (c.swept) { hair.scale.set(0.95, 0.9, 1.05); hair.position.set(0, 0.88, -0.04); }
+    else { hair.scale.set(0.95, 0.85, 0.95); hair.position.set(0, 0.86, -0.03); }
+    if (c.pony) { const pony = new THREE.Mesh(headGeo, lam(c.hair)); pony.scale.setScalar(0.38); pony.position.set(0, 0.9, -0.17); g.add(pony); }
+    if (c.cap) { hair.scale.set(0.9, 0.6, 0.9); hair.position.set(0, 0.8, -0.02); const cap = new THREE.Mesh(new THREE.SphereGeometry(0.16, 10, 6, 0, Math.PI * 2, 0, Math.PI / 2), lam('#1b1a17')); cap.position.y = 0.84; g.add(cap); bx(0.2, 0.02, 0.14, '#1b1a17', 0, 0.85, 0.16, g); bx(0.06, 0.06, 0.01, '#d4a83a', 0, 0.92, 0.145, g); }
+    if (c.glasses) bx(0.17, 0.045, 0.02, '#3a3632', 0, 0.82, 0.145, g);
+    // Arms on shoulder pivots, for the poses (pose()).
+    p.arms = [-1, 1].map(side => {
+      const piv = new THREE.Group(); piv.position.set(side * 0.235 * (c.wide || c.thin || 1), 0.58, 0); g.add(piv);
+      const arm = bx(0.07, 0.3, 0.07, c.top, 0, -0.15, 0, piv); bx(0.06, 0.06, 0.06, c.skin, 0, -0.32, 0, piv);
+      return piv;
+    });
+    if (c.camera) { const cam = new THREE.Group(); bx(0.07, 0.07, 0.11, '#2a2826', 0, 0, 0, cam); bx(0.035, 0.035, 0.1, '#8a857c', 0, 0.06, 0.02, cam); cam.position.set(0, -0.34, 0.05); p.arms[1].add(cam); }
+    if (c.phone) { p.phone = bx(0.03, 0.07, 0.015, '#1b1a17', 0, -0.36, 0.04, p.arms[1]); p.phone.visible = false; }
+    if (c.tall) g.scale.set(PS, PS * c.tall, PS);
+    p.pose = { name: 'rest', t: 0, k: 0 };
+  }
+  // A gesture, held for a few seconds: thumbs, point, phone, film, wide (arms open), chin, rest.
+  const POSES = { rest: [[0, 0], [0, 0]], thumbs: [[-1.2, 0], [-1.2, 0]], point: [[0, 0], [-1.5, 0]], phone: [[0, 0], [-2.7, 0.35]], film: [[0, 0], [-1.35, 0]], wide: [[0, 0.9], [0, -0.9]], chin: [[0, 0], [-2.2, 0.4]] };
+  const pose = (p, name, secs = 3) => { if (p?.arms) p.pose = { name, t: secs }; };
   const remove = p => { G.remove(p.g); const i = people.indexOf(p); if (i >= 0) people.splice(i, 1); };
   // What someone carries, in metres, in their arms.
   const setCarry = (p, color, size = [0.6, 0.6, 0.6]) => {
@@ -208,13 +251,60 @@ export function buildStudio({ THREE, lam, toast, tick, coin, bubble, label, ctx,
   let students = [], visitors = [], julda, zadik, aram, tony = null, thief = null, state = { time: 0 }, lastS = null;
   // What people say, by who they are (studio.<who>.<n> in the catalogue).
   const LINES = who => lines('studio.' + who);
+  // The cast talk at most one bubble every 4 s, so the hall doesn't turn into a comic strip; reactions to an
+  // event go to the front. Lines are studio.<who>.<situation>.<n>; banter alternates two speakers.
+  const castSay = (p, key, { secs = 3, tone = 'ink', as = null, force = false } = {}) => {
+    if (!p || !p.g.visible || (!force && state.castT > 0)) return false;
+    const pool = lines('studio.' + key); if (!pool.length) return false;
+    say(p, pick(pool), secs, tone); state.castT = 4; if (as) pose(p, as, secs); return true;
+  };
+  const TONE = { zadik: 'red', julda: 'blue', tony: 'yellow' };
+  const who = name => ({ zadik, aram, julda, tony })[name];
+  const BANTER = { zadikAram: ['zadik', 'aram'], aramJulda: ['aram', 'julda'], juldaAram: ['julda', 'aram'], juldaZadik: ['julda', 'zadik'], zadikTony: ['zadik', 'tony'], tonyJulda: ['tony', 'julda'] };
+  function banter() {
+    const ok = Object.entries(BANTER).filter(([k, [a, b]]) => who(a)?.g.visible && who(b)?.g.visible && lines('studio.banter.' + k).length >= 2);
+    if (!ok.length) return;
+    const [k, [a, b]] = pick(ok), pool = lines('studio.banter.' + k), i = 2 * ((rnd() * Math.floor(pool.length / 2)) | 0);
+    const A = who(a), B = who(b);
+    // Close enough to talk: the second walks over unless they're at the desk or on a tour.
+    if (B !== julda && B !== tony && Math.hypot(A.x - B.x, A.z - B.z) > 3) go(B, A.x + 0.9, A.z + 0.4);
+    say(A, pool[i], 3.2, TONE[a] || 'ink'); pose(A, a === 'tony' ? 'wide' : 'point', 2);
+    state.queue.push({ at: state.time + 1.6, p: B, text: pool[i + 1], tone: TONE[b] || 'ink', as: b === 'zadik' ? 'chin' : 'rest' });
+    state.castT = 6;
+  }
+  // Events from the game (proto.js, rivals.js): who reacts, in order, with which lines and gestures.
+  const REACT = {
+    press: [['aram', 'aram.press', 'phone'], ['tony', 'tony.press', 'thumbs']],
+    review: [['aram', 'aram.review', 'wide'], ['zadik', 'zadik.review', 'chin'], ['julda', 'julda.review'], ['student', 'students.review', 'thumbs']],
+    badReview: [['aram', 'aram.badReview', 'chin'], ['zadik', 'zadik.badReview'], ['tony', 'tony.unhappy', 'wide']],
+    rival: [['zadik', 'zadik.rival'], ['aram', 'aram.rival', 'wide'], ['julda', 'julda.rival'], ['student', 'students.rival']],
+    collector: [['julda', 'julda.collector', 'phone'], ['aram', 'aram.collector'], ['zadik', 'zadik.collector']],
+    money: [['aram', 'aram.money', 'phone'], ['julda', 'julda.money'], ['zadik', 'zadik.money']],
+    theft: [['julda', 'julda.theft', 'point'], ['aram', 'aram.theft', 'film']],
+    barge: [['julda', 'julda.water', 'point'], ['student', 'students.unload']],
+    permit: [['julda', 'julda.permit', 'wide']],
+    walkHome: [['zadik', 'zadik.walkHome', 'thumbs'], ['student', 'students.walkHome']],
+    crack: [['zadik', 'zadik.crack', 'chin']],
+    tony: [['tony', 'tony.arrive', 'wide'], ['student', 'students.tony'], ['julda', 'julda.desk']],
+  };
+  function react(ev, delay = 0) {
+    const steps = REACT[ev]; if (!steps || !state.queue) return;
+    let at = state.time + 0.3 + delay;
+    for (const [w, key, as] of steps) {
+      const p = w === 'student' ? pick(students.filter(q => q.g.visible)) : who(w);
+      const pool = lines('studio.' + key);
+      if (!p || !pool.length) continue;
+      state.queue.push({ at, p, text: pick(pool), tone: TONE[w] || 'ink', as: as || 'rest' }); at += 1.8;
+    }
+    state.castT = at - state.time + 2;
+  }
   const ZADIK_STOPS = [[18.4, 11.4], [20.3, 15.0], [13.5, 3.6], [10.2, 10.1], [18.6, 9.3], [5.0, 3.1], [21.5, 3.3]];
   const LOOKS = [[13.5, 3.4], [3.9, 3.0], [5.6, 2.8], [18.4, 9.3], [9.0, 8.1], [10.2, 10.1], [15.2, 10.2], [22.9, 9.2], [22.9, 7.4], [21.5, 3.3], [3.8, 13.0], [2.8, 3.1]];
 
   function reset(season) {
     for (const p of [...people]) remove(p);
     students = []; visitors = []; tony = null; thief = null;
-    state = { season, visitT: 2, coffee: 0, skip: 0.35, unloaded: 10, bargeIn: true, theft: false, said: new Set(), time: 0 };
+    state = { season, visitT: 2, coffee: 0, skip: 0.35, unloaded: 10, bargeIn: true, theft: false, said: new Set(), time: 0, castT: 3, queue: [], banterT: 18, phoneT: 30 };
     seven.panels.forEach(m => { m.visible = true; });
     ['mold', 'cast', 'cast2', 'finish', 'trash', 'cast', 'finish'].forEach((job, k) => {
       const p = person('student', '#1b1a17', ['#3b2a20', '#1b1a17', '#7a5a3a', '#c9a46a', '#5a3d2b'][k % 5], 10 + k * 1.6, AISLE, { name: STUDENTS[k] });
@@ -246,6 +336,10 @@ export function buildStudio({ THREE, lam, toast, tick, coin, bubble, label, ctx,
   function sim(dt, S) {
     lastS = S; state.time += dt;
     for (const p of people) if (p.bt > 0) { p.bt -= dt; if (p.bt <= 0) p.bub = null; }
+    for (const p of people) if (p.pose && p.pose.t > 0) { p.pose.t -= dt; if (p.pose.t <= 0) p.pose.name = 'rest'; }
+    state.castT -= dt;
+    for (const q of state.queue.filter(q => q.at <= state.time)) { state.queue.splice(state.queue.indexOf(q), 1); if (q.p.g.visible && people.includes(q.p)) { say(q.p, q.text, 3.2, q.tone); pose(q.p, q.as, 2.6); } }
+    if ((state.banterT -= dt) <= 0) { state.banterT = 26 + rnd() * 24; if (!state.queue.length) banter(); }
     // Whoever is out on a walk is not in the studio, and neither are the works they carry.
     const away = S.away || new Set(), out = S.out || new Set();
     for (const p of [zadik, aram, ...students]) p.g.visible = !away.has(p.name);
@@ -254,18 +348,18 @@ export function buildStudio({ THREE, lam, toast, tick, coin, bubble, label, ctx,
     // Students run their jobs; with Tony in, they slip more.
     for (const p of students) {
       if (!p.g.visible || p.state === 'unload') continue;
-      if (p.state === 'break') { if (step(p, dt)) { p.t -= dt; if (p.t <= 0) { p.state = 'idle'; p.energy = 1; } } continue; }
+      if (p.state === 'break') { if (step(p, dt)) { p.t -= dt; if (p.chat != null && (p.chat -= dt) <= 0) { p.chat = null; castSay(p, 'students.break', { secs: 2.6 }); } if (p.t <= 0) { p.state = 'idle'; p.energy = 1; } } continue; }
       const job = JOBS[p.job], [at, dur, line, carry] = job[p.step % job.length];
       if (p.state === 'idle') { go(p, at[0], at[1]); p.state = 'walk'; }
-      if (p.state === 'walk' && step(p, dt)) { p.state = 'work'; p.t = dur; if (line && rnd() < 0.7) say(p, t(line), Math.min(3, dur)); }
+      if (p.state === 'walk' && step(p, dt)) { p.state = 'work'; p.t = dur; if (line && rnd() < 0.7) say(p, t(line), Math.min(3, dur)); else if (dur > 4 && rnd() < 0.25) castSay(p, 'students.cast', { secs: 2.6 }); }
       if (p.state === 'work') {
         p.t -= dt;
         if (p.t <= 0) {
           if (carry) { const [c, size] = CARRY[carry]; setCarry(p, c || pick(P8), size); } else setCarry(p, null);
           if (p.step % job.length === job.length - 1 && p.job === 'trash') state.skip = Math.min(1.2, state.skip + 0.08);
           p.step++; p.state = 'idle'; p.energy -= 0.06;
-          if (tony && p.carry && rnd() < 0.12) { say(p, pick(LINES('nervous')), 2.6, 'yellow'); if (rnd() < 0.3) { setCarry(p, null); say(p, t('say.cracked'), 2.6, 'red'); state.skip += 0.05; } }
-          if (p.energy < 0.2) { p.state = 'break'; p.t = 8; go(p, 3.9 + rnd() * 1.2, 13.8 + (rnd() < 0.5 ? 0 : 1.6)); say(p, t('say.coffee'), 2.4); setCarry(p, null); if (++state.coffee % 2) tick(-3, t('tick.coffee', { name: p.name })); }
+          if (tony && p.carry && rnd() < 0.12) { say(p, pick(LINES('nervous')), 2.6, 'yellow'); if (rnd() < 0.3) { setCarry(p, null); say(p, t('say.cracked'), 2.6, 'red'); react('crack'); state.skip += 0.05; } }
+          if (p.energy < 0.2) { p.state = 'break'; p.t = 8; go(p, 3.9 + rnd() * 1.2, 13.8 + (rnd() < 0.5 ? 0 : 1.6)); say(p, t('say.coffee'), 2.4); setCarry(p, null); p.chat = 2 + rnd() * 3; if (++state.coffee % 2) tick(-3, t('tick.coffee', { name: p.name })); }
         }
       }
       if (!p.bub && rnd() < dt * 0.02) say(p, pick(LINES('student')), 2.4);
@@ -274,13 +368,19 @@ export function buildStudio({ THREE, lam, toast, tick, coin, bubble, label, ctx,
     if (zadik.g.visible && step(zadik, dt)) {
       zadik.t = (zadik.t || 0) - dt;
       if (zadik.t <= 0) { zadik.stop = (zadik.stop + 1) % ZADIK_STOPS.length; const [x, z] = ZADIK_STOPS[zadik.stop]; go(zadik, x, z); zadik.t = 6 + rnd() * 5; }
-      else if (!zadik.bub && rnd() < dt * 0.25) say(zadik, pick(LINES('zadik')), 3, 'red');
+      else if (!zadik.bub && rnd() < dt * 0.25) {
+        const atTables = zadik.stop <= 1, key = atTables && rnd() < 0.6 ? 'zadik.cast' : S.money < 0 && rnd() < 0.3 ? 'zadik.money' : rnd() < 0.5 ? 'zadik.idle' : null;
+        if (key) castSay(zadik, key, { tone: 'red', as: atTables ? 'point' : 'chin' }); else if (state.castT <= 0) { say(zadik, pick(LINES('zadik')), 3, 'red'); state.castT = 4; }
+      }
     }
     if (aram.g.visible) {
       const [tx, tz] = zadik.g.visible ? [zadik.x + 0.8, zadik.z + 0.5] : [6.6, 3.2];
       if (!aram.path.length && Math.hypot(tx - aram.x, tz - aram.z) > 0.5) go(aram, tx, tz);
       step(aram, dt);
-      if (!aram.bub && !aram.path.length && rnd() < dt * 0.12) say(aram, pick(LINES('aram')), 3);
+      if (!aram.bub && !aram.path.length && rnd() < dt * 0.12) {
+        const key = S.money < 5000 && rnd() < 0.5 ? 'aram.money' : rnd() < 0.35 ? 'aram.film' : rnd() < 0.5 ? 'aram.idle' : null;
+        if (key) castSay(aram, key, { as: key === 'aram.film' ? 'film' : key === 'aram.money' ? 'phone' : 'rest' }); else if (state.castT <= 0) { say(aram, pick(LINES('aram')), 3); state.castT = 4; }
+      }
     }
     // Visitors come in through the doors; more of them while the word spreads and Tony is in.
     state.visitT -= dt * (1 + Math.min(3, (S.visits || 0) / 20) + (tony ? 1 : 0));
@@ -300,7 +400,7 @@ export function buildStudio({ THREE, lam, toast, tick, coin, bubble, label, ctx,
       }
       if (v.state === 'walk' && step(v, dt)) {
         v.state = 'look'; v.t = v.atDesk ? 1.5 : 3 + rnd() * 4;
-        if (v.atDesk && rnd() < 0.5) { coin(); say(v, pick(LINES('desk')), 2.4); }
+        if (v.atDesk && rnd() < 0.5) { coin(); say(v, pick(LINES('desk')), 2.4); if (rnd() < 0.35) state.queue.push({ at: state.time + 1.3, p: julda, text: pick(lines('studio.julda.desk').length ? lines('studio.julda.desk') : LINES('desk')), tone: 'blue', as: 'rest' }); }
         else if (!v.atDesk && v.x > 1 && rnd() < 0.55) say(v, pick(LINES('visitor')), 3);
       }
       if (v.state === 'look') { v.t -= dt; if (v.t <= 0) v.state = 'next'; }
@@ -310,22 +410,33 @@ export function buildStudio({ THREE, lam, toast, tick, coin, bubble, label, ctx,
     if (lost && julda.mode !== 'phone') { julda.mode = 'phone'; go(julda, 26.4, 14); }
     if (!lost && julda.mode === 'phone') { julda.mode = 'desk'; go(julda, 1.4, 11.6); }
     step(julda, dt);
-    if (julda.mode === 'phone' && !julda.path.length && !julda.bub) say(julda, pick(lines('lines.phone')), 2.8, 'blue');
+    if (julda.mode === 'phone' && !julda.path.length && !julda.bub) { say(julda, pick(lines('lines.phone')), 2.8, 'blue'); pose(julda, 'phone', 2.8); }
+    if (julda.mode === 'desk' && !julda.path.length && (state.phoneT -= dt) <= 0) {
+      state.phoneT = 30 + rnd() * 30;
+      castSay(julda, S.permit && rnd() < 0.5 ? 'julda.permit' : S.money < 0 && rnd() < 0.5 ? 'julda.money' : 'julda.phone', { tone: 'blue', as: 'phone', secs: 3.2 });
+    }
     // Tony arrives by taxi at the water gate, and walks the hall.
     const tonyHere = S.events?.has('tony') && S.taxi?.state === 'in' && S.taxi.s >= 1;
     if (tonyHere && !tony) {
       tony = person('tony', '#f1ece2', '#d8d4cc', L - 0.4, 13.6, { name: 'Tony', ring: true, speed: 1.1 });
       tony.tour = [[22.6, 9.2], [18.6, 9.4], [13.5, 3.8], [9.8, 10.2], [5.0, 3.3], [2.6, 10.2], [18.4, 11.4]];
+      tony.called = false; react('tony');
     }
     if (tony) {
-      if (step(tony, dt) && tony.tour.length) { const [x, z] = tony.tour.shift(); go(tony, x, z); if (!tony.bub) say(tony, pick(LINES('tony')), 3, 'yellow'); }
-      for (const p of students) if (p.g.visible && !p.bub && Math.hypot(p.x - tony.x, p.z - tony.z) < 4 && rnd() < dt * 0.4) say(p, pick(LINES('nervous')), 2.4, 'yellow');
+      if (step(tony, dt) && tony.tour.length) {
+        const [x, z] = tony.tour.shift(); go(tony, x, z);
+        const mood = S.tony >= 60 ? 'tony.happy' : S.tony < 35 ? 'tony.unhappy' : null;
+        if (!tony.called && tony.tour.length === 3) { tony.called = true; castSay(tony, 'tony.call', { tone: 'yellow', as: 'phone', force: true }); }
+        else if (!tony.bub && !(mood && rnd() < 0.6 && castSay(tony, mood, { tone: 'yellow', as: mood === 'tony.happy' ? 'thumbs' : 'wide', force: true }))) { say(tony, pick(LINES('tony')), 3, 'yellow'); pose(tony, 'wide', 2); }
+      }
+      for (const p of students) if (p.g.visible && !p.bub && Math.hypot(p.x - tony.x, p.z - tony.z) < 4 && rnd() < dt * 0.4) { const pool = rnd() < 0.5 && lines('studio.students.tony').length ? lines('studio.students.tony') : LINES('nervous'); say(p, pick(pool), 2.4, 'yellow'); }
       if (!tonyHere) { remove(tony); tony = null; }
     }
     // The theft: a panel goes out of The Seven while Julda is away from the desk.
     if (S.events?.has('theft') && !state.theft) {
       state.theft = true;
       thief = person('visitor', '#5a544a', '#1b1a17', 3.0, 8.6); go(thief, 3.7, 2.4); thief.state = 'take';
+      react('theft', 6);
     }
     if (thief) {
       if (thief.state === 'take' && step(thief, dt)) { seven.panels[3].visible = false; setCarry(thief, '#4b9db8', [0.13, 0.23, 0.03]); say(thief, t('say.souvenir'), 3, 'red'); thief.state = 'run'; thief.path = [[3.7, AISLE], [0.4, 8.5], [-5, 8.5]]; thief.speed = 3.2; }
@@ -335,7 +446,7 @@ export function buildStudio({ THREE, lam, toast, tick, coin, bubble, label, ctx,
     const b = S.barge ?? 1;
     if (b < 1) state.bargeIn = false;   // an order on its way: it is unloaded when it lands
     barge.position.z += ((b < 1 ? 14 + (1 - b) * 30 : 14) - barge.position.z) * Math.min(1, dt * 2);
-    if (b >= 1 && !state.bargeIn) { state.bargeIn = true; state.unloaded = 0; bargeCargo.forEach(c => { c.visible = true; }); }
+    if (b >= 1 && !state.bargeIn) { state.bargeIn = true; state.unloaded = 0; bargeCargo.forEach(c => { c.visible = true; }); react('barge'); }
     if (state.bargeIn && state.unloaded < 10) {
       for (const p of students.slice(0, 2)) {
         if (!p.g.visible) continue;
@@ -366,6 +477,11 @@ export function buildStudio({ THREE, lam, toast, tick, coin, bubble, label, ctx,
     for (const p of people) {
       p.g.position.set(p.x, p.path.length ? Math.abs(Math.sin(time * 9 + p.phase)) * 0.08 : 0, p.z);
       p.body.rotation.x = p.state === 'work' && p.kind === 'student' ? Math.sin(time * 6 + p.phase) * 0.12 : 0;
+      if (p.arms) {
+        const want = POSES[p.pose.name] || POSES.rest, swing = p.path.length && p.pose.name === 'rest' ? Math.sin(time * 9 + p.phase) * 0.35 : 0;
+        p.arms.forEach((a, i) => { const [rx, rz] = want[i]; a.rotation.x += ((i ? -swing : swing) + rx - a.rotation.x) * 0.2; a.rotation.z += (rz - a.rotation.z) * 0.2; });
+        if (p.phone) p.phone.visible = p.pose.name === 'phone';
+      }
     }
     if (!fitted && vw > 0) fit(vw / vh);
     placeCamera();
@@ -412,7 +528,8 @@ export function buildStudio({ THREE, lam, toast, tick, coin, bubble, label, ctx,
   function resize(w, h) { if (h > 0 && (Math.abs(w / h - aspect) > 0.01 || !fitted)) fit(w / h); }
   const right = new THREE.Vector3(), upG = new THREE.Vector3();
   return {
-    reset, sim, draw, resize,
+    reset, sim, draw, resize, react,
+    look(name, z = 3) { const q = people.find(x => x.name === name); if (q) { target.copy(W(q.x, 0.8, q.z)); zoom = z; } },
     get zoom() { return zoom; },
     setZoom(z) { zoom = Math.max(3.5, Math.min(fitZoom * 1.6, z)); },
     pan(dx, dy, vh) {

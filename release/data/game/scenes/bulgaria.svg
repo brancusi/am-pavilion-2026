@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- The Federation of Minor Practices (Bulgaria, 2026), as a paper cutout. Sala Tiziano, curtained in grey: two players
+     at Studio Gabbro's copper council ring tap their tablets while the Care, Fear and Power meters swing and a glint runs
+     round the copper; the far screen cuts from the gibberish news anchor to the mushroom-hat figure. One 12 s loop. -->
+<defs>
+  <filter id="bul-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <clipPath id="bul-rc"><path d="M84 112a56 14 0 0 0 112 0v22a56 14 0 0 1-112 0z"/></clipPath>
+  <style>
+    .bul-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .bul-bar { transform-box: fill-box; transform-origin: 50% 100%; animation: bul-bar 3s ease-in-out infinite alternate; }
+    .bul-glint { animation: bul-glint 6s ease-in-out -2s infinite; }
+    .bul-a { animation: bul-a 12s steps(1) infinite; }
+    .bul-m { opacity: 0; animation: bul-m 12s steps(1) infinite; }
+    .bul-mouth { transform-box: fill-box; transform-origin: 50% 0; animation: bul-talk .4s ease-in-out infinite alternate; }
+    .bul-blab { animation: bul-blab 4s linear infinite; }
+    .bul-bob { animation: bul-bob 2.4s ease-in-out infinite alternate; }
+    .bul-head { transform-origin: 162px 92px; animation: bul-tilt 6s ease-in-out infinite; }
+    .bul-tap { animation: bul-tap 1.5s ease-in-out infinite; }
+    @keyframes bul-bar { 0% { transform: scaleY(.25); } 50% { transform: scaleY(1); } 100% { transform: scaleY(.55); } }
+    @keyframes bul-glint { 0% { transform: translateX(-30px); opacity: 0; } 15% { opacity: .8; } 60% { transform: translateX(140px); opacity: .8; } 70%, 100% { transform: translateX(150px); opacity: 0; } }
+    @keyframes bul-a { 0% { opacity: 1; } 50% { opacity: 0; } }
+    @keyframes bul-m { 0% { opacity: 0; } 50% { opacity: 1; } }
+    @keyframes bul-talk { from { transform: scaleY(.3); } to { transform: scaleY(1.4); } }
+    @keyframes bul-blab { 0% { transform: translateX(0); } 100% { transform: translateX(-24px); } }
+    @keyframes bul-bob { from { transform: translateY(0); } to { transform: translateY(-2px); } }
+    @keyframes bul-tilt { 0%, 30%, 100% { transform: rotate(0); } 40%, 55% { transform: rotate(-14deg); } 70% { transform: rotate(8deg); } 80% { transform: rotate(-4deg); } }
+    @keyframes bul-tap { 0%, 60%, 100% { transform: translateY(0); } 75% { transform: translateY(3px); } }
+    @media (prefers-reduced-motion: reduce) { .bul-bar, .bul-glint, .bul-a, .bul-m, .bul-mouth, .bul-blab, .bul-bob, .bul-head, .bul-tap { animation: none; } }
+  </style>
+</defs>
+<!-- the room: dark beams, curtains on every wall -->
+<rect width="320" height="180" fill="#2b2d33"/>
+<rect width="320" height="16" fill="#3a2a20"/>
+<path d="M0 4h320M0 11h320" stroke="#e8e4dc" stroke-width="1.2" opacity=".6"/>
+<path d="M30 0v16M90 0v16M150 0v16M210 0v16M270 0v16" stroke="#1d1512" stroke-width="5"/>
+<g filter="url(#bul-p)">
+  <path d="M-4 16h92v118h-92z" fill="#c9c9c6" class="bul-e"/>
+  <path d="M6 18v114M18 18v114M30 18v114M42 18v114M54 18v114M66 18v114M78 18v114" stroke="#a6a7a6" stroke-width="3"/>
+  <path d="M88 16h88v114h-88z" fill="#3b3d44" class="bul-e"/>
+  <path d="M98 18v110M110 18v110M122 18v110M134 18v110M146 18v110M158 18v110M170 18v110" stroke="#2b2d33" stroke-width="3"/>
+  <path d="M266 16h58v118h-58z" fill="#9a9ca0" class="bul-e"/>
+  <path d="M274 18v114M286 18v114M298 18v114M310 18v114" stroke="#7d7f84" stroke-width="3"/>
+</g>
+<!-- the far screen: the anchor in flames and leaves, then the mushroom figure -->
+<g filter="url(#bul-p)">
+  <rect x="178" y="24" width="84" height="58" fill="#111216" class="bul-e"/>
+  <g class="bul-a">
+    <rect x="180" y="26" width="80" height="54" fill="#e86a2c"/>
+    <path d="M180 80l6-18 5 10 4-20 6 16 4-12 5 24zM226 80l5-16 4 8 6-22 5 18 4-10 6 22z" fill="#f5b13a"/>
+    <path d="M180 26c10 4 14 14 8 24-6-6-10-14-8-24zM260 26c-10 4-14 14-8 24 6-6 10-14 8-24zM186 56c8-2 14 4 12 12-8 0-12-6-12-12zM254 58c-8-2-14 4-12 12 8 0 12-6 12-12z" fill="#2fb59b"/>
+    <path d="M210 52c0-6 4-10 10-10s10 4 10 10v10h-20z" fill="#2b2d33"/>
+    <path d="M218 52l2 10 2-10z" fill="#c8202b"/>
+    <circle cx="220" cy="40" r="6" fill="#e9c6a2"/>
+    <path d="M214 37c1-5 11-5 12 0-3-2-9-2-12 0z" fill="#4a3428"/>
+    <ellipse cx="220" cy="43" rx="1.8" ry="1" fill="#6e2a20" class="bul-mouth"/>
+    <rect x="200" y="62" width="40" height="18" fill="#3b4a6a"/>
+    <path d="M200 66h40" stroke="#7fd6f0" stroke-width="1"/>
+    <!-- the speech bubble of glyph gibberish -->
+    <path d="M230 30h26v12h-18l-4 4v-4h-4z" fill="#fffcf5"/>
+    <svg x="232" y="32" width="22" height="8" viewBox="0 0 22 8" overflow="hidden"><g class="bul-blab" stroke="#2b2d33" stroke-width="1.2" fill="none" stroke-linecap="round">
+      <path d="M1 6l2-4 2 4M8 2v4h3M14 2c3 0 3 4 0 4M19 2l3 4M25 6l2-4 2 4M32 2v4h3M38 2c3 0 3 4 0 4M43 2l3 4"/></g></svg>
+  </g>
+  <g class="bul-m">
+    <rect x="180" y="26" width="80" height="54" fill="#1a2420"/>
+    <path d="M186 80V30M194 80V40M246 80V34M254 80V28" stroke="#2f3d34" stroke-width="2"/>
+    <g class="bul-bob">
+      <path d="M208 80c0-12 5-16 12-16s12 4 12 16z" fill="#d9c7a3"/>
+      <path d="M206 64c4 3 6-1 9 2 3-3 6 1 9-1 3 2 6-2 9 1 2-2 4 0 6 0-2 4-6 6-10 5-4 2-10 2-14 0-4 1-8-2-9-7z" fill="#a86b3a"/>
+      <circle cx="220" cy="57" r="7" fill="#e9d8c4"/><path d="M217 56h.1M223 56h.1" stroke="#2b2d33" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M200 48c2-10 12-14 20-14s18 4 20 14c-6 2-14 3-20 3s-14-1-20-3z" fill="#e0c79a" class="bul-e"/>
+      <path d="M206 48c4-6 10-9 14-9" stroke="#f4e6c6" stroke-width="2" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+</g>
+<!-- front: speckled terrazzo -->
+<rect x="0" y="128" width="320" height="52" fill="#8f8d88"/>
+<rect x="0" y="128" width="320" height="2" fill="#6f6d69"/>
+<path d="M14 146h.1M40 160h.1M66 150h.1M92 170h.1M118 156h.1M150 164h.1M178 150h.1M204 172h.1M232 158h.1M258 146h.1M286 166h.1M308 152h.1M28 172h.1M136 144h.1M222 140h.1" stroke="#d9d6cf" stroke-width="2" stroke-linecap="round"/>
+<path d="M22 154h.1M54 140h.1M80 160h.1M108 148h.1M166 174h.1M192 160h.1M246 168h.1M272 156h.1M300 174h.1" stroke="#4a4844" stroke-width="2" stroke-linecap="round"/>
+<g transform="translate(0 -6)">
+<!-- the copper pole up to the beams -->
+<rect x="138.5" y="0" width="3" height="114" fill="#b87333" filter="url(#bul-p)"/>
+<!-- two players behind the ring, faces lit blue -->
+<g filter="url(#bul-p)">
+  <g class="bul-e"><rect x="108" y="88" width="16" height="22" rx="4" fill="#1e2a5a"/><path d="M108 93h16v4h-16z" fill="#e7b53a"/></g>
+  <circle cx="116" cy="84" r="5" fill="#bfe3f0" class="bul-e"/><path d="M110 83c0-6 12-6 12 0-2-3-10-3-12 0z" fill="#5a3a22"/>
+  <g class="bul-head"><g class="bul-e"><rect x="154" y="88" width="16" height="22" rx="4" fill="#6b5a4a"/><path d="M154 92h16v3h-16z" fill="#1e2a5a"/></g>
+  <circle cx="162" cy="84" r="5" fill="#bfe3f0" class="bul-e"/><path d="M156 86c-1-8 2-10 6-10s7 2 6 10c-1-3-2-5-6-5s-5 2-6 5z" fill="#f0dc9a"/></g>
+</g>
+<!-- the council ring: copper skin, inner bench, four tablets -->
+<g filter="url(#bul-p)">
+  <path d="M84 112a56 14 0 0 0 112 0v22a56 14 0 0 1-112 0z" fill="#9a5a28" class="bul-e"/>
+  <ellipse cx="140" cy="112" rx="56" ry="14" fill="#b87333" class="bul-e"/>
+  <ellipse cx="140" cy="112" rx="32" ry="7" fill="#6e3f1c"/>
+  <path d="M112 113a28 5 0 0 0 56 0" stroke="#c98a52" stroke-width="3" fill="none"/>
+</g>
+<g clip-path="url(#bul-rc)"><path class="bul-glint" d="M84 100h10l-6 50h-10z" fill="#fff3dc"/></g>
+<g filter="url(#bul-p)">
+  <g transform="translate(104 98) skewY(4)"><rect width="18" height="12" fill="#1d3a4a" class="bul-e"/><rect x="1.5" y="1.5" width="15" height="9" fill="#7fd6f0"/>
+    <rect class="bul-bar" x="4" y="3" width="2.4" height="7" fill="#2fb59b"/><rect class="bul-bar" x="8" y="3" width="2.4" height="7" fill="#5b4b9a" style="animation-delay:-1s"/><rect class="bul-bar" x="12" y="3" width="2.4" height="7" fill="#b87333" style="animation-delay:-2s"/></g>
+  <g transform="translate(150 99) skewY(-4)"><rect width="18" height="12" fill="#1d3a4a" class="bul-e"/><rect x="1.5" y="1.5" width="15" height="9" fill="#7fd6f0"/>
+    <rect class="bul-bar" x="4" y="3" width="2.4" height="7" fill="#2fb59b" style="animation-delay:-1.6s"/><rect class="bul-bar" x="8" y="3" width="2.4" height="7" fill="#5b4b9a" style="animation-delay:-.4s"/><rect class="bul-bar" x="12" y="3" width="2.4" height="7" fill="#b87333" style="animation-delay:-2.4s"/></g>
+  <g transform="translate(176 106) skewY(-14)"><rect width="12" height="9" fill="#1d3a4a" class="bul-e"/><rect x="1.2" y="1.2" width="9.6" height="6.6" fill="#7fd6f0"/></g>
+  <g transform="translate(92 104) skewY(14)"><rect width="12" height="9" fill="#1d3a4a" class="bul-e"/><rect x="1.2" y="1.2" width="9.6" height="6.6" fill="#7fd6f0"/></g>
+</g>
+<!-- the players' tapping hands -->
+<g filter="url(#bul-p)" fill="#e9c6a2">
+  <circle class="bul-tap" cx="118" cy="104" r="2.2"/>
+  <circle class="bul-tap" cx="158" cy="105" r="2.2" style="animation-delay:-.7s"/>
+</g>
+</g>
+<!-- the screening corner: velvet cushions -->
+<g filter="url(#bul-p)">
+  <rect x="216" y="118" width="30" height="12" rx="4" fill="#5b4b9a" class="bul-e"/>
+  <rect x="248" y="120" width="26" height="11" rx="4" fill="#4f6b3a" class="bul-e"/>
+  <path d="M224 124h.1M231 124h.1M238 124h.1M255 125h.1M261 125h.1M267 125h.1" stroke="#2b2d33" stroke-width="2" stroke-linecap="round"/>
+</g>
+</svg>

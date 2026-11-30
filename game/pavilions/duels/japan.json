@@ -1,0 +1,1032 @@
+{
+  "id": "japan",
+  "version": 2,
+  "note": "A warm, quick, slightly frazzled carer-in-chief who speaks in invitations and hands you a doll mid-sentence: proud of 208 dolls carried, changed and photographed; rattled, they giggle, hand you something to hold, or start humming the opera. Jokes stay on the dolls, nappies, QR poems, sunglasses, rotas and photo-ops; never the artist’s family or parenthood, queerness, fertility, the doll birthdays’ dates, Japan–Korea history or the 8 May pause.",
+  "where": {
+    "en": "Under the Japan Pavilion’s pilotis, by the doll handout",
+    "it": "Sotto i pilotis del Padiglione Giappone, dove distribuiscono le bambole",
+    "hy": "Ճապոնիայի տաղավարի սյուների տակ՝ տիկնիկներ բաժանելու տեղում"
+  },
+  "intro": {
+    "en": "the Japan Pavilion’s curators",
+    "it": "chi cura il Padiglione Giappone",
+    "hy": "Ճապոնիայի տաղավարի համադրողները"
+  },
+  "crowd": ["tourist","tourist","tourist","influencer","influencer","influencer","collector","collector","student","student","critic","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Oh! Walkers! Perfect timing. Could you hold this one? Support the head. Two hands. There. Now you’re in the show. Welcome! Please don’t put it on the Cross.",
+          "it": "Oh! Quelli della passeggiata! Tempismo perfetto. Potete tenere questo? Sostenete la testa. Due mani. Ecco. Ora siete nella mostra. Benvenuti! Non mettetelo sulla Croce, per favore.",
+          "hy": "Օ՜, քայլողնե՜ր։ Ճիշտ ժամանակին եք։ Կպահե՞ք սրան։ Գլուխը պահեք։ Երկու ձեռքով։ Այսպես։ Հիմա դուք ցուցադրության մեջ եք։ Բարի գալո՜ւստ։ Միայն Խաչի վրա չդնեք, խնդրում եմ։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["collector","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "We carried one of yours last week for an hour. Our arms still remember it.",
+              "it": "Settimana scorsa ne abbiamo tenuto uno vostro per un’ora. Le braccia ricordano.",
+              "hy": "Անցյալ շաբաթ ձերից մեկին մի ժամ գրկած պահեցինք։ Ձեռքերս դեռ հիշում են։"
+            },
+            "react": {
+              "en": "Of course they do. Care is a muscle. A social, political, slightly sore muscle.",
+              "it": "Certo che se lo ricordano. La cura è un muscolo. Un muscolo sociale, politico, un po’ indolenzito.",
+              "hy": "Իհարկե հիշում են։ Հոգատարությունը մկան է։ Սոցիալական, քաղաքական, մի քիչ ցավող մկան։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "It’s lighter than a unit. Can we swap?",
+              "it": "È più leggero di un elemento. Facciamo cambio?",
+              "hy": "Միավորից թեթև է։ Փոխանակե՞նք։"
+            },
+            "react": {
+              "en": "No swaps! Ours need changing. Yours need… drying? Different nursery.",
+              "it": "Niente scambi! I nostri vanno cambiati. I vostri vanno… asciugati? Altro nido.",
+              "hy": "Փոխանակում չկա՜։ Մերոնց տակդիրն է պետք փոխել։ Ձերոնց պետք է… չորացնե՞լ։ Ուրիշ մսուր է։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["influencer","tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "A baby in sunglasses. Very press preview.",
+              "it": "Neonato con occhiali da sole. Molto vernissage.",
+              "hy": "Նորածին՝ արևային ակնոցով։ Շատ մամուլի նախադիտում է։"
+            },
+            "react": {
+              "en": "They’re for the flashes! Everyone photographs them. Care needs eye protection.",
+              "it": "Sono per i flash! Li fotografano tutti. La cura ha bisogno di proteggersi gli occhi.",
+              "hy": "Ֆլեշերի համա՜ր են։ Բոլորն են նկարում։ Հոգատարությանը աչքի պաշտպանություն է պետք։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Two hundred and eight babies, out every day, carried by strangers, changed, carried back. That is a structure! And yours? Who carries your units when you’re tired?",
+          "it": "Duecentotto neonati, fuori ogni giorno, portati da sconosciuti, cambiati, riportati indietro. Questa è una struttura! E voi? Chi porta i vostri elementi quando siete stanchi?",
+          "hy": "Երկու հարյուր ութ նորածին, ամեն օր դրսում, անծանոթների գրկում, փոխված, հետ բերված։ Ահա՛ կառույց։ Իսկ դո՞ւք։ Ո՞վ է ձեր միավորները տանում, երբ հոգնում եք։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Students, strangers, whoever’s nearest. Care is our structure too. We just don’t do nappies.",
+              "it": "Studenti, sconosciuti, chi capita. Anche per noi la cura è una struttura. Solo che non facciamo pannolini.",
+              "hy": "Ուսանողները, անծանոթները, ով մոտ է։ Մեր կառույցն էլ է հոգատարությունը։ Ուղղակի տակդիր չենք փոխում։"
+            },
+            "react": {
+              "en": "Not yet! Every structure needs nappies eventually. Ask any institution.",
+              "it": "Non ancora! Prima o poi ogni struttura ha bisogno del pannolino. Chiedete alle istituzioni.",
+              "hy": "Դեռ՝ ո՜չ։ Վաղ թե ուշ ամեն կառույցի տակդիր է պետք լինում։ Հարցրեք ցանկացած հաստատության։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Two hundred and eight babies and not one cries. That’s not care, that’s great casting.",
+              "it": "Duecentotto neonati e nessuno piange. Non è cura, è un ottimo casting.",
+              "hy": "Երկու հարյուր ութ նորածին, ու ոչ մեկը չի լացում։ Դա հոգատարություն չէ, լավ քասթինգ է։"
+            },
+            "react": {
+              "en": "They don’t cry because they’re cared for! Collectively! Okay, also they’re dolls. But STILL.",
+              "it": "Non piangono perché ricevono cure! Collettivamente! Va bene, sono anche bambole. Ma COMUNQUE.",
+              "hy": "Չեն լացում, որովհետև խնամված են։ Կոլեկտիվորե՜ն։ Լավ, նաև տիկնիկներ են։ Բայց ՄԻԵՎՆՈՒՅՆ Է։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "Our units have a night shift. The students cast them at Tesa 41 while we sleep.",
+              "it": "I nostri elementi hanno il turno di notte. Gli studenti li colano alla Tesa 41 mentre dormiamo.",
+              "hy": "Մեր միավորները գիշերային հերթափոխ ունեն։ Ուսանողները Tesa 41-⁠ում ձուլում են, մինչ մենք քնած ենք։"
+            },
+            "react": {
+              "en": "A night shift! That IS care. Do the students get a poem? They should get a poem.",
+              "it": "Il turno di notte! Quella SÌ che è cura. Agli studenti tocca una poesia? Dovrebbe toccargliene una.",
+              "hy": "Գիշերային հերթափո՜խ։ ԱՀԱ սա է հոգատարությունը։ Ուսանողները բանաստեղծություն ստանո՞ւմ են։ Պետք է ստանան։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They hand Aram a second doll, right as Aram starts to object.",
+          "it": "Passa ad Aram una seconda bambola, proprio mentre Aram sta per obiettare.",
+          "hy": "Արամին երկրորդ տիկնիկն է տալիս հենց այն պահին, երբ Արամը սկսում է առարկել։"
+        },
+        "they": {
+          "en": "Wait, hold this one too. Okay. So. Your Cross is thirty-six feet long, it goes out every day, and nobody has ever changed it once. Who is caring for that work?",
+          "it": "Aspettate, tenete anche questo. Ecco. Allora. La vostra Croce è lunga trentasei piedi, esce ogni giorno, e nessuno l’ha mai cambiata. Chi si prende cura di quell’opera?",
+          "hy": "Սպասեք, սա էլ պահեք։ Լավ։ Ուրեմն։ Ձեր Խաչը տասնմեկ մետր է, ամեն օր դուրս է գալիս, ու մի անգամ էլ ոչ ոք տակդիրը չի փոխել։ Ո՞վ է այդ գործին նայում։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector in head-to-toe Miyake carried one of yours all afternoon. Wouldn’t give it back.",
+              "it": "Un collezionista vestito Miyake da capo a piedi ne ha portato uno dei vostri tutto il pomeriggio. Non voleva ridarlo.",
+              "hy": "Ոտքից գլուխ Miyake հագած մի կոլեկցիոներ ամբողջ կեսօրից հետո ձերից մեկին գրկած էր։ Հետ տալ չէր ուզում։"
+            },
+            "react": {
+              "en": "That happens! They bond. Tell them it goes back at six. There is a rota.",
+              "it": "Succede! Si affezionano. Ditegli che va restituito alle sei. Ci sono i turni.",
+              "hy": "Պատահում է։ Կապվում են։ Ասեք՝ ժամը վեցին պիտի վերադարձնի։ Հերթացուցակ կա։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "Nobody changes the Cross. We just turn it round at the end.",
+              "it": "La Croce non la cambia nessuno. Alla fine la giriamo e basta.",
+              "hy": "Խաչը ոչ ոք չի փոխում։ Վերջում պարզապես շրջում ենք։"
+            },
+            "react": {
+              "en": "Ha. Okay. That counts. That’s basically a nappy for a Cross.",
+              "it": "Ah. Va bene. Vale. In pratica è il cambio del pannolino per una Croce.",
+              "hy": "Հա։ Լավ։ Հաշվվում է։ Ըստ էության, դա Խաչի տակդիրը փոխելն է։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "It’s lovely how good care looks in photographs.",
+              "it": "È bellissimo quanto viene bene la cura in fotografia.",
+              "hy": "Որքա՜ն լավ է հոգատարությունը երևում լուսանկարներում։"
+            },
+            "react": {
+              "en": "Care IS performed. All care, every day. Nobody photographs the 3 a.m. part. We do the 3 p.m. part.",
+              "it": "La cura È una messinscena. Sempre. Nessuno fotografa le tre di notte. Noi facciamo le tre del pomeriggio.",
+              "hy": "Հոգատարությունը ՀԵՆՑ ներկայացում է։ Միշտ։ Գիշերվա ժամը երեքը ոչ ոք չի նկարում։ Մենք ցերեկվա ժամը երեքն ենք անում։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "Two dolls in one minute. Is this a strategy?",
+              "it": "Due bambole in un minuto. È una strategia?",
+              "hy": "Երկու տիկնիկ՝ մեկ րոպեում։ Ռազմավարությո՞ւն է։"
+            },
+            "react": {
+              "en": "It’s a platform! Okay, it’s a strategy. And it’s working. You’re holding two babies and arguing.",
+              "it": "È una piattaforma! Va bene, è una strategia. E funziona. Tenete due neonati e intanto discutete.",
+              "hy": "Հարթա՜կ է։ Լավ, ռազմավարություն է։ Եվ աշխատում է։ Երկու նորածին եք գրկել ու վիճում եք։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Look at everyone, all holding babies! Look how happy! THAT is participation. And who here helped carry a Cross today? Oh. Well, it’s heavy. We get it.",
+          "it": "Guardateli, tutti con un neonato in braccio! Che felicità! QUESTA è partecipazione. E chi ha aiutato a portare una Croce oggi? Oh. Be’, è pesante. Capiamo.",
+          "hy": "Նայեք բոլորին, բոլորը նորածին են գրկել։ Նայեք՝ ինչ երջանիկ են։ ՍԱ է մասնակցությունը։ Իսկ ո՞վ է այսօր օգնել Խաչ տանել։ Օ՜։ Դե, ծանր է։ Հասկանում ենք։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 1,
+            "text": {
+              "en": "Nobody, today. Some days the Cross gets three helpers and a dog.",
+              "it": "Nessuno, oggi. Certi giorni la Croce ha tre aiutanti e un cane.",
+              "hy": "Այսօր՝ ոչ ոք։ Որոշ օրեր Խաչն ունենում է երեք օգնական ու մի շուն։"
+            },
+            "react": {
+              "en": "A dog! The dog is participating. The dog is care. Give the dog a poem.",
+              "it": "Un cane! Il cane partecipa. Il cane è cura. Date una poesia al cane.",
+              "hy": "Շո՜ւն։ Շունը մասնակցում է։ Շունը հոգատարություն է։ Շանը բանաստեղծություն տվեք։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Everyone’s holding a baby, so nobody has a hand free to wave at us.",
+              "it": "Hanno tutti un neonato in braccio, così nessuno ha una mano libera per salutarci.",
+              "hy": "Բոլորը նորածին են գրկել, ու ոչ ոք ազատ ձեռք չունի, որ մեզ ձեռքով անի։"
+            },
+            "react": {
+              "en": "Exactly. Hands are a scarce resource. We got there first. Collectively.",
+              "it": "Esatto. Le mani sono una risorsa scarsa. Le abbiamo prese prima noi. Collettivamente.",
+              "hy": "Ճիշտ այդպես։ Ձեռքերը սակավ ռեսուրս են։ Մենք առաջինը հասանք։ Կոլեկտիվորեն։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["critic"],
+            "rapport": 0,
+            "text": {
+              "en": "And the ones who don’t want to hold a baby? Where do they go?",
+              "it": "E chi non vuole tenere un neonato? Dove va?",
+              "hy": "Իսկ ովքեր չեն ուզում նորածին գրկե՞լ։ Նրանք ո՞ւր են գնում։"
+            },
+            "react": {
+              "en": "They hold a bottle. Or the door. Everyone holds something. There is no not holding.",
+              "it": "Tengono un biberon. O la porta. Tutti tengono qualcosa. Non tenere niente non è previsto.",
+              "hy": "Շիշ են պահում։ Կամ դուռը։ Բոլորն ինչ-որ բան են պահում։ Չպահել չի լինում։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": {
+          "en": "I love your walk! Love it. But it’s a bit… look, don’t touch? Your units go past and people just watch. Shouldn’t visitors have to work for the art?",
+          "it": "Adoro la vostra passeggiata! La adoro. Ma è un po’… guardare e non toccare? I vostri elementi passano e la gente guarda e basta. Il pubblico non dovrebbe sudarsi l’arte?",
+          "hy": "Սիրում եմ ձեր զբոսանքը։ Շա՜տ։ Բայց մի քիչ… նայիր, մի դիպչիր է։ Ձեր միավորներն անցնում են, մարդիկ ուղղակի նայում են։ Մի՞թե այցելուն չպիտի արվեստի համար աշխատի։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Yours is the only pavilion where the audience leaves tired and grateful.",
+              "it": "Il vostro è l’unico padiglione da cui il pubblico esce stanco e riconoscente.",
+              "hy": "Ձերը միակ տաղավարն է, որտեղից հանդիսատեսը դուրս է գալիս հոգնած ու երախտապարտ։"
+            },
+            "react": {
+              "en": "Tired and grateful! That’s the review I wanted. Can you tell Apollo?",
+              "it": "Stanco e riconoscente! È la recensione che volevo. Potete dirlo ad Apollo?",
+              "hy": "Հոգնած ու երախտապա՜րտ։ Հենց այդ գրախոսությունն էի ուզում։ Կասե՞ք Apollo-⁠ին։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "Work for it? Your visitors change one nappy. We carry a 36-foot Cross.",
+              "it": "Sudarsela? I vostri cambiano un pannolino. Noi portiamo trentasei piedi di Croce.",
+              "hy": "Աշխատե՞լ։ Ձեր այցելուները մեկ տակդիր են փոխում։ Մենք տասնմեկ մետրանոց Խաչ ենք տանում։"
+            },
+            "react": {
+              "en": "One nappy is a LOT. Have you changed one? On a doll in sunglasses? In front of a curator?",
+              "it": "Un pannolino è TANTISSIMO. Ne avete mai cambiato uno? A una bambola con occhiali da sole? Davanti alla curatela?",
+              "hy": "Մեկ տակդիրը ՇԱՏ է։ Երբևէ փոխե՞լ եք։ Արևային ակնոցով տիկնիկի՞։ Համադրողի աչքի առա՞ջ։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "They can carry. They usually decline after the first bridge.",
+              "it": "Possono portare. Di solito rinunciano dopo il primo ponte.",
+              "hy": "Կարող են տանել։ Սովորաբար առաջին կամրջից հետո հրաժարվում են։"
+            },
+            "react": {
+              "en": "That’s fair. Bridges are hard. With a baby you look left, right and down.",
+              "it": "Giusto. I ponti sono difficili. Con un neonato guardi a sinistra, a destra e in basso.",
+              "hy": "Արդարացի է։ Կամուրջները դժվար են։ Նորածինը գրկած՝ նայում ես ձախ, աջ ու ներքև։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They giggle before answering, and hand somebody a bottle.",
+          "it": "Ridacchia prima di rispondere, e passa un biberon a qualcuno.",
+          "hy": "Պատասխանելուց առաջ քրքջում է ու մեկին շիշ տալիս։"
+        },
+        "they": {
+          "en": "Hee. No, sorry. It’s just. Visitors carry, feed, change, scan a QR code, get a poem. Five steps! Yours is one step: watch. That’s a very short manual.",
+          "it": "Ih ih. No, scusate. È che. Il pubblico porta, nutre, cambia, scansiona un QR code, riceve una poesia. Cinque passaggi! Il vostro è uno: guardare. Un manuale cortissimo.",
+          "hy": "Հի՜։ Ոչ, ներեցեք։ Ուղղակի։ Այցելուները գրկում են, կերակրում, փոխում, սկանավորում QR կոդը, ստանում բանաստեղծություն։ Հինգ քայլ։ Ձերը մեկ քայլ է՝ նայել։ Շատ կարճ ձեռնարկ է։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "Ours is one step: follow. The manual is Venice. It’s mostly bridges.",
+              "it": "Il nostro è uno: seguire. Il manuale è Venezia. Sono quasi tutti ponti.",
+              "hy": "Մերը մեկ քայլ է՝ հետևել։ Ձեռնարկը Վենետիկն է։ Հիմնականում՝ կամուրջներ։"
+            },
+            "react": {
+              "en": "Venice as the manual. Hm. Every manual should have bridges. Ours has a changing table.",
+              "it": "Venezia come manuale. Mh. Ogni manuale dovrebbe avere dei ponti. Il nostro ha un fasciatoio.",
+              "hy": "Վենետիկը՝ որպես ձեռնարկ։ Հըմ։ Ամեն ձեռնարկ պիտի կամուրջներ ունենա։ Մերն ունի փաթաթելու սեղան։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["student","collector"],
+            "rapport": 2,
+            "text": {
+              "en": "How do you look after 208 dolls? Our students lose a unit a week.",
+              "it": "Come fate a badare a 208 bambole? I nostri studenti perdono un elemento a settimana.",
+              "hy": "Ինչպե՞ս եք 208 տիկնիկի խնամում։ Մեր ուսանողները շաբաթը մեկ միավոր են կորցնում։"
+            },
+            "react": {
+              "en": "Laundry. Rotas. A sign-out sheet. Somebody counts them at night. Care is mostly counting.",
+              "it": "Bucato. Turni. Un registro dei prestiti. Qualcuno le conta la sera. La cura è soprattutto contare.",
+              "hy": "Լվացք։ Հերթացուցակներ։ Ելքի մատյան։ Գիշերը մեկը հաշվում է։ Հոգատարությունը հիմնականում հաշվել է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "Five steps and a poem? That’s flat-pack furniture with feelings.",
+              "it": "Cinque passaggi e una poesia? È un mobile in kit con i sentimenti.",
+              "hy": "Հինգ քայլ ու բանաստեղծությո՞ւն։ Դա հավաքովի կահույք է՝ զգացմունքներով։"
+            },
+            "react": {
+              "en": "Flat-pack with FEELINGS. Okay, I’m stealing that for the opera. The opera needs a joke.",
+              "it": "Un kit con i SENTIMENTI. Va bene, lo rubo per l’opera. All’opera serve una battuta.",
+              "hy": "Հավաքովի՝ ԶԳԱՑՄՈՒՆՔՆԵՐՈՎ։ Լավ, գողանում եմ օպերայի համար։ Օպերային կատակ է պետք։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -2,
+            "text": {
+              "en": "You giggled and handed someone a bottle. Was that an answer?",
+              "it": "Avete ridacchiato e passato un biberon a qualcuno. Era una risposta?",
+              "hy": "Քրքջացիք ու մեկին շիշ տվեցիք։ Պատասխա՞ն էր։"
+            },
+            "react": {
+              "en": "It was a gesture. Of care. Towards the question. Okay, no, it was a deflection. Hold this.",
+              "it": "Era un gesto. Di cura. Verso la domanda. Va bene, no, era per svicolare. Tenete questo.",
+              "hy": "Ժեստ էր։ Հոգատարության։ Հարցի հանդեպ։ Լավ, ոչ, խուսափում էր։ Սա պահեք։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See? Everyone’s working. Feeding, changing, rocking. They paid nothing and they’re doing my job! And they’re happy! A walk is beautiful, but who’s working?",
+          "it": "Visto? Lavorano tutti. Nutrono, cambiano, cullano. Non hanno pagato niente e fanno il mio lavoro! E sono felici! Una passeggiata è bella, ma chi lavora?",
+          "hy": "Տեսնո՞ւմ եք։ Բոլորն աշխատում են։ Կերակրում, փոխում, օրորում։ Ոչինչ չեն վճարել ու իմ գործն են անում։ Ու երջանիկ են։ Զբոսանքը գեղեցիկ է, բայց ո՞վ է աշխատում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "The students. Every night. They cast, we carry. Nobody’s ever thanked them in public.",
+              "it": "Gli studenti. Ogni notte. Loro colano, noi portiamo. Nessuno li ha mai ringraziati in pubblico.",
+              "hy": "Ուսանողները։ Ամեն գիշեր։ Նրանք ձուլում են, մենք՝ տանում։ Նրանց երբեք հրապարակավ շնորհակալություն չեն հայտնել։"
+            },
+            "react": {
+              "en": "Then let’s! Everyone, the students! See, that’s care. Applause is care. Cheap care.",
+              "it": "Allora facciamolo! Tutti, applausi agli studenti! Visto? L’applauso è cura. Cura a buon mercato.",
+              "hy": "Ուրեմն հայտնե՜նք։ Բոլորդ, ծափեր ուսանողներին։ Տեսա՞ք։ Ծափը հոգատարություն է։ Էժան հոգատարություն։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "Visitors doing your job for free. The institution must be delighted.",
+              "it": "Visitatori che fanno il vostro lavoro gratis. L’istituzione sarà entusiasta.",
+              "hy": "Այցելուներն անվճար ձեր գործն են անում։ Հաստատությունը երևի հիացած է։"
+            },
+            "react": {
+              "en": "The institution is a structure of care! It’s also a very good deal. Both things.",
+              "it": "L’istituzione è una struttura di cura! È anche un ottimo affare. Tutte e due le cose.",
+              "hy": "Հաստատությունը հոգատարության կառույց է։ Նաև շատ ձեռնտու գործարք է։ Երկուսն էլ։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": ["tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "We have workers. They just prefer not to be photographed changing anything.",
+              "it": "Anche noi abbiamo chi lavora. Solo che preferisce non farsi fotografare mentre cambia qualcosa.",
+              "hy": "Մենք էլ աշխատողներ ունենք։ Ուղղակի նախընտրում են, որ իրենց ինչ-որ բան փոխելիս չնկարեն։"
+            },
+            "react": {
+              "en": "Ha. Smart workers. Every photo is a contract. The babies have signed nothing.",
+              "it": "Ah. Gente furba. Ogni foto è un contratto. I neonati non hanno firmato niente.",
+              "hy": "Հա։ Խելացի աշխատողներ են։ Ամեն լուսանկար պայմանագիր է։ Նորածինները ոչինչ չեն ստորագրել։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "Real question. Can joy be serious? People call ours joyful like it’s a warning. Your walk is very colourful. Do critics call it joyful? Do you hate that?",
+          "it": "Domanda seria. La gioia può essere seria? Del nostro dicono «gioioso» come fosse un avvertimento. La vostra passeggiata è molto colorata. I critici la chiamano gioiosa? Vi dà fastidio?",
+          "hy": "Լուրջ հարց։ Ուրախությունը կարո՞ղ է լուրջ լինել։ Մերն «ուրախ» են անվանում, ասես զգուշացում լինի։ Ձեր զբոսանքը շատ գունեղ է։ Քննադատներն ուրա՞խ են անվանում։ Ատո՞ւմ եք դա։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "Joy is the hardest form. Any pavilion can make you sad. Making you carry something happily takes skill.",
+              "it": "La gioia è la forma più difficile. Qualsiasi padiglione sa renderti triste. Farti portare qualcosa con piacere richiede talento.",
+              "hy": "Ուրախությունը ամենադժվար ձևն է։ Ցանկացած տաղավար կարող է տխրեցնել։ Իսկ ստիպել, որ ուրախությամբ ինչ-որ բան տանես, վարպետություն է։"
+            },
+            "react": {
+              "en": "THANK you. Sadness has a budget line. Joy has to bring its own snacks.",
+              "it": "GRAZIE. La tristezza ha una voce di bilancio. La gioia deve portarsi la merenda da casa.",
+              "hy": "ՇՆՈՐՀԱԿԱԼ եմ։ Տխրությունը բյուջեի տող ունի։ Ուրախությունը պետք է իր ուտելիքը տնից բերի։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "“Joyful” is what critics say when they couldn’t find the wall text.",
+              "it": "«Gioioso» è quello che dicono i critici quando non hanno trovato il testo in sala.",
+              "hy": "«Ուրախ» ասում են քննադատները, երբ պատի տեքստը չեն գտել։"
+            },
+            "react": {
+              "en": "There IS a wall text! It’s next to the changing table. Nobody reads it. Their hands are full.",
+              "it": "Il testo in sala C’È! È accanto al fasciatoio. Nessuno lo legge. Hanno le mani occupate.",
+              "hy": "Պատի տեքստ ԿԱ՜։ Փաթաթելու սեղանի կողքին է։ Ոչ ոք չի կարդում։ Ձեռքները զբաղված են։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "Our students left your pavilion carrying their units like newborns. You changed our walk.",
+              "it": "I nostri studenti sono usciti da voi portando gli elementi come neonati. Ci avete cambiato la passeggiata.",
+              "hy": "Մեր ուսանողները ձեր տաղավարից դուրս եկան՝ միավորները նորածինների պես գրկած։ Դուք փոխեցիք մեր զբոսանքը։"
+            },
+            "react": {
+              "en": "Support the head! On a unit! I love that. Is there a head? There’s always a head.",
+              "it": "Sostenete la testa! Di un elemento! Che bello. C’è una testa? C’è sempre una testa.",
+              "hy": "Գլուխը պահե՜ք։ Միավորի՜։ Սիրում եմ։ Գլուխ կա՞։ Գլուխ միշտ կա։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They start humming the opera, a bit too loud.",
+          "it": "Comincia a canticchiare l’opera, un po’ troppo forte.",
+          "hy": "Սկսում է օպերան մռմռալ՝ մի քիչ չափից բարձր։"
+        },
+        "they": {
+          "en": "Hmm-hmm. Sorry. The opera. We made it with the neighbours, next door. Participation across a hedge! Has your walk ever crossed a hedge?",
+          "it": "Mm-mm. Scusate. L’opera. L’abbiamo fatta con i vicini, quelli accanto. Partecipazione oltre la siepe! La vostra passeggiata ha mai scavalcato una siepe?",
+          "hy": "Մըմ-մըմ։ Ներեցեք։ Օպերան։ Հարևանների հետ ենք արել, կողքից։ Մասնակցություն ցանկապատի վրայով։ Ձեր զբոսանքը երբևէ ցանկապատ անցե՞լ է։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "No hedges. Bridges, mostly. And once, a wedding. We waited. The Cross waited.",
+              "it": "Niente siepi. Ponti, soprattutto. E una volta un matrimonio. Abbiamo aspettato. Anche la Croce.",
+              "hy": "Ցանկապատ՝ ոչ։ Հիմնականում կամուրջներ։ Եվ մի անգամ՝ հարսանիք։ Սպասեցինք։ Խաչը սպասեց։"
+            },
+            "react": {
+              "en": "A wedding! You participated! The most patient guests. Very good care.",
+              "it": "Un matrimonio! Avete partecipato! Gli invitati più pazienti. Ottima cura.",
+              "hy": "Հարսանի՜ք։ Մասնակցեցի՜ք։ Ամենահամբերատար հյուրերը։ Շատ լավ հոգատարություն։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector told us your opera was the best thing they heard all week. They hummed it too.",
+              "it": "Per un collezionista la vostra opera è la cosa più bella sentita in settimana. La canticchiava pure.",
+              "hy": "Մի կոլեկցիոներ ասաց, որ ձեր օպերան շաբաթվա լավագույն լսածն էր։ Ինքն էլ էր մռմռում։"
+            },
+            "react": {
+              "en": "Everyone hums it! It’s contagious. Collectively contagious. That’s the platform working.",
+              "it": "La canticchiano tutti! È contagiosa. Collettivamente contagiosa. È la piattaforma che funziona.",
+              "hy": "Բոլորն են մռմռում։ Վարակիչ է։ Կոլեկտիվորեն վարակիչ։ Հարթակն է աշխատում։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "We tried. The hedge had a guard. The guard said “no photo”.",
+              "it": "Ci abbiamo provato. La siepe aveva un custode. Ha detto «no foto».",
+              "hy": "Փորձեցինք։ Ցանկապատը պահակ ուներ։ Պահակն ասաց՝ «նկարել չի կարելի»։"
+            },
+            "react": {
+              "en": "The guard is participating! Every “no photo” is a little performance. We love the guards.",
+              "it": "Il custode partecipa! Ogni «no foto» è una piccola performance. Adoriamo i custodi.",
+              "hy": "Պահակը մասնակցում է։ Ամեն «նկարել չի կարելի» փոքրիկ պերֆորմանս է։ Պահակներին սիրում ենք։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "You’re humming over your own argument.",
+              "it": "Canticchiate sopra la vostra stessa tesi.",
+              "hy": "Ձեր իսկ փաստարկի վրայից մռմռում եք։"
+            },
+            "react": {
+              "en": "It’s a duet! An argument and an opera. Okay, the argument is losing. Hmm-hmm.",
+              "it": "È un duetto! Una tesi e un’opera. Va bene, la tesi sta perdendo. Mm-mm.",
+              "hy": "Դուե՜տ է։ Փաստարկ ու օպերա։ Լավ, փաստարկը պարտվում է։ Մըմ-մըմ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Ask anyone here! Who carried a baby today? Look at all those hands! And who carried a plaster unit? Oh… one hand. Hi! You’re lovely. You’re also outnumbered.",
+          "it": "Chiedete a chiunque! Chi ha portato un neonato oggi? Guardate quante mani! E chi ha portato un elemento di gesso? Oh… una mano. Ciao! Sei adorabile. E sei in minoranza.",
+          "hy": "Հարցրեք որևէ մեկին։ Ո՞վ է այսօր նորածին գրկել։ Նայեք այդքան ձեռքի՜ն։ Իսկ ո՞վ է գիպսե միավոր տարել։ Օ՜… մեկ ձեռք։ Բարև՜։ Դու հրաշալի ես։ Եվ փոքրամասնություն։"
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": ["critic","student"],
+            "rapport": -1,
+            "text": {
+              "en": "And how many of those hands put the baby down to film it?",
+              "it": "E quante di quelle mani hanno posato il neonato per filmarlo?",
+              "hy": "Իսկ այդ ձեռքերից քանի՞սն են նորածնին վայր դրել՝ տեսագրելու համար։"
+            },
+            "react": {
+              "en": "Most of them. Filming is a form of holding. A digital form. Anyway, they picked it back up.",
+              "it": "Quasi tutte. Filmare è un modo di tenere. Un modo digitale. Comunque poi l’hanno ripreso in braccio.",
+              "hy": "Մեծ մասը։ Տեսագրելը պահելու ձև է։ Թվային ձև։ Համենայն դեպս, հետո նորից գրկեցին։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["influencer","tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "Outnumbered. But ours doesn’t need its nappy changed.",
+              "it": "In minoranza. Ma il nostro non ha bisogno del cambio del pannolino.",
+              "hy": "Փոքրամասնություն ենք։ Բայց մերի տակդիրը փոխել պետք չէ։"
+            },
+            "react": {
+              "en": "Yet! Everything needs changing eventually. Ask any institution. Ask any Cross.",
+              "it": "Per ora! Prima o poi tutto va cambiato. Chiedete a qualsiasi istituzione. A qualsiasi Croce.",
+              "hy": "Դեռ՝ ո՜չ։ Վաղ թե ուշ ամեն ինչ փոխելու կարիք ունի։ Հարցրեք ցանկացած հաստատության։ Ցանկացած Խաչի։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "A crowd that came to hold, not just to look. Your curators must be very proud.",
+              "it": "Un pubblico venuto a tenere in braccio, non solo a guardare. La vostra curatela sarà orgogliosissima.",
+              "hy": "Ամբոխ, որ եկել է գրկելու, ոչ միայն նայելու։ Ձեր համադրողները երևի շատ հպարտ են։"
+            },
+            "react": {
+              "en": "They are! Proud and tired. Mostly tired. It’s a care-heavy pavilion.",
+              "it": "Lo è! Orgogliosa e stanca. Più stanca che altro. Padiglione ad alta intensità di cura.",
+              "hy": "Հպա՜րտ են։ Հպարտ ու հոգնած։ Ավելի շատ՝ հոգնած։ Հոգատարությամբ ծանրաբեռնված տաղավար է։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "the-collector",
+      "even": {
+        "they": {
+          "en": "A collector asked to take a doll home. We said no, they’re on loan to the public. Then they asked about a doll in an edition of one. What do you tell collectors?",
+          "it": "Un collezionista voleva portarsi a casa una bambola. No, abbiamo detto, sono in prestito al pubblico. Allora ha chiesto una bambola in tiratura unica. Voi cosa dite ai collezionisti?",
+          "hy": "Մի կոլեկցիոներ ուզում էր տիկնիկը տուն տանել։ Ասացինք՝ ոչ, դրանք հանրությանն են տրված։ Հետո միակ օրինակով տիկնիկ հարցրեց։ Դուք ի՞նչ եք ասում կոլեկցիոներներին։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Usually: come for a walk. Then we hand them the heavy end.",
+              "it": "Di solito: venite a fare una passeggiata. Poi gli passiamo il lato pesante.",
+              "hy": "Սովորաբար՝ եկեք զբոսանքի։ Հետո ծանր ծայրը նրանց ենք տալիս։"
+            },
+            "react": {
+              "en": "Yes! Make them carry it. Carrying is the price. That’s the best edition there is.",
+              "it": "Sì! Fateglielo portare. Portare è il prezzo. È la tiratura migliore che ci sia.",
+              "hy": "Այո՜։ Թող տանեն։ Տանելն է գինը։ Դա լավագույն տպաքանակն է։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "We tell them the units are for sale. Then we tell them how heavy they are.",
+              "it": "Diciamo che gli elementi sono in vendita. Poi diciamo quanto pesano.",
+              "hy": "Ասում ենք, որ միավորները վաճառվում են։ Հետո ասում ենք, թե որքան ծանր են։"
+            },
+            "react": {
+              "en": "And they still want one. Collectors love weight. Weight looks expensive.",
+              "it": "E ne vogliono uno lo stesso. I collezionisti amano il peso. Il peso sembra costoso.",
+              "hy": "Ու դեռ ուզում են։ Կոլեկցիոներները ծանրություն են սիրում։ Ծանրությունը թանկ է երևում։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "A doll in an edition of one. At last, care with a certificate.",
+              "it": "Una bambola in tiratura unica. Finalmente, la cura con certificato.",
+              "hy": "Միակ օրինակով տիկնիկ։ Վերջապես՝ վկայականով հոգատարություն։"
+            },
+            "react": {
+              "en": "Care with a certificate! No. NO. Okay, a little. Everything gets a certificate in the end.",
+              "it": "La cura con certificato! No. NO. Va bene, un pochino. Alla fine tutto ha un certificato.",
+              "hy": "Վկայականո՞վ հոգատարություն։ Ոչ։ ՈՉ։ Լավ, մի քիչ։ Վերջում ամեն ինչ վկայական է ստանում։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They hand the nearest collector a doll before the collector can speak.",
+          "it": "Mette una bambola in braccio al collezionista più vicino prima che apra bocca.",
+          "hy": "Մոտակա կոլեկցիոներին տիկնիկ է տալիս, մինչ նա կհասցնի բերանը բացել։"
+        },
+        "they": {
+          "en": "There! A collector, holding a doll! Look how gently. That’s more care than most paintings get. Do your collectors ever carry anything? Or just buy the small one?",
+          "it": "Ecco! Un collezionista con una bambola! Guardate che delicatezza. Più cura di quanta ne riceva un quadro. I vostri collezionisti portano mai qualcosa? O comprano quello piccolo?",
+          "hy": "Ահա՜։ Կոլեկցիոները՝ տիկնիկը գրկած։ Նայեք՝ ինչ քնքուշ։ Շատ կտավներ այսքան հոգատարություն չեն ստանում։ Ձեր կոլեկցիոներները երբևէ ինչ-որ բան տանո՞ւմ են։ Թե՞ միայն փոքրն են գնում։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Getting a collector to hold something without buying it. That’s the real miracle in the Giardini.",
+              "it": "Far tenere qualcosa a un collezionista senza che lo compri. Ecco il vero miracolo dei Giardini.",
+              "hy": "Ստիպել կոլեկցիոներին ինչ-որ բան պահել առանց գնելու։ Ահա Ջարդինիի իսկական հրաշքը։"
+            },
+            "react": {
+              "en": "It IS a miracle. Look at them. They’re rocking it. They don’t even know they’re rocking it.",
+              "it": "È DAVVERO un miracolo. Guardate. La sta cullando. Non sa nemmeno di cullarla.",
+              "hy": "ԻՐՈՔ հրաշք է։ Նայեք։ Օրորում է։ Ինքն էլ չգիտի, որ օրորում է։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "Ours buy the small one. Then ask us to carry it to the boat.",
+              "it": "I nostri comprano quello piccolo. Poi ci chiedono di portarlo fino alla barca.",
+              "hy": "Մերոնք փոքրն են գնում։ Հետո խնդրում են, որ մինչև նավակ տանենք։"
+            },
+            "react": {
+              "en": "Delivery is care! You’re care workers! Unpaid, probably. Very on theme.",
+              "it": "La consegna è cura! Il vostro è lavoro di cura! Non pagato, probabilmente. Molto in tema.",
+              "hy": "Առաքումը հոգատարություն է։ Դուք խնամքի աշխատողներ եք։ Հավանաբար՝ անվճար։ Շատ թեմայի մեջ է։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["collector","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "They’re holding it gently because they think it’s an edition.",
+              "it": "La tiene con delicatezza perché crede che sia una tiratura limitata.",
+              "hy": "Քնքշորեն է պահում, որովհետև կարծում է, թե սահմանափակ տպաքանակ է։"
+            },
+            "react": {
+              "en": "It IS an edition! Of two hundred and eight! Nobody needs to know which one is the good one.",
+              "it": "È una tiratura, eccome! Di DUECENTOTTO! Nessuno deve sapere quale sia quella buona.",
+              "hy": "ԻՐՈՔ տպաքանակ է։ Երկու հարյուր ութ օրինակ։ Ոչ ոք պետք չէ իմանա, թե որն է լավը։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "You handed a collector a doll mid-sentence. Is that the pitch?",
+              "it": "Avete dato una bambola a un collezionista a metà frase. È quello il pitch?",
+              "hy": "Նախադասության կեսին տիկնիկը կոլեկցիոների ձեռքը տվեցիք։ Վաճառքի ելույթն ա՞յդ է։"
+            },
+            "react": {
+              "en": "It isn’t a pitch, it’s a platform. Okay, it’s also a pitch. Hold this.",
+              "it": "Non è un pitch, è una piattaforma. Va bene, è anche un pitch. Tenete questo.",
+              "hy": "Ելույթ չէ, հարթակ է։ Լավ, ելույթ էլ է։ Սա պահեք։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Everyone, our collector! Holding a doll! Isn’t it beautiful? Art you can’t buy, only borrow and change. Can you borrow a walk?",
+          "it": "Tutti, il nostro collezionista! Con una bambola! Bellissimo, no? Arte che non si compra: si prende in prestito e si cambia. E una passeggiata?",
+          "hy": "Բոլորդ, մեր կոլեկցիոնե՜րը։ Տիկնիկը գրկած։ Գեղեցիկ չէ՞։ Արվեստ, որ չես գնում, միայն փոխ ես առնում ու փոխում։ Զբոսանքը կարելի՞ է փոխ առնել։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "You can. People borrow ours all the time. They carry a unit over one bridge and give it back.",
+              "it": "Si può. La gente prende in prestito la nostra di continuo. Porta un elemento oltre un ponte e lo restituisce.",
+              "hy": "Կարելի է։ Մարդիկ մերը անընդհատ փոխ են առնում։ Մի միավոր մի կամրջով անցկացնում են ու հետ տալիս։"
+            },
+            "react": {
+              "en": "Borrow and give back! That’s the platform. That’s the whole thing. You’re a lending library.",
+              "it": "Prestito e restituzione! È la piattaforma. È tutto lì. Siete una biblioteca circolante.",
+              "hy": "Փոխ առնել ու վերադարձնե՜լ։ Հարթակը դա է։ Ամբողջ իմաստը։ Դուք գրադարան եք։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": 0,
+            "text": {
+              "en": "You can borrow a walk. Returns at the Arsenale, by six.",
+              "it": "Una passeggiata si presta. Resi all’Arsenale, entro le sei.",
+              "hy": "Զբոսանքը կարելի է փոխ առնել։ Վերադարձը՝ Արսենալեում, մինչև ժամը վեցը։"
+            },
+            "react": {
+              "en": "And late returns pay a fine! In poems. One poem for every hour late.",
+              "it": "E chi è in ritardo paga una multa! In poesie. Una poesia per ogni ora di ritardo.",
+              "hy": "Ուշացնողը տուգանք է տալիս։ Բանաստեղծությամբ։ Ամեն ուշ ժամին՝ մեկ բանաստեղծություն։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -1,
+            "text": {
+              "en": "Borrow and change. A lovely model. Also a very good subscription.",
+              "it": "Prestito e cambio. Un modello delizioso. E anche un ottimo abbonamento.",
+              "hy": "Փոխ առնել ու փոխել։ Սիրուն մոդել է։ Նաև շատ լավ բաժանորդագրություն։"
+            },
+            "react": {
+              "en": "A subscription to care! No, that’s horrible. That’s horrible, and probably someone’s business plan.",
+              "it": "Un abbonamento alla cura! No, è orribile. È orribile, e probabilmente è il business plan di qualcuno.",
+              "hy": "Հոգատարության բաժանորդագրությո՜ւն։ Ոչ, սարսափելի է։ Սարսափելի է, ու հավանաբար ինչ-որ մեկի բիզնես պլանն է։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Between us: two hundred and eight dolls, and every night we count them. Somebody always goes missing. What are you always counting?",
+          "it": "Detto tra noi: duecentotto bambole, e ogni sera le contiamo. Ne manca sempre una. Voi cosa contate sempre?",
+          "hy": "Մեր մեջ ասած՝ երկու հարյուր ութ տիկնիկ, ու ամեն գիշեր հաշվում ենք։ Մեկը միշտ կորչում է։ Իսկ դուք ի՞նչ եք միշտ հաշվում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Units. Every evening at Tesa 41. We’re always one short, and it’s always under the Cross.",
+              "it": "Elementi. Ogni sera alla Tesa 41. Ne manca sempre uno, ed è sempre sotto la Croce.",
+              "hy": "Միավորներ։ Ամեն երեկո՝ Tesa 41-⁠ում։ Միշտ մեկը պակասում է, ու միշտ Խաչի տակ է։"
+            },
+            "react": {
+              "en": "Under the Cross! Ours are always under a bench. Everything lost is under something. That’s a poem.",
+              "it": "Sotto la Croce! Le nostre sono sempre sotto una panchina. Tutto ciò che si perde è sotto qualcosa. È una poesia.",
+              "hy": "Խաչի տա՜կ։ Մերոնք միշտ նստարանի տակ են։ Ամեն կորած բան ինչ-որ բանի տակ է։ Բանաստեղծություն է։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["tourist","influencer"],
+            "rapport": 1,
+            "text": {
+              "en": "Likes. But you have two hundred and eight times as many.",
+              "it": "I like. Ma voi ne avete duecentotto volte tanti.",
+              "hy": "Լայքեր։ Բայց դուք երկու հարյուր ութ անգամ ավելի շատ ունեք։"
+            },
+            "react": {
+              "en": "Babies are very photogenic. An unfair advantage. I accept it. Sunglasses help.",
+              "it": "I neonati sono molto fotogenici. Un vantaggio sleale. Lo accetto. Gli occhiali da sole aiutano.",
+              "hy": "Նորածինները շատ ֆոտոգենիկ են։ Անարդար առավելություն է։ Ընդունում եմ։ Արևային ակնոցն օգնում է։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -2,
+            "text": {
+              "en": "We count nothing. If you have to count it, it isn’t care, it’s inventory.",
+              "it": "Noi non contiamo niente. Se devi contarlo, non è cura, è inventario.",
+              "hy": "Մենք ոչինչ չենք հաշվում։ Եթե պետք է հաշվես, դա հոգատարություն չէ, գույքագրում է։"
+            },
+            "react": {
+              "en": "Care IS inventory. Ask anyone in an institution. Ask anyone at three a.m.",
+              "it": "La cura È inventario. Chiedete a qualsiasi istituzione. O a chiunque alle tre di notte.",
+              "hy": "Հոգատարությունը ՀԵՆՑ գույքագրում է։ Հարցրեք որևէ հաստատության։ Կամ որևէ մեկին՝ գիշերը երեքին։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "“Between us,” they say, and hand you a doll to hold while they say it.",
+          "it": "«Detto tra noi», dice, e intanto vi mette in braccio una bambola.",
+          "hy": "«Մեր մեջ ասած»,— ասում է ու միաժամանակ ձեզ տիկնիկ տալիս, որ պահեք։"
+        },
+        "they": {
+          "en": "Between us, okay? We counted at midnight. Two hundred and seven. The last one turned up next door, at the neighbours’. Of course. What do you lose?",
+          "it": "Detto tra noi, va bene? Abbiamo contato a mezzanotte. Duecentosette. L’ultima è saltata fuori dai vicini, qui accanto. Ovviamente. Voi cosa perdete?",
+          "hy": "Մեր մեջ ասած, լա՞վ։ Կեսգիշերին հաշվեցինք։ Երկու հարյուր յոթ։ Վերջինը գտնվեց կողքը՝ հարևանների մոտ։ Իհարկե։ Իսկ դուք ի՞նչ եք կորցնում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "The way, mostly. The students say the Cross is the only map we trust.",
+              "it": "La strada, quasi sempre. Per gli studenti la Croce è l’unica mappa affidabile.",
+              "hy": "Հիմնականում՝ ճանապարհը։ Ուսանողներն ասում են՝ Խաչը միակ քարտեզն է, որին վստահում ենք։"
+            },
+            "react": {
+              "en": "Then the Cross is caring for you! See? Care goes both ways. I knew it.",
+              "it": "Allora è la Croce che si prende cura di voi! Visto? La cura va in due direzioni. Lo sapevo.",
+              "hy": "Ուրեմն Խաչն է ձեզ խնամում։ Տեսա՞ք։ Հոգատարությունը երկկողմանի է։ Գիտեի։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "Our sense of scale. Have you seen how long the Cross is?",
+              "it": "Il senso delle proporzioni. Avete visto quant’è lunga la Croce?",
+              "hy": "Մասշտաբի զգացումը։ Տեսե՞լ եք, թե որքան երկար է Խաչը։"
+            },
+            "react": {
+              "en": "Ha! Okay. Thirty-six feet. That is a lot of baby.",
+              "it": "Ah! Va bene. Trentasei piedi. È un neonato bello grosso.",
+              "hy": "Հա՜։ Լավ։ Տասնմեկ մետր։ Շա՜տ մեծ նորածին է։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "We’ll never know the strain of a pavilion this photogenic. Must be exhausting.",
+              "it": "Non sapremo mai la fatica di un padiglione così fotogenico. Dev’essere sfiancante.",
+              "hy": "Երբեք չենք իմանա, թե ինչ ծանր է այսքան ֆոտոգենիկ տաղավար լինելը։ Երևի հոգնեցուցիչ է։"
+            },
+            "react": {
+              "en": "It IS. Two hundred and eight close-ups a day. Nobody films my good side. It’s the doll’s.",
+              "it": "Lo È. Duecentotto primi piani al giorno. Nessuno riprende il mio lato migliore. È quello della bambola.",
+              "hy": "ԻՐՈՔ որ։ Օրական երկու հարյուր ութ խոշոր պլան։ Իմ լավ կողմը ոչ ոք չի նկարում։ Այն տիկնիկի կողմն է։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "You handed us a doll so we couldn’t interrupt.",
+              "it": "Ci avete dato una bambola così non potevamo interrompervi.",
+              "hy": "Տիկնիկը մեզ տվեցիք, որ չկարողանանք ընդհատել։"
+            },
+            "react": {
+              "en": "Did it work? It worked. Okay. Care is also tactics. That’s in the theory. Somewhere.",
+              "it": "Ha funzionato? Ha funzionato. Va bene. La cura è anche tattica. Sta nella teoria. Da qualche parte.",
+              "hy": "Աշխատե՞ց։ Աշխատեց։ Լավ։ Հոգատարությունը նաև մարտավարություն է։ Տեսության մեջ գրված է։ Ինչ-որ տեղ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we’re all holding babies now: it’s exhausting, it’s joyful, it’s everyone’s job. And yours? Who looks after you, walking all day?",
+          "it": "Visto che ora teniamo tutti un neonato: è sfiancante, è gioioso, è un lavoro di tutti. E voi? Chi si prende cura di voi, che camminate tutto il giorno?",
+          "hy": "Քանի որ հիմա բոլորս նորածին ենք գրկել՝ հոգնեցուցիչ է, ուրախ է, բոլորի գործն է։ Իսկ դո՞ւք։ Ո՞վ է ձեզ խնամում, երբ ամբողջ օրը քայլում եք։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "The students, honestly. They bring water and tell us when the Cross is crooked.",
+              "it": "Gli studenti, sinceramente. Portano l’acqua e ci dicono quando la Croce è storta.",
+              "hy": "Ուսանողները, անկեղծ ասած։ Ջուր են բերում ու ասում, երբ Խաչը ծռվել է։"
+            },
+            "react": {
+              "en": "See? A structure of care. You’re a nursery on foot. Welcome to the field.",
+              "it": "Visto? Una struttura di cura. Siete un asilo nido a piedi. Benvenuti nel settore.",
+              "hy": "Տեսա՞ք։ Հոգատարության կառույց։ Դուք քայլող մսուր եք։ Բարի գալուստ ոլորտ։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 1,
+            "text": {
+              "en": "A collector who carried your doll all afternoon offered to carry our flag next.",
+              "it": "Un collezionista, dopo un pomeriggio con la vostra bambola, si è offerto per la nostra bandiera.",
+              "hy": "Մի կոլեկցիոներ, որ ամբողջ կեսօրից հետո ձեր տիկնիկն էր գրկել, առաջարկեց հաջորդ անգամ մեր դրոշը տանել։"
+            },
+            "react": {
+              "en": "Of course! Once they’ve carried one thing, they carry everything. That’s how it starts.",
+              "it": "Ovvio! Una volta che hai portato una cosa, porti tutto. Comincia così.",
+              "hy": "Իհարկե՜։ Մի բան տանելուց հետո ամեն ինչ են տանում։ Այդպես է սկսվում։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Nobody. That’s what makes it art.",
+              "it": "Nessuno. È questo che la rende arte.",
+              "hy": "Ոչ ոք։ Հենց դա է այն արվեստ դարձնում։"
+            },
+            "react": {
+              "en": "Oh no. No, no. That’s what makes it a cry for help. Hold this. Just hold it.",
+              "it": "Oh no. No, no. È questo che la rende una richiesta d’aiuto. Tenete questo. Tenetelo e basta.",
+              "hy": "Օ՜, ոչ։ Ոչ, ոչ։ Դա է այն օգնության աղաղակ դարձնում։ Սա պահեք։ Ուղղակի պահեք։"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the walk and they follow the crowd, a doll on each arm. A card in Aram’s hand: “Our curators. Bring the baby back.”",
+      "it": "La folla segue la passeggiata e il Giappone segue la folla, una bambola per braccio. Un biglietto in mano ad Aram: «La nostra curatela. Riportate il bambino.»",
+      "hy": "Ամբոխը հետևում է զբոսանքին, իսկ նա՝ ամբոխին, ամեն ձեռքին մի տիկնիկ։ Արամի ձեռքում այցեքարտ է՝ «Մեր համադրողները։ Նորածնին հետ բերեք»։"
+    },
+    "friends": {
+      "en": "The crowd drifts back to the changing station. They don’t. “Come tomorrow. I’ll save you one in sunglasses.”",
+      "it": "La folla torna pian piano al fasciatoio. Il Giappone no. «Venite domani. Ve ne tengo da parte uno con gli occhiali da sole.»",
+      "hy": "Ամբոխը կամաց վերադառնում է փաթաթելու սեղանի մոտ։ Նա՝ ոչ։ «Եկեք վաղը։ Արևային ակնոցով մեկը կպահեմ ձեզ համար»։"
+    },
+    "room": {
+      "en": "The crowd is yours, still holding their dolls. Somebody will have to walk two hundred and eight babies back from the Arsenale.",
+      "it": "La folla è vostra, ancora con le bambole in braccio. Qualcuno dovrà riportare duecentotto neonati dall’Arsenale.",
+      "hy": "Ամբոխը ձերն է՝ դեռ տիկնիկները գրկած։ Ինչ-որ մեկը ստիպված կլինի երկու հարյուր ութ նորածնի Արսենալեից հետ բերել։"
+    },
+    "cold": {
+      "en": "“A tad performative,” they say, of you, and take the doll back. You’ve made a rival who counts everything.",
+      "it": "«Un filino performativi», dice il Giappone di voi, e si riprende la bambola. Vi siete fatti una rivalità che tiene il conto di tutto.",
+      "hy": "«Մի քիչ պերֆորմատիվ եք»,— ասում է նա ձեր մասին ու տիկնիկը հետ վերցնում։ Դուք մրցակից ձեռք բերեցիք, որն ամեն ինչ հաշվում է։"
+    },
+    "lost": {
+      "en": "Somebody calls “nappy time”. All twelve turn, dolls up, and file in for the changing station. Aram is still holding one.",
+      "it": "Qualcuno grida «ora del cambio». Tutti e dodici si voltano, bambole in alto, e si mettono in fila per il fasciatoio. Aram ne tiene ancora una.",
+      "hy": "Ինչ-որ մեկը կանչում է՝ «տակդիր փոխելու ժամն է»։ Տասներկուսն էլ շրջվում են՝ տիկնիկները վեր, ու շարքով գնում փաթաթելու սեղանի մոտ։ Արամը դեռ մեկն է գրկած։"
+    },
+    "draw": {
+      "en": "Inside, the opera starts up. Everyone turns. The conversation is over; nobody won, and somebody needs changing.",
+      "it": "Dentro parte l’opera. Tutti si voltano. La conversazione è finita: non ha vinto nessuno, e qualcuno va cambiato.",
+      "hy": "Ներսում օպերան սկսվում է։ Բոլորը շրջվում են։ Զրույցն ավարտվեց՝ ոչ ոք չհաղթեց, իսկ ինչ-որ մեկի տակդիրը պետք է փոխել։"
+    }
+  }
+}

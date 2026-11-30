@@ -7,6 +7,7 @@
     "game:build": "node game/tools/build.mjs",
     "game:audio": "node game/tools/make-audio.mjs",
     "game:pavilions": "node game/tools/bake-pavilions.mjs",
+    "game:sim": "node --no-warnings game/tools/sim-duels.mjs",
     "og:release": "node build/og-posts.js",
     "press": "node scripts/press.mjs",
     "ancient": "clojure -Sdeps '{:deps {com.github.liquidz/antq {:mvn/version \"RELEASE\"}}}' -m antq.core",
@@ -40,7 +41,9 @@
     "walks": "node scripts/walks.mjs",
     "press:pdf": "node build/press-release-pdf.mjs",
     "i18n:check": "node scripts/i18n-check.mjs",
-    "qa:i18n": "node scripts/qa/i18n-snap.mjs"
+    "qa:i18n": "node scripts/qa/i18n-snap.mjs",
+    "game:sim:money": "node --no-warnings game/tools/sim-economy.mjs",
+    "game:city": "node game/tools/bake-city.mjs"
   },
   "dependencies": {
     "@headlessui/react": "^2.2.0",

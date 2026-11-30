@@ -1,0 +1,1032 @@
+{
+  "id": "brazil",
+  "version": 2,
+  "note": "Two warm, house-proud voices finishing each other’s sentences, one all tile and paint, one all thread and cocoon: proud of the out-of-order hang, the painted materials, the restored building and the plant at the door; rattled, they smile sweeter, mention the plant and answer for each other. Jokes only on the plant, the hang, trompe-l’oeil and the building; never history, faith or the figures.",
+  "where": {
+    "en": "Outside the Brazilian Pavilion, at its glass front",
+    "it": "Davanti al Padiglione Brasile, alla sua facciata di vetro",
+    "hy": "Բրազիլիայի տաղավարի դիմաց՝ ապակե ճակատի մոտ"
+  },
+  "intro": {
+    "en": "the Brazilian Pavilion’s curator",
+    "it": "chi cura il Padiglione Brasile",
+    "hy": "Բրազիլիայի տաղավարի համադրողը"
+  },
+  "crowd": ["tourist","tourist","tourist","influencer","influencer","influencer","critic","critic","student","collector","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Welcome, welcome! Mind the plant. It’s toxic. It protects the house. Don’t touch it, don’t argue with it, and please don’t lean the Cross on it.",
+          "it": "Benvenuti, benvenuti! Attenti alla pianta. È tossica. Protegge la casa. Non toccatela, non discuteteci e, per favore, non appoggiateci la Croce.",
+          "hy": "Բարի գալուստ, բարի գալուստ։ Զգույշ՝ բույսը։ Թունավոր է։ Տունն է պաշտպանում։ Մի դիպչեք, մի վիճեք հետը և, խնդրում ենք, Խաչը վրան մի հենեք։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","critic"],
+            "rapport": 2,
+            "text": {
+              "en": "We couldn’t tell where your building ended and the work began.",
+              "it": "Non si capiva dove finisse il vostro edificio e cominciasse l’opera.",
+              "hy": "Չէինք հասկանում, թե որտեղ է ավարտվում ձեր շենքը և սկսվում գործը։"
+            },
+            "react": {
+              "en": "Good. Neither can the building. We restored it, then we let it in on the joke.",
+              "it": "Bene. Non lo capisce nemmeno l’edificio. L’abbiamo restaurato, poi coinvolto nello scherzo.",
+              "hy": "Լավ է։ Շենքն էլ չի հասկանում։ Վերականգնեցինք, հետո նրան էլ մասնակից դարձրինք կատակին։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": 0,
+            "text": {
+              "en": "The Cross never leans. It just… looms. Politely.",
+              "it": "La Croce non si appoggia mai. Incombe e basta. Con garbo.",
+              "hy": "Խաչը երբեք չի հենվում։ Պարզապես… վեր է խոյանում։ Քաղաքավարի։"
+            },
+            "react": {
+              "en": "Looming is fine. Our walls loom too. Some of them are paintings of walls.",
+              "it": "Incombere va bene. Anche i nostri muri incombono. Alcuni sono dipinti di muri.",
+              "hy": "Խոյանալը լավ է։ Մեր պատերն էլ են խոյանում։ Որոշները պատերի նկարներ են։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["influencer","tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "Noted. We’ll lean it on the concrete instead.",
+              "it": "Preso nota. La appoggeremo al cemento, allora.",
+              "hy": "Նկատի կունենանք։ Ուրեմն բետոնին կհենենք։"
+            },
+            "react": {
+              "en": "Which concrete? Half of that is paint. Lean very carefully.",
+              "it": "Quale cemento? Metà è pittura. Appoggiate con molta cautela.",
+              "hy": "Ո՞ր բետոնին։ Կեսը ներկ է։ Շատ զգույշ հենեք։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "In here nothing is what it says. Paint pretending to be concrete, tile, carved wood. Yours is plaster pretending to be… plaster. How brave. How literal.",
+          "it": "Qui dentro niente è quello che dice. Pittura che finge di essere cemento, piastrelle, legno intagliato. Il vostro è gesso che finge di essere… gesso. Che coraggio. Che letterale.",
+          "hy": "Այստեղ ոչինչ այն չէ, ինչ ասում է։ Ներկ, որ ձևանում է բետոն, սալիկ, փորագրված փայտ։ Ձերը գիպս է, որ ձևանում է… գիպս։ Ի՜նչ համարձակ։ Ի՜նչ բառացի։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Plaster playing plaster is the hardest role. No costume, no understudy.",
+              "it": "Il gesso che fa il gesso è il ruolo più difficile. Niente costume, niente sostituto.",
+              "hy": "Գիպսի դերում գիպսը ամենադժվար դերն է։ Ոչ զգեստ, ոչ դուբլյոր։"
+            },
+            "react": {
+              "en": "Ha. A method actor. We respect it. We just like a little make-up on our walls.",
+              "it": "Ah. Un attore del Metodo. Lo rispettiamo. A noi piace solo un po’ di trucco sui muri.",
+              "hy": "Հա։ Ստանիսլավսկու դպրոց։ Հարգում ենք։ Մենք պարզապես սիրում ենք մի քիչ դիմահարդարում պատերին։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "At least when ours cracks, it’s a real crack.",
+              "it": "Almeno quando il nostro si crepa, è una crepa vera.",
+              "hy": "Գոնե երբ մերը ճաքում է, իսկական ճաք է։"
+            },
+            "react": {
+              "en": "Real cracks! How charming. Ours took weeks to paint. Real ones take no skill at all.",
+              "it": "Crepe vere! Che amore. Le nostre hanno richiesto settimane di pittura. Quelle vere non richiedono talento.",
+              "hy": "Իսկական ճաքե՜ր։ Ի՜նչ սիրուն է։ Մերը շաբաթներ տևեց նկարելը։ Իսկականները ոչ մի հմտություն չեն պահանջում։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "How do you paint concrete so well the students knocked on it?",
+              "it": "Come fate a dipingere il cemento così bene che gli studenti ci hanno bussato?",
+              "hy": "Ինչպե՞ս եք բետոնն այնպես նկարում, որ ուսանողները թակեցին վրան։"
+            },
+            "react": {
+              "en": "Everyone knocks. That’s the work. The knock is the moment the surface gives itself away.",
+              "it": "Bussano tutti. È questa l’opera. Il colpo è il momento in cui la superficie si tradisce.",
+              "hy": "Բոլորն են թակում։ Գործը դա է։ Թակոցը այն պահն է, երբ մակերեսը մատնում է իրեն։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "Their smiles get sweeter. One of them mentions the plant again.",
+          "it": "I sorrisi si fanno più dolci. Uno dei due torna a nominare la pianta.",
+          "hy": "Ժպիտներն ավելի քաղցր են դառնում։ Մեկը նորից հիշատակում է բույսը։"
+        },
+        "they": {
+          "en": "Of course, materials are a choice. We choose to paint. You choose to… carry. Both fine. Lovely. The plant at the door says nobody can with us. But lovely.",
+          "it": "Certo, i materiali sono una scelta. Noi scegliamo di dipingere. Voi scegliete di… portare. Va benissimo. Delizioso. La pianta sulla porta dice che nessuno può con noi. Ma delizioso.",
+          "hy": "Իհարկե, նյութն ընտրություն է։ Մենք ընտրում ենք նկարել։ Դուք ընտրում եք… կրել։ Երկուսն էլ լավ են։ Սիրուն է։ Դռան բույսն ասում է, որ մեզ ոչ ոք չի հաղթի։ Բայց սիրուն է։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["collector","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "The painted tiles alone are worth the trip. A museum should take the whole hang.",
+              "it": "Già solo le piastrelle dipinte valgono il viaggio. Un museo dovrebbe prendersi tutto l’allestimento.",
+              "hy": "Միայն նկարված սալիկներն արժեն ճանապարհը։ Թանգարանը պետք է ամբողջ էքսպոզիցիան վերցնի։"
+            },
+            "react": {
+              "en": "The whole hang, out of order? Yes. Tell them. Tell them twice. Mention the plant.",
+              "it": "Tutto l’allestimento, fuori ordine? Sì. Diteglielo. Ditelo due volte. Nominate la pianta.",
+              "hy": "Ամբողջ էքսպոզիցիան՝ առանց հերթականությա՞ն։ Այո։ Ասեք նրանց։ Երկու անգամ ասեք։ Բույսն էլ հիշեք։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "We can’t paint. We cast. When it goes wrong, we call it a texture.",
+              "it": "Noi non sappiamo dipingere. Coliamo. Quando va male, la chiamiamo texture.",
+              "hy": "Մենք նկարել չգիտենք։ Ձուլում ենք։ Երբ վատ է ստացվում, անվանում ենք ֆակտուրա։"
+            },
+            "react": {
+              "en": "Texture! That’s how it starts. Next you paint the texture. Then you’re us.",
+              "it": "Texture! Si comincia così. Poi dipingete la texture. Poi siete noi.",
+              "hy": "Ֆակտուրա։ Այդպես է սկսվում։ Հետո ֆակտուրան եք նկարում։ Հետո դառնում եք մենք։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "We’ve met the plant. It looked at the Cross. We left.",
+              "it": "Conosciamo la pianta. Ha guardato la Croce. Siamo andati via.",
+              "hy": "Ծանոթացանք բույսի հետ։ Նա նայեց Խաչին։ Մենք գնացինք։"
+            },
+            "react": {
+              "en": "It does that. It looks. Then you leave. Very effective plant.",
+              "it": "Fa così. Guarda. Poi te ne vai. Pianta molto efficace.",
+              "hy": "Այդպես է անում։ Նայում է։ Հետո գնում ես։ Շատ արդյունավետ բույս է։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -2,
+            "text": {
+              "en": "That’s the third time you’ve mentioned the plant. Is it doing the talking now?",
+              "it": "È la terza volta che nominate la pianta. Ora parla lei?",
+              "hy": "Երրորդ անգամ եք բույսը հիշատակում։ Հիմա նա՞ է խոսում։"
+            },
+            "react": {
+              "en": "It always does the talking. We just finish its sentences. Like each other’s.",
+              "it": "Parla sempre lei. Noi finiamo le sue frasi. Come facciamo a vicenda.",
+              "hy": "Միշտ նա է խոսում։ Մենք նրա նախադասություններն ենք ավարտում։ Ինչպես իրարը։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Come, everybody. Knock on that wall. Go on. Concrete? Paint? You see? Now knock on their unit. It is… exactly what it is. Sweet.",
+          "it": "Venite, tutti. Bussate su quel muro. Forza. Cemento? Pittura? Visto? Ora bussate sul loro elemento. È… esattamente quello che è. Carino.",
+          "hy": "Եկեք, բոլորդ։ Թակեք այն պատին։ Դե։ Բետո՞ն, թե՞ ներկ։ Տեսա՞ք։ Հիմա թակեք նրանց միավորին։ Այն… հենց այն է, ինչ կա։ Սիրունիկ է։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Knock away. It’s plaster all the way through. No secrets.",
+              "it": "Bussate pure. È gesso da parte a parte. Niente segreti.",
+              "hy": "Թակեք։ Գիպս է մինչև վերջ։ Ոչ մի գաղտնիք։"
+            },
+            "react": {
+              "en": "All the way through. No secrets. We have so many secrets. It must be restful.",
+              "it": "Da parte a parte. Niente segreti. Noi abbiamo tantissimi segreti. Dev’essere riposante.",
+              "hy": "Մինչև վերջ։ Ոչ մի գաղտնիք։ Մենք այնքա՜ն գաղտնիք ունենք։ Երևի հանգստացնող է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Go ahead. Ours is the only wall in the Giardini you can take home.",
+              "it": "Prego. Il nostro è l’unico muro dei Giardini che potete portarvi a casa.",
+              "hy": "Խնդրեմ։ Մերը Ջարդինիի միակ պատն է, որ կարող եք տուն տանել։"
+            },
+            "react": {
+              "en": "Take home a wall? We’ll paint you one. Lighter. Fake. Very collectable.",
+              "it": "Portarsi a casa un muro? Ve ne dipingiamo uno. Più leggero. Finto. Molto collezionabile.",
+              "hy": "Պատ տուն տանե՞լ։ Մենք ձեզ համար մեկը կնկարենք։ Ավելի թեթև։ Կեղծ։ Շատ հավաքելի։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector knocked on yours yesterday. Asked if the wall was for sale. Not the painting.",
+              "it": "Ieri un collezionista ha bussato sul vostro. Ha chiesto se il muro era in vendita. Non il dipinto.",
+              "hy": "Երեկ մի կոլեկցիոներ թակեց ձերին։ Հարցրեց՝ պատը վաճառվո՞ւմ է։ Ոչ թե նկարը։"
+            },
+            "react": {
+              "en": "The wall is the painting. Or the painting is the wall. Either way, ask the gallery.",
+              "it": "Il muro è il dipinto. O il dipinto è il muro. In ogni caso, chiedete alla galleria.",
+              "hy": "Պատը նկարն է։ Կամ նկարը պատն է։ Ամեն դեպքում հարցրեք պատկերասրահին։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "Three decades, and we hung it out of order. On purpose. History isn’t a corridor, it’s a house. Tell us, do you walk in order? First bridge, second bridge?",
+          "it": "Tre decenni, e li abbiamo appesi fuori ordine. Apposta. La storia non è un corridoio, è una casa. Diteci, voi camminate in ordine? Primo ponte, secondo ponte?",
+          "hy": "Երեք տասնամյակ, և կախեցինք առանց հերթականության։ Դիտմամբ։ Պատմությունը միջանցք չէ, տուն է։ Ասեք, դուք հերթականությա՞մբ եք քայլում։ Առաջին կամուրջ, երկրորդ կամուրջ։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Out of order too. The calli decide. Venice is the worst curator and the best one.",
+              "it": "Anche noi fuori ordine. Decidono le calli. Venezia è la curatrice peggiore e la migliore.",
+              "hy": "Մենք էլ՝ առանց հերթականության։ Նրբանցքներն են որոշում։ Վենետիկը ամենավատ ու ամենալավ համադրողն է։"
+            },
+            "react": {
+              "en": "Venice hung itself out of order a thousand years ago. We’re only catching up.",
+              "it": "Venezia si è appesa fuori ordine mille anni fa. Noi ci stiamo solo mettendo in pari.",
+              "hy": "Վենետիկն իրեն առանց հերթականության կախեց հազար տարի առաջ։ Մենք պարզապես հասնում ենք։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "We walk in order. The order is: wherever the Cross fits.",
+              "it": "Noi camminiamo in ordine. L’ordine è: dovunque passi la Croce.",
+              "hy": "Մենք հերթականությամբ ենք քայլում։ Հերթականությունը՝ որտեղ Խաչը տեղավորվի։"
+            },
+            "react": {
+              "en": "That’s a curatorial principle. A very narrow one. Calle-wide.",
+              "it": "Questo è un principio curatoriale. Molto stretto. Largo una calle.",
+              "hy": "Սա համադրողական սկզբունք է։ Շատ նեղ։ Մեկ նրբանցքի լայնությամբ։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -2,
+            "text": {
+              "en": "Out of order is brave. People were lost for an hour. Very immersive.",
+              "it": "Il fuori ordine è coraggioso. La gente si è persa per un’ora. Molto immersivo.",
+              "hy": "Առանց հերթականության՝ համարձակ է։ Մարդիկ մեկ ժամ մոլորվեցին։ Շատ ներգրավող է։"
+            },
+            "react": {
+              "en": "Lost is how you find things. The exit is wherever we put it. That’s the point.",
+              "it": "Perdersi è il modo di trovare le cose. L’uscita è dove la mettiamo noi. È questo il punto.",
+              "hy": "Մոլորվելով ես գտնում։ Ելքն այնտեղ է, որտեղ մենք դնենք։ Իմաստը դա է։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They start answering each other’s answers before anyone asks.",
+          "it": "Cominciano a rispondersi a vicenda prima che qualcuno chieda.",
+          "hy": "Սկսում են պատասխանել միմյանց պատասխաններին՝ նախքան որևէ մեկը կհարցնի։"
+        },
+        "they": {
+          "en": "People ask, which room is first? We say: whichever you enter. And whichever you enter, the other one was first. That’s history. Isn’t it? Yes. It is.",
+          "it": "La gente chiede: qual è la prima sala? Diciamo: quella in cui entri. E in qualunque entri, la prima era l’altra. Questa è la storia. No? Sì. Lo è.",
+          "hy": "Մարդիկ հարցնում են՝ ո՞ր սրահն է առաջինը։ Ասում ենք՝ որ մեկը մտնես։ Եվ որ մեկը մտնես, մյուսն էր առաջինը։ Սա է պատմությունը։ Չէ՞։ Այո։ Այդպես է։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","critic"],
+            "rapport": 2,
+            "text": {
+              "en": "It’s the first survey that feels like a conversation. Between you two and the building.",
+              "it": "È la prima retrospettiva che sembra una conversazione. Tra voi due e l’edificio.",
+              "hy": "Առաջին հետահայաց ցուցադրությունն է, որ զրույցի է նման։ Ձեր երկուսի ու շենքի միջև։"
+            },
+            "react": {
+              "en": "Three of us, then. The building talks too. Mostly at night. We let it.",
+              "it": "Tre, allora. Anche l’edificio parla. Soprattutto di notte. Lo lasciamo fare.",
+              "hy": "Ուրեմն՝ երեքով։ Շենքն էլ է խոսում։ Հիմնականում գիշերը։ Թողնում ենք։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector asked us for a map of your hang. We gave them ours. They’re still out there.",
+              "it": "Un collezionista ci ha chiesto una mappa del vostro allestimento. Gli abbiamo dato la nostra. È ancora là fuori.",
+              "hy": "Մի կոլեկցիոներ ձեր էքսպոզիցիայի քարտեզը խնդրեց։ Մերը տվեցինք։ Դեռ այնտեղ է՝ դրսում։"
+            },
+            "react": {
+              "en": "Good. Lost collectors buy more. That is also history.",
+              "it": "Bene. I collezionisti persi comprano di più. Anche questa è storia.",
+              "hy": "Լավ է։ Մոլորված կոլեկցիոներներն ավելի շատ են գնում։ Սա էլ պատմություն է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "We asked an invigilator which room was first. They said “yes.”",
+              "it": "Abbiamo chiesto a un custode qual era la prima sala. Ha risposto «sì».",
+              "hy": "Մի հսկիչի հարցրինք՝ ո՞ր սրահն է առաջինը։ Ասաց՝ «այո»։"
+            },
+            "react": {
+              "en": "That invigilator understands the show. Promote them. Paint them gold.",
+              "it": "Quel custode ha capito la mostra. Promozione, subito. E una mano d’oro.",
+              "hy": "Այդ հսկիչը հասկացել է ցուցադրությունը։ Բարձրացրեք պաշտոնը։ Ոսկով ներկեք։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "You’ve answered each other three times. Is anyone in charge of the order?",
+              "it": "Vi siete risposti a vicenda tre volte. Qualcuno è responsabile dell’ordine?",
+              "hy": "Երեք անգամ իրար պատասխանեցիք։ Հերթականության համար որևէ մեկը պատասխանատո՞ւ է։"
+            },
+            "react": {
+              "en": "Nobody is in charge. That’s the order. The plant is in charge of the door.",
+              "it": "Nessuno è responsabile. Questo è l’ordine. Della porta è responsabile la pianta.",
+              "hy": "Ոչ ոք պատասխանատու չէ։ Հերթականությունը դա է։ Դռան համար պատասխանատու է բույսը։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See how they wander? Nobody in this crowd went round in a straight line. That’s the hang working. And your walk? Always the same route home?",
+          "it": "Vedete come girano? Nessuno qui ha fatto il giro in linea retta. È l’allestimento che funziona. E la vostra passeggiata? Sempre la stessa strada di casa?",
+          "hy": "Տեսնո՞ւմ եք՝ ինչպես են թափառում։ Այս ամբոխից ոչ ոք ուղիղ գծով չանցավ։ Էքսպոզիցիան աշխատում է։ Իսկ ձեր զբոսանքը։ Միշտ նույն ճանապարհո՞վ եք տուն գնում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Never. We get lost every single time. The students have stopped asking.",
+              "it": "Mai. Ci perdiamo ogni singola volta. Gli studenti hanno smesso di chiedere.",
+              "hy": "Երբեք։ Ամեն անգամ մոլորվում ենք։ Ուսանողներն այլևս չեն հարցնում։"
+            },
+            "react": {
+              "en": "Then you’re hung out of order too. Welcome. Come, we’ll show you the room that’s first.",
+              "it": "Allora anche voi siete appesi fuori ordine. Benvenuti. Venite, vi mostriamo la sala che è la prima.",
+              "hy": "Ուրեմն դուք էլ եք կախված առանց հերթականության։ Բարի գալուստ։ Եկեք, ցույց տանք առաջին սրահը։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Same route, different crowd. Your hang does the opposite.",
+              "it": "Stessa strada, pubblico diverso. Il vostro allestimento fa il contrario.",
+              "hy": "Նույն ճանապարհ, տարբեր ամբոխ։ Ձեր էքսպոզիցիան հակառակն է անում։"
+            },
+            "react": {
+              "en": "Same hang, different visitors. Yes. We’re a mirror of you. A painted one.",
+              "it": "Stesso allestimento, visitatori diversi. Sì. Siamo il vostro specchio. Dipinto.",
+              "hy": "Նույն էքսպոզիցիա, տարբեր այցելուներ։ Այո։ Մենք ձեր հայելին ենք։ Նկարված հայելին։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["critic"],
+            "rapport": 0,
+            "text": {
+              "en": "If it’s all out of order, how do you know when the show ends?",
+              "it": "Se è tutto fuori ordine, come sapete quando finisce la mostra?",
+              "hy": "Եթե ամեն ինչ խառն է, ինչպե՞ս եք իմանում, որ ցուցադրությունն ավարտվեց։"
+            },
+            "react": {
+              "en": "When you reach the plant again. It’s by the door. It’s always by the door.",
+              "it": "Quando ritrovi la pianta. È vicino alla porta. È sempre vicino alla porta.",
+              "hy": "Երբ նորից հասնում ես բույսին։ Դռան մոտ է։ Միշտ դռան մոտ է։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "the-Lion",
+      "even": {
+        "they": {
+          "en": "Everyone talks about the Lion. We have a plant called Nobody Can Defeat Me. Honestly, what is a lion going to do?",
+          "it": "Tutti parlano del Leone. Noi abbiamo una pianta che si chiama Comigo ninguém pode. Sinceramente, un leone cosa può fare?",
+          "hy": "Բոլորը Առյուծի մասին են խոսում։ Մենք բույս ունենք, որի անունն է «Ինձ ոչ ոք չի հաղթի»։ Անկեղծ ասած՝ առյուծն ի՞նչ պիտի անի։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","critic"],
+            "rapport": 1,
+            "text": {
+              "en": "The plant’s already won. The Lion is just catching up.",
+              "it": "La pianta ha già vinto. Il Leone deve solo raggiungerla.",
+              "hy": "Բույսն արդեն հաղթել է։ Առյուծը պարզապես հետ է մնում։"
+            },
+            "react": {
+              "en": "Exactly. A lion guards a door now and then. The plant does it every single day.",
+              "it": "Esatto. Un leone fa la guardia a una porta ogni tanto. La pianta lo fa ogni santo giorno.",
+              "hy": "Ճիշտ այդպես։ Առյուծը դուռ է հսկում երբեմն։ Բույսը՝ ամեն աստծո օր։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": 0,
+            "text": {
+              "en": "Eat it, probably. Then regret it.",
+              "it": "Mangiarla, probabilmente. E poi pentirsene.",
+              "hy": "Կուտի, հավանաբար։ Հետո կզղջա։"
+            },
+            "react": {
+              "en": "Ha! Yes. Toxic. That’s the protection. Even a lion learns.",
+              "it": "Ah! Sì. Tossica. È quella la protezione. Anche un leone impara.",
+              "hy": "Հա՜։ Այո։ Թունավոր է։ Պաշտպանությունը դա է։ Առյուծն էլ է սովորում։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","collector"],
+            "rapport": -2,
+            "text": {
+              "en": "Lions are overrated. Says every pavilion that hasn’t got one.",
+              "it": "I leoni sono sopravvalutati. Dice ogni padiglione che non ne ha uno.",
+              "hy": "Առյուծները գերագնահատված են։ Այդպես է ասում ամեն տաղավար, որ առյուծ չունի։"
+            },
+            "react": {
+              "en": "We don’t need one. We’re two. Two artists, three decades. That’s a whole pride.",
+              "it": "Non ci serve. Siamo in due. Due star, tre decenni. È un branco intero.",
+              "hy": "Մեզ պետք չէ։ Մենք երկուսով ենք։ Երկու արվեստագետ, երեք տասնամյակ։ Մի ամբողջ ոհմակ է։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They describe the plant’s toxicity warmly, as if reading out its CV.",
+          "it": "Descrivono la tossicità della pianta con affetto, come se ne leggessero il curriculum.",
+          "hy": "Բույսի թունավորությունը նկարագրում են ջերմորեն, կարծես նրա ինքնակենսագրությունն են կարդում։"
+        },
+        "they": {
+          "en": "We don’t think about prizes. The plant thinks about prizes. The plant is very competitive. Calcium oxalate, actually. Really, don’t chew it.",
+          "it": "Noi ai premi non pensiamo. Ci pensa la pianta. La pianta è molto competitiva. Ossalato di calcio, per la precisione. Davvero, non masticatela.",
+          "hy": "Մենք մրցանակների մասին չենք մտածում։ Բույսն է մտածում։ Բույսը շատ մրցունակ է։ Կալցիումի օքսալատ, եթե ճշգրիտ։ Իրոք, մի ծամեք։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "With that plant on the door, a jury would be brave to say no.",
+              "it": "Con quella pianta sulla porta, una giuria dovrebbe avere fegato per dire no.",
+              "hy": "Դռան այդ բույսով ժյուրին պետք է համարձակ լինի, որ «ոչ» ասի։"
+            },
+            "react": {
+              "en": "Brave and a little numb. That’s the calcium. We’ll leave it there.",
+              "it": "Coraggio e un po’ di intorpidimento. È il calcio. La lasciamo lì.",
+              "hy": "Համարձակ ու մի քիչ թմրած։ Կալցիումից է։ Կթողնենք այնտեղ։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "We don’t think about prizes either. We think about the next bridge.",
+              "it": "Neanche noi pensiamo ai premi. Pensiamo al prossimo ponte.",
+              "hy": "Մենք էլ մրցանակների մասին չենք մտածում։ Հաջորդ կամրջի մասին ենք մտածում։"
+            },
+            "react": {
+              "en": "The next bridge. Healthy. Very healthy. The plant is jealous.",
+              "it": "Il prossimo ponte. Sano. Molto sano. La pianta è gelosa.",
+              "hy": "Հաջորդ կամուրջը։ Առողջ է։ Շատ առողջ։ Բույսը խանդում է։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "We weren’t going to chew it.",
+              "it": "Non avevamo intenzione di masticarla.",
+              "hy": "Չէինք էլ պատրաստվում ծամել։"
+            },
+            "react": {
+              "en": "People say that. Then it’s August, they’re in Venice, and who knows.",
+              "it": "Lo dicono tutti. Poi è agosto, sei a Venezia, e chi lo sa.",
+              "hy": "Բոլորն այդպես են ասում։ Հետո օգոստոս է, Վենետիկում ես, և ով գիտի։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "You just read us the plant’s chemistry. Is the plant your publicist?",
+              "it": "Ci avete appena letto la chimica della pianta. È la vostra addetta stampa?",
+              "hy": "Հենց նոր մեզ բույսի քիմիան կարդացիք։ Բույսը ձեր մամուլի քարտուղա՞րն է։"
+            },
+            "react": {
+              "en": "The plant is our bouncer, our publicist and our agent. Very busy plant.",
+              "it": "La pianta è la nostra buttafuori, addetta stampa e agente. Pianta impegnatissima.",
+              "hy": "Բույսը մեր թիկնապահն է, մամուլի քարտուղարը և գործակալը։ Շատ զբաղված բույս է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Ask the crowd. Two artists, three decades, a restored building, a plant at the door. Against… a walk. With a Cross. And units. Who would you give it to?",
+          "it": "Chiedete al pubblico. Due star, tre decenni, un edificio restaurato, una pianta sulla porta. Contro… una passeggiata. Con una Croce. E degli elementi. A chi lo dareste?",
+          "hy": "Հարցրեք ամբոխին։ Երկու արվեստագետ, երեք տասնամյակ, վերականգնված շենք, բույս դռան մոտ։ Ընդդեմ… զբոսանքի։ Խաչով։ Ու միավորներով։ Ո՞ւմ կտայիք։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "You. Honestly. Then we’d carry the Lion home for you. We’re good at that.",
+              "it": "A voi. Sinceramente. Poi vi porteremmo il Leone a casa. In quello siamo bravi.",
+              "hy": "Ձեզ։ Անկեղծ։ Հետո Առյուծը կտանեինք ձեր տուն։ Դրանում լավն ենք։"
+            },
+            "react": {
+              "en": "Carry it? You would! On foot! Ha. Okay. You’re hired. If it happens.",
+              "it": "Portarlo? Lo fareste! A piedi! Ah. D’accordo. Siete assunti. Se succede.",
+              "hy": "Տանե՞լ։ Կտանեիք՜։ Ոտքո՜վ։ Հա։ Լավ։ Վարձված եք։ Եթե լինի։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": 0,
+            "text": {
+              "en": "Give it to the plant. Nobody can defeat it anyway.",
+              "it": "Datelo alla pianta. Tanto nessuno può batterla.",
+              "hy": "Տվեք բույսին։ Միևնույն է՝ նրան ոչ ոք չի հաղթի։"
+            },
+            "react": {
+              "en": "Finally someone respects the plant. Don’t touch it, though.",
+              "it": "Finalmente qualcuno che rispetta la pianta. Però non toccatela.",
+              "hy": "Վերջապես մեկը հարգում է բույսը։ Բայց մի դիպչեք։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -1,
+            "text": {
+              "en": "A Lion for a walk would be new. A Lion for a survey would be… expected.",
+              "it": "Un Leone a una passeggiata sarebbe nuovo. A una retrospettiva sarebbe… prevedibile.",
+              "hy": "Առյուծը զբոսանքին՝ նորություն կլիներ։ Առյուծը հետահայաց ցուցադրությանը՝… սպասելի։"
+            },
+            "react": {
+              "en": "Expected is a compliment in Venice. It means we deserve it. Ask the plant.",
+              "it": "A Venezia prevedibile è un complimento. Vuol dire che ce lo meritiamo. Chiedete alla pianta.",
+              "hy": "Վենետիկում «սպասելին» հաճոյախոսություն է։ Նշանակում է՝ արժանի ենք։ Հարցրեք բույսին։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "introduce",
+      "even": {
+        "they": {
+          "en": "You must meet the building. Truly. 1964, restored, and now it’s a co-author. It sulked for weeks. Now it’s in the catalogue.",
+          "it": "Dovete conoscere l’edificio. Davvero. 1964, restaurato, e ora è coautore. Ha tenuto il broncio per settimane. Ora è nel catalogo.",
+          "hy": "Պետք է ծանոթանաք շենքի հետ։ Իսկապես։ 1964, վերականգնված, և հիմա համահեղինակ է։ Շաբաթներով նեղացած էր։ Հիմա կատալոգում է։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","critic"],
+            "rapport": 2,
+            "text": {
+              "en": "We’d love to meet it. It looks happier than any building in the Giardini.",
+              "it": "Ci piacerebbe conoscerlo. Sembra più felice di qualsiasi edificio dei Giardini.",
+              "hy": "Սիրով կծանոթանանք։ Ջարդինիի ցանկացած շենքից ավելի երջանիկ տեսք ունի։"
+            },
+            "react": {
+              "en": "It is! It got a credit. Every building wants a credit.",
+              "it": "Lo è! Ha avuto i crediti. Ogni edificio vuole i crediti.",
+              "hy": "Այո՜։ Անունը նշվեց։ Ամեն շենք ուզում է, որ անունը նշվի։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "Our building is the street. It never sulks. It floods.",
+              "it": "Il nostro edificio è la strada. Non tiene mai il broncio. Si allaga.",
+              "hy": "Մեր շենքը փողոցն է։ Երբեք չի նեղանում։ Ողողվում է։"
+            },
+            "react": {
+              "en": "Flooding is sulking. Wetter. You should give the street a credit.",
+              "it": "Allagarsi è tenere il broncio. Più bagnato. Dovreste dare i crediti alla strada.",
+              "hy": "Ողողվելը նեղանալ է։ Ավելի թաց։ Փողոցի անունն էլ նշեք։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["influencer","collector"],
+            "rapport": -1,
+            "text": {
+              "en": "A co-author that can’t sign the catalogue. Convenient.",
+              "it": "Un coautore che non può firmare il catalogo. Comodo.",
+              "hy": "Համահեղինակ, որ չի կարող կատալոգը ստորագրել։ Հարմար է։"
+            },
+            "react": {
+              "en": "It signs. With cracks. We just painted them in for it.",
+              "it": "Firma. Con le crepe. Noi gliele abbiamo solo dipinte.",
+              "hy": "Ստորագրում է։ Ճաքերով։ Մենք պարզապես նրա փոխարեն նկարեցինք։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They introduce the building, then each other, then the plant. Nobody asked.",
+          "it": "Presentano l’edificio, poi si presentano a vicenda, poi la pianta. Nessuno l’ha chiesto.",
+          "hy": "Ներկայացնում են շենքը, հետո՝ իրար, հետո՝ բույսը։ Ոչ ոք չէր խնդրել։"
+        },
+        "they": {
+          "en": "This is the building. This is my co-artist. This is the plant. The plant is the bouncer, the building is the co-author, and you are… guests. Lovely guests.",
+          "it": "Questo è l’edificio. Questa è l’altra metà del duo. Questa è la pianta. La pianta fa la buttafuori, l’edificio il coautore, e voi siete… ospiti. Ospiti deliziosi.",
+          "hy": "Սա շենքն է։ Սա իմ համահեղինակն է։ Սա բույսն է։ Բույսը թիկնապահն է, շենքը՝ համահեղինակը, իսկ դուք… հյուրեր եք։ Սիրելի հյուրեր։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","collector"],
+            "rapport": 2,
+            "text": {
+              "en": "Lovely hosts. Can we introduce our Cross? It’s outside. It won’t fit through.",
+              "it": "Padroni di casa deliziosi. Possiamo presentarvi la nostra Croce? È fuori. Dalla porta non passa.",
+              "hy": "Սիրելի տանտերեր։ Կարո՞ղ ենք ներկայացնել մեր Խաչը։ Դրսում է։ Դռնով չի անցնի։"
+            },
+            "react": {
+              "en": "Of course it won’t. Our door is guarded. Leave it with the plant. They’ll get along.",
+              "it": "Certo che non passa. La nostra porta è sorvegliata. Lasciatela con la pianta. Andranno d’accordo.",
+              "hy": "Իհարկե չի անցնի։ Մեր դուռը հսկվում է։ Թողեք բույսի մոտ։ Լեզու կգտնեն։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "We’d introduce our studio, but it’s mostly dust and students.",
+              "it": "Vi presenteremmo il nostro studio, ma è soprattutto polvere e studenti.",
+              "hy": "Մեր արվեստանոցը կներկայացնեինք, բայց այն հիմնականում փոշի է ու ուսանողներ։"
+            },
+            "react": {
+              "en": "Dust and students. That’s how buildings start. Give it thirty years.",
+              "it": "Polvere e studenti. È così che cominciano gli edifici. Dategli trent’anni.",
+              "hy": "Փոշի ու ուսանողներ։ Շենքերն այդպես են սկսվում։ Երեսուն տարի տվեք։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Guests. So you’re the house and the plant is security. Do we tip?",
+              "it": "Ospiti. Quindi voi siete la casa e la pianta la sicurezza. Si lascia la mancia?",
+              "hy": "Հյուրե՞ր։ Ուրեմն դուք տունն եք, բույսը՝ անվտանգությունը։ Թեյավճար տալի՞ս ենք։"
+            },
+            "react": {
+              "en": "No tipping. The plant can’t hold money. It holds grudges. Very well.",
+              "it": "Niente mance. La pianta non può tenere i soldi. Tiene il rancore. Benissimo.",
+              "hy": "Առանց թեյավճարի։ Բույսը փող պահել չի կարող։ Ոխ է պահում։ Շատ լավ։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "Three introductions, none of them a review. Who’s reviewed it abroad?",
+              "it": "Tre presentazioni, nessuna recensione. Chi ne ha scritto all’estero?",
+              "hy": "Երեք ներկայացում, ոչ մի գրախոսական։ Արտերկրում ո՞վ է գրել։"
+            },
+            "react": {
+              "en": "Reviews come later. Previews come first. Like the hang: out of order. Patience.",
+              "it": "Le recensioni vengono dopo. Le anteprime prima. Come l’allestimento: fuori ordine. Pazienza.",
+              "hy": "Գրախոսականները հետո են գալիս։ Նախադիտումները՝ առաջ։ Էքսպոզիցիայի պես՝ առանց հերթականության։ Համբերություն։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Everybody, meet the walkers. They carry their work outside so it never has to meet anybody’s building. Clever. Shy. Clever.",
+          "it": "Gente, ecco i camminatori. Portano l’opera fuori, così non deve mai incontrare l’edificio di nessuno. Furbi. Timidi. Furbi.",
+          "hy": "Բոլորդ, ծանոթացեք քայլողների հետ։ Գործը դուրս են տանում, որ երբեք ոչ մեկի շենքի հետ չհանդիպի։ Խելացի։ Ամաչկոտ։ Խելացի։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "It’s true. Our pavilion is shy. It only comes out with a crowd.",
+              "it": "È vero. Il nostro padiglione è timido. Esce solo con una folla.",
+              "hy": "Ճիշտ է։ Մեր տաղավարը ամաչկոտ է։ Միայն ամբոխով է դուրս գալիս։"
+            },
+            "react": {
+              "en": "A shy pavilion with a Cross. We love it. Come in. Meet the walls. Be brave.",
+              "it": "Un padiglione timido con una Croce. Lo adoriamo. Entrate. Conoscete i muri. Coraggio.",
+              "hy": "Ամաչկոտ տաղավար՝ Խաչով։ Պաշտում ենք։ Ներս եկեք։ Ծանոթացեք պատերի հետ։ Համարձակ։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 1,
+            "text": {
+              "en": "Shy, but a collector introduced us to three buildings this week.",
+              "it": "Timidi, ma questa settimana un collezionista ci ha presentato tre edifici.",
+              "hy": "Ամաչկոտ ենք, բայց այս շաբաթ մի կոլեկցիոներ մեզ երեք շենքի հետ ծանոթացրեց։"
+            },
+            "react": {
+              "en": "Three buildings! Then you’re a co-author too. Get the credit in writing.",
+              "it": "Tre edifici! Allora anche voi siete coautori. Fatevi mettere i crediti per iscritto.",
+              "hy": "Երեք շե՜նք։ Ուրեմն դուք էլ համահեղինակ եք։ Անունը գրավոր նշել տվեք։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Better shy outside than hidden in a hang nobody can find the end of.",
+              "it": "Meglio timidi fuori che nascosti in un allestimento di cui nessuno trova la fine.",
+              "hy": "Ավելի լավ է ամաչկոտ դրսում, քան թաքնված մի էքսպոզիցիայում, որի վերջը ոչ ոք չի գտնում։"
+            },
+            "react": {
+              "en": "The end is the door. The door has a plant. It’s very findable. Painfully findable.",
+              "it": "La fine è la porta. La porta ha una pianta. Si trova benissimo. Dolorosamente bene.",
+              "hy": "Վերջը դուռն է։ Դուռը բույս ունի։ Շատ հեշտ է գտնել։ Ցավալիորեն հեշտ։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Between us: we argue. About everything. Thread or tile. Order or chaos. Then we agree, and that’s the show. Do you two argue?",
+          "it": "Tra noi: litighiamo. Su tutto. Filo o piastrella. Ordine o caos. Poi siamo d’accordo, ed ecco la mostra. Voi due litigate?",
+          "hy": "Մեր մեջ ասած՝ վիճում ենք։ Ամեն ինչի շուրջ։ Թել, թե՞ սալիկ։ Կարգ, թե՞ քաոս։ Հետո համաձայնվում ենք, և դա է ցուցադրությունը։ Դուք երկուսով վիճո՞ւմ եք։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Every walk. Zadik wants the long way. Aram wants dinner.",
+              "it": "A ogni passeggiata. Zadik vuole la strada lunga. Aram vuole cenare.",
+              "hy": "Ամեն զբոսանքի։ Զադիկը երկար ճանապարհն է ուզում։ Արամը՝ ընթրիք։"
+            },
+            "react": {
+              "en": "The long way and dinner. That’s us. Thread and tile. Keep arguing. It’s the work.",
+              "it": "La strada lunga e la cena. Siamo noi. Filo e piastrella. Continuate a litigare. È l’opera.",
+              "hy": "Երկար ճանապարհ ու ընթրիք։ Մենք ենք։ Թել ու սալիկ։ Շարունակեք վիճել։ Գործը դա է։"
+            }
+          },
+          {
+            "tac": "elevate",
+            "plays": ["critic"],
+            "rapport": 1,
+            "text": {
+              "en": "We argue in plaster. Whatever sets first wins.",
+              "it": "Noi litighiamo in gesso. Vince chi fa presa per primo.",
+              "hy": "Մենք գիպսով ենք վիճում։ Ով առաջինը պնդանա, նա է հաղթում։"
+            },
+            "react": {
+              "en": "Ha! We argue in paint. Nothing sets. It goes on forever. Like history.",
+              "it": "Ah! Noi litighiamo in pittura. Niente fa presa. Va avanti per sempre. Come la storia.",
+              "hy": "Հա՜։ Մենք ներկով ենք վիճում։ Ոչինչ չի պնդանում։ Անվերջ շարունակվում է։ Պատմության պես։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "We argue with the calli. The calli always win.",
+              "it": "Noi litighiamo con le calli. Vincono sempre le calli.",
+              "hy": "Մենք նրբանցքների հետ ենք վիճում։ Նրբանցքները միշտ հաղթում են։"
+            },
+            "react": {
+              "en": "Venice wins every argument. That’s why we stay indoors with the plant.",
+              "it": "Venezia vince ogni discussione. Per questo restiamo dentro con la pianta.",
+              "hy": "Վենետիկը հաղթում է ամեն վեճում։ Դրա համար էլ մնում ենք ներսում՝ բույսի հետ։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They answer for each other. Then correct each other’s answers.",
+          "it": "Si rispondono a vicenda. Poi si correggono a vicenda.",
+          "hy": "Պատասխանում են մեկը մյուսի փոխարեն։ Հետո ուղղում իրար պատասխանները։"
+        },
+        "they": {
+          "en": "Honestly? We worried two artists would be too much for one building. It wasn’t. Well, it was. But it held. Like a cocoon. Like a tile. Like… the plant.",
+          "it": "Sinceramente? Temevamo che due star fossero troppo per un edificio. Non lo erano. Be’, lo erano. Ma ha retto. Come un bozzolo. Come una piastrella. Come… la pianta.",
+          "hy": "Անկեղծ ասա՞ծ։ Վախենում էինք, որ երկու արվեստագետը մեկ շենքի համար շատ կլինի։ Շատ չէր։ Դե, շատ էր։ Բայց դիմացավ։ Բոժոժի պես։ Սալիկի պես։ Ինչպես… բույսը։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","critic"],
+            "rapport": 2,
+            "text": {
+              "en": "It held beautifully. Two voices, one house. Nobody else in the Giardini managed it.",
+              "it": "Ha retto magnificamente. Due voci, una casa. Nessun altro ai Giardini ci è riuscito.",
+              "hy": "Հրաշալի դիմացավ։ Երկու ձայն, մեկ տուն։ Ջարդինիում ուրիշ ոչ ոքի չհաջողվեց։"
+            },
+            "react": {
+              "en": "Nobody! Well. One or two. But not like this. Not with a plant.",
+              "it": "Nessuno! Be’. Uno o due. Ma non così. Non con una pianta.",
+              "hy": "Ոչ ոքի՜։ Դե։ Մեկ-երկուսին։ Բայց ոչ այսպես։ Ոչ բույսով։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 1,
+            "text": {
+              "en": "We worried the Cross would be too much for Venice. It was. We came anyway.",
+              "it": "Temevamo che la Croce fosse troppo per Venezia. Lo era. Siamo venuti lo stesso.",
+              "hy": "Վախենում էինք, որ Խաչը Վենետիկի համար շատ կլինի։ Շատ էր։ Միևնույն է՝ եկանք։"
+            },
+            "react": {
+              "en": "Too much is the right amount. The Baroque taught us that. And the plant.",
+              "it": "Troppo è la dose giusta. Ce l’ha insegnato il Barocco. E la pianta.",
+              "hy": "Շատը ճիշտ չափն է։ Դա մեզ բարոկկոն սովորեցրեց։ Եվ բույսը։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "It held. We checked. We knocked.",
+              "it": "Ha retto. Controllato. Bussato.",
+              "hy": "Դիմացավ։ Ստուգեցինք։ Թակեցինք։"
+            },
+            "react": {
+              "en": "You knocked on a painting. The oldest joke in the house. It never gets old.",
+              "it": "Avete bussato su un dipinto. Lo scherzo più vecchio della casa. Non stanca mai.",
+              "hy": "Նկարի վրա թակեցիք։ Տան ամենահին կատակը։ Երբեք չի հնանում։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "You’ve finished each other’s sentences four times. Who’s actually confiding?",
+              "it": "Quattro frasi finite a vicenda. Chi si sta confidando, davvero?",
+              "hy": "Չորս անգամ ավարտեցիք իրար նախադասությունները։ Իրականում ո՞վ է խոստովանում։"
+            },
+            "react": {
+              "en": "Both. That’s the trick. You can’t catch two people in one secret.",
+              "it": "Insieme. È questo il trucco. Non puoi cogliere due persone in un solo segreto.",
+              "hy": "Երկուսս էլ։ Գաղտնիքը դա է։ Երկու հոգու մեկ գաղտնիքի մեջ չես բռնացնի։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Between us and these lovely people: everyone asked for a chronology. We said no. Labels in order? No. It worked. You should say no more often.",
+          "it": "Tra noi e queste persone deliziose: tutti chiedevano una cronologia. Abbiamo detto no. Didascalie in ordine? No. Ha funzionato. Dovreste dire no più spesso.",
+          "hy": "Մեր և այս սիրելի մարդկանց մեջ ասած՝ բոլորը ժամանակագրություն էին ուզում։ Ասացինք՝ ոչ։ Պիտակները՝ հերթականությամբ։ Ոչ։ Ստացվեց։ Դուք էլ ավելի հաճախ ասեք «ոչ»։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "We say yes to everything. That’s how we ended up carrying a 36-foot Cross.",
+              "it": "Noi diciamo sì a tutto. È così che ci siamo ritrovati a portare una Croce di 36 piedi.",
+              "hy": "Մենք ամեն ինչին «այո» ենք ասում։ Այդպես էլ հայտնվեցինք 36 ֆուտանոց Խաչ կրելիս։"
+            },
+            "react": {
+              "en": "Ha! Say no once. Just once. Watch what happens. Usually a plant grows.",
+              "it": "Ah! Dite no una volta. Una sola. E guardate che succede. Di solito cresce una pianta.",
+              "hy": "Հա՜։ Մեկ անգամ «ոչ» ասեք։ Ընդամենը մեկ։ Տեսեք՝ ինչ կլինի։ Սովորաբար բույս է աճում։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 1,
+            "text": {
+              "en": "A collector asked us to say no to them. We said yes.",
+              "it": "Un collezionista ci ha chiesto di dirgli di no. Abbiamo detto sì.",
+              "hy": "Մի կոլեկցիոներ խնդրեց, որ իրեն «ոչ» ասենք։ Ասացինք՝ այո։"
+            },
+            "react": {
+              "en": "Never say yes to a collector the first time. They respect a plant at the door.",
+              "it": "Mai dire sì a un collezionista la prima volta. Rispettano una pianta sulla porta.",
+              "hy": "Կոլեկցիոներին երբեք առաջին անգամից «այո» մի ասեք։ Նրանք հարգում են դռան բույսը։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "No works when you’re two stars. Some of us have to say yes to bridges.",
+              "it": "Il no funziona quando sei una star in due. Alcuni di noi devono dire sì ai ponti.",
+              "hy": "«Ոչը» աշխատում է, երբ երկու աստղ եք։ Մեզնից ոմանք պետք է կամուրջներին «այո» ասեն։"
+            },
+            "react": {
+              "en": "Then say no to one bridge. Just one. Walk around it. Out of order. Like us.",
+              "it": "Allora dite no a un ponte. Uno solo. Giratevi intorno. Fuori ordine. Come noi.",
+              "hy": "Ուրեմն մի կամրջի «ոչ» ասեք։ Միայն մեկին։ Շրջանցեք։ Առանց հերթականության։ Մեզ պես։"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross. They wave you off from the door, both at once. A card: “Our curator. Show them the plant. They’ll know.”",
+      "it": "La folla segue la Croce. Dalla porta vi salutano in coro. Un biglietto: «La nostra curatela. Mostrate la pianta. Capiranno.»",
+      "hy": "Ամբոխը հետևում է Խաչին։ Նրանք դռան մոտից միաժամանակ ձեռքով են անում։ Այցեքարտ՝ «Մեր համադրողը։ Ցույց տվեք բույսը։ Կհասկանան»։"
+    },
+    "friends": {
+      "en": "The crowd drifts back inside to get lost on purpose. They stay at the door. “Bring a unit. We’ll paint it to look like plaster.”",
+      "it": "La folla rientra per perdersi apposta. Il Brasile resta sulla porta. «Portate un elemento. Lo dipingiamo in modo che sembri gesso.»",
+      "hy": "Ամբոխը նորից ներս է մտնում՝ դիտմամբ մոլորվելու։ Նրանք մնում են դռան մոտ։ «Մի միավոր բերեք։ Կնկարենք, որ գիպսի նմանվի»։"
+    },
+    "room": {
+      "en": "The crowd is yours. They smile, very sweetly, and move the plant one step closer to the door.",
+      "it": "La folla è vostra. Sorridono, con grande dolcezza, e spostano la pianta di un passo più vicino alla porta.",
+      "hy": "Ամբոխը ձերն է։ Նրանք շատ քաղցր ժպտում են ու բույսը մի քայլ ավելի մոտեցնում դռանը։"
+    },
+    "cold": {
+      "en": "“Lovely,” they say, together, and go back inside. The plant stays out. It is watching the Cross.",
+      "it": "«Delizioso», dicono in coro, e rientrano. La pianta resta fuori. Sta guardando la Croce.",
+      "hy": "«Սիրուն է»,— ասում են միասին ու վերադառնում ներս։ Բույսը մնում է դրսում։ Նայում է Խաչին։"
+    },
+    "lost": {
+      "en": "All twelve go in, knock on a painted wall and lose the way on purpose. They don’t look back. The plant does.",
+      "it": "Tutti e dodici entrano, bussano su un muro dipinto e si perdono apposta. Il Brasile non si volta. La pianta sì.",
+      "hy": "Տասներկուսն էլ ներս են մտնում, թակում նկարված պատին ու դիտմամբ մոլորվում։ Նրանք հետ չեն նայում։ Բույսը նայում է։"
+    },
+    "draw": {
+      "en": "Nobody wins. Everyone looks at the plant. The plant has won again, without trying, as usual.",
+      "it": "Non vince nessuno. Tutti guardano la pianta. La pianta ha vinto di nuovo, senza provarci, come al solito.",
+      "hy": "Ոչ ոք չի հաղթում։ Բոլորը նայում են բույսին։ Բույսը նորից հաղթեց՝ առանց ջանքի, ինչպես միշտ։"
+    }
+  }
+}

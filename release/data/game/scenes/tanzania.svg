@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Minor Frequencies: The Inner Life Of A Nation (Tanzania, 2026), as a paper cutout. A hall of the Gervasuti
+     Foundation at Supernova under dark beams: Turakella Editha Gyindo's great curtain of stitched loofah squares in the
+     middle, a white partition with the red high-heel painting and a red-black checkerboard, a curved blue wall with
+     gold relief shapes, a small figure on a plinth, and the speaker of the sound archive. The curtain billows in a
+     wave from left to right, sound rings drift sideways from the speaker, a listener tilts her head to the side, and
+     the gold ear, heart and hand catch the light in turn. One 12 s loop. -->
+<defs>
+  <filter id="tza-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".35"/></filter>
+  <pattern id="tza-l" width="16" height="15" patternUnits="userSpaceOnUse">
+    <rect x="1" y="1" width="14" height="13" fill="#D9C08A"/>
+    <path d="M3 4h2M8 3h3M5 8h2M10 7h2M3 11h3M9 11h3M12 4h1" stroke="#b39a62" stroke-width="1"/>
+    <path d="M15 7h2M8 14v2" stroke="#8a7340" stroke-width=".8"/>
+  </pattern>
+  <style>
+    .tza-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .tza-c { transform-box: fill-box; transform-origin: top center; animation: tza-c 6s ease-in-out infinite; }
+    .tza-ring { transform-box: fill-box; transform-origin: left center; opacity: 0; animation: tza-ring 2s ease-out infinite; }
+    .tza-head { transform-origin: 217px 96px; animation: tza-head 12s ease-in-out infinite; }
+    .tza-gold { animation: tza-gold 12s ease-in-out infinite; }
+    @keyframes tza-c { 0%, 100% { transform: translateY(0) skewY(0); } 25% { transform: translateY(-3px) skewY(-2deg); } 50% { transform: translateY(0) skewY(0); } 75% { transform: translateY(2px) skewY(2deg); } }
+    @keyframes tza-ring { 0% { transform: translateX(0) scale(.6); opacity: 0; } 15% { opacity: .9; } 100% { transform: translateX(18px) scale(1.2); opacity: 0; } }
+    @keyframes tza-head { 0%, 40%, 70%, 100% { transform: rotate(0); } 48%, 62% { transform: rotate(-70deg); } }
+    @keyframes tza-gold { 0%, 100% { fill: #C9A227; } 10% { fill: #fff1a8; } 22% { fill: #C9A227; } }
+    @media (prefers-reduced-motion: reduce) { .tza-c, .tza-ring, .tza-head, .tza-gold { animation: none; } }
+  </style>
+</defs>
+<!-- back: terracotta wall under dark beams and trusses -->
+<rect width="320" height="180" fill="#B4502F"/>
+<rect width="320" height="18" fill="#3A2A22"/>
+<path d="M0 16h320M0 16l16-12 16 12 16-12 16 12 16-12 16 12 16-12 16 12 16-12 16 12 16-12 16 12 16-12 16 12 16-12 16 12 16-12 16 12 16-12 16 12" stroke="#1f1612" stroke-width="1.6" fill="none"/>
+<path d="M60 18h200" stroke="#2b2b2b" stroke-width="1"/><path d="M90 18l-2 4h4zM160 18l-2 4h4zM230 18l-2 4h4z" fill="#e9e5de"/>
+<!-- left: brick edge and the white partition with the shoe and the checkerboard -->
+<rect x="0" y="18" width="40" height="108" fill="#a8573a"/>
+<path d="M0 30h40M0 42h40M0 54h40M0 66h40M0 78h40M0 90h40M0 102h40M0 114h40M10 18v12M30 30v12M10 42v12M30 54v12M10 66v12M30 78v12M10 90v12M30 102v12" stroke="#8a4228" stroke-width="1"/>
+<g filter="url(#tza-p)">
+  <rect x="42" y="26" width="52" height="100" fill="#E8E2D6" class="tza-e"/>
+  <rect x="47" y="38" width="24" height="28" fill="#1e2a4a"/>
+  <path d="M50 60c6 0 10-6 14-12l4-2-2 4c-2 6-8 10-14 12z" fill="#D23A2A"/><path d="M66 50l2 12" stroke="#D23A2A" stroke-width="1.6"/><path d="M52 48c4-4 8-6 12-4" stroke="#3a7ad0" stroke-width="2" fill="none"/>
+  <rect x="74" y="42" width="16" height="20" fill="#1b1b1b"/>
+  <path d="M74 42h4v4h-4zM82 42h4v4h-4zM78 46h4v4h-4zM86 46h4v4h-4zM74 50h4v4h-4zM82 50h4v4h-4zM78 54h4v4h-4zM86 54h4v4h-4zM74 58h4v4h-4zM82 58h4v4h-4z" fill="#D23A2A"/>
+</g>
+<!-- right: the curved deep-blue wall with gold relief shapes -->
+<g filter="url(#tza-p)">
+  <path d="M236 20c30 4 60 20 84 40v66h-84z" fill="#1F3F8F" class="tza-e"/>
+  <path d="M244 34l10 14 6-4M282 46c-4 10 2 18 0 30M300 70l-8 12 10 6" stroke="#fffcf5" stroke-width=".7" fill="none"/>
+  <path class="tza-gold" fill="#C9A227" d="M252 60c0-6 8-8 10-2 1 4-2 6-4 8-2 2 0 6-3 6-4 0-3-6-3-12z"/>
+  <path class="tza-gold" fill="#C9A227" style="animation-delay:-8s" d="M276 72c-4-4-4-10 1-10 3 0 4 3 4 3s1-3 4-3c5 0 5 6 1 10l-5 5z"/>
+  <path class="tza-gold" fill="#C9A227" style="animation-delay:-4s" d="M300 92v-12c0-2 3-2 3 0v-4c0-2 3-2 3 0v4c0-2 3-2 3 0v4c0-2 3-2 3 0v8c0 6-3 8-7 8s-5-2-5-8z"/>
+</g>
+<!-- the loofah curtain: columns of stitched squares billowing in a wave -->
+<path d="M98 22h128" stroke="#9a9a9a" stroke-width=".6"/>
+<g filter="url(#tza-p)" fill="url(#tza-l)">
+  <rect class="tza-c" x="98" y="22" width="16" height="96"/>
+  <rect class="tza-c" style="animation-delay:.4s" x="114" y="22" width="16" height="104"/>
+  <rect class="tza-c" style="animation-delay:.8s" x="130" y="22" width="16" height="90"/>
+  <rect class="tza-c" style="animation-delay:1.2s" x="146" y="22" width="16" height="100"/>
+  <rect class="tza-c" style="animation-delay:1.6s" x="162" y="22" width="16" height="106"/>
+  <rect class="tza-c" style="animation-delay:2s" x="178" y="22" width="16" height="94"/>
+  <rect class="tza-c" style="animation-delay:2.4s" x="194" y="22" width="16" height="100"/>
+  <rect class="tza-c" style="animation-delay:2.8s" x="210" y="22" width="16" height="88"/>
+</g>
+<!-- the floor -->
+<rect y="126" width="320" height="54" fill="#8e8b86"/>
+<path d="M0 126h320" stroke="#6f6c67" stroke-width="1.4"/><path d="M40 140c30-2 60 2 90 0M180 152c30-2 60 2 90 0" stroke="#7f7c77" stroke-width="1" fill="none"/>
+<!-- right: a small grey figure on a plinth and a dark puddle piece -->
+<g filter="url(#tza-p)">
+  <rect x="242" y="106" width="16" height="20" fill="#E8E2D6" class="tza-e"/>
+  <path d="M247 106v-10h2v-4c-2-1-2-4 0-5s4 0 4 2-1 3-2 3v4h2v10z" fill="#8a8a8a"/>
+  <ellipse cx="274" cy="126" rx="12" ry="2.6" fill="#2b2b2b"/>
+</g>
+<!-- the speaker on its stand, rings drifting sideways -->
+<g filter="url(#tza-p)"><path d="M234 104v22M230 126h8" stroke="#1b1b1b" stroke-width="1.6"/><rect x="230" y="94" width="8" height="11" rx="1" fill="#1b1b1b" class="tza-e"/><circle cx="234" cy="100" r="2" fill="#555"/></g>
+<g fill="none" stroke="#E8E2D6" stroke-width="1.1"><path d="M240 94c3 2 3 8 0 10" class="tza-ring"/><path d="M240 94c3 2 3 8 0 10" class="tza-ring" style="animation-delay:-.7s"/><path d="M240 94c3 2 3 8 0 10" class="tza-ring" style="animation-delay:-1.4s"/></g>
+<!-- the listener with headphones, tilting her head -->
+<g filter="url(#tza-p)">
+  <path d="M212 98h10l2 20h-14z" fill="#1E5B3A" class="tza-e"/><path d="M213 118v8M221 118v8" stroke="#3A2A22" stroke-width="2.4"/>
+  <g class="tza-head"><circle cx="217" cy="91" r="4.6" fill="#6b4a32" class="tza-e"/><path d="M212 90c0-6 10-6 10 0" stroke="#1b1b1b" stroke-width="1.4" fill="none"/><circle cx="212.4" cy="91" r="1.6" fill="#1b1b1b"/><circle cx="221.6" cy="91" r="1.6" fill="#1b1b1b"/></g>
+</g>
+<!-- a low bench -->
+<g filter="url(#tza-p)"><path d="M110 124h56v4h-56zM114 128v4M162 128v4" fill="#3A2A22" stroke="#3A2A22" stroke-width="1.4"/></g>
+</svg>

@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Zīnah (Adornment) (Oman, 2026), as a paper cutout. Haitham Al Busafi's black box: glossy curved walls, a cave
+     mouth of hundreds of flat silver pendants (drops, arrowheads, crescents, shields, combs) etched in black, and an
+     oval of raked golden sand under one warm light. The visitor takes a step; a silver ripple swings out across the
+     canopy from the centre, glints flicker on the turning edges, and footprints press into the sand and soften.
+     One 6 s loop. -->
+<defs>
+  <filter id="om-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#000" flood-opacity=".6"/></filter>
+  <radialGradient id="om-sp" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#E2B877"/><stop offset=".7" stop-color="#C8914C"/><stop offset="1" stop-color="#8a5f2e"/></radialGradient>
+  <linearGradient id="om-cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe2a8" stop-opacity=".02"/><stop offset="1" stop-color="#ffe2a8" stop-opacity=".16"/></linearGradient>
+  <g id="om-d"><path class="om-w" d="M0-90V0"/><path transform="scale(1.3)" d="M0 0c3 4 4 7 4 9a4 4 0 0 1-8 0c0-2 1-5 4-9zM-1 6l1 6 1-6"/><circle class="om-gl" cx="2" cy="5" r="1"/></g>
+  <g id="om-a"><path class="om-w" d="M0-90V0"/><path transform="scale(1.3)" d="M-4 0h8l-4 12zM-2 3l2 5 2-5"/><circle class="om-gl" cx="2" cy="5" r="1"/></g>
+  <g id="om-c"><path class="om-w" d="M0-90V0"/><path transform="scale(1.3)" d="M-6 0a6 6 0 0 0 12 0a6 3.6 0 0 1-12 0zM-3 3.4l3 1 3-1"/><circle class="om-gl" cx="2" cy="5" r="1"/></g>
+  <g id="om-s"><path class="om-w" d="M0-90V0"/><path transform="scale(1.3)" d="M-4 0h8v5c0 3-2 5-4 6-2-1-4-3-4-6zM0 2v7M-2 4h4"/><circle class="om-gl" cx="2" cy="5" r="1"/></g>
+  <g id="om-f"><path class="om-w" d="M0-90V0"/><path transform="scale(1.3)" d="M-5 0h10v3h-10zM-5 3v6h1.2v-6M-2.6 3v7h1.2v-7M-.2 3v6h1.2v-6M2.2 3v7h1.2v-7M4.6 3v6"/><circle class="om-gl" cx="2" cy="5" r="1"/></g>
+  <style>
+    .om-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .om-c use { fill: #D8DBDF; stroke: #2A2A2E; stroke-width: .5; animation: om-ring 6s ease-out var(--d, 0s) infinite; }
+    .om-bk use { fill: #7d838a; }
+    .om-w { stroke: #8A9097; stroke-width: .5; fill: none; }
+    .om-gl { opacity: 0; fill: #fff; stroke: none; animation: om-gl 6s linear var(--d, 0s) infinite; }
+    .om-bk .om-gl { display: none; }
+    .om-lg { transform-origin: 162px 124px; animation: om-step 6s ease-in-out infinite; }
+    .om-fp { animation: om-fp 6s ease-out infinite; }
+    @keyframes om-ring { 0%, 8% { transform: rotate(0); } 13% { transform: rotate(11deg); } 20% { transform: rotate(-8deg); } 28% { transform: rotate(5deg); } 36% { transform: rotate(-2deg); } 46%, 100% { transform: rotate(0); } }
+    @keyframes om-gl { 0%, 10%, 30%, 100% { opacity: 0; } 14%, 22% { opacity: 1; } 18% { opacity: .2; } }
+    @keyframes om-step { 0%, 100% { transform: rotate(0); } 4% { transform: rotate(-16deg); } 9% { transform: rotate(0); } }
+    @keyframes om-fp { 0%, 8% { opacity: 0; } 12% { opacity: .7; } 70% { opacity: .3; } 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .om-c use, .om-gl, .om-lg, .om-fp { animation: none; } }
+  </style>
+</defs>
+<!-- the black box and its glossy curved walls -->
+<rect width="320" height="180" fill="#111114"/>
+<g fill="none" stroke="#2A2A2E" stroke-width="3"><path d="M30 180C10 120 10 60 40 0M58 180C40 120 44 60 70 0M290 180c20-60 20-120-10-180M262 180c18-60 14-120-12-180"/></g>
+<g fill="none" stroke="#8A9097" stroke-width=".8" opacity=".5"><path d="M24 160C10 110 14 60 36 10M296 160c14-50 10-100-12-150"/></g>
+<!-- the warm light and the sand island -->
+<path d="M150 0h20l64 128H86z" fill="url(#om-cone)"/>
+<ellipse cx="160" cy="130" rx="74" ry="17" fill="url(#om-sp)" filter="url(#om-p)"/>
+<path d="M98 128c20-6 40 6 62 0s44 6 64 0M110 136c18-5 34 5 50 0s34 5 50 0M116 122c14-4 30 4 44 0s30 4 44 0" fill="none" stroke="#E2B877" stroke-width="1"/>
+<g class="om-fp" fill="#7a5226"><ellipse cx="146" cy="134" rx="2" ry="1"/><ellipse cx="138" cy="138" rx="2" ry="1"/><ellipse cx="130" cy="134" rx="2" ry="1" opacity=".6"/></g>
+<!-- the canopy: a dim back row, a bright front row, sagging toward the edges like a cave mouth -->
+<g class="om-c om-bk">
+<g transform="translate(8 0)"><use href="#om-c" y="53" style="--d:1.33s"/></g>
+<g transform="translate(16 0)"><use href="#om-f" y="49" style="--d:1.26s"/></g>
+<g transform="translate(23 0)"><use href="#om-a" y="49" style="--d:1.2s"/></g>
+<g transform="translate(31 0)"><use href="#om-s" y="39" style="--d:1.13s"/></g>
+<g transform="translate(39 0)"><use href="#om-d" y="46" style="--d:1.06s"/></g>
+<g transform="translate(47 0)"><use href="#om-c" y="41" style="--d:0.99s"/></g>
+<g transform="translate(53 0)"><use href="#om-f" y="42" style="--d:0.94s"/></g>
+<g transform="translate(59 0)"><use href="#om-a" y="31" style="--d:0.88s"/></g>
+<g transform="translate(67 0)"><use href="#om-s" y="41" style="--d:0.81s"/></g>
+<g transform="translate(75 0)"><use href="#om-d" y="36" style="--d:0.74s"/></g>
+<g transform="translate(82 0)"><use href="#om-c" y="37" style="--d:0.68s"/></g>
+<g transform="translate(90 0)"><use href="#om-f" y="29" style="--d:0.61s"/></g>
+<g transform="translate(98 0)"><use href="#om-a" y="27" style="--d:0.54s"/></g>
+<g transform="translate(106 0)"><use href="#om-s" y="20" style="--d:0.47s"/></g>
+<g transform="translate(112 0)"><use href="#om-d" y="25" style="--d:0.42s"/></g>
+<g transform="translate(118 0)"><use href="#om-c" y="22" style="--d:0.37s"/></g>
+<g transform="translate(125 0)"><use href="#om-f" y="24" style="--d:0.31s"/></g>
+<g transform="translate(133 0)"><use href="#om-a" y="21" style="--d:0.24s"/></g>
+<g transform="translate(141 0)"><use href="#om-s" y="19" style="--d:0.17s"/></g>
+<g transform="translate(148 0)"><use href="#om-d" y="14" style="--d:0.1s"/></g>
+<g transform="translate(156 0)"><use href="#om-c" y="14" style="--d:0.03s"/></g>
+<g transform="translate(164 0)"><use href="#om-f" y="10" style="--d:0.03s"/></g>
+<g transform="translate(172 0)"><use href="#om-a" y="25" style="--d:0.1s"/></g>
+<g transform="translate(178 0)"><use href="#om-s" y="17" style="--d:0.16s"/></g>
+<g transform="translate(185 0)"><use href="#om-d" y="26" style="--d:0.22s"/></g>
+<g transform="translate(193 0)"><use href="#om-c" y="17" style="--d:0.29s"/></g>
+<g transform="translate(199 0)"><use href="#om-f" y="27" style="--d:0.34s"/></g>
+<g transform="translate(205 0)"><use href="#om-a" y="21" style="--d:0.39s"/></g>
+<g transform="translate(212 0)"><use href="#om-s" y="28" style="--d:0.45s"/></g>
+<g transform="translate(218 0)"><use href="#om-d" y="28" style="--d:0.51s"/></g>
+<g transform="translate(224 0)"><use href="#om-c" y="29" style="--d:0.56s"/></g>
+<g transform="translate(230 0)"><use href="#om-f" y="27" style="--d:0.61s"/></g>
+<g transform="translate(238 0)"><use href="#om-a" y="35" style="--d:0.68s"/></g>
+<g transform="translate(244 0)"><use href="#om-s" y="32" style="--d:0.73s"/></g>
+<g transform="translate(250 0)"><use href="#om-d" y="41" style="--d:0.79s"/></g>
+<g transform="translate(257 0)"><use href="#om-c" y="33" style="--d:0.85s"/></g>
+<g transform="translate(264 0)"><use href="#om-f" y="40" style="--d:0.91s"/></g>
+<g transform="translate(271 0)"><use href="#om-a" y="40" style="--d:0.97s"/></g>
+<g transform="translate(277 0)"><use href="#om-s" y="41" style="--d:1.02s"/></g>
+<g transform="translate(285 0)"><use href="#om-d" y="37" style="--d:1.09s"/></g>
+<g transform="translate(291 0)"><use href="#om-c" y="48" style="--d:1.15s"/></g>
+<g transform="translate(298 0)"><use href="#om-f" y="41" style="--d:1.21s"/></g>
+<g transform="translate(306 0)"><use href="#om-a" y="49" style="--d:1.28s"/></g>
+</g>
+<g class="om-c" filter="url(#om-p)">
+<g transform="translate(8 0)"><use href="#om-d" y="66" style="--d:1.33s"/></g>
+<g transform="translate(18 0)"><use href="#om-c" y="82" style="--d:1.24s"/></g>
+<g transform="translate(27 0)"><use href="#om-f" y="65" style="--d:1.16s"/></g>
+<g transform="translate(35 0)"><use href="#om-a" y="71" style="--d:1.09s"/></g>
+<g transform="translate(43 0)"><use href="#om-s" y="52" style="--d:1.02s"/></g>
+<g transform="translate(53 0)"><use href="#om-d" y="64" style="--d:0.94s"/></g>
+<g transform="translate(61 0)"><use href="#om-c" y="48" style="--d:0.87s"/></g>
+<g transform="translate(70 0)"><use href="#om-f" y="67" style="--d:0.79s"/></g>
+<g transform="translate(80 0)"><use href="#om-a" y="47" style="--d:0.7s"/></g>
+<g transform="translate(88 0)"><use href="#om-s" y="49" style="--d:0.63s"/></g>
+<g transform="translate(96 0)"><use href="#om-d" y="36" style="--d:0.56s"/></g>
+<g transform="translate(105 0)"><use href="#om-c" y="43" style="--d:0.48s"/></g>
+<g transform="translate(115 0)"><use href="#om-f" y="31" style="--d:0.39s"/></g>
+<g transform="translate(124 0)"><use href="#om-a" y="41" style="--d:0.32s"/></g>
+<g transform="translate(132 0)"><use href="#om-s" y="23" style="--d:0.24s"/></g>
+<g transform="translate(142 0)"><use href="#om-d" y="38" style="--d:0.16s"/></g>
+<g transform="translate(150 0)"><use href="#om-c" y="23" style="--d:0.09s"/></g>
+<g transform="translate(159 0)"><use href="#om-f" y="32" style="--d:0.01s"/></g>
+<g transform="translate(167 0)"><use href="#om-a" y="26" style="--d:0.06s"/></g>
+<g transform="translate(176 0)"><use href="#om-s" y="39" style="--d:0.14s"/></g>
+<g transform="translate(184 0)"><use href="#om-d" y="31" style="--d:0.21s"/></g>
+<g transform="translate(192 0)"><use href="#om-c" y="42" style="--d:0.28s"/></g>
+<g transform="translate(201 0)"><use href="#om-f" y="37" style="--d:0.36s"/></g>
+<g transform="translate(211 0)"><use href="#om-a" y="44" style="--d:0.45s"/></g>
+<g transform="translate(219 0)"><use href="#om-s" y="34" style="--d:0.52s"/></g>
+<g transform="translate(229 0)"><use href="#om-d" y="59" style="--d:0.6s"/></g>
+<g transform="translate(237 0)"><use href="#om-c" y="46" style="--d:0.67s"/></g>
+<g transform="translate(246 0)"><use href="#om-f" y="64" style="--d:0.75s"/></g>
+<g transform="translate(256 0)"><use href="#om-a" y="46" style="--d:0.84s"/></g>
+<g transform="translate(264 0)"><use href="#om-s" y="61" style="--d:0.91s"/></g>
+<g transform="translate(272 0)"><use href="#om-d" y="56" style="--d:0.98s"/></g>
+<g transform="translate(281 0)"><use href="#om-c" y="68" style="--d:1.06s"/></g>
+<g transform="translate(291 0)"><use href="#om-f" y="61" style="--d:1.15s"/></g>
+<g transform="translate(300 0)"><use href="#om-a" y="81" style="--d:1.22s"/></g>
+<g transform="translate(310 0)"><use href="#om-s" y="69" style="--d:1.31s"/></g>
+</g>
+<!-- the visitor on the sand -->
+<g filter="url(#om-p)"><g class="om-e">
+  <path d="M157 122h3.4v14H157z" fill="#6c7076"/>
+  <g class="om-lg"><path d="M161.6 122h3.4v14h-3.4z" fill="#6c7076"/></g>
+  <path d="M155 106h12l1 17h-14z" fill="#f2f2f0"/>
+  <circle cx="161" cy="101" r="4" fill="#8a5a3c"/>
+</g></g>
+</svg>

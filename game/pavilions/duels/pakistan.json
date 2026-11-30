@@ -1,0 +1,280 @@
+{
+  "id": "pakistan",
+  "version": 2,
+  "note": "A warm, quick, lightly combative weaver (Faiza Butt) who credits the women who really made it before any compliment and never calls it their pavilion; rattled, they list workshops faster and faster, steer to cotton and say ‘the artist should guide the collector’. Jokes stay on threads, credits, the pharmacy and the dot in the title; never Partition, borders, religion, the calligraphy, or the artisans as anything but collaborators.",
+  "where": { "en": "Outside the Pakistan Pavilion, at the old pharmacy’s window", "it": "Davanti al Padiglione Pakistan, alla vetrina della vecchia farmacia", "hy": "Պակիստանի տաղավարի դիմաց՝ հին դեղատան ցուցափեղկի մոտ" },
+  "intro": { "en": "the Pakistan Pavilion’s artist", "it": "l’artista del Padiglione Pakistan", "hy": "Պակիստանի տաղավարի արվեստագետը" },
+  "crowd": ["tourist","tourist","tourist","tourist","influencer","influencer","critic","critic","student","student","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": { "en": "Armenia! Come in out of the rain. This was a pharmacy, we kept the shelves. And before you ask: not my pavilion. The Pakistan Pavilion. Many hands.", "it": "Armenia! Entrate, fuori piove. Era una farmacia, gli scaffali li abbiamo tenuti. E prima che lo chiediate: non è il mio padiglione. È il Padiglione Pakistan. Tante mani.", "hy": "Հայաստա՜ն։ Ներս եկեք, անձրև է։ Սա դեղատուն էր, դարակները պահել ենք։ Ու մինչև կհարցնեք՝ սա իմ տաղավարը չէ։ Պակիստանի տաղավարն է։ Շատ ձեռքեր։" },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","collector"], "rapport": 2,
+            "text": { "en": "We asked who made it. The invigilator listed forty names. That’s the work.", "it": "Abbiamo chiesto chi l’ha fatta. Il custode ha elencato quaranta nomi. L’opera è quella.", "hy": "Հարցրինք՝ ով է պատրաստել։ Հսկիչը քառասուն անուն թվարկեց։ Գործը դա է։" },
+            "react": { "en": "You asked who made it before you asked who the artist was. Nobody does that. Come in, both of you.", "it": "Avete chiesto chi l’ha fatta prima di chiedere chi è l’artista. Non lo fa nessuno. Entrate, tutti e due.", "hy": "Հարցրիք՝ ով է պատրաստել, նախքան կհարցնեիք՝ ով է արվեստագետը։ Ոչ ոք այդպես չի անում։ Ներս եկեք, երկուսդ էլ։" } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "A pharmacy. Do you have anything for Biennale feet?", "it": "Una farmacia. Avete qualcosa per i piedi da Biennale?", "hy": "Դեղատո՞ւն։ Բիենալեից հոգնած ոտքերի համար բան ունե՞ք։" },
+            "react": { "en": "Cotton socks. Hand-spun. There’s a waiting list.", "it": "Calze di cotone. Filato a mano. C’è la lista d’attesa.", "hy": "Բամբակե գուլպաներ։ Ձեռքով մանված։ Սպասման ցուցակ կա։" } },
+          { "tac": "deadpan", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "Many hands. One name on the poster.", "it": "Tante mani. Un nome solo sul manifesto.", "hy": "Շատ ձեռքեր։ Պաստառին՝ մեկ անուն։" },
+            "react": { "en": "The poster is a template. The wall text is where we fought. And we WON the wall text.", "it": "Il manifesto è un modello standard. È sul testo in sala che abbiamo lottato. E il testo in sala l’abbiamo VINTO.", "hy": "Պաստառը ձևանմուշ է։ Պատի տեքստի համար ենք կռվել։ Ու պատի տեքստը ՇԱՀԵՑԻՆՔ։" } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": { "en": "Three carpets, each taller than a person, knotted by hand, every thread made in Pakistan. And your units? Poured, I hear. Into a mould. In an afternoon.", "it": "Tre tappeti, ognuno più alto di una persona, annodati a mano, ogni filo fatto in Pakistan. E i vostri elementi? Colati, mi dicono. In uno stampo. In un pomeriggio.", "hy": "Երեք գորգ, ամեն մեկը մարդու հասակից բարձր, ձեռքով հանգուցված, ամեն թել՝ Պակիստանում արված։ Իսկ ձեր միավորնե՞րը։ Ձուլված են, ասում են։ Կաղապարում։ Մի ցերեկում։" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": { "en": "A knot is a decision. Yours have thousands. Ours have one: pour.", "it": "Un nodo è una decisione. I vostri ne hanno migliaia. I nostri una sola: colare.", "hy": "Հանգույցը որոշում է։ Ձեր գորգերում հազարավոր որոշում կա։ Մերում՝ մեկը՝ ձուլել։" },
+            "react": { "en": "Thousands of decisions by many people. That’s not a carpet. That’s a committee that actually finished.", "it": "Migliaia di decisioni prese da tante persone. Non è un tappeto. È una commissione che ha finito davvero.", "hy": "Հազարավոր որոշումներ՝ շատ մարդկանց կողմից։ Դա գորգ չէ։ Հանձնաժողով է, որն իսկապես ավարտեց գործը։" } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Poured in an afternoon, carried for a month. We do our knotting with our shoulders.", "it": "Colati in un pomeriggio, portati per un mese. Noi i nodi li facciamo con le spalle.", "hy": "Մի ցերեկում ձուլված, մի ամիս կրված։ Մենք մեր հանգույցներն ուսերով ենք կապում։" },
+            "react": { "en": "Shoulders! Lovely. Tell me when they start making patterns.", "it": "Le spalle! Bellissimo. Fatemi sapere quando cominciano a fare motivi.", "hy": "Ուսե՜ր։ Հրաշալի է։ Ասեք, երբ սկսեն նախշեր հյուսել։" } },
+          { "tac": "deflect", "plays": ["student"], "rapport": 0,
+            "text": { "en": "The students did the pouring. We just did the worrying.", "it": "Hanno colato gli studenti. Noi ci siamo preoccupati.", "hy": "Ձուլողն ուսանողներն էին։ Մենք միայն անհանգստանում էինք։" },
+            "react": { "en": "Then the students go on the wall. All of them. I will check.", "it": "Allora gli studenti vanno sulla parete. Tutti. Controllerò.", "hy": "Ուրեմն ուսանողները պատին կլինեն։ Բոլորը։ Ես կստուգեմ։" } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They start listing workshops, faster and faster.", "it": "Comincia a elencare laboratori, sempre più in fretta.", "hy": "Սկսում է արհեստանոցներ թվարկել՝ ավելի ու ավելի արագ։" },
+        "they": { "en": "Dhurrie, ikat, jacquard, hand-spun cotton, workshop after workshop, generation after generation, five rivers. What’s in a unit? Plaster, water and… a deadline?", "it": "Dhurrie, ikat, jacquard, cotone filato a mano, laboratorio dopo laboratorio, generazione dopo generazione, cinque fiumi. In un elemento cosa c’è? Gesso, acqua e… una scadenza?", "hy": "Դհուրի, իքաթ, ժակարդ, ձեռքով մանված բամբակ, արհեստանոց արհեստանոցի հետևից, սերունդ սերնդի հետևից, հինգ գետ։ Իսկ միավորում ի՞նչ կա։ Գիպս, ջուր ու… վերջնաժամկե՞տ։" },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
+            "text": { "en": "A collector at dinner said your saffron carpet is the best painting in Dorsoduro.", "it": "Un collezionista a cena ha detto che il vostro tappeto zafferano è il miglior quadro di Dorsoduro.", "hy": "Ընթրիքին մի կոլեկցիոներ ասաց, որ ձեր զաֆրանագույն գորգը Դորսոդուրոյի լավագույն նկարն է։" },
+            "react": { "en": "It’s not a painting, it’s a carpet, and it doesn’t leave without the weavers’ names. Tell them. Kindly.", "it": "Non è un quadro, è un tappeto, e non esce di qui senza i nomi delle tessitrici. Diteglielo. Con garbo.", "hy": "Նկար չէ, գորգ է, ու առանց ջուլհակների անունների ոչ մի տեղ չի գնա։ Ասեք նրան։ Քաղաքավարի։" } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "Plaster, water, a deadline. And a mop.", "it": "Gesso, acqua, una scadenza. E un mocio.", "hy": "Գիպս, ջուր, վերջնաժամկետ։ Ու շվաբր։" },
+            "react": { "en": "A mop. Honest. Every pavilion has a mop and nobody ever credits it.", "it": "Un mocio. Onesto. Ogni padiglione ha un mocio e nessuno lo mette mai nei crediti.", "hy": "Շվաբր։ Անկեղծ է։ Ամեն տաղավար շվաբր ունի, ու ոչ ոք այն տիտրերում չի նշում։" } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": { "en": "So generous of you to need that many workshops to make a point.", "it": "Che generosità, aver bisogno di tutti quei laboratori per arrivare al punto.", "hy": "Ինչ առատաձեռն է՝ այդքան արհեստանոցի կարիք ունենալ մի միտք ասելու համար։" },
+            "react": { "en": "It’s not a point. It’s an economy. A small, fair, knotted economy.", "it": "Non è un punto. È un’economia. Piccola, equa, annodata.", "hy": "Դա միտք չէ։ Տնտեսություն է։ Փոքր, արդար, հանգուցված տնտեսություն։" } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "Keep going with the list. The tourists want to hear about the next workshop.", "it": "Continuate con l’elenco. I turisti vogliono sapere del prossimo laboratorio.", "hy": "Շարունակեք ցուցակը։ Զբոսաշրջիկներն ուզում են լսել հաջորդ արհեստանոցի մասին։" },
+            "react": { "en": "The next one has the best indigo you have ever seen. Write it down. Why is everyone laughing?", "it": "Il prossimo ha l’indaco più bello che abbiate mai visto. Segnatevelo. Perché ridono tutti?", "hy": "Հաջորդում ձեր կյանքում տեսած ամենալավ ինդիգոն է։ Գրի առեք։ Ինչո՞ւ են բոլորը ծիծաղում։" } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Look how everyone steps closer to the knots. That’s what texture does. Plaster, from a distance, is just very confident chalk.", "it": "Guardate come si avvicinano tutti ai nodi. È l’effetto della trama. Il gesso, da lontano, è solo un gessetto molto sicuro di sé.", "hy": "Նայեք, թե ինչպես են բոլորը մոտենում հանգույցներին։ Ահա թե ինչ է անում հյուսվածքը։ Գիպսը հեռվից պարզապես շատ ինքնավստահ կավիճ է։" },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": { "en": "True. Up close, the units mostly show our thumbprints.", "it": "Vero. Da vicino si vedono soprattutto le nostre impronte.", "hy": "Ճիշտ է։ Մոտիկից միավորների վրա հիմնականում մեր մատնահետքերն են երևում։" },
+            "react": { "en": "Thumbprints! That’s authorship. Leave them in. Everyone, go and look for the thumbprints.", "it": "Impronte! Questa è autorialità. Lasciatele. Tutti a cercare le impronte!", "hy": "Մատնահետքե՜ր։ Ահա հեղինակությունը։ Թողեք։ Բոլորդ, գնացեք մատնահետքեր փնտրեք։" } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "Confident chalk crossed four bridges this morning. Your carpets are still hanging around.", "it": "Il gessetto sicuro di sé stamattina ha passato quattro ponti. I vostri tappeti sono ancora lì appesi.", "hy": "Ինքնավստահ կավիճն այսօր առավոտյան չորս կամուրջ անցավ։ Ձեր գորգերը դեռ կախված են՝ անգործ։" },
+            "react": { "en": "Hanging is a technique. Ask anyone who has ever tried to hang a carpet straight.", "it": "Appendere è una tecnica. Chiedete a chiunque abbia provato ad appendere un tappeto dritto.", "hy": "Կախելը տեխնիկա է։ Հարցրեք ցանկացածին, ով երբևէ փորձել է գորգն ուղիղ կախել։" } },
+          { "tac": "ask", "plays": ["critic","collector"], "rapport": 0,
+            "text": { "en": "Up close, what do you see that the weavers didn’t?", "it": "Da vicino, voi cosa vedete che le tessitrici non hanno visto?", "hy": "Մոտիկից ի՞նչ եք տեսնում, որ ջուլհակները չեն տեսել։" },
+            "react": { "en": "Nothing. That’s the point. I see what they put there. I only asked them to.", "it": "Niente. È questo il punto. Vedo quello che ci hanno messo loro. Io ho solo chiesto.", "hy": "Ոչինչ։ Հենց դա է իմաստը։ Տեսնում եմ այն, ինչ նրանք են դրել։ Ես միայն խնդրել եմ։" } }
+        ]
+      }
+    },
+    {
+      "move": "wall-text",
+      "even": {
+        "they": { "en": "I read your wall text. Lovely. Zadik, Zadik, Zadik. And the students who cast the units? Who carry the Cross? Where are THEY on the wall?", "it": "Ho letto il vostro testo in sala. Bello. Zadik, Zadik, Zadik. E gli studenti che colano gli elementi? Che portano la Croce? LORO dove sono, sulla parete?", "hy": "Կարդացի ձեր պատի տեքստը։ Հրաշալի է։ Զադիկ, Զադիկ, Զադիկ։ Իսկ միավորները ձուլող ուսանողնե՞րը։ Խաչը կրողնե՞րը։ ՆՐԱՆՔ որտե՞ղ են պատին։" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "Honestly? Small type, at the bottom. You’re right. We’ll fix it.", "it": "Sinceramente? In piccolo, in fondo. Avete ragione. Rimedieremo.", "hy": "Անկեղծ ասած՝ մանր տառերով, ներքևում։ Ճիշտ եք։ Կուղղենք։" },
+            "react": { "en": "Small type is a start. Then medium. Then the poster. That’s how it went for us.", "it": "Il corpo piccolo è un inizio. Poi il medio. Poi il manifesto. Da noi è andata così.", "hy": "Մանր տառը սկիզբ է։ Հետո՝ միջինը։ Հետո՝ պաստառը։ Մեզ մոտ այդպես եղավ։" } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "Your title has a dot in the middle of a word. We’re not taking typography notes.", "it": "Il vostro titolo ha un punto in mezzo a una parola. Lezioni di tipografia, no grazie.", "hy": "Ձեր վերնագրում բառի մեջտեղում կետ կա։ Տպագրության դասեր մեզ պետք չեն։" },
+            "react": { "en": "That dot is a knot. Five, knot, waters. It holds the word together. Like a weaver.", "it": "Quel punto è un nodo. Cinque, nodo, acque. Tiene insieme la parola. Come chi tesse.", "hy": "Այդ կետը հանգույց է։ Հինգ, հանգույց, ջրեր։ Բառը միասին է պահում։ Ջուլհակի պես։" } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "The students are on the walk. The walk is the wall text. It just moves.", "it": "Gli studenti sono nella passeggiata. La passeggiata è il testo in sala. Solo che si muove.", "hy": "Ուսանողները զբոսանքի մեջ են։ Զբոսանքն է պատի տեքստը։ Պարզապես շարժվում է։" },
+            "react": { "en": "A wall text nobody can read because it keeps leaving. Very contemporary.", "it": "Un testo in sala che nessuno riesce a leggere perché se ne va sempre. Molto contemporaneo.", "hy": "Պատի տեքստ, որ ոչ ոք չի կարողանում կարդալ, որովհետև անընդհատ հեռանում է։ Շատ ժամանակակից է։" } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They’ve started reciting their own credits, from memory.", "it": "Ha cominciato a recitare a memoria i propri crediti.", "hy": "Սկսել է անգիր արտասանել իր տիտրերը։" },
+        "they": { "en": "On ours, every weaver is on the wall, with a portrait. The pavilion is an archive of hands. Yours is an archive of one man’s shoulders.", "it": "Da noi ogni tessitrice è sulla parete, con un ritratto. Il padiglione è un archivio di mani. Il vostro è un archivio delle spalle di un uomo solo.", "hy": "Մեզ մոտ ամեն ջուլհակ պատին է՝ դիմանկարով։ Տաղավարը ձեռքերի արխիվ է։ Ձերը՝ մեկ մարդու ուսերի արխիվ։" },
+        "replies": [
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": { "en": "How did you decide the order of names? Our students are fighting about it.", "it": "Come avete deciso l’ordine dei nomi? I nostri studenti ci litigano sopra.", "hy": "Անունների հերթականությունն ինչպե՞ս որոշեցիք։ Մեր ուսանողները դրա համար կռվում են։" },
+            "react": { "en": "Alphabetical. The only fair system. Ask anyone called Zadik.", "it": "Ordine alfabetico. L’unico sistema equo. Chiedete a chiunque si chiami Zadik.", "hy": "Այբբենական՝ լատինատառ։ Միակ արդար համակարգը։ Հարցրեք Զադիկին։" } },
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "A credit list is a map. Yours is the only one in Venice drawn in thread.", "it": "Un elenco di crediti è una mappa. Il vostro è l’unico a Venezia disegnato col filo.", "hy": "Տիտրերի ցուցակը քարտեզ է։ Ձերը Վենետիկում միակն է, որ թելով է գծված։" },
+            "react": { "en": "…That’s good. That’s going in the catalogue. Credited to you, obviously.", "it": "…Bella. Questa va in catalogo. Citando voi, ovviamente.", "hy": "…Լավն է։ Կատալոգ է մտնում։ Ձեր անունով, իհարկե։" } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "One man’s shoulders and Aram’s. Aram’s would like a credit too.", "it": "Le spalle di un uomo, e quelle di Aram. Anche quelle di Aram vorrebbero un credito.", "hy": "Մեկ մարդու ուսերը, և Արամինը։ Արամի ուսերն էլ են ուզում տիտրերում լինել։" },
+            "react": { "en": "Aram’s shoulders are on our list now. Bottom corner. Small font.", "it": "Le spalle di Aram ora sono nel nostro elenco. In basso nell’angolo. In piccolo.", "hy": "Արամի ուսերն արդեն մեր ցուցակում են։ Ներքևի անկյունում։ Մանր տառերով։" } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": { "en": "You know every name by heart. Do you know the guard’s?", "it": "Sapete tutti i nomi a memoria. Anche quello del custode?", "hy": "Բոլոր անուններն անգիր գիտեք։ Պահակինն էլ գիտե՞ք։" },
+            "react": { "en": "Of course. The guard is on the list. Everyone is on the list. You are very nearly on the list.", "it": "Certo. Il custode è nell’elenco. Sono tutti nell’elenco. Voi ci siete quasi.", "hy": "Իհարկե։ Պահակը ցուցակում է։ Բոլորը ցուցակում են։ Դուք էլ գրեթե ցուցակում եք։" } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Show of hands: who knows who made the units? Exactly. Who knows who wove the pink carpet? Read our wall. All of it. It’s long.", "it": "Alzate la mano: chi sa chi ha fatto gli elementi? Appunto. Chi sa chi ha tessuto il tappeto rosa? Leggete la nostra parete. Tutta. È lunga.", "hy": "Ձեռք բարձրացրեք՝ ո՞վ գիտի, թե ով է պատրաստել միավորները։ Ահա։ Ո՞վ գիտի, թե ով է գործել վարդագույն գորգը։ Կարդացեք մեր պատը։ Ամբողջը։ Երկար է։" },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "It’s the best wall text in Venice. The only one we read to the end.", "it": "È il miglior testo in sala di Venezia. L’unico che abbiamo letto fino in fondo.", "hy": "Վենետիկի լավագույն պատի տեքստն է։ Միակը, որ մինչև վերջ կարդացինք։" },
+            "react": { "en": "Because it’s names, not theory. Names you finish. Theory you skim.", "it": "Perché sono nomi, non teoria. I nomi si finiscono. La teoria si sfoglia.", "hy": "Որովհետև անուններ են, ոչ տեսություն։ Անունները մինչև վերջ ես կարդում, տեսությունը՝ թռուցիկ։" } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": { "en": "Very long. Lovely to see a wall text doing so much of the work.", "it": "Lunghissimo. Che bello vedere un testo in sala che si fa carico di tanto lavoro.", "hy": "Շատ երկար է։ Հաճելի է տեսնել պատի տեքստ, որ գործի այդքան մեծ մասն է անում։" },
+            "react": { "en": "The wall text didn’t knot anything. The wall text is just grateful.", "it": "Il testo in sala non ha annodato niente. Il testo in sala è solo riconoscente.", "hy": "Պատի տեքստը ոչինչ չի հանգուցել։ Պատի տեքստը պարզապես երախտապարտ է։" } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": { "en": "Hands up who carried something today. See? Our credits are on their shoulders.", "it": "Alzi la mano chi oggi ha portato qualcosa. Visto? I nostri crediti sono sulle loro spalle.", "hy": "Ձեռք բարձրացրեք, ով այսօր ինչ-որ բան է տարել։ Տեսա՞ք։ Մեր տիտրերը նրանց ուսերին են։" },
+            "react": { "en": "Then lend us some shoulders in November. We have three carpets to roll.", "it": "Allora prestateci qualche spalla a novembre. Abbiamo tre tappeti da arrotolare.", "hy": "Ուրեմն նոյեմբերին մի քանի ուս փոխ տվեք։ Երեք գորգ ունենք փաթաթելու։" } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": { "en": "Honest question. Why is a carpet ‘craft’ and a stripe on canvas ‘art’? Who decided? Someone in a very cold museum, I suspect.", "it": "Domanda sincera. Perché un tappeto è «artigianato» e una striscia su tela è «arte»? Chi l’ha deciso? Qualcuno in un museo molto freddo, sospetto.", "hy": "Անկեղծ հարց։ Ինչո՞ւ է գորգը «արհեստ», իսկ կտավի վրա գիծը՝ «արվեստ»։ Ո՞վ որոշեց։ Կասկածում եմ՝ ինչ-որ մեկը մի շատ սառը թանգարանում։" },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": { "en": "The same people who decided a walk isn’t a pavilion. We’re in the same queue.", "it": "Gli stessi che hanno deciso che una passeggiata non è un padiglione. Siamo nella stessa coda.", "hy": "Նույն մարդիկ, ովքեր որոշեցին, որ զբոսանքը տաղավար չէ։ Մենք նույն հերթում ենք։" },
+            "react": { "en": "Then let’s queue together. Bring the Cross. We’ll roll it out like a runner.", "it": "Allora facciamo la coda insieme. Portate la Croce. La srotoliamo come una passatoia.", "hy": "Ուրեմն միասին հերթ կանգնենք։ Խաչը բերեք։ Կփռենք ուղեգորգի պես։" } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": { "en": "If it hangs on a wall and costs a lot, it’s art. Ask your collectors.", "it": "Se sta appeso a una parete e costa tanto, è arte. Chiedete ai vostri collezionisti.", "hy": "Եթե պատից կախված է ու թանկ արժե, արվեստ է։ Հարցրեք ձեր կոլեկցիոներներին։" },
+            "react": { "en": "My collectors are GUIDED, thank you. The artist guides the collector. Never the other way round.", "it": "I miei collezionisti sono GUIDATI, grazie. È l’artista che guida il collezionista. Mai il contrario.", "hy": "Իմ կոլեկցիոներներն ՈՒՂՂՈՐԴՎՈՒՄ են, շնորհակալություն։ Արվեստագետն է ուղղորդում կոլեկցիոներին։ Երբեք հակառակը։" } },
+          { "tac": "flatter", "plays": ["student"], "rapport": 2,
+            "text": { "en": "Anni Albers asked the same thing. You answered it with five rivers.", "it": "Anni Albers si faceva la stessa domanda. Voi avete risposto con cinque fiumi.", "hy": "Աննի Ալբերսը նույն հարցն էր տալիս։ Դուք պատասխանեցիք հինգ գետով։" },
+            "react": { "en": "Anni would have asked about the warp first. Everyone serious asks about the warp. Students, ask about the warp.", "it": "Anni avrebbe chiesto prima dell’ordito. Chi è serio chiede sempre dell’ordito. Studenti, chiedete dell’ordito.", "hy": "Աննին նախ հենքի մասին կհարցներ։ Բոլոր լուրջ մարդիկ հենքի մասին են հարցնում։ Ուսանողներ, հարցրեք հենքի մասին։" } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They steer, gently and unstoppably, toward the history of cotton.", "it": "Vira, con dolcezza e senza scampo, verso la storia del cotone.", "hy": "Մեղմորեն ու անկասելիորեն զրույցը տանում է դեպի բամբակի պատմությունը։" },
+        "they": { "en": "You know cotton built whole cities in Europe? Mills, fortunes, museums. And those museums still put weaving in the basement, labelled ‘decorative’.", "it": "Lo sapete che il cotone ha costruito intere città in Europa? Filande, fortune, musei. E quei musei la tessitura la mettono ancora in cantina, etichettata «decorativa».", "hy": "Գիտե՞ք, որ բամբակը Եվրոպայում ամբողջ քաղաքներ է կառուցել։ Մանարաններ, հարստություններ, թանգարաններ։ Ու այդ թանգարանները գործվածքը մինչև հիմա նկուղում են պահում՝ «դեկորատիվ» պիտակով։" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": { "en": "We had to look up ‘dhurrie’. The students now correct us.", "it": "Abbiamo dovuto cercare «dhurrie». Ora gli studenti ci correggono.", "hy": "Ստիպված «դհուրի» բառը փնտրեցինք։ Հիմա ուսանողները մեզ են ուղղում։" },
+            "react": { "en": "Good. Students should correct everyone. That’s what students are for.", "it": "Bene. Gli studenti devono correggere tutti. Servono a questo.", "hy": "Լավ է։ Ուսանողները պետք է բոլորին ուղղեն։ Դրա համար են։" } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": { "en": "A collector told us they moved a Richter to hang one of your sketches.", "it": "Un collezionista ci ha detto di aver spostato un Richter per appendere un vostro bozzetto.", "hy": "Մի կոլեկցիոներ ասաց, որ Ռիխտերը տեղափոխել է՝ ձեր էսքիզներից մեկը կախելու համար։" },
+            "react": { "en": "Moved it where? No. Tell them the weavers want photos of it in situ. With the Richter in the corridor.", "it": "Spostato dove? No. Ditegli che le tessitrici vogliono le foto in situ. Col Richter in corridoio.", "hy": "Տեղափոխել՝ ո՞ւր։ Ոչ։ Ասեք, որ ջուլհակներն ուզում են տեղում արված լուսանկարներ։ Ռիխտերը՝ միջանցքում։" } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "‘Decorative’ is just what critics call things people actually like.", "it": "«Decorativo» è come i critici chiamano le cose che piacciono davvero alla gente.", "hy": "Քննադատները «դեկորատիվ» են անվանում այն, ինչ մարդկանց իսկապես դուր է գալիս։" },
+            "react": { "en": "Ha. And ‘critical’ is what they call things nobody stands near.", "it": "Ah. E «critico» è come chiamano le cose a cui nessuno si avvicina.", "hy": "Հա՜։ Իսկ «քննադատական» են անվանում այն, ինչի մոտ ոչ ոք չի կանգնում։" } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "We asked about carpets. We’re on cotton. Is the next stop the Indus Valley?", "it": "Abbiamo chiesto dei tappeti. Siamo al cotone. La prossima fermata è la valle dell’Indo?", "hy": "Գորգերի մասին հարցրինք։ Հասանք բամբակին։ Հաջորդ կանգառը Ինդոսի հովի՞տն է։" },
+            "react": { "en": "The Indus Valley is the FIRST stop. Five thousand years. I was skipping ahead for you.", "it": "La valle dell’Indo è la PRIMA fermata. Cinquemila anni. Stavo saltando avanti per voi.", "hy": "Ինդոսի հովիտը ԱՌԱՋԻՆ կանգառն է։ Հինգ հազար տարի։ Ձեզ համար առաջ էի թռչում։" } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "See them nodding? Everyone knows. The history of the Western art world is not the history of the world. It’s one wing of one museum.", "it": "Li vedete annuire? Lo sanno tutti. La storia dell’arte occidentale non è la storia del mondo. È un’ala di un museo.", "hy": "Տեսնո՞ւմ եք՝ գլխով են անում։ Բոլորը գիտեն։ Արևմտյան արվեստի աշխարհի պատմությունն աշխարհի պատմությունը չէ։ Մի թանգարանի մի թևն է։" },
+        "replies": [
+          { "tac": "confess", "plays": ["curator"], "rapport": 2,
+            "text": { "en": "Our art history survey gave us one slide. So we left the building and kept walking.", "it": "A storia dell’arte avevamo una diapositiva. Così siamo usciti dall’edificio e abbiamo continuato a camminare.", "hy": "Արվեստի պատմության դասին մեզ մեկ սլայդ հասավ։ Դրա համար դուրս եկանք շենքից ու քայլեցինք առաջ։" },
+            "react": { "en": "One slide! We had half of one. Now we have a pharmacy.", "it": "Una diapositiva! Noi ne avevamo mezza. Adesso abbiamo una farmacia.", "hy": "Մեկ սլա՜յդ։ Մենք կեսն ունեինք։ Հիմա դեղատուն ունենք։" } },
+          { "tac": "ask", "plays": ["critic"], "rapport": -1,
+            "text": { "en": "And which wing are we in right now? It’s a very Venetian pharmacy.", "it": "E adesso in che ala siamo? È una farmacia molto veneziana.", "hy": "Իսկ հիմա ո՞ր թևում ենք։ Շատ վենետիկյան դեղատուն է։" },
+            "react": { "en": "A Venetian pharmacy holding five rivers. That isn’t a wing. That’s a handshake.", "it": "Una farmacia veneziana che contiene cinque fiumi. Non è un’ala. È una stretta di mano.", "hy": "Վենետիկյան դեղատուն, որի մեջ հինգ գետ կա։ Դա թև չէ։ Ձեռքսեղմում է։" } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": 0,
+            "text": { "en": "One wing, one gift shop, nine hundred tote bags. Not one of them hand-spun.", "it": "Un’ala, un bookshop, novecento tote bag. Nemmeno una filata a mano.", "hy": "Մեկ թև, մեկ խանութ, ինը հարյուր տոպրակ։ Ոչ մեկը՝ ձեռքով մանված։" },
+            "react": { "en": "Machine-woven totes. We noticed. We notice everything with a thread in it.", "it": "Tote bag tessute a macchina. Ce ne siamo accorti. Ci accorgiamo di tutto ciò che ha un filo.", "hy": "Մեքենայով գործված տոպրակներ։ Նկատեցինք։ Մենք նկատում ենք ամեն ինչ, որ թել ունի։" } }
+        ]
+      }
+    },
+    {
+      "move": "the-collector",
+      "even": {
+        "they": { "en": "A collector came by this morning. Wanted the pink carpet. For a STAIRWELL. The artist should guide the collector. Tell me yours do as they’re told.", "it": "Stamattina è passato un collezionista. Voleva il tappeto rosa. Per una TROMBA DELLE SCALE. L’artista deve guidare il collezionista. Ditemi che i vostri obbediscono.", "hy": "Այսօր առավոտյան մի կոլեկցիոներ եկավ։ Վարդագույն գորգն էր ուզում։ ԱՍՏԻՃԱՆԱՎԱՆԴԱԿԻ համար։ Արվեստագետը պետք է ուղղորդի կոլեկցիոներին։ Ասեք, որ ձերոնք լսում են ձեզ։" },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": { "en": "Ours asked for a unit for the garden. We said only if they come and carry it.", "it": "Il nostro ha chiesto un elemento per il giardino. Gli abbiamo detto: solo se viene a portarselo.", "hy": "Մերը մի միավոր ուզեց պարտեզի համար։ Ասացինք՝ միայն եթե ինքը գա ու տանի։" },
+            "react": { "en": "Yes! Make them carry it. Collect with your arms. I’m going to start saying that.", "it": "Sì! Fateglielo portare. Collezionare a braccia. Comincerò a dirlo anch’io.", "hy": "Այո՜։ Թող ինքը տանի։ Հավաքածու՝ սեփական ձեռքերով։ Սկսելու եմ այդպես ասել։" } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": { "en": "Ours asked if the Cross folds.", "it": "Il nostro ha chiesto se la Croce si piega.", "hy": "Մերը հարցրեց՝ Խաչը ծալվո՞ւմ է։" },
+            "react": { "en": "And does it? Don’t tell me. Collectors will find out.", "it": "E si piega? Non ditemelo. I collezionisti lo scopriranno.", "hy": "Իսկ ծալվո՞ւմ է։ Մի ասեք։ Կոլեկցիոներները կպարզեն։" } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "A stairwell is very brave for a carpet. Most only get the floor.", "it": "Che coraggio, per un tappeto, la tromba delle scale. Di solito tocca il pavimento.", "hy": "Աստիճանավանդակը շատ համարձակ է գորգի համար։ Մեծ մասին միայն հատակն է բաժին ընկնում։" },
+            "react": { "en": "It was NEVER the floor. It hangs. It is a monument. You knew that.", "it": "Non è MAI stato per il pavimento. Si appende. È un monumento. Lo sapevate.", "hy": "Այն ԵՐԲԵՔ հատակի համար չի եղել։ Կախվում է։ Հուշարձան է։ Դուք դա գիտեիք։" } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "“The artist should guide the collector,” they say, for the third time.", "it": "«L’artista deve guidare il collezionista», ripete, per la terza volta.", "hy": "«Արվեստագետը պետք է ուղղորդի կոլեկցիոներին»,— ասում է երրորդ անգամ։" },
+        "they": { "en": "I told them: you don’t buy a carpet, you join a lineage. The weavers, the rivers, five thousand years. They asked about shipping. I am still guiding them.", "it": "Gliel’ho detto: un tappeto non si compra, si entra in una stirpe. Le tessitrici, i fiumi, cinquemila anni. Ha chiesto della spedizione. Sto ancora facendo da guida.", "hy": "Ասացի՝ գորգ չեն գնում, տոհմի են միանում։ Ջուլհակները, գետերը, հինգ հազար տարի։ Առաքման մասին հարցրեց։ Դեռ ուղղորդում եմ։" },
+        "replies": [
+          { "tac": "flatter", "plays": ["collector"], "rapport": 2,
+            "text": { "en": "That collector will tell your lineage story at every dinner for years. That’s guidance.", "it": "Quel collezionista racconterà la vostra stirpe a ogni cena, per anni. Questa è guida.", "hy": "Այդ կոլեկցիոները տարիներ շարունակ ամեն ընթրիքի ձեր տոհմի պատմությունը կպատմի։ Ահա ուղղորդումը։" },
+            "react": { "en": "Dinner is where lineages go to be repeated badly. It still counts. Thank you.", "it": "A cena le stirpi si ripetono male. Vale lo stesso. Grazie.", "hy": "Ընթրիքներին տոհմերը վատ են կրկնվում։ Միևնույն է՝ հաշվվում է։ Շնորհակալություն։" } },
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": { "en": "Our collectors ask how much plaster weighs. We still don’t know.", "it": "I nostri collezionisti chiedono quanto pesa il gesso. Ancora non lo sappiamo.", "hy": "Մեր կոլեկցիոներները հարցնում են՝ գիպսը որքան է կշռում։ Մինչև հիմա չգիտենք։" },
+            "react": { "en": "Guess high. Collectors respect weight. Nobody ever bought a feather twice.", "it": "Sparate alto. I collezionisti rispettano il peso. Nessuno ha mai comprato due volte una piuma.", "hy": "Շատ ասեք։ Կոլեկցիոներները ծանրություն են հարգում։ Ոչ ոք երբեք փետուր երկու անգամ չի գնել։" } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "To be fair, five thousand years is a lot to fit in a crate.", "it": "A essere onesti, cinquemila anni sono tanti da far stare in una cassa.", "hy": "Արդարության համար՝ հինգ հազար տարին դժվար է արկղի մեջ տեղավորել։" },
+            "react": { "en": "A crate, a crate, everyone wants the crate. The lineage travels free.", "it": "La cassa, la cassa, tutti vogliono la cassa. La stirpe viaggia gratis.", "hy": "Արկղ, արկղ, բոլորն արկղ են ուզում։ Տոհմն անվճար է ճամփորդում։" } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": { "en": "That’s three times you’ve said guide. Is the collector here? Are they lost?", "it": "È la terza volta che dite «guidare». Il collezionista è qui? Si è perso?", "hy": "Երրորդ անգամ եք «ուղղորդել» ասում։ Կոլեկցիոներն այստե՞ղ է։ Մոլորվե՞լ է։" },
+            "react": { "en": "They’re inside. Measuring the stairwell in their head. I can feel it from here.", "it": "È dentro. Sta misurando a mente la tromba delle scale. Lo sento da qui.", "hy": "Ներսում է։ Մտքում չափում է աստիճանավանդակը։ Այստեղից զգում եմ։" } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Our collectors follow the artist. Yours follow… the Cross? Down a calle? That’s not collecting. That’s a procession.", "it": "I nostri collezionisti seguono l’artista. I vostri seguono… la Croce? Giù per una calle? Non è collezionismo. È una processione.", "hy": "Մեր կոլեկցիոներները հետևում են արվեստագետին։ Ձերոնք հետևում են… Խաչի՞ն։ Նրբանցքո՞վ։ Դա հավաքորդություն չէ։ Թափոր է։" },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": { "en": "Mostly they follow it to the bar. We take what we can get.", "it": "Perlopiù la seguono fino al bar. Ci accontentiamo.", "hy": "Հիմնականում հետևում են մինչև բար։ Ինչ կա, դրանով բավարարվում ենք։" },
+            "react": { "en": "Honest. The bar is a lineage too. The longest one in Venice.", "it": "Onesti. Anche il bar è una stirpe. La più lunga di Venezia.", "hy": "Անկեղծ է։ Բարն էլ է տոհմ։ Վենետիկի ամենաերկարը։" } },
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 0,
+            "text": { "en": "A procession is collecting in public. Everybody gets a share.", "it": "Una processione è collezionismo in pubblico. Ognuno ha la sua quota.", "hy": "Թափորը հրապարակային հավաքորդություն է։ Ամեն մեկն իր բաժինն է ստանում։" },
+            "react": { "en": "Shared authorship on foot. I hate how good that is. I want it on a carpet.", "it": "Autorialità condivisa, a piedi. Odio quanto è bella. La voglio su un tappeto.", "hy": "Համահեղինակություն՝ ոտքով։ Ատում եմ, թե որքան լավն է։ Ուզում եմ այն գորգի վրա։" } },
+          { "tac": "namedrop", "plays": ["collector","tourist"], "rapport": -1,
+            "text": { "en": "One collector carried a unit over the Accademia bridge. Ask them who guides who.", "it": "Un collezionista ha portato un elemento sul ponte dell’Accademia. Chiedetegli chi guida chi.", "hy": "Մի կոլեկցիոներ միավորը տարավ Ակադեմիայի կամրջով։ Հարցրեք նրան՝ ով ում է ուղղորդում։" },
+            "react": { "en": "Then they’re crew, not a collector. Put them on your wall text. Bottom corner.", "it": "Allora è della squadra, altro che collezionista. Il suo nome va nel testo in sala. In basso nell’angolo.", "hy": "Ուրեմն նա անձնակազմից է, ոչ թե կոլեկցիոներ։ Գրեք նրան ձեր պատի տեքստում։ Ներքևի անկյունում։" } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": { "en": "Between us? My hardest day was the weavers watching the opening on a phone. The work is here, the hands are at home. What’s yours?", "it": "Tra noi? Il giorno più duro è stato vedere le tessitrici seguire l’inaugurazione su un telefono. L’opera è qui, le mani sono a casa. E il vostro?", "hy": "Մեր մեջ ասած՝ ամենադժվար օրս այն էր, երբ ջուլհակները բացումը հեռախոսով էին դիտում։ Գործն այստեղ է, ձեռքերը՝ տանը։ Իսկ ձե՞րը։" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "The night the units dry. We can’t carry them yet, and we can’t stop checking.", "it": "La notte in cui gli elementi asciugano. Non si possono ancora portare, e non smettiamo di controllarli.", "hy": "Այն գիշերը, երբ միավորները չորանում են։ Դեռ չենք կարող տանել, ու չենք կարողանում չստուգել։" },
+            "react": { "en": "Waiting on a material. Yes. A carpet takes months of that. You get one night. Lucky.", "it": "Aspettare un materiale. Sì. Un tappeto ne richiede mesi. A voi tocca una notte. Fortunati.", "hy": "Նյութին սպասել։ Այո։ Գորգը դրան ամիսներ է պահանջում։ Ձեզ մեկ գիշեր է բաժին ընկնում։ Բախտավորներ։" } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": 1,
+            "text": { "en": "A tourist asked if the Cross comes in other colours.", "it": "Un turista ha chiesto se la Croce c’è anche in altri colori.", "hy": "Մի զբոսաշրջիկ հարցրեց՝ Խաչն ուրիշ գույներով լինո՞ւմ է։" },
+            "react": { "en": "Pink, saffron, indigo. Send them here. We do colours.", "it": "Rosa, zafferano, indaco. Mandatelo qui. I colori li facciamo noi.", "hy": "Վարդագույն, զաֆրանագույն, ինդիգո։ Ուղարկեք այստեղ։ Գույները մեզ մոտ են։" } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -2,
+            "text": { "en": "Then take the work to them. A walk would.", "it": "Allora portategliela voi. Una passeggiata lo farebbe.", "hy": "Ուրեմն գործը տարեք նրանց մոտ։ Զբոսանքը կտաներ։" },
+            "react": { "en": "We ARE taking it home. In crates, with a plan. Not on our backs, thank you.", "it": "Ce la STIAMO portando, a casa. In casse, con un piano. Non sulle spalle, grazie.", "hy": "ՏԱՆՈՒՄ ենք տուն։ Արկղերով, ծրագրով։ Ոչ թե մեջքներիս վրա, շնորհակալություն։" } }
+        ]
+      },
+      "ahead": {
+        "tell": { "en": "They thank the weavers again, though nobody has said anything nice yet.", "it": "Ringrazia di nuovo le tessitrici, anche se nessuno ha ancora detto niente di carino.", "hy": "Նորից շնորհակալություն է հայտնում ջուլհակներին, թեև դեռ ոչ ոք լավ բան չի ասել։" },
+        "they": { "en": "Off the record: I’m tired. Every interview, I correct the headline. It’s not mine! It’s ours! What do you correct in yours?", "it": "Detto tra noi: non ne posso più. A ogni intervista correggo il titolo. Non è mio! È nostro! Voi cosa correggete nelle vostre?", "hy": "Մեր մեջ ասած՝ հոգնել եմ։ Ամեն հարցազրույցից հետո վերնագիրն եմ ուղղում։ Իմը չէ՜։ Մերն է՜։ Իսկ դուք ձերում ի՞նչ եք ուղղում։" },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": { "en": "That we’re not lost. Every interview starts with “so where is the pavilion?”", "it": "Che non ci siamo persi. Ogni intervista comincia con «quindi, dov’è il padiglione?»", "hy": "Որ մոլորված չենք։ Ամեն հարցազրույց սկսվում է «իսկ որտե՞ղ է տաղավարը» հարցով։" },
+            "react": { "en": "Ours starts with “where is the pharmacy?” Same confusion. Better shelves.", "it": "Le nostre con «dov’è la farmacia?». Stessa confusione. Scaffali migliori.", "hy": "Մերը սկսվում է «որտե՞ղ է դեղատունը» հարցով։ Նույն խառնաշփոթը։ Ավելի լավ դարակներ։" } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": 1,
+            "text": { "en": "That the Cross isn’t a metaphor. It’s just very long.", "it": "Che la Croce non è una metafora. È solo molto lunga.", "hy": "Որ Խաչը փոխաբերություն չէ։ Պարզապես շատ երկար է։" },
+            "react": { "en": "Everything is a metaphor in Venice. Especially long things.", "it": "A Venezia tutto è metafora. Soprattutto le cose lunghe.", "hy": "Վենետիկում ամեն ինչ փոխաբերություն է։ Հատկապես երկար բաները։" } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": { "en": "It must be hard, being that humble in every single interview.", "it": "Dev’essere dura, essere così umili in ogni singola intervista.", "hy": "Երևի դժվար է՝ ամեն հարցազրույցում այդքան համեստ լինել։" },
+            "react": { "en": "Exhausting. Generosity is a full-time job. I’d delegate it, but that would be cheating.", "it": "Sfiancante. La generosità è un lavoro a tempo pieno. La delegherei, ma sarebbe barare.", "hy": "Հյուծիչ է։ Առատաձեռնությունը լրիվ դրույքով աշխատանք է։ Կպատվիրակեի, բայց դա խաբեություն կլիներ։" } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": { "en": "You just thanked the weavers again. Nobody asked. It’s lovely. Do it once more, for the phones.", "it": "Avete appena ringraziato di nuovo le tessitrici. Nessuno l’aveva chiesto. È bellissimo. Rifatelo, per i telefoni.", "hy": "Նորից շնորհակալություն հայտնեցիք ջուլհակներին։ Ոչ ոք չէր խնդրել։ Հրաշալի է։ Մի անգամ էլ, հեռախոսների համար։" },
+            "react": { "en": "Thank you, weavers. There. Film that. They’ll watch it at home tonight.", "it": "Grazie, tessitrici. Ecco. Filmate. Stasera lo guardano a casa.", "hy": "Շնորհակալություն, ջուլհակներ։ Ահա։ Տեսագրեք։ Այսօր երեկոյան տանը կդիտեն։" } }
+        ]
+      },
+      "behind": {
+        "they": { "en": "Since everyone’s listening: my dream is the whole show back home, weavers in the front row. And yours? Don’t say a bigger pavilion.", "it": "Visto che ascoltano tutti: il mio sogno è tutta la mostra a casa, con le tessitrici in prima fila. E il vostro? Non dite un padiglione più grande.", "hy": "Քանի որ բոլորը լսում են՝ երազանքս ամբողջ ցուցադրությունը տանն է, ջուլհակներն՝ առաջին շարքում։ Իսկ ձե՞րը։ Միայն չասեք՝ ավելի մեծ տաղավար։" },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 2,
+            "text": { "en": "A walk where every student who cast a unit is named out loud at every bridge.", "it": "Una passeggiata in cui ogni studente che ha colato un elemento viene chiamato per nome a ogni ponte.", "hy": "Զբոսանք, որտեղ միավոր ձուլած ամեն ուսանողի անունը բարձրաձայն հնչի ամեն կամրջի վրա։" },
+            "react": { "en": "Names read at bridges. That’s a credits sequence. Do it, and send me the film.", "it": "Nomi letti sui ponti. Sono titoli di coda. Fatelo, e mandatemi il video.", "hy": "Կամուրջների վրա հնչող անուններ։ Դա տիտրեր են։ Արեք, ու տեսանյութն ինձ ուղարկեք։" } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": { "en": "A collector wants the walk in their city next year. We said only on foot.", "it": "Un collezionista vuole la passeggiata nella sua città l’anno prossimo. Abbiamo detto: solo a piedi.", "hy": "Մի կոլեկցիոներ հաջորդ տարի զբոսանքն ուզում է իր քաղաքում։ Ասացինք՝ միայն ոտքով։" },
+            "react": { "en": "On foot, from Venice? That’s not a tour, that’s a commitment. Pack snacks.", "it": "A piedi, da Venezia? Non è una tournée, è un impegno. Portatevi la merenda.", "hy": "Ոտքո՞վ՝ Վենետիկից։ Դա հյուրախաղ չէ, պարտավորություն է։ Ուտելու բան վերցրեք։" } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": { "en": "A bigger pavilion.", "it": "Un padiglione più grande.", "hy": "Ավելի մեծ տաղավար։" },
+            "react": { "en": "I told you not to say that. Everyone says that. Even me, at night.", "it": "Vi avevo detto di non dirlo. Lo dicono tutti. Anch’io, di notte.", "hy": "Ասացի՝ դա չասեք։ Բոլորն են դա ասում։ Նույնիսկ ես՝ գիշերները։" } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": { "en": "The crowd follows the Cross and they follow the crowd, reading the students’ names off the units. A card for Aram: “Our curator. Say the pharmacy sent you.”", "it": "La folla segue la Croce e il Pakistan segue la folla, leggendo i nomi degli studenti sugli elementi. Un biglietto per Aram: «La nostra curatela. Dite che vi manda la farmacia.»", "hy": "Ամբոխը հետևում է Խաչին, իսկ նա՝ ամբոխին՝ միավորների վրայից կարդալով ուսանողների անունները։ Մի այցեքարտ Արամին՝ «Մեր համադրողը։ Ասեք, որ դեղատունն է ձեզ ուղարկել»։" },
+    "friends": { "en": "The crowd drifts back to the carpets. They don’t. “Next time bring the students. I want every name for our thank-you wall.”", "it": "La folla torna pian piano ai tappeti. Il Pakistan no. «La prossima volta portate gli studenti. Voglio tutti i nomi per la parete dei ringraziamenti.»", "hy": "Ամբոխը կամաց վերադառնում է գորգերի մոտ։ Նա՝ ոչ։ «Հաջորդ անգամ ուսանողներին բերեք։ Մեր շնորհակալության պատի համար բոլորի անուններն եմ ուզում»։" },
+    "room": { "en": "The crowd is yours. They’re already back inside, adding one more name to the wall text, quickly, in very small type.", "it": "La folla è vostra. Il Pakistan è già rientrato e aggiunge un nome al testo in sala, in fretta, in caratteri piccolissimi.", "hy": "Ամբոխը ձերն է։ Նա արդեն ներսում է ու պատի տեքստին ևս մեկ անուն է ավելացնում՝ արագ, շատ մանր տառերով։" },
+    "cold": { "en": "“Lovely chalk,” they say, and go back to the pharmacy. You’ve lost them, and made a rival with a very long credits list.", "it": "«Bel gessetto», dice il Pakistan, e torna in farmacia. L’avete perso, e vi siete fatti un rivale con un elenco di crediti lunghissimo.", "hy": "«Սիրուն կավիճ է»,— ասում է նա ու վերադառնում դեղատուն։ Կորցրիք նրան և մրցակից ձեռք բերեցիք՝ շատ երկար տիտրերով։" },
+    "lost": { "en": "All twelve go inside to read the credits. It takes a while. Nobody comes out. The Cross waits on the fondamenta.", "it": "Tutti e dodici entrano a leggere i crediti. Ci vuole un po’. Non esce nessuno. La Croce aspetta sulla fondamenta.", "hy": "Տասներկուսն էլ ներս են մտնում տիտրերը կարդալու։ Երկար է տևում։ Ոչ ոք դուրս չի գալիս։ Խաչը սպասում է ջրափին։" },
+    "draw": { "en": "A draught moves the three carpets and everyone turns to watch. Nobody won. Somebody thanks the weavers.", "it": "Uno spiffero muove i tre tappeti e tutti si girano a guardare. Non ha vinto nessuno. Qualcuno ringrazia le tessitrici.", "hy": "Միջանցիկ քամին շարժում է երեք գորգերը, ու բոլորը շրջվում են նայելու։ Ոչ ոք չհաղթեց։ Ինչ-որ մեկը շնորհակալություն է հայտնում ջուլհակներին։" }
+  }
+}

@@ -1,0 +1,1032 @@
+{
+  "id": "spain",
+  "version": 2,
+  "note": "A soft-spoken, wry flea-market archivist who shrugs at prestige: proud of twenty years of postcards hung without hierarchy in an “anti-museum”; rattled, they tell the story of where a card was bought, sort things into rows and hand you a postcard instead of an answer. Jokes stay on postcards, flea markets, clichés and the new building; never the 8 May closure or the Lions withdrawal.",
+  "where": {
+    "en": "Outside the Spanish Pavilion, by the postcard stand",
+    "it": "Davanti al Padiglione Spagna, accanto al chiosco delle cartoline",
+    "hy": "Իսպանիայի տաղավարի դիմաց՝ բացիկների կրպակի մոտ"
+  },
+  "intro": {
+    "en": "the Spanish Pavilion’s curator",
+    "it": "chi cura il Padiglione Spagna",
+    "hy": "Իսպանիայի տաղավարի համադրողը"
+  },
+  "crowd": ["tourist","tourist","tourist","student","student","student","critic","critic","influencer","influencer","curator","collector"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Ah. The walk. I think we have you already. Somewhere in the blue room, third row from the top. Or on the procession wall. Come in. Nothing is for sale.",
+          "it": "Ah. La passeggiata. Credo che vi abbiamo già. Da qualche parte nella sala blu, terza fila dall’alto. O sulla parete delle processioni. Entrate. Niente è in vendita.",
+          "hy": "Ա՜։ Զբոսանքը։ Կարծեմ՝ դուք արդեն մեզ մոտ կաք։ Կապույտ սրահում, վերևից երրորդ շարքում։ Կամ թափորների պատին։ Ներս եկեք։ Ոչինչ վաճառքի չէ։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","critic"],
+            "rapport": 2,
+            "text": {
+              "en": "I lost an hour in one blue wall. I’ll never see a beach postcard the same way.",
+              "it": "Ho perso un’ora in una parete blu. Non vedrò più le cartoline di spiagge allo stesso modo.",
+              "hy": "Մի կապույտ պատի մեջ մեկ ժամ կորցրի։ Լողափի բացիկներին այլևս նույն կերպ չեմ նայի։"
+            },
+            "react": {
+              "en": "Nobody should. That was the plan. Well. There was no plan. There was a flea market.",
+              "it": "Nessuno dovrebbe. Era quello il piano. Be’. Non c’era un piano. C’era un mercatino.",
+              "hy": "Ոչ ոք էլ չպետք է նայի։ Դա էր ծրագիրը։ Դե՜։ Ծրագիր չկար։ Հնաշուկա կար։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "Nothing for sale? In Venice? Most radical thing in the Giardini.",
+              "it": "Niente in vendita? A Venezia? È la cosa più radicale dei Giardini.",
+              "hy": "Ոչինչ վաճառքի չէ՞։ Վենետիկո՞ւմ։ Ջարդինիի ամենառադիկալ բանն է։"
+            },
+            "react": {
+              "en": "The souvenir stand by the gate agrees. They’ve stopped waving at us.",
+              "it": "Il chiosco dei souvenir all’ingresso è d’accordo. Hanno smesso di salutarci.",
+              "hy": "Մուտքի մոտի հուշանվերների կրպակը համաձայն է։ Մեզ այլևս ձեռքով չեն անում։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Third row from the top. We’ll need a ladder to see ourselves.",
+              "it": "Terza fila dall’alto. Ci servirà una scala per vederci.",
+              "hy": "Վերևից երրորդ շարք։ Ինքներս մեզ տեսնելու համար սանդուղք պետք կգա։"
+            },
+            "react": {
+              "en": "Everyone needs a ladder. That’s the anti-museum. No eye level. No favourites.",
+              "it": "A tutti serve una scala. È questo l’antimuseo. Niente altezza degli occhi. Niente preferiti.",
+              "hy": "Բոլորին է սանդուղք պետք։ Դա է հակաթանգարանը։ Ոչ աչքի բարձրություն, ոչ սիրելիներ։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Two hundred thousand postcards. Twenty years of Sunday flea markets. Fifty thousand on the walls, no hierarchy, no chronology. And you have… some units?",
+          "it": "Duecentomila cartoline. Vent’anni di mercatini della domenica. Cinquantamila alle pareti, senza gerarchia, senza cronologia. E voi avete… qualche elemento?",
+          "hy": "Երկու հարյուր հազար բացիկ։ Քսան տարվա կիրակնօրյա հնաշուկաներ։ Հիսուն հազարը պատերին՝ առանց հիերարխիայի, առանց ժամանակագրության։ Իսկ դուք ունեք… մի քանի միավո՞ր։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "A few units, walked a thousand times. Repetition is our archive too. We just file it in the calli.",
+              "it": "Pochi elementi, portati a spasso mille volte. Anche la ripetizione è un archivio. Noi lo archiviamo nelle calli.",
+              "hy": "Մի քանի միավոր՝ հազար անգամ զբոսանքի տարված։ Կրկնությունն էլ է արխիվ։ Մենք այն նրբանցքներում ենք արխիվացնում։"
+            },
+            "react": {
+              "en": "Filed in the calli. Yes. Venice is the largest unsorted collection on earth.",
+              "it": "Archiviato nelle calli. Sì. Venezia è la più grande collezione non ordinata del mondo.",
+              "hy": "Նրբանցքներում արխիվացված։ Այո։ Վենետիկն աշխարհի ամենամեծ չդասակարգված հավաքածուն է։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Fifty thousand postcards and not one of where anybody actually is.",
+              "it": "Cinquantamila cartoline e nemmeno una del posto dove uno si trova davvero.",
+              "hy": "Հիսուն հազար բացիկ, ու ոչ մեկը այն տեղից, որտեղ իրականում գտնվում ես։"
+            },
+            "react": {
+              "en": "Of course not. A postcard is always of somewhere else. That is its job. And its sadness.",
+              "it": "Certo che no. Una cartolina è sempre di un altrove. È il suo mestiere. E la sua tristezza.",
+              "hy": "Իհարկե ոչ։ Բացիկը միշտ ուրիշ տեղից է։ Դա է նրա գործը։ Եվ նրա տխրությունը։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "Some units, and a lot of students. They’d make excellent sorters.",
+              "it": "Qualche elemento e un sacco di studenti. Sarebbero ottimi a smistare.",
+              "hy": "Մի քանի միավոր ու շատ ուսանողներ։ Հիանալի տեսակավորողներ կլինեին։"
+            },
+            "react": {
+              "en": "Sorting is the work. Ask anyone at a flea market at six in the morning.",
+              "it": "Smistare è l’opera. Chiedete a chiunque, al mercatino, alle sei del mattino.",
+              "hy": "Տեսակավորելն է գործը։ Հարցրեք ցանկացածին, ով առավոտյան վեցին հնաշուկայում է։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They start sorting the gravel at their feet into rows, with one shoe.",
+          "it": "Comincia a mettere in fila la ghiaia ai suoi piedi, con una scarpa.",
+          "hy": "Սկսում է կոշիկով ոտքերի տակի մանրախիճը շարքերով դասավորել։"
+        },
+        "they": {
+          "en": "Repeat a cliché enough and it opens up. A sunset, a sunset, a sunset, then nothing, then something. Your walk is one image. Once. Where’s the repetition?",
+          "it": "Ripeti un cliché abbastanza e si apre. Un tramonto, un tramonto, un tramonto, poi niente, poi qualcosa. La vostra passeggiata è un’immagine. Una volta. E la ripetizione?",
+          "hy": "Կլիշեն բավական կրկնիր, ու այն կբացվի։ Մայրամուտ, մայրամուտ, մայրամուտ, հետո ոչինչ, հետո ինչ-որ բան։ Ձեր զբոսանքը մեկ պատկեր է։ Մեկ անգամ։ Ո՞ւր է կրկնությունը։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector asked if they could buy the blue wall. Just the blue wall.",
+              "it": "Un collezionista ci ha chiesto se può comprare la parete blu. Solo la parete blu.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ կարո՞ղ է կապույտ պատը գնել։ Միայն կապույտ պատը։"
+            },
+            "react": {
+              "en": "The blue wall is not a wall. It is four thousand walls. Tell them the market opens at six.",
+              "it": "La parete blu non è una parete. Sono quattromila pareti. Ditegli che il mercato apre alle sei.",
+              "hy": "Կապույտ պատը պատ չէ։ Չորս հազար պատ է։ Ասեք՝ շուկան բացվում է ժամը վեցին։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "Same route every day. Ask the fish stall at Rialto. They’re sick of us.",
+              "it": "Stesso percorso ogni giorno. Chiedete al banco del pesce di Rialto. Non ci sopportano più.",
+              "hy": "Ամեն օր նույն երթուղին։ Հարցրեք Ռիալտոյի ձկնավաճառներին։ Մեզնից արդեն հոգնել են։"
+            },
+            "react": {
+              "en": "Then you’re a cliché. Congratulations. Now keep going until it opens up.",
+              "it": "Allora siete un cliché. Complimenti. Ora andate avanti finché non si apre.",
+              "hy": "Ուրեմն դուք կլիշե եք։ Շնորհավորում եմ։ Հիմա շարունակեք, մինչև բացվի։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "It’s brave, filling a brand-new building with things you bought for a euro.",
+              "it": "Che coraggio, riempire un edificio nuovo di zecca di cose comprate a un euro.",
+              "hy": "Համարձակ է՝ բոլորովին նոր շենքը լցնել մեկ եվրոյով գնված բաներով։"
+            },
+            "react": {
+              "en": "Some were fifty cents. The building cost more. That is, if you like, the work.",
+              "it": "Alcune costavano cinquanta centesimi. L’edificio è costato di più. Questa, se volete, è l’opera.",
+              "hy": "Որոշները հիսուն ցենտ արժեին։ Շենքն ավելի թանկ նստեց։ Եթե կուզեք, գործը հենց դա է։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "You’re sorting the gravel. Is that a new room?",
+              "it": "State mettendo in fila la ghiaia. È una sala nuova?",
+              "hy": "Մանրախիճն եք դասավորում։ Նոր սրա՞հ է։"
+            },
+            "react": {
+              "en": "Rocks, room four. Yes. I can’t help it. Don’t step on the grey ones.",
+              "it": "Sassi, sala quattro. Sì. Non riesco a trattenermi. Non pestate quelli grigi.",
+              "hy": "Քարեր, չորրորդ սրահ։ Այո։ Չեմ կարողանում ինձ զսպել։ Մոխրագույնների վրա մի կանգնեք։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "You see? Nobody here can pick a favourite card. Fifty thousand, all equal. And then one walk, with one big Cross at the front. Very… hierarchical, no?",
+          "it": "Visto? Qui nessuno riesce a scegliere una cartolina preferita. Cinquantamila, tutte uguali. E poi una passeggiata, con una grande Croce davanti. Molto… gerarchico, no?",
+          "hy": "Տեսնո՞ւմ եք։ Այստեղ ոչ ոք չի կարողանում սիրելի բացիկ ընտրել։ Հիսուն հազար, բոլորը հավասար։ Հետո մի զբոսանք՝ առջևում մեծ Խաչ։ Շատ… հիերարխիկ է, չէ՞։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 1,
+            "text": {
+              "en": "True. The Cross always goes first. Mostly because it won’t turn corners any other way.",
+              "it": "Vero. La Croce va sempre prima. Soprattutto perché altrimenti non gira gli angoli.",
+              "hy": "Ճիշտ է։ Խաչը միշտ առջևից է գնում։ Հիմնականում որովհետև այլ կերպ անկյուններից չի թեքվում։"
+            },
+            "react": {
+              "en": "Ah. A hierarchy of logistics. The most honest kind. I accept it.",
+              "it": "Ah. Una gerarchia logistica. La più onesta. Accetto.",
+              "hy": "Ա՜։ Լոգիստիկ հիերարխիա։ Ամենաազնիվ տեսակը։ Ընդունում եմ։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "All equal? Then why are the dull ones up by the ceiling?",
+              "it": "Tutte uguali? E perché le noiose stanno sotto il soffitto?",
+              "hy": "Բոլորը հավասա՞ր։ Բա ինչո՞ւ են ձանձրալիները առաստաղի տակ։"
+            },
+            "react": {
+              "en": "Nothing is dull. Some things are just tall. Like your Cross.",
+              "it": "Niente è noioso. Alcune cose sono solo alte. Come la vostra Croce.",
+              "hy": "Ոչինչ ձանձրալի չէ։ Որոշ բաներ պարզապես բարձր են։ Ձեր Խաչի պես։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["critic"],
+            "rapport": 0,
+            "text": {
+              "en": "And who chose which fifty thousand? That sounds like a hierarchy with a ladder.",
+              "it": "E chi ha scelto quali cinquantamila? Sembra una gerarchia con la scala.",
+              "hy": "Իսկ ո՞վ ընտրեց այդ հիսուն հազարը։ Սանդուղքով հիերարխիայի է նման։"
+            },
+            "react": {
+              "en": "Chance, the van and the size of the walls. That is the whole committee.",
+              "it": "Il caso, il furgone e la misura delle pareti. Ecco tutta la commissione.",
+              "hy": "Պատահականությունը, ֆուրգոնը և պատերի չափը։ Ահա ամբողջ հանձնաժողովը։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": {
+          "en": "I love your walk, honestly. It’s a postcard. Red Cross, blue canal, nice light. Greetings from Venice. I already own forty of it, more or less.",
+          "it": "Adoro la vostra passeggiata, davvero. È una cartolina. Croce rossa, canale blu, bella luce. Saluti da Venezia. Ne ho già una quarantina, più o meno.",
+          "hy": "Ձեր զբոսանքը շատ եմ սիրում, անկեղծ։ Բացիկ է։ Կարմիր Խաչ, կապույտ ջրանցք, գեղեցիկ լույս։ Ողջույններ Վենետիկից։ Մոտ քառասուն հատ արդեն ունեմ։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "If we’re a postcard, we’d like to be filed next to your starfish.",
+              "it": "Se siamo una cartolina, archiviateci vicino alle stelle marine.",
+              "hy": "Եթե մենք բացիկ ենք, կուզենայինք ձեր ծովաստղերի կողքին դասվել։"
+            },
+            "react": {
+              "en": "Starfish are very good company. Patient. Repetitive. You’d fit right in.",
+              "it": "Le stelle marine sono ottima compagnia. Pazienti. Ripetitive. Vi trovereste benissimo.",
+              "hy": "Ծովաստղերը հիանալի ընկերակցություն են։ Համբերատար։ Կրկնվող։ Լավ կհարմարվեիք։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "A postcard stays where you pin it. We keep moving. You’d need a flea market on wheels.",
+              "it": "Una cartolina sta dove la appunti. Noi ci muoviamo. Vi servirebbe un mercatino su ruote.",
+              "hy": "Բացիկը մնում է այնտեղ, որտեղ ամրացնես։ Մենք շարժվում ենք։ Ձեզ անիվներով հնաշուկա պետք կլիներ։"
+            },
+            "react": {
+              "en": "There is one. It’s called a van. Don’t ask what’s in it.",
+              "it": "Esiste. Si chiama furgone. Non chiedete cosa c’è dentro.",
+              "hy": "Կա այդպիսին։ Կոչվում է ֆուրգոն։ Մի հարցրեք՝ ինչ կա մեջը։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "Zadik has never been on a postcard. He says it’s a policy.",
+              "it": "Zadik non compare in nessuna cartolina. Dice che è una regola.",
+              "hy": "Զադիկը երբեք բացիկի վրա չի եղել։ Ասում է՝ սկզբունք է։"
+            },
+            "react": {
+              "en": "Everyone is on a postcard. It just hasn’t turned up yet. I’ll look.",
+              "it": "Tutti sono su una cartolina. Solo che non è ancora saltata fuori. Cercherò.",
+              "hy": "Բոլորն էլ ինչ-որ բացիկի վրա կան։ Պարզապես դեռ չի հայտնվել։ Կփնտրեմ։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They answer by telling you where they bought a card. Brussels, a Sunday, raining.",
+          "it": "Risponde raccontando dove ha comprato una cartolina. Bruxelles, una domenica, pioggia.",
+          "hy": "Պատասխանում է՝ պատմելով, թե որտեղ է գնել բացիկը։ Բրյուսել, կիրակի, անձրև։"
+        },
+        "they": {
+          "en": "A Sunday in Brussels, raining, a box of eighty sunsets for two euros. That is a walk. Yours is lovely. But it’s ONE walk. Mine took twenty years.",
+          "it": "Una domenica a Bruxelles, pioggia, una scatola di ottanta tramonti per due euro. Quella è una passeggiata. La vostra è bella. Ma è UNA. La mia ha richiesto vent’anni.",
+          "hy": "Կիրակի Բրյուսելում, անձրև, ութսուն մայրամուտով տուփ՝ երկու եվրոյով։ Ահա դա է զբոսանք։ Ձերը սիրուն է։ Բայց ՄԵԿ զբոսանք է։ Իմը քսան տարի տևեց։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "Twenty years of walking to flea markets. You’re a walking artist. You just bring the pavilion home.",
+              "it": "Vent’anni a piedi per mercatini. Anche voi fate arte camminando. Solo che il padiglione ve lo portate a casa.",
+              "hy": "Քսան տարի ոտքով հնաշուկաներ։ Դուք էլ եք քայլող արվեստագետ։ Պարզապես տաղավարը տուն եք տանում։"
+            },
+            "react": {
+              "en": "A walking artist. I would never say it. But my shoes would.",
+              "it": "Fare arte camminando. Non lo direi mai. Ma le mie scarpe sì.",
+              "hy": "Քայլող արվեստագետ։ Ես երբեք չէի ասի։ Բայց կոշիկներս կասեին։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["student","critic"],
+            "rapport": 2,
+            "text": {
+              "en": "How do you sort two hundred thousand? Our students can’t sort one shelf of moulds.",
+              "it": "Come si smistano duecentomila cartoline? I nostri studenti non riescono a ordinare uno scaffale di stampi.",
+              "hy": "Ինչպե՞ս եք դասավորում երկու հարյուր հազարը։ Մեր ուսանողները կաղապարների մի դարակ չեն կարողանում դասավորել։"
+            },
+            "react": {
+              "en": "Badly, then well, then badly again. Leave everything out for a year. The order arrives.",
+              "it": "Male, poi bene, poi di nuovo male. Lasciate tutto fuori per un anno. L’ordine arriva.",
+              "hy": "Վատ, հետո լավ, հետո նորից վատ։ Ամեն ինչ մեկ տարի դրսում թողեք։ Կարգը ինքը կգա։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "Eighty sunsets for two euros. In Venice that won’t buy one spritz.",
+              "it": "Ottanta tramonti per due euro. A Venezia non ci compri uno spritz.",
+              "hy": "Ութսուն մայրամուտ՝ երկու եվրոյով։ Վենետիկում դրանով մի սպրից էլ չես գնի։"
+            },
+            "react": {
+              "en": "And the spritz doesn’t last twenty years. Usually.",
+              "it": "E lo spritz non dura vent’anni. Di solito.",
+              "hy": "Իսկ սպրիցը քսան տարի չի դիմանում։ Սովորաբար։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -2,
+            "text": {
+              "en": "That’s the third card you’ve told us about. Where did you buy this argument?",
+              "it": "È la terza cartolina che ci raccontate. Dove l’avete comprato, questo argomento?",
+              "hy": "Սա երրորդ բացիկն է, որի մասին պատմում եք։ Այս փաստարկը որտեղի՞ց եք գնել։"
+            },
+            "react": {
+              "en": "Barcelona. A Saturday. Very cheap. Slightly water-damaged. Still works.",
+              "it": "Barcellona. Un sabato. Costava poco. Un po’ rovinato dall’acqua. Funziona ancora.",
+              "hy": "Բարսելոնա։ Շաբաթ օր։ Շատ էժան։ Մի քիչ ջրից փչացած։ Դեռ աշխատում է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See how they agree? A walk is beautiful, once. Then you’ve seen it. A postcard you see a thousand times, until it stops being a postcard. That’s the difference.",
+          "it": "Vedete come annuiscono? Una passeggiata è bella, una volta. Poi l’hai vista. Una cartolina la vedi mille volte, finché smette di essere una cartolina. Ecco la differenza.",
+          "hy": "Տեսնո՞ւմ եք՝ համաձայն են։ Զբոսանքը գեղեցիկ է՝ մեկ անգամ։ Հետո արդեն տեսել ես։ Բացիկը հազար անգամ ես տեսնում, մինչև դադարում է բացիկ լինել։ Ահա տարբերությունը։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Some days we stop seeing the walk ourselves. Then a child asks what it is, and we see it again.",
+              "it": "Certi giorni smettiamo di vederla anche noi. Poi un bambino chiede cos’è, e la rivediamo.",
+              "hy": "Որոշ օրեր մենք էլ ենք դադարում զբոսանքը տեսնել։ Հետո մի երեխա հարցնում է՝ դա ինչ է, ու նորից տեսնում ենք։"
+            },
+            "react": {
+              "en": "Yes. That is exactly the flea-market feeling. Somebody else’s eyes. Thank you.",
+              "it": "Sì. È esattamente la sensazione del mercatino. Gli occhi di qualcun altro. Grazie.",
+              "hy": "Այո։ Ճիշտ հնաշուկայի զգացողությունն է։ Ուրիշի աչքերը։ Շնորհակալություն։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "Seen a thousand times until it disappears. Your press office must be thrilled.",
+              "it": "Vista mille volte finché sparisce. Il vostro ufficio stampa sarà entusiasta.",
+              "hy": "Հազար անգամ տեսնել, մինչև անհետանա։ Ձեր մամուլի ծառայությունը երևի հիացած է։"
+            },
+            "react": {
+              "en": "We don’t have a press office. We have a stranger with one postcard.",
+              "it": "Non abbiamo un ufficio stampa. Abbiamo uno sconosciuto con una cartolina.",
+              "hy": "Մամուլի ծառայություն չունենք։ Ունենք մի անծանոթ՝ մեկ բացիկով։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": ["tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "We’d be on a postcard, but the Cross won’t fit in the frame.",
+              "it": "Saremmo una cartolina, ma la Croce non entra nell’inquadratura.",
+              "hy": "Բացիկի վրա կլինեինք, բայց Խաչը շրջանակի մեջ չի տեղավորվում։"
+            },
+            "react": {
+              "en": "Then you’ll be two postcards. A diptych. I have several.",
+              "it": "Allora sarete due cartoline. Un dittico. Ne ho diversi.",
+              "hy": "Ուրեմն երկու բացիկ կլինեք։ Դիպտիխ։ Մի քանիսն ունեմ։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "Real question. Is collecting an artwork? I didn’t make one of these cards. Not one. And yet, here we are. Did you make your Cross, or did it make you walk?",
+          "it": "Domanda vera. Collezionare è un’opera d’arte? Non ho fatto nessuna di queste cartoline. Nessuna. Eppure eccoci. La Croce l’avete fatta voi, o è lei che vi fa camminare?",
+          "hy": "Իսկական հարց։ Հավաքելն արվեստի գո՞րծ է։ Այս բացիկներից ոչ մեկը ես չեմ պատրաստել։ Ոչ մեկը։ Ու ահա՝ այստեղ ենք։ Խաչը դո՞ւք եք պատրաստել, թե՞ նա է ձեզ քայլեցնում։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "Collecting is choosing. Walking is choosing where to set it down. Same art, different shoes.",
+              "it": "Collezionare è scegliere. Camminare è scegliere dove posarla. Stessa arte, scarpe diverse.",
+              "hy": "Հավաքելն ընտրել է։ Քայլելը՝ ընտրել, թե որտեղ դնես։ Նույն արվեստը, տարբեր կոշիկներ։"
+            },
+            "react": {
+              "en": "Different shoes. Yes. Mine are from a flea market. Of course they are.",
+              "it": "Scarpe diverse. Sì. Le mie vengono da un mercatino. Ovviamente.",
+              "hy": "Տարբեր կոշիկներ։ Այո։ Իմը հնաշուկայից է։ Իհարկե։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "If buying postcards is art, every tourist on the Riva is a pavilion.",
+              "it": "Se comprare cartoline è arte, ogni turista sulla Riva è un padiglione.",
+              "hy": "Եթե բացիկներ գնելն արվեստ է, Ռիվայի ամեն զբոսաշրջիկ տաղավար է։"
+            },
+            "react": {
+              "en": "Every tourist on the Riva IS a pavilion. Nobody gives them a building. That’s the injustice.",
+              "it": "Ogni turista sulla Riva È un padiglione. Nessuno gli dà un edificio. Ecco l’ingiustizia.",
+              "hy": "Ռիվայի ամեն զբոսաշրջիկ ՀԵՆՑ տաղավար է։ Ոչ ոք նրանց շենք չի տալիս։ Ահա անարդարությունը։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "Our students came out of your rooms and started collecting bus tickets. You did that.",
+              "it": "I nostri studenti sono usciti dalle vostre sale e ora collezionano biglietti del bus. Colpa vostra.",
+              "hy": "Մեր ուսանողները ձեր սրահներից դուրս եկան ու սկսեցին ավտոբուսի տոմսեր հավաքել։ Ձեր գործն է։"
+            },
+            "react": {
+              "en": "Good. Tell them to keep the ugly ones. The ugly ones are the archive.",
+              "it": "Bene. Ditegli di tenere quelli brutti. Quelli brutti sono l’archivio.",
+              "hy": "Լավ է։ Ասեք՝ տգեղները պահեն։ Տգեղներն են արխիվը։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They hand Aram a single postcard, say nothing, and look away.",
+          "it": "Porge ad Aram una sola cartolina, senza dire niente, e guarda altrove.",
+          "hy": "Արամին մի բացիկ է մեկնում, ոչինչ չի ասում ու հայացքը շեղում է։"
+        },
+        "they": {
+          "en": "I didn’t make them. I chose them. Choosing is the work. You’ve carried that Cross forty times. Did anyone choose it? Or is it just… heavy, and there?",
+          "it": "Non le ho fatte io. Le ho scelte. Scegliere è l’opera. Avete portato quella Croce quaranta volte. Qualcuno l’ha scelta? O è solo… pesante, e lì?",
+          "hy": "Ես դրանք չեմ պատրաստել։ Ընտրել եմ։ Ընտրելն է գործը։ Այդ Խաչը քառասուն անգամ եք տարել։ Ինչ-որ մեկն ընտրե՞լ է այն։ Թե՞ պարզապես… ծանր է ու այնտեղ է։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "Some mornings nobody chooses. Somebody just picks up the long end.",
+              "it": "Certe mattine nessuno sceglie. Qualcuno afferra il lato lungo, e basta.",
+              "hy": "Որոշ առավոտներ ոչ ոք չի ընտրում։ Պարզապես մեկը երկար ծայրից է բռնում։"
+            },
+            "react": {
+              "en": "Chance. Yes. The flea market of decisions. Beautiful. Keep the card.",
+              "it": "Il caso. Sì. Il mercatino delle decisioni. Bellissimo. Tenetevi la cartolina.",
+              "hy": "Պատահականություն։ Այո։ Որոշումների հնաշուկա։ Գեղեցիկ է։ Բացիկը պահեք։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector asked us if your show is a collection, or a collection of a collection.",
+              "it": "Un collezionista ci ha chiesto se la vostra mostra è una collezione, o la collezione di una collezione.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ ձեր ցուցադրությունը հավաքածո՞ւ է, թե՞ հավաքածուի հավաքածու։"
+            },
+            "react": {
+              "en": "Both. Tell them neither is for sale. Tell them the market is on Sunday.",
+              "it": "Tutte e due. Ditegli che nessuna delle due è in vendita. Il mercato è la domenica.",
+              "hy": "Երկուսն էլ։ Ասեք՝ ոչ մեկը վաճառքի չէ։ Ասեք՝ շուկան կիրակի է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "This card is of Venice. We’re standing in Venice. Is it a refund?",
+              "it": "Questa cartolina è di Venezia. Siamo a Venezia. È un rimborso?",
+              "hy": "Այս բացիկը Վենետիկից է։ Մենք Վենետիկում ենք։ Սա փոխհատուցո՞ւմ է։"
+            },
+            "react": {
+              "en": "An image of where you are, handed to you where you are. That is the whole joke. You got it.",
+              "it": "Un’immagine del posto dove sei, consegnata dove sei. È tutta qui la battuta. L’avete capita.",
+              "hy": "Այն տեղի պատկերը, որտեղ կաս, տրված հենց այնտեղ, որտեղ կաս։ Ամբողջ կատակը դա է։ Հասկացաք։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "You handed us a postcard and looked away. Is that an answer, or the performance?",
+              "it": "Ci avete dato una cartolina e avete distolto lo sguardo. È una risposta, o la performance?",
+              "hy": "Մի բացիկ տվեցիք ու հայացքը շեղեցիք։ Դա պատասխա՞ն է, թե՞ պերֆորմանս։"
+            },
+            "react": {
+              "en": "Both. The Phantom of Liberty. Buñuel would have walked off by now. I’m staying. Weak.",
+              "it": "Tutte e due. «Il fantasma della libertà». Buñuel se ne sarebbe già andato. Io resto. Che debolezza.",
+              "hy": "Երկուսն էլ։ «Ազատության ուրվականը»։ Buñuel-⁠ն արդեն կհեռանար։ Ես մնում եմ։ Թուլություն է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Let’s ask. Who here collects something? Stamps, stones, matchboxes… Every hand. You see? We’re all artists. And who here carries a Cross? Ah. Just you.",
+          "it": "Chiediamolo. Chi di voi colleziona qualcosa? Francobolli, sassi, scatole di fiammiferi… Tutte le mani. Visto? Siamo tutti artisti. E chi porta una Croce? Ah. Solo voi.",
+          "hy": "Հարցնենք։ Ո՞վ է այստեղ ինչ-որ բան հավաքում։ Նամականիշներ, քարեր, լուցկու տուփեր… Բոլոր ձեռքերը։ Տեսնո՞ւմ եք։ Բոլորս արվեստագետ ենք։ Իսկ ո՞վ է Խաչ կրում։ Ա՜։ Միայն դուք։"
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": ["critic","student"],
+            "rapport": -1,
+            "text": {
+              "en": "And who here has thrown a collection away? That’s the harder art.",
+              "it": "E chi ha mai buttato via una collezione? Quella è l’arte più difficile.",
+              "hy": "Իսկ ո՞վ է երբևէ իր հավաքածուն դեն նետել։ Դա ավելի դժվար արվեստ է։"
+            },
+            "react": {
+              "en": "Throwing away is how a flea market is born. You’re describing my supplier.",
+              "it": "È buttando via che nasce un mercatino. State descrivendo il mio fornitore.",
+              "hy": "Դեն նետելով է ծնվում հնաշուկան։ Դուք իմ մատակարարին եք նկարագրում։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["influencer","tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "Just us. It’s not a collection, it’s a commitment. With handles.",
+              "it": "Solo noi. Non è una collezione, è un impegno. Con le maniglie.",
+              "hy": "Միայն մենք։ Դա հավաքածու չէ, պարտավորություն է։ Բռնակներով։"
+            },
+            "react": {
+              "en": "Ha. Handles. Collections should have handles. I’d have saved years.",
+              "it": "Ah. Le maniglie. Le collezioni dovrebbero avere le maniglie. Avrei risparmiato anni.",
+              "hy": "Հա։ Բռնակներ։ Հավաքածուները բռնակներ պիտի ունենան։ Տարիներ կխնայեի։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "A crowd of collectors. Your curator must feel right at home.",
+              "it": "Una folla di collezionisti. La vostra curatela si sentirà a casa.",
+              "hy": "Կոլեկցիոներների ամբոխ։ Ձեր համադրողն իրեն երևի տանն է զգում։"
+            },
+            "react": {
+              "en": "My curator collects curators. It’s a long story. Mostly lunches.",
+              "it": "La mia curatela colleziona curatori. È una lunga storia. Soprattutto pranzi.",
+              "hy": "Իմ համադրողը համադրողներ է հավաքում։ Երկար պատմություն է։ Հիմնականում՝ ճաշեր։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "wall-text",
+      "even": {
+        "they": {
+          "en": "Our text calls it a procedure, not an exhibition. An economy of attention. Which is a polite way of saying: I’m not finished. Are you finished?",
+          "it": "Il nostro testo la chiama una procedura, non una mostra. Un’economia dell’attenzione. Che è un modo gentile per dire: non ho finito. Voi avete finito?",
+          "hy": "Մեր տեքստը սա անվանում է ընթացակարգ, ոչ թե ցուցահանդես։ Ուշադրության տնտեսություն։ Քաղաքավարի ասած՝ դեռ չեմ ավարտել։ Իսկ դուք ավարտե՞լ եք։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "Never. A walk is just a procedure you can follow, slowly, with snacks.",
+              "it": "Mai. Una passeggiata è solo una procedura che si può seguire, piano, con gli snack.",
+              "hy": "Երբեք։ Զբոսանքը պարզապես ընթացակարգ է, որին կարելի է հետևել՝ դանդաղ, խորտիկներով։"
+            },
+            "react": {
+              "en": "Snacks. Yes. Every procedure needs a snack. Put it in the next text.",
+              "it": "Gli snack. Sì. Ogni procedura ha bisogno di uno snack. Mettetelo nel prossimo testo.",
+              "hy": "Խորտիկներ։ Այո։ Ամեն ընթացակարգի խորտիկ է պետք։ Գրեք հաջորդ տեքստում։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "We’re finished at six. Then we walk back.",
+              "it": "Noi finiamo alle sei. Poi torniamo a piedi.",
+              "hy": "Մենք վեցին ենք ավարտում։ Հետո ոտքով ետ ենք գնում։"
+            },
+            "react": {
+              "en": "Very wise. I finish at six too. Then I go to a market. It’s a sickness.",
+              "it": "Molto saggio. Anch’io finisco alle sei. Poi vado a un mercatino. È una malattia.",
+              "hy": "Շատ իմաստուն է։ Ես էլ եմ վեցին ավարտում։ Հետո գնում եմ շուկա։ Հիվանդություն է։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "An economy of attention, in a city that charges for the toilet. Brave.",
+              "it": "Un’economia dell’attenzione, in una città dove il bagno si paga. Coraggioso.",
+              "hy": "Ուշադրության տնտեսություն՝ մի քաղաքում, որտեղ զուգարանը վճարովի է։ Համարձակ է։"
+            },
+            "react": {
+              "en": "Attention is the only currency here that doesn’t take a commission. For now.",
+              "it": "L’attenzione è l’unica moneta qui che non prende commissioni. Per ora.",
+              "hy": "Ուշադրությունն այստեղ միակ արժույթն է, որ միջնորդավճար չի գանձում։ Առայժմ։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They start straightening a stack of cards that is already perfectly straight.",
+          "it": "Comincia a pareggiare una pila di cartoline già perfettamente in ordine.",
+          "hy": "Սկսում է հարթեցնել բացիկների մի կույտ, որն արդեն կատարյալ հարթ է։"
+        },
+        "they": {
+          "en": "Anti-museum. Procedure. Economy of attention. I wrote none of it. I just bought cards. But it’s true. And your wall text? Does it say anything, or is it a map?",
+          "it": "Antimuseo. Procedura. Economia dell’attenzione. Non ne ho scritto una parola. Ho solo comprato cartoline. Ma è vero. E il vostro testo? Dice qualcosa, o è una mappa?",
+          "hy": "Հակաթանգարան։ Ընթացակարգ։ Ուշադրության տնտեսություն։ Ոչ մի բառ ես չեմ գրել։ Ուղղակի բացիկներ եմ գնել։ Բայց ճիշտ է։ Իսկ ձեր տեքստն ի՞նչ է ասում։ Թե՞ քարտեզ է։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Yours is the only wall text in Venice that admits the artist just went shopping.",
+              "it": "Il vostro è l’unico testo di sala a Venezia che ammette: l’artista ha fatto shopping.",
+              "hy": "Ձերը Վենետիկի միակ տեքստն է, որ խոստովանում է՝ արվեստագետը պարզապես գնումներ է արել։"
+            },
+            "react": {
+              "en": "Shopping is research. Research is shopping. Tell no one. Tell everyone.",
+              "it": "Lo shopping è ricerca. La ricerca è shopping. Non ditelo a nessuno. Ditelo a tutti.",
+              "hy": "Գնումները հետազոտություն են։ Հետազոտությունը՝ գնումներ։ Ոչ ոքի մի ասեք։ Բոլորին ասեք։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "Ours keeps changing. Every walk we cross out a street that flooded.",
+              "it": "Il nostro cambia di continuo. A ogni passeggiata cancelliamo una calle allagata.",
+              "hy": "Մերն անընդհատ փոխվում է։ Ամեն զբոսանքի ժամանակ ջնջում ենք ողողված մի փողոց։"
+            },
+            "react": {
+              "en": "Crossing out is curating. More honest than a wall. Keep crossing.",
+              "it": "Cancellare è curare. Più onesto di una parete. Continuate a cancellare.",
+              "hy": "Ջնջելը համադրել է։ Պատից ավելի ազնիվ է։ Շարունակեք ջնջել։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "An anti-museum in a freshly renovated building. That’s not anti, that’s a soft launch.",
+              "it": "Un antimuseo in un edificio appena restaurato. Non è anti, è un soft opening.",
+              "hy": "Հակաթանգարան՝ նոր վերանորոգված շենքում։ Դա «հակա» չէ, դա փորձնական բացում է։"
+            },
+            "react": {
+              "en": "Ha. The architects will not enjoy that. The architects are lovely. Please don’t tell them.",
+              "it": "Ah. Agli architetti non piacerà. Gli architetti sono adorabili. Per favore, non diteglielo.",
+              "hy": "Հա։ Ճարտարապետներին դա դուր չի գա։ Ճարտարապետները հրաշալի են։ Խնդրում եմ, մի ասեք նրանց։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "That stack was already straight. You’re sorting the sorting.",
+              "it": "Quella pila era già dritta. State riordinando il riordino.",
+              "hy": "Այդ կույտն արդեն հարթ էր։ Դասավորածն եք դասավորում։"
+            },
+            "react": {
+              "en": "Everything can be sorted again. That is the procedure. That is also, I admit, a problem.",
+              "it": "Tutto si può riordinare di nuovo. È la procedura. Ed è anche, lo ammetto, un problema.",
+              "hy": "Ամեն ինչ կարելի է նորից դասավորել։ Դա է ընթացակարգը։ Եվ դա, խոստովանում եմ, նաև խնդիր է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Listen, everyone. No masterpiece in here. No favourite. Only remains. And their walk, with the red Cross at the front like a headline. You see the difference?",
+          "it": "Ascoltate, tutti. Qui dentro nessun capolavoro. Nessuna preferita. Solo resti. E la loro passeggiata, con la Croce rossa davanti come un titolo. Vedete la differenza?",
+          "hy": "Լսեք, բոլորդ։ Այստեղ գլուխգործոց չկա։ Սիրելի չկա։ Միայն մնացորդներ։ Իսկ նրանց զբոսանքը՝ կարմիր Խաչն առջևում, վերնագրի պես։ Տարբերությունը տեսնո՞ւմ եք։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "We do. The Cross is the headline, the units are the remains, the students are the footnotes.",
+              "it": "La vediamo. La Croce è il titolo, gli elementi sono i resti, gli studenti le note a piè di pagina.",
+              "hy": "Տեսնում ենք։ Խաչը վերնագիրն է, միավորները՝ մնացորդները, ուսանողները՝ ծանոթագրությունները։"
+            },
+            "react": {
+              "en": "Students as footnotes. Lovely. The footnotes always know more. Keep them close.",
+              "it": "Studenti come note a piè di pagina. Bello. Le note ne sanno sempre di più. Teneteli vicini.",
+              "hy": "Ուսանողները՝ ծանոթագրություններ։ Հրաշալի է։ Ծանոթագրությունները միշտ ավելին գիտեն։ Մոտ պահեք նրանց։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": 0,
+            "text": {
+              "en": "No favourite? Then you won’t mind if we take one for the road.",
+              "it": "Nessuna preferita? Allora non vi dispiace se ne prendiamo una per il viaggio.",
+              "hy": "Սիրելի չկա՞։ Ուրեմն դեմ չեք լինի, որ մեկը ճանապարհի համար վերցնենք։"
+            },
+            "react": {
+              "en": "Take it. Somebody took it from a hotel in Ostend in 1974. Circulation is the work.",
+              "it": "Prendetela. Qualcuno l’ha presa in un albergo di Ostenda nel 1974. La circolazione è l’opera.",
+              "hy": "Վերցրեք։ Ինչ-որ մեկը 1974-⁠ին այն վերցրել է Օստենդեի մի հյուրանոցից։ Շրջանառությունն է գործը։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -1,
+            "text": {
+              "en": "No favourite, but somebody chose which sunsets hang at eye level.",
+              "it": "Nessuna preferita, ma qualcuno ha scelto i tramonti all’altezza degli occhi.",
+              "hy": "Սիրելի չկա, բայց ինչ-որ մեկն ընտրել է, թե որ մայրամուտները կախել աչքի բարձրությամբ։"
+            },
+            "react": {
+              "en": "Chance chose. And the ladder. The ladder has very strong opinions.",
+              "it": "Ha scelto il caso. E la scala. La scala ha opinioni molto forti.",
+              "hy": "Պատահականությունն ընտրեց։ Եվ սանդուղքը։ Սանդուղքը շատ հաստատ կարծիքներ ունի։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Between us. Can art change the world? I said no, in print. People were upset. What do you say, after walking all day?",
+          "it": "Detto tra noi. L’arte può cambiare il mondo? Ho detto di no, per iscritto. La gente si è arrabbiata. Voi che dite, dopo aver camminato tutto il giorno?",
+          "hy": "Մեր մեջ ասած։ Արվեստը կարո՞ղ է աշխարհը փոխել։ Ես տպագիր ասացի՝ ոչ։ Մարդիկ նեղացան։ Իսկ դուք ի՞նչ կասեք՝ ամբողջ օրը քայլելուց հետո։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "It changes a street for ten minutes. Then the street changes back. We like those ten minutes.",
+              "it": "Cambia una strada per dieci minuti. Poi la strada torna com’era. A noi piacciono quei dieci minuti.",
+              "hy": "Մի փողոց է փոխում տասը րոպեով։ Հետո փողոցը նորից նույնն է դառնում։ Մենք սիրում ենք այդ տասը րոպեն։"
+            },
+            "react": {
+              "en": "Ten minutes is a lot. A postcard gets three seconds. You’re greedy. I like it.",
+              "it": "Dieci minuti sono tanti. Una cartolina ha tre secondi. Siete avidi. Mi piace.",
+              "hy": "Տասը րոպեն շատ է։ Բացիկին երեք վայրկյան է բաժին հասնում։ Ագահ եք։ Դուր է գալիս։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["tourist","influencer"],
+            "rapport": 1,
+            "text": {
+              "en": "No? Then fifty thousand postcards is a lot of effort for a no.",
+              "it": "No? Allora cinquantamila cartoline sono un bello sforzo per un no.",
+              "hy": "Ո՞չ։ Ուրեմն հիսուն հազար բացիկը մեծ ջանք է մեկ «ոչ» ասելու համար։"
+            },
+            "react": {
+              "en": "It is a very large no. Beautifully arranged. The most decorated no in Venice.",
+              "it": "È un no molto grande. Disposto magnificamente. Il no più decorato di Venezia.",
+              "hy": "Շատ մեծ «ոչ» է։ Գեղեցիկ դասավորված։ Վենետիկի ամենազարդարուն «ոչ»-ը։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -2,
+            "text": {
+              "en": "If art can’t change anything, why take the building?",
+              "it": "Se l’arte non può cambiare niente, perché prendere l’edificio?",
+              "hy": "Եթե արվեստը ոչինչ չի կարող փոխել, ինչո՞ւ վերցնել շենքը։"
+            },
+            "react": {
+              "en": "Because it was offered. And empty. Empty buildings are dangerous. They fill up with masterpieces.",
+              "it": "Perché ce l’hanno offerto. E vuoto. Gli edifici vuoti sono pericolosi. Si riempiono di capolavori.",
+              "hy": "Որովհետև առաջարկեցին։ Եվ դատարկ էր։ Դատարկ շենքերը վտանգավոր են։ Գլուխգործոցներով են լցվում։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "“Between us,” they say, and hand you another postcard, face down.",
+          "it": "«Detto tra noi», dice, e vi porge un’altra cartolina, a faccia in giù.",
+          "hy": "«Մեր մեջ ասած»,— ասում է ու մեկնում ևս մի բացիկ՝ երեսը ներքև։"
+        },
+        "they": {
+          "en": "Between us: the Biennale isn’t the important thing. The works are. The flea market is. All this? A very nice room. Do you honestly believe in the pavilion?",
+          "it": "Detto tra noi: la Biennale non è la cosa importante. Le opere sì. Il mercatino sì. Tutto questo? Una stanza molto carina. Ci credete davvero, nel padiglione?",
+          "hy": "Մեր մեջ ասած՝ Բիենալեն կարևորը չէ։ Գործերն են կարևոր։ Հնաշուկան է կարևոր։ Իսկ այս ամե՞նը։ Շատ գեղեցիկ սենյակ։ Անկեղծ, հավատո՞ւմ եք տաղավարին։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Honestly? Our pavilion is a walk. We don’t have a room to believe in.",
+              "it": "Sinceramente? Il nostro padiglione è una passeggiata. Non c’è una stanza in cui credere.",
+              "hy": "Ուզո՞ւմ եք անկեղծ։ Մեր տաղավարը զբոսանք է։ Սենյակ չունենք, որին հավատանք։"
+            },
+            "react": {
+              "en": "No room. Lucky. Rooms want to be museums. Walks just want to get home.",
+              "it": "Niente stanza. Beati voi. Le stanze sognano il museo. Le passeggiate, casa.",
+              "hy": "Առանց սենյակի։ Բախտավոր եք։ Սենյակը թանգարան է երազում, զբոսանքը՝ տուն հասնել։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "We believe in it on days when it doesn’t rain.",
+              "it": "Ci crediamo nei giorni in cui non piove.",
+              "hy": "Հավատում ենք այն օրերին, երբ անձրև չի գալիս։"
+            },
+            "react": {
+              "en": "Ha. Same with flea markets. Rain is the real curator. It decides who turns up.",
+              "it": "Ah. Come per i mercatini. La pioggia è il vero curatore. Decide chi si presenta.",
+              "hy": "Հա։ Հնաշուկաների դեպքում էլ է այդպես։ Անձրևն է իսկական համադրողը։ Նա է որոշում, թե ով կգա։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "So brave, to say the Biennale doesn’t matter, from inside a brand-new pavilion.",
+              "it": "Che coraggio, dire che la Biennale non conta, da dentro un padiglione nuovo di zecca.",
+              "hy": "Ի՜նչ համարձակ է՝ ասել, որ Բիենալեն կարևոր չէ, բոլորովին նոր տաղավարի ներսից։"
+            },
+            "react": {
+              "en": "I said it from a very nice chair. The chair was not my idea.",
+              "it": "L’ho detto da una sedia molto bella. La sedia non è stata un’idea mia.",
+              "hy": "Ես դա ասացի շատ գեղեցիկ աթոռից։ Աթոռն իմ գաղափարը չէր։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "You handed us a card face down. Is the secret on the back?",
+              "it": "Ci avete dato una cartolina a faccia in giù. Il segreto è sul retro?",
+              "hy": "Մի բացիկ տվեցիք՝ երեսը ներքև։ Գաղտնիքը հետևի կողմո՞ւմ է։"
+            },
+            "react": {
+              "en": "The back is always the secret. Somebody wrote “weather lovely” in 1962. It wasn’t.",
+              "it": "Il retro è sempre il segreto. Qualcuno nel 1962 ha scritto «tempo splendido». Non lo era.",
+              "hy": "Հետևի կողմը միշտ գաղտնիք է։ 1962-⁠ին մեկը գրել է՝ «եղանակը հրաշալի է»։ Այդպես չէր։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we’re friends now. Fifty thousand cards, and every one was somebody’s holiday. And yours? Is walking a holiday, or work?",
+          "it": "Visto che ormai siamo amici. Cinquantamila cartoline, e ognuna era la vacanza di qualcuno. E voi? Camminare è una vacanza, o un lavoro?",
+          "hy": "Քանի որ արդեն ընկերներ ենք։ Հիսուն հազար բացիկ, և ամեն մեկը ինչ-որ մեկի արձակուրդն էր։ Իսկ դո՞ւք։ Քայլելը արձակո՞ւրդ է, թե՞ աշխատանք։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Work. But every day somebody waves at the units like they’re on holiday. That’s the pay.",
+              "it": "Lavoro. Ma ogni giorno qualcuno saluta gli elementi come se fossero in vacanza. È quella la paga.",
+              "hy": "Աշխատանք։ Բայց ամեն օր ինչ-որ մեկը ձեռքով է անում միավորներին, կարծես արձակուրդում լինեն։ Դա է վարձը։"
+            },
+            "react": {
+              "en": "That is the pay. That’s what the cards are. Waves. You understand more than you admit.",
+              "it": "Quella è la paga. Ecco cosa sono le cartoline. Saluti. Capite più di quanto ammettiate.",
+              "hy": "Դա է վարձը։ Բացիկներն էլ հենց դա են՝ ողջույններ։ Ավելին եք հասկանում, քան խոստովանում եք։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 1,
+            "text": {
+              "en": "A collector offered to swap a small unit for your blue wall. We said we’d ask.",
+              "it": "Un collezionista offre un piccolo elemento in cambio della vostra parete blu. Vi giriamo la domanda.",
+              "hy": "Մի կոլեկցիոներ առաջարկեց փոքր միավորը փոխել ձեր կապույտ պատի հետ։ Ասացինք՝ կհարցնենք։"
+            },
+            "react": {
+              "en": "Tell them the blue wall comes with the red wall. And four months of sorting.",
+              "it": "Ditegli che la parete blu viene con la parete rossa. E quattro mesi di smistamento.",
+              "hy": "Ասեք՝ կապույտ պատը կարմիրի հետ է գալիս։ Եվ չորս ամիս տեսակավորում։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Work. Holidays don’t usually carry a 36-foot Cross.",
+              "it": "Lavoro. In vacanza non ci si porta una Croce di 36 piedi.",
+              "hy": "Աշխատանք։ Արձակուրդում սովորաբար 36 ֆուտանոց Խաչ չեն կրում։"
+            },
+            "react": {
+              "en": "Pilgrims did. They sent postcards too. I have some. Room six.",
+              "it": "I pellegrini sì. E mandavano cartoline anche loro. Ne ho qualcuna. Sala sei.",
+              "hy": "Ուխտավորները՝ այո։ Բացիկներ էլ էին ուղարկում։ Ունեմ։ Վեցերորդ սրահ։"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the walk, and so do they, a few steps behind. A postcard in Aram’s hand. On the back: “Our curator. Come on a Sunday.”",
+      "it": "La folla segue la passeggiata, e la Spagna pure, qualche passo indietro. Una cartolina in mano ad Aram. Sul retro: «La nostra curatela. Venite di domenica.»",
+      "hy": "Ամբոխը հետևում է զբոսանքին, նա էլ՝ մի քանի քայլ հետ։ Արամի ձեռքում բացիկ է։ Հետևում գրված է՝ «Մեր համադրողը։ Եկեք կիրակի օրով»։"
+    },
+    "friends": {
+      "en": "The crowd drifts in to the blue room. They stay out. “Next time, bring the Cross. We have a wall for processions.”",
+      "it": "La folla entra pian piano nella sala blu. La Spagna resta fuori. «La prossima volta portate la Croce. Abbiamo una parete per le processioni.»",
+      "hy": "Ամբոխը կամաց ներս է հոսում կապույտ սրահ։ Նա դրսում է մնում։ «Հաջորդ անգամ Խաչն էլ բերեք։ Թափորների համար պատ ունենք»։"
+    },
+    "room": {
+      "en": "The crowd is yours. Behind you, they’re already sorting the encounter into a row: walks, red, tall, 2026.",
+      "it": "La folla è vostra. Alle vostre spalle, la Spagna sta già archiviando l’incontro in una fila: passeggiate, rosso, alto, 2026.",
+      "hy": "Ամբոխը ձերն է։ Ձեր թիկունքում նա արդեն դասավորում է հանդիպումը շարքով՝ զբոսանքներ, կարմիր, բարձր, 2026։"
+    },
+    "cold": {
+      "en": "They hand you a postcard of a rock and go back inside without a word. A rival with two hundred thousand ways to ignore you.",
+      "it": "La Spagna vi porge una cartolina di uno scoglio e rientra senza una parola. Una rivalità con duecentomila modi per ignorarvi.",
+      "hy": "Նա ձեզ մի ժայռի բացիկ է մեկնում ու առանց բառի ներս գնում։ Մրցակից՝ ձեզ անտեսելու երկու հարյուր հազար ձևով։"
+    },
+    "lost": {
+      "en": "The crowd files in to see the sunsets. Somewhere inside, a stranger is holding up a postcard of Zadik.",
+      "it": "La folla entra a vedere i tramonti. Da qualche parte, dentro, uno sconosciuto alza una cartolina di Zadik.",
+      "hy": "Ամբոխը ներս է գնում մայրամուտները տեսնելու։ Ներսում ինչ-որ տեղ մի անծանոթ Զադիկի բացիկն է բարձրացրել։"
+    },
+    "draw": {
+      "en": "A stranger walks past, shows everyone a single postcard and leaves. The conversation is over; nobody won.",
+      "it": "Passa uno sconosciuto, mostra a tutti una sola cartolina e se ne va. La conversazione è finita: non ha vinto nessuno.",
+      "hy": "Մի անծանոթ անցնում է, բոլորին ցույց է տալիս մեկ բացիկ ու գնում։ Զրույցն ավարտվեց՝ ոչ ոք չհաղթեց։"
+    }
+  }
+}

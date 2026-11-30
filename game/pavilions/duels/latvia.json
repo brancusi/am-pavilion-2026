@@ -1,0 +1,1032 @@
+{
+  "id": "latvia",
+  "version": 2,
+  "note": "MAREUNROL’S and Bruno Birmanis as fast, warm, theatrical backstage utopians finishing each other’s sentences: fitting, rehearsal, look, assembly, ‘darling’; never ‘product’ or ‘drop’; rattled, they restyle whoever they’re arguing with. Keep Russia, Ukraine, Soviet history, the 1991 Barricades and Lions out: jokes stay on racks, birds, shoes, the club films and the after-party.",
+  "where": {
+    "en": "Outside the Latvian Pavilion, in the Artiglierie, just after the show",
+    "it": "Davanti al Padiglione Lettonia, alle Artiglierie, subito dopo la sfilata",
+    "hy": "Լատվիայի տաղավարի դիմաց՝ Արտիլյերիեում, շոուից անմիջապես հետո"
+  },
+  "intro": {
+    "en": "the Latvian Pavilion’s artists",
+    "it": "chi firma il Padiglione Lettonia",
+    "hy": "Լատվիայի տաղավարի արվեստագետները"
+  },
+  "crowd": ["tourist","tourist","tourist","influencer","influencer","influencer","influencer","critic","student","student","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Darlings! The walkers! Come backstage. Well, this IS backstage. Everything here is backstage. The show was in the nineties. You’re right on time.",
+          "it": "Tesori! Quelli della passeggiata! Venite nel backstage. Anzi, questo È il backstage. Qui è tutto backstage. La sfilata era negli anni Novanta. Siete puntualissimi.",
+          "hy": "Սիրելինե՜րս։ Քայլողնե՜րը։ Եկեք կուլիսներ։ Ավելի ճիշտ՝ սա ՀԵՆՑ կուլիսներն են։ Այստեղ ամեն ինչ կուլիս է։ Շոուն իննսունականներին էր։ Ճիշտ ժամին եք։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","critic"],
+            "rapport": 2,
+            "text": {
+              "en": "Your racks are better drawings than most of the drawings in the Arsenale.",
+              "it": "I vostri stender sono disegni migliori di quasi tutti i disegni dell’Arsenale.",
+              "hy": "Ձեր կախիչները ավելի լավ գծանկարներ են, քան Արսենալեի գծանկարների մեծ մասը։"
+            },
+            "react": {
+              "en": "Drawings in chrome! We KNEW it. Somebody put that on the wall, in sticker letters.",
+              "it": "Disegni in cromo! Lo SAPEVAMO. Qualcuno lo scriva sul muro, in lettere adesive.",
+              "hy": "Գծանկարներ՝ քրոմով։ ԳԻՏԵԻՆՔ։ Թող մեկը պատին գրի՝ կպչուն տառերով։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "Backstage suits us. Our whole pavilion is the bit before the show.",
+              "it": "Il backstage ci si addice. Tutto il nostro padiglione è il prima della sfilata.",
+              "hy": "Կուլիսները մեզ սազում են։ Մեր ամբողջ տաղավարը շոուից առաջվա պահն է։"
+            },
+            "react": {
+              "en": "Darling, it’s the only bit worth having. After the show it’s just applause and taxis.",
+              "it": "Tesoro, è l’unica parte che conta. Dopo la sfilata ci sono solo applausi e taxi.",
+              "hy": "Սիրելիս, միակ արժեքավոր պահն է։ Շոուից հետո միայն ծափեր են ու տաքսիներ։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["influencer","tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "We came for the shoes. Somebody said there were giant shoes.",
+              "it": "Siamo venuti per le scarpe. Ci avevano detto che c’erano scarpe giganti.",
+              "hy": "Կոշիկների համար ենք եկել։ Ասացին՝ հսկա կոշիկներ կան։"
+            },
+            "react": {
+              "en": "Kicked off, darling. Mid-party. You don’t get to try them on; they’re a sculpture now.",
+              "it": "Scalciate via, tesoro. A metà festa. Non si provano: ormai sono una scultura.",
+              "hy": "Շպրտված են, սիրելիս՝ երեկույթի կեսին։ Փորձել չի լինի՝ հիմա քանդակ են։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Here’s our thesis: utopia happens backstage, not on the runway. The fitting, the panic, the safety pins. Your walk is all runway. Where’s the panic?",
+          "it": "Ecco la nostra tesi: l’utopia succede nel backstage, non in passerella. La prova, il panico, le spille da balia. La vostra passeggiata è tutta passerella. Dov’è il panico?",
+          "hy": "Մեր թեզը սա է՝ ուտոպիան կուլիսներում է, ոչ թե պոդիումին։ Զգեստափորձը, խուճապը, քորոցները։ Ձեր զբոսանքը ամբողջովին պոդիում է։ Ո՞ւր է խուճապը։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Our backstage is Tesa 41. The panic is plaster that won’t set by morning.",
+              "it": "Il nostro backstage è Tesa 41. Il panico è il gesso che entro il mattino non fa presa.",
+              "hy": "Մեր կուլիսները Tesa 41-⁠ն են։ Խուճապը գիպսն է, որ մինչև առավոտ չի պնդանում։"
+            },
+            "react": {
+              "en": "THERE it is. Plaster panic. That’s utopia, darling, with dust in its hair.",
+              "it": "ECCOLO. Il panico da gesso. Questa è l’utopia, tesoro, con la polvere nei capelli.",
+              "hy": "ԱՀԱ ԴԱ։ Գիպսային խուճապ։ Սա է ուտոպիան, սիրելիս՝ մազերին փոշի։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "We do our panic in public. Saves building a curtain.",
+              "it": "Il panico lo facciamo in pubblico. Così ci risparmiamo il sipario.",
+              "hy": "Մենք խուճապը հրապարակավ ենք անում։ Վարագույր սարքելու կարիք չկա։"
+            },
+            "react": {
+              "en": "A curtain isn’t hiding, darling. A curtain is suspense. You have no suspense.",
+              "it": "Il sipario non nasconde, tesoro. Il sipario è suspense. E voi di suspense non ne avete.",
+              "hy": "Վարագույրը թաքստոց չէ, սիրելիս։ Վարագույրը ինտրիգ է։ Դուք ինտրիգ չունեք։"
+            }
+          },
+          {
+            "tac": "deflect",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "Our safety pins are students. They hold everything together.",
+              "it": "Le nostre spille da balia sono gli studenti. Tengono insieme tutto.",
+              "hy": "Մեր քորոցները ուսանողներն են։ Ամեն ինչ նրանք են պահում։"
+            },
+            "react": {
+              "en": "Students! Always the students. Every great assembly ran on students and hairspray.",
+              "it": "Gli studenti! Sempre gli studenti. Ogni grande assemblea è andata avanti a studenti e lacca.",
+              "hy": "Ուսանողնե՜ր։ Միշտ ուսանողները։ Ամեն մեծ հավաք ուսանողներով ու մազի լաքով է պահվել։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "One of them is quietly fixing Aram’s collar, mid-sentence.",
+          "it": "Qualcuno di loro, a metà frase, sistema piano il colletto di Aram.",
+          "hy": "Նրանցից մեկը, խոսքի կեսին, կամացուկ ուղղում է Արամի օձիքը։"
+        },
+        "they": {
+          "en": "No, listen, the RACK is the architecture, darling, it holds the stories, it— hold still— it holds everything. Your walk holds… a Cross. One look. All season.",
+          "it": "No, sentite, lo STENDER è l’architettura, tesoro, regge le storie, regge— non muoverti— regge tutto. La vostra passeggiata regge… una Croce. Un solo look. Tutta la stagione.",
+          "hy": "Չէ, լսեք, ԿԱԽԻՉՆ է ճարտարապետությունը, սիրելիս, պատմություններն է պահում, պահում է— մի շարժվիր— ամեն ինչ։ Ձեր զբոսանքը պահում է… մի Խաչ։ Մեկ կերպար։ Ամբողջ սեզոն։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector asked us if your racks come with the birds. They’ve never wanted a bird before.",
+              "it": "Un collezionista ci ha chiesto se gli stender si vendono con gli uccelli. Mai interessato ai volatili, prima.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ կախիչները թռչուններո՞վ են վաճառվում։ Առաջ երբեք թռչուն չէր ուզել։"
+            },
+            "react": {
+              "en": "The birds are NOT accessories. The birds are memory. The racks come with a story; the story is extra.",
+              "it": "Gli uccelli NON sono accessori. Gli uccelli sono memoria. Gli stender hanno una storia; la storia si paga a parte.",
+              "hy": "Թռչունները ԱՔՍԵՍՈՒԱՐ ՉԵՆ։ Թռչունները հիշողություն են։ Կախիչներն ունեն պատմություն, պատմությունը առանձին է վճարվում։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "One look all season. We call it a uniform.",
+              "it": "Un solo look tutta la stagione. Noi la chiamiamo divisa.",
+              "hy": "Մեկ կերպար ամբողջ սեզոն։ Մենք դա համազգեստ ենք կոչում։"
+            },
+            "react": {
+              "en": "Uniform! Ha. Fine. Very severe. We hate that we love it.",
+              "it": "Divisa! Ah. Va bene. Severissima. Odiamo che ci piaccia così tanto.",
+              "hy": "Համազգե՜ստ։ Հա։ Լավ։ Շատ խիստ է։ Ատում ենք, որ այդքան դուր է գալիս։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "It’s brave to make an archive look this empty.",
+              "it": "Ci vuole coraggio a far sembrare un archivio così vuoto.",
+              "hy": "Համարձակություն է պետք արխիվն այսքան դատարկ ցույց տալու համար։"
+            },
+            "react": {
+              "en": "EMPTY is the point. Utopia is a rack with nothing left on it. Everyone went to the party.",
+              "it": "Il VUOTO è il punto. L’utopia è uno stender senza più niente appeso. Sono andati tutti alla festa.",
+              "hy": "ԴԱՏԱՐԿՆ է էականը։ Ուտոպիան կախիչ է, որի վրա ոչինչ չի մնացել։ Բոլորը գնացել են երեկույթի։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "You’ve fixed Aram’s collar twice while explaining the rack. Film that. It’s the real show.",
+              "it": "Avete sistemato il colletto di Aram due volte spiegando lo stender. Filmate. È questo lo spettacolo vero.",
+              "hy": "Կախիչը բացատրելիս երկու անգամ ուղղեցիք Արամի օձիքը։ Տեսագրեք։ Իսկական շոուն սա է։"
+            },
+            "react": {
+              "en": "It IS the real show. Backstage, darling. We can’t help it. That collar was a crime.",
+              "it": "È ESATTAMENTE lo spettacolo vero. Backstage, tesoro. Non possiamo farne a meno. Quel colletto era un crimine.",
+              "hy": "Իսկական շոուն ՀԵՆՑ սա է։ Կուլիսներ, սիրելիս։ Չենք կարող չանել։ Այդ օձիքը հանցագործություն էր։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Look at them, all nodding. Everyone knows the best part of a show is backstage. Your walk is just the show. Darling, who’s doing your fittings?",
+          "it": "Guardateli, tutti che annuiscono. Lo sanno tutti: il meglio di una sfilata è il backstage. La vostra passeggiata è solo la sfilata. Tesoro, chi vi veste?",
+          "hy": "Նայեք նրանց՝ բոլորը գլխով են անում։ Բոլորը գիտեն՝ շոուի լավագույն մասը կուլիսներն են։ Ձեր զբոսանքը պարզապես շոուն է։ Սիրելիս, ո՞վ է ձեզ հագցնում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 1,
+            "text": {
+              "en": "Nobody. The students wear whatever survives the plaster. It’s a look.",
+              "it": "Nessuno. Gli studenti mettono quello che sopravvive al gesso. È un look.",
+              "hy": "Ոչ ոք։ Ուսանողները հագնում են այն, ինչը գիպսից փրկվում է։ Սա ոճ է։"
+            },
+            "react": {
+              "en": "Plaster-splattered denim, 2026. Write it down. We said it first.",
+              "it": "Denim schizzato di gesso, 2026. Segnatevelo. L’abbiamo detto prima noi.",
+              "hy": "Գիպսոտ ջինս, 2026։ Գրեք։ Առաջինը մենք ասացինք։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "We don’t need fittings. The Cross is one size fits nobody.",
+              "it": "Non ci servono prove. La Croce è taglia unica: non va bene a nessuno.",
+              "hy": "Մեզ զգեստափորձ պետք չէ։ Խաչը մեկ չափսի է՝ ոչ մեկի չափսի։"
+            },
+            "react": {
+              "en": "One size fits nobody! Darling, that’s couture. You’ve made couture by accident.",
+              "it": "Taglia unica per nessuno! Tesoro, questa è couture. Avete fatto couture per sbaglio.",
+              "hy": "Ոչ մեկի չափսի՜։ Սիրելիս, սա կուտյուր է։ Պատահաբար կուտյուր եք ստեղծել։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["critic","curator"],
+            "rapport": 0,
+            "text": {
+              "en": "When the racks are empty, where did the clothes go? Asking for the archive.",
+              "it": "Quando gli stender sono vuoti, dove sono finiti i vestiti? Lo chiediamo per l’archivio.",
+              "hy": "Երբ կախիչները դատարկ են, ո՞ւր են գնացել շորերը։ Արխիվի համար ենք հարցնում։"
+            },
+            "react": {
+              "en": "To the party, darling. Clothes always leave first. The racks remember. That’s the archive.",
+              "it": "Alla festa, tesoro. I vestiti se ne vanno sempre per primi. Gli stender ricordano. Quello è l’archivio.",
+              "hy": "Երեկույթի, սիրելիս։ Շորերը միշտ առաջինն են հեռանում։ Կախիչները հիշում են։ Արխիվը դա է։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "A critic called us nostalgic. Nostalgic! As if a party thirty years ago can’t be radical. Is nostalgia ever radical? Quickly, darling, the lights are going.",
+          "it": "Un critico ci ha dato dei nostalgici. Nostalgici! Come se una festa di trent’anni fa non potesse essere radicale. La nostalgia è mai radicale? Svelti, tesoro, si spengono le luci.",
+          "hy": "Մի քննադատ մեզ նոստալգիկ անվանեց։ Նոստալգի՜կ։ Կարծես երեսուն տարի առաջվա երեկույթը չի կարող ռադիկալ լինել։ Նոստալգիան երբևէ ռադիկա՞լ է։ Արագ, սիրելիս, լույսերը մարում են։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "Nostalgia is just the future arriving late, in good shoes.",
+              "it": "La nostalgia è solo il futuro che arriva in ritardo, con delle belle scarpe.",
+              "hy": "Նոստալգիան պարզապես ուշացած ապագան է՝ լավ կոշիկներով։"
+            },
+            "react": {
+              "en": "Good shoes. Late. Darling, that’s our whole biography.",
+              "it": "Belle scarpe. In ritardo. Tesoro, è tutta la nostra biografia.",
+              "hy": "Լավ կոշիկներ։ Ուշացած։ Սիրելիս, սա մեր ամբողջ կենսագրությունն է։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "A party you had to be at thirty years ago? Ask anyone born since.",
+              "it": "Una festa a cui bisognava esserci trent’anni fa? Chiedete a chi è nato dopo.",
+              "hy": "Երեկույթ, ուր պիտի լինեիր երեսուն տարի առա՞ջ։ Հարցրեք հետո ծնվածներին։"
+            },
+            "react": {
+              "en": "Born since? Darling, they’re the ones queuing to get in.",
+              "it": "Chi è nato dopo? Tesoro, sono proprio loro a fare la coda per entrare.",
+              "hy": "Հետո ծնվածնե՞րը։ Սիրելիս, հենց նրանք են հերթ կանգնում ներս մտնելու։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "The students watched your club films twice. They’ve started dressing for the walk.",
+              "it": "Gli studenti hanno visto i vostri film da club due volte. Hanno cominciato a vestirsi per la passeggiata.",
+              "hy": "Ուսանողները ձեր ակումբային ֆիլմերը երկու անգամ դիտեցին։ Սկսել են զբոսանքի համար հագնվել։"
+            },
+            "react": {
+              "en": "THANK you. The kids get it. Nostalgia is just a fitting for the next thing.",
+              "it": "GRAZIE. I ragazzi capiscono. La nostalgia è solo una prova d’abito per quello che viene dopo.",
+              "hy": "ՇՆՈՐՀԱԿԱԼՈՒԹՅՈՒՆ։ Ջահելները հասկանում են։ Նոստալգիան պարզապես հաջորդի զգեստափորձն է։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They start reeling off designers, each name faster than the last.",
+          "it": "Cominciano a sgranare nomi di stilisti, uno più veloce dell’altro.",
+          "hy": "Սկսում են դիզայներներ թվարկել՝ ամեն անունը նախորդից արագ։"
+        },
+        "they": {
+          "en": "Not nostalgia! Westwood came. Paco Rabanne came. Viktor & Rolf came as STUDENTS. Andrew Logan— darling, the racks remember. Will anyone remember your Cross?",
+          "it": "Altro che nostalgia! È venuta Westwood. È venuto Paco Rabanne. Viktor & Rolf sono venuti da STUDENTI. Andrew Logan— tesoro, gli stender ricordano. Qualcuno ricorderà la vostra Croce?",
+          "hy": "Ի՜նչ նոստալգիա։ Վեսթվուդը եկավ։ Պակո Ռաբանը եկավ։ Վիկտորն ու Ռոլֆը եկան դեռ ՈՒՍԱՆՈՂ։ Էնդրյու Լոգանը— սիրելիս, կախիչները հիշում են։ Ձեր Խաչը որևէ մեկը կհիշի՞։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "Ask us in thirty years. We’ll be the ones saying who came.",
+              "it": "Chiedetecelo fra trent’anni. Saremo noi a raccontare chi c’era.",
+              "hy": "Երեսուն տարուց հարցրեք։ Այդ ժամանակ մենք կպատմենք, թե ով էր եկել։"
+            },
+            "react": {
+              "en": "That’s the job, darling. You throw the party, then you spend thirty years on the guest list.",
+              "it": "È il mestiere, tesoro. Dai la festa, poi passi trent’anni sulla lista degli invitati.",
+              "hy": "Գործն այդ է, սիրելիս։ Երեկույթ ես տալիս, հետո երեսուն տարի հյուրերի ցուցակով ես զբաղվում։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector told us they were at one of your Assemblies. Front row.",
+              "it": "Chi colleziona arte ci ha giurato: a una delle vostre Assembly, in prima fila.",
+              "hy": "Մի կոլեկցիոներ ասաց, որ ձեր Ասամբլեաներից մեկում է եղել։ Առաջին շարքում։"
+            },
+            "react": {
+              "en": "Everyone says they were there. Nobody remembers. That’s how you know it was good.",
+              "it": "Tutti giurano: io c’ero. Nessuno ricorda niente. Così capisci che era una bella festa.",
+              "hy": "Բոլորն ասում են՝ այնտեղ են եղել։ Ոչ ոք չի հիշում։ Դրանով էլ հասկանում ես, որ լավն էր։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Viktor & Rolf were students. Ours are students. Same thing, earlier.",
+              "it": "Viktor & Rolf erano studenti. I nostri sono studenti. Stessa cosa, solo prima.",
+              "hy": "Վիկտորն ու Ռոլֆը ուսանողներ էին։ Մերոնք էլ են ուսանողներ։ Նույն բանը, ուղղակի ավելի շուտ։"
+            },
+            "react": {
+              "en": "Darling, keep them. Make them sign something now. Nobody thinks to.",
+              "it": "Tesoro, teneteveli stretti. Fategli firmare qualcosa adesso. Nessuno ci pensa mai.",
+              "hy": "Սիրելիս, պահեք նրանց։ Հենց հիմա մի բան ստորագրել տվեք։ Ոչ ոքի մտքով չի անցնում։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "That’s four legends in one breath. The racks remember; do you need to?",
+              "it": "Quattro leggende in un fiato. Gli stender ricordano; a voi serve ricordare?",
+              "hy": "Չորս լեգենդ մեկ շնչով։ Կախիչները հիշում են, իսկ ձեզ պե՞տք է հիշել։"
+            },
+            "react": {
+              "en": "We need to, darling. Somebody has to say it before it’s a footnote.",
+              "it": "Sì, tesoro. Qualcuno deve dirlo prima che diventi una nota a piè di pagina.",
+              "hy": "Պետք է, սիրելիս։ Մեկը պիտի ասի, մինչև ծանոթագրություն դառնա։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Show of hands! Who wishes they’d been at one of our nineties parties? Look at that. And who wishes they were on a walk today? Sweet. Sensible shoes.",
+          "it": "Alzata di mano! Chi avrebbe voluto esserci, a una nostra festa anni Novanta? Guardate qua. E chi vorrebbe essere su una passeggiata oggi? Carino. Scarpe comode.",
+          "hy": "Ձեռքե՜ր։ Ո՞վ կուզեր լինել մեր իննսունականների երեկույթներից մեկում։ Նայեք։ Իսկ ո՞վ կուզեր այսօր զբոսանքի գալ։ Քաղցր է։ Հարմար կոշիկներ։"
+        },
+        "replies": [
+          {
+            "tac": "ask",
+            "plays": ["critic","student"],
+            "rapport": -1,
+            "text": {
+              "en": "Lovely. Now hands up who was actually there.",
+              "it": "Splendido. Adesso alzi la mano chi c’era davvero.",
+              "hy": "Հիանալի է։ Իսկ հիմա ձեռքերը՝ ովքեր իրոք եղել են։"
+            },
+            "react": {
+              "en": "Nobody, darling. That’s nostalgia’s secret. Nobody has to have been there.",
+              "it": "Nessuno, tesoro. È il segreto della nostalgia. Esserci non è obbligatorio.",
+              "hy": "Ոչ ոք, սիրելիս։ Սա է նոստալգիայի գաղտնիքը։ Պարտադիր չէ այնտեղ եղած լինել։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["influencer","tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "Sensible shoes are our statement piece. The bridges are steep.",
+              "it": "Le scarpe comode sono il nostro pezzo forte. I ponti sono ripidi.",
+              "hy": "Հարմար կոշիկները մեր մանիֆեստն են։ Կամուրջները զառիթափ են։"
+            },
+            "react": {
+              "en": "Ha. Sensible shoes as a statement. Very 2026. We’ll put them on platforms anyway.",
+              "it": "Ah. Le scarpe comode come manifesto. Molto 2026. Le metteremo comunque sulle zeppe.",
+              "hy": "Հա։ Հարմար կոշիկը որպես մանիֆեստ։ Շատ 2026։ Միևնույն է՝ պլատֆորմի վրա կդնենք։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "A party people still want to get into thirty years on. That’s every curator’s dream.",
+              "it": "Una festa in cui la gente vuole ancora entrare dopo trent’anni. Ogni curatela la sogna.",
+              "hy": "Երեկույթ, ուր երեսուն տարի անց էլ ուզում են մտնել։ Ամեն համադրողի երազանքն է։"
+            },
+            "react": {
+              "en": "That curator has been hunting for our guest list since May. It’s lost, darling! That’s the point!",
+              "it": "Là c’è chi cura mostre e da maggio cerca la nostra lista invitati. È persa, tesoro! È questo il punto!",
+              "hy": "Այն համադրողը մայիսից մեր հյուրերի ցուցակն է փնտրում։ Կորե՜լ է, սիրելիս։ Հենց դա է իմաստը։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "the-collector",
+      "even": {
+        "they": {
+          "en": "Between us: a museum wants the racks. Maybe. They want the birds. They don’t want the shoes. Does anyone want your units?",
+          "it": "Detto tra noi: un museo vuole gli stender. Forse. Vuole gli uccelli. Non vuole le scarpe. Qualcuno vuole i vostri elementi?",
+          "hy": "Մեր մեջ ասած՝ մի թանգարան կախիչներն է ուզում։ Գուցե։ Թռչուններն է ուզում։ Կոշիկները՝ ոչ։ Ձեր միավորներն ուզո՞ղ կա։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["collector","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "We sat next to a museum director at dinner. They kept drawing your racks on the napkin.",
+              "it": "A cena eravamo accanto a chi dirige un museo. Disegnava di continuo i vostri stender sul tovagliolo.",
+              "hy": "Ընթրիքին մի թանգարանի տնօրենի կողքին էինք։ Անընդհատ ձեր կախիչներն էր գծում անձեռոցիկին։"
+            },
+            "react": {
+              "en": "On the NAPKIN. Darling. That’s a sketch. That’s an acquisition. Which museum? Don’t say.",
+              "it": "Sul TOVAGLIOLO. Tesoro. È uno schizzo. È un’acquisizione. Quale museo? Non dirlo.",
+              "hy": "ԱՆՁԵՌՈՑԻԿԻ՜Ն։ Սիրելիս։ Սա էսքիզ է։ Սա ձեռքբերում է։ Ո՞ր թանգարանը։ Մի ասեք։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "People want the units. Then they find out what they weigh.",
+              "it": "La gente vuole gli elementi. Poi scopre quanto pesano.",
+              "hy": "Մարդիկ միավորներն են ուզում։ Հետո իմանում են, թե որքան են կշռում։"
+            },
+            "react": {
+              "en": "Heavy is fine. Heavy is a look. Ask the shoes.",
+              "it": "Pesante va bene. Pesante è un look. Chiedete alle scarpe.",
+              "hy": "Ծանրը լավ է։ Ծանրը ոճ է։ Կոշիկներին հարցրեք։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "A museum acquiring a party. It’s like framing confetti.",
+              "it": "Un museo che acquisisce una festa. È come incorniciare i coriandoli.",
+              "hy": "Թանգարան, որ երեկույթ է ձեռք բերում։ Կոնֆետի շրջանակելու պես է։"
+            },
+            "react": {
+              "en": "Framed confetti is a CAREER, darling. Half the Arsenale is framed confetti.",
+              "it": "I coriandoli incorniciati sono una CARRIERA, tesoro. Mezzo Arsenale è coriandoli incorniciati.",
+              "hy": "Շրջանակված կոնֆետին ԿԱՐԻԵՐԱ է, սիրելիս։ Արսենալեի կեսը շրջանակված կոնֆետի է։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "One of them is pinning Zadik’s sleeve, very gently, mid-pitch.",
+          "it": "Qualcuno di loro appunta la manica di Zadik, con delicatezza, a metà discorso.",
+          "hy": "Նրանցից մեկը, խոսքի կեսին, զգուշորեն քորոցով ամրացնում է Զադիկի թևքը։"
+        },
+        "they": {
+          "en": "The birds go with the racks, the racks go with the films, the films go with the shoes— no, the shoes stay— hold still— it’s an ensemble, darling, an ENSEMBLE.",
+          "it": "Gli uccelli vanno con gli stender, gli stender con i film, i film con le scarpe— no, le scarpe restano— non muoverti— è un ensemble, tesoro, un ENSEMBLE.",
+          "hy": "Թռչունները՝ կախիչների հետ, կախիչները՝ ֆիլմերի, ֆիլմերը՝ կոշիկների— չէ, կոշիկները մնում են— մի շարժվիր— սա անսամբլ է, սիրելիս, ԱՆՍԱՄԲԼ։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "An ensemble. That’s the word. Collections never understand ensembles.",
+              "it": "Un ensemble. Ecco la parola. Le collezioni non capiscono mai gli ensemble.",
+              "hy": "Անսամբլ։ Ահա բառը։ Հավաքածուները երբեք անսամբլ չեն հասկանում։"
+            },
+            "react": {
+              "en": "THANK you. Collections want one dress. We’re a whole decade.",
+              "it": "GRAZIE. Le collezioni vogliono un vestito. Noi siamo un decennio intero.",
+              "hy": "ՇՆՈՐՀԱԿԱԼՈՒԹՅՈՒՆ։ Հավաքածուներին մեկ զգեստ է պետք։ Մենք մի ամբողջ տասնամյակ ենք։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 0,
+            "text": {
+              "en": "Our units go one at a time. The students get attached.",
+              "it": "I nostri elementi partono uno alla volta. Gli studenti si affezionano.",
+              "hy": "Մեր միավորները մեկ-մեկ են գնում։ Ուսանողները կապվում են դրանց։"
+            },
+            "react": {
+              "en": "Darling, that’s every fitting. You fall in love, then somebody buys it.",
+              "it": "Tesoro, è così a ogni prova. Ti innamori, poi qualcuno lo compra.",
+              "hy": "Սիրելիս, ամեն զգեստափորձն այդպես է։ Սիրահարվում ես, հետո մեկն առնում է։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "The racks, the birds, the films, but not the shoes? That’s a closing-down sale.",
+              "it": "Gli stender, gli uccelli, i film, ma non le scarpe? È una svendita per chiusura.",
+              "hy": "Կախիչները, թռչունները, ֆիլմերը, բայց ոչ կոշիկնե՞րը։ Սա փակման զեղչ է։"
+            },
+            "react": {
+              "en": "A closing-down sale with BIRDS. Show us one sale with birds.",
+              "it": "Una svendita con gli UCCELLI. Mostrateci una svendita con gli uccelli.",
+              "hy": "Փակման զեղչ՝ ԹՌՉՈՒՆՆԵՐՈՎ։ Ցույց տվեք թռչուններով մի զեղչ։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "You’re pinning Zadik’s sleeve. Is the sleeve in the ensemble now?",
+              "it": "State appuntando la manica di Zadik. Adesso anche la manica è nell’ensemble?",
+              "hy": "Զադիկի թևքն եք ամրացնում։ Թևքն էլ հիմա անսամբլի մե՞ջ է։"
+            },
+            "react": {
+              "en": "Everything’s in the ensemble, darling. You weren’t wearing that sleeve. We are.",
+              "it": "Tutto è nell’ensemble, tesoro. Quella manica voi non la indossavate. Noi sì.",
+              "hy": "Ամեն ինչ անսամբլի մեջ է, սիրելիս։ Դուք այդ թևքը չէիք կրում։ Մենք ենք կրում։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "The museum wants the racks. Monocle wanted a photo. Everyone wants a bird. And what do people ask the walkers for? A spare pair of socks?",
+          "it": "Il museo vuole gli stender. Monocle voleva una foto. Tutti vogliono un pennuto. E a quelli della passeggiata cosa chiedono? Un paio di calzini di ricambio?",
+          "hy": "Թանգարանը կախիչներն է ուզում։ Monocle-⁠ը լուսանկար էր ուզում։ Բոլորը թռչուն են ուզում։ Իսկ քայլողներից ի՞նչ են խնդրում։ Պահեստային մի զույգ գուլպա՞։"
+        },
+        "replies": [
+          {
+            "tac": "deflect",
+            "plays": ["tourist"],
+            "rapport": 2,
+            "text": {
+              "en": "Directions to you, mostly. We point them at the shoes.",
+              "it": "Indicazioni per arrivare da voi, perlopiù. Li mandiamo verso le scarpe.",
+              "hy": "Հիմնականում՝ ձեզ մոտ գալու ճանապարհը։ Ուղարկում ենք կոշիկների կողմը։"
+            },
+            "react": {
+              "en": "Generous! The shoes are very easy to find. Enormous. You can’t miss them.",
+              "it": "Che generosità! Le scarpe si trovano facilissimo. Enormi. Non si possono mancare.",
+              "hy": "Առատաձեռն է։ Կոշիկները շատ հեշտ է գտնել։ Հսկայական են։ Չես կարող չնկատել։"
+            }
+          },
+          {
+            "tac": "elevate",
+            "plays": ["curator","critic"],
+            "rapport": 0,
+            "text": {
+              "en": "They ask where the show is. We say: you’re backstage. They believe us.",
+              "it": "Chiedono dov’è la sfilata. Diciamo: siete nel backstage. Ci credono.",
+              "hy": "Հարցնում են՝ ո՞ւր է շոուն։ Ասում ենք՝ կուլիսներում եք։ Հավատում են։"
+            },
+            "react": {
+              "en": "Darling. That’s OUR line. We’ll allow it. Once.",
+              "it": "Tesoro. È la NOSTRA battuta. Concessa. Una volta.",
+              "hy": "Սիրելիս։ Դա ՄԵՐ տողն է։ Թույլ ենք տալիս։ Մեկ անգամ։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["collector","tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "They ask what a unit costs. Nobody asks what a bird costs. Nobody dares.",
+              "it": "Chiedono quanto costa un elemento. Nessuno chiede quanto costa un pennuto. Nessuno osa.",
+              "hy": "Հարցնում են՝ միավորն ինչ արժե։ Ոչ ոք չի հարցնում՝ թռչունն ինչ արժե։ Չեն համարձակվում։"
+            },
+            "react": {
+              "en": "Birds are not for sale. Birds are FREE. That’s the whole problem with birds.",
+              "it": "Gli uccelli non sono in vendita. Gli uccelli sono LIBERI. Ecco il guaio degli uccelli.",
+              "hy": "Թռչունները վաճառքի չեն։ Թռչունները ԱԶԱՏ են։ Թռչունների ամբողջ խնդիրը դա է։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "the-dinner",
+      "even": {
+        "they": {
+          "en": "Off the record: there’s an after-party tonight. Of course there is. We ARE the after-party. Are you on a list? Any list?",
+          "it": "Detto in confidenza: stasera c’è un after-party. Ovvio che c’è. L’after-party SIAMO NOI. Siete in qualche lista? Una qualsiasi?",
+          "hy": "Մեր մեջ ասած՝ այսօր աֆթերփարթի կա։ Իհարկե կա։ Աֆթերփարթին ՄԵՆՔ ենք։ Որևէ ցուցակում կա՞ք։ Գոնե մեկում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Only the students’ list. It’s a rota for who carries the flag.",
+              "it": "Solo in quella degli studenti. È il turno di chi porta la bandiera.",
+              "hy": "Միայն ուսանողների ցուցակում։ Հերթափոխ է՝ ով է դրոշը տանում։"
+            },
+            "react": {
+              "en": "A rota! That’s backstage, darling. That’s the real party. Bring the rota.",
+              "it": "I turni! Questo è backstage, tesoro. Questa è la vera festa. Portate i turni.",
+              "hy": "Հերթափո՜խ։ Սա է կուլիսը, սիրելիս։ Իսկական երեկույթը սա է։ Հերթափոխը բերեք։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["tourist","influencer"],
+            "rapport": 1,
+            "text": {
+              "en": "We’re on every list. We walk there, so we arrive after dessert.",
+              "it": "Siamo in tutte le liste. Ci andiamo a piedi, quindi arriviamo dopo il dolce.",
+              "hy": "Բոլոր ցուցակներում կանք։ Ոտքով ենք գնում, դրա համար աղանդերից հետո ենք հասնում։"
+            },
+            "react": {
+              "en": "After dessert is when it starts, darling. Before dessert is just networking.",
+              "it": "Dopo il dolce è quando comincia, tesoro. Prima del dolce è solo networking.",
+              "hy": "Աղանդերից հետո է սկսվում, սիրելիս։ Աղանդերից առաջ պարզապես նեթվորքինգ է։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -2,
+            "text": {
+              "en": "We don’t do after-parties. The work goes home at six.",
+              "it": "Noi gli after-party non li facciamo. L’opera torna a casa alle sei.",
+              "hy": "Մենք աֆթերփարթիների չենք գնում։ Գործը ժամը վեցին տուն է գնում։"
+            },
+            "react": {
+              "en": "Six! Darling. At six we were still doing hair.",
+              "it": "Alle sei! Tesoro. Alle sei eravamo ancora alla piega.",
+              "hy": "Վեցի՜ն։ Սիրելիս։ Վեցին մենք դեռ մազեր էինք հարդարում։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "A collar is being adjusted. Not theirs. Aram’s, again.",
+          "it": "Si sistema un colletto. Non il loro. Quello di Aram, di nuovo.",
+          "hy": "Մեկը օձիք է ուղղում։ Ոչ իրենը։ Նորից Արամինը։"
+        },
+        "they": {
+          "en": "Off the record— darling, your collar— the party IS the archive, the archive is the party, and tonight the archive needs a DJ. Do you have a DJ?",
+          "it": "Detto in confidenza— tesoro, il colletto— la festa È l’archivio, l’archivio è la festa, e stasera l’archivio ha bisogno di un DJ. Ce l’avete un DJ?",
+          "hy": "Մեր մեջ ասած— սիրելիս, օձիքդ— երեկույթը ՀԵՆՑ արխիվն է, արխիվը՝ երեկույթը, ու այս երեկո արխիվին դիջեյ է պետք։ Դիջեյ ունե՞ք։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Our DJ is the Cross scraping the stones. The students love it.",
+              "it": "Il nostro DJ è la Croce che gratta sulle pietre. Gli studenti la adorano.",
+              "hy": "Մեր դիջեյը քարերին քսվող Խաչն է։ Ուսանողները խելագարվում են։"
+            },
+            "react": {
+              "en": "Scrape as a beat. Industrial. Very nineties. We’d have booked you.",
+              "it": "Il graffio come beat. Industrial. Molto anni Novanta. Vi avremmo messo in cartellone.",
+              "hy": "Քերծոցը՝ որպես ռիթմ։ Ինդաստրիալ։ Շատ իննսունականներ։ Ձեզ կհրավիրեինք նվագելու։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "Our DJ is a vaporetto horn. Long sets. Hard to dance to.",
+              "it": "Il nostro DJ è la sirena del vaporetto. Set lunghi. Difficile ballarci.",
+              "hy": "Մեր դիջեյը վապորետոյի շչակն է։ Երկար սեթեր։ Դժվար է պարել։"
+            },
+            "react": {
+              "en": "Darling, we’ve danced to worse. We’ve danced to a fax machine.",
+              "it": "Tesoro, abbiamo ballato di peggio. Abbiamo ballato su un fax.",
+              "hy": "Սիրելիս, ավելի վատի տակ ենք պարել։ Ֆաքսի տակ ենք պարել։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "An archive that’s a party. The footnotes must be very hungover.",
+              "it": "Un archivio che è una festa. Le note avranno un gran mal di testa.",
+              "hy": "Արխիվ, որ երեկույթ է։ Ծանոթագրությունները երևի խումհարի մեջ են։"
+            },
+            "react": {
+              "en": "The footnotes are FINE. The footnotes are wearing sunglasses indoors.",
+              "it": "Le note stanno BENISSIMO. Le note portano gli occhiali da sole al chiuso.",
+              "hy": "Ծանոթագրությունները ԼԱՎ են։ Ծանոթագրությունները ներսում արևային ակնոց են կրում։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "That’s the third time you’ve fixed Aram’s collar. It was fine before.",
+              "it": "È la terza volta che sistemate il colletto di Aram. Prima andava bene.",
+              "hy": "Երրորդ անգամ եք Արամի օձիքն ուղղում։ Առաջ էլ լավ էր։"
+            },
+            "react": {
+              "en": "Nothing was fine before, darling. Not even the collar.",
+              "it": "Prima non andava bene niente, tesoro. Nemmeno il colletto.",
+              "hy": "Առաջ ոչինչ լավ չէր, սիրելիս։ Նույնիսկ օձիքը։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we’re all friends here: after the show is the best bit. Shoes off, make-up running. And you, walkers? Do you ever take the Cross off?",
+          "it": "Visto che siamo tra amici: il dopo-sfilata è il momento migliore. Scarpe via, trucco che cola. E voi della passeggiata? Ve la togliete mai, la Croce?",
+          "hy": "Քանի որ ընկերներ ենք՝ շոուից հետոն լավագույն պահն է։ Կոշիկները հանած, դիմահարդարումը հոսում է։ Իսկ դուք, քայլողնե՞ր։ Խաչը երբևէ հանո՞ւմ եք։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Never. We lean it on a wall at Tesa 41 and it watches us eat.",
+              "it": "Mai. La appoggiamo a un muro a Tesa 41 e ci guarda mangiare.",
+              "hy": "Երբեք։ Tesa 41-⁠ում պատին ենք հենում, ու նա նայում է, թե ինչպես ենք ուտում։"
+            },
+            "react": {
+              "en": "It watches you EAT? Darling, that’s a muse. Give it a chair.",
+              "it": "Vi guarda MANGIARE? Tesoro, quella è una musa. Datele una sedia.",
+              "hy": "ՈՒՏԵԼԻՍ է նայո՞ւմ։ Սիրելիս, դա մուսա է։ Աթոռ տվեք նրան։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 1,
+            "text": {
+              "en": "Once. A collector held it for ten minutes. They haven’t recovered.",
+              "it": "Una volta. L’ha retta chi colleziona, dieci minuti. Ancora non si riprende.",
+              "hy": "Մեկ անգամ։ Մի կոլեկցիոներ տասը րոպե պահեց։ Դեռ ուշքի չի եկել։"
+            },
+            "react": {
+              "en": "Ten minutes holding a statement piece. That’s a fitting. They should be fitted.",
+              "it": "Dieci minuti con il pezzo forte addosso. È una prova d’abito. Ora servono le misure.",
+              "hy": "Տասը րոպե՝ ձեռքին սեզոնի գլխավոր իրը։ Սա զգեստափորձ է։ Չափսերը պիտի վերցնել։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "It’s a Cross, not a shoe.",
+              "it": "È una Croce, non una scarpa.",
+              "hy": "Սա Խաչ է, ոչ թե կոշիկ։"
+            },
+            "react": {
+              "en": "Everything is a shoe eventually, darling. You’ll see.",
+              "it": "Prima o poi tutto è una scarpa, tesoro. Vedrete.",
+              "hy": "Վերջիվերջո ամեն ինչ կոշիկ է դառնում, սիրելիս։ Կտեսնեք։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "recruit",
+      "even": {
+        "they": {
+          "en": "Our offer. We style the walk. The flag in platforms, the students in chrome, the Cross as the season’s statement piece. Free. Mostly.",
+          "it": "La nostra offerta. Lo styling della passeggiata lo facciamo noi. La bandiera sulle zeppe, gli studenti in cromo, la Croce pezzo forte della stagione. Gratis. Più o meno.",
+          "hy": "Մեր առաջարկը։ Զբոսանքը մենք ենք ոճավորում։ Դրոշը՝ պլատֆորմներով, ուսանողները՝ քրոմով, Խաչը՝ սեզոնի գլխավոր իրը։ Անվճար։ Գրեթե։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","student"],
+            "rapport": 2,
+            "text": {
+              "en": "Only if you come too. A walk needs someone shouting five minutes to curtain.",
+              "it": "Solo se venite anche voi. A una passeggiata serve qualcuno che urli «cinque minuti al sipario».",
+              "hy": "Միայն եթե դուք էլ գաք։ Զբոսանքին պետք է մեկը, որ գոռա՝ «հինգ րոպե՝ վարագույրին»։"
+            },
+            "react": {
+              "en": "FIVE MINUTES! Darling, we’ve been shouting it for thirty years. We’ll bring a rack.",
+              "it": "CINQUE MINUTI! Tesoro, lo urliamo da trent’anni. Portiamo uno stender.",
+              "hy": "ՀԻՆԳ ՐՈՊԵ՜։ Սիրելիս, երեսուն տարի է՝ գոռում ենք։ Կախիչ կբերենք։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": 0,
+            "text": {
+              "en": "The flag in platforms will never get over the Rialto.",
+              "it": "La bandiera sulle zeppe non passerà mai il ponte di Rialto.",
+              "hy": "Պլատֆորմներով դրոշը երբեք Ռիալտոյի կամրջով չի անցնի։"
+            },
+            "react": {
+              "en": "Then it gets carried over, darling. Like every great model at five in the morning.",
+              "it": "Allora la portano in braccio, tesoro. Come ogni grande modella alle cinque del mattino.",
+              "hy": "Ուրեմն գրկած կտանեն, սիրելիս։ Ինչպես ամեն մեծ մոդելի՝ առավոտյան հինգին։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic"],
+            "rapport": -2,
+            "text": {
+              "en": "We’re not a look. We’re a walk.",
+              "it": "Non siamo un look. Siamo una passeggiata.",
+              "hy": "Մենք ոճ չենք։ Մենք զբոսանք ենք։"
+            },
+            "react": {
+              "en": "Darling. A walk IS a look. Ask anyone on a runway.",
+              "it": "Tesoro. Una passeggiata È un look. Chiedete in passerella.",
+              "hy": "Սիրելիս։ Զբոսանքը ՀԵՆՑ ոճ է։ Հարցրեք պոդիումի ցանկացած մեկին։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They’ve started measuring the Cross with a tailor’s tape.",
+          "it": "Hanno cominciato a misurare la Croce con un metro da sarto.",
+          "hy": "Սկսել են Խաչը դերձակի սանտիմետրով չափել։"
+        },
+        "they": {
+          "en": "Thirty-six feet— hold that end— so a hem here, chrome here, maybe a bird on top, just a little bird— darling, it’s a gown. It WANTS to be a gown.",
+          "it": "Trentasei piedi— tieni quel capo— allora un orlo qui, cromo qui, magari un uccello in cima, solo un uccellino— tesoro, è un abito da sera. VUOLE essere un abito da sera.",
+          "hy": "Երեսունվեց ֆուտ— այդ ծայրը պահիր— ուրեմն այստեղ ծալք, այստեղ քրոմ, գուցե վրան թռչուն, մի փոքրիկ թռչուն— սիրելիս, սա երեկոյան զգեստ է։ Նա ՈՒԶՈՒՄ Է զգեստ լինել։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "It does, a bit. The students have given it a name. We’re not allowed to say it.",
+              "it": "Un po’ sì. Gli studenti le hanno dato un nome. Non possiamo dirlo.",
+              "hy": "Մի քիչ ուզում է։ Ուսանողները անուն են տվել։ Մեզ չի թույլատրվում ասել։"
+            },
+            "react": {
+              "en": "A name! Then it’s a model. Every model needs a name and a terrible week.",
+              "it": "Un nome! Allora è una modella. Ogni modella ha bisogno di un nome e di una settimana terribile.",
+              "hy": "Անո՜ւն։ Ուրեմն մոդել է։ Ամեն մոդելի պետք է անուն ու մի սարսափելի շաբաթ։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": 1,
+            "text": {
+              "en": "No bird. Venice has enough pigeons.",
+              "it": "Niente volatili. Venezia ha già i piccioni.",
+              "hy": "Առանց թռչնի։ Վենետիկում աղավնիները բավական են։"
+            },
+            "react": {
+              "en": "Pigeons are just birds without a stylist.",
+              "it": "I piccioni sono solo uccelli senza stylist.",
+              "hy": "Աղավնիները պարզապես առանց ստիլիստի թռչուններ են։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "Lovely tape measure. Is it also from the nineties?",
+              "it": "Bel metro. Anche quello è anni Novanta?",
+              "hy": "Սիրուն սանտիմետր է։ Դա էլ իննսունականների՞ց է։"
+            },
+            "react": {
+              "en": "Ninety-seven, darling. Vintage. It measures more kindly.",
+              "it": "Novantasette, tesoro. Vintage. Misura con più gentilezza.",
+              "hy": "Իննսունյոթ, սիրելիս։ Վինտաժ։ Ավելի բարի է չափում։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","tourist"],
+            "rapport": -2,
+            "text": {
+              "en": "You’re hemming a Cross in the street. Someone put this on the archive screen.",
+              "it": "State facendo l’orlo a una Croce in mezzo alla strada. Qualcuno lo metta sullo schermo dell’archivio.",
+              "hy": "Փողոցի մեջտեղում Խաչի ծալք եք կարում։ Թող մեկը սա արխիվի էկրանին դնի։"
+            },
+            "react": {
+              "en": "Put it on, darling. The archive’s open. Everything ends up in the archive.",
+              "it": "Mettetelo, tesoro. L’archivio è aperto. Tutto finisce nell’archivio.",
+              "hy": "Դրեք, սիրելիս։ Արխիվը բաց է։ Ամեն ինչ արխիվում է հայտնվում։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Who wants to see the walk in platforms? Look at those hands! The people have spoken. Darling, the people want a fitting.",
+          "it": "Chi vuole vedere la passeggiata sulle zeppe? Guardate quante mani! Il popolo ha parlato. Tesoro, il popolo vuole una prova d’abito.",
+          "hy": "Ո՞վ է ուզում զբոսանքը պլատֆորմներով տեսնել։ Նայեք՝ որքա՜ն ձեռք։ Ժողովուրդը խոսեց։ Սիրելիս, ժողովուրդը զգեստափորձ է ուզում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "The students want it too. They’ve been begging for a costume since May.",
+              "it": "La vogliono anche gli studenti. Chiedono un costume da maggio.",
+              "hy": "Ուսանողներն էլ են ուզում։ Մայիսից կոստյում են խնդրում։"
+            },
+            "react": {
+              "en": "Then they get one. Silver. Everyone looks good in silver after midnight.",
+              "it": "Allora l’avranno. Argento. Dopo mezzanotte in argento stanno bene tutti.",
+              "hy": "Ուրեմն կստանան։ Արծաթագույն։ Կեսգիշերից հետո արծաթագույնը բոլորին է սազում։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 1,
+            "text": {
+              "en": "A collector offered to pay for the platforms, as long as they keep one.",
+              "it": "C’è chi colleziona e si offre di pagare le zeppe, purché ne tenga una.",
+              "hy": "Մի կոլեկցիոներ առաջարկեց վճարել պլատֆորմների համար, եթե մեկը իրեն մնա։"
+            },
+            "react": {
+              "en": "One shoe? Darling, that’s how it starts. Ours were kicked off for a reason.",
+              "it": "Una scarpa sola? Tesoro, si comincia così. Le nostre le hanno scalciate via per un motivo.",
+              "hy": "Մի կոշի՞կ։ Սիրելիս, այդպես է սկսվում։ Մերոնք պատահական չեն շպրտվել։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "We walk for kilometres. In platforms, it would be metres.",
+              "it": "Camminiamo per chilometri. Sulle zeppe sarebbero metri.",
+              "hy": "Կիլոմետրեր ենք քայլում։ Պլատֆորմներով մետրեր կլինեին։"
+            },
+            "react": {
+              "en": "Metres in platforms is a show. Kilometres in trainers is a commute.",
+              "it": "Metri sulle zeppe sono uno show. Chilometri in sneakers sono pendolarismo.",
+              "hy": "Մետրերը պլատֆորմներով շոու են։ Կիլոմետրերը կեդերով՝ առօրյա ճանապարհ։"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the walk; so do they, wheeling a rack. A sticker on Aram’s sleeve: “Backstage, any time. Bring the Cross.”",
+      "it": "La folla segue la passeggiata; la Lettonia pure, spingendo uno stender. Un adesivo sulla manica di Aram: «Backstage, quando volete. Portate la Croce.»",
+      "hy": "Ամբոխը հետևում է զբոսանքին, նրանք էլ՝ կախիչը գլորելով։ Արամի թևքին պիտակ է՝ «Կուլիսներ, ցանկացած ժամի։ Խաչն էլ բերեք»։"
+    },
+    "friends": {
+      "en": "The crowd drifts in to watch the club films. They don’t: “Darlings, come to the after-party. Wear something terrible.”",
+      "it": "La folla scivola dentro a vedere i film da club. La Lettonia no: «Tesori, venite all’after-party. Mettetevi qualcosa di orribile.»",
+      "hy": "Ամբոխը կամաց ներս է մտնում ակումբային ֆիլմերը դիտելու։ Նրանք՝ ոչ։ «Սիրելիներս, եկեք աֆթերփարթիի։ Մի սարսափելի բան հագեք»։"
+    },
+    "room": {
+      "en": "The crowd is yours. They’re already inside, restyling a mannequin to look like you. Unkindly.",
+      "it": "La folla è vostra. La Lettonia è già dentro a rifare lo styling a un manichino perché vi somigli. Senza pietà.",
+      "hy": "Ամբոխը ձերն է։ Նրանք արդեն ներսում մանեկենն են վերաոճավորում ձեր նմանությամբ։ Անխղճորեն։"
+    },
+    "cold": {
+      "en": "“Darling. No.” They wheel a rack across the doorway. Backstage is closed. Utopia is by invitation only.",
+      "it": "«Tesoro. No.» Spingono uno stender davanti alla porta. Il backstage è chiuso. L’utopia è solo su invito.",
+      "hy": "«Սիրելիս։ Ոչ»։ Կախիչը գլորում են դռան առաջ։ Կուլիսները փակ են։ Ուտոպիան միայն հրավերով է։"
+    },
+    "lost": {
+      "en": "All twelve go in to see the shoes. The racks roll, a silver bird flaps once, and somebody says “stunning”. It isn’t you.",
+      "it": "Entrano tutti e dodici a vedere le scarpe. Gli stender scorrono, un uccello d’argento sbatte le ali una volta e qualcuno dice «stupendo». Non parlava di voi.",
+      "hy": "Տասներկուսն էլ գնում են կոշիկները տեսնելու։ Կախիչները գլորվում են, արծաթե թռչունը թևը թափ է տալիս, մեկն ասում է՝ «ապշեցուցիչ է»։ Ձեր մասին չէ։"
+    },
+    "draw": {
+      "en": "“Five minutes to curtain!” they shout, though there is no curtain. Everyone leaves for a party nobody can find.",
+      "it": "«Cinque minuti al sipario!» gridano, anche se un sipario non c’è. Tutti se ne vanno verso una festa che nessuno riesce a trovare.",
+      "hy": "«Հինգ րոպե՝ վարագույրի՜ն», — գոռում են նրանք, թեև վարագույր չկա։ Բոլորը գնում են մի երեկույթի, որը ոչ ոք չի կարողանում գտնել։"
+    }
+  }
+}

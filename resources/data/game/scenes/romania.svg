@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Black Seas – Scores for the Sonic Eye (Romania, 2026), as a paper cutout. In the midnight-blue room the hanging
+     buoys bob on an invisible swell, out of phase; on the screen the waves roll past while the red-haired performer taps
+     her buoy; the green net on the coral cone ripples like seaweed; rings spread across the black floor pools.
+     One 12 s loop. -->
+<defs>
+  <filter id="ro-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#000" flood-opacity=".45"/></filter>
+  <clipPath id="ro-s"><rect x="104" y="34" width="112" height="62"/></clipPath>
+  <style>
+    .ro-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .ro-b { animation: ro-b 3s ease-in-out infinite; }
+    .ro-wv { animation: ro-wv 4s linear infinite; }
+    .ro-tap { transform-origin: 166px 74px; animation: ro-tap 1.5s ease-in-out infinite; }
+    .ro-net { transform-box: fill-box; transform-origin: 50% 100%; animation: ro-net 3s ease-in-out infinite; }
+    .ro-rg { opacity: 0; transform-box: fill-box; transform-origin: 50% 50%; animation: ro-rg 6s ease-out infinite; }
+    @keyframes ro-b { 0%, 100% { transform: translateY(-2px); } 50% { transform: translateY(3px); } }
+    @keyframes ro-wv { from { transform: translateX(0); } to { transform: translateX(-24px); } }
+    @keyframes ro-tap { 0%, 40%, 100% { transform: rotate(0); } 20% { transform: rotate(-24deg); } 60% { transform: rotate(-14deg); } }
+    @keyframes ro-net { 0%, 100% { transform: skewX(-5deg); } 50% { transform: skewX(5deg); } }
+    @keyframes ro-rg { 0% { opacity: .9; transform: scale(.4); } 70% { opacity: 0; transform: scale(2.6); } 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .ro-b, .ro-wv, .ro-tap, .ro-net, .ro-rg { animation: none; } }
+  </style>
+</defs>
+<!-- back: midnight-blue walls, kelp strips of textile -->
+<rect width="320" height="180" fill="#0b1e3d"/>
+<g filter="url(#ro-p)" class="ro-e" fill="#9c9488">
+  <path d="M0 0h18v22c-3 4-6 1-9 6-3-3-6 0-9-4z"/><path d="M26 0h14v32c-3 2-5-1-7 3-3-2-5 0-7-3z" fill="#7d7468"/>
+  <path d="M60 0h16v18c-3 4-5 0-8 5-3-3-5 0-8-3z"/><path d="M120 0h14v26c-2 3-5 0-7 4-3-2-5 1-7-2z" fill="#7d7468"/>
+  <path d="M174 0h18v20c-3 3-6 0-9 5-3-3-6 0-9-3z"/><path d="M212 0h14v30c-3 2-5-1-7 3-3-2-5 0-7-3z" fill="#7d7468"/>
+  <path d="M256 0h16v22c-3 3-5 0-8 4-3-3-5 0-8-2z"/><path d="M296 0h18v28c-3 3-6 0-9 4-3-3-6 0-9-2z" fill="#7d7468"/>
+</g>
+<!-- the projected film: the performer in the shallows, playing a buoy -->
+<rect x="102" y="32" width="116" height="66" fill="#1e4fa8" opacity=".35"/>
+<g clip-path="url(#ro-s)">
+  <rect x="104" y="34" width="112" height="62" fill="#cfe0ea"/>
+  <rect x="104" y="56" width="112" height="40" fill="#1e4fa8"/>
+  <path class="ro-wv" d="M104 62q6-4 12 0t12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0M104 70q6-4 12 0t12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0" stroke="#9fc6e8" stroke-width="1.4" fill="none"/>
+  <g transform="translate(160 88) scale(1.6) translate(-160 -88)">
+  <path d="M152 86l4-16h8l4 16z" fill="#2b2b33"/>
+  <path d="M154 60c-3 6-4 16-2 22l4-2 1-14 6 0 1 14 4 2c2-6 1-16-2-22-4-4-8-4-12 0z" fill="#c2412e"/>
+  <circle cx="160" cy="62" r="4.4" fill="#e9c6a2"/>
+  <path d="M154 61c1-4 4-5 6-5s5 1 6 5c-2-2-4-3-6-3s-4 1-6 3z" fill="#c2412e"/>
+  <path d="M155 74l-3 8" stroke="#2b2b33" stroke-width="3" stroke-linecap="round"/>
+  <g class="ro-tap"><path d="M166 74l3 7" stroke="#2b2b33" stroke-width="3" stroke-linecap="round"/><circle cx="169.6" cy="82" r="1.6" fill="#e9c6a2"/></g>
+  <circle cx="160" cy="87" r="7" fill="#e0574f"/>
+  </g>
+  <path d="M104 86q6-3 12 0t12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0v14h-128z" fill="#2a63b8" class="ro-wv"/>
+</g>
+<!-- the floor: terrazzo, black glossy pools -->
+<rect x="0" y="128" width="320" height="52" fill="#9c9488"/>
+<path d="M12 136h1M40 150h1M66 132h1M84 166h1M118 140h1M140 172h1M196 136h1M210 168h1M250 150h1M288 140h1M300 170h1M30 172h1M176 146h1M104 158h1" stroke="#e9e2d4" stroke-width="2" stroke-linecap="round"/>
+<path d="M24 142h1M56 160h1M130 132h1M164 168h1M226 160h1M270 172h1M312 152h1M92 176h1" stroke="#5c5650" stroke-width="2" stroke-linecap="round"/>
+<g fill="#0a0d14">
+  <path d="M68 136c6-4 22-4 30 0s4 8-6 9-26 0-26-4z"/>
+  <path d="M206 134c10-3 34-2 40 2s0 9-14 9-32-1-30-5 0-4 4-6z"/>
+  <path d="M132 152c12-5 42-4 52 1s0 12-20 12-34-2-34-7 0-5 2-6z"/>
+</g>
+<path d="M222 138l6 0M228 141h4" stroke="#e0574f" stroke-width="2" opacity=".6"/>
+<path d="M80 139h6" stroke="#7d95ad" stroke-width="2" opacity=".6"/>
+<g fill="none" stroke="#5f7bb0" stroke-width="1.2">
+  <ellipse class="ro-rg" cx="158" cy="158" rx="6" ry="2"/>
+  <ellipse class="ro-rg" style="animation-delay:-3s" cx="158" cy="158" rx="6" ry="2"/>
+  <ellipse class="ro-rg" style="animation-delay:-1.5s" cx="226" cy="140" rx="5" ry="1.6"/>
+</g>
+<!-- mid: the lantern buoy (left), the coral cone with its net, the yellow sphere, a small float -->
+<g filter="url(#ro-p)">
+  <path d="M74 128l4-14M88 128l-4-14M81 128v-14" stroke="#3a3c40" stroke-width="1.6"/>
+  <path d="M81 58l7 10v38l-7 8-7-8v-38z" fill="#7d95ad" class="ro-e"/>
+  <path d="M74 76h14M74 90h14M81 58v56" stroke="#4d6178" stroke-width="1"/>
+  <circle cx="81" cy="56" r="2" fill="#d4a24c"/>
+  <path d="M214 128l18-66h6l18 66z" fill="#e0574f" class="ro-e"/>
+  <path d="M220 112h30M225 96h20" stroke="#b8423b" stroke-width="2.4"/>
+  <g class="ro-net"><path d="M227 86c-2-8 1-18 6-26h4c5 8 8 18 6 26l-2-3-2 4-2-4-2 4-2-4-2 4-2-4-2 4z" fill="#4f7f5a" class="ro-e"/><path d="M229 72l13 10M234 64l9 16M229 80l11-16M233 86l10-18" stroke="#8fbf98" stroke-width=".7"/></g>
+  <circle cx="262" cy="124" r="14" fill="#e9c340" class="ro-e"/>
+  <path d="M249 118c6 6 20 8 26 4M262 110v28" stroke="#1e4fa8" stroke-width="3"/>
+  <path d="M250 112l24 24M274 112l-24 24" stroke="#5c5650" stroke-width="1"/>
+  <circle cx="190" cy="134" r="4" fill="#e9c340" class="ro-e"/>
+</g>
+<!-- hanging buoys, bobbing out of phase -->
+<g filter="url(#ro-p)">
+  <g class="ro-b"><path d="M44 0v20" stroke="#5c5650" stroke-width="1"/><path d="M36 22h16l-8 18z" fill="#e0574f" class="ro-e"/><path d="M37 26l-2 10M41 30l-1 10M47 30l1 10M51 26l2 10" stroke="#d4a24c" stroke-width="1.2"/></g>
+  <g class="ro-b" style="animation-delay:-1s"><path d="M94 0v14" stroke="#5c5650" stroke-width="1"/><circle cx="94" cy="20" r="6" fill="#dcd6c8" class="ro-e"/><path d="M90 25l-1 9M94 26v10M98 25l1 9" stroke="#4f7f5a" stroke-width="1.2"/></g>
+  <g class="ro-b" style="animation-delay:-2s"><path d="M240 0v18" stroke="#5c5650" stroke-width="1"/><circle cx="240" cy="24" r="7" fill="#d98a3a" class="ro-e"/><path d="M233 24h14" stroke="#fffcf5" stroke-width="1.4"/><path d="M238 31l-1 8M242 31l1 8" stroke="#9c9488" stroke-width="1.2"/></g>
+  <g class="ro-b" style="animation-delay:-.5s"><path d="M284 0v26" stroke="#5c5650" stroke-width="1"/><path d="M278 28h12l-3 14h-6z" fill="#1e4fa8" class="ro-e"/><path d="M280 42l-1 6M284 42v7M288 42l1 6" stroke="#4f7f5a" stroke-width="1.2"/></g>
+</g>
+</svg>

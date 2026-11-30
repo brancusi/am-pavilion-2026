@@ -1,0 +1,820 @@
+{
+  "id": "argentina",
+  "version": 2,
+  "note": "Quiet and patient, long pauses between elemental nouns (salt, charcoal, territory, duration); says system, not installation, and coexistence, not opposition; never says what a mark depicts. Rattled, they sweep salt back into place with one shoe. Jokes stay on the salt, charcoal, footprints, the live sound and the monitor desk; nothing about funding.",
+  "where": {
+    "en": "Outside the Argentine Pavilion, salt on everyone’s shoes",
+    "it": "Davanti al Padiglione Argentina, con il sale sulle scarpe di tutti",
+    "hy": "Արգենտինայի տաղավարի դիմաց՝ բոլորի կոշիկներին աղ"
+  },
+  "intro": {
+    "en": "the Argentine Pavilion’s curator",
+    "it": "chi cura il Padiglione Argentina",
+    "hy": "Արգենտինայի տաղավարի համադրողը"
+  },
+  "crowd": ["tourist","tourist","tourist","influencer","influencer","influencer","critic","critic","student","student","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Ah. Walkers. Come in. Walk on it. Please. Don’t wipe your feet; the drawing needs your shoes. Yours have done kilometres. Good. Experienced shoes.",
+          "it": "Ah. I camminatori. Entrate. Camminateci sopra. Prego. Non pulitevi i piedi: al disegno servono le vostre scarpe. Le vostre hanno fatto chilometri. Bene. Scarpe esperte.",
+          "hy": "Ա՜։ Քայլողները։ Ներս եկեք։ Քայլեք վրայով։ Խնդրում եմ։ Ոտքերը մի սրբեք, գծանկարին ձեր կոշիկներն են պետք։ Ձերոնք կիլոմետրեր են անցել։ Լավ է։ Փորձառու կոշիկներ։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
+            "text": {
+              "en": "We came back a week later. Your mountains had moved.",
+              "it": "Siamo tornati una settimana dopo. Le vostre montagne si erano spostate.",
+              "hy": "Մի շաբաթ անց նորից եկանք։ Ձեր լեռները տեղաշարժվել էին։"
+            },
+            "react": {
+              "en": "They do. Everyone moves them. I just bring the salt. And wait.",
+              "it": "Succede. Le spostano tutti. Io porto solo il sale. E aspetto.",
+              "hy": "Տեղաշարժվում են։ Բոլորն են տեղաշարժում։ Ես միայն աղն եմ բերում։ Ու սպասում։"
+            } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": {
+              "en": "Our shoes are mostly plaster. You might get a new mountain range.",
+              "it": "Le nostre scarpe sono quasi tutte di gesso. Potreste ritrovarvi una catena montuosa nuova.",
+              "hy": "Մեր կոշիկները հիմնականում գիպս են։ Գուցե նոր լեռնաշղթա ստանաք։"
+            },
+            "react": {
+              "en": "Plaster on salt. A white mountain on a white mountain. Yes. Come in. We’ll monitor it.",
+              "it": "Gesso sul sale. Una montagna bianca su una montagna bianca. Sì. Entrate. Lo monitoriamo.",
+              "hy": "Գիպս՝ աղի վրա։ Սպիտակ լեռ՝ սպիտակ լեռան վրա։ Այո։ Ներս եկեք։ Մոնիտորով կհետևենք։"
+            } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": {
+              "en": "We saw it on everyone’s phone first. Very good salt.",
+              "it": "L’abbiamo visto prima sui telefoni di tutti. Ottimo sale.",
+              "hy": "Սկզբում բոլորի հեռախոսներում տեսանք։ Շատ լավ աղ է։"
+            },
+            "react": {
+              "en": "The phone sees the floor. It doesn’t hear the floor. Listen. That crunch is today’s air.",
+              "it": "Il telefono vede il pavimento. Non lo sente. Ascoltate. Quello scricchiolio è l’aria di oggi.",
+              "hy": "Հեռախոսը տեսնում է հատակը։ Չի լսում։ Լսեք։ Այդ ճռճռոցն այսօրվա օդն է։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "It’s a system, not an installation. Salt, charcoal, the city’s air turned into sound, and your feet. Your system is… you carry things. And then?",
+          "it": "È un sistema, non un’installazione. Sale, carboncino, l’aria della città trasformata in suono, e i vostri piedi. Il vostro sistema è… portate delle cose. E poi?",
+          "hy": "Սա համակարգ է, ոչ թե ինստալյացիա։ Աղ, ածուխ, քաղաքի օդը՝ ձայնի վերածված, ու ձեր ոտքերը։ Ձեր համակարգը… ինչ-որ բաներ եք տանում։ Իսկ հետո՞։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 2,
+            "text": {
+              "en": "And then the city draws on us. Every walk comes home with new marks.",
+              "it": "E poi la città disegna su di noi. Ogni passeggiata torna a casa con segni nuovi.",
+              "hy": "Հետո քաղաքն է մեզ վրա գծում։ Ամեն զբոսանք տուն է վերադառնում նոր հետքերով։"
+            },
+            "react": {
+              "en": "Marks. Yes. Your units are a floor that walks. I didn’t expect to like that.",
+              "it": "Segni. Sì. I vostri elementi sono un pavimento che cammina. Non pensavo mi sarebbe piaciuto.",
+              "hy": "Հետքեր։ Այո։ Ձեր միավորները քայլող հատակ են։ Չէի սպասում, որ դուր կգա։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "And then people follow us. Yours, they mostly photograph.",
+              "it": "E poi la gente ci segue. Il vostro, di solito, lo fotografano.",
+              "hy": "Հետո մարդիկ մեր հետևից են գալիս։ Ձերը հիմնականում լուսանկարում են։"
+            },
+            "react": {
+              "en": "They photograph the salt. The salt doesn’t mind. The sound is for whoever stays.",
+              "it": "Fotografano il sale. Al sale non importa. Il suono è per chi resta.",
+              "hy": "Աղն են լուսանկարում։ Աղը դեմ չէ։ Ձայնը նրանց համար է, ով մնում է։"
+            } },
+          { "tac": "deflect", "plays": ["student"], "rapport": 0,
+            "text": {
+              "en": "And then the students wash the plaster off their shoes. Also a system.",
+              "it": "E poi gli studenti si lavano il gesso dalle scarpe. Anche questo è un sistema.",
+              "hy": "Հետո ուսանողները գիպսը լվանում են կոշիկներից։ Սա էլ է համակարգ։"
+            },
+            "react": {
+              "en": "Water, plaster, students. A cycle. Give it some data and you’d have a pavilion.",
+              "it": "Acqua, gesso, studenti. Un ciclo. Aggiungete dei dati e avreste un padiglione.",
+              "hy": "Ջուր, գիպս, ուսանողներ։ Շրջապտույտ։ Մի քիչ տվյալներ ավելացրեք, ու տաղավար կունենաք։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They start sweeping salt back into a line with the side of one shoe.",
+          "it": "Comincia a riportare il sale in riga con il lato di una scarpa.",
+          "hy": "Սկսում է կոշիկի կողքով աղը ետ հավաքել մի գծի մեջ։"
+        },
+        "they": {
+          "en": "Every step changes it. Every day, a new drawing. Monumental. Never finished. Yours are cast once and stay the same forever. A unit is… a full stop.",
+          "it": "Ogni passo lo cambia. Ogni giorno, un disegno nuovo. Monumentale. Mai finito. I vostri si colano una volta e restano uguali per sempre. Un elemento è… un punto fermo.",
+          "hy": "Ամեն քայլ փոխում է այն։ Ամեն օր՝ նոր գծանկար։ Մոնումենտալ։ Երբեք չավարտված։ Ձերոնք մեկ անգամ են ձուլվում ու ընդմիշտ նույնն են մնում։ Միավորը… վերջակետ է։"
+        },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
+            "text": {
+              "en": "A collector asked if they could buy a square metre of today. Footprints included.",
+              "it": "Un collezionista ha chiesto se può comprare un metro quadro di oggi. Impronte comprese.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ կարո՞ղ է այսօրվանից մեկ քառակուսի մետր գնել։ Ոտնահետքերով հանդերձ։"
+            },
+            "react": {
+              "en": "Today is not for sale. Tomorrow, maybe. Talk to the gallery. Bring a jar.",
+              "it": "Oggi non è in vendita. Domani, forse. Parlate con la galleria. Portate un barattolo.",
+              "hy": "Այսօրը վաճառքի չէ։ Վաղը՝ գուցե։ Խոսեք պատկերասրահի հետ։ Մի բանկա բերեք։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
+            "text": {
+              "en": "Ours change too. They chip.",
+              "it": "Cambiano anche i nostri. Si scheggiano.",
+              "hy": "Մերոնք էլ են փոխվում։ Կոտրտվում են։"
+            },
+            "react": {
+              "en": "Chip. Ha. Yes. Erosion is drawing. You’re drawing, slowly, by accident.",
+              "it": "Si scheggiano. Ah. Sì. L’erosione è disegno. State disegnando, piano, per sbaglio.",
+              "hy": "Կոտրտվում են։ Հա։ Այո։ Էրոզիան գծանկար է։ Դուք գծում եք՝ դանդաղ, պատահաբար։"
+            } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": {
+              "en": "Never finished is wonderful. Nobody can ever say it’s done badly.",
+              "it": "Mai finito è meraviglioso. Nessuno potrà mai dire che è fatto male.",
+              "hy": "Երբեք չավարտվածը հրաշալի է։ Ոչ ոք չի կարող ասել, որ վատ է արված։"
+            },
+            "react": {
+              "en": "Nobody can say it’s done well, either. That’s fair. That’s coexistence.",
+              "it": "Nessuno può dire nemmeno che è fatto bene. È giusto. È coesistenza.",
+              "hy": "Ոչ ոք չի կարող ասել, որ լավ է արված։ Արդար է։ Սա համակեցություն է։"
+            } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": {
+              "en": "You’re sweeping salt back while we talk. Somebody film that.",
+              "it": "Mentre parliamo state rimettendo a posto il sale. Qualcuno filmi.",
+              "hy": "Մինչ խոսում ենք, աղը ետ եք հավաքում։ Թող մեկը տեսագրի։"
+            },
+            "react": {
+              "en": "It’s… maintenance. Maintenance is drawing. Film it. Don’t film the shoe.",
+              "it": "È… manutenzione. Anche la manutenzione è disegno. Filmate pure. Non la scarpa.",
+              "hy": "Դա… խնամք է։ Խնամքն էլ է գծանկար։ Տեսագրեք։ Կոշիկը՝ ոչ։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See, everyone’s walking on it. That’s the work happening. Your walk is lovely, but people watch it. Here, they ARE it. Look. A new mountain.",
+          "it": "Visto, ci camminano tutti sopra. È l’opera che accade. La vostra passeggiata è deliziosa, ma la gente la guarda. Qui, la gente È l’opera. Guardate. Una montagna nuova.",
+          "hy": "Տեսնո՞ւմ եք՝ բոլորը քայլում են վրայով։ Սա գործն է՝ կատարվելիս։ Ձեր զբոսանքը սքանչելի է, բայց մարդիկ նայում են։ Այստեղ նրանք ՀԵՆՑ գործն են։ Նայեք։ Նոր լեռ։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": {
+              "en": "We’re jealous. Our crowd only joins in when the Cross gets stuck.",
+              "it": "Vi invidiamo. Il nostro pubblico partecipa solo quando la Croce si incastra.",
+              "hy": "Նախանձում ենք։ Մեր հանդիսատեսը միանում է միայն, երբ Խաչը խրվում է։"
+            },
+            "react": {
+              "en": "Stuck is a beginning. Get stuck here. On salt. It would draw beautifully.",
+              "it": "Incastrarsi è un inizio. Incastratevi qui. Sul sale. Disegnerebbe benissimo.",
+              "hy": "Խրվելը սկիզբ է։ Խրվեք այստեղ։ Աղի վրա։ Հրաշալի կգծեր։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "In here they’re the work. Outside they’re someone with salt in their socks.",
+              "it": "Qui dentro sono l’opera. Là fuori sono persone col sale nei calzini.",
+              "hy": "Այստեղ նրանք գործն են։ Դրսում՝ գուլպաներում աղ ունեցող մարդիկ։"
+            },
+            "react": {
+              "en": "Salt in the socks. A souvenir. Small. Portable. Like your units.",
+              "it": "Il sale nei calzini. Un souvenir. Piccolo. Portatile. Come i vostri elementi.",
+              "hy": "Աղ գուլպաներում։ Հուշանվեր։ Փոքր։ Դյուրակիր։ Ձեր միավորների պես։"
+            } },
+          { "tac": "ask", "plays": ["critic","curator"], "rapport": 0,
+            "text": {
+              "en": "And at night, with nobody walking, is it still a drawing?",
+              "it": "E di notte, quando non cammina nessuno, è ancora un disegno?",
+              "hy": "Իսկ գիշերը, երբ ոչ ոք չի քայլում, դեռ գծանկա՞ր է։"
+            },
+            "react": {
+              "en": "At night it rests. The air keeps playing. The data never closes. Neither do I, some nights.",
+              "it": "Di notte riposa. L’aria continua a suonare. I dati non chiudono mai. Neanch’io, certe notti.",
+              "hy": "Գիշերը հանգստանում է։ Օդը շարունակում է հնչել։ Տվյալները երբեք չեն փակվում։ Ես էլ՝ որոշ գիշերներ։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": {
+          "en": "Can I say? Your units are so clean. Perfect colours, straight edges. Nothing has stepped on them. A thing nobody has stepped on is a thing nobody has lived with.",
+          "it": "Posso dirlo? I vostri elementi sono così puliti. Colori perfetti, spigoli dritti. Nessuno ci ha mai messo piede. Una cosa che nessuno ha calpestato è una cosa con cui nessuno ha vissuto.",
+          "hy": "Կարո՞ղ եմ ասել։ Ձեր միավորներն այնքան մաքուր են։ Կատարյալ գույներ, ուղիղ եզրեր։ Ոչ ոք վրան ոտք չի դրել։ Բան, որի վրա ոչ ոք ոտք չի դրել, բան է, որի հետ ոչ ոք չի ապրել։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "Honestly? The sound is the best thing in the Sale d’Armi. Nobody photographs it.",
+              "it": "Sinceramente? Il suono è la cosa più bella delle Sale d’Armi. Nessuno lo fotografa.",
+              "hy": "Ուզո՞ւմ եք անկեղծ։ Ձայնը Սալե դ’Արմիի ամենալավ բանն է։ Ոչ ոք այն չի լուսանկարում։"
+            },
+            "react": {
+              "en": "THANK you. Nobody mentions the sound. The salt gets the phones. The sound gets the people who stay.",
+              "it": "GRAZIE. Nessuno parla mai del suono. Il sale si prende i telefoni. Il suono si prende chi resta.",
+              "hy": "ՇՆՈՐՀԱԿԱԼ եմ։ Ձայնի մասին ոչ ոք չի խոսում։ Աղին՝ հեռախոսները։ Ձայնին՝ նրանք, ովքեր մնում են։"
+            } },
+          { "tac": "counter", "plays": ["critic","influencer"], "rapport": -2,
+            "text": {
+              "en": "Being walked on is easy. Being carried is the hard part.",
+              "it": "Farsi calpestare è facile. Il difficile è farsi portare.",
+              "hy": "Ոտնակոխ լինելը հեշտ է։ Դժվարը տարվելն է։"
+            },
+            "react": {
+              "en": "Being walked on is not easy. Ask the salt. It hasn’t complained once. Very patient material.",
+              "it": "Farsi calpestare non è facile. Chiedetelo al sale. Non si è lamentato una volta. Materiale molto paziente.",
+              "hy": "Ոտնակոխ լինելը հեշտ չէ։ Հարցրեք աղին։ Մի անգամ չի բողոքել։ Շատ համբերատար նյութ է։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
+            "text": {
+              "en": "They’ve been stepped on. By students. Accidentally.",
+              "it": "Sono stati calpestati. Dagli studenti. Per sbaglio.",
+              "hy": "Ոտնակոխ են եղել։ Ուսանողների կողմից։ Պատահաբար։"
+            },
+            "react": {
+              "en": "Accidents are the best collaborators. Mine has been visiting since May.",
+              "it": "Gli incidenti sono i migliori collaboratori. Il mio viene a trovarmi da maggio.",
+              "hy": "Պատահարները լավագույն համահեղինակներն են։ Իմը մայիսից է ինձ այցելում։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "A long pause. Longer. They start a sentence with “salt” and leave it there.",
+          "it": "Una lunga pausa. Più lunga. Comincia una frase con «sale» e la lascia lì.",
+          "hy": "Երկար դադար։ Ավելի երկար։ Նախադասությունը սկսում է «աղ» բառով ու թողնում այդտեղ։"
+        },
+        "they": {
+          "en": "Not an insult. I love colour. But drawing should get dirty: charcoal, salt, a shoe. Drawing under everybody. Your Cross is… above everybody. Hm.",
+          "it": "Non è un’offesa. Adoro il colore. Ma il disegno dovrebbe sporcarsi: carboncino, sale, una scarpa. Il disegno sotto tutti. La vostra Croce è… sopra tutti. Mh.",
+          "hy": "Վիրավորանք չէ։ Գույն շատ եմ սիրում։ Բայց գծանկարը պետք է կեղտոտվի՝ ածուխ, աղ, կոշիկ։ Գծանկար՝ բոլորի ոտքերի տակ։ Իսկ ձեր Խաչը… բոլորի գլխավերևում է։ Հըմ։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": {
+              "en": "Yours is under everybody; ours is over their heads. Between us, we’ve framed the whole crowd.",
+              "it": "Il vostro sta sotto tutti; il nostro sopra le loro teste. Insieme abbiamo incorniciato tutta la folla.",
+              "hy": "Ձերը բոլորի ոտքերի տակ է, մերը՝ գլուխների վերևում։ Միասին ամբողջ ամբոխը շրջանակի մեջ առանք։"
+            },
+            "react": {
+              "en": "Framed. Under and over. Yin, yang. You’ve just written our wall text. Fine. Coexistence.",
+              "it": "Incorniciato. Sotto e sopra. Yin, yang. Ci avete appena scritto il testo in sala. Va bene. Coesistenza.",
+              "hy": "Շրջանակ։ Վերև ու ներքև։ Ին, յան։ Հենց նոր գրեցիք մեր պատի տեքստը։ Լավ։ Համակեցություն։"
+            } },
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "How do you stop the salt drifting into the next pavilion?",
+              "it": "Come fate a impedire che il sale finisca nel padiglione accanto?",
+              "hy": "Ինչպե՞ս եք թույլ չտալիս, որ աղը հարևան տաղավար հասնի։"
+            },
+            "react": {
+              "en": "I don’t. Some days it reaches the door. Students: the floor always wins. Draw anyway.",
+              "it": "Non lo faccio. Certi giorni arriva alla porta. Studenti: il pavimento vince sempre. Disegnate lo stesso.",
+              "hy": "Չեմ էլ փորձում։ Որոշ օրեր հասնում է դռանը։ Ուսանողներ, հատակը միշտ հաղթում է։ Միևնույն է՝ գծեք։"
+            } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": -1,
+            "text": {
+              "en": "Above everybody is useful in Venice. People can find us.",
+              "it": "Stare sopra tutti, a Venezia, è utile. La gente ci trova.",
+              "hy": "Վենետիկում բոլորի գլխավերևում լինելը օգտակար է։ Մարդիկ մեզ գտնում են։"
+            },
+            "react": {
+              "en": "Finding is not the point. Getting lost on the salt is the point. But yes. Useful.",
+              "it": "Trovare non è il punto. Il punto è perdersi sul sale. Ma sì. Utile.",
+              "hy": "Գտնելը չէ էականը։ Էականն աղի վրա մոլորվելն է։ Բայց այո։ Օգտակար է։"
+            } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": {
+              "en": "‘Salt.’ That’s the whole sentence?",
+              "it": "«Sale». Tutta la frase è questa?",
+              "hy": "«Աղ»։ Ամբողջ նախադասությունը սա՞ է։"
+            },
+            "react": {
+              "en": "…Salt. Yes. It’s an ocean, waiting. Some sentences take a geological age.",
+              "it": "…Sale. Sì. È un oceano, in attesa. Certe frasi richiedono un’era geologica.",
+              "hy": "…Աղ։ Այո։ Օվկիանոս է, որ սպասում է։ Որոշ նախադասություններ երկրաբանական դարաշրջան են պահանջում։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See? Everyone’s shoes are white. Everyone’s part of it. A walk is lovely, but it doesn’t leave a mark. Ours leaves a mark on every single person here.",
+          "it": "Visto? Hanno tutti le scarpe bianche. Ne fanno tutti parte. Una passeggiata è deliziosa, ma non lascia il segno. La nostra lo lascia su ogni singola persona qui.",
+          "hy": "Տեսնո՞ւմ եք։ Բոլորի կոշիկները սպիտակ են։ Բոլորը մասնակից են։ Զբոսանքը սքանչելի է, բայց հետք չի թողնում։ Մերը հետք է թողնում այստեղ կանգնած ամեն մեկի վրա։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "Ours leaves marks on the students. Shoulders, mostly. They call it a residency.",
+              "it": "La nostra lascia il segno sugli studenti. Sulle spalle, soprattutto. La chiamano residenza.",
+              "hy": "Մերը հետք է թողնում ուսանողների վրա։ Հիմնականում՝ ուսերին։ Ռեզիդենցիա են անվանում։"
+            },
+            "react": {
+              "en": "Shoulders. Yes. A drawing you carry. Maybe yours is a floor after all. A heavy floor.",
+              "it": "Le spalle. Sì. Un disegno che si porta. Forse il vostro è un pavimento, dopotutto. Un pavimento pesante.",
+              "hy": "Ուսեր։ Այո։ Գծանկար, որ կրում ես։ Գուցե ձերն էլ, ի վերջո, հատակ է։ Ծանր հատակ։"
+            } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": {
+              "en": "Salt on every shoe. The Arsenale’s cleaners must be thrilled.",
+              "it": "Sale su ogni scarpa. Chi pulisce l’Arsenale sarà entusiasta.",
+              "hy": "Աղ՝ ամեն կոշիկի վրա։ Արսենալեի հավաքարարները երևի հիացած են։"
+            },
+            "react": {
+              "en": "The cleaners are collaborators. Every evening they draw a little. Badly. Beautifully.",
+              "it": "Chi pulisce collabora. Ogni sera disegna un po’. Male. Magnificamente.",
+              "hy": "Հավաքարարները համահեղինակներ են։ Ամեն երեկո մի քիչ գծում են։ Վատ։ Գեղեցիկ։"
+            } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": {
+              "en": "We leave marks too. On bridges. By accident. The Cross is wide.",
+              "it": "Anche noi lasciamo segni. Sui ponti. Per sbaglio. La Croce è larga.",
+              "hy": "Մենք էլ ենք հետքեր թողնում։ Կամուրջների վրա։ Պատահաբար։ Խաչը լայն է։"
+            },
+            "react": {
+              "en": "Marks on bridges. Charcoal would be better. I’ll lend you some. Don’t tell the city.",
+              "it": "Segni sui ponti. Il carboncino sarebbe meglio. Ve ne presto un po’. Non ditelo al Comune.",
+              "hy": "Հետքեր կամուրջներին։ Ածուխն ավելի լավ կլիներ։ Մի քիչ պարտք կտամ։ Քաղաքապետարանին մի ասեք։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": {
+          "en": "We listen to Venice live: the weather, the air, every footstep, through Padua’s computers. What does your walk listen to? Besides directions?",
+          "it": "Ascoltiamo Venezia in diretta: il meteo, l’aria, ogni passo, attraverso i computer di Padova. La vostra passeggiata cosa ascolta? A parte le indicazioni?",
+          "hy": "Մենք ուղիղ եթերում լսում ենք Վենետիկը՝ եղանակը, օդը, ամեն քայլ՝ Պադուայի համակարգիչներով։ Իսկ ձեր զբոսանքն ի՞նչ է լսում։ Ճանապարհ ցույց տվողներից բացի։"
+        },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": {
+              "en": "A sound curator from Berlin asked about you. They want the data from your worst day.",
+              "it": "Da Berlino, chi cura il suono per un festival ci ha chiesto di voi. Vuole i dati del vostro giorno peggiore.",
+              "hy": "Բեռլինից ձայնի մի համադրող ձեր մասին հարցրեց։ Ձեր ամենավատ օրվա տվյալներն է ուզում։"
+            },
+            "react": {
+              "en": "My worst day was the best sound. Bad air sings. Tell them yes.",
+              "it": "Il mio giorno peggiore era il suono migliore. L’aria cattiva canta. Ditegli di sì.",
+              "hy": "Իմ ամենավատ օրը լավագույն ձայնն էր։ Վատ օդը երգում է։ Ասեք՝ այո։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": {
+              "en": "Pigeons. They have opinions.",
+              "it": "I piccioni. Hanno le loro opinioni.",
+              "hy": "Աղավնիները։ Կարծիք ունեն։"
+            },
+            "react": {
+              "en": "Pigeons are data. Unreliable data. Generous, though. I should add a pigeon channel.",
+              "it": "I piccioni sono dati. Dati inaffidabili. Generosi, però. Dovrei aggiungere un canale piccioni.",
+              "hy": "Աղավնիները տվյալներ են։ Անվստահելի տվյալներ։ Բայց առատաձեռն։ Պետք է աղավնու ալիք ավելացնեմ։"
+            } },
+          { "tac": "backhand", "plays": ["critic","tourist"], "rapport": -2,
+            "text": {
+              "en": "Live data into sound. So the art changes when the weather does. Like everyone’s mood.",
+              "it": "Dati in diretta trasformati in suono. Quindi l’arte cambia quando cambia il tempo. Come l’umore di tutti.",
+              "hy": "Ուղիղ տվյալներ՝ ձայնի վերածված։ Ուրեմն արվեստը փոխվում է եղանակի հետ։ Ինչպես բոլորի տրամադրությունը։"
+            },
+            "react": {
+              "en": "Like everyone’s mood, yes. But measured. A mood with a sensor is a composition.",
+              "it": "Come l’umore di tutti, sì. Ma misurato. Un umore con un sensore è una composizione.",
+              "hy": "Ինչպես բոլորի տրամադրությունը, այո։ Բայց չափված։ Սենսորով տրամադրությունը կոմպոզիցիա է։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They glance at the monitor desk, then at you, then at the monitor desk.",
+          "it": "Lancia un’occhiata alla postazione dei monitor, poi a voi, poi alla postazione dei monitor.",
+          "hy": "Մի հայացք է նետում մոնիտորների սեղանին, հետո ձեզ, հետո նորից մոնիտորներին։"
+        },
+        "they": {
+          "en": "Three screens, live readings, a university. Real data, not a feeling. Does your walk have data? Metres? Bridges? Calories? No? Just… vibes?",
+          "it": "Tre schermi, letture in diretta, un’università. Dati veri, non una sensazione. La vostra passeggiata ha dei dati? Metri? Ponti? Calorie? No? Solo… vibrazioni?",
+          "hy": "Երեք էկրան, ուղիղ ցուցմունքներ, համալսարան։ Իսկական տվյալներ, ոչ թե զգացողություն։ Ձեր զբոսանքը տվյալներ ունի՞։ Մետրե՞ր։ Կամուրջնե՞ր։ Կալորիանե՞ր։ Ո՞չ։ Միայն… վայբե՞ր։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "Real data, and it still sounds like weather in a dream. Padua should be paying you.",
+              "it": "Dati veri, eppure suona come il tempo in un sogno. Padova dovrebbe pagarvi.",
+              "hy": "Իսկական տվյալներ, ու էլի երազի եղանակի պես է հնչում։ Պադուան պետք է ձեզ վճարի։"
+            },
+            "react": {
+              "en": "Padua is very kind. They gave us the computers. We gave them salt in the keyboards.",
+              "it": "Padova è gentilissima. Ci ha dato i computer. Noi le abbiamo dato il sale nelle tastiere.",
+              "hy": "Պադուան շատ բարի է։ Մեզ համակարգիչներ տվեցին։ Մենք նրանց ստեղնաշարերին աղ տվեցինք։"
+            } },
+          { "tac": "confess", "plays": ["student"], "rapport": 0,
+            "text": {
+              "en": "We counted bridges once. The student who counted is still lying down.",
+              "it": "Una volta abbiamo contato i ponti. Lo studente che li contava è ancora sdraiato.",
+              "hy": "Մի անգամ կամուրջները հաշվեցինք։ Հաշվող ուսանողը դեռ պառկած է։"
+            },
+            "react": {
+              "en": "A bridge count is a score. Bring the student. We’ll turn the numbers into sound.",
+              "it": "Un conteggio di ponti è una partitura. Portate lo studente. Trasformiamo i numeri in suono.",
+              "hy": "Կամուրջների հաշիվը պարտիտուր է։ Բերեք ուսանողին։ Թվերը ձայնի կվերածենք։"
+            } },
+          { "tac": "counter", "plays": ["critic","tourist"], "rapport": -2,
+            "text": {
+              "en": "Data turned into sound is a mood with a laptop.",
+              "it": "Dati trasformati in suono: è un umore con un portatile.",
+              "hy": "Ձայնի վերածված տվյալներ։ Դա նոութբուքով տրամադրություն է։"
+            },
+            "react": {
+              "en": "A mood with a laptop. Mm. And a university. And the air of a whole city. Big mood.",
+              "it": "Un umore con un portatile. Mh. E un’università. E l’aria di una città intera. Un bel po’ di umore.",
+              "hy": "Նոութբուքով տրամադրություն։ Հըմ։ Ու համալսարան։ Ու մի ամբողջ քաղաքի օդ։ Մեծ տրամադրություն։"
+            } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -1,
+            "text": {
+              "en": "You keep glancing at the monitor. Is something happening out there?",
+              "it": "Continuate a guardare il monitor. Succede qualcosa là fuori?",
+              "hy": "Անընդհատ մոնիտորին եք նայում։ Դրսում ինչ-որ բա՞ն է կատարվում։"
+            },
+            "react": {
+              "en": "Humidity. Rising. You did that, talking. It’s… a nice sound, actually.",
+              "it": "Umidità. In aumento. L’avete fatto voi, parlando. È… un bel suono, in effetti.",
+              "hy": "Խոնավություն։ Բարձրանում է։ Դուք արեցիք՝ խոսելով։ Իրականում… գեղեցիկ ձայն է։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Everyone, listen. That hum is the air of Venice, right now. You’re hearing the city. When the walk goes by, what do you hear? Footsteps? Apologies?",
+          "it": "Ascoltate tutti. Quel ronzio è l’aria di Venezia, adesso. State sentendo la città. Quando passa la passeggiata, cosa si sente? Passi? Scuse?",
+          "hy": "Բոլորդ լսեք։ Այդ բզզոցը Վենետիկի օդն է՝ հենց հիմա։ Քաղաքն եք լսում։ Իսկ երբ զբոսանքն անցնում է, ի՞նչ է լսվում։ Քայլե՞ր։ Ներողությո՞ւն։"
+        },
+        "replies": [
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
+            "text": {
+              "en": "Apologies, mostly. ‘Scusi, scusi.’ It’s a very polite piece.",
+              "it": "Scuse, perlopiù. «Permesso, permesso». È un pezzo molto educato.",
+              "hy": "Հիմնականում ներողություններ։ «Սկուզի, սկուզի»։ Շատ քաղաքավարի գործ է։"
+            },
+            "react": {
+              "en": "Scusi, scusi. That’s a rhythm. Two beats. I could score that.",
+              "it": "Permesso, permesso. Quello è un ritmo. Due battiti. Potrei trascriverlo.",
+              "hy": "Սկուզի, սկուզի։ Դա ռիթմ է։ Երկու զարկ։ Կարող եմ նոտագրել։"
+            } },
+          { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
+            "text": {
+              "en": "You hear the city making room. That’s data too.",
+              "it": "Si sente la città che fa spazio. Anche quello è un dato.",
+              "hy": "Լսում ես, թե ինչպես է քաղաքը տեղ բացում։ Դա էլ է տվյալ։"
+            },
+            "react": {
+              "en": "Making room. Hm. The city as a system that moves. You could put a sensor on that.",
+              "it": "Fare spazio. Mh. La città come sistema che si muove. Ci si potrebbe mettere un sensore.",
+              "hy": "Տեղ բացել։ Հըմ։ Քաղաքը՝ որպես շարժվող համակարգ։ Կարելի է սենսոր դնել։"
+            } },
+          { "tac": "counter", "plays": ["collector","tourist"], "rapport": -1,
+            "text": {
+              "en": "We hear the city. You hear a computer listening to the city.",
+              "it": "Noi sentiamo la città. Voi sentite un computer che ascolta la città.",
+              "hy": "Մենք լսում ենք քաղաքը։ Դուք լսում եք համակարգիչ, որ լսում է քաղաքը։"
+            },
+            "react": {
+              "en": "The computer listens better. It never checks its phone. But okay. Sometimes it crashes.",
+              "it": "Il computer ascolta meglio. Non guarda mai il telefono. Ma va bene. Ogni tanto si pianta.",
+              "hy": "Համակարգիչն ավելի լավ է լսում։ Երբեք հեռախոսին չի նայում։ Բայց լավ։ Երբեմն կախվում է։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "My question. When the artist leaves, is the drawing finished? I leave every evening. In the morning, it’s different. Is it still mine?",
+          "it": "La mia domanda. Quando chi l’ha fatto se ne va, il disegno è finito? Io me ne vado ogni sera. La mattina è diverso. È ancora mio?",
+          "hy": "Իմ հարցը։ Երբ արվեստագետը հեռանում է, գծանկարն ավարտվա՞ծ է։ Ես ամեն երեկո հեռանում եմ։ Առավոտյան այն ուրիշ է։ Դեռ ի՞մն է։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": {
+              "en": "It’s yours the way a path is yours. Everyone walks it; you just drew it first.",
+              "it": "È vostro come un sentiero. Ci camminano tutti; voi l’avete solo tracciato prima di tutti.",
+              "hy": "Ձերն է այնպես, ինչպես արահետն է ձերը։ Բոլորն են քայլում, դուք ուղղակի առաջինը գծեցիք։"
+            },
+            "react": {
+              "en": "Drew it first. Yes. Then everyone draws it second. That’s… exactly it.",
+              "it": "Tracciato prima di tutti. Sì. Poi tutti lo ritracciano. È… esattamente così.",
+              "hy": "Առաջինը գծեցի։ Այո։ Հետո բոլորը գծում են երկրորդը։ Դա… ճիշտ այդպես է։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": {
+              "en": "If everyone’s shoes finish it, everyone should sign it.",
+              "it": "Se lo finiscono le scarpe di tutti, dovrebbero firmarlo tutti.",
+              "hy": "Եթե բոլորի կոշիկներն են այն ավարտում, բոլորը պետք է ստորագրեն։"
+            },
+            "react": {
+              "en": "Everyone does sign it. Look. Footprints. Thousands of signatures. None of them legible.",
+              "it": "Lo firmano tutti, infatti. Guardate. Impronte. Migliaia di firme. Nessuna leggibile.",
+              "hy": "Բոլորն էլ ստորագրում են։ Նայեք։ Ոտնահետքեր։ Հազարավոր ստորագրություններ։ Ոչ մեկն ընթեռնելի չէ։"
+            } },
+          { "tac": "flatter", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "It’s yours. Our student crossed it and said it was the first drawing they ever understood.",
+              "it": "È vostro. Qualcuno dei nostri studenti l’ha attraversato e ha detto che è il primo disegno che abbia mai capito.",
+              "hy": "Ձերն է։ Մեր ուսանողներից մեկը անցավ վրայով ու ասաց, որ առաջին գծանկարն է, որ երբևէ հասկացել է։"
+            },
+            "react": {
+              "en": "That’s the best review. Better than Artforum. Tell them to come back and finish it.",
+              "it": "È la recensione migliore. Meglio di Artforum. Ditegli di tornare a finirlo.",
+              "hy": "Լավագույն գրախոսականն է։ Artforum-⁠ից լավ։ Ասեք, թող գա ու ավարտի։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "Their shoe is quietly pushing salt back towards a mountain.",
+          "it": "Con la scarpa, in silenzio, sta spingendo il sale verso una montagna.",
+          "hy": "Կոշիկով, հանգիստ, աղը հրում է դեպի մի լեռ։"
+        },
+        "they": {
+          "en": "Is it still my drawing? Of course. I design the conditions: the salt, the charcoal, the sound. People only… complete it. Inside my conditions. Which are… quite open.",
+          "it": "È ancora un mio disegno? Certo. Io progetto le condizioni: il sale, il carboncino, il suono. La gente solo… lo completa. Dentro le mie condizioni. Che sono… piuttosto aperte.",
+          "hy": "Դեռ իմ գծանկա՞րն է։ Իհարկե։ Ես եմ նախագծում պայմանները՝ աղը, ածուխը, ձայնը։ Մարդիկ միայն… ավարտում են։ Իմ պայմանների ներսում։ Որոնք… բավականին բաց են։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": {
+              "en": "Same with the Cross. We design the route. Venice redesigns it, bridge by bridge.",
+              "it": "Lo stesso con la Croce. Noi progettiamo il percorso. Venezia lo riprogetta, ponte dopo ponte.",
+              "hy": "Խաչի դեպքում էլ է այդպես։ Մենք նախագծում ենք երթուղին։ Վենետիկը վերանախագծում է՝ կամուրջ առ կամուրջ։"
+            },
+            "react": {
+              "en": "Venice redesigns everything. Venice is the real artist. We’re all just bringing salt.",
+              "it": "Venezia riprogetta tutto. La vera artista è Venezia. Noi portiamo solo il sale.",
+              "hy": "Վենետիկը վերանախագծում է ամեն ինչ։ Իսկական արվեստագետը Վենետիկն է։ Մենք բոլորս ուղղակի աղ ենք բերում։"
+            } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": {
+              "en": "A collector asked if your conditions come in a smaller size. For a terrace.",
+              "it": "Un collezionista ha chiesto se le vostre condizioni esistono in formato più piccolo. Per un terrazzo.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ ձեր պայմանները ավելի փոքր չափսի կա՞ն։ Պատշգամբի համար։"
+            },
+            "react": {
+              "en": "A terrace! Salt on a terrace. The rain would draw on it. Tell them yes. A small yes.",
+              "it": "Un terrazzo! Sale su un terrazzo. Ci disegnerebbe la pioggia. Ditegli di sì. Un sì piccolo.",
+              "hy": "Պատշգա՜մբ։ Աղ՝ պատշգամբում։ Անձրևը կգծեր վրան։ Ասեք՝ այո։ Փոքրիկ այո։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Quite open, unless you sweep it back into place with your shoe.",
+              "it": "Piuttosto aperte, a meno che non rimettiate il sale a posto con la scarpa.",
+              "hy": "Բավականին բաց, եթե իհարկե կոշիկով աղը ետ չեք հավաքում։"
+            },
+            "react": {
+              "en": "That’s… curation. Light curation. With a shoe. Everybody curates.",
+              "it": "Quella è… curatela. Curatela leggera. Con una scarpa. Curano tutti.",
+              "hy": "Դա… համադրում է։ Թեթև համադրում։ Կոշիկով։ Բոլորն են համադրում։"
+            } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -2,
+            "text": {
+              "en": "Your shoe has been drawing the whole time we’ve talked.",
+              "it": "La vostra scarpa ha disegnato per tutto il tempo che abbiamo parlato.",
+              "hy": "Ձեր կոշիկը գծում էր մեր ամբողջ զրույցի ընթացքում։"
+            },
+            "react": {
+              "en": "…Yes. It has. I’m a visitor too, today. Look. A small mountain. For you.",
+              "it": "…Sì. È vero. Oggi faccio anch’io il pubblico. Guardate. Una piccola montagna. Per voi.",
+              "hy": "…Այո։ Գծում էր։ Այսօր ես էլ եմ այցելու։ Նայեք։ Փոքրիկ լեռ։ Ձեզ համար։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Let’s ask. Who here walked on our salt today? Look at all those white shoes. Every one of you is an author. And who here helped carry a Cross? Ah. Sweet.",
+          "it": "Chiediamolo. Chi ha camminato sul nostro sale oggi? Guardate quante scarpe bianche. Ognuno di voi è autore. E chi ha aiutato a portare una Croce? Ah. Che carini.",
+          "hy": "Հարցնենք։ Այսօր ո՞վ է քայլել մեր աղի վրա։ Նայեք՝ որքա՜ն սպիտակ կոշիկ։ Ձեզնից ամեն մեկը հեղինակ է։ Իսկ ո՞վ է օգնել Խաչը տանել։ Ա՜։ Ինչ անուշ է։"
+        },
+        "replies": [
+          { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
+            "text": {
+              "en": "Lovely. Now, who can find their own footprint?",
+              "it": "Bellissimo. Ora, chi riesce a trovare la propria impronta?",
+              "hy": "Հրաշալի է։ Իսկ հիմա ո՞վ կարող է գտնել իր ոտնահետքը։"
+            },
+            "react": {
+              "en": "Nobody. Nobody can. That’s the point. You lose yourself in the drawing. Beautifully.",
+              "it": "Nessuno. Nessuno ci riesce. È questo il punto. Ci si perde nel disegno. Magnificamente.",
+              "hy": "Ոչ ոք։ Ոչ ոք չի կարող։ Հենց դա է էականը։ Կորչում ես գծանկարի մեջ։ Գեղեցիկ։"
+            } },
+          { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
+            "text": {
+              "en": "Hands down. White shoes look great in photos from above.",
+              "it": "Giù le mani. Le scarpe bianche vengono benissimo nelle foto dall’alto.",
+              "hy": "Ձեռքերն իջեցրեք։ Սպիտակ կոշիկները վերևից արված լուսանկարներում հիանալի են։"
+            },
+            "react": {
+              "en": "From above. Yes. Everyone wants that one. It’s the only view I didn’t plan.",
+              "it": "Dall’alto. Sì. La vogliono tutti, quella. È l’unica inquadratura che non ho previsto.",
+              "hy": "Վերևից։ Այո։ Բոլորը հենց այդ մեկն են ուզում։ Միակ տեսարանն է, որ չեմ ծրագրել։"
+            } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "A room full of authors and not one argument. Any curator would envy that.",
+              "it": "Una sala piena di autori e neanche una lite. Qualunque curatore lo invidierebbe.",
+              "hy": "Հեղինակներով լի սրահ ու ոչ մի վեճ։ Ցանկացած համադրող կնախանձեր։"
+            },
+            "react": {
+              "en": "Our curator does envy it. They argue with me instead. Very productive. Very salty.",
+              "it": "La nostra curatela lo invidia eccome. Litiga con me, invece. Molto produttivo. Molto salato.",
+              "hy": "Մեր համադրողն իսկապես նախանձում է։ Փոխարենը ինձ հետ է վիճում։ Շատ արդյունավետ։ Շատ աղի։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Between us: salt gets everywhere. My bag, my pockets, my keyboard. I taste the work at breakfast. What does yours do to you that nobody sees?",
+          "it": "Detto tra noi: il sale va dappertutto. La borsa, le tasche, la tastiera. A colazione sento il sapore dell’opera. La vostra cosa vi fa, che nessuno vede?",
+          "hy": "Մեր մեջ ասած՝ աղը ամենուր է հասնում։ Պայուսակս, գրպաններս, ստեղնաշարս։ Նախաճաշին գործի համն եմ զգում։ Իսկ ձերն ի՞նչ է անում ձեզ, որ ոչ ոք չի տեսնում։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "Plaster dust. In our pockets, our phones, our coffee. Everything we own is slightly pink.",
+              "it": "Polvere di gesso. Nelle tasche, nei telefoni, nel caffè. Tutto quello che abbiamo è un po’ rosa.",
+              "hy": "Գիպսի փոշի։ Գրպաններում, հեռախոսներում, սուրճի մեջ։ Մեր ունեցած ամեն ինչը մի քիչ վարդագույն է։"
+            },
+            "react": {
+              "en": "Slightly pink. That’s a drawing on your whole life. We should swap. Salt for pink.",
+              "it": "Un po’ rosa. È un disegno su tutta la vostra vita. Dovremmo fare a cambio. Sale per rosa.",
+              "hy": "Մի քիչ վարդագույն։ Դա գծանկար է ձեր ամբողջ կյանքի վրա։ Եկեք փոխանակենք։ Աղը՝ վարդագույնի հետ։"
+            } },
+          { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
+            "text": {
+              "en": "It makes us envy pavilions that stay still and get photographed from above.",
+              "it": "Ci fa invidiare i padiglioni che stanno fermi e si fanno fotografare dall’alto.",
+              "hy": "Ստիպում է նախանձել այն տաղավարներին, որ տեղում կանգնած են ու վերևից լուսանկարվում են։"
+            },
+            "react": {
+              "en": "Everyone looks good from above. Even plaster. Even me. Come up and see.",
+              "it": "Dall’alto vengono bene tutti. Anche il gesso. Anche io. Salite a vedere.",
+              "hy": "Վերևից բոլորն են լավ երևում։ Նույնիսկ գիպսը։ Նույնիսկ ես։ Բարձրացեք, տեսեք։"
+            } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -2,
+            "text": {
+              "en": "Nothing. We leave it at the studio. That’s what a studio is for.",
+              "it": "Niente. Lo lasciamo in studio. Lo studio serve a questo.",
+              "hy": "Ոչինչ։ Թողնում ենք արվեստանոցում։ Արվեստանոցը դրա համար է։"
+            },
+            "react": {
+              "en": "Ah. A studio. A place to leave things. How tidy. Salt doesn’t believe in tidy.",
+              "it": "Ah. Uno studio. Un posto dove lasciare le cose. Che ordine. Il sale non crede nell’ordine.",
+              "hy": "Ա՜։ Արվեստանոց։ Բաներ թողնելու տեղ։ Ինչ կոկիկ է։ Աղը կոկիկությանը չի հավատում։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "“Between us,” they say, and the monitor picks up the sigh.",
+          "it": "«Detto tra noi», dice, e il monitor capta il sospiro.",
+          "hy": "«Մեր մեջ ասած»,— ասում է, ու մոնիտորը որսում է հառաչը։"
+        },
+        "they": {
+          "en": "Between us. Most people take a photo of the floor and go. They never hear the sound change. Five minutes. That’s all it needs. Do people stay five minutes with yours?",
+          "it": "Detto tra noi. Quasi tutti fanno una foto al pavimento e se ne vanno. Non sentono mai il suono cambiare. Cinque minuti. Basta quello. Con la vostra, la gente resta cinque minuti?",
+          "hy": "Մեր մեջ ասած։ Մեծ մասը հատակը լուսանկարում է ու գնում։ Երբեք չեն լսում, թե ինչպես է ձայնը փոխվում։ Հինգ րոպե։ Միայն դա է պետք։ Ձեր գործի հետ մարդիկ հինգ րոպե մնո՞ւմ են։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "Some stay four kilometres. Most stay one bridge. We count each one as a whole visit.",
+              "it": "Qualcuno resta quattro chilometri. I più restano un ponte. Ognuno lo contiamo come una visita intera.",
+              "hy": "Ոմանք մնում են չորս կիլոմետր։ Մեծ մասը՝ մեկ կամուրջ։ Ամեն մեկը հաշվում ենք որպես ամբողջական այց։"
+            },
+            "react": {
+              "en": "One bridge. Yes. One bridge is a whole drawing. I should count like you. I’d sleep better.",
+              "it": "Un ponte. Sì. Un ponte è un disegno intero. Dovrei contare come voi. Dormirei meglio.",
+              "hy": "Մեկ կամուրջ։ Այո։ Մեկ կամուրջն ամբողջական գծանկար է։ Պետք է ձեզ պես հաշվեմ։ Ավելի լավ կքնեի։"
+            } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": 1,
+            "text": {
+              "en": "Five minutes? Our Cross needs five minutes just to turn a corner.",
+              "it": "Cinque minuti? Alla nostra Croce servono cinque minuti solo per girare un angolo.",
+              "hy": "Հինգ րոպե՞։ Մեր Խաչին հինգ րոպե է պետք միայն մի անկյուն թեքվելու համար։"
+            },
+            "react": {
+              "en": "Five minutes to turn. That’s duration. You’re slow art. Very good. Very slow.",
+              "it": "Cinque minuti per girare. Quella è durata. Siete slow art. Molto bene. Molto slow.",
+              "hy": "Հինգ րոպե՝ թեքվելու համար։ Դա տևողություն է։ Դուք դանդաղ արվեստ եք։ Շատ լավ է։ Շատ դանդաղ։"
+            } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": {
+              "en": "Five minutes is a lot to ask. The floor already gave them the photo.",
+              "it": "Cinque minuti sono tanti. La foto gliel’ha già data il pavimento.",
+              "hy": "Հինգ րոպեն շատ է։ Լուսանկարն արդեն հատակը տվել է նրանց։"
+            },
+            "react": {
+              "en": "The photo is the trap. The sound is the work. I set the trap on purpose. Probably.",
+              "it": "La foto è la trappola. Il suono è l’opera. La trappola l’ho messa apposta. Credo.",
+              "hy": "Լուսանկարը թակարդ է։ Ձայնն է գործը։ Թակարդը դիտմամբ եմ դրել։ Երևի։"
+            } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": {
+              "en": "The monitor just picked up that sigh. Everyone heard it.",
+              "it": "Il monitor ha appena captato quel sospiro. L’hanno sentito tutti.",
+              "hy": "Մոնիտորը հենց նոր որսաց այդ հառաչը։ Բոլորը լսեցին։"
+            },
+            "react": {
+              "en": "Then it’s in the score. Forever. A sigh in B flat. Fine. That one’s yours.",
+              "it": "Allora è nella partitura. Per sempre. Un sospiro in si bemolle. Va bene. Questa è vostra.",
+              "hy": "Ուրեմն պարտիտուրում է։ Ընդմիշտ։ Հառաչ՝ սի բեմոլով։ Լավ։ Այս մեկը ձերն է։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we’re all standing in salt together: it crunches, it drifts, everyone is HERE, part of it. And out there, walking? Don’t you miss leaving a mark?",
+          "it": "Visto che siamo tutti nel sale insieme: scricchiola, si sposta, ci sono tutti QUI, dentro l’opera. E voi, là fuori a camminare? Non vi manca lasciare il segno?",
+          "hy": "Քանի որ բոլորս միասին աղի մեջ ենք կանգնած՝ ճռճռում է, տեղաշարժվում, ու բոլորը ԱՅՍՏԵՂ են, մասնակից։ Իսկ դուք՝ դրսում քայլելիս։ Չե՞ք կարոտում հետք թողնելը։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "Every evening. Then a student finds plaster on a bridge and shows us. It’s enough.",
+              "it": "Ogni sera. Poi uno studente trova del gesso su un ponte e ce lo mostra. Basta così.",
+              "hy": "Ամեն երեկո։ Հետո մի ուսանող կամրջի վրա գիպս է գտնում ու մեզ ցույց տալիս։ Բավական է։"
+            },
+            "react": {
+              "en": "Plaster on a bridge. A mark. A drawing on the city. You see? Everyone draws.",
+              "it": "Gesso su un ponte. Un segno. Un disegno sulla città. Visto? Disegnano tutti.",
+              "hy": "Գիպս՝ կամրջի վրա։ Հետք։ Գծանկար՝ քաղաքի վրա։ Տեսնո՞ւմ եք։ Բոլորն են գծում։"
+            } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": {
+              "en": "A collector keeps a chip of a unit on their desk. They call it ‘the walk’.",
+              "it": "Un collezionista tiene una scheggia di elemento sulla scrivania. La chiama «la passeggiata».",
+              "hy": "Մի կոլեկցիոներ միավորի մի բեկոր է պահում գրասեղանին։ Անվանում է «զբոսանքը»։"
+            },
+            "react": {
+              "en": "A chip on a desk. That’s a drawing too. A very small territory. Tell them I approve.",
+              "it": "Una scheggia su una scrivania. Anche quello è un disegno. Un territorio molto piccolo. Ditegli che approvo.",
+              "hy": "Բեկոր՝ գրասեղանին։ Դա էլ է գծանկար։ Շատ փոքր տարածք։ Ասեք, որ հավանություն եմ տալիս։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "We leave marks. Mostly apologies.",
+              "it": "Lasciamo segni. Perlopiù scuse.",
+              "hy": "Հետքեր թողնում ենք։ Հիմնականում՝ ներողություններ։"
+            },
+            "react": {
+              "en": "Apologies are very faint marks. Charcoal is better. I’ll leave some by the door.",
+              "it": "Le scuse sono segni molto deboli. Il carboncino è meglio. Ve ne lascio un po’ alla porta.",
+              "hy": "Ներողությունները շատ թույլ հետքեր են։ Ածուխն ավելի լավ է։ Մի քիչ կթողնեմ դռան մոտ։"
+            } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross, white shoes and all. They drag a toe through the salt, a line pointing after you. A card: “Our curator. Walk in, don’t wipe.”",
+      "it": "La folla segue la Croce, scarpe bianche e tutto. L’Argentina trascina una punta di piede nel sale: una linea che vi indica. Un biglietto: «La nostra curatela. Entrate, non pulitevi i piedi.»",
+      "hy": "Ամբոխը հետևում է Խաչին՝ սպիտակ կոշիկներով հանդերձ։ Նա ոտքի ծայրով աղի վրա գիծ է քաշում՝ ձեր հետևից ցույց տվող։ Մի այցեքարտ՝ «Մեր համադրողը։ Մտեք, ոտքերը մի սրբեք»։"
+    },
+    "friends": {
+      "en": "The crowd drifts back onto the salt. They walk you to the door, slowly, so the floor can hear.",
+      "it": "La folla torna pian piano sul sale. L’Argentina vi accompagna alla porta, piano, perché il pavimento senta.",
+      "hy": "Ամբոխը կամաց վերադառնում է աղի վրա։ Նա ձեզ ուղեկցում է մինչև դուռը՝ դանդաղ, որ հատակը լսի։"
+    },
+    "room": {
+      "en": "The crowd is yours. They stand alone on the salt, sweeping a mountain back into place with one shoe.",
+      "it": "La folla è vostra. L’Argentina resta sola sul sale, a rimettere a posto una montagna con una scarpa.",
+      "hy": "Ամբոխը ձերն է։ Նա մենակ կանգնած է աղի վրա ու կոշիկով մի լեռ ետ է հավաքում։"
+    },
+    "cold": {
+      "en": "They turn back to the monitor. The readings say the air just got colder. You’ve made a very well-measured rival.",
+      "it": "L’Argentina torna al monitor. Le letture dicono che l’aria si è appena raffreddata. Ora avete una rivalità misuratissima.",
+      "hy": "Նա վերադառնում է մոնիտորի մոտ։ Ցուցմունքներն ասում են՝ օդը հենց նոր սառեց։ Դուք շատ ճշգրիտ չափված մրցակից ձեռք բերեցիք։"
+    },
+    "lost": {
+      "en": "Twelve pairs of shoes walk onto the salt. The sound swells. They smile: the data says it’s a win.",
+      "it": "Dodici paia di scarpe entrano sul sale. Il suono cresce. L’Argentina sorride: secondo i dati, è una vittoria.",
+      "hy": "Տասներկու զույգ կոշիկ մտնում է աղի վրա։ Ձայնն ուժեղանում է։ Նա ժպտում է՝ տվյալների համաձայն, սա հաղթանակ է։"
+    },
+    "draw": {
+      "en": "The sensors catch a sudden gust. Everyone stops to listen. Nobody won; the floor got a new mountain.",
+      "it": "I sensori colgono una raffica improvvisa. Tutti si fermano ad ascoltare. Nessuno ha vinto; il pavimento ha una montagna nuova.",
+      "hy": "Սենսորները հանկարծակի քամու պոռթկում են որսում։ Բոլորը կանգ են առնում լսելու։ Ոչ ոք չհաղթեց, հատակը նոր լեռ ունի։"
+    }
+  }
+}

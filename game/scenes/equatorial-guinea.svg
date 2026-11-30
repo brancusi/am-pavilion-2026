@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- The Forest The Undergrowth (Equatorial Guinea, 2026), as a paper cutout. A room of Palazzo Donà dalle Rose on the
+     Fondamente Nove (the arrangement is a guess: no installation photos), a clearing of sculptures: Ingrid Seall's Manar,
+     tall paper loops on two slim legs, sways like foliage; dappled leaf-shadow drifts across the room; lagoon light
+     ripples on the windows; seeds float up through the undergrowth. One 12 s loop. -->
+<defs>
+  <filter id="gnq-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <style>
+    .gnq-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .gnq-manar { transform-origin: 160px 98px; animation: gnq-sway 6s ease-in-out infinite; }
+    .gnq-loop2 { transform-origin: 160px 64px; animation: gnq-sway 6s ease-in-out -1.5s infinite; }
+    .gnq-shade { animation: gnq-shade 12s linear infinite; }
+    .gnq-rip { animation: gnq-rip 4s ease-in-out infinite; }
+    .gnq-seed { opacity: 0; animation: gnq-seed 6s ease-out infinite; }
+    @keyframes gnq-sway { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
+    @keyframes gnq-shade { from { transform: translateX(-80px); } to { transform: translateX(80px); } }
+    @keyframes gnq-rip { 0%, 100% { transform: translateY(0); opacity: .5; } 50% { transform: translateY(-4px); opacity: 1; } }
+    @keyframes gnq-seed { 0% { transform: translate(0, 0); opacity: 0; } 15% { opacity: 1; } 100% { transform: translate(8px, -70px); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .gnq-manar, .gnq-loop2, .gnq-shade, .gnq-rip, .gnq-seed { animation: none; } }
+  </style>
+</defs>
+<!-- the palazzo room: beamed ceiling, cream walls, two tall windows on the lagoon -->
+<rect width="320" height="180" fill="#e8e4dc"/>
+<rect width="320" height="12" fill="#7a5a3a"/>
+<path d="M0 12h320" stroke="#5a3e26" stroke-width="2"/>
+<path d="M20 0v12M60 0v12M100 0v12M140 0v12M180 0v12M220 0v12M260 0v12M300 0v12" stroke="#5a3e26" stroke-width="4"/>
+<g filter="url(#gnq-p)">
+  <path d="M20 108V34a17 17 0 0 1 34 0v74z" fill="#fffcf5" class="gnq-e"/>
+  <path d="M24 106V35a13 13 0 0 1 26 0v71z" fill="#9fb4c2"/>
+  <path d="M266 108V34a17 17 0 0 1 34 0v74z" fill="#fffcf5" class="gnq-e"/>
+  <path d="M270 106V35a13 13 0 0 1 26 0v71z" fill="#9fb4c2"/>
+</g>
+<path d="M37 22v84M24 64h26M283 22v84M270 64h26" stroke="#fffcf5" stroke-width="1.6"/>
+<g class="gnq-rip" stroke="#e3eef4" stroke-width="1.2" fill="none" stroke-linecap="round">
+  <path d="M27 84c3-2 5 2 8 0M39 92c3-2 5 2 8 0M28 100c3-2 5 2 8 0M273 84c3-2 5 2 8 0M285 92c3-2 5 2 8 0M274 100c3-2 5 2 8 0"/>
+</g>
+<!-- drip canvases on the walls -->
+<g filter="url(#gnq-p)">
+  <rect x="70" y="24" width="56" height="40" fill="#fbf8f2" class="gnq-e"/>
+  <path d="M74 30c10 8 18-4 28 6s14-2 20 4M76 50c12-10 20 6 30-4s12 6 16 0M80 36l6 20M110 28l-4 30" stroke="#1e1e1e" stroke-width="1.2" fill="none"/>
+  <path d="M74 42c8-4 14 6 24 0s16 4 24-2M92 28c-2 10 6 18 2 30" stroke="#d64545" stroke-width="2" fill="none"/>
+  <path d="M78 58c10-6 20 2 40-6M100 30c6 6 0 14 8 20" stroke="#2c6fb7" stroke-width="1.8" fill="none"/>
+  <path d="M84 46h.1M104 40h.1M116 56h.1M96 52h.1" stroke="#f2c230" stroke-width="3" stroke-linecap="round"/>
+  <rect x="196" y="22" width="52" height="38" fill="#fbf8f2" class="gnq-e"/>
+  <path d="M200 30c10 6 16-4 26 4s14-2 20 2M202 50c10-8 18 4 26-2s12 4 16 0M216 26l-4 30" stroke="#1e1e1e" stroke-width="1.2" fill="none"/>
+  <path d="M198 40c8 4 18-6 26 0s14-2 22 2" stroke="#d64545" stroke-width="2" fill="none"/>
+  <path d="M206 56c8-4 18 0 36-6M232 26c-4 8 2 14-2 24" stroke="#2c6fb7" stroke-width="1.8" fill="none"/>
+  <path d="M210 36h.1M238 46h.1M224 52h.1" stroke="#f2c230" stroke-width="3" stroke-linecap="round"/>
+</g>
+<!-- warm terrazzo floor -->
+<rect x="0" y="122" width="320" height="58" fill="#d8c3a2"/>
+<rect x="0" y="122" width="320" height="2" fill="#b59c78"/>
+<path d="M20 134h.1M56 146h.1M92 130h.1M130 152h.1M170 138h.1M208 150h.1M246 132h.1M284 146h.1M40 166h.1M120 170h.1M200 168h.1M300 164h.1" stroke="#a5835c" stroke-width="2" stroke-linecap="round"/>
+<!-- left: the hardwood bust of a young woman on her dark base -->
+<g filter="url(#gnq-p)">
+  <rect x="88" y="92" width="26" height="32" fill="#2b2420" class="gnq-e"/>
+  <path d="M92 92c0-8 4-12 9-12s9 4 9 12z" fill="#7a3e1d" class="gnq-e"/>
+  <path d="M95 80v-6h12v6z" fill="#7a3e1d"/>
+  <ellipse cx="101" cy="66" rx="8" ry="10" fill="#7a3e1d" class="gnq-e"/>
+  <ellipse cx="101" cy="54" rx="7" ry="5" fill="#5a2c14" class="gnq-e"/>
+  <path d="M96 54c2-2 8-2 10 0M97 57c2-1 6-1 8 0" stroke="#8f4f2a" stroke-width="1" fill="none"/>
+  <path d="M96 67c1.4 .8 2.6 .8 4 0M102 67c1.4 .8 2.6 .8 4 0" stroke="#3a1c0c" stroke-width=".9" fill="none"/>
+  <path d="M97 62c2-3 4-4 6-4" stroke="#b5653d" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+</g>
+<!-- centre: Manar on its white plinth -->
+<g filter="url(#gnq-p)">
+  <path d="M146 100v24a14 4 0 0 0 28 0v-24z" fill="#f4f2ee" class="gnq-e"/>
+  <ellipse cx="160" cy="100" rx="14" ry="4" fill="#fbfaf7" class="gnq-e"/>
+  <ellipse cx="160" cy="98" rx="11" ry="2.6" fill="#3a2a1e" class="gnq-e"/>
+</g>
+<g transform="translate(160 98) scale(1.25) translate(-160 -98)">
+<g class="gnq-manar" filter="url(#gnq-p)">
+  <path d="M157 98l1-20h2l-1 20zM163 98l-1-20h-2l1 20z" fill="#c8a27a" class="gnq-e"/>
+  <path d="M154 80c-8-4-18-2-22-10 6 0 12-2 14-8-6-4-12-10-10-20 8 0 14 8 18 16 0-10-6-20-2-30 8 4 10 16 10 26 4-8 12-14 22-14-2 10-10 16-16 20 8-2 16 2 18 10-8 2-16-2-22 0 2 4 0 8-4 10z M144 70c4-2 6-6 4-8-4 0-6 4-4 8zM150 40c0 4 4 8 6 8 0-4-2-8-6-8zM174 46c-4 2-6 6-4 8 4-2 6-4 4-8z" fill="#c8a27a" fill-rule="evenodd" class="gnq-e"/>
+  <g class="gnq-loop2"><path d="M168 62c6-10 18-12 26-6-4 8-14 10-22 8 6 2 10 8 8 14-8-2-12-8-12-16z M182 58c-4 0-6 2-6 4 4 0 6-2 6-4z" fill="#b8916a" fill-rule="evenodd" class="gnq-e"/></g>
+  <path d="M150 34c4 6 8 14 10 24M140 52c6 4 12 8 16 14" stroke="#a5835c" stroke-width=".9" fill="none"/>
+</g>
+</g>
+<!-- right: a sculpted bronze tree, marble stones and trunks, small terracotta figures -->
+<g filter="url(#gnq-p)">
+  <rect x="200" y="108" width="34" height="16" fill="#f4f2ee" class="gnq-e"/>
+  <path d="M215 108V80l-8-12 2-1 8 10V62l-6-10 2-1 6 8 4-12 2 1-4 14v14l8-10 2 1-9 12v31z" fill="#7a5a2e" class="gnq-e"/>
+  <path d="M238 124c0-8 4-12 10-12s10 4 10 12z" fill="#eeeae4" class="gnq-e"/>
+  <path d="M244 112V90c0-4 6-4 6 0v22z" fill="#d6d3cd" class="gnq-e"/>
+  <ellipse cx="226" cy="122" rx="8" ry="4" fill="#fbfaf7" class="gnq-e"/>
+  <path d="M188 124v-12h-2v-4c0-2 4-2 4 0v4h-2M194 124v-10h-2v-4c0-2 4-2 4 0v4h-2" fill="#b5653d" stroke="#b5653d" stroke-width="2"/>
+  <circle cx="188" cy="104" r="2.2" fill="#b5653d"/><circle cx="194" cy="106" r="2.2" fill="#b5653d"/>
+</g>
+<!-- the undergrowth: leaf-shadow drifting over the room, leaves along the floor's edge -->
+<g class="gnq-shade" fill="#2e5e3a" opacity=".16">
+  <path d="M70 20c10-6 20 4 14 12-8 2-16-4-14-12zM120 60c12-4 18 8 10 14-8 0-14-6-10-14zM150 110c10-6 22 2 16 10-8 4-18-2-16-10zM200 30c12-2 16 10 8 14-8 2-14-6-8-14zM230 90c10-4 18 4 12 12-8 2-14-4-12-12zM260 130c12-4 20 6 12 12-10 2-16-4-12-12zM90 132c10-4 18 6 10 10-8 2-14-2-10-10z"/>
+</g>
+<g filter="url(#gnq-p)" fill="#2e5e3a">
+  <path d="M-4 180c4-10 10-14 16-12-2-8 4-14 12-12 2-6 10-8 14-2v26zM300 180c2-8 8-12 16-10 0-6 6-8 10-4v14z"/>
+</g>
+<g fill="#f2d86a">
+  <circle class="gnq-seed" cx="140" cy="118" r="1.3"/>
+  <circle class="gnq-seed" cx="186" cy="110" r="1.1" style="animation-delay:-2s"/>
+  <circle class="gnq-seed" cx="120" cy="104" r="1" style="animation-delay:-4s"/>
+  <circle class="gnq-seed" cx="230" cy="100" r="1.2" style="animation-delay:-3s"/>
+</g>
+</svg>

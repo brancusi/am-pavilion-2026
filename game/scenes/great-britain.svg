@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Predicting History: Testing Translation (Great Britain, 2026), as a paper cutout. In the white rooms a big
+     painting of two chefs at a long counter, buns and a teapot; their eyes slide sideways to each other and back;
+     a fly loops and lands on the printed question; the painted oars rock as if on water; notes of a summer song
+     drift from the speaker. One 6 s loop. -->
+<defs>
+  <filter id="gb-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <style>
+    .gb-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .gb-eyl { animation: gb-eyl 6s ease-in-out infinite; }
+    .gb-eyr { animation: gb-eyr 6s ease-in-out infinite; }
+    .gb-fly { animation: gb-fly 6s ease-in-out infinite; }
+    .gb-wing { transform-box: fill-box; transform-origin: 50% 100%; animation: gb-wing .12s linear infinite alternate; }
+    .gb-oar { transform-box: fill-box; transform-origin: 50% 100%; animation: gb-oar 3s ease-in-out infinite alternate; }
+    .gb-note { opacity: 0; animation: gb-note 3s ease-out infinite; }
+    @keyframes gb-eyl { 0%, 25%, 70%, 100% { transform: translateX(0); } 32%, 62% { transform: translateX(1.6px); } }
+    @keyframes gb-eyr { 0%, 25%, 70%, 100% { transform: translateX(0); } 32%, 62% { transform: translateX(-1.6px); } }
+    @keyframes gb-fly { 0% { transform: translate(0, 0); } 12% { transform: translate(-14px, -8px); } 24% { transform: translate(-4px, -18px); } 36% { transform: translate(14px, -10px); } 48% { transform: translate(6px, 4px); } 58%, 92% { transform: translate(12px, 18px); } 100% { transform: translate(0, 0); } }
+    @keyframes gb-wing { from { transform: scaleY(1); } to { transform: scaleY(.3); } }
+    @keyframes gb-oar { from { transform: rotate(-3deg); } to { transform: rotate(3deg); } }
+    @keyframes gb-note { 0% { opacity: 0; transform: translate(0, 0); } 20% { opacity: 1; } 100% { opacity: 0; transform: translate(-14px, -14px); } }
+    @media (prefers-reduced-motion: reduce) { .gb-eyl, .gb-eyr, .gb-fly, .gb-wing, .gb-oar, .gb-note { animation: none; } }
+  </style>
+</defs>
+<!-- back: bright white room, pale wood floor -->
+<rect width="320" height="180" fill="#fbfaf7"/>
+<rect y="132" width="320" height="48" fill="#e3cfa9"/><path d="M0 132h320M0 146h320M0 162h320" stroke="#d2bb90" stroke-width=".8"/>
+<!-- the painted oars -->
+<g filter="url(#gb-p)">
+  <g class="gb-oar"><path d="M10 128V40" stroke="#1F4FA3" stroke-width="3"/><path d="M6 40c0-12 8-12 8 0v22H6z" fill="#F2C21B" class="gb-e"/><path d="M6 48h8M6 54h8" stroke="#D7262E" stroke-width="2"/></g>
+  <g class="gb-oar" style="animation-delay:-1s"><path d="M24 128V30" stroke="#D7262E" stroke-width="3"/><path d="M20 30c0-12 8-12 8 0v22h-8z" fill="#2E9E4F" class="gb-e"/><path d="M24 30v22" stroke="#fff" stroke-width="2"/></g>
+  <g class="gb-oar" style="animation-delay:-2s"><path d="M38 128V38" stroke="#F28A2E" stroke-width="3"/><path d="M34 38c0-12 8-12 8 0v22h-8z" fill="#EF8FC4" class="gb-e"/><path d="M34 44l8 6M34 52l8 6" stroke="#1F4FA3" stroke-width="1.6"/></g>
+  <g class="gb-oar" style="animation-delay:-.5s"><path d="M52 128V34" stroke="#2E9E4F" stroke-width="3"/><path d="M48 34c0-12 8-12 8 0v22h-8z" fill="#1F4FA3" class="gb-e"/><path d="M48 42h8M48 48h8" stroke="#F2C21B" stroke-width="2"/></g>
+</g>
+<!-- the painting: pink ground with drips, stripes, an orange panel -->
+<g filter="url(#gb-p)">
+  <rect x="62" y="12" width="160" height="116" fill="#EF8FC4" class="gb-e"/>
+  <path d="M62 12h28v116H62z" fill="#1F4FA3"/><path d="M66 12v116M72 12v116M80 12v116M86 12v116" stroke="#7fc6d6" stroke-width="2"/><path d="M69 12v116M83 12v116" stroke="#fff" stroke-width="1.2"/>
+  <path d="M198 12h24v116h-24z" fill="#c4562a"/><path d="M198 12v116" stroke="#F28A2E" stroke-width="3"/>
+  <path d="M100 12v20M108 12v34M136 12v14M150 12v28M164 12v18M182 12v40" stroke="#fbe3f0" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M90 112h108v16H90z" fill="#f4b3d6"/>
+</g>
+<!-- the two painted chefs -->
+<g filter="url(#gb-p)">
+  <path d="M112 100l-6 24h6l4-24zM120 100l4 24h6l-6-24z" fill="#F28A2E"/><path d="M102 124h10l1 3h-12zM124 124h10l1 3h-12z" fill="#1F4FA3"/>
+  <path d="M106 56h20l2 20h-24z" fill="#2fb3a8"/><path d="M108 62h16l2 40h-20z" fill="#fbfaf7"/>
+  <path d="M106 60l-6 16h4M126 60l4 14" stroke="#2fb3a8" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <circle cx="116" cy="48" r="7" fill="#6b3f2a"/><path d="M109 46c0-6 14-6 14 0z" fill="#241510"/>
+  <path d="M164 100l-4 24h6l2-24zM172 100l4 24h6l-4-24z" fill="#9aa6e0"/><path d="M156 124h10l1 3h-12zM176 124h10l1 3h-12z" fill="#F2C21B"/>
+  <path d="M158 56h22l2 20h-26z" fill="#fbfaf7"/><path d="M160 62h18l2 40h-22z" fill="#1d1d1d"/>
+  <path d="M158 60l-4 16M180 60l6 16h-4" stroke="#e8a27a" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <circle cx="169" cy="48" r="7" fill="#e8a27a"/>
+</g>
+<g fill="#fff"><ellipse cx="113.4" cy="47" rx="1.8" ry="1.3"/><ellipse cx="118.6" cy="47" rx="1.8" ry="1.3"/><ellipse cx="166.4" cy="47" rx="1.8" ry="1.3"/><ellipse cx="171.6" cy="47" rx="1.8" ry="1.3"/></g>
+<g fill="#1b1a17"><g class="gb-eyl"><circle cx="113.4" cy="47" r=".8"/><circle cx="118.6" cy="47" r=".8"/></g><g class="gb-eyr"><circle cx="166.4" cy="47" r=".8"/><circle cx="171.6" cy="47" r=".8"/></g></g>
+<path d="M114 51.6h4M167 51.6h4" stroke="#3a1e14" stroke-width=".8"/>
+<!-- the long counter in front: lemons, a teapot, a tray of buns -->
+<path d="M84 77h126" stroke="#f3e9a0" stroke-width="3.4"/>
+<ellipse cx="94" cy="74" rx="6" ry="2" fill="#c9b0e0"/><circle cx="92" cy="73" r="2" fill="#F2C21B"/><circle cx="96" cy="73" r="2" fill="#F2C21B"/>
+<path d="M136 75c0-6 2-8 6-8s6 2 6 8zM148 71l4-3M142 67v-2" fill="#fff" stroke="#1F4FA3" stroke-width="1"/>
+<path d="M184 75h22v-2h-22z" fill="#9b6a3a"/><g fill="#F28A2E"><circle cx="188" cy="71.6" r="2.2"/><circle cx="193" cy="71.6" r="2.2"/><circle cx="198" cy="71.6" r="2.2"/><circle cx="202.6" cy="71.6" r="2"/></g>
+<!-- the printed question and its fly -->
+<g font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="8" fill="#1b1a17" text-anchor="middle"><text x="250" y="48">CAN FLIES</text><text x="250" y="58">SETTLE</text><text x="250" y="68">HERE?</text></g>
+<g class="gb-fly"><g transform="translate(250 42) scale(1.7)"><path class="gb-wing" d="M-1.6 -1.4l-1.8 -2.4 2 .6zM1.6 -1.4l1.8 -2.4 -2 .6z" fill="#cfe3f0"/><ellipse rx="1.8" ry="1.2" fill="#1b1a17"/></g></g>
+<!-- the speaker and its drifting notes -->
+<g filter="url(#gb-p)"><rect x="270" y="14" width="12" height="16" rx="1.6" fill="#2a2a2a" class="gb-e"/></g>
+<circle cx="276" cy="24" r="3" fill="#555"/>
+<g fill="#1F4FA3"><path class="gb-note" d="M264 22v-6l4-1v5" stroke="#1F4FA3" stroke-width=".8" fill="none"/><circle class="gb-note" cx="263" cy="22" r="1.3"/><path class="gb-note" style="animation-delay:-1.5s" d="M266 30c2-2 4-2 6 0-2-1-4-1-6 0z" fill="#2E9E4F"/></g>
+</svg>

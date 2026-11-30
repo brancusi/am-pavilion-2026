@@ -1,0 +1,1032 @@
+{
+  "id": "czech-and-slovak-republics",
+  "version": 2,
+  "note": "Murmuring, deadpan, diplomatic burrowers (three artists, one voice) who speak of Mr M. like a tired colleague: proud of two countries in one burrow and the centenary; rattled, they go silent, whisper, or refer you to Mr M. Never name or draw the cartoon mole; no Lions, no politics, nothing from the persona’s sensitivities.",
+  "where": {
+    "en": "Outside the Czech and Slovak Pavilion, by the red-stone portal",
+    "it": "Davanti al padiglione ceco e slovacco, al portale di pietra rossa",
+    "hy": "Չեխիայի և Սլովակիայի տաղավարի դիմաց՝ կարմիր քարե մուտքի մոտ"
+  },
+  "intro": {
+    "en": "the Czech and Slovak Pavilion’s curator",
+    "it": "chi cura il padiglione ceco e slovacco",
+    "hy": "Չեխիայի և Սլովակիայի տաղավարի համադրողը"
+  },
+  "crowd": ["tourist","tourist","tourist","influencer","critic","critic","critic","critic","student","student","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Shh. Hello. Sorry. Hello from… down here. You’re very loud for a pavilion. We heard you from the second room. The ear heard you first.",
+          "it": "Shh. Salve. Scusate. Salve da… quaggiù. Siete molto rumorosi, per essere un padiglione. Vi abbiamo sentiti dalla seconda sala. L’orecchio vi ha sentiti per primo.",
+          "hy": "Շշշ։ Բարև։ Ներեցեք։ Բարև… այստեղից՝ ներքևից։ Տաղավարի համար շատ աղմկոտ եք։ Երկրորդ սրահից լսեցինք ձեզ։ Ականջն առաջինը լսեց։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["critic","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Sorry. We came to listen. Everyone says the ear is the best critic in the Giardini.",
+              "it": "Scusate. Siamo venuti ad ascoltare. Dicono tutti che l’orecchio è il miglior critico dei Giardini.",
+              "hy": "Ներեցեք։ Եկել ենք լսելու։ Բոլորն ասում են՝ ականջը Ջարդինիի լավագույն քննադատն է։"
+            },
+            "react": {
+              "en": "It is. It never writes anything down. Very rare. Very… diplomatic.",
+              "it": "Lo è. Non scrive mai niente. Rarissimo. Molto… diplomatico.",
+              "hy": "Այո։ Երբեք ոչինչ չի գրում։ Շատ հազվադեպ է։ Շատ… դիվանագիտական։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","student"],
+            "rapport": 0,
+            "text": {
+              "en": "The ear heard us? Good. We’ve been looking for an audience that doesn’t film.",
+              "it": "L’orecchio ci ha sentiti? Bene. Cercavamo un pubblico che non filma.",
+              "hy": "Ականջը մեզ լսե՞ց։ Լավ է։ Մենք հանդիսատես էինք փնտրում, որը չի տեսագրում։"
+            },
+            "react": {
+              "en": "It doesn’t film. It doesn’t clap. It just… hears. And keeps it. Sorry.",
+              "it": "Non filma. Non applaude. Semplicemente… sente. E se lo tiene. Scusate.",
+              "hy": "Չի տեսագրում։ Չի ծափահարում։ Պարզապես… լսում է։ Ու պահում։ Ներեցեք։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "We’re a walk. Loud is the minimum.",
+              "it": "Siamo una passeggiata. Il rumore è il minimo.",
+              "hy": "Մենք զբոսանք ենք։ Աղմուկը նվազագույնն է։"
+            },
+            "react": {
+              "en": "Mm. Down here the minimum is carpet. Very thick carpet.",
+              "it": "Mm. Quaggiù il minimo è la moquette. Moquette molto spessa.",
+              "hy": "Մմ։ Այստեղ՝ ներքևում, նվազագույնը գորգն է։ Շատ հաստ գորգ։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "introduce",
+      "even": {
+        "they": {
+          "en": "You must meet Mr M. Well. You can’t. Mr M. is resting. Decades in the costume, and now two countries to represent. Neutrally. Your Cross represents… whom?",
+          "it": "Dovete conoscere il signor M. Cioè. Non potete. Il signor M. riposa. Decenni nel costume, e ora due paesi da rappresentare. Con neutralità. La vostra Croce rappresenta… chi?",
+          "hy": "Պետք է ծանոթանաք պարոն Մ.-⁠ի հետ։ Ավելի ճիշտ՝ չեք կարող։ Պարոն Մ.-⁠ն հանգստանում է։ Տասնամյակներ զգեստի մեջ, հիմա էլ երկու երկիր ներկայացնել։ Չեզոք։ Իսկ ձեր Խաչն ո՞ւմ է ներկայացնում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 2,
+            "text": {
+              "en": "Honestly? Nobody. That’s why it’s so heavy.",
+              "it": "Sinceramente? Nessuno. Per questo pesa tanto.",
+              "hy": "Անկեղծ ասա՞ծ։ Ոչ ոքի։ Դրա համար է այդքան ծանր։"
+            },
+            "react": {
+              "en": "…Oh. That is the burrow, exactly. Nobody, and very heavy. Come in. Bring tissues.",
+              "it": "…Oh. È proprio la tana. Nessuno, e pesantissimo. Entrate. Portate i fazzoletti.",
+              "hy": "…Օ։ Սա հենց որջն է։ Ոչ ոք, և շատ ծանր։ Ներս եկեք։ Անձեռոցիկներ վերցրեք։"
+            }
+          },
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 1,
+            "text": {
+              "en": "Whoever carries it. Today: three students and someone from the vaporetto.",
+              "it": "Chi la porta. Oggi: tre studenti e uno del vaporetto.",
+              "hy": "Ով որ կրում է։ Այսօր՝ երեք ուսանող ու վապորետտոյից մի հոգի։"
+            },
+            "react": {
+              "en": "Mm. A rotating mascot. Mr M. would like that. Mr M. would like a day off, mostly.",
+              "it": "Mm. Una mascotte a rotazione. Al signor M. piacerebbe. Più che altro, gli piacerebbe un giorno libero.",
+              "hy": "Մմ։ Հերթափոխով թալիսման։ Պարոն Մ.-⁠ին դուր կգար։ Պարոն Մ.-⁠ն ավելի շատ մի հանգստյան օր կուզեր։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "At least ours comes out in daylight.",
+              "it": "Almeno la nostra esce alla luce del giorno.",
+              "hy": "Գոնե մերը ցերեկը դուրս է գալիս։"
+            },
+            "react": {
+              "en": "Daylight is overrated. Ask anyone who has been photographed in it for forty years.",
+              "it": "La luce del giorno è sopravvalutata. Chiedete a chi ci viene fotografato da quarant’anni.",
+              "hy": "Ցերեկային լույսը գերագնահատված է։ Հարցրեք նրան, ում քառասուն տարի դրա տակ լուսանկարում են։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They go completely silent. Then whisper: “diplomacy.”",
+          "it": "Ammutoliscono del tutto. Poi sussurrano: «diplomazia».",
+          "hy": "Լիովին լռում են։ Հետո շշնջում՝ «դիվանագիտություն»։"
+        },
+        "they": {
+          "en": "Mr M. would answer you, but Mr M. has been asked to stay neutral. On everything. Including you. Especially you. Mr M. sends… a nod.",
+          "it": "Il signor M. vi risponderebbe, ma gli è stato chiesto di restare neutrale. Su tutto. Anche su di voi. Soprattutto su di voi. Il signor M. manda… un cenno.",
+          "hy": "Պարոն Մ.-⁠ն կպատասխաներ, բայց նրան խնդրել են չեզոք մնալ։ Ամեն ինչում։ Ձեր հարցում էլ։ Հատկապես ձեր հարցում։ Պարոն Մ.-⁠ն ուղարկում է… գլխի շարժում։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","student"],
+            "rapport": 2,
+            "text": {
+              "en": "I never saw the cartoon, and I still welled up at the sofa.",
+              "it": "Mai visto il cartone, eppure davanti al divano mi sono venute le lacrime.",
+              "hy": "Մուլտֆիլմը երբեք չեմ տեսել, բայց բազմոցի առաջ միևնույն է՝ աչքերս լցվեցին։"
+            },
+            "react": {
+              "en": "…Thank you. The sofa did most of the work. Mr M. just sat. Sitting is very hard on camera.",
+              "it": "…Grazie. Il grosso l’ha fatto il divano. Il signor M. stava solo seduto. Stare seduti in camera è durissimo.",
+              "hy": "…Շնորհակալություն։ Գործի մեծ մասը բազմոցն արեց։ Պարոն Մ.-⁠ն ուղղակի նստած էր։ Տեսախցիկի առաջ նստելը շատ դժվար է։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector asked us if Mr M. does private appearances.",
+              "it": "Un collezionista ci ha chiesto se il signor M. fa apparizioni private.",
+              "hy": "Մի կոլեկցիոներ հարցրեց, թե պարոն Մ.-⁠ն մասնավոր ելույթներ ունենո՞ւմ է։"
+            },
+            "react": {
+              "en": "Mr M. does nothing private. Everything is licensed. Ask the… nobody knows who to ask.",
+              "it": "Il signor M. non fa niente di privato. È tutto su licenza. Chiedete al… nessuno sa a chi chiedere.",
+              "hy": "Պարոն Մ.-⁠ն մասնավոր ոչինչ չի անում։ Ամեն ինչ լիցենզավորված է։ Հարցրեք… ոչ ոք չգիտի՝ ում հարցնել։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "A neutral nod. Is that a yes, a no, or merchandise?",
+              "it": "Un cenno neutrale. È un sì, un no o merchandising?",
+              "hy": "Չեզոք գլխի շարժում։ Դա այո՞ է, ոչ, թե՞ մերչ։"
+            },
+            "react": {
+              "en": "All three, legally. That is the whole problem. Sit down.",
+              "it": "Tutti e tre, per legge. È questo il problema. Sedetevi.",
+              "hy": "Երեքն էլ՝ օրենքով։ Ամբողջ խնդիրը դա է։ Նստեք։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "You’ve gone silent twice. Is that diplomacy, or the work?",
+              "it": "Siete ammutoliti due volte. È diplomazia, o l’opera?",
+              "hy": "Երկու անգամ լռեցիք։ Դա դիվանագիտությո՞ւն է, թե՞ գործը։"
+            },
+            "react": {
+              "en": "…Yes.",
+              "it": "…Sì.",
+              "hy": "…Այո։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Everyone, these are the walking ones. Very visible. Very… above ground. Mr M. tried visible once. Forty years of it. Now Mr M. lives down there.",
+          "it": "Gente, questi sono quelli che camminano. Molto visibili. Molto… in superficie. Il signor M. ci ha provato, a essere visibile. Quarant’anni. Ora vive laggiù.",
+          "hy": "Բոլորդ, սրանք քայլողներն են։ Շատ տեսանելի։ Շատ… գետնի վրա։ Պարոն Մ.-⁠ն մի անգամ փորձել է տեսանելի լինել։ Քառասուն տարի։ Հիմա ապրում է ներքևում։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Visible is exhausting. The Cross has been photographed more than we have. We’re jealous.",
+              "it": "La visibilità sfinisce. La Croce è stata fotografata più di noi. Siamo gelosi.",
+              "hy": "Տեսանելի լինելը հյուծիչ է։ Խաչին մեզնից շատ են լուսանկարել։ Խանդում ենք։"
+            },
+            "react": {
+              "en": "Mm. Never be jealous of the mascot. The mascot can’t take the costume off.",
+              "it": "Mm. Mai essere gelosi della mascotte. La mascotte il costume non se lo può togliere.",
+              "hy": "Մմ։ Երբեք մի խանդեք թալիսմանին։ Թալիսմանը չի կարող զգեստը հանել։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Living in a basement is a very strong look for a pavilion.",
+              "it": "Vivere in uno scantinato è un look fortissimo, per un padiglione.",
+              "hy": "Նկուղում ապրելը տաղավարի համար շատ ուժեղ կերպար է։"
+            },
+            "react": {
+              "en": "It’s the centenary look. A hundred years old. Everybody here is in recovery.",
+              "it": "È il look del centenario. Cent’anni. Qui sono tutti in convalescenza.",
+              "hy": "Հարյուրամյակի կերպարն է։ Հարյուր տարեկան։ Այստեղ բոլորն ապաքինվում են։"
+            }
+          },
+          {
+            "tac": "ask",
+            "plays": ["critic"],
+            "rapport": 0,
+            "text": {
+              "en": "Down there because of the fame, or because of the licensing?",
+              "it": "Laggiù per la fama, o per i diritti?",
+              "hy": "Ներքևում եք փառքի՞ պատճառով, թե՞ լիցենզիաների։"
+            },
+            "react": {
+              "en": "…We’ll refer that to Mr M. Mr M. will refer it to the burrow. The burrow says nothing.",
+              "it": "…Lo giriamo al signor M. Il signor M. lo girerà alla tana. La tana non dice niente.",
+              "hy": "…Կփոխանցենք պարոն Մ.-⁠ին։ Պարոն Մ.-⁠ն կփոխանցի որջին։ Որջը ոչինչ չի ասում։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "A question for the crowd, then. Quietly. Is silence a position? We say yes. You say everything, loudly, in a calle. Who is saying more?",
+          "it": "Una domanda per il pubblico, allora. Piano. Il silenzio è una posizione? Noi diciamo di sì. Voi dite tutto, ad alta voce, in una calle. Chi dice di più?",
+          "hy": "Ուրեմն՝ հարց հանդիսատեսին։ Կամաց։ Լռությունը դիրքորոշո՞ւմ է։ Մենք ասում ենք՝ այո։ Դուք ամեն ինչ ասում եք բարձրաձայն, նրբանցքում։ Ո՞վ է ավելին ասում։"
+        },
+        "replies": [
+          {
+            "tac": "elevate",
+            "plays": ["critic","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Silence is a position. So is a walk. One asks you to stop, one asks you to follow.",
+              "it": "Il silenzio è una posizione. Anche una passeggiata. Una ti chiede di fermarti, l’altra di seguire.",
+              "hy": "Լռությունը դիրքորոշում է։ Զբոսանքն էլ։ Մեկը խնդրում է կանգնել, մյուսը՝ հետևել։"
+            },
+            "react": {
+              "en": "Mm. Stop or follow. We’ll have that engraved. Very small. On the ear.",
+              "it": "Mm. Fermarsi o seguire. Lo faremo incidere. Piccolissimo. Sull’orecchio.",
+              "hy": "Մմ։ Կանգնել կամ հետևել։ Կփորագրենք։ Շատ մանր։ Ականջի վրա։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "Silence is a position until the press preview. Then it’s just bad PR.",
+              "it": "Il silenzio è una posizione fino alla preview stampa. Poi è solo cattiva comunicazione.",
+              "hy": "Լռությունը դիրքորոշում է մինչև մամուլի նախադիտումը։ Հետո պարզապես վատ PR է։"
+            },
+            "react": {
+              "en": "…We’re not answering that. On principle. Also we have no PR.",
+              "it": "…Non rispondiamo. Per principio. E poi non abbiamo un ufficio stampa.",
+              "hy": "…Չենք պատասխանի։ Սկզբունքորեն։ Մանավանդ որ PR չունենք։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 1,
+            "text": {
+              "en": "We tried silence once. The Cross knocked over a café sign. Silence ended.",
+              "it": "Una volta abbiamo provato il silenzio. La Croce ha abbattuto l’insegna di un bar. Fine.",
+              "hy": "Մի անգամ լռություն փորձեցինք։ Խաչը սրճարանի ցուցանակը գցեց։ Լռությունն ավարտվեց։"
+            },
+            "react": {
+              "en": "That is the trouble with objects. They always say something. Mr M. knows.",
+              "it": "Il guaio degli oggetti è questo. Dicono sempre qualcosa. Il signor M. lo sa.",
+              "hy": "Առարկաների խնդիրը դա է։ Միշտ ինչ-որ բան ասում են։ Պարոն Մ.-⁠ն գիտի։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They start whispering. Everyone leans in. That may be the point.",
+          "it": "Cominciano a sussurrare. Tutti si sporgono. Forse è questo il punto.",
+          "hy": "Սկսում են շշնջալ։ Բոլորը թեքվում են առաջ։ Գուցե իմաստը դա է։"
+        },
+        "they": {
+          "en": "Silence isn’t empty. It’s full. Of… things one was told not to say, in a costume, for decades. Can a walk be silent? Yours squeaks.",
+          "it": "Il silenzio non è vuoto. È pieno. Di… cose che ti hanno detto di non dire, in costume, per decenni. Una passeggiata può essere silenziosa? La vostra cigola.",
+          "hy": "Լռությունը դատարկ չէ։ Լի է։ Այն… բաներով, որ քեզ ասել են չասել, զգեստի մեջ, տասնամյակներ։ Զբոսանքը կարո՞ղ է լուռ լինել։ Ձերը ճռռում է։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["curator","student"],
+            "rapport": 2,
+            "text": {
+              "en": "It squeaks. The cart wheel. We kept it. It’s the only thing on the walk allowed to complain.",
+              "it": "Cigola. La ruota del carretto. L’abbiamo tenuta. È l’unica cosa della passeggiata che ha il permesso di lamentarsi.",
+              "hy": "Ճռռում է։ Սայլակի անիվն է։ Թողել ենք։ Զբոսանքի միակ բանն է, որին բողոքել թույլ է տրված։"
+            },
+            "react": {
+              "en": "Keep the squeak. Every pavilion needs one honest voice. Ours is the carpet.",
+              "it": "Tenetevi il cigolio. Ogni padiglione ha bisogno di una voce onesta. La nostra è la moquette.",
+              "hy": "Պահեք ճռռոցը։ Ամեն տաղավարի մի ազնիվ ձայն է պետք։ Մերը գորգն է։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector","critic"],
+            "rapport": 0,
+            "text": {
+              "en": "A critic told us yours was the quietest masterpiece in the Giardini.",
+              "it": "Un critico ci ha detto che il vostro è il capolavoro più silenzioso dei Giardini.",
+              "hy": "Մի քննադատ ասաց, որ ձերը Ջարդինիի ամենալուռ գլուխգործոցն է։"
+            },
+            "react": {
+              "en": "Which critic? No, don’t tell us. We’d have to reply. That would end the silence.",
+              "it": "Quale critico? No, non ditecelo. Dovremmo rispondere. Sarebbe la fine del silenzio.",
+              "hy": "Ո՞ր քննադատը։ Ոչ, մի ասեք։ Ստիպված կլինենք պատասխանել։ Դա լռության վերջը կլինի։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "Sorry, couldn’t hear you.",
+              "it": "Scusate, non vi sentivamo.",
+              "hy": "Ներեցեք, չլսեցինք։"
+            },
+            "react": {
+              "en": "Good. That was the strongest part.",
+              "it": "Bene. Era la parte più forte.",
+              "hy": "Լավ է։ Դա ամենաուժեղ մասն էր։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -2,
+            "text": {
+              "en": "Everyone’s leaning in. Is the whisper the work, or the marketing?",
+              "it": "Si sporgono tutti. Il sussurro è l’opera, o il marketing?",
+              "hy": "Բոլորը թեքվել են առաջ։ Շշուկը գո՞րծն է, թե՞ մարքեթինգը։"
+            },
+            "react": {
+              "en": "Both. Whispered. Two countries, two functions. Very efficient.",
+              "it": "Entrambi. Sussurrati. Due paesi, due funzioni. Molto efficiente.",
+              "hy": "Երկուսն էլ։ Շշուկով։ Երկու երկիր, երկու գործառույթ։ Շատ արդյունավետ է։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Listen. That’s our crowd not saying anything. Beautiful. Your crowd talks. About lunch, mostly. Silence is the luxury now. Shh.",
+          "it": "Ascoltate. È il nostro pubblico che non dice niente. Bellissimo. Il vostro pubblico parla. Del pranzo, soprattutto. Il silenzio ora è un lusso. Shh.",
+          "hy": "Լսեք։ Սա մեր հանդիսատեսն է, որ ոչինչ չի ասում։ Գեղեցիկ է։ Ձեր հանդիսատեսը խոսում է։ Հիմնականում՝ ճաշի մասին։ Լռությունն այժմ շքեղություն է։ Շշշ։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator","critic"],
+            "rapport": 2,
+            "text": {
+              "en": "Best silence in Venice. You can hear the Giardini cats thinking.",
+              "it": "Il silenzio migliore di Venezia. Si sentono pensare i gatti dei Giardini.",
+              "hy": "Վենետիկի լավագույն լռությունը։ Լսվում է, թե ինչպես են Ջարդինիի կատուները մտածում։"
+            },
+            "react": {
+              "en": "The cats are our best visitors. They never ask what it means. Mm.",
+              "it": "I gatti sono i nostri visitatori migliori. Non chiedono mai cosa significa. Mm.",
+              "hy": "Կատուները մեր լավագույն այցելուներն են։ Երբեք չեն հարցնում՝ ինչ է նշանակում։ Մմ։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": 0,
+            "text": {
+              "en": "Our crowd talks about lunch because we walk past lunch. Yours just misses it.",
+              "it": "Il nostro pubblico parla di pranzo perché noi il pranzo lo passiamo. Il vostro se lo perde.",
+              "hy": "Մեր հանդիսատեսը ճաշի մասին է խոսում, որովհետև ճաշի կողքով ենք անցնում։ Ձերը պարզապես բաց է թողնում։"
+            },
+            "react": {
+              "en": "We have no lunch. Burrows are not catered. It is a cultural position.",
+              "it": "Noi non abbiamo il pranzo. Le tane non hanno catering. È una posizione culturale.",
+              "hy": "Մենք ճաշ չունենք։ Որջերը քեյթրինգ չունեն։ Մշակութային դիրքորոշում է։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["student","critic"],
+            "rapport": -1,
+            "text": {
+              "en": "Silence is a luxury when someone else carries the noise. Today that’s us.",
+              "it": "Il silenzio è un lusso quando il rumore lo porta qualcun altro. Oggi tocca a noi.",
+              "hy": "Լռությունը շքեղություն է, երբ աղմուկն ուրիշն է կրում։ Այսօր՝ մենք։"
+            },
+            "react": {
+              "en": "Mm. Thank you for your service. Please carry it a little further away.",
+              "it": "Mm. Grazie del servizio. Per favore, portatelo un po’ più in là.",
+              "hy": "Մմ։ Շնորհակալություն ծառայության համար։ Խնդրում ենք, մի քիչ ավելի հեռու տարեք։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "fish",
+      "even": {
+        "they": {
+          "en": "Tell us. You meet people. Do the big magazines come down into burrows? We hear they mostly stay where there is light and wine.",
+          "it": "Diteci. Voi la gente la incontrate. Le grandi riviste scendono nelle tane? Sentiamo che stanno soprattutto dove c’è luce e vino.",
+          "hy": "Ասեք։ Դուք մարդկանց հանդիպում եք։ Մեծ ամսագրերն իջնո՞ւմ են որջեր։ Լսել ենք՝ հիմնականում մնում են այնտեղ, ուր լույս ու գինի կա։"
+        },
+        "replies": [
+          {
+            "tac": "namedrop",
+            "plays": ["critic","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "We’ll bring one. We had lunch with a critic who loves Kafka and hates daylight.",
+              "it": "Ve ne portiamo una. Abbiamo pranzato con un critico che ama Kafka e odia la luce del giorno.",
+              "hy": "Մեկին կբերենք։ Ճաշել ենք մի քննադատի հետ, որը սիրում է Կաֆկային ու ատում ցերեկային լույսը։"
+            },
+            "react": {
+              "en": "Bring them. Down the stairs. Lights off. We’ll know them by their breathing.",
+              "it": "Portatelo. Giù per le scale. Luci spente. Lo riconosceremo dal respiro.",
+              "hy": "Բերեք։ Աստիճաններով ներքև։ Լույսերն անջատած։ Շնչառությունից կճանաչենք։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "They came to us. Briefly. Then a gondola went past.",
+              "it": "Da noi sono venute. Di sfuggita. Poi è passata una gondola.",
+              "hy": "Մեզ մոտ եկան։ Կարճ։ Հետո մի գոնդոլ անցավ։"
+            },
+            "react": {
+              "en": "Gondolas. Our natural enemy. Very photogenic. No depth.",
+              "it": "Le gondole. Il nostro nemico naturale. Fotogenicissime. Zero profondità.",
+              "hy": "Գոնդոլները։ Մեր բնական թշնամին։ Շատ ֆոտոգենիկ։ Ոչ մի խորություն։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["influencer","critic"],
+            "rapport": -2,
+            "text": {
+              "en": "They do. You just have to come up and say something quotable.",
+              "it": "Scendono. Basta salire e dire qualcosa di citabile.",
+              "hy": "Իջնում են։ Պարզապես պետք է վեր բարձրանալ ու մեջբերելու արժանի բան ասել։"
+            },
+            "react": {
+              "en": "Quotable. Mm. We prefer footnotable. Fewer readers. Longer.",
+              "it": "Citabile. Mm. Preferiamo annotabile. Meno lettori. Più a lungo.",
+              "hy": "Մեջբերելի։ Մմ։ Մենք ծանոթագրելին ենք նախընտրում։ Քիչ ընթերցող։ Ավելի երկար։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They refer the question to Mr M., who is on a screen and does not answer.",
+          "it": "Girano la domanda al signor M., che è su uno schermo e non risponde.",
+          "hy": "Հարցը փոխանցում են պարոն Մ.-⁠ին, որը էկրանին է և չի պատասխանում։"
+        },
+        "they": {
+          "en": "Very warm press at home. The centenary. The renovation. The first joint show in twenty years. Abroad, it’s… quieter. Not a problem. Mr M. likes quiet.",
+          "it": "In patria, stampa caldissima. Il centenario. Il restauro. La prima mostra congiunta in vent’anni. All’estero è… più tranquillo. Nessun problema. Al signor M. piace la quiete.",
+          "hy": "Հայրենիքում մամուլը շատ ջերմ է։ Հարյուրամյակը։ Վերանորոգումը։ Քսան տարում առաջին համատեղ ցուցադրությունը։ Արտերկրում… ավելի լուռ է։ Խնդիր չէ։ Պարոն Մ.-⁠ն լռություն է սիրում։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["critic","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "The best shows get reviewed late. By the people who came back.",
+              "it": "Le mostre migliori vengono recensite tardi. Da chi è tornato.",
+              "hy": "Լավագույն ցուցադրությունների մասին ուշ են գրում։ Նրանք, ովքեր վերադարձել են։"
+            },
+            "react": {
+              "en": "Came back. Yes. Like a mole. You go down, you come up again, slower. Thank you.",
+              "it": "Tornati. Sì. Come una talpa. Scendi, poi risali, più lento. Grazie.",
+              "hy": "Վերադարձել։ Այո։ Խլուրդի պես։ Իջնում ես, հետո նորից բարձրանում՝ ավելի դանդաղ։ Շնորհակալություն։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 1,
+            "text": {
+              "en": "We get press at home too. Abroad, they mostly ask where the pavilion is.",
+              "it": "Anche noi abbiamo stampa in patria. All’estero chiedono soprattutto dov’è il padiglione.",
+              "hy": "Մենք էլ հայրենիքում մամուլ ունենք։ Արտերկրում հիմնականում հարցնում են՝ որտեղ է տաղավարը։"
+            },
+            "react": {
+              "en": "Ah. Location problems. We’re underground; you’re everywhere. Same review, really.",
+              "it": "Ah. Problemi di posizione. Noi sottoterra; voi ovunque. Stessa recensione, in fondo.",
+              "hy": "Ա՜։ Տեղորոշման խնդիր։ Մենք գետնի տակ ենք, դուք՝ ամենուր։ Իրականում նույն գրախոսությունն է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist"],
+            "rapport": -1,
+            "text": {
+              "en": "Maybe they think it’s for children. Put up a sign: not a cartoon.",
+              "it": "Forse pensano che sia per bambini. Mettete un cartello: non è un cartone.",
+              "hy": "Գուցե կարծում են, թե երեխաների համար է։ Ցուցանակ դրեք՝ մուլտֆիլմ չէ։"
+            },
+            "react": {
+              "en": "It is for children. Who grew up. And got tired. That’s the twist.",
+              "it": "È per bambini. Che sono cresciuti. E si sono stancati. Ecco il colpo di scena.",
+              "hy": "Երեխաների համար է։ Որոնք մեծացել են։ Ու հոգնել։ Ահա և անսպասելի շրջադարձը։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["influencer","critic"],
+            "rapport": -2,
+            "text": {
+              "en": "You asked Mr M. Mr M. is on a screen. Mr M. can’t hear you either.",
+              "it": "Avete chiesto al signor M. Il signor M. è su uno schermo. Neanche lui vi sente.",
+              "hy": "Հարցրիք պարոն Մ.-⁠ին։ Պարոն Մ.-⁠ն էկրանին է։ Նա էլ ձեզ չի լսում։"
+            },
+            "react": {
+              "en": "…Mr M. hears everything. Mr M. just has a contract. Next question.",
+              "it": "…Il signor M. sente tutto. Il signor M. ha solo un contratto. Prossima domanda.",
+              "hy": "…Պարոն Մ.-⁠ն ամեն ինչ լսում է։ Ուղղակի պայմանագիր ունի։ Հաջորդ հարցը։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "People who grew up with Mr M. cry in here. Every day. You can hear it from the portal. Does anyone cry at a walk, or do they just get out of the way?",
+          "it": "Chi è cresciuto col signor M. qui dentro piange. Ogni giorno. Si sente dal portale. Qualcuno piange a una passeggiata, o si scansano e basta?",
+          "hy": "Պարոն Մ.-⁠ի հետ մեծացածներն այստեղ լաց են լինում։ Ամեն օր։ Մուտքից լսվում է։ Զբոսանքի ժամանակ որևէ մեկը լացո՞ւմ է, թե՞ պարզապես ճանապարհ են տալիս։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Mostly they get out of the way. Once someone cried: the Cross had blocked their gelato.",
+              "it": "Perlopiù si scansano. Una volta uno ha pianto: la Croce gli aveva bloccato il gelato.",
+              "hy": "Հիմնականում ճանապարհ են տալիս։ Մի անգամ մեկը լաց եղավ՝ Խաչը փակել էր պաղպաղակի ճամփան։"
+            },
+            "react": {
+              "en": "Mm. Gelato grief. Very real. We see a lot of it near the café.",
+              "it": "Mm. Il lutto da gelato. Verissimo. Ne vediamo tanto vicino al bar.",
+              "hy": "Մմ։ Պաղպաղակային վիշտ։ Շատ իրական է։ Սրճարանի մոտ հաճախ ենք տեսնում։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 1,
+            "text": {
+              "en": "A collector cried at our studio. Said it reminded them of being twelve.",
+              "it": "Un collezionista ha pianto nel nostro studio. Diceva che gli ricordava i dodici anni.",
+              "hy": "Մի կոլեկցիոներ լաց եղավ մեր արվեստանոցում։ Ասաց՝ հիշեցրեց իր տասներկու տարեկանը։"
+            },
+            "react": {
+              "en": "Twelve is when you stop believing in mascots. Or start. We forget which.",
+              "it": "A dodici anni smetti di credere nelle mascotte. O cominci. Non ricordiamo quale.",
+              "hy": "Տասներկուսում դադարում ես հավատալ թալիսմաններին։ Կամ սկսում ես։ Մոռացել ենք՝ որը։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Nobody has to have grown up with us. That’s the trick.",
+              "it": "Nessuno deve essere cresciuto con noi. È questo il trucco.",
+              "hy": "Ոչ ոք պարտավոր չէ մեզ հետ մեծացած լինել։ Գաղտնիքը դա է։"
+            },
+            "react": {
+              "en": "Mm. Then nobody grows up with you either. Lonelier than it sounds.",
+              "it": "Mm. Allora nessuno cresce nemmeno con voi. Più triste di quanto sembri.",
+              "hy": "Մմ։ Ուրեմն ոչ ոք էլ ձեզ հետ չի մեծանում։ Ավելի միայնակ է, քան թվում է։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "recruit",
+      "even": {
+        "they": {
+          "en": "We’re planning a tour. The burrow, in other countries. Underground, ideally. Would you carry part of it? You carry everything else.",
+          "it": "Stiamo preparando una tournée. La tana, in altri paesi. Sottoterra, possibilmente. Ne portereste un pezzo? Portate già tutto il resto.",
+          "hy": "Հյուրախաղեր ենք ծրագրում։ Որջը՝ այլ երկրներում։ Գետնի տակ, ցանկալի է։ Դրա մի մասը կտանե՞ք։ Մնացած ամեն ինչ արդեն տանում եք։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "We’d carry the ear. It would finally hear Venice properly.",
+              "it": "Porteremmo l’orecchio. Finalmente sentirebbe Venezia come si deve.",
+              "hy": "Ականջը կտանեինք։ Վերջապես Վենետիկը պատշաճ կլսեր։"
+            },
+            "react": {
+              "en": "The ear on a walk. Mm. It would hate it. Then it would make a masterpiece.",
+              "it": "L’orecchio in passeggiata. Mm. La odierebbe. Poi ne farebbe un capolavoro.",
+              "hy": "Ականջը զբոսանքի մեջ։ Մմ։ Կատեր։ Հետո գլուխգործոց կստեղծեր։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist"],
+            "rapport": 0,
+            "text": {
+              "en": "Sure. We charge by the bridge.",
+              "it": "Certo. Facciamo pagare a ponte.",
+              "hy": "Իհարկե։ Վճարը՝ ըստ կամուրջների։"
+            },
+            "react": {
+              "en": "By the bridge. Very Venetian. Very… sustainable.",
+              "it": "A ponte. Molto veneziano. Molto… sostenibile.",
+              "hy": "Ըստ կամուրջների։ Շատ վենետիկյան է։ Շատ… կայուն։"
+            }
+          },
+          {
+            "tac": "counter",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "Carry a burrow? That’s just a tunnel with ambitions.",
+              "it": "Portare una tana? È solo un tunnel con ambizioni.",
+              "hy": "Որջ տանե՞լ։ Դա պարզապես հավակնոտ թունել է։"
+            },
+            "react": {
+              "en": "Every pavilion is a tunnel with ambitions. Ours just admits it.",
+              "it": "Ogni padiglione è un tunnel con ambizioni. Il nostro lo ammette.",
+              "hy": "Ամեն տաղավար հավակնոտ թունել է։ Մերը պարզապես խոստովանում է։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They try to recruit you in a whisper so quiet only Aram hears it.",
+          "it": "Provano a reclutarvi con un sussurro così piano che lo sente solo Aram.",
+          "hy": "Փորձում են ձեզ հավաքագրել այնքան կամաց շշուկով, որ միայն Արամն է լսում։"
+        },
+        "they": {
+          "en": "Psst. We need a new mascot for the tour. Mr M. wants a holiday. You have experience carrying things people stare at. Interested? Neutrally?",
+          "it": "Psst. Ci serve una nuova mascotte per la tournée. Il signor M. vuole le ferie. Voi siete esperti nel portare cose che la gente fissa. Interessati? Neutralmente?",
+          "hy": "Պսս։ Հյուրախաղերի համար նոր թալիսման է պետք։ Պարոն Մ.-⁠ն արձակուրդ է ուզում։ Դուք փորձ ունեք կրելու բաներ, որոնց բոլորը նայում են։ Հետաքրքի՞ր է։ Չեզոքորե՞ն։"
+        },
+        "replies": [
+          {
+            "tac": "flatter",
+            "plays": ["curator"],
+            "rapport": 2,
+            "text": {
+              "en": "We’d be honoured. Can we keep the burrow at weekends?",
+              "it": "Sarebbe un onore. Possiamo tenerci la tana nei weekend?",
+              "hy": "Պատիվ կլիներ։ Որջը հանգստյան օրերին կարո՞ղ ենք պահել։"
+            },
+            "react": {
+              "en": "Weekends, yes. Weekdays it represents two countries. Very busy burrow.",
+              "it": "Nei weekend sì. Nei giorni feriali rappresenta due paesi. Tana impegnatissima.",
+              "hy": "Հանգստյան օրերին՝ այո։ Աշխատանքային օրերին երկու երկիր է ներկայացնում։ Շատ զբաղված որջ է։"
+            }
+          },
+          {
+            "tac": "confess",
+            "plays": ["student"],
+            "rapport": 1,
+            "text": {
+              "en": "The students would do it. They’ve worn plaster all summer. Fur is a promotion.",
+              "it": "Lo farebbero gli studenti. Hanno indossato gesso tutta l’estate. La pelliccia è una promozione.",
+              "hy": "Ուսանողները կանեն։ Ամբողջ ամառ գիպս են հագել։ Մորթին առաջխաղացում է։"
+            },
+            "react": {
+              "en": "Fur is not a promotion. Fur is a contract. Read it twice.",
+              "it": "La pelliccia non è una promozione. È un contratto. Leggetelo due volte.",
+              "hy": "Մորթին առաջխաղացում չէ։ Մորթին պայմանագիր է։ Երկու անգամ կարդացեք։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "A mascot for two countries? We can barely carry one Italian flag down one calle.",
+              "it": "Una mascotte per due paesi? Facciamo fatica a portare una bandiera italiana in una calle.",
+              "hy": "Թալիսման երկու երկրի համա՞ր։ Մենք մեկ իտալական դրոշը մեկ նրբանցքով հազիվ ենք տանում։"
+            },
+            "react": {
+              "en": "One flag is plenty. Mr M. has carried a whole childhood for decades. Heavier than it looks.",
+              "it": "Una bandiera basta e avanza. Il signor M. porta un’infanzia intera da decenni. Pesa più di quanto sembri.",
+              "hy": "Մեկ դրոշը բավական է։ Պարոն Մ.-⁠ն տասնամյակներ է մի ամբողջ մանկություն կրում։ Ավելի ծանր է, քան թվում է։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "You whispered it so only Aram could hear. Everybody heard.",
+              "it": "L’avete sussurrato perché lo sentisse solo Aram. L’hanno sentito tutti.",
+              "hy": "Շշնջացիք, որ միայն Արամը լսի։ Բոլորը լսեցին։"
+            },
+            "react": {
+              "en": "…Then it’s official. Diplomatically. Oh no.",
+              "it": "…Allora è ufficiale. Diplomaticamente. Oh no.",
+              "hy": "…Ուրեմն պաշտոնական է։ Դիվանագիտորեն։ Վա՜յ։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See how they listen? Everyone wants a mascot. You could be ours! Free burrow, free carpet, no daylight. You’d never have to carry anything again.",
+          "it": "Vedete come ascoltano? Tutti vogliono una mascotte. Potreste essere la nostra! Tana gratis, moquette gratis, niente luce. Non dovreste mai più portare niente.",
+          "hy": "Տեսնո՞ւմ եք՝ ինչպես են լսում։ Բոլորը թալիսման են ուզում։ Կարող եք մերը լինել։ Անվճար որջ, անվճար գորգ, առանց լույսի։ Այլևս երբեք ոչինչ կրել պետք չի լինի։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Tempting. The Cross would love a carpet. It has only ever known cobblestones.",
+              "it": "Allettante. La Croce adorerebbe la moquette. Ha conosciuto solo il selciato.",
+              "hy": "Գայթակղիչ է։ Խաչը կսիրեր գորգը։ Մինչ այժմ միայն սալահատակ է տեսել։"
+            },
+            "react": {
+              "en": "Cobblestones. Mm. Then come. Lie down. Everyone lies down here eventually.",
+              "it": "Il selciato. Mm. Allora venite. Sdraiatevi. Qui prima o poi si sdraiano tutti.",
+              "hy": "Սալահատակ։ Մմ։ Ուրեմն եկեք։ Պառկեք։ Այստեղ բոլորն էլ վաղ թե ուշ պառկում են։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "No daylight, thick carpet. So, a Venetian hotel room.",
+              "it": "Niente luce, moquette spessa. Cioè, un albergo veneziano.",
+              "hy": "Առանց լույսի, հաստ գորգ։ Այսինքն՝ վենետիկյան հյուրանոցի սենյակ։"
+            },
+            "react": {
+              "en": "…That is actually exactly what it is. We’ve been found out.",
+              "it": "…In effetti è esattamente così. Ci avete scoperti.",
+              "hy": "…Իրականում հենց այդպես է։ Մեզ բացահայտեցիք։"
+            }
+          },
+          {
+            "tac": "backhand",
+            "plays": ["critic"],
+            "rapport": -2,
+            "text": {
+              "en": "A mascot that never carries anything again. Saddest press release in the Giardini.",
+              "it": "Una mascotte che non porta mai più niente. Il comunicato più triste dei Giardini.",
+              "hy": "Թալիսման, որ այլևս երբեք ոչինչ չի կրում։ Ջարդինիի ամենատխուր մամլո հաղորդագրությունը։"
+            },
+            "react": {
+              "en": "We wrote it. It got no coverage. Which proves it.",
+              "it": "L’abbiamo scritto noi. Zero copertura. Il che lo dimostra.",
+              "hy": "Մենք ենք գրել։ Ոչ մի արձագանք։ Ինչն էլ ապացուցում է։"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Between us. We wanted to give Mr M. a voice. Then we realised the silence was the voice. Do you ever want the Cross to say something?",
+          "it": "Tra noi. Volevamo dare una voce al signor M. Poi abbiamo capito che la voce era il silenzio. Non vorreste mai che la Croce dicesse qualcosa?",
+          "hy": "Մեր մեջ ասած։ Ուզում էինք ձայն տալ պարոն Մ.-⁠ին։ Հետո հասկացանք, որ լռությունն էր ձայնը։ Իսկ դուք երբևէ ուզո՞ւմ եք, որ Խաչը մի բան ասի։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Every bridge. Usually “put me down”.",
+              "it": "A ogni ponte. Di solito «mettimi giù».",
+              "hy": "Ամեն կամրջի վրա։ Սովորաբար՝ «իջեցրեք ինձ»։"
+            },
+            "react": {
+              "en": "Mm. Mr M. says that too. Every day, at five. Nobody listens.",
+              "it": "Mm. Lo dice anche il signor M. Ogni giorno, alle cinque. Nessuno ascolta.",
+              "hy": "Մմ։ Պարոն Մ.-⁠ն էլ է դա ասում։ Ամեն օր, ժամը հինգին։ Ոչ ոք չի լսում։"
+            }
+          },
+          {
+            "tac": "elevate",
+            "plays": ["critic"],
+            "rapport": 1,
+            "text": {
+              "en": "It does. Thirty-six feet of it. People just don’t stop long enough to hear.",
+              "it": "Lo dice. Trentasei piedi di frase. È la gente che non si ferma abbastanza per sentirla.",
+              "hy": "Ասում է։ Երեսունվեց ֆուտ խոսք։ Պարզապես մարդիկ բավական երկար կանգ չեն առնում լսելու։"
+            },
+            "react": {
+              "en": "Then build a burrow around it. They’ll stop. They’ll have to.",
+              "it": "Allora costruitele una tana intorno. Si fermeranno. Dovranno.",
+              "hy": "Ուրեմն որջ կառուցեք դրա շուրջը։ Կկանգնեն։ Ստիպված կլինեն։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "It does. It says “sorry” a lot. In every calle.",
+              "it": "Lo dice. Dice «scusate» spesso. In ogni calle.",
+              "hy": "Ասում է։ Հաճախ է ասում «ներեցեք»։ Ամեն նրբանցքում։"
+            },
+            "react": {
+              "en": "Sorry is a good word. Neutral. Diplomatic. Apologetic. Very… us.",
+              "it": "Scusate è una bella parola. Neutrale. Diplomatica. Mortificata. Molto… noi.",
+              "hy": "«Ներեցեքը» լավ բառ է։ Չեզոք։ Դիվանագիտական։ Ներողամիտ։ Շատ… մերը։"
+            }
+          }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They say “between us”, and then don’t say it.",
+          "it": "Dicono «tra noi», e poi non lo dicono.",
+          "hy": "Ասում են «մեր մեջ ասած», հետո չեն ասում։"
+        },
+        "they": {
+          "en": "Between us… … Sorry. We were going to confide something. We decided it was more powerful unsaid. You understand. Diplomatically.",
+          "it": "Tra noi… … Scusate. Stavamo per confidarvi una cosa. Abbiamo deciso che è più potente non detta. Capite. Diplomaticamente.",
+          "hy": "Մեր մեջ ասած… … Ներեցեք։ Ուզում էինք մի բան խոստովանել։ Որոշեցինք, որ չասված ավելի ուժեղ է։ Հասկանում եք։ Դիվանագիտորեն։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["curator","student"],
+            "rapport": 2,
+            "text": {
+              "en": "We understand. Half our best ideas only work if nobody explains them.",
+              "it": "Capiamo. Metà delle nostre idee migliori funziona solo se nessuno le spiega.",
+              "hy": "Հասկանում ենք։ Մեր լավագույն մտքերի կեսն աշխատում է միայն, եթե ոչ ոք չի բացատրում։"
+            },
+            "react": {
+              "en": "Yes. The other half only work if somebody carries them. You have both. Unfair.",
+              "it": "Sì. L’altra metà funziona solo se qualcuno la porta. Voi avete entrambe. Ingiusto.",
+              "hy": "Այո։ Մյուս կեսն աշխատում է միայն, եթե մեկը կրում է։ Դուք երկուսն էլ ունեք։ Անարդար է։"
+            }
+          },
+          {
+            "tac": "namedrop",
+            "plays": ["collector"],
+            "rapport": 0,
+            "text": {
+              "en": "A collector would pay a lot for the unsaid part.",
+              "it": "Un collezionista pagherebbe parecchio per la parte non detta.",
+              "hy": "Կոլեկցիոները լավ կվճարեր չասված մասի համար։"
+            },
+            "react": {
+              "en": "They already did. It’s called the catalogue. Very thick. Very quiet.",
+              "it": "L’ha già fatto. Si chiama catalogo. Spessissimo. Silenziosissimo.",
+              "hy": "Արդեն վճարել է։ Կատալոգ է կոչվում։ Շատ հաստ։ Շատ լուռ։"
+            }
+          },
+          {
+            "tac": "deadpan",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Powerful. We’ll never forget what you didn’t say.",
+              "it": "Potente. Non dimenticheremo mai quello che non avete detto.",
+              "hy": "Ուժեղ է։ Երբեք չենք մոռանա այն, ինչ չասացիք։"
+            },
+            "react": {
+              "en": "Good. That’s our best line. We’ve been not saying it for a century.",
+              "it": "Bene. È la nostra battuta migliore. Non la diciamo da un secolo.",
+              "hy": "Լավ է։ Դա մեր լավագույն տողն է։ Մի դար է՝ չենք ասում։"
+            }
+          },
+          {
+            "tac": "press",
+            "plays": ["critic","influencer"],
+            "rapport": -2,
+            "text": {
+              "en": "Unsaid twice now. Is the silence the work, or the stalling?",
+              "it": "Due volte non detto. Il silenzio è l’opera, o un modo di temporeggiare?",
+              "hy": "Արդեն երկու անգամ չասված։ Լռությունը գո՞րծն է, թե՞ ժամանակ ձգելը։"
+            },
+            "react": {
+              "en": "…The silence is the work. The stalling is the performance. Both are on the wall text.",
+              "it": "…Il silenzio è l’opera. Il temporeggiare è la performance. Sono entrambi nel testo a parete.",
+              "hy": "…Լռությունն է գործը։ Ժամանակ ձգելը պերֆորմանսն է։ Երկուսն էլ պատի տեքստում են։"
+            }
+          }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Shh, everyone. Between us: Mr M. is tired. We’re tired. The building is a hundred and tired. And still you all came down the stairs. Why?",
+          "it": "Shh, tutti. Tra noi: il signor M. è stanco. Noi siamo stanchi. L’edificio ha cent’anni e tanta stanchezza. Eppure siete scesi tutti per le scale. Perché?",
+          "hy": "Շշշ, բոլորդ։ Մեր մեջ ասած՝ պարոն Մ.-⁠ն հոգնած է։ Մենք հոգնած ենք։ Շենքը հարյուր տարեկան է ու հոգնած։ Եվ միևնույն է՝ բոլորդ իջաք աստիճաններով։ Ինչո՞ւ։"
+        },
+        "replies": [
+          {
+            "tac": "confess",
+            "plays": ["student","curator"],
+            "rapport": 2,
+            "text": {
+              "en": "Because it’s the one place in Venice we could sit down. Thank you.",
+              "it": "Perché è l’unico posto a Venezia dove ci si poteva sedere. Grazie.",
+              "hy": "Որովհետև Վենետիկում միակ տեղն է, որտեղ կարող էինք նստել։ Շնորհակալություն։"
+            },
+            "react": {
+              "en": "Sit. Stay. The most honest review we’ve had. We’ll put it on the wall.",
+              "it": "Sedetevi. Restate. La recensione più onesta che abbiamo avuto. La mettiamo sulla parete.",
+              "hy": "Նստեք։ Մնացեք։ Մեր ստացած ամենաազնիվ գրախոսականն է։ Պատին կփակցնենք։"
+            }
+          },
+          {
+            "tac": "flatter",
+            "plays": ["critic"],
+            "rapport": 1,
+            "text": {
+              "en": "Because a hundred years deserves somebody listening.",
+              "it": "Perché cent’anni meritano che qualcuno ascolti.",
+              "hy": "Որովհետև հարյուր տարին արժանի է, որ մեկը լսի։"
+            },
+            "react": {
+              "en": "Mm. Kind. The building heard you. It creaked. That’s a yes.",
+              "it": "Mm. Gentili. L’edificio vi ha sentiti. Ha scricchiolato. È un sì.",
+              "hy": "Մմ։ Բարի եք։ Շենքը լսեց ձեզ։ Ճռռաց։ Դա այո է։"
+            }
+          },
+          {
+            "tac": "quip",
+            "plays": ["tourist","influencer"],
+            "rapport": -1,
+            "text": {
+              "en": "Honestly? It’s cool down there. Our studio has no air-conditioning.",
+              "it": "Sinceramente? Laggiù è fresco. Il nostro studio non ha l’aria condizionata.",
+              "hy": "Անկեղծ ասա՞ծ։ Ներքևում զով է։ Մեր արվեստանոցում օդորակիչ չկա։"
+            },
+            "react": {
+              "en": "Burrows are naturally cool. We should charge. Kidding. We’re neutral on charging.",
+              "it": "Le tane sono fresche per natura. Dovremmo far pagare. Scherzo. Sul far pagare siamo neutrali.",
+              "hy": "Որջերը բնականից զով են։ Պետք է վճարովի դարձնենք։ Կատակ էր։ Վճարի հարցում չեզոք ենք։"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross. They walk you to the portal, blinking at the light. A card: “Our curator. Say Mr M. sent you. Quietly.”",
+      "it": "La folla segue la Croce. Vi accompagnano al portale, strizzando gli occhi alla luce. Un biglietto: «La nostra curatela. Dite che vi manda il signor M. Piano.»",
+      "hy": "Ամբոխը հետևում է Խաչին։ Նրանք ձեզ ուղեկցում են մինչև մուտքը՝ լույսից աչքերը կկոցելով։ Այցեքարտ՝ «Մեր համադրողը։ Ասեք՝ պարոն Մ.-⁠ն է ուղարկել։ Կամաց»։"
+    },
+    "friends": {
+      "en": "The crowd drifts back down the stairs. They stay at the portal. “Come back when it rains. The burrow is lovely in the rain.”",
+      "it": "La folla torna giù per le scale. Loro restano al portale. «Tornate quando piove. La tana è bellissima sotto la pioggia.»",
+      "hy": "Ամբոխը նորից իջնում է աստիճաններով։ Նրանք մնում են մուտքի մոտ։ «Եկեք, երբ անձրև գա։ Անձրևին որջը հրաշալի է»։"
+    },
+    "room": {
+      "en": "The crowd is yours. They say nothing. Not even goodbye. You decide to call it diplomacy.",
+      "it": "La folla è vostra. Non dicono niente. Neanche arrivederci. Decidete di chiamarla diplomazia.",
+      "hy": "Ամբոխը ձերն է։ Նրանք ոչինչ չեն ասում։ Նույնիսկ ցտեսություն։ Որոշում եք դա դիվանագիտություն համարել։"
+    },
+    "cold": {
+      "en": "“Mm,” they say, and go back underground. You hear the ear turn away from you. Ears don’t usually do that.",
+      "it": "«Mm», dicono, e tornano sottoterra. Sentite l’orecchio voltarsi dall’altra parte. Di solito le orecchie non lo fanno.",
+      "hy": "«Մմ»,— ասում են ու վերադառնում գետնի տակ։ Լսում եք, թե ինչպես է ականջը շրջվում ձեզնից։ Ականջները սովորաբար այդպես չեն անում։"
+    },
+    "lost": {
+      "en": "On screen, Mr M. lifts a snout and listens. All twelve freeze, then follow them in. Nobody says a word. Down there, that’s a win.",
+      "it": "Sullo schermo, il signor M. alza il muso e ascolta. Tutti e dodici si bloccano, poi li seguono dentro. Nessuno fiata. Laggiù, è una vittoria.",
+      "hy": "Էկրանին պարոն Մ.-⁠ն դունչը բարձրացնում է ու լսում։ Տասներկուսն էլ քարանում են, հետո նրանց հետևից ներս մտնում։ Ոչ ոք բառ չի ասում։ Ներքևում դա հաղթանակ է։"
+    },
+    "draw": {
+      "en": "A long silence. Nobody fills it. Nobody wins. Somewhere below, the ear hears all of it and keeps it.",
+      "it": "Un lungo silenzio. Nessuno lo riempie. Non vince nessuno. Da qualche parte, laggiù, l’orecchio sente tutto e se lo tiene.",
+      "hy": "Երկար լռություն։ Ոչ ոք այն չի լցնում։ Ոչ ոք չի հաղթում։ Ինչ-որ տեղ ներքևում ականջը լսում է ամեն ինչ ու պահում։"
+    }
+  }
+}

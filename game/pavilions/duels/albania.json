@@ -1,0 +1,820 @@
+{
+  "id": "albania",
+  "version": 2,
+  "note": "Soft, amused, deliberately oblique; answers with a better question or a line of Zaum, never a one-line summary; rattled, they turn very literal and explain Zaum’s rules (it has none). Jokes stay on the three screens, the puppet king, Zaum and the dark; never Albania as a place, its history or the folk dancers, and nothing about the Visitors’ Lions vote.",
+  "where": {
+    "en": "Outside the Albanian Pavilion, at the top of the Sale d’Armi stairs",
+    "it": "Davanti al Padiglione Albania, in cima alle scale delle Sale d’Armi",
+    "hy": "Ալբանիայի տաղավարի դիմաց՝ Սալե դ’Արմիի աստիճանների գլխին"
+  },
+  "intro": {
+    "en": "the Albanian Pavilion’s curator",
+    "it": "chi cura il Padiglione Albania",
+    "hy": "Ալբանիայի տաղավարի համադրողը"
+  },
+  "crowd": ["tourist","tourist","influencer","critic","critic","critic","student","student","student","collector","curator","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Welcome. Or, in Zaum: dyr bul shchyl. It means welcome. It also means nothing. Come in, it’s dark in there. You’ll fit right in. The Cross, maybe not.",
+          "it": "Benvenuti. O, in zaum: dyr bul shchyl. Vuol dire benvenuti. Vuol dire anche niente. Entrate, dentro è buio. Vi troverete benissimo. La Croce, forse no.",
+          "hy": "Բարի գալուստ։ Կամ զաումով՝ դիր բուլ շչիլ։ Նշանակում է՝ բարի գալուստ։ Նաև ոչինչ չի նշանակում։ Ներս եկեք, ներսում մութ է։ Լավ կտեղավորվեք։ Խաչը՝ գուցե ոչ։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","collector"], "rapport": 2,
+            "text": {
+              "en": "We watched it twice. It was a different film both times.",
+              "it": "L’abbiamo visto due volte. Ed era un film diverso tutte e due le volte.",
+              "hy": "Երկու անգամ նայեցինք։ Երկու անգամն էլ ուրիշ ֆիլմ էր։"
+            },
+            "react": {
+              "en": "It was. Or you were. Either way, come a third time. The third one is mostly Zaum.",
+              "it": "Lo era. O lo eravate voi. In ogni caso, tornate una terza volta. La terza è quasi tutta in zaum.",
+              "hy": "Ուրիշ էր։ Կամ դուք էիք ուրիշ։ Ամեն դեպքում, եկեք երրորդ անգամ։ Երրորդը գրեթե ամբողջովին զաում է։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": 0,
+            "text": {
+              "en": "Dyr bul shchyl to you too. We think we just agreed to something.",
+              "it": "Dyr bul shchyl anche a voi. Mi sa che abbiamo appena accettato qualcosa.",
+              "hy": "Դիր բուլ շչիլ նաև ձեզ։ Կարծես հենց նոր ինչ-որ բանի համաձայնեցինք։"
+            },
+            "react": {
+              "en": "You did. Nobody knows what. That’s the safest kind of agreement.",
+              "it": "Esatto. Nessuno sa cosa. È il tipo di accordo più sicuro che ci sia.",
+              "hy": "Համաձայնեցիք։ Ոչ ոք չգիտի՝ ինչի։ Ամենաապահով համաձայնությունն է։"
+            } },
+          { "tac": "deadpan", "plays": ["critic","student"], "rapport": -1,
+            "text": {
+              "en": "We’ll wait out here. Ours is easier to find. It’s the big red thing.",
+              "it": "Aspettiamo qui fuori. La nostra si trova più facilmente. È quella cosa grossa e rossa.",
+              "hy": "Մենք դրսում կսպասենք։ Մերն ավելի հեշտ է գտնել։ Այն մեծ կարմիր բանն է։"
+            },
+            "react": {
+              "en": "The big red thing. So legible. So brave. So… legible.",
+              "it": "La cosa grossa e rossa. Così leggibile. Così coraggiosa. Così… leggibile.",
+              "hy": "Մեծ կարմիր բանը։ Այնքա՜ն ընթեռնելի։ Այնքա՜ն համարձակ։ Այնքա՜ն… ընթեռնելի։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Your Cross is so clear. Crimson, upright, readable from a bridge away. We spent two years making sure nobody could read ours. Which of us worked harder?",
+          "it": "La vostra Croce è così chiara. Cremisi, dritta, leggibile da un ponte di distanza. Noi ci abbiamo messo due anni perché la nostra non la leggesse nessuno. Chi ha lavorato di più?",
+          "hy": "Ձեր Խաչն այնքան պարզ է։ Բոսորագույն, ուղղաձիգ, մի կամրջի հեռավորությունից ընթեռնելի։ Մենք երկու տարի աշխատեցինք, որ մերը ոչ ոք չկարդա։ Մեզնից ո՞վ ավելի շատ աշխատեց։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["curator","collector"], "rapport": 2,
+            "text": {
+              "en": "Clear from a bridge, unreadable up close. Up close it’s just dents, plaster and students.",
+              "it": "Chiara da un ponte, illeggibile da vicino. Da vicino sono solo ammaccature, gesso e studenti.",
+              "hy": "Կամրջից՝ պարզ, մոտիկից՝ անընթեռնելի։ Մոտիկից պարզապես փոսիկներ են, գիպս ու ուսանողներ։"
+            },
+            "react": {
+              "en": "Dents and students. Ah. So it has subtitles nobody asked for. I like it more now.",
+              "it": "Ammaccature e studenti. Ah. Quindi ha i sottotitoli che nessuno ha chiesto. Ora mi piace di più.",
+              "hy": "Փոսիկներ ու ուսանողներ։ Ա՜։ Ուրեմն ենթագրեր ունի, որ ոչ ոք չէր խնդրել։ Հիմա ավելի է դուր գալիս։"
+            } },
+          { "tac": "counter", "plays": ["critic","student"], "rapport": -1,
+            "text": {
+              "en": "Two years to make nothing clear. Most wall texts manage it by Tuesday.",
+              "it": "Due anni per non rendere chiaro niente. Quasi tutti i testi in sala ci riescono entro martedì.",
+              "hy": "Երկու տարի՝ ոչինչ չպարզելու համար։ Պատի տեքստերի մեծ մասը դա անում է մինչև երեքշաբթի։"
+            },
+            "react": {
+              "en": "By accident. We did it on purpose, with a puppet, a score and a desert. That’s craft.",
+              "it": "Per sbaglio. Noi l’abbiamo fatto apposta, con una marionetta, una partitura e un deserto. Questo è mestiere.",
+              "hy": "Պատահաբար։ Մենք դա արեցինք դիտմամբ՝ տիկնիկով, պարտիտուրով ու անապատով։ Սա է վարպետությունը։"
+            } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": {
+              "en": "From a bridge away, people mostly read it as ‘make way’.",
+              "it": "Da un ponte di distanza, la gente di solito la legge come «permesso».",
+              "hy": "Մի կամրջի հեռավորությունից մարդիկ սովորաբար կարդում են՝ «ճամփա՜ տվեք»։"
+            },
+            "react": {
+              "en": "Make way. Two words. Very efficient. Our king takes seventeen minutes to say less.",
+              "it": "Permesso. Una parola. Efficientissima. Il nostro re ci mette diciassette minuti per dire meno.",
+              "hy": "Ճամփա տվեք։ Երկու բառ։ Շատ արդյունավետ։ Մեր թագավորին տասնյոթ րոպե է պետք՝ ավելի քիչ ասելու համար։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They begin, very literally, to explain the grammar of Zaum.",
+          "it": "Comincia, molto alla lettera, a spiegare la grammatica dello zaum.",
+          "hy": "Սկսում է, բառացիորեն, բացատրել զաումի քերականությունը։"
+        },
+        "they": {
+          "en": "Let me be precise. Zaum has no grammar: no nouns, no verbs, the sound IS the sense. So when our king says ‘kyr’, that means… well, it means ‘kyr’. Clear?",
+          "it": "Mettiamola con precisione. Lo zaum non ha grammatica: niente nomi, niente verbi, il suono È il senso. Quindi se il re dice «kyr», vuol dire… be’, vuol dire «kyr». Chiaro?",
+          "hy": "Ճշգրիտ լինեմ։ Զաումը քերականություն չունի՝ ոչ գոյական, ոչ բայ, հնչյունն Է իմաստը։ Այնպես որ, երբ մեր թագավորն ասում է «քյուռ», դա նշանակում է… դե, նշանակում է «քյուռ»։ Պա՞րզ է։"
+        },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 0,
+            "text": {
+              "en": "A curator from Warsaw told us your king is the best actor in the Arsenale. They meant the puppet.",
+              "it": "Un curatore di Varsavia ci ha detto che il vostro re è il miglior attore dell’Arsenale. Intendeva la marionetta.",
+              "hy": "Վարշավայից մի համադրող ասաց, որ ձեր թագավորը Արսենալեի լավագույն դերասանն է։ Տիկնիկին նկատի ուներ։"
+            },
+            "react": {
+              "en": "The puppet IS the best actor. Never late, never asks for a trailer. Strings, mostly.",
+              "it": "La marionetta È il miglior attore. Mai in ritardo, mai chiesto un camerino. Solo fili, perlopiù.",
+              "hy": "Տիկնիկը ՀԵՆՑ լավագույն դերասանն է։ Երբեք չի ուշանում, երբեք գրիմանոց չի պահանջում։ Հիմնականում՝ թելեր։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 1,
+            "text": {
+              "en": "Kyr.",
+              "it": "Kyr.",
+              "hy": "Քյուռ։"
+            },
+            "react": {
+              "en": "Kyr! Yes! See? You’re fluent. It takes most critics a week.",
+              "it": "Kyr! Sì! Visto? Lo parlate già. Alla maggior parte dei critici serve una settimana.",
+              "hy": "Քյո՜ւռ։ Այո՜։ Տեսա՞ք։ Սահուն խոսում եք։ Քննադատների մեծ մասին մեկ շաբաթ է պետք։"
+            } },
+          { "tac": "backhand", "plays": ["critic","student"], "rapport": -1,
+            "text": {
+              "en": "Very clear. The first thing you’ve said that we understood.",
+              "it": "Chiarissimo. La prima cosa che avete detto che abbiamo capito.",
+              "hy": "Շատ պարզ է։ Առաջին բանն է, որ ասացիք ու մենք հասկացանք։"
+            },
+            "react": {
+              "en": "Then I’ve failed. Thank you. I’ll go back to being misunderstood properly.",
+              "it": "Allora ho fallito. Grazie. Torno a farmi fraintendere come si deve.",
+              "hy": "Ուրեմն ձախողվեցի։ Շնորհակալություն։ Գնամ նորից պատշաճ կերպով չհասկացված լինեմ։"
+            } },
+          { "tac": "press", "plays": ["critic","student"], "rapport": -2,
+            "text": {
+              "en": "No grammar, no rules. You’ve just given us four rules.",
+              "it": "Niente grammatica, niente regole. E ci avete appena dato quattro regole.",
+              "hy": "Ոչ քերականություն, ոչ կանոններ։ Հենց նոր մեզ չորս կանոն տվեցիք։"
+            },
+            "react": {
+              "en": "Those were… projections. Of rules. By me, onto Zaum. That’s the work, actually. Ha.",
+              "it": "Quelle erano… proiezioni. Di regole. Mie, sullo zaum. È quella l’opera, in realtà. Ah.",
+              "hy": "Դրանք… պրոյեկցիաներ էին։ Կանոնների։ Իմ կողմից՝ զաումի վրա։ Իրականում հենց դա է գործը։ Հա։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See how quiet they’ve gone? That’s the room working on them. A Cross says one word, very loudly. We say a hundred, very softly, three screens apart.",
+          "it": "Visto come si sono zittiti? È la sala che lavora su di loro. Una Croce dice una parola, fortissimo. Noi ne diciamo cento, pianissimo, a tre schermi di distanza.",
+          "hy": "Տեսնո՞ւմ եք՝ ինչպես լռեցին։ Սա սրահն է իր գործն անում նրանց վրա։ Խաչը մեկ բառ է ասում, շատ բարձր։ Մենք՝ հարյուր, շատ կամաց, երեք էկրան իրարից հեռու։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": {
+              "en": "Ours says one word, but every street pronounces it differently. The students keep a list.",
+              "it": "La nostra dice una parola, ma ogni calle la pronuncia in modo diverso. Gli studenti tengono un elenco.",
+              "hy": "Մերը մեկ բառ է ասում, բայց ամեն փողոց այն յուրովի է արտասանում։ Ուսանողները ցուցակ են պահում։"
+            },
+            "react": {
+              "en": "A list of pronunciations. Ah. That’s a score. Bring it. We’ll set it to a drone.",
+              "it": "Un elenco di pronunce. Ah. Quella è una partitura. Portatela. La mettiamo su un bordone.",
+              "hy": "Արտասանությունների ցուցակ։ Ա՜։ Դա պարտիտուր է։ Բերեք։ Միալար բզզոցի տակ կդնենք։"
+            } },
+          { "tac": "quip", "plays": ["critic","student"], "rapport": -1,
+            "text": {
+              "en": "A hundred words, three screens apart. That’s a group chat.",
+              "it": "Cento parole, a tre schermi di distanza. Quella è una chat di gruppo.",
+              "hy": "Հարյուր բառ՝ երեք էկրան իրարից հեռու։ Դա խմբային չաթ է։"
+            },
+            "react": {
+              "en": "A group chat where everyone is me. Yes. That’s the film, exactly. Somebody mute the double.",
+              "it": "Una chat di gruppo dove tutti sono me. Sì. È esattamente il film. Qualcuno silenzi il sosia.",
+              "hy": "Խմբային չաթ, որտեղ բոլորը ես եմ։ Այո։ Ճիշտ դա է ֆիլմը։ Մեկը թող կրկնօրինակիս ձայնն անջատի։"
+            } },
+          { "tac": "ask", "plays": ["curator","collector"], "rapport": 0,
+            "text": {
+              "en": "And if someone leaves after one screen, did they see the work?",
+              "it": "E se qualcuno esce dopo uno schermo solo, l’opera l’ha vista?",
+              "hy": "Իսկ եթե մեկը մեկ էկրանից հետո դուրս գա, գործը տեսա՞վ։"
+            },
+            "react": {
+              "en": "They saw a third of it, out of sync. Which is how anyone sees anywhere. Even here.",
+              "it": "Ne ha visto un terzo, fuori sincrono. Che è come chiunque vede qualunque cosa. Anche qui.",
+              "hy": "Երրորդ մասը տեսավ՝ ոչ համաժամ։ Ինչպես բոլորն են ամեն ինչ տեսնում։ Նույնիսկ այստեղ։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "jab",
+      "even": {
+        "they": {
+          "en": "We called it A Place in the Sun and kept the room pitch dark. You walk about in the actual sun all day. Isn’t that a little… literal?",
+          "it": "L’abbiamo chiamato A Place in the Sun e abbiamo tenuto la sala al buio pesto. Voi camminate sotto il sole vero tutto il giorno. Non è un po’… letterale?",
+          "hy": "Անվանեցինք A Place in the Sun ու սրահը պահեցինք կատարյալ մթության մեջ։ Դուք ամբողջ օրը քայլում եք իսկական արևի տակ։ Մի քիչ… բառացի չէ՞։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "Honestly? Your dark is the best room in the Arsenale. Even the guards whisper.",
+              "it": "Sinceramente? Il vostro buio è la sala migliore dell’Arsenale. Persino i custodi sussurrano.",
+              "hy": "Ուզո՞ւմ եք անկեղծ։ Ձեր մութը Արսենալեի լավագույն սրահն է։ Նույնիսկ հսկիչներն են շշնջում։"
+            },
+            "react": {
+              "en": "They DO. The guards whisper in Zaum now. We didn’t teach them. It spread.",
+              "it": "È VERO. Ora i custodi sussurrano in zaum. Non gliel’abbiamo insegnato noi. Si è diffuso.",
+              "hy": "ԻՍԿԱՊԵՍ շշնջում են։ Հսկիչներն արդեն զաումով են շշնջում։ Մենք չենք սովորեցրել։ Ինքն է տարածվել։"
+            } },
+          { "tac": "counter", "plays": ["critic","student"], "rapport": -2,
+            "text": {
+              "en": "A dark room called A Place in the Sun is a title doing all the work.",
+              "it": "Una sala buia intitolata A Place in the Sun: è il titolo che fa tutto il lavoro.",
+              "hy": "A Place in the Sun կոչվող մութ սրահ։ Ամբողջ աշխատանքն անում է վերնագիրը։"
+            },
+            "react": {
+              "en": "Titles are workers. Ours does overtime. Yours is a Cross; it doesn’t even need a title.",
+              "it": "I titoli sono lavoratori. Il nostro fa gli straordinari. Il vostro è una Croce: non le serve nemmeno un titolo.",
+              "hy": "Վերնագրերը բանվորներ են։ Մերն արտաժամյա է աշխատում։ Ձերը Խաչ է, վերնագրի կարիք էլ չունի։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": 0,
+            "text": {
+              "en": "We’re very literal. We also get sunburnt.",
+              "it": "Siamo molto letterali. E ci scottiamo, anche.",
+              "hy": "Մենք շատ բառացի ենք։ Նաև այրվում ենք արևից։"
+            },
+            "react": {
+              "en": "Sunburn. Now THAT’s a sun with consequences. Ours is overexposed, but only on screen.",
+              "it": "Scottature. Ecco un sole con delle conseguenze. Il nostro è sovraesposto, ma solo sullo schermo.",
+              "hy": "Արևայրու՜ք։ ԱՀԱ հետևանքներով արև։ Մերը գերլուսավորված է, բայց միայն էկրանին։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They point in three directions while saying ‘here’.",
+          "it": "Indica tre direzioni diverse mentre dice «qui».",
+          "hy": "«Այստեղ» ասելով՝ ցույց է տալիս երեք ուղղություն։"
+        },
+        "they": {
+          "en": "Our sun is sterile, overexposed, a projection: somebody else’s sun. Yours is just… the sun. It doesn’t mean anything. It just shines on you.",
+          "it": "Il nostro sole è sterile, sovraesposto, una proiezione: il sole di qualcun altro. Il vostro è solo… il sole. Non significa niente. Vi splende addosso e basta.",
+          "hy": "Մեր արևը ստերիլ է, գերլուսավորված, պրոյեկցիա՝ ուրիշի արևը։ Ձերը պարզապես… արևն է։ Ոչինչ չի նշանակում։ Ուղղակի շողում է ձեզ վրա։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": {
+              "en": "A sun that doesn’t mean anything. Isn’t that the last thing nobody owns?",
+              "it": "Un sole che non significa niente. Non è l’ultima cosa che non è di nessuno?",
+              "hy": "Ոչինչ չնշանակող արև։ Մի՞թե դա վերջին բանը չէ, որ ոչ ոքի չի պատկանում։"
+            },
+            "react": {
+              "en": "Oh. That’s my line. You put it in the sun. Fine. Keep it. Bring it back tanned.",
+              "it": "Oh. Questa è una mia battuta. L’avete messa al sole. Va bene. Tenetevela. Riportatemela abbronzata.",
+              "hy": "Օ՜։ Դա իմ տողն է։ Արևի տակ դրեցիք։ Լավ։ Պահեք։ Արևառ վերադարձրեք։"
+            } },
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "How do you light a sun that isn’t there? The students would love to know.",
+              "it": "Come si illumina un sole che non c’è? Gli studenti muoiono dalla voglia di saperlo.",
+              "hy": "Ինչպե՞ս են լուսավորում արևը, որ չկա։ Ուսանողները շատ կուզեին իմանալ։"
+            },
+            "react": {
+              "en": "Badly, on purpose, in CGI. Cobalt, ash, a bit of dusk. Students: overexpose everything once.",
+              "it": "Male, apposta, in CGI. Cobalto, cenere, un po’ di crepuscolo. Studenti: sovraesponete tutto, almeno una volta.",
+              "hy": "Վատ, դիտմամբ, CGI-⁠ով։ Կոբալտ, մոխիր, մի քիչ մթնշաղ։ Ուսանողներ, գոնե մեկ անգամ ամեն ինչ գերլուսավորեք։"
+            } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": -1,
+            "text": {
+              "en": "Somebody else’s sun. So, a sunlamp.",
+              "it": "Il sole di un altro. Cioè, un solarium.",
+              "hy": "Ուրիշի արևը։ Այսինքն՝ սոլյարիում։"
+            },
+            "react": {
+              "en": "A sunlamp! Ha. That’s what a projector is, really. A sunlamp with opinions.",
+              "it": "Un solarium! Ah. In fondo un proiettore è questo. Un solarium con delle opinioni.",
+              "hy": "Սոլյարիու՜մ։ Հա։ Պրոյեկտորն իրականում հենց դա է։ Սոլյարիում՝ սեփական կարծիքով։"
+            } },
+          { "tac": "press", "plays": ["critic","student"], "rapport": -2,
+            "text": {
+              "en": "You just said ‘here’ and pointed three different ways.",
+              "it": "Avete appena detto «qui» indicando tre direzioni diverse.",
+              "hy": "Հենց նոր «այստեղ» ասացիք ու երեք տարբեր կողմ ցույց տվեցիք։"
+            },
+            "react": {
+              "en": "Three screens, three heres. You’re in my work now. It began before you arrived. Sorry.",
+              "it": "Tre schermi, tre qui. Ora siete dentro la mia opera. È cominciata prima che arrivaste. Scusate.",
+              "hy": "Երեք էկրան, երեք այստեղ։ Հիմա իմ գործի մեջ եք։ Այն սկսվել էր ձեր գալուց առաջ։ Ներեցեք։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Isn’t it lovely, everyone? A Place in the Sun, in the dark. A paradox. And they have a Cross, in the sun. A… Cross. In the sun. Very complete.",
+          "it": "Non è bellissimo, gente? A Place in the Sun, al buio. Un paradosso. E loro hanno una Croce, al sole. Una… Croce. Al sole. Molto completo.",
+          "hy": "Հիանալի չէ՞, բոլորդ։ A Place in the Sun՝ մթության մեջ։ Պարադոքս։ Իսկ նրանք Խաչ ունեն՝ արևի տակ։ Մի… Խաչ։ Արևի տակ։ Շատ ամբողջական է։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "We tried filming the walk once. Every shot was the Cross and a pigeon. The pigeon was better.",
+              "it": "Una volta abbiamo filmato la passeggiata. In ogni inquadratura, la Croce e un piccione. Meglio il piccione.",
+              "hy": "Մի անգամ փորձեցինք զբոսանքը նկարահանել։ Ամեն կադրում Խաչն էր ու մի աղավնի։ Աղավնին ավելի լավն էր։"
+            },
+            "react": {
+              "en": "The pigeon is always better. Send me the pigeon. It can have the third screen, a beat late.",
+              "it": "Il piccione è sempre più bravo. Mandatemi il piccione. Può avere il terzo schermo, con un attimo di ritardo.",
+              "hy": "Աղավնին միշտ ավելի լավն է։ Ուղարկեք ինձ աղավնուն։ Կարող է երրորդ էկրանը վերցնել՝ մի քիչ ուշացումով։"
+            } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": {
+              "en": "Paradox is very good for wall texts. Less good for directions.",
+              "it": "Il paradosso è ottimo per i testi in sala. Un po’ meno per le indicazioni stradali.",
+              "hy": "Պարադոքսը շատ լավ է պատի տեքստերի համար։ Ճանապարհ ցույց տալու համար՝ ոչ այնքան։"
+            },
+            "react": {
+              "en": "Directions are a projection too. Up the stairs, left, into the dark. Very clear. Very suspicious.",
+              "it": "Anche le indicazioni sono una proiezione. Su per le scale, a sinistra, dentro il buio. Chiarissimo. Sospettissimo.",
+              "hy": "Ուղղություններն էլ են պրոյեկցիա։ Աստիճաններով վեր, ձախ, դեպի մութը։ Շատ պարզ է։ Շատ կասկածելի։"
+            } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": {
+              "en": "The Cross is complete. The students are less so. They’ve been up since five.",
+              "it": "La Croce è completa. Gli studenti un po’ meno. Sono in piedi dalle cinque.",
+              "hy": "Խաչն ամբողջական է։ Ուսանողները՝ ոչ այնքան։ Առավոտվա հինգից ոտքի վրա են։"
+            },
+            "react": {
+              "en": "Then send them in. It’s dark, there’s a drone. Seventeen minutes of sleep. Best review we’ll get.",
+              "it": "Allora mandateli dentro. È buio, c’è un bordone. Diciassette minuti di sonno. La recensione migliore che avremo.",
+              "hy": "Ուրեմն ներս ուղարկեք։ Մութ է, միալար բզզոց կա։ Տասնյոթ րոպե քուն։ Մեր լավագույն գրախոսականը կլինի։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "name-drop",
+      "even": {
+        "they": {
+          "en": "Flash Art called ours a fugue. ArtReview came. Studio International stayed to the end. Who reviewed you? Or does a walk just… get walked past?",
+          "it": "Flash Art l’ha chiamato una fuga. ArtReview è venuta. Studio International è rimasta fino alla fine. Voi chi vi ha recensito? O davanti a una passeggiata si passa… e basta?",
+          "hy": "Flash Art-⁠ը մերն անվանեց ֆուգա։ ArtReview-⁠ն եկավ։ Studio International-⁠ը մնաց մինչև վերջ։ Ձեզ ո՞վ գրախոսեց։ Թե՞ զբոսանքի կողքով պարզապես… անցնում են։"
+        },
+        "replies": [
+          { "tac": "namedrop", "plays": ["collector","curator"], "rapport": 2,
+            "text": {
+              "en": "A museum director from Kraków asked about you over dinner. Then asked about you again.",
+              "it": "Chi dirige un museo di Cracovia ci ha chiesto di voi a cena. Poi ce l’ha richiesto.",
+              "hy": "Կրակովից մի թանգարանի տնօրեն ընթրիքին ձեր մասին հարցրեց։ Հետո նորից հարցրեց։"
+            },
+            "react": {
+              "en": "Twice? Which museum? No, don’t say. It’s nicer as a projection.",
+              "it": "Due volte? Quale museo? No, non ditelo. È più bello come proiezione.",
+              "hy": "Երկու անգա՞մ։ Ո՞ր թանգարանը։ Ոչ, մի ասեք։ Որպես պրոյեկցիա ավելի գեղեցիկ է։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist","student"], "rapport": 0,
+            "text": {
+              "en": "Someone on a bridge reviewed us. The whole review: ‘Mind out.’",
+              "it": "Qualcuno su un ponte ci ha recensiti. Recensione completa: «Attenti».",
+              "hy": "Կամրջի վրա մեկը մեզ գրախոսեց։ Ամբողջ գրախոսականը՝ «Զգո՛ւյշ»։"
+            },
+            "react": {
+              "en": "Two words, no grammar, total clarity. Honestly, that’s Zaum. You’ve been reviewed in Zaum.",
+              "it": "Una parola, niente grammatica, chiarezza totale. Sinceramente, quello è zaum. Vi hanno recensiti in zaum.",
+              "hy": "Մեկ բառ, առանց քերականության, լիակատար պարզություն։ Անկեղծ, դա զաում է։ Ձեզ զաումով են գրախոսել։"
+            } },
+          { "tac": "backhand", "plays": ["critic","student"], "rapport": -2,
+            "text": {
+              "en": "Stayed to the end? How did they know it had ended?",
+              "it": "Rimasta fino alla fine? E come ha capito che era finito?",
+              "hy": "Մնաց մինչև վե՞րջ։ Իսկ ինչպե՞ս իմացավ, որ վերջացավ։"
+            },
+            "react": {
+              "en": "They didn’t. Nobody does. It’s a loop. That’s… actually the best review we’ve had.",
+              "it": "Non l’ha capito. Nessuno lo capisce. È un loop. Questa è… in effetti la recensione migliore che abbiamo avuto.",
+              "hy": "Չիմացավ։ Ոչ ոք չի իմանում։ Լուպ է։ Սա… իրականում մեր ստացած լավագույն գրախոսականն է։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They translate their own sentence, then untranslate it.",
+          "it": "Traduce la propria frase, poi la ritraduce all’indietro.",
+          "hy": "Թարգմանում է սեփական նախադասությունը, հետո ետ թարգմանում։"
+        },
+        "they": {
+          "en": "Flash Art called it a fugue. A fugue! Motifs folded back, replayed, slightly corrupted. That’s, I mean, that’s what a fugue is. Which is music. In which…",
+          "it": "Flash Art l’ha chiamato una fuga. Una fuga! Motivi ripiegati, ripresi, leggermente corrotti. Che è, voglio dire, è quello che è una fuga. Che è musica. Nella quale…",
+          "hy": "Flash Art-⁠ը ֆուգա անվանեց։ Ֆուգա՜։ Ետ ծալված, կրկնված, մի քիչ աղավաղված մոտիվներ։ Դա, այսինքն, ֆուգան հենց դա է։ Որը երաժշտություն է։ Որում…"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "A fugue in the dark. The best hiding place in Venice during the press preview.",
+              "it": "Una fuga al buio. Il miglior nascondiglio di Venezia durante la preview stampa.",
+              "hy": "Ֆուգա՝ մթության մեջ։ Վենետիկի լավագույն թաքստոցը մամուլի նախադիտման օրերին։"
+            },
+            "react": {
+              "en": "The press preview hid in here for a whole day. We counted. Well, we didn’t. We projected.",
+              "it": "La preview stampa si è nascosta qui dentro un giorno intero. Li abbiamo contati. Be’, no. Li abbiamo proiettati.",
+              "hy": "Մամուլի նախադիտումն ամբողջ օրը այստեղ թաքնվեց։ Հաշվեցինք։ Դե, չհաշվեցինք։ Պրոյեկտեցինք։"
+            } },
+          { "tac": "confess", "plays": ["student"], "rapport": 0,
+            "text": {
+              "en": "Our walk is a fugue too. Same route, same bridges, slightly more corrupted every day.",
+              "it": "Anche la nostra passeggiata è una fuga. Stesso percorso, stessi ponti, un po’ più corrotta ogni giorno.",
+              "hy": "Մեր զբոսանքն էլ է ֆուգա։ Նույն երթուղին, նույն կամուրջները, ամեն օր մի քիչ ավելի աղավաղված։"
+            },
+            "react": {
+              "en": "More corrupted every day. Yes! That’s a fugue. Mostly the students, I assume.",
+              "it": "Più corrotta ogni giorno. Sì! Quella è una fuga. Colpa degli studenti, immagino.",
+              "hy": "Ամեն օր ավելի աղավաղվա՜ծ։ Այո՜։ Դա ֆուգա է։ Հիմնականում ուսանողների շնորհիվ, ենթադրում եմ։"
+            } },
+          { "tac": "counter", "plays": ["critic","student"], "rapport": -2,
+            "text": {
+              "en": "When a review explains a work as music, the work is usually hiding something.",
+              "it": "Quando una recensione spiega un’opera come musica, di solito l’opera nasconde qualcosa.",
+              "hy": "Երբ գրախոսականը գործը երաժշտությամբ է բացատրում, գործը սովորաբար ինչ-որ բան է թաքցնում։"
+            },
+            "react": {
+              "en": "Hiding what? A puppet king? A pearl? Look on the third screen. It’s all there. Late.",
+              "it": "Nasconde cosa? Un re marionetta? Una perla? Guardate il terzo schermo. C’è tutto. In ritardo.",
+              "hy": "Ի՞նչ է թաքցնում։ Տիկնիկ թագավո՞ր։ Մարգարի՞տ։ Նայեք երրորդ էկրանին։ Ամեն ինչ այնտեղ է։ Ուշացումով։"
+            } },
+          { "tac": "press", "plays": ["critic","influencer"], "rapport": -1,
+            "text": {
+              "en": "You’re explaining the fugue. A fugue doesn’t explain.",
+              "it": "State spiegando la fuga. Una fuga non si spiega.",
+              "hy": "Ֆուգան եք բացատրում։ Ֆուգան չի բացատրվում։"
+            },
+            "react": {
+              "en": "You’re right. I’ll stop. I’ve stopped. That sentence was in Zaum. You didn’t notice.",
+              "it": "Avete ragione. Smetto. Ho smesso. Quella frase era in zaum. Non ve ne siete accorti.",
+              "hy": "Իրավացի եք։ Կդադարեմ։ Դադարեցի։ Այդ նախադասությունը զաումով էր։ Չնկատեցիք։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Specialists love it, everyone. Specialists! Seventeen minutes in the dark and they come out speaking differently. Who comes out of a walk speaking differently?",
+          "it": "Gli addetti ai lavori lo adorano, gente. Gli addetti ai lavori! Diciassette minuti al buio ed escono parlando diversamente. Chi esce da una passeggiata parlando diversamente?",
+          "hy": "Մասնագետները խենթանում են, բոլորդ։ Մասնագետնե՜րը։ Տասնյոթ րոպե մթության մեջ, ու դուրս են գալիս ուրիշ կերպ խոսելով։ Ո՞վ է զբոսանքից դուրս գալիս ուրիշ կերպ խոսելով։"
+        },
+        "replies": [
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 2,
+            "text": {
+              "en": "Everyone. They come out asking for the vaporetto in four languages.",
+              "it": "Tutti. Escono chiedendo il vaporetto in quattro lingue.",
+              "hy": "Բոլորը։ Դուրս են գալիս ու չորս լեզվով վապորետտո են հարցնում։"
+            },
+            "react": {
+              "en": "Four languages. That’s nearly Zaum. Bring them up here. We’ll finish the job.",
+              "it": "Quattro lingue. Quasi zaum. Portateli qui su. Finiamo noi il lavoro.",
+              "hy": "Չորս լեզու։ Համարյա զաում է։ Բերեք այստեղ։ Գործը մենք կավարտենք։"
+            } },
+          { "tac": "elevate", "plays": ["curator","critic"], "rapport": 0,
+            "text": {
+              "en": "Ours come out of a walk not speaking at all. Which, by your rules, is the summit.",
+              "it": "I nostri escono da una passeggiata senza parlare affatto. Che, per le vostre regole, è la vetta.",
+              "hy": "Մերոնք զբոսանքից դուրս են գալիս ընդհանրապես չխոսելով։ Ձեր կանոններով դա գագաթնակետն է։"
+            },
+            "react": {
+              "en": "Silence isn’t Zaum. Silence is cheating. Zaum is noise with no owner. But fine. Close.",
+              "it": "Il silenzio non è zaum. Il silenzio è barare. Lo zaum è rumore senza proprietario. Ma va bene. Ci siete vicini.",
+              "hy": "Լռությունը զաում չէ։ Լռությունը խաբեբայություն է։ Զաումն անտեր աղմուկ է։ Բայց լավ։ Մոտ է։"
+            } },
+          { "tac": "counter", "plays": ["collector","student"], "rapport": -1,
+            "text": {
+              "en": "Specialists love anything they can’t retell. It gives them something to retell at dinner.",
+              "it": "Gli addetti ai lavori adorano tutto ciò che non sanno raccontare. Così hanno qualcosa da raccontare a cena.",
+              "hy": "Մասնագետները սիրում են այն, ինչ չեն կարողանում վերապատմել։ Ընթրիքին վերապատմելու բան են ունենում։"
+            },
+            "react": {
+              "en": "Ha. Yes. A work nobody can retell, retold at every dinner. That’s distribution.",
+              "it": "Ah. Sì. Un’opera che nessuno sa raccontare, raccontata a ogni cena. Questa è distribuzione.",
+              "hy": "Հա։ Այո։ Գործ, որ ոչ ոք չի կարող վերապատմել, վերապատմվում է ամեն ընթրիքի։ Սա է տարածումը։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "The real question. Is being impossible to understand a kindness or a dodge? We say kindness: nobody gets translated wrongly. Your Cross gets translated by everyone.",
+          "it": "La vera domanda. Essere incomprensibili è una gentilezza o una scappatoia? Noi diciamo gentilezza: nessuno viene tradotto male. La vostra Croce la traducono tutti.",
+          "hy": "Իսկական հարցը։ Անհասկանալի լինելը բարությո՞ւն է, թե խուսափում։ Մենք ասում ենք՝ բարություն, ոչ ոքի սխալ չեն թարգմանում։ Ձեր Խաչը բոլորն են թարգմանում։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 1,
+            "text": {
+              "en": "Being translated wrongly by everyone is how a thing becomes everyone’s.",
+              "it": "Essere tradotti male da tutti è il modo in cui una cosa diventa di tutti.",
+              "hy": "Երբ բոլորը քեզ սխալ են թարգմանում, հենց այդպես ես դառնում բոլորինը։"
+            },
+            "react": {
+              "en": "Everyone’s. Hm. Zaum is nobody’s. That’s the opposite. Or the same, in a mirror.",
+              "it": "Di tutti. Mh. Lo zaum non è di nessuno. È l’opposto. O la stessa cosa, allo specchio.",
+              "hy": "Բոլորինը։ Հըմ։ Զաումը ոչ ոքինն է։ Դա հակառակն է։ Կամ նույնը՝ հայելու մեջ։"
+            } },
+          { "tac": "counter", "plays": ["critic","student"], "rapport": -2,
+            "text": {
+              "en": "A dodge. You built a door with no handle and called it hospitality.",
+              "it": "Una scappatoia. Avete costruito una porta senza maniglia e l’avete chiamata ospitalità.",
+              "hy": "Խուսափում։ Առանց բռնակի դուռ եք սարքել ու հյուրընկալություն անվանել։"
+            },
+            "react": {
+              "en": "A door with no handle is still a door. Push. It’s dark. You’ll see. Eventually.",
+              "it": "Una porta senza maniglia è pur sempre una porta. Spingete. È buio. Vedrete. Prima o poi.",
+              "hy": "Առանց բռնակի դուռն էլ է դուռ։ Հրեք։ Մութ է։ Կտեսնեք։ Վաղ թե ուշ։"
+            } },
+          { "tac": "flatter", "plays": ["collector"], "rapport": 2,
+            "text": {
+              "en": "Kindness. A collector told us yours was the one room in Venice where nobody tried to sell them anything.",
+              "it": "Gentilezza. Un collezionista ci ha detto che la vostra è l’unica sala di Venezia dove nessuno ha provato a vendergli niente.",
+              "hy": "Բարություն։ Մի կոլեկցիոներ ասաց, որ ձերը Վենետիկի միակ սրահն է, որտեղ ոչ ոք չփորձեց իրեն որևէ բան վաճառել։"
+            },
+            "react": {
+              "en": "Nobody tried to sell? Oh no. Somebody should have. The puppet is very collectible.",
+              "it": "Nessuno ha provato a vendere? Oh no. Qualcuno avrebbe dovuto. La marionetta è molto da collezione.",
+              "hy": "Ոչ ոք չփորձե՞ց վաճառել։ Վա՜յ։ Մեկը պիտի փորձեր։ Տիկնիկը շատ կոլեկցիոն է։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They’ve said “neither true nor false” three times now, each time more firmly.",
+          "it": "Ha già detto «né vero né falso» tre volte, ogni volta con più fermezza.",
+          "hy": "Արդեն երեք անգամ ասել է «ոչ ճիշտ, ոչ սխալ»՝ ամեն անգամ ավելի հաստատակամ։"
+        },
+        "they": {
+          "en": "People ask if it’s a dodge. No. It’s neither true nor false: a place others imagined. Explain it and I’m one more person imagining it. So I won’t. Ask me anything else.",
+          "it": "C’è chi chiede se è una scappatoia. No. Non è né vero né falso: un luogo immaginato da altri. Se lo spiego, divento una persona in più che lo immagina. Quindi no. Chiedetemi altro.",
+          "hy": "Հարցնում են՝ խուսափո՞ւմ է։ Ոչ։ Դա ոչ ճիշտ է, ոչ սխալ՝ ուրիշների երևակայած վայր։ Բացատրեմ, ու ես էլ կդառնամ ևս մեկը, որ երևակայում է։ Ուրեմն՝ ոչ։ Ուրիշ բան հարցրեք։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 1,
+            "text": {
+              "en": "We understand. Every campo imagines a different walk. We stopped correcting them in June.",
+              "it": "Capiamo. Ogni campo si immagina una passeggiata diversa. Abbiamo smesso di correggerli a giugno.",
+              "hy": "Հասկանում ենք։ Ամեն կամպո ուրիշ զբոսանք է երևակայում։ Հունիսին դադարեցինք ուղղել։"
+            },
+            "react": {
+              "en": "In June! You learned faster than me. I still correct people. In Zaum, so it doesn’t count.",
+              "it": "A giugno! Avete imparato più in fretta di me. Io correggo ancora la gente. In zaum, così non conta.",
+              "hy": "Հունիսի՜ն։ Ինձնից արագ սովորեցիք։ Ես դեռ ուղղում եմ մարդկանց։ Զաումով, այնպես որ չի հաշվվում։"
+            } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": {
+              "en": "A collector asked us what yours means. We said ‘kyr’. They bought the catalogue.",
+              "it": "Un collezionista ci ha chiesto cosa significa la vostra opera. Abbiamo detto «kyr». Ha comprato il catalogo.",
+              "hy": "Մի կոլեկցիոներ հարցրեց՝ ձերն ի՞նչ է նշանակում։ Ասացինք՝ «քյուռ»։ Կատալոգը գնեց։"
+            },
+            "react": {
+              "en": "Kyr! Perfect. That’s exactly what it means. Tell them the catalogue means kyr too.",
+              "it": "Kyr! Perfetto. Significa esattamente quello. Ditegli che anche il catalogo significa kyr.",
+              "hy": "Քյո՜ւռ։ Կատարյալ է։ Ճիշտ դա է նշանակում։ Ասեք, որ կատալոգն էլ է քյուռ նշանակում։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Anything else? Fine. Where are the toilets?",
+              "it": "Altro? Va bene. Dove sono i bagni?",
+              "hy": "Ուրիշ բա՞ն։ Լավ։ Զուգարանը որտե՞ղ է։"
+            },
+            "react": {
+              "en": "Downstairs, left, through a dark room. Everything here is through a dark room.",
+              "it": "Giù, a sinistra, attraverso una sala buia. Qui tutto è attraverso una sala buia.",
+              "hy": "Ներքև, ձախ, մի մութ սրահի միջով։ Այստեղ ամեն ինչ մի մութ սրահի միջով է։"
+            } },
+          { "tac": "press", "plays": ["critic","student"], "rapport": -2,
+            "text": {
+              "en": "You keep explaining why you can’t explain.",
+              "it": "Continuate a spiegare perché non potete spiegare.",
+              "hy": "Անընդհատ բացատրում եք, թե ինչու չեք կարող բացատրել։"
+            },
+            "react": {
+              "en": "That’s… yes. That’s the piece. Not a dodge. A loop. Round and round. Seventeen minutes.",
+              "it": "Questo è… sì. Questa è l’opera. Non una scappatoia. Un loop. Gira e rigira. Diciassette minuti.",
+              "hy": "Դա… այո։ Դա է գործը։ Ոչ թե խուսափում։ Լուպ։ Պտույտ առ պտույտ։ Տասնյոթ րոպե։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Shall we ask them? Who here understood our film? No hands. Wonderful. And who understood the Cross? All of you. How sad. Nothing left to discover.",
+          "it": "Chiediamolo a loro? Chi qui ha capito il nostro film? Nessuna mano. Meraviglioso. E chi ha capito la Croce? Tutti. Che tristezza. Non resta niente da scoprire.",
+          "hy": "Հարցնե՞նք իրենց։ Այստեղ ո՞վ հասկացավ մեր ֆիլմը։ Ձեռք չկա։ Հրաշալի է։ Իսկ ո՞վ հասկացավ Խաչը։ Բոլորդ։ Ի՜նչ տխուր է։ Բացահայտելու բան չի մնացել։"
+        },
+        "replies": [
+          { "tac": "ask", "plays": ["critic","student"], "rapport": -1,
+            "text": {
+              "en": "And who can name one thing your film made them feel?",
+              "it": "E chi sa nominare una cosa che il vostro film gli ha fatto provare?",
+              "hy": "Իսկ ո՞վ կարող է անվանել մեկ զգացում, որ ձեր ֆիլմն իրեն պատճառեց։"
+            },
+            "react": {
+              "en": "Unsettled. Everyone says unsettled. It’s our only review, and we frame it every time.",
+              "it": "Spiazzati. Lo dicono tutti. È la nostra unica recensione, e la incorniciamo ogni volta.",
+              "hy": "Շփոթմունք։ Բոլորն ասում են՝ շփոթված։ Մեր միակ գրախոսականն է, ու ամեն անգամ շրջանակի մեջ ենք դնում։"
+            } },
+          { "tac": "quip", "plays": ["influencer","tourist"], "rapport": 0,
+            "text": {
+              "en": "Hands down. Nobody understood the Cross either. They just got out of the way.",
+              "it": "Giù le mani. Nemmeno la Croce l’ha capita nessuno. Si sono solo spostati.",
+              "hy": "Ձեռքերն իջեցրեք։ Խաչն էլ ոչ ոք չհասկացավ։ Ուղղակի ճանապարհ տվեցին։"
+            },
+            "react": {
+              "en": "Getting out of the way is understanding. The polite kind. Ha. All right.",
+              "it": "Spostarsi è capire. Il tipo educato. Ah. E va bene.",
+              "hy": "Ճանապարհ տալն էլ է հասկանալ։ Քաղաքավարի տեսակը։ Հա։ Լավ։"
+            } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "No hands up. The most honest room in the Arsenale. Ask the curator at the back.",
+              "it": "Nessuna mano alzata. La sala più onesta dell’Arsenale. Chiedete a chi cura, là in fondo.",
+              "hy": "Ոչ մի ձեռք։ Արսենալեի ամենաազնիվ սրահը։ Հարցրեք վերջում կանգնած համադրողին։"
+            },
+            "react": {
+              "en": "The curator at the back has seen it eleven times. They still raise their hand. Then lower it.",
+              "it": "Là in fondo c’è chi l’ha visto undici volte. Alza ancora la mano. Poi la riabbassa.",
+              "hy": "Վերջում կանգնած համադրողն այն տեսել է տասնմեկ անգամ։ Դեռ ձեռք է բարձրացնում։ Հետո իջեցնում։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "confide",
+      "even": {
+        "they": {
+          "en": "Between us: some days I can’t tell where the film starts either. I came in on the second screen this morning and just stayed. What part of yours do you get lost in?",
+          "it": "Detto tra noi: certi giorni non so nemmeno io dove comincia il film. Stamattina ho preso il film dal secondo schermo e non l’ho più lasciato. Voi in quale parte della vostra vi perdete?",
+          "hy": "Մեր մեջ ասած՝ որոշ օրեր ես էլ չգիտեմ, թե ֆիլմը որտեղից է սկսվում։ Այսօր առավոտյան երկրորդ էկրանից մտա ու մնացի։ Իսկ դուք ձերի ո՞ր մասում եք մոլորվում։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "The way home. Every evening the route back to Tesa 41 is new to someone.",
+              "it": "La strada di casa. Ogni sera la via del ritorno a Tesa 41 è nuova per qualcuno.",
+              "hy": "Տան ճանապարհին։ Ամեն երեկո Tesa 41 վերադառնալու ճամփան ինչ-որ մեկի համար նոր է։"
+            },
+            "react": {
+              "en": "The way home as the unreadable part. Oh, I like you. Come and see ours from the start. If you find one.",
+              "it": "La strada di casa come parte illeggibile. Oh, mi piacete. Venite a vedere il nostro dall’inizio. Se lo trovate.",
+              "hy": "Տան ճանապարհը՝ որպես անընթեռնելի մաս։ Օ՜, դուր եք գալիս ինձ։ Եկեք մերը սկզբից նայեք։ Եթե սկիզբը գտնեք։"
+            } },
+          { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": 1,
+            "text": {
+              "en": "Yours. Twice now. The guard gave us directions in Zaum.",
+              "it": "Nella vostra. Già due volte. Il custode ci ha dato indicazioni in zaum.",
+              "hy": "Ձերում։ Արդեն երկու անգամ։ Հսկիչը մեզ զաումով ճանապարհ ցույց տվեց։"
+            },
+            "react": {
+              "en": "The guard! Good. That means it’s working. On the guard, at least.",
+              "it": "Il custode! Bene. Vuol dire che funziona. Almeno sul custode.",
+              "hy": "Հսկի՜չը։ Լավ է։ Ուրեմն գործում է։ Գոնե հսկիչի վրա։"
+            } },
+          { "tac": "counter", "plays": ["critic"], "rapport": -2,
+            "text": {
+              "en": "Nothing. A walk has a start and an end. That’s rather the difference.",
+              "it": "Da nessuna parte. Una passeggiata ha un inizio e una fine. È un po’ quella, la differenza.",
+              "hy": "Ոչ մի տեղ։ Զբոսանքն ունի սկիզբ ու վերջ։ Տարբերությունը հենց դա է։"
+            },
+            "react": {
+              "en": "A start and an end. Mm. How very… legible. Congratulations, I suppose.",
+              "it": "Un inizio e una fine. Mm. Che cosa… leggibile. Congratulazioni, suppongo.",
+              "hy": "Սկիզբ ու վերջ։ Հըմ։ Ինչքա՜ն… ընթեռնելի։ Շնորհավորում եմ, երևի։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "“Off the record,” they say, then say it again, a beat late, like a second screen.",
+          "it": "«Detto tra noi», dice, poi lo ripete, con un attimo di ritardo, come un secondo schermo.",
+          "hy": "«Մեր մեջ ասած»,— ասում է, հետո կրկնում՝ մի պահ ուշ, երկրորդ էկրանի պես։"
+        },
+        "they": {
+          "en": "Off the record. Off the record. Some days I don’t know where it starts either. I walk in on the second screen and just… stay. What part of yours do you get lost in?",
+          "it": "Detto tra noi. Detto tra noi. Certi giorni non so nemmeno io dove comincia. Entro dal secondo schermo e… resto. Voi in quale parte della vostra vi perdete?",
+          "hy": "Մեր մեջ ասած։ Մեր մեջ ասած։ Որոշ օրեր ես էլ չգիտեմ՝ որտեղից է սկսվում։ Մտնում եմ երկրորդ էկրանից ու… մնում։ Իսկ դուք ձերի ո՞ր մասում եք մոլորվում։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "The units. After a hundred casts, nobody can tell which one was the original.",
+              "it": "Negli elementi. Dopo cento colate, nessuno sa più quale fosse l’originale.",
+              "hy": "Միավորներում։ Հարյուր ձուլումից հետո ոչ ոք չի կարող ասել, թե որն էր բնօրինակը։"
+            },
+            "react": {
+              "en": "No original! That’s it. You’re in Zaum already. You just pour it.",
+              "it": "Niente originale! Ecco. Siete già nello zaum. Solo che voi lo colate.",
+              "hy": "Բնօրինակ չկա՜։ Ահա։ Դուք արդեն զաումի մեջ եք։ Ուղղակի դուք այն ձուլում եք։"
+            } },
+          { "tac": "quip", "plays": ["tourist"], "rapport": 1,
+            "text": {
+              "en": "The calli. Every walk. The maps app has given up on us.",
+              "it": "Nelle calli. A ogni passeggiata. L’app delle mappe si è arresa.",
+              "hy": "Նրբանցքներում։ Ամեն զբոսանքի ժամանակ։ Քարտեզների հավելվածը հանձնվել է։"
+            },
+            "react": {
+              "en": "Even the map refuses to represent you. Welcome. That’s our club.",
+              "it": "Persino la mappa si rifiuta di rappresentarvi. Benvenuti. È il nostro club.",
+              "hy": "Նույնիսկ քարտեզն է հրաժարվում ձեզ ներկայացնել։ Բարի գալուստ։ Սա մեր ակումբն է։"
+            } },
+          { "tac": "backhand", "plays": ["influencer","critic"], "rapport": -1,
+            "text": {
+              "en": "Not much. We have a route, a map and a thirty-six-foot signpost.",
+              "it": "Non molto. Abbiamo un percorso, una mappa e un cartello stradale di undici metri.",
+              "hy": "Գրեթե ոչ մի տեղ։ Ունենք երթուղի, քարտեզ ու 36 ֆուտանոց ճանապարհային ցուցանակ։"
+            },
+            "react": {
+              "en": "Lucky. I’ve never had a signpost. I had a puppet king. It pointed everywhere.",
+              "it": "Beati voi. Io un cartello non l’ho mai avuto. Avevo un re marionetta. Indicava ovunque.",
+              "hy": "Բախտավոր եք։ Ես երբեք ցուցանակ չեմ ունեցել։ Տիկնիկ թագավոր ունեի։ Ամեն կողմ էր ցույց տալիս։"
+            } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": {
+              "en": "You said it twice, a beat late. Like your screens.",
+              "it": "L’avete detto due volte, in ritardo. Come i vostri schermi.",
+              "hy": "Երկու անգամ ասացիք՝ մի պահ ուշացումով։ Ձեր էկրանների պես։"
+            },
+            "react": {
+              "en": "I… did. Ha. Okay. Film that and you can have the third screen.",
+              "it": "L’ho… fatto. Ah. Va bene. Filmatelo e il terzo schermo è vostro.",
+              "hy": "Ասացի… այո։ Հա։ Լավ։ Տեսագրեք, ու երրորդ էկրանը ձերն է։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Since we’re all friends here in the dark: no grammar, no rules, and everyone stays. And you, out in the sun? Doesn’t a clear meaning get lonely?",
+          "it": "Visto che siamo tutti amici, qui al buio: niente grammatica, niente regole, e restano tutti. E voi, là fuori al sole? Un significato chiaro non si sente solo?",
+          "hy": "Քանի որ այստեղ՝ մթության մեջ, բոլորս ընկերներ ենք՝ ոչ քերականություն, ոչ կանոններ, ու բոլորը մնում են։ Իսկ դուք՝ դրսում, արևի տակ։ Պարզ իմաստը միայնակ չի՞ զգում։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","curator"], "rapport": 2,
+            "text": {
+              "en": "Not lonely. The students argue about what it means every night. Nobody wins. It’s lovely.",
+              "it": "Solo? No. Gli studenti litigano ogni sera su cosa significhi. Non vince nessuno. È bellissimo.",
+              "hy": "Միայնա՞կ։ Ոչ։ Ուսանողները ամեն երեկո վիճում են՝ ինչ է նշանակում։ Ոչ ոք չի հաղթում։ Հրաշալի է։"
+            },
+            "react": {
+              "en": "Nobody wins! That’s a Zaum seminar. You’ve been running one by accident. Bravo.",
+              "it": "Non vince nessuno! È un seminario di zaum. Ne state tenendo uno senza saperlo. Bravi.",
+              "hy": "Ոչ ոք չի հաղթո՜ւմ։ Դա զաումի սեմինար է։ Պատահաբար վարում եք։ Բրավո։"
+            } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 1,
+            "text": {
+              "en": "A collector told us the Cross means something different in every campo. They’ve followed eleven.",
+              "it": "Un collezionista ci ha detto che la Croce significa una cosa diversa in ogni campo. Ne ha seguiti undici.",
+              "hy": "Մի կոլեկցիոներ ասաց, որ Խաչն ամեն կամպոյում ուրիշ բան է նշանակում։ Տասնմեկ կամպո է հետևել։"
+            },
+            "react": {
+              "en": "Eleven campi! Eleven projections. Tell the collector: welcome to the work.",
+              "it": "Undici campi! Undici proiezioni. Dite al collezionista: l’opera vi dà il benvenuto.",
+              "hy": "Տասնմեկ կամպո՜։ Տասնմեկ պրոյեկցիա։ Ասեք կոլեկցիոներին՝ բարի գալուստ գործի մեջ։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "It’s a Cross. It means: help carry this.",
+              "it": "È una Croce. Significa: aiutaci a portarla.",
+              "hy": "Խաչ է։ Նշանակում է՝ օգնեք տանել։"
+            },
+            "react": {
+              "en": "Ha. That’s clear. Painfully clear. I’m going back in the dark now.",
+              "it": "Ah. Questo è chiaro. Dolorosamente chiaro. Ora torno al buio.",
+              "hy": "Հա։ Սա պարզ է։ Ցավալիորեն պարզ։ Հիմա վերադառնում եմ մթության մեջ։"
+            } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the Cross; they follow a beat behind, like a second screen. A card: “Our curator. Say ‘kyr’ at the door.”",
+      "it": "La folla segue la Croce; l’Albania la segue con un attimo di ritardo, come un secondo schermo. Un biglietto: «La nostra curatela. Alla porta dite “kyr”.»",
+      "hy": "Ամբոխը հետևում է Խաչին, իսկ նա՝ մի պահ ուշ, երկրորդ էկրանի պես։ Մի այցեքարտ՝ «Մեր համադրողը։ Դռան մոտ ասեք՝ քյուռ»։"
+    },
+    "friends": {
+      "en": "The crowd drifts into the dark. They stay outside with you. “Come back. It’ll be a different film.”",
+      "it": "La folla scivola nel buio. L’Albania resta fuori con voi. «Tornate. Sarà un altro film.»",
+      "hy": "Ամբոխը սահում է դեպի մութը։ Նա մնում է դրսում՝ ձեզ հետ։ «Նորից եկեք։ Ուրիշ ֆիլմ կլինի»։"
+    },
+    "room": {
+      "en": "The crowd is yours. They go back in to explain Zaum to an empty room, very precisely.",
+      "it": "La folla è vostra. L’Albania rientra a spiegare lo zaum a una sala vuota, con grande precisione.",
+      "hy": "Ամբոխը ձերն է։ Նա ներս է գնում՝ զաումը դատարկ սրահին բացատրելու, շատ ճշգրիտ։"
+    },
+    "cold": {
+      "en": "“Dyr bul shchyl,” they say, and go back into the dark. It doesn’t mean goodbye. It isn’t friendly either.",
+      "it": "«Dyr bul shchyl», dice, e torna nel buio. Non vuol dire arrivederci. Ma non è nemmeno amichevole.",
+      "hy": "«Դիր բուլ շչիլ»,— ասում է ու վերադառնում մթության մեջ։ Ցտեսություն չի նշանակում։ Ընկերական էլ չէ։"
+    },
+    "lost": {
+      "en": "All twelve file in after them. The door shuts. From inside, faintly: a drone, and a puppet king laughing, out of sync.",
+      "it": "Tutti e dodici entrano in fila dietro l’Albania. La porta si chiude. Da dentro, fioco: un bordone, e un re marionetta che ride, fuori sincrono.",
+      "hy": "Տասներկուսն էլ շարքով ներս են մտնում նրա հետևից։ Դուռը փակվում է։ Ներսից՝ թույլ, միալար բզզոց ու տիկնիկ թագավորի ծիծաղ՝ ոչ համաժամ։"
+    },
+    "draw": {
+      "en": "The film restarts on one screen, then two, then three. Everyone turns. Nobody won; nobody can say what happened.",
+      "it": "Il film riparte su uno schermo, poi due, poi tre. Tutti si voltano. Nessuno ha vinto; nessuno sa dire cosa sia successo.",
+      "hy": "Ֆիլմը նորից սկսվում է մեկ էկրանին, հետո երկուսին, հետո երեքին։ Բոլորը շրջվում են։ Ոչ ոք չհաղթեց, ու ոչ ոք չի կարող ասել, թե ինչ եղավ։"
+    }
+  }
+}

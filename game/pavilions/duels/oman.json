@@ -1,0 +1,820 @@
+{
+  "id": "oman",
+  "version": 2,
+  "note": "A soft, measured silversmith of attention who builds sentences as “not this, but that” and uses “spectacle” only to refuse it; rattled, they explain the lasers and motors that were meant to stay invisible. Jokes on the sand, the chimes, being the horse and the artist-curator double role; never Omani customs.",
+  "where": {
+    "en": "Outside the Oman Pavilion, where the sand stops",
+    "it": "Davanti al Padiglione Oman, dove finisce la sabbia",
+    "hy": "Օմանի տաղավարի դիմաց՝ այնտեղ, ուր ավազն ավարտվում է"
+  },
+  "intro": {
+    "en": "the Oman Pavilion’s artist, who is also its curator",
+    "it": "l’artista del Padiglione Oman, che ne firma anche la curatela",
+    "hy": "Օմանի տաղավարի արվեստագետը, որը նաև դրա համադրողն է"
+  },
+  "crowd": ["tourist","tourist","tourist","tourist","influencer","influencer","influencer","critic","student","student","collector","curator"],
+  "stages": [
+    {
+      "move": "welcome",
+      "even": {
+        "they": {
+          "en": "Shh. Step softly. No, softer. Every footstep in here is heard by the ceiling. Welcome, neighbours. You walked from Tesa 41? The ceiling knew.",
+          "it": "Shh. Passo leggero. No, più leggero. Qui dentro ogni passo lo sente il soffitto. Benvenuti, vicini. Siete venuti a piedi da Tesa 41? Il soffitto lo sapeva.",
+          "hy": "Սս՜։ Քայլեք մեղմ։ Ոչ, ավելի մեղմ։ Այստեղ ամեն քայլ առաստաղը լսում է։ Բարի գալուստ, հարևաններ։ Tesa 41-⁠ից եք քայլել եկե՞լ։ Առաստաղը գիտեր։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","critic"], "rapport": 2,
+            "text": {
+              "en": "We stood still at the edge just to hear it go quiet. We still felt adorned.",
+              "it": "Siamo rimasti fermi sul bordo solo per sentirlo tacere. Ci siamo sentiti adornati lo stesso.",
+              "hy": "Եզրին անշարժ կանգնեցինք՝ լսելու, թե ինչպես է լռում։ Միևնույն է՝ զարդարված զգացինք։"
+            },
+            "react": {
+              "en": "Then you understood it before I said a word. That almost never happens. I say quite a lot of words.",
+              "it": "Allora l’avete capito prima che dicessi una parola. Non succede quasi mai. Io di parole ne dico parecchie.",
+              "hy": "Ուրեմն հասկացաք, դեռ ես մի բառ չասած։ Համարյա երբեք չի պատահում։ Ես բավական շատ բառ եմ ասում։"
+            } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": {
+              "en": "Our Cross makes a sound too. Mostly when it meets a bridge.",
+              "it": "Anche la nostra Croce fa un suono. Soprattutto quando incontra un ponte.",
+              "hy": "Մեր Խաչն էլ է ձայն հանում։ Հիմնականում, երբ կամրջի է հանդիպում։"
+            },
+            "react": {
+              "en": "That is also resonance. Not this, but… a cousin of this.",
+              "it": "Anche quella è risonanza. Non questa, ma… una sua cugina.",
+              "hy": "Դա էլ է արձագանք։ Ոչ թե սա, այլ… սրա զարմիկը։"
+            } },
+          { "tac": "deadpan", "plays": ["influencer","tourist"], "rapport": -1,
+            "text": {
+              "en": "The ceiling knew. So did the fourteen people filming it.",
+              "it": "Il soffitto lo sapeva. E le quattordici persone che lo filmavano.",
+              "hy": "Առաստաղը գիտեր։ Գիտեին նաև այն տասնչորսը, որ տեսագրում էին։"
+            },
+            "react": {
+              "en": "They are adorned too. A phone is just a very small horse.",
+              "it": "Anche loro sono adornati. Un telefono è solo un cavallo molto piccolo.",
+              "hy": "Նրանք էլ են զարդարված։ Հեռախոսը պարզապես շատ փոքր ձի է։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "flex",
+      "even": {
+        "they": {
+          "en": "Real sand, from the Omani desert, shipped to a city of water. Not a gesture, but a ground. And yours? You walk on… Venice. Everyone walks on Venice.",
+          "it": "Sabbia vera, dal deserto dell’Oman, spedita in una città d’acqua. Non un gesto, ma un suolo. E voi? Camminate su… Venezia. Tutti camminano su Venezia.",
+          "hy": "Իսկական ավազ՝ Օմանի անապատից, ուղարկված ջրի քաղաք։ Ոչ թե ժեստ, այլ հող։ Իսկ դո՞ւք։ Քայլում եք… Վենետիկի վրա։ Բոլորն են քայլում Վենետիկի վրա։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","tourist"], "rapport": 2,
+            "text": {
+              "en": "Our ground is the floor of Tesa 41. The plaster dust is basically sand. Sad sand.",
+              "it": "Il nostro suolo è il pavimento di Tesa 41. La polvere di gesso è praticamente sabbia. Sabbia triste.",
+              "hy": "Մեր հողը Tesa 41-⁠ի հատակն է։ Գիպսի փոշին համարյա ավազ է։ Տխուր ավազ։"
+            },
+            "react": {
+              "en": "Sad sand is still sand. Bring the students. They can stand on the real thing and compare.",
+              "it": "La sabbia triste è pur sempre sabbia. Portate gli studenti. Possono stare su quella vera e confrontare.",
+              "hy": "Տխուր ավազն էլ է ավազ։ Բերեք ուսանողներին։ Թող կանգնեն իսկականի վրա ու համեմատեն։"
+            } },
+          { "tac": "elevate", "plays": ["critic","curator"], "rapport": 0,
+            "text": {
+              "en": "Venice stands on a forest of wooden piles. We walk on a very old, very wet sculpture.",
+              "it": "Venezia poggia su una foresta di pali. Noi camminiamo su una scultura antichissima e bagnatissima.",
+              "hy": "Վենետիկը կանգնած է փայտե ցցերի անտառի վրա։ Մենք քայլում ենք մի շատ հին ու շատ թաց քանդակի վրա։"
+            },
+            "react": {
+              "en": "A forest under the water, a desert under the roof. We should swap for a day.",
+              "it": "Una foresta sotto l’acqua, un deserto sotto il tetto. Dovremmo fare cambio per un giorno.",
+              "hy": "Անտառ ջրի տակ, անապատ տանիքի տակ։ Մի օրով պիտի փոխվենք։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Sand, shipped to a lagoon. Somewhere a desert is wondering where it went.",
+              "it": "Sabbia spedita in una laguna. Da qualche parte un deserto si chiede dov’è finita.",
+              "hy": "Ավազ՝ ուղարկված ծովածոց։ Ինչ-որ տեղ մի անապատ մտածում է՝ ո՞ւր գնաց։"
+            },
+            "react": {
+              "en": "The desert is fine. Part of it is in Venice, being looked at. Most deserts never get a Biennale.",
+              "it": "Il deserto sta benissimo. Un pezzo è a Venezia, a farsi guardare. Quasi nessun deserto arriva alla Biennale.",
+              "hy": "Անապատը լավ է։ Մի մասը Վենետիկում է՝ դիտվելիս։ Անապատների մեծ մասը երբեք Բիենալե չի տեսնում։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They start explaining the laser sensors, which were meant to stay invisible.",
+          "it": "Comincia a spiegare i sensori laser, che dovevano restare invisibili.",
+          "hy": "Սկսում է բացատրել լազերային սենսորները, որոնք պիտի անտեսանելի մնային։"
+        },
+        "they": {
+          "en": "The technology is invisible. That is the point. Laser sensors, motors, a computer, all very quiet. You would never know. Anyway. You would never know.",
+          "it": "La tecnologia è invisibile. È questo il punto. Sensori laser, motori, un computer, tutto silenziosissimo. Non ve ne accorgereste mai. Comunque. Non ve ne accorgereste mai.",
+          "hy": "Տեխնոլոգիան անտեսանելի է։ Իմաստն էլ դա է։ Լազերային սենսորներ, շարժիչներ, համակարգիչ, ամեն ինչ շատ անձայն։ Երբեք չէիք իմանա։ Համենայն դեպս։ Երբեք չէիք իմանա։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "We never knew. We thought the silver was simply listening.",
+              "it": "Mai saputo. Pensavamo che l’argento ascoltasse e basta.",
+              "hy": "Երբեք չիմացանք։ Կարծում էինք՝ արծաթը պարզապես լսում է։"
+            },
+            "react": {
+              "en": "It is listening. Through a laser. But yes. Listening. Thank you.",
+              "it": "Ascolta. Tramite un laser. Ma sì. Ascolta. Grazie.",
+              "hy": "Լսում է։ Լազերով։ Բայց այո։ Լսում է։ Շնորհակալություն։"
+            } },
+          { "tac": "ask", "plays": ["student"], "rapport": 1,
+            "text": {
+              "en": "How many motors? The students have a bet going.",
+              "it": "Quanti motori? Gli studenti ci hanno scommesso.",
+              "hy": "Քանի՞ շարժիչ։ Ուսանողները գրազ են եկել։"
+            },
+            "react": {
+              "en": "I can’t say. The moment I count them, they stop being invisible.",
+              "it": "Non posso dirlo. Appena li conto, smettono di essere invisibili.",
+              "hy": "Չեմ կարող ասել։ Հենց հաշվեմ, կդադարեն անտեսանելի լինել։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Invisible technology. Like our air-conditioning.",
+              "it": "Tecnologia invisibile. Come la nostra aria condizionata.",
+              "hy": "Անտեսանելի տեխնոլոգիա։ Ինչպես մեր օդորակիչը։"
+            },
+            "react": {
+              "en": "Yours is invisible because it doesn’t exist. Ours is invisible because it is very well hidden. Different.",
+              "it": "La vostra è invisibile perché non esiste. La nostra perché è nascosta benissimo. Diverso.",
+              "hy": "Ձերն անտեսանելի է, որովհետև գոյություն չունի։ Մերը՝ որովհետև շատ լավ է թաքցված։ Տարբեր է։"
+            } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": {
+              "en": "You just made it very visible. Somebody film the explanation.",
+              "it": "L’avete appena resa visibilissima. Qualcuno filmi la spiegazione.",
+              "hy": "Հենց նոր այն շատ տեսանելի դարձրիք։ Թող մեկը բացատրությունը տեսագրի։"
+            },
+            "react": {
+              "en": "Please don’t. The explanation is not the work. The explanation is… backstage.",
+              "it": "Vi prego, no. La spiegazione non è l’opera. La spiegazione è… dietro le quinte.",
+              "hy": "Խնդրում եմ, մի՛։ Բացատրությունը գործը չէ։ Բացատրությունը… կուլիսներում է։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Look, everyone came in softly. Sand slows people down. Not a queue, but a pace. Your walk, I imagine, does the opposite. Hurry, hurry, bridge.",
+          "it": "Guardate, sono entrati tutti piano. La sabbia rallenta la gente. Non una coda, ma un passo. La vostra passeggiata, immagino, fa il contrario. Presto, presto, ponte.",
+          "hy": "Նայեք, բոլորը մեղմ ներս մտան։ Ավազը դանդաղեցնում է մարդկանց։ Ոչ թե հերթ, այլ քայլվածք։ Ձեր զբոսանքը, կարծում եմ, հակառակն է անում։ Շուտ, շուտ, կամուրջ։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "True. We hurry. Then the Cross gets stuck and we have the slowest ten minutes in Venice.",
+              "it": "Vero. Andiamo di fretta. Poi la Croce si incastra e abbiamo i dieci minuti più lenti di Venezia.",
+              "hy": "Ճիշտ է։ Շտապում ենք։ Հետո Խաչը խրվում է, ու ունենում ենք Վենետիկի ամենադանդաղ տասը րոպեն։"
+            },
+            "react": {
+              "en": "Then you have a pace too. It just arrives by accident. Most good things do.",
+              "it": "Allora anche voi avete un passo. Arriva solo per caso. Come quasi tutte le cose belle.",
+              "hy": "Ուրեմն դուք էլ քայլվածք ունեք։ Ուղղակի պատահաբար է գալիս։ Լավ բաների մեծ մասի պես։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "We don’t hurry. We’re just the only thing in Venice that isn’t standing in a queue.",
+              "it": "Non abbiamo fretta. Siamo solo l’unica cosa a Venezia che non sta in coda.",
+              "hy": "Չենք շտապում։ Ուղղակի Վենետիկում միակ բանն ենք, որ հերթում չի կանգնած։"
+            },
+            "react": {
+              "en": "A queue is also a pace. Here it is the pace of sand. Very fashionable, sand.",
+              "it": "Anche la coda è un passo. Qui è il passo della sabbia. Molto di moda, la sabbia.",
+              "hy": "Հերթն էլ է քայլվածք։ Այստեղ՝ ավազի քայլվածքը։ Շատ նորաձև է ավազը։"
+            } },
+          { "tac": "elevate", "plays": ["critic"], "rapport": 0,
+            "text": {
+              "en": "Hurry is a pace too. The lagoon changes twice a day and nobody calls that rushing.",
+              "it": "Anche la fretta è un passo. La laguna cambia due volte al giorno e nessuno la chiama fretta.",
+              "hy": "Շտապելն էլ է քայլվածք։ Ծովածոցն օրը երկու անգամ փոխվում է, ու ոչ ոք դա շտապել չի անվանում։"
+            },
+            "react": {
+              "en": "The tide doesn’t hurry. It keeps time. That is different. Almost.",
+              "it": "La marea non ha fretta. Tiene il tempo. È diverso. Quasi.",
+              "hy": "Մակընթացությունը չի շտապում։ Ռիթմ է պահում։ Դա տարբեր է։ Համարյա։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "provoke",
+      "even": {
+        "they": {
+          "en": "A question for your crowd. Is immersion a way of thinking, or a beautiful distraction? Be honest. The ceiling will know if you’re not.",
+          "it": "Una domanda per il vostro pubblico. L’immersione è un modo di pensare, o una bella distrazione? Siate sinceri. Il soffitto se ne accorge.",
+          "hy": "Հարց ձեր ամբոխին։ Ընկղմումը մտածելու ձև՞ է, թե գեղեցիկ շեղում։ Անկեղծ եղեք։ Թե չէ՝ առաստաղը կիմանա։"
+        },
+        "replies": [
+          { "tac": "elevate", "plays": ["critic"], "rapport": 2,
+            "text": {
+              "en": "Immersion is thinking with the feet. Yours lets the ceiling answer back.",
+              "it": "L’immersione è pensare con i piedi. La vostra lascia rispondere il soffitto.",
+              "hy": "Ընկղմումը ոտքերով մտածելն է։ Ձերը թույլ է տալիս, որ առաստաղը պատասխանի։"
+            },
+            "react": {
+              "en": "Thinking with the feet. Yes. And the ceiling thinks in silver. Not this, but that. Exactly that.",
+              "it": "Pensare con i piedi. Sì. E il soffitto pensa in argento. Non questo, ma quello. Esattamente quello.",
+              "hy": "Ոտքերով մտածել։ Այո։ Իսկ առաստաղը մտածում է արծաթով։ Ոչ թե սա, այլ այն։ Հենց այն։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -2,
+            "text": {
+              "en": "A distraction. The best one in the Arsenale, and the competition is fierce.",
+              "it": "Una distrazione. La migliore dell’Arsenale, e la concorrenza è agguerrita.",
+              "hy": "Շեղում։ Արսենալեի լավագույնը, իսկ մրցակցությունը կատաղի է։"
+            },
+            "react": {
+              "en": "Distraction is a word for attention you didn’t plan. I planned all of it. Quietly.",
+              "it": "Distrazione è il nome dell’attenzione che non avevi previsto. Io l’ho prevista tutta. In silenzio.",
+              "hy": "Շեղումն այն ուշադրությունն է, որ չէիր ծրագրել։ Ես ամբողջը ծրագրել եմ։ Լուռ։"
+            } },
+          { "tac": "ask", "plays": ["student","curator"], "rapport": 0,
+            "text": {
+              "en": "Can it be both? The students thought very hard in there. Then they made a video.",
+              "it": "Può essere entrambe? Gli studenti lì dentro hanno pensato tantissimo. Poi hanno fatto un video.",
+              "hy": "Կարո՞ղ է երկուսն էլ լինել։ Ուսանողները ներսում շատ մտածեցին։ Հետո տեսանյութ սարքեցին։"
+            },
+            "react": {
+              "en": "Both. First the thinking, then the video. The order is everything.",
+              "it": "Entrambe. Prima il pensiero, poi il video. L’ordine è tutto.",
+              "hy": "Երկուսն էլ։ Նախ միտքը, հետո տեսանյութը։ Հերթականությունն ամեն ինչ է։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They say “not spectacle” for the third time, a little louder.",
+          "it": "Dice «non spettacolo» per la terza volta, un po’ più forte.",
+          "hy": "Երրորդ անգամ ասում է «ոչ թե շոու»՝ մի քիչ ավելի բարձր։"
+        },
+        "they": {
+          "en": "Not spectacle. Resonance. Not a show, but a recognition. People call it immersive as if that were an insult. It is not spectacle. Not. Spectacle.",
+          "it": "Non spettacolo. Risonanza. Non uno show, ma un riconoscimento. La chiamano immersiva come fosse un insulto. Non è spettacolo. Non. Spettacolo.",
+          "hy": "Ոչ թե շոու։ Արձագանք։ Ոչ թե ներկայացում, այլ ճանաչում։ Ասում են՝ ընկղմող, կարծես վիրավորանք լինի։ Սա շոու չէ։ Ոչ։ Շոու։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["critic"], "rapport": 2,
+            "text": {
+              "en": "A critic wrote that you chose resonance over spectacle. You won that argument months ago.",
+              "it": "Un critico ha scritto che avete scelto la risonanza, non lo spettacolo. Discussione vinta mesi fa.",
+              "hy": "Մի քննադատ գրել է, որ դուք արձագանքն եք ընտրել, ոչ թե շոուն։ Այդ վեճն ամիսներ առաջ եք հաղթել։"
+            },
+            "react": {
+              "en": "I know. I kept it. I read it again when the queue gets long.",
+              "it": "Lo so. L’ho conservato. Lo rileggo quando la coda si allunga.",
+              "hy": "Գիտեմ։ Պահել եմ։ Նորից կարդում եմ, երբ հերթը երկարում է։"
+            } },
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": {
+              "en": "We worry about that too. Our walk draws a crowd and suddenly it’s a parade.",
+              "it": "Preoccupa anche noi. La passeggiata attira gente e di colpo è una parata.",
+              "hy": "Մենք էլ ենք դրանից վախենում։ Զբոսանքն ամբոխ է հավաքում, ու հանկարծ շքերթ է։"
+            },
+            "react": {
+              "en": "A parade is only spectacle if nobody listens. Your students listen. I’ve watched them.",
+              "it": "Una parata è spettacolo solo se nessuno ascolta. I vostri studenti ascoltano. Li ho osservati.",
+              "hy": "Շքերթը շոու է միայն, եթե ոչ ոք չի լսում։ Ձեր ուսանողները լսում են։ Հետևել եմ նրանց։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Not spectacle. Just a silver ceiling that sings when you move. Very understated.",
+              "it": "Non spettacolo. Solo un soffitto d’argento che canta quando ti muovi. Molto sobrio.",
+              "hy": "Ոչ թե շոու։ Պարզապես արծաթե առաստաղ, որ երգում է, երբ շարժվում ես։ Շատ զուսպ։"
+            },
+            "react": {
+              "en": "It IS understated. It whispers. Some people film whispers. That is their problem.",
+              "it": "È DAVVERO sobrio. Sussurra. C’è chi filma i sussurri. Problema suo.",
+              "hy": "Այն ԻՍԿԱՊԵՍ զուսպ է։ Շշնջում է։ Ոմանք շշուկներ են տեսագրում։ Դա իրենց խնդիրն է։"
+            } },
+          { "tac": "press", "plays": ["influencer","tourist"], "rapport": -2,
+            "text": {
+              "en": "You’ve said spectacle five times. That’s the loudest thing in the room.",
+              "it": "Avete detto spettacolo cinque volte. È la cosa più rumorosa della sala.",
+              "hy": "Հինգ անգամ «շոու» ասացիք։ Դա սրահի ամենաաղմկոտ բանն է։"
+            },
+            "react": {
+              "en": "…Four. Four times. And always to refuse it. Refusing counts double.",
+              "it": "…Quattro. Quattro volte. E sempre per rifiutarlo. Il rifiuto conta doppio.",
+              "hy": "…Չորս։ Չորս անգամ։ Ու միշտ՝ մերժելու համար։ Մերժումը կրկնակի է հաշվվում։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Look at them, all filming the ceiling ripple, and not one of them is shouting. That’s immersion. Yours, I think, is more of a… procession with a leaflet.",
+          "it": "Guardateli, tutti a filmare il soffitto che ondeggia, e nessuno che urla. Questa è immersione. La vostra, credo, è più una… processione con volantino.",
+          "hy": "Նայեք նրանց՝ բոլորը տեսագրում են ալիքվող առաստաղը, ու ոչ մեկը չի գոռում։ Սա է ընկղմումը։ Ձերը, կարծում եմ, ավելի շուտ… թռուցիկով թափոր է։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "The leaflet got wet. You’re right. We could learn some quiet.",
+              "it": "Il volantino si è bagnato. Avete ragione. Un po’ di silenzio potremmo impararlo.",
+              "hy": "Թռուցիկը թրջվեց։ Իրավացի եք։ Կարող էինք մի քիչ լռություն սովորել։"
+            },
+            "react": {
+              "en": "Quiet isn’t learned. It is allowed. Come and stand on the sand. Allow it.",
+              "it": "Il silenzio non si impara. Si concede. Venite sulla sabbia. Concedetevelo.",
+              "hy": "Լռությունը չեն սովորում։ Թույլ են տալիս։ Եկեք, կանգնեք ավազին։ Թույլ տվեք։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "They film because it moves when they move. It’s a mirror. Everyone loves a mirror.",
+              "it": "Filmano perché si muove quando si muovono loro. È uno specchio. Tutti amano gli specchi.",
+              "hy": "Տեսագրում են, որովհետև այն շարժվում է, երբ իրենք են շարժվում։ Հայելի է։ Բոլորը հայելի են սիրում։"
+            },
+            "react": {
+              "en": "A mirror that chimes. Fine. Every visitor is the main character. That is adornment.",
+              "it": "Uno specchio che tintinna. Va bene. Ogni visitatore è protagonista. Questo è l’ornamento.",
+              "hy": "Զնգացող հայելի։ Լավ։ Ամեն այցելու գլխավոր հերոսն է։ Դա է զարդարելը։"
+            } },
+          { "tac": "deflect", "plays": ["student"], "rapport": 0,
+            "text": {
+              "en": "A procession, yes. We’ve been told we march like a very slow brass band.",
+              "it": "Una processione, sì. Dicono che marciamo come una banda d’ottoni molto lenta.",
+              "hy": "Թափոր, այո։ Ասում են՝ քայլում ենք շատ դանդաղ փողային նվագախմբի պես։"
+            },
+            "react": {
+              "en": "Then bring the brass. Silver and brass. Together we’d make an alloy.",
+              "it": "Allora portate gli ottoni. Argento e ottone. Insieme faremmo una lega.",
+              "hy": "Ուրեմն բերեք փողայինները։ Արծաթ ու արույր։ Միասին համաձուլվածք կլինեինք։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "wall-text",
+      "even": {
+        "they": {
+          "en": "Our text says adornment is not decoration but recognition: a declaration that another being is worthy of beauty. I wrote it. I also approved it. That helps.",
+          "it": "Il nostro testo dice che l’ornamento non è decorazione ma riconoscimento: dichiarare che un altro essere è degno di bellezza. L’ho scritto io. E approvato io. Aiuta.",
+          "hy": "Մեր տեքստում ասվում է, որ զարդը ոչ թե զարդարանք է, այլ ճանաչում՝ հայտարարություն, որ մեկ ուրիշն արժանի է գեղեցկության։ Ես եմ գրել։ Ես էլ հաստատել եմ։ Օգնում է։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator","tourist"], "rapport": 2,
+            "text": {
+              "en": "Artist and curator in one. No arguments in the office.",
+              "it": "Artista e curatela in una persona sola. Niente litigi in ufficio.",
+              "hy": "Արվեստագետն ու համադրողը՝ մեկ անձում։ Գրասենյակում վեճեր չկան։"
+            },
+            "react": {
+              "en": "There are arguments. They are very quiet, and I win them. And lose them.",
+              "it": "I litigi ci sono. Sono silenziosissimi, e li vinco io. E li perdo.",
+              "hy": "Վեճեր կան։ Շատ լուռ են, ու ես եմ հաղթում։ Ու պարտվում։"
+            } },
+          { "tac": "quip", "plays": ["tourist","student"], "rapport": 0,
+            "text": {
+              "en": "Ours says the units are worthy of beauty. They disagree. They’re plaster.",
+              "it": "Il nostro dice che gli elementi meritano la bellezza. Non sono d’accordo. Sono di gesso.",
+              "hy": "Մերում ասվում է, որ միավորներն արժանի են գեղեցկության։ Իրենք համաձայն չեն։ Գիպսից են։"
+            },
+            "react": {
+              "en": "Plaster is humble. Humble things are the most worthy of adornment. Hang a bell on them.",
+              "it": "Il gesso è umile. Le cose umili sono le più degne d’ornamento. Appendeteci un campanello.",
+              "hy": "Գիպսը համեստ է։ Համեստ բաներն ամենից շատ են արժանի զարդի։ Մի զանգակ կախեք վրան։"
+            } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": {
+              "en": "You edited yourself. Was it hard to cut anything?",
+              "it": "Vi siete curati da soli. È stato difficile tagliare qualcosa?",
+              "hy": "Ինքներդ ձեզ խմբագրեցիք։ Դժվա՞ր էր որևէ բան կտրելը։"
+            },
+            "react": {
+              "en": "I cut many things. A whole horse, for example. You are standing where the horse would be.",
+              "it": "Ho tagliato molte cose. Un cavallo intero, per esempio. Siete proprio dove sarebbe il cavallo.",
+              "hy": "Շատ բան եմ կտրել։ Մի ամբողջ ձի, օրինակ։ Կանգնած եք այնտեղ, որտեղ ձին պիտի լիներ։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They begin reciting the wall text from memory, with footnotes.",
+          "it": "Comincia a recitare a memoria il testo di sala, con le note.",
+          "hy": "Սկսում է անգիր ասել պատի տեքստը՝ ծանոթագրություններով։"
+        },
+        "they": {
+          "en": "…mutual recognition, parity, interdependence, as when horse and rider are adorned alike. You see? Under the silver, the visitor is the horse. With dignity.",
+          "it": "…riconoscimento reciproco, parità, interdipendenza, come quando cavallo e cavaliere sono adornati allo stesso modo. Vedete? Sotto l’argento, il visitatore è il cavallo. Con dignità.",
+          "hy": "…փոխադարձ ճանաչում, հավասարություն, փոխկախվածություն, ինչպես երբ ձին ու հեծյալը նույն կերպ են զարդարված։ Տեսնո՞ւմ եք։ Արծաթի տակ այցելուն ձին է։ Արժանապատվորեն։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "I’ve never felt so dignified being a horse.",
+              "it": "Mai sentiti così dignitosi a fare il cavallo.",
+              "hy": "Ձի լինելով երբեք այսքան արժանապատիվ չէի զգացել։"
+            },
+            "react": {
+              "en": "Most people don’t. They come in as tourists and leave as horses. Very proud horses.",
+              "it": "Succede a pochi. Entrano da turisti ed escono da cavalli. Cavalli fierissimi.",
+              "hy": "Շատերն այդպես չեն զգում։ Մտնում են զբոսաշրջիկ, դուրս գալիս ձի։ Շատ հպարտ ձիեր։"
+            } },
+          { "tac": "confess", "plays": ["student"], "rapport": 1,
+            "text": {
+              "en": "Our students carry everything. If anyone in Venice is the horse, it’s them.",
+              "it": "I nostri studenti portano tutto. Se a Venezia qualcuno è il cavallo, sono loro.",
+              "hy": "Մեր ուսանողներն են ամեն ինչ տանում։ Եթե Վենետիկում մեկը ձին է, իրենք են։"
+            },
+            "react": {
+              "en": "Then they deserve silver. All of them. Send me their names.",
+              "it": "Allora meritano l’argento. Tutti. Mandatemi i loro nomi.",
+              "hy": "Ուրեմն արծաթի են արժանի։ Բոլորը։ Ինձ ուղարկեք նրանց անունները։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist"], "rapport": -1,
+            "text": {
+              "en": "I’ve been called worse at a Biennale.",
+              "it": "Ci hanno detto di peggio, a una Biennale.",
+              "hy": "Բիենալեում ինձ ավելի վատ բաներ էլ են ասել։"
+            },
+            "react": {
+              "en": "Not worse. Different. A horse is adorned. You’re welcome.",
+              "it": "Non peggio. Diverso. Un cavallo è adornato. Prego.",
+              "hy": "Ոչ թե ավելի վատ։ Ուրիշ։ Ձին զարդարված է։ Խնդրեմ։"
+            } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": {
+              "en": "That was footnote four. Do horses read footnotes?",
+              "it": "Quella era la nota quattro. I cavalli leggono le note?",
+              "hy": "Չորրորդ ծանոթագրությունն էր։ Ձիերը ծանոթագրություն կարդո՞ւմ են։"
+            },
+            "react": {
+              "en": "Horses don’t read footnotes. That is why they are so calm.",
+              "it": "I cavalli non leggono le note. Per questo sono così calmi.",
+              "hy": "Ձիերը ծանոթագրություն չեն կարդում։ Դրա համար են այդքան հանգիստ։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "Everyone feels adorned. You can see it: they walk out taller. And what do people feel after your walk? Tired legs? A little lost?",
+          "it": "Tutti si sentono adornati. Si vede: escono più alti. E cosa prova la gente dopo la vostra passeggiata? Gambe stanche? Un po’ di smarrimento?",
+          "hy": "Բոլորը զարդարված են զգում։ Երևում է՝ դուրս են գալիս ավելի բարձրահասակ։ Իսկ ձեր զբոսանքից հետո ի՞նչ են զգում մարդիկ։ Հոգնած ոտքե՞ր։ Մի քիչ մոլորվա՞ծ են։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "Tired legs, yes. They carry something for one bridge, and after that they’re ours.",
+              "it": "Gambe stanche, sì. Portano qualcosa per un ponte, e da lì in poi sono nostri.",
+              "hy": "Հոգնած ոտքեր, այո։ Մի կամուրջ ինչ-որ բան են տանում, ու դրանից հետո մերն են։"
+            },
+            "react": {
+              "en": "Carrying something together. That is adornment, actually. Heavy adornment. I approve.",
+              "it": "Portare qualcosa insieme. È ornamento, in effetti. Ornamento pesante. Approvo.",
+              "hy": "Միասին ինչ-որ բան տանել։ Դա էլ է զարդ, իրականում։ Ծանր զարդ։ Հավանություն եմ տալիս։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Lost, in Venice. The last authentic experience the city has left.",
+              "it": "Perdersi a Venezia. L’ultima esperienza autentica rimasta in città.",
+              "hy": "Մոլորվել Վենետիկում։ Քաղաքի վերջին իսկական փորձառությունը։"
+            },
+            "react": {
+              "en": "Lost is fine. Lost on sand is better. Softer landing.",
+              "it": "Perdersi va bene. Sulla sabbia è meglio. Si atterra morbidi.",
+              "hy": "Մոլորվելը լավ է։ Ավազին՝ ավելի լավ։ Վայրէջքն ավելի փափուկ է։"
+            } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": {
+              "en": "A collector followed us for an hour and called it their best day of the Biennale.",
+              "it": "Un collezionista ci ha seguiti per un’ora e l’ha chiamata la sua giornata migliore della Biennale.",
+              "hy": "Մի կոլեկցիոներ մեկ ժամ մեր հետևից եկավ ու ասաց, որ դա Բիենալեի իր լավագույն օրն էր։"
+            },
+            "react": {
+              "en": "And did they buy anything? No. You can’t buy a walk. Clever. Infuriating.",
+              "it": "E ha comprato qualcosa? No. Una passeggiata non si compra. Furbi. Irritante.",
+              "hy": "Ու մի բան գնե՞ց։ Ոչ։ Զբոսանքը չես գնի։ Խելացի է։ Կատաղեցնող։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "recruit",
+      "even": {
+        "they": {
+          "en": "Our silver is etched by students and young artists from a workshop in Muscat. Many hands, one ceiling. Your students: could they etch? Do they know silver?",
+          "it": "Il nostro argento è inciso da studenti e giovani artisti di un laboratorio di Mascate. Tante mani, un soffitto. I vostri studenti: saprebbero incidere? Conoscono l’argento?",
+          "hy": "Մեր արծաթը փորագրել են Մասկատի մի արհեստանոցի ուսանողներ ու երիտասարդ արվեստագետներ։ Շատ ձեռքեր, մեկ առաստաղ։ Ձեր ուսանողները կկարողանա՞ն փորագրել։ Արծաթ ճանաչո՞ւմ են։"
+        },
+        "replies": [
+          { "tac": "ask", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "They’d love to learn. They only know plaster, which forgives everything.",
+              "it": "Imparerebbero volentieri. Conoscono solo il gesso, che perdona tutto.",
+              "hy": "Սիրով կսովորեն։ Միայն գիպսն են ճանաչում, որն ամեն ինչ ներում է։"
+            },
+            "react": {
+              "en": "Silver forgives nothing. Send them for a week. They’ll come back very careful and very proud.",
+              "it": "L’argento non perdona niente. Mandateli per una settimana. Torneranno attentissimi e fierissimi.",
+              "hy": "Արծաթը ոչինչ չի ներում։ Մեկ շաբաթով ուղարկեք։ Կվերադառնան շատ զգույշ ու շատ հպարտ։"
+            } },
+          { "tac": "namedrop", "plays": ["collector"], "rapport": 0,
+            "text": {
+              "en": "A collector asked us if your silver comes smaller. We said ask the artist. Or the curator.",
+              "it": "Un collezionista voleva il vostro argento in piccolo. Gli abbiamo detto: chiedete all’artista. O alla curatela.",
+              "hy": "Մի կոլեկցիոներ հարցրեց, թե ձեր արծաթն ավելի փոքր չափի լինո՞ւմ է։ Ասացինք՝ հարցրեք արվեստագետին։ Կամ համադրողին։"
+            },
+            "react": {
+              "en": "So they asked me twice. Different hats, same answer. Not smaller. Closer.",
+              "it": "Me l’ha chiesto due volte. Due cappelli, una risposta. Non più piccolo. Più vicino.",
+              "hy": "Այսպիսով, ինձ երկու անգամ հարցրեց։ Տարբեր գլխարկներ, նույն պատասխանը։ Ոչ թե փոքր։ Ավելի մոտ։"
+            } },
+          { "tac": "backhand", "plays": ["critic","influencer"], "rapport": -1,
+            "text": {
+              "en": "Lovely, a ceiling where nobody can spot one person’s mistake.",
+              "it": "Che bello, un soffitto dove nessuno può individuare l’errore di uno solo.",
+              "hy": "Ինչ լավ է՝ առաստաղ, որտեղ ոչ ոք չի կարող գտնել մեկի սխալը։"
+            },
+            "react": {
+              "en": "There are no mistakes in silver. Only slow, very visible decisions.",
+              "it": "Nell’argento non ci sono errori. Solo decisioni lente e molto visibili.",
+              "hy": "Արծաթում սխալներ չկան։ Միայն դանդաղ ու շատ տեսանելի որոշումներ։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "They describe the workshop’s timetable, hour by hour.",
+          "it": "Descrive l’orario del laboratorio, ora per ora.",
+          "hy": "Ժամ առ ժամ նկարագրում է արհեստանոցի ժամանակացույցը։"
+        },
+        "they": {
+          "en": "We could take two of your students. Mornings etching, afternoons on the sand, evenings listening to the ceiling. Very restful. Unlike walking a Cross.",
+          "it": "Potremmo prendere due dei vostri studenti. Mattina a incidere, pomeriggio sulla sabbia, sera ad ascoltare il soffitto. Molto riposante. Non come portare una Croce.",
+          "hy": "Ձեր ուսանողներից երկուսին կարող ենք վերցնել։ Առավոտները՝ փորագրություն, ցերեկը՝ ավազի վրա, երեկոները՝ առաստաղին ականջ դնել։ Շատ հանգստացնող է։ Ոչ թե Խաչ տանելու պես։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student"], "rapport": 2,
+            "text": {
+              "en": "Take three. They need the rest. We’ll carry their units.",
+              "it": "Prendetene tre. Devono riposare. I loro elementi li portiamo noi.",
+              "hy": "Երեքին վերցրեք։ Հանգստի կարիք ունեն։ Նրանց միավորները մենք կտանենք։"
+            },
+            "react": {
+              "en": "Three. Done. They’ll come back speaking softly. You won’t recognise them.",
+              "it": "Tre. Fatto. Torneranno parlando piano. Non li riconoscerete.",
+              "hy": "Երեք։ Պայմանավորվեցինք։ Կվերադառնան՝ կամացուկ խոսելով։ Չեք ճանաչի։"
+            } },
+          { "tac": "flatter", "plays": ["curator"], "rapport": 1,
+            "text": {
+              "en": "That sounds like the best residency on the map. Is there a waiting list?",
+              "it": "Sembra la miglior residenza sulla mappa. C’è una lista d’attesa?",
+              "hy": "Քարտեզի լավագույն ռեզիդենցիան է թվում։ Սպասման ցուցակ կա՞։"
+            },
+            "react": {
+              "en": "There is a list. It is short. Your name is on it now. In pencil.",
+              "it": "C’è una lista. È corta. Ora c’è anche il vostro nome. A matita.",
+              "hy": "Ցուցակ կա։ Կարճ է։ Ձեր անունն էլ հիմա այնտեղ է։ Մատիտով։"
+            } },
+          { "tac": "quip", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "Restful? Your ceiling chimes whenever somebody sneezes.",
+              "it": "Riposante? Il vostro soffitto tintinna a ogni starnuto.",
+              "hy": "Հանգստացնո՞ղ։ Ձեր առաստաղը զնգում է ամեն անգամ, երբ մեկը փռշտում է։"
+            },
+            "react": {
+              "en": "Then they are adorned with a sneeze. Everything counts. Even you.",
+              "it": "Allora è adornato da uno starnuto. Tutto conta. Anche voi.",
+              "hy": "Ուրեմն փռշտոցով է զարդարված։ Ամեն ինչ հաշվվում է։ Նույնիսկ դուք։"
+            } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": {
+              "en": "You just poached our students in front of twelve witnesses.",
+              "it": "Ci avete appena soffiato gli studenti davanti a dodici testimoni.",
+              "hy": "Հենց նոր տասներկու վկայի առաջ մեր ուսանողներին գողացաք։"
+            },
+            "react": {
+              "en": "Recruited. Gently. With silver. That isn’t poaching, it’s… adornment.",
+              "it": "Reclutati. Con garbo. Con l’argento. Non è soffiare, è… ornamento.",
+              "hy": "Հավաքագրեցի։ Նրբորեն։ Արծաթով։ Դա գողություն չէ, դա… զարդարում է։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "See, they all want to come to Muscat now. Young artists, silver, sand. And you offer them a long day carrying plaster. A hard sell.",
+          "it": "Visto, ora vogliono venire tutti a Mascate. Giovani artisti, argento, sabbia. E voi offrite una lunga giornata a portare gesso. Difficile da vendere.",
+          "hy": "Տեսնո՞ւմ եք, հիմա բոլորն ուզում են Մասկատ գալ։ Երիտասարդ արվեստագետներ, արծաթ, ավազ։ Իսկ դուք առաջարկում եք գիպս տանելու մի երկար օր։ Դժվար է վաճառել։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","tourist"], "rapport": 2,
+            "text": {
+              "en": "A hard sell. We pay in panini and good stories. Most of them stay anyway.",
+              "it": "Difficile, sì. Paghiamo in panini e belle storie. Quasi tutti restano lo stesso.",
+              "hy": "Դժվար է, այո։ Վճարում ենք սենդվիչով ու լավ պատմություններով։ Մեծ մասը միևնույն է մնում է։"
+            },
+            "react": {
+              "en": "Panini and stories. That is a workshop too. A very portable one.",
+              "it": "Panini e storie. Anche quello è un laboratorio. Molto portatile.",
+              "hy": "Սենդվիչ ու պատմություններ։ Դա էլ է արհեստանոց։ Շատ դյուրակիր։"
+            } },
+          { "tac": "counter", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "We offer them Venice. Your sand came from far away. Ours is underfoot.",
+              "it": "Noi offriamo Venezia. La vostra sabbia viene da lontano. La nostra è sotto i piedi.",
+              "hy": "Մենք Վենետիկն ենք առաջարկում։ Ձեր ավազը հեռվից է եկել։ Մերը ոտքերի տակ է։"
+            },
+            "react": {
+              "en": "Underfoot and underwater. Ours is dry. You choose.",
+              "it": "Sotto i piedi e sott’acqua. La nostra è asciutta. Scegliete.",
+              "hy": "Ոտքերի տակ ու ջրի տակ։ Մերը չոր է։ Ընտրեք։"
+            } },
+          { "tac": "elevate", "plays": ["critic"], "rapport": 0,
+            "text": {
+              "en": "Carrying is etching in slow motion. Every bridge leaves a mark on someone.",
+              "it": "Portare è incidere al rallentatore. Ogni ponte lascia un segno su qualcuno.",
+              "hy": "Տանելը դանդաղեցված փորագրություն է։ Ամեն կամուրջ ինչ-որ մեկի վրա հետք է թողնում։"
+            },
+            "react": {
+              "en": "A mark on someone. Yes. That I could put on a wall. Don’t tell anyone I said so.",
+              "it": "Un segno su qualcuno. Sì. Questo potrei metterlo su un muro. Non dite a nessuno che l’ho detto.",
+              "hy": "Հետք ինչ-որ մեկի վրա։ Այո։ Սա կարող էի պատին գրել։ Ոչ մեկին մի ասեք, որ ասացի։"
+            } }
+        ]
+      }
+    },
+    {
+      "move": "the-Lion",
+      "even": {
+        "they": {
+          "en": "People say the Lion goes to the loud ones. We are not loud. We chime. Do you think a jury can hear a chime from that far away?",
+          "it": "Dicono che il Leone vada ai rumorosi. Noi non siamo rumorosi. Tintinniamo. Una giuria sentirà un tintinnio da così lontano?",
+          "hy": "Ասում են՝ Առյուծը բարձրաձայններին է հասնում։ Մենք բարձրաձայն չենք։ Զնգում ենք։ Կարծում եք՝ ժյուրին այդքան հեռվից զնգոց կլսի՞։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["critic"], "rapport": 2,
+            "text": {
+              "en": "Juries walk on sand like everyone else. The ceiling will hear every step they take.",
+              "it": "Le giurie camminano sulla sabbia come tutti. Il soffitto sentirà ogni loro passo.",
+              "hy": "Ժյուրին էլ է ավազի վրա քայլում, ինչպես բոլորը։ Առաստաղը կլսի նրանց ամեն քայլը։"
+            },
+            "react": {
+              "en": "Every step. Even the jury’s. Especially the jury’s. I hadn’t thought of that. Now I can’t stop.",
+              "it": "Ogni passo. Anche della giuria. Soprattutto della giuria. Non ci avevo pensato. Ora non riesco a smettere.",
+              "hy": "Ամեն քայլ։ Նույնիսկ ժյուրիինը։ Հատկապես ժյուրիինը։ Չէի մտածել։ Հիմա չեմ կարողանում չմտածել։"
+            } },
+          { "tac": "deadpan", "plays": ["tourist","influencer"], "rapport": 0,
+            "text": {
+              "en": "We wouldn’t know. We can’t hear anything over the Cross.",
+              "it": "Non sapremmo. Con la Croce non sentiamo niente.",
+              "hy": "Չգիտենք։ Խաչի ձայնից ոչինչ չենք լսում։"
+            },
+            "react": {
+              "en": "The Cross is loud? It looks so quiet. Ah. The bridges.",
+              "it": "La Croce fa rumore? Sembra così quieta. Ah. I ponti.",
+              "hy": "Խաչն աղմկո՞տ է։ Այնքան լուռ է թվում։ Ա՜։ Կամուրջները։"
+            } },
+          { "tac": "counter", "plays": ["student","influencer"], "rapport": -2,
+            "text": {
+              "en": "Lions hate being adorned. Ask any lion in Venice.",
+              "it": "I leoni odiano gli ornamenti. Chiedete a un leone veneziano.",
+              "hy": "Առյուծներն ատում են զարդ։ Հարցրեք Վենետիկի որևէ առյուծի։"
+            },
+            "react": {
+              "en": "The lion of San Marco wears a halo and carries a book. Very adorned. Very happy.",
+              "it": "Il leone di San Marco ha l’aureola e un libro. Adornatissimo. Felicissimo.",
+              "hy": "Սուրբ Մարկոսի առյուծը լուսապսակ ունի ու գիրք։ Շատ զարդարված։ Շատ երջանիկ։"
+            } }
+        ]
+      },
+      "ahead": {
+        "tell": {
+          "en": "The ceiling behind them ripples; they try not to look.",
+          "it": "Alle sue spalle il soffitto ondeggia; cerca di non guardare.",
+          "hy": "Թիկունքում առաստաղն ալիքվում է, նա փորձում է չնայել։"
+        },
+        "they": {
+          "en": "I don’t care about the Lion. Truly. The ceiling chimes for everyone the same. Though if a juror walked in… it would chime. A little more.",
+          "it": "Il Leone non m’interessa. Davvero. Il soffitto tintinna per tutti uguale. Anche se, se entrasse un giurato… tintinnerebbe. Un po’ di più.",
+          "hy": "Առյուծն ինձ չի հետաքրքրում։ Իրոք։ Առաստաղը բոլորի համար նույնն է զնգում։ Թեև եթե ժյուրիի անդամ մտներ… կզնգար։ Մի քիչ ավելի։"
+        },
+        "replies": [
+          { "tac": "flatter", "plays": ["curator"], "rapport": 2,
+            "text": {
+              "en": "It chimes for everyone. Even a juror has to cross the sand like a horse.",
+              "it": "Tintinna per tutti. Anche un giurato deve attraversare la sabbia come un cavallo.",
+              "hy": "Բոլորի համար է զնգում։ Ժյուրիի անդամն էլ պիտի ձիու պես ավազն անցնի։"
+            },
+            "react": {
+              "en": "Like a horse. With dignity. Yes. That is democracy, in silver.",
+              "it": "Come un cavallo. Con dignità. Sì. Questa è democrazia, in argento.",
+              "hy": "Ձիու պես։ Արժանապատվորեն։ Այո։ Սա ժողովրդավարություն է՝ արծաթով։"
+            } },
+          { "tac": "confess", "plays": ["student"], "rapport": 0,
+            "text": {
+              "en": "We don’t care either. We care loudly, on bridges.",
+              "it": "Neanche a noi interessa. Ci interessa a voce alta, sui ponti.",
+              "hy": "Մեզ էլ չի հուզում։ Մեզ բարձրաձայն է հուզում՝ կամուրջներին։"
+            },
+            "react": {
+              "en": "Caring loudly. That is also a chime. Just a very large one.",
+              "it": "Interessarsi a voce alta. Anche quello è un tintinnio. Solo molto grande.",
+              "hy": "Բարձրաձայն հուզվել։ Դա էլ է զնգոց։ Ուղղակի շատ մեծ։"
+            } },
+          { "tac": "backhand", "plays": ["tourist","influencer"], "rapport": -1,
+            "text": {
+              "en": "“A little more.” The most honest thing anyone has said about the Lion all week.",
+              "it": "«Un po’ di più». La cosa più sincera detta sul Leone in tutta la settimana.",
+              "hy": "«Մի քիչ ավելի»։ Ամբողջ շաբաթվա մեջ Առյուծի մասին ասված ամենաանկեղծ բանը։"
+            },
+            "react": {
+              "en": "Honesty is adornment too. I am adorned now. Thank you. It’s uncomfortable.",
+              "it": "Anche la sincerità è ornamento. Ora l’ornamento ce l’ho io. Grazie. È scomodo.",
+              "hy": "Անկեղծությունն էլ է զարդ։ Հիմա զարդարված եմ։ Շնորհակալություն։ Անհարմար է։"
+            } },
+          { "tac": "press", "plays": ["influencer","critic"], "rapport": -2,
+            "text": {
+              "en": "You looked at the ceiling. It rippled. You care.",
+              "it": "Avete guardato il soffitto. Ha ondeggiato. Vi importa.",
+              "hy": "Նայեցիք առաստաղին։ Ալիքվեց։ Ձեզ համար կարևոր է։"
+            },
+            "react": {
+              "en": "I always look. It always ripples. It responds to everything. Including… caring.",
+              "it": "Guardo sempre. Ondeggia sempre. Risponde a tutto. Anche… all’interesse.",
+              "hy": "Միշտ նայում եմ։ Միշտ ալիքվում է։ Ամեն ինչին է արձագանքում։ Նաև… հուզմունքին։"
+            } }
+        ]
+      },
+      "behind": {
+        "they": {
+          "en": "No Lion, maybe. But look: everyone is still here, standing softly. That is my prize. And yours is… blisters? I say it with love.",
+          "it": "Niente Leone, forse. Ma guardate: sono ancora tutti qui, in piedi, piano. È il mio premio. E il vostro è… le vesciche? Lo dico con affetto.",
+          "hy": "Առյուծ չկա, գուցե։ Բայց նայեք՝ բոլորը դեռ այստեղ են, մեղմ կանգնած։ Դա է իմ մրցանակը։ Իսկ ձերը… բշտիկնե՞րն են։ Սիրով եմ ասում։"
+        },
+        "replies": [
+          { "tac": "confess", "plays": ["student","influencer"], "rapport": 2,
+            "text": {
+              "en": "Blisters, and a very good group chat. It’s enough.",
+              "it": "Vesciche, e una chat di gruppo bellissima. Basta così.",
+              "hy": "Բշտիկներ ու շատ լավ խմբային չաթ։ Հերիք է։"
+            },
+            "react": {
+              "en": "A group chat is a ceiling that chimes in your pocket. You are richer than you think.",
+              "it": "Una chat di gruppo è un soffitto che tintinna in tasca. Siete più ricchi di quanto pensiate.",
+              "hy": "Խմբային չաթը գրպանումդ զնգացող առաստաղ է։ Ավելի հարուստ եք, քան կարծում եք։"
+            } },
+          { "tac": "deflect", "plays": ["tourist"], "rapport": 0,
+            "text": {
+              "en": "Blisters are our Lion. They come in pairs.",
+              "it": "Le vesciche sono il nostro Leone. Vanno in coppia.",
+              "hy": "Բշտիկները մեր Առյուծն են։ Զույգերով են գալիս։"
+            },
+            "react": {
+              "en": "Two lions. A generous jury, your feet.",
+              "it": "Due leoni. Una giuria generosa, i vostri piedi.",
+              "hy": "Երկու առյուծ։ Առատաձեռն ժյուրի են ձեր ոտքերը։"
+            } },
+          { "tac": "counter", "plays": ["influencer","critic"], "rapport": -1,
+            "text": {
+              "en": "They’re standing softly because the sand is very deep.",
+              "it": "Stanno in piedi piano perché la sabbia è molto profonda.",
+              "hy": "Մեղմ են կանգնած, որովհետև ավազը շատ խորն է։"
+            },
+            "react": {
+              "en": "Deep sand is the point. You can’t hurry on it. Even the press slows down.",
+              "it": "La sabbia profonda è il punto. Non puoi avere fretta. Anche la stampa rallenta.",
+              "hy": "Խոր ավազն է իմաստը։ Վրան չես շտապի։ Նույնիսկ մամուլն է դանդաղում։"
+            } }
+        ]
+      }
+    }
+  ],
+  "end": {
+    "both": {
+      "en": "The crowd follows the walk; they see you to the edge of the sand. A card for Aram: “My curator. Which is me. Call anyway.” The ceiling chimes once.",
+      "it": "La folla segue la passeggiata; l’artista vi accompagna al bordo della sabbia. Un biglietto per Aram: «La mia curatela. Cioè io. Chiamate comunque.» Il soffitto tintinna una volta.",
+      "hy": "Ամբոխը գնում է զբոսանքի հետևից, իսկ նա ձեզ ուղեկցում է մինչև ավազի եզրը։ Մի այցեքարտ Արամին՝ «Իմ համադրողը։ Այսինքն՝ ես։ Միևնույն է, զանգեք»։ Առաստաղը մեկ անգամ զնգում է։"
+    },
+    "friends": {
+      "en": "The crowd stays under the silver. They walk you out, softly. “Come back at closing, when it’s quiet. You can be the horse.”",
+      "it": "La folla resta sotto l’argento. L’artista vi accompagna fuori, piano. «Tornate alla chiusura, quando c’è silenzio. Potrete fare il cavallo.»",
+      "hy": "Ամբոխը մնում է արծաթի տակ։ Նա ձեզ մեղմ ճանապարհում է։ «Եկեք փակվելու ժամին, երբ հանգիստ է։ Կարող եք ձին լինել»։"
+    },
+    "room": {
+      "en": "The crowd is yours. Behind you the ceiling is perfectly still, and someone inside is explaining lasers, rather fast.",
+      "it": "La folla è vostra. Alle vostre spalle il soffitto è immobile, e qualcuno dentro spiega i laser, piuttosto in fretta.",
+      "hy": "Ամբոխը ձերն է։ Ձեր թիկունքում առաստաղը լրիվ անշարժ է, իսկ ներսում մեկը բացատրում է լազերները՝ բավական արագ։"
+    },
+    "cold": {
+      "en": "“Thank you for visiting,” they say, softly, and the ceiling doesn’t chime at all. Not this, but that: a no.",
+      "it": "«Grazie della visita», dice, piano, e il soffitto non tintinna affatto. Non questo, ma quello: un no.",
+      "hy": "«Շնորհակալ եմ այցի համար»,— ասում է մեղմ, ու առաստաղն ընդհանրապես չի զնգում։ Ոչ թե սա, այլ այն՝ մերժում։"
+    },
+    "lost": {
+      "en": "All twelve step onto the sand at once. The whole ceiling chimes, low and long. They take a small, silver bow.",
+      "it": "Tutti e dodici salgono sulla sabbia insieme. L’intero soffitto tintinna, basso e lungo. L’artista fa un piccolo inchino d’argento.",
+      "hy": "Տասներկուսն էլ միաժամանակ ոտք են դնում ավազին։ Ամբողջ առաստաղը զնգում է՝ ցածր ու երկար։ Նա արծաթե փոքրիկ խոնարհում է անում։"
+    },
+    "draw": {
+      "en": "A tour group arrives on the sand and every piece of silver chimes at once. Nobody can hear who won.",
+      "it": "Un gruppo di turisti arriva sulla sabbia e tutto l’argento tintinna insieme. Nessuno sente chi ha vinto.",
+      "hy": "Զբոսաշրջիկների մի խումբ մտնում է ավազի վրա, ու ամբողջ արծաթը միանգամից զնգում է։ Ոչ ոք չի լսում, թե ով հաղթեց։"
+    }
+  }
+}

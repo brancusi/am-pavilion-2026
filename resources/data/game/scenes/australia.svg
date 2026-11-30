@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- conference of one's self (Australia, 2026), as a paper cutout. In the dark, the ring of eight canvases under the
+     white neon octagon: the projected swirls slide across the panels and shift from violet to gold and back, the
+     glow on the floor follows; the hand-painted script on the walls brightens in a sweep round the room; a visitor
+     in a yellow jacket walks slowly round. One 12 s loop. -->
+<defs>
+  <filter id="aus-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#000" flood-opacity=".6"/></filter>
+  <filter id="aus-n" x="-10%" y="-60%" width="120%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter>
+  <radialGradient id="aus-gl"><stop offset="0" stop-color="#5B3FD1" stop-opacity=".7"/><stop offset="1" stop-color="#5B3FD1" stop-opacity="0"/></radialGradient>
+  <!-- the painted swirls, in a 120 x 48 strip that slides behind each panel -->
+  <g id="aus-sw" fill="none" stroke-linecap="round">
+    <rect x="-24" width="120" height="48" fill="#5B3FD1"/>
+    <path d="M-28 30c14-24 30-24 34-8s20 22 46-4 34-16 46 2" stroke="#2B4FC7" stroke-width="9"/>
+    <path d="M-28 42c18-12 28-2 40-8s24-14 40-4 26 8 44-6" stroke="#7DBE3C" stroke-width="5"/>
+    <path d="M-18-2c8 16 24 18 34 10s22-12 34 2 30 4 40-8" stroke="#E3B23C" stroke-width="4"/>
+    <path d="M46 30m-6 0a6 6 0 1 1 6 6a3 3 0 1 1-3-3M2 18m-5 0a5 5 0 1 1 5 5a2.5 2.5 0 1 1-2.5-2.5M78 34m-5 0a5 5 0 1 1 5 5" stroke="#F2F2F2" stroke-width="1.3"/>
+    <path d="M-24 10c20 6 40-6 60 0s40 6 60-2M-24 24c24-6 44 8 70 0s30-8 50 0" stroke="#F2F2F2" stroke-width=".6" opacity=".5"/>
+  </g>
+  <clipPath id="aus-cf"><rect x="124" y="60" width="72" height="48"/></clipPath>
+  <clipPath id="aus-cl"><path d="M73 64L124 60v48L73 104z"/></clipPath>
+  <clipPath id="aus-cr"><path d="M196 60L247 64v40L196 108z"/></clipPath>
+  <style>
+    .aus-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .aus-hue { animation: aus-hue 12s ease-in-out infinite; }
+    .aus-sl { animation: aus-sl 12s ease-in-out infinite alternate; }
+    .aus-wr { opacity: .25; animation: aus-wr 12s ease-in-out infinite; }
+    .aus-walk { animation: aus-walk 12s linear infinite; }
+    .aus-leg { transform-origin: 0 0; animation: aus-leg 1s ease-in-out infinite alternate; }
+    @keyframes aus-hue { 0%, 100% { filter: hue-rotate(0); } 50% { filter: hue-rotate(150deg); } }
+    @keyframes aus-sl { from { transform: translateX(0); } to { transform: translateX(-24px); } }
+    @keyframes aus-wr { 0%, 40%, 100% { opacity: .25; } 15% { opacity: .9; } }
+    @keyframes aus-walk { 0% { transform: translateX(262px); opacity: 0; } 8%, 88% { opacity: 1; } 100% { transform: translateX(62px); opacity: 0; } }
+    @keyframes aus-leg { from { transform: rotate(-14deg); } to { transform: rotate(14deg); } }
+    @media (prefers-reduced-motion: reduce) { .aus-hue, .aus-sl, .aus-wr, .aus-walk, .aus-leg { animation: none; } }
+  </style>
+</defs>
+<!-- the black room and the faint wall script, brightening in a sweep -->
+<rect width="320" height="180" fill="#0D0D12"/>
+<rect y="132" width="320" height="48" fill="#08080b"/>
+<g fill="none" stroke-width="1.1" stroke-linecap="round">
+  <path class="aus-wr" stroke="#b0904a" d="M4 44c4-8 8 2 12-6s6 6 10 0 4-8 8-2M6 62c6-4 10 4 16-2s8 2 12-4M8 84c4 4 10-6 14 0s8-4 12 2"/>
+  <path class="aus-wr" style="animation-delay:-9s" stroke="#7a62d8" d="M58 34c4-8 8 2 12-6s6 6 10 0 6-8 10-2 6 6 12-2M92 44c4 6 8-6 14 0s6-4 12 2"/>
+  <path class="aus-wr" style="animation-delay:-6s" stroke="#b0904a" d="M150 40c6-6 10 4 16-2s8 4 12-4M140 50c4-6 10 4 14-4s8 6 14 0 6-6 10 0"/>
+  <path class="aus-wr" style="animation-delay:-3s" stroke="#7a62d8" d="M206 34c4-8 8 2 12-6s6 6 10 0 6-8 10-2M220 46c6-4 10 4 16-2s8 2 12-4M290 44c4-8 8 2 12-6s6 6 10 0M286 62c6-4 10 4 16-2"/>
+</g>
+<!-- the doorway curtain of moons and suns -->
+<rect x="268" y="40" width="34" height="92" fill="#16161c"/>
+<g stroke="#5e5030" stroke-width=".6" fill="#c79a3a"><path d="M274 40v74M282 40v80M290 40v70M298 40v78"/>
+  <circle cx="274" cy="60" r="2.4"/><circle cx="282" cy="76" r="2.4"/><circle cx="290" cy="54" r="2.4"/><circle cx="298" cy="88" r="2.4"/><circle cx="274" cy="98" r="2.4"/>
+  <path d="M282 50a3 3 0 1 0 3 3 2.4 2.4 0 1 1-3-3zM290 90a3 3 0 1 0 3 3 2.4 2.4 0 1 1-3-3zM298 64a3 3 0 1 0 3 3 2.4 2.4 0 1 1-3-3zM274 80a3 3 0 1 0 3 3 2.4 2.4 0 1 1-3-3z"/></g>
+<!-- the white neon octagon -->
+<path d="M224.7 21.4L186.8 26.3h-53.6L95.3 21.4v-6.8l37.9-4.9h53.6l37.9 4.9z" fill="none" stroke="#bfe0ff" stroke-width="3" filter="url(#aus-n)"/>
+<path d="M224.7 21.4L186.8 26.3h-53.6L95.3 21.4v-6.8l37.9-4.9h53.6l37.9 4.9z" fill="none" stroke="#F2F2F2" stroke-width="1.2"/>
+<!-- the octagon of canvases, its colour drifting, and the glow it spills -->
+<path d="M92 104v28M120 108v24M200 108v24M228 104v28" stroke="#2a2a33" stroke-width="2"/>
+<g class="aus-hue">
+  <ellipse cx="160" cy="142" rx="118" ry="16" fill="url(#aus-gl)"/>
+  <g filter="url(#aus-p)">
+    <g clip-path="url(#aus-cl)"><g class="aus-sl"><use href="#aus-sw" transform="matrix(.71 0 0 1 81 60)"/></g></g>
+    <g clip-path="url(#aus-cf)"><g class="aus-sl" style="animation-delay:-4s"><use href="#aus-sw" x="136" y="60"/></g></g>
+    <g clip-path="url(#aus-cr)"><g class="aus-sl" style="animation-delay:-8s"><use href="#aus-sw" transform="matrix(.71 0 0 1 204 60)"/></g></g>
+  </g>
+</g>
+<path d="M73 64L124 60v48L73 104z" fill="#000" opacity=".25"/><path d="M196 60L247 64v40L196 108z" fill="#000" opacity=".25"/>
+<path d="M73 64L124 60h72l51 4v40l-51 4h-72l-51-4z" fill="none" class="aus-e"/><path d="M124 60v48M196 60v48" class="aus-e"/>
+<!-- a visitor sitting against the wall, the whole loop -->
+<g filter="url(#aus-p)" fill="#1e1e26" class="aus-e">
+  <path d="M44 132c0-5 5-8 10-8h8c5 0 10 3 10 8z"/><path d="M52 126v-14q6-4 12 0v14z"/><circle cx="58" cy="106" r="4.4"/>
+</g>
+<!-- the walker in a yellow jacket, slowly round -->
+<g class="aus-walk"><g filter="url(#aus-p)">
+  <g transform="translate(-1 120)"><g class="aus-leg"><path d="M0 0v13" stroke="#1e1e26" stroke-width="3.4" stroke-linecap="round"/></g></g>
+  <g transform="translate(3 120)"><g class="aus-leg" style="animation-delay:-1s"><path d="M0 0v13" stroke="#2c2c36" stroke-width="3.4" stroke-linecap="round"/></g></g>
+  <path d="M-5 121l1-16q5-3 10 0l1 16z" fill="#E3B23C" class="aus-e"/>
+  <circle cx="1" cy="99" r="4.4" fill="#1e1e26" class="aus-e"/>
+</g></g>
+</svg>
