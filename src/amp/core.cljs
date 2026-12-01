@@ -10,6 +10,8 @@
             [amp.lib.defnc :refer [defnc]]
             [amp.state.provider :refer [MainProvider]]
             [amp.services.router :refer [router]]
+            ;; Installs itself: keeps the reader's place across a pinch.
+            [amp.utils.zoom-anchor]
             [helix.core :refer [$]]))
 
 (defnc app []

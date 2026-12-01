@@ -2,6 +2,25 @@
 
 <!-- Append new entries above this line -->
 
+## 2026-12-01 — A pinch keeps the reader's place
+
+- On iPhone, pinching an image and zooming out past normal size could move the page, and the reader lost their
+  place. On touch screens the site now notes what is in the middle of the view; a two-finger gesture freezes
+  the note, and when it ends at normal size, if the page has moved that more than 120 px it is put back
+  (checked twice). Ending zoomed in, or touching the page again, lets go (`src/amp/utils/zoom_anchor.cljs`).
+  `?zoomdebug` in the address shows a readout of scale, scroll and page height.
+- The cause, from the readout on an iPhone: when a zoom-out springs back, Safari sets the scroll to
+  scrollY × (normal height / zoomed-out height), e.g. 3385 × 780/1126 = 2351 (a WebKit bug; the page itself
+  doesn't change). The place is now put back in the same scroll event as that jump, before it is painted,
+  instead of 0.4 s later.
+
+## 2026-12-01 — Pinch-zooming no longer sends phone readers to the top
+
+- On a phone, a finger lifting at the end of a pinch-zoom could land on the floating "↑ Top" button (drawn
+  larger while the page is zoomed) and count as a tap, scrolling the reader back to the top. Both back-to-top
+  buttons now ignore a tap that ends a two-finger gesture or comes while the page is zoomed in, and the floating
+  one hides while the page is zoomed (`src/amp/utils/gesture.cljs`).
+
 ## 2026-11-30 — THE STUDIO: every pavilion talks back, money bites, Venice grumbles
 
 - **Duels everywhere**: all 81 pavilions that aren’t quiet (45 Giardini and Arsenale, 36 round the city) now have a battle of wits in front of their own

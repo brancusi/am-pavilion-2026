@@ -13,6 +13,7 @@
    [amp.ui.share-bar :refer [share-bar]]
    [amp.ui.social-links :refer [social-links]]
    [amp.ui.studio-mark :refer [studio-mark]]
+   [amp.utils.gesture :as gesture]
    [helix.core :refer [$]]
    [helix.dom :as d]
    [helix.hooks :as hooks]))
@@ -174,5 +175,6 @@
                         (d/br)
                         "© 2026 AZ Studios Inc. · v" amp.config/git-hash)
                    (d/button {:type "button" :class "ap-footer__top ap-label"
-                              :on-click #(.scrollTo js/window #js {:top 0 :behavior "smooth"})}
+                              :on-click #(when-not (gesture/stray-tap?)
+                                           (.scrollTo js/window #js {:top 0 :behavior "smooth"}))}
                              (t :footer/top)))))))
