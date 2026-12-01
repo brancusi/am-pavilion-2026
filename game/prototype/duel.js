@@ -51,7 +51,7 @@ export function createDuel(G) {
       $('art').innerHTML = svg || '';
       $('kicker').textContent = w['duel.where'] || t('duel.kicker');
       $('who').textContent = t('pav.' + e.id);
-      box.style.setProperty('--them', e.pal[0] || '#2d5287');
+      box.style.setProperty('--them', e.pal[0] || '#0078bf');
       box.querySelector('.duel-fig.us b').textContent = 'Zadik';
       box.querySelector('.duel-fig.them b').textContent = t('pav.' + e.id);
       $('beats').innerHTML = shape.stages.map(() => '<li></li>').join('');

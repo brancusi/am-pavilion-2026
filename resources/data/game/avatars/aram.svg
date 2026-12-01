@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-aram">
+<!-- Aram, talk-shop avatar (inked, hand-drawn; faces right). From the photo: a black cap with a brown brim,
+     wire glasses, a light buzz at the sides, a half smile; a white tee with a red roundel, a bead necklace,
+     mustard backpack straps, black trousers; the camera always in hand, a fluffy windscreen on the mic.
+     Moving parts carry the shared av-* classes (talk.js animates them): av-head, av-mouth, av-brow, av-arm,
+     av-sweat. -->
+<defs>
+  <filter id="ar-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-aram .ar-o { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+  .av-aram .ar-l { fill: none; stroke: var(--av-ink, #1b1a17); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+  .av-aram .ar-t { fill: none; stroke-width: 1.3; stroke-linecap: round; }
+</style>
+<g filter="url(#ar-w)">
+  <!-- black trousers, white tee -->
+  <path class="ar-o" d="M44 226h116l6 16H38z" fill="#1f1d1b"/>
+  <path class="ar-o" d="M32 236c0-46 12-74 44-84 8 6 16 8 26 8s18-2 26-8c32 10 42 38 42 84z" fill="#f7f4ec"/>
+  <path class="ar-l" d="M84 153c4 8 10 12 18 12s14-4 18-12"/>
+  <path class="ar-t" d="M60 200c2 12 2 24 0 36M148 196c0 14 2 26 4 40" stroke="#cfc9bb"/>
+  <!-- the red roundel and the pocket print -->
+  <circle class="ar-o" cx="96" cy="190" r="8" fill="#c63a2e"/><circle cx="96" cy="190" r="4" fill="#f7f4ec"/>
+  <path class="ar-t" d="M108 186h14M108 191h10" stroke="#8a8478"/>
+  <!-- backpack straps -->
+  <path class="ar-o" d="M66 156l14-2-4 84H60z" fill="#d6a12a"/>
+  <path class="ar-o" d="M124 154l14 4 8 80h-14z" fill="#d6a12a"/>
+  <path class="ar-t" d="M70 162l-3 70M131 162l7 70" stroke="#9c7114" stroke-dasharray="3 3"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="ar-o" d="M90 124h26l2 30c-8 5-22 5-30 0z" fill="#e7b893"/>
+    <!-- bead necklace -->
+    <path class="ar-l" d="M88 154c4 16 26 18 30 0" stroke-width="1.1"/>
+    <g fill="#c63a2e" stroke="#1b1a17" stroke-width=".8"><circle cx="92" cy="162" r="1.8"/><circle cx="103" cy="167" r="1.8"/><circle cx="114" cy="162" r="1.8"/></g>
+    <!-- the ear -->
+    <path class="ar-o" d="M78 88c-8-2-12 6-10 14s8 14 12 12z" fill="#ebbe99"/>
+    <path class="ar-l" d="M74 96c-2 2-2 8 1 12"/>
+    <!-- face: young, a clean jaw -->
+    <path class="ar-o" d="M78 76c2-18 14-26 30-26 18 0 30 12 30 30 0 6 0 12-1 16l5 9c1 3-1 5-4 5l-1 10c-2 12-14 20-28 20-18 0-30-12-32-30-1-12-1-24 1-34z" fill="#f0c8a4"/>
+    <!-- buzzcut at the side -->
+    <path class="ar-o" d="M78 84c-2-8 0-14 6-18l10 2c-6 4-8 10-8 18z" fill="#d7b26b"/>
+    <g fill="#a9853d"><circle cx="82" cy="74" r=".9"/><circle cx="85" cy="79" r=".9"/><circle cx="81" cy="82" r=".9"/><circle cx="88" cy="71" r=".9"/></g>
+    <!-- the cap: black crown, brown brim, a gold mark -->
+    <path class="ar-o" d="M72 74c-2-26 14-42 36-42s34 14 34 34l2 6c-24-6-48-6-72 2z" fill="#211f1d"/>
+    <path class="ar-o" d="M118 66c18-4 34-2 46 6-8 6-26 8-46 4z" fill="#6a2c22"/>
+    <path class="ar-l" d="M108 33v6M88 44c6 12 6 22 4 30" stroke="#4a4642"/>
+    <path class="ar-o" d="M114 50l8-3 4 8-8 3z" fill="#e0b440" stroke-width="1.4"/>
+    <!-- brows: light, one up (the smirk) -->
+    <path class="av-brow ar-o" d="M92 84c5-3 11-3 15-1l-1 3c-4-1-9-1-13 1z" fill="#b48d4c" stroke-width="1.4"/>
+    <path class="av-brow ar-o" d="M118 80c5-3 11-3 16 0l-1 3c-4-2-9-2-14 0z" fill="#b48d4c" stroke-width="1.4"/>
+    <!-- eyes behind wire glasses -->
+    <ellipse cx="100" cy="94" rx="2.6" ry="3" fill="#2f4a5e"/><ellipse cx="126" cy="93" rx="2.4" ry="2.9" fill="#2f4a5e"/>
+    <circle cx="101" cy="93" r=".8" fill="#fffcf5"/><circle cx="127" cy="92" r=".7" fill="#fffcf5"/>
+    <g fill="#fffcf5" fill-opacity=".22" stroke="#6d7680" stroke-width="1.6">
+      <rect x="89" y="86" width="20" height="15" rx="5"/><rect x="116" y="85" width="19" height="15" rx="5"/>
+    </g>
+    <path d="M109 92c2-2 5-2 7 0M89 91l-10-2" fill="none" stroke="#6d7680" stroke-width="1.6" stroke-linecap="round"/>
+    <!-- nose -->
+    <path class="ar-l" d="M118 98c1 6 4 11 8 14-1 3-5 4-9 2"/>
+    <!-- mouth (opens when he talks) and the half smile -->
+    <ellipse class="av-mouth" cx="119" cy="125" rx="5" ry="3" fill="#5a2a22"/>
+    <path class="ar-l" d="M108 123c6 4 14 4 22-3"/>
+    <path class="ar-t" d="M130 119c1 2 1 4 0 5" stroke="#c49473"/>
+    <!-- a bead of sweat: the temper going -->
+    <path class="av-sweat" d="M146 62c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- the near arm and the camera: a short sleeve, the hand on the grip, the furry mic on top -->
+  <g class="av-arm">
+    <path class="ar-o" d="M132 152c16 4 26 14 30 30l-18 8c-2-10-8-18-16-22z" fill="#f7f4ec"/>
+    <path class="ar-o" d="M146 186l16-6 18 24-14 10z" fill="#f0c8a4"/>
+    <path class="ar-o" d="M156 196h34c4 0 6 2 6 6v18c0 4-2 6-6 6h-34c-4 0-6-2-6-6v-18c0-4 2-6 6-6z" fill="#2b2a28"/>
+    <path class="ar-o" d="M196 202h8v18h-8z" fill="#3d3b38"/>
+    <circle cx="176" cy="211" r="5" fill="#3d3b38" stroke="#6d7680" stroke-width="1.4"/>
+    <path class="ar-o" d="M162 196v-8h6v8" fill="#3d3b38" stroke-width="1.6"/>
+    <path class="ar-o" d="M148 186l-3-4 4-2-1-4 5 0 1-4 5 2 3-4 4 3 4-3 4 3 4-3 4 3 4-3 4 3 4-2 3 4 5 0-1 5 4 3-3 3 3 4-4 2 0 4-5-1-3 3-4-2-4 3-4-2-4 3-4-2-4 3-4-2-4 2-3-3-5 1 0-4-4-2z" fill="#9a9894"/>
+    <path class="ar-t" stroke="#d9d6cf" d="M152 180l-4-3M158 177l-2-4M166 176l0-4M174 176l1-4M182 176l2-4M190 177l3-3M198 180l4-2M202 186l4 0M200 191l4 2M150 190l-4 2"/>
+    <path class="ar-o" d="M162 214c-6-2-8 6-4 10 4 4 10 2 10-2z" fill="#f0c8a4"/>
+  </g>
+</g>
+</svg>

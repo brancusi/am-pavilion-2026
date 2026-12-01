@@ -35,6 +35,137 @@ pauses the clock (see Cards). The fun is in the planning, and in watching the pl
 Order → land → make → walk → show → talk → visit → pay → order. Every step competes for the same
 money, the same students and Julda's one pair of hands.
 
+## The game in one page (proposal, 2026-12-01)
+
+Aram, 2026-12-01: rework "inside the pavilion" into a place people want to explore, and make producing work a
+core mechanic. The boards are on the design canvas https://claude.ai/artifact/BCRYwWETiJNsdf8zojmtSK, page
+"The Tesa". Nothing below is built yet; the numbers are first guesses, to be tuned with the sims.
+
+**One goal:** be the pavilion everyone talks about on 22 November and take the Golden Lion (score below,
+unchanged: jury 40, press 30, word of mouth 30).
+
+**Two places, one loop:** the studio, where work is made, and the city, where it is shown and talked about.
+
+1. **Make** (the Tesa): queue works, crew them with students, feed them materials, find them a place.
+2. **Show**: on the floor for visitors, and out on walks, the performance. A good work makes a walk land.
+3. **Talk shop** with the other pavilions. A strong show is your best line; a weak one is theirs.
+4. **Standing** comes back from both: one number per pavilion plus one for the public, added up into the
+   rank. Standing lifts the students' spirit, and spirit makes the next work better. Back to 1.
+
+Tony sits beside the loop: he pays when the work is good and holds back when it isn't.
+
+**Six rules**
+
+1. Works are the point. Everything else exists to make better ones and get them seen.
+2. Quality = craft × spirit. Craft is the crew's level against the work's; spirit is whether they believe
+   in it. Fatigue, heat and nerves fold into spirit instead of being separate needs on screen.
+3. Space is the hard limit: two casting tables, eight storage slots, five gallery bays. A work with nowhere
+   to go stops the line.
+4. Standing is earned outside, through walks and talk shop. It is the rank, and it feeds spirit.
+5. Money follows quality: Tony's stipend and the sales follow the quality of what is on show.
+6. Two people, never enough: Zadik and Aram are needed at the tables, on the walks and in the talks.
+   Every morning you choose where they are.
+
+**A day:** morning, set the queue, the crew and who goes out. During the day it runs on its own: boats come and
+go, and cards interrupt. In the evening, works come out for review, then the ticker and the rank.
+**A week:** one walk, one or two talks, a barge. Something breaks; something lands.
+
+**Lose:** run out of money twice (as now), or the hall goes quiet, with no new work on the floor for two weeks.
+
+## Making the work (proposal, 2026-12-01)
+
+### The Tesa and its little world
+
+- The hall keeps Tesa 41's 27 × 17 m, redrawn as stations you can tap. Each station tells you what
+  happens there and what state it is in, and gives you something true to learn, such as how plaster sets, why
+  pigment goes into the wet mix, or what the Arsenale's tese were. The stations are the order board,
+  materials, molds, the two casting tables, curing racks, finishing, storage, the skip, the water door, the
+  break table on the quay, Julda's desk, and the gallery bays. Works on show are tappable too.
+- The model runs out past the water door: the quay and pontoon, the Rio delle Galeazze north to the Arsenale
+  water gate between its towers, and the lagoon beyond. Barges with plaster, the topo, Tony's water taxi, the
+  vaporetto across the gate, works leaving for walks and coming back all move on it. A small timetable shows
+  today's boats. The Navy gate and its ID queue are on the land side.
+- Everything is drawn in code and printed in riso inks (see the canvas), so a work cast in a new colour can be
+  "printed" live.
+
+### Orders and the queue
+
+- Works are produced from **orders** on the board. The catalogue lists what the studio can make with size (S,
+  M, L, XL), crew, materials and days. Recipes are as in Works above.
+- Two casting tables mean two orders in production at once; up to three more wait. An order starts when both
+  its crew and its materials are free.
+- Crew per order: unit 2, slab 3, the Flag (six units) 3, column 4, Who's Afraid 5, Big Red 6.
+- **Size and intricacy unlock by level.** Level 1: units. Level 2: slabs and matched multiples (the Flag).
+  Level 3: columns, panels and engraved detail (Who's Afraid, The Seven). Level 4: walls and Big Red. Level 5:
+  commissions (a collector's colour, a pavilion's request).
+
+### Students: recruit, inspire, train
+
+- **Recruit** by visiting Prof. Mazzoni's class. It takes half a day of Zadik or Aram. Who signs up follows our
+  standing, and a strong week brings level 2s.
+- **Experience** comes from every finished work and every walk carried; a cracked cast still teaches a
+  little. The crew's level is the average of who is at the table.
+- **Spirit** (0–100, per student) is the one mood number. It follows standing, drifts down with repetitive
+  orders, long days and heat, and goes up when someone explains why the work matters.
+- **Inspire** is a short talk in the talk-shop comic strip: three rounds, three ways to put it.
+  - *Explain the idea.* Why multiples, why plaster, why the walk. Works on the curious; needs Zadik.
+  - *Encourage their hands.* Quick, and works on the tired.
+  - *Show them.* Take them on the next walk. It costs a day and lasts a week.
+
+  Read the student right and spirit jumps; preach at someone who wanted a coffee and it drops.
+
+### Quality
+
+`quality = craft × spirit`, as a 0–100 score with four parts shown on the review card:
+
+- **craft:** crew level against the work's level;
+- **finish:** time in finishing, whether the racks were rushed;
+- **match:** how alike the pieces of a multiple are;
+- **spirit:** as above.
+
+Good standing with visitors and pavilions keeps spirit up, and the work comes out well. Poor standing gives
+subpar work: visitors enjoy it less, it gives talk shop less to say, and Tony is not pleased. Below 25 the cast
+fails, as now.
+
+### Placing the work
+
+- A finished work must go somewhere: a **bay** on the gallery floor (seen by visitors), a **storage** slot
+  (waits, wrapped), or out on a **walk** by boat. A full floor and full storage stop the tables.
+- The floor is laid out by dragging works onto bays in a top-down view. The hall score rewards:
+  - breathing room around each work (Zadik: "Leave a space, so they breathe.");
+  - a strong first sight from the doors;
+  - a visitor route that loops past every bay.
+
+  It penalises small works far from Julda's desk (theft) and a workshop visitors can see into.
+
+### Review
+
+When a work comes out of finishing, an alert says it is ready for review. The review card shows the work
+printed from several angles: three-quarter, front, side, from above, and, once it has walked, on the street.
+With them come its quality and parts, who will like it (visitors, jury, the pavilions it touches), and Tony's
+verdict. You then put it on show, send it on a walk, store it, or recast a weak piece. The crew gains
+experience.
+
+### Built (2026-12-01)
+
+- Code: `prototype/make.js` (the model: catalogue, queue, line, crew, quality, placing, hall score; no DOM),
+  `prototype/art.js` (each work as boxes, drawn clean in its own colours in the hall and on paper),
+  `prototype/tesa-ui.js` + `tesa-css.js` (the station panel and the boards: work orders, the crew and
+  Inspire, the floor, the review card). `studio.js` draws the bays, the works where they are, and the
+  pins; `proto.js` runs the line with the clock and ties it to walks, barges, money and visitors.
+- Folio's eight placed works and the Seven stay as the fixed opening show (tappable, with a note each).
+  The season's new works go on five taped bays on free floor (`BAYS` in make.js).
+- The Flag and Carrying start wrapped in storage; walks take works out (a Flag counts six units) and bring
+  them home "walked", which adds the street view to their review card. Carriers are the free crew.
+- Levels rise on a curve (`XP_AT`): level 2 about two weeks in, 3 about six, 4 about three months. The
+  studio's level is the average of its six best students; Zadik and Aram raise craft at the tables but
+  not the level.
+- A full floor and full storage stop the tables, so any work can be **broken up** (into the skip, two
+  taps) to make room. Selling a work to Tony is a possible second outlet, not built.
+- The hall going quiet (no new work on the floor for two weeks) ends the game, with warnings at 7 and 11
+  days. A barge is €999 (plaster, pigment, resin and a little ply and foam).
+- Numbers are first guesses from the boards, not tuned.
+
 ## Money
 
 | | |
@@ -351,6 +482,45 @@ for the Lion. Less clicking, more reading people and reacting.
   **Balanced.** before a bake. Writing one: `pavilions/duels/<id>.json` (version 2; the brief is DUELS.md in
   Dropbox research_notes, the scene brief SCENES.md; check a scene with `tools/preview-scene.mjs`).
   `bake-pavilions.mjs` writes the shape to `data/duels/<id>.json` and the words to `game-pavilions.json`.
+
+### Talking shop (v3, in development 2026-12-01, `prototype/talk.js`, Austria first)
+The battle of wits had too much reading and no clear picture of what was going on. Talking shop replaces it,
+one pavilion at a time (a pavilion with `game/pavilions/talks/<id>.json` gets it; the rest keep v2):
+- **A comic strip.** Two big paper caricatures face off in front of the pavilion's scene (`avatars/<who>.svg`:
+  Zadik from the press photos; the other pavilion's artist), lines in speech bubbles with the speaker's name,
+  typed out with their chatter. A tap finishes a line, a second tap moves on.
+- **Three rounds.** They open with a line; the player picks one of four directions: **Suck up** (charm),
+  **Go underhanded** (cunning), **Get clever** (learning), **Be sincere** (presence). Then the exchange plays by
+  itself (two or three lines), a stamp says how it went (Charmed! Ouch! Touché! Bravo! or Flop.), and the crowd
+  swings. Each button shows what the move does, the speaker's skill and the odds (good / fifty-fifty / long shot).
+- **The odds** (`team.js`): the speaker's skill, what this pavilion responds to (`likes`), who they warm to
+  (`favours`: some of us do better at some pavilions), and the moment (the same trick twice is weaker; a needle
+  works on someone rattled, flattery on someone smug).
+- **The meters:** who the crowd is with (−6 … 6, a tug of war; twelve paper visitors change colour) and how much
+  they like us (hearts). The result feeds the same rewards as v2 (buzz, followers, a critic, a collector's
+  lead, regard, an introduction).
+- **Nothing moves:** every box is sized by the viewport, never by the words; the four buttons stay on screen
+  (greyed while the exchange plays), and the meter animates with transforms only.
+- **Who goes (2026-12-01): Zadik and Aram** to start (`team.js` ROSTER, TRAITS). The talk opens on a picker
+  (hovering a card swaps the face). **Zadik** (from the 2026 portrait: salt-and-pepper curls, white beard, dark
+  moustache, black tee, one finger up): presence 5, cunning 1; a known face, so the crowd starts even; never
+  loses his cool. **Aram** (cap, wire glasses, white tee, mustard straps, the camera with the furry mic):
+  witty and quiet (cunning 5, presence 1); always filming, so every line that lands is a clip he posts
+  (+180 followers each); a hot head: two flops in a row and he snaps, and the next line is a jab at their curator
+  whatever was picked, at worse odds; curators can't stand him (a jab sends any curator over to them). A talk
+  script has his own lines under `voices.aram` (open, rounds, snap, end); the default lines are Zadik's.
+- **Hand-drawn (2026-12-01):** avatars are inked (a dark outline under a slight wobble filter), the scene wobbles
+  a little, and the lettering is Shantell Sans (loaded from Google Fonts by talk.js; self-host it before
+  shipping). Bubbles are drawn SVG outlines stretched to the words, and their shape says how a line is meant:
+  said, sweet (flattery that lands), shouted (a jab that lands, or their comeback), flat (a miss: dashed, grey,
+  drooping), snap (Aram losing it, red). Five looks for everything are being auditioned on a design canvas
+  (sketchbook, biro, riso, marker, linocut); the game takes the chosen one.
+- **Next:** Julda and Bibiana, and a level-up path in the studio: study art history (learning), a workshop
+  (charm), gossip at the bar (cunning), meditate, make art, a public-speaking class (presence).
+
+Develop it with the state channel (`game/dev/README.md`): `npm run game`, open `http://localhost:5080/play?dev`,
+then `npm run game:state talk-austria` (or `talk-austria-pick`, `talk-austria-aram`, `talk-austria-snap`,
+`talk-austria-r3`, or any overrides) and the page jumps there.
 
 ### Collectors (2026-11-30, `prototype/collectors.js`)
 - **Red alerts** when the money comes to town (8 May, 18 June, 12 September, 20 October, 16 November): a

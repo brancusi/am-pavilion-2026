@@ -2,8 +2,13 @@
 // game it splits into sim/, map/, render/ and ui/ (see game/DESIGN.md).
 import * as THREE from 'three';
 import { buildStudio } from './studio.js';
+import { makePress, PRESS_GLSL, INK, ANGLE, ID, profileFor } from './press.js';
 import { createSound } from './sound.js';
-import { t, lines, locale, num, money, date, ready } from './i18n.js';
+import { newTeam } from './team.js';
+import { t, lines, locale, tag, num, money, date, ready } from './i18n.js';
+import * as MK from './make.js';
+import { createTesaUI } from './tesa-ui.js';
+import { shapeOf, drawWork } from './art.js';
 
 // Everything is looked up inside the game's root (stage.js mounts it), so the page around it can't collide.
 const ROOT = document.querySelector('.tsg') || document;
@@ -18,8 +23,8 @@ const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const progress = (p, k) => ROOT.dispatchEvent(new CustomEvent('tsg:progress', { detail: { p, k } }));
 const breathe = (p, k) => { progress(p, k); return new Promise(r => { const d = () => setTimeout(r, 0); requestAnimationFrame(d); setTimeout(r, 60); }); };
 progress(0.3, 'map');
-let M;
-try { [M] = await Promise.all([fetch(new URL('venice.json', import.meta.url)).then(r => r.json()), ready]); }
+let M, TURF;
+try { [M, TURF] = await Promise.all([fetch(new URL('venice.json', import.meta.url)).then(r => r.json()), fetch(new URL('turf.json', import.meta.url)).then(r => r.json()), ready]); }
 catch (e) { ROOT.dispatchEvent(new Event('tsg:error')); throw e; }
 await breathe(0.45, 'city');
 
@@ -39,6 +44,33 @@ for (let i = 0, p = 0; i < M.rle.length; i += 2) { T.fill(M.rle[i], p, p + M.rle
   }
 }
 const kAt = (x, y) => (x < 0 || y < 0 || x >= W || y >= H) ? K.LAGOON : T[y * W + x];
+// ── Turf: which crew runs each street (game/tools/bake-turf.mjs) ─────────
+// Zones on land (0: nobody's); the Biennale is a blob over the Giardini and the Arsenale, smooth at half resolution.
+const TZ = new Uint8Array(W * H);
+for (let i = 0, p = 0; i < TURF.rle.length; i += 2) { TZ.fill(TURF.rle[i], p, p + TURF.rle[i + 1]); p += TURF.rle[i + 1]; }
+const BLOB = Uint8Array.from(atob(TURF.blob.data), c => c.charCodeAt(0));
+const CREW = TURF.zones;                                      // ['none', 'cannaregio', …, 'sangiorgio', 'biennale']
+const TURF_INK = { none: '#d6d1c6', cannaregio: '#19aea1', castello: '#6d66a2', sanmarco: INK.yellow, sanpolo: '#31a227', santacroce: '#aeaba3',
+  dorsoduro: '#df413c', giudecca: '#f37945', sangiorgio: '#d6d1c6', biennale: INK.pink };
+const TURF_ANG = { cannaregio: ANGLE.teal, castello: ANGLE.blue, sanmarco: ANGLE.yellow, sanpolo: ANGLE.teal, santacroce: ANGLE.key, dorsoduro: ANGLE.red, giudecca: ANGLE.orange, biennale: ANGLE.pink };
+const blobAt = (x, y) => { const bx = Math.max(0, Math.min(TURF.blob.w - 1, (x / 2) | 0)), by = Math.max(0, Math.min(TURF.blob.h - 1, (y / 2) | 0)); return BLOB[by * TURF.blob.w + bx] / 255; };
+const inBiennale = (x, y) => blobAt(x, y) > 0.44;
+const zoneAt = (x, y) => (x < 0 || y < 0 || x >= W || y >= H) ? 0 : inBiennale(x, y) ? CREW.indexOf('biennale') : TZ[(y | 0) * W + (x | 0)];
+const crewAt = (x, y) => CREW[zoneAt(x, y)];
+// What each crew does to a walk on its turf (proposals, from the design canvas's crews board). see: how fast
+// people notice the procession; follow: how many tag along; buzz: what a pair of eyes is worth; tell: how fast word
+// of mouth spreads from here; vigili: how near and how quick the vigili are; jam: suitcases stuck on bridges.
+const CREW_PLAY = {
+  sanmarco:   { see: 1.5, follow: 1.6, buzz: 0.8, tell: 0.7, vigili: 1.6 },   // the Umbrellas: the biggest crowd, and fined by someone
+  cannaregio: { tell: 1.5, follow: 1.2 },                                    // the Spritz Club: word of mouth starts here, and it's kind
+  castello:   { see: 0.9, tell: 1.3, buzz: 1.1 },                            // the Laundry Lines: our neighbours
+  biennale:   { see: 0.8, buzz: 1.6, tell: 1.2 },                            // the Lanyards: fewer eyes, but they count
+  dorsoduro:  { buzz: 1.3 },                                                 // the Red Dots: collectors
+  sanpolo:    { see: 1.1, tell: 1.8 },                                       // the Market: the gossip hub
+  santacroce: { see: 0.8, tell: 0.6, jam: 2.5 },                             // the Arrivals: suitcases on every bridge
+  giudecca:   { see: 0.6, tell: 0.8 },                                       // the Far Side: quiet
+};
+const play = (z, k) => CREW_PLAY[z]?.[k] ?? 1;
 const COST = new Uint8Array(16);
 COST[K.MAIN] = 10; COST[K.CALLE] = 11; COST[K.CAMPO] = 10; COST[K.BRIDGE] = 16; COST[K.QUAY] = 10; COST[K.GRASS] = 13;
 const walk = (x, y) => COST[kAt(x, y)] > 0;
@@ -64,6 +96,7 @@ THREE.ColorManagement.enabled = false;
 const renderer = new THREE.WebGLRenderer({ canvas: glCanvas, antialias: true, powerPreference: 'high-performance' });
 renderer.outputColorSpace = THREE.LinearSRGBColorSpace;
 renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+const press = makePress(THREE, renderer), PU = press.PU;
 const scene = new THREE.Scene();
 const camera = new THREE.PerspectiveCamera(38, 16 / 9, 1, 3000);
 camera.up.set(0, 0, -1);
@@ -76,25 +109,43 @@ scene.add(hemi, sun);
 // campi, shadows, the flood and the lamps.
 const mapTex = new THREE.DataTexture(T, W, H, THREE.RedFormat, THREE.UnsignedByteType);
 mapTex.magFilter = mapTex.minFilter = THREE.NearestFilter; mapTex.unpackAlignment = 1; mapTex.needsUpdate = true;
-// Sunlit and bright: lagoon and canals in clear turquoise, warm stone, lush green.
-const PAL = ['#14a7bd', '#2cc7cf', '#fbefd5', '#d9774b', '#f6e7c8', '#fcf2dc', '#f3dfba', '#fffaf0', '#ead5ae', '#78c255', '#efd9b2', '#e9d6b0', '#f6e8cf', '#f1e2c7'].map(C);
+// Printed: paper ground, every street tinted in its crew's ink (open ground stronger than calli, a full-ink band
+// along each turf's edge), canals solid blue and the lagoon a lighter blue that turns to dots as you come in. The
+// Biennale is pink, a wobbly blob, the only turf whose ink spills onto the water.
+const zoneTex = new THREE.DataTexture(TZ, W, H, THREE.RedFormat, THREE.UnsignedByteType);
+zoneTex.magFilter = zoneTex.minFilter = THREE.NearestFilter; zoneTex.unpackAlignment = 1; zoneTex.needsUpdate = true;
+const blobTex = new THREE.DataTexture(BLOB, TURF.blob.w, TURF.blob.h, THREE.RedFormat, THREE.UnsignedByteType);
+blobTex.magFilter = blobTex.minFilter = THREE.LinearFilter; blobTex.unpackAlignment = 1; blobTex.needsUpdate = true;
 const U = {
-  uMap: { value: mapTex }, uSize: { value: new THREE.Vector2(W, H) }, uTime: { value: 0 }, uNight: { value: 0 },
+  uMap: { value: mapTex }, uZone: { value: zoneTex }, uBlob: { value: blobTex }, uSize: { value: new THREE.Vector2(W, H) }, uTime: { value: 0 },
   uFlood: { value: 0 }, uFloodC: { value: new THREE.Vector2(M.pois.sanMarco[0] + 0.5, M.pois.sanMarco[1] + 0.5) },
-  uHeat: { value: 0 }, uPal: { value: PAL }, uDetail: { value: 0 },
+  uHeat: { value: 0 }, uDetail: { value: 0 }, uPxCell: { value: 2 },
+  uTurf: { value: CREW.map(z => C(TURF_INK[z] || TURF_INK.none)) }, uTurfAng: { value: CREW.map(z => (TURF_ANG[z] || 45) * Math.PI / 180) },
+  ...PU,
 };
+const GROUND_GLSL = `
+    uniform sampler2D uMap, uZone, uBlob; uniform vec2 uSize; uniform float uTime, uFlood, uHeat, uDetail, uPxCell; uniform vec2 uFloodC;
+    uniform vec3 uTurf[${CREW.length}]; uniform float uTurfAng[${CREW.length}];
+    float kAt(vec2 c){ if (c.x < 0.0 || c.y < 0.0 || c.x >= uSize.x || c.y >= uSize.y) return 0.0; return floor(texture2D(uMap, (c + 0.5) / uSize).r * 255.0 + 0.5); }
+    float zAt(vec2 c){ if (c.x < 0.0 || c.y < 0.0 || c.x >= uSize.x || c.y >= uSize.y) return 0.0; return floor(texture2D(uZone, (c + 0.5) / uSize).r * 255.0 + 0.5); }
+    float h21(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+    float vn(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f);
+      return mix(mix(h21(i), h21(i + vec2(1.0, 0.0)), f.x), mix(h21(i + vec2(0.0, 1.0)), h21(i + vec2(1.0, 1.0)), f.x), f.y); }
+    // The Biennale: the baked blob, wobbled by world-fixed noise (so it keeps its shape at every zoom), cut at 0.42.
+    float blobAt(vec2 p){
+      float v = texture2D(uBlob, p / uSize).r;
+      float n = (vn(p / 22.0) - 0.5) * 1.05 + (vn(p / 8.0 + 9.0) - 0.5) * 0.26;
+      return smoothstep(0.405, 0.435, v + n * min(1.0, v * 3.0));
+    }`;
 const ground = new THREE.Mesh(new THREE.PlaneGeometry(W + 1600, H + 1600), new THREE.ShaderMaterial({
   uniforms: U,
   vertexShader: `varying vec2 vP; void main(){ vec4 w = modelMatrix * vec4(position,1.0); vP = w.xz; gl_Position = projectionMatrix * viewMatrix * w; }`,
-  fragmentShader: `
-    uniform sampler2D uMap; uniform vec2 uSize; uniform float uTime, uNight, uFlood, uHeat, uDetail; uniform vec2 uFloodC; uniform vec3 uPal[14];
+  fragmentShader: PRESS_GLSL + GROUND_GLSL + `
     varying vec2 vP;
-    float kAt(vec2 c){ if (c.x < 0.0 || c.y < 0.0 || c.x >= uSize.x || c.y >= uSize.y) return 0.0; return floor(texture2D(uMap, (c + 0.5) / uSize).r * 255.0 + 0.5); }
     bool isWater(float k){ return k < 1.5; }
     bool isBuilt(float k){ return k == 3.0 || k == 11.0 || k == 12.0 || k == 13.0; }
-    float h21(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
     // Water coverage, interpolated between cell centres: thresholded, it turns the cells' staircases into
-    // canals that bend, with a stone rim that follows them.
+    // canals that bend.
     vec2 cover(vec2 p){
       vec2 q = p - 0.5, i = floor(q), t = fract(q);
       float k00 = kAt(i), k10 = kAt(i + vec2(1.0, 0.0)), k01 = kAt(i + vec2(0.0, 1.0)), k11 = kAt(i + vec2(1.0, 1.0));
@@ -103,53 +154,59 @@ const ground = new THREE.Mesh(new THREE.PlaneGeometry(W + 1600, H + 1600), new T
       return vec2(mix(mix(w.x, w.y, t.x), mix(w.z, w.w, t.x), t.y), mix(mix(l.x, l.y, t.x), mix(l.z, l.w, t.x), t.y));
     }
     void main(){
-      vec2 c = floor(vP), f = fract(vP);
+      vec2 c = floor(vP);
       float k = kAt(c);
       vec2 cv = cover(vP);
       bool wet = cv.x > 0.46 && k != 7.0 && !isBuilt(k);
       if (!wet && isWater(k)) k = 2.0;
-      vec3 col = uPal[int(k)];
-      float ripple = 0.0;
+      float B = blobAt(vP);
+      vec3 col; float id;
       if (wet) {
-        col = mix(uPal[1], uPal[0], clamp(cv.y / max(cv.x, 0.01), 0.0, 1.0));
-        vec2 rp = vec2(vP.x * 0.5 + uTime * 0.25, vP.y * 2.2);
-        vec2 rc = floor(rp), rf = fract(rp);
-        float on = step(0.86, h21(rc)) * step(0.15, rf.x) * step(rf.x, 0.85) * step(0.35, rf.y) * step(rf.y, 0.6);
-        ripple = on * (0.6 + 0.4 * sin(uTime * 2.0 + h21(rc) * 6.28));
-        col = mix(col, vec3(0.78, 0.92, 0.91), ripple * 0.5);
-        col *= 0.9 + 0.1 * smoothstep(0.46, 0.75, cv.x);                 // shallower, darker by the walls
-        col = mix(col, vec3(0.2, 0.36, 0.36), (1.0 - smoothstep(0.46, 0.5, cv.x)) * 0.5);   // the waterline
+        // Canals nearly solid, the lagoon lighter; the Biennale knocks the blue out and prints its pink dots instead.
+        float lag = clamp(cv.y / max(cv.x, 0.01), 0.0, 1.0);
+        col = pTint(P_PAPER, P_BLUE, mix(0.95, 0.55, lag) * (1.0 - B * 0.9), 0.2618, 1.0);
+        if (B > 0.5) col = uCell < 0.5 ? mix(P_PAPER, P_PINK, 0.42) : mix(col, P_PINK, pDot(0.5, 1.309, 1.0));
+        // Ripples: little dashes of paper where the ink didn't take.
+        vec2 rp = vec2(vP.x * 0.5 + uTime * 0.25, vP.y * 2.2), rc = floor(rp), rf = fract(rp);
+        float on = step(0.88, h21(rc)) * step(0.15, rf.x) * step(rf.x, 0.85) * step(0.35, rf.y) * step(rf.y, 0.6);
+        col = mix(col, P_PAPER, on * step(0.5, sin(uTime * 2.0 + h21(rc) * 6.28)) * 0.8 * (1.0 - B));
+        id = B > 0.5 ? ${ID.biennale}.0 : ${ID.water}.0;
       } else {
-        float e = isBuilt(k) || k == 7.0 ? 0.0 : smoothstep(0.3, 0.42, cv.x);   // istrian stone along the water
-        // Close up: masegni (the grey trachyte paving) in a herringbone of slabs.
-        if (k == 4.0 || k == 5.0 || k == 6.0 || k == 8.0) {
-          vec2 g = vP * vec2(2.0, 3.0); vec2 gi = floor(g); g.x += mod(gi.y, 2.0) * 0.5; vec2 gf = fract(g);
-          float seam = 1.0 - step(0.06, gf.x) * step(0.06, gf.y);
-          col *= 1.0 - (0.05 * seam + 0.025 * h21(floor(g))) * uDetail;
-          if (k == 6.0) col *= 1.0 - 0.06 * min(step(fract(vP.x * 0.5), 0.03) + step(fract(vP.y * 0.5), 0.03), 1.0);
+        float z = zAt(c);
+        int zi = int(z);
+        vec3 ink = uTurf[0]; float ang = 0.785;
+        for (int i = 0; i < ${CREW.length}; i++) if (i == zi) { ink = uTurf[i]; ang = uTurfAng[i]; }
+        bool open = k == 2.0 || k == 6.0 || k == 8.0 || k == 10.0;
+        float cov = open ? 0.5 : 0.28;
+        // The rim: a band of full ink inside each turf's edge, a few pixels wide whatever the zoom.
+        float r = 3.0 / uPxCell;
+        if (z > 0.5 && r > 0.35) {
+          float d = 0.0;
+          for (int i = 0; i < 8; i++) { float a = float(i) * 0.785; if (abs(zAt(floor(vP + vec2(cos(a), sin(a)) * r)) - z) > 0.5) d = 1.0; }
+          cov = mix(cov, 1.0, d);
         }
-        if (k == 7.0) { col *= 0.93 + 0.07 * step(0.5, fract((vP.x + vP.y) * 2.5)); }
-        if (k == 9.0) { col *= 0.94 + 0.06 * h21(floor(vP * 3.0)); }
-        col = mix(col, vec3(1.0, 0.99, 0.96), e * 0.85);
+        if (z < 0.5) cov *= 0.6;
+        if (k == 9.0) { ink = P_TEAL; ang = 0.785; cov = 0.7; }
+        if (B > 0.5) { ink = P_PINK; ang = 1.309; cov = open || k == 9.0 ? 0.55 : 0.36; }
+        col = pTint(P_PAPER, ink, cov, ang, uLandDots);
+        if (k == 7.0) col = mix(col, P_PAPER, 0.35);   // bridges: pale stone
+        // Shadows: the blue plate, off the houses' south-east.
         float sk = kAt(floor(vP - vec2(0.42, 0.42)));
-        if (isBuilt(sk) && !isBuilt(k)) col *= vec3(0.74, 0.74, 0.88);   // shadows go violet, not grey
+        if (isBuilt(sk) && !isBuilt(k)) col = pShade(col, 0.4);
         if (uFlood > 0.0) {
-          float d = distance(vP, uFloodC);
-          float fl = (1.0 - smoothstep(16.0, 26.0, d)) * uFlood;
-          float a = sin(vP.x * 1.3 + vP.y * 0.8 + uTime * 0.6);
-          col = mix(col, vec3(0.38, 0.63, 0.66) + 0.04 * a, fl * 0.6);
-          if (fl > 0.5 && abs(fract(vP.y * 0.25) - 0.5) < 0.07 && k == 6.0) col = vec3(0.55, 0.42, 0.33);
+          float fl = (1.0 - smoothstep(16.0, 26.0, distance(vP, uFloodC))) * uFlood;
+          col = mix(col, P_BLUE, pDot(fl * 0.6, 0.2618, 1.0));
         }
+        id = B > 0.5 ? ${ID.biennale}.0 : k == 9.0 ? ${ID.grass}.0 : z > 0.5 ? ${ID.land}.0 + z * 12.0 : ${ID.land}.0;
       }
-      col = mix(col, col * vec3(1.06, 1.0, 0.9) + vec3(0.03, 0.02, 0.0), uHeat);
-      vec3 night = col * vec3(0.22, 0.25, 0.38);
+      col = mix(col, col * vec3(1.04, 1.0, 0.9) + vec3(0.03, 0.02, 0.0), uHeat);
+      vec3 night = pNight(col);
       if (!wet && !isBuilt(k)) {
         vec2 lc = floor(vP / 3.0); vec2 lp = (lc + vec2(0.2 + 0.6 * h21(lc), 0.2 + 0.6 * h21(lc + 7.3))) * 3.0;
-        night += vec3(0.95, 0.72, 0.35) * 0.45 * (1.0 - smoothstep(0.0, 1.5, distance(vP, lp))) * step(0.3, h21(lc + 3.1));
+        night = mix(night, P_YELLOW, pDot(0.8 * (1.0 - smoothstep(0.0, 1.5, distance(vP, lp))) * step(0.3, h21(lc + 3.1)), 0.0, 1.0) * uNight);
       }
-      if (wet) night += vec3(0.9, 0.7, 0.4) * ripple * 0.06;
-      col = mix(col, night, uNight);
-      gl_FragColor = vec4(col, 1.0);
+      col = uNight > 0.0 ? night : col;
+      gl_FragColor = vec4(col, id / 255.0);
     }`,
 }));
 ground.rotation.x = -Math.PI / 2; ground.position.set(W / 2, 0, H / 2);
@@ -213,59 +270,48 @@ for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
   rects.push({ x, y, w, h, key: hk, height, c });
 }
 const boxGeo = new THREE.BoxGeometry(1, 1, 1); boxGeo.translate(0, 0.5, 0);
-const bU = { uNight: { value: 0 }, uHeat: { value: 0 }, uDetail: { value: 0 } };
+// uMerge: far out, a block shares its turf's id, so the key line traces turf and water, not every house.
+const bU = { uHeat: { value: 0 }, uDetail: { value: 0 }, uMerge: { value: 1 }, ...PU };
 const blockMat = new THREE.ShaderMaterial({
   uniforms: bU,
   vertexShader: `
-    attribute vec3 aRoof; attribute vec3 aWall; attribute vec2 aSeed;
-    varying vec3 vN, vL, vS, vW, vRoof, vWall; varying vec2 vSeed;
+    attribute vec3 aRoof; attribute vec3 aWall; attribute vec2 aSeed; attribute float aZone;
+    varying vec3 vN, vL, vS, vW, vRoof, vWall; varying vec2 vSeed; varying float vZone;
     void main(){
       vec4 w = modelMatrix * instanceMatrix * vec4(position, 1.0);
       vS = vec3(length(instanceMatrix[0].xyz), length(instanceMatrix[1].xyz), length(instanceMatrix[2].xyz));
-      vL = position * vS; vN = normal; vW = w.xyz; vRoof = aRoof; vWall = aWall; vSeed = aSeed;
+      vL = position * vS; vN = normal; vW = w.xyz; vRoof = aRoof; vWall = aWall; vSeed = aSeed; vZone = aZone;
       gl_Position = projectionMatrix * viewMatrix * w;
     }`,
-  fragmentShader: `
-    uniform float uNight, uHeat, uDetail;
-    varying vec3 vN, vL, vS, vW, vRoof, vWall; varying vec2 vSeed;
+  fragmentShader: PRESS_GLSL + `
+    uniform float uHeat, uDetail, uMerge;
+    varying vec3 vN, vL, vS, vW, vRoof, vWall; varying vec2 vSeed; varying float vZone;
     float h21(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
     void main(){
-      vec3 col; float glow = 0.0;
+      vec3 col; float glow = 0.0, id;
+      float turfId = vZone > 8.5 ? ${ID.biennale}.0 : vZone > 0.5 ? ${ID.land}.0 + vZone * 12.0 : ${ID.land}.0;
       if (vN.y > 0.5) {
-        vec2 p = vL.xz, hs = vS.xz * 0.5;
-        float edge = min(hs.x - abs(p.x), hs.y - abs(p.y));
-        bool alongX = vS.x > vS.z;
-        float along = alongX ? vW.z : vW.x, across = alongX ? vW.x : vW.z;
-        // Coppi: rows of curved tiles, staggered, with a ridge down the middle.
-        float rows = 0.5 + 0.5 * sin(along * 16.0);
-        float stag = step(0.5, fract(across * 3.0 + step(0.5, fract(along * 2.546)) * 0.5));
-        float tiles = vSeed.y < 0.5 ? rows * (0.85 + 0.15 * mix(1.0, stag, uDetail)) : 0.5;
-        col = vSeed.y < 0.5 ? vWall * 1.04 : vRoof * (0.92 + 0.08 * tiles);   // houses: the cornice band
-        float ridge = 1.0 - smoothstep(0.0, 0.05, abs(alongX ? p.y : p.x));
-        if (vSeed.y < 0.5) col *= 1.0 - 0.1 * ridge * uDetail;
-        col *= mix(0.8, 1.0, smoothstep(0.04, 0.13, edge));
-        // Lichen and patched tiles, close up.
-        col *= 1.0 - 0.06 * step(0.92, h21(floor(vW.xz * 4.0))) * uDetail;
+        // From above: the house's own ink (the cornice band round its roof), a landmark's stone roof.
+        col = vSeed.y < 0.5 ? vWall : vRoof;
+        id = mix(${ID.roof}.0, turfId, uMerge);
       } else {
-        float shade = vN.x > 0.5 ? 0.8 : vN.x < -0.5 ? 0.6 : vN.z > 0.5 ? 0.88 : 0.66;
-        col = vWall * shade;
+        // Walls: the blue plate shades the sides away from the sun; windows are the key, lit gold at night.
+        float s = vN.x > 0.5 ? 0.12 : vN.x < -0.5 ? 0.36 : vN.z > 0.5 ? 0.0 : 0.26;
+        col = pShade(vWall, s);
         float along = abs(vN.x) > 0.5 ? vW.z : vW.x;
         float fy = fract(vW.y / 0.42), fx = fract(along * 2.0);
         float win = step(0.42, fy) * step(fy, 0.78) * step(0.32, fx) * step(fx, 0.68) * step(0.35, vW.y) * step(vW.y, vS.y - 0.1);
         float lit = step(0.5, h21(floor(vec2(along * 2.0, vW.y / 0.42)) + vSeed.x));
-        // Venetian green shutters on some windows; white stone sills.
-        float shut = step(0.6, h21(floor(vec2(along * 2.0, vW.y / 0.42)) + vSeed.x + 3.0)) * uDetail;
-        float sill = step(0.38, fy) * step(fy, 0.42) * step(0.28, fx) * step(fx, 0.72) * step(0.35, vW.y) * uDetail;
-        vec3 wcol = mix(col * 0.55, vec3(0.16, 0.58, 0.4), shut);
-        col = mix(col, wcol, win);
-        col = mix(col, vec3(0.95, 0.93, 0.88), sill * 0.8);
-        col *= mix(0.7, 1.0, smoothstep(0.0, 0.45, vW.y));
+        float shut = step(0.6, h21(floor(vec2(along * 2.0, vW.y / 0.42)) + vSeed.x + 3.0));
+        win *= step(0.5, uDetail + 0.45);
+        col = mix(col, P_KEY, win * 0.9);
         glow = win * lit * (1.0 - shut);
+        id = mix(abs(vN.x) > 0.5 ? ${ID.wallX}.0 : ${ID.wallZ}.0, turfId, uMerge);
       }
-      col = mix(col, col * vec3(1.05, 1.0, 0.9) + vec3(0.03, 0.02, 0.0), uHeat);
-      col = mix(col, col * vec3(0.2, 0.23, 0.36), uNight);
-      col = mix(col, vec3(0.96, 0.78, 0.36), glow * uNight * 0.95);
-      gl_FragColor = vec4(col, 1.0);
+      col = mix(col, col * vec3(1.04, 1.0, 0.9) + vec3(0.03, 0.02, 0.0), uHeat);
+      col = pNight(col);
+      col = mix(col, P_YELLOW, glow * uNight * 0.95);
+      gl_FragColor = vec4(col, id / 255.0);
     }`,
 });
 // Each house leans out over its calle (so a calle is 2–4 m between ragged walls, winding with it) and rises
@@ -290,20 +336,23 @@ for (const r of rects) {
 }
 const blocks = new THREE.InstancedMesh(boxGeo, blockMat, rects.length);
 {
-  const aRoof = new Float32Array(rects.length * 3), aWall = new Float32Array(rects.length * 3), aSeed = new Float32Array(rects.length * 2);
+  const aRoof = new Float32Array(rects.length * 3), aWall = new Float32Array(rects.length * 3), aSeed = new Float32Array(rects.length * 2), aZone = new Float32Array(rects.length);
   const m = new THREE.Matrix4(), q = new THREE.Quaternion(), s = new THREE.Vector3(), p = new THREE.Vector3();
   rects.forEach((r, i) => {
     m.compose(p.set((r.x0 + r.x1) / 2, 0, (r.z0 + r.z1) / 2), q, s.set(r.x1 - r.x0, r.height, r.z1 - r.z0));
     blocks.setMatrixAt(i, m);
-    const roof = r.c.kind === K.BLOCK ? C(ROOF[(hash(r.key, 2) * ROOF.length) | 0]) : r.c.roof;
-    const wall = r.c.kind === K.BLOCK ? C(WALL[(hash(r.key, 3) * WALL.length) | 0]) : r.c.wall;
+    // Every house wears its crew's ink; landmarks and the Giardini's pavilions are stone (paper) up top.
+    const z = zoneAt(Math.floor((r.x0 + r.x1) / 2), Math.floor((r.z0 + r.z1) / 2)), ink = C(TURF_INK[CREW[z]] || TURF_INK.none);
+    const roof = r.c.kind === K.BLOCK ? ink : C(INK.paper);
+    const wall = r.c.kind === K.LANDMARK ? C(INK.paper) : ink;
     roof.toArray(aRoof, i * 3); wall.toArray(aWall, i * 3);
-    aSeed[i * 2] = hash(r.key, 6) * 100; aSeed[i * 2 + 1] = r.c.k;
-    r.roofCol = roof;
+    aSeed[i * 2] = hash(r.key, 6) * 100; aSeed[i * 2 + 1] = r.c.k; aZone[i] = z;
+    r.roofCol = ink; r.zone = z;
   });
   boxGeo.setAttribute('aRoof', new THREE.InstancedBufferAttribute(aRoof, 3));
   boxGeo.setAttribute('aWall', new THREE.InstancedBufferAttribute(aWall, 3));
   boxGeo.setAttribute('aSeed', new THREE.InstancedBufferAttribute(aSeed, 2));
+  boxGeo.setAttribute('aZone', new THREE.InstancedBufferAttribute(aZone, 1));
 }
 scene.add(blocks);
 
@@ -319,47 +368,43 @@ const roofs = (() => {
   g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.computeVertexNormals();
   return g;
 })();
-const roofU = { uNight: bU.uNight, uDetail: bU.uDetail };
+const roofU = { uDetail: bU.uDetail, uMerge: bU.uMerge, ...PU };
 const roofMat = new THREE.ShaderMaterial({
   uniforms: roofU,
   vertexShader: `
-    attribute vec3 aCol; attribute float aSeed;
-    varying vec3 vN, vW, vCol; varying float vSeed, vH;
+    attribute vec3 aCol; attribute float aSeed; attribute float aZone;
+    varying vec3 vN, vW, vCol; varying float vSeed, vH, vZone;
     void main(){
       vec4 w = modelMatrix * instanceMatrix * vec4(position, 1.0);
-      vN = normalize(mat3(modelMatrix * instanceMatrix) * normal); vW = w.xyz; vCol = aCol; vSeed = aSeed; vH = position.y;
+      vN = normalize(mat3(modelMatrix * instanceMatrix) * normal); vW = w.xyz; vCol = aCol; vSeed = aSeed; vH = position.y; vZone = aZone;
       gl_Position = projectionMatrix * viewMatrix * w;
     }`,
-  fragmentShader: `
-    uniform float uNight, uDetail;
-    varying vec3 vN, vW, vCol; varying float vSeed, vH;
+  fragmentShader: PRESS_GLSL + `
+    uniform float uDetail, uMerge;
+    varying vec3 vN, vW, vCol; varying float vSeed, vH, vZone;
     float h21(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
     void main(){
       vec3 n = normalize(vN);
-      float sun = 0.68 + 0.42 * max(dot(n, normalize(vec3(-0.45, 0.85, 0.35))), 0.0);
-      // Coppi: channels running down the slope, courses across it.
+      // Far out the roofs wear the turf's ink; come close and the coppi come through in brick orange.
+      vec3 col = mix(vCol, P_ORANGE, smoothstep(0.5, 0.7, uDetail));
+      float sun = dot(n, normalize(vec3(-0.45, 0.85, 0.35)));
+      col = pShade(col, sun > 0.8 ? 0.0 : sun > 0.45 ? 0.22 : 0.45);
+      // Coppi, close up: a channel of key every so often down the slope.
       float across = abs(n.x) > abs(n.z) ? vW.z : vW.x;
-      float chan = 0.5 + 0.5 * sin(across * 34.0);
-      float course = smoothstep(0.0, 0.25, fract(vW.y * 9.0));
-      vec3 col = vCol * (0.86 + 0.14 * chan) * mix(1.0, 0.93 + 0.07 * course, uDetail);
-      // Weathering: patches of older, browner tiles and a little lichen.
-      float old = h21(floor(vW.xz * vec2(7.0, 5.0)) + vSeed);
-      col *= 1.0 - 0.07 * step(0.8, old) * uDetail - 0.04 * old;
-      col = mix(col, vec3(0.55, 0.52, 0.42), step(0.985, h21(floor(vW.xz * 12.0) + vSeed * 3.0)) * 0.3 * uDetail);
-      col *= 1.0 - 0.18 * smoothstep(0.93, 1.0, vH);     // the ridge
-      col *= sun;
-      col = mix(col, col * vec3(0.2, 0.23, 0.36), uNight);
-      gl_FragColor = vec4(col, 1.0);
+      col = mix(col, col * P_SHADE, step(0.86, fract(across * 5.0)) * uDetail * uLandDots * 0.6);
+      col = pNight(col);
+      float turfId = vZone > 8.5 ? ${ID.biennale}.0 : vZone > 0.5 ? ${ID.land}.0 + vZone * 12.0 : ${ID.land}.0;
+      gl_FragColor = vec4(col, mix(${ID.slope}.0, turfId, uMerge) / 255.0);
     }`,
 });
 // The palazzi of San Marco take coppi too; the Basilica, the Salute and the Campanile keep their domes and spire.
 const DOMED = M.landmarks.filter(l => /Campanile|Basilica|Salute|Loggetta/.test(l.name)).map(l => l.at);
 const domed = r => DOMED.some(([x, y]) => x > r.x - 2.5 && x < r.x + r.w + 2.5 && y > r.y - 2.5 && y < r.y + r.h + 2.5);
 const lots = rects.filter(r => r.c.kind === K.BLOCK || (r.c.kind === K.LANDMARK && r.height < 3.2 && !domed(r)));
-for (const r of lots) if (r.c.kind === K.LANDMARK) r.roofCol = C('#b9694a');
+
 {
   const mesh = new THREE.InstancedMesh(roofs, roofMat, lots.length);
-  const aCol = new Float32Array(lots.length * 3), aSeed = new Float32Array(lots.length);
+  const aCol = new Float32Array(lots.length * 3), aSeed = new Float32Array(lots.length), aZone = new Float32Array(lots.length);
   const m = new THREE.Matrix4(), q = new THREE.Quaternion(), s = new THREE.Vector3(), p = new THREE.Vector3(), Y = new THREE.Vector3(0, 1, 0);
   lots.forEach((r, i) => {
     // Inset, so the house's colour shows as a band (the cornice) around its roof from above.
@@ -367,16 +412,19 @@ for (const r of lots) if (r.c.kind === K.LANDMARK) r.roofCol = C('#b9694a');
     r.rise = Math.min(w, d) * 0.24;
     q.setFromAxisAngle(Y, alongX ? 0 : Math.PI / 2);
     mesh.setMatrixAt(i, m.compose(p.set((r.x0 + r.x1) / 2, r.height, (r.z0 + r.z1) / 2), q, alongX ? s.set(w, r.rise, d) : s.set(d, r.rise, w)));
-    r.roofCol.clone().multiplyScalar(0.94 + hash(r.key, 5) * 0.12).toArray(aCol, i * 3); aSeed[i] = hash(r.key, 7) * 50;
+    r.roofCol.toArray(aCol, i * 3); aSeed[i] = hash(r.key, 7) * 50; aZone[i] = r.zone || 0;
   });
   roofs.setAttribute('aCol', new THREE.InstancedBufferAttribute(aCol, 3));
   roofs.setAttribute('aSeed', new THREE.InstancedBufferAttribute(aSeed, 1));
+  roofs.setAttribute('aZone', new THREE.InstancedBufferAttribute(aZone, 1));
   scene.add(mesh);
 }
 
 const nightMats = [];
-const lam = color => { const m = new THREE.MeshLambertMaterial({ color }); nightMats.push(m); return m; };
+const lam = color => { const m = press.inkify(new THREE.MeshLambertMaterial({ color })); nightMats.push(m); return m; };
 // Many copies of one shape, placed once.
+// Close-up detail (chimneys, altane, washing…) is collected here and hidden far out, where it's below a pixel.
+const DETAIL = []; let collecting = false;
 function scatter(geo, mat, items) {
   const mesh = new THREE.InstancedMesh(geo, mat, Math.max(1, items.length));
   const m = new THREE.Matrix4(), q = new THREE.Quaternion(), s = new THREE.Vector3(), p = new THREE.Vector3(), col = new THREE.Color();
@@ -386,10 +434,12 @@ function scatter(geo, mat, items) {
     if (c) mesh.setColorAt(i, col.set(c));
   });
   mesh.count = items.length;
+  if (collecting) DETAIL.push(mesh);
   scene.add(mesh); return mesh;
 }
 
 await breathe(0.66, 'detail');
+collecting = true;
 // ── Close-up detail ─────────────────────────────────────────────────────
 // Venetian chimneys (camini: a stack and a funnel), altane (wooden roof
 // terraces), bridge parapets, wellheads in the campi, bricole in the water,
@@ -443,7 +493,7 @@ await breathe(0.66, 'detail');
   scatter(new THREE.CylinderGeometry(1, 1, 1, 6), lam('#5a4636'), poles);
   scatter(new THREE.CylinderGeometry(1, 1, 1, 6), lam('#f1e9d8'), poles.map(([x, , z]) => [x, 1.12, z, 0.065, 0.06, 0.065]));
 
-  const washing = [], lines = [], WASH = ['#fffcf5', '#ec8e9a', '#4aaab0', '#eac54f', '#2d5287', '#f5f0e4', '#bf3b2f'];
+  const washing = [], lines = [], WASH = ['#f3eee2', '#ff48b0', '#00a99d', '#ffe800', '#0078bf', '#f3eee2', '#e8312f'];
   for (let y = 1; y < H - 1; y++) for (let x = 1; x < W - 1; x++) {
     if (kAt(x, y) !== K.CALLE || hash(x + 5, y) < 0.975) continue;
     const ew = kAt(x - 1, y) === K.BLOCK && kAt(x + 1, y) === K.BLOCK, ns = kAt(x, y - 1) === K.BLOCK && kAt(x, y + 1) === K.BLOCK;
@@ -460,13 +510,14 @@ await breathe(0.66, 'detail');
 }
 
 // Landmark tops: the Campanile's spire, the domes of San Marco and the Salute.
+collecting = false;
 const lead = lam('#a7aca6');
 const LM = Object.fromEntries(M.landmarks.map(l => [l.name, l.at]));
 if (LM['Campanile di San Marco']) {
   const [x, y] = LM['Campanile di San Marco'];
   const spire = new THREE.Mesh(new THREE.ConeGeometry(1.05, 3.2, 4), lam('#7f9b8e'));
   spire.rotation.y = Math.PI / 4; spire.position.set(x + 0.5, 98.6 / M.cell + 1.6, y + 0.5); scene.add(spire);
-  const angel = new THREE.Mesh(new THREE.SphereGeometry(0.22, 8, 6), new THREE.MeshBasicMaterial({ color: '#eac54f' }));
+  const angel = new THREE.Mesh(new THREE.SphereGeometry(0.22, 8, 6), new THREE.MeshBasicMaterial({ color: '#ffe800' }));
   angel.position.set(x + 0.5, 98.6 / M.cell + 3.35, y + 0.5); scene.add(angel);
 }
 const dome = (x, y, r, h) => { const d = new THREE.Mesh(new THREE.SphereGeometry(r, 18, 10, 0, Math.PI * 2, 0, Math.PI / 2), lead); d.position.set(x, h, y); scene.add(d); };
@@ -477,7 +528,7 @@ if (LM['Santa Maria della Salute']) { const [x, y] = LM['Santa Maria della Salut
 // studio's nine tiles (the letters on the slope facing the camera), standing in its own yard: the flag, pallets of
 // units in the nine colours, the skip, and the barge tied up at the water. A pin bobs over the door, and a ring
 // pulses on the ground, to say you can go in.
-const TILES = [['t', '#bf3b2f'], ['h', '#2d5287'], ['e', '#eac54f'], ['s', '#4aaab0'], ['t', '#bf3b2f'], ['u', '#ec8e9a'], ['d', '#a28670'], ['i', '#2d5287'], ['o', '#1b1a17']];
+const TILES = [['t', '#e8312f'], ['h', '#0078bf'], ['e', '#ffe800'], ['s', '#00a99d'], ['t', '#e8312f'], ['u', '#ff48b0'], ['d', '#ff6c2f'], ['i', '#0078bf'], ['o', '#1d1a17']];
 const tesaMesh = (() => {
   const o = M.tesa.outline, [a, b, c2] = o;
   const len = Math.hypot(b[0] - a[0], b[1] - a[1]) * 1.12, wid = Math.hypot(c2[0] - b[0], c2[1] - b[1]) * 1.2;
@@ -522,8 +573,8 @@ const tesaMesh = (() => {
     TILES.forEach(([l, col], i) => {
       g.fillStyle = col; g.fillRect(i * tw, 0, tw, h);
       g.fillStyle = 'rgba(0,0,0,.10)'; for (let y = 10; y < h; y += 22) g.fillRect(i * tw, y, tw, 3);   // courses of tiles
-      g.fillStyle = '#fffcf5'; g.fillRect(i * tw, 0, 4, h);
-      if (letters) { g.font = '600 170px Jost, Futura, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#fffcf5'; g.fillText(l, i * tw + tw / 2, h / 2 + 8); }
+      g.fillStyle = '#f3eee2'; g.fillRect(i * tw, 0, 4, h);
+      if (letters) { g.font = '900 170px "Big Shoulders Stencil", sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#f3eee2'; g.fillText(l, i * tw + tw / 2, h / 2 + 8); }
     });
   });
   const slope = (zE, tex, flip) => {
@@ -534,7 +585,7 @@ const tesaMesh = (() => {
     G.add(new THREE.Mesh(geo, new THREE.MeshLambertMaterial({ map: tex, side: THREE.DoubleSide })));
   };
   slope(wz, roofTex(true), false); slope(-wz, roofTex(false), true);
-  const cap = new THREE.Mesh(new THREE.BoxGeometry(len + EAVE * 2 + 0.06, 0.1, 0.16), lam('#fffcf5')); cap.position.y = yR + 0.02; G.add(cap);
+  const cap = new THREE.Mesh(new THREE.BoxGeometry(len + EAVE * 2 + 0.06, 0.1, 0.16), lam('#f3eee2')); cap.position.y = yR + 0.02; G.add(cap);
   // The yard, in the hall's own frame: x along it, z across.
   const at = (x, z, y = 0) => new THREE.Vector3(x, y, z);
   const box = (w, h, d, col, p, rot = 0) => { const m = new THREE.Mesh(boxGeo, lam(col)); m.scale.set(w, h, d); m.position.copy(p); m.rotation.y = rot; G.add(m); return m; };
@@ -557,13 +608,13 @@ const tesaMesh = (() => {
   { const hull = new THREE.Mesh(boxGeo, lam('#2b2925')); hull.scale.set(0.8, 0.22, 2.3); barge.add(hull);
     const deck = new THREE.Mesh(boxGeo, lam('#7a5b3e')); deck.scale.set(0.66, 0.03, 2.1); deck.position.y = 0.22; barge.add(deck);
     [[-0.12, -0.6], [0.14, -0.45], [-0.1, -0.1], [0.12, 0.15]].forEach(([x, z], n) => { const s = new THREE.Mesh(boxGeo, lam('#e8dfcc')); s.scale.set(0.24, 0.12, 0.3); s.position.set(x, 0.25, z); s.rotation.y = n * 0.4; barge.add(s); });
-    const cab = new THREE.Mesh(boxGeo, lam('#2d5287')); cab.scale.set(0.5, 0.3, 0.36); cab.position.set(0, 0.22, 0.8); barge.add(cab); }
+    const cab = new THREE.Mesh(boxGeo, lam('#0078bf')); cab.scale.set(0.5, 0.3, 0.36); cab.position.set(0, 0.22, 0.8); barge.add(cab); }
   // The pin over the door, and the ring on the ground.
   const pin = new THREE.Group(); scene.add(pin);
-  { const head = new THREE.Mesh(new THREE.SphereGeometry(0.42, 20, 14), new THREE.MeshBasicMaterial({ color: '#bf3b2f' })); head.position.y = 0.62; pin.add(head);
-    const tip = new THREE.Mesh(new THREE.ConeGeometry(0.3, 0.7, 16), new THREE.MeshBasicMaterial({ color: '#bf3b2f' })); tip.rotation.x = Math.PI; tip.position.y = 0.2; pin.add(tip);
-    const dot = new THREE.Mesh(new THREE.CircleGeometry(0.17, 20), new THREE.MeshBasicMaterial({ color: '#fffcf5' })); dot.rotation.x = -Math.PI / 2; dot.position.y = 1.05; pin.add(dot); }
-  const ringMat = new THREE.MeshBasicMaterial({ color: '#bf3b2f', transparent: true, opacity: 0.5, depthWrite: false });
+  { const head = new THREE.Mesh(new THREE.SphereGeometry(0.42, 20, 14), new THREE.MeshBasicMaterial({ color: INK.pink })); head.position.y = 0.62; pin.add(head);
+    const tip = new THREE.Mesh(new THREE.ConeGeometry(0.3, 0.7, 16), new THREE.MeshBasicMaterial({ color: INK.pink })); tip.rotation.x = Math.PI; tip.position.y = 0.2; pin.add(tip);
+    const dot = new THREE.Mesh(new THREE.CircleGeometry(0.17, 20), new THREE.MeshBasicMaterial({ color: '#f3eee2' })); dot.rotation.x = -Math.PI / 2; dot.position.y = 1.05; pin.add(dot); }
+  const ringMat = new THREE.MeshBasicMaterial({ color: INK.pink, transparent: true, opacity: 0.5, depthWrite: false });
   const ring = new THREE.Mesh(new THREE.RingGeometry(0.75, 0.95, 40), ringMat); ring.rotation.x = -Math.PI / 2; scene.add(ring);
   const door = new THREE.Vector3(-len / 2 + (2.5 / 7) * len, 0, wid / 2 + 0.55).applyAxisAngle(new THREE.Vector3(0, 1, 0), -ang).add(G.position);
   ring.position.set(door.x, 0.04, door.z);
@@ -586,6 +637,56 @@ const tesaMesh = (() => {
   const TC = ['#5fb54a', '#6cc04f', '#4a9e44', '#86cb5a'];
   scatter(new THREE.IcosahedronGeometry(1, 0), lam('#ffffff'), spots.map(([x, y]) => { const r = 0.45 + hash(x, y + 3) * 0.4; return [x + hash(x + 1, y), 0.6 + r * 0.5, y + hash(x, y + 1), r, r * 0.8, r, hash(y, x) * 6, TC[(hash(x, y + 9) * 4) | 0]]; }));
 }
+
+// ── The arteries: the tourist runs, printed as roads of suitcase-wheel tracks ──
+// The Wheelie Run (Piazzale Roma, the station, Strada Nova, Rialto, San Marco), the Museum Mile (over the
+// Accademia to the Salute) and the Lanyard March (along the Riva to the Giardini). A paper casing, the road in
+// its ink, two dashed tracks; the same width on screen at every zoom. Far out they sit over the houses.
+const ARTERIES = [['wheelie', INK.yellow, 1], ['museum', INK.yellow, 0.8], ['lanyard', INK.pink, 0.8]];
+const arteryU = { uHalf: { value: 1 }, ...PU };
+const arteries = (() => {
+  const pos = [], dir = [], side = [], col = [], idx = [];
+  const chaikin = pts => { const o = [pts[0]]; for (let i = 0; i < pts.length - 1; i++) { const [a, b] = [pts[i], pts[i + 1]]; o.push([a[0] * 0.75 + b[0] * 0.25, a[1] * 0.75 + b[1] * 0.25], [a[0] * 0.25 + b[0] * 0.75, a[1] * 0.25 + b[1] * 0.75]); } o.push(pts[pts.length - 1]); return o; };
+  for (const [name, ink, wide] of ARTERIES) {
+    let pts = (TURF.routes[name] || []).map(([x, y]) => [x + 0.5, y + 0.5]);
+    if (pts.length < 2) continue;
+    pts = chaikin(chaikin(pts));
+    const c = C(ink), base = pos.length / 3;
+    let along = 0;
+    pts.forEach((p, i) => {
+      const a = pts[Math.max(0, i - 1)], b = pts[Math.min(pts.length - 1, i + 1)];
+      let nx = -(b[1] - a[1]), ny = b[0] - a[0]; const l = Math.hypot(nx, ny) || 1; nx /= l; ny /= l;
+      if (i) along += Math.hypot(p[0] - pts[i - 1][0], p[1] - pts[i - 1][1]);
+      for (const sd of [-1, 1]) { pos.push(p[0], 0.05, p[1]); dir.push(nx, ny); side.push(sd, along, wide); col.push(c.r, c.g, c.b); }
+      if (i) { const k = base + i * 2; idx.push(k - 2, k - 1, k, k - 1, k + 1, k); }
+    });
+  }
+  const g = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('aDir', new THREE.Float32BufferAttribute(dir, 2));
+  g.setAttribute('aSide', new THREE.Float32BufferAttribute(side, 3)); g.setAttribute('aCol', new THREE.Float32BufferAttribute(col, 3)); g.setIndex(idx);
+  const m = new THREE.Mesh(g, new THREE.ShaderMaterial({
+    uniforms: arteryU, side: THREE.DoubleSide,
+    vertexShader: `
+      attribute vec2 aDir; attribute vec3 aSide; attribute vec3 aCol; uniform float uHalf; varying vec2 vU; varying vec3 vCol;
+      void main(){
+        float h = uHalf * aSide.z;
+        vec3 p = position + vec3(aDir.x, 0.0, aDir.y) * aSide.x * h;
+        vU = vec2(aSide.x, aSide.y / h); vCol = aCol;
+        gl_Position = projectionMatrix * viewMatrix * modelMatrix * vec4(p, 1.0);
+      }`,
+    fragmentShader: PRESS_GLSL + `
+      varying vec2 vU; varying vec3 vCol;
+      void main(){
+        float u = abs(vU.x);
+        vec3 col = u > 0.8 ? P_PAPER : vCol;
+        float track = step(abs(u - 0.4), 0.1) * step(0.42, fract(vU.y * 0.8));
+        col = mix(col, P_KEY, track);
+        gl_FragColor = vec4(pNight(col), ${ID.artery}.0 / 255.0);
+      }`,
+  }));
+  m.frustumCulled = false; m.renderOrder = 1; scene.add(m);
+  return m;
+})();
 
 // ── Flow fields (in a worker): the cheapest way from every cell to a place ──
 const FIELD_KEYS = ['arsenaleGate', 'sanMarco', 'tesa41', 'viaGaribaldi', 'zanipolo', 'rialto', 'ferrovia', 'piazzaleRoma', 'accademia', 'santoStefano', 'santaMargherita', 'sanPolo', 'salute', 'giardini', 'stradaNova', 'fondamenteNove', 'zattere', 'vigna', 'formosa'];
@@ -624,7 +725,7 @@ const MAX = 2600;
 const bodyGeo = new THREE.SphereGeometry(1, 10, 6); bodyGeo.scale(0.34, 0.22, 0.26);
 const headGeo = new THREE.SphereGeometry(0.16, 10, 6);
 const unit = new THREE.BoxGeometry(1, 1, 1);
-const dyn = (geo, mat, n) => { const m = new THREE.InstancedMesh(geo, mat, n); m.instanceMatrix.setUsage(THREE.DynamicDrawUsage); m.frustumCulled = false; scene.add(m); return m; };
+const dyn = (geo, mat, n) => { const m = new THREE.InstancedMesh(geo, mat, n); m.instanceMatrix.setUsage(THREE.DynamicDrawUsage); m.frustumCulled = false; m.renderOrder = 2; scene.add(m); return m; };
 const bodies = dyn(bodyGeo, lam('#ffffff'), MAX);
 const heads = dyn(headGeo, lam('#ffffff'), MAX);
 const umbs = dyn(new THREE.ConeGeometry(0.62, 0.2, 8), lam('#ffffff'), MAX);
@@ -634,10 +735,10 @@ const shadowMat = new THREE.MeshBasicMaterial({ color: 0x000000, transparent: tr
 const shadowGeo = new THREE.CircleGeometry(0.36, 12); shadowGeo.rotateX(-Math.PI / 2);
 const shadows = dyn(shadowGeo, shadowMat, MAX);
 const pigeons = dyn(new THREE.BoxGeometry(0.14, 0.08, 0.1), lam('#8e9096'), 160);
-const SHIRTS = ['#ec8e9a', '#eac54f', '#4aaab0', '#f5f0e4', '#2d5287', '#bf3b2f', '#e3a7d6', '#a28670', '#ffffff', '#7fb0d6', '#e88d4f', '#9cc27a'].map(C);
-const HAIR = ['#3b2a20', '#1b1a17', '#7a5a3a', '#c9a46a', '#d8cfbd', '#5a3d2b'].map(C);
-const UMB = ['#bf3b2f', '#2d5287', '#eac54f', '#4aaab0', '#ec8e9a', '#1b1a17', '#f5f0e4'].map(C);
-const FLAGS = ['#bf3b2f', '#eac54f', '#4aaab0', '#ec8e9a', '#2d5287'];
+const SHIRTS = ['#ff48b0', '#ffe800', '#00a99d', '#f3eee2', '#0078bf', '#e8312f', '#e3a7d6', '#ff6c2f', '#ffffff', '#7fb0d6', '#e88d4f', '#9cc27a'].map(C);
+const HAIR = ['#3b2a20', '#1d1a17', '#7a5a3a', '#c9a46a', '#d8cfbd', '#5a3d2b'].map(C);
+const UMB = ['#e8312f', '#0078bf', '#ffe800', '#00a99d', '#ff48b0', '#1d1a17', '#f3eee2'].map(C);
+const FLAGS = ['#e8312f', '#ffe800', '#00a99d', '#ff48b0', '#0078bf'];
 
 // Agents. kind: 0 tourist, 1 student, 2 vigile, 3 named (Julda, Zadik, Aram, Bibiana), 4 someone from another
 // pavilion (in its colour; rivals.js), 5 a spare, waiting off the map to be one (borrow/release).
@@ -659,6 +760,11 @@ const pickTarget = (type = 0) => {
   let r = rnd() * TW; for (const [k, w] of TOURIST_TARGETS) if ((r -= w) <= 0) return k; return 'sanMarco';
 };
 const walkCells = []; for (let i = 0; i < T.length; i++) if (COST[T[i]]) walkCells.push(i);
+function spotNear(k, r = 14) {
+  const [px, py] = M.pois[k];
+  for (let t = 0; t < 30; t++) { const x = px + ((rnd() - 0.5) * r * 2) | 0, y = py + ((rnd() - 0.5) * r * 2) | 0; if (walk(x, y)) return [x, y]; }
+  return null;
+}
 function spawnSpot() {
   if (rnd() < 0.55) {
     const [k] = pick(TOURIST_TARGETS), [px, py] = M.pois[k];
@@ -709,7 +815,7 @@ function voice(i) {
 const LINES = new Proxy({}, { get: (_, k) => lines('lines.' + String(k)) });
 
 // ── Processions: from one person to thirty ──────────────────────────────
-const P12 = ['#bf3b2f', '#2d5287', '#eac54f', '#4aaab0', '#ec8e9a', '#a28670', '#1b1a17', '#fffcf5', '#bf3b2f', '#2d5287', '#eac54f', '#4aaab0'];
+const P12 = ['#e8312f', '#0078bf', '#ffe800', '#00a99d', '#ff48b0', '#ff6c2f', '#1d1a17', '#f3eee2', '#e8312f', '#0078bf', '#ffe800', '#00a99d'];
 // The carriers are Prof. Mazzoni's students, by first name (the studio's roster). Luisa and Lucia stay behind
 // to keep the casting going, so the studio is never empty.
 const CARRIERS = ['Giulio', 'Marianna', 'Riccardo', 'Alice', 'Leonardo', 'Amarildo', 'Lorenzo', 'Anna', 'Mina', 'Gabriele', 'Samuele', 'Cristian', 'Greta', 'Giuseppe', 'Marina', 'Vittoria', 'Maddalena', 'Arianna', 'Rebecca', 'Victoria', 'Elisa', 'Karina', 'Davide', 'Avigail', 'Gloria', 'Edoardo', 'Vittorio', 'Samuel', 'Alessandro', 'Sofia', 'Marco', 'Vlera', 'Letizia'];
@@ -755,7 +861,10 @@ const RULES = {
   students: [2, 34], cross: { 12: 600, 24: 1400, 36: 2600 }, crossDays: 3,
 };
 // What each walk takes out of the studio: units off the racks, and students free to carry them.
-const need = k => ({ one: { units: 1, students: 0 }, flag: { units: 3, students: 3 }, finale: { units: 12, students: 12 }, cross: { units: 0, students: PRESETS.cross.n } })[k];
+// A walk takes works out of the studio (make.js): one unit; the Flag itself; twelve units' worth (a Flag counts six).
+// The Cross is carried by friends of the pavilion too: eight of ours lead.
+const need = k => ({ one: { units: 1, students: 0 }, flag: { units: 3, students: 3, work: 'flag' }, finale: { units: 12, students: 12 }, cross: { units: 0, students: Math.min(8, PRESETS.cross.n) } })[k];
+const listOf = a => { try { return new Intl.ListFormat(tag(), { type: 'conjunction' }).format(a.filter(Boolean)); } catch { return a.filter(Boolean).join(', '); } };
 // Where a walk can go. Every route leaves by the Navy gate and comes home the same way; the busy places
 // draw the biggest crowds, and the vigili.
 const DESTS = {
@@ -797,17 +906,19 @@ function newGame() {
   const [dx, dy] = M.pois.tesa41;
   S = {
     t: 0, day: 0, clock: 8 * 60, money: RULES.start, heard: 0, followers: 0, saw: 0, visits: 0, buzz: 150, tony: 64, events: new Set(),
-    units: 6, curing: 0, castFrac: 0, cast: 0, plaster: 10, pigment: 3, students: 6, casting: 2, orders: [], barge: 1,
+    students: 6, orders: [], barge: 1, make: MK.newMake(rnd), walkWorks: [],
     permit: null, approved: null, fines: 0, bannedUntil: -1, walks: 0, bestSaw: 0, walked: new Set(), unlocked: new Set(['one']),
     cross: null, press: false, pressDay: -99, eveningDay: -99, broke: 0, recent: 0, rank: 0, over: false, stolen: false,
     taxi: { state: 'none', t: 0, s: 0 }, tonyNext: 6, walk: null, members: [], loose: [], walkNames: new Set(), away: new Set(), out: new Set(),
-    crowd: 0, held: 0, route: null, routeLen: 1, done: 0,
+    crowd: 0, held: 0, route: null, routeLen: 1, done: 0, team: newTeam(),
     head: { x: dx + 0.5, y: dy + 0.5, ang: 0, step: 0, state: 'idle', t: 0, trail: [[dx + 0.5, dy + 0.5, 0]] },
   };
-  cards.length = 0; hideCard();
+  MK.seedWorks(S.make); S.make.lvlSeen = MK.studioLevel(S.make);
+  MK.addOrder(S.make, 'unit', '#e8312f', 0);   // the line is running when we open: a red unit on table 1
+  cards.length = 0; hideCard(); tesa?.closeBoard(); tesa?.closeStation();
   $('toasts').replaceChildren(); $('ticker-items').replaceChildren();
   populate('may');
-  queueCard({ kicker: t('card.intro.kicker'), title: t('card.intro.title'), body: t('card.intro.body', { money: money(RULES.start) }), tone: '#bf3b2f', art: artUnits(['#bf3b2f', '#2d5287', '#eac54f', '#4aaab0', '#bf3b2f', '#ec8e9a'], { w: 40, h: 56 }), actions: [[t('card.intro.go')]] });
+  queueCard({ kicker: t('card.intro.kicker'), title: t('card.intro.title'), body: t('card.intro.body', { money: money(RULES.start) }), tone: '#e8312f', art: artUnits(['#e8312f', '#0078bf', '#ffe800', '#00a99d', '#e8312f', '#ff48b0'], { w: 40, h: 56 }), actions: [[t('card.intro.go')]] });
   queueCard({ kicker: t('card.unlocked'), title: t('card.frame.title'), tone: '#CD212A', body: t('card.frame.body'), art: artUnits(['#CD212A'], { w: 60, h: 76 }), actions: [[t('card.ok')]] });
 }
 
@@ -827,8 +938,13 @@ function populate(band) {
       for (let k = 0; k < n; k++) { const m = addAgent(0, x, y, { type: 2, lead: g, tgt: A.tgt[g] }); A.x[m] += (rnd() - 0.5) * 1.6; A.y[m] += (rnd() - 0.5) * 1.6; }
       continue;
     }
-    const type = r < 0.08 ? 3 : r < 0.13 ? 4 : r < 0.2 ? 5 : r < 0.26 ? 6 : 0;
-    const a = addAgent(0, x, y, { type });
+    const type = r < 0.08 ? 3 : r < 0.15 ? 4 : r < 0.22 ? 5 : r < 0.28 ? 6 : 0;
+    // The Arrivals come in at the station and Piazzale Roma; the Lanyards stay in lanyard country; the Venetians
+    // shop where they live.
+    const at = (type === 4 && rnd() < 0.7 ? spotNear(rnd() < 0.55 ? 'ferrovia' : 'piazzaleRoma', 18)
+      : type === 5 && rnd() < 0.5 ? spotNear(pick(['giardini', 'arsenaleGate']), 16)
+      : type === 6 && rnd() < 0.5 ? spotNear(pick(['zanipolo', 'stradaNova', 'santaMargherita']), 20) : null) || [x, y];
+    const a = addAgent(0, at[0], at[1], { type });
     if (type === 5) { A.shirt[a] = 99; A.hair[a] = 1; }
     if (rnd() < pre) A.op[a] = 1;
   }
@@ -860,11 +976,12 @@ function populate(band) {
 
 // Why a walk can't go now, or null.
 function cantGo(k) {
-  const nd = need(k), free = S.students - S.casting;
+  const nd = need(k), free = MK.free(S.make).length, units = MK.unitsReady(S.make);
   if (S.walk) return t('card.plan.walkOut');
   if (S.day <= S.bannedUntil) return t('task.banned', { date: date(isoOf(S.bannedUntil + 1)) });
   if (k === 'cross' && (!S.cross || S.cross.ready > S.day)) return t('card.plan.crossBuilding', { date: date(isoOf(S.cross ? S.cross.ready : S.day)) });
-  if (S.units < nd.units) return t('card.plan.needUnits', { n: nd.units, have: S.units });
+  if (nd.work && !S.make.works.some(w => w.k === nd.work && !w.out && w.place !== 'review')) return t('tesa.walk.needWork', { work: t('tesa.k.' + nd.work) });
+  if (units < nd.units) return t('card.plan.needUnits', { n: nd.units, have: units });
   if (free < nd.students) return t('card.plan.needStudents', { n: nd.students, have: free });
   return null;
 }
@@ -883,8 +1000,14 @@ function startWalk(k, dk, permitted, refused = false) {
   A.n = S.baseN;
   S.members = []; S.loose = [];
   const [dx, dy] = M.pois.tesa41;
+  // The works go out by water with them, and the procession carries their colours.
+  S.walkWorks = takeWorks(k);
+  if (k === 'one' && S.walkWorks[0]) { const w = S.walkWorks[0]; P.works = [[w.cols[0], 0.66, w.cols[1]]]; }
+  if (k === 'finale') P.works = S.walkWorks.flatMap(w => w.k === 'flag' ? [...w.cols, ...w.cols] : [w.cols[0]]).slice(0, 12).map(c => [c, 0.56]);
+  // The carriers are the crew who are free, then friends from the class.
+  const crewFree = MK.free(S.make).map(c => c.name), pool = [...crewFree, ...CARRIERS.filter(n => !S.make.crew.some(c => c.name === n))];
   let who = 0;
-  const carrier = () => { const name = CARRIERS[who++ % CARRIERS.length]; return { i: addAgent(1, dx, dy, { name }), name }; };
+  const carrier = () => { const name = pool[who++ % pool.length]; return { i: addAgent(1, dx, dy, { name }), name }; };
   if (P.cross) {
     // Folio's Cross: an upright and a crossbar half its length, the bar a quarter of the way down from the head.
     const L = P.cross, step = 6, red = '#9E1316', barAt = Math.max(1, Math.round(L * 0.27)), arms = Math.max(1, Math.round(L / 4));
@@ -906,12 +1029,13 @@ function startWalk(k, dk, permitted, refused = false) {
     S.members.push({ i, d: name === 'Bibiana' ? 2 : 3 + m * 4, lat: name === 'Bibiana' ? 1.3 : m % 2 ? -0.85 : 0.85, carry: false, name, back: name === 'Bibiana' });
   });
   // A guest from another pavilion who said they'd carry one of ours.
-  R?.walkStart(e => addAgent(4, dx, dy, { col: e.pal[0] || '#bf3b2f', tgt: 'tesa41' }));
+  R?.walkStart(e => addAgent(4, dx, dy, { col: e.pal[0] || '#e8312f', tgt: 'tesa41' }));
   // Who is out of the studio while the walk is on, and which works went with them.
   S.walkNames = new Set(S.members.map(m => m.name).filter(Boolean));
+  for (const c of S.make.crew) if (S.walkNames.has(c.name)) { c.away = 1e9; c.job = null; }
   Object.assign(S.head, { x: dx + 0.5, y: dy + 0.5, ang: 0, step: 0, state: 'wait', t: 0, trail: [[dx + 0.5, dy + 0.5, 0]] });
   S.route = null; S.routeLen = 1; S.done = 0; S.crowd = 0;
-  S.walk = { k, dk, permitted, protestAt: P.protestAt ? P.protestAt * (D.busy ? 1 : 2) : 0, press: S.press, pressK: S.pressK ?? 1, fined: false, tony: S.tony, snap: { saw: S.saw, heard: S.heard, visits: S.visits, buzz: S.buzz } };
+  S.walk = { k, dk, permitted, protestAt: P.protestAt ? P.protestAt * (D.busy ? 1 : 2) : 0, press: S.press, pressK: S.pressK ?? 1, fined: false, turfs: new Set(), tony: S.tony, snap: { saw: S.saw, heard: S.heard, visits: S.visits, buzz: S.buzz } };
   S.press = false;
   toast('julda', t(permitted ? 'toast.outApproved' : refused ? 'toast.outRefused' : 'toast.outNone', { name: P.name, n: P.n, dest: P.dest }), 'blue');
   setCam('follow');
@@ -934,13 +1058,17 @@ function endWalk() {
   S.tony = clamp(S.tony + Math.min(8, saw / 40), 0, 100);
   const tonyD = Math.round(S.tony - w.tony);
   S.walks++; S.lastWalk = S.day; studio.react('walkHome', 2); S.walked.add(w.k); S.bestSaw = Math.max(S.bestSaw, saw); S.recent += heard;
+  // The works come home walked (the review card shows them on the street now); whoever carried learned something.
+  for (const x of S.walkWorks) { x.out = false; x.walked = true; }
+  S.walkWorks = [];
+  for (const c of S.make.crew) if (S.walkNames.has(c.name)) { c.away = 0; c.xp += 0.5; c.spirit = clamp(c.spirit + 4 + Math.min(6, saw / 80), 0, 100); }
   R?.walkEnd();
   for (let i = S.baseN; i < A.n; i++) A.bub[i] = null;
   A.n = S.baseN; S.members = []; S.loose = []; S.walkNames = new Set();
   S.walk = null; S.route = null; S.placeAt = null; S.head.state = 'idle';
   if (saw > 120 && rnd() < 0.6) { const [a, k] = pick([[640, 'donVenice'], [300, 'deposit'], [150, 'donMilan'], [85, 'catalogues']]); tick(a, t('tick.' + k), 'yellow'); }
   queueCard({
-    kicker: t('card.home.kicker'), title: P.name, tone: w.fined ? '#1f2b48' : '#bf3b2f', art: artWalk(w.k),
+    kicker: t('card.home.kicker'), title: P.name, tone: w.fined ? '#0078bf' : '#e8312f', art: artWalk(w.k),
     body: t('card.home.body', { saw, heard, visits, score: num(gain), tony: (tonyD < 0 ? '−' : '+') + Math.abs(tonyD) }),
     actions: [[t('card.ok')]],
   });
@@ -955,7 +1083,7 @@ function unlocks() {
     queueCard({ kicker: t('card.unlocked'), title: t('card.green.title'), tone: '#008C45', body: t('card.green.body'), art: artUnits(FLAG, { w: 60, h: 66 }), actions: [[t('card.ok')]] });
   } else if (S.walked.has('flag') && !S.unlocked.has('finale')) {
     S.unlocked.add('finale');
-    queueCard({ kicker: t('card.unlocked'), title: t('card.finale.title'), tone: '#eac54f', body: t('card.finale.body'), art: artUnits(P12, { w: 20, h: 50 }), actions: [[t('card.ok')]] });
+    queueCard({ kicker: t('card.unlocked'), title: t('card.finale.title'), tone: '#ffe800', body: t('card.finale.body'), art: artUnits(P12, { w: 20, h: 50 }), actions: [[t('card.ok')]] });
   }
   if (S.bestSaw >= 300 && !S.events.has('crossOffer')) { S.events.add('crossOffer'); queueCard(crossCard()); }
 }
@@ -974,19 +1102,14 @@ function buildCross(ft) {
 function endOfDay() {
   S.clock = 8 * 60 + Math.max(0, S.clock - 20 * 60); S.day++;
   if (S.day >= DAYS) { S.day = DAYS - 1; return theEnd(); }
-  S.units += S.curing; S.curing = 0;
-  const rate = S.casting * RULES.castRate * (season === 'aug' ? 0.8 : 1);
-  S.castFrac += rate;
-  const want = Math.floor(S.castFrac), n = Math.min(want, Math.floor(S.plaster), Math.floor(S.pigment / RULES.pigmentPerUnit + 1e-6));
-  if (n < want) { S.castFrac = Math.min(S.castFrac, 1); if (!S.events.has('short')) { S.events.add('short'); toast('studio', t('toast.short'), 'red'); } }
-  else S.events.delete('short');
-  S.castFrac -= n; S.plaster -= n; S.pigment -= n * RULES.pigmentPerUnit; S.curing = n;
   for (const o of [...S.orders]) {
     if (S.day < o.eta) continue;
-    if (S.walk && S.casting < 2) { o.eta++; tick(-90, t('tick.missed')); toast('julda', t('toast.missed', { cost: money(90) }), 'blue'); continue; }
-    S.plaster += o.plaster; S.pigment += o.pigment; S.orders.splice(S.orders.indexOf(o), 1);
+    // Julda or two students must be at the gate for the slot.
+    if (S.walk && MK.free(S.make).length < 2) { o.eta++; tick(-90, t('tick.missed')); toast('julda', t('toast.missed', { cost: money(90) }), 'blue'); continue; }
+    MK.landBarge(S.make); S.orders.splice(S.orders.indexOf(o), 1);
     toast('julda', t('toast.barge'), 'blue'); sound.play('barge', { gain: 0.6 });
   }
+  dayInTesa();
   const ST = RULES.stipend, stipend = S.tony >= ST.hi ? ST.full : S.tony >= ST.lo ? ST.full / 2 : 0;
   if (stipend) tick(stipend, t(stipend < ST.full ? 'tick.fundingHalf' : 'tick.fundingDay'), 'yellow');
   if (!S.shut && stipend < ST.full && !S.events.has('stipend' + stipend)) { S.events.add('stipend' + stipend); toast('tony', t(stipend ? 'toast.stipendHalf' : 'toast.stipendNone'), 'ink'); }
@@ -994,7 +1117,10 @@ function endOfDay() {
   // Closed, the students go home (no wages) and nobody comes (no box); the bills don't stop.
   if (!S.shut) tick(-S.students * RULES.wage, t('tick.wages', { n: S.students }));
   tick(-(S.shut ? RULES.runningShut : RULES.running), t('tick.running'));
-  const v = S.shut ? 0 : Math.round((10 + S.recent * 0.04) * (season === 'nov' ? 0.7 : season === 'aug' ? 1.2 : 1));
+  // Visitors: the word, the season, and the floor (the hall score; a full skip; Zadik or Aram out with them).
+  const hall = MK.hallScore(S.make).score, mk = S.make;
+  const floorK = (0.8 + hall / 250) * (mk.skip > 1000 ? 0.8 : 1) * (1 + (mk.zadik === 'floor' ? 0.15 : 0) + (mk.aram === 'floor' ? 0.1 : 0));
+  const v = S.shut ? 0 : Math.round((10 + S.recent * 0.04) * (season === 'nov' ? 0.7 : season === 'aug' ? 1.2 : 1) * floorK);
   S.recent *= 0.85; S.visits += v; S.buzz += v * 1.2;
   if (S.shut) S.buzz *= 0.97;
   if (v) tick(v * 2, t('tick.box', { n: v }), 'yellow');
@@ -1013,16 +1139,16 @@ function answerPermit() {
   if (rnd() * 100 < odds) {
     S.approved = { k, dk, until: S.day + RULES.permitValid };
     sound.play('stamp', { gain: 0.8 });
-    queueCard({ kicker: t('card.permitYes.kicker'), title: t('card.permitYes.title'), tone: '#2d5287', art: artWalk(k), body: t('card.permitYes.body', { name: P.name, dest: D.name, date: date(isoOf(S.approved.until)) }), actions: [[t('card.permitYes.go'), () => startWalk(k, dk, true)], [t('card.later')]] });
+    queueCard({ kicker: t('card.permitYes.kicker'), title: t('card.permitYes.title'), tone: '#0078bf', art: artWalk(k), body: t('card.permitYes.body', { name: P.name, dest: D.name, date: date(isoOf(S.approved.until)) }), actions: [[t('card.permitYes.go'), () => startWalk(k, dk, true)], [t('card.later')]] });
   } else {
-    queueCard({ kicker: t('card.permitNo.kicker'), title: t('card.permitNo.title'), tone: '#1f2b48', art: artWalk(k), body: t('card.permitNo.body', { name: P.name, dest: D.name }), actions: [[t('card.permitNo.go'), () => startWalk(k, dk, false, true)], [t('card.permitNo.drop')]] });
+    queueCard({ kicker: t('card.permitNo.kicker'), title: t('card.permitNo.title'), tone: '#0078bf', art: artWalk(k), body: t('card.permitNo.body', { name: P.name, dest: D.name }), actions: [[t('card.permitNo.go'), () => startWalk(k, dk, false, true)], [t('card.permitNo.drop')]] });
   }
 }
 // 22 November: the jury.
 function theEnd() {
   S.over = true; cards.length = 0;
   const { rank } = standing(), k = rank === 1 ? 'lion' : rank <= 3 ? 'mention' : 'rank';
-  showCard({ kicker: t('card.end.kicker'), title: t('card.end.' + k, { rank, total: FIELD.length + 1 }), tone: rank === 1 ? '#eac54f' : '#bf3b2f', art: artUnits(P12, { w: 20, h: rank === 1 ? 70 : 44 }), body: t('card.end.body', { walks: S.walks, saw: S.saw, heard: S.heard, visits: S.visits }), actions: [[t('card.again'), newGame]] });
+  showCard({ kicker: t('card.end.kicker'), title: t('card.end.' + k, { rank, total: FIELD.length + 1 }), tone: rank === 1 ? '#ffe800' : '#e8312f', art: artUnits(P12, { w: 20, h: rank === 1 ? 70 : 44 }), body: t('card.end.body', { walks: S.walks, saw: S.saw, heard: S.heard, visits: S.visits }), actions: [[t('card.again'), newGame]] });
 }
 // Money trouble. Below zero: Julda warns; three days of it and the bank calls (a rescue card: Tony's advance,
 // a fundraiser, a dealer's offer, or closing for a week); after a closure, five more days below zero and the
@@ -1048,27 +1174,27 @@ function rescue() {
   const fund = Math.max(500, Math.round((S.followers || 0) * 0.4 / 50) * 50);
   const shut = () => { S.shut = { until: S.day + RULES.shutDays }; S.shuts = (S.shuts || 0) + 1; S.broke = 0; toast('julda', t('toast.shut', { days: RULES.shutDays }), 'red'); };
   queueCard({
-    kicker: t('card.rescue.kicker'), title: t('card.rescue.title'), tone: '#1b1a17', body: t('card.rescue.body', { money: money(S.money) }),
+    kicker: t('card.rescue.kicker'), title: t('card.rescue.title'), tone: '#1d1a17', body: t('card.rescue.body', { money: money(S.money) }),
     actions: [
       [t('card.rescue.shut', { days: RULES.shutDays }), shut, { sub: t('card.rescue.shutSub'), disabled: !!S.shuts }],   // once: the second time is for good
       [t('card.rescue.advance', { amount: money(RULES.advance) }), () => { S.advanced = true; tick(RULES.advance, t('tick.advance'), 'yellow'); S.tony = clamp(S.tony - 15, 0, 100); S.broke = 0; }, { sub: t('card.rescue.advanceSub'), disabled: S.advanced || S.tony < 20 }],
       [t('card.rescue.fund', { amount: money(fund) }), () => { S.fundraised = true; tick(fund, t('tick.fund'), 'yellow'); S.buzz = Math.max(0, S.buzz - 60); S.broke = Math.max(0, S.broke - 2); }, { sub: t('card.rescue.fundSub'), disabled: S.fundraised }],
-      [t('card.rescue.sell', { amount: money(RULES.dealer) }), () => { S.units--; tick(RULES.dealer, t('tick.dealer'), 'yellow'); S.buzz = Math.max(0, S.buzz - 40); S.tony = clamp(S.tony + 3, 0, 100); S.broke = Math.max(0, S.broke - 2); }, { sub: t('card.rescue.sellSub'), disabled: S.units < 1 }],
+      [t('card.rescue.sell', { amount: money(RULES.dealer) }), () => { sellOne(); tick(RULES.dealer, t('tick.dealer'), 'yellow'); S.buzz = Math.max(0, S.buzz - 40); S.tony = clamp(S.tony + 3, 0, 100); S.broke = Math.max(0, S.broke - 2); }, { sub: t('card.rescue.sellSub'), disabled: !S.make.works.some(w => !w.out && w.place === 'store') }],
     ],
   });
 }
 function closed() {
   S.over = true; cards.length = 0;
-  showCard({ kicker: t('card.closed.kicker', { date: date(isoOf(S.day)) }), title: t('card.closed.title'), tone: '#1b1a17', body: t('card.closed.body', { walks: S.walks, heard: S.heard }), actions: [[t('card.again'), newGame]] });
+  showCard({ kicker: t('card.closed.kicker', { date: date(isoOf(S.day)) }), title: t('card.closed.title'), tone: '#1d1a17', body: t('card.closed.body', { walks: S.walks, heard: S.heard }), actions: [[t('card.again'), newGame]] });
 }
 
 // ── Planning a walk: the work, the place, the permit ────────────────────
 function planWalk() {
   if (S.walk || S.over) return;
-  const free = S.students - S.casting;
+  const free = MK.free(S.make).length;
   const ks = ['one', 'flag', 'finale', 'cross'].filter(k => S.unlocked.has(k) || (k === 'cross' && S.events.has('crossOffer')));
   showCard({
-    kicker: t('card.plan.kicker'), title: t('card.plan.title'), body: t('card.plan.body', { units: S.units, free }), menu: true, tone: '#bf3b2f',
+    kicker: t('card.plan.kicker'), title: t('card.plan.title'), body: t('card.plan.body', { units: MK.unitsReady(S.make), free }), menu: true, tone: '#e8312f',
     actions: [...ks.map(k => {
       const P = PRESETS[k], nd = need(k);
       if (k === 'cross' && !S.cross) return [t('card.plan.buildCross'), () => showCard(crossCard()), { sub: t('card.plan.buildSub') }];
@@ -1080,7 +1206,7 @@ function planWalk() {
 function pickPlace(k) {
   const P = PRESETS[k];
   showCard({
-    kicker: P.name, title: t('card.where.title'), body: t('card.where.body'), menu: true, tone: '#bf3b2f',
+    kicker: P.name, title: t('card.where.title'), body: t('card.where.body'), menu: true, tone: '#e8312f',
     actions: [...Object.entries(DESTS).map(([dk, D]) => [D.name, () => permitStep(k, dk), { sub: t(D.busy ? 'card.where.busy' : 'card.where.quiet', { odds: permitOdds(k, dk) }) }]), [t('card.back'), planWalk]],
   });
 }
@@ -1093,7 +1219,7 @@ function permitStep(k, dk) {
   actions.push([t('card.permit.go'), () => startWalk(k, dk, false), { sub: t('card.permit.goSub') }]);
   actions.push([t('card.back'), () => pickPlace(k)]);
   showCard({
-    kicker: t('card.permit.kicker'), title: t('card.permit.title', { name: P.name, dest: D.name }), menu: true, tone: '#2d5287', art: artWalk(k),
+    kicker: t('card.permit.kicker'), title: t('card.permit.title', { name: P.name, dest: D.name }), menu: true, tone: '#0078bf', art: artWalk(k),
     body: t(have ? 'card.permit.bodyHave' : S.permit ? 'card.permit.bodyPending' : 'card.permit.body', { odds, cost: money(RULES.permit), date: date(isoOf(S.approved?.until ?? S.permit?.due ?? S.day)) }),
     actions,
   });
@@ -1104,17 +1230,126 @@ function applyPermit(k, dk, odds) {
   toast('julda', t('toast.permitSent', { name: PRESETS[k].name, dest: DESTS[dk].name, date: date(isoOf(S.permit.due)) }), 'blue');
 }
 
+// ── Making the work (make.js): the line runs with the clock ─────────────
+// What our standing does for the crew's spirit: from about 40 at the bottom of the race to 85 at the top.
+const spiritAim = () => 40 + 45 * (1 - (standing().rank - 1) / FIELD.length) + (S.tony >= 60 ? 3 : 0);
+function workshop(days) {
+  const m = S.make; if (!m || S.over) return;
+  MK.advance(m, S.shut ? 0 : days, { day: S.day, season, tony: S.events.has('tony'), rnd, spiritAim: spiritAim(), on: makeEvent });
+  const dayF = S.day + clamp((S.clock - 480) / 720, 0, 1);
+  if (m.recruit && dayF >= m.recruit.back) recruitBack();
+  S.students = m.crew.length;
+  const lvl = MK.studioLevel(m);
+  if (lvl > (m.lvlSeen ?? 1)) {
+    m.lvlSeen = lvl;
+    const k = MK.ORDER.find(x => MK.CAT[x].lvl === lvl);
+    queueCard({ kicker: t('card.unlocked'), title: t('tesa.lvl.up', { n: lvl }), tone: '#ff48b0', body: t('tesa.lvl.' + lvl) + ' · ' + t('tesa.lvl.' + lvl + '.sub'), art: k ? artWork(k) : null, actions: [[t('tesa.act.openQueue'), () => { setView('studio'); tesa.openOrders(); }], [t('card.ok')]] });
+  }
+}
+function makeEvent(ev, d) {
+  const m = S.make, said = key => { if (S.events.has(key)) return false; S.events.add(key); return true; };
+  if (ev === 'start') toast('studio', t('tesa.toast.started', { n: d.o.table + 1, names: listOf(d.o.crew), work: t('tesa.k.' + d.o.k) }), 'ink');
+  else if (ev === 'cracked') { toast('studio', t('tesa.toast.cracked', { work: t('tesa.k.' + d.o.k) }), 'red'); studio.react('crack'); }
+  else if (ev === 'mold') toast('studio', t('tesa.toast.mold', { mold: t('tesa.mold.' + d.k) }), 'ink');
+  else if (ev === 'review') {
+    // One alert for the first work waiting; the rest join the queue quietly (a toast, the pin, the tasks panel),
+    // and the review card walks through them one by one.
+    const w = d.w;
+    toast('studio', t('tesa.toast.review', { work: t('tesa.k.' + w.k) }), 'pink'); sound.play('stamp', { gain: 0.5 });
+    if (m.reviews.length > 1 || tesa.board === 'review' || S.events.has('reviewCard')) return;
+    S.events.add('reviewCard');
+    const done = () => S.events.delete('reviewCard');
+    queueCard({ kicker: t('tesa.rev.alert'), title: t('tesa.k.' + w.k), tone: '#ff48b0', art: artWork(w.k, w.cols), body: t('tesa.rev.alertBody', { names: listOf(w.crew) }),
+      actions: [[t('tesa.act.review'), () => { done(); setView('studio'); const id = S.make.reviews[0]; if (id != null) tesa.openReview(id); }], [t('card.later'), done]] });
+  } else if (ev === 'blocked' && ['room', 'mats', 'mold'].includes(d.why) && said('blk:' + d.why + ':' + (S.day >> 1))) {
+    toast(d.why === 'mats' ? 'julda' : 'studio', t('tesa.toast.blocked.' + d.why, { work: t('tesa.k.' + d.o.k), mold: t('tesa.mold.' + MK.CAT[d.o.k].mold[0]) }), 'red');
+  }
+}
+// The end of a day in the Tesa: the skip, the hall going quiet.
+function dayInTesa() {
+  const m = S.make;
+  if (m.haul != null && S.day >= m.haul) { m.skip = 0; m.haul = null; S.events.delete('navySkip'); toast('julda', t('tesa.toast.haul'), 'blue'); }
+  if (m.skip > 1200 && !S.events.has('navySkip')) { S.events.add('navySkip'); tick(-200, t('tesa.tick.navy')); toast('julda', t('tesa.toast.navySkip'), 'red'); }
+  // Lose by the hall going quiet: no new work on the floor for two weeks.
+  const quiet = S.day - (m.lastNew ?? 0);
+  if (quiet === 7 || quiet === 11) toast('julda', t('tesa.toast.quiet', { n: quiet, left: 14 - quiet }), 'red');
+  if (quiet >= 14 && !S.over) {
+    S.over = true; cards.length = 0;
+    showCard({ kicker: t('tesa.quiet.kicker', { date: date(isoOf(S.day)) }), title: t('tesa.quiet.title'), tone: '#1d1a17', body: t('tesa.quiet.body', { walks: S.walks, heard: S.heard }), actions: [[t('card.again'), newGame]] });
+  }
+}
+// A walk takes works out of the studio (they keep their place and come home walked).
+function takeWorks(k) {
+  const avail = S.make.works.filter(w => !w.out && w.place !== 'review'), pref = (a, b) => (a.place === 'store' ? 0 : 1) - (b.place === 'store' ? 0 : 1);
+  let take = [];
+  if (k === 'one') take = avail.filter(w => w.k === 'unit').sort(pref).slice(0, 1);
+  else if (k === 'flag') take = avail.filter(w => w.k === 'flag').sort(pref).slice(0, 1);
+  else if (k === 'finale') { let n = 0; for (const w of [...avail.filter(w => w.k === 'unit').sort(pref), ...avail.filter(w => w.k === 'flag').sort(pref)]) { if (n >= 12) break; take.push(w); n += w.k === 'flag' ? 6 : 1; } }
+  take.forEach(w => { w.out = true; });
+  return take;
+}
+// A stumble on a bridge: a unit cracks (and goes in the skip), or a Flag's piece chips and the set matches less.
+function breakOne() {
+  const m = S.make, u = S.walkWorks.find(w => w.k === 'unit');
+  if (u) { m.works.splice(m.works.indexOf(u), 1); S.walkWorks.splice(S.walkWorks.indexOf(u), 1); m.skip += 5; return; }
+  const f = S.walkWorks.find(w => w.k === 'flag'); if (f) { f.q = Math.max(10, f.q - 6); f.parts.match = Math.max(5, (f.parts.match ?? 60) - 12); }
+}
+// The dealer buys one from storage, a unit if there is one.
+function sellOne() {
+  const m = S.make, st = m.works.filter(w => !w.out && w.place === 'store'), w = st.find(x => x.k === 'unit') || st[0];
+  if (w) m.works.splice(m.works.indexOf(w), 1);
+}
+function recruitBack() {
+  const m = S.make, who = m.recruit.who, add = MK.signUps(m, standing().rank, rnd);
+  m.crew.push(...add); m.recruit = null;
+  toast('studio', add.length ? t('tesa.toast.recruit', { who: t('who.' + who), names: listOf(add.map(c => c.name)), n: add.length }) : t('tesa.toast.recruitNone', { who: t('who.' + who) }), 'ink');
+}
+// The work as a picture on a card (art.js: its own colours, a key line).
+const artWork = (k, cols) => g => { g.fillStyle = 'rgba(29,26,23,.06)'; g.fillRect(0, 0, 280, 96); drawWork(g, shapeOf(k, cols), 'iso', 0, 0, 280, 96, { pad: 8, line: 1.5 }); };
+let boardOpen = false;
+const tesa = createTesaUI({
+  stage, t, money, date, isoOf, list: listOf, toast,
+  get S() { return S; },
+  changed: () => hud(),
+  select: id => { studio.select(id); stage.dataset.station = id ? 'on' : ''; },
+  pause: on => { boardOpen = on; },
+  boardClosed: () => { if ($('card').hidden) nextCard(); },
+  folio: slug => studio.folio(slug), folioAll: () => studio.folioAll(),
+  planWalk: () => { tesa.closeBoard(); tesa.closeStation(); planWalk(); },
+  orderBarge: () => { ACTS.order(); hud(); },
+  bookHaul: () => { S.make.haul = S.day + 2; tick(-MK.COST.haul, t('tesa.tick.haul')); hud(); },
+  buyScreen: () => { if (S.make.screen) return; tick(-MK.COST.screen, t('tesa.tick.screen')); S.make.screen = true; hud(); },
+  toCity: () => setView('city'),
+  callBreak: () => { const f = MK.free(S.make); f.forEach(c => { c.spirit = clamp(c.spirit + 5, 0, 100); }); tick(-3 * f.length, t('tesa.tick.break', { n: f.length })); hud(); },
+  free: who => !S.walkNames?.has(who === 'zadik' ? 'Zadik' : 'Aram') && S.make.recruit?.who !== who,
+  recruit: who => { S.make.recruit = { who, back: S.day + clamp((S.clock - 480) / 720, 0, 1) + 0.5 }; toast('studio', t('tesa.toast.recruitGo', { who: t('who.' + who) }), 'ink'); hud(); },
+  rank: () => ({ rank: standing().rank, total: FIELD.length + 1 }),
+  pavFor: w => {
+    const ids = PV ? PV.ranked.map(e => e.id) : RIVALS;
+    const id = w.k === 'flag' && ids.includes('italy') ? 'italy' : ids[(w.id * 7) % Math.min(ids.length, 30)];
+    return { name: PV ? t('pav.' + id) : t('rival.' + id), affinity: id === 'italy' && w.k === 'flag' ? 4 : 0 };
+  },
+  // On the floor: the hall has something new (the quiet clock resets), the word goes round.
+  placed: w => { if (w.place !== 'bay') return; S.make.lastNew = S.day; S.buzz += MK.CAT[w.k].impact * w.q / 70 * 12; S.recent += w.q * 2; hud(); },
+  // Money follows quality: Tony warms to good work and cools on bad.
+  reviewed: (w, recast) => {
+    S.tony = clamp(S.tony + (w.q - 55) / 12, 0, 100);
+    if (!recast && w.q >= 80) toast('tony', t('tesa.toast.tonySmiles', { work: t('tesa.k.' + w.k) }), 'yellow');
+    else if (!recast && w.q < 40) toast('tony', t('tesa.toast.tonyCold', { work: t('tesa.k.' + w.k) }), 'ink');
+    if (w.place === 'bay') tesa && S.make && (S.make.lastNew = S.day);
+    hud();
+  },
+});
+
 // ── The studio's tasks: the panel's buttons ─────────────────────────────
 const ACTS = {
   plan: planWalk,
-  'cast-': () => { S.casting = Math.max(0, S.casting - 1); },
-  'cast+': () => { S.casting = Math.min(S.students - (S.walk ? need(S.walk.k).students : 0), S.casting + 1); },
-  'stu-': () => { if (S.walk) return; S.students = Math.max(RULES.students[0], S.students - 2); S.casting = Math.min(S.casting, S.students); },
-  'stu+': () => { S.students = Math.min(RULES.students[1], S.students + 2); toast('studio', t('toast.hired', { n: S.students }), 'ink'); },
+  queue: () => { setView('studio'); tesa.openOrders(); },
+  crew: () => { setView('studio'); tesa.openCrew(); },
   order: () => {
-    const o = RULES.order;
-    tick(-o.cost, t('tick.order', { plaster: o.plaster, pigment: o.pigment }));
-    S.orders.push({ plaster: o.plaster, pigment: o.pigment, at: S.day + clamp((S.clock - 480) / 720, 0, 1), eta: S.day + o.lead });
+    if (S.orders.length >= 2) return;
+    tick(-MK.BARGE_COST, t('tick.order', { plaster: MK.BARGE.plaster, pigment: MK.BARGE.pigment }));
+    S.orders.push({ at: S.day + clamp((S.clock - 480) / 720, 0, 1), eta: S.day + MK.BARGE.lead });
   },
   press: () => { tick(-RULES.press, t('tick.pressRelease')); S.press = true; S.pressDay = S.day; S.pressK = 1; R?.press(); studio.react('press'); },
   // The evening: with the pavilions in, a seating plan and maybe a rival party the same night (rivals.js), which
@@ -1136,11 +1371,11 @@ $('panel-toggle')?.addEventListener('click', () => { const open = stage.dataset.
 
 // ── The interface ───────────────────────────────────────────────────────
 const light = hex => { const n = parseInt(hex.slice(1), 16); return ((n >> 16) * 299 + ((n >> 8) & 255) * 587 + (n & 255) * 114) / 1000 > 160; };
-const tones = { blue: '#2d5287', red: '#bf3b2f', yellow: '#eac54f', ink: '#1b1a17', turquoise: '#4aaab0', pink: '#ec8e9a' };
+const tones = { blue: '#0078bf', red: '#e8312f', yellow: '#ffe800', ink: '#1d1a17', turquoise: '#00a99d', pink: '#ff48b0' };
 function toast(key, text, tone = 'ink') {
   const box = $('toasts'), who = typeof key === 'object' ? key.name : t('who.' + key), bg = typeof key === 'object' ? key.colour : tones[tone];
   const el = document.createElement('div'); el.className = 'card toast';
-  el.innerHTML = `<span class="who" style="background:${bg};color:${tone === 'yellow' || (typeof key === 'object' && light(bg)) ? '#1b1a17' : '#fffcf5'}"></span><p><small></small></p>`;
+  el.innerHTML = `<span class="who" style="background:${bg};color:${tone === 'yellow' || (typeof key === 'object' && light(bg)) ? '#1d1a17' : '#f3eee2'}"></span><p><small></small></p>`;
   el.querySelector('.who').textContent = who[0]; el.querySelector('small').textContent = who;
   el.querySelector('p').append(text);
   box.prepend(el);
@@ -1169,8 +1404,9 @@ let cardTimer = 0, cardDefault = null;
 const cards = [];
 function queueCard(c) { cards.push(c); if ($('card').hidden) nextCard(); }
 // Cards wait while a duel is on (it hands back with nextCard when it closes).
-function nextCard() { if (stage.dataset.duel) return; const c = cards.shift(); if (c) showCard(c); }
-function showCard({ kicker, title, body, art, actions = [], timeout = 0, tone = '#bf3b2f', menu = false, extra = null }) {
+// …and while a board inside the Tesa is open (the review queue, the orders): they show when it closes.
+function nextCard() { if (stage.dataset.duel || boardOpen) return; const c = cards.shift(); if (c) showCard(c); }
+function showCard({ kicker, title, body, art, actions = [], timeout = 0, tone = '#e8312f', menu = false, extra = null }) {
   const el = $('card');
   sound.play('card', { gain: 0.55 });
   el.hidden = false;
@@ -1201,21 +1437,21 @@ function showCard({ kicker, title, body, art, actions = [], timeout = 0, tone = 
 }
 function hideCard() { $('card').hidden = true; cardTimer = 0; cardDefault = null; }
 const artUnits = (cols, opts = {}) => g => {
-  g.fillStyle = 'rgba(27,26,23,.06)'; g.fillRect(0, 0, 280, 96);
+  g.fillStyle = 'rgba(29,26,23,.06)'; g.fillRect(0, 0, 280, 96);
   cols.forEach((c, k) => {
     const x = 20 + k * (opts.w || 44), w = (opts.w || 44) - 8, h = opts.h || 60, y = 82 - h;
-    g.fillStyle = c; g.fillRect(x, y, w, h); g.strokeStyle = '#1b1a17'; g.lineWidth = 1; g.strokeRect(x + 0.5, y + 0.5, w - 1, h - 1);
+    g.fillStyle = c; g.fillRect(x, y, w, h); g.strokeStyle = '#1d1a17'; g.lineWidth = 1; g.strokeRect(x + 0.5, y + 0.5, w - 1, h - 1);
   });
 };
 // Three sizes of Folio's Cross side by side, a person for scale beside each: 12, 24 and 36 ft.
 const artWalk = k => k === 'cross' ? artCross() : k === 'finale' ? artUnits(P12, { w: 20, h: 50 }) : k === 'flag' ? artUnits(FLAG, { w: 60, h: 66 }) : artUnits(['#CD212A'], { w: 60, h: 76 });
 const artCross = () => g => {
-  g.fillStyle = 'rgba(27,26,23,.06)'; g.fillRect(0, 0, 280, 96);
+  g.fillStyle = 'rgba(29,26,23,.06)'; g.fillRect(0, 0, 280, 96);
   [[12, 50], [24, 130], [36, 220]].forEach(([ft, cx]) => {
     const k = ft / 36 * 80, w = k * 18 / 144, top = 88 - k;
     g.fillStyle = '#9E1316'; g.fillRect(cx - w / 2, top, w, k); g.fillRect(cx - k / 4, top + k * 30 / 144, k / 2, w);
-    g.fillStyle = '#1b1a17'; const p = 80 / 36 * 5.8; g.fillRect(cx + k / 4 + 5, 88 - p, 2.6, p * 0.7); g.beginPath(); g.arc(cx + k / 4 + 6.3, 88 - p - 1.2, 1.6, 0, 7); g.fill();
-    g.font = '500 8px "IBM Plex Mono", "Noto Sans Armenian", monospace'; g.textAlign = 'center'; g.fillText(t('card.ft', { ft }), cx, 95); g.textAlign = 'left';
+    g.fillStyle = '#1d1a17'; const p = 80 / 36 * 5.8; g.fillRect(cx + k / 4 + 5, 88 - p, 2.6, p * 0.7); g.beginPath(); g.arc(cx + k / 4 + 6.3, 88 - p - 1.2, 1.6, 0, 7); g.fill();
+    g.font = '400 8px "Space Mono", "Noto Sans Armenian", monospace'; g.textAlign = 'center'; g.fillText(t('card.ft', { ft }), cx, 95); g.textAlign = 'left';
   });
 };
 const fmtMoney = v => money(Math.round(v));
@@ -1230,6 +1466,8 @@ function hud() {
   setText('hud-heard', num(S.heard));
   setText('hud-followers', num(S.followers || 0));
   setText('hud-date', date(isoOf(S.day))); setText('hud-weather', t('weather.' + season));
+  { const z = S.walk ? crewAt(S.head.x, S.head.y) : crewAt(cam.x, cam.z), el = $('hud-turf');
+    if (el && el.dataset.z !== z) { el.dataset.z = z; el.textContent = z === 'none' || z === 'sangiorgio' ? '–' : t(`crew.${z}.name`); el.style.setProperty('--c', TURF_INK[z] || TURF_INK.none); el.classList.toggle('dark', ['castello', 'dorsoduro'].includes(z)); } }
   const { rank, above, gap } = standing();
   setText('hud-rank', t('hud.rankOf', { rank, total: FIELD.length + 1 }));
   setText('hud-rival', above < 0 ? '—' : above < rivalsNamed() ? rival(above) : t('hud.gap', { n: num(Math.ceil(gap)) }));
@@ -1238,34 +1476,39 @@ function hud() {
   const tony = Math.round(clamp(S.tony, 0, 100));
   $('hud-tony').style.width = tony + '%'; setText('hud-tony-n', String(tony));
   // The tasks: what is running, and the buttons that set it.
-  const h = S.head, free = S.students - S.casting;
+  const h = S.head;
   if (S.walk) {
     const P = PRESETS[S.walk.k];
     const state = h.state === 'held' ? t('task.held') : h.state === 'show' ? t('task.showing', { n: S.crowd }) : h.step >= P.plan.length - 1 && h.state === 'walk' && h.step > 0 ? t('task.homeward') : t('task.onWay');
     setText('tk-walk', t('task.walk', { name: P.name }));
     setText('tk-walk-sub', t('task.walkSub', { n: P.n, permit: t(S.walk.permitted ? 'task.permitOk' : 'task.permitNo'), state }));
-    setBar('tk-walk-bar', S.done / S.routeLen, '#bf3b2f');
+    setBar('tk-walk-bar', S.done / S.routeLen, '#e8312f');
   } else {
     setText('tk-walk', t('task.walks', { n: S.walks }));
     setText('tk-walk-sub', S.day <= S.bannedUntil ? t('task.banned', { date: date(isoOf(S.bannedUntil + 1)) })
       : S.permit ? t('task.permitWait', { name: PRESETS[S.permit.k].name, dest: DESTS[S.permit.dk].name, date: date(isoOf(S.permit.due)) })
       : S.approved ? t('task.permitHeld', { name: PRESETS[S.approved.k].name, dest: DESTS[S.approved.dk].name, date: date(isoOf(S.approved.until)) })
       : t('task.walkReady'));
-    setBar('tk-walk-bar', S.permit ? 1 - (S.permit.due - S.day - clamp((S.clock - 480) / 720, 0, 1)) / RULES.permitDays : 0, '#2d5287');
+    setBar('tk-walk-bar', S.permit ? 1 - (S.permit.due - S.day - clamp((S.clock - 480) / 720, 0, 1)) / RULES.permitDays : 0, '#0078bf');
   }
   setAct('plan', S.over); $('tasks').querySelector('[data-act="plan"]').hidden = !!S.walk;
-  const rate = S.casting * RULES.castRate * (season === 'aug' ? 0.8 : 1);
-  setText('tk-cast', t('task.cast', { n: S.casting }));
-  setText('tk-cast-sub', S.events.has('short') ? t('task.castShort') : t('task.castSub', { ready: S.units, curing: S.curing, rate: num(rate) }));
-  setAct('cast-', S.casting <= 0); setAct('cast+', S.casting >= S.students - (S.walk ? need(S.walk.k).students : 0));
-  const o = S.orders[0];
-  setText('tk-mat-sub', o ? t('task.matBarge', { date: date(isoOf(o.eta)), plaster: o.plaster, pigment: o.pigment })
-    : t('task.matSub', { plaster: Math.floor(S.plaster), pigment: num(Math.round(S.pigment * 4) / 4), units: Math.floor(Math.min(S.plaster, S.pigment / RULES.pigmentPerUnit + 1e-6)) }));
-  setBar('tk-mat-bar', o ? S.barge : Math.min(S.plaster, S.pigment * 4) / 40, o ? '#2d5287' : '#eac54f');
-  setAct('order', S.orders.length >= 2 || S.over, t('act.order', { cost: money(RULES.order.cost) }));
-  setText('tk-stu', t('task.students', { n: S.students }));
-  setText('tk-stu-sub', t('task.stuSub', { free, cost: money(S.students * RULES.wage) }));
-  setAct('stu-', !!S.walk || S.students <= RULES.students[0]); setAct('stu+', S.students >= RULES.students[1]);
+  const mk = S.make, tables = MK.tablesBusy(mk), racks = mk.line.filter(o => o.state === 'cure').length;
+  setText('tk-cast', t('tesa.task.make', { n: mk.queue.length }));
+  // What the studio needs from you first: a review, then whatever is holding up the queue, then the line.
+  const stuck = mk.queue.find(o => mk.why[o.id] && mk.why[o.id] !== 'table'), why = stuck && mk.why[stuck.id];
+  setText('tk-cast-sub', mk.reviews.length ? t('tesa.task.review', { n: mk.reviews.length })
+    : why ? t('tesa.k.' + stuck.k) + ': ' + t('tesa.why.' + why, { n: MK.CAT[stuck.k].crew, mold: t('tesa.mold.' + MK.CAT[stuck.k].mold[0]) })
+    : t('tesa.task.makeSub', { tables, racks, fin: mk.line.filter(o => o.state === 'finish').length }));
+  setBar('tk-cast-bar', Math.max(0, ...mk.queue.filter(o => o.state === 'cast').map(o => o.prog)), '#ff48b0');
+  const o = S.orders[0], m8 = mk.mats;
+  setText('tk-mat-sub', o ? t('task.matBarge', { date: date(isoOf(o.eta)), plaster: MK.BARGE.plaster, pigment: MK.BARGE.pigment })
+    : t('tesa.task.mat', { plaster: Math.floor(m8.plaster), pigment: num(Math.round(m8.pigment * 4) / 4), resin: num(Math.round(m8.resin * 4) / 4) }));
+  setBar('tk-mat-bar', o ? S.barge : m8.plaster / 40, o ? '#0078bf' : '#ffe800');
+  setAct('order', S.orders.length >= 2 || S.over, t('act.order', { cost: money(MK.BARGE_COST) }));
+  const sp = mk.crew.length ? Math.round(mk.crew.reduce((a, c) => a + c.spirit, 0) / mk.crew.length) : 0;
+  setText('tk-stu', t('tesa.task.crew', { n: mk.crew.length }));
+  setText('tk-stu-sub', t('tesa.task.crewSub', { free: MK.free(mk).length, lvl: MK.studioLevel(mk), spirit: sp, cost: money(S.students * RULES.wage) }));
+  tesa.refresh();
   setText('tk-pr-sub', S.press ? t('task.prReady') : t('task.prSub'));
   setAct('press', S.press, t('act.press', { cost: money(RULES.press) }));
   setAct('evening', S.day - S.eveningDay < RULES.eveningEvery, t('act.evening', { cost: money(RULES.evening) }));
@@ -1329,6 +1572,7 @@ function sim(dt) {
   // Studio time runs a day in DAY_S seconds; street time, while a walk is out, a minute a second. The day
   // closes at 20:00, or when the walk is home if it is still out.
   S.clock += dt * (S.walk ? 1 : 720 / DAY_S);
+  workshop(S.walk ? dt / 720 : dt / DAY_S);
   if (S.clock >= 20 * 60 && !S.walk) { endOfDay(); if (S.over) return; }
   density.fill(0);
   for (let i = 0; i < A.n; i++) density[(A.y[i] | 0) * W + (A.x[i] | 0)]++;
@@ -1340,6 +1584,10 @@ function sim(dt) {
   if (S.members.length > 2) { const last = S.members.reduce((a, m) => m.d > a.d ? m : a); probes.push(trailAt(last.d >> 1, 0), trailAt(last.d, 0)); }
   const nearProc = (x, y) => { let d = 1e9; for (const [px, py] of probes) d = Math.min(d, Math.hypot(x - px, y - py)); return d; };
   const scale = Math.sqrt(P.n);
+  const hz = h.state === 'idle' ? null : crewAt(h.x, h.y);   // whose turf the walk is on
+  if (S.walk && hz && hz !== 'none' && !(S.walk.turfs ||= new Set()).has(hz)) {
+    S.walk.turfs.add(hz); if (hz !== 'sangiorgio') toast({ name: t(`crew.${hz}.name`), colour: TURF_INK[hz] }, t(`crew.${hz}.line`));
+  }
 
   // Tourists.
   for (let i = 0; i < A.n; i++) {
@@ -1378,6 +1626,11 @@ function sim(dt) {
       if (A.follow[i] > 0) A.follow[i] -= dt;
       // Selfie sticks stop on bridges.
       if (ty === 3 && A.cool[i] <= 0 && kAt(A.x[i] | 0, A.y[i] | 0) === K.BRIDGE) { A.dwell[i] = 5; A.cool[i] = 30; say(i, pick(pool('selfie', 'city.tourist.selfie', 'city.tourist.bridge')), 4, 'pink'); if (jams.length < 12) jams.push({ x: A.x[i], y: A.y[i], t: 5, grumbled: false }); }
+      // Suitcases on the steps: the Arrivals' bridges jam, the Wheelie Run's most of all.
+      if (ty === 4 && A.cool[i] <= 0 && kAt(A.x[i] | 0, A.y[i] | 0) === K.BRIDGE) {
+        A.cool[i] = 25;
+        if (rnd() < 0.12 * play(crewAt(A.x[i], A.y[i]), 'jam')) { A.dwell[i] = 4; if (!A.bub[i]) say(i, pick(pool('trolley', 'city.tourist.suitcase')), 3.5, 'ink'); if (jams.length < 12) jams.push({ x: A.x[i], y: A.y[i], t: 4, grumbled: false }); }
+      }
       // Venetians: a grumble when someone blocks their bridge, otherwise now and then, in dialect.
       if (ty === 6 && !A.bub[i] && jams.length) { const b = blockedAt(A.x[i], A.y[i]); if (b && !b.grumbled) { b.grumbled = true; sayVen(i, pick(['porter', 'passerby', 'passerby']), 4, 'blue'); } }
       if (ty === 6 && !A.bub[i] && density[(A.y[i] | 0) * W + (A.x[i] | 0)] > 2 && rnd() < dt * 0.3) { if (rnd() < 0.6) sayVen(i, pick(['passerby', 'old_timer', 'nonna', 'waiter', 'gondolier', 'vaporetto']), 4); else say(i, pick(LINES.local), 2.4); }
@@ -1394,14 +1647,14 @@ function sim(dt) {
     }
     // Seeing the procession.
     const dl = nearProc(A.x[i], A.y[i]);
-    if (h.state === 'walk' && dl < 2.6 + scale * 0.5 && A.op[i] < 2 && rnd() < dt * 1.5) {
-      if (A.op[i] === 0) S.heard++; A.op[i] = 2; S.saw++; S.buzz += 1;
+    if (h.state === 'walk' && dl < 2.6 + scale * 0.5 && A.op[i] < 2 && rnd() < dt * 1.5 * play(hz, 'see')) {
+      if (A.op[i] === 0) S.heard++; A.op[i] = 2; S.saw++; S.buzz += play(hz, 'buzz');
       if (ty === 6 && rnd() < 0.6) { const n = lines('city.us.local').length, k = (rnd() * n) | 0; if (n) say(i, t(`city.us.local.${k}`), 4, 'yellow', t(`city.us.local.${k}.sub`)); }
       else say(i, pick(rnd() < 0.4 ? LINES[P.lines] : rnd() < 0.5 ? LINES.wow : pool('city.us.tourist')), 3, 'yellow');
-      if (rnd() < 0.08 + P.n * 0.006 && ty !== 2) { A.follow[i] = 30; A.tgt[i] = P.plan[Math.min(h.step, P.plan.length - 1)][0]; }
+      if (rnd() < (0.08 + P.n * 0.006) * play(hz, 'follow') && ty !== 2) { A.follow[i] = 30; A.tgt[i] = P.plan[Math.min(h.step, P.plan.length - 1)][0]; }
     }
-    if (h.state === 'show' && dl < 8 + scale && A.op[i] < 3 && rnd() < dt * 2) {
-      A.watch[i] = 8 + rnd() * 8; if (A.op[i] === 0) S.heard++; A.op[i] = Math.max(A.op[i], 2); S.saw++; S.buzz += 1;
+    if (h.state === 'show' && dl < 8 + scale && A.op[i] < 3 && rnd() < dt * 2 * play(hz, 'see')) {
+      A.watch[i] = 8 + rnd() * 8; if (A.op[i] === 0) S.heard++; A.op[i] = Math.max(A.op[i], 2); S.saw++; S.buzz += play(hz, 'buzz');
       if (rnd() < 0.3) say(i, pick(LINES[P.lines]), 3, 'yellow');
     }
     if (!A.bub[i] && rnd() < dt * 0.003) say(i, A.op[i] === 1 ? pick(LINES.heard) : ty === 5 ? pick(pool('insider', 'city.tourist.insider')) : rnd() < 0.5 ? pick(LINES[season]) : pick(pool(...TOURIST[0])), 2.6);
@@ -1416,12 +1669,12 @@ function sim(dt) {
       if (A.kind[i]) continue;
       if (A.watch[i] > 0) S.crowd++;
       if (A.op[i] < 2) continue;
-      const bx = (A.x[i] / B) | 0, by = (A.y[i] / B) | 0;
+      const bx = (A.x[i] / B) | 0, by = (A.y[i] / B) | 0, tell = 0.05 * play(crewAt(A.x[i], A.y[i]), 'tell');
       for (let yy = by - 1; yy <= by + 1; yy++) for (let xx = bx - 1; xx <= bx + 1; xx++) {
         if (xx < 0 || yy < 0 || xx >= BW || yy >= BH) continue;
         for (let j = head[yy * BW + xx]; j >= 0; j = next[j]) {
           if (A.op[j] !== 0 || Math.hypot(A.x[i] - A.x[j], A.y[i] - A.y[j]) > 1.6) continue;
-          if (rnd() < 0.05) {
+          if (rnd() < tell) {
             A.op[j] = 1; S.heard++; S.buzz += 0.5;
             if (!A.bub[i]) say(i, A.op[i] === 3 ? pick(LINES.love) : t('say.tell'), 2.4, A.op[i] === 3 ? 'red' : 'ink');
             say(j, pick(LINES.heard), 2.8);
@@ -1459,7 +1712,7 @@ function sim(dt) {
       if (!S.events.has('stumble') && h.step === 1 && kAt(h.x | 0, h.y | 0) === K.BRIDGE && crowd > 1 && P.n > 1) {
         S.events.add('stumble'); const m = S.members[Math.min(2, S.members.length - 1)]; say(m.i, t('say.whoa'), 2.5, 'red');
         // Half the time the unit survives the stumble; otherwise it cracks and goes in the skip.
-        if (!P.cross && rnd() < 0.5) { S.units = Math.max(0, S.units - 1); toast('studio', t('toast.stumble', { name: m.name || t('who.aStudent') }), 'red'); }
+        if (!P.cross && rnd() < 0.5) { breakOne(); toast('studio', t('toast.stumble', { name: m.name || t('who.aStudent') }), 'red'); }
       }
       if (!S.events.has('toilet') && S.t > 22 && P.n > 1) { S.events.add('toilet'); const m = S.members.find(q => !q.carry && CARRIERS.includes(q.name)) || S.members[S.members.length - 1]; tick(-1.5, t('tick.toilet', { name: m.name || t('who.student') })); say(m.i, t('say.toilet'), 3); }
     }
@@ -1467,7 +1720,7 @@ function sim(dt) {
   // Without a permit, a vigile who sees the walk in a busy place, or showing anywhere, stops it.
   if (S.walk && !S.walk.permitted && !S.events.has('held') && (h.state === 'show' || (h.state === 'walk' && inHotspot(h.x, h.y)))) {
     for (const v of S.vigili) {
-      if (Math.hypot(A.x[v] - h.x, A.y[v] - h.y) > 7 || rnd() > dt * 0.9) continue;
+      if (Math.hypot(A.x[v] - h.x, A.y[v] - h.y) > 7 * play(hz, 'vigili') || rnd() > dt * 0.9 * play(hz, 'vigili')) continue;
       S.events.add('held'); h.state = 'held'; h.t = 0; S.placeAt = S.placeAt || [h.x, h.y];
       say(v, pick(LINES.vigili), 3, 'blue');
       toast('vigili', t('toast.heldPermit', { dest: P.dest }), 'ink');
@@ -1481,9 +1734,9 @@ function sim(dt) {
     if (PA && S.crowd >= PA && !S.events.has('crowdcard')) {
       S.events.add('crowdcard');
       showCard({
-        kicker: t('card.decide'), title: t('card.crowd.title'), tone: '#eac54f',
+        kicker: t('card.decide'), title: t('card.crowd.title'), tone: '#ffe800',
         body: t('card.crowd.body', { crowd: S.crowd, name: P.name, dest: P.dest }),
-        art: g => { g.fillStyle = 'rgba(27,26,23,.06)'; g.fillRect(0, 0, 280, 96); for (let k = 0; k < 60; k++) { g.fillStyle = ['#ec8e9a', '#eac54f', '#4aaab0', '#2d5287', '#bf3b2f'][k % 5]; g.beginPath(); g.arc(140 + Math.cos(k * 2.4) * (12 + k * 0.9), 48 + Math.sin(k * 2.4) * (8 + k * 0.5), 3, 0, 7); g.fill(); } g.fillStyle = '#bf3b2f'; g.fillRect(132, 40, 16, 16); },
+        art: g => { g.fillStyle = 'rgba(29,26,23,.06)'; g.fillRect(0, 0, 280, 96); for (let k = 0; k < 60; k++) { g.fillStyle = ['#ff48b0', '#ffe800', '#00a99d', '#0078bf', '#e8312f'][k % 5]; g.beginPath(); g.arc(140 + Math.cos(k * 2.4) * (12 + k * 0.9), 48 + Math.sin(k * 2.4) * (8 + k * 0.5), 3, 0, 7); g.fill(); } g.fillStyle = '#e8312f'; g.fillRect(132, 40, 16, 16); },
         actions: [[t('card.crowd.keep'), () => { S.choice = 'keep'; }], [t('card.crowd.split'), () => { S.choice = 'split'; h.t = 999; S.buzz -= (S.buzz - S.walk.snap.buzz) * 0.5; toast('aram', t('toast.split'), 'ink'); }]],
         timeout: 9,
       });
@@ -1556,7 +1809,7 @@ function sim(dt) {
     tx.s = Math.min(1, tx.s + dt / 8);
     if (tx.s >= 1 && !S.events.has('tony')) {
       S.events.add('tony');
-      const gift = S.tony >= 60 ? 2500 : S.tony >= 40 ? 1000 : 0, full = S.units + S.curing >= 8;
+      const gift = S.tony >= 60 ? 2500 : S.tony >= 40 ? 1000 : 0, full = MK.onShow(S.make).length >= 2 || MK.hallScore(S.make).score >= 55;
       if (gift) { toast('tony', t('toast.tony'), 'yellow'); tick(gift, t('tick.gift'), 'yellow'); sound.play('coins', { gain: 0.8 }); }
       else toast('tony', t('toast.tonyCold'), 'ink');
       if (!full) toast('tony', t('toast.tonyBare'), 'ink');
@@ -1569,7 +1822,6 @@ function sim(dt) {
     if (tx.t > 40) { tx.state = 'none'; tx.t = 0; tx.s = 0; for (const e of ['taxi', 'tony', 'theftRoll']) S.events.delete(e); S.tonyNext = S.day + 14 + ((rnd() * 10) | 0); }
   }
   // What the studio view shows: racks fill with the stock; the barge comes up the canal as the order travels.
-  S.cast = Math.min(1, (S.units + S.curing) / 16);
   const o = S.orders[0];
   S.barge = o ? clamp((S.day + clamp((S.clock - 480) / 720, 0, 1) - o.at) / Math.max(0.5, o.eta - o.at), 0, 0.999) : 1;
   flushCoins(dt);
@@ -1594,7 +1846,7 @@ for (let i = 0; i < 6; i++) boats.push({ type: 'taxi', lane: i % 2 ? 'gc' : 'bac
 const hullGeo = new THREE.BoxGeometry(1, 1, 1); hullGeo.translate(0, 0.5, 0);
 const hulls = dyn(hullGeo, lam('#ffffff'), boats.length + 1);
 const cabins = dyn(hullGeo, lam('#ffffff'), boats.length + 1);
-const BOAT = { vap: [[3.2, 0.3, 1.05], '#f3efe6', [2.1, 0.32, 0.8], '#3d3a33'], taxi: [[2.1, 0.26, 0.72], '#8a5a3b', [0.9, 0.26, 0.56], '#fffcf5'] };
+const BOAT = { vap: [[3.2, 0.3, 1.05], '#f3efe6', [2.1, 0.32, 0.8], '#3d3a33'], taxi: [[2.1, 0.26, 0.72], '#8a5a3b', [0.9, 0.26, 0.56], '#f3eee2'] };
 
 // ── Gondolas ────────────────────────────────────────────────────────────
 // A black hull rising to both ends, the silver ferro at the prow, a red seat, and the gondolier at the
@@ -1706,7 +1958,7 @@ function drawGondolas(dt, time) {
       ferri.push([px + Math.cos(a) * GL * 0.47, 0.22, pz + Math.sin(a) * GL * 0.47, 0.05, 0.26, 0.1, -a]);
       if (hash(x + i, y) < 0.55) covers.push([px, 0.1, pz, GL * 0.62, 0.06, GW * 0.8, -a]);
       if (molo || i === 0) {
-        const bx = px - Math.cos(a) * GL * 0.55 + Math.sin(a) * 0.25, bz = pz - Math.sin(a) * GL * 0.55 - Math.cos(a) * 0.25, col = hash(x, y + 9) < 0.5 ? '#2d5287' : '#bf3b2f';
+        const bx = px - Math.cos(a) * GL * 0.55 + Math.sin(a) * 0.25, bz = pz - Math.sin(a) * GL * 0.55 - Math.cos(a) * 0.25, col = hash(x, y + 9) < 0.5 ? '#0078bf' : '#e8312f';
         for (let b = 0; b < 4; b++) paline.push([bx, 0.15 + b * 0.3, bz, 0.06, 0.3, 0.06, 0, b % 2 ? '#f4f1ea' : col]);
         paline.push([bx, 1.25, bz, 0.075, 0.08, 0.075, 0, '#d9b35a']);
       }
@@ -1750,6 +2002,12 @@ glCanvas.addEventListener('pointermove', e => {
 });
 const endPointer = e => {
   pointers.delete(e.pointerId); if (pointers.size < 2) pinch0 = 0;
+  // In the studio, a tap on a pin opens its station (or the work, or the review); elsewhere closes it.
+  if (view === 'studio' && dragged < 4) {
+    const r = stage.getBoundingClientRect(), id = studio.pick(e.clientX - r.left, e.clientY - r.top);
+    if (id) tesa.openStation(id); else if (tesa.selected) tesa.closeStation();
+    return;
+  }
   // A tap on Tesa 41 goes inside.
   if (view === 'city' && dragged < 4) {
     const r = stage.getBoundingClientRect(), [vw, vh] = viewSize(), [sx, sy] = toScreen(tesaMesh.cx, tesaMesh.cy, 1.5, vw, vh);
@@ -1770,7 +2028,7 @@ glCanvas.addEventListener('wheel', e => {
   cam.th = clampH(cam.th * Math.exp(e.deltaY * 0.0012)); if (camMode === 'island') setCam('free');
 }, { passive: false });
 glCanvas.addEventListener('keydown', e => {
-  if (view === 'studio') { if (e.key === 'Escape') setView('city'); return; }
+  if (view === 'studio') { if (e.key === 'Escape') { if (tesa.selected) tesa.closeStation(); else setView('city'); } return; }
   if (e.key === 'p' || e.key === 'P') { setAtlas(!atlas.on); return; }
   if (e.key === 'Escape' && atlas.on) { setAtlas(false); return; }
   const step = cam.h * 0.08, map = { ArrowLeft: [-step, 0], ArrowRight: [step, 0], ArrowUp: [0, -step], ArrowDown: [0, step], a: [-step, 0], d: [step, 0], w: [0, -step], s: [0, step] };
@@ -1789,12 +2047,14 @@ function setCam(mode) {
 function setView(v) {
   if (v !== 'city' && atlas.on) setAtlas(false);
   view = v;
+  if (v !== 'studio') { tesa.closeStation(); if (tesa.board) tesa.closeBoard(); }
   $('view-city').setAttribute('aria-pressed', String(v === 'city')); $('view-studio').setAttribute('aria-pressed', String(v === 'studio'));
   stage.dataset.view = v;
   // The first time in: our own wall text, and what we really think of it.
   if (v === 'studio' && S && !S.over && !S.events.has('wall')) {
     S.events.add('wall');
-    queueCard({ kicker: t('card.wall.kicker'), title: t('card.wall.title'), tone: '#bf3b2f', body: [[t('pv.said'), t('ours.said')], [t('pv.aside'), t('ours.aside')]], actions: [[t('card.ok')]] });
+    queueCard({ kicker: t('card.wall.kicker'), title: t('card.wall.title'), tone: '#e8312f', body: [[t('pv.said'), t('ours.said')], [t('pv.aside'), t('ours.aside')]], actions: [[t('card.ok')]] });
+    queueCard({ kicker: t('tesa.intro.kicker'), title: t('tesa.intro.title'), tone: '#ff48b0', body: t('tesa.intro.body'), art: artWork('flag'), actions: [[t('tesa.act.openQueue'), () => tesa.openOrders()], [t('card.ok')]] });
   }
 }
 $('cam-follow').onclick = () => { if (atlas.on) setAtlas(false); setCam('follow'); };
@@ -1808,25 +2068,26 @@ mini.addEventListener('click', e => { const r = mini.getBoundingClientRect(); se
 // ── Minimap ─────────────────────────────────────────────────────────────
 const miniBase = document.createElement('canvas'); miniBase.width = W; miniBase.height = H;
 {
-  const g = miniBase.getContext('2d'), img = g.createImageData(W, H);
-  const MC = { [K.LAGOON]: [20, 167, 189], [K.CANAL]: [44, 199, 207], [K.BLOCK]: [226, 103, 58], [K.LANDMARK]: [253, 243, 225], [K.PAVILION]: [243, 230, 207], [K.GRASS]: [120, 194, 85], [K.COURT]: [226, 103, 58], [K.TESA]: [191, 59, 47] };
-  for (let i = 0; i < T.length; i++) { const c = MC[T[i]] || [251, 239, 213]; img.data.set([...c, 255], i * 4); }
+  // The turf, flat, as on the city map: water blue, every crew's streets in its ink, the Biennale pink.
+  const g = miniBase.getContext('2d'), img = g.createImageData(W, H), rgb = h => { const c = C(h); return [c.r * 255, c.g * 255, c.b * 255]; };
+  const BLUE = rgb(INK.blue), LAG = rgb('#6aa8d6'), Z = CREW.map(z => rgb(TURF_INK[z] || TURF_INK.none));
+  for (let i = 0; i < T.length; i++) { const x = i % W, y = (i / W) | 0, k = T[i]; img.data.set([...(k === K.LAGOON ? LAG : k === K.CANAL ? BLUE : Z[zoneAt(x, y)]), 255], i * 4); }
   g.putImageData(img, 0, 0);
 }
 function drawMini() {
   mctx.drawImage(miniBase, 0, 0, mini.width, mini.height);
   const sx = mini.width / W, sy = mini.height / H, [vw, vh] = viewSize(), t = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
-  if (S.route) { mctx.strokeStyle = '#bf3b2f'; mctx.lineWidth = 1.5; mctx.setLineDash([3, 2]); mctx.beginPath(); S.route.pts.forEach(([x, y], k) => k ? mctx.lineTo(x * sx, y * sy) : mctx.moveTo(x * sx, y * sy)); mctx.stroke(); mctx.setLineDash([]); }
+  if (S.route) { mctx.strokeStyle = INK.pink; mctx.lineWidth = 2; mctx.setLineDash([3, 2]); mctx.beginPath(); S.route.pts.forEach(([x, y], k) => k ? mctx.lineTo(x * sx, y * sy) : mctx.moveTo(x * sx, y * sy)); mctx.stroke(); mctx.setLineDash([]); }
   const hh = cam.h * t, hw = hh * vw / vh;
-  mctx.strokeStyle = '#1b1a17'; mctx.lineWidth = 2; mctx.strokeRect((cam.x - hw) * sx, (cam.z - hh) * sy, 2 * hw * sx, 2 * hh * sy);
-  mctx.fillStyle = '#bf3b2f'; mctx.fillRect(S.head.x * sx - 3, S.head.y * sy - 3, 6, 6);
+  mctx.strokeStyle = INK.key; mctx.lineWidth = 2; mctx.strokeRect((cam.x - hw) * sx, (cam.z - hh) * sy, 2 * hw * sx, 2 * hh * sy);
+  mctx.fillStyle = INK.key; mctx.fillRect(S.head.x * sx - 4, S.head.y * sy - 4, 8, 8); mctx.fillStyle = INK.pink; mctx.fillRect(S.head.x * sx - 3, S.head.y * sy - 3, 6, 6);
 }
 
 // ── Draw ────────────────────────────────────────────────────────────────
 const m4 = new THREE.Matrix4(), q4 = new THREE.Quaternion(), s3 = new THREE.Vector3(), p3 = new THREE.Vector3(), up = new THREE.Vector3(0, 1, 0), tmpC = new THREE.Color();
-const STUDENT = C('#1b1a17'), VIGILE = C('#1f2b48'), CAP = C('#fffcf5'), INSIDER = C('#1b1a17');
-const NAMED = { Julda: C('#2d5287'), Zadik: C('#3d3a33'), Aram: C('#5a544a'), Bibiana: C('#1b1a17') };
-const NAMED_HAIR = { Julda: C('#5a3d2b'), Zadik: C('#f1ece2'), Aram: C('#1b1a17'), Bibiana: C('#7a5a3a') };
+const STUDENT = C('#1d1a17'), VIGILE = C('#0078bf'), CAP = C('#f3eee2'), INSIDER = C('#1d1a17');
+const NAMED = { Julda: C('#0078bf'), Zadik: C('#3d3a33'), Aram: C('#5a544a'), Bibiana: C('#1d1a17') };
+const NAMED_HAIR = { Julda: C('#5a3d2b'), Zadik: C('#f1ece2'), Aram: C('#1d1a17'), Bibiana: C('#7a5a3a') };
 function drawAgents(time) {
   const cfg = SEASONS[season];
   let u = 0, pr = 0;
@@ -1847,12 +2108,12 @@ function drawAgents(time) {
     }
     // What they carry: a guide's flag on a pole, a selfie stick, a suitcase, a shopping trolley.
     if (ty === 1) { prop(A.x[i] + ca * 0.2, 0.95, A.y[i] + sa * 0.2, 0.04, 1.3, 0.04, a, '#5a544a'); prop(A.x[i] + ca * 0.2 + 0.18, 1.5, A.y[i] + sa * 0.2, 0.36, 0.24, 0.03, 0, FLAGS[i % FLAGS.length]); }
-    else if (ty === 3) { prop(A.x[i] + ca * 0.45, 0.62, A.y[i] + sa * 0.45, 0.6, 0.03, 0.03, a, '#5a544a'); prop(A.x[i] + ca * 0.76, 0.66, A.y[i] + sa * 0.76, 0.06, 0.14, 0.1, a, '#1b1a17'); }
-    else if (ty === 4) prop(A.x[i] - ca * 0.42, 0.16, A.y[i] - sa * 0.42, 0.26, 0.3, 0.34, a, ['#2d5287', '#bf3b2f', '#1b1a17', '#eac54f'][i % 4]);
+    else if (ty === 3) { prop(A.x[i] + ca * 0.45, 0.62, A.y[i] + sa * 0.45, 0.6, 0.03, 0.03, a, '#5a544a'); prop(A.x[i] + ca * 0.76, 0.66, A.y[i] + sa * 0.76, 0.06, 0.14, 0.1, a, '#1d1a17'); }
+    else if (ty === 4) prop(A.x[i] - ca * 0.42, 0.16, A.y[i] - sa * 0.42, 0.26, 0.3, 0.34, a, ['#0078bf', '#e8312f', '#1d1a17', '#ffe800'][i % 4]);
     else if (ty === 6) prop(A.x[i] + ca * 0.42, 0.18, A.y[i] + sa * 0.42, 0.26, 0.34, 0.26, a, '#3d5a4a');
-    else if (k === 2) prop(A.x[i], 0.5, A.y[i], 0.34, 0.04, 0.34, a, '#fffcf5');
+    else if (k === 2) prop(A.x[i], 0.5, A.y[i], 0.34, 0.04, 0.34, a, '#f3eee2');
     else if (A.carry[i]) prop(A.x[i] + ca * 0.1, 0.78, A.y[i] + sa * 0.1, 0.5, 0.44, 0.5, a, A.carry[i]);   // a rival's work, on its walk
-    else if (A.name[i] === 'Bibiana') prop(A.x[i] + ca * 0.3, 0.55, A.y[i] + sa * 0.3, 0.22, 0.14, 0.14, a, '#1b1a17');
+    else if (A.name[i] === 'Bibiana') prop(A.x[i] + ca * 0.3, 0.55, A.y[i] + sa * 0.3, 0.22, 0.14, 0.14, a, '#1d1a17');
   }
   bodies.count = heads.count = shadows.count = A.n; umbs.count = u;
   // The works: on frames on the carriers' backs, set down at a showing, or the Cross's beam.
@@ -1876,7 +2137,7 @@ function drawAgents(time) {
       } else {
         q4.setFromAxisAngle(up, -a);
         works.setMatrixAt(w, m4.compose(p3.set(A.x[i] - Math.cos(a) * 0.34, 0.7, A.y[i] - Math.sin(a) * 0.34), q4, s3.set(m.size * 0.7, m.size * 1.2, m.size * 1.1)));
-        prop(A.x[i] - Math.cos(a) * 0.2, 0.45, A.y[i] - Math.sin(a) * 0.2, 0.06, 0.5, m.size * 1.1, a, '#1b1a17'); // the frame
+        prop(A.x[i] - Math.cos(a) * 0.2, 0.45, A.y[i] - Math.sin(a) * 0.2, 0.06, 0.5, m.size * 1.1, a, '#1d1a17'); // the frame
         if (m.band) prop(A.x[i] - Math.cos(a) * 0.34, 0.7 - m.size * 0.55, A.y[i] - Math.sin(a) * 0.34, m.size * 0.72, m.size * 0.14, m.size * 1.12, a, m.band); // Carrying's green foot
       }
       works.setColorAt(w, tmpC.set(m.color)); w++;
@@ -1908,50 +2169,93 @@ function drawBoats(dt) {
 // Overlay: the planned route, bubbles, place names, rain.
 const v3 = new THREE.Vector3();
 function toScreen(x, y, z, vw, vh, cam3 = camera) { v3.set(x, z, y).project(cam3); return [(v3.x + 1) / 2 * vw, (1 - v3.y) / 2 * vh, v3.z]; }
+// The overlay is printed too: speech in Shantell on paper with a key outline and a shadow in the speaker's ink
+// (speech is the only round shape); place names in stencil on paper tabs; ours on the pink one.
+const F_SPEAK = '600 14px "Shantell Sans", "Noto Sans Armenian", sans-serif', F_SUB = '500 11.5px "Shantell Sans", "Noto Sans Armenian", sans-serif';
+const F_LABEL = n => `900 ${n}px "Big Shoulders Stencil", "Noto Sans Armenian", sans-serif`;
+const TONE = { ink: INK.key, blue: INK.blue, red: INK.red, pink: INK.pink, yellow: INK.yellow, teal: INK.teal };
+function speech(bx, by, w, h, x, y, tone) {
+  const sh = TONE[tone] || INK.key;
+  ctx.lineJoin = 'round';
+  // the printed shadow, then the paper, then the key; the tail points down at the speaker
+  const shape = (ox, oy) => { ctx.beginPath(); ctx.roundRect(bx + ox, by + oy, w, h, 11); ctx.moveTo(x - 7 + ox, by + h + oy - 1); ctx.lineTo(x + ox, y - 5 + oy); ctx.lineTo(x + 5 + ox, by + h + oy - 1); };
+  shape(3, 3); ctx.fillStyle = sh; ctx.fill();
+  shape(0, 0); ctx.fillStyle = INK.paper; ctx.fill(); ctx.strokeStyle = INK.key; ctx.lineWidth = 2; ctx.stroke();
+  ctx.fillStyle = INK.paper; ctx.fillRect(x - 5.5, by + h - 2.5, 9.5, 3.5);   // open the tail into the bubble
+}
 function bubble(x, y, text, tone, sub) {
-  ctx.font = '500 13px Jost, "Noto Sans Armenian", Futura, sans-serif';
+  ctx.font = F_SPEAK;
   const isMark = text === 'Ա';
   // A Venetian's line: the dialect, and the subtitle under it, smaller.
   if (sub) {
-    const SUB = '400 11.5px Jost, "Noto Sans Armenian", Futura, sans-serif', MAIN = 'italic 500 13px Jost, "Noto Sans Armenian", Futura, sans-serif';
-    ctx.font = MAIN; const w1 = ctx.measureText(text).width; ctx.font = SUB; const w2 = ctx.measureText(sub).width;
-    const w = Math.min(300, Math.max(w1, w2) + 18), h = 40, bx = Math.round(x - 10), by = Math.round(y - h - 16);
-    ctx.fillStyle = '#fffcf5'; ctx.strokeStyle = tone === 'blue' ? '#2d5287' : tone === 'yellow' ? '#b08a1e' : '#1b1a17'; ctx.lineWidth = 1.5;
-    ctx.beginPath(); ctx.roundRect(bx, by, w, h, 12); ctx.fill(); ctx.stroke();
-    ctx.beginPath(); ctx.arc(x - 2, y - 11, 3.2, 0, 7); ctx.fill(); ctx.stroke();
-    ctx.beginPath(); ctx.arc(x, y - 5, 1.8, 0, 7); ctx.fill(); ctx.stroke();
-    ctx.font = MAIN; ctx.fillStyle = '#1b1a17'; ctx.fillText(text, bx + 9, by + 16, w - 14);
-    ctx.font = SUB; ctx.fillStyle = '#5a544a'; ctx.fillText(sub, bx + 9, by + 32, w - 14);
-    ctx.font = '500 13px Jost, "Noto Sans Armenian", Futura, sans-serif';
+    const w1 = ctx.measureText(text).width; ctx.font = F_SUB; const w2 = ctx.measureText(sub).width;
+    const w = Math.min(300, Math.max(w1, w2) + 20), h = 42, bx = Math.round(x - 12), by = Math.round(y - h - 16);
+    speech(bx, by, w, h, x, y, tone);
+    ctx.font = F_SPEAK; ctx.fillStyle = INK.key; ctx.fillText(text, bx + 10, by + 17, w - 16);
+    ctx.font = F_SUB; ctx.fillStyle = '#4d473e'; ctx.fillText(sub, bx + 10, by + 33, w - 16);
+    ctx.font = F_SPEAK;
     return;
   }
   // A long line (a pavilion's) wraps onto up to three lines.
   const rows = [];
   if (!isMark && ctx.measureText(text).width > 212) { let cur = ''; for (const word of text.split(' ')) { const tr = cur ? cur + ' ' + word : word; if (ctx.measureText(tr).width > 212 && cur) { rows.push(cur); cur = word; } else cur = tr; } rows.push(cur); }
   if (rows.length > 1) {
-    const lines3 = rows.slice(0, 3), w = Math.max(...lines3.map(r => ctx.measureText(r).width)) + 18, h = 8 + 16 * lines3.length;
-    const bx = Math.round(x - 10), by = Math.round(y - h - 16);
-    ctx.fillStyle = '#fffcf5'; ctx.strokeStyle = tone === 'blue' ? '#2d5287' : '#1b1a17'; ctx.lineWidth = 1.5;
-    ctx.beginPath(); ctx.roundRect(bx, by, w, h, 12); ctx.fill(); ctx.stroke();
-    ctx.beginPath(); ctx.arc(x - 2, y - 11, 3.2, 0, 7); ctx.fill(); ctx.stroke();
-    ctx.beginPath(); ctx.arc(x, y - 5, 1.8, 0, 7); ctx.fill(); ctx.stroke();
-    ctx.fillStyle = '#1b1a17'; lines3.forEach((r, k) => ctx.fillText(r, bx + 9, by + 17 + k * 16));
+    const lines3 = rows.slice(0, 3), w = Math.max(...lines3.map(r => ctx.measureText(r).width)) + 20, h = 9 + 17 * lines3.length;
+    const bx = Math.round(x - 12), by = Math.round(y - h - 16);
+    speech(bx, by, w, h, x, y, tone);
+    ctx.fillStyle = INK.key; lines3.forEach((r, k) => ctx.fillText(r, bx + 10, by + 18 + k * 17));
     return;
   }
-  const w = isMark ? 26 : Math.min(230, ctx.measureText(text).width + 18 + (tone === 'yellow' ? 12 : 0)), h = 24;
-  const bx = Math.round(x - 10), by = Math.round(y - h - 16);
-  ctx.fillStyle = '#fffcf5'; ctx.strokeStyle = tone === 'red' ? '#bf3b2f' : tone === 'blue' ? '#2d5287' : tone === 'pink' ? '#c9677a' : '#1b1a17'; ctx.lineWidth = 1.5;
-  ctx.beginPath(); ctx.roundRect(bx, by, w, h, 12); ctx.fill(); ctx.stroke();
-  ctx.beginPath(); ctx.arc(x - 2, y - 11, 3.2, 0, 7); ctx.fill(); ctx.stroke();
-  ctx.beginPath(); ctx.arc(x, y - 5, 1.8, 0, 7); ctx.fill(); ctx.stroke();
-  if (tone === 'yellow') { ctx.fillStyle = '#eac54f'; ctx.fillRect(bx + 7, by + 8, 8, 8); ctx.fillStyle = '#1b1a17'; ctx.fillText(text, bx + 19, by + 16.5, w - 24); return; }
-  ctx.fillStyle = '#1b1a17'; ctx.fillText(text, bx + 9, by + 16.5, w - 14);
+  const w = isMark ? 28 : Math.min(240, ctx.measureText(text).width + 20 + (tone === 'yellow' ? 12 : 0)), h = 26;
+  const bx = Math.round(x - 12), by = Math.round(y - h - 16);
+  speech(bx, by, w, h, x, y, tone);
+  if (tone === 'yellow') { ctx.fillStyle = INK.yellow; ctx.fillRect(bx + 7, by + 8, 9, 9); ctx.strokeStyle = INK.key; ctx.lineWidth = 1.5; ctx.strokeRect(bx + 7, by + 8, 9, 9); ctx.fillStyle = INK.key; ctx.fillText(text, bx + 21, by + 18, w - 26); return; }
+  ctx.fillStyle = INK.key; ctx.fillText(text, bx + 10, by + 18, w - 16);
+}
+// A tab: stencil capitals (Armenian keeps its case, condensed) on paper or ink, a key outline, a printed shadow.
+function tab(x, y, text, { size = 13, fill = INK.paper, ink = INK.key, shadow = null, align = 'center' } = {}) {
+  const hy = locale() === 'hy', s = hy ? text : text.toUpperCase();
+  ctx.font = F_LABEL(size); if (hy) ctx.fontStretch = 'condensed';
+  const w = ctx.measureText(s).width + size * 0.7, h = size + 6, bx = Math.round(align === 'center' ? x - w / 2 : x), by = Math.round(y - h + 3);
+  if (shadow) { ctx.fillStyle = shadow; ctx.fillRect(bx + 3, by + 3, w, h); }
+  ctx.fillStyle = fill; ctx.fillRect(bx, by, w, h); ctx.strokeStyle = INK.key; ctx.lineWidth = 2; ctx.strokeRect(bx, by, w, h);
+  ctx.fillStyle = ink; ctx.textAlign = 'left'; ctx.fillText(s, bx + size * 0.35, by + h - 4.5);
+  if (hy) ctx.fontStretch = 'normal';
+  return [bx, by, bx + w, by + h];
 }
 function label(x, y, text, big) {
-  ctx.font = big ? '600 15px Jost, "Noto Sans Armenian", Futura, sans-serif' : '500 11px "IBM Plex Mono", "Noto Sans Armenian", monospace';
-  const s = big || locale() === 'hy' ? text : text.toUpperCase();   // Armenian labels keep normal case, as on the site
-  ctx.lineWidth = 4; ctx.strokeStyle = 'rgba(255,252,245,.92)'; ctx.fillStyle = '#1b1a17';
-  ctx.textAlign = 'center'; ctx.strokeText(s, x, y); ctx.fillText(s, x, y); ctx.textAlign = 'left';
+  return big ? tab(x, y, text, { size: 16, fill: INK.pink, shadow: INK.key }) : tab(x, y, text, { size: 12 });
+}
+// The crews' tags, far out: the turf in stencil on a key tab, the crew's name shouted on its own ink.
+// Where a tag sits, where the baked anchor is under something: Castello clear of the Tesa, the Lanyards out on
+// the water, the one turf that spills.
+const CREW_AT = { castello: [372, 196], biennale: [520, 336] };
+const CREW_TILT = { cannaregio: -3, santacroce: 2, sanpolo: -2, sanmarco: 3, dorsoduro: -3, giudecca: 2, castello: -4, biennale: 3 };
+function crewTags(vw, vh) {
+  // Smaller the further out; a tag that would land on one already printed slides down (or up) out of its way.
+  const k = Math.max(0.78, Math.min(1, vw / 1100) * Math.min(1, 300 / cam.h)), drawn = [];
+  for (const [z, at] of Object.entries({ ...TURF.anchors, ...CREW_AT })) {
+    let [sx, sy, sz] = toScreen(at[0], at[1], 0, vw, vh);
+    if (sz >= 1 || sx < -120 || sx > vw + 120 || sy < -40 || sy > vh + 40) continue;
+    const ink = TURF_INK[z], dark = ['castello', 'dorsoduro'].includes(z), hy = locale() === 'hy';
+    const name = t(`crew.${z}.name`), turf = t(`crew.${z}.turf`);
+    ctx.font = hy ? '900 22px "Noto Sans Armenian", sans-serif' : '400 22px "Rubik Dirt", sans-serif'; if (hy) ctx.fontStretch = 'condensed';
+    const nm = hy ? name : name.toUpperCase(), w = ctx.measureText(nm).width + 18;
+    if (hy) ctx.fontStretch = 'normal';
+    const box = dy => [sx - w * k / 2, sy + dy - 18 * k, sx + w * k / 2, sy + dy + 36 * k];
+    const hit = r => drawn.some(d => r[0] < d[2] && r[2] > d[0] && r[1] < d[3] && r[3] > d[1]);
+    const dy = [0, 52 * k, -52 * k, 104 * k].find(o => !hit(box(o)));
+    if (dy === undefined) continue;
+    sy += dy; drawn.push(box(0).map((v, i) => i % 2 ? v + dy : v));
+    ctx.save(); ctx.translate(Math.round(sx), Math.round(sy)); ctx.rotate((CREW_TILT[z] || 0) * Math.PI / 180); ctx.scale(k, k);
+    ctx.fillStyle = INK.key; ctx.fillRect(-w / 2 + 4, 4, w, 30);
+    ctx.fillStyle = ink; ctx.fillRect(-w / 2, 0, w, 30); ctx.strokeStyle = INK.key; ctx.lineWidth = 2.5; ctx.strokeRect(-w / 2, 0, w, 30);
+    ctx.font = hy ? '900 22px "Noto Sans Armenian", sans-serif' : '400 22px "Rubik Dirt", sans-serif'; if (hy) ctx.fontStretch = 'condensed';
+    ctx.fillStyle = dark ? INK.paper : INK.key; ctx.textAlign = 'center'; ctx.fillText(nm, 0, 23); ctx.textAlign = 'left';
+    if (hy) ctx.fontStretch = 'normal';
+    tab(-w / 2, 0, turf, { size: 11, fill: INK.key, ink: INK.paper, align: 'left' });
+    ctx.restore();
+  }
 }
 const PLACES = [['Piazza San Marco', 'sanMarco'], ['Rialto', 'rialto'], ['Ferrovia', 'ferrovia'], ['Piazzale Roma', 'piazzaleRoma'], ['Accademia', 'accademia'], ['Giardini', 'giardini'], ['Arsenale', 'arsenaleGate', 8, -16], ['Salute', 'salute'], ['Strada Nova', 'stradaNova'], ['Zanipolo', 'zanipolo']];
 function overlay(time) {
@@ -1959,17 +2263,16 @@ function overlay(time) {
   ctx.setTransform(ui.width / vw, 0, 0, ui.height / vh, 0, 0);
   ctx.clearRect(0, 0, vw, vh);
   const cfg = SEASONS[season];
-  if (cfg.heat) { const g = ctx.createRadialGradient(vw / 2, vh / 2, vh * 0.3, vw / 2, vh / 2, vw * 0.7); g.addColorStop(0, 'rgba(234,197,79,0)'); g.addColorStop(1, 'rgba(234,150,60,.22)'); ctx.fillStyle = g; ctx.fillRect(0, 0, vw, vh); }
   // The route as planned, with its stops.
   if (S.route && cam.h < 320) {
     const pts = S.route.pts;
     ctx.lineJoin = 'round'; ctx.lineCap = 'round';
-    for (const [w, c] of [[6, 'rgba(255,252,245,.8)'], [2.5, '#bf3b2f']]) {
-      ctx.lineWidth = w; ctx.strokeStyle = c; ctx.setLineDash(w > 3 ? [] : [7, 6]); ctx.lineDashOffset = -time * 8;
+    for (const [w, c] of [[7, INK.key], [4.5, INK.paper], [3, INK.pink]]) {
+      ctx.lineWidth = w; ctx.strokeStyle = c; ctx.setLineDash(w > 4 ? [] : [8, 5]); ctx.lineDashOffset = -time * 8;
       ctx.beginPath(); pts.forEach(([x, y], k) => { const [sx, sy] = toScreen(x, y, 0.05, vw, vh); k ? ctx.lineTo(sx, sy) : ctx.moveTo(sx, sy); }); ctx.stroke();
     }
     ctx.setLineDash([]);
-    S.route.stops.forEach(([x, y], k) => { const [sx, sy] = toScreen(x, y, 0.05, vw, vh); ctx.fillStyle = '#bf3b2f'; ctx.fillRect(sx - 9, sy - 30, 18, 18); ctx.beginPath(); ctx.moveTo(sx - 5, sy - 12); ctx.lineTo(sx + 5, sy - 12); ctx.lineTo(sx, sy - 4); ctx.fill(); ctx.fillStyle = '#fffcf5'; ctx.font = '600 12px Jost, sans-serif'; ctx.textAlign = 'center'; ctx.fillText(String(k + 1), sx, sy - 17); ctx.textAlign = 'left'; });
+    S.route.stops.forEach(([x, y], k) => { const [sx, sy] = toScreen(x, y, 0.05, vw, vh); ctx.fillStyle = INK.key; ctx.fillRect(sx - 7, sy - 27, 20, 20); ctx.fillStyle = INK.pink; ctx.fillRect(sx - 10, sy - 30, 20, 20); ctx.strokeStyle = INK.key; ctx.lineWidth = 2; ctx.strokeRect(sx - 10, sy - 30, 20, 20); ctx.beginPath(); ctx.moveTo(sx - 5, sy - 10); ctx.lineTo(sx + 5, sy - 10); ctx.lineTo(sx, sy - 3); ctx.fillStyle = INK.key; ctx.fill(); ctx.font = F_LABEL(15); ctx.textAlign = 'center'; ctx.fillText(String(k + 1), sx, sy - 14); ctx.textAlign = 'left'; });
   }
   if (cfg.rain) {
     ctx.strokeStyle = 'rgba(220,230,240,.35)'; ctx.lineWidth = 1; ctx.beginPath();
@@ -1977,14 +2280,14 @@ function overlay(time) {
     ctx.stroke();
   }
   if (atlas.on && PV) drawAtlas(vw, vh);
-  else if (cam.h > 150) { for (const [n, k, dx = 0, dy = 0] of PLACES) { const [x, y] = M.pois[k]; const [sx, sy] = toScreen(x + dx, y + dy, 0, vw, vh); label(sx, sy, n); } }
+  else if (cam.h > 120 && cam.h <= 150) { for (const [n, k, dx = 0, dy = 0] of PLACES) { const [x, y] = M.pois[k]; const [sx, sy] = toScreen(x + dx, y + dy, 0, vw, vh); label(sx, sy, n); } }
   else if (cam.h < 120 && PV) {
     // Pavilion names, nearest the middle first; one that would cover another is left out.
     const drawn = [], list = [];
     for (const e of PV.all) { const [sx, sy, sz] = toScreen(e.at[0], e.at[1], 2, vw, vh); if (sz < 1 && sx > -40 && sx < vw + 40 && sy > -20 && sy < vh + 20) list.push([Math.hypot(sx - vw / 2, sy - vh / 2), sx, sy, e]); }
-    ctx.font = '500 11px "IBM Plex Mono", "Noto Sans Armenian", monospace';
+    ctx.font = F_LABEL(12);
     for (const [, sx, sy, e] of list.sort((a, b) => a[0] - b[0])) {
-      const name = t('pav.' + e.id), w = ctx.measureText(name).width / 2 + 4, r = [sx - w, sy - 22, sx + w, sy - 8];
+      const name = t('pav.' + e.id), w = ctx.measureText(name.toUpperCase()).width / 2 + 7, r = [sx - w, sy - 26, sx + w, sy - 6];
       if (drawn.some(d => r[0] < d[2] && r[2] > d[0] && r[1] < d[3] && r[3] > d[1])) continue;
       drawn.push(r); label(sx, sy - 10, name);
     }
@@ -1993,11 +2296,12 @@ function overlay(time) {
   if (cam.h >= 120 && PV && !atlas.on) for (const e of PV.all) {
     const [sx, sy, sz] = toScreen(e.at[0], e.at[1], 0, vw, vh);
     if (sz >= 1 || sx < -6 || sx > vw + 6 || sy < -6 || sy > vh + 6) continue;
-    ctx.fillStyle = e.pal[0] || '#bf3b2f'; ctx.strokeStyle = '#fffcf5'; ctx.lineWidth = 1.5;
-    ctx.beginPath(); ctx.moveTo(sx, sy - 9); ctx.lineTo(sx + 4.5, sy - 4.5); ctx.lineTo(sx, sy); ctx.lineTo(sx - 4.5, sy - 4.5); ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = INK.key; ctx.strokeStyle = INK.paper; ctx.lineWidth = 1.5;
+    ctx.beginPath(); ctx.moveTo(sx, sy - 10); ctx.lineTo(sx + 5, sy - 5); ctx.lineTo(sx, sy); ctx.lineTo(sx - 5, sy - 5); ctx.closePath(); ctx.fill(); ctx.stroke();
   }
+  if (cam.h > 150 && !atlas.on) crewTags(vw, vh);   // over the pins: far out, the crews are the map
   if (cam.h < 70) {
-    ctx.font = '500 10px "IBM Plex Mono", "Noto Sans Armenian", monospace'; ctx.textAlign = 'center'; ctx.lineWidth = 3;
+    ctx.font = F_LABEL(12); ctx.textAlign = 'center'; ctx.lineWidth = 3;
     const tags = [];
     // Zadik, Aram and Bibiana first; a tag that would cover one already drawn is skipped.
     for (const m of [...S.members].sort((a, b) => CARRIERS.includes(a.name) - CARRIERS.includes(b.name))) {
@@ -2007,7 +2311,7 @@ function overlay(time) {
       const w = ctx.measureText(t).width / 2 + 3, r = [sx - w, sy + 7, sx + w, sy + 19];
       if (tags.some(d => r[0] < d[2] && r[2] > d[0] && r[1] < d[3] && r[3] > d[1])) continue;
       tags.push(r);
-      ctx.strokeStyle = 'rgba(255,252,245,.9)'; ctx.strokeText(t, sx, sy + 16); ctx.fillStyle = CARRIERS.includes(m.name) ? '#5a544a' : '#1b1a17'; ctx.fillText(t, sx, sy + 16);
+      ctx.strokeStyle = INK.paper; ctx.lineJoin = 'round'; ctx.strokeText(t, sx, sy + 16); ctx.fillStyle = CARRIERS.includes(m.name) ? '#4d473e' : INK.key; ctx.fillText(t, sx, sy + 16);
     }
     ctx.textAlign = 'left';
   }
@@ -2019,7 +2323,7 @@ function overlay(time) {
     for (let i = 0; i < A.n; i++) if (A.bub[i]) { const [sx, sy, sz] = toScreen(A.x[i], A.y[i], 0.5, vw, vh); if (sz < 1 && sx > 0 && sx < vw && sy > 30 && sy < vh) list.push([Math.hypot(sx - vw / 2, sy - vh / 2), sx, sy, A.bub[i]]); }
     // Nearest the centre first; a bubble that would cover one already drawn waits its turn.
     const drawn = [];
-    ctx.font = '500 13px Jost, "Noto Sans Armenian", Futura, sans-serif';
+    ctx.font = F_SPEAK;
     for (const [, x, y, b] of list.sort((a, b) => a[0] - b[0])) {
       if (drawn.length >= (cam.h < 90 ? 28 : 16)) break;
       const w = Math.min(250, ctx.measureText(b.text).width + 30), r = [x - 10, y - (b.sub ? 56 : 40), x - 10 + w, y - 14];
@@ -2033,7 +2337,10 @@ function overlay(time) {
 
 await breathe(0.82, 'studio');
 // ── The studio, inside ──────────────────────────────────────────────────
-const studio = buildStudio({ THREE, lam: c => new THREE.MeshLambertMaterial({ color: c }), toast, tick, coin, bubble, label, ctx, rnd, pick, t, lines });
+// The studio prints like the city, closer: every material its own id (spread out, so neighbours differ), so the
+// key line runs round every object, and the background an id of its own.
+let studioIds = 0; const studioId = () => 8 + ((studioIds++ * 37) % 232);
+const studio = buildStudio({ THREE, lam: c => new THREE.MeshLambertMaterial({ color: c }), ink: sc => press.inkScene(sc, studioId), toast, tick, coin, bubble, label, tab, ctx, rnd, pick, t, lines });
 
 // ── The other pavilions ─────────────────────────────────────────────────
 // Every national participation of the 2026 Biennale, from game/data/pavilions.json; the code (pavilions.js) and
@@ -2054,7 +2361,7 @@ function loadPavilions() {
         get S() { return S; }, get PV() { return PV; }, get preset() { return preset; }, A, M, PRESETS, CARRIERS, VENUE, fields, stage, sound,
         t, lines, num, money, pick, rnd, clamp, toast, tick, showCard, queueCard, say, standing, borrow, release, stepToward, moveTo,
         walkable: walk, cardHidden: () => $('card').hidden, nextCard, react: (ev, d) => studio.react(ev, d),
-        rankOf: e => e.r == null ? null : e.r + 1 + (e.r + 1 >= standing().rank ? 1 : 0),
+        rankOf: e => e.r == null ? null : e.r + 1 + (e.r + 1 >= standing().rank ? 1 : 0), locale, newTeam,
       });
     })
     .catch(() => {});
@@ -2111,7 +2418,7 @@ function atlasList() {
     const n = atlas.num.get(e.id);
     if (us && n > atlas.rank) { rows.push(usRow()); us = false; }
     const li = mk('li'), b = mk('button');
-    b.type = 'button'; b.dataset.id = e.id; b.style.setProperty('--c', e.pal[0] || '#bf3b2f');
+    b.type = 'button'; b.dataset.id = e.id; b.style.setProperty('--c', e.pal[0] || '#e8312f');
     b.append(mk('span', 'n num', n ?? '—'), mk('i'), mk('b', null, t('pav.' + e.id)));
     if (R?.met(e.id)) b.classList.add('met');
     if (atlas.venue === 'all' || e.v === 'o') b.append(mk('small', null, t(e.v === 'o' ? 'atlas.off' : 'atlas.' + ZONE[e.v])));
@@ -2168,11 +2475,9 @@ function drawAtlas(vw, vh) {
     const x0 = Math.min(...pts.map(p => p[0])) - 16, x1 = Math.max(...pts.map(p => p[0])) + 16, y0 = Math.min(...pts.map(p => p[1])) - 26, y1 = Math.max(...pts.map(p => p[1])) + 12;
     const dim = atlas.venue !== 'all' && atlas.venue !== v;
     ctx.globalAlpha = dim ? 0.35 : 1;
-    ctx.fillStyle = 'rgba(255,252,245,.55)'; ctx.strokeStyle = '#1b1a17'; ctx.lineWidth = 1.2; ctx.setLineDash([5, 4]);
-    ctx.beginPath(); ctx.roundRect(x0, y0, x1 - x0, y1 - y0, 14); ctx.fill(); ctx.stroke(); ctx.setLineDash([]);
-    const name = t('atlas.zone', { venue: t('atlas.' + ZONE[v]), n: ps.length });
-    ctx.font = '600 13px Jost, "Noto Sans Armenian", sans-serif'; const w = ctx.measureText(name).width + 16;
-    ctx.fillStyle = '#1b1a17'; ctx.fillRect(x0, y0 - 22, w, 20); ctx.fillStyle = '#fffcf5'; ctx.fillText(name, x0 + 8, y0 - 7);
+    ctx.fillStyle = 'rgba(243,238,226,.55)'; ctx.strokeStyle = INK.key; ctx.lineWidth = 2; ctx.setLineDash([7, 5]);
+    ctx.beginPath(); ctx.rect(x0, y0, x1 - x0, y1 - y0); ctx.fill(); ctx.stroke(); ctx.setLineDash([]);
+    tab(x0, y0 - 1, t('atlas.zone', { venue: t('atlas.' + ZONE[v]), n: ps.length }), { size: 14, fill: INK.key, ink: INK.paper, align: 'left' });
     ctx.globalAlpha = 1;
     atlas.zones.push({ v, r: [x0, y0 - 22, x1, y1], ps });
   }
@@ -2183,25 +2488,25 @@ function drawAtlas(vw, vh) {
   for (const p of list) {
     const live = inVenue(p.e), hot = atlas.hot === p.e.id, r = hot ? R + 4 : R;
     ctx.globalAlpha = live ? 1 : 0.22;
-    ctx.fillStyle = p.e.pal[0] || '#bf3b2f'; ctx.strokeStyle = hot || light(p.e.pal[0] || '#bf3b2f') ? '#1b1a17' : '#fffcf5'; ctx.lineWidth = hot ? 2.5 : 1.5;
+    ctx.fillStyle = p.e.pal[0] || '#e8312f'; ctx.strokeStyle = hot || light(p.e.pal[0] || '#e8312f') ? '#1d1a17' : '#f3eee2'; ctx.lineWidth = hot ? 2.5 : 1.5;
     ctx.beginPath(); ctx.arc(p.sx, p.sy, r, 0, 7); ctx.fill(); ctx.stroke();
     if (big && live && p.n < 999) {
-      ctx.font = `600 ${hot ? 12 : 10}px "IBM Plex Mono", monospace`; ctx.textAlign = 'center';
-      ctx.fillStyle = light(p.e.pal[0] || '#bf3b2f') ? '#1b1a17' : '#fffcf5'; ctx.fillText(String(p.n), p.sx, p.sy + (hot ? 4 : 3.5)); ctx.textAlign = 'left';
+      ctx.font = `700 ${hot ? 12 : 10}px "Space Mono", monospace`; ctx.textAlign = 'center';
+      ctx.fillStyle = light(p.e.pal[0] || '#e8312f') ? '#1d1a17' : '#f3eee2'; ctx.fillText(String(p.n), p.sx, p.sy + (hot ? 4 : 3.5)); ctx.textAlign = 'left';
     }
   }
   ctx.globalAlpha = 1;
   const drawn = [];
   for (const p of [...list].sort((a, b) => (b.e.id === atlas.hot) - (a.e.id === atlas.hot) || a.n - b.n)) {
     if (!inVenue(p.e)) continue;
-    const name = t('pav.' + p.e.id); ctx.font = '500 11px "IBM Plex Mono", "Noto Sans Armenian", monospace';
-    const w = ctx.measureText(name).width / 2 + 4, y = p.sy - R - 6, rr = [p.sx - w, y - 11, p.sx + w, y + 3];
+    const name = t('pav.' + p.e.id); ctx.font = F_LABEL(12);
+    const w = ctx.measureText(name.toUpperCase()).width / 2 + 7, y = p.sy - R - 6, rr = [p.sx - w, y - 11, p.sx + w, y + 3];
     if (p.e.id !== atlas.hot && (drawn.some(d => rr[0] < d[2] && rr[2] > d[0] && rr[1] < d[3] && rr[3] > d[1]) || list.some(q => q !== p && Math.abs(q.sx - p.sx) < w && q.sy > rr[1] - R && q.sy - R < rr[3]))) continue;
     drawn.push(rr); label(p.sx, y, name);
   }
   // Tesa 41: us.
   const [tx, ty, tz] = toScreen(tesaMesh.cx, tesaMesh.cy, 0, vw, vh);
-  if (tz < 1) { ctx.fillStyle = '#bf3b2f'; ctx.strokeStyle = '#fffcf5'; ctx.lineWidth = 2; ctx.beginPath(); ctx.roundRect(tx - 12, ty + 4, 24, 24, 4); ctx.fill(); ctx.stroke(); ctx.fillStyle = '#fffcf5'; ctx.font = '600 15px "Noto Sans Armenian", sans-serif'; ctx.textAlign = 'center'; ctx.fillText('Ա', tx, ty + 21); ctx.textAlign = 'left'; }
+  if (tz < 1) { ctx.fillStyle = INK.key; ctx.fillRect(tx - 9, ty + 7, 24, 24); ctx.fillStyle = INK.pink; ctx.strokeStyle = INK.key; ctx.lineWidth = 2.5; ctx.fillRect(tx - 12, ty + 4, 24, 24); ctx.strokeRect(tx - 12, ty + 4, 24, 24); ctx.fillStyle = INK.key; ctx.font = '900 16px "Noto Sans Armenian", sans-serif'; ctx.textAlign = 'center'; ctx.fillText('Ա', tx, ty + 21); ctx.textAlign = 'left'; }
 }
 // A tap in this mode: a pin opens it; elsewhere in a venue, goes in close.
 function atlasTap(x, y, vw, vh) {
@@ -2278,8 +2583,8 @@ function attract(dt, now) {
   camera.position.set(cam.x, cam.h, cam.z); camera.lookAt(cam.x, 0, cam.z);
   U.uTime.value = attractT; U.uDetail.value = bU.uDetail.value = Math.max(0, Math.min(1, (60 - cam.h) / 30));
   tesaMesh.update(now); drawAgents(attractT); drawBoats(dt); drawGondolas(dt, attractT);
-  if (warm === 3) { renderer.compile(scene, camera); studio.draw(renderer, 0, [vw, vh]); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, ui.width, ui.height); }
-  renderer.render(scene, camera);
+  if (warm === 3) { renderer.compile(scene, camera); press.begin(); studio.draw(renderer, 0, [vw, vh]); press.end(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, ui.width, ui.height); }
+  pressCity(); press.begin(); renderer.render(scene, camera); press.end();
   if (warm > 0 && --warm === 0) ROOT.dispatchEvent(new Event('tsg:ready'));
 }
 ROOT.addEventListener('tsg:play', () => {
@@ -2303,18 +2608,14 @@ function home(sx, sy, sz, vw, vh, tm) {
       const ph = ((now + k * per / 2) % per) / per, r = 8 + ph * (22 + 46 * far);
       const a = (1 - ph) * (0.35 + 0.55 * far);
       ctx.beginPath(); ctx.arc(sx, sy, r, 0, Math.PI * 2);
-      ctx.lineWidth = 4 + 3 * far; ctx.strokeStyle = `rgba(255,252,245,${(a * 0.8).toFixed(3)})`; ctx.stroke();
-      ctx.lineWidth = 2 + 1.5 * far; ctx.strokeStyle = `rgba(191,59,47,${a.toFixed(3)})`; ctx.stroke();
+      ctx.lineWidth = 4 + 3 * far; ctx.strokeStyle = INK.key; ctx.globalAlpha = a; ctx.stroke();
+      ctx.lineWidth = 2 + 1.5 * far; ctx.strokeStyle = INK.pink; ctx.stroke(); ctx.globalAlpha = 1;
     }
-    ctx.beginPath(); ctx.arc(sx, sy, 4 + 3 * far, 0, Math.PI * 2); ctx.fillStyle = '#bf3b2f'; ctx.fill();
-    ctx.lineWidth = 2; ctx.strokeStyle = '#fffcf5'; ctx.stroke();
-    if (far > 0.3) {   // far out, the name is a red pill, apart from the place names
-      ctx.font = '600 13px Jost, "Noto Sans Armenian", Futura, sans-serif';
-      const txt = t('map.us'), w = ctx.measureText(txt).width + 18, y = sy - 30;
-      ctx.fillStyle = 'rgba(27,26,23,.25)'; ctx.beginPath(); ctx.roundRect(sx - w / 2, y - 10 + 2, w, 22, 11); ctx.fill();
-      ctx.fillStyle = '#bf3b2f'; ctx.beginPath(); ctx.roundRect(sx - w / 2, y - 10, w, 22, 11); ctx.fill();
-      ctx.fillStyle = '#fffcf5'; ctx.textAlign = 'center'; ctx.fillText(txt, sx, y + 5); ctx.textAlign = 'left';
-    }
+    // a pink diamond, key outline, like the pins but ours
+    const d = 6 + 3 * far;
+    ctx.beginPath(); ctx.moveTo(sx, sy - d); ctx.lineTo(sx + d, sy); ctx.lineTo(sx, sy + d); ctx.lineTo(sx - d, sy); ctx.closePath();
+    ctx.fillStyle = INK.pink; ctx.fill(); ctx.lineWidth = 2.5; ctx.strokeStyle = INK.key; ctx.stroke();
+    if (far > 0.3) tab(sx, sy - 18, t('map.us'), { size: 16, fill: INK.pink, shadow: INK.key });   // far out, our name on the pink tab
   }
   const show = !on && view === 'city' && !atlas.on;
   if (show !== pinShown) { pin.hidden = !show; pinShown = show; if (show) { pinW = pin.offsetWidth; pinH = pin.offsetHeight; } }
@@ -2329,10 +2630,22 @@ function home(sx, sy, sz, vw, vh, tm) {
 }
 pin.onclick = () => { if (atlas.on) setAtlas(false); setCam('free'); cam.tx = tesaMesh.cx; cam.tz = tesaMesh.cy; cam.th = Math.min(cam.th, 70); glCanvas.focus({ preventScroll: true }); };
 
+// ── The press: which distance we print at ────────────────────────────────
+function pressCity() {
+  const prof = profileFor(cam.h), far = prof === 'city' || prof === 'district';
+  press.setProfile(prof);
+  bU.uMerge.value = far ? 1 : 0;
+  const pxCell = viewSize()[1] / (2 * cam.h * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)));
+  U.uPxCell.value = pxCell;
+  arteryU.uHalf.value = Math.max(0.35, (far ? 5 : 4) / pxCell);
+  arteries.material.depthTest = !far; arteries.material.depthWrite = !far;
+  for (const m of DETAIL) m.visible = !far;
+}
 // ── Loop ────────────────────────────────────────────────────────────────
 function resize() {
   const [w, h] = viewSize();
   renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix();
+  press.resize(w, h, Math.min(devicePixelRatio, 2));
   studio.resize(w, h);
   const dpr = Math.min(devicePixelRatio, 2); ui.width = Math.round(w * dpr); ui.height = Math.round(h * dpr);
   if (camMode === 'island' && view === 'city') setCam('island');
@@ -2360,7 +2673,7 @@ function frame(now) {
   const dt = Math.min(0.05, (now - last) / 1000); last = now;
   if (held) { attract(dt, now); raf = requestAnimationFrame(frame); return; }
   // A card on screen stops the clock; a decision's timer runs in real seconds.
-  const carded = !$('card').hidden || stage.dataset.duel === 'on';
+  const carded = !$('card').hidden || stage.dataset.duel === 'on' || boardOpen;
   R?.frame(dt, carded);
   if (carded && cardTimer > 0) { cardTimer -= dt; if (cardTimer <= 0) { const f = cardDefault; hideCard(); f?.(); if ($('card').hidden) nextCard(); } }
   const sdt = carded || S.over ? 0 : dt * speed; time += sdt;
@@ -2377,11 +2690,11 @@ function frame(now) {
     U.uDetail.value = bU.uDetail.value = Math.max(0, Math.min(1, (60 - cam.h) / 30));
     tesaMesh.update(now);
     drawAgents(time); drawBoats(sdt); drawGondolas(sdt, time);
-    renderer.render(scene, camera);
+    pressCity(); press.begin(); renderer.render(scene, camera); press.end();
     overlay(time);
     if ((miniT += dt) > 0.1) { miniT = 0; drawMini(); }
   } else {
-    studio.draw(renderer, time, viewSize());
+    press.setProfile('room'); press.begin(); studio.draw(renderer, time, viewSize()); press.end();
   }
   if ((hudT += dt) > 0.25) { hudT = 0; hud(); }
   if ((sndT += dt) > 0.5) { sndT = 0; listen(); if (sdt > 0) critCheck(); }
@@ -2395,9 +2708,42 @@ function frame(now) {
 newGame();
 setView('city');
 // ?debug: the state, for tests and balancing.
-if (new URLSearchParams(location.search).has('debug')) window.tsgDebug = { get S() { return S; }, get A() { return A; }, jams, say, venetian, setView, studio, rialto: M.pois.rialto, get PV() { return PV; }, get R() { return R; }, cam, sound, openPavilion, standing, endOfDay, startWalk, get speed() { return speed; }, set speed(v) { speed = v; } };
+if (new URLSearchParams(location.search).has('debug')) window.tsgDebug = { get S() { return S; }, tesa: () => tesa, MK, workshop, get A() { return A; }, jams, say, venetian, setView, studio, rialto: M.pois.rialto, get PV() { return PV; }, get R() { return R; }, cam, setCam, sound, openPavilion, standing, endOfDay, startWalk, get speed() { return speed; }, set speed(v) { speed = v; } };
+// ?dev: the dev server's state channel (npm run game, npm run game:state <preset>; see game/dev/README.md).
+// The page boots into the state last pushed and takes new ones live; a change to a file reloads it.
+const isReady = new Promise(ok => ROOT.addEventListener('tsg:ready', ok, { once: true }));
+if (new URLSearchParams(location.search).has('dev')) import('./dev.js').then(m => m.attach({ apply: devApply })).catch(() => {});
+async function devApply(st) {
+  const want = st.lang || 'en';
+  if (want !== locale()) { const u = new URL(location.href); u.searchParams.set('lang', want); location.replace(u); return; }
+  await isReady;
+  if (st.skip !== false) { ROOT.dispatchEvent(new Event('tsg:skip')); try { localStorage.setItem('tsg:howto', '1'); } catch {} }
+  cards.length = 0; hideCard();
+  for (const k of ['day', 'money', 'tony', 'buzz', 'followers', 'heard']) if (st[k] != null) S[k] = st[k];
+  if (st.team) for (const [who, sk] of Object.entries(st.team)) Object.assign(S.team[who] ||= {}, sk);
+  if (st.speed != null) speed = st.speed;
+  if (st.view) setView(st.view);
+  // tesa: { orders: [[kind, colour], …], days, show: [bay, …] }: run the workshop that long, put the first finished
+  // works on those bays, and leave the rest waiting for review.
+  if (st.tesa) {
+    const m = S.make;
+    for (const [k, c] of st.tesa.orders || []) MK.addOrder(m, k, c, S.day);
+    for (let i = 0; i < (st.tesa.days || 0) * 100; i++) workshop(0.01);
+    for (const b of st.tesa.show || []) { const w = m.works.find(x => x.place === 'review'); if (w) { w.reviewed = true; MK.place(m, w, 'bay', b); m.lastNew = S.day; } }
+    cards.length = 0; hideCard();
+  }
+  // cam: "island", "follow", or {x, z, h} in map cells (h: the camera's height; 9 close up, 560 the lagoon)
+  if (st.cam === 'island' || st.cam === 'follow') setCam(st.cam);
+  else if (st.cam) { setCam('free'); const c = typeof st.cam.at === 'string' ? M.pois[st.cam.at] : [st.cam.x ?? cam.x, st.cam.z ?? cam.z]; cam.x = cam.tx = c[0]; cam.z = cam.tz = c[1]; if (st.cam.h) cam.h = cam.th = clampH(st.cam.h); }
+  hud();
+  while (!R) await new Promise(ok => setTimeout(ok, 50));
+  await R.endTalk?.();
+  if (st.talk) { const { id, ...opts } = st.talk; R.duel(id, opts); }
+  else if (st.duel) R.duel(st.duel);
+}
 if (camMode === 'free') { cam.x = cam.tx = M.pois.sanMarco[0]; cam.z = cam.tz = M.pois.sanMarco[1]; cam.h = cam.th = 90; setCam('free'); }
 if (reduceMotion) { ROOT.querySelectorAll('[data-speed]').forEach(o => o.setAttribute('aria-pressed', String(o.dataset.speed === '0'))); toast('studio', t('toast.reduced'), 'ink'); }
+press.inkScene(scene);
 await breathe(0.92, 'warm');
 resize();
 raf = requestAnimationFrame(frame);

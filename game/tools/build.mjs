@@ -32,7 +32,7 @@ await build({
   minify: true, legalComments: 'none', chunkNames: '[name]-[hash]',
   outdir: out, logLevel: 'warning', define: { __TSG_I18N__: JSON.stringify(stamp) },
 });
-for (const f of ['venice.json', 'tesa41.glb', 'pavilions.json']) cpSync(join(repo, 'game/data', f), join(out, f));
+for (const f of ['venice.json', 'turf.json', 'tesa41.glb', 'pavilions.json']) cpSync(join(repo, 'game/data', f), join(out, f));
 mkdirSync(join(out, 'audio'));
 for (const f of readdirSync(join(repo, 'game/audio'))) if (f.endsWith('.mp3')) cpSync(join(repo, 'game/audio', f), join(out, 'audio', f));
 // The duels' shapes (baked by bake-pavilions.mjs), fetched when a duel opens.
@@ -41,6 +41,14 @@ for (const f of readdirSync(join(repo, 'game/data/duels'))) cpSync(join(repo, 'g
 // The pavilions' artworks as paper-cutout scenes (game/scenes/<id>.svg), fetched when a duel opens.
 mkdirSync(join(out, 'scenes'));
 for (const f of readdirSync(join(repo, 'game/scenes'))) if (f.endsWith('.svg')) cpSync(join(repo, 'game/scenes', f), join(out, 'scenes', f));
+// The fonts (game/fonts), fetched by the @font-face rules stage.js writes.
+mkdirSync(join(out, 'fonts'));
+for (const f of readdirSync(join(repo, 'game/fonts'))) if (f.endsWith('.woff2')) cpSync(join(repo, 'game/fonts', f), join(out, 'fonts', f));
+// Talking shop: the scripts (game/pavilions/talks/<id>.json) and the faces (game/avatars/<who>.svg).
+for (const [from, to, ext] of [['game/pavilions/talks', 'talks', '.json'], ['game/avatars', 'avatars', '.svg']]) {
+  mkdirSync(join(out, to));
+  for (const f of readdirSync(join(repo, from))) if (f.endsWith(ext)) cpSync(join(repo, from, f), join(out, to, f));
+}
 // The pavilions' words, one small file per pavilion and language, fetched only when that pavilion speaks.
 for (const l of LOCALES) {
   const by = {};
@@ -51,4 +59,4 @@ for (const l of LOCALES) {
 mkdirSync(join(out, 'i18n'));
 for (const l of LOCALES) cpSync(catalog(l), join(out, 'i18n', `${l}.json`));
 
-for (const f of readdirSync(out).sort()) if (!['i18n', 'audio', 'pavilions', 'scenes', 'duels'].includes(f)) console.log(`${(statSync(join(out, f)).size / 1024).toFixed(0).padStart(6)} KB  ${f}`);
+for (const f of readdirSync(out).sort()) if (!['i18n', 'audio', 'pavilions', 'scenes', 'duels', 'talks', 'avatars', 'fonts'].includes(f)) console.log(`${(statSync(join(out, f)).size / 1024).toFixed(0).padStart(6)} KB  ${f}`);
