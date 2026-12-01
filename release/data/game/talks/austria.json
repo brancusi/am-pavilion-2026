@@ -1,0 +1,228 @@
+{
+  "id": "austria",
+  "version": 3,
+  "note": "Talk shop, the test bed. Them: loud, cheerful, unembarrassed; a stunt coordinator who reads theory (systems, litres, the bell, the queue, 'very theatre'). Us: Zadik, short and concrete ('Look.', 'Good. Good.', plaster, hands, the street). Jokes stay on the systems, never on performers' bodies, the strike or the Lions. Every line under ~14 words.",
+  "them": { "avatar": "austria", "name": { "en": "Austria" }, "voice": 3, "rate": 1.12 },
+  "where": { "en": "Outside the Austrian Pavilion, just before the hour" },
+  "likes": { "flatter": 1, "needle": -1, "dazzle": 0, "level": 1 },
+  "favours": { "zadik": 0, "aram": 1, "julda": 0, "bibiana": 1 },
+  "crowd": ["tourist","tourist","tourist","tourist","influencer","influencer","influencer","critic","critic","student","collector","curator"],
+  "open": [
+    ["them", { "en": "Armenia! The walkers! Skip the queue, artists skip." }],
+    ["us",   { "en": "We don't skip. We walk." }]
+  ],
+  "rounds": [
+    {
+      "topic": { "en": "The bell" },
+      "them": { "en": "Did you hear the bell at noon? The whole lagoon heard the bell." },
+      "flatter": {
+        "hit":  [["us", { "en": "We heard it in the Arsenale. Look. Goosebumps." }],
+                 ["them", { "en": "In the ARSENALE? So it's site-specific to all of Venice!" }],
+                 ["us", { "en": "To the fish too." }]],
+        "miss": [["us", { "en": "A beautiful bell. Very… round." }],
+                 ["them", { "en": "Round? It's not a shape. It's a system." }]]
+      },
+      "needle": {
+        "hit":  [["us", { "en": "We heard it. Then we heard four hundred phones hear it." }],
+                 ["them", { "en": "The phones are part of the work! Hi, phones!" }],
+                 ["us", { "en": "The phones say it was louder last year." }]],
+        "miss": [["us", { "en": "A bell. In Venice. Bold." }],
+                 ["them", { "en": "Venice has bells. Ours has a person inside. Next!" }]]
+      },
+      "dazzle": {
+        "hit":  [["us", { "en": "Venice made bells for a thousand years. You added a crane." }],
+                 ["them", { "en": "Tradition, with a lifting certificate. Yes. Exactly." }],
+                 ["us", { "en": "Plaster has no certificate. It just sets." }]],
+        "miss": [["us", { "en": "Schiller wrote a whole poem about casting a bell." }],
+                 ["them", { "en": "Schiller didn't have a crane. Or a queue." }]]
+      },
+      "level": {
+        "hit":  [["us", { "en": "Look. I heard it and I stopped walking. That's rare." }],
+                 ["them", { "en": "…You stopped? Nobody stops. They film." }],
+                 ["us", { "en": "I stopped. Then I filmed." }]],
+        "miss": [["us", { "en": "Honestly? Too loud." }],
+                 ["them", { "en": "Too loud is the point! Free earplugs at the door." }]]
+      }
+    },
+    {
+      "topic": { "en": "The system" },
+      "them": { "en": "Our pavilion is a system. Water in, water out. Yours? Plaster in, plaster… out?" },
+      "flatter": {
+        "hit":  [["us", { "en": "Your plumbing is immaculate. I checked." }],
+                 ["them", { "en": "You CHECKED? Finally! Someone who reads the pipes." }],
+                 ["us", { "en": "Every pipe, a sentence." }]],
+        "miss": [["us", { "en": "Such a lovely tank." }],
+                 ["them", { "en": "Tank? It's a treatment unit. Six thousand litres a day." }]]
+      },
+      "needle": {
+        "hit":  [["us", { "en": "Water in, water out. In Venice we call that Tuesday." }],
+                 ["them", { "en": "That's acqua alta, that's a completely different system!" }],
+                 ["us", { "en": "Free, though." }]],
+        "miss": [["us", { "en": "A system. Like a toilet." }],
+                 ["them", { "en": "Exactly like a toilet. We have three. Working. Do you?" }]]
+      },
+      "dazzle": {
+        "hit":  [["us", { "en": "Plaster is slow water. It just waits longer to set." }],
+                 ["them", { "en": "…Slow water. Can I use that?" }],
+                 ["us", { "en": "Ask the plaster." }]],
+        "miss": [["us", { "en": "Gypsum. Calcium sulphate. Two molecules of water, bound—" }],
+                 ["them", { "en": "Two molecules! We have six thousand litres!" }]]
+      },
+      "level": {
+        "hit":  [["us", { "en": "Plaster in. Then a hand, then a back, then the street." }],
+                 ["them", { "en": "Bodies carrying it through the city. Okay. That's a system too." }]],
+        "miss": [["us", { "en": "Yes. Still plaster. Every day." }],
+                 ["them", { "en": "Every day! So durational. So… beige." }]]
+      }
+    },
+    {
+      "topic": { "en": "The budget" },
+      "them": { "en": "Be honest. Quiet art is just spectacle without a budget." },
+      "flatter": {
+        "hit":  [["us", { "en": "Then you spent yours well. Every euro rings on the hour." }],
+                 ["them", { "en": "Every euro! Finally someone reads a budget as a text." }]],
+        "miss": [["us", { "en": "You're right. Always right. Where's your donation point?" }],
+                 ["them", { "en": "You want a donation point? You don't even have a queue." }]]
+      },
+      "needle": {
+        "hit":  [["us", { "en": "We had a budget. We spent it on the work." }],
+                 ["them", { "en": "The bell IS the work." }],
+                 ["us", { "en": "Then ring it. We'll be walking." }]],
+        "miss": [["us", { "en": "Your toilets get better press than most pavilions." }],
+                 ["them", { "en": "Our toilets have a waiting list. Thank you!" }]]
+      },
+      "dazzle": {
+        "hit":  [["us", { "en": "Malevich made a black square with no budget. Still the loudest thing in the room." }],
+                 ["them", { "en": "Malevich never passed a Venetian safety inspection." }],
+                 ["us", { "en": "Neither do we. We walk outside." }]],
+        "miss": [["us", { "en": "Quiet is a frequency. John Cage—" }],
+                 ["them", { "en": "Cage! Four minutes of silence. Our bell rings four minutes. Same thing." }]]
+      },
+      "level": {
+        "hit":  [["us", { "en": "Look. A student carries a red block across San Marco. Nobody paid. Everyone turns." }],
+                 ["them", { "en": "…Okay. That's a stunt. I respect a stunt." }]],
+        "miss": [["us", { "en": "Quiet is just… quiet." }],
+                 ["them", { "en": "Exactly my point!" }]]
+      }
+    }
+  ],
+  "voices": {
+    "aram": {
+      "note": "Aram: witty, few words, thinks in kit (mics, files, 4K, uptime); always filming; fights with curators when he snaps.",
+      "open": [
+        ["them", { "en": "Armenia! The walkers! Skip the queue, artists skip." }],
+        ["us",   { "en": "I'm not walking. I'm filming the walkers." }],
+        ["them", { "en": "Film me! I'm extremely filmable." }]
+      ],
+      "rounds": [
+        {
+          "flatter": {
+            "hit":  [["us", { "en": "Heard it? I recorded it. Goosebumps, in stereo." }],
+                     ["them", { "en": "STEREO? Send me the file!" }],
+                     ["us", { "en": "After the credits." }]],
+            "miss": [["us", { "en": "Nice bell." }],
+                     ["them", { "en": "Nice? It's a system. Nice is for gelato." }]]
+          },
+          "needle": {
+            "hit":  [["us", { "en": "It clipped my mic. Your bell owes me a microphone." }],
+                     ["them", { "en": "The bell owes nobody! …Which microphone?" }],
+                     ["us", { "en": "The good one." }]],
+            "miss": [["us", { "en": "Your curator called it 'resonant'? That means loud." }],
+                     ["them", { "en": "My curator is a poet. Is yours still talking to you?" }]]
+          },
+          "dazzle": {
+            "hit":  [["us", { "en": "Bells were Venice's clock, alarm and newsfeed. You rebuilt the newsfeed." }],
+                     ["them", { "en": "The newsfeed! I go viral at noon!" }],
+                     ["us", { "en": "Every day. Like a bug." }]],
+            "miss": [["us", { "en": "Technically, campanology is a branch of—" }],
+                     ["them", { "en": "Technically nobody can hear you. Bell." }]]
+          },
+          "level": {
+            "hit":  [["us", { "en": "Honestly? I stopped filming." }],
+                     ["them", { "en": "…He stopped filming. Everybody, he stopped filming!" }],
+                     ["us", { "en": "Don't make it a thing." }]],
+            "miss": [["us", { "en": "It was… a lot." }],
+                     ["them", { "en": "A lot is the point! Earplugs at the door." }]]
+          }
+        },
+        {
+          "flatter": {
+            "hit":  [["us", { "en": "Your plumbing has better uptime than our server." }],
+                     ["them", { "en": "Uptime! Finally a technical person!" }],
+                     ["us", { "en": "Ninety-nine point nine." }]],
+            "miss": [["us", { "en": "Cool tank." }],
+                     ["them", { "en": "Tank? Treatment unit. Six thousand litres a day." }]]
+          },
+          "needle": {
+            "hit":  [["us", { "en": "Water in, water out. In Venice we call that Tuesday." }],
+                     ["them", { "en": "That's acqua alta! Completely different system!" }],
+                     ["us", { "en": "Free, though." }]],
+            "miss": [["us", { "en": "Did your curator write 'water in, water out'? It shows." }],
+                     ["them", { "en": "Our curator is a genius. Yours is hiding, I hear." }]]
+          },
+          "dazzle": {
+            "hit":  [["us", { "en": "Ours is a system too. Plaster in, students out, footage forever." }],
+                     ["them", { "en": "Footage forever. Ooh. An archive." }],
+                     ["us", { "en": "Two hundred hours. So far." }]],
+            "miss": [["us", { "en": "It's a feedback loop with a latency of—" }],
+                     ["them", { "en": "Latency! He's buffering! Next!" }]]
+          },
+          "level": {
+            "hit":  [["us", { "en": "Plaster in. Then hands, backs, the street. I film the backs." }],
+                     ["them", { "en": "Carried through the whole city. Okay. That's a system." }]],
+            "miss": [["us", { "en": "Yeah. Plaster." }],
+                     ["them", { "en": "Plaster! So durational. So… beige." }]]
+          }
+        },
+        {
+          "flatter": {
+            "hit":  [["us", { "en": "Then you spent yours beautifully. I'd watch that bell in 4K." }],
+                     ["them", { "en": "Every euro in 4K. He gets it!" }]],
+            "miss": [["us", { "en": "Sure. Can we borrow some?" }],
+                     ["them", { "en": "Borrow? You don't even have a queue." }]]
+          },
+          "needle": {
+            "hit":  [["us", { "en": "We spent our budget on the work. Not the catering." }],
+                     ["them", { "en": "The catering IS the work." }],
+                     ["us", { "en": "Then I'll film the catering." }]],
+            "miss": [["us", { "en": "Big budget. Who signed it off? Let me guess. A curator." }],
+                     ["them", { "en": "Our curator signs beautifully. And yours?" }]]
+          },
+          "dazzle": {
+            "hit":  [["us", { "en": "Malevich: one black square, no budget. Still trending." }],
+                     ["them", { "en": "Malevich never passed a Venetian safety inspection." }],
+                     ["us", { "en": "Neither did my tripod." }]],
+            "miss": [["us", { "en": "Actually, a Fluxus score cost about—" }],
+                     ["them", { "en": "Fluxus! Free! Exactly my point!" }]]
+          },
+          "level": {
+            "hit":  [["us", { "en": "A student carries a red block across San Marco. No budget. Everyone turns. I got it." }],
+                     ["them", { "en": "…Okay. That's a stunt. Send me the clip." }]],
+            "miss": [["us", { "en": "Quiet is… quiet." }],
+                     ["them", { "en": "Exactly my point!" }]]
+          }
+        }
+      ],
+      "snap": [
+        [["us", { "en": "You know what's louder than the bell? Your curator's press release." }],
+         ["them", { "en": "Wow. Okay. Wow." }]],
+        [["us", { "en": "Six thousand litres and not one idea. I said it." }],
+         ["them", { "en": "He said it! On camera! His own camera!" }]],
+        [["us", { "en": "Spectacle is what curators buy when they can't read." }],
+         ["them", { "en": "…Security? Joking. Mostly." }]]
+      ],
+      "end": {
+        "both":    { "en": "Send me the footage. Then come to Berlin. Bring the camera." },
+        "cold":    { "en": "Stop filming. I said stop filming." }
+      }
+    }
+  },
+  "end": {
+    "both":    { "en": "Come to Berlin. Bring a block. We'll hang it from something." },
+    "room":    { "en": "Fine, the crowd's yours. The bell rings in ten minutes. Then they're mine." },
+    "friends": { "en": "You lost the crowd. Come back any hour. On the hour." },
+    "cold":    { "en": "Very theatre. The queue is that way." },
+    "lost":    { "en": "The bell wins. The bell always wins. Ding." },
+    "draw":    { "en": "A draw. In my world we call that a rehearsal." }
+  }
+}
