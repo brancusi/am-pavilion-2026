@@ -2,6 +2,14 @@
 
 <!-- Append new entries above this line -->
 
+## 2026-12-01 — A pinch keeps the reader's place
+
+- On iPhone, pinching an image and zooming out past normal size could move the page, and the reader lost their
+  place. On touch screens the site now notes what is in the middle of the view; a two-finger gesture freezes
+  the note, and when it ends at normal size, if the page has moved that more than 120 px it is put back
+  (checked twice). Ending zoomed in, or touching the page again, lets go (`src/amp/utils/zoom_anchor.cljs`).
+  `?zoomdebug` in the address shows a readout of scale, scroll and page height.
+
 ## 2026-12-01 — Pinch-zooming no longer sends phone readers to the top
 
 - On a phone, a finger lifting at the end of a pinch-zoom could land on the floating "↑ Top" button (drawn

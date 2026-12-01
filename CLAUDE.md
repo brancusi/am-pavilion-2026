@@ -61,7 +61,9 @@ Review builds: `npx wrangler versions upload --preview-alias <name>` →
   footer never shows over unfilled space and late font swaps happen while hidden.
 - **Fonts** — `src/amp/core.cljs` waits up to 1.2 s for the fonts before the first render.
 - **Scroll** — manual restoration in `src/amp/services/router.cljs`; the transitioner runs the held
-  scroll (`flush-scroll!`) once the new page is in.
+  scroll (`flush-scroll!`) once the new page is in. On phones, `amp.utils.zoom-anchor` puts the reader back
+  where they were if a pinch moved the page (`?zoomdebug` shows what happened); `amp.utils.gesture` stops
+  the end of a pinch counting as a tap on the back-to-top buttons.
 - **Link previews** — `cloudflare/site/worker.js` rewrites meta tags for `/blog/*`, `/films/*`, `/press*`
   (see `run_worker_first` in `wrangler.jsonc`); `build/og-posts.js` writes its posts/films JSON.
 - **Living grounds** (home, The Unit chapter) — plain JS in `resources/data/grounds/`: `engine.js`
