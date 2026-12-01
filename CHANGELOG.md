@@ -2,6 +2,13 @@
 
 <!-- Append new entries above this line -->
 
+## 2026-12-01 — Pinch-zooming no longer sends phone readers to the top
+
+- On a phone, a finger lifting at the end of a pinch-zoom could land on the floating "↑ Top" button (drawn
+  larger while the page is zoomed) and count as a tap, scrolling the reader back to the top. Both back-to-top
+  buttons now ignore a tap that ends a two-finger gesture or comes while the page is zoomed in, and the floating
+  one hides while the page is zoomed (`src/amp/utils/gesture.cljs`).
+
 ## 2026-11-30 — THE STUDIO: every pavilion talks back, money bites, Venice grumbles
 
 - **Duels everywhere**: all 81 pavilions that aren’t quiet (45 Giardini and Arsenale, 36 round the city) now have a battle of wits in front of their own
