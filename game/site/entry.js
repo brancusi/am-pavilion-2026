@@ -10,19 +10,20 @@ import { mount, relocale } from '../prototype/stage.js';
 const L = Object.assign({ title: 'The Studio', close: 'Close the game' }, window.theStudioLabels);
 
 const CSS = `
-.tsg-overlay { position: fixed; inset: 0; z-index: 1000; display: flex; flex-direction: column; background: #1b1a17;
+.tsg-overlay { position: fixed; inset: 0; z-index: 1000; display: flex; flex-direction: column; background: #1d1a17;
   overscroll-behavior: contain; padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px); }
 .tsg-overlay[hidden] { display: none; }
 .tsg-bar { flex: none; height: 44px; display: flex; align-items: center; gap: 12px; padding: 0 0 0 16px; color: #f5f0e4; }
 .tsg-bar__mark { display: grid; grid-template-columns: repeat(3, 6px); gap: 1px; }
 .tsg-bar__mark i { width: 6px; height: 6px; }
-.tsg-bar__title { font-family: Jost, "Noto Sans Armenian", Futura, system-ui, sans-serif; font-weight: 600; font-size: 14px; letter-spacing: .2em; text-transform: uppercase; }
+.tsg-bar__title { font-family: "Big Shoulders Stencil", "Noto Sans Armenian", "Arial Narrow", sans-serif; font-weight: 900; font-size: 18px; letter-spacing: .08em; text-transform: uppercase; }
+.tsg-bar__title:lang(hy) { font-stretch: 62.5%; letter-spacing: .01em; }
 .tsg-close { margin-left: auto; width: 44px; height: 44px; border: 0; background: transparent; color: inherit; font-size: 28px; line-height: 1; cursor: pointer; }
 .tsg-close:hover { background: rgba(245, 240, 228, .12); }
-.tsg-close:focus-visible { outline: 2px solid #eac54f; outline-offset: -4px; }
+.tsg-close:focus-visible { outline: 2px solid #ffe800; outline-offset: -4px; }
 .tsg-body { flex: 1; min-height: 0; }
 `;
-const PIGMENTS = ['#bf3b2f', '#2d5287', '#eac54f', '#4aaab0', '#bf3b2f', '#ec8e9a', '#a28670', '#2d5287', '#f5f0e4'];
+const PIGMENTS = ['#ff48b0', '#0078bf', '#ffe800', '#00a99d', '#ff6c2f', '#e8312f', '#ff48b0', '#0078bf', '#f3eee2'];
 
 let overlay = null, back = null;
 

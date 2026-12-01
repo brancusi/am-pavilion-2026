@@ -1,0 +1,7 @@
+{
+  "lang": "en",
+  "skip": true,
+  "speed": 1,
+  "view": "studio",
+  "tesa": { "orders": [["unit", "#0078bf"], ["unit", "#ffe800"], ["unit", "#ff48b0"]], "days": 2.2, "show": [0, 1] }
+}

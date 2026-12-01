@@ -44,7 +44,7 @@ const P = {
   ice: [['box', 0.4, 0.4, 0.4, -0.16, 0, 0, 'ice', 0.4], ['box', 0.3, 0.3, 0.3, 0.24, 0, 0.14, 'ice', -0.3], ['box', 0.26, 0.26, 0.26, 0, 0.4, 0, 'ice', 0.9]],
 };
 const ALIAS = { metal: 'sculpture', wood: 'installation', stone: 'ruins', paper: 'archive', ceramic: 'ceramics' };
-const FIXED = { water: '#2cc7cf', leaf: '#5fae4b', leaf2: '#78c255', glow: '#ffe28a', glow2: '#fffcf5', skin: '#d9a77c', paper: '#f6f0e2', chrome: '#dfe6ea', smoke: '#e9e6e1', stone: '#e8dcc4', glass: '#9fd8e0', glass2: '#c6e8ec', sand: '#e7cc94', ice: '#d6eef5' };
+const FIXED = { water: '#2cc7cf', leaf: '#5fae4b', leaf2: '#78c255', glow: '#ffe28a', glow2: '#f3eee2', skin: '#d9a77c', paper: '#f6f0e2', chrome: '#dfe6ea', smoke: '#e9e6e1', stone: '#e8dcc4', glass: '#9fd8e0', glass2: '#c6e8ec', sand: '#e7cc94', ice: '#d6eef5' };
 const motifOf = m => P[m] ? m : P[ALIAS[m]] ? ALIAS[m] : null;
 export const propOf = e => (e.m || []).map(motifOf).find(Boolean) || 'installation';
 
@@ -86,10 +86,10 @@ export function createPavilions({ THREE, scene, index, locale }) {
   };
   const parts = [];
   for (const e of all) {
-    const pal = e.pal?.length ? e.pal : ['#bf3b2f', '#2d5287', '#eac54f'];
+    const pal = e.pal?.length ? e.pal : ['#e8312f', '#0078bf', '#ffe800'];
     const C = k => typeof k === 'string' ? FIXED[k] : k === 3 ? '#3a352e' : pal[k % pal.length];
     const at = new THREE.Vector3(e.at[0], 0, e.at[1]), turn = ((e.at[0] * 13 + e.at[1] * 7) % 6) * 0.5;
-    parts.push(piece('box', 1.25, 0.14, 1.25, 0, 0, 0, '#fffcf5', 0, at, turn));                  // the plinth
+    parts.push(piece('box', 1.25, 0.14, 1.25, 0, 0, 0, '#f3eee2', 0, at, turn));                  // the plinth
     parts.push(piece('box', 1.1, 0.03, 1.1, 0, 0.14, 0, pal[0], 0, at, turn));                     // its top, in the first colour
     for (const p of P[propOf(e)]) parts.push(piece(p[0], p[1], p[2], p[3], p[4], p[5] + 0.17, p[6], C(p[7]), p[8], at, turn));
     // The pennant: a pole and a flag in the pavilion's colours.
@@ -126,18 +126,18 @@ export function createPavilions({ THREE, scene, index, locale }) {
 // A flat, toy-like portrait of the pavilion for its card: three bands of its palette and its prop drawn in
 // silhouette from the side, with the plinth and pennant.
 function drawArt(g, e) {
-  const pal = e.pal?.length ? e.pal : ['#bf3b2f', '#2d5287', '#eac54f'];
+  const pal = e.pal?.length ? e.pal : ['#e8312f', '#0078bf', '#ffe800'];
   g.fillStyle = 'rgba(27,26,23,.06)'; g.fillRect(0, 0, 280, 96);
   pal.slice(0, 3).forEach((c, k) => { g.fillStyle = c; g.globalAlpha = 0.22; g.fillRect(k * 94, 0, 94, 96); });
   g.globalAlpha = 1;
   const k = 64, cx = 140, floor = 84;
-  g.fillStyle = '#fffcf5'; g.fillRect(cx - k * 0.66, floor - 9, k * 1.32, 9);
+  g.fillStyle = '#f3eee2'; g.fillRect(cx - k * 0.66, floor - 9, k * 1.32, 9);
   g.fillStyle = pal[0]; g.fillRect(cx - k * 0.6, floor - 11, k * 1.2, 2);
   const C = c => typeof c === 'string' ? FIXED[c] : c === 3 ? '#3a352e' : pal[c % pal.length];
   const parts = [...P[propOf(e)]].sort((a, b) => a[6] - b[6]);
   for (const [shape, w, h, , x, y, , c] of parts) {
     const px = cx + x * k, top = floor - 11 - (y + h) * k, W = w * k, H = h * k;
-    g.fillStyle = C(c); g.strokeStyle = '#1b1a17'; g.lineWidth = 1;
+    g.fillStyle = C(c); g.strokeStyle = '#1d1a17'; g.lineWidth = 1;
     g.beginPath();
     if (shape === 'ball') g.ellipse(px, top + H / 2, W / 2, H / 2, 0, 0, 7);
     else if (shape === 'cone') { g.moveTo(px - W / 2, top + H); g.lineTo(px, top); g.lineTo(px + W / 2, top + H); g.closePath(); }

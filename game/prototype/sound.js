@@ -59,7 +59,7 @@ export function createSound(stage) {
   new IntersectionObserver(([e]) => { visible = e.isIntersecting; sleep(); }).observe(stage);
   document.addEventListener('visibilitychange', sleep);
 
-  function play(id, { gain = 1, pan = 0, rate = 1, bus = 'sfx', filter } = {}) {
+  function play(id, { gain = 1, pan = 0, rate = 1, bus = 'sfx', filter, dur } = {}) {
     if (!ctx || !on || ctx.state !== 'running') return null;
     const b = buf.get(id);
     if (!b) return null;
@@ -70,7 +70,11 @@ export function createSound(stage) {
       let node = s;
       for (const f of filter || []) { const q = ctx.createBiquadFilter(); Object.assign(q, { type: f.type }); q.frequency.value = f.f; q.Q.value = f.q ?? 0.7; node.connect(q); node = q; }
       node.connect(g).connect(p).connect(buses[bus]);
-      s.start();
+      if (dur) {   // cut to a length (a speech bubble's), faded out at the end
+        const now = ctx.currentTime, len = Math.min(dur, b.duration / rate);
+        g.gain.setValueAtTime(gain, now + Math.max(0, len - 0.15)); g.gain.linearRampToValueAtTime(0, now + len);
+        s.start(0, 0, len * rate);
+      } else s.start();
       if (bus === 'chat') { live++; s.onended = () => live--; }
     });
     return true;

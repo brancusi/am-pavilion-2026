@@ -3,6 +3,7 @@
   "scripts": {
     "media": "node scripts/media.mjs",
     "game": "node game/tools/serve.mjs",
+    "game:state": "node game/tools/state.mjs",
     "game:studio": "python3 game/tools/bake-studio.py",
     "game:build": "node game/tools/build.mjs",
     "game:audio": "node game/tools/make-audio.mjs",

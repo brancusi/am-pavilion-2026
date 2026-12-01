@@ -44,7 +44,7 @@ export function createCollectors(G, h) {
     const a = c.alert = { k, until: S0.day + 3, how: null };
     G.sound.play('ooh', { gain: 0.4 });
     G.queueCard({
-      kicker: t('col.alert.kicker'), title: t('col.alert.title', { who: who(k) }), tone: '#bf3b2f',
+      kicker: t('col.alert.kicker'), title: t('col.alert.title', { who: who(k) }), tone: '#e8312f',
       body: t('col.alert.body', { taste: t('col.' + k + '.taste') }),
       actions: [
         [t('col.alert.lunch', { cost: G.money(LUNCH) }), () => { if (c.alert !== a) return; G.tick(-LUNCH, t('tick.lunch')); a.how = 'lunch'; }, { sub: t('col.alert.lunchSub'), disabled: S0.money < LUNCH }],
@@ -67,7 +67,7 @@ export function createCollectors(G, h) {
     const c = cs(), S0 = S(), p = Math.round(price() * mul / 500) * 500, cut = p / 2;
     G.react?.('collector');
     G.queueCard({
-      kicker: t('col.offer.kicker'), title: t('col.offer.title', { who: who(k) }), tone: '#eac54f',
+      kicker: t('col.offer.kicker'), title: t('col.offer.title', { who: who(k) }), tone: '#ffe800',
       body: t(from === 'lead' ? 'col.offer.bodyLead' : from === 'back' ? 'col.offer.bodyBack' : 'col.offer.body', { price: G.money(p), cut: G.money(cut) }),
       actions: [
         [t('col.offer.sell', { amount: G.money(cut) }), () => {

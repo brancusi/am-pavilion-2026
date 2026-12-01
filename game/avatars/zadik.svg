@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-zadik">
+<!-- Zadik, talk-shop avatar (inked, hand-drawn; faces right). From the 2026 portrait: short salt-and-pepper
+     curls, the temples gone back, a deep brown weathered face, heavy dark brows, tired deep-set eyes, a strong
+     nose, a dark moustache over a white beard, a black crew-neck tee. One finger up: "Look."
+     Moving parts carry the shared av-* classes (talk.js animates them): av-head, av-mouth, av-brow, av-arm,
+     av-sweat. Lines are ink (.zk-o outlines, .zk-l strokes) under a slight wobble, so they read as drawn. -->
+<defs>
+  <filter id="zk-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-zadik .zk-o { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+  .av-zadik .zk-l { fill: none; stroke: var(--av-ink, #1b1a17); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+  .av-zadik .zk-t { fill: none; stroke-width: 1.3; stroke-linecap: round; }
+</style>
+<g filter="url(#zk-w)">
+  <!-- the black tee -->
+  <path class="zk-o" d="M24 242c0-46 12-78 50-90 8 7 18 10 30 10s22-3 30-10c36 10 46 44 46 90z" fill="#2a2724"/>
+  <path class="zk-l" d="M80 152c6 9 15 13 24 13s18-4 24-13" stroke="#5b5650"/>
+  <path class="zk-t" d="M52 200c4 14 6 26 6 40M150 190c-2 12-2 30 0 50" stroke="#46413c"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="zk-o" d="M88 124h30l2 30c-9 6-24 6-33 0z" fill="#86563a"/>
+    <path class="zk-t" d="M92 140c6 3 14 3 22 0" stroke="#6e452d"/>
+    <!-- the ear, big -->
+    <path class="zk-o" d="M74 84c-10-3-16 6-14 18 2 12 8 20 16 18z" fill="#93603f"/>
+    <path class="zk-l" d="M70 92c-4 2-4 10 0 16"/>
+    <!-- face -->
+    <path class="zk-o" d="M76 70c0-20 14-32 32-32 22 0 38 14 38 40 0 8-1 16-2 24l6 10c1 4-2 6-6 6l-2 12c-4 14-16 24-32 24-20 0-34-14-36-36-2-16-2-30 2-48z" fill="#9a6646"/>
+    <!-- hair: short salt-and-pepper curls, the temples gone back -->
+    <path class="zk-o" d="M72.5 85.0A5.2 5.2 0 0 1 71.0 74.8A5.2 5.2 0 0 1 72.1 64.5A5.2 5.2 0 0 1 75.6 54.9A5.2 5.2 0 0 1 81.4 46.5A5.2 5.2 0 0 1 89.0 40.0A5.2 5.2 0 0 1 98.0 35.7A5.2 5.2 0 0 1 107.7 34.0A5.2 5.2 0 0 1 117.5 35.0A5.2 5.2 0 0 1 126.7 38.6A5.2 5.2 0 0 1 134.7 44.5A5.2 5.2 0 0 1 141.0 52.5A5.2 5.2 0 0 1 145.2 61.8A5.2 5.2 0 0 1 147.0 72.0A5.2 5.2 0 0 1 146.2 82.3C141 60 135 56 128 56C120 55 116 60 106 58C98 57 90 58 86 64C80 72 78 78 74 84Z" fill="#74706a"/>
+    <g class="zk-t" stroke="#e4e0d6" stroke-width="1.5"><path d="M86 48a2.6 2.6 0 1 1 3.6 2.2"/><path d="M98 42a2.6 2.6 0 1 1 3.6 2.2"/><path d="M111 40a2.6 2.6 0 1 1 3.6 2.2"/><path d="M124 43a2.6 2.6 0 1 1 3.6 2.2"/><path d="M135 50a2.6 2.6 0 1 1 3.6 2.2"/><path d="M80 60a2.6 2.6 0 1 1 3.6 2.2"/><path d="M92 54a2.6 2.6 0 1 1 3.6 2.2"/><path d="M118 52a2.6 2.6 0 1 1 3.6 2.2"/><path d="M77 72a2.6 2.6 0 1 1 3.6 2.2"/><path d="M104 50a2.6 2.6 0 1 1 3.6 2.2"/><path d="M129 58a2.6 2.6 0 1 1 3.6 2.2"/><path d="M141 60a2.6 2.6 0 1 1 3.6 2.2"/><path d="M86 66a2.6 2.6 0 1 1 3.6 2.2"/></g>
+    <g class="zk-t" stroke="#3a3632"><path d="M91 45a2.2 2.2 0 1 0 3 1.8"/><path d="M105 45a2.2 2.2 0 1 0 3 1.8"/><path d="M117 46a2.2 2.2 0 1 0 3 1.8"/><path d="M129 48a2.2 2.2 0 1 0 3 1.8"/><path d="M84 58a2.2 2.2 0 1 0 3 1.8"/><path d="M110 55a2.2 2.2 0 1 0 3 1.8"/><path d="M138 55a2.2 2.2 0 1 0 3 1.8"/><path d="M97 59a2.2 2.2 0 1 0 3 1.8"/></g>
+    <!-- weathered: the forehead, the crow's feet -->
+    <path class="zk-t" d="M96 66c8-3 18-3 30 0M94 73c10-3 22-3 34 1M100 59c7-2 14-2 22 0" stroke="#6e452d"/>
+    <path class="zk-t" d="M140 86l6-2M140 90l6 1M80 96c2 4 2 8 0 12" stroke="#6e452d"/>
+    <!-- brows: heavy, dark, flecked grey -->
+    <path class="av-brow zk-o" d="M92 82c6-6 15-7 22-3l-1 5c-7-3-13-2-19 2z" fill="#2c2825"/>
+    <path class="av-brow zk-o" d="M122 79c5-4 12-4 18-1l-1 5c-5-2-10-2-15 0z" fill="#2c2825"/>
+    <!-- eyes, deep-set, with bags -->
+    <path class="zk-l" d="M96 91c4-3 10-3 13 0M123 89c4-3 9-3 12 0"/>
+    <ellipse cx="103" cy="93" rx="3" ry="3.3" fill="#1b1a17"/><ellipse cx="129" cy="91.5" rx="2.7" ry="3.1" fill="#1b1a17"/>
+    <circle cx="104" cy="92" r=".9" fill="#fffcf5"/><circle cx="130" cy="90.5" r=".8" fill="#fffcf5"/>
+    <path class="zk-t" d="M96 99c4 4 11 4 15 0M124 97c4 4 9 4 13 0M98 103c4 2 9 2 12 0" stroke="#5e3a26"/>
+    <!-- the nose, broad and strong -->
+    <path class="zk-o" d="M118 90c2 10 6 18 14 22 6 3 6 10 0 11-4 1-7-1-9-3-3 2-8 2-10-1-2-3 0-6 3-7" fill="#8d5a3c"/>
+    <path class="zk-l" d="M120 119c2 1 4 1 5 0"/>
+    <!-- white beard, full and trimmed -->
+    <path class="zk-o" d="M77 100C74 130 86 154 110 158C134 160 150 144 151 120C147 127 143 131 139 134C132 141 120 143 111 139C103 135 97 127 93 117C89 109 83 103 77 100Z" fill="#eeebe4"/>
+    <g class="zk-t" stroke="#a8a49b"><path d="M84 124l3 6M92 136l2 6M102 144l1 6M114 148l0 6M126 147l-1 6M137 142l-2 5M88 114l3 5M145 130l-3 4M120 154l0 2"/></g>
+    <!-- mouth (opens when he talks), a wry line under the moustache -->
+    <ellipse class="av-mouth" cx="125" cy="134" rx="6.5" ry="3.4" fill="#4a2a20"/>
+    <!-- the moustache, darker -->
+    <path class="zk-o" d="M106 127c6-6 14-8 22-5 6-3 14-2 18 3-4 4-10 6-16 5-8 4-18 3-24-3z" fill="#5f5a54"/>
+    <g class="zk-t" stroke="#c9c4ba"><path d="M114 126l2 3M122 125l1 4M132 125l0 4M140 126l-1 3"/></g>
+    <!-- a bead of sweat (only when a line falls flat) -->
+    <path class="av-sweat" d="M150 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- the near arm: short sleeve, forearm up, one finger raised: "Look." -->
+  <g class="av-arm">
+    <path class="zk-o" d="M134 150c18 4 32 18 36 40l-20 8c-2-14-8-26-18-34z" fill="#2a2724"/>
+    <path class="zk-o" d="M154 198c2-20 6-40 12-56l16 4c-2 18-6 38-10 56-4 6-16 4-18-4z" fill="#9a6646"/>
+    <path class="zk-o" d="M166 154c-8-8-6-22 4-26 10-3 20 2 21 12 1 9-4 15-12 17-6 1-10 0-13-3z" fill="#9a6646"/>
+    <path class="zk-o" d="M168 132c-1-10 0-21 2-29 1-4 7-4 8 0 1 8 1 19 0 29z" fill="#9a6646"/>
+    <path class="zk-l" d="M182 134c4 1 6 4 6 8M182 142c4 1 5 4 4 8M164 146c6-3 13-3 18 1"/>
+  </g>
+</g>
+</svg>

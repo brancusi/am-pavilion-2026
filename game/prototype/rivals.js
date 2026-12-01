@@ -49,7 +49,7 @@ export function createRivals(G) {
   const rec = id => st().p[id] ||= { r: 0, w: 0, l: 0, met: false, weak: false };
   const ZERO = Object.freeze({ r: 0, w: 0, l: 0, met: false, weak: false });
   const peek = id => st().p[id] || ZERO;            // reading doesn't make a record
-  const nm = e => t('pav.' + e.id), col = e => e.pal?.[0] || '#bf3b2f', who = e => ({ name: nm(e), colour: col(e) });
+  const nm = e => t('pav.' + e.id), col = e => e.pal?.[0] || '#e8312f', who = e => ({ name: nm(e), colour: col(e) });
   const statsOf = e => e.s || [3, 3, 3, 3];
   const q = line => t('pv.quote', { line });
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
@@ -148,9 +148,24 @@ export function createRivals(G) {
     t, stage: G.stage, sound: G.sound, get PV() { return PV(); }, standing: G.standing, rankOf: G.rankOf,
     rel: id => peek(id).r, focus: () => { G.stage.querySelector('#gl')?.focus({ preventScroll: true }); G.nextCard(); },
   }));
-  function duel(e) {
+  // Talking shop (talk.js, its own chunk): the comic-strip format, for the pavilions that have a script in
+  // talks/<id>.json. The rest still have the battle of wits (duel.js). Both hand back the same result.
+  let talks = null;
+  const talksIn = () => talks ||= import('./talk.js').then(m => m.createTalk({
+    t, stage: G.stage, sound: G.sound, lang: G.locale, team: () => (S().team ||= G.newTeam()),
+    rel: id => peek(id).r, focus: () => { G.stage.querySelector('#gl')?.focus({ preventScroll: true }); G.nextCard(); },
+  }));
+  const scripted = new Map();
+  const hasTalk = id => scripted.get(id) || scripted.set(id, fetch(new URL(`talks/${id}.json`, import.meta.url), { method: 'HEAD' }).then(r => r.ok).catch(() => false)).get(id);
+  function duel(e, opts = {}) {
     G.stage.dataset.duel = 'on';      // the clock stops and cards wait from the click, not from the download
-    duelsIn().catch(() => { delete G.stage.dataset.duel; G.nextCard(); }).then(D => D && D.start(e, 'pavilion', res => {
+    const fail = () => { delete G.stage.dataset.duel; G.nextCard(); };
+    hasTalk(e.id).then(yes => yes
+      ? talksIn().catch(fail).then(T => T && T.start(e, after(e), opts))
+      : duelsIn().catch(fail).then(D => D && D.start(e, 'pavilion', after(e))));
+  }
+  const endTalk = () => talks?.then(T => T.close());
+  const after = e => res => {
       if (!res) return [];
       const S0 = S(), r = meet(e), fx = [], by = res.byType, pav = nm(e);
       r.duel = S0.day; r.weak = true;
@@ -162,12 +177,14 @@ export function createRivals(G) {
       // The influencers we won post it; the tourists we won post it too, to fewer people.
       const followers = (by.influencer || 0) * 350 + (by.tourist || 0) * 40;
       if (followers) { S0.followers = (S0.followers || 0) + followers; buzz += Math.round(followers / 50); fx.push(t('duel.fx.followers', { n: G.num(followers) })); }
+      // Whoever had the camera posts the lines that landed (talk shop: Aram films everything).
+      if (res.clips) { const f = res.clips * 180; S0.followers = (S0.followers || 0) + f; buzz += Math.round(f / 60); fx.push(t('duel.fx.clips', { name: res.filmer, n: res.clips, f: G.num(f) })); }
       S0.buzz = Math.max(0, S0.buzz + buzz);
       fx.unshift(t(buzz >= 0 ? 'duel.fx.buzz' : 'duel.fx.buzzDown', { n: Math.abs(buzz) }));
       // A critic we won writes it up (nobody paid for it); a collector we won asks for a card.
       if (by.critic && won) {
         fx.push(t('duel.fx.critic'));
-        G.react?.('review', 2); G.queueCard({ kicker: t('duel.press.kicker'), title: t('duel.press.title'), body: t('duel.press.body', { pav }), tone: '#1b1a17', actions: [[t('card.ok'), () => { S().heard += 150; S().buzz += 60; }]] });
+        G.react?.('review', 2); G.queueCard({ kicker: t('duel.press.kicker'), title: t('duel.press.title'), body: t('duel.press.body', { pav }), tone: '#1d1a17', actions: [[t('card.ok'), () => { S().heard += 150; S().buzz += 60; }]] });
       }
       if (by.collector) { (st().leads ||= []).push({ id: e.id, day: S0.day }); fx.push(t('duel.fx.collector')); }
       // Their regard: one step on the standing scale either way; warm enough, an introduction.
@@ -175,8 +192,7 @@ export function createRivals(G) {
       if (step) { shift(e, step); fx.push(t('duel.fx.rel', { rel: t('rv.rel.' + REL[r.r + 2]) })); }
       if (res.intro) { (st().intros ||= []).push({ id: e.id, who: res.intro, day: S0.day }); fx.push(t('duel.fx.intro', { who: res.intro })); }
       return fx;
-    }));
-  }
+  };
 
   // ── 2. The Debate ─────────────────────────────────────────────────────
   const panel = el('section', 'debate'); panel.hidden = true; panel.setAttribute('aria-live', 'polite');
@@ -498,7 +514,7 @@ export function createRivals(G) {
       const box = el('div', 'seating'), board = el('div', 'seat-board'), sum = el('p', 'seat-sum'), list = el('ul', 'seat-pairs');
       board.append(el('div', 'seat-table'));
       box.append(el('p', 'seat-hint', t('rv.dinner.hint')), board, sum, list);
-      const label = g => g.host ? t('who.' + g.host) : nm(g.e), gc = g => g.host ? '#bf3b2f' : col(g.e);
+      const label = g => g.host ? t('who.' + g.host) : nm(g.e), gc = g => g.host ? '#e8312f' : col(g.e);
       const pairs = () => seats.map((g, j) => ({ a: g, b: seats[(j + 1) % 6], kind: pairKind(g, seats[(j + 1) % 6]) }));
       function draw() {
         board.querySelectorAll('.seat').forEach(n => n.remove());
@@ -522,7 +538,7 @@ export function createRivals(G) {
       });
       draw();
       G.showCard({
-        kicker: t('rv.dinner.kicker'), title: t('rv.dinner.title'), tone: '#bf3b2f', extra: box, body: t('rv.dinner.body'),
+        kicker: t('rv.dinner.kicker'), title: t('rv.dinner.title'), tone: '#e8312f', extra: box, body: t('rv.dinner.body'),
         actions: [[t('rv.dinner.serve'), () => serve(pairs(), k, apply)]],
       });
     });
@@ -542,7 +558,7 @@ export function createRivals(G) {
     toasts.forEach((g, j) => setTimeout(() => G.toast(who(g.e), q(g.w.toast), 'ink'), 900 + j * 2200));
     const label = g => g.host ? t('who.' + g.host) : nm(g.e);
     G.queueCard({
-      kicker: t('rv.dinner.kicker'), title: t('rv.dinner.after', { n: G.num(Math.round(buzz * k)) }), tone: '#bf3b2f',
+      kicker: t('rv.dinner.kicker'), title: t('rv.dinner.after', { n: G.num(Math.round(buzz * k)) }), tone: '#e8312f',
       body: out.length ? out.map(p => ['', t('rv.after.' + p.kind, { a: label(p.a), b: label(p.b) })]) : t('rv.after.none'),
       actions: [[t('card.ok')]],
     });
@@ -590,7 +606,7 @@ export function createRivals(G) {
     const e = PV().byId(s.guest); if (!e) { s.guest = null; return; }
     const [dx, dy] = G.M.pois.tesa41, i = add(e);
     const carry = !G.PRESETS[G.preset].cross;
-    S0.members.push({ i, d: 9, lat: 0.85, carry, color: G.pick(['#bf3b2f', '#2d5287', '#eac54f', '#4aaab0', '#ec8e9a']), size: 0.56, name: nm(e) });
+    S0.members.push({ i, d: 9, lat: 0.85, carry, color: G.pick(['#e8312f', '#0078bf', '#ffe800', '#00a99d', '#ff48b0']), size: 0.56, name: nm(e) });
     s.guestAgent = i; s.guestOf = e.id; s.guestLine = null;
     PV().load(e.id).then(w => { s.guestLine = w.carry || null; if (w.carry) G.say(i, w.carry, 5, 'blue'); });
     void dx; void dy;
@@ -613,7 +629,7 @@ export function createRivals(G) {
     for (const x of s.wall.splice(0)) {
       const [id, student] = x.split(':'), e = pv.byId(id); if (!e) continue;
       meet(e).weak = true;
-      G.toast({ name: student, colour: '#1b1a17' }, t('rv.wallBack', { name: nm(e), weak: t('rv.st.' + e.weak) }), 'ink');
+      G.toast({ name: student, colour: '#1d1a17' }, t('rv.wallBack', { name: nm(e), weak: t('rv.st.' + e.weak) }), 'ink');
       unlock('wall');
     }
     for (const n of s.notes.filter(n => n.day <= S0.day)) {
@@ -642,7 +658,8 @@ export function createRivals(G) {
     metCount: () => Object.values(G.S?.rv?.p || {}).filter(r => r.met).length,
     rel: id => G.S?.rv?.p[id]?.r ?? 0,
     debate: (id, where = 'campo') => { const e = PV().byId(id); if (e) startDebate(e, where); },
-    duel: id => { const e = PV().byId(id); if (e) duel(e); },
+    duel: (id, opts) => { const e = PV().byId(id); if (e) duel(e, opts); },
+    endTalk,
     collectors,
     visit, spawnWalk, get state() { return st(); },
   };
