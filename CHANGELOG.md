@@ -9,6 +9,10 @@
   the note, and when it ends at normal size, if the page has moved that more than 120 px it is put back
   (checked twice). Ending zoomed in, or touching the page again, lets go (`src/amp/utils/zoom_anchor.cljs`).
   `?zoomdebug` in the address shows a readout of scale, scroll and page height.
+- The cause, from the readout on an iPhone: when a zoom-out springs back, Safari sets the scroll to
+  scrollY × (normal height / zoomed-out height), e.g. 3385 × 780/1126 = 2351 (a WebKit bug; the page itself
+  doesn't change). The place is now put back in the same scroll event as that jump, before it is painted,
+  instead of 0.4 s later.
 
 ## 2026-12-01 — Pinch-zooming no longer sends phone readers to the top
 
