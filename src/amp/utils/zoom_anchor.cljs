@@ -37,7 +37,8 @@
     (let [line (str (mod (js/Math.round (/ (js/performance.now) 10)) 100000) " " what
                     " s" (.toFixed (scale) 2) " y" (js/Math.round (.-scrollY js/window))
                     " h" (.. js/document -documentElement -scrollHeight)
-                    " ih" (.-innerHeight js/window) " " (name @phase))]
+                    " ih" (.-innerHeight js/window) " ch" (.. js/document -documentElement -clientHeight)
+                    " " (name @phase))]
       (set! (.-textContent debug-el) (.join (clj->js (swap! debug-lines #(vec (take-last 14 (conj % line))))) "\n")))))
 
 ;; ── the note ─────────────────────────────────────────────────────────────
@@ -128,12 +129,25 @@
                      (= @phase :after) (do (clear!) (reset! phase :free) (record!)))
       (poke!))))
 
+(defonce ^:private normal-ih (atom nil))    ; the view's height at normal size, last seen
+
+(defn- snapped-back?
+  "Fingers off and the view back to its normal size: Safari has just ended a
+   zoom-out. Its spring back sets the scroll to scrollY × (normal height /
+   zoomed-out height), a WebKit bug (seen: 3385 × 780/1126 = 2351)."
+  []
+  (and (zero? @touching) (not (zoomed?))
+       (when-let [n @normal-ih] (<= (.-innerHeight js/window) (+ n 2)))))
+
 (defn- on-move [what]
   (fn [_]
     (log! what)
     (case @phase
-      :pinch (poke!)
-      :free (record-soon!)
+      ;; Put it back in the same event, before the jump is painted; the
+      ;; settle check stays as a second look.
+      :pinch (do (when (snapped-back?) (restore!)) (poke!))
+      :free (do (when-not (zoomed?) (reset! normal-ih (.-innerHeight js/window)))
+                (record-soon!))
       nil)))
 
 (defonce ^:private installed
@@ -146,5 +160,5 @@
       (when-let [v (vv)]
         (.addEventListener v "resize" (on-move "vv-resize") #js {:passive true})
         (.addEventListener v "scroll" (on-move "vv-scroll") #js {:passive true}))
-      (js/setTimeout record! 0)
+      (js/setTimeout #(do (reset! normal-ih (.-innerHeight js/window)) (record!)) 0)
       true)))
