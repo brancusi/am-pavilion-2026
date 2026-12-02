@@ -16,12 +16,13 @@
 // island wall. They live in group G, which maps them into Folio's frame.
 import { shapeOf, sizeOf, workMesh } from './art.js';
 import { CAT, BAYS } from './make.js';
+import { buildWorld, CANAL } from './tesa-world.js';
 
-export function buildStudio({ THREE, lam, ink = () => {}, toast, tick, coin, bubble, label, tab, ctx, rnd, pick, t, lines }) {
+export function buildStudio({ THREE, lam, PU, ink = () => {}, toast, tick, coin, bubble, label, tab, ctx, rnd, pick, t, lines }) {
   const sc = new THREE.Scene();
   const cam = new THREE.OrthographicCamera(-10, 10, 6, -6, -200, 400);
   const target = new THREE.Vector3(0, 0, 0), v3 = new THREE.Vector3();
-  const ISO = new THREE.Vector3(1, 1.05, -1).normalize();   // from the window side and the far end
+  const ISO = new THREE.Vector3(1.35, 1.15, -0.7).normalize();   // from the water end and the window side, looking up the canal
   const TOP = new THREE.Vector3(0.0001, 1, 0.0002).normalize(); // the plan: straight down
   const DIR = ISO.clone();
   let zoom = 13, aspect = 16 / 9, fitted = false;
@@ -43,6 +44,7 @@ export function buildStudio({ THREE, lam, ink = () => {}, toast, tick, coin, bub
   const L = 27, D = 17, HW = 7.5;
   const folio = { works: {}, titles: [], info: {}, ready: false };
   const front = [new THREE.Plane(new THREE.Vector3(0, -1, 0), 0.9)];           // cut the near walls at 0.9 m
+  const end = new THREE.Plane(new THREE.Vector3(-1, 0, 0), 13.55);               // nothing past the water end wall
   const hallMats = [];
   // Brick courses, drawn rather than photographed: 25 × 50 cm bricks (game-sized), staggered, each a little
   // warmer or cooler, with pale mortar; a band of plaster damp at the foot of the wall.
@@ -72,7 +74,7 @@ export function buildStudio({ THREE, lam, ink = () => {}, toast, tick, coin, bub
     .then(gltf => {
       const root = gltf.scene;
       root.traverse(o => {
-        if (!o.isMesh) return;
+        if (!o.isMesh || o.userData.cap) return;   // the section caps below are added during this walk
         o.geometry.computeVertexNormals();
         const src = o.material, hall = o.name.startsWith('hall') || o.name.startsWith('islands');
         const m = new THREE.MeshLambertMaterial({ color: src.color, side: hall ? THREE.DoubleSide : THREE.FrontSide });
@@ -80,7 +82,14 @@ export function buildStudio({ THREE, lam, ink = () => {}, toast, tick, coin, bub
         const fit = /^(Doors|EXITSIGN|Exitsign)/.test(src.name) ? '#00a99d' : /^(Rust|Material\.0)/.test(src.name) ? '#ffe800' : src.name === 'Windowframe' ? '#f3eee2' : null;
         if (fit) m.color.set(fit);
         if (src.name.startsWith('brick')) brickify(m);
-        if (o.name.endsWith('|front')) m.clippingPlanes = front;
+        // The near walls are cut low and the cut is printed pink, like a section: the wall's inside faces are not drawn,
+        // its back faces are, in pink, so the slice reads as solid. Nothing of the hall runs past the water end.
+        if (hall && !/^hall\|CONCRETE/.test(o.name)) m.clippingPlanes = [end];
+        if (/\|front(_\d+)?$/.test(o.name)) {   // a multi-part mesh's parts are front_1, front_2…
+          m.clippingPlanes = [...front, end]; m.side = THREE.FrontSide;
+          const cap = new THREE.Mesh(o.geometry, new THREE.MeshBasicMaterial({ color: '#ff48b0', side: THREE.BackSide, clippingPlanes: m.clippingPlanes }));
+          cap.name = o.name + '|cap'; cap.userData.cap = true; o.add(cap);
+        }
         if (hall) hallMats.push(m);
         o.material = m;
       });
@@ -97,11 +106,10 @@ export function buildStudio({ THREE, lam, ink = () => {}, toast, tick, coin, bub
       sc.add(root); folio.ready = true; applySeason();
     })
     .catch(e => console.warn('tesa41.glb', e));
-    // Outside: the fondamenta by the doors, the canal at the water gate.
-  const water = add(new THREE.PlaneGeometry(20, D + 60), lam('#0078bf'), L + 10.2, -0.3, D / 2 + 18); water.rotation.x = -Math.PI / 2;
-  const fond = add(new THREE.PlaneGeometry(12, D + 24), lam('#f3eee2'), -6.2, -0.02, D / 2); fond.rotation.x = -Math.PI / 2;
-  box(0.8, 0.12, 4, lam('#f1e9d8'), L + 0.6, -0.12, 14);
-  for (const z of [11.6, 16.4]) add(new THREE.CylinderGeometry(0.12, 0.12, 2, 6), lam('#5a4636'), L + 1.4, 0.6, z);
+  // Outside (tesa-world.js): the quays, the Rio delle Galeazze, the Navy's water gate and its towers, the lagoon, the
+  // neighbouring tese, the crane, and the boats. The barge and Tony's taxi follow the game; the rest keep their loop.
+  const world = buildWorld({ THREE, G, lam, PU, quayPeople: false });
+  const bargeCargo = world.cargo;
 
   // ── The works the game adds (not in Folio's studio scene; the walks take them out) ──
   const IN = 0.0254, rad = THREE.MathUtils.degToRad;
@@ -154,25 +162,12 @@ export function buildStudio({ THREE, lam, ink = () => {}, toast, tick, coin, bub
   for (let i = 0; i < 5; i++) box(1.8, 0.1, 1, lam('#f1e3a6'), 25.6, i * 0.1, 3.2);
   for (let i = 0; i < 4; i++) box(0.06, 1.8, 1.2, ply, 26.8 - i * 0.08, 0, 1.6);
   for (let i = 0; i < 3; i++) add(new THREE.CylinderGeometry(0.22, 0.22, 0.45, 12), lam('#0078bf'), 24.0 + i * 0.5, 0.22, 3.4);
-  // Work lamps: off by day, warm pools at night.
+  // Work lamps: off (and out of sight) by day, warm pools at night. No cords: the roof they hang from isn't drawn.
   const lamps = [[13.5, 3.8], [19.6, 13.8], [23.4, 15.2], [2.6, 11.6], [4.5, 14.2], [9.2, 9.2], [18.2, 8.6], [24.8, 3]].map(([x, z]) => {
     const l = new THREE.PointLight(0xffc77a, 0, 11, 1); l.position.set(x, 3.6, z); G.add(l);
-    add(new THREE.CylinderGeometry(0.01, 0.01, 2.2, 4), '#3d3a33', x, 5.0, z);
     const shade = add(new THREE.ConeGeometry(0.4, 0.34, 12, 1, true), new THREE.MeshBasicMaterial({ color: '#5a544a', side: THREE.DoubleSide }), x, 3.75, z);
     return { l, shade };
   });
-  // The barge and Tony's taxi tie up at the water gate.
-  const barge = new THREE.Group();
-  { const hull = new THREE.Mesh(new THREE.BoxGeometry(2.4, 0.7, 6), lam('#3d3a33')); barge.add(hull);
-    const deck = new THREE.Mesh(new THREE.BoxGeometry(2.1, 0.06, 5.6), lam('#8a6a4a')); deck.position.y = 0.38; barge.add(deck);
-    for (let i = 0; i < 10; i++) { const b = new THREE.Mesh(new THREE.BoxGeometry(0.45, 0.24, 0.7), lam('#ece4d4')); b.position.set(-0.4 + ((i / 5) | 0) * 0.6, 0.53, -2 + (i % 5) * 0.8); barge.add(b); }
-    const cab = new THREE.Mesh(new THREE.BoxGeometry(1.2, 0.8, 1), lam('#f3eee2')); cab.position.set(0, 0.8, 2.3); barge.add(cab); }
-  barge.position.set(L + 2.1, -0.05, 54); G.add(barge);
-  const bargeCargo = barge.children.slice(2, 12);
-  const taxi = new THREE.Group();
-  { const hull = new THREE.Mesh(new THREE.BoxGeometry(1.4, 0.5, 4.2), lam('#8a5a3b')); taxi.add(hull); const cab = new THREE.Mesh(new THREE.BoxGeometry(1.1, 0.5, 1.6), lam('#f3eee2')); cab.position.set(0, 0.5, 0.4); taxi.add(cab); }
-  taxi.position.set(L + 4.6, 0, 49); G.add(taxi);
-
   // ── People ────────────────────────────────────────────────────────────
   // Tokens at 1.7× life, like the city's people, so they read in the big hall.
   const PS = 1.7;
@@ -247,7 +242,7 @@ export function buildStudio({ THREE, lam, ink = () => {}, toast, tick, coin, bub
   };
   // Walk along the aisle down the middle of the hall, so nobody goes through a work. Past island 2 the far end is
   // reached up the x = 22.6 line.
-  const AISLE = 8.8, FAR = 22.6;
+  const AISLE = 8.8, FAR = 22.6, QUAY = [CANAL.x0 - 0.5, 12.6];   // out through the water door to the pontoon
   const go = (p, x, z) => {
     const pts = [], cx = Math.min(x, FAR);
     if (p.x > FAR + 0.1) pts.push([FAR, p.z]);
@@ -339,9 +334,8 @@ export function buildStudio({ THREE, lam, ink = () => {}, toast, tick, coin, bub
     const night = season === 'nov';
     hemi.intensity = night ? 1.25 : 2.2; sun.intensity = night ? 0.35 : 1.2;
     hemi.color.set(night ? '#b9b2d8' : '#ffffff');
-    water.material.color.set(night ? '#16203a' : '#0078bf');
-    fond.material.color.set(night ? '#5b5866' : '#f3eee2');
-    lamps.forEach(({ l, shade }) => { l.intensity = night ? 9 : 0; shade.material.color.set(night ? '#ffd27a' : '#5a544a'); });
+    lamps.forEach(({ l, shade }) => { l.intensity = night ? 9 : 0; shade.visible = night; shade.material.color.set('#ffd27a'); });
+    world.night(night);
     applySeason();
   }
   // The photographed walls go dusky at night (lit by the lamps, not the sky).
@@ -471,21 +465,20 @@ export function buildStudio({ THREE, lam, ink = () => {}, toast, tick, coin, bub
     // The barge comes up the canal as the order travels; two students unload it, bag by bag.
     const b = S.barge ?? 1;
     if (b < 1) state.bargeIn = false;   // an order on its way: it is unloaded when it lands
-    barge.position.z += ((b < 1 ? 14 + (1 - b) * 30 : 14) - barge.position.z) * Math.min(1, dt * 2);
-    if (b >= 1 && !state.bargeIn) { state.bargeIn = true; state.unloaded = 0; bargeCargo.forEach(c => { c.visible = true; }); react('barge'); }
+    if (b >= 1 && !state.bargeIn) { state.bargeIn = true; state.unloaded = 0; react('barge'); }
+    // The deck empties as the bags come off (ten trips; the world's barge carries 24 bags).
+    { const left = Math.round(bargeCargo.length * (10 - Math.min(10, state.unloaded)) / 10); bargeCargo.forEach((c, i) => { c.visible = i < left; }); }
     if (state.bargeIn && state.unloaded < 10) {
       for (const p of students.slice(0, 2)) {
         if (!p.g.visible) continue;
-        if (p.unload == null) { p.unload = 'to'; p.state = 'unload'; setCarry(p, null); go(p, 26.4, 14); }
+        if (p.unload == null) { p.unload = 'to'; p.state = 'unload'; setCarry(p, null); go(p, QUAY[0], QUAY[1]); }
         if (step(p, dt)) {
-          if (p.unload === 'to') { setCarry(p, '#ece4d4', [0.6, 0.22, 0.4]); bargeCargo[Math.min(9, state.unloaded)].visible = false; state.unloaded++; p.unload = 'back'; go(p, 23.8 + rnd() * 2.5, 1.7); }
-          else { setCarry(p, null); if (state.unloaded < 10) { p.unload = 'to'; go(p, 26.4, 14); } else { p.unload = null; p.state = 'idle'; } }
+          if (p.unload === 'to') { setCarry(p, '#ece4d4', [0.6, 0.22, 0.4]); state.unloaded++; p.unload = 'back'; go(p, 23.8 + rnd() * 2.5, 1.7); }
+          else { setCarry(p, null); if (state.unloaded < 10) { p.unload = 'to'; go(p, QUAY[0], QUAY[1]); } else { p.unload = null; p.state = 'idle'; } }
         }
       }
     }
     for (const p of students.slice(0, 2)) if (p.state === 'unload' && state.unloaded >= 10 && p.unload !== 'back') { p.unload = null; p.state = 'idle'; setCarry(p, null); }
-    // Tony's taxi at the gate while he is in.
-    taxi.position.z += ((S.taxi?.state === 'in' ? 9 + (1 - S.taxi.s) * 30 : 49) - taxi.position.z) * Math.min(1, dt * 2);
     // The skip shows the debris the casts have left (make.js counts it; a haul empties it).
     const skipK = (S.make?.skip ?? 400) / 1000;
     debris.scale.y = Math.max(0.05, Math.min(1.2, skipK)) * 3.5; debris.position.y = 0.3 + debris.scale.y * 0.1;
@@ -585,6 +578,7 @@ export function buildStudio({ THREE, lam, ink = () => {}, toast, tick, coin, bub
         if (p.phone) p.phone.visible = p.pose.name === 'phone';
       }
     }
+    world.update(dev.t ?? time, { barge: lastS?.barge, taxi: lastS?.taxi });
     if (!fitted && vw > 0) fit(vw / vh);
     placeCamera();
     ink(sc);   // anything new (a visitor, a unit) printed before it's drawn
@@ -626,8 +620,12 @@ export function buildStudio({ THREE, lam, ink = () => {}, toast, tick, coin, bub
     }
     ctx.textAlign = 'left';
   }
-  // Fit the whole hall: project its corners into the view and size the camera around them.
+  // Fit the view: in iso, the hall and the canal beside it, up toward the gate (Folio frame: the hall is x −13.5…13.5,
+  // z −8.5…8.5; the canal's far bank is at x 29.5); in plan, the hall alone.
   let fitZoom = 13;
+  // Wide screens take in the far quay and the canal up toward the gate; tall ones (phones) the hall and the water door.
+  const FIT_ISO = { x: [-14.5, 30], y: [0, HW], z: [-9, 26] }, FIT_TALL = { x: [-14.5, 20], y: [0, HW], z: [-9, 12] };
+  const FIT_PLAN = { x: [-15, 15.5], y: [0, HW], z: [-9, 9.2] };
   function placeCamera() {
     cam.left = -zoom * aspect; cam.right = zoom * aspect; cam.top = zoom; cam.bottom = -zoom;
     cam.up.set(0, 1, 0); if (DIR.y > 0.99) cam.up.set(0, 0, -1);
@@ -636,15 +634,21 @@ export function buildStudio({ THREE, lam, ink = () => {}, toast, tick, coin, bub
   function fit(a) {
     aspect = a; target.set(0, 0, 0); zoom = 1; placeCamera();
     let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
-    for (const x of [-15, 15.5]) for (const y of [0, HW]) for (const z of [-9, 9.2]) { v3.set(x, y, z).applyMatrix4(cam.matrixWorldInverse); x0 = Math.min(x0, v3.x); x1 = Math.max(x1, v3.x); y0 = Math.min(y0, v3.y); y1 = Math.max(y1, v3.y); }
+    const F = DIR.y > 0.99 ? FIT_PLAN : a < 1 ? FIT_TALL : FIT_ISO;
+    for (const x of F.x) for (const y of F.y) for (const z of F.z) { v3.set(x, y, z).applyMatrix4(cam.matrixWorldInverse); x0 = Math.min(x0, v3.x); x1 = Math.max(x1, v3.x); y0 = Math.min(y0, v3.y); y1 = Math.max(y1, v3.y); }
     const r = new THREE.Vector3().setFromMatrixColumn(cam.matrixWorld, 0), u = new THREE.Vector3().setFromMatrixColumn(cam.matrixWorld, 1);
     target.addScaledVector(r, (x0 + x1) / 2).addScaledVector(u, (y0 + y1) / 2);
-    zoom = fitZoom = Math.max((y1 - y0) / 2, (x1 - x0) / 2 / aspect) * 1.03;
+    zoom = fitZoom = Math.max((y1 - y0) / 2, (x1 - x0) / 2 / aspect) * (F === FIT_PLAN ? 1.03 : 0.9);
     fitted = true;
   }
   function resize(w, h) { if (h > 0 && (Math.abs(w / h - aspect) > 0.01 || !fitted)) fit(w / h); }
   const right = new THREE.Vector3(), upG = new THREE.Vector3();
+  const dev = { sc, cam, G, world, lamps, front, end, hallMats, t: null,
+    aim(dir, tgt, z) { DIR.copy(dir).normalize(); target.copy(tgt); zoom = z; fitted = true; },
+    get fitZoom() { return fitZoom; } };
   return {
+    // For dev tools (the Tesa view workup, game/dev/tesa-view): the scene, the group in game metres, and an aim.
+    dev,
     // Which pin is under a tap (last drawn wins), and the one picked.
     pick(x, y) { for (let i = pins.length - 1; i >= 0; i--) { const [id, x0, y0, x1, y1] = pins[i]; if (x >= x0 - 6 && x <= x1 + 6 && y >= y0 - 6 && y <= y1 + 6) return id; } return null; },
     select(id) { selected = id; },
@@ -657,12 +661,12 @@ export function buildStudio({ THREE, lam, ink = () => {}, toast, tick, coin, bub
     reset, sim, draw, resize, react,
     look(name, z = 3) { const q = people.find(x => x.name === name); if (q) { target.copy(W(q.x, 0.8, q.z)); zoom = z; } },
     get zoom() { return zoom; },
-    setZoom(z) { zoom = Math.max(3.5, Math.min(fitZoom * 1.6, z)); },
+    setZoom(z) { zoom = Math.max(3.5, Math.min(fitZoom * 2.2, z)); },   // out far enough to see the gate and the lagoon
     pan(dx, dy, vh) {
       const wpp = 2 * zoom / vh;
       right.setFromMatrixColumn(cam.matrixWorld, 0); upG.setFromMatrixColumn(cam.matrixWorld, 1); upG.y = 0; upG.normalize();
       target.addScaledVector(right, -dx * wpp).addScaledVector(upG, dy * wpp / DIR.y);
-      target.x = Math.max(-18, Math.min(19, target.x)); target.z = Math.max(-13, Math.min(13, target.z));
+      target.x = Math.max(-18, Math.min(32, target.x)); target.z = Math.max(-13, Math.min(42, target.z));   // as far as the far quay and the gate
     },
   };
 }

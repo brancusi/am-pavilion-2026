@@ -692,26 +692,45 @@ body { font-family: var(--font-text); -webkit-font-smoothing: antialiased; }
   .ap-vt__plate { aspect-ratio: 5 / 4; }
 }
 
-/* THE STUDIO, the game (home page card; the game itself is game/, loaded on click). A turquoise plate,
-   the colour of the canals in the game; the still keeps its 16:9 box before it loads. */
-.ap-game { padding-block: var(--space-16); background: var(--turquoise); color: var(--on-turquoise); }
+/* THE STUDIO, the game (home page card; the game itself is game/, loaded on click). The game's own look, as
+   its title screen: an ink plate, the nine pigments, the title in Rubik Dirt (a subset of just its letters,
+   game/fonts/rubik-dirt-title.woff2), Shantell to speak, Space Mono to count, a pink stencil button on a
+   yellow offset. One look whatever the site's theme, as in the game. The fonts are the game's own
+   (/data/game/fonts), fetched only on the home page; the still keeps its 16:9 box before it loads. */
+@font-face { font-family: "Studio Shout"; font-weight: 400; font-display: swap; src: url(/data/game/fonts/rubik-dirt-title.woff2) format("woff2"); }
+@font-face { font-family: "Studio Label"; font-weight: 700 900; font-display: swap; src: url(/data/game/fonts/big-shoulders-stencil-latin-700.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20AC; }
+@font-face { font-family: "Studio Speak"; font-weight: 400 800; font-display: swap; src: url(/data/game/fonts/shantell-sans-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F, U+20AC; }
+@font-face { font-family: "Studio Speak"; font-weight: 400 800; font-display: swap; src: url(/data/game/fonts/shantell-sans-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02FF, U+1E00-1EFF; }
+@font-face { font-family: "Studio Count"; font-weight: 400; font-display: swap; src: url(/data/game/fonts/space-mono-latin-400.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20AC; }
+.ap-game {
+  --g-ink: #1d1a17; --g-paper: #f3eee2; --g-pink: #ff48b0; --g-yellow: #ffe800; --g-blue: #0078bf;
+  --g-shout: "Studio Shout", "Studio Label", Impact, sans-serif;
+  --g-label: "Studio Label", "Noto Sans Armenian", "Arial Narrow", sans-serif;
+  --g-speak: "Studio Speak", "Noto Sans Armenian", system-ui, sans-serif;
+  --g-count: "Studio Count", "Noto Sans Armenian", ui-monospace, Menlo, monospace;
+  padding-block: var(--space-16); background: var(--g-ink); color: var(--g-paper);
+}
 .ap-game__grid { display: grid; gap: var(--space-8); align-items: center; }
 .ap-game__text { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-3); }
-.ap-game__mark { width: 72px; margin-bottom: var(--space-2); }
-.ap-game__title { font-family: var(--font-display); font-weight: 600; font-size: clamp(48px, 8vw, 88px); line-height: .9; letter-spacing: .04em; text-transform: uppercase; margin: 0; }
-.ap-game__lede { font-family: var(--font-text); font-size: clamp(19px, 2.2vw, 22px); line-height: 1.4; max-width: 38ch; margin: 0; }
-.ap-game__actions { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-2); margin-top: var(--space-3); }
-.ap-game__actions .ap-caption { color: inherit; opacity: .8; }
-.ap-btn.ap-game__play { background: var(--ink); border-color: var(--ink); color: var(--paper); font-size: 14px; padding-inline: var(--space-8); }
-.ap-btn.ap-game__play:hover { background: var(--red); border-color: var(--red); color: var(--on-red); }
-.ap-btn.ap-game__play[aria-busy="true"] { cursor: progress; background-image: repeating-linear-gradient(-45deg, transparent 0 8px, rgba(255, 255, 255, .14) 8px 16px); background-size: 200% 100%; animation: ap-game-busy 1s linear infinite; }
+.ap-game__mark { display: grid; grid-template-columns: repeat(3, 22px); gap: 3px; margin-bottom: var(--space-2); }
+.ap-game__mark i { width: 22px; height: 22px; background: var(--c); }
+.ap-game__eyebrow { margin: 0; font: 400 13px/1.4 var(--g-count); letter-spacing: .04em; color: var(--g-yellow); }
+.ap-game__title { font-family: var(--g-shout); font-weight: 400; font-size: clamp(56px, 9vw, 104px); line-height: .9; letter-spacing: .02em; text-transform: uppercase; margin: 0; }
+.ap-game__lede { font: 500 clamp(18px, 2vw, 21px)/1.45 var(--g-speak); max-width: 36ch; margin: 0; }
+.ap-game__actions { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-3); margin-top: var(--space-4); }
+.ap-game__note { margin: 0; font: 400 12px/1.4 var(--g-count); color: color-mix(in srgb, var(--g-paper) 72%, transparent); }
+.ap-game__play { min-height: 52px; padding: 10px 26px 8px; border: 3px solid var(--g-ink); background: var(--g-pink); color: var(--g-ink); box-shadow: 0 0 0 2px var(--g-paper), 6px 6px 0 2px var(--g-yellow); font: 900 22px/1 var(--g-label); letter-spacing: .05em; text-transform: uppercase; cursor: pointer; transition: transform var(--dur-fast) var(--ease-place), box-shadow var(--dur-fast) var(--ease-place), background-color var(--dur-fast); }
+.ap-game__play:hover { background: var(--g-yellow); box-shadow: 0 0 0 2px var(--g-paper), 6px 6px 0 2px var(--g-pink); }
+.ap-game__play:active { transform: translate(4px, 4px); box-shadow: 0 0 0 2px var(--g-paper), 2px 2px 0 2px var(--g-yellow); }
+.ap-game__play:focus-visible { outline: 3px solid var(--g-yellow); outline-offset: 6px; }
+.ap-game__play[aria-busy="true"] { cursor: progress; background-image: repeating-linear-gradient(-45deg, transparent 0 8px, rgba(255, 255, 255, .28) 8px 16px); background-size: 200% 100%; animation: ap-game-busy 1s linear infinite; }
 @keyframes ap-game-busy { to { background-position: -45px 0; } }
-.ap-game__still { position: relative; aspect-ratio: 16 / 9; cursor: pointer; background: color-mix(in srgb, var(--turquoise) 70%, #000); box-shadow: 0 0 0 1px var(--ink); }
+.ap-game__still { position: relative; aspect-ratio: 16 / 9; cursor: pointer; background: var(--g-blue); border: 3px solid var(--g-paper); box-shadow: 10px 10px 0 var(--g-pink); }
 .ap-game__still img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
-.ap-game__go { position: absolute; left: 50%; top: 50%; width: 72px; height: 72px; margin: -36px 0 0 -36px; display: grid; place-items: center; padding-left: 6px; background: var(--ink); color: var(--paper); font-size: 28px; transition: transform var(--dur-fast) var(--ease-place), background-color var(--dur-fast); }
-.ap-game__still:hover .ap-game__go { transform: scale(1.08); background: var(--red); }
-.dark .ap-game { background: color-mix(in srgb, var(--turquoise) 55%, var(--night)); color: var(--ink); }
-@media (prefers-reduced-motion: reduce) { .ap-btn.ap-game__play[aria-busy="true"] { animation: none; } .ap-game__go { transition: none; } }
+.ap-game__go { position: absolute; left: 50%; top: 50%; width: 76px; height: 76px; margin: -38px 0 0 -38px; display: grid; place-items: center; padding-left: 6px; background: var(--g-pink); color: var(--g-ink); border: 3px solid var(--g-ink); box-shadow: 5px 5px 0 var(--g-ink); font-size: 30px; transition: transform var(--dur-fast) var(--ease-place), background-color var(--dur-fast); }
+.ap-game__still:hover .ap-game__go { transform: scale(1.08); background: var(--g-yellow); }
+:root[lang="hy"] .ap-game__play { font-family: "Noto Sans Armenian", sans-serif; font-stretch: 62.5%; font-size: 19px; letter-spacing: .01em; }
+@media (prefers-reduced-motion: reduce) { .ap-game__play[aria-busy="true"] { animation: none; } .ap-game__go, .ap-game__play { transition: none; } }
 @media (min-width: 960px) {
   .ap-game { padding-block: var(--space-24); }
   .ap-game__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr); column-gap: var(--space-16); }

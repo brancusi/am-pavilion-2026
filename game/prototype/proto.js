@@ -111,7 +111,7 @@ const mapTex = new THREE.DataTexture(T, W, H, THREE.RedFormat, THREE.UnsignedByt
 mapTex.magFilter = mapTex.minFilter = THREE.NearestFilter; mapTex.unpackAlignment = 1; mapTex.needsUpdate = true;
 // Printed: paper ground, every street tinted in its crew's ink (open ground stronger than calli, a full-ink band
 // along each turf's edge), canals solid blue and the lagoon a lighter blue that turns to dots as you come in. The
-// Biennale is pink, a wobbly blob, the only turf whose ink spills onto the water.
+// Biennale is pink, a wobbly blob. Water is always blue: no turf's ink goes onto it, so boats sit on water.
 const zoneTex = new THREE.DataTexture(TZ, W, H, THREE.RedFormat, THREE.UnsignedByteType);
 zoneTex.magFilter = zoneTex.minFilter = THREE.NearestFilter; zoneTex.unpackAlignment = 1; zoneTex.needsUpdate = true;
 const blobTex = new THREE.DataTexture(BLOB, TURF.blob.w, TURF.blob.h, THREE.RedFormat, THREE.UnsignedByteType);
@@ -162,15 +162,14 @@ const ground = new THREE.Mesh(new THREE.PlaneGeometry(W + 1600, H + 1600), new T
       float B = blobAt(vP);
       vec3 col; float id;
       if (wet) {
-        // Canals nearly solid, the lagoon lighter; the Biennale knocks the blue out and prints its pink dots instead.
+        // Canals nearly solid, the lagoon lighter. Always blue, the Biennale's water too.
         float lag = clamp(cv.y / max(cv.x, 0.01), 0.0, 1.0);
-        col = pTint(P_PAPER, P_BLUE, mix(0.95, 0.55, lag) * (1.0 - B * 0.9), 0.2618, 1.0);
-        if (B > 0.5) col = uCell < 0.5 ? mix(P_PAPER, P_PINK, 0.42) : mix(col, P_PINK, pDot(0.5, 1.309, 1.0));
+        col = pTint(P_PAPER, P_BLUE, mix(0.95, 0.55, lag), 0.2618, 1.0);
         // Ripples: little dashes of paper where the ink didn't take.
         vec2 rp = vec2(vP.x * 0.5 + uTime * 0.25, vP.y * 2.2), rc = floor(rp), rf = fract(rp);
         float on = step(0.88, h21(rc)) * step(0.15, rf.x) * step(rf.x, 0.85) * step(0.35, rf.y) * step(rf.y, 0.6);
-        col = mix(col, P_PAPER, on * step(0.5, sin(uTime * 2.0 + h21(rc) * 6.28)) * 0.8 * (1.0 - B));
-        id = B > 0.5 ? ${ID.biennale}.0 : ${ID.water}.0;
+        col = mix(col, P_PAPER, on * step(0.5, sin(uTime * 2.0 + h21(rc) * 6.28)) * 0.8);
+        id = ${ID.water}.0;
       } else {
         float z = zAt(c);
         int zi = int(z);
@@ -2228,7 +2227,7 @@ function label(x, y, text, big) {
 }
 // The crews' tags, far out: the turf in stencil on a key tab, the crew's name shouted on its own ink.
 // Where a tag sits, where the baked anchor is under something: Castello clear of the Tesa, the Lanyards out on
-// the water, the one turf that spills.
+// the water off the Giardini.
 const CREW_AT = { castello: [372, 196], biennale: [520, 336] };
 const CREW_TILT = { cannaregio: -3, santacroce: 2, sanpolo: -2, sanmarco: 3, dorsoduro: -3, giudecca: 2, castello: -4, biennale: 3 };
 function crewTags(vw, vh) {
@@ -2340,7 +2339,7 @@ await breathe(0.82, 'studio');
 // The studio prints like the city, closer: every material its own id (spread out, so neighbours differ), so the
 // key line runs round every object, and the background an id of its own.
 let studioIds = 0; const studioId = () => 8 + ((studioIds++ * 37) % 232);
-const studio = buildStudio({ THREE, lam: c => new THREE.MeshLambertMaterial({ color: c }), ink: sc => press.inkScene(sc, studioId), toast, tick, coin, bubble, label, tab, ctx, rnd, pick, t, lines });
+const studio = buildStudio({ THREE, lam: c => new THREE.MeshLambertMaterial({ color: c }), PU, ink: sc => press.inkScene(sc, studioId), toast, tick, coin, bubble, label, tab, ctx, rnd, pick, t, lines });
 
 // ── The other pavilions ─────────────────────────────────────────────────
 // Every national participation of the 2026 Biennale, from game/data/pavilions.json; the code (pavilions.js) and
@@ -2708,7 +2707,7 @@ function frame(now) {
 newGame();
 setView('city');
 // ?debug: the state, for tests and balancing.
-if (new URLSearchParams(location.search).has('debug')) window.tsgDebug = { get S() { return S; }, tesa: () => tesa, MK, workshop, get A() { return A; }, jams, say, venetian, setView, studio, rialto: M.pois.rialto, get PV() { return PV; }, get R() { return R; }, cam, setCam, sound, openPavilion, standing, endOfDay, startWalk, get speed() { return speed; }, set speed(v) { speed = v; } };
+if (new URLSearchParams(location.search).has('debug')) window.tsgDebug = { get S() { return S; }, press, tesa: () => tesa, MK, workshop, get A() { return A; }, jams, say, venetian, setView, studio, rialto: M.pois.rialto, get PV() { return PV; }, get R() { return R; }, cam, setCam, sound, openPavilion, standing, endOfDay, startWalk, get speed() { return speed; }, set speed(v) { speed = v; } };
 // ?dev: the dev server's state channel (npm run game, npm run game:state <preset>; see game/dev/README.md).
 // The page boots into the state last pushed and takes new ones live; a change to a file reloads it.
 const isReady = new Promise(ok => ROOT.addEventListener('tsg:ready', ok, { once: true }));
