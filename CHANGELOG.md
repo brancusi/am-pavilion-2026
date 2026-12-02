@@ -2,6 +2,16 @@
 
 <!-- Append new entries above this line -->
 
+## 2026-12-02 — THE STUDIO: the Tesa on its canal
+
+- The studio view is now a little world: the near walls are cut at knee height with a pink section (nothing
+  overhangs past the water end), and outside are the canal with quays and the pontoon, the Navy water gate
+  with its towers and walkway, the lagoon, paler neighbouring tese and the old crane
+  (`game/prototype/tesa-world.js`). The barge and Tony's taxi follow the game (`S.barge`, `S.taxi`); the topo,
+  sandolo, Navy launch and vaporetto loop. The world dims at night; lamp cords are gone.
+- Water is always a shade of blue. The home page's game card is in the Worn Screen style (new poster keys).
+- `game/dev/tesa-view/shoot.mjs` saves stills and frame sequences of the view for the design canvas.
+
 ## 2026-12-01 — A pinch keeps the reader's place
 
 - On iPhone, pinching an image and zooming out past normal size could move the page, and the reader lost their
