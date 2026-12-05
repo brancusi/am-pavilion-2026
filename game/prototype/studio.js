@@ -6,23 +6,24 @@
 // The hall, the islands and the works are Folio's own model (tesa41.glb, baked by
 // game/tools/bake-studio.py): the artist's measured model of Tesa 41 in flat, bright
 // colour (no photo textures; the brick is drawn by a shader), and every work where the artist placed it in the
-// studio scene (2026-11-02 studio_setup v10), at its real size and colour. The
-// scene is in Folio's frame: metres, x along the hall (entrance −x, far end +x),
-// the island wall +z, the windows −z (on the map: the doors west, the water door east, the windows north).
-// The island wall and the far end are cut low, like a dollhouse; the roof is off.
+// studio scene (2026-11-02 studio_setup v10), at its real size and colour. The scene is in Folio's frame: metres,
+// x along the hall (the glazed doors −x, the far wall +x), the island wall +z, the south wall −z. On the map
+// (OpenStreetMap): the doors east, on the quay of the Canale delle Galeazze; the far wall west; the island wall
+// north, the party wall with Tesa 42 (Panama's pavilion). We look in from over the water: the doors end and the
+// south wall are cut low, like a dollhouse; the roof is off.
 //
 // What the game adds (the workshop, people, paths, the walked works) is laid out
 // in "game" coordinates: gx = x + 13.5 from the doors end, gz = 8.5 − z from the
 // island wall. They live in group G, which maps them into Folio's frame.
 import { shapeOf, sizeOf, workMesh } from './art.js';
 import { CAT, BAYS } from './make.js';
-import { buildWorld, CANAL } from './tesa-world.js';
+import { buildWorld, CANAL, PANAMA } from './tesa-world.js';
 
 export function buildStudio({ THREE, lam, PU, ink = () => {}, toast, tick, coin, bubble, label, tab, ctx, rnd, pick, t, lines }) {
   const sc = new THREE.Scene();
-  const cam = new THREE.OrthographicCamera(-10, 10, 6, -6, -200, 400);
+  const cam = new THREE.OrthographicCamera(-10, 10, 6, -6, -700, 900);
   const target = new THREE.Vector3(0, 0, 0), v3 = new THREE.Vector3();
-  const ISO = new THREE.Vector3(0.7, 1.15, 1.35).normalize();    // from the south-east, over the island wall and the water end, up the canal to the north gate
+  const ISO = new THREE.Vector3(-1.25, 1.3, -0.7).normalize();   // from over the canal (east) and a little south: the doors, the quay, Panama's hall beyond our north wall
   const TOP = new THREE.Vector3(0.0001, 1, 0.0002).normalize(); // the plan: straight down
   const DIR = ISO.clone();
   let zoom = 13, aspect = 16 / 9, fitted = false;
@@ -43,8 +44,27 @@ export function buildStudio({ THREE, lam, PU, ink = () => {}, toast, tick, coin,
   // ── The hall, the islands and the works: Folio's model ───────────────────
   const L = 27, D = 17, HW = 7.5;
   const folio = { works: {}, titles: [], info: {}, ready: false };
-  const front = [new THREE.Plane(new THREE.Vector3(0, -1, 0), 0.9)];           // cut the near walls at 0.9 m
-  const end = new THREE.Plane(new THREE.Vector3(-1, 0, 0), 13.55);               // nothing past the water end wall
+  const CUT = 0.9;                                                               // the near walls are cut at 0.9 m
+  const end = new THREE.Plane(new THREE.Vector3(-1, 0, 0), 13.55);               // nothing past the far wall
+  // The cut: the doors end (x < −12.95) and the south wall (z < −7.3) stop at CUT, by position, whichever mesh they
+  // are in. Seen through the cut, a wall's inside faces print pink, so the slice reads as solid, like a section.
+  const cutaway = m => {
+    const prev = m.onBeforeCompile, own = Object.prototype.hasOwnProperty.call(m, 'onBeforeCompile');
+    m.onBeforeCompile = (sh, r) => {
+      if (own) prev.call(m, sh, r);
+      sh.vertexShader = sh.vertexShader
+        .replace('#include <common>', '#include <common>\nvarying vec3 vCW;')
+        .replace('#include <begin_vertex>', '#include <begin_vertex>\nvCW = (modelMatrix * vec4(transformed, 1.0)).xyz;');
+      sh.fragmentShader = sh.fragmentShader
+        .replace('#include <common>', '#include <common>\nvarying vec3 vCW;')
+        .replace('#include <opaque_fragment>', `{
+          bool nearWall = vCW.x < -12.95 || vCW.z < -7.3;
+          if (nearWall && vCW.y > ${CUT.toFixed(2)}) discard;
+          if (nearWall && !gl_FrontFacing) diffuseColor.rgb = vec3(1.0, 0.282, 0.69);
+        }
+        #include <opaque_fragment>`);
+    };
+  };
   const hallMats = [];
   // Brick courses, drawn rather than photographed: 25 × 50 cm bricks (game-sized), staggered, each a little
   // warmer or cooler, with pale mortar; a band of plaster damp at the foot of the wall.
@@ -74,7 +94,7 @@ export function buildStudio({ THREE, lam, PU, ink = () => {}, toast, tick, coin,
     .then(gltf => {
       const root = gltf.scene;
       root.traverse(o => {
-        if (!o.isMesh || o.userData.cap) return;   // the section caps below are added during this walk
+        if (!o.isMesh) return;
         o.geometry.computeVertexNormals();
         const src = o.material, hall = o.name.startsWith('hall') || o.name.startsWith('islands');
         const m = new THREE.MeshLambertMaterial({ color: src.color, side: hall ? THREE.DoubleSide : THREE.FrontSide });
@@ -82,14 +102,9 @@ export function buildStudio({ THREE, lam, PU, ink = () => {}, toast, tick, coin,
         const fit = /^(Doors|EXITSIGN|Exitsign)/.test(src.name) ? '#00a99d' : /^(Rust|Material\.0)/.test(src.name) ? '#ffe800' : src.name === 'Windowframe' ? '#f3eee2' : null;
         if (fit) m.color.set(fit);
         if (src.name.startsWith('brick')) brickify(m);
-        // The near walls are cut low and the cut is printed pink, like a section: the wall's inside faces are not drawn,
-        // its back faces are, in pink, so the slice reads as solid. Nothing of the hall runs past the water end.
-        if (hall && !/^hall\|CONCRETE/.test(o.name)) m.clippingPlanes = [end];
-        if (/\|front(_\d+)?$/.test(o.name)) {   // a multi-part mesh's parts are front_1, front_2…
-          m.clippingPlanes = [...front, end]; m.side = THREE.FrontSide;
-          const cap = new THREE.Mesh(o.geometry, new THREE.MeshBasicMaterial({ color: '#ff48b0', side: THREE.BackSide, clippingPlanes: m.clippingPlanes }));
-          cap.name = o.name + '|cap'; cap.userData.cap = true; o.add(cap);
-        }
+        // The near walls (the doors end, the south wall) are cut low and the cut printed pink (cutaway above).
+        // Nothing of the hall runs past the far wall.
+        if (hall && !/^hall\|CONCRETE/.test(o.name)) { m.clippingPlanes = [end]; cutaway(m); }
         if (hall) hallMats.push(m);
         o.material = m;
       });
@@ -106,8 +121,9 @@ export function buildStudio({ THREE, lam, PU, ink = () => {}, toast, tick, coin,
       sc.add(root); folio.ready = true; applySeason();
     })
     .catch(e => console.warn('tesa41.glb', e));
-  // Outside (tesa-world.js): the quays, the Rio delle Galeazze, the Navy's water gate and its towers, the lagoon, the
-  // neighbouring tese, the crane, and the boats. The barge and Tony's taxi follow the game; the rest keep their loop.
+  // Outside (tesa-world.js, from OpenStreetMap): the quay and the Canale delle Galeazze in front of the doors, Panama's
+  // Tesa 42 next door, the Navy's yard and walls, the walk in from Campo della Celestia, the canal's mouth on the
+  // lagoon, and the boats. The barge and Tony's taxi follow the game; the rest keep their loop.
   const world = buildWorld({ THREE, G, lam, PU, quayPeople: false });
   const bargeCargo = world.cargo;
 
@@ -242,7 +258,7 @@ export function buildStudio({ THREE, lam, PU, ink = () => {}, toast, tick, coin,
   };
   // Walk along the aisle down the middle of the hall, so nobody goes through a work. Past island 2 the far end is
   // reached up the x = 22.6 line.
-  const AISLE = 8.8, FAR = 22.6, QUAY = [CANAL.x0 - 0.5, 12.6];   // out through the water door to the pontoon
+  const AISLE = 8.8, FAR = 22.6, QUAY = [CANAL.bank + 0.5, CANAL.landing];   // out through the doors to the landing
   const go = (p, x, z) => {
     const pts = [], cx = Math.min(x, FAR);
     if (p.x > FAR + 0.1) pts.push([FAR, p.z]);
@@ -402,13 +418,15 @@ export function buildStudio({ THREE, lam, PU, ink = () => {}, toast, tick, coin,
         if (key) castSay(aram, key, { as: key === 'aram.film' ? 'film' : key === 'aram.money' ? 'phone' : 'rest' }); else if (state.castT <= 0) { say(aram, pick(LINES('aram')), 3); state.castT = 4; }
       }
     }
-    // Visitors come in through the doors; more of them while the word spreads and Tony is in.
+    // Visitors come down the quay from the walk in (past Panama's doors) and in at ours; more of them while the word
+    // spreads and Tony is in. They leave the way they came.
     state.visitT -= dt * (1 + Math.min(3, (S.visits || 0) / 20) + (tony ? 1 : 0));
     if (state.visitT <= 0 && visitors.length < 18) {
       state.visitT = 4 + rnd() * 4;
-      const v = person('visitor', pick(SHIRTS), pick(['#3b2a20', '#1d1a17', '#7a5a3a', '#c9a46a', '#d8cfbd']), -3, 8.5 + (rnd() - 0.5) * 0.8);
-      v.speed = 1.2; v.stops = [...Array.from({ length: 2 + ((rnd() * 3) | 0) }, () => pick(LOOKS)), [2.9, 10.4], [0.4, 8.5], [-4, 8.5]];
-      v.path = [[0.6, 8.6]]; v.state = 'walk'; visitors.push(v);
+      const lane = -3.4 + (rnd() - 0.5) * 1.2;
+      const v = person('visitor', pick(SHIRTS), pick(['#3b2a20', '#1d1a17', '#7a5a3a', '#c9a46a', '#d8cfbd']), lane, -24);
+      v.speed = 1.2; v.stops = [...Array.from({ length: 2 + ((rnd() * 3) | 0) }, () => pick(LOOKS)), [2.9, 10.4], [0.4, 8.5], [lane, 8.5], [lane, -26]];
+      v.path = [[lane, 8.5 + (rnd() - 0.5) * 0.8], [0.6, 8.6]]; v.state = 'walk'; visitors.push(v);
     }
     for (let k = visitors.length - 1; k >= 0; k--) {
       const v = visitors[k];
@@ -427,7 +445,7 @@ export function buildStudio({ THREE, lam, PU, ink = () => {}, toast, tick, coin,
     }
     // Julda: on the desk, unless she's on the phone to a lost taxi.
     const lost = S.taxi?.state === 'lost' && S.taxi.t > 8;
-    if (lost && julda.mode !== 'phone') { julda.mode = 'phone'; go(julda, 26.4, 14); }
+    if (lost && julda.mode !== 'phone') { julda.mode = 'phone'; go(julda, 0.9, 13.6); }   // at the doors, looking out over the canal
     if (!lost && julda.mode === 'phone') { julda.mode = 'desk'; go(julda, 1.4, 11.6); }
     step(julda, dt);
     if (julda.mode === 'phone' && !julda.path.length && !julda.bub) { say(julda, pick(lines('lines.phone')), 2.8, 'blue'); pose(julda, 'phone', 2.8); }
@@ -438,7 +456,7 @@ export function buildStudio({ THREE, lam, PU, ink = () => {}, toast, tick, coin,
     // Tony arrives by taxi at the water gate, and walks the hall.
     const tonyHere = S.events?.has('tony') && S.taxi?.state === 'in' && S.taxi.s >= 1;
     if (tonyHere && !tony) {
-      tony = person('tony', '#f1ece2', '#d8d4cc', L - 0.4, 13.6, { name: 'Tony', ring: true, speed: 1.1 });
+      tony = person('tony', '#f1ece2', '#d8d4cc', CANAL.bank + 0.6, CANAL.landing - 11, { name: 'Tony', ring: true, speed: 1.1 });   // off his taxi at the landing
       tony.tour = [[22.6, 9.2], [18.6, 9.4], [13.5, 3.8], [9.8, 10.2], [5.0, 3.3], [2.6, 10.2], [18.4, 11.4]];
       tony.called = false; react('tony');
     }
@@ -459,7 +477,7 @@ export function buildStudio({ THREE, lam, PU, ink = () => {}, toast, tick, coin,
       react('theft', 6);
     }
     if (thief) {
-      if (thief.state === 'take' && step(thief, dt)) { seven.panels[3].visible = false; setCarry(thief, '#4b9db8', [0.13, 0.23, 0.03]); say(thief, t('say.souvenir'), 3, 'red'); thief.state = 'run'; thief.path = [[3.7, AISLE], [0.4, 8.5], [-5, 8.5]]; thief.speed = 3.2; }
+      if (thief.state === 'take' && step(thief, dt)) { seven.panels[3].visible = false; setCarry(thief, '#4b9db8', [0.13, 0.23, 0.03]); say(thief, t('say.souvenir'), 3, 'red'); thief.state = 'run'; thief.path = [[3.7, AISLE], [0.4, 8.5], [-5, 8.5], [-5, -30]]; thief.speed = 3.2; }
       if (thief.state === 'run' && step(thief, dt)) { remove(thief); thief = null; }
     }
     // The barge comes up the canal as the order travels; two students unload it, bag by bag.
@@ -566,7 +584,7 @@ export function buildStudio({ THREE, lam, PU, ink = () => {}, toast, tick, coin,
   const toScreenF = (x, y, z, vw, vh) => { v3.set(x, y, z).project(cam); return [(v3.x + 1) / 2 * vw, (1 - v3.y) / 2 * vh]; };
   // The stations you can tap (the canvas's TesaHall board), where their pins stand, in game metres.
   const STATIONS = [['board', 10.6, 4.0, 16.8], ['materials', 25.2, 1.5, 1.4], ['molds', 20.3, 1.5, 16.3], ['casting', 19.6, 1.5, 12.6], ['curing', 23.4, 2.4, 16.3],
-    ['finishing', 13.4, 1.4, 15.6], ['storage', 0.95, 2.0, 3.6], ['skip', 17.2, 1.5, 15.9], ['waterDoor', 27.4, 0.9, 12.6], ['break', 4.5, 1.3, 14.6], ['desk', 2.2, 1.5, 11.4], ['bays', 9.2, 0.2, 4.2]];
+    ['finishing', 13.4, 1.4, 15.6], ['storage', 0.95, 2.0, 3.6], ['skip', 17.2, 1.5, 15.9], ['waterDoor', -1.6, 0.9, 4.2], ['break', 4.5, 1.3, 14.6], ['desk', 2.2, 1.5, 11.4], ['bays', 9.2, 0.2, 4.2]];
   let pins = [], selected = null;
   function draw(renderer, time, [vw, vh]) {
     for (const p of people) {
@@ -602,29 +620,40 @@ export function buildStudio({ THREE, lam, PU, ink = () => {}, toast, tick, coin,
     };
     if (close) for (const [n, x, y, z, key, slug] of folio.titles) { if (key && out.has(key)) continue; const [sx, sy] = toScreenF(x, y, z, vw, vh); pin('folio:' + slug, sx, sy, n, 'work'); }
     { const [sx, sy] = toScreen(3.7, 1.5, 1.7, vw, vh); if (close || selected === 'folio:seven') pin('folio:seven', sx, sy - 4, state.theft ? t('studio.sevenShort') : 'The Seven', 'work'); }
-    for (const [id, x, y, z] of STATIONS) { const [sx, sy] = toScreen(x, y, z, vw, vh); pin(id, sx, sy, t('tesa.st.' + id + '.name'), 'station'); }
+    // The places outside (tesa-world.js): Panama's next door always, in its indigo (a tap opens its card); the walk's
+    // landmarks once you've zoomed out far enough to see them.
+    for (const [k, x, y, z] of world.places) {
+      if (k !== 'panama' && zoom < fitZoom * 1.6) continue;
+      const [sx, sy] = toScreen(x, y, z, vw, vh);
+      if (sx < -80 || sx > vw + 80 || sy < -20 || sy > vh + 20) continue;
+      if (k === 'panama') { const r = tab(sx, sy, t('tesa.place.panama'), { size: small ? 11 : 12, fill: '#1b2a6b', ink: '#f3eee2' }); pins.push(['place:panama', ...r]); }
+      else tab(sx, sy, t('tesa.place.' + k), { size: small ? 10 : 11, fill: '#f3eee2', ink: '#1d1a17' });
+    }
+    // Zoomed far out over the site, the hall's own pins would only crowd it: they come back as you come in.
+    const far = zoom > fitZoom * 1.6;
+    if (!far) for (const [id, x, y, z] of STATIONS) { const [sx, sy] = toScreen(x, y, z, vw, vh); pin(id, sx, sy, t('tesa.st.' + id + '.name'), 'station'); }
     let revPinned = false;
-    if (m) for (const r of Object.values(shown)) {
+    if (m && !far) for (const r of Object.values(shown)) {
       const w = r.w; if (w.out || w.place === 'store' || (w.place === 'review' && revPinned)) continue;
       if (w.place === 'review') revPinned = true;
       const sz = sizeOf(shapeOf(w.k, w.cols)), [sx, sy] = toScreen(r.g.position.x, sz.h * r.g.scale.x + 0.3, r.g.position.z, vw, vh);
       if (w.place === 'review') pin('review', sx, sy - 6, t('tesa.pin.review'), 'review');
       else pin('work:' + w.id, sx, sy, w.name ? t('tesa.name.' + w.name) : t('tesa.k.' + w.k), 'work');
     }
-    for (const p of people) if (p.bub?.text && p.g.visible) { const [sx, sy] = toScreen(p.x, 1.75 + (p.carry ? 0.5 : 0), p.z, vw, vh); bubble(sx, sy, p.bub.text, p.bub.tone); }
+    if (!far) for (const p of people) if (p.bub?.text && p.g.visible) { const [sx, sy] = toScreen(p.x, 1.75 + (p.carry ? 0.5 : 0), p.z, vw, vh); bubble(sx, sy, p.bub.text, p.bub.tone); }
     ctx.font = '900 12px "Big Shoulders Stencil", "Noto Sans Armenian", sans-serif'; ctx.textAlign = 'center'; ctx.lineWidth = 3; ctx.lineJoin = 'round';
     for (const p of people) {
-      if (!p.name || !p.g.visible || (p.kind === 'student' && zoom > fitZoom * 0.85)) continue;
+      if (far || !p.name || !p.g.visible || (p.kind === 'student' && zoom > fitZoom * 0.85)) continue;
       const [sx, sy] = toScreen(p.x, 0, p.z, vw, vh), tag = p.name.toUpperCase();
       ctx.strokeStyle = '#f3eee2'; ctx.strokeText(tag, sx, sy + 14); ctx.fillStyle = p.kind === 'student' ? '#4d473e' : '#1d1a17'; ctx.fillText(tag, sx, sy + 14);
     }
     ctx.textAlign = 'left';
   }
-  // Fit the view: in iso, the hall and the canal beside it, up toward the gate (Folio frame: the hall is x −13.5…13.5,
-  // z −8.5…8.5; the canal's far bank is at x 29.5; the gate north, at z −36.7); in plan, the hall alone.
+  // Fit the view: in iso, the hall, the quay and the landing in front of the doors, and Panama's Tesa 42 beyond the
+  // north wall (Folio frame: the hall is x −13.5…13.5, z −8.5…8.5; the landing at x −24; Tesa 42 to z 27); on
+  // phones the hall and the landing; in plan, the hall alone.
   let fitZoom = 13;
-  // Wide screens take in the far quay and the canal up toward the gate; tall ones (phones) the hall and the water door.
-  const FIT_ISO = { x: [-14.5, 40], y: [0, 12], z: [-40, 9.5] }, FIT_TALL = { x: [-14.5, 20], y: [0, HW], z: [-12, 9.5] };
+  const FIT_ISO = { x: [-28, 14], y: [0, 9], z: [-9.5, 27] }, FIT_TALL = { x: [-25, 14], y: [0, HW], z: [-9.5, 18] };
   const FIT_PLAN = { x: [-15, 15.5], y: [0, HW], z: [-9, 9.2] };
   function placeCamera() {
     cam.left = -zoom * aspect; cam.right = zoom * aspect; cam.top = zoom; cam.bottom = -zoom;
@@ -645,7 +674,7 @@ export function buildStudio({ THREE, lam, PU, ink = () => {}, toast, tick, coin,
   }
   function resize(w, h) { if (h > 0 && (Math.abs(w / h - aspect) > 0.01 || !fitted)) fit(w / h); }
   const right = new THREE.Vector3(), upG = new THREE.Vector3();
-  const dev = { sc, cam, G, world, lamps, front, end, hallMats, t: null,
+  const dev = { sc, cam, G, world, lamps, end, hallMats, t: null,
     aim(dir, tgt, z) { DIR.copy(dir).normalize(); target.copy(tgt); zoom = z; fitted = true; },
     get fitZoom() { return fitZoom; } };
   return {
@@ -663,12 +692,12 @@ export function buildStudio({ THREE, lam, PU, ink = () => {}, toast, tick, coin,
     reset, sim, draw, resize, react,
     look(name, z = 3) { const q = people.find(x => x.name === name); if (q) { target.copy(W(q.x, 0.8, q.z)); zoom = z; } },
     get zoom() { return zoom; },
-    setZoom(z) { zoom = Math.max(3.5, Math.min(fitZoom * 2.2, z)); },   // out far enough to see the gate and the lagoon
+    setZoom(z) { zoom = Math.max(3.5, Math.min(Math.max(fitZoom * 2.2, 150), z)); },   // out far enough to see the whole walk in, the canal's mouth and the lagoon
     pan(dx, dy, vh) {
       const wpp = 2 * zoom / vh;
       right.setFromMatrixColumn(cam.matrixWorld, 0); upG.setFromMatrixColumn(cam.matrixWorld, 1); upG.y = 0; upG.normalize();
       target.addScaledVector(right, -dx * wpp).addScaledVector(upG, dy * wpp / DIR.y);
-      target.x = Math.max(-18, Math.min(32, target.x)); target.z = Math.max(-44, Math.min(16, target.z));   // as far as the far quay and the gate (north, −z)
+      target.x = Math.max(-120, Math.min(150, target.x)); target.z = Math.max(-60, Math.min(250, target.z));   // as far as the site goes: the far bank, the Celestia, the lagoon (north, +z)
     },
   };
 }

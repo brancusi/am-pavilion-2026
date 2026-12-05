@@ -268,9 +268,9 @@ export function createTesaUI(api) {
     const cv = h('canvas', { width: PW * 2, height: PH * 2, style: `width:${PW}px;height:${PH}px`, 'aria-hidden': 'true' });
     plan.append(cv);
     const g = cv.getContext('2d'); g.scale(2, 2);
-    const X = gx => gx * SC, Y = gz => PH - gz * (PH / 17);   // the island wall at the bottom, the canal at the top
+    const X = gx => gx * SC, Y = gz => PH - gz * (PH / 17);   // the island wall at the bottom, the south wall at the top, the doors and the canal at the left
     g.fillStyle = '#efe6d2'; g.fillRect(0, 0, PW, PH);
-    // Workshop (hatched), storage, the desk, the doors and the water door.
+    // Workshop (hatched), storage, the desk, the doors (on the canal: the water door too).
     g.save(); g.beginPath(); g.rect(X(15.6), Y(17), X(27) - X(15.6), Y(11.2) - Y(17)); g.clip();
     g.strokeStyle = 'rgba(29,26,23,.25)'; g.lineWidth = 1; for (let i = -40; i < 80; i++) { g.beginPath(); g.moveTo(X(15.6) + i * 8, Y(17)); g.lineTo(X(15.6) + i * 8 - 120, Y(11.2)); g.stroke(); }
     g.restore();
@@ -289,7 +289,7 @@ export function createTesaUI(api) {
     tag(X(0.2), Y(7.6) - 4, t('tesa.plan.storage'), '#00a99d');
     tag(X(1.2), Y(12.6), t('tesa.plan.desk'), '#0078bf', '#f3eee2');
     tag(4, Y(8.5) - 10, t('tesa.plan.doors'), '#f3eee2');
-    tag(X(22.8), Y(14.2), t('tesa.plan.water'), '#0078bf', '#f3eee2');
+    tag(4, Y(4.2) - 10, t('tesa.plan.water'), '#0078bf', '#f3eee2');
     // The bays: drop targets.
     MK.BAYS.forEach((b, i) => {
       const w = m.works.find(x => x.place === 'bay' && x.bay === i), fits = pickW != null && (() => { const pw = m.works.find(x => x.id === pickW); return pw && MK.fitsBay(pw.k, i); })();

@@ -38,6 +38,7 @@ const POWER = {
 };
 const ROUND_W = [1, 1.2, 1.4], TOUCHE = 22, WIN = 12;
 const COST = { wall: 30, tote: 12, counter: 150, louder: 200 };
+const NEXT = 'panama';   // next door, in Tesa 42
 const PLACE = { sanMarco: 'Piazza San Marco', rialto: 'Rialto', zanipolo: 'Campo Santi Giovanni e Paolo', formosa: 'Campo Santa Maria Formosa', viaGaribaldi: 'Via Garibaldi', giardini: 'Giardini', accademia: 'Accademia', stradaNova: 'Strada Nova', santoStefano: 'Campo Santo Stefano' };
 
 import { createCollectors } from './collectors.js';
@@ -112,6 +113,7 @@ export function createRivals(G) {
       if (!quiet) fact('rv.weakTo', r.weak ? t('rv.st.' + e.weak) : t('rv.unknown'));
       if (!quiet && e.eye && PV().byId(e.eye)) fact('rv.eye', t('pav.' + e.eye));
       if (r.w + r.l) fact('rv.record', t('rv.recordOf', { w: r.w, l: r.l }));
+      if (e.id === NEXT) fact('rv.nextDoor', t('rv.nextDoorV'));
       if (facts.children.length) spec.append(facts);
       spec.append(relEl(e));
       const S0 = S(), actions = [[t('card.ok')]];
@@ -389,6 +391,32 @@ export function createRivals(G) {
     s.notes.push({ id: e.id, day: S().day + 1 });
   }
 
+  // ── Next door ─────────────────────────────────────────────────────────
+  // Panama's pavilion is in Tesa 42, through our north wall: the only other pavilion inside the Navy's walls. One walk
+  // brings visitors to both doors, so while we're on good terms some of theirs come on to us (day()). Now and then
+  // something comes up between the two halls, and how we answer moves the standing: their twenty-metre hammock down
+  // at one end, our plaster dust on their indigo, the Navy shutting the Celestia gate early, a sign at that gate.
+  const NB_COST = { curtain: 80, sign: 120, ownSign: 150 };
+  const NB = {
+    hammock: [['yes', 1, () => { S().buzz += 15; }], ['ladder', 0, null], ['no', -1, null]],
+    dust: [['curtain', 1, () => G.tick(-NB_COST.curtain, t('rv.nb.tick.curtain')), NB_COST.curtain], ['sweep', 1, () => { S().buzz += 5; }], ['shrug', -1, null]],
+    gate: [['together', 1, () => { const n = 10 + ((rnd() * 10) | 0); S().visits += n; S().buzz += n; }], ['ours', -1, () => { S().buzz += 10; }]],
+    sign: [['split', 1, () => { G.tick(-NB_COST.sign, t('rv.nb.tick.sign')); st().sign = { until: S().day + 10, own: false }; }, NB_COST.sign],
+      ['own', -1, () => { G.tick(-NB_COST.ownSign, t('rv.nb.tick.sign')); st().sign = { until: S().day + 10, own: true }; S().buzz += 40; }, NB_COST.ownSign], ['no', 0, null]],
+  };
+  function neighbour() {
+    const e = PV().byId(NEXT); if (!e) return;
+    const s = st(), keys = Object.keys(NB), k = keys[(s.nbI = (s.nbI ?? ((rnd() * keys.length) | 0)) + 1) % keys.length];
+    meet(e);
+    G.queueCard({
+      kicker: t('rv.nb.kicker'), title: t(`rv.nb.${k}.title`), tone: col(e), art: PV().art(e), menu: true,
+      body: t(`rv.nb.${k}.body`), extra: relEl(e),
+      actions: NB[k].map(([o, d, fx, cost]) => [t(`rv.nb.${k}.${o}`, cost ? { cost: G.money(cost) } : {}),
+        () => { fx?.(); if (d) shift(e, d); G.toast('julda', t(`rv.nb.${k}.${o}Said`), 'blue'); },
+        { sub: t(`rv.nb.${k}.${o}Sub`), disabled: !!cost && S().money < cost }]),
+    });
+  }
+
   // ── 4. The escalator ──────────────────────────────────────────────────
   const escalating = () => { const S0 = S(); return S0.walks >= 3 || G.standing().rank <= 50; };
   function press() {
@@ -596,6 +624,8 @@ export function createRivals(G) {
     if (w && s.guestAgent >= 0 && s.guestLine && rnd() < dt * 0.05 && !A.bub[s.guestAgent]) G.say(s.guestAgent, s.guestLine, 4, 'blue');
     // Studio visits, between walks, in working hours.
     if (!w && !d && S0.day >= s.visitNext && S0.clock > 600 && S0.clock < 1020 && S0.taxi.state === 'none' && free()) { s.visitNext = S0.day + 6 + ((rnd() * 5) | 0); visit(); }
+    // Next door, about once a week, in working hours (not the same day as a visit).
+    else if (!w && !d && S0.day >= (s.nbNext ??= 3) && S0.clock > 660 && S0.clock < 990 && free()) { s.nbNext = S0.day + 6 + ((rnd() * 4) | 0); neighbour(); }
     // Their walks.
     if (escalating() && !s.walks.length && S0.day >= s.walkNext && free()) { s.walkNext = S0.day + 4 + ((rnd() * 5) | 0); spawnWalk(w && rnd() < 0.6 ? w.dk : null); }
     for (const rw of [...s.walks]) if (rw.state !== 'merged') walkSim(rw, dt);
@@ -643,8 +673,17 @@ export function createRivals(G) {
       const e = pv.byId(n.id); if (e) pv.load(e.id).then(w => { if (w.thanks) G.toast(who(e), t('rv.note', { line: w.thanks }), 'ink'); });
     }
     const said = [];
+    // Next door: the walk brings visitors to both doors; while we're on good terms some of Panama's come on to us
+    // (more with the shared sign up at the Celestia gate); fall out badly and their invigilator walks them back out.
+    const nb = pv.byId(NEXT);
+    if (nb) {
+      const r = peek(NEXT).r, sign = s.sign && s.sign.until >= S0.day ? s.sign : null;
+      if (sign?.own) S0.visits += 6;
+      if (r >= 0) { const n = 3 + 3 * r + ((rnd() * 4) | 0) + (sign && !sign.own ? 4 : 0); S0.visits += n; if (rnd() < 0.2) said.push([nb, t('rv.nb.shared', { n })]); }
+      else if (r <= -2 && rnd() < 0.2) { S0.recent *= 0.9; said.push([nb, t('rv.nb.cold')]); }
+    }
     for (const [id, r] of Object.entries(s.p)) {
-      const e = pv.byId(id); if (!e || e.q) continue;
+      const e = pv.byId(id); if (!e || e.q || id === NEXT) continue;
       if (r.r >= 2 && rnd() < 0.25) { const n = 15 + ((rnd() * 20) | 0); S0.visits += n; S0.buzz += n; said.push([e, t('rv.sends', { n })]); }
       else if (r.r === 1 && rnd() < 0.1) { const n = 5 + ((rnd() * 8) | 0); S0.visits += n; S0.buzz += n; said.push([e, t('rv.sendsFew', { n })]); }
       else if (r.r <= -2 && rnd() < 0.15) { S0.recent *= 0.85; said.push([e, t('rv.poach')]); }
@@ -667,6 +706,6 @@ export function createRivals(G) {
     duel: (id, opts) => { const e = PV().byId(id); if (e) duel(e, opts); },
     endTalk,
     collectors,
-    visit, spawnWalk, get state() { return st(); },
+    visit, spawnWalk, neighbour, get state() { return st(); },
   };
 }

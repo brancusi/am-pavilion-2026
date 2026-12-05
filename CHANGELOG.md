@@ -2,6 +2,23 @@
 
 <!-- Append new entries above this line -->
 
+## 2026-12-05 — THE STUDIO: the real way in to Tesa 41; Panama next door
+
+- Inside the pavilion now stands in its real site, baked from OpenStreetMap (`npm run game:site`,
+  `game/tools/bake-tesa-site.mjs` → `game/data/tesa-site.json`): the glazed doors face the Canale delle Galeazze
+  (they had been drawn at the back), with the quay and the landing in front; the Navy's yard, sheds and walls; the
+  Celestia's houses and church; the canal north to its mouth on the lagoon, under the Fondamenta's bridge. The
+  invented sheds, crane and twin-tower gate are gone (those towers are the south water gate's).
+- The walk in, from the site's own /visit route: from the Biennale up through Castello to Campo della Celestia, in
+  at the Navy's Celestia gate, across the yard and down the quay to our doors. Drawn in pink, with people on it;
+  zoom out to see it all, with the places named (EN/IT/HY).
+- Panama's Tesa 42 is next door, through our north wall: its glazed end lit indigo, the hammock through the
+  doors, its invigilator on the shared quay. Tap its label for its card. A new **Next door** relationship: while
+  we're on good terms some of their visitors come on to us every day, and about once a week a neighbour moment
+  (their hammock down, our dust on their indigo, the Navy closing the gate early, a shared sign) moves the standing.
+- The camera looks in from over the canal; the doors end, the south wall and the building south of the hall are
+  cut low and printed pink at the cut.
+
 ## 2026-12-05 — THE STUDIO: quiet visits at the 18 quiet pavilions; neutral Italian
 
 - The 18 pavilions kept out of the contest (works about war, death, memorial, exile, or politically charged) now
