@@ -2334,9 +2334,9 @@ function crewTags(vw, vh) {
   }
 }
 // A turf's card: who runs it, a little history, what it does to a walk (▲ the help, ▼ the trouble), and its sting.
-// The stings are stand-ins from the game's own sounds until each crew has its own.
-const CREW_SFX = { sanmarco: 'pigeons', cannaregio: 'bell', castello: 'click', dorsoduro: 'coins', sanpolo: 'whistle', santacroce: 'suitcase',
-  giudecca: 'vaporetto', giardini: 'ooh', arsenale: 'stamp', fringe: 'shutter', collateral: 'click', wild: 'vaporetto' };
+// Each crew and each ring has its own sting (game/audio/sting-<id>.mp3, from sounds.json).
+const CREW_SFX = Object.fromEntries(['sanmarco', 'cannaregio', 'castello', 'dorsoduro', 'sanpolo', 'santacroce', 'giudecca', 'giardini',
+  'arsenale', 'fringe', 'collateral', 'wild'].map(z => [z, 'sting-' + z]));
 const BAND_INK = { fringe: '#ffb3d9', collateral: '#e8dccb', wild: '#d6d1c6' };
 const crewArt = (name, turf, ink, dark) => g => {
   g.fillStyle = 'rgba(29,26,23,.06)'; g.fillRect(0, 0, 280, 96);

@@ -914,7 +914,20 @@ body { font-family: var(--font-text); -webkit-font-smoothing: antialiased; }
 .ap-mapbox .mapboxgl-ctrl-group button + button { border-top-color: var(--rule); }
 .dark .ap-mapbox .mapboxgl-ctrl-icon { filter: invert(1); }
 
-/* Mapbox controls: full-size tap targets, square to match the system. */
+/* Mapbox controls: full-size tap targets, square to match the system. Mapbox's own stylesheet is injected when the
+   map module loads (amp.ui.map) and can arrive after the controls render, which moved them into place on screen (a
+   layout shift on phones). Its layout rules for the controls are repeated here so they are placed from the first frame. */
+.mapboxgl-ctrl-top-left, .mapboxgl-ctrl-top-right, .mapboxgl-ctrl-bottom-left, .mapboxgl-ctrl-bottom-right { position: absolute; pointer-events: none; z-index: 2; }
+.mapboxgl-ctrl-top-left { top: 0; left: 0; }
+.mapboxgl-ctrl-top-right { top: 0; right: 0; }
+.mapboxgl-ctrl-bottom-left { bottom: 0; left: 0; }
+.mapboxgl-ctrl-bottom-right { bottom: 0; right: 0; }
+.mapboxgl-ctrl { clear: both; pointer-events: auto; transform: translate(0); }
+.mapboxgl-ctrl-top-left .mapboxgl-ctrl { float: left; margin: 10px 0 0 10px; }
+.mapboxgl-ctrl-top-right .mapboxgl-ctrl { float: right; margin: 10px 10px 0 0; }
+.mapboxgl-ctrl-bottom-left .mapboxgl-ctrl { float: left; margin: 0 0 10px 10px; }
+.mapboxgl-ctrl-bottom-right .mapboxgl-ctrl { float: right; margin: 0 10px 10px 0; }
+.mapboxgl-ctrl-group button { display: block; box-sizing: border-box; padding: 0; border: 0; background-color: transparent; overflow: hidden; cursor: pointer; }
 .mapboxgl-ctrl-group { border-radius: 0 !important; }
 .mapboxgl-ctrl-group button { width: var(--tap-min) !important; height: var(--tap-min) !important; }
 
