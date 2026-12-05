@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-morocco">
+<!-- Morocco (Asǝṭṭa), talk-shop avatar (inked, hand-drawn; faces left): the gracious conductor of many hands.
+     Shoulder-length dark waves, a warm smile, an oatmeal wrap woven with rust and indigo bands, a big strand of
+     red, indigo and cream beads; one hand up holding a wooden shuttle with yarn trailing off it.
+     Moving parts carry the shared av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="ma-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="71" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-morocco .ma-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#ma-w)">
+  <!-- the woven wrap -->
+  <path class="ma-p" d="M24 240c0-52 14-82 46-92h60c32 10 46 40 46 92z" fill="#d8c29a"/>
+  <path d="M30 206h140M28 218h144" stroke="#a8432f" stroke-width="5"/>
+  <path d="M27 230h146" stroke="#2f3e6b" stroke-width="5"/>
+  <path d="M40 196l6-6 6 6 6-6 6 6M136 196l6-6 6 6 6-6 6 6" fill="none" stroke="#2f3e6b" stroke-width="2.2" stroke-linecap="round"/>
+  <path class="ma-p" d="M70 150c8 24 22 36 30 40 8-4 22-16 30-40" fill="none"/>
+  <g class="av-head">
+    <!-- hair behind -->
+    <path class="ma-p" d="M58 96c-6-40 16-62 42-62 28 0 46 22 40 62 4 20 2 40-6 52-10 2-18-2-22-8h-34c-4 6-12 10-20 8-6-14-6-34 0-52z" fill="#2a1d17"/>
+    <!-- neck -->
+    <path class="ma-p" d="M86 124h28v30c-8 4-20 4-28 0z" fill="#b98560"/>
+    <!-- the beads -->
+    <path d="M80 150c6 14 34 14 40 0" fill="none" stroke="#1b1a17" stroke-width="1.6"/>
+    <circle class="ma-p" cx="82" cy="154" r="4" fill="#a8432f"/><circle class="ma-p" cx="89" cy="160" r="4" fill="#ede4d3"/>
+    <circle class="ma-p" cx="97" cy="163" r="4.6" fill="#2f3e6b"/><circle class="ma-p" cx="105" cy="162" r="4" fill="#ede4d3"/>
+    <circle class="ma-p" cx="113" cy="158" r="4" fill="#a8432f"/><circle class="ma-p" cx="119" cy="152" r="3.6" fill="#2f3e6b"/>
+    <!-- face and ear -->
+    <ellipse class="ma-p" cx="96" cy="92" rx="33" ry="40" fill="#c8946c"/>
+    <ellipse class="ma-p" cx="127" cy="98" rx="6" ry="9" fill="#b98560"/>
+    <circle class="ma-p" cx="127" cy="110" r="3" fill="#a8432f"/>
+    <!-- dark waves in front -->
+    <path class="ma-p" d="M98 50c-22 0-38 14-40 42 8-18 20-30 34-34 6 6 16 8 28 6 6 6 12 14 14 24 2-24-12-38-36-38z" fill="#3a2a20"/>
+    <path class="ma-p" d="M134 82c6 22 4 46-4 62-6-2-8-8-8-14 6-16 8-32 12-48z" fill="#3a2a20"/>
+    <!-- eyes and brows -->
+    <ellipse cx="79" cy="92" rx="3.4" ry="4" fill="#2b2520"/><ellipse cx="102" cy="92" rx="3.6" ry="4.2" fill="#2b2520"/>
+    <circle cx="78" cy="90.6" r="1" fill="#fffcf5"/><circle cx="101" cy="90.6" r="1.1" fill="#fffcf5"/>
+    <path d="M73 88c2-2 5-2 7-1M96 87c2-2 6-2 8-1" fill="none" stroke="#1b1a17" stroke-width="2" stroke-linecap="round"/>
+    <path class="av-brow ma-p" d="M69 80c4-3 9-4 14-2l-1 4c-4-1-8 0-11 1z" fill="#2a1d17"/>
+    <path class="av-brow ma-p" d="M94 78c5-2 11-1 15 2l-2 4c-3-2-8-3-12-2z" fill="#2a1d17"/>
+    <!-- nose -->
+    <path d="M89 98c-4 6-5 9-3 12 2 2 6 2 8 0" fill="none" stroke="#9a6a48" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a warm smile (opens when they talk) -->
+    <path class="av-mouth ma-p" d="M75 114c9 5 21 5 29-1-2 10-8 15-15 15s-12-5-14-14z" fill="#7a2f2a"/>
+    <path d="M78 116c8 3 17 3 23-.5" stroke="#fffcf5" stroke-width="2.8" stroke-linecap="round"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M54 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up, a wooden shuttle and its yarn -->
+  <g class="av-arm">
+    <path class="ma-p" d="M156 180c10 6 14 18 10 30l-34 8c-8-2-10-10-4-16l22-6c0-8 2-14 6-16z" fill="#d8c29a"/>
+    <path d="M150 196l12-4" stroke="#a8432f" stroke-width="4" stroke-linecap="round"/>
+    <path class="ma-p" d="M90 182c14-9 38-9 52 0-14 9-38 9-52 0z" fill="#b08550"/>
+    <rect x="108" y="178" width="16" height="8" rx="3" fill="#a8432f" stroke="#1b1a17" stroke-width="1.6"/>
+    <path d="M90 182c-8 4-12 12-10 22s-4 18-12 22" fill="none" stroke="#a8432f" stroke-width="2.4" stroke-linecap="round"/>
+    <path class="ma-p" d="M118 198c-6-2-8-8-4-12 4-4 12-2 14 2z" fill="#c8946c"/>
+  </g>
+</g>
+</svg>

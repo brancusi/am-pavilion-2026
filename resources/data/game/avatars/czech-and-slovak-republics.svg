@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-czech-and-slovak-republics">
+<!-- Czech and Slovak Republics (The Silence of the Mole), talk-shop avatar (inked, hand-drawn; faces left): the
+     curator who speaks for the burrowers, murmuring and diplomatic. Short brown-grey hair, heavy deadpan lids, thin
+     rectangular glasses; a plywood-coloured corduroy jacket over a dark knit, a grey scarf with one red stripe
+     (the burrow's palette); one finger raised to the lips: shh. No mole, no costume, no snout. Moving parts carry the
+     shared av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="cs-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="47" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-czech-and-slovak-republics .cs-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#cs-w)">
+  <!-- corduroy jacket over a dark knit -->
+  <path class="cs-p" d="M24 240c0-52 14-82 46-92h60c32 10 46 40 46 92z" fill="#8a6e4b"/>
+  <path d="M40 200v40M52 180v60M148 180v60M160 200v40" stroke="#76603f" stroke-width="1.6"/>
+  <path class="cs-p" d="M76 150c8 4 16 6 24 6s16-2 24-6l-2 90H78z" fill="#2e2620"/>
+  <path class="cs-p" d="M70 150l14 34-10 6 14 50M130 150l-14 34 10 6-14 50" fill="none"/>
+  <!-- grey scarf with a red stripe -->
+  <path class="cs-p" d="M74 146c16 10 36 10 52 0l4 12c-20 12-40 12-60 0z" fill="#c9c2b5"/>
+  <path class="cs-p" d="M108 156l8 44-12 2-6-42z" fill="#c9c2b5"/>
+  <path d="M106 176l10-2M108 186l10-2" stroke="#b23a2e" stroke-width="3" stroke-linecap="round"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="cs-p" d="M86 124h28v24c-8 4-20 4-28 0z" fill="#d6a983"/>
+    <!-- face and ear -->
+    <ellipse class="cs-p" cx="96" cy="92" rx="33" ry="40" fill="#e6bc96"/>
+    <ellipse class="cs-p" cx="127" cy="96" rx="6" ry="9" fill="#d6a983"/>
+    <!-- short brown-grey hair -->
+    <path class="cs-p" d="M62 84c-4-28 14-44 36-44 24 0 38 14 36 40-4-8-10-14-18-16-6 4-14 4-20 0-8 6-20 10-34 20z" fill="#6b5a4a"/>
+    <path d="M100 48c6 2 12 2 18 0M88 54c6 2 10 2 14 0" fill="none" stroke="#a89a8a" stroke-width="2" stroke-linecap="round"/>
+    <!-- heavy deadpan lids behind thin rectangular glasses -->
+    <rect x="68" y="86" width="22" height="13" rx="3" fill="#fffcf5" fill-opacity=".3" stroke="#1b1a17" stroke-width="2.4"/>
+    <rect x="94" y="86" width="22" height="13" rx="3" fill="#fffcf5" fill-opacity=".3" stroke="#1b1a17" stroke-width="2.4"/>
+    <path d="M90 91h4M116 90l11 3" stroke="#1b1a17" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="77" cy="94" r="2.6" fill="#2b2520"/><circle cx="103" cy="94" r="2.8" fill="#2b2520"/>
+    <path d="M72 92h12M98 92h13" stroke="#1b1a17" stroke-width="2.4" stroke-linecap="round"/>
+    <path class="av-brow cs-p" d="M69 79c4-2 9-2 14 0l-1 3c-4-1-8-1-12 0z" fill="#6b5a4a"/>
+    <path class="av-brow cs-p" d="M95 78c5-1 10-1 14 1l-1 3c-4-1-8-2-12-1z" fill="#6b5a4a"/>
+    <!-- nose -->
+    <path d="M88 100c-4 6-5 9-3 12 2 2 6 2 8 0" fill="none" stroke="#b5875f" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a small, murmuring mouth (opens when they talk) -->
+    <path class="av-mouth cs-p" d="M80 118c5 2 12 2 17-1-1 5-4 8-9 8s-7-3-8-7z" fill="#7a2f2a"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M58 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one finger to the lips: shh -->
+  <g class="av-arm">
+    <path class="cs-p" d="M58 240l-4-56c0-10 8-18 18-20l14 6c2 10-2 20-8 26l0 44z" fill="#8a6e4b"/>
+    <path class="cs-p" d="M66 168c-6-6-6-16 0-22 6-4 16-4 20 2 4 8 2 18-4 22z" fill="#e6bc96"/>
+    <path class="cs-p" d="M74 150l0-36c0-4 6-4 6 0l0 36z" fill="#e6bc96"/>
+  </g>
+</g>
+</svg>

@@ -1,0 +1,1999 @@
+{
+ "id": "sierra-leone",
+ "version": 4,
+ "note": "Talk shop. Them: the pavilion's gracious, slightly formal host (a curator persona, the duel's 'two curators' as one voice): 'welcome, welcome', 'dialogue', 'non-hierarchical', every chair and every artist equal; rattled, they introduce another artist instead of answering. Jokes stay on hosting, the art school and its bell, sixteen artists, chairs, the wall text, the wolf and the machine; never the commissioner, the artists' nationalities, or medicine and health. Three paths: the school (bell), the hospitality (chairs), the works (wolf).",
+ "them": {
+  "avatar": "sierra-leone",
+  "name": {
+   "en": "Sierra Leone",
+   "it": "Sierra Leone",
+   "hy": "Սիերա Լեոնե"
+  },
+  "voice": 5,
+  "rate": 0.95
+ },
+ "where": {
+  "en": "Outside the Sierra Leone Pavilion, at the art school by the Carmini",
+  "it": "Davanti al Padiglione Sierra Leone, alla scuola d’arte dei Carmini",
+  "hy": "Սիերա Լեոնեի տաղավարի դիմաց՝ Կարմինիի մոտ, արվեստի դպրոցում"
+ },
+ "likes": {
+  "flatter": 0,
+  "needle": -1,
+  "dazzle": 1,
+  "level": 1
+ },
+ "favours": {
+  "zadik": 1,
+  "aram": 0
+ },
+ "crowd": [
+  "tourist",
+  "tourist",
+  "tourist",
+  "influencer",
+  "influencer",
+  "critic",
+  "critic",
+  "student",
+  "student",
+  "student",
+  "collector",
+  "curator"
+ ],
+ "paths": [
+  {
+   "id": "bell",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Welcome, welcome! Armenia! Please, sign the register.",
+      "it": "Benvenuti, benvenuti! Armenia! Prego, firmate il registro.",
+      "hy": "Բարի գալուստ, բարի գալուստ։ Հայաստա՜ն։ Խնդրեմ, ստորագրեք մատյանում։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "A register? We’re really in a school.",
+      "it": "Un registro? Siamo davvero a scuola.",
+      "hy": "Մատյա՞ն։ Իսկապես դպրոցում ենք։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Everyone signs. Equal lines for everyone.",
+      "it": "Firmano tutti. Righe uguali per tutti.",
+      "hy": "Բոլորն են ստորագրում։ Բոլորի համար՝ հավասար տողեր։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The art school",
+      "it": "La scuola d’arte",
+      "hy": "Արվեստի դպրոցը"
+     },
+     "them": {
+      "en": "A pavilion in an art school. The students lent us their classrooms.",
+      "it": "Un padiglione in un liceo artistico. Gli studenti ci hanno prestato le aule.",
+      "hy": "Տաղավար՝ արվեստի դպրոցում։ Աշակերտները մեզ փոխ տվեցին իրենց դասասենյակները։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The best classrooms in Dorsoduro. Even the radiators are warm.",
+         "it": "Le aule più belle di Dorsoduro. Pure i termosifoni sono caldi.",
+         "hy": "Դորսոդուրոյի լավագույն դասասենյակները։ Նույնիսկ ռադիատորներն են տաք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "You checked the radiators! A true guest.",
+         "it": "Avete controllato i termosifoni! Ospiti veri.",
+         "hy": "Ռադիատորնե՞րն եք ստուգել։ Իսկական հյուր։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "All warm. All equal.",
+         "it": "Tutti caldi. Tutti uguali.",
+         "hy": "Բոլորը տաք են։ Բոլորը՝ հավասար։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely school. Very… educational.",
+         "it": "Bella scuola. Molto… educativa.",
+         "hy": "Գեղեցիկ դպրոց է։ Շատ… կրթական։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Educational is a word for brochures. This is a dialogue.",
+         "it": "Educativo è una parola da depliant. Questo è un dialogo.",
+         "hy": "«Կրթականը» գովազդային թերթիկի բառ է։ Սա երկխոսություն է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Do the students get their classrooms back? Or is this the exam?",
+         "it": "Le aule tornano agli studenti? O questo è l’esame?",
+         "hy": "Աշակերտներին դասասենյակները կվերադարձնե՞ք։ Թե՞ սա քննությունն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "In November. With sixteen new friends on the walls.",
+         "it": "A novembre. Con sedici nuovi amici alle pareti.",
+         "hy": "Նոյեմբերին։ Պատերին՝ տասնվեց նոր ընկեր։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Best homework ever.",
+         "it": "I compiti più belli di sempre.",
+         "hy": "Աշխարհի ամենալավ տնային աշխատանքը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "A pavilion in a school. Did the Giardini run out of rooms?",
+         "it": "Un padiglione in una scuola. Ai Giardini erano finite le stanze?",
+         "hy": "Տաղավար՝ դպրոցում։ Ջարդինիում սենյակնե՞րը վերջացան։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The Giardini has rooms. We have classrooms. Very different.",
+         "it": "I Giardini hanno stanze. Noi abbiamo aule. Tutt’altra cosa.",
+         "hy": "Ջարդինին սենյակներ ունի։ Մենք դասասենյակներ ունենք։ Շատ տարբեր է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Titian learned in a workshop. You’ve turned a school back into one.",
+         "it": "Tiziano imparò in bottega. Voi avete rifatto di una scuola una bottega.",
+         "hy": "Տիցիանը սովորել է արհեստանոցում։ Դուք դպրոցը նորից արհեստանոց դարձրիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A workshop! Yes. With better chairs.",
+         "it": "Una bottega! Sì. Con sedie migliori.",
+         "hy": "Արհեստանո՜ց։ Այո։ Ավելի լավ աթոռներով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Titian stood.",
+         "it": "Tiziano stava in piedi.",
+         "hy": "Տիցիանը կանգնած էր աշխատում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The Accademia is just round the corner, you know.",
+         "it": "L’Accademia è qui dietro l’angolo, sapete.",
+         "hy": "Ակադեմիան հենց անկյունում է, գիտե՞ք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We know. Lovely. But you can’t sit in a Bellini.",
+         "it": "Lo sappiamo. Splendida. Ma in un Bellini non ci si siede.",
+         "hy": "Գիտենք։ Հրաշալի է։ Բայց Բելինիի մեջ չես նստի։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Art in a school where art is learned. That’s right.",
+         "it": "Guardate. Arte in una scuola dove l’arte si impara. È giusto.",
+         "hy": "Նայեք։ Արվեստ՝ մի դպրոցում, ուր արվեստ են սովորում։ Ճիշտ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Thank you. It felt right. It still smells of pencils.",
+         "it": "Grazie. Ci è sembrato giusto. Sa ancora di matite.",
+         "hy": "Շնորհակալ ենք։ Ճիշտ թվաց։ Դեռ մատիտի հոտ է գալիս։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Good smell. Like plaster.",
+         "it": "Buon odore. Come il gesso.",
+         "hy": "Լավ հոտ է։ Գիպսի պես։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We miss school. Sort of.",
+         "it": "Ci manca la scuola. Più o meno.",
+         "hy": "Կարոտում ենք դպրոցը։ Մի տեսակ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then sit. But there is no test. Only listening.",
+         "it": "Allora sedetevi. Ma non c’è verifica. Solo ascolto.",
+         "hy": "Ուրեմն նստեք։ Բայց ստուգողական չկա։ Միայն լսել։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The bell",
+      "it": "La campanella",
+      "hy": "Զանգը"
+     },
+     "them": {
+      "en": "It’s a school, so there is a bell. We treat it as sound art.",
+      "it": "È una scuola, quindi c’è la campanella. La trattiamo come sound art.",
+      "hy": "Դպրոց է, ուրեմն զանգ կա։ Մենք այն ձայնային արվեստ ենք համարում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The finest sound piece in Venice. And nobody wrote a wall text.",
+         "it": "La più bella opera sonora di Venezia. E nessuno ha scritto la didascalia.",
+         "hy": "Վենետիկի լավագույն ձայնային գործը։ Ու ոչ ոք պատի տեքստ չի գրել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody! Completely unauthored. Very non-hierarchical.",
+         "it": "Nessuno! Senza autore. Molto non gerarchica.",
+         "hy": "Ոչ ո՜ք։ Ամբողջովին անհեղինակ։ Շատ ոչ հիերարխիկ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Very punctual, too.",
+         "it": "E anche molto puntuale.",
+         "hy": "Եվ շատ ճշտապահ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What a lovely bell. Very… loud.",
+         "it": "Che bella campanella. Molto… forte.",
+         "hy": "Ինչ գեղեցիկ զանգ է։ Շատ… բարձր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Loud is relative. The students say it’s too quiet.",
+         "it": "Forte è relativo. Gli studenti dicono che è troppo piano.",
+         "hy": "Բարձրը հարաբերական է։ Աշակերտներն ասում են՝ շատ ցածր է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Does the bell mean the tour’s over? Asking for a friend.",
+         "it": "La campanella vuol dire che la visita è finita? Chiedo per un amico.",
+         "hy": "Զանգը նշանակում է՝ էքսկուրսիան ավարտվե՞ց։ Ընկերոջս համար եմ հարցնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It means the next artist. There are sixteen.",
+         "it": "Vuol dire il prossimo artista. Sono sedici.",
+         "hy": "Նշանակում է՝ հաջորդ արվեստագետը։ Տասնվեցն են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Sixteen bells?",
+         "it": "Sedici campanelle?",
+         "hy": "Տասնվե՞ց զանգ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Saved by the bell. Literally.",
+         "it": "Salvati dalla campanella. Letteralmente.",
+         "hy": "Զանգը փրկեց։ Բառացիորեն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody is saved. Everybody is introduced.",
+         "it": "Nessuno si salva. Vengono presentati tutti.",
+         "hy": "Ոչ ոք չի փրկվում։ Բոլորին ներկայացնում ենք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice ran on bells. The Marangona called the Arsenale to work.",
+         "it": "Venezia viveva di campane. La Marangona chiamava l’Arsenale al lavoro.",
+         "hy": "Վենետիկը զանգերով էր ապրում։ Մարանգոնան Արսենալը կանչում էր աշխատանքի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "So our bell is in dialogue with yours!",
+         "it": "Allora la nostra campanella dialoga con la vostra!",
+         "hy": "Ուրեմն մեր զանգը երկխոսում է ձերի հետ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours is retired. Yours still has a job.",
+         "it": "La nostra è in pensione. La vostra lavora ancora.",
+         "hy": "Մերը թոշակի է անցել։ Ձերը դեռ աշխատում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Pavlov had a bell too.",
+         "it": "Anche Pavlov aveva una campanella.",
+         "hy": "Պավլովն էլ զանգ ուներ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Pavlov had dogs. We have guests. Please, sit.",
+         "it": "Pavlov aveva cani. Noi abbiamo ospiti. Prego, sedetevi.",
+         "hy": "Պավլովը շներ ուներ։ Մենք հյուրեր ունենք։ Խնդրեմ, նստեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly, I jumped. Then I walked into the next room. It works.",
+         "it": "Sinceramente, ho fatto un salto. Poi sono passato alla sala dopo. Funziona.",
+         "hy": "Անկեղծ՝ վեր թռա։ Հետո անցա հաջորդ սենյակ։ Աշխատում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It works! That is all a bell must do.",
+         "it": "Funziona! È tutto ciò che deve fare una campanella.",
+         "hy": "Աշխատո՜ւմ է։ Զանգից ուրիշ բան չի պահանջվում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster’s the same. It sets, we move on.",
+         "it": "Il gesso è uguale. Fa presa, e si va avanti.",
+         "hy": "Գիպսն էլ այդպես է։ Պնդանում է, առաջ ենք գնում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Bells make me nervous. Exams.",
+         "it": "Le campanelle mi agitano. Gli esami.",
+         "hy": "Զանգերն ինձ նյարդայնացնում են։ Քննություններ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "There is no exam. Only artist seven. This way.",
+         "it": "Non c’è nessun esame. Solo l’artista sette. Di qua.",
+         "hy": "Քննություն չկա։ Միայն յոթերորդ արվեստագետը։ Այս կողմ։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Sixteen artists",
+      "it": "Sedici artisti",
+      "hy": "Տասնվեց արվեստագետ"
+     },
+     "them": {
+      "en": "Before you go, you must meet everyone. Sixteen artists. In order.",
+      "it": "Prima di andare dovete conoscere tutti. Sedici artisti. In ordine.",
+      "hy": "Գնալուց առաջ պետք է բոլորին ծանոթանաք։ Տասնվեց արվեստագետ։ Հերթով։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Sixteen, and nobody’s in the corner. That’s real hosting.",
+         "it": "Sedici, e nessuno in un angolo. Questa è ospitalità.",
+         "hy": "Տասնվեց, ու ոչ ոք անկյունում չէ։ Ահա իսկական հյուրընկալություն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody in the corner! Even the corner has an artist.",
+         "it": "Nessuno nell’angolo! Anche l’angolo ha un artista.",
+         "hy": "Անկյունում ոչ ոք։ Անկյունն էլ իր արվեստագետն ունի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Of course it does.",
+         "it": "Ma certo.",
+         "hy": "Իհարկե ունի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "All sixteen are geniuses.",
+         "it": "Sono tutti e sedici dei geni.",
+         "hy": "Բոլոր տասնվեցն էլ հանճարներ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Genius is a hierarchy. They are sixteen voices.",
+         "it": "Genio è una gerarchia. Sono sedici voci.",
+         "hy": "Հանճարը հիերարխիա է։ Նրանք տասնվեց ձայն են։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Sixteen for a debut. Nobody told you the minimum was one?",
+         "it": "Sedici per un debutto. Nessuno vi ha detto che il minimo era uno?",
+         "hy": "Տասնվեցը՝ դեբյուտի համար։ Ոչ ոք չասա՞ց, որ նվազագույնը մեկն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "One is a hierarchy. Sixteen is a conversation.",
+         "it": "Uno è una gerarchia. Sedici è una conversazione.",
+         "hy": "Մեկը հիերարխիա է։ Տասնվեցը՝ զրույց։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "A long one.",
+         "it": "Lunga, però.",
+         "hy": "Երկար զրույց։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Can we skip to the famous one?",
+         "it": "Possiamo passare direttamente a quello famoso?",
+         "hy": "Կարո՞ղ ենք անմիջապես անցնել հայտնիին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "There is no famous one. There is artist one. Please.",
+         "it": "Non c’è quello famoso. C’è l’artista uno. Prego.",
+         "hy": "Հայտնի չկա։ Կա առաջին արվեստագետը։ Խնդրեմ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice ran on scuole: brotherhoods sharing one great hall. You’ve made one.",
+         "it": "Venezia viveva di scuole: confraternite in un’unica sala. Ne avete fondata una.",
+         "hy": "Վենետիկն ապրում էր «սկուոլեներով»՝ եղբայրություններ մեկ մեծ դահլիճում։ Դուք էլ հիմնեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A scuola! In a school! It goes on the wall text.",
+         "it": "Una scuola! In una scuola! Va nella didascalia.",
+         "hy": "Սկուոլա՜։ Դպրոցո՜ւմ։ Դա պատի տեքստ է գնում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Equal font size, please.",
+         "it": "Corpo del carattere uguale, mi raccomando.",
+         "hy": "Հավասար տառաչափով, խնդրում ենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "A group show is a Salon des Refusés, only nicer.",
+         "it": "Una collettiva è un Salon des Refusés, ma più gentile.",
+         "hy": "Խմբային ցուցադրությունը «Մերժվածների սալոն» է, միայն ավելի բարի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody here was refused. That is the whole point.",
+         "it": "Qui nessuno è stato rifiutato. È proprio questo il punto.",
+         "hy": "Այստեղ ոչ ոք մերժված չէ։ Ամբողջ իմաստն էլ դա է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. We’ll come back tomorrow. Eight today, eight tomorrow.",
+         "it": "Guardate. Torniamo domani. Otto oggi, otto domani.",
+         "hy": "Նայեք։ Վաղը կգանք։ Ութն այսօր, ութը՝ վաղը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Two visits! The highest compliment a host can get.",
+         "it": "Due visite! Il complimento più alto per chi ospita.",
+         "hy": "Երկու այց։ Տանտիրոջ համար ամենամեծ գովասանքը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We’ll bring the students.",
+         "it": "Porteremo gli studenti.",
+         "hy": "Ուսանողներին էլ կբերենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Sixteen is a lot to remember.",
+         "it": "Sedici sono tanti da ricordare.",
+         "hy": "Տասնվեցը շատ է հիշելու համար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then don’t remember. Listen. It’s different.",
+         "it": "Allora non ricordate. Ascoltate. È diverso.",
+         "hy": "Ուրեմն մի՛ հիշեք։ Լսեք։ Դա ուրիշ բան է։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back for the other artists. Bring the students. We have chairs.",
+     "it": "Tornate per gli altri artisti. Portate gli studenti. Abbiamo sedie.",
+     "hy": "Եկեք մյուս արվեստագետների համար։ Ուսանողներին էլ բերեք։ Աթոռ ունենք։"
+    },
+    "room": {
+     "en": "The crowd is yours. Equally. We don’t rank crowds.",
+     "it": "Il pubblico è vostro. Alla pari. Noi non facciamo classifiche.",
+     "hy": "Հանդիսատեսը ձերն է։ Հավասարապես։ Մենք հանդիսատես չենք դասակարգում։"
+    },
+    "friends": {
+     "en": "You lost, but you met artist one. A friendship begins.",
+     "it": "Avete perso, ma avete conosciuto l’artista uno. Comincia un’amicizia.",
+     "hy": "Պարտվեցիք, բայց ծանոթացաք առաջին արվեստագետին։ Բարեկամություն է սկսվում։"
+    },
+    "cold": {
+     "en": "There’s the bell. Class is over. The exit is past artist sixteen.",
+     "it": "Ecco la campanella. Lezione finita. L’uscita è dopo l’artista sedici.",
+     "hy": "Ահա զանգը։ Դասն ավարտվեց։ Ելքը տասնվեցերորդ արվեստագետից հետո է։"
+    },
+    "lost": {
+     "en": "Every seat is equal. Ours just filled up first.",
+     "it": "Tutti i posti sono uguali. I nostri si sono riempiti prima.",
+     "hy": "Բոլոր տեղերը հավասար են։ Պարզապես մերոնք ավելի շուտ լցվեցին։"
+    },
+    "draw": {
+     "en": "A draw. The most non-hierarchical result there is.",
+     "it": "Pareggio. Il risultato meno gerarchico che ci sia.",
+     "hy": "Ոչ-ոքի։ Ամենաքիչ հիերարխիկ արդյունքը։"
+    }
+   }
+  },
+  {
+   "id": "chairs",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Armenia! Sit, sit. Here no chair is better than another.",
+      "it": "Armenia! Sedetevi, sedetevi. Qui nessuna sedia vale più di un’altra.",
+      "hy": "Հայաստա՜ն։ Նստեք, նստեք։ Այստեղ ոչ մի աթոռ մյուսից լավը չէ։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "That one has a cushion.",
+      "it": "Quella ha il cuscino.",
+      "hy": "Այն մեկը բարձիկ ունի։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "The cushion is a guest. Like you.",
+      "it": "Il cuscino è un ospite. Come voi.",
+      "hy": "Բարձիկը հյուր է։ Ձեզ պես։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The chairs",
+      "it": "Le sedie",
+      "hy": "Աթոռները"
+     },
+     "them": {
+      "en": "We counted the chairs twice. Everybody gets one. Even the critics.",
+      "it": "Abbiamo contato le sedie due volte. Una a testa. Anche ai critici.",
+      "hy": "Աթոռները երկու անգամ հաշվեցինք։ Ամեն մեկին՝ մեկական։ Քննադատներին էլ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The most generous seating in Venice. I tried four to check.",
+         "it": "I posti più generosi di Venezia. Ne ho provati quattro per controllare.",
+         "hy": "Վենետիկի ամենաառատաձեռն նստատեղերը։ Չորսը փորձեցի՝ ստուգելու համար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Four! And were they equal?",
+         "it": "Quattro! E com’erano? Uguali?",
+         "hy": "Չո՜րսը։ Եվ հավասա՞ր էին։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Painfully equal.",
+         "it": "Dolorosamente uguali.",
+         "hy": "Ցավալիորեն հավասար։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What beautiful chairs. Designer?",
+         "it": "Che belle sedie. Di design?",
+         "hy": "Ինչ գեղեցիկ աթոռներ։ Դիզայներակա՞ն են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "School chairs. Their beauty is that they are all the same.",
+         "it": "Sedie di scuola. La loro bellezza è che sono tutte uguali.",
+         "hy": "Դպրոցական աթոռներ։ Նրանց գեղեցկությունն այն է, որ բոլորը նույնն են։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Even the critics? That’s brave.",
+         "it": "Anche ai critici? Coraggiosi.",
+         "hy": "Քննադատների՞ն էլ։ Համարձակ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Critics sit lower— no, no. Same height. Exactly the same.",
+         "it": "I critici stanno più in basso… no, no. Stessa altezza. Identica.",
+         "hy": "Քննադատները ցածր են նստում… չէ, չէ։ Նույն բարձրությունը։ Ճիշտ նույնը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "You hesitated.",
+         "it": "Avete esitato.",
+         "hy": "Վարանեցիք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Chairs at the Biennale. So nobody can leave?",
+         "it": "Sedie alla Biennale. Così nessuno se ne va?",
+         "hy": "Աթոռներ՝ Բիենալեում։ Որ ոչ ոք չգնա՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "So everybody can listen. Leaving is optional.",
+         "it": "Così tutti possono ascoltare. Andarsene è facoltativo.",
+         "hy": "Որ բոլորը կարողանան լսել։ Գնալը կամավոր է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice gave the doge the only throne. You’ve given everyone one.",
+         "it": "Venezia dava il trono solo al doge. Voi lo date a tutti.",
+         "hy": "Վենետիկը գահ տալիս էր միայն դոժին։ Դուք՝ բոլորին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A throne for everyone! Gently. With a cushion.",
+         "it": "Un trono per tutti! Con garbo. E il cuscino.",
+         "hy": "Գահ՝ բոլորի՜ն։ Նրբորեն։ Բարձիկով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Napoleon wasn’t so gentle with the doge.",
+         "it": "Napoleone col doge fu meno garbato.",
+         "hy": "Նապոլեոնը դոժի հետ այդքան նուրբ չէր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "In theory, a chair is a plinth for a person.",
+         "it": "In teoria, una sedia è un piedistallo per una persona.",
+         "hy": "Տեսականորեն աթոռը մարդու պատվանդան է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "In theory. In practice, it’s a chair. Sit.",
+         "it": "In teoria. In pratica è una sedia. Sedetevi.",
+         "hy": "Տեսականորեն։ Գործնականում՝ աթոռ է։ Նստեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. We walk all week. Your chair is the first one we’ve had.",
+         "it": "Guardate. Camminiamo tutta la settimana. La vostra è la prima sedia.",
+         "hy": "Նայեք։ Ամբողջ շաբաթ քայլում ենք։ Ձեր աթոռն առաջինն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then stay as long as you like. That is what chairs are for.",
+         "it": "Allora restate quanto volete. Le sedie servono a questo.",
+         "hy": "Ուրեմն մնացեք՝ որքան ուզեք։ Աթոռներն այդ համար են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Five minutes. Then the street.",
+         "it": "Cinque minuti. Poi la strada.",
+         "hy": "Հինգ րոպե։ Հետո՝ փողոց։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We prefer standing.",
+         "it": "Preferiamo stare in piedi.",
+         "hy": "Կանգնած ենք նախընտրում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Standing is fine. The chair will simply wait.",
+         "it": "Va bene in piedi. La sedia aspetterà.",
+         "hy": "Կանգնելը լավ է։ Աթոռը պարզապես կսպասի։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The wall text",
+      "it": "La didascalia",
+      "hy": "Պատի տեքստը"
+     },
+     "them": {
+      "en": "Our wall text names every artist. Same type size. It took a while.",
+      "it": "La nostra didascalia nomina ogni artista. Stesso corpo. Ci è voluto un po’.",
+      "hy": "Մեր պատի տեքստը նշում է բոլոր արվեստագետներին։ Նույն տառաչափով։ Ժամանակ պահանջեց։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only wall text in Venice I read to the end.",
+         "it": "L’unica didascalia di Venezia che ho letto fino in fondo.",
+         "hy": "Վենետիկի միակ պատի տեքստը, որ մինչև վերջ կարդացի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "To the end! Then you met artist sixteen.",
+         "it": "Fino in fondo! Allora avete conosciuto l’artista sedici.",
+         "hy": "Մինչև վե՜րջ։ Ուրեմն ծանոթացաք տասնվեցերորդին։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Lovely person. Same font as everyone.",
+         "it": "Persona squisita. Stesso carattere di tutti.",
+         "hy": "Հաճելի մարդ է։ Բոլորի պես նույն տառատեսակով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Beautiful typography.",
+         "it": "Bella tipografia.",
+         "hy": "Գեղեցիկ տպագրություն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Typography is a hierarchy. Bold, regular. We use only regular.",
+         "it": "La tipografia è una gerarchia. Grassetto, tondo. Noi solo tondo.",
+         "hy": "Տպագրությունը հիերարխիա է։ Թավ, սովորական։ Մենք միայն սովորականն ենք օգտագործում։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Same size for everyone. So the curators match the fire exit?",
+         "it": "Stesso corpo per tutti. Quindi i curatori come l’uscita di sicurezza?",
+         "hy": "Բոլորին՝ նույն չափը։ Ուրեմն համադրողները վթարային ելքի չա՞փ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The fire exit is very important. We list it first.",
+         "it": "L’uscita di sicurezza è importantissima. La mettiamo per prima.",
+         "hy": "Վթարային ելքը շատ կարևոր է։ Առաջինը նրան ենք նշում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Fair.",
+         "it": "Giusto.",
+         "hy": "Արդարացի է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Long wall text. Do we get a chair to read it?",
+         "it": "Didascalia lunga. Ci date una sedia per leggerla?",
+         "hy": "Երկար տեքստ է։ Կարդալու համար աթոռ կտա՞ք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes. That is exactly why the chairs are there.",
+         "it": "Sì. Le sedie sono lì proprio per questo.",
+         "hy": "Այո։ Աթոռներն հենց դրա համար են։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice’s Golden Book listed every noble family. Yours lists every artist.",
+         "it": "Il Libro d’Oro di Venezia elencava i nobili. Il vostro elenca ogni artista.",
+         "hy": "Վենետիկի Ոսկե գիրքը թվարկում էր ազնվական տոհմերը։ Ձերը՝ բոլոր արվեստագետներին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A better book. Fewer nobles. Same weight for all.",
+         "it": "Un libro migliore. Meno nobili. Stesso peso per tutti.",
+         "hy": "Ավելի լավ գիրք։ Քիչ ազնվական։ Բոլորին՝ նույն կշիռը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Lighter, honestly.",
+         "it": "Più leggero, onestamente.",
+         "hy": "Անկեղծ ասած՝ ավելի թեթև։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Barthes said the author is dead.",
+         "it": "Barthes diceva che l’autore è morto.",
+         "hy": "Բարթն ասում էր՝ հեղինակը մեռած է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "All sixteen are alive and here. Would you like to meet them?",
+         "it": "Sono tutti e sedici vivi e qui. Volete conoscerli?",
+         "hy": "Տասնվեցն էլ ողջ են ու այստեղ։ Կուզե՞ք ծանոթանալ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? Naming everyone is rare. Our students noticed.",
+         "it": "Sinceramente? Nominare tutti è raro. I nostri studenti l’hanno notato.",
+         "hy": "Անկեղծ՝ բոլորին նշելը հազվադեպ է։ Մեր ուսանողները նկատեցին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Tell them: name everyone, always.",
+         "it": "Diteglielo: nominare tutti, sempre.",
+         "hy": "Ասեք նրանց՝ միշտ բոլորին նշել։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We do. On every walk.",
+         "it": "Lo facciamo. A ogni camminata.",
+         "hy": "Նշում ենք։ Ամեն զբոսանքի ժամանակ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I didn’t read it. Sorry.",
+         "it": "Non l’ho letta. Scusate.",
+         "hy": "Չեմ կարդացել։ Ներեցեք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then we’ll read it to you. All of it. Sit.",
+         "it": "Allora ve la leggiamo noi. Tutta. Sedetevi.",
+         "hy": "Ուրեմն մենք կկարդանք ձեզ համար։ Ամբողջը։ Նստեք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The inner room",
+      "it": "La stanza interna",
+      "hy": "Ներքին սենյակը"
+     },
+     "them": {
+      "en": "At the heart, an inner room for a project from across the region.",
+      "it": "Al centro, una stanza interna per un progetto di tutta la regione.",
+      "hy": "Կենտրոնում՝ ներքին սենյակ, ամբողջ տարածաշրջանի մի նախագծի համար։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A room inside a room. The most hospitable floor plan in Venice.",
+         "it": "Una stanza dentro una stanza. La pianta più ospitale di Venezia.",
+         "hy": "Սենյակ՝ սենյակի մեջ։ Վենետիկի ամենահյուրընկալ հատակագիծը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A floor plan can be hospitable. You understand architecture.",
+         "it": "Una pianta può essere ospitale. Voi capite l’architettura.",
+         "hy": "Հատակագիծն էլ կարող է հյուրընկալ լինել։ Դուք ճարտարապետություն եք հասկանում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We understand doors. Ours are narrow.",
+         "it": "Noi capiamo le porte. Le nostre sono strette.",
+         "hy": "Մենք դռներ ենք հասկանում։ Մերոնք նեղ են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The inner room must be the best one.",
+         "it": "La stanza interna sarà la migliore.",
+         "hy": "Ներքին սենյակը երևի լավագույնն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No room is the best. Some are simply further in.",
+         "it": "Nessuna stanza è la migliore. Alcune sono solo più in fondo.",
+         "hy": "Ոչ մի սենյակ լավագույնը չէ։ Որոշները պարզապես ավելի խորքում են։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "An inner room. So there IS a centre.",
+         "it": "Una stanza interna. Quindi un centro C’È.",
+         "hy": "Ներքին սենյակ։ Ուրեմն կենտրոն ԿԱ՛։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A centre open to all. That’s a heart, not a throne.",
+         "it": "Un centro aperto a tutti. È un cuore, non un trono.",
+         "hy": "Բոլորի համար բաց կենտրոն։ Դա սիրտ է, ոչ թե գահ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Nicely dodged.",
+         "it": "Bella schivata.",
+         "hy": "Գեղեցիկ խուսափեցիք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Is the inner room for VIPs?",
+         "it": "La stanza interna è per i VIP?",
+         "hy": "Ներքին սենյակը VIP-երի՞ համար է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everyone is a VIP. So nobody is.",
+         "it": "Tutti sono VIP. Quindi nessuno.",
+         "hy": "Բոլորը VIP են։ Ուրեմն ոչ ոք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice built the fondaco: a house in the city for merchants from afar.",
+         "it": "Venezia inventò il fondaco: una casa in città per i mercanti da lontano.",
+         "hy": "Վենետիկը ֆոնդակո էր կառուցում՝ տուն քաղաքում հեռվից եկած վաճառականների համար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A house of welcome! We are a fondaco with paintings.",
+         "it": "Una casa d’accoglienza! Siamo un fondaco con i quadri.",
+         "hy": "Հյուրընկալ տո՜ւն։ Մենք նկարներով ֆոնդակո ենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And chairs.",
+         "it": "E con le sedie.",
+         "hy": "Ու աթոռներով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Rooms within rooms. Very Borges.",
+         "it": "Stanze dentro stanze. Molto Borges.",
+         "hy": "Սենյակներ՝ սենյակների մեջ։ Շատ Բորխես է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Borges had libraries. We have a doorway. Please, walk in.",
+         "it": "Borges aveva biblioteche. Noi una porta. Prego, entrate.",
+         "hy": "Բորխեսը գրադարաններ ուներ։ Մենք դուռ ունենք։ Խնդրեմ, ներս մտեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. You built a room just for listening. We need one in the Arsenale.",
+         "it": "Guardate. Avete fatto una stanza solo per ascoltare. Ce ne serve una all’Arsenale.",
+         "hy": "Նայեք։ Միայն լսելու համար սենյակ եք սարքել։ Արսենալեում մեզ էլ է պետք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Take the idea. Bring it back next time. We’ll compare rooms.",
+         "it": "Prendete l’idea. Riportatela la prossima volta. Confronteremo le stanze.",
+         "hy": "Վերցրեք գաղափարը։ Հաջորդ անգամ բերեք։ Սենյակները կհամեմատենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Deal.",
+         "it": "Affare fatto.",
+         "hy": "Պայմանավորվեցինք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I got lost finding it.",
+         "it": "Mi sono perso per trovarla.",
+         "hy": "Մինչև գտնելը մոլորվեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you found the other rooms first. Good.",
+         "it": "Allora avete trovato prima le altre stanze. Bene.",
+         "hy": "Ուրեմն նախ մյուս սենյակները գտաք։ Լավ է։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come again. Your chair will be waiting. Same as everyone’s.",
+     "it": "Tornate. La vostra sedia vi aspetta. Uguale a tutte.",
+     "hy": "Նորից եկեք։ Ձեր աթոռը կսպասի։ Բոլորինի պես։"
+    },
+    "room": {
+     "en": "The crowd chose you. We respect every choice. Equally.",
+     "it": "Il pubblico ha scelto voi. Rispettiamo ogni scelta. Alla pari.",
+     "hy": "Հանդիսատեսն ընտրեց ձեզ։ Մենք հարգում ենք ամեն ընտրություն։ Հավասարապես։"
+    },
+    "friends": {
+     "en": "You lost, but you sat down. For hosts, that matters most.",
+     "it": "Avete perso, ma vi siete seduti. Per chi ospita conta questo.",
+     "hy": "Պարտվեցիք, բայց նստեցիք։ Տանտիրոջ համար դա է ամենակարևորը։"
+    },
+    "cold": {
+     "en": "There are many chairs. Perhaps try one further away.",
+     "it": "Ci sono tante sedie. Magari provatene una più lontana.",
+     "hy": "Աթոռները շատ են։ Գուցե փորձեք ավելի հեռու մեկը։"
+    },
+    "lost": {
+     "en": "The chairs have spoken. They were all on our side.",
+     "it": "Le sedie hanno parlato. Erano tutte dalla nostra parte.",
+     "hy": "Աթոռներն իրենց խոսքն ասացին։ Բոլորը մեր կողմից էին։"
+    },
+    "draw": {
+     "en": "A draw. Two chairs, exactly the same.",
+     "it": "Pareggio. Due sedie, identiche.",
+     "hy": "Ոչ-ոքի։ Երկու աթոռ՝ ճիշտ նույնը։"
+    }
+   }
+  },
+  {
+   "id": "wolf",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Armenia! Have you met the wolf? Everyone meets the wolf.",
+      "it": "Armenia! Avete conosciuto il lupo? Tutti conoscono il lupo.",
+      "hy": "Հայաստա՜ն։ Գայլին ծանոթացե՞լ եք։ Բոլորը ծանոթանում են գայլին։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We’ve met a lot of curators this week.",
+      "it": "Abbiamo conosciuto tanti curatori questa settimana.",
+      "hy": "Այս շաբաթ շատ համադրողների ենք ծանոթացել։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "The wolf is friendlier. Come.",
+      "it": "Il lupo è più cordiale. Venite.",
+      "hy": "Գայլն ավելի ընկերասեր է։ Եկեք։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The wolf",
+      "it": "Il lupo",
+      "hy": "Գայլը"
+     },
+     "them": {
+      "en": "Lupo Alpha. An alpha wolf, and we hang him like everyone else.",
+      "it": "Lupo Alpha. Un lupo alfa, e lo esponiamo come tutti gli altri.",
+      "hy": "«Լուպո Ալֆա»։ Ալֆա գայլ է, բայց ցուցադրում ենք մյուսների պես։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only alpha in Venice who waits his turn.",
+         "it": "L’unico alfa di Venezia che aspetta il suo turno.",
+         "hy": "Վենետիկի միակ ալֆան, որ իր հերթին է սպասում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Exactly! A humble alpha. It took some dialogue.",
+         "it": "Esatto! Un alfa umile. C’è voluto un po’ di dialogo.",
+         "hy": "Ճիշտ այդպես։ Համեստ ալֆա։ Մի քիչ երկխոսություն պահանջեց։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Well worth it.",
+         "it": "Ne valeva la pena.",
+         "hy": "Արժեր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Magnificent wolf. Clearly the star of the show.",
+         "it": "Lupo magnifico. Chiaramente la star della mostra.",
+         "hy": "Հոյակապ գայլ է։ Ակնհայտորեն ցուցադրության աստղը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "There are no stars. Wolves are pack animals. He agrees.",
+         "it": "Non ci sono star. I lupi vivono in branco. Lui è d’accordo.",
+         "hy": "Աստղեր չկան։ Գայլերը ոհմակով են ապրում։ Ինքն էլ համաձայն է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "An alpha wolf in a non-hierarchical show. Awkward.",
+         "it": "Un lupo alfa in una mostra non gerarchica. Imbarazzante.",
+         "hy": "Ալֆա գայլ՝ ոչ հիերարխիկ ցուցադրությունում։ Անհարմար է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We are in dialogue with him. Daily.",
+         "it": "Siamo in dialogo con lui. Ogni giorno.",
+         "hy": "Երկխոսության մեջ ենք նրա հետ։ Ամեն օր։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Is he listening?",
+         "it": "E lui ascolta?",
+         "hy": "Իսկ նա լսո՞ւմ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Does the wolf bite collectors?",
+         "it": "Il lupo morde i collezionisti?",
+         "hy": "Գայլը կոլեկցիոներներին կծո՞ւմ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Only the ones who ask which work is best.",
+         "it": "Solo quelli che chiedono quale opera è la migliore.",
+         "hy": "Միայն նրանց, ովքեր հարցնում են՝ որ գործն է լավագույնը։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Rome began with a wolf. So does your pavilion.",
+         "it": "Roma è nata con una lupa. Anche il vostro padiglione.",
+         "hy": "Հռոմը գայլով սկսվեց։ Ձեր տաղավարն էլ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A founding wolf! The Romans would approve.",
+         "it": "Un lupo fondatore! I Romani approverebbero.",
+         "hy": "Հիմնադիր գա՜յլ։ Հռոմեացիները կհավանեին։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "They’d want a plinth too.",
+         "it": "Vorrebbero anche loro un piedistallo.",
+         "hy": "Իրենք էլ պատվանդան կուզեին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Saint Francis tamed a wolf in Gubbio.",
+         "it": "San Francesco ammansì un lupo a Gubbio.",
+         "hy": "Սուրբ Ֆրանցիսկոսը Գուբիոյում գայլ ընտելացրեց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ours is not tame. He is equal. Different thing.",
+         "it": "Il nostro non è mansueto. È alla pari. Altra cosa.",
+         "hy": "Մերն ընտելացած չէ։ Հավասար է։ Ուրիշ բան է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. A wolf in a classroom. Everyone stops.",
+         "it": "Guardate. Un lupo in un’aula. Si fermano tutti.",
+         "hy": "Նայեք։ Գայլ՝ դասասենյակում։ Բոլորը կանգ են առնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They stop at the wolf, then they look at everything else.",
+         "it": "Si fermano al lupo, poi guardano tutto il resto.",
+         "hy": "Կանգնում են գայլի մոտ, հետո նայում մնացած ամեն ինչին։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Good wolf.",
+         "it": "Bravo lupo.",
+         "hy": "Լավ գայլ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I’m more of a dog person.",
+         "it": "Io preferisco i cani.",
+         "hy": "Ես ավելի շատ շներ եմ սիրում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you’ll like artist nine. Please, this way.",
+         "it": "Allora vi piacerà l’artista nove. Prego, di qua.",
+         "hy": "Ուրեմն իններորդ արվեստագետը ձեզ դուր կգա։ Խնդրեմ, այս կողմ։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Feed the machine",
+      "it": "Feed the machine",
+      "hy": "«Կերակրիր մեքենային»"
+     },
+     "them": {
+      "en": "Feed the machine. Everyone asks what the machine eats.",
+      "it": "Feed the machine. Tutti chiedono cosa mangia la macchina.",
+      "hy": "«Կերակրիր մեքենային»։ Բոլորը հարցնում են՝ մեքենան ինչով է սնվում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best title in Venice. Every pavilion is a machine.",
+         "it": "Il titolo più bello di Venezia. Ogni padiglione è una macchina.",
+         "hy": "Վենետիկի լավագույն վերնագիրը։ Ամեն տաղավար մեքենա է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "And every visitor feeds it! You understand the Biennale.",
+         "it": "E ogni visitatore la nutre! Voi capite la Biennale.",
+         "hy": "Ու ամեն այցելու կերակրում է այն։ Դուք Բիենալեն հասկանում եք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We feed it plaster.",
+         "it": "Noi la nutriamo di gesso.",
+         "hy": "Մենք գիպսով ենք կերակրում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely machine. Very… hungry.",
+         "it": "Bella macchina. Molto… affamata.",
+         "hy": "Գեղեցիկ մեքենա է։ Շատ… քաղցած։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It is not a machine. It is a title. Please, look closer.",
+         "it": "Non è una macchina. È un titolo. Prego, guardate meglio.",
+         "hy": "Մեքենա չէ։ Վերնագիր է։ Խնդրեմ, ավելի մոտիկից նայեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The machine eats press releases. We fed it ours.",
+         "it": "La macchina mangia comunicati stampa. Le abbiamo dato il nostro.",
+         "hy": "Մեքենան մամուլի հաղորդագրություններ է ուտում։ Մերը տվեցինք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It accepted?",
+         "it": "E l’ha accettato?",
+         "hy": "Ընդունե՞ց։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It asked for a shorter one.",
+         "it": "Ne ha chiesto uno più corto.",
+         "hy": "Ավելի կարճը խնդրեց։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The Biennale is the machine. You fed it sixteen artists.",
+         "it": "La macchina è la Biennale. Le avete dato sedici artisti.",
+         "hy": "Մեքենան Բիենալեն է։ Տասնվեց արվեստագետ եք տվել նրան։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Sixteen is not a meal. It is a conversation.",
+         "it": "Sedici non è un pasto. È una conversazione.",
+         "hy": "Տասնվեցը ճաշ չէ։ Զրույց է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The Arsenale was Venice’s machine. It ate whole oak forests.",
+         "it": "L’Arsenale era la macchina di Venezia. Mangiava interi boschi di querce.",
+         "hy": "Արսենալեն Վենետիկի մեքենան էր։ Ամբողջ կաղնու անտառներ էր ուտում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then we are in good company. A machine with a past.",
+         "it": "Allora siamo in buona compagnia. Una macchina con un passato.",
+         "hy": "Ուրեմն լավ ընկերակցության մեջ ենք։ Անցյալ ունեցող մեքենա։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours only eats plaster now.",
+         "it": "La nostra ormai mangia solo gesso.",
+         "hy": "Մերն այժմ միայն գիպս է ուտում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Benjamin said machines change art’s aura.",
+         "it": "Benjamin diceva che le macchine cambiano l’aura dell’arte.",
+         "hy": "Բենյամինն ասում էր՝ մեքենաները փոխում են արվեստի աուրան։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "This aura is right here. In person. Please, look.",
+         "it": "Quest’aura è qui. Dal vivo. Prego, guardate.",
+         "hy": "Այս աուրան հենց այստեղ է։ Կենդանի։ Խնդրեմ, նայեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly, it fed me. I stood there ten minutes.",
+         "it": "Sinceramente, ha nutrito me. Sono rimasto lì dieci minuti.",
+         "hy": "Անկեղծ՝ ինձ կերակրեց։ Տասը րոպե կանգնած մնացի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ten minutes! At a Biennale that is a marriage.",
+         "it": "Dieci minuti! Alla Biennale è un matrimonio.",
+         "hy": "Տասը րոպե՜։ Բիենալեում դա ամուսնություն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "A happy one.",
+         "it": "Felice, per giunta.",
+         "hy": "Երջանիկ ամուսնություն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I don’t get it.",
+         "it": "Non la capisco.",
+         "hy": "Չեմ հասկանում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not getting it also feeds it. Stay a little.",
+         "it": "Anche non capirla la nutre. Restate un po’.",
+         "hy": "Չհասկանալն էլ է կերակրում։ Մի քիչ մնացեք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Free entry",
+      "it": "Ingresso libero",
+      "hy": "Անվճար մուտք"
+     },
+     "them": {
+      "en": "Entry is free. We are hosts. Nobody pays at a host’s door.",
+      "it": "L’ingresso è libero. Siamo padroni di casa. Alla porta di chi ospita non si paga.",
+      "hy": "Մուտքն անվճար է։ Մենք տանտերեր ենք։ Տանտիրոջ դռանը ոչ ոք չի վճարում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The best deal in Venice. Better than a spritz.",
+         "it": "L’affare migliore di Venezia. Meglio di uno spritz.",
+         "hy": "Վենետիկի ամենաշահավետ գործարքը։ Սփրիցից լավ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "And no ice! Pure hospitality.",
+         "it": "E senza ghiaccio! Ospitalità pura.",
+         "hy": "Ու առանց սառույցի։ Մաքուր հյուրընկալություն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our walks are free too. Bring sturdy shoes.",
+         "it": "Anche le nostre camminate sono gratis. Servono scarpe buone.",
+         "hy": "Մեր զբոսանքներն էլ են անվճար։ Ամուր կոշիկներ հագեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Free! The bargain of the Biennale.",
+         "it": "Gratis! L’affare della Biennale.",
+         "hy": "Անվճա՜ր։ Բիենալեի գտած գինը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Bargain is a market word. This is a welcome.",
+         "it": "Affare è una parola da mercato. Questa è accoglienza.",
+         "hy": "Գտած գինը շուկայի բառ է։ Սա հյուրընկալություն է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Free entry. So the gift shop is where it happens?",
+         "it": "Ingresso libero. Quindi si gioca tutto al bookshop?",
+         "hy": "Մուտքն անվճար է։ Ուրեմն ամեն ինչ նվերների խանո՞ւթում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "There is no gift shop. There is a guest book.",
+         "it": "Non c’è bookshop. C’è il libro degli ospiti.",
+         "hy": "Նվերների խանութ չկա։ Հյուրերի գիրք կա։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Even better. Free pens.",
+         "it": "Ancora meglio. Penne gratis.",
+         "hy": "Ավելի լավ։ Անվճար գրիչներ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Free. So the critics have no excuse.",
+         "it": "Gratis. Così i critici non hanno scuse.",
+         "hy": "Անվճար է։ Ուրեմն քննադատները պատրվակ չունեն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The critics came. They were warm. Notably warm.",
+         "it": "I critici sono venuti. Calorosi. Notevolmente calorosi.",
+         "hy": "Քննադատները եկան։ Ջերմ էին։ Ուշագրավ ջերմ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "In Venice even the campi are free. You’ve made a campo with walls.",
+         "it": "A Venezia anche i campi sono gratis. Voi avete fatto un campo con i muri.",
+         "hy": "Վենետիկում նույնիսկ հրապարակներն են անվճար։ Դուք պատերով կամպո եք սարքել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A campo with chairs! The best kind of campo.",
+         "it": "Un campo con le sedie! Il migliore dei campi.",
+         "hy": "Աթոռներով կամպո՜։ Լավագույն տեսակը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And no pigeons.",
+         "it": "E senza piccioni.",
+         "hy": "Ու առանց աղավնիների։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Free, the way Fluxus wanted all art to be.",
+         "it": "Gratis, come Fluxus voleva tutta l’arte.",
+         "hy": "Անվճար, ինչպես Ֆլյուքսուսն էր ուզում ողջ արվեստը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Fluxus wanted many things. We want you to sit.",
+         "it": "Fluxus voleva tante cose. Noi vogliamo che vi sediate.",
+         "hy": "Ֆլյուքսուսը շատ բան էր ուզում։ Մենք ուզում ենք, որ նստեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Our students came three times. Free helps.",
+         "it": "Guardate. I nostri studenti sono venuti tre volte. Gratis aiuta.",
+         "hy": "Նայեք։ Մեր ուսանողները երեք անգամ եկան։ Անվճարն օգնում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then they must come a fourth. Artist twelve is waiting.",
+         "it": "Allora vengano una quarta. L’artista dodici li aspetta.",
+         "hy": "Ուրեմն թող չորրորդ անգամ գան։ Տասներկուերորդը սպասում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "They’ll come. They like your chairs.",
+         "it": "Verranno. Adorano le vostre sedie.",
+         "hy": "Կգան։ Ձեր աթոռները սիրում են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Free is nice.",
+         "it": "Gratis è carino.",
+         "hy": "Անվճարը հաճելի է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nice is for weather. Free is a position.",
+         "it": "Carino è per il tempo. Gratis è una posizione.",
+         "hy": "Հաճելին եղանակի մասին է։ Անվճարը դիրքորոշում է։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back. Bring the students. The wolf will remember you.",
+     "it": "Tornate. Portate gli studenti. Il lupo si ricorderà di voi.",
+     "hy": "Նորից եկեք։ Ուսանողներին բերեք։ Գայլը ձեզ կհիշի։"
+    },
+    "room": {
+     "en": "You have the crowd. The wolf is taking notes.",
+     "it": "Il pubblico è vostro. Il lupo prende appunti.",
+     "hy": "Հանդիսատեսը ձերն է։ Գայլը նշումներ է անում։"
+    },
+    "friends": {
+     "en": "You lost. But the wolf liked you. We could tell.",
+     "it": "Avete perso. Ma al lupo siete piaciuti. Si vedeva.",
+     "hy": "Պարտվեցիք։ Բայց գայլին դուր եկաք։ Երևում էր։"
+    },
+    "cold": {
+     "en": "The wolf is not impressed. Neither, gently, are we.",
+     "it": "Il lupo non è colpito. Nemmeno noi, con garbo.",
+     "hy": "Գայլը տպավորված չէ։ Նրբորեն ասած՝ մենք էլ։"
+    },
+    "lost": {
+     "en": "The wolf wins. Very hierarchical of him. Don’t tell him.",
+     "it": "Vince il lupo. Molto gerarchico da parte sua. Non diteglielo.",
+     "hy": "Գայլը հաղթեց։ Շատ հիերարխիկ քայլ էր։ Իրեն չասեք։"
+    },
+    "draw": {
+     "en": "A draw. The wolf calls that a pack.",
+     "it": "Pareggio. Il lupo lo chiama branco.",
+     "hy": "Ոչ-ոքի։ Գայլը դա ոհմակ է անվանում։"
+    }
+   }
+  }
+ ]
+}

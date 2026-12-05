@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-italy">
+<!-- Italy, talk-shop avatar (inked, hand-drawn; faces left): the pavilion's warm, plural host, a persona, not a
+     portrait. Brown hair in a loose bun under a little crown of green grass, a terracotta smock smudged with clay;
+     one hand offers a small terracotta cup. Moving parts carry the shared av-* classes:
+     av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="it-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="41" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-italy .it-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#it-w)">
+  <!-- shoulders: terracotta smock, round neck, clay smudges -->
+  <path class="it-p" d="M26 240c0-52 14-82 46-92h56c32 10 46 40 46 92z" fill="#b5562f"/>
+  <path class="it-p" d="M80 148c6 10 14 14 20 14s14-4 20-14" fill="none"/>
+  <g fill="#8a3d1f" opacity=".7"><ellipse cx="62" cy="196" rx="10" ry="6"/><ellipse cx="94" cy="226" rx="8" ry="4"/><circle cx="74" cy="214" r="3"/></g>
+  <g class="av-head">
+    <path class="it-p" d="M86 124h28v28c-8 4-20 4-28 0z" fill="#d9ab86"/>
+    <ellipse class="it-p" cx="96" cy="92" rx="33" ry="40" fill="#e9c2a0"/>
+    <ellipse class="it-p" cx="127" cy="96" rx="6" ry="9" fill="#d9ab86"/>
+    <!-- brown hair, loose bun at the back -->
+    <circle class="it-p" cx="136" cy="62" r="14" fill="#6b3f26"/>
+    <path class="it-p" d="M62 92c-6-30 8-54 36-56 26-2 42 16 38 44-2 10-6 16-8 20-2-14-6-26-14-32-14 6-30 4-40 0-6 6-10 14-12 24z" fill="#6b3f26"/>
+    <!-- little crown of green grass -->
+    <path class="it-p" d="M66 46l4-14 6 10 4-14 6 12 6-14 4 14 8-12 2 14 8-10 0 14c-14-4-34-4-48 0z" fill="#6a9a3a"/>
+    <ellipse cx="80" cy="89" rx="4.8" ry="5.4" fill="#fffcf5" stroke="#1b1a17" stroke-width="2"/><ellipse cx="104" cy="89" rx="5.2" ry="5.8" fill="#fffcf5" stroke="#1b1a17" stroke-width="2"/>
+    <circle cx="78.8" cy="89.6" r="2.6" fill="#2b2520"/><circle cx="102.6" cy="89.8" r="2.8" fill="#2b2520"/>
+    <path class="av-brow it-p" d="M70 76c4-3 9-4 14-2l-1 4c-4-1-8 0-11 1z" fill="#6b3f26"/>
+    <path class="av-brow it-p" d="M95 74c5-2 11-1 15 2l-2 4c-3-2-8-3-12-2z" fill="#6b3f26"/>
+    <path d="M90 96c-4 6-6 10-3 12 2 2 6 2 8 0" fill="none" stroke="#c4906c" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- clay smudge on the cheek -->
+    <ellipse cx="72" cy="104" rx="6" ry="3" fill="#b5562f" opacity=".55"/>
+    <path class="av-mouth it-p" d="M76 114c9 4 20 4 28-2-2 10-8 14-15 14s-12-4-13-12z" fill="#7a2f2a"/>
+    <path class="av-sweat" d="M58 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand offers a small terracotta cup -->
+  <g class="av-arm">
+    <path class="it-p" d="M150 182c10 8 12 22 4 32l-50 4c-6-4-6-12 0-16l36-4c0-8 4-14 10-16z" fill="#b5562f"/>
+    <path class="it-p" d="M78 180h32l-4 22c-2 4-22 4-24 0z" fill="#c8693d"/>
+    <ellipse class="it-p" cx="94" cy="180" rx="16" ry="4" fill="#8a3d1f"/>
+    <path class="it-p" d="M106 204c-6-2-8-8-4-12 4-4 10-2 12 2z" fill="#e9c2a0"/>
+  </g>
+</g>
+</svg>

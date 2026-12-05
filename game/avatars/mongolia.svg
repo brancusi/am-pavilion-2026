@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-mongolia">
+<!-- Mongolia (Entanglements: Connectivities Across Borders), talk-shop avatar (inked, hand-drawn; faces left): the
+     calm, hospitable curator who pours tea before making the point. A lapis-blue linen jacket over a cream shirt, an
+     ochre scarf, dark hair tied back in a knot with a grey streak, half-moon reading glasses; holds out a small tea
+     bowl, still steaming. A persona, not a portrait. Moving parts carry the shared av-* classes: av-head, av-mouth,
+     av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="mn-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="53" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-mongolia .mn-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#mn-w)">
+  <!-- lapis linen jacket over a cream shirt -->
+  <path class="mn-p" d="M24 240c0-52 14-82 46-92h60c32 10 46 40 46 92z" fill="#1f4e9c"/>
+  <path class="mn-p" d="M80 148l20 36 20-36z" fill="#e8e0cf"/>
+  <path class="mn-p" d="M70 150l14 34-10 6 14 50M130 150l-14 34 10 6-14 50" fill="none"/>
+  <path d="M132 214h20" stroke="#e8e0cf" stroke-width="2" stroke-dasharray="3 3" stroke-linecap="round"/>
+  <!-- ochre scarf, one end down the front -->
+  <path class="mn-p" d="M72 146c8 16 48 16 56 0l6 9c-10 20-58 20-68 0z" fill="#c9a24a"/>
+  <path class="mn-p" d="M82 160l-10 70h14l8-64z" fill="#c9a24a"/>
+  <path d="M74 222h12M75 216h11" stroke="#a8842f" stroke-width="2" stroke-linecap="round"/>
+  <g class="av-head">
+    <!-- the knot of hair at the back -->
+    <circle class="mn-p" cx="134" cy="66" r="13" fill="#2a2420"/>
+    <!-- neck -->
+    <path class="mn-p" d="M86 124h28v28c-8 4-20 4-28 0z" fill="#cf9f78"/>
+    <!-- face and ear -->
+    <ellipse class="mn-p" cx="96" cy="92" rx="33" ry="40" fill="#e0b48e"/>
+    <ellipse class="mn-p" cx="127" cy="96" rx="6" ry="9" fill="#cf9f78"/>
+    <!-- hair swept back, a grey streak -->
+    <path class="mn-p" d="M62 88c-6-30 12-50 36-50 22 0 38 12 36 32-10-12-24-16-40-14-14 4-24 14-32 32z" fill="#2a2420"/>
+    <path d="M84 46c14-4 30-2 42 8" fill="none" stroke="#a7a199" stroke-width="3" stroke-linecap="round"/>
+    <!-- eyes over half-moon glasses -->
+    <ellipse cx="80" cy="91" rx="3.2" ry="3.8" fill="#2a2420"/><ellipse cx="103" cy="91" rx="3.4" ry="4" fill="#2a2420"/>
+    <circle cx="79" cy="89.6" r="1" fill="#fffcf5"/><circle cx="102" cy="89.6" r="1.1" fill="#fffcf5"/>
+    <path d="M71 98h18c0 6-4 9-9 9s-9-3-9-9zM95 98h18c0 6-4 9-9 9s-9-3-9-9z" fill="#fffcf5" fill-opacity=".35" stroke="#1b1a17" stroke-width="2.4"/>
+    <path d="M89 99h6M113 98l13-3" stroke="#1b1a17" stroke-width="2.2" stroke-linecap="round"/>
+    <path class="av-brow mn-p" d="M70 80c4-3 9-4 14-2l-1 4c-4-1-8 0-11 1z" fill="#2a2420"/>
+    <path class="av-brow mn-p" d="M95 78c5-2 11-1 15 2l-2 4c-3-2-8-3-12-2z" fill="#2a2420"/>
+    <!-- nose -->
+    <path d="M89 99c-4 5-5 9-3 11 2 2 6 2 8 0" fill="none" stroke="#b98a66" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- a patient, hospitable smile (opens when they talk) -->
+    <path class="av-mouth mn-p" d="M76 116c9 4 20 4 28-2-2 10-8 14-15 14s-12-4-13-12z" fill="#7a2f2a"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M58 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up, offering a steaming tea bowl -->
+  <g class="av-arm">
+    <path class="mn-p" d="M152 182c10 6 14 18 10 30l-34 8c-8-2-10-10-4-16l22-6c0-8 2-14 6-16z" fill="#1f4e9c"/>
+    <path class="mn-p" d="M120 204c-6-2-8-8-4-12 4-4 10-2 12 2z" fill="#e0b48e"/>
+    <path class="mn-p" d="M102 186h28c0 8-6 14-14 14s-14-6-14-14z" fill="#e8e0cf"/>
+    <path d="M105 191h22" stroke="#1f4e9c" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M111 180c-3-4 3-6 0-10M120 180c-3-4 3-6 0-10" fill="none" stroke="#1b1a17" stroke-width="1.8" stroke-linecap="round" opacity=".6"/>
+  </g>
+</g>
+</svg>

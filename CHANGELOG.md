@@ -2,6 +2,17 @@
 
 <!-- Append new entries above this line -->
 
+## 2026-12-05 — THE STUDIO: Talk Shop at every pavilion, three ways through
+
+- A talk-shop script (`game/pavilions/talks/<id>.json`, version 4) has three paths, each its own opener, three
+  rounds and six endings; a talk takes a path you haven't had yet with that pavilion (remembered in the browser),
+  so a second and third visit go somewhere new. Austria's: the bell, the jet ski, the crane.
+- Talk Shop now replaces the battle of wits at all 81 pavilions that have one, each written from its dossier
+  (the work's quirks, press and humour notes, steering round its sensitivities) with the same spokesperson as its
+  duel and its own inked face (`game/avatars/<id>.svg`; `them.svg` is the fallback). EN/IT/HY throughout; the
+  Armenian is for native review.
+- `node game/tools/check-talks.mjs [ids…]` checks a script's shape, all three languages, line lengths and its face.
+
 ## 2026-12-05 — THE STUDIO: turf cards, the Biennale's gangs, and No Man's Land
 
 - Far out on the Venice map, a crew's tag or streets open its card: the crew's line, a short history, what its

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-kazakhstan">
+<!-- Kazakhstan (Qoñyr: The Archive of Silence), talk-shop avatar (inked, hand-drawn; faces left): the low, slow
+     curator who answers in pauses. A long overcoat of brown felted wool (qoñyr), a cream camel-wool scarf, a dark
+     roll-neck; heavy, listening eyelids; holds up a small brown felt horse on a tuft of grass. A persona, not a
+     portrait. Moving parts carry the shared av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="kz-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="37" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-kazakhstan .kz-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#kz-w)">
+  <!-- the felted overcoat, flecked -->
+  <path class="kz-p" d="M22 240c0-54 14-84 48-94h60c34 10 48 40 48 94z" fill="#7A5A3A"/>
+  <path d="M40 202l5 2M50 224l5-1M36 230l4-3M152 200l4 3M162 226l-4 2M140 232l4-2" stroke="#5e4329" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- roll-neck and lapels -->
+  <path class="kz-p" d="M80 146h40l4 34c-14 6-34 6-48 0z" fill="#2E2A26"/>
+  <path class="kz-p" d="M70 150l14 36-8 54M130 150l-14 36 8 54" fill="none"/>
+  <!-- camel-wool scarf, one end hanging, fringed -->
+  <path class="kz-p" d="M72 146c10 14 46 14 56 0l6 10c-14 18-54 18-68 0z" fill="#CBB89A"/>
+  <path class="kz-p" d="M110 160l10 66h-16l-6-62z" fill="#CBB89A"/>
+  <path d="M106 220h14M107 214h12M105 232v6M110 232v6M115 232v6" stroke="#a8946f" stroke-width="2" stroke-linecap="round"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="kz-p" d="M86 124h28v28c-8 4-20 4-28 0z" fill="#c99a72"/>
+    <!-- face and ear -->
+    <ellipse class="kz-p" cx="96" cy="92" rx="33" ry="41" fill="#ddb08a"/>
+    <ellipse class="kz-p" cx="127" cy="96" rx="6" ry="9" fill="#c99a72"/>
+    <!-- short dark hair, a grey streak at the temple -->
+    <path class="kz-p" d="M62 86c-4-30 14-48 36-48 24 0 38 16 36 42-4-10-10-16-18-18-18 4-36 6-54 24z" fill="#2E2A26"/>
+    <path d="M120 66c5 4 7 10 8 16" stroke="#a39d92" stroke-width="3" stroke-linecap="round"/>
+    <!-- heavy, listening eyelids -->
+    <ellipse cx="80" cy="94" rx="3.2" ry="2.4" fill="#2E2A26"/><ellipse cx="103" cy="94" rx="3.4" ry="2.6" fill="#2E2A26"/>
+    <path d="M73 92c4-3 10-3 14 0M96 92c4-3 10-3 14 0" fill="none" stroke="#1b1a17" stroke-width="2.6" stroke-linecap="round"/>
+    <path class="av-brow kz-p" d="M70 80c4-2 10-3 15-1l-1 4c-4-1-9 0-13 1z" fill="#2E2A26"/>
+    <path class="av-brow kz-p" d="M95 78c5-2 11-1 16 1l-2 4c-4-1-9-2-13-1z" fill="#2E2A26"/>
+    <!-- nose -->
+    <path d="M88 97c-4 7-6 11-3 14 2 2 6 2 8 0" fill="none" stroke="#b5835e" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a small, unhurried mouth (opens when they talk) -->
+    <path class="av-mouth kz-p" d="M78 117c8 2 18 2 25-1-2 7-7 10-13 10s-10-3-12-9z" fill="#7a2f2a"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M58 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up, holding a little felt horse on a tuft of steppe grass -->
+  <g class="av-arm">
+    <path class="kz-p" d="M156 180c10 8 12 22 6 32l-40 6c-8-2-8-12 0-16l26-6c0-8 4-14 8-16z" fill="#7A5A3A"/>
+    <path class="kz-p" d="M122 214c-8-1-10-9-6-14 4-4 12-3 14 2z" fill="#ddb08a"/>
+    <path d="M106 204l2-6 2 6 3-7 2 7 3-6 2 6 3-7 2 7 3-6 2 6" fill="none" stroke="#9C9A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="kz-p" d="M106 194c-2-6 0-12 8-12h14c4 0 6 4 6 8v4z" fill="#b88a5a"/>
+    <path class="kz-p" d="M108 186l-8-12c-2-4 0-6 4-6l5 2 6 12z" fill="#b88a5a"/>
+    <path d="M110 194v8M116 194v8M124 194v8M130 194v8" stroke="#1b1a17" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M134 186c4 2 6 6 5 11" fill="none" stroke="#1b1a17" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="103" cy="172" r="1.2" fill="#1b1a17"/>
+  </g>
+</g>
+</svg>

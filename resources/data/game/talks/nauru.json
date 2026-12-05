@@ -1,0 +1,1879 @@
+{
+ "id": "nauru",
+ "version": 4,
+ "note": "Talk shop. Them: the Nauru Pavilion's calm, worldly, always-plural convener persona who never says 'I' (convening, practice, archipelagic, diagnosis, asymmetric); answers with the catalogue, the minutes, an appendix; rattled, they appoint another associate curator or announce a seminar. Jokes stay on the ten artists, the curators and associates, the acronym, the two-volume catalogue, the seminar, the visitor projection, the glass shopfront, the debut and the patchwork sail; never the island, its size, water, sea level, mining, the shell's subject, or politics. Every line under ~14 words. Three paths: the volumes, the roster, the shopfront.",
+ "them": {
+  "avatar": "nauru",
+  "name": {
+   "en": "Nauru",
+   "it": "Nauru",
+   "hy": "Նաուրու"
+  },
+  "voice": 3,
+  "rate": 0.96
+ },
+ "where": {
+  "en": "Outside the Nauru Pavilion’s glass shopfront, in Calle Bosello",
+  "it": "Davanti alla vetrina del Padiglione Nauru, in Calle Bosello",
+  "hy": "Նաուրուի տաղավարի ապակե ցուցափեղկի մոտ, Կալլե Բոզելլո"
+ },
+ "likes": {
+  "flatter": 0,
+  "needle": -1,
+  "dazzle": 1,
+  "level": 1
+ },
+ "favours": {
+  "zadik": 0,
+  "aram": 1
+ },
+ "crowd": [
+  "tourist",
+  "tourist",
+  "influencer",
+  "critic",
+  "critic",
+  "critic",
+  "student",
+  "student",
+  "student",
+  "collector",
+  "curator",
+  "curator"
+ ],
+ "paths": [
+  {
+   "id": "volumes",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Welcome. We have been expecting you. It's in volume one.",
+      "it": "Benvenuti. Vi aspettavamo. È nel primo volume.",
+      "hy": "Բարի գալուստ։ Ձեզ սպասում էինք։ Առաջին հատորում գրված է։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We're in your catalogue?",
+      "it": "Siamo nel vostro catalogo?",
+      "hy": "Մենք ձեր կատալոգո՞ւմ ենք։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Everyone is. In a footnote.",
+      "it": "Ci sono tutti. In una nota.",
+      "hy": "Բոլորն են։ Ծանոթագրությունում։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The catalogue",
+      "it": "Il catalogo",
+      "hy": "Կատալոգը"
+     },
+     "them": {
+      "en": "Two volumes. Launched in November. We recommend starting with one.",
+      "it": "Due volumi. Presentati a novembre. Consigliamo di cominciare dal primo.",
+      "hy": "Երկու հատոր։ Ներկայացվել են նոյեմբերին։ Խորհուրդ ենք տալիս սկսել առաջինից։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Two volumes. Most pavilions can't manage a leaflet.",
+         "it": "Due volumi. Quasi tutti i padiglioni non arrivano al pieghevole.",
+         "hy": "Երկու հատոր։ Տաղավարների մեծ մասը թերթիկ անգամ չի կարողանում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We noted that. Gently. In volume two.",
+         "it": "L’abbiamo notato. Con garbo. Nel secondo volume.",
+         "hy": "Նկատել ենք։ Նրբորեն։ Երկրորդ հատորում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll read it. Slowly.",
+         "it": "Lo leggeremo. Piano.",
+         "hy": "Կկարդանք։ Դանդաղ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely books. Very heavy.",
+         "it": "Bei libri. Molto pesanti.",
+         "hy": "Սիրուն գրքեր են։ Շատ ծանր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Heavy is a weight. We prefer… substantial.",
+         "it": "Pesante è un peso. Preferiamo… sostanzioso.",
+         "hy": "«Ծանրը» կշիռ է։ Մենք նախընտրում ենք… «ծավալուն»։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Two volumes. Did the index need its own pavilion?",
+         "it": "Due volumi. L’indice voleva un padiglione tutto suo?",
+         "hy": "Երկու հատոր։ Ցանկին առանձին տաղավար պե՞տք էր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We considered it. The proposal is in an appendix.",
+         "it": "Ci abbiamo pensato. La proposta è in appendice.",
+         "hy": "Մտածել ենք։ Առաջարկը հավելվածում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Of course it is.",
+         "it": "Naturalmente.",
+         "hy": "Իհարկե։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Has anyone finished volume one?",
+         "it": "Qualcuno ha finito il primo volume?",
+         "hy": "Որևէ մեկն առաջին հատորն ավարտե՞լ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Finishing is not the aim. We'll discuss it at the seminar.",
+         "it": "Finire non è lo scopo. Ne parleremo al seminario.",
+         "hy": "Ավարտելը նպատակ չէ։ Կքննարկենք սեմինարում։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice was once Europe's printing capital. You've brought it back.",
+         "it": "Venezia è stata la capitale europea della stampa. Voi la riportate in auge.",
+         "hy": "Վենետիկը ժամանակին Եվրոպայի տպագրության մայրաքաղաքն էր։ Դուք դա վերադարձնում եք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Aldus Manutius. Yes. We think in his margins.",
+         "it": "Aldo Manuzio. Sì. Pensiamo nei suoi margini.",
+         "hy": "Ալդուս Մանուցիուս։ Այո։ Մենք նրա լուսանցքներում ենք մտածում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We think in plaster. Fewer pages.",
+         "it": "Noi pensiamo in gesso. Meno pagine.",
+         "hy": "Մենք գիպսով ենք մտածում։ Ավելի քիչ էջեր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The catalogue is the real exhibition, as Siegelaub showed—",
+         "it": "Il catalogo è la vera mostra, come ha mostrato Siegelaub…",
+         "hy": "Կատալոգն է իսկական ցուցահանդեսը, ինչպես ցույց տվեց Սիգելաուբը…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We know. Everyone knows. Volume two goes further.",
+         "it": "Lo sappiamo. Lo sanno tutti. Il secondo volume va oltre.",
+         "hy": "Գիտենք։ Բոլորը գիտեն։ Երկրորդ հատորն ավելի հեռու է գնում։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Two volumes for a first pavilion. That's care.",
+         "it": "Guardi. Due volumi per un primo padiglione. È cura.",
+         "hy": "Նայեք։ Երկու հատոր՝ առաջին տաղավարի համար։ Դա հոգատարություն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Thank you. We will put that… on the back cover.",
+         "it": "Grazie. Lo metteremo… in quarta di copertina.",
+         "hy": "Շնորհակալություն։ Դա կդնենք… հետին կազմին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, we only look at the pictures.",
+         "it": "Sinceramente, guardiamo solo le figure.",
+         "hy": "Անկեղծ ասած, մենք միայն նկարներն ենք նայում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The pictures must be earned. Start with the preface.",
+         "it": "Le figure vanno meritate. Cominciate dalla prefazione.",
+         "hy": "Նկարները պետք է վաստակել։ Սկսեք առաջաբանից։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The acronym",
+      "it": "L’acronimo",
+      "hy": "Հապավումը"
+     },
+     "them": {
+      "en": "AIM. In capitals. We chose it collectively. It took… a while.",
+      "it": "AIM. In maiuscolo. L’abbiamo scelto collettivamente. Ci è voluto… un po’.",
+      "hy": "AIM։ Մեծատառերով։ Ընտրել ենք համատեղ։ Մի քիչ… երկար տևեց։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only pavilion with an acronym. Very official.",
+         "it": "L’unico padiglione con un acronimo. Molto ufficiale.",
+         "hy": "Միակ տաղավարը՝ հապավումով։ Շատ պաշտոնական է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Thank you. We have a letterhead. And a stamp.",
+         "it": "Grazie. Abbiamo la carta intestata. E il timbro.",
+         "hy": "Շնորհակալություն։ Ունենք ձևաթուղթ։ Եվ կնիք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We have a pencil.",
+         "it": "Noi abbiamo una matita.",
+         "hy": "Մենք մատիտ ունենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "AIM. Catchy.",
+         "it": "AIM. Orecchiabile.",
+         "hy": "AIM։ Գրավիչ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Catchy is for jingles. AIM is a framework.",
+         "it": "Orecchiabile è per i jingle. AIM è una cornice teorica.",
+         "hy": "Գրավիչը գովազդային երգերի համար է։ AIM-ը տեսական շրջանակ է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "What does AIM stand for? Or is that volume two?",
+         "it": "Cosa vuol dire AIM? O è nel secondo volume?",
+         "hy": "Ի՞նչ է նշանակում AIM-ը։ Թե՞ դա երկրորդ հատորում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "An appendix. The minutes. Every meeting.",
+         "it": "In appendice. I verbali. Tutte le riunioni.",
+         "hy": "Հավելվածում։ Արձանագրությունները։ Բոլոր ժողովները։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Minutes, plural. Hours, really.",
+         "it": "Verbali, al plurale. Anzi, ore.",
+         "hy": "Արձանագրություններ։ Իրականում՝ ամբողջ ժամեր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "An acronym. So the wall text has a glossary?",
+         "it": "Un acronimo. Quindi il testo in sala ha un glossario?",
+         "hy": "Հապավում։ Ուրեմն պատի տեքստը բառարա՞ն ունի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The glossary has a glossary. We are thorough.",
+         "it": "Il glossario ha un glossario. Siamo scrupolosi.",
+         "hy": "Բառարանն էլ իր բառարանն ունի։ Մենք մանրակրկիտ ենք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Acronyms are modern heraldry. AIM is your coat of arms.",
+         "it": "Gli acronimi sono l’araldica moderna. AIM è il vostro stemma.",
+         "hy": "Հապավումները ժամանակակից զինանշաններ են։ AIM-ը ձեր զինանշանն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Heraldry. Yes. We'll need a seminar on that.",
+         "it": "Araldica. Sì. Servirà un seminario.",
+         "hy": "Զինանշաններ։ Այո։ Սեմինար պետք կլինի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll bring a shield. Plaster.",
+         "it": "Porteremo uno scudo. Di gesso.",
+         "hy": "Մենք վահան կբերենք։ Գիպսե։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Capitals assert authority over the proper name, as Derrida—",
+         "it": "Le maiuscole impongono autorità sul nome proprio, come Derrida…",
+         "hy": "Մեծատառերը իշխանություն են հաստատում հատուկ անվան վրա, ինչպես Դերիդան…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We find capitals… legible. That is all.",
+         "it": "Troviamo le maiuscole… leggibili. Tutto qui.",
+         "hy": "Մեծատառերը մեզ… ընթեռնելի են թվում։ Վերջ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Three letters. Easy to remember. That's rare in Venice.",
+         "it": "Guardi. Tre lettere. Facili da ricordare. A Venezia è raro.",
+         "hy": "Նայեք։ Երեք տառ։ Հեշտ է հիշել։ Վենետիկում դա հազվադեպ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Thank you. That was the… collective intention.",
+         "it": "Grazie. Era questa… l’intenzione collettiva.",
+         "hy": "Շնորհակալություն։ Դա էր… համատեղ մտադրությունը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I thought AIM was a sponsor.",
+         "it": "Sinceramente, pensavo che AIM fosse uno sponsor.",
+         "hy": "Անկեղծ ասած, կարծում էի՝ AIM-ը հովանավոր է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A sponsor would have a logo. We have… a framework.",
+         "it": "Uno sponsor avrebbe un logo. Noi abbiamo… una cornice.",
+         "hy": "Հովանավորը լոգո կունենար։ Մենք ունենք… շրջանակ։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The seminar",
+      "it": "Il seminario",
+      "hy": "Սեմինարը"
+     },
+     "them": {
+      "en": "There will be a seminar. There is always a seminar. You're invited.",
+      "it": "Ci sarà un seminario. C’è sempre un seminario. Siete invitati.",
+      "hy": "Սեմինար կլինի։ Միշտ սեմինար է լինում։ Դուք հրավիրված եք։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Invited to a seminar! We've never been so honoured.",
+         "it": "Invitati a un seminario! Mai stati così onorati.",
+         "hy": "Հրավեր սեմինարի՜։ Երբեք այսքան պատվի չենք արժանացել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We are honoured that you are honoured. It's reciprocal.",
+         "it": "Siamo onorati che siate onorati. È reciproco.",
+         "hy": "Մեզ համար պատիվ է, որ ձեզ համար պատիվ է։ Փոխադարձ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Archipelagic, even.",
+         "it": "Arcipelagico, persino.",
+         "hy": "Նույնիսկ՝ արշիպելագային։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Sounds fun! Will there be snacks?",
+         "it": "Divertente! Ci sarà da mangiare?",
+         "hy": "Զվարճալի է։ Ուտելիք կլինի՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "There will be discourse. Snacks are… under review.",
+         "it": "Ci sarà del discorso. Gli snack sono… in valutazione.",
+         "hy": "Դիսկուրս կլինի։ Ուտելիքը… քննարկման փուլում է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A seminar about the seminar?",
+         "it": "Un seminario sul seminario?",
+         "hy": "Սեմինար՝ սեմինարի մասի՞ն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Day two. Day one is the seminar about day two.",
+         "it": "Secondo giorno. Il primo è il seminario sul secondo.",
+         "hy": "Երկրորդ օրը։ Առաջին օրը սեմինար է երկրորդ օրվա մասին։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll come on day three.",
+         "it": "Noi veniamo il terzo giorno.",
+         "hy": "Մենք երրորդ օրը կգանք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We don't do seminars. We do plaster.",
+         "it": "Noi non facciamo seminari. Facciamo gesso.",
+         "hy": "Մենք սեմինարներ չենք անում։ Գիպս ենք անում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then the seminar will be about you. Without you.",
+         "it": "Allora il seminario parlerà di voi. Senza di voi.",
+         "hy": "Ուրեմն սեմինարը ձեր մասին կլինի։ Առանց ձեզ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Aristotle taught walking. Bring your seminar on our walk.",
+         "it": "Aristotele insegnava camminando. Portate il seminario alla nostra camminata.",
+         "hy": "Արիստոտելը քայլելով էր դասավանդում։ Ձեր սեմինարը բերեք մեր զբոսանքին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A peripatetic seminar. Yes. Campo, bridge, campo. Noted.",
+         "it": "Un seminario peripatetico. Sì. Campo, ponte, campo. Annotato.",
+         "hy": "Պերիպատետիկ սեմինար։ Այո։ Հրապարակ, կամուրջ, հրապարակ։ Նշված է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The seminar is a ritual of institutional critique—",
+         "it": "Il seminario è un rito della critica istituzionale…",
+         "hy": "Սեմինարը ինստիտուցիոնալ քննադատության ծես է…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We'll invite you to speak. Last slot. After lunch.",
+         "it": "La inviteremo a parlare. Ultimo intervento. Dopo pranzo.",
+         "hy": "Ձեզ ելույթի կհրավիրենք։ Վերջին ելույթը։ Ճաշից հետո։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. We'd come. Honestly. If someone carries the Cross for us.",
+         "it": "Guardi. Verremmo. Davvero. Se qualcuno ci porta la Croce.",
+         "hy": "Նայեք։ Կգայինք։ Իրոք։ Եթե մեկը Խաչը մեր փոխարեն տանի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We will appoint an associate curator. They carry everything.",
+         "it": "Nomineremo un curatore associato. Portano tutto loro.",
+         "hy": "Մի համահամադրող կնշանակենք։ Նրանք ամեն ինչ տանում են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, seminars make me sleepy.",
+         "it": "Sinceramente, i seminari mi fanno dormire.",
+         "hy": "Անկեղծ ասած, սեմինարներից քունս տանում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Sleep is also a form of attention. See volume two.",
+         "it": "Anche il sonno è una forma di attenzione. Vedi il secondo volume.",
+         "hy": "Քունն էլ ուշադրության ձև է։ Տե՛ս երկրորդ հատորը։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back for volume two. We'll save you a footnote.",
+     "it": "Tornate per il secondo volume. Vi teniamo una nota.",
+     "hy": "Եկեք երկրորդ հատորի համար։ Ձեզ համար ծանոթագրություն կպահենք։"
+    },
+    "room": {
+     "en": "The crowd is yours. We'll note it. In the minutes.",
+     "it": "La folla è vostra. Lo annotiamo. Nel verbale.",
+     "hy": "Ամբոխը ձերն է։ Կնշենք։ Արձանագրությունում։"
+    },
+    "friends": {
+     "en": "You lost. But you're in the acknowledgements.",
+     "it": "Avete perso. Ma siete nei ringraziamenti.",
+     "hy": "Պարտվեցիք։ Բայց շնորհակալությունների մեջ եք։"
+    },
+    "cold": {
+     "en": "We'll discuss you at the seminar. Not kindly.",
+     "it": "Parleremo di voi al seminario. Non con dolcezza.",
+     "hy": "Ձեր մասին սեմինարում կխոսենք։ Ոչ մեղմ։"
+    },
+    "lost": {
+     "en": "Two volumes beat one tote bag. We checked.",
+     "it": "Due volumi battono una borsa di tela. Abbiamo verificato.",
+     "hy": "Երկու հատորը հաղթում է մեկ կտորե պայուսակին։ Ստուգել ենք։"
+    },
+    "draw": {
+     "en": "A draw. We'll publish the minutes.",
+     "it": "Pareggio. Pubblicheremo il verbale.",
+     "hy": "Ոչ-ոքի։ Արձանագրությունը կհրատարակենք։"
+    }
+   }
+  },
+  {
+   "id": "roster",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Welcome. All of us welcome you. That takes a moment.",
+      "it": "Benvenuti. Tutti noi vi diamo il benvenuto. Ci vuole un attimo.",
+      "hy": "Բարի գալուստ։ Բոլորս ենք ձեզ ողջունում։ Մի քիչ ժամանակ է պետք։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "How many is all of you?",
+      "it": "Quanti siete, tutti voi?",
+      "hy": "Քանի՞ հոգի եք՝ բոլորդ։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Ten artists, three curators. And a growing number of associates.",
+      "it": "Dieci artisti, tre curatori. E un numero crescente di associati.",
+      "hy": "Տասը արվեստագետ, երեք համադրող։ Եվ աճող թվով համահամադրողներ։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The ten artists",
+      "it": "I dieci artisti",
+      "hy": "Տասը արվեստագետները"
+     },
+     "them": {
+      "en": "Ten artists. Video, painting, sculpture, a sail. Each… a practice of its own.",
+      "it": "Dieci artisti. Video, pittura, scultura, una vela. Ognuno… una pratica a sé.",
+      "hy": "Տասը արվեստագետ։ Տեսանյութ, գեղանկար, քանդակ, առագաստ։ Յուրաքանչյուրը… առանձին պրակտիկա։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Ten artists in one shopfront. That's beautiful planning.",
+         "it": "Dieci artisti in una vetrina. Che bella pianificazione.",
+         "hy": "Տասը արվեստագետ՝ մեկ ցուցափեղկում։ Գեղեցիկ պլանավորում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Thank you. The floor plan folds out. Twice.",
+         "it": "Grazie. La pianta si apre. Due volte.",
+         "hy": "Շնորհակալություն։ Հատակագիծը բացվում է։ Երկու անգամ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Origami curating.",
+         "it": "Curatela origami.",
+         "hy": "Օրիգամի համադրություն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So many artists! Who's the star?",
+         "it": "Quanti artisti! Chi è la star?",
+         "hy": "Այսքան արվեստագե՜տ։ Ո՞վ է աստղը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "There is no star. There is a constellation. Please.",
+         "it": "Non c’è una star. C’è una costellazione. Prego.",
+         "hy": "Աստղ չկա։ Համաստեղություն կա։ Խնդրեմ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Ten artists. Did anyone get a wall to themselves?",
+         "it": "Dieci artisti. Qualcuno ha avuto una parete tutta sua?",
+         "hy": "Տասը արվեստագետ։ Որևէ մեկը իր սեփական պատն ունեցա՞վ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The walls are shared. Like… responsibility.",
+         "it": "Le pareti sono condivise. Come… la responsabilità.",
+         "hy": "Պատերն ընդհանուր են։ Ինչպես… պատասխանատվությունը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We share ours with the damp.",
+         "it": "La nostra la dividiamo con l’umidità.",
+         "hy": "Մերը խոնավության հետ ենք կիսում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Ten artists. Are you sure that's not two pavilions?",
+         "it": "Dieci artisti. Siete sicuri che non siano due padiglioni?",
+         "hy": "Տասը արվեստագետ։ Վստա՞հ եք, որ երկու տաղավար չէ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We are one pavilion. In two volumes. Not the same.",
+         "it": "Siamo un padiglione. In due volumi. Non è la stessa cosa.",
+         "hy": "Մենք մեկ տաղավար ենք։ Երկու հատորով։ Նույնը չէ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Ten hands, one show. Like Tintoretto's workshop.",
+         "it": "Dieci mani, una mostra. Come la bottega di Tintoretto.",
+         "hy": "Տասը ձեռք, մեկ ցուցահանդես։ Տինտորետտոյի արհեստանոցի պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A bottega. Yes. Collective authorship. We'll cite you.",
+         "it": "Una bottega. Sì. Autorialità collettiva. Vi citeremo.",
+         "hy": "Արհեստանոց։ Այո։ Կոլեկտիվ հեղինակություն։ Կմեջբերենք ձեզ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The group show is the dominant curatorial form of—",
+         "it": "La collettiva è la forma curatoriale dominante del…",
+         "hy": "Խմբային ցուցահանդեսը գերիշխող համադրական ձևն է…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We prefer “convening”. The word matters.",
+         "it": "Preferiamo “convocazione”. La parola conta.",
+         "hy": "Մենք նախընտրում ենք «համախմբում»։ Բառը կարևոր է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Ten different voices, and nobody shouts over anybody.",
+         "it": "Guardi. Dieci voci diverse, e nessuna urla sopra l’altra.",
+         "hy": "Նայեք։ Տասը տարբեր ձայն, ու իրար չեն խլացնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That is the… diagnosis. Thank you. Quietly.",
+         "it": "È questa… la diagnosi. Grazie. Sottovoce.",
+         "hy": "Սա է… ախտորոշումը։ Շնորհակալություն։ Կամացուկ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I couldn't tell where one work ended.",
+         "it": "Sinceramente, non capivo dove finisse un’opera.",
+         "hy": "Անկեղծ ասած, չէի հասկանում, թե որտեղ է ավարտվում մի գործը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Neither could we. That's the point. Archipelagic.",
+         "it": "Neanche noi. È questo il punto. Arcipelagico.",
+         "hy": "Մենք էլ չէինք։ Իմաստը դա է։ Արշիպելագային։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The curators",
+      "it": "I curatori",
+      "hy": "Համադրողները"
+     },
+     "them": {
+      "en": "Three curators. Plus associates. Associates are… a structure.",
+      "it": "Tre curatori. Più gli associati. Gli associati sono… una struttura.",
+      "hy": "Երեք համադրող։ Գումարած համահամադրողներ։ Համահամադրողները… կառույց են։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The best-organised pavilion in Castello. You have a chart.",
+         "it": "Il padiglione più organizzato di Castello. Avete un organigramma.",
+         "hy": "Կաստելլոյի ամենակազմակերպված տաղավարը։ Կառուցվածքային գծապատկեր ունեք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Two charts. One per volume.",
+         "it": "Due organigrammi. Uno per volume.",
+         "hy": "Երկու գծապատկեր։ Ամեն հատորին՝ մեկը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours is a whiteboard. Mostly plaster dust.",
+         "it": "Il nostro è una lavagna. Soprattutto polvere di gesso.",
+         "hy": "Մերը սպիտակ գրատախտակ է։ Հիմնականում՝ գիպսի փոշի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Three curators. That's a lot of opinions.",
+         "it": "Tre curatori. Un sacco di opinioni.",
+         "hy": "Երեք համադրող։ Դա շատ կարծիք է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "One opinion. Convened three times.",
+         "it": "Un’opinione. Convocata tre volte.",
+         "hy": "Մեկ կարծիք։ Երեք անգամ համախմբված։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Who decides lunch?",
+         "it": "Chi decide il pranzo?",
+         "hy": "Ճաշն ո՞վ է որոշում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "An associate curator. Newly appointed. Today.",
+         "it": "Un curatore associato. Nominato oggi.",
+         "hy": "Մի համահամադրող։ Նոր նշանակված։ Այսօր։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Welcome to them.",
+         "it": "Benvenuto a lui.",
+         "hy": "Բարի գալուստ նրան։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So many curators. Do the artists get a word in?",
+         "it": "Quanti curatori. Gli artisti riescono a dire una parola?",
+         "hy": "Այսքան համադրող։ Արվեստագետներին խոսք հասնո՞ւմ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everyone gets a word. We take the footnotes.",
+         "it": "Tutti hanno la parola. Noi prendiamo le note.",
+         "hy": "Բոլորին խոսք է հասնում։ Մենք ծանոթագրություններն ենք վերցնում։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The Venetian Republic ran on councils. You'd have fit right in.",
+         "it": "La Serenissima si reggeva sui consigli. Ci sareste stati benissimo.",
+         "hy": "Վենետիկի Հանրապետությունը խորհուրդներով էր կառավարվում։ Դուք այնտեղ տեղին կլինեիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The Council of Ten. Yes. We'd have appointed an eleventh. Associate.",
+         "it": "Il Consiglio dei Dieci. Sì. Avremmo nominato un undicesimo. Associato.",
+         "hy": "Տասի խորհուրդը։ Այո։ Մենք տասնմեկերորդին կնշանակեինք։ Համահամադրող։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "“Curate” comes from curare, to care—",
+         "it": "“Curare” viene dal latino, prendersi cura…",
+         "hy": "«Համադրող» բառը լատիներեն «curare»-ից է՝ հոգ տանել…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We know. Everyone opens with that. Please.",
+         "it": "Lo sappiamo. Cominciano tutti così. Prego.",
+         "hy": "Գիտենք։ Բոլորն այդպես են սկսում։ Խնդրեմ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. You never say “I”. We noticed. We like it.",
+         "it": "Guardi. Non dite mai “io”. L’abbiamo notato. Ci piace.",
+         "hy": "Նայեք։ Երբեք «ես» չեք ասում։ Նկատեցինք։ Դուր է գալիս։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We… thank you. Collectively.",
+         "it": "Noi… vi ringraziamo. Collettivamente.",
+         "hy": "Մենք… շնորհակալ ենք։ Համատեղ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I can't keep track of who's who.",
+         "it": "Sinceramente, non capisco chi è chi.",
+         "hy": "Անկեղծ ասած, չեմ հասկանում, թե ով ով է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody can. That's why there's an organigram.",
+         "it": "Nessuno ci riesce. Per questo c’è l’organigramma.",
+         "hy": "Ոչ ոք չի կարողանում։ Դրա համար է գծապատկերը։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The visitor forecast",
+      "it": "La stima dei visitatori",
+      "hy": "Այցելուների կանխատեսումը"
+     },
+     "them": {
+      "en": "We project more than eighty thousand visitors. Projecting is… a practice.",
+      "it": "Prevediamo più di ottantamila visitatori. Prevedere è… una pratica.",
+      "hy": "Կանխատեսում ենք ավելի քան ութսուն հազար այցելու։ Կանխատեսելը… պրակտիկա է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Eighty thousand! The glass door will need a holiday.",
+         "it": "Ottantamila! La porta di vetro avrà bisogno di ferie.",
+         "hy": "Ութսուն հազա՜ր։ Ապակե դռանը արձակուրդ պետք կլինի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It is scheduled. For December. After the seminar.",
+         "it": "È programmata. A dicembre. Dopo il seminario.",
+         "hy": "Նախատեսված է։ Դեկտեմբերին։ Սեմինարից հետո։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll send it a postcard.",
+         "it": "Le manderemo una cartolina.",
+         "hy": "Բացիկ կուղարկենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "That's a lot of people. Wow.",
+         "it": "Un sacco di gente. Wow.",
+         "hy": "Շատ մարդ է։ Վա՜յ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "“Wow” is not a metric. We use counters.",
+         "it": "“Wow” non è una metrica. Usiamo i contatori.",
+         "hy": "«Վայ»-ը չափանիշ չէ։ Մենք հաշվիչներ ենք օգտագործում։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Projected. So, so far, a projector counted them?",
+         "it": "Previsti. Quindi finora li ha contati il proiettore?",
+         "hy": "Կանխատեսված։ Ուրեմն մինչ այժմ պրոյեկտո՞րն է հաշվել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Clever. The projector is also an associate.",
+         "it": "Spiritoso. Anche il proiettore è un associato.",
+         "hy": "Սրամիտ է։ Պրոյեկտորն էլ համահամադրող է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Everyone's an associate.",
+         "it": "Tutti sono associati.",
+         "hy": "Բոլորը համահամադրող են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "How many have actually come so far?",
+         "it": "Quanti ne sono venuti davvero, finora?",
+         "hy": "Մինչ այժմ իրականում քանի՞սն են եկել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That figure is confidential. And archipelagic.",
+         "it": "È un dato riservato. E arcipelagico.",
+         "hy": "Այդ թիվը գաղտնի է։ Ու արշիպելագային։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Ruskin counted the stones of Venice. You count its visitors in advance.",
+         "it": "Ruskin contava le pietre di Venezia. Voi i visitatori, in anticipo.",
+         "hy": "Ռասկինը Վենետիկի քարերն էր հաշվում։ Դուք՝ այցելուներին, նախապես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "In advance. Yes. It's called… foresight.",
+         "it": "In anticipo. Sì. Si chiama… lungimiranza.",
+         "hy": "Նախապես։ Այո։ Դա կոչվում է… հեռատեսություն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Numbers are a neoliberal technology of—",
+         "it": "I numeri sono una tecnologia neoliberale di…",
+         "hy": "Թվերը նեոլիբերալ տեխնոլոգիա են…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Our numbers are modest. And footnoted.",
+         "it": "I nostri numeri sono modesti. E annotati.",
+         "hy": "Մեր թվերը համեստ են։ Ու ծանոթագրված։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Eighty thousand or eight, it's a first pavilion. That counts.",
+         "it": "Guardi. Ottantamila o otto, è un primo padiglione. Conta questo.",
+         "hy": "Նայեք։ Ութսուն հազար, թե ութ, առաջին տաղավարն է։ Դա է կարևորը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Thank you. That sentence… may need a volume three.",
+         "it": "Grazie. Quella frase… potrebbe richiedere un terzo volume.",
+         "hy": "Շնորհակալություն։ Այդ նախադասությանը… երրորդ հատոր կպետքի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I doubt it.",
+         "it": "Sinceramente, ne dubito.",
+         "hy": "Անկեղծ ասած, կասկածում եմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Doubt is welcome. Please register at the desk.",
+         "it": "Il dubbio è benvenuto. Si registri all’ingresso.",
+         "hy": "Կասկածը ողջունելի է։ Գրանցվեք մուտքի մոտ։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back. We'll add you to the roster. As associates.",
+     "it": "Tornate. Vi aggiungiamo all’elenco. Come associati.",
+     "hy": "Վերադարձեք։ Ձեզ ցուցակում կավելացնենք։ Որպես համահամադրողներ։"
+    },
+    "room": {
+     "en": "The crowd is yours. We'll convene about it.",
+     "it": "La folla è vostra. Ci riuniremo per discuterne.",
+     "hy": "Ամբոխը ձերն է։ Այդ մասին կհամախմբվենք։"
+    },
+    "friends": {
+     "en": "You lost. But we would convene with you.",
+     "it": "Avete perso. Ma con voi ci riuniremmo volentieri.",
+     "hy": "Պարտվեցիք։ Բայց ձեզ հետ սիրով կհամախմբվեինք։"
+    },
+    "cold": {
+     "en": "You are not in the acknowledgements.",
+     "it": "Non siete nei ringraziamenti.",
+     "hy": "Դուք շնորհակալությունների մեջ չեք։"
+    },
+    "lost": {
+     "en": "Thirteen of us, two of you. The maths was clear.",
+     "it": "Tredici noi, due voi. I conti erano chiari.",
+     "hy": "Մենք՝ տասներեք, դուք՝ երկու։ Հաշիվը պարզ էր։"
+    },
+    "draw": {
+     "en": "A draw. We'll call it a working session.",
+     "it": "Pareggio. Lo chiameremo sessione di lavoro.",
+     "hy": "Ոչ-ոքի։ Կանվանենք աշխատանքային նիստ։"
+    }
+   }
+  },
+  {
+   "id": "shopfront",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Welcome to Calle Bosello. Mind the glass. People walk into it. Respectfully.",
+      "it": "Benvenuti in Calle Bosello. Attenti al vetro. La gente ci sbatte. Con rispetto.",
+      "hy": "Բարի գալուստ Կալլե Բոզելլո։ Զգույշ՝ ապակին։ Մարդիկ բախվում են։ Հարգանքով։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "A pavilion in a shopfront. Very Venetian.",
+      "it": "Un padiglione in vetrina. Molto veneziano.",
+      "hy": "Տաղավար՝ ցուցափեղկում։ Շատ վենետիկյան է։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Nothing is for sale. Except the catalogue. Both volumes.",
+      "it": "Niente è in vendita. Tranne il catalogo. Tutti e due i volumi.",
+      "hy": "Ոչինչ չի վաճառվում։ Բացի կատալոգից։ Երկու հատորն էլ։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The shopfront",
+      "it": "La vetrina",
+      "hy": "Ցուցափեղկը"
+     },
+     "them": {
+      "en": "A glass shopfront. Passers-by become an audience. Involuntarily.",
+      "it": "Una vetrina. I passanti diventano pubblico. Involontariamente.",
+      "hy": "Ապակե ցուցափեղկ։ Անցորդները դառնում են հանդիսատես։ Ակամա։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only pavilion you can see on the way to buy bread.",
+         "it": "L’unico padiglione che vedi andando a comprare il pane.",
+         "hy": "Միակ տաղավարը, որ տեսնում ես հաց գնալիս։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes. We are… an everyday practice. Thank you.",
+         "it": "Sì. Siamo… una pratica quotidiana. Grazie.",
+         "hy": "Այո։ Մենք… ամենօրյա պրակտիկա ենք։ Շնորհակալություն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The baker should get a lanyard.",
+         "it": "Al fornaio serve un badge.",
+         "hy": "Հացթուխին բեյջ է պետք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely window display.",
+         "it": "Bella vetrina.",
+         "hy": "Սիրուն ցուցափեղկ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Display? We prefer… threshold.",
+         "it": "Vetrina? Preferiamo… soglia.",
+         "hy": "Ցուցափե՞ղկ։ Մենք նախընտրում ենք… «շեմ»։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A shopfront. Do people come in asking for prices?",
+         "it": "Una vetrina. La gente entra a chiedere i prezzi?",
+         "hy": "Ցուցափեղկ։ Մարդիկ ներս գալի՞ս են գին հարցնելու։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Daily. We give them a reading list.",
+         "it": "Ogni giorno. Diamo loro una bibliografia.",
+         "hy": "Ամեն օր։ Մենք նրանց գրականության ցանկ ենք տալիս։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "They must leave thrilled.",
+         "it": "Usciranno entusiasti.",
+         "hy": "Երևի հիացած են դուրս գալիս։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "A shopfront. Was the Giardini full?",
+         "it": "Una vetrina. I Giardini erano pieni?",
+         "hy": "Ցուցափեղկ։ Ջարդինիում տեղ չկա՞ր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The Giardini is a centre. We prefer… the archipelago.",
+         "it": "I Giardini sono un centro. Preferiamo… l’arcipelago.",
+         "hy": "Ջարդինին կենտրոն է։ Մենք նախընտրում ենք… արշիպելագը։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venetian botteghe sold the world through windows like this. You offer ideas.",
+         "it": "Le botteghe veneziane vendevano il mondo da vetrine così. Voi offrite idee.",
+         "hy": "Վենետիկյան կրպակները նման պատուհաններից ամբողջ աշխարհն էին վաճառում։ Դուք գաղափարներ եք առաջարկում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Free ideas. With an optional catalogue. Yes.",
+         "it": "Idee gratuite. Con catalogo facoltativo. Sì.",
+         "hy": "Անվճար գաղափարներ։ Կատալոգը՝ ըստ ցանկության։ Այո։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Two volumes, optional.",
+         "it": "Due volumi, facoltativi.",
+         "hy": "Երկու հատոր՝ ըստ ցանկության։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The shop window is Benjamin's arcade, the phantasmagoria—",
+         "it": "La vetrina è il passage di Benjamin, la fantasmagoria…",
+         "hy": "Ցուցափեղկը Բենյամինի պասաժն է, ֆանտասմագորիան…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Benjamin. Of course. Everyone brings Benjamin. Take a number.",
+         "it": "Benjamin. Certo. Tutti portano Benjamin. Prenda il numero.",
+         "hy": "Բենյամին։ Իհարկե։ Բոլորը Բենյամին են բերում։ Համար վերցրեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. A child pressed her nose to your glass. That's an audience.",
+         "it": "Guardi. Una bambina ha schiacciato il naso sul vetro. È pubblico.",
+         "hy": "Նայեք։ Մի աղջնակ քիթը սեղմեց ձեր ապակուն։ Դա հանդիսատես է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The most honest one. We'll mention her. Anonymously.",
+         "it": "Il più sincero. La citeremo. In forma anonima.",
+         "hy": "Ամենաանկեղծը։ Կնշենք նրան։ Անանուն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I walked past twice. I thought it was a gallery.",
+         "it": "Sinceramente, ci sono passato davanti due volte. Pensavo fosse una galleria.",
+         "hy": "Անկեղծ ասած, երկու անգամ կողքով անցա։ Կարծեցի՝ պատկերասրահ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It is a pavilion. With a door. Try the door.",
+         "it": "È un padiglione. Con una porta. Provi la porta.",
+         "hy": "Տաղավար է։ Դուռ ունի։ Փորձեք դուռը։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The debut",
+      "it": "Il debutto",
+      "hy": "Դեբյուտը"
+     },
+     "them": {
+      "en": "Our first pavilion. One of seven debuts this year. We were… punctual.",
+      "it": "Il nostro primo padiglione. Uno dei sette debutti dell’anno. Siamo stati… puntuali.",
+      "hy": "Մեր առաջին տաղավարը։ Այս տարվա յոթ դեբյուտներից մեկը։ Մենք… ճշտապահ էինք։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A debut with two volumes. Most debuts bring a flyer.",
+         "it": "Un debutto con due volumi. Di solito chi debutta porta un volantino.",
+         "hy": "Դեբյուտ՝ երկու հատորով։ Դեբյուտանտները սովորաբար թռուցիկ են բերում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We… overprepared. It's a practice.",
+         "it": "Ci siamo… preparati troppo. È una pratica.",
+         "hy": "Մենք… չափից շատ պատրաստվեցինք։ Դա պրակտիկա է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "So did we. In plaster.",
+         "it": "Anche noi. In gesso.",
+         "hy": "Մենք էլ։ Գիպսով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Congratulations on your first time!",
+         "it": "Complimenti per la prima volta!",
+         "hy": "Շնորհավորում ենք առաջին անգամվա առթիվ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "“First time” is… reductive. We prefer “inaugural convening”.",
+         "it": "“Prima volta” è… riduttivo. Preferiamo “convocazione inaugurale”.",
+         "hy": "«Առաջին անգամը»… պարզունակ է։ Մենք նախընտրում ենք «անդրանիկ համախմբում»։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Seven debuts. Is there a debutantes' ball?",
+         "it": "Sette debutti. C’è un ballo delle debuttanti?",
+         "hy": "Յոթ դեբյուտ։ Դեբյուտանտների պարահանդես կա՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A seminar. With light refreshments.",
+         "it": "Un seminario. Con un rinfresco leggero.",
+         "hy": "Սեմինար։ Թեթև հյուրասիրությամբ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Same thing, really.",
+         "it": "È uguale, in fondo.",
+         "hy": "Իրականում նույն բանն է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "First time at the Biennale? Don't worry, nobody finds the toilets.",
+         "it": "Prima volta alla Biennale? Tranquilli, i bagni non li trova nessuno.",
+         "hy": "Առաջին անգա՞մ եք Բիենալեում։ Մի անհանգստացեք, զուգարանները ոչ ոք չի գտնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We found them. They're in the appendix.",
+         "it": "Noi li abbiamo trovati. Sono in appendice.",
+         "hy": "Մենք գտանք։ Հավելվածում են։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice opened the first public opera house. Now it hosts your debut.",
+         "it": "Venezia aprì il primo teatro d’opera pubblico. Ora ospita il vostro debutto.",
+         "hy": "Վենետիկը բացեց առաջին հանրային օպերային թատրոնը։ Հիմա ձեր դեբյուտն է հյուրընկալում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Opera, yes. We also have… several acts. Two volumes.",
+         "it": "L’opera, sì. Anche noi abbiamo… più atti. Due volumi.",
+         "hy": "Օպերա, այո։ Մենք էլ ունենք… մի քանի գործողություն։ Երկու հատոր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The debut is a performative inscription into the canon—",
+         "it": "Il debutto è un’iscrizione performativa nel canone…",
+         "hy": "Դեբյուտը պերֆորմատիվ ներգրում է կանոնի մեջ…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We are not inscribing. We are convening. Note the difference.",
+         "it": "Non iscriviamo. Convochiamo. Annoti la differenza.",
+         "hy": "Մենք չենք ներգրում։ Համախմբում ենք։ Նշեք տարբերությունը։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. A first is a first. You only get one. Well done.",
+         "it": "Guardi. La prima volta è una sola. Bravi.",
+         "hy": "Նայեք։ Առաջինը մեկ անգամ է լինում։ Ապրեք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Thank you. Plainly said. We'll… try that.",
+         "it": "Grazie. Detto semplicemente. Proveremo… anche noi.",
+         "hy": "Շնորհակալություն։ Պարզ ասված է։ Կփորձենք… մենք էլ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, we didn't know you were new.",
+         "it": "Sinceramente, non sapevamo che foste nuovi.",
+         "hy": "Անկեղծ ասած, չգիտեինք, որ նոր եք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It's in the press release. First paragraph. First line.",
+         "it": "È nel comunicato stampa. Primo paragrafo. Prima riga.",
+         "hy": "Մամուլի հաղորդագրությունում է։ Առաջին պարբերություն։ Առաջին տող։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The sail",
+      "it": "La vela",
+      "hy": "Առագաստը"
+     },
+     "them": {
+      "en": "A sail made of fragments. Patched together. Hung high, spilling to the floor.",
+      "it": "Una vela fatta di frammenti. Rattoppata. Appesa in alto, fino a terra.",
+      "hy": "Բեկորներից կարված առագաստ։ Կարկատված։ Կախված բարձրից՝ մինչև հատակ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A sail stitched from fragments. Ten artists in one object.",
+         "it": "Una vela cucita di frammenti. Dieci artisti in un oggetto.",
+         "hy": "Բեկորներից կարված առագաստ։ Տասը արվեստագետ՝ մեկ առարկայում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A metaphor we had not… convened yet. Thank you.",
+         "it": "Una metafora che non avevamo… ancora convocato. Grazie.",
+         "hy": "Մի փոխաբերություն, որ դեռ… չէինք համախմբել։ Շնորհակալություն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Free of charge.",
+         "it": "Gratis.",
+         "hy": "Անվճար։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Nice curtain.",
+         "it": "Bella tenda.",
+         "hy": "Սիրուն վարագույր է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Sail. The difference is… directional.",
+         "it": "Vela. La differenza è… direzionale.",
+         "hy": "Առագաստ։ Տարբերությունը… ուղղության մեջ է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A sail, indoors, in a calle. Where's it going?",
+         "it": "Una vela, al chiuso, in una calle. Dove va?",
+         "hy": "Առագաստ՝ ներսում, նրբանցքում։ Ո՞ւր է գնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nowhere. It's in residence. Like us.",
+         "it": "Da nessuna parte. È in residenza. Come noi.",
+         "hy": "Ոչ մի տեղ։ Ռեզիդենցիայում է։ Մեզ պես։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours goes out every week. On our backs.",
+         "it": "Il nostro esce ogni settimana. Sulle spalle.",
+         "hy": "Մերն ամեն շաբաթ դուրս է գալիս։ Մեր մեջքին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Patched fragments. Was it on sale at the market?",
+         "it": "Frammenti rattoppati. Era in saldo al mercato?",
+         "hy": "Կարկատված բեկորներ։ Շուկայում զեղչո՞վ էր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Each fragment has a story. We'd need a seminar.",
+         "it": "Ogni frammento ha una storia. Servirebbe un seminario.",
+         "hy": "Ամեն բեկոր իր պատմությունն ունի։ Սեմինար պետք կլիներ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The Arsenale sewed sails for a whole fleet. Yours sails a whole room.",
+         "it": "L’Arsenale cuciva vele per una flotta. La vostra fa navigare una sala.",
+         "hy": "Արսենալեն մի ամբողջ նավատորմի համար առագաստներ էր կարում։ Ձերը մի ամբողջ սրահ է նավարկեցնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A fleet of one. Archipelagic, but singular. Noted.",
+         "it": "Una flotta di una. Arcipelagica, ma singolare. Annotato.",
+         "hy": "Մեկ նավից բաղկացած նավատորմ։ Արշիպելագային, բայց եզակի։ Նշված է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The sail is the fragment as totality, a Romantic—",
+         "it": "La vela è il frammento come totalità, un’idea romantica…",
+         "hy": "Առագաստը բեկորն է՝ որպես ամբողջություն, ռոմանտիկական…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We avoid Romanticism. Too few footnotes.",
+         "it": "Evitiamo il Romanticismo. Troppo poche note.",
+         "hy": "Մենք խուսափում ենք ռոմանտիզմից։ Ծանոթագրությունները քիչ են։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Every patch is different. You can see the stitching. The care.",
+         "it": "Guardi. Ogni toppa è diversa. Si vedono i punti. La cura.",
+         "hy": "Նայեք։ Ամեն կարկատան տարբեր է։ Կարերը երևում են։ Հոգատարությունը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Stitching is a… practice. Like convening. Slower.",
+         "it": "Cucire è una… pratica. Come convocare. Più lenta.",
+         "hy": "Կարելը… պրակտիկա է։ Համախմբելու պես։ Ավելի դանդաղ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, it looked a bit messy.",
+         "it": "Sinceramente, sembrava un po’ disordinata.",
+         "hy": "Անկեղծ ասած, մի քիչ անկարգ տեսք ուներ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Messy is a diagnosis. We prefer… asymmetric.",
+         "it": "Disordinata è una diagnosi. Preferiamo… asimmetrica.",
+         "hy": "«Անկարգը» ախտորոշում է։ Մենք նախընտրում ենք… «ասիմետրիկ»։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back any time. Wave through the glass. We'll wave. Collectively.",
+     "it": "Tornate quando volete. Salutate dal vetro. Saluteremo. Collettivamente.",
+     "hy": "Եկեք ցանկացած ժամանակ։ Ապակու միջից ձեռքով արեք։ Մենք էլ կանենք։ Համատեղ։"
+    },
+    "room": {
+     "en": "The crowd is yours. We'll watch it go. Through the glass.",
+     "it": "La folla è vostra. La guarderemo andare via. Dal vetro.",
+     "hy": "Ամբոխը ձերն է։ Կնայենք, թե ինչպես է գնում։ Ապակու միջից։"
+    },
+    "friends": {
+     "en": "You lost. But you may press your nose to our glass.",
+     "it": "Avete perso. Ma potete schiacciare il naso sul nostro vetro.",
+     "hy": "Պարտվեցիք։ Բայց կարող եք քիթներդ սեղմել մեր ապակուն։"
+    },
+    "cold": {
+     "en": "The door is glass. The welcome is… closed.",
+     "it": "La porta è di vetro. L’accoglienza è… chiusa.",
+     "hy": "Դուռն ապակե է։ Ընդունելությունը… փակ է։"
+    },
+    "lost": {
+     "en": "Calle Bosello wins. Debut, catalogue and crowd.",
+     "it": "Vince Calle Bosello. Debutto, catalogo e folla.",
+     "hy": "Կալլե Բոզելլոն է հաղթում։ Դեբյուտ, կատալոգ ու ամբոխ։"
+    },
+    "draw": {
+     "en": "A draw. We'll call it a residency.",
+     "it": "Pareggio. Lo chiameremo residenza.",
+     "hy": "Ոչ-ոքի։ Կանվանենք ռեզիդենցիա։"
+    }
+   }
+  }
+ ]
+}

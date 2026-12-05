@@ -1,0 +1,1991 @@
+{
+ "id": "iceland",
+ "version": 4,
+ "note": "Talk shop. Them: the Icelandic Pavilion's artist as a playful, whispery oracle who giggles and does numerology (square zero, amulets, the original rock, lucky dates); never preaches, never explains the joke; rattled, they add up digits and declare it the wrong date. Jokes stay on the blue, the boat, the boatyard, the luck, the board games, Creature Zero and the empty chair; never the artist's body. Three paths: the blue, the luck, the creature.",
+ "them": {
+  "avatar": "iceland",
+  "name": {
+   "en": "Iceland",
+   "it": "Islanda",
+   "hy": "Իսլանդիա"
+  },
+  "voice": 2,
+  "rate": 1.05
+ },
+ "where": {
+  "en": "On the quay outside the Icelandic Pavilion, by the blue-and-white boat",
+  "it": "Sulla fondamenta davanti al Padiglione Islanda, accanto alla barca bianca e blu",
+  "hy": "Իսլանդիայի տաղավարի դիմացի առափնյակում՝ կապույտ-սպիտակ նավակի մոտ"
+ },
+ "likes": {
+  "flatter": 1,
+  "needle": -1,
+  "dazzle": 0,
+  "level": 1
+ },
+ "favours": {
+  "zadik": 1,
+  "aram": 0
+ },
+ "crowd": [
+  "tourist",
+  "tourist",
+  "influencer",
+  "influencer",
+  "influencer",
+  "critic",
+  "critic",
+  "student",
+  "student",
+  "collector",
+  "curator",
+  "curator"
+ ],
+ "paths": [
+  {
+   "id": "blue",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Oh! You came at 3:33. Very lucky. Or very blue. Same thing.",
+      "it": "Oh! Siete arrivati alle 3:33. Fortunatissimi. O bluissimi. È lo stesso.",
+      "hy": "Օ՜, ժամը 3:33-ին եկաք։ Շատ բախտավոր է։ Կամ շատ կապույտ։ Միևնույն է։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We’re from Tesa 41. Is that lucky?",
+      "it": "Noi siamo della Tesa 41. Porta fortuna?",
+      "hy": "Մենք Տեզա 41-ից ենք։ Բախտավո՞ր է։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Four and one make five. Five is a door. Come in!",
+      "it": "Quattro più uno fa cinque. Il cinque è una porta. Entrate!",
+      "hy": "Չորսն ու մեկը՝ հինգ։ Հինգը դուռ է։ Ներս եկեք։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The blue",
+      "it": "Il blu",
+      "hy": "Կապույտը"
+     },
+     "them": {
+      "en": "Everything is blue in here. The carpet, the boat. Eventually, the visitors.",
+      "it": "Qui è tutto blu. La moquette, la barca. Alla fine, anche i visitatori.",
+      "hy": "Այստեղ ամեն ինչ կապույտ է։ Գորգը, նավակը։ Վերջում՝ այցելուները։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The bluest room in Venice. And Venice has a lot of blue.",
+         "it": "La stanza più blu di Venezia. E Venezia di blu ne ha tanto.",
+         "hy": "Վենետիկի ամենակապույտ սենյակը։ Իսկ Վենետիկում կապույտը շատ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Bluer than the lagoon? Don’t tell the lagoon.",
+         "it": "Più blu della laguna? Non ditelo alla laguna.",
+         "hy": "Ծովածոցից կապո՞ւյտ։ Ծովածոցին չասեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The lagoon’s mostly green. Your secret’s safe.",
+         "it": "La laguna è quasi verde. Il segreto è al sicuro.",
+         "hy": "Ծովածոցը հիմնականում կանաչ է։ Ձեր գաղտնիքը պահված է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Such a calming colour. Like a dentist’s.",
+         "it": "Che colore rilassante. Come dal dentista.",
+         "hy": "Ի՜նչ հանգստացնող գույն է։ Ատամնաբույժի մոտ էլ այդպես է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Dentists aren’t lucky. Blue is. Very different blue.",
+         "it": "I dentisti non portano fortuna. Il blu sì. Tutt’altro blu.",
+         "hy": "Ատամնաբույժները բախտ չեն բերում։ Կապույտը՝ բերում է։ Բոլորովին այլ կապույտ է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "So everything’s blue. Even the critics, by room two.",
+         "it": "Quindi è tutto blu. Anche i critici, alla seconda sala.",
+         "hy": "Ուրեմն ամեն ինչ կապույտ է։ Երկրորդ սրահում՝ նույնիսկ քննադատները։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Blue critics are calm critics. Calm critics write kindly.",
+         "it": "Critici blu, critici calmi. I critici calmi scrivono gentili.",
+         "hy": "Կապույտ քննադատները հանգիստ են։ Հանգիստ քննադատները բարի են գրում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Can we borrow some blue?",
+         "it": "Ci prestate un po’ di blu?",
+         "hy": "Մի քիչ կապույտ պարտք կտա՞ք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Blue carpet. Very airport lounge.",
+         "it": "Moquette blu. Molto sala d’attesa d’aeroporto.",
+         "hy": "Կապույտ գորգ։ Շատ օդանավակայանի սպասասրահ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Airports are where everything begins. Square zero! You get it.",
+         "it": "Negli aeroporti comincia tutto. Casella zero! Avete capito.",
+         "hy": "Օդանավակայաններում ամեն ինչ սկսվում է։ Զրո վանդակ։ Հասկացաք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venetian painters paid more for ultramarine than gold. You’ve carpeted it.",
+         "it": "I pittori veneziani pagavano l’oltremare più dell’oro. Voi ci avete fatto la moquette.",
+         "hy": "Վենետիկցի նկարիչներն ուլտրամարինի համար ոսկուց թանկ էին վճարում։ Դուք դրանով գորգ եք փռել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ha! The most expensive floor in Venice. Shoes off.",
+         "it": "Ah! Il pavimento più caro di Venezia. Via le scarpe.",
+         "hy": "Հա՜։ Վենետիկի ամենաթանկ հատակը։ Կոշիկները հանեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours have plaster on. That’s worse.",
+         "it": "Le nostre sono piene di gesso. Peggio.",
+         "hy": "Մերոնք գիպսոտ են։ Ավելի վատ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Yves Klein patented his blue, you know—",
+         "it": "Yves Klein brevettò il suo blu, sapete—",
+         "hy": "Իվ Կլայնն իր կապույտն արտոնագրել էր, գիտեք—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Patents are unlucky. Blue belongs to everyone. Except on Tuesdays.",
+         "it": "I brevetti portano sfortuna. Il blu è di tutti. Tranne il martedì.",
+         "hy": "Արտոնագրերն անհաջողություն են բերում։ Կապույտը բոլորինն է։ Բացի երեքշաբթիից։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I walked in tired. I walked out blue. That’s better.",
+         "it": "Guardate. Sono entrato stanco. Sono uscito blu. È meglio.",
+         "hy": "Նայեք։ Ներս մտա հոգնած։ Դուրս եկա կապույտ։ Ավելի լավ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Better! Blue is tired with luck added.",
+         "it": "Meglio! Il blu è stanchezza più un po’ di fortuna.",
+         "hy": "Ավելի լավ։ Կապույտը հոգնածություն է՝ գումարած բախտ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We’ll add some to the plaster.",
+         "it": "Ne aggiungeremo un po’ al gesso.",
+         "hy": "Մի քիչ գիպսին կավելացնենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I’m more of a red person.",
+         "it": "Sinceramente, io sono più tipo da rosso.",
+         "hy": "Անկեղծ ասած՝ ես ավելի շատ կարմիր եմ սիրում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Red is fine. Red is just blue that ran too fast.",
+         "it": "Il rosso va bene. È solo un blu che ha corso troppo.",
+         "hy": "Կարմիրը լավ է։ Պարզապես չափից արագ վազած կապույտ է։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The boat",
+      "it": "La barca",
+      "hy": "Նավակը"
+     },
+     "them": {
+      "en": "Our blue-and-white boat bobs outside. Performances on lucky dates. Fancy a ride?",
+      "it": "La nostra barca bianca e blu dondola qui fuori. Performance nelle date fortunate. Un giro?",
+      "hy": "Մեր կապույտ-սպիտակ նավակը դրսում օրորվում է։ Ներկայացումներ՝ բախտավոր օրերին։ Կնստե՞ք։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Prettiest boat on this side of Castello. And there are many.",
+         "it": "La barca più bella di questo lato di Castello. E ce ne sono tante.",
+         "hy": "Կաստելլոյի այս կողմի ամենագեղեցիկ նավակը։ Իսկ դրանք շատ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Many, but none lucky. Ours has a number.",
+         "it": "Tante, ma nessuna fortunata. La nostra ha un numero.",
+         "hy": "Շատ են, բայց ոչ մեկը բախտավոր չէ։ Մերն ունի համար։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours has a Cross. It doesn’t float.",
+         "it": "La nostra ha una Croce. Non galleggia.",
+         "hy": "Մերն ունի Խաչ։ Չի լողում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Nice boat. Does it go anywhere?",
+         "it": "Bella barca. Va da qualche parte?",
+         "hy": "Լավ նավակ է։ Ինչ-որ տեղ գնո՞ւմ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It goes everywhere, by staying. Very advanced.",
+         "it": "Va ovunque, restando ferma. Molto avanzata.",
+         "hy": "Ամենուր է գնում՝ տեղում մնալով։ Շատ առաջադեմ է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A boat that waits for the right date. Like a water taxi.",
+         "it": "Una barca che aspetta la data giusta. Come un taxi acqueo.",
+         "hy": "Ճիշտ օրվան սպասող նավակ։ Ջրային տաքսու պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Water taxis wait for the right price. Different numbers.",
+         "it": "I taxi acquei aspettano il prezzo giusto. Altri numeri.",
+         "hy": "Ջրային տաքսիները ճիշտ գնի են սպասում։ Այլ թվեր։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Bigger numbers.",
+         "it": "Numeri più alti.",
+         "hy": "Ավելի մեծ թվեր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Does it have a mooring permit, or just luck?",
+         "it": "Ha il permesso d’ormeggio o solo fortuna?",
+         "hy": "Կառանման թույլտվություն ունի՞, թե՞ միայն բախտ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Luck is a permit. Ask the harbour master. On a seven.",
+         "it": "La fortuna è un permesso. Chiedete alla capitaneria. Di un sette.",
+         "hy": "Բախտը թույլտվություն է։ Հարցրեք նավահանգստապետին։ Յոթ ամսաթվին։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice married the sea every year with a ring. You married it with a boat.",
+         "it": "Venezia sposava il mare ogni anno con un anello. Voi con una barca.",
+         "hy": "Վենետիկն ամեն տարի մատանիով էր ամուսնանում ծովի հետ։ Դուք՝ նավակով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A ring is a zero! Venice knew. Everything begins.",
+         "it": "Un anello è uno zero! Venezia lo sapeva. Tutto comincia.",
+         "hy": "Մատանին զրո է։ Վենետիկը գիտեր։ Ամեն ինչ սկսվում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Then it sank. Every year.",
+         "it": "Poi affondava. Ogni anno.",
+         "hy": "Հետո սուզվում էր։ Ամեն տարի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The boat as heterotopia, as Foucault said—",
+         "it": "La barca come eterotopia, diceva Foucault—",
+         "hy": "Նավակը որպես հետերոտոպիա, ասում էր Ֆուկոն—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Foucault! Too many letters. Count them. Unlucky.",
+         "it": "Foucault! Troppe lettere. Contatele. Sfortuna.",
+         "hy": "Ֆուկո՜։ Չափից շատ տառեր։ Հաշվեք։ Անհաջողություն է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I’d like to sit in it. Just sit.",
+         "it": "Guardate. Vorrei sedermici. Solo stare seduto.",
+         "hy": "Նայեք։ Կուզեի նստել մեջը։ Ուղղակի նստել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Just sitting! That’s the performance. You’re hired.",
+         "it": "Solo stare seduti! È quella la performance. Siete assunti.",
+         "hy": "Ուղղակի նստե՜լ։ Դա է ներկայացումը։ Ընդունված եք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Paid in amulets?",
+         "it": "Pagati in amuleti?",
+         "hy": "Ամուլետներո՞վ կվճարեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I don’t trust boats in art.",
+         "it": "Sinceramente, non mi fido delle barche nell’arte.",
+         "hy": "Անկեղծ ասած՝ արվեստում նավակներին չեմ վստահում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then trust the art in boats. The opposite. Luckier.",
+         "it": "Allora fidatevi dell’arte nelle barche. Il contrario. Più fortunato.",
+         "hy": "Ուրեմն վստահեք նավակներում արվեստին։ Հակառակը։ Ավելի բախտավոր է։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The boatyard",
+      "it": "Il cantiere",
+      "hy": "Նավաշինարանը"
+     },
+     "them": {
+      "en": "Our pavilion was a boatyard. Boats began here. Now universes. Pocket-sized.",
+      "it": "Il nostro padiglione era un cantiere. Qui nascevano le barche. Ora universi. Tascabili.",
+      "hy": "Մեր տաղավարը նավաշինարան էր։ Այստեղ նավակներ էին ծնվում։ Հիմա՝ տիեզերքներ։ Գրպանի չափի։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A boatyard! Ours was a Navy shed. We’re practically neighbours.",
+         "it": "Un cantiere! Il nostro era un capannone della Marina. Siamo quasi vicini.",
+         "hy": "Նավաշինարա՜ն։ Մերը նավատորմի պահեստ էր։ Գրեթե հարևաններ ենք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Neighbours! Our numbers add up. I knew it.",
+         "it": "Vicini! I nostri numeri tornano. Lo sapevo.",
+         "hy": "Հարևաննե՜ր։ Մեր թվերը համընկնում են։ Գիտեի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Bring a boat. We’ll bring plaster.",
+         "it": "Portate una barca. Noi portiamo il gesso.",
+         "hy": "Նավակ բերեք։ Մենք գիպս կբերենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely old building. Very rustic.",
+         "it": "Bell’edificio antico. Molto rustico.",
+         "hy": "Գեղեցիկ հին շենք է։ Շատ գեղջկական։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Rustic? It made boats. It’s practically a rocket.",
+         "it": "Rustico? Faceva barche. È praticamente un razzo.",
+         "hy": "Գեղջկակա՞ն։ Նավակներ էր սարքում։ Գրեթե հրթիռ է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A whole universe, and it fits in a boatyard. Good rent.",
+         "it": "Un universo intero, e sta in un cantiere. Bell’affitto.",
+         "hy": "Մի ամբողջ տիեզերք, ու տեղավորվում է նավաշինարանում։ Լավ վարձ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Universes are cheap if they’re small. Pockets are free.",
+         "it": "Gli universi costano poco se sono piccoli. Le tasche sono gratis.",
+         "hy": "Տիեզերքներն էժան են, եթե փոքր են։ Գրպաններն անվճար են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Not in Venice.",
+         "it": "Non a Venezia.",
+         "hy": "Վենետիկում՝ ոչ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Is it hard to find, all the way out here?",
+         "it": "È difficile da trovare, così fuori mano?",
+         "hy": "Դժվա՞ր է գտնել, այսքան հեռու։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The lucky ones find it. The others find Austria.",
+         "it": "I fortunati lo trovano. Gli altri trovano l’Austria.",
+         "hy": "Բախտավորները գտնում են։ Մյուսները գտնում են Ավստրիան։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "San Pietro di Castello was Venice’s first cathedral. Now a universe next door.",
+         "it": "San Pietro di Castello era la prima cattedrale di Venezia. Ora c’è un universo accanto.",
+         "hy": "Սան Պիետրո դի Կաստելլոն Վենետիկի առաջին մայր տաճարն էր։ Հիմա կողքին տիեզերք կա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "First cathedral, first rock. Square zero! Everything begins here.",
+         "it": "Prima cattedrale, prima roccia. Casella zero! Tutto comincia qui.",
+         "hy": "Առաջին տաճար, առաջին քար։ Զրո վանդակ։ Ամեն ինչ այստեղից է սկսվում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Then the vaporetto.",
+         "it": "Poi il vaporetto.",
+         "hy": "Հետո՝ վապորետտոն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Shipyards were the first assembly lines, historians say—",
+         "it": "I cantieri furono le prime catene di montaggio, dicono gli storici—",
+         "hy": "Նավաշինարաններն առաջին հոսքագծերն էին, ասում են պատմաբանները—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Historians count wrong. Luck counts right.",
+         "it": "Gli storici contano male. La fortuna conta giusto.",
+         "hy": "Պատմաբանները սխալ են հաշվում։ Բախտը՝ ճիշտ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Old workshops are the best rooms. Things got made there.",
+         "it": "Guardate. Le vecchie officine sono le stanze migliori. Lì si facevano le cose.",
+         "hy": "Նայեք։ Հին արհեստանոցները լավագույն սենյակներն են։ Այնտեղ բաներ էին պատրաստվում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "And they remember. You can feel it in the floor.",
+         "it": "E se lo ricordano. Si sente dal pavimento.",
+         "hy": "Ու հիշում են։ Հատակից զգացվում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours remembers the Navy. Loudly.",
+         "it": "Il nostro si ricorda la Marina. Ad alta voce.",
+         "hy": "Մերը հիշում է նավատորմը։ Բարձրաձայն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "It’s a long way out here.",
+         "it": "È parecchio fuori mano.",
+         "hy": "Բավական հեռու է այստեղ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Long ways are lucky. Short ways are just… ways.",
+         "it": "Le strade lunghe portano fortuna. Quelle corte sono solo… strade.",
+         "hy": "Երկար ճանապարհները բախտավոր են։ Կարճերը պարզապես… ճանապարհներ են։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back on the eleventh. Bring the Cross. We’ll paint it blue. In our heads.",
+     "it": "Tornate l’undici. Portate la Croce. La dipingiamo di blu. Nella testa.",
+     "hy": "Եկեք տասնմեկին։ Խաչը բերեք։ Կապույտ կներկենք։ Մտքում։"
+    },
+    "room": {
+     "en": "The crowd is yours. They’ll be blue by tonight anyway.",
+     "it": "Il pubblico è vostro. Stasera saranno blu comunque.",
+     "hy": "Ամբոխը ձերն է։ Երեկոյան միևնույն է կապույտ կլինեն։"
+    },
+    "friends": {
+     "en": "You lost. But you’re a little blue now. That’s winning.",
+     "it": "Avete perso. Ma ora siete un po’ blu. È come vincere.",
+     "hy": "Պարտվեցիք։ Բայց հիմա մի քիչ կապույտ եք։ Դա էլ է հաղթանակ։"
+    },
+    "cold": {
+     "en": "Wrong colour, wrong date. Try a Tuesday.",
+     "it": "Colore sbagliato, data sbagliata. Provate di martedì.",
+     "hy": "Սխալ գույն, սխալ օր։ Փորձեք երեքշաբթի։"
+    },
+    "lost": {
+     "en": "Blue wins. Blue always wins on odd days.",
+     "it": "Vince il blu. Il blu vince sempre nei giorni dispari.",
+     "hy": "Կապույտն է հաղթում։ Կենտ օրերին կապույտը միշտ է հաղթում։"
+    },
+    "draw": {
+     "en": "A draw! Zero-zero. Square zero. Perfect.",
+     "it": "Pareggio! Zero a zero. Casella zero. Perfetto.",
+     "hy": "Ոչ-ոքի։ Զրո-զրո։ Զրո վանդակ։ Կատարյալ է։"
+    }
+   }
+  },
+  {
+   "id": "luck",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Hold out your hand. No, the other one. That one’s already lucky.",
+      "it": "Date la mano. No, l’altra. Quella è già fortunata.",
+      "hy": "Ձեռքը մեկնեք։ Ոչ, մյուսը։ Այդ մեկն արդեն բախտավոր է։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "That one carries the Cross. It needs it.",
+      "it": "Quella porta la Croce. Ne ha bisogno.",
+      "hy": "Այդ մեկը Խաչն է տանում։ Պետք է։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The amulets",
+      "it": "Gli amuleti",
+      "hy": "Ամուլետները"
+     },
+     "them": {
+      "en": "Our New Luck Museum. You draw an amulet. The first pavilion that’s also a raffle.",
+      "it": "Il nostro Museo della Nuova Fortuna. Si pesca un amuleto. Il primo padiglione che è anche una lotteria.",
+      "hy": "Մեր Նոր բախտի թանգարանը։ Ամուլետ եք քաշում։ Առաջին տաղավարը, որ նաև վիճակախաղ է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only museum where everyone leaves with something. Even the critics.",
+         "it": "L’unico museo da cui escono tutti con qualcosa. Anche i critici.",
+         "hy": "Միակ թանգարանը, որտեղից բոլորն ինչ-որ բանով են դուրս գալիս։ Նույնիսկ քննադատները։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Critics need the most luck. They get two.",
+         "it": "Ai critici serve più fortuna. Ne prendono due.",
+         "hy": "Քննադատներին ամենաշատն է բախտ պետք։ Երկուսն են ստանում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We’ll take three. We walk a lot.",
+         "it": "Noi ne prendiamo tre. Camminiamo tanto.",
+         "hy": "Մենք երեքը կվերցնենք։ Շատ ենք քայլում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What a lovely gift shop.",
+         "it": "Che bel negozio di souvenir.",
+         "hy": "Ի՜նչ լավ հուշանվերների խանութ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Gift shops sell. We give. Very different luck.",
+         "it": "I negozi vendono. Noi regaliamo. Tutt’altra fortuna.",
+         "hy": "Խանութները վաճառում են։ Մենք նվիրում ենք։ Բոլորովին այլ բախտ է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A raffle in a pavilion. Finally the budget makes sense.",
+         "it": "Una lotteria in un padiglione. Finalmente il budget ha senso.",
+         "hy": "Վիճակախաղ տաղավարում։ Վերջապես բյուջեն իմաստ ունի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Shh. The budget drew an amulet too. It was lucky.",
+         "it": "Shh. Anche il budget ha pescato un amuleto. Gli è andata bene.",
+         "hy": "Սս՜ս։ Բյուջեն էլ ամուլետ քաշեց։ Բախտը բերեց։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours drew a bucket.",
+         "it": "Il nostro ha pescato un secchio.",
+         "hy": "Մերը դույլ քաշեց։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Can I swap mine? I got a dull one.",
+         "it": "Posso cambiarlo? Mi è capitato uno noioso.",
+         "hy": "Կարո՞ղ եմ փոխել։ Ձանձրալին բաժին ընկավ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No swaps. Luck is non-refundable. That’s the art.",
+         "it": "Niente cambi. La fortuna non si rimborsa. È quella l’arte.",
+         "hy": "Փոխանակում չկա։ Բախտը չի վերադարձվում։ Արվեստն էլ դա է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice ran public lotteries five hundred years ago. You’re very traditional.",
+         "it": "Venezia faceva lotterie pubbliche cinquecento anni fa. Siete tradizionalissimi.",
+         "hy": "Վենետիկը հինգ հարյուր տարի առաջ հանրային վիճակախաղեր ուներ։ Դուք շատ ավանդական եք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Traditional! Nobody’s ever called us that. Lucky day.",
+         "it": "Tradizionali! Nessuno ce l’aveva mai detto. Giorno fortunato.",
+         "hy": "Ավանդակա՜ն։ Մեզ երբեք այդպես չեն ասել։ Բախտավոր օր է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Check the date first.",
+         "it": "Prima controllate la data.",
+         "hy": "Նախ ամսաթիվը ստուգեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Chance in art goes back to Duchamp’s dropped threads—",
+         "it": "Il caso nell’arte risale ai fili lasciati cadere da Duchamp—",
+         "hy": "Արվեստում պատահականությունը սկսվում է Դյուշանի գցած թելերից—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Duchamp dropped them. We pick them up. Opposite direction.",
+         "it": "Duchamp li lasciava cadere. Noi li raccogliamo. Direzione opposta.",
+         "hy": "Դյուշանը գցում էր։ Մենք հավաքում ենք։ Հակառակ ուղղություն։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I got one. It’s going in the studio. Above the sink.",
+         "it": "Guardate. Ne ho preso uno. Va in studio. Sopra il lavandino.",
+         "hy": "Նայեք։ Մեկը ստացա։ Արվեստանոցում կդնեմ։ Լվացարանի վերևում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Above the sink! The luckiest place in any studio.",
+         "it": "Sopra il lavandino! Il posto più fortunato di ogni studio.",
+         "hy": "Լվացարանի վերևո՜ւմ։ Ցանկացած արվեստանոցի ամենաբախտավոր տեղը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It needs it.",
+         "it": "Ne ha bisogno.",
+         "hy": "Պետք է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I don’t really believe in luck.",
+         "it": "Non credo molto alla fortuna.",
+         "hy": "Բախտին իրականում չեմ հավատում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That’s fine. Luck believes in you. Take two.",
+         "it": "Va bene. La fortuna crede in voi. Prendetene due.",
+         "hy": "Ոչինչ։ Բախտը ձեզ է հավատում։ Երկուսը վերցրեք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The lucky dates",
+      "it": "Le date fortunate",
+      "hy": "Բախտավոր օրերը"
+     },
+     "them": {
+      "en": "Performances on 6/6 at six, 7/7 at seven. 10/10 is at ten in the morning.",
+      "it": "Performance il 6/6 alle sei, il 7/7 alle sette. Il 10/10 è alle dieci di mattina.",
+      "hy": "Ներկայացումներ՝ 6/6-ին ժամը վեցին, 7/7-ին՝ յոթին։ 10/10-ը առավոտյան տասին է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only schedule in Venice anyone can remember.",
+         "it": "L’unico calendario di Venezia che tutti ricordano.",
+         "hy": "Վենետիկի միակ ժամանակացույցը, որ բոլորը հիշում են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Numbers want to be remembered. Like birthdays.",
+         "it": "I numeri vogliono essere ricordati. Come i compleanni.",
+         "hy": "Թվերն ուզում են, որ իրենց հիշեն։ Ծննդյան օրերի պես։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our schedule is “when it sets”.",
+         "it": "Il nostro calendario è “quando fa presa”.",
+         "hy": "Մեր ժամանակացույցը՝ «երբ պնդանա»։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Very… mathematical.",
+         "it": "Molto… matematico.",
+         "hy": "Շատ… մաթեմատիկական է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Mathematical is cold. This is magical. Count warmer.",
+         "it": "Matematico è freddo. Questo è magico. Contate più caldo.",
+         "hy": "Մաթեմատիկականը սառն է։ Սա կախարդական է։ Ավելի ջերմ հաշվեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Ten in the morning on 10/10. Rough for the critics.",
+         "it": "Le dieci di mattina il 10/10. Dura per i critici.",
+         "hy": "Առավոտյան տասին, 10/10-ին։ Քննադատների համար դժվար է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Critics are luckiest asleep. We don’t mind.",
+         "it": "I critici sono più fortunati quando dormono. Non ci offendiamo.",
+         "hy": "Քննադատներն ամենաբախտավորը քնած ժամանակ են։ Չենք նեղանում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Neither do they.",
+         "it": "Neanche loro.",
+         "hy": "Իրենք էլ չեն նեղանում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What happens on 12/12?",
+         "it": "E il 12/12 cosa succede?",
+         "hy": "Իսկ 12/12-ին ի՞նչ է լինում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Closed. The Biennale’s over. Even luck has opening hours.",
+         "it": "Chiuso. La Biennale è finita. Anche la fortuna ha i suoi orari.",
+         "hy": "Փակ է։ Բիենալեն ավարտված է։ Բախտն էլ աշխատանքային ժամեր ունի։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice’s days ran on bells and tides. Yours run on digits.",
+         "it": "I giorni di Venezia andavano a campane e maree. I vostri a cifre.",
+         "hy": "Վենետիկի օրերը զանգերով ու մակընթացություններով էին ապրում։ Ձերը՝ թվանշաններով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Tides are numbers too! Ask the moon.",
+         "it": "Anche le maree sono numeri! Chiedete alla luna.",
+         "hy": "Մակընթացություններն էլ թվեր են։ Հարցրեք լուսնին։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The moon’s booked till November.",
+         "it": "La luna è prenotata fino a novembre.",
+         "hy": "Լուսինը մինչև նոյեմբեր զբաղված է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Pythagoras thought the world was made of numbers—",
+         "it": "Pitagora pensava che il mondo fosse fatto di numeri—",
+         "hy": "Պյութագորասը կարծում էր, թե աշխարհը թվերից է կազմված—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "He was right on odd days. Today is even.",
+         "it": "Aveva ragione nei giorni dispari. Oggi è pari.",
+         "hy": "Կենտ օրերին ճիշտ էր։ Այսօր զույգ է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. We start when the plaster’s ready. That’s our numerology.",
+         "it": "Guardate. Noi cominciamo quando il gesso è pronto. È la nostra numerologia.",
+         "hy": "Նայեք։ Մենք սկսում ենք, երբ գիպսը պատրաստ է։ Դա է մեր թվաբանությունը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The plaster picks the hour! You’re oracles too.",
+         "it": "È il gesso a scegliere l’ora! Siete oracoli anche voi.",
+         "hy": "Գիպսն է ժամն ընտրում։ Դուք էլ եք գուշակներ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Messy oracles.",
+         "it": "Oracoli impolverati.",
+         "hy": "Փոշոտ գուշակներ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We’ll probably miss them.",
+         "it": "Probabilmente le perderemo.",
+         "hy": "Հավանաբար բաց կթողնենք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you’ll come on an unlucky day. Also interesting.",
+         "it": "Allora verrete in un giorno sfortunato. Interessante anche quello.",
+         "hy": "Ուրեմն կգաք անհաջող օրը։ Դա էլ է հետաքրքիր։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The board games",
+      "it": "I giochi da tavolo",
+      "hy": "Սեղանի խաղերը"
+     },
+     "them": {
+      "en": "We took ancient board games apart and made them sculptures. The rules escaped.",
+      "it": "Abbiamo smontato antichi giochi da tavolo e ne abbiamo fatto sculture. Le regole sono scappate.",
+      "hy": "Հին սեղանի խաղերը քանդեցինք ու քանդակ դարձրինք։ Կանոնները փախան։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Sculptures you can almost play. Best of both.",
+         "it": "Sculture quasi giocabili. Il meglio dei due mondi.",
+         "hy": "Քանդակներ, որոնցով գրեթե կարելի է խաղալ։ Երկուսի լավագույնը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Almost play! That’s exactly where luck lives. In the almost.",
+         "it": "Quasi giocabili! È lì che vive la fortuna. Nel quasi.",
+         "hy": "Գրեթե խաղալ։ Հենց այնտեղ է բախտն ապրում։ «Գրեթե»-ում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our walks live there too.",
+         "it": "Ci vivono anche le nostre passeggiate.",
+         "hy": "Մեր զբոսանքներն էլ այնտեղ են ապրում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I love Monopoly!",
+         "it": "Adoro il Monopoli!",
+         "hy": "Մոնոպոլին շա՜տ եմ սիրում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Monopoly is unlucky. Everybody ends up sad.",
+         "it": "Il Monopoli porta sfortuna. Finiscono tutti tristi.",
+         "hy": "Մոնոպոլին անհաջողություն է բերում։ Բոլորը տխուր են վերջացնում։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The rules escaped? Ours did too. Into the calli.",
+         "it": "Le regole sono scappate? Anche le nostre. Nelle calli.",
+         "hy": "Կանոնները փախա՞ն։ Մերոնք էլ։ Նեղ փողոցներով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Don’t chase them. Rules come back when they’re hungry.",
+         "it": "Non inseguitele. Le regole tornano quando hanno fame.",
+         "hy": "Մի՛ հետապնդեք։ Կանոնները վերադառնում են, երբ սովածանում են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Like students.",
+         "it": "Come gli studenti.",
+         "hy": "Ուսանողների պես։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So nobody wins?",
+         "it": "Quindi non vince nessuno?",
+         "hy": "Ուրեմն ոչ ո՞ք չի հաղթում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everybody wins once. Not today. Wrong date.",
+         "it": "Vincono tutti, una volta. Non oggi. Data sbagliata.",
+         "hy": "Բոլորը մի անգամ հաղթում են։ Ոչ այսօր։ Սխալ օր է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice opened the Ridotto, the first public casino. You opened the games.",
+         "it": "Venezia aprì il Ridotto, il primo casinò pubblico. Voi avete aperto i giochi.",
+         "hy": "Վենետիկը բացեց Ռիդոտտոն՝ առաջին հանրային խաղատունը։ Դուք բացեցիք խաղերը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "First casino, first rock. We’re cousins!",
+         "it": "Primo casinò, prima roccia. Siamo cugini!",
+         "hy": "Առաջին խաղատուն, առաջին քար։ Զարմիկներ ենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Distant. By vaporetto.",
+         "it": "Lontani. In vaporetto.",
+         "hy": "Հեռավոր։ Վապորետտոյով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Huizinga says play is older than culture itself—",
+         "it": "Huizinga dice che il gioco è più antico della cultura stessa—",
+         "hy": "Հյոզինգան ասում է՝ խաղը մշակույթից էլ հին է—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everybody says that. Play doesn’t. Play just plays.",
+         "it": "Lo dicono tutti. Il gioco no. Il gioco gioca e basta.",
+         "hy": "Բոլորն են այդպես ասում։ Խաղը չի ասում։ Խաղը պարզապես խաղում է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. A unit is a game piece nobody can lift alone.",
+         "it": "Guardate. Un’unità è una pedina che nessuno solleva da solo.",
+         "hy": "Նայեք։ Բլոկը խաղաքար է, որ ոչ ոք մենակ չի կարող բարձրացնել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A team game! The luckiest kind. Four players minimum.",
+         "it": "Un gioco di squadra! Il più fortunato. Minimo quattro giocatori.",
+         "hy": "Թիմային խաղ։ Ամենաբախտավոր տեսակը։ Նվազագույնը չորս խաղացող։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "More on bridges.",
+         "it": "Di più sui ponti.",
+         "hy": "Կամուրջների վրա՝ ավելի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I never understood board games.",
+         "it": "Non ho mai capito i giochi da tavolo.",
+         "hy": "Սեղանի խաղերը երբեք չեմ հասկացել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Good. Neither do these. They’re free now.",
+         "it": "Bene. Neanche questi. Ora sono liberi.",
+         "hy": "Լավ է։ Սրանք էլ չեն հասկանում։ Հիմա ազատ են։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Keep the amulet. Come back on a lucky date. Bring everybody.",
+     "it": "Tenete l’amuleto. Tornate in una data fortunata. Portate tutti.",
+     "hy": "Ամուլետը պահեք։ Եկեք բախտավոր օրը։ Բոլորին բերեք։"
+    },
+    "room": {
+     "en": "The crowd is yours. I’d check the date, though.",
+     "it": "Il pubblico è vostro. Però controllerei la data.",
+     "hy": "Ամբոխը ձերն է։ Բայց ես ամսաթիվը կստուգեի։"
+    },
+    "friends": {
+     "en": "You lost. Unlucky! Here, an amulet. Two.",
+     "it": "Avete perso. Sfortuna! Ecco un amuleto. Due.",
+     "hy": "Պարտվեցիք։ Անհաջողություն։ Ահա՛ ամուլետ։ Երկու։"
+    },
+    "cold": {
+     "en": "Today is not a deciding day. Goodbye.",
+     "it": "Oggi non è un giorno per decidere. Arrivederci.",
+     "hy": "Այսօր որոշումների օր չէ։ Ցտեսություն։"
+    },
+    "lost": {
+     "en": "The dice have spoken. Back to square one! You, I mean.",
+     "it": "Hanno parlato i dadi. Tornate alla casella uno! Voi, intendo.",
+     "hy": "Զառերը խոսեցին։ Հետ՝ առաջին վանդակ։ Դուք, իհարկե։"
+    },
+    "draw": {
+     "en": "A draw. Everyone wins. Lucky, lucky.",
+     "it": "Pareggio. Vincono tutti. Che fortuna, che fortuna.",
+     "hy": "Ոչ-ոքի։ Բոլորը հաղթում են։ Ի՜նչ բախտ, ի՜նչ բախտ։"
+    }
+   }
+  },
+  {
+   "id": "creature",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Shh. Creature Zero is looking for the original rock. Don’t step on it.",
+      "it": "Shh. Creatura Zero cerca la roccia originale. Non calpestatela.",
+      "hy": "Սս՜ս։ Զրո արարածը փնտրում է նախնական քարը։ Մի՛ տրորեք։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "The creature or the rock?",
+      "it": "La creatura o la roccia?",
+      "hy": "Արարածի՞ն, թե՞ քարին։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Yes.",
+      "it": "Sì.",
+      "hy": "Այո։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "Creature Zero",
+      "it": "Creatura Zero",
+      "hy": "Զրո արարածը"
+     },
+     "them": {
+      "en": "Creature Zero shuffles through our film, looking for the rock that began the earth.",
+      "it": "Creatura Zero si trascina nel nostro film, in cerca della roccia che diede inizio alla terra.",
+      "hy": "Զրո արարածը թափառում է մեր ֆիլմում՝ փնտրելով այն քարը, որից սկսվեց երկիրը։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best costume in the Biennale. The lanyards look sad next to it.",
+         "it": "Il miglior costume della Biennale. I badge accanto sembrano tristi.",
+         "hy": "Բիենալեի լավագույն տարազը։ Կողքին բեյջերը տխուր տեսք ունեն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Lanyards are costumes for people who forgot to play.",
+         "it": "I badge sono costumi per chi ha dimenticato di giocare.",
+         "hy": "Բեյջերը խաղալ մոռացածների տարազն են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours has plaster on it.",
+         "it": "Il nostro è pieno di gesso.",
+         "hy": "Մերը գիպսոտ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Who’s inside?",
+         "it": "Chi c’è dentro?",
+         "hy": "Ո՞վ է ներսում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody asks the creature that. Rude. Lucky, but rude.",
+         "it": "Alla creatura non si chiede. Maleducati. Fortunati, ma maleducati.",
+         "hy": "Արարածին դա չեն հարցնում։ Անքաղաքավարի է։ Բախտավոր, բայց անքաղաքավարի։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Looking for the first rock. Longest commute in Venice.",
+         "it": "Cerca la prima roccia. Il tragitto più lungo di Venezia.",
+         "hy": "Առաջին քարն է փնտրում։ Վենետիկի ամենաերկար ճանապարհը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Longer than the boat from the airport. Just.",
+         "it": "Più lungo della barca dall’aeroporto. Di poco.",
+         "hy": "Օդանավակայանից եկող նավակից էլ երկար։ Հազիվ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Just.",
+         "it": "Di poco.",
+         "hy": "Հազիվ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Has it tried a map app?",
+         "it": "Ha provato con una app di mappe?",
+         "hy": "Քարտեզների հավելված փորձե՞լ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Maps only find what’s already found. Very unlucky.",
+         "it": "Le mappe trovano solo ciò che è già stato trovato. Sfortuna.",
+         "hy": "Քարտեզները գտնում են միայն արդեն գտնվածը։ Շատ անհաջող է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice began from nothing too. Mud, piles, then a city. Square zero.",
+         "it": "Anche Venezia è nata dal niente. Fango, pali, poi una città. Casella zero.",
+         "hy": "Վենետիկն էլ ոչնչից սկսվեց։ Ցեխ, ցցեր, հետո՝ քաղաք։ Զրո վանդակ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Venice is a creature zero! I always felt it.",
+         "it": "Venezia è una creatura zero! L’ho sempre sentito.",
+         "hy": "Վենետիկը զրո արարած է։ Միշտ զգում էի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Still looking for its rock. It’s under the water.",
+         "it": "Cerca ancora la sua roccia. È sott’acqua.",
+         "hy": "Դեռ իր քարն է փնտրում։ Ջրի տակ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "It’s a Beckettian figure, waiting, like Godot—",
+         "it": "È una figura beckettiana, che aspetta, come Godot—",
+         "hy": "Բեքեթյան կերպար է, սպասող, Գոդոյի պես—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Godot never came. Creature Zero is coming. Different energy.",
+         "it": "Godot non è mai arrivato. Creatura Zero sta arrivando. Altra energia.",
+         "hy": "Գոդոն երբեք չեկավ։ Զրո արարածը գալիս է։ Այլ էներգիա է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I hope it finds the rock. Honestly.",
+         "it": "Guardate. Spero che trovi la roccia. Davvero.",
+         "hy": "Նայեք։ Հուսով եմ՝ կգտնի քարը։ Անկեղծ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Oh. You hoped. That’s the luckiest thing anyone said today.",
+         "it": "Oh. Avete sperato. È la cosa più fortunata detta oggi.",
+         "hy": "Օ՜։ Դուք հուսացիք։ Սա այսօր ասված ամենաբախտավոր բանն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We can lend it a unit. Rock-ish.",
+         "it": "Possiamo prestarle un’unità. Quasi una roccia.",
+         "hy": "Կարող ենք բլոկ պարտք տալ։ Քարանման է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I didn’t really follow the film.",
+         "it": "Non ho seguito molto il film.",
+         "hy": "Ֆիլմին այնքան էլ չհետևեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "You don’t follow it. You go with it. Like a current.",
+         "it": "Non si segue. Ci si va dietro. Come una corrente.",
+         "hy": "Նրան չեն հետևում։ Նրա հետ են գնում։ Հոսանքի պես։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The original rock",
+      "it": "La roccia originale",
+      "hy": "Նախնական քարը"
+     },
+     "them": {
+      "en": "Somewhere is the original rock, where everything began. We’re close. I can feel it.",
+      "it": "Da qualche parte c’è la roccia originale, dove tutto è cominciato. Ci siamo vicini. Lo sento.",
+      "hy": "Ինչ-որ տեղ կա նախնական քարը, որտեղից ամեն ինչ սկսվեց։ Մոտ ենք։ Զգում եմ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "If anyone finds it, it’s you. You’ve got the boat.",
+         "it": "Se qualcuno la trova, siete voi. Avete la barca.",
+         "hy": "Եթե մեկը գտնի, դուք կլինեք։ Նավակ ունեք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "And the amulets. And the date. Today’s a four. Close.",
+         "it": "E gli amuleti. E la data. Oggi è un quattro. Vicino.",
+         "hy": "Ու ամուլետները։ Ու ամսաթիվը։ Այսօր չորս է։ Մոտ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Close to what?",
+         "it": "Vicino a cosa?",
+         "hy": "Ինչի՞ն է մոտ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I’m sure it’s a lovely rock.",
+         "it": "Sarà sicuramente una bella roccia.",
+         "hy": "Վստահ եմ՝ գեղեցիկ քար է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Lovely? It started the earth. It’s more than lovely.",
+         "it": "Bella? Ha dato inizio alla terra. È più che bella.",
+         "hy": "Գեղեցի՞կ։ Երկիրն է սկսել։ Գեղեցիկից ավելին է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The original rock? Try the Arsenale. Everything there is original. And heavy.",
+         "it": "La roccia originale? Provate all’Arsenale. Lì è tutto originale. E pesante.",
+         "hy": "Նախնական քա՞րը։ Փորձեք Արսենալեում։ Այնտեղ ամեն ինչ նախնական է։ Ու ծանր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Heavy is a clue! Rocks are heavy. You’re helping.",
+         "it": "Pesante è un indizio! Le rocce pesano. Ci state aiutando.",
+         "hy": "Ծանրը հուշում է։ Քարերը ծանր են։ Օգնում եք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We carry clues daily.",
+         "it": "Noi portiamo indizi ogni giorno.",
+         "hy": "Մենք ամեն օր հուշումներ ենք տանում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Did you check under the carpet?",
+         "it": "Avete guardato sotto la moquette?",
+         "hy": "Գորգի տակ նայե՞լ եք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Twice. Only luck down there. And a coin.",
+         "it": "Due volte. Lì sotto c’è solo fortuna. E una moneta.",
+         "hy": "Երկու անգամ։ Տակը միայն բախտ կա։ Ու մի մետաղադրամ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Geologists say every rock was lava once. Your rock had a hot start.",
+         "it": "I geologi dicono che ogni roccia è stata lava. La vostra è partita calda.",
+         "hy": "Երկրաբաններն ասում են՝ ամեն քար մի ժամանակ լավա է եղել։ Ձեր քարը տաք սկիզբ է ունեցել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A hot start! Luck is warm. I knew it.",
+         "it": "Una partenza calda! La fortuna è calda. Lo sapevo.",
+         "hy": "Տաք սկի՜զբ։ Բախտը տաք է։ Գիտեի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster gets warm when it sets. Lucky?",
+         "it": "Il gesso si scalda quando fa presa. Fortuna?",
+         "hy": "Գիպսը պնդանալիս տաքանում է։ Բախտավո՞ր է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The primordial stone, the origin myth, as Eliade—",
+         "it": "La pietra primordiale, il mito delle origini, come Eliade—",
+         "hy": "Նախաքարը, ծագման առասպելը, ինչպես Էլիադեն—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Too many names. Rocks don’t have surnames.",
+         "it": "Troppi nomi. Le rocce non hanno cognome.",
+         "hy": "Չափից շատ անուններ։ Քարերն ազգանուն չունեն։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Our units start as powder. Gypsum. That’s our original rock.",
+         "it": "Guardate. Le nostre unità nascono polvere. Gesso. È la nostra roccia originale.",
+         "hy": "Նայեք։ Մեր բլոկները փոշուց են սկսվում։ Գիպսաքար։ Դա է մեր նախնական քարը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Gypsum! A rock that comes back as a rock. Lucky loop.",
+         "it": "Gesso! Una roccia che torna roccia. Un giro fortunato.",
+         "hy": "Գիպս։ Քար, որ նորից քար է դառնում։ Բախտավոր շրջան։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "With pigment.",
+         "it": "Col pigmento.",
+         "hy": "Պիգմենտով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Maybe there isn’t one.",
+         "it": "Forse non esiste.",
+         "hy": "Գուցե գոյություն չունի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Maybe! That’s what makes it lucky. Maybes are lucky.",
+         "it": "Forse! È questo che porta fortuna. I forse portano fortuna.",
+         "hy": "Գուցե՜։ Հենց դա է բախտավորը։ «Գուցեները» բախտ են բերում։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The empty chair",
+      "it": "La sedia vuota",
+      "hy": "Դատարկ աթոռը"
+     },
+     "them": {
+      "en": "That chair is for our angel. Hired to perform. Never late. Never on a break.",
+      "it": "Quella sedia è per il nostro angelo. Assunto per esibirsi. Mai in ritardo. Mai in pausa.",
+      "hy": "Այդ աթոռը մեր հրեշտակի համար է։ Վարձված է ելույթի համար։ Երբեք չի ուշանում։ Ընդմիջում չունի։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best-behaved staff in the Biennale.",
+         "it": "Il personale più educato della Biennale.",
+         "hy": "Բիենալեի ամենադաստիարակված աշխատակիցը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "And the cheapest. Angels work for luck.",
+         "it": "E il più economico. Gli angeli lavorano per fortuna.",
+         "hy": "Ու ամենաէժանը։ Հրեշտակներն աշխատում են բախտի համար։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our students work for gelato. Similar.",
+         "it": "I nostri studenti per il gelato. Simile.",
+         "hy": "Մեր ուսանողները՝ պաղպաղակի։ Նման է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What a nice chair. Vintage?",
+         "it": "Che bella sedia. Vintage?",
+         "hy": "Ի՜նչ լավ աթոռ է։ Հնաոճ է՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Don’t admire the chair. It’s occupied.",
+         "it": "Non ammirate la sedia. È occupata.",
+         "hy": "Աթոռով մի՛ հիացեք։ Զբաղված է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "An invisible performer. Finally, no contract dispute.",
+         "it": "Un performer invisibile. Finalmente niente liti sul contratto.",
+         "hy": "Անտեսանելի կատարող։ Վերջապես առանց պայմանագրային վեճի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The contract is invisible too. Very fair.",
+         "it": "Anche il contratto è invisibile. Molto equo.",
+         "hy": "Պայմանագիրն էլ է անտեսանելի։ Շատ արդար է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours is on a napkin.",
+         "it": "Il nostro è su un tovagliolo.",
+         "hy": "Մերը անձեռոցիկի վրա է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Can I sit there? Just for a minute.",
+         "it": "Posso sedermi lì? Solo un minuto.",
+         "hy": "Կարո՞ղ եմ նստել այնտեղ։ Ընդամենը մի րոպե։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No! You’d be sitting on luck. Very bad luck.",
+         "it": "No! Vi sedereste sulla fortuna. Pessima fortuna.",
+         "hy": "Ո՛չ։ Բախտի վրա կնստեք։ Շատ վատ բախտ է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Fra Angelico painted angels for a living. You hired one direct.",
+         "it": "Il Beato Angelico dipingeva angeli per mestiere. Voi ne avete assunto uno direttamente.",
+         "hy": "Ֆրա Անջելիկոն հրեշտակներ նկարելով էր ապրում։ Դուք ուղղակի մեկին վարձեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No middleman! Angels prefer it.",
+         "it": "Senza intermediari! Gli angeli preferiscono così.",
+         "hy": "Առանց միջնորդի։ Հրեշտակներն այդպես են նախընտրում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "So do artists.",
+         "it": "Anche gli artisti.",
+         "hy": "Արվեստագետներն էլ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The empty chair is a memento mori, like Van Gogh’s—",
+         "it": "La sedia vuota è un memento mori, come quella di Van Gogh—",
+         "hy": "Դատարկ աթոռը մեմենտո մորի է, ինչպես Վան Գոգինը—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No mori! Only memento. Remember to be lucky.",
+         "it": "Niente mori! Solo memento. Ricordatevi di essere fortunati.",
+         "hy": "Առանց «մորի»-ի։ Միայն «մեմենտո»։ Հիշեք բախտավոր լինել։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Someone should always have a seat kept. That’s kind.",
+         "it": "Guardate. Bisognerebbe sempre tenere un posto per qualcuno. È gentile.",
+         "hy": "Նայեք։ Միշտ պետք է մեկի համար տեղ պահել։ Դա բարի է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Kind and lucky. You get the angel’s amulet.",
+         "it": "Gentile e fortunato. Vi tocca l’amuleto dell’angelo.",
+         "hy": "Բարի ու բախտավոր։ Հրեշտակի ամուլետը ձերն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We’ll keep a stool free in the studio.",
+         "it": "Terremo uno sgabello libero in studio.",
+         "hy": "Արվեստանոցում մի աթոռակ ազատ կպահենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, it’s just a chair to me.",
+         "it": "Sinceramente, per me è solo una sedia.",
+         "hy": "Անկեղծ ասած՝ ինձ համար պարզապես աթոռ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "To you. To the angel, you’re just a visitor. Fair.",
+         "it": "Per voi. Per l’angelo, voi siete solo visitatori. Giusto.",
+         "hy": "Ձեզ համար։ Հրեշտակի համար էլ դուք պարզապես այցելու եք։ Արդար է։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back when we find the rock. You’ll be the first to know. Second.",
+     "it": "Tornate quando troviamo la roccia. Lo saprete per primi. Secondi.",
+     "hy": "Եկեք, երբ քարը գտնենք։ Առաջինը կիմանաք։ Երկրորդը։"
+    },
+    "room": {
+     "en": "The crowd is yours. The angel stayed seated.",
+     "it": "Il pubblico è vostro. L’angelo è rimasto seduto.",
+     "hy": "Ամբոխը ձերն է։ Հրեշտակը նստած մնաց։"
+    },
+    "friends": {
+     "en": "You lost, but the creature likes you. It waved. I think.",
+     "it": "Avete perso, ma alla creatura piacete. Vi ha salutato. Credo.",
+     "hy": "Պարտվեցիք, բայց արարածին դուր եկաք։ Ձեռքով արեց։ Կարծեմ։"
+    },
+    "cold": {
+     "en": "Back to square zero. Alone, this time.",
+     "it": "Tornate alla casella zero. Da soli, stavolta.",
+     "hy": "Հետ՝ զրո վանդակ։ Այս անգամ՝ մենակ։"
+    },
+    "lost": {
+     "en": "The rock decides. Today it picked us.",
+     "it": "Decide la roccia. Oggi ha scelto noi.",
+     "hy": "Քարն է որոշում։ Այսօր մեզ ընտրեց։"
+    },
+    "draw": {
+     "en": "A draw. Zero and zero. Where everything begins.",
+     "it": "Pareggio. Zero e zero. Dove comincia tutto.",
+     "hy": "Ոչ-ոքի։ Զրո ու զրո։ Որտեղից ամեն ինչ սկսվում է։"
+    }
+   }
+  }
+ ]
+}

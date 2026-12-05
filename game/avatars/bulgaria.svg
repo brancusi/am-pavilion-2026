@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-bulgaria">
+<!-- Bulgaria (The Federation of Minor Practices), talk-shop avatar (inked, hand-drawn; faces left): the Federation's
+     serene spokesperson from 2080, a persona, not a real person. Screen-dark high-collar jacket, a rose-pink lanyard
+     with a little copper ring badge, short silver hair with one aquamarine streak, thin smart-glasses that glow
+     screen-green, and a tablet held up, lit. Moving parts carry the shared av-* classes: av-head, av-mouth, av-brow,
+     av-arm, av-sweat. -->
+<defs>
+  <filter id="bg-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="31" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-bulgaria .bg-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#bg-w)">
+  <!-- high-collar jacket, screen-dark, with a marsh-green seam -->
+  <path class="bg-p" d="M24 240c0-52 14-82 46-92h60c32 10 46 40 46 92z" fill="#1b1b2f"/>
+  <path class="bg-p" d="M76 146c6 8 16 12 24 12s18-4 24-12l2 14c-8 8-18 12-26 12s-18-4-26-12z" fill="#2a2a44"/>
+  <path d="M100 172v68" stroke="#4e6b3a" stroke-width="3" stroke-linecap="round"/>
+  <!-- the lanyard and the copper ring badge -->
+  <path d="M82 158c4 24 10 40 18 50M118 158c-4 24-10 40-18 50" fill="none" stroke="#e75480" stroke-width="4" stroke-linecap="round"/>
+  <circle class="bg-p" cx="100" cy="216" r="11" fill="none" stroke="#b87333" stroke-width="5"/>
+  <circle cx="100" cy="216" r="11" fill="none" stroke="#1b1a17" stroke-width="1.2"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="bg-p" d="M86 124h28v28c-8 4-20 4-28 0z" fill="#d9ab86"/>
+    <!-- face and ear -->
+    <ellipse class="bg-p" cx="96" cy="92" rx="33" ry="40" fill="#ecc6a2"/>
+    <ellipse class="bg-p" cx="127" cy="96" rx="6" ry="9" fill="#d9ab86"/>
+    <!-- short silver hair, swept, one aquamarine streak -->
+    <path class="bg-p" d="M60 90c-6-34 14-54 40-54 26 0 40 18 36 46-4-10-10-16-18-20-14 4-34 6-58 28z" fill="#d8dadf"/>
+    <path d="M78 46c10-4 22-4 32 2" fill="none" stroke="#7fffd4" stroke-width="5" stroke-linecap="round"/>
+    <path d="M70 58c8-6 18-8 26-8" fill="none" stroke="#b9bcc4" stroke-width="2" stroke-linecap="round"/>
+    <!-- thin smart-glasses, lenses glowing screen-green -->
+    <rect x="68" y="84" width="22" height="13" rx="3" fill="#7fffd4" fill-opacity=".35" stroke="#1b1a17" stroke-width="2.4"/>
+    <rect x="94" y="84" width="22" height="13" rx="3" fill="#7fffd4" fill-opacity=".35" stroke="#1b1a17" stroke-width="2.4"/>
+    <path d="M90 90h4M116 89l10 3" stroke="#1b1a17" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="78" cy="91" r="3" fill="#2b2520"/><circle cx="104" cy="91" r="3.2" fill="#2b2520"/>
+    <path class="av-brow bg-p" d="M68 77c5-3 10-3 15-1l-1 3c-4-1-9-1-13 1z" fill="#b9bcc4"/>
+    <path class="av-brow bg-p" d="M95 75c5-2 11-1 15 2l-2 3c-3-2-8-3-12-2z" fill="#b9bcc4"/>
+    <!-- nose -->
+    <path d="M88 99c-4 6-5 9-3 12 2 2 6 2 8 0" fill="none" stroke="#b98a66" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a calm, patient smile (opens when they talk) -->
+    <path class="av-mouth bg-p" d="M75 115c9 3 19 3 27-1-2 8-7 12-14 12s-12-4-13-11z" fill="#7a2f2a"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M56 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up, offering the tablet, lit -->
+  <g class="av-arm">
+    <path class="bg-p" d="M156 184c10 8 12 22 6 32l-40 4c-8-4-8-12-2-16l26-4c0-8 4-14 10-16z" fill="#1b1b2f"/>
+    <g transform="rotate(-14 66 176)">
+      <rect class="bg-p" x="40" y="156" width="52" height="38" rx="4" fill="#1b1b2f"/>
+      <rect x="45" y="161" width="42" height="28" rx="2" fill="#7fffd4"/>
+      <path d="M50 182h10M50 176h20M50 170h14" stroke="#1b1b2f" stroke-width="2.4" stroke-linecap="round"/>
+      <circle cx="78" cy="172" r="5" fill="#e75480"/>
+    </g>
+    <path class="bg-p" d="M90 196c-2-8 4-14 12-14 10 0 22 8 22 14-6 6-24 8-34 0z" fill="#ecc6a2"/>
+  </g>
+</g>
+</svg>

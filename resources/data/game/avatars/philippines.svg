@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-philippines">
+<!-- Philippines (Sea of Love), talk-shop avatar (inked, hand-drawn; faces left): the soft, lyrical mussel philosopher.
+     A rounded bob with a sea-grey streak, dreamy half-closed eyes, a fog-grey linen shirt under a deep-sea-blue
+     shawl, a blue-black mussel-shell brooch; one hand up holding a postcard with a broken horizon drawn on it.
+     Moving parts carry the shared av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="ph-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="83" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-philippines .ph-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#ph-w)">
+  <!-- linen shirt -->
+  <path class="ph-p" d="M26 240c0-52 14-82 46-92h56c32 10 46 40 46 92z" fill="#a8aeb5"/>
+  <path class="ph-p" d="M84 148l16 20 16-20" fill="#d9dee3"/>
+  <!-- the deep-sea shawl -->
+  <path class="ph-p" d="M70 150c-20 8-30 30-32 90h34c-2-34 4-64 14-82z" fill="#1f3a4d"/>
+  <path class="ph-p" d="M130 150c20 8 30 30 32 90h-34c2-34-4-64-14-82z" fill="#1f3a4d"/>
+  <path d="M46 196c6 2 12 2 18 0M50 216c6 2 12 2 18 0M136 196c6 2 12 2 18 0M134 216c6 2 12 2 18 0" fill="none" stroke="#6f8aa0" stroke-width="2" stroke-linecap="round"/>
+  <!-- the mussel brooch -->
+  <path class="ph-p" d="M62 176c-6-8-4-18 4-22 8 2 10 12 6 22-4 4-8 4-10 0z" fill="#23262e"/>
+  <path d="M66 160c0 6 1 12 3 16" fill="none" stroke="#7c8a99" stroke-width="1.6" stroke-linecap="round"/>
+  <g class="av-head">
+    <!-- hair behind -->
+    <path class="ph-p" d="M60 92c-4-38 16-58 40-58 26 0 44 20 40 58 2 18-2 32-8 40-8 0-14-4-16-10h-38c-2 6-8 10-14 10-6-10-8-24-4-40z" fill="#2c2f36"/>
+    <!-- neck -->
+    <path class="ph-p" d="M86 122h28v30c-8 4-20 4-28 0z" fill="#a8774f"/>
+    <!-- face and ear -->
+    <ellipse class="ph-p" cx="96" cy="90" rx="32" ry="38" fill="#c08a60"/>
+    <ellipse class="ph-p" cx="126" cy="96" rx="6" ry="9" fill="#a8774f"/>
+    <!-- bob in front, with a sea-grey streak -->
+    <path class="ph-p" d="M100 46c-24 0-40 14-42 40 10-14 24-24 40-26 10 6 24 8 34 6 4 8 6 14 6 22 4-26-12-42-38-42z" fill="#2c2f36"/>
+    <path d="M104 50c8 2 16 8 20 14" fill="none" stroke="#a8aeb5" stroke-width="4" stroke-linecap="round"/>
+    <path class="ph-p" d="M134 76c6 18 6 40 0 54-6 0-10-4-10-10 6-14 8-28 10-44z" fill="#2c2f36"/>
+    <!-- dreamy half-closed eyes -->
+    <path d="M72 92c3-3 8-3 11 0M95 91c3-3 8-3 11 0" fill="none" stroke="#1b1a17" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M73 93c3 2 7 2 9 0M96 92c3 2 7 2 9 0" fill="#2b2520" stroke="#2b2520" stroke-width="1.6"/>
+    <path class="av-brow ph-p" d="M69 80c4-3 9-3 14-1l-1 3c-4-1-8-1-12 1z" fill="#2c2f36"/>
+    <path class="av-brow ph-p" d="M94 78c5-2 10-1 14 2l-2 3c-3-2-7-3-11-2z" fill="#2c2f36"/>
+    <!-- nose -->
+    <path d="M88 96c-4 6-5 9-3 11 2 2 6 2 8 0" fill="none" stroke="#94643f" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a soft, small smile (opens when they talk) -->
+    <path class="av-mouth ph-p" d="M78 114c7 4 16 4 22 0-2 7-6 10-11 10s-9-3-11-10z" fill="#7a2f2a"/>
+    <!-- a tiny shell earring -->
+    <path class="ph-p" d="M126 108c-3 4-2 9 1 10 3-1 4-6 1-10z" fill="#23262e"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M54 64c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up, a postcard with a broken horizon -->
+  <g class="av-arm">
+    <path class="ph-p" d="M160 178c10 6 14 18 10 30l-36 8c-8-2-10-10-4-16l24-6c0-8 2-14 6-16z" fill="#a8aeb5"/>
+    <path class="ph-p" d="M98 158l40-6 6 34-40 6z" fill="#f3f0ea"/>
+    <path d="M104 178l10-2 2 4 10-2 1 3 12-2" fill="none" stroke="#1f3a4d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M102 172l38-6" fill="none" stroke="#a8aeb5" stroke-width="1.4"/>
+    <path class="ph-p" d="M122 200c-6-2-8-8-4-12 4-4 12-2 14 2z" fill="#c08a60"/>
+  </g>
+</g>
+</svg>

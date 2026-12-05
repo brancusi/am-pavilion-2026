@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-romania">
+<!-- Romania (Black Seas – Scores for the Sonic Eye), talk-shop avatar (inked, hand-drawn; faces left): one of the
+     pavilion's two tidal archivists, a persona. Salt-and-pepper hair blown sideways, half-shut listening eyes, one
+     headphone cup on, a sea-teal oilskin over a midnight-blue roll-neck; holds up a small battered buoy (faded red,
+     rust, barnacles) like a shell to the ear. Moving parts carry the shared av-* classes: av-head, av-mouth, av-brow,
+     av-arm, av-sweat. -->
+<defs>
+  <filter id="ro-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="37" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-romania .ro-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#ro-w)">
+  <!-- oilskin jacket over a roll-neck -->
+  <path class="ro-p" d="M24 240c0-52 14-82 46-92h60c32 10 46 40 46 92z" fill="#2f6f73"/>
+  <path class="ro-p" d="M74 150c6 10 16 14 26 14s20-4 26-14l-6-8H80z" fill="#0b1e2d"/>
+  <path class="ro-p" d="M70 150l12 30-8 4 10 56M130 150l-12 30 8 4-10 56" fill="none"/>
+  <path d="M100 166v74" stroke="#9c9488" stroke-width="2" stroke-dasharray="3 4"/>
+  <path class="ro-p" d="M132 206h22v14h-22z" fill="#265d60"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="ro-p" d="M86 124h28v24c-8 4-20 4-28 0z" fill="#d8ae8a"/>
+    <!-- face and ear -->
+    <ellipse class="ro-p" cx="96" cy="92" rx="33" ry="40" fill="#ebc4a0"/>
+    <ellipse class="ro-p" cx="127" cy="96" rx="6" ry="9" fill="#d8ae8a"/>
+    <!-- salt-and-pepper hair, blown back by a sea wind -->
+    <path class="ro-p" d="M60 84c-6-30 12-50 40-50 14 0 26 4 34 12l14-4-6 12c6 10 6 22 2 34-4-12-10-20-18-24-12 4-30 2-42-6-8 8-16 16-24 26z" fill="#6b6259"/>
+    <path d="M78 46c10-4 24-4 34 2M70 58c8-4 16-6 24-4M112 40c8 2 16 6 22 12" fill="none" stroke="#9c9488" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- headphones: band over the head, one cup on the ear -->
+    <path d="M78 40c20-12 46-8 56 14 4 10 4 22 0 32" fill="none" stroke="#0b1e2d" stroke-width="6" stroke-linecap="round"/>
+    <rect class="ro-p" x="120" y="82" width="16" height="26" rx="7" fill="#0b1e2d"/>
+    <!-- half-shut, listening eyes -->
+    <path d="M73 92c3 3 8 3 11 0M96 92c3 3 9 3 12 0" fill="none" stroke="#1b1a17" stroke-width="2.6" stroke-linecap="round"/>
+    <ellipse cx="78.5" cy="94" rx="2.6" ry="1.8" fill="#2b2520"/><ellipse cx="102" cy="94" rx="2.8" ry="1.8" fill="#2b2520"/>
+    <path class="av-brow ro-p" d="M70 80c4-3 9-4 14-2l-1 4c-4-1-8 0-11 1z" fill="#4a423b"/>
+    <path class="av-brow ro-p" d="M94 78c5-2 11-1 15 2l-2 4c-3-2-8-3-12-2z" fill="#4a423b"/>
+    <!-- nose -->
+    <path d="M88 96c-5 7-6 11-3 13 2 2 6 2 8 0" fill="none" stroke="#b98a66" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a small, patient mouth (opens when they talk) -->
+    <path class="av-mouth ro-p" d="M80 116c6 2 13 2 19-1-2 7-6 10-10 10s-8-3-9-9z" fill="#7a2f2a"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M56 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up, holding a battered buoy to listen -->
+  <g class="av-arm">
+    <path class="ro-p" d="M60 240c-4-24-4-44 2-58l18 4c-2 14-2 34 0 54z" fill="#2f6f73"/>
+    <path class="ro-p" d="M56 186c-8-4-10-14-4-20 6-6 16-4 20 2l-2 18z" fill="#ebc4a0"/>
+    <path class="ro-p" d="M34 140c0-14 10-22 22-22s22 8 22 22v20c0 10-10 16-22 16s-22-6-22-16z" fill="#b5523f"/>
+    <path d="M36 150c12 4 28 4 40 0" fill="none" stroke="#e9e2d6" stroke-width="5"/>
+    <path d="M40 166c6 2 10 0 14 4M62 132c4 4 8 4 10 10" fill="none" stroke="#6b5640" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="46" cy="160" r="2.4" fill="#9c9488" stroke="#1b1a17" stroke-width="1"/><circle cx="68" cy="164" r="2" fill="#9c9488" stroke="#1b1a17" stroke-width="1"/><circle cx="52" cy="168" r="1.8" fill="#9c9488" stroke="#1b1a17" stroke-width="1"/>
+    <path d="M56 118V100M48 118l8-10 8 10" fill="none" stroke="#1b1a17" stroke-width="2.4" stroke-linecap="round"/>
+    <rect class="ro-p" x="51" y="92" width="10" height="10" rx="2" fill="#f2c94c"/>
+  </g>
+</g>
+</svg>

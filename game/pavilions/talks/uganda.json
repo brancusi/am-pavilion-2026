@@ -1,0 +1,1871 @@
+{
+ "id": "uganda",
+ "version": 4,
+ "note": "Talk shop. Them: the Uganda Pavilion's curator as a persona: warm, quick, salesy city ambassador who pours before arguing ('family', 'destination', 'come to Kampala and see'); rattled, refills full cups. Us: Zadik or Aram, short and concrete. Jokes stay on the coffee hour, Robusta and Arabica, the capital-letter title KAMPALA, the 'hill of impalas', the seven artists, the silk and indigo, the Riva and the neighbours' gold. Never the country's economy or poverty, never the tribute to Koyo Kouoh, never any artist's research history; no invented descriptions of specific works. Every line under ~14 words. Three paths: the espresso, the capitals, the impala.",
+ "them": {
+  "avatar": "uganda",
+  "name": {
+   "en": "Uganda",
+   "it": "Uganda",
+   "hy": "Ուգանդա"
+  },
+  "voice": 2,
+  "rate": 1.1
+ },
+ "where": {
+  "en": "Outside the Uganda Pavilion on the Riva, just after coffee hour",
+  "it": "Davanti al Padiglione Uganda sulla Riva, appena dopo l’ora del caffè",
+  "hy": "Ուգանդայի տաղավարի դիմաց՝ Ռիվայի վրա, սուրճի ժամից անմիջապես հետո"
+ },
+ "likes": {
+  "flatter": 0,
+  "needle": 1,
+  "dazzle": -1,
+  "level": 1
+ },
+ "favours": {
+  "zadik": 0,
+  "aram": 1
+ },
+ "crowd": [
+  "tourist",
+  "tourist",
+  "tourist",
+  "tourist",
+  "influencer",
+  "influencer",
+  "influencer",
+  "critic",
+  "critic",
+  "student",
+  "collector",
+  "curator"
+ ],
+ "paths": [
+  {
+   "id": "espresso",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Armenia! Just in time. Coffee hour's over, but for family it never ends.",
+      "it": "Armenia! Giusto in tempo. L'ora del caffè è finita, ma per la famiglia mai.",
+      "hy": "Հայաստա՜ն։ Ճիշտ ժամանակին։ Սուրճի ժամն ավարտվեց, բայց ընտանիքի համար երբեք չի ավարտվում։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We're family now?",
+      "it": "Siamo famiglia, adesso?",
+      "hy": "Հիմա ընտանի՞ք ենք։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "You're holding a cup. That's the paperwork.",
+      "it": "Hai una tazzina in mano. Quella è la pratica.",
+      "hy": "Բաժակ եք բռնել։ Դա է փաստաթուղթը։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "Coffee hour",
+      "it": "L'ora del caffè",
+      "hy": "Սուրճի ժամը"
+     },
+     "them": {
+      "en": "The wall text makes you thirsty. So every visitor gets a cup.",
+      "it": "Il testo in sala fa venire sete. Quindi a ogni visitatore, una tazzina.",
+      "hy": "Պատի տեքստը ծարավեցնում է։ Դրա համար ամեն այցելու բաժակ է ստանում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best coffee in the Biennale. And we've had a lot of bad coffee.",
+         "it": "Il miglior caffè della Biennale. E ne abbiamo bevuto tanto di cattivo.",
+         "hy": "Բիենալեի լավագույն սուրճը։ Իսկ մենք շատ վատ սուրճ ենք խմել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Of course! Venice roasts, Kampala grows. Taste the difference!",
+         "it": "Certo! Venezia tosta, Kampala coltiva. Senti la differenza!",
+         "hy": "Իհարկե՜։ Վենետիկը բովում է, Կամպալան՝ աճեցնում։ Զգացեք տարբերությունը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "I can taste a hill.",
+         "it": "Sento una collina.",
+         "hy": "Բլուր եմ զգում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Nice little coffee.",
+         "it": "Bel caffettino.",
+         "hy": "Լավ սուրճիկ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Little? That's a whole city in a cup. Respect the cup.",
+         "it": "Caffettino? C'è una città intera nella tazza. Rispetto per la tazza.",
+         "hy": "Սուրճի՞կ։ Բաժակում մի ամբողջ քաղաք է։ Հարգեք բաժակը։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Coffee hour on the Riva. Ours tastes of cold plaster.",
+         "it": "L'ora del caffè sulla Riva. Da noi sa di gesso freddo.",
+         "hy": "Սուրճի ժամ Ռիվայի վրա։ Մերը սառը գիպսի համ ունի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you need us. Bring the students. Bring cups.",
+         "it": "Allora avete bisogno di noi. Portate gli studenti. Portate le tazze.",
+         "hy": "Ուրեմն մենք ձեզ պետք ենք։ Ուսանողներին բերեք։ Բաժակներ բերեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Not the plaster ones.",
+         "it": "Non quelle di gesso.",
+         "hy": "Միայն ոչ գիպսե։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Is the art free, or just the coffee?",
+         "it": "L'arte è gratis, o solo il caffè?",
+         "hy": "Արվեստն անվճա՞ր է, թե միայն սուրճը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The coffee comes with the art. Like sugar. Sit.",
+         "it": "Il caffè viene con l'arte. Come lo zucchero. Siediti.",
+         "hy": "Սուրճը արվեստի հետ է գալիս։ Շաքարի պես։ Նստեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice's first coffee house opened in 1683. You've brought the source.",
+         "it": "La prima bottega del caffè di Venezia aprì nel 1683. Voi avete portato la fonte.",
+         "hy": "Վենետիկի առաջին սրճարանը բացվել է 1683-ին։ Դուք աղբյուրն եք բերել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The source! Write that on the sack. Bigger than the title.",
+         "it": "La fonte! Scrivilo sul sacco. Più grande del titolo.",
+         "hy": "Աղբյո՜ւրը։ Պարկի վրա գրեք։ Վերնագրից մեծ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Nothing's bigger than your title.",
+         "it": "Niente è più grande del vostro titolo.",
+         "hy": "Ձեր վերնագրից մեծ բան չկա։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Coffee houses were the public sphere of the eighteenth century, so—",
+         "it": "Le botteghe del caffè erano la sfera pubblica del Settecento, quindi—",
+         "hy": "Սրճարանները տասնութերորդ դարի հանրային ոլորտն էին, ուստի…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Eighteenth century? Drink. It's going cold while you lecture.",
+         "it": "Settecento? Bevi. Si fredda mentre fai lezione.",
+         "hy": "Տասնութերո՞րդ դար։ Խմեք։ Մինչ դասախոսում եք, սառչում է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Every studio day starts with coffee. Then plaster.",
+         "it": "Guarda. Ogni giorno in studio comincia col caffè. Poi il gesso.",
+         "hy": "Նայեք։ Արվեստանոցում ամեն օր սուրճով է սկսվում։ Հետո՝ գիպս։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then we're the same pavilion. Different powder.",
+         "it": "Allora siamo lo stesso padiglione. Polvere diversa.",
+         "hy": "Ուրեմն նույն տաղավարն ենք։ Տարբեր փոշի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Don't mix them up.",
+         "it": "Non confondetele.",
+         "hy": "Միայն չշփոթեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I don't drink coffee, actually.",
+         "it": "In realtà non bevo caffè.",
+         "hy": "Իրականում սուրճ չեմ խմում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not yet. Kampala is patient. One sip. For the photo.",
+         "it": "Non ancora. Kampala è paziente. Un sorso. Per la foto.",
+         "hy": "Դեռ ոչ։ Կամպալան համբերատար է։ Մեկ կում։ Լուսանկարի համար։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Robusta or Arabica",
+      "it": "Robusta o Arabica",
+      "hy": "Ռոբուստա թե արաբիկա"
+     },
+     "them": {
+      "en": "Robusta or Arabica? Choose carefully. We grow both, so we'll know.",
+      "it": "Robusta o Arabica? Scegli bene. Le coltiviamo tutte e due, lo sapremo.",
+      "hy": "Ռոբուստա՞, թե՞ արաբիկա։ Զգույշ ընտրեք։ Երկուսն էլ աճեցնում ենք, կիմանանք։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Both. One for me, one for the work.",
+         "it": "Tutte e due. Una per me, una per l'opera.",
+         "hy": "Երկուսն էլ։ Մեկն ինձ, մեկը՝ գործին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Correct! The work drinks Robusta. Stronger. Longer hours.",
+         "it": "Giusto! L'opera beve Robusta. Più forte. Orari più lunghi.",
+         "hy": "Ճիշտ է։ Գործը ռոբուստա է խմում։ Ավելի թունդ է։ Ավելի երկար օր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Whatever you recommend, chef.",
+         "it": "Quello che consiglia lo chef.",
+         "hy": "Ինչ խորհուրդ կտաք, շեֆ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "I curate shows, I don't wait tables. But… Arabica.",
+         "it": "Curo mostre, non servo ai tavoli. Però… Arabica.",
+         "hy": "Ես ցուցահանդես եմ համադրում, ոչ թե սեղաններ սպասարկում։ Բայց… արաբիկա։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Robusta. Like us. Strong, bitter, keeps working.",
+         "it": "Robusta. Come noi. Forte, amara, non si ferma.",
+         "hy": "Ռոբուստա։ Մեզ պես։ Թունդ, դառը, կանգ չի առնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Bitter? Ha! A plaster studio on Robusta. Family.",
+         "it": "Amara? Ah! Uno studio di gesso a Robusta. Famiglia.",
+         "hy": "Դառը՞։ Հա՜։ Գիպսի արվեստանոց՝ ռոբուստայով։ Ընտանիք է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Isn't it all just coffee?",
+         "it": "Ma non è sempre caffè?",
+         "hy": "Միևնույն սուրճը չէ՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Just coffee! Someone refill this person's cup. Twice.",
+         "it": "Sempre caffè! Qualcuno riempia la tazza a questa persona. Due volte.",
+         "hy": "Միևնույն սու՜րճը։ Մեկն այս մարդու բաժակը լցնի։ Երկու անգամ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Pigment and coffee: both ground, both mixed with water. Like plaster.",
+         "it": "Pigmento e caffè: macinati, mescolati con l'acqua. Come il gesso.",
+         "hy": "Պիգմենտ ու սուրճ՝ երկուսն էլ աղացած, երկուսն էլ ջրով խառնած։ Գիպսի պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "So you're a coffee pavilion! We'll put you on the map.",
+         "it": "Allora siete un padiglione del caffè! Vi mettiamo sulla mappa.",
+         "hy": "Ուրեմն դուք սուրճի տաղավար եք։ Ձեզ քարտեզին կդնենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Next to the hill.",
+         "it": "Accanto alla collina.",
+         "hy": "Բլրի կողքին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Botanically, Coffea canephora is diploid, whereas—",
+         "it": "Botanicamente la Coffea canephora è diploide, mentre—",
+         "hy": "Բուսաբանորեն Coffea canephora-ն դիպլոիդ է, մինչդեռ…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Diploid! Drink first, botany after. That's the rule.",
+         "it": "Diploide! Prima si beve, poi la botanica. È la regola.",
+         "hy": "Դիպլոի՜դ։ Նախ խմում են, հետո՝ բուսաբանություն։ Կանոնն այդպիսին է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly, I can't tell them apart. I just like the cup warm.",
+         "it": "Sinceramente, non le distinguo. Mi piace la tazza calda.",
+         "hy": "Անկեղծ ասած՝ չեմ տարբերում։ Ինձ տաք բաժակն է դուր գալիս։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That's the real answer. Warm cup, open door. Welcome.",
+         "it": "Questa è la risposta giusta. Tazza calda, porta aperta. Benvenuti.",
+         "hy": "Ահա իսկական պատասխանը։ Տաք բաժակ, բաց դուռ։ Բարի գալուստ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Whichever has less caffeine. Long day.",
+         "it": "Quella con meno caffeina. Giornata lunga.",
+         "hy": "Որում քիչ կոֆեին կա։ Երկար օր է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Less caffeine? In the middle of the Biennale? No.",
+         "it": "Meno caffeina? In piena Biennale? No.",
+         "hy": "Քիչ կոֆեի՞ն։ Բիենալեի կեսի՞ն։ Ո՛չ։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The refill",
+      "it": "Il bis",
+      "hy": "Երկրորդ բաժակը"
+     },
+     "them": {
+      "en": "Your cup is empty. In this pavilion, an empty cup is a question.",
+      "it": "La tua tazza è vuota. In questo padiglione, una tazza vuota è una domanda.",
+      "hy": "Ձեր բաժակը դատարկ է։ Այս տաղավարում դատարկ բաժակը հարց է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "And a full one is the answer. Yes, please.",
+         "it": "E una piena è la risposta. Sì, grazie.",
+         "hy": "Իսկ լիքը՝ պատասխանը։ Այո, խնդրում եմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Perfect answer. You'd pass the Kampala exam.",
+         "it": "Risposta perfetta. Passeresti l'esame di Kampala.",
+         "hy": "Կատարյալ պատասխան։ Կամպալայի քննությունը կհանձնեիք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Is there homework?",
+         "it": "Ci sono compiti?",
+         "hy": "Տնային առաջադրանք կա՞։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "You're too kind. Really. Too kind.",
+         "it": "Troppo gentile. Davvero. Troppo.",
+         "hy": "Չափազանց բարի եք։ Իսկապես։ Չափազանց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Too kind is not a thing. Hold the cup still.",
+         "it": "Troppo gentile non esiste. Tieni ferma la tazza.",
+         "hy": "Չափազանց բարի չի լինում։ Բաժակը պինդ բռնեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Third refill. Is this a pavilion or a filling station?",
+         "it": "Terzo bis. È un padiglione o un distributore?",
+         "hy": "Երրորդ բաժակը։ Սա տաղավա՞ր է, թե՞ լցակայան։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Both! Art and fuel. Very contemporary.",
+         "it": "Tutti e due! Arte e carburante. Molto contemporaneo.",
+         "hy": "Երկուսն էլ։ Արվեստ ու վառելիք։ Շատ ժամանակակից է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our students run on biscuits.",
+         "it": "I nostri studenti vanno a biscotti.",
+         "hy": "Մեր ուսանողները թխվածքաբլիթով են աշխատում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Do people actually look at the art?",
+         "it": "Ma la gente guarda davvero l'arte?",
+         "hy": "Մարդիկ իսկապե՞ս նայում են արվեստին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Between sips, yes. Very carefully. Refill?",
+         "it": "Tra un sorso e l'altro, sì. Con molta cura. Un altro?",
+         "hy": "Կումերի արանքում՝ այո։ Շատ ուշադիր։ Էլի՞ լցնեմ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "In 1600s Venice, coffee was sold as medicine. You sell it as art.",
+         "it": "Nella Venezia del Seicento il caffè si vendeva come medicina. Voi come arte.",
+         "hy": "17-րդ դարի Վենետիկում սուրճը դեղի պես էին վաճառում։ Դուք՝ արվեստի պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Art is medicine! Two cups, seven artists, call me in the morning.",
+         "it": "L'arte è medicina! Due tazzine, sette artisti, mi chiami domattina.",
+         "hy": "Արվեստը դեղ է։ Երկու բաժակ, յոթ արվեստագետ, առավոտյան զանգեք ինձ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Hospitality as relational aesthetics, in the lineage of—",
+         "it": "L'ospitalità come estetica relazionale, nella linea di—",
+         "hy": "Հյուրընկալությունը՝ որպես հարաբերական էսթետիկա, այն ավանդույթով, որ…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Relational! Yes. We relate. With cups. Hold out yours.",
+         "it": "Relazionale! Sì. Ci relazioniamo. Con le tazze. Porgi la tua.",
+         "hy": "Հարաբերակա՜ն։ Այո։ Հարաբերվում ենք։ Բաժակներով։ Ձերը մեկնեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. No more coffee. But I'll stay and look properly.",
+         "it": "Guarda. Basta caffè. Ma resto e guardo come si deve.",
+         "hy": "Նայեք։ Էլ սուրճ չեմ ուզում։ Բայց կմնամ ու լավ կնայեմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Oh. That's better than a refill. Come, start with the indigo.",
+         "it": "Oh. Meglio di un bis. Vieni, comincia dall'indaco.",
+         "hy": "Օ՜։ Դա երկրորդ բաժակից լավ է։ Եկեք, ինդիգոյից սկսեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "No more, thanks. I'll be up all night.",
+         "it": "Basta, grazie. Non dormirò stanotte.",
+         "hy": "Էլ պետք չէ, շնորհակալություն։ Ամբողջ գիշեր չեմ քնի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Up all night? In Venice? You'll thank me.",
+         "it": "In piedi tutta la notte? A Venezia? Mi ringrazierai.",
+         "hy": "Ամբողջ գիշե՞ր։ Վենետիկո՞ւմ։ Շնորհակալ կլինեք ինձ։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come to Kampala and see. Bring the block. We'll bring the cups.",
+     "it": "Venite a Kampala e vedrete. Portate il blocco. Noi le tazze.",
+     "hy": "Եկեք Կամպալա ու տեսեք։ Բլոկը բերեք։ Մենք բաժակները կբերենք։"
+    },
+    "room": {
+     "en": "Fine, the crowd's yours. They're all still holding our cups.",
+     "it": "Va bene, la folla è vostra. Hanno ancora tutti le nostre tazze.",
+     "hy": "Լավ, ամբոխը ձերն է։ Բոլորը դեռ մեր բաժակներն են բռնած։"
+    },
+    "friends": {
+     "en": "You lost the crowd. Still family. Cup?",
+     "it": "Avete perso la folla. Restate famiglia. Tazzina?",
+     "hy": "Ամբոխը կորցրիք։ Բայց ընտանիք եք։ Բաժա՞կ։"
+    },
+    "cold": {
+     "en": "Your cup's empty. And now, so is my patience.",
+     "it": "La tua tazza è vuota. E ora anche la mia pazienza.",
+     "hy": "Ձեր բաժակը դատարկ է։ Հիմա՝ նաև իմ համբերությունը։"
+    },
+    "lost": {
+     "en": "The coffee wins. On the Riva, it always wins.",
+     "it": "Vince il caffè. Sulla Riva vince sempre.",
+     "hy": "Սուրճը հաղթեց։ Ռիվայի վրա միշտ հաղթում է։"
+    },
+    "draw": {
+     "en": "A draw. Like coffee and milk. Better together.",
+     "it": "Pareggio. Come caffè e latte. Meglio insieme.",
+     "hy": "Ոչ-ոքի։ Սուրճի ու կաթի պես։ Միասին ավելի լավ է։"
+    }
+   }
+  },
+  {
+   "id": "capitals",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Armenia! Read the title. KAMPALA. All capitals. Readable from the boat.",
+      "it": "Armenia! Leggi il titolo. KAMPALA. Tutto maiuscolo. Si legge dal vaporetto.",
+      "hy": "Հայաստա՜ն։ Կարդացեք վերնագիրը։ ԿԱՄՊԱԼԱ։ Բոլորը գլխատառ։ Նավակից էլ է երևում։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We read it from the Arsenale.",
+      "it": "Noi l'abbiamo letto dall'Arsenale.",
+      "hy": "Մենք Արսենալեից կարդացինք։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Perfect. That was the brief.",
+      "it": "Perfetto. Era quello l'obiettivo.",
+      "hy": "Հիանալի։ Հենց դա էր նպատակը։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The title",
+      "it": "Il titolo",
+      "hy": "Վերնագիրը"
+     },
+     "them": {
+      "en": "Other pavilions write poems for titles. We wrote a city. In capitals.",
+      "it": "Gli altri padiglioni scrivono poesie come titoli. Noi una città. In maiuscolo.",
+      "hy": "Ուրիշները վերնագրի տեղ բանաստեղծություն են գրում։ Մենք՝ քաղաք։ Գլխատառերով։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "One word. No colon, no subtitle. The bravest title here.",
+         "it": "Una parola. Niente due punti, niente sottotitolo. Il titolo più coraggioso qui.",
+         "hy": "Մեկ բառ։ Ո՛չ երկու կետ, ո՛չ ենթավերնագիր։ Այստեղի ամենահամարձակ վերնագիրը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No subtitle! Finally someone noticed what we didn't write.",
+         "it": "Niente sottotitolo! Finalmente qualcuno nota cosa non abbiamo scritto.",
+         "hy": "Ենթավերնագիր չկա՜։ Վերջապես մեկը նկատեց, թե ինչ չենք գրել։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely font.",
+         "it": "Bel carattere.",
+         "hy": "Գեղեցիկ տառատեսակ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The font is not the point. The city is the point.",
+         "it": "Il carattere non conta. Conta la città.",
+         "hy": "Տառատեսակը կարևոր չէ։ Քաղաքն է կարևոր։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "In capitals. Is the title shouting, or just excited?",
+         "it": "In maiuscolo. Il titolo urla o è solo emozionato?",
+         "hy": "Գլխատառերով։ Վերնագիրը գոռո՞ւմ է, թե՞ ուղղակի ոգևորված է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Excited! A city should be excited. Venice whispers. We wave.",
+         "it": "Emozionato! Una città deve emozionarsi. Venezia sussurra. Noi salutiamo.",
+         "hy": "Ոգևորված։ Քաղաքը պետք է ոգևորված լինի։ Վենետիկը շշնջում է, մենք՝ ձեռքով անում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "From the Riva. Everyone sees.",
+         "it": "Dalla Riva. Lo vedono tutti.",
+         "hy": "Ռիվայից։ Բոլորը տեսնում են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Did you run out of title?",
+         "it": "Avete finito i titoli?",
+         "hy": "Վերնագրերը վերջացա՞ն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We ran out of space! A city doesn't fit in a subtitle.",
+         "it": "Abbiamo finito lo spazio! Una città non entra in un sottotitolo.",
+         "hy": "Տեղը վերջացավ։ Քաղաքը ենթավերնագրի մեջ չի տեղավորվում։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice's printers gave us italics. You went the other way: capitals.",
+         "it": "I tipografi veneziani ci hanno dato il corsivo. Voi al contrario: maiuscole.",
+         "hy": "Վենետիկյան տպագրիչները մեզ շեղատառ տվեցին։ Դուք հակառակ կողմ գնացիք՝ գլխատառեր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Italics lean. Capitals stand up. A city stands up.",
+         "it": "Il corsivo si inclina. Il maiuscolo sta dritto. Una città sta dritta.",
+         "hy": "Շեղատառը թեքվում է։ Գլխատառը կանգնած է։ Քաղաքը կանգնած է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Like a block.",
+         "it": "Come un blocco.",
+         "hy": "Բլոկի պես։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The proper noun as artwork. Conceptual art did this in the sixties—",
+         "it": "Il nome proprio come opera. L'arte concettuale lo faceva negli anni Sessanta—",
+         "hy": "Հատուկ անունը՝ որպես արվեստի գործ։ Կոնցեպտուալ արվեստը վաթսունականներին…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The sixties? Kampala is older. Have a cup.",
+         "it": "Gli anni Sessanta? Kampala è più vecchia. Prendi una tazzina.",
+         "hy": "Վաթսունականնե՞րը։ Կամպալան ավելի հին է։ Մի բաժակ վերցրեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. One name, said loud. I get it. We just say 'plaster'.",
+         "it": "Guarda. Un nome, detto forte. Capisco. Noi diciamo solo 'gesso'.",
+         "hy": "Նայեք։ Մեկ անուն՝ բարձրաձայն։ Հասկանում եմ։ Մենք ուղղակի «գիպս» ենք ասում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Say it in capitals. PLASTER. See? Destination.",
+         "it": "Dillo in maiuscolo. GESSO. Visto? Destinazione.",
+         "hy": "Գլխատառերով ասեք՝ ԳԻՊՍ։ Տեսա՞ք։ Նպատակակետ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "At first I thought it was a travel poster.",
+         "it": "All'inizio pensavo fosse un manifesto turistico.",
+         "hy": "Սկզբում կարծեցի՝ զբոսաշրջային պաստառ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It is! Art and travel. Both welcome. Both caffeinated.",
+         "it": "Lo è! Arte e viaggio. Benvenuti entrambi. Entrambi col caffè.",
+         "hy": "Հենց այդպես է։ Արվեստ ու ճամփորդություն։ Երկուսն էլ բարի գալուստ։ Երկուսն էլ՝ սուրճով։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Seven artists",
+      "it": "Sette artisti",
+      "hy": "Յոթ արվեստագետ"
+     },
+     "them": {
+      "en": "Seven artists, one city. Like a family dinner. Everyone talks at once.",
+      "it": "Sette artisti, una città. Come una cena di famiglia. Parlano tutti insieme.",
+      "hy": "Յոթ արվեստագետ, մեկ քաղաք։ Ընտանեկան ընթրիքի պես։ Բոլորը միաժամանակ են խոսում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Seven voices and the room still makes sense. That's curating.",
+         "it": "Sette voci e la sala ha ancora senso. Questa è curatela.",
+         "hy": "Յոթ ձայն, ու սրահը դեռ իմաստ ունի։ Ահա թե ինչ է համադրումը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Thank you! Nobody thanks the curator. I'll pour you two.",
+         "it": "Grazie! Nessuno ringrazia chi cura. Te ne verso due.",
+         "hy": "Շնորհակալությո՜ւն։ Համադրողին ոչ ոք շնորհակալություն չի ասում։ Երկու բաժակ կլցնեմ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Seven! That must be so much fun.",
+         "it": "Sette! Che divertimento.",
+         "hy": "Յո՜թ։ Երևի շատ զվարճալի է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Fun? Seven shipping crates. Seven sets of labels. Fun.",
+         "it": "Divertimento? Sette casse. Sette serie di didascalie. Divertimento.",
+         "hy": "Զվարճալի՞։ Յոթ արկղ։ Յոթ տեսակ պիտակ։ Շատ զվարճալի։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Seven artists, one name on the door. Who got the capitals?",
+         "it": "Sette artisti, un nome sulla porta. A chi le maiuscole?",
+         "hy": "Յոթ արվեստագետ, դռան վրա մեկ անուն։ Գլխատառերն ո՞ւմ բաժին հասան։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The city! Nobody argues with the city. Clever, no?",
+         "it": "Alla città! Con la città non si litiga. Furbo, no?",
+         "hy": "Քաղաքին։ Քաղաքի հետ ոչ ոք չի վիճում։ Խելացի է, չէ՞։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Very clever.",
+         "it": "Furbissimo.",
+         "hy": "Շատ խելացի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Seven? We carry our whole show on one back.",
+         "it": "Sette? Noi la mostra la portiamo su una schiena.",
+         "hy": "Յո՞թ։ Մենք ամբողջ ցուցահանդեսը մի մեջքի վրա ենք տանում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "One back! We have seven. And a coffee break.",
+         "it": "Una schiena! Noi ne abbiamo sette. E la pausa caffè.",
+         "hy": "Մեկ մեջք։ Մենք յոթն ունենք։ Ու սուրճի ընդմիջում։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venetian workshops were families too. Many hands, one name.",
+         "it": "Anche le botteghe veneziane erano famiglie. Tante mani, un nome.",
+         "hy": "Վենետիկյան արհեստանոցներն էլ էին ընտանիքներ։ Շատ ձեռքեր, մեկ անուն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Family! You said family! We're in the same business.",
+         "it": "Famiglia! Hai detto famiglia! Facciamo lo stesso mestiere.",
+         "hy": "Ընտանի՜ք։ Ասացիք՝ ընտանիք։ Նույն գործն ենք անում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Tintoretto had his children in the workshop.",
+         "it": "Tintoretto aveva i figli in bottega.",
+         "hy": "Տինտորետտոյի արհեստանոցում իր երեխաներն էին աշխատում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Group shows dissolve authorship into a network of—",
+         "it": "Le collettive dissolvono l'autorialità in una rete di—",
+         "hy": "Խմբային ցուցահանդեսները հեղինակությունը լուծում են մի ցանցի մեջ…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Network? It's a family. Networks don't share coffee.",
+         "it": "Rete? È una famiglia. Le reti non si dividono il caffè.",
+         "hy": "Ցա՞նց։ Ընտանիք է։ Ցանցերը սուրճ չեն կիսում։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Our students work like that. Everyone at one table.",
+         "it": "Guarda. I nostri studenti lavorano così. Tutti allo stesso tavolo.",
+         "hy": "Նայեք։ Մեր ուսանողներն այդպես են աշխատում։ Բոլորը մեկ սեղանի շուրջ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "One table! That's the whole show. Can I borrow that?",
+         "it": "Un tavolo! È tutta la mostra. Posso prenderla in prestito?",
+         "hy": "Մեկ սեղան։ Ամբողջ ցուցահանդեսը դա է։ Կարո՞ղ եմ փոխ վերցնել։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Pay in coffee.",
+         "it": "Pagami in caffè.",
+         "hy": "Սուրճով վճարեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I couldn't tell where one artist ended.",
+         "it": "Non capivo dove finiva un artista.",
+         "hy": "Չէի հասկանում՝ որտեղ է մի արվեստագետն ավարտվում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That's a city! Where does a neighbourhood end? Nobody knows.",
+         "it": "È una città! Dove finisce un quartiere? Nessuno lo sa.",
+         "hy": "Քաղաք է։ Որտե՞ղ է թաղամասն ավարտվում։ Ոչ ոք չգիտի։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The destination",
+      "it": "La destinazione",
+      "hy": "Նպատակակետը"
+     },
+     "them": {
+      "en": "This isn't a show. It's an invitation. Kampala: art and coffee destination.",
+      "it": "Non è una mostra. È un invito. Kampala: meta d'arte e di caffè.",
+      "hy": "Սա ցուցահանդես չէ։ Հրավեր է։ Կամպալա՝ արվեստի ու սուրճի նպատակակետ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best invitation in Venice. Most only invite you to the bar.",
+         "it": "Il miglior invito di Venezia. Gli altri ti invitano solo al bar.",
+         "hy": "Վենետիկի լավագույն հրավերը։ Ուրիշները միայն բար են հրավիրում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We are the bar! And the city. Two in one.",
+         "it": "Noi siamo il bar! E la città. Due in uno.",
+         "hy": "Մենք ենք բարը։ Ու քաղաքը։ Երկուսը՝ մեկում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I'll put it on my list.",
+         "it": "Lo metto in lista.",
+         "hy": "Ցուցակիս մեջ կգրեմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "List? Lists are for later. Book now. Figuratively.",
+         "it": "In lista? Le liste sono per dopo. Prenota ora. In senso figurato.",
+         "hy": "Ցուցա՞կ։ Ցուցակները հետոյի համար են։ Հիմա ամրագրեք։ Փոխաբերական իմաստով։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Is this a pavilion or a travel-fair stand?",
+         "it": "È un padiglione o uno stand di fiera turistica?",
+         "hy": "Սա տաղավա՞ր է, թե՞ զբոսաշրջային ցուցահանդեսի կրպակ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Both! And our stand has better art than the fair.",
+         "it": "Tutti e due! E il nostro stand ha arte migliore della fiera.",
+         "hy": "Երկուսն էլ։ Ու մեր կրպակի արվեստն ավելի լավն է, քան ցուցահանդեսինը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And better coffee.",
+         "it": "E caffè migliore.",
+         "hy": "Ու ավելի լավ սուրճ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Do you get commission on flights?",
+         "it": "Prendete una percentuale sui voli?",
+         "hy": "Թռիչքներից տոկոս ստանո՞ւմ եք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We get commission on joy. Paid in cups. Sit.",
+         "it": "Prendiamo la percentuale sulla gioia. Pagata in tazzine. Siediti.",
+         "hy": "Ուրախությունից ենք տոկոս ստանում։ Վճարվում է բաժակներով։ Նստեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice invented the destination. The Grand Tour was its wall text.",
+         "it": "Venezia ha inventato la meta turistica. Il Grand Tour era il suo testo in sala.",
+         "hy": "Վենետիկն է հորինել նպատակակետը։ «Գրանդ թուրը» նրա պատի տեքստն էր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "So we're in the right city to learn. Taking notes!",
+         "it": "Quindi siamo nella città giusta per imparare. Prendo appunti!",
+         "hy": "Ուրեմն սովորելու համար ճիշտ քաղաքում ենք։ Նշումներ եմ անում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Place-making through art is a strategy that—",
+         "it": "Il place-making attraverso l'arte è una strategia che—",
+         "hy": "Արվեստով վայր կերտելը ռազմավարություն է, որը…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Strategy, strategy. Come and see! That's the strategy.",
+         "it": "Strategia, strategia. Vieni a vedere! Ecco la strategia.",
+         "hy": "Ռազմավարություն, ռազմավարություն։ Եկեք ու տեսեք։ Ահա ռազմավարությունը։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. You made me want to go. That's the whole job.",
+         "it": "Guarda. Mi hai fatto venire voglia di andarci. È tutto il lavoro.",
+         "hy": "Նայեք։ Ստիպեցիք, որ ուզենամ գնալ։ Ամբողջ աշխատանքը դա է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then come to Kampala and see. I'll meet you with a cup.",
+         "it": "Allora vieni a Kampala e vedrai. Ti aspetto con una tazzina.",
+         "hy": "Ուրեմն եկեք Կամպալա ու տեսեք։ Բաժակով կդիմավորեմ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, this year I haven't been anywhere but here.",
+         "it": "Sinceramente, quest'anno non mi sono mosso da qui.",
+         "hy": "Անկեղծ ասած՝ այս տարի այստեղից ոչ մի տեղ չեմ գնացել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then start small. The door, the cup, the indigo. Then a plane.",
+         "it": "Allora comincia in piccolo. La porta, la tazza, l'indaco. Poi l'aereo.",
+         "hy": "Ուրեմն փոքրից սկսեք։ Դուռը, բաժակը, ինդիգոն։ Հետո՝ ինքնաթիռը։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come to KAMPALA and see. Capitals. We'll wave from the airport.",
+     "it": "Venite a KAMPALA e vedrete. Maiuscolo. Vi salutiamo dall'aeroporto.",
+     "hy": "Եկեք ԿԱՄՊԱԼԱ ու տեսեք։ Գլխատառերով։ Օդանավակայանից ձեռքով կանենք։"
+    },
+    "room": {
+     "en": "The crowd's yours. In small letters. For now.",
+     "it": "La folla è vostra. In minuscolo. Per ora.",
+     "hy": "Ամբոխը ձերն է։ Փոքրատառերով։ Առայժմ։"
+    },
+    "friends": {
+     "en": "You lost, but you read the title. Family.",
+     "it": "Avete perso, ma avete letto il titolo. Famiglia.",
+     "hy": "Պարտվեցիք, բայց վերնագիրը կարդացիք։ Ընտանիք եք։"
+    },
+    "cold": {
+     "en": "Wow. That was lower case. Very lower case.",
+     "it": "Wow. Era minuscolo. Molto minuscolo.",
+     "hy": "Վա՜յ։ Դա փոքրատառ էր։ Շատ փոքրատառ։"
+    },
+    "lost": {
+     "en": "KAMPALA wins. You can read it from the boat.",
+     "it": "Vince KAMPALA. Si legge dal vaporetto.",
+     "hy": "ԿԱՄՊԱԼԱՆ հաղթեց։ Նավակից էլ է երևում։"
+    },
+    "draw": {
+     "en": "A draw. Two names, same size. Fair.",
+     "it": "Pareggio. Due nomi, stessa misura. Giusto.",
+     "hy": "Ոչ-ոքի։ Երկու անուն, նույն չափի։ Արդար է։"
+    }
+   }
+  },
+  {
+   "id": "impala",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Armenia! Do you know what Kampala means? Hill of impalas.",
+      "it": "Armenia! Sai cosa vuol dire Kampala? Collina degli impala.",
+      "hy": "Հայաստա՜ն։ Գիտե՞ք՝ ինչ է նշանակում Կամպալա։ Իմպալաների բլուր։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We have pigeons. No hill.",
+      "it": "Noi abbiamo piccioni. Niente collina.",
+      "hy": "Մենք աղավնիներ ունենք։ Բլուր չկա։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Pigeons are a start. Coffee?",
+      "it": "I piccioni sono un inizio. Caffè?",
+      "hy": "Աղավնիները սկիզբ են։ Սու՞րճ։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The impalas",
+      "it": "Gli impala",
+      "hy": "Իմպալաները"
+     },
+     "them": {
+      "en": "Kampala began as a royal hunting ground. Hill of impalas. Now: of artists.",
+      "it": "Kampala nacque come riserva di caccia reale. Collina degli impala. Ora: degli artisti.",
+      "hy": "Կամպալան սկսվել է որպես արքայական որսատեղի։ Իմպալաների բլուր։ Հիմա՝ արվեստագետների։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Hill of impalas! Best city name in this whole Biennale.",
+         "it": "Collina degli impala! Il nome di città più bello della Biennale.",
+         "hy": "Իմպալաների բլուր։ Այս Բիենալեի ամենագեղեցիկ քաղաքանունը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Best name! Put that on a poster.",
+         "it": "Il nome più bello! Mettilo su un manifesto.",
+         "hy": "Ամենագեղեցիկ անունը։ Պաստառի վրա գրեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "In capitals.",
+         "it": "In maiuscolo.",
+         "hy": "Գլխատառերով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Impalas! How cute.",
+         "it": "Impala! Che carini.",
+         "hy": "Իմպալաներ։ Ինչ սիրունիկ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Cute? They jump three metres. Respect the impala.",
+         "it": "Carini? Saltano tre metri. Rispetto per l'impala.",
+         "hy": "Սիրունի՞կ։ Երեք մետր են ցատկում։ Հարգեք իմպալային։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A hunting ground, now a gallery. Still hunting. Collectors, this time.",
+         "it": "Riserva di caccia, ora galleria. Si caccia ancora. Collezionisti, stavolta.",
+         "hy": "Որսատեղի էր, հիմա՝ պատկերասրահ։ Էլի որս է։ Այս անգամ՝ կոլեկցիոներների։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ha! Collectors are easier. They come to the coffee.",
+         "it": "Ah! I collezionisti sono più facili. Vengono da soli al caffè.",
+         "hy": "Հա՜։ Կոլեկցիոներներն ավելի հեշտ են։ Իրենք են գալիս սուրճի մոտ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Like pigeons.",
+         "it": "Come i piccioni.",
+         "hy": "Աղավնիների պես։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Any actual impalas inside?",
+         "it": "Ci sono impala veri, dentro?",
+         "hy": "Ներսում իսկական իմպալաներ կա՞ն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Venice said no. Twice. We brought coffee instead.",
+         "it": "Venezia ha detto no. Due volte. Abbiamo portato il caffè.",
+         "hy": "Վենետիկն ասաց՝ ոչ։ Երկու անգամ։ Փոխարենը սուրճ բերեցինք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Rome had seven hills. So did old Kampala. And you brought seven artists.",
+         "it": "Roma aveva sette colli. Anche la vecchia Kampala. E voi portate sette artisti.",
+         "hy": "Հռոմը յոթ բլուր ուներ։ Հին Կամպալան էլ։ Ու դուք յոթ արվեստագետ եք բերել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "One artist per hill! We didn't plan it. We'll say we did.",
+         "it": "Un artista per colle! Non era voluto. Diremo che lo era.",
+         "hy": "Մեկ արվեստագետ՝ մեկ բլրին։ Չէինք ծրագրել։ Կասենք, որ ծրագրել ենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The impala, Aepyceros melampus, is a medium-sized antelope that—",
+         "it": "L'impala, Aepyceros melampus, è un'antilope di taglia media che—",
+         "hy": "Իմպալան՝ Aepyceros melampus-ը, միջին չափի անտիլոպ է, որը…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Latin! At coffee hour! Please. Drink.",
+         "it": "Il latino! All'ora del caffè! Ti prego. Bevi.",
+         "hy": "Լատիներե՜ն։ Սուրճի ժամի՜ն։ Խնդրում եմ։ Խմեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. We work in a shipyard. Cities find new jobs for old ground.",
+         "it": "Guarda. Lavoriamo in un cantiere navale. Le città danno lavori nuovi ai posti vecchi.",
+         "hy": "Նայեք։ Մենք նավաշինարանում ենք աշխատում։ Քաղաքները հին հողին նոր գործ են գտնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "New jobs for old ground. Yes. That's KAMPALA in one line.",
+         "it": "Lavori nuovi ai posti vecchi. Sì. È KAMPALA in una riga.",
+         "hy": "Հին հողին՝ նոր գործ։ Այո։ Սա ԿԱՄՊԱԼԱՆ է մեկ տողում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I didn't know that, honestly.",
+         "it": "Non lo sapevo, sinceramente.",
+         "hy": "Անկեղծ ասած՝ չգիտեի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody does! That's why we're here. Next fact: Robusta.",
+         "it": "Nessuno lo sa! Per questo siamo qui. Prossimo fatto: Robusta.",
+         "hy": "Ոչ ոք չգիտի։ Դրա համար ենք այստեղ։ Հաջորդ փաստը՝ ռոբուստա։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Silk and indigo",
+      "it": "Seta e indaco",
+      "hy": "Մետաքս ու ինդիգո"
+     },
+     "them": {
+      "en": "Hand-embroidered silk. Indigo. Every stitch by hand. Don't touch. Look closer.",
+      "it": "Seta ricamata a mano. Indaco. Ogni punto a mano. Non toccare. Guarda meglio.",
+      "hy": "Ձեռքով ասեղնագործված մետաքս։ Ինդիգո։ Ամեն կար՝ ձեռքով։ Մի դիպչեք։ Մոտիկից նայեք։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "That indigo is the deepest blue on the Riva. Lagoon included.",
+         "it": "Quell'indaco è il blu più profondo della Riva. Laguna compresa.",
+         "hy": "Այդ ինդիգոն Ռիվայի ամենախոր կապույտն է։ Ծովածոցն էլ հետը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Lagoon included! I'm telling everyone you said that.",
+         "it": "Laguna compresa! Lo dico a tutti che l'hai detto.",
+         "hy": "Ծովածոցն էլ հե՜տը։ Բոլորին կասեմ, որ դա դուք ասացիք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So delicate. Like a scarf.",
+         "it": "Così delicata. Come una sciarpa.",
+         "hy": "Այնքան նուրբ է։ Շարֆի պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A scarf? It's a work. Wear your own.",
+         "it": "Una sciarpa? È un'opera. Indossa la tua.",
+         "hy": "Շա՞րֆ։ Արվեստի գործ է։ Ձերը կրեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Every stitch by hand. And the wall text? Also by hand?",
+         "it": "Ogni punto a mano. E il testo in sala? Anche quello a mano?",
+         "hy": "Ամեն կար՝ ձեռքով։ Իսկ պատի տեքստը։ Այն էլ ձեռքո՞վ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "By coffee. Three cups a paragraph.",
+         "it": "A caffè. Tre tazzine a paragrafo.",
+         "hy": "Սուրճով։ Երեք բաժակ՝ ամեն պարբերության համար։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It shows. Very awake.",
+         "it": "Si vede. Sveglissimo.",
+         "hy": "Երևում է։ Շատ զվարթ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Silk and coffee. Bit of a mixed message.",
+         "it": "Seta e caffè. Messaggio un po' confuso.",
+         "hy": "Մետաքս ու սուրճ։ Մի քիչ խառը ուղերձ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Mixed? Like a city! Silk, coffee, art. Sit down.",
+         "it": "Confuso? Come una città! Seta, caffè, arte. Siediti.",
+         "hy": "Խառը՞։ Քաղաքի պես։ Մետաքս, սուրճ, արվեստ։ Նստեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice grew rich on dyed cloth. Indigo came through here.",
+         "it": "Venezia si arricchì con le stoffe tinte. L'indaco passava di qui.",
+         "hy": "Վենետիկը ներկված կտորով հարստացավ։ Ինդիգոն այստեղով էր անցնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "So indigo's an old Venetian regular. Welcome back!",
+         "it": "Quindi l'indaco è un vecchio cliente di Venezia. Bentornato!",
+         "hy": "Ուրեմն ինդիգոն Վենետիկի հին հաճախորդն է։ Բարի վերադարձ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Through the Rialto, probably.",
+         "it": "Passando da Rialto, probabilmente.",
+         "hy": "Ռիալտոյով, հավանաբար։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Embroidery was long dismissed as craft, a gendered hierarchy—",
+         "it": "Il ricamo fu a lungo liquidato come artigianato, una gerarchia di genere—",
+         "hy": "Ասեղնագործությունը երկար համարվում էր արհեստ, գենդերային հիերարխիա…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Long dismissed. Not here. Here it gets the best wall.",
+         "it": "A lungo liquidato. Non qui. Qui ha la parete migliore.",
+         "hy": "Երկար ժամանակ՝ այո։ Այստեղ՝ ոչ։ Այստեղ լավագույն պատն է ստանում։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Stitching's like casting. Slow, by hand, nobody sees the hours.",
+         "it": "Guarda. Ricamare è come colare. Lento, a mano, le ore non si vedono.",
+         "hy": "Նայեք։ Ասեղնագործելը ձուլելու պես է։ Դանդաղ, ձեռքով, ժամերը չեն երևում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody sees the hours. Except us. We count in cups.",
+         "it": "Le ore non si vedono. Tranne da noi. Le contiamo a tazzine.",
+         "hy": "Ժամերը չեն երևում։ Բացի մեզնից։ Մենք բաժակներով ենք հաշվում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I'd be scared to stand too close.",
+         "it": "Avrei paura di avvicinarmi troppo.",
+         "hy": "Կվախենայի շատ մոտ կանգնել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Closer! Without the cup. The cup stays here.",
+         "it": "Più vicino! Senza tazza. La tazza resta qui.",
+         "hy": "Ավելի մո՜տ։ Առանց բաժակի։ Բաժակը մնում է այստեղ։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The neighbours",
+      "it": "I vicini",
+      "hy": "Հարևանները"
+     },
+     "them": {
+      "en": "Senegal next door brought gold. We brought coffee. Breakfast is sorted.",
+      "it": "Il Senegal accanto ha portato l'oro. Noi il caffè. La colazione è servita.",
+      "hy": "Կողքի Սենեգալը ոսկի է բերել։ Մենք՝ սուրճ։ Նախաճաշը պատրաստ է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best building on the Riva. Gold and coffee, one palazzo.",
+         "it": "Il palazzo migliore della Riva. Oro e caffè, sotto lo stesso tetto.",
+         "hy": "Ռիվայի լավագույն շենքը։ Ոսկի ու սուրճ՝ մեկ պալացոյում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "One palazzo! We share the Riva. Not the coffee. Joking!",
+         "it": "Lo stesso tetto! Dividiamo la Riva. Il caffè no. Scherzo!",
+         "hy": "Մեկ պալացո։ Ռիվան կիսում ենք։ Սուրճը՝ ոչ։ Կատակում եմ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Your neighbours are lovely too.",
+         "it": "Anche i vostri vicini sono adorabili.",
+         "hy": "Ձեր հարևաններն էլ են հրաշալի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Lovely, yes. But you're standing at OUR door.",
+         "it": "Adorabili, sì. Ma sei alla NOSTRA porta.",
+         "hy": "Հրաշալի են, այո։ Բայց դուք ՄԵՐ դռան մոտ եք կանգնած։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Gold next door. Do people come in here to recover?",
+         "it": "Oro accanto. La gente viene qui a riprendersi?",
+         "hy": "Կողքը ոսկի է։ Մարդիկ այստեղ ուշքի գալո՞ւ են գալիս։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Exactly! Dazzled there, caffeinated here. Full service.",
+         "it": "Esatto! Abbagliati di là, caffeinati di qua. Servizio completo.",
+         "hy": "Ճիշտ այդպես։ Այնտեղ՝ շլացած, այստեղ՝ սուրճով լիցքավորված։ Լիարժեք սպասարկում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Like a pit stop.",
+         "it": "Come un pit stop.",
+         "hy": "Պիտ-ստոպի պես։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Do you ever borrow their gold?",
+         "it": "Prendete mai in prestito il loro oro?",
+         "hy": "Երբևէ նրանց ոսկին փոխ վերցնո՞ւմ եք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We borrow their visitors. The gold stays. Visitors leave with cups.",
+         "it": "Prendiamo in prestito i visitatori. L'oro resta. Loro escono con le tazzine.",
+         "hy": "Նրանց այցելուներին ենք փոխ վերցնում։ Ոսկին մնում է։ Այցելուները բաժակներով են դուրս գալիս։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The Riva was Venice's front door. Every cargo landed here.",
+         "it": "La Riva era la porta d'ingresso di Venezia. Ogni carico sbarcava qui.",
+         "hy": "Ռիվան Վենետիկի մուտքի դուռն էր։ Ամեն բեռ այստեղ էր իջնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "So we landed properly! Coffee, by the front door.",
+         "it": "Quindi siamo sbarcati come si deve! Caffè, dalla porta principale.",
+         "hy": "Ուրեմն ճիշտ տեղում ենք իջել։ Սուրճը՝ գլխավոր դռնով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We came in the back gate. With plaster.",
+         "it": "Noi siamo entrati dal retro. Col gesso.",
+         "hy": "Մենք հետևի դարպասով մտանք։ Գիպսով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The quay's edge is Istrian stone, which—",
+         "it": "Il bordo della riva è pietra d'Istria, che—",
+         "hy": "Քարափի եզրը իստրիական քարից է, որը…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Stone, stone. Look up! Gold that way, coffee this way.",
+         "it": "Pietra, pietra. Alza gli occhi! Oro di là, caffè di qua.",
+         "hy": "Քար, քար։ Վերև նայեք։ Ոսկին այն կողմ է, սուրճը՝ այս։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. A good neighbour is worth a lot. Ours is the Navy.",
+         "it": "Guarda. Un buon vicino vale tanto. Il nostro è la Marina.",
+         "hy": "Նայեք։ Լավ հարևանը շատ արժե։ Մերը ռազմածովային նավատորմն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The Navy! Do they drink coffee? Send them over.",
+         "it": "La Marina! Bevono caffè? Mandateli qui.",
+         "hy": "Նավատորմը։ Սուրճ խմո՞ւմ են։ Ուղարկեք այստեղ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "At ten, sharp.",
+         "it": "Alle dieci in punto.",
+         "hy": "Ուղիղ ժամը տասին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I always mix up which door is which.",
+         "it": "Confondo sempre le porte.",
+         "hy": "Միշտ դռները շփոթում եմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Easy: follow the smell of coffee. Gold doesn't smell.",
+         "it": "Facile: segui il profumo di caffè. L'oro non profuma.",
+         "hy": "Հեշտ է՝ սուրճի բույրի հետևից գնացեք։ Ոսկին հոտ չունի։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come to Kampala and see. The hill is waiting. So is the cup.",
+     "it": "Venite a Kampala e vedrete. La collina vi aspetta. Anche la tazza.",
+     "hy": "Եկեք Կամպալա ու տեսեք։ Բլուրը սպասում է։ Բաժակն էլ։"
+    },
+    "room": {
+     "en": "The crowd's yours. Fast as impalas. They'll be back for coffee.",
+     "it": "La folla è vostra. Veloci come impala. Torneranno per il caffè.",
+     "hy": "Ամբոխը ձերն է։ Իմպալաների պես արագ։ Սուրճի համար կվերադառնան։"
+    },
+    "friends": {
+     "en": "You lost them. But you're still on the hill. Family.",
+     "it": "Li avete persi. Ma siete ancora sulla collina. Famiglia.",
+     "hy": "Կորցրիք նրանց։ Բայց դեռ բլրի վրա եք։ Ընտանիք։"
+    },
+    "cold": {
+     "en": "Hm. Even the impalas would leave. Door's that way.",
+     "it": "Mah. Anche gli impala se ne andrebbero. La porta è di là.",
+     "hy": "Հըմ։ Իմպալաներն էլ կհեռանային։ Դուռն այն կողմ է։"
+    },
+    "lost": {
+     "en": "KAMPALA wins. Hill of impalas, hill of crowds.",
+     "it": "Vince KAMPALA. Collina degli impala, collina della folla.",
+     "hy": "ԿԱՄՊԱԼԱՆ հաղթեց։ Իմպալաների բլուր, ամբոխի բլուր։"
+    },
+    "draw": {
+     "en": "A draw. Two hills, same height. Let's share a cup.",
+     "it": "Pareggio. Due colline, stessa altezza. Dividiamo una tazzina.",
+     "hy": "Ոչ-ոքի։ Երկու բլուր, նույն բարձրության։ Մի բաժակ կիսենք։"
+    }
+   }
+  }
+ ]
+}

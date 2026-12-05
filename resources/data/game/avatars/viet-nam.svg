@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-viet-nam">
+<!-- Viet Nam, talk-shop avatar (inked, hand-drawn; faces left): the slow, courteous, exacting lacquer master (a
+     persona, not a named artist or the curator). A black top under an oxblood work apron flecked with gold leaf, black
+     hair in a low knot, calm level eyes, and a small black lacquer panel with a gold edge, a cinnabar circle and an
+     eggshell crackle. Moving parts carry the shared av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="vn-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="101" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-viet-nam .vn-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#vn-w)">
+  <!-- black top, oxblood apron with gold-leaf flecks -->
+  <path class="vn-p" d="M28 240c0-50 12-80 42-90h60c30 10 42 40 42 90z" fill="#111"/>
+  <path class="vn-p" d="M66 240l4-62c0-8 6-12 14-12h32c8 0 14 4 14 12l4 62z" fill="#8b0000"/>
+  <path d="M84 166l-6-18M116 166l6-18" stroke="#8b0000" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#c9a227"><path d="M84 190l5-1 1 4-5 1z"/><path d="M112 206l4 1-1 4-4-1z"/><path d="M92 222l5 0 0 4-5 0z"/><path d="M118 186l3-2 2 3-3 2z"/></g>
+  <g class="av-head">
+    <!-- low knot of hair, behind -->
+    <ellipse class="vn-p" cx="134" cy="112" rx="13" ry="12" fill="#151312"/>
+    <path class="vn-p" d="M86 126h28v28c-8 4-20 4-28 0z" fill="#d6a983"/>
+    <ellipse class="vn-p" cx="96" cy="94" rx="32" ry="40" fill="#e3b98f"/>
+    <ellipse class="vn-p" cx="126" cy="99" rx="6" ry="9" fill="#d6a983"/>
+    <path class="vn-p" d="M62 90c-4-30 12-46 36-46 22 0 36 14 34 40l-4 14c-2-12-6-22-12-26-16 0-36 6-54 18z" fill="#151312"/>
+    <!-- calm, level eyes -->
+    <path d="M74 92c3-1 7-1 10 0M96 92c3-1 8-1 11 0" fill="none" stroke="#1b1a17" stroke-width="2" stroke-linecap="round"/>
+    <ellipse cx="79" cy="94.5" rx="3" ry="3.2" fill="#1b1a17"/><ellipse cx="101.5" cy="94.5" rx="3.2" ry="3.4" fill="#1b1a17"/>
+    <path class="av-brow vn-p" d="M70 84c4-2 9-2 14-1l-1 3c-4-1-8-1-12 0z" fill="#151312"/>
+    <path class="av-brow vn-p" d="M95 83c5-1 10-1 14 1l-2 3c-3-1-8-2-12-1z" fill="#151312"/>
+    <path d="M89 99c-3 6-4 9-2 11 2 2 6 2 8 0" fill="none" stroke="#b48660" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a small, patient smile -->
+    <path class="av-mouth vn-p" d="M80 117c6 3 14 3 20 0-1 7-5 10-10 10s-9-3-10-10z" fill="#7a2f2a"/>
+    <path class="av-sweat" d="M58 72c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- a small black lacquer panel, gold-edged -->
+  <g class="av-arm">
+    <path class="vn-p" d="M36 198c-4 16 4 30 20 32l38-8c6-6 4-14-4-18l-24 2c-2-8-14-12-30-8z" fill="#111"/>
+    <path class="vn-p" d="M40 160l44-6 5 40-44 6z" fill="#111"/>
+    <path d="M44 163l36-5 4 32-36 5z" fill="none" stroke="#c9a227" stroke-width="2.2"/>
+    <circle cx="62" cy="176" r="8" fill="#b3261e"/>
+    <path d="M52 186l6-2 4 3 6-3M70 168l5-1 2 3" fill="none" stroke="#efe6d2" stroke-width="1.4" stroke-linecap="round"/>
+    <path class="vn-p" d="M90 204c-8 0-12-6-10-12 3-5 10-5 14 0z" fill="#e3b98f"/>
+  </g>
+</g>
+</svg>

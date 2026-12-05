@@ -1,0 +1,1991 @@
+{
+ "id": "indonesia",
+ "version": 4,
+ "note": "Talk shop. Them: the Indonesian Pavilion's curator, the same persona as the duel: courteous, deadpan, footnoted; half ship's log, half customs officer (dates, page numbers, stamps, wind tables); rattled, cites pages that don't exist and stamps things. Likes a good reference and a straight answer; flattery is logged, not rewarded; needling bounces off the paperwork. Warms to Aram (an archivist loves footage). Jokes stay on customs forms, the wind tables, the specimens, the big book, the date, the footnotes, the press, the drying ink and the residency; never Batak heritage, colonial history, the ministry or real people's opinions; the fictional archivist is not named. Three paths (customs, the book, the press).",
+ "them": {
+  "avatar": "indonesia",
+  "name": {
+   "en": "Indonesia",
+   "it": "Indonesia",
+   "hy": "Ինդոնեզիա"
+  },
+  "voice": 4,
+  "rate": 0.95
+ },
+ "where": {
+  "en": "Outside the Indonesian Pavilion, at the green door of number 1798",
+  "it": "Davanti al Padiglione Indonesia, alla porta verde del civico 1798",
+  "hy": "Ինդոնեզիայի տաղավարի դիմաց՝ 1798 համարի կանաչ դռան մոտ"
+ },
+ "likes": {
+  "flatter": 0,
+  "needle": -1,
+  "dazzle": 1,
+  "level": 1
+ },
+ "favours": {
+  "zadik": 0,
+  "aram": 1
+ },
+ "crowd": [
+  "tourist",
+  "tourist",
+  "influencer",
+  "critic",
+  "critic",
+  "critic",
+  "student",
+  "student",
+  "student",
+  "collector",
+  "curator",
+  "curator"
+ ],
+ "paths": [
+  {
+   "id": "customs",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Welcome to Cannaregio 1798. Purpose of visit? Anything to declare?",
+      "it": "Benvenuti a Cannaregio 1798. Motivo della visita? Niente da dichiarare?",
+      "hy": "Բարի գալուստ Կաննարեջո 1798։ Այցի նպատա՞կը։ Հայտարարելու բան կա՞։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Plaster dust. Lots.",
+      "it": "Polvere di gesso. Tanta.",
+      "hy": "Գիպսի փոշի։ Շատ։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Declared. Page four. Proceed.",
+      "it": "Dichiarata. Pagina quattro. Proseguite.",
+      "hy": "Հայտարարված է։ Էջ չորս։ Անցեք։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "Customs",
+      "it": "La dogana",
+      "hy": "Մաքսատունը"
+     },
+     "them": {
+      "en": "Our fleet filed Venetian customs forms in 1486. On paper. Have you filed yours?",
+      "it": "La nostra flotta ha compilato i moduli doganali veneziani nel 1486. Su carta. E voi?",
+      "hy": "Մեր նավատորմը վենետիկյան մաքսային ձևերը լրացրել է 1486-ին։ Թղթի վրա։ Իսկ դո՞ւք։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Your forms are better printed than our catalogue.",
+         "it": "I vostri moduli sono stampati meglio del nostro catalogo.",
+         "hy": "Ձեր ձևաթղթերն ավելի լավ են տպված, քան մեր կատալոգը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Thank you. They are intaglio. Customs deserves intaglio.",
+         "it": "Grazie. Sono calcografie. La dogana merita la calcografia.",
+         "hy": "Շնորհակալություն։ Փորագրանկար են։ Մաքսատունն արժանի է փորագրանկարի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours got a photocopier.",
+         "it": "La nostra ha avuto una fotocopiatrice.",
+         "hy": "Մերինը պատճենահանող սարք ստացավ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Beautiful forms. I’d fill one in for fun.",
+         "it": "Moduli bellissimi. Ne compilerei uno per divertimento.",
+         "hy": "Գեղեցիկ ձևաթղթեր։ Մեկը կլրացնեի զվարճանքի համար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Fun is not a recognised purpose of visit. Page nine.",
+         "it": "Il divertimento non è un motivo di visita riconosciuto. Pagina nove.",
+         "hy": "Զվարճանքը այցի ճանաչված նպատակ չէ։ Էջ ինը։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We filed ours with the Navy. They’re still stamping.",
+         "it": "Noi li abbiamo consegnati alla Marina. Stanno ancora timbrando.",
+         "hy": "Մենք մերը հանձնեցինք նավատորմին։ Դեռ կնքում են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Still? Since May? A thorough Navy. Respect.",
+         "it": "Ancora? Da maggio? Una Marina scrupolosa. Rispetto.",
+         "hy": "Դե՞ռ։ Մայիսի՞ց։ Բծախնդիր նավատորմ։ Հարգանքս։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Footnote that.",
+         "it": "Mettetelo in nota.",
+         "hy": "Սա ծանոթագրեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Customs forms as art. The Biennale has finally run out of ideas.",
+         "it": "Moduli doganali come arte. La Biennale ha finito le idee.",
+         "hy": "Մաքսային ձևաթղթեր՝ որպես արվեստ։ Բիենալեն վերջապես գաղափարներ չունի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It ran out in 1895. We brought more. Declared.",
+         "it": "Le ha finite nel 1895. Noi ne abbiamo portate altre. Dichiarate.",
+         "hy": "Վերջացրել է 1895-ին։ Մենք նորերը բերեցինք։ Հայտարարված։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice’s Dogana stamped every cargo at the Punta. You stamped Venice.",
+         "it": "La Dogana di Venezia timbrava ogni carico alla Punta. Voi avete timbrato Venezia.",
+         "hy": "Վենետիկի մաքսատունը Պունտայում կնքում էր ամեն բեռ։ Դուք Վենետիկն եք կնքել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Reciprocity. Page one. Thank you for reading page one.",
+         "it": "Reciprocità. Pagina uno. Grazie per aver letto la pagina uno.",
+         "hy": "Փոխադարձություն։ Էջ մեկ։ Շնորհակալ եմ, որ առաջին էջը կարդացիք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Nobody reads page one.",
+         "it": "Nessuno legge la pagina uno.",
+         "hy": "Առաջին էջը ոչ ոք չի կարդում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Bureaucracy, as Kafka showed, is a kind of literature—",
+         "it": "La burocrazia, come ha mostrato Kafka, è una forma di letteratura—",
+         "hy": "Բյուրոկրատիան, ինչպես Կաֆկան ցույց տվեց, գրականության տեսակ է—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Kafka never cleared a fleet. Next in line, please.",
+         "it": "Kafka non ha mai sdoganato una flotta. Avanti il prossimo.",
+         "hy": "Կաֆկան երբեք նավատորմ չի մաքսազերծել։ Հաջորդը, խնդրեմ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. We carry a block over six bridges. Nobody asks for a form.",
+         "it": "Guardate. Portiamo un blocco su sei ponti. Nessuno chiede un modulo.",
+         "hy": "Նայեք։ Բլոկը տանում ենք վեց կամրջով։ Ոչ ոք ձևաթուղթ չի պահանջում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody? Then your walk is undocumented. We will fix that.",
+         "it": "Nessuno? Allora la passeggiata non è documentata. Rimedieremo.",
+         "hy": "Ոչ ո՞ք։ Ուրեմն ձեր զբոսանքը չգրանցված է։ Կուղղենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "In pencil, please.",
+         "it": "A matita, per favore.",
+         "hy": "Մատիտով, խնդրեմ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly? I hate forms.",
+         "it": "Sinceramente? Odio i moduli.",
+         "hy": "Անկեղծ՝ ձևաթղթեր ատում եմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Noted. On a form. Sign here.",
+         "it": "Annotato. Su un modulo. Firmate qui.",
+         "hy": "Նշված է։ Ձևաթղթի վրա։ Ստորագրեք այստեղ։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The wind tables",
+      "it": "Le tavole dei venti",
+      "hy": "Քամիների աղյուսակները"
+     },
+     "them": {
+      "en": "Monsoon wind tables, fully printed. Sailing season to Venice. Any questions?",
+      "it": "Tavole dei monsoni, interamente stampate. Stagione di navigazione per Venezia. Domande?",
+      "hy": "Մուսոնային քամիների աղյուսակներ՝ տպված։ Դեպի Վենետիկ նավարկության սեզոնը։ Հարցե՞ր։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The most beautiful weather report in Venice.",
+         "it": "Il bollettino meteo più bello di Venezia.",
+         "hy": "Վենետիկի ամենագեղեցիկ եղանակի տեսությունը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The only accurate one. The vaporetto app disagrees.",
+         "it": "L’unico preciso. L’app del vaporetto non è d’accordo.",
+         "hy": "Միակ ճշգրիտը։ Վապորետտոյի ծրագիրը համաձայն չէ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The app is always wrong.",
+         "it": "L’app sbaglia sempre.",
+         "hy": "Ծրագիրը միշտ սխալվում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Wow. So many winds.",
+         "it": "Caspita. Quanti venti.",
+         "hy": "Վա՜յ։ Որքա՜ն քամի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not many. Monsoons are very organised winds.",
+         "it": "Non tanti. I monsoni sono venti molto organizzati.",
+         "hy": "Ոչ այնքան։ Մուսոնները շատ կազմակերպված քամիներ են։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice has one wind table. It’s called the acqua alta siren.",
+         "it": "Venezia ha una sola tavola dei venti. Si chiama sirena dell’acqua alta.",
+         "hy": "Վենետիկն ունի քամիների մեկ աղյուսակ՝ բարձր ջրի ազդանշանը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A siren is not a table. It has no columns.",
+         "it": "Una sirena non è una tavola. Non ha colonne.",
+         "hy": "Ազդանշանը աղյուսակ չէ։ Սյունակներ չունի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It has volume, though.",
+         "it": "In compenso ha volume.",
+         "hy": "Փոխարենը՝ բարձր է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Do the winds know they’re fictional?",
+         "it": "I venti sanno di essere inventati?",
+         "hy": "Քամիները գիտե՞ն, որ հորինված են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They blow regardless. Hold your hat.",
+         "it": "Soffiano lo stesso. Tenete il cappello.",
+         "hy": "Միևնույն է՝ փչում են։ Գլխարկներդ պահեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice’s galleys sailed by calendar, in convoys. The mude. You brought the calendar.",
+         "it": "Le galere veneziane partivano a calendario, in convoglio. Le mude. Voi avete portato il calendario.",
+         "hy": "Վենետիկյան գալերաները նավարկում էին օրացույցով, շարասյուներով՝ մուդաներով։ Դուք օրացույցը բերեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The mude! Someone has read the appendix.",
+         "it": "Le mude! Qualcuno ha letto l’appendice.",
+         "hy": "Մուդանե՜ր։ Ինչ-որ մեկը հավելվածներն է կարդացել։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We skipped the index.",
+         "it": "Abbiamo saltato l’indice.",
+         "hy": "Ցանկը բաց թողեցինք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Meteorology as a discipline really began with—",
+         "it": "La meteorologia come disciplina nasce davvero con—",
+         "hy": "Օդերևութաբանությունը որպես գիտություն իրականում սկսվեց—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "1486. Page six. Please keep up.",
+         "it": "Il 1486. Pagina sei. Restate al passo.",
+         "hy": "1486-ին։ Էջ վեց։ Հետ մի մնացեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? We check the wind before every walk. Nobody prints it.",
+         "it": "Sinceramente? Prima di ogni passeggiata controlliamo il vento. Nessuno lo stampa.",
+         "hy": "Անկեղծ՝ ամեն զբոսանքից առաջ քամին ենք ստուգում։ Ոչ ոք չի տպում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We could. A small edition. For walkers only.",
+         "it": "Potremmo farlo noi. Una piccola tiratura. Solo per camminatori.",
+         "hy": "Մենք կարող ենք։ Փոքր տպաքանակ։ Միայն քայլողների համար։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Laminated.",
+         "it": "Plastificata.",
+         "hy": "Լամինացված։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I don’t really get winds.",
+         "it": "Non capisco molto i venti.",
+         "hy": "Քամիներից այնքան էլ գլուխ չեմ հանում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Winds don’t require you to get them. They arrive.",
+         "it": "I venti non chiedono di essere capiti. Arrivano.",
+         "hy": "Քամիները չեն պահանջում, որ գլուխ հանեք։ Գալիս են։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The specimens",
+      "it": "Gli esemplari",
+      "hy": "Նմուշները"
+     },
+     "them": {
+      "en": "The report lists plant specimens. Pressed, labelled, printed. Did you bring anything green?",
+      "it": "Il rapporto elenca esemplari di piante. Pressati, etichettati, stampati. Avete portato qualcosa di verde?",
+      "hy": "Զեկույցում բույսերի նմուշներ կան՝ չորացված, պիտակված, տպված։ Կանաչ բան բերե՞լ եք։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Your specimens are better labelled than the Giardini’s trees.",
+         "it": "I vostri esemplari sono etichettati meglio degli alberi dei Giardini.",
+         "hy": "Ձեր նմուշներն ավելի լավ են պիտակված, քան Ջարդինիի ծառերը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The trees are unlabelled? We will draft a form.",
+         "it": "Gli alberi non hanno etichette? Prepareremo un modulo.",
+         "hy": "Ծառերը պիտա՞կ չունեն։ Ձևաթուղթ կկազմենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "In triplicate.",
+         "it": "In triplice copia.",
+         "hy": "Երեք օրինակից։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Such pretty plants.",
+         "it": "Che piante carine.",
+         "hy": "Ինչ սիրուն բույսեր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Specimens. ‘Pretty’ is not a category.",
+         "it": "Esemplari. ‘Carino’ non è una categoria.",
+         "hy": "Նմուշներ։ «Սիրունը» կատեգորիա չէ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Green? Our plaster grew mould once. We didn’t declare it.",
+         "it": "Verde? Una volta il nostro gesso ha fatto la muffa. Non l’abbiamo dichiarata.",
+         "hy": "Կանա՞չ։ Մի անգամ մեր գիպսին բորբոս բուսավ։ Չհայտարարեցինք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Undeclared organic matter. Page eleven. Serious.",
+         "it": "Materia organica non dichiarata. Pagina undici. Cosa seria.",
+         "hy": "Չհայտարարված օրգանական նյութ։ Էջ տասնմեկ։ Լուրջ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It was very small.",
+         "it": "Era piccolissima.",
+         "hy": "Շատ փոքր էր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Printed plants. Easy to water.",
+         "it": "Piante stampate. Si annaffiano facilmente.",
+         "hy": "Տպված բույսեր։ Հեշտ է ջրել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Easier than your units, I hear. Do they drink?",
+         "it": "Più facili dei vostri blocchi, mi dicono. Bevono?",
+         "hy": "Ձեր բլոկներից հեշտ, ասում են։ Նրանք խմո՞ւմ են։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Padua’s botanical garden opened in 1545. Your fleet got here first.",
+         "it": "L’orto botanico di Padova aprì nel 1545. La vostra flotta è arrivata prima.",
+         "hy": "Պադուայի բուսաբանական այգին բացվեց 1545-ին։ Ձեր նավատորմն ավելի շուտ հասավ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "By fifty-nine years. Logged. Thank you for the arithmetic.",
+         "it": "Di cinquantanove anni. Registrato. Grazie per l’aritmetica.",
+         "hy": "Հիսունինը տարով։ Գրանցված է։ Շնորհակալ եմ թվաբանության համար։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We counted on our fingers.",
+         "it": "Contato sulle dita.",
+         "hy": "Մատներով հաշվեցինք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Linnaeus would classify this as—",
+         "it": "Linneo lo classificherebbe come—",
+         "hy": "Լիննեյը սա կդասակարգեր որպես—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Linnaeus was born in 1707. Our report is older. Next.",
+         "it": "Linneo è nato nel 1707. Il nostro rapporto è più vecchio. Avanti.",
+         "hy": "Լիննեյը ծնվել է 1707-ին։ Մեր զեկույցն ավելի հին է։ Հաջորդը։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? Nothing green. Just pigment, plaster and a sandwich.",
+         "it": "Sinceramente? Niente di verde. Solo pigmento, gesso e un panino.",
+         "hy": "Անկեղծ՝ կանաչ ոչինչ։ Միայն պիգմենտ, գիպս ու մի բուտերբրոդ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The sandwich must be declared. The rest may pass.",
+         "it": "Il panino va dichiarato. Il resto può passare.",
+         "hy": "Բուտերբրոդը պետք է հայտարարել։ Մնացածը կարող է անցնել։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The sandwich is gone.",
+         "it": "Il panino non c’è più.",
+         "hy": "Բուտերբրոդն արդեն չկա։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I can’t tell plants apart.",
+         "it": "Non distinguo una pianta dall’altra.",
+         "hy": "Բույսերը իրարից չեմ տարբերում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That is why we print labels. Read slowly.",
+         "it": "Per questo stampiamo le etichette. Leggete piano.",
+         "hy": "Դրա համար էլ պիտակներ ենք տպում։ Դանդաղ կարդացեք։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Cleared. Stamped. Welcome back any time. Bring the plaster dust.",
+     "it": "Sdoganati. Timbrati. Tornate quando volete. Portate la polvere di gesso.",
+     "hy": "Մաքսազերծված է։ Կնքված։ Եկեք երբ ուզեք։ Գիպսի փոշին բերեք։"
+    },
+    "room": {
+     "en": "The crowd is yours. Logged: ‘visitors defected to the walkers’.",
+     "it": "Il pubblico è vostro. Registrato: ‘i visitatori passano ai camminatori’.",
+     "hy": "Հանդիսատեսը ձերն է։ Գրանցված է՝ «այցելուներն անցան քայլողների կողմը»։"
+    },
+    "friends": {
+     "en": "You lost. But your paperwork is in order. Friends.",
+     "it": "Avete perso. Ma i documenti sono in ordine. Amici.",
+     "hy": "Պարտվեցիք։ Բայց փաստաթղթերը կարգին են։ Ընկերներ ենք։"
+    },
+    "cold": {
+     "en": "Entry refused. Please queue again. Page forty.",
+     "it": "Ingresso respinto. Rifate la coda. Pagina quaranta.",
+     "hy": "Մուտքը մերժված է։ Նորից հերթ կանգնեք։ Էջ քառասուն։"
+    },
+    "lost": {
+     "en": "Stamped: ‘out-filed’. Better luck next monsoon.",
+     "it": "Timbro: ‘battuti in burocrazia’. Più fortuna al prossimo monsone.",
+     "hy": "Կնիք՝ «փաստաթղթերով պարտված»։ Հաջողություն հաջորդ մուսոնին։"
+    },
+    "draw": {
+     "en": "A draw. Filed under ‘pending’. Everything is pending.",
+     "it": "Pari. Archiviato come ‘in sospeso’. Tutto è in sospeso.",
+     "hy": "Ոչ-ոքի։ Դասված է «սպասման մեջ»։ Ամեն ինչ սպասման մեջ է։"
+    }
+   }
+  },
+  {
+   "id": "book",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Please, no flash. The book is sensitive. Forty-two by fifty-four.",
+      "it": "Niente flash, prego. Il libro è delicato. Quarantadue per cinquantaquattro.",
+      "hy": "Խնդրում եմ՝ առանց բռնկման։ Գիրքը զգայուն է։ Քառասուներկու՝ հիսունչորսի վրա։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Centimetres? It looks bigger.",
+      "it": "Centimetri? Sembra più grande.",
+      "hy": "Սանտիմետրե՞ր։ Ավելի մեծ է թվում։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "History always looks bigger. Under a lamp.",
+      "it": "La storia sembra sempre più grande. Sotto una lampada.",
+      "hy": "Պատմությունը միշտ ավելի մեծ է թվում։ Լամպի տակ։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The big book",
+      "it": "Il librone",
+      "hy": "Մեծ գիրքը"
+     },
+     "them": {
+      "en": "Leather-bound. Gold-embossed. One copy. How does one carry something this important?",
+      "it": "Rilegato in pelle. Impresso in oro. Copia unica. Come si porta una cosa così importante?",
+      "hy": "Կաշվե կազմ։ Ոսկե դրոշմ։ Մեկ օրինակ։ Ինչպե՞ս են այսքան կարևոր բան տանում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We wouldn’t dare. It deserves its own gondola.",
+         "it": "Non oseremmo. Merita una gondola tutta sua.",
+         "hy": "Չէինք համարձակվի։ Իր սեփական գոնդոլին արժանի է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It has requested one. Twice. Denied.",
+         "it": "L’ha richiesta. Due volte. Respinta.",
+         "hy": "Խնդրել է։ Երկու անգամ։ Մերժել են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Venice never answers in writing.",
+         "it": "Venezia non risponde mai per iscritto.",
+         "hy": "Վենետիկը երբեք գրավոր չի պատասխանում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Gorgeous cover. Is there anything inside?",
+         "it": "Copertina splendida. Dentro c’è qualcosa?",
+         "hy": "Հիասքանչ կազմ։ Ներսում բան կա՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everything is inside. Including a chapter on rude visitors.",
+         "it": "Dentro c’è tutto. Anche un capitolo sui visitatori maleducati.",
+         "hy": "Ներսում ամեն ինչ կա։ Նաև գլուխ՝ անքաղաքավարի այցելուների մասին։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "One copy. So the review copy is… also that one?",
+         "it": "Copia unica. Quindi la copia per la stampa è… quella?",
+         "hy": "Մեկ օրինակ։ Ուրեմն մամուլի օրինակն էլ… այդ մե՞կն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Critics must come here. To the book. With pencils.",
+         "it": "I critici devono venire qui. Dal libro. Con la matita.",
+         "hy": "Քննադատները պիտի գան այստեղ՝ գրքի մոտ։ Մատիտով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Critics, walking. Rare.",
+         "it": "Critici che camminano. Una rarità.",
+         "hy": "Քայլող քննադատներ։ Հազվադեպ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Is there an audiobook? For the queue?",
+         "it": "C’è l’audiolibro? Per la coda?",
+         "hy": "Աուդիոգիրք կա՞։ Հերթի համար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "There is a lamp. And silence. That is the audiobook.",
+         "it": "C’è una lampada. E il silenzio. Quello è l’audiolibro.",
+         "hy": "Լամպ կա։ Ու լռություն։ Դա է աուդիոգիրքը։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Aldus printed pocket books in Venice. You went the other way.",
+         "it": "Aldo Manuzio a Venezia stampava libri tascabili. Voi avete fatto il contrario.",
+         "hy": "Ալդոս Մանուցիոսը Վենետիկում գրպանի գրքեր էր տպում։ Դուք հակառակն արեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Aldus would have needed a trolley. We have a plinth.",
+         "it": "Ad Aldo sarebbe servito un carrello. Noi abbiamo un piedistallo.",
+         "hy": "Ալդոսին սայլակ պետք կլիներ։ Մենք պատվանդան ունենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And a lamp.",
+         "it": "E una lampada.",
+         "hy": "Ու լամպ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The codex replaced the scroll because—",
+         "it": "Il codice sostituì il rotolo perché—",
+         "hy": "Կոդեքսը փոխարինեց գալարին, քանի որ—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The scroll was not invited. Please step back.",
+         "it": "Il rotolo non era invitato. Fate un passo indietro.",
+         "hy": "Գալարը հրավիրված չէր։ Մի քայլ ետ գնացեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? We’d carry it. Through the streets. With great care.",
+         "it": "Sinceramente? Lo porteremmo noi. Per le calli. Con cura estrema.",
+         "hy": "Անկեղծ՝ մենք կտանեինք։ Փողոցներով։ Մեծ զգուշությամբ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Through the streets? In this humidity? …Tempting. No.",
+         "it": "Per le calli? Con quest’umidità? …Allettante. No.",
+         "hy": "Փողոցներո՞վ։ Այս խոնավությա՞ն մեջ։ …Գայթակղիչ է։ Ոչ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The offer stands.",
+         "it": "L’offerta resta.",
+         "hy": "Առաջարկն ուժի մեջ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "It’s a big book.",
+         "it": "È un libro grosso.",
+         "hy": "Մեծ գիրք է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It is a correct book. The size followed.",
+         "it": "È un libro giusto. Le dimensioni sono venute dopo.",
+         "hy": "Ճիշտ գիրք է։ Չափսը հետո եկավ։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "1486",
+      "it": "Il 1486",
+      "hy": "1486 թվականը"
+     },
+     "them": {
+      "en": "The report is dated 1486. That makes us early. Very early. Are you punctual?",
+      "it": "Il rapporto è datato 1486. Siamo in anticipo. Molto. Voi siete puntuali?",
+      "hy": "Զեկույցը թվագրված է 1486։ Ուրեմն շուտ ենք եկել։ Շատ շուտ։ Դուք ճշտապա՞հ եք։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Five centuries early and still the best-organised pavilion here.",
+         "it": "Cinque secoli d’anticipo e ancora il padiglione più organizzato.",
+         "hy": "Հինգ դար շուտ, ու դեռ ամենակազմակերպված տաղավարը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Organisation does not age. Unlike ink.",
+         "it": "L’organizzazione non invecchia. A differenza dell’inchiostro.",
+         "hy": "Կազմակերպվածությունը չի ծերանում։ Ի տարբերություն թանաքի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Or plaster.",
+         "it": "O del gesso.",
+         "hy": "Կամ գիպսի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "1486. What a great year.",
+         "it": "1486. Che anno meraviglioso.",
+         "hy": "1486։ Ինչ հրաշալի տարի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Do you know what happened in it? Page two. Go on.",
+         "it": "Sapete cosa successe? Pagina due. Prego.",
+         "hy": "Գիտե՞ք՝ ինչ եղավ այդ տարի։ Էջ երկու։ Խնդրեմ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "1486? Some of our permits feel that old.",
+         "it": "1486? Certi nostri permessi sembrano di quell’epoca.",
+         "hy": "1486 թվակա՞նը։ Մեր որոշ թույլտվություններ այդքան հին են թվում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then they are valuable. Frame them.",
+         "it": "Allora sono preziosi. Incorniciateli.",
+         "hy": "Ուրեմն արժեքավոր են։ Շրջանակեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "They’re still pending.",
+         "it": "Sono ancora in attesa.",
+         "hy": "Դեռ սպասման մեջ են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "A date you made up. Very convenient.",
+         "it": "Una data inventata. Molto comodo.",
+         "hy": "Հորինված թվական։ Շատ հարմար է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "All dates are made up. Ours is printed. Better.",
+         "it": "Tutte le date sono inventate. La nostra è stampata. Meglio.",
+         "hy": "Բոլոր թվականներն են հորինված։ Մերը տպված է։ Ավելի լավ է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "In 1486 Venice was Europe’s printing capital. Right port.",
+         "it": "Nel 1486 Venezia era la capitale europea della stampa. Porto giusto.",
+         "hy": "1486-ին Վենետիկը Եվրոպայի տպագրության մայրաքաղաքն էր։ Ճիշտ նավահանգիստ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We checked the presses before docking. Naturally.",
+         "it": "Abbiamo controllato i torchi prima di attraccare. Ovviamente.",
+         "hy": "Նավամատույց մտնելուց առաջ մամլիչները ստուգեցինք։ Բնականաբար։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And the ink.",
+         "it": "E l’inchiostro.",
+         "hy": "Ու թանաքը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Historiography says every archive is a fiction—",
+         "it": "La storiografia dice che ogni archivio è una finzione—",
+         "hy": "Պատմագրությունն ասում է՝ ամեն արխիվ հորինվածք է—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ours says so on the cover. You are late.",
+         "it": "Il nostro lo dice in copertina. Siete in ritardo.",
+         "hy": "Մերը դա կազմի վրա է ասում։ Ուշացել եք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. We’re punctual to the plaster. It sets when it sets.",
+         "it": "Guardate. Siamo puntuali col gesso. Fa presa quando vuole.",
+         "hy": "Նայեք։ Մենք գիպսի հետ ենք ճշտապահ։ Պնդանում է, երբ պնդանում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you keep the plaster’s calendar. Respectable.",
+         "it": "Allora seguite il calendario del gesso. Rispettabile.",
+         "hy": "Ուրեմն գիպսի օրացույցով եք ապրում։ Հարգելի է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Unprintable, though.",
+         "it": "Non stampabile, però.",
+         "hy": "Բայց տպելու չէ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We’re never on time.",
+         "it": "Non siamo mai puntuali.",
+         "hy": "Մենք երբեք ժամանակին չենք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Noted. Lateness, page eighty. A long chapter.",
+         "it": "Annotato. Ritardi, pagina ottanta. Un capitolo lungo.",
+         "hy": "Նշված է։ Ուշացումներ, էջ ութսուն։ Երկար գլուխ։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The footnotes",
+      "it": "Le note",
+      "hy": "Ծանոթագրությունները"
+     },
+     "them": {
+      "en": "Every claim in the report is footnoted. Every one. What are yours footnoted to?",
+      "it": "Ogni affermazione del rapporto ha la sua nota. Ognuna. Le vostre a cosa rimandano?",
+      "hy": "Զեկույցի ամեն պնդում ծանոթագրված է։ Բոլորը։ Ձերը ինչի՞ն են հղում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Yours are so good I read them first. Then the text.",
+         "it": "Le vostre sono così belle che le leggo per prime. Poi il testo.",
+         "hy": "Ձերոնք այնքան լավն են, որ նախ դրանք եմ կարդում։ Հետո տեքստը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Correct method. The text is a summary of the footnotes.",
+         "it": "Metodo corretto. Il testo è un riassunto delle note.",
+         "hy": "Ճիշտ մեթոդ է։ Տեքստը ծանոթագրությունների ամփոփումն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We suspected.",
+         "it": "Lo sospettavamo.",
+         "hy": "Կասկածում էինք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Footnotes! I love footnotes!",
+         "it": "Le note! Adoro le note!",
+         "hy": "Ծանոթագրություննե՜ր։ Սիրում եմ ծանոթագրություններ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Which is your favourite? Number, please.",
+         "it": "Qual è la vostra preferita? Il numero, prego.",
+         "hy": "Ո՞րն է ձեր սիրելին։ Համարը, խնդրեմ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Footnotes to a fictional report. Bold sourcing.",
+         "it": "Note a un rapporto immaginario. Fonti audaci.",
+         "hy": "Ծանոթագրություններ հորինված զեկույցին։ Համարձակ աղբյուրներ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Self-sourced. The only source that never contradicts us.",
+         "it": "Autoreferenziale. L’unica fonte che non ci contraddice mai.",
+         "hy": "Ինքնահղում։ Միակ աղբյուրը, որ երբեք մեզ չի հակասում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Lucky. Ours talk back.",
+         "it": "Fortunati. Le nostre rispondono.",
+         "hy": "Բախտավոր եք։ Մերոնք առարկում են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Nobody reads footnotes.",
+         "it": "Nessuno legge le note.",
+         "hy": "Ծանոթագրությունները ոչ ոք չի կարդում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everybody here does. You are standing on one.",
+         "it": "Qui le leggono tutti. Ci state calpestando sopra una.",
+         "hy": "Այստեղ բոլորն են կարդում։ Դուք մեկի վրա եք կանգնած։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Borges footnoted books that never existed. You printed one.",
+         "it": "Borges metteva in nota libri mai esistiti. Voi ne avete stampato uno.",
+         "hy": "Բորխեսը ծանոթագրում էր երբեք չեղած գրքեր։ Դուք մեկը տպեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Borges is cited. Page thirty, note four.",
+         "it": "Borges è citato. Pagina trenta, nota quattro.",
+         "hy": "Բորխեսը մեջբերված է։ Էջ երեսուն, ծանոթագրություն չորս։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Of course he is.",
+         "it": "Ovviamente.",
+         "hy": "Իհարկե։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Derrida argued the margin is the real—",
+         "it": "Derrida sosteneva che il margine è il vero—",
+         "hy": "Դերիդան պնդում էր, որ լուսանցքն է իսկական—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The margin is for stamps. Please stay in the text.",
+         "it": "Il margine è per i timbri. Restate nel testo.",
+         "hy": "Լուսանցքը կնիքների համար է։ Մնացեք տեքստում։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? Ours are footnoted to the students. And the hose.",
+         "it": "Sinceramente? Le nostre rimandano agli studenti. E al tubo dell’acqua.",
+         "hy": "Անկեղծ՝ մերը հղում են ուսանողներին։ Ու ջրի փողրակին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The hose. A primary source. Undervalued.",
+         "it": "Il tubo. Una fonte primaria. Sottovalutata.",
+         "hy": "Փողրակը։ Առաջնային աղբյուր։ Թերագնահատված։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "A very wet archive.",
+         "it": "Un archivio molto bagnato.",
+         "hy": "Շատ թաց արխիվ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We don’t really do footnotes.",
+         "it": "Noi le note non le facciamo.",
+         "hy": "Մենք ծանոթագրություններ չենք անում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then who will believe you in five hundred years?",
+         "it": "E allora chi vi crederà tra cinquecento anni?",
+         "hy": "Իսկ հինգ հարյուր տարի անց ո՞վ ձեզ կհավատա։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "You may touch the book. With gloves. Once. An honour.",
+     "it": "Potete toccare il libro. Coi guanti. Una volta. Un onore.",
+     "hy": "Կարող եք դիպչել գրքին։ Ձեռնոցներով։ Մեկ անգամ։ Պատիվ է։"
+    },
+    "room": {
+     "en": "The crowd is yours. The book remains ours. One copy.",
+     "it": "Il pubblico è vostro. Il libro resta nostro. Copia unica.",
+     "hy": "Հանդիսատեսը ձերն է։ Գիրքը մերն է մնում։ Մեկ օրինակ։"
+    },
+    "friends": {
+     "en": "You lost. But you did not use flash. Friends.",
+     "it": "Avete perso. Ma niente flash. Amici.",
+     "hy": "Պարտվեցիք։ Բայց բռնկում չօգտագործեցիք։ Ընկերներ ենք։"
+    },
+    "cold": {
+     "en": "Please step back from the plinth. Further. Further.",
+     "it": "Allontanatevi dal piedistallo. Di più. Di più.",
+     "hy": "Խնդրում եմ՝ ետ գնացեք պատվանդանից։ Ավելի։ Ավելի։"
+    },
+    "lost": {
+     "en": "The book wins. Leather beats plaster. Page one.",
+     "it": "Vince il libro. La pelle batte il gesso. Pagina uno.",
+     "hy": "Գիրքը հաղթեց։ Կաշին հաղթում է գիպսին։ Էջ մեկ։"
+    },
+    "draw": {
+     "en": "A draw. To be continued in a second volume.",
+     "it": "Pari. Continua nel secondo volume.",
+     "hy": "Ոչ-ոքի։ Շարունակությունը՝ երկրորդ հատորում։"
+    }
+   }
+  },
+  {
+   "id": "press",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Careful. Wet ink on the doorframe. This is a working print school.",
+      "it": "Attenzione. Inchiostro fresco sullo stipite. Questa è una scuola di stampa vera.",
+      "hy": "Զգույշ՝ դռան շրջանակին թաց թանաք կա։ Սա աշխատող տպագրական դպրոց է։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Ours is a working studio. Wet plaster on everything.",
+      "it": "Il nostro è uno studio vero. Gesso fresco ovunque.",
+      "hy": "Մերն էլ աշխատող արվեստանոց է։ Ամեն ինչի վրա թաց գիպս։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Then we are colleagues. Do not shake hands.",
+      "it": "Allora siamo colleghi. Niente strette di mano.",
+      "hy": "Ուրեմն գործընկերներ ենք։ Ձեռք մի սեղմեք։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The press",
+      "it": "Il torchio",
+      "hy": "Մամլիչը"
+     },
+     "them": {
+      "en": "The prints were pulled here, on this street. Made in Venice. And yours?",
+      "it": "Le stampe sono state tirate qui, in questa calle. Fatte a Venezia. E le vostre?",
+      "hy": "Տպանկարները հանվել են հենց այստեղ, այս փողոցում։ Վենետիկում։ Իսկ ձե՞րը։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Made here too. But your press is far more photogenic than our mixer.",
+         "it": "Fatti qui anche i nostri. Ma il vostro torchio è molto più fotogenico del nostro miscelatore.",
+         "hy": "Մերն էլ են այստեղ արված։ Բայց ձեր մամլիչը շատ ավելի լուսանկարվող է, քան մեր խառնիչը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The press thanks you. It is old and vain.",
+         "it": "Il torchio ringrazia. È vecchio e vanitoso.",
+         "hy": "Մամլիչը շնորհակալ է։ Ծեր է ու սնապարծ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "So is our mixer.",
+         "it": "Anche il nostro miscelatore.",
+         "hy": "Մեր խառնիչն էլ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What a lovely machine.",
+         "it": "Che bella macchina.",
+         "hy": "Ինչ գեղեցիկ սարք է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It is not a machine. It is a press. Machines are for laundry.",
+         "it": "Non è una macchina. È un torchio. Le macchine sono per il bucato.",
+         "hy": "Սարք չէ։ Մամլիչ է։ Սարքերը լվացքի համար են։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Made in Venice, shown in Venice. No crates at all?",
+         "it": "Fatte a Venezia, esposte a Venezia. Niente casse?",
+         "hy": "Արված Վենետիկում, ցուցադրված Վենետիկում։ Ոչ մի արկղ չկա՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Crates are for pavilions that make nothing here. We pity them.",
+         "it": "Le casse sono per i padiglioni che qui non fanno niente. Li compatiamo.",
+         "hy": "Արկղերը նրանց համար են, ովքեր այստեղ ոչինչ չեն ստեղծում։ Խղճում ենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We pity their couriers.",
+         "it": "Noi compatiamo i loro corrieri.",
+         "hy": "Մենք խղճում ենք նրանց առաքիչներին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "A print school. So the art is homework?",
+         "it": "Una scuola di stampa. Quindi l’arte sono i compiti?",
+         "hy": "Տպագրական դպրոց։ Ուրեմն արվեստը տնայի՞ն աշխատանք է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Homework, graded. Full marks. From ourselves.",
+         "it": "Compiti valutati. Il massimo dei voti. Da noi stessi.",
+         "hy": "Գնահատված տնային։ Բարձրագույն գնահատական։ Ինքներս մեզնից։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice once printed Europe’s books. You’ve brought the printing back.",
+         "it": "Venezia un tempo stampava i libri d’Europa. Voi avete riportato la stampa.",
+         "hy": "Վենետիկը ժամանակին Եվրոպայի գրքերն էր տպում։ Դուք տպագրությունը վերադարձրիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A return shipment. Overdue. Customs was informed.",
+         "it": "Una spedizione di ritorno. In ritardo. La dogana è informata.",
+         "hy": "Հետադարձ առաքում։ Ուշացած։ Մաքսատունը տեղյակ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Customs is always informed.",
+         "it": "La dogana è sempre informata.",
+         "hy": "Մաքսատունը միշտ տեղյակ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Benjamin on mechanical reproduction says the aura—",
+         "it": "Benjamin, sulla riproducibilità tecnica, dice che l’aura—",
+         "hy": "Բենյամինը տեխնիկական վերարտադրության մասին ասում է, որ աուրան—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Our prints are numbered. The aura is in the number.",
+         "it": "Le nostre stampe sono numerate. L’aura sta nel numero.",
+         "hy": "Մեր տպանկարները համարակալված են։ Աուրան համարի մեջ է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Your press and our moulds do the same thing. Pressure, then wait.",
+         "it": "Guardate. Il vostro torchio e i nostri stampi fanno lo stesso. Pressione, poi attesa.",
+         "hy": "Նայեք։ Ձեր մամլիչն ու մեր կաղապարները նույնն են անում։ Ճնշում, հետո սպասում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Pressure, then wait. Yes. The rest is commentary.",
+         "it": "Pressione, poi attesa. Sì. Il resto è commento.",
+         "hy": "Ճնշում, հետո սպասում։ Այո։ Մնացածը մեկնաբանություն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And coffee.",
+         "it": "E caffè.",
+         "hy": "Ու սուրճ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I’ve never used a press.",
+         "it": "Non ho mai usato un torchio.",
+         "hy": "Երբեք մամլիչ չեմ օգտագործել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you are unprinted. Like most of history.",
+         "it": "Allora siete inediti. Come gran parte della storia.",
+         "hy": "Ուրեմն անտիպ եք։ Ինչպես պատմության մեծ մասը։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Wet ink",
+      "it": "L’inchiostro fresco",
+      "hy": "Թաց թանաքը"
+     },
+     "them": {
+      "en": "Some prints are still drying. Venetian humidity. Do your units dry faster?",
+      "it": "Alcune stampe si stanno ancora asciugando. Umidità veneziana. I vostri blocchi asciugano prima?",
+      "hy": "Որոշ տպանկարներ դեռ չորանում են։ Վենետիկյան խոնավություն։ Ձեր բլոկներն ավելի արա՞գ են չորանում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Slower. You’ve beaten us. Please don’t print that.",
+         "it": "Più lentamente. Avete vinto voi. Per favore, non stampatelo.",
+         "hy": "Ավելի դանդաղ։ Հաղթեցիք։ Խնդրում եմ՝ մի տպեք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Too late. It is in the second edition.",
+         "it": "Troppo tardi. È nella seconda edizione.",
+         "hy": "Ուշ է։ Երկրորդ հրատարակության մեջ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Of course it is.",
+         "it": "Ovvio.",
+         "hy": "Իհարկե։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Wet ink smells wonderful.",
+         "it": "L’inchiostro fresco ha un profumo meraviglioso.",
+         "hy": "Թաց թանաքը հիասքանչ բուրմունք ունի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Please do not sniff the exhibits. There is a form for that.",
+         "it": "Si prega di non annusare le opere. C’è un modulo apposito.",
+         "hy": "Խնդրում ենք չհոտոտել ցուցանմուշները։ Դրա համար ձևաթուղթ կա։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Still drying since May? Ours sets in half an hour.",
+         "it": "Ancora fresche da maggio? Il nostro fa presa in mezz’ora.",
+         "hy": "Մայիսից դեռ չե՞ն չորացել։ Մերը կես ժամում է պնդանում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Half an hour? How rushed. History needs a season.",
+         "it": "Mezz’ora? Che fretta. La storia ha bisogno di una stagione.",
+         "hy": "Կես ժա՞մ։ Ինչ շտապողականություն։ Պատմությանը մի ամբողջ սեզոն է պետք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "History, maybe. Lunch doesn’t.",
+         "it": "La storia forse. Il pranzo no.",
+         "hy": "Պատմությանը՝ գուցե։ Ճաշին՝ ոչ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Is the show finished, or just humid?",
+         "it": "La mostra è finita o solo umida?",
+         "hy": "Ցուցադրությունն ավարտվա՞ծ է, թե պարզապես խոնավ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Both. Like Venice. Like you, frankly.",
+         "it": "Entrambe. Come Venezia. Come voi, francamente.",
+         "hy": "Երկուսն էլ։ Վենետիկի պես։ Ձեզ պես, անկեղծ ասած։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venetian ink has dried slowly since Aldus. You’re in excellent company.",
+         "it": "A Venezia l’inchiostro asciuga piano dai tempi di Aldo. Siete in ottima compagnia.",
+         "hy": "Ալդոսի ժամանակներից Վենետիկում թանաքը դանդաղ է չորանում։ Լավ ընկերակցության մեջ եք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Five centuries of damp paper. We feel at home.",
+         "it": "Cinque secoli di carta umida. Ci sentiamo a casa.",
+         "hy": "Հինգ դար խոնավ թուղթ։ Մեզ տանն ենք զգում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Bring a fan.",
+         "it": "Portate un ventaglio.",
+         "hy": "Հովհար բերեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Drying is really oxidation, a polymerisation of—",
+         "it": "L’asciugatura è in realtà un’ossidazione, una polimerizzazione di—",
+         "hy": "Չորանալն իրականում օքսիդացում է, պոլիմերացում—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Correct. Also boring. Page fifty. Skip it.",
+         "it": "Esatto. E noioso. Pagina cinquanta. Saltatela.",
+         "hy": "Ճիշտ է։ Ու ձանձրալի։ Էջ հիսուն։ Բաց թողեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? We test plaster with a fingernail. Ink too?",
+         "it": "Sinceramente? Noi il gesso lo proviamo con l’unghia. E l’inchiostro?",
+         "hy": "Անկեղծ՝ մենք գիպսը եղունգով ենք ստուգում։ Իսկ թանա՞քը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A fingernail. Yes. Every printer’s secret instrument.",
+         "it": "L’unghia. Sì. Lo strumento segreto di ogni stampatore.",
+         "hy": "Եղունգով։ Այո։ Ամեն տպագրիչի գաղտնի գործիքը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I touched one. Sorry.",
+         "it": "Ne ho toccata una. Scusate.",
+         "hy": "Մեկին դիպա։ Ներողություն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We know. You are now on page fourteen.",
+         "it": "Lo sappiamo. Ora siete a pagina quattordici.",
+         "hy": "Գիտենք։ Հիմա դուք էջ տասնչորսում եք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The residency",
+      "it": "La residenza",
+      "hy": "Ռեզիդենցիան"
+     },
+     "them": {
+      "en": "Two months. Seven senior artists, seven young. One print school. And you?",
+      "it": "Due mesi. Sette artisti affermati, sette giovani. Una scuola di stampa. E voi?",
+      "hy": "Երկու ամիս։ Յոթ ավագ արվեստագետ, յոթ երիտասարդ։ Մեկ տպագրական դպրոց։ Իսկ դո՞ւք։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Fourteen artists in one print shop and no fights? Diplomacy.",
+         "it": "Quattordici artisti in una stamperia e nessuna lite? Diplomazia.",
+         "hy": "Տասնչորս արվեստագետ մեկ տպարանում, ու ոչ մի վե՞ճ։ Դիվանագիտություն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Disagreements were filed. Then printed. Small edition.",
+         "it": "I disaccordi sono stati protocollati. Poi stampati. Tiratura limitata.",
+         "hy": "Տարաձայնությունները գրանցվեցին։ Հետո տպվեցին։ Փոքր տպաքանակով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "A collector’s item.",
+         "it": "Da collezione.",
+         "hy": "Կոլեկցիոն իր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Fourteen! You must be exhausted.",
+         "it": "Quattordici! Sarete esausti.",
+         "hy": "Տասնչո՜րս։ Երևի ուժասպառ եք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We are rested. We are organised. Unlike your schedule.",
+         "it": "Siamo riposati. Siamo organizzati. Al contrario del vostro calendario.",
+         "hy": "Հանգստացած ենք։ Կազմակերպված։ Ի տարբերություն ձեր գրաֆիկի։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Seven young artists. And the seniors got the window seats?",
+         "it": "Sette giovani artisti. E i posti alla finestra ai senior?",
+         "hy": "Յոթ երիտասարդ։ Իսկ պատուհանի մոտ ավագնե՞րն էին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Seniority is printed on the seating plan. Page one.",
+         "it": "L’anzianità è stampata sulla piantina dei posti. Pagina uno.",
+         "hy": "Ավագությունը տպված է նստատեղերի պլանում։ Էջ մեկ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours sit wherever there’s no plaster.",
+         "it": "Da noi ci si siede dove non c’è gesso.",
+         "hy": "Մերոնք նստում են այնտեղ, ուր գիպս չկա։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Two months? Our walks take two hours. Efficient.",
+         "it": "Due mesi? Le nostre passeggiate durano due ore. Efficienti.",
+         "hy": "Երկու ամի՞ս։ Մեր զբոսանքները երկու ժամ են տևում։ Արդյունավետ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Efficient. And what do you have to show? Footage?",
+         "it": "Efficienti. E cosa avete da mostrare? Filmati?",
+         "hy": "Արդյունավետ։ Իսկ ի՞նչ ունեք ցույց տալու։ Տեսանյութե՞ր։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venetian workshops ran on masters and apprentices. Titian had a whole bottega.",
+         "it": "Le botteghe veneziane vivevano di maestri e apprendisti. Tiziano aveva una bottega intera.",
+         "hy": "Վենետիկյան արհեստանոցներն ապրում էին վարպետներով ու աշակերտներով։ Տիցիանն ամբողջ արհեստանոց ուներ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A bottega. Exactly. Ours has a coffee machine.",
+         "it": "Una bottega. Esatto. La nostra ha la macchina del caffè.",
+         "hy": "Արհեստանոց։ Հենց այդպես։ Մերը սրճեփ ունի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Titian’s didn’t. Progress.",
+         "it": "Quella di Tiziano no. Progresso.",
+         "hy": "Տիցիանինը չուներ։ Առաջընթաց է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Pedagogically, the residency model descends from—",
+         "it": "Pedagogicamente, il modello della residenza discende da—",
+         "hy": "Մանկավարժորեն ռեզիդենցիայի մոդելը սերում է—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "From the timetable. Which you have not read.",
+         "it": "Dall’orario. Che non avete letto.",
+         "hy": "Ժամանակացույցից։ Որը չեք կարդացել։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. We have students too. They teach us more than we teach them.",
+         "it": "Guardate. Anche noi abbiamo studenti. Ci insegnano più di quanto insegniamo loro.",
+         "hy": "Նայեք։ Մենք էլ ուսանողներ ունենք։ Նրանք մեզ ավելի շատ են սովորեցնում, քան մենք՝ իրենց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Same here. Do not tell the seniors. Off the record.",
+         "it": "Anche qui. Non ditelo ai senior. Fuori verbale.",
+         "hy": "Այստեղ էլ։ Ավագներին չասեք։ Արձանագրությունից դուրս։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We’re filming.",
+         "it": "Stiamo filmando.",
+         "hy": "Նկարահանում ենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I couldn’t do two months anywhere.",
+         "it": "Io due mesi in un posto non ce la farei.",
+         "hy": "Ես ոչ մի տեղ երկու ամիս չէի դիմանա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then do two days. We will stamp a certificate.",
+         "it": "Allora due giorni. Vi timbriamo un attestato.",
+         "hy": "Ուրեմն երկու օր։ Վկայական կկնքենք։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come and pull a print. Bring plaster. We will try anything once.",
+     "it": "Venite a tirare una stampa. Portate il gesso. Proviamo tutto, una volta.",
+     "hy": "Եկեք մի տպանկար հանեք։ Գիպս բերեք։ Ամեն ինչ մեկ անգամ կփորձենք։"
+    },
+    "room": {
+     "en": "The crowd is yours. The ink smudged. We will reprint.",
+     "it": "Il pubblico è vostro. L’inchiostro ha sbavato. Ristamperemo.",
+     "hy": "Հանդիսատեսը ձերն է։ Թանաքը քսվեց։ Կվերատպենք։"
+    },
+    "friends": {
+     "en": "You lost. But you are colleagues. Wash your hands first.",
+     "it": "Avete perso. Ma siete colleghi. Prima lavatevi le mani.",
+     "hy": "Պարտվեցիք։ Բայց գործընկերներ եք։ Նախ ձեռքերդ լվացեք։"
+    },
+    "cold": {
+     "en": "Mind the wet door on your way out. Mind it well.",
+     "it": "Attenti alla porta fresca, uscendo. Molto attenti.",
+     "hy": "Դուրս գալիս զգույշ թաց դռնից։ Շատ զգույշ։"
+    },
+    "lost": {
+     "en": "Proof approved. Yours, rejected. Next edition, perhaps.",
+     "it": "Prova approvata. La vostra, respinta. Alla prossima edizione.",
+     "hy": "Մեր փորձնական տպանկարը հաստատված է։ Ձերը՝ մերժված։ Գուցե հաջորդ հրատարակությանը։"
+    },
+    "draw": {
+     "en": "A draw. Two proofs, both slightly smudged.",
+     "it": "Pari. Due prove, entrambe un po’ sbavate.",
+     "hy": "Ոչ-ոքի։ Երկու փորձնական օրինակ, երկուսն էլ թեթևակի քսված։"
+    }
+   }
+  }
+ ]
+}

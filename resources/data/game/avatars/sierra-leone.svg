@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-sierra-leone">
+<!-- Sierra Leone (Worlds of Today, in the art school by the Carmini), talk-shop avatar (inked, hand-drawn; faces
+     left): the gracious host, a curator persona, not a portrait. Short grey hair and a trimmed grey beard, reading
+     glasses on a cord, a green blazer with a little paint-palette pin, a blue bow tie; one hand up ringing the
+     school's brass handbell (the next artist, please). Moving parts carry the shared av-* classes: av-head,
+     av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="sl-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="37" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-sierra-leone .sl-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#sl-w)">
+  <!-- green blazer over a white shirt -->
+  <path class="sl-p" d="M22 240c0-52 14-82 48-92h60c32 10 46 40 46 92z" fill="#2f8f4a"/>
+  <path class="sl-p" d="M76 148l24 44 24-44z" fill="#f6f4ef"/>
+  <path class="sl-p" d="M70 150l14 36-10 6 16 48M130 150l-14 36 10 6-16 48" fill="none"/>
+  <!-- the blue bow tie -->
+  <path class="sl-p" d="M100 160l-14-8v18zM100 160l14-8v18z" fill="#2f6fb6"/>
+  <circle class="sl-p" cx="100" cy="160" r="4" fill="#2f6fb6"/>
+  <!-- the paint-palette pin on the lapel -->
+  <path class="sl-p" d="M50 196c0-8 8-12 16-10 8 2 8 8 4 10-3 1-2 5 1 6-4 6-21 4-21-6z" fill="#c8a165"/>
+  <circle cx="57" cy="194" r="2" fill="#d23b2e"/><circle cx="63" cy="191" r="2" fill="#2f6fb6"/><circle cx="58" cy="200" r="2" fill="#f5d000"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="sl-p" d="M86 124h28v26c-8 4-20 4-28 0z" fill="#8a5a3c"/>
+    <!-- face and ear -->
+    <ellipse class="sl-p" cx="96" cy="92" rx="33" ry="40" fill="#a06c48"/>
+    <ellipse class="sl-p" cx="127" cy="96" rx="6" ry="9" fill="#8a5a3c"/>
+    <!-- short grey hair, receding -->
+    <path class="sl-p" d="M66 76c0-24 14-36 34-36 22 0 34 14 32 40-4-10-10-16-18-18-4-8-14-10-24-8-12 2-20 10-24 22z" fill="#cfcac0"/>
+    <!-- trimmed grey beard -->
+    <path class="sl-p" d="M64 100c2 20 14 32 32 32 14 0 24-8 28-20-6 4-12 4-16 0-6 6-18 8-26 4-8-2-14-8-18-16z" fill="#d9d4ca"/>
+    <!-- reading glasses, cord to the ear -->
+    <path d="M70 88h20c0 8-4 11-10 11s-10-3-10-11zM94 88h20c0 8-4 11-10 11s-10-3-10-11z" fill="#fffcf5" fill-opacity=".4" stroke="#1b1a17" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M90 89h4M114 89l12 4" stroke="#1b1a17" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M126 93c6 14 4 30-4 40" fill="none" stroke="#c8a165" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="80" cy="83" r="3" fill="#2b2520"/><circle cx="104" cy="83" r="3.2" fill="#2b2520"/>
+    <circle cx="79" cy="82" r=".9" fill="#fffcf5"/><circle cx="103" cy="82" r="1" fill="#fffcf5"/>
+    <path class="av-brow sl-p" d="M70 74c4-3 9-4 14-2l-1 4c-4-1-8 0-11 1z" fill="#e6e1d6"/>
+    <path class="av-brow sl-p" d="M95 72c5-2 11-1 15 2l-2 4c-3-2-8-3-12-2z" fill="#e6e1d6"/>
+    <!-- nose -->
+    <path d="M88 92c-5 6-6 9-3 12 2 2 7 2 9 0" fill="none" stroke="#6f4630" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a courteous smile (opens when they talk) -->
+    <path class="av-mouth sl-p" d="M76 110c8 4 18 4 26-1-2 9-7 13-13 13s-11-4-13-12z" fill="#6e2a25"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M58 64c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up, ringing the brass school handbell -->
+  <g class="av-arm">
+    <path class="sl-p" d="M172 240c4-30 2-62-6-90h-24c-2 30 0 62 4 90z" fill="#2f8f4a"/>
+    <rect class="sl-p" x="150" y="106" width="8" height="26" rx="3" fill="#6b4226"/>
+    <g transform="rotate(28 154 140)">
+      <path class="sl-p" d="M140 168c0-14 6-24 14-24s14 10 14 24l5 6h-38z" fill="#d6a63a"/>
+      <circle class="sl-p" cx="154" cy="179" r="3.4" fill="#8a6a1e"/>
+    </g>
+    <path class="sl-p" d="M142 142c-4-10-2-18 6-20 8-2 16 4 15 14-2 6-14 10-21 6z" fill="#a06c48"/>
+    <path d="M118 150l-8-3M116 162l-9 2M118 174l-7 5" stroke="#1b1a17" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</g>
+</svg>

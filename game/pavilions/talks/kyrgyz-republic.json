@@ -1,0 +1,1975 @@
+{
+ "id": "kyrgyz-republic",
+ "version": 4,
+ "note": "Talk shop. Them: the Kyrgyz Pavilion's artist, a grand, earnest, hospitable sculptor who pours water for everyone first and talks gifts, centaurs, unfired earth and Veronese green; rattled, threatens to recite the Manas. Jokes stay on the water-pouring, the epic's length, the unfired-clay centaur, the church as a room, the green and the tall pole; never glacier loss, dams or water politics, never the kok-börü carcass, never the church fire, never the 'mountain people' framing. Three paths (the water, the centaur, the church).",
+ "them": {
+  "avatar": "kyrgyz-republic",
+  "name": {
+   "en": "Kyrgyz Republic",
+   "it": "Kirghizistan",
+   "hy": "Ղրղզստան"
+  },
+  "voice": 4,
+  "rate": 1.05
+ },
+ "where": {
+  "en": "Outside the Kyrgyz Pavilion, beside the clay centaur on its plinth",
+  "it": "Davanti al Padiglione Kirghizistan, accanto al centauro d’argilla sul suo plinto",
+  "hy": "Ղրղզստանի տաղավարի դիմաց՝ պատվանդանի վրա կանգնած կավե կենտավրոսի կողքին"
+ },
+ "likes": {
+  "flatter": 1,
+  "needle": -1,
+  "dazzle": 1,
+  "level": 0
+ },
+ "favours": {
+  "zadik": 1,
+  "aram": 0
+ },
+ "crowd": [
+  "tourist",
+  "tourist",
+  "tourist",
+  "influencer",
+  "influencer",
+  "critic",
+  "critic",
+  "student",
+  "student",
+  "collector",
+  "collector",
+  "curator"
+ ],
+ "paths": [
+  {
+   "id": "water",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Friends! First, water. Always water first.",
+      "it": "Amici! Prima l'acqua. Sempre prima l'acqua.",
+      "hy": "Բարեկամնե՜ր։ Նախ՝ ջուր։ Միշտ նախ՝ ջուր։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We're in Venice. There's water everywhere.",
+      "it": "Siamo a Venezia. C'è acqua dappertutto.",
+      "hy": "Վենետիկում ենք։ Ամենուր ջուր է։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "That's lagoon. This is a gift. Drink.",
+      "it": "Quella è laguna. Questa è un dono. Bevete.",
+      "hy": "Դա ծովածոց է։ Սա նվեր է։ Խմեք։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The gift",
+      "it": "Il dono",
+      "hy": "Նվերը"
+     },
+     "them": {
+      "en": "Belek means gift. And the gift is water. You never refuse a gift.",
+      "it": "Belek vuol dire dono. E il dono è l'acqua. Un dono non si rifiuta.",
+      "hy": "Belek նշանակում է նվեր։ Իսկ նվերը ջուրն է։ Նվերից չեն հրաժարվում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best gift at the Biennale. Everyone else gives you a tote bag.",
+         "it": "Il miglior dono della Biennale. Gli altri ti danno una shopper.",
+         "hy": "Բիենալեի լավագույն նվերը։ Մյուսները պայուսակ են տալիս։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A tote bag! You cannot drink a tote bag!",
+         "it": "Una shopper! Una shopper non si beve!",
+         "hy": "Պայուսա՜կ։ Պայուսակը չես խմի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We tried.",
+         "it": "Ci abbiamo provato.",
+         "hy": "Փորձել ենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Thank you! We'll drink it later!",
+         "it": "Grazie! La beviamo dopo!",
+         "hy": "Շնորհակալություն։ Հետո կխմենք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Later? A gift is now. Drink!",
+         "it": "Dopo? Un dono è adesso. Bevete!",
+         "hy": "Հետո՞։ Նվերը հիմա է։ Խմեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "You brought water to Venice. Bold.",
+         "it": "Avete portato acqua a Venezia. Audace.",
+         "hy": "Վենետիկ ջուր եք բերել։ Համարձակ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Venice has water. It doesn't have THIS water.",
+         "it": "Venezia ha l'acqua. Non ha QUESTA acqua.",
+         "hy": "Վենետիկը ջուր ունի։ ԱՅՍ ջուրը չունի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Fair. Ours tastes of lagoon.",
+         "it": "Giusto. La nostra sa di laguna.",
+         "hy": "Արդար է։ Մերը ծովածոցի համ ունի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Is it tap water, though?",
+         "it": "Ma è acqua del rubinetto?",
+         "hy": "Բայց ծորակի՞ ջուր է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Every water is a gift. Even tap. Especially tap.",
+         "it": "Ogni acqua è un dono. Anche quella del rubinetto. Soprattutto quella.",
+         "hy": "Ամեն ջուր նվեր է։ Ծորակինն էլ։ Հատկապես ծորակինը։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice drank rainwater from cisterns for centuries. Fresh water was its treasure.",
+         "it": "Per secoli Venezia ha bevuto acqua piovana dalle cisterne. L'acqua dolce era il suo tesoro.",
+         "hy": "Դարեր շարունակ Վենետիկը ջրամբարներից անձրևաջուր էր խմում։ Քաղցրահամ ջուրն էր նրա գանձը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "You see! A well-head in every campo. Gifts!",
+         "it": "Vedete! Una vera da pozzo in ogni campo. Doni!",
+         "hy": "Տեսնո՞ւմ եք։ Ամեն հրապարակում՝ ջրհոր։ Նվերնե՜ր։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "With lids on, now.",
+         "it": "Con il coperchio, ormai.",
+         "hy": "Հիմա՝ կափարիչներով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "H2O, the universal solvent, is a polar molecule—",
+         "it": "L'H2O, il solvente universale, è una molecola polare…",
+         "hy": "H2O-ն՝ ունիվերսալ լուծիչը, բևեռային մոլեկուլ է…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Molecules! I'm offering a glass, not a lecture.",
+         "it": "Molecole! Offro un bicchiere, non una lezione.",
+         "hy": "Մոլեկուլնե՜ր։ Ես բաժակ եմ առաջարկում, ոչ թե դասախոսություն։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Thank you. We carried blocks all morning. This is good.",
+         "it": "Grazie. Abbiamo portato blocchi tutta la mattina. Ci voleva.",
+         "hy": "Շնորհակալություն։ Ամբողջ առավոտ բլոկներ ենք տարել։ Սա լավ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "You see? The gift finds who needs it.",
+         "it": "Vedete? Il dono trova chi ne ha bisogno.",
+         "hy": "Տեսնո՞ւմ եք։ Նվերը գտնում է նրան, ում պետք է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Another, please.",
+         "it": "Un altro, per favore.",
+         "hy": "Մեկ էլ, խնդրում եմ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We're fine, thanks. We have a bottle.",
+         "it": "Siamo a posto, grazie. Abbiamo una bottiglia.",
+         "hy": "Մենք լավ ենք, շնորհակալություն։ Շիշ ունենք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A bottle is not a gift. A bottle is a purchase.",
+         "it": "Una bottiglia non è un dono. È un acquisto.",
+         "hy": "Շիշը նվեր չէ։ Շիշը գնում է։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The pouring",
+      "it": "Versare",
+      "hy": "Լցնելը"
+     },
+     "them": {
+      "en": "I pour for everyone. Critics, curators, even people standing in acqua alta.",
+      "it": "Verso a tutti. Critici, curatori, perfino chi sta nell'acqua alta.",
+      "hy": "Բոլորին եմ լցնում։ Քննադատներին, համադրողներին, նույնիսկ acqua alta-ի մեջ կանգնածներին։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The most generous host in Cannaregio.",
+         "it": "L'ospite più generoso di Cannaregio.",
+         "hy": "Կանարեջոյի ամենառատաձեռն հյուրընկալը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Cannaregio? The whole lagoon! Glass?",
+         "it": "Cannaregio? Tutta la laguna! Bicchiere?",
+         "hy": "Կանարեջո՞։ Ամբողջ ծովածոցի։ Բաժա՞կ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Two.",
+         "it": "Due.",
+         "hy": "Երկու։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "You're like a waiter, but nicer!",
+         "it": "Siete come un cameriere, ma più gentile!",
+         "hy": "Մատուցողի պես եք, բայց ավելի բարի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A waiter brings a bill. I bring a gift.",
+         "it": "Un cameriere porta il conto. Io porto un dono.",
+         "hy": "Մատուցողը հաշիվ է բերում։ Ես՝ նվեր։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Pouring water in acqua alta. That's commitment.",
+         "it": "Versare acqua durante l'acqua alta. Questo è impegno.",
+         "hy": "Acqua alta-ի ժամանակ ջուր լցնել։ Սա իսկական նվիրվածություն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Their feet are wet. Their mouths are dry. Logic!",
+         "it": "Hanno i piedi bagnati. La bocca asciutta. Logica!",
+         "hy": "Ոտքերը թաց են։ Բերանները՝ չոր։ Տրամաբանությո՜ւն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Can't argue with that.",
+         "it": "Non fa una piega.",
+         "hy": "Դեմ խոսք չկա։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Doesn't your arm get tired?",
+         "it": "Non vi si stanca il braccio?",
+         "hy": "Ձեռքներդ չե՞ն հոգնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A sculptor's arm? Never. Clay is heavier. Drink.",
+         "it": "Il braccio di uno scultore? Mai. L'argilla pesa di più. Bevete.",
+         "hy": "Քանդակագործի ձե՞ռքը։ Երբեք։ Կավն ավելի ծանր է։ Խմեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Like the bigolanti, who carried water round old Venice.",
+         "it": "Come le bigolanti, che portavano l'acqua per la vecchia Venezia.",
+         "hy": "Բիգոլանտիների պես, որ հին Վենետիկով մեկ ջուր էին տանում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They sold it! I give it free! I'm better than history!",
+         "it": "La vendevano! Io la regalo! Sono meglio della storia!",
+         "hy": "Նրանք վաճառում էին։ Ես ձրի եմ տալիս։ Ես պատմությունից լավն եմ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "History says thanks.",
+         "it": "La storia ringrazia.",
+         "hy": "Պատմությունը շնորհակալ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Hospitality as relational aesthetics, as Bourriaud—",
+         "it": "L'ospitalità come estetica relazionale, come Bourriaud…",
+         "hy": "Հյուրընկալությունը՝ որպես հարաբերական էսթետիկա, ինչպես Բուրիոն…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No French! Water first, French later.",
+         "it": "Niente francese! Prima l'acqua, poi il francese.",
+         "hy": "Ֆրանսերեն պետք չէ։ Նախ՝ ջուր, հետո՝ ֆրանսերեն։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We mix plaster with water all day. We forget to drink any.",
+         "it": "Mescoliamo gesso e acqua tutto il giorno. Ci dimentichiamo di berne.",
+         "hy": "Ամբողջ օրը գիպս ենք խառնում ջրով։ Մոռանում ենք խմել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then the gift found the right people!",
+         "it": "Allora il dono ha trovato le persone giuste!",
+         "hy": "Ուրեմն նվերը ճիշտ մարդկանց գտավ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I'm not thirsty, honestly.",
+         "it": "Non ho sete, sinceramente.",
+         "hy": "Անկեղծ ասած, ծարավ չեմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Thirst is not the point. Accepting is the point.",
+         "it": "La sete non c'entra. Il punto è accettare.",
+         "hy": "Ծարավը կապ չունի։ Էականն ընդունելն է։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The epic",
+      "it": "L'epica",
+      "hy": "Էպոսը"
+     },
+     "them": {
+      "en": "The Manas: half a million verses. I know some. Shall I begin?",
+      "it": "Il Manas: mezzo milione di versi. Ne so qualcuno. Comincio?",
+      "hy": "«Մանաս»՝ կես միլիոն տող։ Մի քանիսը գիտեմ։ Սկսե՞մ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Please. We've got all November.",
+         "it": "Prego. Abbiamo tutto novembre.",
+         "hy": "Խնդրեմ։ Ամբողջ նոյեմբերը մերն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "All November! Finally, a proper audience!",
+         "it": "Tutto novembre! Finalmente un vero pubblico!",
+         "hy": "Ամբողջ նոյեմբե՜րը։ Վերջապես իսկական հանդիսատես։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll bring sandwiches.",
+         "it": "Porteremo i panini.",
+         "hy": "Բուտերբրոդներ կբերենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "How lovely! Just the short version?",
+         "it": "Che bello! Solo la versione breve?",
+         "hy": "Ի՜նչ լավ է։ Միայն կարճ տարբերա՞կը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "There is no short version. That is the point.",
+         "it": "Non esiste una versione breve. È questo il punto.",
+         "hy": "Կարճ տարբերակ չկա։ Իմաստը հենց դա է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Half a million verses. Longer than the queue at the Giardini.",
+         "it": "Mezzo milione di versi. Più lungo della coda ai Giardini.",
+         "hy": "Կես միլիոն տող։ Ջարդինիի հերթից երկար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "And more interesting! There are horses!",
+         "it": "E più interessante! Ci sono i cavalli!",
+         "hy": "Ու ավելի հետաքրքիր է։ Ձիեր կան։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The queue has influencers.",
+         "it": "La coda ha gli influencer.",
+         "hy": "Հերթում ինֆլուենսերներ կան։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Can we get the audio guide instead?",
+         "it": "Possiamo avere l'audioguida invece?",
+         "hy": "Փոխարենը աուդիոգիդ կարո՞ղ ենք ստանալ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The audio guide would finish in 2040. I'm faster.",
+         "it": "L'audioguida finirebbe nel 2040. Io sono più veloce.",
+         "hy": "Աուդիոգիդը 2040-ին կավարտվեր։ Ես ավելի արագ եմ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Half a million lines: the Iliad and the Odyssey, eighteen times over.",
+         "it": "Mezzo milione di versi: l'Iliade e l'Odissea, diciotto volte.",
+         "hy": "Կես միլիոն տող՝ «Իլիականն» ու «Ոդիսականը»՝ տասնութ անգամ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Eighteen! You counted! Nobody counts!",
+         "it": "Diciotto! Avete contato! Nessuno conta!",
+         "hy": "Տասնութ։ Հաշվե՜լ եք։ Ոչ ոք չի հաշվում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster people count everything.",
+         "it": "Chi lavora il gesso conta tutto.",
+         "hy": "Գիպսով աշխատողներն ամեն ինչ հաշվում են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Oral-formulaic theory, Parry and Lord, would say—",
+         "it": "La teoria oral-formulaica, Parry e Lord, direbbe…",
+         "hy": "Բանավոր-բանաձևային տեսությունը՝ Փերին ու Լորդը, կասեր…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Parry and Lord never sang it. Listen: 'In the old days…'",
+         "it": "Parry e Lord non l'hanno mai cantato. Ascoltate: 'Nei tempi antichi…'",
+         "hy": "Փերին ու Լորդը երբեք չեն երգել։ Լսեք՝ «Հին ժամանակներում…»"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We have a story too. It's short. A block goes for a walk.",
+         "it": "Anche noi abbiamo una storia. È corta. Un blocco va a fare due passi.",
+         "hy": "Մենք էլ պատմություն ունենք։ Կարճ է։ Բլոկը զբոսանքի է գնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Short! But true. That's how an epic begins.",
+         "it": "Corta! Ma vera. È così che comincia un'epica.",
+         "hy": "Կարճ է։ Բայց ճշմարիտ։ Էպոսն այդպես է սկսվում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Verse two: it comes back.",
+         "it": "Secondo verso: torna indietro.",
+         "hy": "Երկրորդ տող՝ հետ է գալիս։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I don't really like poetry.",
+         "it": "La poesia non mi piace molto.",
+         "hy": "Պոեզիա այնքան էլ չեմ սիրում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It's not poetry. It's half a million lines with horses.",
+         "it": "Non è poesia. È mezzo milione di versi con i cavalli.",
+         "hy": "Պոեզիա չէ։ Կես միլիոն տող է՝ ձիերով։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back with empty glasses. I'll fill them. Always.",
+     "it": "Tornate con i bicchieri vuoti. Li riempio io. Sempre.",
+     "hy": "Դատարկ բաժակներով եկեք։ Ես կլցնեմ։ Միշտ։"
+    },
+    "room": {
+     "en": "Take the crowd. Take water too. A gift is a gift.",
+     "it": "Prendetevi la folla. Prendete anche l'acqua. Un dono è un dono.",
+     "hy": "Ամբոխը տարեք։ Ջուրն էլ տարեք։ Նվերը նվեր է։"
+    },
+    "friends": {
+     "en": "You lost. Drink anyway. Losers get thirsty too.",
+     "it": "Avete perso. Bevete lo stesso. Anche chi perde ha sete.",
+     "hy": "Պարտվեցիք։ Միևնույն է, խմեք։ Պարտվողներն էլ են ծարավում։"
+    },
+    "cold": {
+     "en": "I'm taking the water back. Every glass.",
+     "it": "Mi riprendo l'acqua. Ogni bicchiere.",
+     "hy": "Ջուրը հետ եմ վերցնում։ Ամեն բաժակ։"
+    },
+    "lost": {
+     "en": "They're all inside with a glass. A gift wins every time.",
+     "it": "Sono tutti dentro con un bicchiere. Il dono vince sempre.",
+     "hy": "Բոլորը ներսում են՝ բաժակով։ Նվերը միշտ հաղթում է։"
+    },
+    "draw": {
+     "en": "A draw. We'll drink to it. Water, of course.",
+     "it": "Pareggio. Brindiamo. Con l'acqua, naturalmente.",
+     "hy": "Ոչ-ոքի։ Դրա կենացը կխմենք։ Ջրով, իհարկե։"
+    }
+   }
+  },
+  {
+   "id": "centaur",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Friends! Meet the centaur. Don't touch. He's unfired.",
+      "it": "Amici! Vi presento il centauro. Non toccate. È crudo.",
+      "hy": "Բարեկամնե՜ր։ Ծանոթացեք կենտավրոսի հետ։ Մի դիպչեք։ Չթրծված է։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Our units are fired. Well, cast. Well, plaster.",
+      "it": "I nostri moduli sono cotti. Cioè, colati. Cioè, gesso.",
+      "hy": "Մեր բլոկները թրծված են։ Այսինքն՝ ձուլված։ Այսինքն՝ գիպս։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Plaster! Cousin of clay! Welcome, cousin.",
+      "it": "Gesso! Cugino dell'argilla! Benvenuto, cugino.",
+      "hy": "Գիպս։ Կավի զարմի՜կ։ Բարի գալուստ, զարմիկ։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The centaur",
+      "it": "Il centauro",
+      "hy": "Կենտավրոսը"
+     },
+     "them": {
+      "en": "Half horse, half rider. One creature. That's the game, you see.",
+      "it": "Metà cavallo, metà cavaliere. Una sola creatura. È questo il gioco, vedete.",
+      "hy": "Կեսը ձի, կեսը հեծյալ։ Մեկ արարած։ Ահա խաղը, տեսնո՞ւմ եք։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Easily the finest centaur in Cannaregio.",
+         "it": "Senza dubbio il miglior centauro di Cannaregio.",
+         "hy": "Անկասկած՝ Կանարեջոյի լավագույն կենտավրոսը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "In Cannaregio? In all of Europe! He's very proud.",
+         "it": "A Cannaregio? In tutta Europa! È molto fiero.",
+         "hy": "Կանարեջոյո՞ւմ։ Ամբողջ Եվրոպայում։ Շատ հպարտ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "He should be. Look at that posture.",
+         "it": "Ne ha motivo. Guardate che postura.",
+         "hy": "Իրավունք ունի։ Նայեք՝ ինչ կեցվածք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Nice horse!",
+         "it": "Bel cavallo!",
+         "hy": "Լավ ձի է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Horse? He's half a horse! Respect the other half!",
+         "it": "Cavallo? È mezzo cavallo! Rispetto per l'altra metà!",
+         "hy": "Ձի՞։ Կես ձի է։ Մյուս կեսին հարգեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A centaur in a city with no horses. Who's he racing?",
+         "it": "Un centauro in una città senza cavalli. Contro chi corre?",
+         "hy": "Կենտավրոս՝ առանց ձիերի քաղաքում։ Ո՞ւմ հետ է մրցում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The vaporetti. He's winning.",
+         "it": "I vaporetti. E sta vincendo.",
+         "hy": "Վապորետտոների։ Ու հաղթում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Standing still?",
+         "it": "Stando fermo?",
+         "hy": "Անշա՞րժ կանգնած։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Does he have a name, or just 'Lot 1'?",
+         "it": "Ha un nome, o solo 'Lotto 1'?",
+         "hy": "Անուն ունի՞, թե՞ պարզապես «Լոտ 1»։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not for sale! Not exactly. For gifting.",
+         "it": "Non è in vendita! Non esattamente. È da donare.",
+         "hy": "Վաճառվում չէ։ Ոչ այնքան։ Նվիրելու համար է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "San Marco has four bronze horses. You brought a fifth, rider included.",
+         "it": "San Marco ha quattro cavalli di bronzo. Voi avete portato il quinto, cavaliere incluso.",
+         "hy": "Սան Մարկոն չորս բրոնզե ձի ունի։ Դուք հինգերորդը բերեցիք՝ հեծյալով հանդերձ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The fifth horse! Unfired, but braver!",
+         "it": "Il quinto cavallo! Crudo, ma più coraggioso!",
+         "hy": "Հինգերորդ ձին։ Չթրծված, բայց ավելի համարձակ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And no queue to see him.",
+         "it": "E per vederlo niente coda.",
+         "hy": "Ու նրան տեսնելու համար հերթ չկա։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "In Greek myth the centaur embodies the duality of reason and—",
+         "it": "Nel mito greco il centauro incarna la dualità tra ragione e…",
+         "hy": "Հունական առասպելում կենտավրոսը մարմնավորում է բանականության և…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Greek? Don't tell him. He thinks he's an original.",
+         "it": "Greco? Non diteglielo. Si crede un originale.",
+         "hy": "Հու՞յն։ Իրեն չասեք։ Կարծում է, թե բնօրինակ է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "He looks about to jump. You caught the second before.",
+         "it": "Sembra sul punto di saltare. Avete colto l'attimo prima.",
+         "hy": "Կարծես հիմա կցատկի։ Դուք որսացել եք նախորդ վայրկյանը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes! The second before! Nobody sees that!",
+         "it": "Sì! L'attimo prima! Nessuno lo vede!",
+         "hy": "Այո՜։ Նախորդ վայրկյանը։ Ոչ ոք դա չի տեսնում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We make things too. Well. Plaster things.",
+         "it": "Anche noi facciamo cose. Be'. Cose di gesso.",
+         "hy": "Մենք էլ ենք բաներ սարքում։ Դե՝ գիպսե բաներ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Centaurs scare me a bit, honestly.",
+         "it": "I centauri mi fanno un po' paura, sinceramente.",
+         "hy": "Անկեղծ ասած, կենտավրոսները մի քիչ վախեցնում են ինձ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Scared? He's clay! Have some water.",
+         "it": "Paura? È argilla! Bevete un po' d'acqua.",
+         "hy": "Վախենո՞ւմ եք։ Կավ է։ Մի քիչ ջուր խմեք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Unfired clay",
+      "it": "L'argilla cruda",
+      "hy": "Չթրծված կավը"
+     },
+     "them": {
+      "en": "Raw earth. Never fired. One big storm and he goes back to the land.",
+      "it": "Terra cruda. Mai cotta. Un bel temporale e torna alla terra.",
+      "hy": "Հում հող։ Երբեք չթրծված։ Մեկ մեծ փոթորիկ, ու նա կվերադառնա հողին։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The bravest material at the Biennale. Everyone else laminated.",
+         "it": "Il materiale più coraggioso della Biennale. Gli altri hanno plastificato tutto.",
+         "hy": "Բիենալեի ամենահամարձակ նյութը։ Մյուսներն ամեն ինչ լամինացրել են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Laminated! Pah! Earth needs no lamination.",
+         "it": "Plastificato! Pfui! La terra non ha bisogno di plastica.",
+         "hy": "Լամինացվա՜ծ։ Պահ։ Հողին լամինացիա պետք չէ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster agrees. Quietly.",
+         "it": "Il gesso è d'accordo. In silenzio.",
+         "hy": "Գիպսը համաձայն է։ Լուռ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So natural! So organic!",
+         "it": "Così naturale! Così organico!",
+         "hy": "Ի՜նչ բնական է։ Ի՜նչ օրգանական։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Organic is for yoghurt. This is earth.",
+         "it": "Organico è per lo yogurt. Questa è terra.",
+         "hy": "Օրգանականը մածունի համար է։ Սա հող է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Unfired clay in Venice. One acqua alta and he's a riverbank.",
+         "it": "Argilla cruda a Venezia. Un'acqua alta ed è una sponda.",
+         "hy": "Չթրծված կավ՝ Վենետիկում։ Մեկ acqua alta, ու նա գետափ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then he'll be the finest riverbank in Cannaregio!",
+         "it": "Allora sarà la sponda più bella di Cannaregio!",
+         "hy": "Ուրեմն Կանարեջոյի ամենագեղեցիկ գետափը կլինի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "With a tail.",
+         "it": "Con la coda.",
+         "hy": "Պոչով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Couldn't you afford a kiln?",
+         "it": "Non potevate permettervi un forno?",
+         "hy": "Վառարանի համար փող չունեի՞ք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A kiln is a cage for clay. I set him free!",
+         "it": "Il forno è una gabbia per l'argilla. Io l'ho liberato!",
+         "hy": "Վառարանը կավի վանդակն է։ Ես նրան ազատեցի։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The cave bison of Tuc d'Audoubert are unfired clay. Fifteen thousand years old.",
+         "it": "I bisonti della grotta di Tuc d'Audoubert sono d'argilla cruda. Quindicimila anni.",
+         "hy": "Թյուկ դ'Օդուբերի քարանձավի բիզոնները չթրծված կավից են։ Տասնհինգ հազար տարեկան։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Fifteen thousand! You hear that, centaur? You have time!",
+         "it": "Quindicimila! Hai sentito, centauro? Hai tempo!",
+         "hy": "Տասնհինգ հազա՜ր։ Լսեցի՞ր, կենտավրոս։ Ժամանակ ունես։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "In a cave, though. Not a lagoon.",
+         "it": "In una grotta, però. Non in laguna.",
+         "hy": "Բայց քարանձավում։ Ոչ թե ծովածոցում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Entropy guarantees all matter tends toward—",
+         "it": "L'entropia garantisce che tutta la materia tenda verso…",
+         "hy": "Էնտրոպիան երաշխավորում է, որ ամբողջ նյութը ձգտում է…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Entropy! He's not entropy, he's a centaur!",
+         "it": "Entropia! Non è entropia, è un centauro!",
+         "hy": "Էնտրոպի՜ա։ Նա էնտրոպիա չէ, կենտավրոս է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Our plaster outlives us. Yours lets go. I don't know which is braver.",
+         "it": "Il nostro gesso ci sopravvive. Il vostro lascia andare. Non so cosa sia più coraggioso.",
+         "hy": "Մեր գիպսը մեզնից երկար կապրի։ Ձերը բաց է թողնում։ Չգիտեմ՝ որն է ավելի համարձակ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…Both. Both are brave. Have some water.",
+         "it": "…Tutti e due. Tutti e due coraggiosi. Bevete un po' d'acqua.",
+         "hy": "…Երկուսն էլ։ Երկուսն էլ համարձակ են։ Մի քիչ ջուր խմեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Won't he just crumble?",
+         "it": "Non si sbriciolerà?",
+         "hy": "Չի՞ փշրվի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everything crumbles. He does it honestly.",
+         "it": "Tutto si sbriciola. Lui lo fa con onestà.",
+         "hy": "Ամեն ինչ փշրվում է։ Նա դա անում է ազնվորեն։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The game",
+      "it": "Il gioco",
+      "hy": "Խաղը"
+     },
+     "them": {
+      "en": "Kok-börü: riders, two teams, a whole valley of dust. The centaur remembers.",
+      "it": "Kok-börü: cavalieri, due squadre, una valle intera di polvere. Il centauro se lo ricorda.",
+      "hy": "Կոկ-բորու՝ հեծյալներ, երկու թիմ, մի ամբողջ հովիտ փոշի։ Կենտավրոսը հիշում է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only pavilion where the sculpture has played a team sport.",
+         "it": "L'unico padiglione dove la scultura ha fatto sport di squadra.",
+         "hy": "Միակ տաղավարը, որի քանդակը թիմային սպորտով է զբաղվել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Played? He was captain!",
+         "it": "Fatto sport? Era il capitano!",
+         "hy": "Զբաղվե՞լ։ Թիմի ավագն էր։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "You can tell. The confidence.",
+         "it": "Si vede. La sicurezza.",
+         "hy": "Երևում է։ Ինքնավստահությունից։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Sounds like polo!",
+         "it": "Sembra il polo!",
+         "hy": "Պոլոյի նման է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Polo has rules for gentlemen. This has dust.",
+         "it": "Il polo ha regole da gentiluomini. Questo ha la polvere.",
+         "hy": "Պոլոն ջենտլմենների կանոններ ունի։ Սա՝ փոշի։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Two teams, one centaur. Whose side is he on?",
+         "it": "Due squadre, un centauro. Da che parte sta?",
+         "hy": "Երկու թիմ, մեկ կենտավրոս։ Ո՞ւմ կողմից է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Both! He's half of each! Obviously.",
+         "it": "Tutte e due! È metà di ciascuna! Ovvio.",
+         "hy": "Երկուսի՜ց։ Ամեն մեկից կես է։ Ակնհայտ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Very diplomatic, for a horse.",
+         "it": "Molto diplomatico, per un cavallo.",
+         "hy": "Շատ դիվանագետ է՝ ձիու համար։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Can tourists have a go?",
+         "it": "I turisti possono provare?",
+         "hy": "Զբոսաշրջիկները կարո՞ղ են փորձել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "On what? A gondola?",
+         "it": "Su cosa? Una gondola?",
+         "hy": "Ինչի՞ վրա։ Գոնդոլայի՞։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice raced boats, not horses. The Regata is kok-börü on water.",
+         "it": "Venezia faceva correre le barche, non i cavalli. La Regata è un kok-börü sull'acqua.",
+         "hy": "Վենետիկը նավակներով էր մրցում, ոչ թե ձիերով։ Ռեգատան ջրի վրայի կոկ-բորուն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes! Gondolas at a gallop! I love this city!",
+         "it": "Sì! Gondole al galoppo! Adoro questa città!",
+         "hy": "Այո՜։ Գոնդոլաներ՝ քառասմբակ։ Սիրում եմ այս քաղաքը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Less dust, though.",
+         "it": "Meno polvere, però.",
+         "hy": "Բայց ավելի քիչ փոշի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Huizinga's Homo Ludens argues play comes before culture—",
+         "it": "L'Homo ludens di Huizinga sostiene che il gioco venga prima della cultura…",
+         "hy": "Հեյզինգայի «Homo Ludens»-ը պնդում է, որ խաղը մշակույթից առաջ է…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Play first, then culture, then water. Drink!",
+         "it": "Prima il gioco, poi la cultura, poi l'acqua. Bevete!",
+         "hy": "Նախ՝ խաղը, հետո՝ մշակույթը, հետո՝ ջուրը։ Խմեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Our walks are a team sport too. Six students, one Cross.",
+         "it": "Anche i nostri cammini sono uno sport di squadra. Sei studenti, una Croce.",
+         "hy": "Մեր քայլքերն էլ թիմային սպորտ են։ Վեց ուսանող, մեկ Խաչ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you understand! The team, the weight, the dust!",
+         "it": "Allora capite! La squadra, il peso, la polvere!",
+         "hy": "Ուրեմն հասկանում եք։ Թիմը, ծանրությունը, փոշին։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster dust. Same spirit.",
+         "it": "Polvere di gesso. Stesso spirito.",
+         "hy": "Գիպսի փոշի։ Նույն ոգին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I'm not really a sports person.",
+         "it": "Lo sport non fa molto per me.",
+         "hy": "Ես այնքան էլ սպորտի մարդ չեմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you're half a centaur. The still half.",
+         "it": "Allora siete mezzo centauro. La metà ferma.",
+         "hy": "Ուրեմն կես կենտավրոս եք։ Անշարժ կեսը։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back after the storm. He'll still be here. Mostly.",
+     "it": "Tornate dopo il temporale. Sarà ancora qui. Quasi tutto.",
+     "hy": "Փոթորիկից հետո եկեք։ Նա դեռ այստեղ կլինի։ Մեծ մասամբ։"
+    },
+    "room": {
+     "en": "The crowd is yours. The centaur doesn't mind. He's patient clay.",
+     "it": "La folla è vostra. Al centauro non importa. È argilla paziente.",
+     "hy": "Ամբոխը ձերն է։ Կենտավրոսի համար միևնույն է։ Համբերատար կավ է։"
+    },
+    "friends": {
+     "en": "You lost. Shake the centaur's hoof. Gently!",
+     "it": "Avete perso. Stringete lo zoccolo al centauro. Piano!",
+     "hy": "Պարտվեցիք։ Սեղմեք կենտավրոսի սմբակը։ Զգո՜ւյշ։"
+    },
+    "cold": {
+     "en": "The centaur has seen enough. So have I.",
+     "it": "Il centauro ha visto abbastanza. Anch'io.",
+     "hy": "Կենտավրոսը բավական տեսավ։ Ես էլ։"
+    },
+    "lost": {
+     "en": "Twelve people, one centaur, all inside. He wins at a gallop.",
+     "it": "Dodici persone, un centauro, tutti dentro. Vince al galoppo.",
+     "hy": "Տասներկու մարդ, մեկ կենտավրոս, բոլորը ներսում։ Քառասմբակ հաղթեց։"
+    },
+    "draw": {
+     "en": "A draw. Half and half. Like the centaur.",
+     "it": "Pareggio. Metà e metà. Come il centauro.",
+     "hy": "Ոչ-ոքի։ Կեսը կեսին։ Կենտավրոսի պես։"
+    }
+   }
+  },
+  {
+   "id": "church",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Friends! Welcome to Santa Caterina. Wipe your feet. Have water.",
+      "it": "Amici! Benvenuti a Santa Caterina. Pulitevi le scarpe. Bevete.",
+      "hy": "Բարեկամնե՜ր։ Բարի գալուստ Սանտա Կատերինա։ Ոտքերդ սրբեք։ Ջուր խմեք։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "A big room. Three of our studios would fit in here.",
+      "it": "Una sala enorme. Ci starebbero tre dei nostri studi.",
+      "hy": "Մեծ սրահ է։ Մեր երեք արվեստանոցը կտեղավորվեր։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Three studios and a centaur. Come!",
+      "it": "Tre studi e un centauro. Venite!",
+      "hy": "Երեք արվեստանոց ու մեկ կենտավրոս։ Եկե՜ք։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The nave",
+      "it": "La navata",
+      "hy": "Նավը"
+     },
+     "them": {
+      "en": "Fourteenth century. No longer a church. The walls remember everything.",
+      "it": "Trecento. Non più una chiesa. I muri ricordano tutto.",
+      "hy": "Տասնչորսերորդ դար։ Այլևս եկեղեցի չէ։ Պատերն ամեն ինչ հիշում են։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The grandest room any centaur ever stood in.",
+         "it": "La sala più grandiosa in cui sia mai stato un centauro.",
+         "hy": "Ամենավեհաշուք սրահը, որտեղ երբևէ կենտավրոս է կանգնել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes! He feels it. Look at him. Moved.",
+         "it": "Sì! Lo sente. Guardatelo. Commosso.",
+         "hy": "Այո՜։ Զգում է։ Նայեք նրան։ Հուզված է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Moved, and unfired.",
+         "it": "Commosso, e crudo.",
+         "hy": "Հուզված ու չթրծված։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Such a lovely old building!",
+         "it": "Che bell'edificio antico!",
+         "hy": "Ի՜նչ գեղեցիկ հին շենք է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Lovely? It's nearly seven hundred years old. Say 'magnificent'.",
+         "it": "Bello? Ha quasi settecento anni. Dite 'magnifico'.",
+         "hy": "Գեղեցի՞կ։ Գրեթե յոթ հարյուր տարեկան է։ Ասեք՝ «հոյակապ»։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "You got a whole nave. We got a Navy shed.",
+         "it": "Voi avete una navata intera. Noi un capannone della Marina.",
+         "hy": "Դուք մի ամբողջ նավ ստացաք։ Մենք՝ ռազմածովային պահեստ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A shed is honest! Sheds hold boats!",
+         "it": "Un capannone è onesto! I capannoni tengono le barche!",
+         "hy": "Պահեստն ազնիվ է։ Պահեստներում նավակներ են պահում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours holds plaster. Also honest.",
+         "it": "Il nostro tiene il gesso. Onesto anche lui.",
+         "hy": "Մերում գիպս է։ Նույնպես ազնիվ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "How's the heating in winter?",
+         "it": "Com'è il riscaldamento d'inverno?",
+         "hy": "Ձմռանը ջեռուցումն ինչպե՞ս է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Heating? There's no winter at a Biennale.",
+         "it": "Riscaldamento? Alla Biennale non c'è inverno.",
+         "hy": "Ջեռուցո՞ւմ։ Բիենալեում ձմեռ չկա։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice has plenty of naves with no services. You found one to gallop in.",
+         "it": "Venezia ha tante navate senza più funzioni. Voi ne avete trovata una per galoppare.",
+         "hy": "Վենետիկում շատ են ծառայությունից դուրս նավերը։ Դուք գտաք մեկը՝ քառասմբակ սլանալու համար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Exactly! The nave is a racetrack! The screen, a valley!",
+         "it": "Esatto! La navata è un ippodromo! Lo schermo, una valle!",
+         "hy": "Հենց այդպես։ Նավը ձիարշավարան է։ Էկրանը՝ հովիտ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Mind the columns.",
+         "it": "Attenti alle colonne.",
+         "hy": "Զգույշ՝ սյուներից։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The basilica plan derives from the Roman civic hall—",
+         "it": "La pianta basilicale deriva dalla sala civica romana…",
+         "hy": "Բազիլիկ հատակագիծը ծագում է հռոմեական քաղաքացիական սրահից…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Romans! Romans had no centaurs. Only statues of them.",
+         "it": "Romani! I romani non avevano centauri. Solo statue.",
+         "hy": "Հռոմեացինե՜ր։ Հռոմեացիները կենտավրոսներ չունեին։ Միայն արձաններ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Your work looks like it was always here. That's hard to do.",
+         "it": "La vostra opera sembra stata qui da sempre. È difficile.",
+         "hy": "Ձեր գործը կարծես միշտ այստեղ է եղել։ Դժվար բան է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…Thank you. Earth fits anywhere. Even in Venice.",
+         "it": "…Grazie. La terra sta bene ovunque. Anche a Venezia.",
+         "hy": "…Շնորհակալություն։ Հողն ամենուր է տեղավորվում։ Նույնիսկ Վենետիկում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster too. Mostly.",
+         "it": "Anche il gesso. Quasi sempre.",
+         "hy": "Գիպսն էլ։ Հիմնականում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "It's a bit dark in there, honestly.",
+         "it": "È un po' buio là dentro, sinceramente.",
+         "hy": "Անկեղծ ասած, ներսում մի քիչ մութ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Dark? It's atmosphere! Your eyes need water.",
+         "it": "Buio? È atmosfera! I vostri occhi hanno bisogno d'acqua.",
+         "hy": "Մո՞ւթ։ Մթնոլորտ է։ Ձեր աչքերին ջուր է պետք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Veronese green",
+      "it": "Il verde Veronese",
+      "hy": "Վերոնեզեի կանաչը"
+     },
+     "them": {
+      "en": "In the apse, where Veronese once hung, I hang green. Venetian green.",
+      "it": "Nell'abside, dove un tempo stava Veronese, appendo il verde. Verde veneziano.",
+      "hy": "Աբսիդում, որտեղ ժամանակին Վերոնեզեն էր, ես կանաչ եմ կախում։ Վենետիկյան կանաչ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Brave, hanging where Veronese hung. Braver still, in his colour.",
+         "it": "Coraggioso, appendere dove stava Veronese. Ancora di più, nel suo colore.",
+         "hy": "Համարձակ է՝ կախել Վերոնեզեի տեղում։ Առավել ևս՝ նրա գույնով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "His colour, my canvases. We're sharing!",
+         "it": "Il suo colore, le mie tele. Condividiamo!",
+         "hy": "Նրա գույնը, իմ կտավները։ Կիսում ենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Very generous of him.",
+         "it": "Molto generoso da parte sua.",
+         "hy": "Շատ առատաձեռն է նրա կողմից։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Pretty green!",
+         "it": "Bel verde!",
+         "hy": "Գեղեցիկ կանաչ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Pretty? It's Veronese! It has a surname!",
+         "it": "Bello? È Veronese! Ha un cognome!",
+         "hy": "Գեղեցի՞կ։ Վերոնեզե է։ Ազգանուն ունի։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "And where's the real Veronese now?",
+         "it": "E il vero Veronese, adesso, dov'è?",
+         "hy": "Իսկ իսկական Վերոնեզեն հիմա որտե՞ղ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The Accademia. It went on holiday. I'm house-sitting.",
+         "it": "All'Accademia. È in vacanza. Io gli guardo la casa.",
+         "hy": "Ակադեմիայում։ Արձակուրդ է գնացել։ Ես տունն եմ պահում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Water the plants.",
+         "it": "Annaffiate le piante.",
+         "hy": "Ծաղիկները ջրեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Green and black. Bit gloomy?",
+         "it": "Verde e nero. Un po' cupo?",
+         "hy": "Կանաչ ու սև։ Մի քիչ մռայլ չէ՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Carbon black! The colour of every drawing ever made!",
+         "it": "Nero carbone! Il colore di ogni disegno mai fatto!",
+         "hy": "Ածխասև։ Երբևէ արված բոլոր գծանկարների գույնը։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venetians painted with colour, Florentines with line. You've done both.",
+         "it": "I veneziani dipingevano col colore, i fiorentini col disegno. Voi avete fatto entrambe le cose.",
+         "hy": "Վենետիկցիները գույնով էին նկարում, ֆլորենտացիները՝ գծով։ Դուք երկուսն էլ արեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Green for colore, black for disegno. A peace treaty!",
+         "it": "Verde per il colore, nero per il disegno. Un trattato di pace!",
+         "hy": "Կանաչը՝ գույնի, սևը՝ գծի համար։ Հաշտության պայմանագի՜ր։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Vasari would want a word.",
+         "it": "Vasari vorrebbe dire la sua.",
+         "hy": "Վազարին կուզենար իր խոսքն ասել։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Verdigris, copper acetate, notoriously unstable over—",
+         "it": "Il verderame, acetato di rame, notoriamente instabile nel…",
+         "hy": "Ժանգականաչը՝ պղնձի ացետատը, հայտնի է իր անկայունությամբ…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Unstable! Like my centaur! Like all good things!",
+         "it": "Instabile! Come il mio centauro! Come tutte le cose belle!",
+         "hy": "Անկայո՜ւն։ Իմ կենտավրոսի պես։ Բոլոր լավ բաների պես։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Our units are pigmented. We spend weeks finding one colour.",
+         "it": "I nostri moduli sono pigmentati. Passiamo settimane a trovare un colore.",
+         "hy": "Մեր բլոկները պիգմենտավորված են։ Շաբաթներով ենք մեկ գույն փնտրում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Weeks! Then you know. A colour is a gift too.",
+         "it": "Settimane! Allora lo sapete. Anche un colore è un dono.",
+         "hy": "Շաբաթնե՜ր։ Ուրեմն գիտեք։ Գույնն էլ է նվեր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I preferred the Veronese, honestly.",
+         "it": "Preferivo il Veronese, sinceramente.",
+         "hy": "Անկեղծ ասած, Վերոնեզեն ավելի էր դուր գալիս։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then go to the Accademia. Take water. It's far.",
+         "it": "Allora andate all'Accademia. Portatevi l'acqua. È lontano.",
+         "hy": "Ուրեմն գնացեք Ակադեմիա։ Ջուր վերցրեք։ Հեռու է։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The tall one",
+      "it": "Quello alto",
+      "hy": "Բարձրը"
+     },
+     "them": {
+      "en": "Temirkesik. Tall, vertical, right in the presbytery. Earth reaching up.",
+      "it": "Temirkesik. Alto, verticale, proprio nel presbiterio. La terra che sale.",
+      "hy": "Թեմիրքեսիք։ Բարձր, ուղղահայաց, հենց խորանային մասում։ Վեր ձգվող հող։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The tallest thing in Cannaregio that isn't a bell tower.",
+         "it": "La cosa più alta di Cannaregio che non sia un campanile.",
+         "hy": "Կանարեջոյի ամենաբարձր բանը, որ զանգակատուն չէ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ha! Taller in spirit!",
+         "it": "Ah! Più alto nello spirito!",
+         "hy": "Հա՜։ Ոգով ավելի բարձր։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And no bells. A relief.",
+         "it": "E senza campane. Che sollievo.",
+         "hy": "Ու առանց զանգերի։ Ի՜նչ թեթևություն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Nice tall stick.",
+         "it": "Bel bastone alto.",
+         "hy": "Լավ, բարձր փայտ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Stick? It's a monument! Sticks are for dogs!",
+         "it": "Bastone? È un monumento! I bastoni sono per i cani!",
+         "hy": "Փա՞յտ։ Հուշարձան է։ Փայտը շների համար է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Tall and vertical, in a city that's mostly horizontal. Optimistic.",
+         "it": "Alto e verticale, in una città quasi tutta orizzontale. Ottimista.",
+         "hy": "Բարձր ու ուղղահայաց՝ գրեթե հորիզոնական քաղաքում։ Լավատեսական է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Someone in Venice has to look up!",
+         "it": "A Venezia qualcuno deve pur guardare in alto!",
+         "hy": "Վենետիկում ինչ-որ մեկը պետք է վեր նայի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The pigeons do.",
+         "it": "Lo fanno i piccioni.",
+         "hy": "Աղավնիներն են նայում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Is it load-bearing? Asking for the roof.",
+         "it": "Regge qualcosa? Chiedo per il tetto.",
+         "hy": "Կրող է՞։ Տանիքի համար եմ հարցնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It bears meaning. The roof does its own job.",
+         "it": "Regge il significato. Il tetto fa il suo lavoro.",
+         "hy": "Իմաստ է կրում։ Տանիքն իր գործն է անում։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Brancusi's column goes on forever. Yours stops politely at the ceiling.",
+         "it": "La colonna di Brâncuși va all'infinito. La vostra si ferma educata al soffitto.",
+         "hy": "Բրանկուզիի սյունը գնում է անվերջ։ Ձերը քաղաքավարի կանգ է առնում առաստաղի մոտ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Polite! Yes! I raised it well. Water, ceiling?",
+         "it": "Educata! Sì! L'ho cresciuta bene. Acqua, soffitto?",
+         "hy": "Քաղաքավարի՜։ Այո։ Լավ եմ դաստիարակել։ Ջուր կուզե՞ս, առաստաղ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The ceiling's fine, thanks.",
+         "it": "Il soffitto è a posto, grazie.",
+         "hy": "Առաստաղը լավ է, շնորհակալություն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The axis mundi, in comparative mythology, connects—",
+         "it": "L'axis mundi, nella mitologia comparata, collega…",
+         "hy": "Axis mundi-ն համեմատական դիցաբանության մեջ միացնում է…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Mythology! It's wood and earth! Feel it! No, don't touch.",
+         "it": "Mitologia! È legno e terra! Sentitela! No, non toccate.",
+         "hy": "Դիցաբանությո՜ւն։ Փայտ ու հող է։ Զգացեք։ Ոչ, մի դիպչեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We make blocks you stack. Yours just stands alone. I like that.",
+         "it": "Noi facciamo blocchi da impilare. Il vostro sta in piedi da solo. Mi piace.",
+         "hy": "Մենք բլոկներ ենք սարքում, որ իրար վրա դնես։ Ձերը մենակ է կանգնած։ Դուր է գալիս։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Alone, but not lonely. It has the sky.",
+         "it": "Solo, ma non solitario. Ha il cielo.",
+         "hy": "Մենակ, բայց ոչ միայնակ։ Երկինք ունի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And the ceiling.",
+         "it": "E il soffitto.",
+         "hy": "Ու առաստաղը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Is it finished?",
+         "it": "È finito?",
+         "hy": "Ավարտվա՞ծ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Finished? Nothing is finished. Except your question.",
+         "it": "Finito? Niente è finito. Tranne la vostra domanda.",
+         "hy": "Ավարտվա՞ծ։ Ոչինչ ավարտված չէ։ Բացի ձեր հարցից։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back at dusk. The nave glows, and I pour.",
+     "it": "Tornate al tramonto. La navata risplende, e io verso.",
+     "hy": "Մթնշաղին եկեք։ Նավը շողում է, ես էլ լցնում եմ։"
+    },
+    "room": {
+     "en": "Take the crowd. Leave me the centaur. And the green.",
+     "it": "Prendetevi la folla. Lasciatemi il centauro. E il verde.",
+     "hy": "Ամբոխը տարեք։ Ինձ թողեք կենտավրոսը։ Ու կանաչը։"
+    },
+    "friends": {
+     "en": "You lost, but you looked up. That counts.",
+     "it": "Avete perso, ma avete guardato in alto. Conta.",
+     "hy": "Պարտվեցիք, բայց վեր նայեցիք։ Դա հաշվվում է։"
+    },
+    "cold": {
+     "en": "The door is very old and very heavy. Goodbye.",
+     "it": "La porta è molto antica e molto pesante. Arrivederci.",
+     "hy": "Դուռը շատ հին է ու շատ ծանր։ Ցտեսություն։"
+    },
+    "lost": {
+     "en": "All twelve inside, under the green. Even the pigeons came.",
+     "it": "Tutti e dodici dentro, sotto il verde. Sono venuti anche i piccioni.",
+     "hy": "Տասներկուսն էլ ներսում են՝ կանաչի տակ։ Աղավնիներն էլ եկան։"
+    },
+    "draw": {
+     "en": "A draw. Earth and sky. Neither wins.",
+     "it": "Pareggio. Terra e cielo. Nessuno vince.",
+     "hy": "Ոչ-ոքի։ Երկիր ու երկինք։ Ոչ մեկը չի հաղթում։"
+    }
+   }
+  }
+ ]
+}

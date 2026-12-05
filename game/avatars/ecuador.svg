@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-ecuador">
+<!-- Ecuador, talk-shop avatar (inked, hand-drawn; faces left): the pavilion's footnoting curator, a persona, not a
+     portrait. Wavy dark hair, round tortoiseshell glasses, a forest-green shirt darned with a glowing gold meteorite
+     chip; one hand holds up a pair of headphones. Moving parts carry the shared av-* classes:
+     av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="ec-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="17" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-ecuador .ec-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#ec-w)">
+  <!-- shoulders: forest-green shirt, open collar, a gold meteorite chip darned on -->
+  <path class="ec-p" d="M26 240c0-52 14-82 46-92h56c32 10 46 40 46 92z" fill="#2f6b3a"/>
+  <path class="ec-p" d="M78 148l22 22 22-22-8 22-14 6-14-6z" fill="#245530"/>
+  <path class="ec-p" d="M52 196l10-6 8 6-2 10-12 2z" fill="#c9a227"/>
+  <path d="M48 192l-4-3M74 194l4-3M60 212l1 5" stroke="#e8c64a" stroke-width="2" stroke-linecap="round"/>
+  <g class="av-head">
+    <path class="ec-p" d="M86 124h28v28c-8 4-20 4-28 0z" fill="#b5835e"/>
+    <ellipse class="ec-p" cx="96" cy="92" rx="33" ry="40" fill="#c8946a"/>
+    <ellipse class="ec-p" cx="127" cy="96" rx="6" ry="9" fill="#b5835e"/>
+    <!-- wavy dark hair -->
+    <path class="ec-p" d="M62 88c-8-26 4-52 32-56 28-4 46 14 42 42-2 8-6 14-8 18-2-10-4-18-10-24-6 6-14 8-22 6-8 4-16 4-22 2-6 4-10 8-12 12z" fill="#3b3b3b"/>
+    <path d="M78 44c6 4 8 8 6 12M100 38c6 4 6 10 2 14M118 46c4 4 4 8 0 12" fill="none" stroke="#5a5a5a" stroke-width="2" stroke-linecap="round"/>
+    <!-- eyes behind round tortoiseshell glasses -->
+    <circle cx="80" cy="89" r="2.6" fill="#2b2520"/><circle cx="104" cy="89" r="2.8" fill="#2b2520"/>
+    <circle cx="81" cy="89" r="10" fill="none" stroke="#8a5a3c" stroke-width="3.2"/><circle cx="105" cy="89" r="10" fill="none" stroke="#8a5a3c" stroke-width="3.2"/>
+    <path d="M91 88h4M115 88l11 3" stroke="#8a5a3c" stroke-width="3" stroke-linecap="round"/>
+    <path class="av-brow ec-p" d="M70 75c4-3 9-4 14-2l-1 4c-4-1-8 0-11 1z" fill="#3b3b3b"/>
+    <path class="av-brow ec-p" d="M95 73c5-2 11-1 15 2l-2 4c-3-2-8-3-12-2z" fill="#3b3b3b"/>
+    <path d="M90 98c-4 6-6 10-3 12 2 2 6 2 8 0" fill="none" stroke="#9c6c4c" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a small, knowing smile -->
+    <path class="av-mouth ec-p" d="M76 114c9 4 20 4 28-2-2 10-8 14-15 14s-12-4-13-12z" fill="#7a2f2a"/>
+    <path class="av-sweat" d="M58 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand holds up a pair of headphones -->
+  <g class="av-arm">
+    <path class="ec-p" d="M150 182c10 8 12 22 4 32l-40 4c-6-4-6-12 0-16l26-4c0-8 4-14 10-16z" fill="#2f6b3a"/>
+    <path class="ec-p" d="M64 200c0-20 12-32 26-32s26 12 26 32" fill="none" stroke-width="5"/>
+    <rect class="ec-p" x="56" y="194" width="14" height="22" rx="6" fill="#3b3b3b"/>
+    <rect class="ec-p" x="110" y="194" width="14" height="22" rx="6" fill="#3b3b3b"/>
+    <path class="ec-p" d="M116 200c-6-2-8-8-4-12 4-4 10-2 12 2z" fill="#c8946a"/>
+  </g>
+</g>
+</svg>

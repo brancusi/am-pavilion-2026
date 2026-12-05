@@ -1,0 +1,1999 @@
+{
+ "id": "uruguay",
+ "version": 4,
+ "note": "Talk shop. Them: the warm, unbothered assembler from the duel, who treats every knock as a gift and says ‘that only makes it stronger’; rattled, they thank you too warmly. Jokes stay on the helmets, the retired machines, the knots, the business-book title, mistakes, being overlooked by the magazines, the one spotlight and its dust, shipping badly and the quiet corner; never the artist’s age, never bodies. Three paths: the knot, the title (taleb), the spotlight.",
+ "them": {
+  "avatar": "uruguay",
+  "name": {
+   "en": "Uruguay",
+   "it": "Uruguay",
+   "hy": "Ուրուգվայ"
+  },
+  "voice": 2,
+  "rate": 0.95
+ },
+ "where": {
+  "en": "Outside the Uruguay Pavilion, in a quiet corner",
+  "it": "Davanti al Padiglione Uruguay, in un angolo tranquillo",
+  "hy": "Ուրուգվայի տաղավարի դիմաց՝ մի հանգիստ անկյունում"
+ },
+ "likes": {
+  "flatter": -1,
+  "needle": 1,
+  "dazzle": 1,
+  "level": 0
+ },
+ "favours": {
+  "zadik": 1,
+  "aram": 0
+ },
+ "crowd": [
+  "student",
+  "student",
+  "student",
+  "tourist",
+  "tourist",
+  "tourist",
+  "critic",
+  "critic",
+  "collector",
+  "collector",
+  "curator",
+  "influencer"
+ ],
+ "paths": [
+  {
+   "id": "knot",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Armenia! Come in. Bump into anything. It helps.",
+      "it": "Armenia! Entrate. Urtate quello che volete. Aiuta.",
+      "hy": "Հայաստա՜ն։ Ներս եկեք։ Ինչին ուզում եք՝ դիպեք։ Օգնում է։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Helps who?",
+      "it": "Aiuta chi?",
+      "hy": "Ո՞ւմ է օգնում։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "The work. It likes a knock.",
+      "it": "L’opera. Le piacciono i colpi.",
+      "hy": "Գործին։ Հարվածներ է սիրում։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The helmets",
+      "it": "I caschi",
+      "hy": "Սաղավարտները"
+     },
+     "them": {
+      "en": "Every helmet in here survived a ride. Then I wrapped it in cloth.",
+      "it": "Ogni casco qui dentro è sopravvissuto a un viaggio. Poi l’ho avvolto nella stoffa.",
+      "hy": "Այստեղ ամեն սաղավարտ մի ուղևորություն է վերապրել։ Հետո ես այն կտորով փաթաթեցի։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The cosiest helmets in the Giardini.",
+         "it": "I caschi più accoglienti dei Giardini.",
+         "hy": "Ջարդինիի ամենահարմարավետ սաղավարտները։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Cosy! Thank you. Cosy is a kind of armour.",
+         "it": "Accoglienti! Grazie. L’accoglienza è una specie di armatura.",
+         "hy": "Հարմարավե՜տ։ Շնորհակալություն։ Հարմարավետությունն էլ մի տեսակ զրահ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our plaster could use some.",
+         "it": "Al nostro gesso farebbe comodo.",
+         "hy": "Մեր գիպսին էլ չէր խանգարի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "They look so lovely and soft.",
+         "it": "Sembrano così belli e morbidi.",
+         "hy": "Այնքա՜ն սիրուն ու փափուկ են երևում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Soft? Hit one. Go on. Lovely is fragile.",
+         "it": "Morbidi? Colpitene uno. Su. Il bello è fragile.",
+         "hy": "Փափո՞ւկ։ Մեկին խփեք։ Դե՛։ Սիրունը փխրուն է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Helmets in an art show. Is the insurer wearing one too?",
+         "it": "Caschi in una mostra d’arte. Anche l’assicuratore ne porta uno?",
+         "hy": "Սաղավարտներ արվեստի ցուցահանդեսում։ Ապահովագրողն էլ է սաղավա՞րտ դրել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Two. Thank you. That only makes it stronger.",
+         "it": "Due. Grazie. Questo la rende solo più forte.",
+         "hy": "Երկու։ Շնորհակալություն։ Դա միայն ուժեղացնում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Makes what stronger?",
+         "it": "Rende più forte cosa?",
+         "hy": "Ի՞նչն է ուժեղացնում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Do they still fit anyone?",
+         "it": "Vanno ancora bene a qualcuno?",
+         "hy": "Դեռ որևէ մեկի չափսի՞ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They fit the work. People are optional.",
+         "it": "Vanno bene all’opera. Le persone sono facoltative.",
+         "hy": "Գործի չափսի են։ Մարդիկ ըստ ցանկության են։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Murano glass travelled packed in straw. You wrapped the shock itself.",
+         "it": "Il vetro di Murano viaggiava nella paglia. Voi avete imballato l’urto stesso.",
+         "hy": "Մուրանոյի ապակին ծղոտի մեջ էր ճամփորդում։ Դուք հենց հարվածն եք փաթաթել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Wrapped the shock. Yes! Can I put that on the wall?",
+         "it": "Imballato l’urto. Sì! Posso metterlo sulla parete?",
+         "hy": "Հարվածը փաթաթել։ Այո՜։ Կարո՞ղ եմ պատին գրել։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "In knots, please.",
+         "it": "A nodi, per favore.",
+         "hy": "Հանգույցներով, խնդրում ենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "A helmet is a vanitas. A skull you can buy.",
+         "it": "Un casco è una vanitas. Un teschio che si compra.",
+         "hy": "Սաղավարտը վանիտաս է։ Գանգ, որ կարելի է գնել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A skull? No. A head that came home. Big difference.",
+         "it": "Un teschio? No. Una testa tornata a casa. Bella differenza.",
+         "hy": "Գա՞նգ։ Ոչ։ Գլուխ, որ տուն է վերադարձել։ Մեծ տարբերություն է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Somebody came home in that one. You can tell.",
+         "it": "Guarda. Con quello qualcuno è tornato a casa. Si vede.",
+         "hy": "Նայեք։ Մեկը սրանով տուն է վերադարձել։ Երևում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes. Every scratch is a trip that ended well.",
+         "it": "Sì. Ogni graffio è un viaggio finito bene.",
+         "hy": "Այո։ Ամեն քերծվածք լավ ավարտված ճամփորդություն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Good.",
+         "it": "Bene.",
+         "hy": "Լավ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I don’t ride motorbikes.",
+         "it": "Io non vado in moto.",
+         "hy": "Ես մոտոցիկլ չեմ քշում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Neither do they, now. Retirement suits them.",
+         "it": "Nemmeno loro, ormai. La pensione gli dona.",
+         "hy": "Հիմա նրանք էլ չեն քշում։ Թոշակը սազում է նրանց։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The machines",
+      "it": "Le macchine",
+      "hy": "Մեքենաները"
+     },
+     "them": {
+      "en": "Old machines, retired, then hired back as art. Best career in the Biennale.",
+      "it": "Vecchie macchine, pensionate, poi riassunte come arte. La carriera migliore della Biennale.",
+      "hy": "Հին մեքենաներ՝ թոշակի անցած, հետո որպես արվեստ նորից աշխատանքի ընդունված։ Բիենալեի լավագույն կարիերան։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The best-employed machines in Venice.",
+         "it": "Le macchine più occupate di Venezia.",
+         "hy": "Վենետիկի ամենաաշխատունակ մեքենաները։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Full time! Six months! Better than most curators.",
+         "it": "A tempo pieno! Sei mesi! Meglio di molti curatori.",
+         "hy": "Լրիվ դրույքով։ Վեց ամիս։ Շատ համադրողներից լավ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And no lanyard.",
+         "it": "E senza badge al collo.",
+         "hy": "Ու առանց պարանոցի քարտի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "They look as good as new.",
+         "it": "Sembrano come nuove.",
+         "hy": "Նորի պես են երևում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "New? Please. New is the most fragile thing there is.",
+         "it": "Nuove? Per carità. Il nuovo è la cosa più fragile che esista.",
+         "hy": "Նո՞ր։ Խնդրում եմ։ Նորը ամենափխրուն բանն է աշխարհում։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Do they get paid, or just exposure?",
+         "it": "Le pagate, o solo visibilità?",
+         "hy": "Վճարո՞ւմ եք նրանց, թե՞ միայն ճանաչում են ստանում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Exposure. Dust, mostly. It makes them stronger.",
+         "it": "Visibilità. Polvere, soprattutto. Le rende più forti.",
+         "hy": "Ճանաչում։ Հիմնականում փոշի։ Ուժեղացնում է նրանց։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Same deal as ours.",
+         "it": "Come noi, allora.",
+         "hy": "Մեր պայմանագրի պես։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Do any of them still work?",
+         "it": "Qualcuna funziona ancora?",
+         "hy": "Որևէ մեկը դեռ աշխատո՞ւմ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "All of them work. As art. Full time.",
+         "it": "Lavorano tutte. Come arte. A tempo pieno.",
+         "hy": "Բոլորն էլ աշխատում են։ Որպես արվեստ։ Լրիվ դրույքով։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Duchamp hired one bicycle wheel. You hired the whole garage.",
+         "it": "Duchamp ha assunto una ruota di bicicletta. Voi tutta l’officina.",
+         "hy": "Դյուշանը մեկ հեծանվի անիվ վարձեց։ Դուք՝ ամբողջ ավտոտնակը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The whole garage! The wheel would be jealous.",
+         "it": "Tutta l’officina! La ruota sarebbe gelosa.",
+         "hy": "Ամբողջ ավտոտնակը։ Անիվը կնախանձեր։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It’s retired too.",
+         "it": "Anche lei è in pensione.",
+         "hy": "Ինքն էլ է թոշակի անցել։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Marx would say they’ve finally been freed from labour.",
+         "it": "Marx direbbe che finalmente sono liberate dal lavoro.",
+         "hy": "Մարքսը կասեր՝ վերջապես ազատվել են աշխատանքից։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Freed? They begged to come back. Ask them.",
+         "it": "Liberate? Hanno implorato di tornare. Chiedetelo a loro.",
+         "hy": "Ազատվե՞լ։ Աղաչում էին վերադառնալ։ Հարցրեք իրենց։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Our studio has a mixer like that. It refuses to die.",
+         "it": "Nel nostro studio c’è un miscelatore così. Si rifiuta di morire.",
+         "hy": "Մեր արվեստանոցում այդպիսի խառնիչ կա։ Չի ուզում մեռնել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Bring it! It belongs in here. With honours.",
+         "it": "Portatelo! Il suo posto è qui. Con tutti gli onori.",
+         "hy": "Բերեք։ Նրա տեղն այստեղ է։ Պատիվներով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We still need it.",
+         "it": "Ci serve ancora.",
+         "hy": "Դեռ պետք է մեզ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "They make me a bit sad.",
+         "it": "Mi mettono un po’ di tristezza.",
+         "hy": "Մի քիչ տխրեցնում են ինձ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Sad is a stress. They like stress. Look closer.",
+         "it": "La tristezza è uno stress. A loro piace lo stress. Guardate meglio.",
+         "hy": "Տխրությունը սթրես է։ Նրանք սթրես են սիրում։ Ավելի մոտիկից նայեք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The knots",
+      "it": "I nodi",
+      "hy": "Հանգույցները"
+     },
+     "them": {
+      "en": "I don’t stitch. I knot. A knot gets tighter when you pull.",
+      "it": "Io non cucio. Annodo. Un nodo si stringe quando lo tiri.",
+      "hy": "Ես չեմ կարում։ Հանգուցում եմ։ Հանգույցը քաշելիս ավելի է ամրանում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best knots in Venice. And Venice ties up a lot of boats.",
+         "it": "I nodi più belli di Venezia. E Venezia di barche ne lega tante.",
+         "hy": "Վենետիկի լավագույն հանգույցները։ Իսկ Վենետիկը շատ նավակ է կապում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The boatmen came! They approved. Silently.",
+         "it": "Sono venuti i barcaioli! Hanno approvato. In silenzio.",
+         "hy": "Նավավարները եկան։ Հավանեցին։ Լուռ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Highest praise in Venice.",
+         "it": "Il complimento più alto di Venezia.",
+         "hy": "Վենետիկի ամենաբարձր գովասանքը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So neat.",
+         "it": "Che ordine.",
+         "hy": "Ինչ կոկիկ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Neat? Neat is a bow. Bows come undone.",
+         "it": "Ordine? L’ordine è un fiocco. I fiocchi si sciolgono.",
+         "hy": "Կոկի՞կ։ Կոկիկը ժապավենի կապ է։ Այն արձակվում է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "So if we pull, we’re actually helping?",
+         "it": "Quindi se tiriamo, in realtà aiutiamo?",
+         "hy": "Ուրեմն եթե քաշենք, իրականում օգնո՞ւմ ենք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Please. Pull. Everyone else is far too polite.",
+         "it": "Prego. Tirate. Tutti gli altri sono troppo educati.",
+         "hy": "Խնդրում եմ։ Քաշեք։ Մնացածները չափից դուրս քաղաքավարի են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We’ll bring the students.",
+         "it": "Portiamo gli studenti.",
+         "hy": "Ուսանողներին կբերենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Knots. So, a very slow macramé.",
+         "it": "Nodi. Quindi un macramè molto lento.",
+         "hy": "Հանգույցներ։ Այսինքն՝ շատ դանդաղ մակրամե։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Macramé survives everything too. Thank you.",
+         "it": "Anche il macramè sopravvive a tutto. Grazie.",
+         "hy": "Մակրամեն էլ ամեն ինչ վերապրում է։ Շնորհակալություն։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Alexander cut the Gordian knot. You’d have tied it tighter.",
+         "it": "Alessandro tagliò il nodo gordiano. Voi l’avreste stretto di più.",
+         "hy": "Ալեքսանդրը կտրեց Գորդյան հանգույցը։ Դուք այն ավելի ամուր կկապեիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Tighter! And invited him back to try again.",
+         "it": "Più stretto! E l’avrei invitato a riprovare.",
+         "hy": "Ավելի ամո՜ւր։ Ու նրան կհրավիրեի նորից փորձելու։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "He’d lose.",
+         "it": "Perderebbe.",
+         "hy": "Կպարտվեր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "In maths, a knot is a closed loop. No loose ends.",
+         "it": "In matematica un nodo è un anello chiuso. Niente capi sciolti.",
+         "hy": "Մաթեմատիկայում հանգույցը փակ օղակ է։ Ազատ ծայրեր չկան։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then maths has never visited my studio.",
+         "it": "Allora la matematica non è mai passata dal mio studio.",
+         "hy": "Ուրեմն մաթեմատիկան երբեք իմ արվեստանոցում չի եղել։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We tie the units to the cart with rope. Badly, at first.",
+         "it": "Leghiamo gli elementi al carretto con la corda. Male, all’inizio.",
+         "hy": "Միավորները պարանով ենք կապում սայլակին։ Սկզբում՝ վատ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Badly at first is how every good knot starts.",
+         "it": "Male all’inizio: così comincia ogni buon nodo.",
+         "hy": "Սկզբում՝ վատ։ Ամեն լավ հանգույց այդպես է սկսվում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Now they hold.",
+         "it": "Adesso tengono.",
+         "hy": "Հիմա պահում են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I can’t tie knots.",
+         "it": "Io i nodi non li so fare.",
+         "hy": "Ես հանգույց կապել չգիտեմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everyone can. You just haven’t been pulled enough.",
+         "it": "Tutti sanno farli. Voi non siete stati tirati abbastanza.",
+         "hy": "Բոլորը գիտեն։ Պարզապես ձեզ դեռ բավականաչափ չեն քաշել։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back and knock something over. I’ll keep it.",
+     "it": "Tornate a far cadere qualcosa. Lo terrò.",
+     "hy": "Եկեք ու մի բան շուռ տվեք։ Կպահեմ։"
+    },
+    "room": {
+     "en": "The crowd’s yours. Thank you. That only makes me stronger.",
+     "it": "La folla è vostra. Grazie. Questo mi rende solo più forte.",
+     "hy": "Ամբոխը ձերն է։ Շնորհակալություն։ Դա ինձ միայն ուժեղացնում է։"
+    },
+    "friends": {
+     "en": "You lost, but you pulled the right thread.",
+     "it": "Avete perso, ma avete tirato il filo giusto.",
+     "hy": "Պարտվեցիք, բայց ճիշտ թելը քաշեցիք։"
+    },
+    "cold": {
+     "en": "Mind the helmets on your way out. They don’t mind you.",
+     "it": "Attenti ai caschi uscendo. A loro di voi non importa.",
+     "hy": "Դուրս գալիս զգույշ եղեք սաղավարտներից։ Նրանց համար դուք ոչինչ եք։"
+    },
+    "lost": {
+     "en": "Knotted. Tight. You can’t undo this one.",
+     "it": "Annodato. Stretto. Questo non lo sciogliete.",
+     "hy": "Հանգուցված է։ Ամուր։ Սա արձակել չեք կարող։"
+    },
+    "draw": {
+     "en": "A draw. A good knot: nobody can tell who pulled.",
+     "it": "Pareggio. Un buon nodo: nessuno sa chi ha tirato.",
+     "hy": "Ոչ-ոքի։ Լավ հանգույց՝ ոչ ոք չգիտի, թե ով քաշեց։"
+    }
+   }
+  },
+  {
+   "id": "taleb",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Armenia! Insult me. Go on. It’s good for the work.",
+      "it": "Armenia! Insultatemi. Su. Fa bene all’opera.",
+      "hy": "Հայաստա՜ն։ Վիրավորեք ինձ։ Դե՛։ Գործի համար օգտակար է։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Later. We’ve only just arrived.",
+      "it": "Dopo. Siamo appena arrivati.",
+      "hy": "Հետո։ Նոր ենք եկել։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Arriving is a stress too. Thank you.",
+      "it": "Anche arrivare è uno stress. Grazie.",
+      "hy": "Գալն էլ է սթրես։ Շնորհակալություն։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The title",
+      "it": "Il titolo",
+      "hy": "Վերնագիրը"
+     },
+     "them": {
+      "en": "The title comes from a business book. Chaos makes some things stronger.",
+      "it": "Il titolo viene da un libro di economia. Il caos rende più forti certe cose.",
+      "hy": "Վերնագիրը բիզնես գրքից է։ Քաոսը որոշ բաներ ուժեղացնում է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only business book in Venice that improved a pavilion.",
+         "it": "L’unico libro di economia a Venezia che ha migliorato un padiglione.",
+         "hy": "Վենետիկի միակ բիզնես գիրքը, որ տաղավար է լավացրել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "And the only pavilion that improved a business book.",
+         "it": "E l’unico padiglione che ha migliorato un libro di economia.",
+         "hy": "Եվ միակ տաղավարը, որ բիզնես գիրք է լավացրել։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Both antifragile.",
+         "it": "Antifragili tutti e due.",
+         "hy": "Երկուսն էլ հակափխրուն են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What a clever title.",
+         "it": "Che titolo intelligente.",
+         "hy": "Ինչ խելացի վերնագիր է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Clever is fragile. Tell me it’s wrong. Please.",
+         "it": "Intelligente è fragile. Ditemi che è sbagliato. Vi prego.",
+         "hy": "Խելացին փխրուն է։ Ասեք, որ սխալ է։ Խնդրում եմ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A pavilion borrowed from an airport bookshop.",
+         "it": "Un padiglione preso in prestito da una libreria d’aeroporto.",
+         "hy": "Օդանավակայանի գրախանութից փոխառված տաղավար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Airports are very stressful. The book got stronger there.",
+         "it": "Gli aeroporti sono stressantissimi. Il libro lì si è rinforzato.",
+         "hy": "Օդանավակայանները շատ սթրեսային են։ Գիրքն այնտեղ ուժեղացավ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "So did we, at the gate.",
+         "it": "Anche noi, al gate.",
+         "hy": "Մենք էլ՝ ելքի մոտ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Does it come with a self-help chapter?",
+         "it": "C’è anche un capitolo di auto-aiuto?",
+         "hy": "Ինքնօգնության գլուխ էլ ունի՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Chapter one: get knocked. You’re helping.",
+         "it": "Capitolo uno: prendere colpi. State aiutando.",
+         "hy": "Գլուխ առաջին՝ հարված ստացիր։ Դուք օգնում եք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The Hydra: cut one head, two grow back. The first antifragile thing.",
+         "it": "L’Idra: tagli una testa, ne ricrescono due. La prima cosa antifragile.",
+         "hy": "Հիդրան՝ մեկ գլուխ կտրես, երկուսն են աճում։ Առաջին հակափխրուն բանը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The Hydra! Older than the book. I’ll cite her.",
+         "it": "L’Idra! Più vecchia del libro. La citerò.",
+         "hy": "Հիդրա՜ն։ Գրքից հին է։ Կմեջբերեմ նրան։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Footnote one.",
+         "it": "Nota uno.",
+         "hy": "Առաջին ծանոթագրություն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Nietzsche said, what doesn’t kill you—",
+         "it": "Nietzsche diceva: ciò che non ti uccide…",
+         "hy": "Նիցշեն ասում էր՝ այն, ինչ քեզ չի սպանում…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everyone quotes Nietzsche. Nobody quotes the helmets.",
+         "it": "Tutti citano Nietzsche. Nessuno cita i caschi.",
+         "hy": "Բոլորը Նիցշե են մեջբերում։ Ոչ ոք սաղավարտներին չի մեջբերում։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly, I don’t read business books. I read your knots.",
+         "it": "Sinceramente, non leggo libri di economia. Leggo i vostri nodi.",
+         "hy": "Անկեղծ ասած՝ բիզնես գրքեր չեմ կարդում։ Ձեր հանգույցներն եմ կարդում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Better. The knots are the shorter edition.",
+         "it": "Meglio. I nodi sono l’edizione ridotta.",
+         "hy": "Ավելի լավ։ Հանգույցները կրճատ հրատարակությունն են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "No airport needed.",
+         "it": "Senza bisogno di aeroporto.",
+         "hy": "Օդանավակայան պետք չէ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I don’t really get the title.",
+         "it": "Il titolo non l’ho proprio capito.",
+         "hy": "Վերնագիրը չեմ հասկանում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Good. Confusion is a stress. It’s helping.",
+         "it": "Bene. La confusione è uno stress. Sta aiutando.",
+         "hy": "Լավ է։ Շփոթմունքը սթրես է։ Օգնում է։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Mistakes",
+      "it": "Gli errori",
+      "hy": "Սխալները"
+     },
+     "them": {
+      "en": "Every wrong stitch stays in. Where do your mistakes go?",
+      "it": "Ogni punto sbagliato resta. I vostri errori dove vanno?",
+      "hy": "Ամեն սխալ կար մնում է։ Իսկ ձեր սխալներն ո՞ւր են գնում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Your mistakes look better than our successes.",
+         "it": "I vostri errori sono più belli dei nostri successi.",
+         "hy": "Ձեր սխալներն ավելի լավն են, քան մեր հաջողությունները։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Mine had more time. Give yours years.",
+         "it": "I miei hanno avuto più tempo. Date anni ai vostri.",
+         "hy": "Իմոնք ավելի շատ ժամանակ են ունեցել։ Ձերոնց տարիներ տվեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We’ll come back.",
+         "it": "Torneremo.",
+         "hy": "Կվերադառնանք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I didn’t see any mistakes.",
+         "it": "Io non ho visto errori.",
+         "hy": "Ես ոչ մի սխալ չտեսա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you didn’t look. It’s full of them.",
+         "it": "Allora non avete guardato. È pieno di errori.",
+         "hy": "Ուրեմն չեք նայել։ Լիքն է սխալներով։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "So a mistake here is just a feature with a wall text.",
+         "it": "Quindi qui un errore è solo una funzione con didascalia.",
+         "hy": "Ուրեմն այստեղ սխալը պարզապես պատի տեքստով հատկություն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Exactly! A feature with a wall text. Thank you.",
+         "it": "Esatto! Una funzione con didascalia. Grazie.",
+         "hy": "Հենց այդպե՜ս։ Պատի տեքստով հատկություն։ Շնորհակալություն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "That was meant as a dig.",
+         "it": "Era una frecciatina.",
+         "hy": "Դա խայթոց էր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Isn’t ‘it’s on purpose’ what everyone says?",
+         "it": "‘È voluto’ non lo dicono tutti?",
+         "hy": "«Դիտմամբ է» բոլորը չե՞ն ասում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes. And everyone is right. Antifragile.",
+         "it": "Sì. E hanno tutti ragione. Antifragile.",
+         "hy": "Այո։ Ու բոլորն իրավացի են։ Հակափխրուն։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Penicillin was a mistake. Somebody left a dish out.",
+         "it": "La penicillina è stata un errore. Qualcuno ha lasciato fuori un piattino.",
+         "hy": "Պենիցիլինը սխալ էր։ Մեկը մի թաս դրսում էր թողել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A dirty dish, changing the world. My studio is full of hope.",
+         "it": "Un piattino sporco che cambia il mondo. Il mio studio è pieno di speranza.",
+         "hy": "Կեղտոտ թաս, որ աշխարհը փոխեց։ Իմ արվեստանոցը լի է հույսով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And dishes.",
+         "it": "E di piattini.",
+         "hy": "Ու թասերով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Kintsugi mends broken bowls with gold—",
+         "it": "Il kintsugi ripara le ciotole rotte con l’oro…",
+         "hy": "Կինցուգին կոտրված ամանները ոսկով է նորոգում…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Gold! Too nice. I mend with string.",
+         "it": "Oro! Troppo elegante. Io riparo con lo spago.",
+         "hy": "Ոսկի՜։ Չափից նրբագեղ է։ Ես թելով եմ նորոգում։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Our first unit came out lopsided. It’s still on the shelf.",
+         "it": "Il nostro primo elemento è venuto storto. È ancora sullo scaffale.",
+         "hy": "Մեր առաջին միավորը ծուռ դուրս եկավ։ Դեռ դարակին է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "On the shelf! Good. It’s your teacher now.",
+         "it": "Sullo scaffale! Bene. Adesso è il vostro maestro.",
+         "hy": "Դարակի՜ն։ Լավ է։ Հիմա նա ձեր ուսուցիչն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "A strict one.",
+         "it": "Severo.",
+         "hy": "Խիստ ուսուցիչ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We throw ours away.",
+         "it": "I nostri li buttiamo.",
+         "hy": "Մենք մերոնք դեն ենք նետում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Away? That’s the only thing that breaks them.",
+         "it": "Buttarli? È l’unica cosa che li rompe davvero.",
+         "hy": "Դե՞ն։ Միայն դա է նրանց իսկապես կոտրում։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The reviews",
+      "it": "Le recensioni",
+      "hy": "Գրախոսությունները"
+     },
+     "them": {
+      "en": "The big magazines didn’t come. Thank you, magazines! We’re stronger.",
+      "it": "Le grandi riviste non sono venute. Grazie, riviste! Siamo più forti.",
+      "hy": "Մեծ ամսագրերը չեկան։ Շնորհակալություն, ամսագրե՜ր։ Մենք ավելի ուժեղ ենք։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Their loss. Yours is the best room nobody’s writing about.",
+         "it": "Peggio per loro. La vostra è la sala migliore di cui nessuno scrive.",
+         "hy": "Իրենց կորուստն է։ Ձերը լավագույն սրահն է, որի մասին ոչ ոք չի գրում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody’s writing! Perfect. More time to get stronger.",
+         "it": "Nessuno scrive! Perfetto. Più tempo per rinforzarsi.",
+         "hy": "Ոչ ոք չի գրո՜ւմ։ Հիանալի է։ Ավելի շատ ժամանակ՝ ուժեղանալու։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We’ll write.",
+         "it": "Scriveremo noi.",
+         "hy": "Մենք կգրենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "You deserve all the reviews.",
+         "it": "Meritate tutte le recensioni.",
+         "hy": "Դուք արժանի եք բոլոր գրախոսություններին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Deserve? Careful. Praise is how things get fragile.",
+         "it": "Meritare? Attenti. La lode rende le cose fragili.",
+         "hy": "Արժանի՞։ Զգույշ։ Գովասանքն է բաները փխրուն դարձնում։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Maybe they came and just didn’t notice.",
+         "it": "Magari sono venute e non se ne sono accorte.",
+         "hy": "Գուցե եկել են ու պարզապես չեն նկատել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not noticing is a stress. Thank you. Stronger.",
+         "it": "Non accorgersi è uno stress. Grazie. Più forti.",
+         "hy": "Չնկատելը սթրես է։ Շնորհակալություն։ Ավելի ուժեղ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "You say that a lot.",
+         "it": "Lo dite spesso.",
+         "hy": "Դուք դա հաճախ եք ասում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Did you invite them?",
+         "it": "Le avete invitate?",
+         "hy": "Հրավիրե՞լ էիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Twice. They declined. Which helped.",
+         "it": "Due volte. Hanno declinato. Il che ha aiutato.",
+         "hy": "Երկու անգամ։ Մերժեցին։ Ինչը օգնեց։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Impressionism got its name from a mocking review.",
+         "it": "L’Impressionismo ha preso il nome da una recensione beffarda.",
+         "hy": "Իմպրեսիոնիզմն իր անունը ծաղրական գրախոսությունից ստացավ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A mocking review! The best gift. Write me one.",
+         "it": "Una recensione beffarda! Il regalo più bello. Scrivetemene una.",
+         "hy": "Ծաղրական գրախոսությո՜ւն։ Լավագույն նվերը։ Ինձ համար էլ գրեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We’ll try. It’ll be weak.",
+         "it": "Ci proviamo. Verrà debole.",
+         "hy": "Կփորձենք։ Թույլ կստացվի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Critics are a kind of weather.",
+         "it": "I critici sono una specie di meteo.",
+         "hy": "Քննադատները եղանակի պես են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Weather I like. Critics stay indoors.",
+         "it": "Il meteo mi piace. I critici restano al chiuso.",
+         "hy": "Եղանակը սիրում եմ։ Քննադատները ներսում են մնում։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Our walks don’t get reviewed either. People just follow.",
+         "it": "Nemmeno le nostre camminate vengono recensite. La gente segue e basta.",
+         "hy": "Մեր զբոսանքներին էլ գրախոսություն չեն գրում։ Մարդիկ պարզապես հետևում են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Following is the best review. No words, all feet.",
+         "it": "Seguire è la recensione migliore. Niente parole, solo passi.",
+         "hy": "Հետևելը լավագույն գրախոսությունն է։ Ոչ մի բառ, միայն քայլեր։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Many steps.",
+         "it": "Tanti passi.",
+         "hy": "Շատ քայլեր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We had one review. It was kind.",
+         "it": "Abbiamo avuto una recensione. Gentile.",
+         "hy": "Մեկ գրախոսություն ունեցանք։ Բարի էր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Kind! Oh no. Be careful with that.",
+         "it": "Gentile! Oh no. Attenti, con quella.",
+         "hy": "Բարի՜։ Վա՜յ։ Դրա հետ զգույշ եղեք։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back and say something cruel. I’ll frame it.",
+     "it": "Tornate a dire qualcosa di crudele. Lo incornicio.",
+     "hy": "Եկեք ու մի դաժան բան ասեք։ Կշրջանակեմ։"
+    },
+    "room": {
+     "en": "You took the crowd. Wonderful. I’ll grow back.",
+     "it": "Vi siete presi la folla. Magnifico. Ricrescerò.",
+     "hy": "Ամբոխը տարաք։ Հրաշալի է։ Նորից կաճեմ։"
+    },
+    "friends": {
+     "en": "You lost. Lucky you. Losing makes you stronger.",
+     "it": "Avete perso. Beati voi. Perdere rende più forti.",
+     "hy": "Պարտվեցիք։ Բախտավոր եք։ Պարտությունն ուժեղացնում է։"
+    },
+    "cold": {
+     "en": "That one hurt. …Which means it helped. Goodbye.",
+     "it": "Questa ha fatto male. …Quindi ha aiutato. Arrivederci.",
+     "hy": "Սա ցավեցրեց։ …Ուրեմն օգնեց։ Ցտեսություն։"
+    },
+    "lost": {
+     "en": "I win. Sorry. Winning is very fragile. Pray for me.",
+     "it": "Vinco io. Scusate. Vincere è fragilissimo. Pensate a me.",
+     "hy": "Ես հաղթեցի։ Ներեցեք։ Հաղթանակը շատ փխրուն է։ Մտածեք իմ մասին։"
+    },
+    "draw": {
+     "en": "A draw. Nobody broke. That’s the worst result.",
+     "it": "Pareggio. Nessuno si è rotto. È il risultato peggiore.",
+     "hy": "Ոչ-ոքի։ Ոչ ոք չկոտրվեց։ Դա ամենավատ արդյունքն է։"
+    }
+   }
+  },
+  {
+   "id": "spotlight",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Armenia! Mind the dust. It’s part of the work.",
+      "it": "Armenia! Attenti alla polvere. Fa parte dell’opera.",
+      "hy": "Հայաստա՜ն։ Զգույշ փոշուց։ Գործի մասն է։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We brought our own. Plaster.",
+      "it": "Noi ci portiamo la nostra. Gesso.",
+      "hy": "Մենք մերն ենք բերել։ Գիպս։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Then we’re colleagues.",
+      "it": "Allora siamo colleghi.",
+      "hy": "Ուրեմն գործընկերներ ենք։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The spotlight",
+      "it": "Il faro",
+      "hy": "Լուսարձակը"
+     },
+     "them": {
+      "en": "One spotlight, a heap of cloth, and dust in the light. That’s the room.",
+      "it": "Un faro, un mucchio di stoffa e la polvere nella luce. Questa è la sala.",
+      "hy": "Մեկ լուսարձակ, մի կույտ կտոր և փոշի լույսի մեջ։ Ահա սրահը։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The best-lit dust in the Giardini.",
+         "it": "La polvere meglio illuminata dei Giardini.",
+         "hy": "Ջարդինիի ամենալավ լուսավորված փոշին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The dust thanks you. It worked very hard.",
+         "it": "La polvere ringrazia. Ha lavorato tanto.",
+         "hy": "Փոշին շնորհակալ է։ Շատ է աշխատել։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours just settles.",
+         "it": "La nostra si posa e basta.",
+         "hy": "Մերը պարզապես նստում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Such pretty light.",
+         "it": "Che bella luce.",
+         "hy": "Ինչ գեղեցիկ լույս է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Pretty is fragile. The dust is the work.",
+         "it": "Il bello è fragile. L’opera è la polvere.",
+         "hy": "Գեղեցիկը փխրուն է։ Գործը փոշին է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "One spotlight. Was a second one in the budget?",
+         "it": "Un faro solo. Il secondo era nel budget?",
+         "hy": "Մեկ լուսարձակ։ Երկրորդը բյուջեում կա՞ր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The second broke. The first got stronger.",
+         "it": "Il secondo si è rotto. Il primo si è rinforzato.",
+         "hy": "Երկրորդը կոտրվեց։ Առաջինն ուժեղացավ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Convenient.",
+         "it": "Comodo.",
+         "hy": "Հարմար է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "It’s a bit dark in here.",
+         "it": "È un po’ buio qui.",
+         "hy": "Մի քիչ մութ է այստեղ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Dark is good. Bright things fade.",
+         "it": "Il buio fa bene. Le cose luminose sbiadiscono.",
+         "hy": "Մութը լավ է։ Պայծառ բաները խամրում են։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Caravaggio would have loved this. One beam, all drama.",
+         "it": "A Caravaggio sarebbe piaciuto. Un fascio solo, tutto dramma.",
+         "hy": "Կարավաջոյին դուր կգար։ Մեկ ճառագայթ, ամբողջը՝ դրամա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Caravaggio! Finally, a reference with dust in it.",
+         "it": "Caravaggio! Finalmente un riferimento con la polvere dentro.",
+         "hy": "Կարավաջո՜։ Վերջապես փոշով հղում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And a helmet, probably.",
+         "it": "E probabilmente un casco.",
+         "hy": "Ու երևի մի սաղավարտ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Light is just dust waiting to be seen.",
+         "it": "La luce è solo polvere che aspetta di essere vista.",
+         "hy": "Լույսը պարզապես փոշի է, որ սպասում է՝ տեսնեն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No. Dust is dust. Light is the electricity bill.",
+         "it": "No. La polvere è polvere. La luce è la bolletta.",
+         "hy": "Ոչ։ Փոշին փոշի է։ Լույսը էլեկտրաէներգիայի հաշիվն է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I watched the dust for five minutes. It was enough.",
+         "it": "Guarda. Ho guardato la polvere per cinque minuti. È bastato.",
+         "hy": "Նայեք։ Հինգ րոպե փոշուն նայեցի։ Բավական էր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Five minutes with dust. That’s the whole show.",
+         "it": "Cinque minuti con la polvere. È tutta la mostra.",
+         "hy": "Հինգ րոպե՝ փոշու հետ։ Ահա ամբողջ ցուցահանդեսը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Good.",
+         "it": "Bene.",
+         "hy": "Լավ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I sneezed.",
+         "it": "Ho starnutito.",
+         "hy": "Փռշտացի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then it reached you. Bless you.",
+         "it": "Allora vi ha raggiunto. Salute.",
+         "hy": "Ուրեմն հասավ ձեզ։ Առողջություն։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Shipping",
+      "it": "La spedizione",
+      "hy": "Առաքումը"
+     },
+     "them": {
+      "en": "The insurers asked me to pack it carefully. I asked them not to.",
+      "it": "Gli assicuratori mi hanno chiesto di imballarla con cura. Io gli ho chiesto di no.",
+      "hy": "Ապահովագրողները խնդրեցին զգուշորեն փաթեթավորել։ Ես խնդրեցի՝ մի՛ արեք։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only artwork in Venice that wanted a rough crossing.",
+         "it": "L’unica opera a Venezia che voleva una traversata agitata.",
+         "hy": "Վենետիկի միակ գործը, որ ալեկոծ ճանապարհ էր ուզում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It loved the crossing! Came out stronger.",
+         "it": "Ha adorato la traversata! Ne è uscita più forte.",
+         "hy": "Ճանապարհը շատ դուր եկավ։ Ավելի ուժեղ դուրս եկավ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Unlike the insurers.",
+         "it": "A differenza degli assicuratori.",
+         "hy": "Ի տարբերություն ապահովագրողների։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "You packed it so beautifully.",
+         "it": "L’avete imballata così bene.",
+         "hy": "Այնքա՜ն գեղեցիկ եք փաթեթավորել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Beautifully? A shame. Ship it badly next time.",
+         "it": "Bene? Peccato. La prossima volta spedirla male.",
+         "hy": "Գեղեցի՞կ։ Ափսոս։ Հաջորդ անգամ վատ ուղարկեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Did anything break, or was that the installation?",
+         "it": "Si è rotto qualcosa, o era l’allestimento?",
+         "hy": "Ինչ-որ բան կոտրվե՞ց, թե՞ դա տեղադրումն էր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Both. The crate gave up. The work didn’t.",
+         "it": "Tutte e due. La cassa ha ceduto. L’opera no.",
+         "hy": "Երկուսն էլ։ Արկղը հանձնվեց։ Գործը՝ ոչ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "So the crate’s in the show?",
+         "it": "Quindi la cassa è in mostra?",
+         "hy": "Ուրեմն արկղն էլ է ցուցադրվո՞ւմ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Return shipping must be a nightmare.",
+         "it": "La spedizione di ritorno sarà un incubo.",
+         "hy": "Հետ առաքելը երևի մղձավանջ կլինի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A nightmare is a stress. It’s looking forward to it.",
+         "it": "Un incubo è uno stress. Non vede l’ora.",
+         "hy": "Մղձավանջը սթրես է։ Անհամբեր սպասում է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Italian merchants invented cargo insurance. You’d have bankrupted them.",
+         "it": "I mercanti italiani hanno inventato l’assicurazione delle merci. Li avreste mandati in rovina.",
+         "hy": "Իտալացի վաճառականներն են բեռների ապահովագրությունը հորինել։ Դուք նրանց կսնանկացնեիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Bankrupt insurers! Antifragile and historical.",
+         "it": "Assicuratori in rovina! Antifragile e storico.",
+         "hy": "Սնանկ ապահովագրողնե՜ր։ Հակափխրուն ու պատմական։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Very on brand.",
+         "it": "Molto in linea.",
+         "hy": "Շատ ոճին համապատասխան։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Entropy says everything falls apart.",
+         "it": "L’entropia dice che tutto va in pezzi.",
+         "hy": "Էնտրոպիան ասում է՝ ամեն ինչ քայքայվում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everything except my work. Entropy is a stress.",
+         "it": "Tutto tranne la mia opera. L’entropia è uno stress.",
+         "hy": "Ամեն ինչ, բացի իմ գործից։ Էնտրոպիան սթրես է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We carry ours through the streets. No crate. Just blankets.",
+         "it": "Noi i nostri li portiamo per strada. Niente casse. Solo coperte.",
+         "hy": "Մենք մերոնք փողոցներով ենք տանում։ Առանց արկղի։ Միայն ծածկոցներով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Blankets! Good. Not too careful, I hope.",
+         "it": "Coperte! Bene. Non troppo attenti, spero.",
+         "hy": "Ծածկոցնե՜ր։ Լավ է։ Հուսով եմ՝ չափից զգույշ չեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Careful enough.",
+         "it": "Il giusto.",
+         "hy": "Այնքան, որքան պետք է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We’d never ship it badly.",
+         "it": "Noi non la spediremmo mai male.",
+         "hy": "Մենք երբեք վատ չէինք ուղարկի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then it will never get stronger. Pity.",
+         "it": "Allora non si rinforzerà mai. Peccato.",
+         "hy": "Ուրեմն երբեք չի ուժեղանա։ Ափսոս։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The corner",
+      "it": "L’angolo",
+      "hy": "Անկյունը"
+     },
+     "them": {
+      "en": "We’re in a quiet corner of the Giardini. Nobody finds us by accident.",
+      "it": "Siamo in un angolo tranquillo dei Giardini. Nessuno ci trova per caso.",
+      "hy": "Մենք Ջարդինիի մի հանգիստ անկյունում ենք։ Ոչ ոք մեզ պատահաբար չի գտնում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best corner in the Giardini. No queue, all heart.",
+         "it": "L’angolo più bello dei Giardini. Niente coda, tutto cuore.",
+         "hy": "Ջարդինիի լավագույն անկյունը։ Հերթ չկա, միայն սիրտ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No queue! A queue is fragile. One shower and it’s gone.",
+         "it": "Niente coda! Una coda è fragile. Un acquazzone e sparisce.",
+         "hy": "Հերթ չկա՜։ Հերթը փխրուն է։ Մեկ անձրև, ու չկա։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We know.",
+         "it": "Lo sappiamo.",
+         "hy": "Գիտենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "It’s a lovely little corner.",
+         "it": "È un angolino delizioso.",
+         "hy": "Սիրուն անկյունիկ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Little? Corners are where the strong things hide.",
+         "it": "Angolino? Negli angoli si nascondono le cose forti.",
+         "hy": "Անկյունի՞կ։ Ուժեղ բաներն անկյուններում են թաքնվում։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The big pavilions get the avenue. You get the shade.",
+         "it": "I grandi padiglioni hanno il viale. Voi l’ombra.",
+         "hy": "Մեծ տաղավարներին բաժին է հասնում ծառուղին։ Ձեզ՝ ստվերը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Shade is cool. The avenue melts by noon.",
+         "it": "L’ombra è fresca. Il viale si scioglie a mezzogiorno.",
+         "hy": "Ստվերը զով է։ Ծառուղին կեսօրին հալվում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Fair point.",
+         "it": "Giusto.",
+         "hy": "Ճիշտ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Do people get lost on the way?",
+         "it": "La gente si perde per arrivare?",
+         "hy": "Մարդիկ ճանապարհին մոլորվո՞ւմ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everyone gets lost. It helps.",
+         "it": "Si perdono tutti. Aiuta.",
+         "hy": "Բոլորն են մոլորվում։ Օգնում է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice put its Arsenale at the edge too. The edge is where things get made.",
+         "it": "Anche l’Arsenale Venezia l’ha messo ai margini. Ai margini si fanno le cose.",
+         "hy": "Վենետիկն իր Արսենալն էլ ծայրամասում դրեց։ Բաները ծայրերում են ստեղծվում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The edge! Exactly. The middle is for gift shops.",
+         "it": "I margini! Esatto. Il centro è per i bookshop.",
+         "hy": "Ծայրը՜։ Հենց այդպես։ Կենտրոնը հուշանվերների խանութների համար է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We’re at the edge too.",
+         "it": "Anche noi siamo ai margini.",
+         "hy": "Մենք էլ ենք ծայրում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Margins and centres. Very Derrida.",
+         "it": "Margini e centri. Molto Derrida.",
+         "hy": "Ծայրեր ու կենտրոններ։ Շատ Դերիդա է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Derrida never had to find this corner.",
+         "it": "Derrida non ha mai dovuto trovare quest’angolo.",
+         "hy": "Դերիդան երբեք ստիպված չի եղել այս անկյունը գտնել։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We’re behind a water gate, on the Navy’s side. Nobody stumbles in.",
+         "it": "Noi siamo dietro una porta d’acqua, dalla parte della Marina. Nessuno ci capita per caso.",
+         "hy": "Մենք ջրային դարպասի հետևում ենք՝ նավատորմի կողմում։ Ոչ ոք պատահաբար չի ընկնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then we’re neighbours in hiding. The strongest kind.",
+         "it": "Allora siamo vicini nascosti. Il tipo più forte.",
+         "hy": "Ուրեմն թաքնված հարևաններ ենք։ Ամենաուժեղ տեսակը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Hiding in plain plaster.",
+         "it": "Nascosti in pieno gesso.",
+         "hy": "Թաքնված՝ հենց գիպսի մեջ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We prefer busy places.",
+         "it": "Noi preferiamo i posti affollati.",
+         "hy": "Մենք մարդաշատ վայրեր ենք նախընտրում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Busy is fragile. One holiday and it’s empty.",
+         "it": "L’affollato è fragile. Un ponte festivo ed è vuoto.",
+         "hy": "Մարդաշատը փխրուն է։ Մեկ տոն, ու դատարկ է։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back to the corner. Bring dust.",
+     "it": "Tornate nell’angolo. Portate polvere.",
+     "hy": "Եկեք անկյուն։ Փոշի բերեք։"
+    },
+    "room": {
+     "en": "The crowd’s yours. The corner’s quieter. Even better.",
+     "it": "La folla è vostra. L’angolo è più tranquillo. Ancora meglio.",
+     "hy": "Ամբոխը ձերն է։ Անկյունն ավելի հանգիստ է։ Ավելի լավ։"
+    },
+    "friends": {
+     "en": "You lost, but you found the corner. That counts.",
+     "it": "Avete perso, ma avete trovato l’angolo. Conta.",
+     "hy": "Պարտվեցիք, բայց անկյունը գտաք։ Դա հաշվվում է։"
+    },
+    "cold": {
+     "en": "Mind the dust. It remembers faces.",
+     "it": "Attenti alla polvere. Si ricorda le facce.",
+     "hy": "Զգույշ փոշուց։ Դեմքեր է հիշում։"
+    },
+    "lost": {
+     "en": "Stronger, every round. Sorry. That’s the whole idea.",
+     "it": "Più forte, a ogni round. Scusate. È tutta l’idea.",
+     "hy": "Ամեն ռաունդ՝ ավելի ուժեղ։ Ներեցեք։ Ամբողջ գաղափարը դա է։"
+    },
+    "draw": {
+     "en": "A draw. Like dust: it settles where it likes.",
+     "it": "Pareggio. Come la polvere: si posa dove vuole.",
+     "hy": "Ոչ-ոքի։ Փոշու պես՝ նստում է, ուր ուզում է։"
+    }
+   }
+  }
+ ]
+}

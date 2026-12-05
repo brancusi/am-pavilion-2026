@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-uzbekistan">
+<!-- Uzbekistan (The Aural Sea, at the far end of the Arsenale), talk-shop avatar (inked, hand-drawn; faces left):
+     one of the five curators, a persona, not a portrait. Dark curls up in a bun with a pencil through it, a
+     sea-teal jumper with a sand-coloured collar, an orange scarf, big headphones round the neck (a sea you hear),
+     and one salt-white hand holding up a little salt swordfish from the pit. Moving parts carry the shared av-*
+     classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="uz-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="53" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-uzbekistan .uz-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#uz-w)">
+  <!-- teal jumper, sand collar -->
+  <path class="uz-p" d="M24 240c0-52 14-80 46-90h60c32 10 46 38 46 90z" fill="#4f8e92"/>
+  <path class="uz-p" d="M72 152c8 10 18 14 28 14s20-4 28-14l-8-6c-6 6-12 8-20 8s-14-2-20-8z" fill="#d8c39a"/>
+  <path d="M60 200v36M140 200v36M100 186v50" stroke="#3f7478" stroke-width="2" stroke-linecap="round"/>
+  <!-- orange scarf, one end hanging -->
+  <path class="uz-p" d="M74 146c10 10 42 10 52 0l4 10c-12 12-48 12-60 0z" fill="#e8834a"/>
+  <path class="uz-p" d="M82 158l-6 52 14 2 6-50z" fill="#e8834a"/>
+  <path d="M78 210l-2 8M83 211v8M88 212l1 7" stroke="#1b1a17" stroke-width="2" stroke-linecap="round"/>
+  <!-- headphones round the neck -->
+  <path d="M70 134c4 14 18 20 30 20s26-6 30-20" fill="none" stroke="#1b1a17" stroke-width="3.6" stroke-linecap="round"/>
+  <rect class="uz-p" x="62" y="124" width="14" height="20" rx="6" fill="#2b2520"/>
+  <rect class="uz-p" x="124" y="124" width="14" height="20" rx="6" fill="#2b2520"/>
+  <g class="av-head">
+    <!-- bun with a pencil through it -->
+    <circle class="uz-p" cx="108" cy="36" r="17" fill="#2b2520"/>
+    <path d="M100 30c4-4 10-4 14 0M102 40c4 3 9 3 12 0" fill="none" stroke="#4a3f36" stroke-width="2" stroke-linecap="round"/>
+    <path d="M124 16l-26 40" stroke="#1b1a17" stroke-width="5" stroke-linecap="round"/>
+    <path d="M124 16l-25 38" stroke="#f5c542" stroke-width="2.6" stroke-linecap="round"/>
+    <!-- neck -->
+    <path class="uz-p" d="M86 122h28v24c-8 4-20 4-28 0z" fill="#c99470"/>
+    <!-- face and ear -->
+    <ellipse class="uz-p" cx="96" cy="90" rx="32" ry="38" fill="#ddae86"/>
+    <ellipse class="uz-p" cx="126" cy="94" rx="5.6" ry="8.4" fill="#c99470"/>
+    <!-- curly dark hair, a curl falling forward -->
+    <path class="uz-p" d="M64 86c-6-20 4-36 18-40 4-6 14-8 22-4 8-4 20 0 24 8 8 6 10 18 6 32-4-8-8-14-14-16-2 6-10 8-16 4-6 6-16 6-22 0-6 4-12 8-18 16z" fill="#2b2520"/>
+    <path class="uz-p" d="M66 70c-6 6-6 14-2 18 2-6 4-10 8-12z" fill="#2b2520"/>
+    <!-- eyes and brows -->
+    <ellipse cx="80" cy="88" rx="3.2" ry="4" fill="#2b2520"/><ellipse cx="103" cy="88" rx="3.4" ry="4.2" fill="#2b2520"/>
+    <circle cx="79" cy="86.6" r="1" fill="#fffcf5"/><circle cx="102" cy="86.6" r="1.1" fill="#fffcf5"/>
+    <path class="av-brow uz-p" d="M71 78c4-3 9-4 14-2l-1 4c-4-1-8 0-11 1z" fill="#2b2520"/>
+    <path class="av-brow uz-p" d="M95 76c5-2 11-1 15 2l-2 4c-3-2-8-3-12-2z" fill="#2b2520"/>
+    <!-- nose and cheeks -->
+    <path d="M89 94c-4 6-5 9-3 12 2 2 6 2 8 0" fill="none" stroke="#b07f5c" stroke-width="2.4" stroke-linecap="round"/>
+    <ellipse cx="74" cy="102" rx="6" ry="3.4" fill="#e8834a" opacity=".35"/>
+    <!-- a wide, delighted smile (opens when they talk) -->
+    <path class="av-mouth uz-p" d="M74 110c10 5 22 5 30-1-2 11-8 16-16 16s-13-5-14-15z" fill="#7a2f2a"/>
+    <path d="M77 112c8 3 17 3 24 0" stroke="#fffcf5" stroke-width="3" stroke-linecap="round"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M56 62c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one salt-white hand up, holding a little salt swordfish -->
+  <g class="av-arm">
+    <path class="uz-p" d="M170 240c4-28 2-56-6-80h-24c-2 28 0 56 4 80z" fill="#4f8e92"/>
+    <path d="M144 176h22" stroke="#3f7478" stroke-width="2" stroke-linecap="round"/>
+    <path class="uz-p" d="M142 156c-4-10-1-18 7-20 8-2 15 4 14 14-2 6-14 10-21 6z" fill="#f2efe8"/>
+    <path class="uz-p" d="M112 132l18-2c8-8 20-8 28-2l8-8-2 12 4 10-8-6c-8 6-20 6-28-2z" fill="#f2efe8"/>
+    <path class="uz-p" d="M142 124l4-8 4 9z" fill="#f2efe8"/>
+    <circle cx="136" cy="131" r="1.6" fill="#1b1a17"/>
+    <path d="M150 166l2 3M157 160l3 1M146 170l-1 3" stroke="#f2efe8" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</g>
+</svg>

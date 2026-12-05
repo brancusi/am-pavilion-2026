@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-them">
+<!-- Any pavilion without a face of its own (talk.js falls back to this): an opening-week regular, inked, facing
+     left. A blazer in the pavilion's first colour (--them, set on the talk), a Biennale lanyard, round glasses,
+     short dark hair. Moving parts carry the shared av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="th-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-them .th-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#th-w)">
+  <!-- blazer over a white shirt -->
+  <path class="th-p" d="M24 240c0-52 14-82 46-92h60c32 10 46 40 46 92z" fill="var(--them, #0078bf)"/>
+  <path class="th-p" d="M78 148l22 40 22-40z" fill="#f6f4ef"/>
+  <path class="th-p" d="M70 150l14 34-10 6 14 50M130 150l-14 34 10 6-14 50" fill="none"/>
+  <!-- the lanyard and its badge -->
+  <path d="M84 150c2 30 8 48 16 58M116 150c-2 30-8 48-16 58" fill="none" stroke="#ff48b0" stroke-width="4" stroke-linecap="round"/>
+  <rect class="th-p" x="88" y="204" width="24" height="30" rx="2" fill="#fffcf5"/>
+  <path d="M93 214h14M93 221h10" stroke="#1b1a17" stroke-width="2" stroke-linecap="round"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="th-p" d="M86 124h28v28c-8 4-20 4-28 0z" fill="#d9ab86"/>
+    <!-- face and ear -->
+    <ellipse class="th-p" cx="96" cy="92" rx="33" ry="40" fill="#e9bf98"/>
+    <ellipse class="th-p" cx="127" cy="96" rx="6" ry="9" fill="#d9ab86"/>
+    <!-- short dark hair -->
+    <path class="th-p" d="M62 86c-4-30 14-46 36-46 24 0 38 14 36 40-6-12-16-18-28-20-10 8-26 12-44 26z" fill="#2b2520"/>
+    <!-- round glasses -->
+    <circle cx="80" cy="91" r="10" fill="#fffcf5" fill-opacity=".35" stroke="#1b1a17" stroke-width="2.6"/>
+    <circle cx="104" cy="91" r="10" fill="#fffcf5" fill-opacity=".35" stroke="#1b1a17" stroke-width="2.6"/>
+    <path d="M90 90h4M114 90l12 3" stroke="#1b1a17" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="80" cy="91" r="3.2" fill="#2b2520"/><circle cx="104" cy="91" r="3.4" fill="#2b2520"/>
+    <path class="av-brow th-p" d="M70 76c4-3 9-4 14-2l-1 4c-4-1-8 0-11 1z" fill="#2b2520"/>
+    <path class="av-brow th-p" d="M95 74c5-2 11-1 15 2l-2 4c-3-2-8-3-12-2z" fill="#2b2520"/>
+    <!-- nose -->
+    <path d="M90 98c-4 6-5 9-3 12 2 2 6 2 8 0" fill="none" stroke="#b98a66" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a knowing half-smile (opens when they talk) -->
+    <path class="av-mouth th-p" d="M76 114c9 4 20 4 28-2-2 10-8 14-15 14s-12-4-13-12z" fill="#7a2f2a"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M58 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up, holding a tiny espresso cup -->
+  <g class="av-arm">
+    <path class="th-p" d="M150 182c10 6 14 18 10 30l-34 8c-8-2-10-10-4-16l22-6c0-8 2-14 6-16z" fill="var(--them, #0078bf)"/>
+    <path class="th-p" d="M118 198c-6-2-8-8-4-12 4-4 10-2 12 2z" fill="#e9bf98"/>
+    <path class="th-p" d="M110 182h14l-2 10h-10z" fill="#fffcf5"/>
+  </g>
+</g>
+</svg>

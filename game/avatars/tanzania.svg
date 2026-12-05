@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-tanzania">
+<!-- Tanzania (Minor Frequencies: The Inner Life Of A Nation), talk-shop avatar (inked, hand-drawn; faces left): the
+     pavilion's curator, a soft, unhurried listener who files everything under Body, Gesture, Archive or Mind. A
+     persona, not a portrait. Head tilted to listen sideways; close-cropped hair; studio headphones, one orange cup
+     on, the other pushed off; calm half-lidded eyes; a bright blue top and a scarf of stitched loofah squares (the work's material); one hand
+     holds a little card box with four coloured tabs, one per section. Moving parts carry the shared av-* classes:
+     av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="tz-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="47" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+  <pattern id="tz-l" width="14" height="13" patternUnits="userSpaceOnUse">
+    <rect x="1" y="1" width="12" height="11" fill="#D9C08A"/>
+    <path d="M3 4h2M7 3h3M4 8h2M9 7h2M3 10h3" stroke="#b39a62" stroke-width="1"/>
+  </pattern>
+</defs>
+<style>
+  .av-tanzania .tz-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#tz-w)">
+  <!-- bright blue top -->
+  <path class="tz-p" d="M24 240c0-52 14-82 46-92h60c32 10 46 40 46 92z" fill="#00a3dd"/>
+  <path d="M60 200c20 8 60 8 82 0M54 222c24 8 70 8 94 0" fill="none" stroke="#fcd116" stroke-width="3" stroke-linecap="round"/>
+  <!-- the loofah scarf: stitched squares, looped round the neck -->
+  <path class="tz-p" d="M62 152c14 14 62 14 78 0l6 16c-16 18-74 18-90 0z" fill="url(#tz-l)"/>
+  <path class="tz-p" d="M114 164l10 4-4 56-16-2z" fill="url(#tz-l)"/>
+  <path d="M117 182l9 1M116 198l9 1M115 212l9 1" stroke="#8a7340" stroke-width="1.6" stroke-dasharray="2 2"/>
+  <g class="av-head">
+   <g transform="rotate(-7 100 130)">
+    <!-- neck -->
+    <path class="tz-p" d="M86 124h28v28c-8 4-20 4-28 0z" fill="#6e4530"/>
+    <!-- face and ear -->
+    <ellipse class="tz-p" cx="96" cy="92" rx="33" ry="40" fill="#8a5a3c"/>
+    <ellipse class="tz-p" cx="127" cy="96" rx="6" ry="9" fill="#6e4530"/>
+    <!-- close-cropped hair -->
+    <path class="tz-p" d="M63 84c-4-28 12-46 35-46 24 0 38 16 36 42-4-8-10-14-18-16-16-6-38-4-53 20z" fill="#1f1a17"/>
+    <path d="M78 50h2M90 46h2M104 46h2M116 52h2M86 56h2M100 54h2" stroke="#4a3e36" stroke-width="2" stroke-linecap="round"/>
+    <!-- studio headphones: one cup on, one off to listen sideways -->
+    <path d="M76 52c16-22 50-20 56 30" fill="none" stroke="#1b1a17" stroke-width="7.4" stroke-linecap="round"/>
+    <path d="M76 52c16-22 50-20 56 30" fill="none" stroke="#8d939b" stroke-width="3.6" stroke-linecap="round"/>
+    <rect class="tz-p" x="120" y="80" width="18" height="30" rx="8" fill="#e4572e"/>
+    <!-- calm, half-lidded eyes; soft brows -->
+    <ellipse cx="79" cy="92" rx="4.6" ry="2.8" fill="#fffcf5"/><ellipse cx="102" cy="91" rx="4.8" ry="2.9" fill="#fffcf5"/>
+    <circle cx="78" cy="92.6" r="2.2" fill="#1b1a17"/><circle cx="101" cy="91.6" r="2.3" fill="#1b1a17"/>
+    <path d="M73 90c4-2 9-2 12 0M96 89c4-2 9-2 12 0" fill="none" stroke="#1b1a17" stroke-width="2.6" stroke-linecap="round"/>
+    <path class="av-brow tz-p" d="M71 80c4-2 9-3 13-1l-1 3c-4-1-8 0-11 1z" fill="#1f1a17"/>
+    <path class="av-brow tz-p" d="M95 78c5-2 10-1 14 1l-2 3c-3-1-8-2-11-1z" fill="#1f1a17"/>
+    <!-- nose -->
+    <path d="M89 97c-5 6-6 9-3 12 2 2 7 2 9 0" fill="none" stroke="#5a3826" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- the soft, listening smile (opens when they talk) -->
+    <path class="av-mouth tz-p" d="M79 116c7 3 15 3 21-1-2 7-6 10-11 10s-9-3-10-9z" fill="#5a2a24"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M56 64c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+   </g>
+  </g>
+  <!-- one hand up, holding a card box with four tabs: Body, Gesture, Archive, Mind -->
+  <g class="av-arm">
+    <path class="tz-p" d="M152 182c10 6 14 18 10 30l-34 8c-8-2-10-10-4-16l22-6c0-8 2-14 6-16z" fill="#00a3dd"/>
+    <rect class="tz-p" x="109" y="176" width="8" height="10" rx="1.5" fill="#1eb53a"/>
+    <rect class="tz-p" x="119" y="174" width="8" height="12" rx="1.5" fill="#fcd116"/>
+    <rect class="tz-p" x="129" y="176" width="8" height="10" rx="1.5" fill="#00a3dd"/>
+    <rect class="tz-p" x="139" y="175" width="8" height="11" rx="1.5" fill="#e4572e"/>
+    <rect class="tz-p" x="106" y="184" width="44" height="20" rx="2" fill="#fffcf5"/>
+    <path class="tz-p" d="M118 206c-6-2-8-8-4-12 4-4 10-2 12 2z" fill="#8a5a3c"/>
+  </g>
+</g>
+</svg>

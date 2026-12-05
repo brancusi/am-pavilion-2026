@@ -1,0 +1,1895 @@
+{
+ "id": "australia",
+ "version": 4,
+ "note": "Talk shop. Them: the Australian Pavilion's artist, as a persona (not the real person): calm, warm, unhurried, few words; asks everyone to sit, says 'everything is in flux'. Tease only the octagon of canvases, the 54-minute loop, the projection on the paint, the black box, the analogue tape, the poem's birds, the Arsenale lantern and the visitor count. Never the 2025 commission row, never faith or the poem's religious meaning, never words of real people. Every line under ~14 words. Three paths (the loop, the octagon, the birds).",
+ "them": {
+  "avatar": "australia",
+  "name": {
+   "en": "Australia",
+   "it": "Australia",
+   "hy": "Ավստրալիա"
+  },
+  "voice": 4,
+  "rate": 0.92
+ },
+ "where": {
+  "en": "Outside the Australian Pavilion, the black box humming",
+  "it": "Davanti al Padiglione Australia, con la black box che ronza",
+  "hy": "Ավստրալիայի տաղավարի դիմաց, որտեղ սև արկղը բզզում է"
+ },
+ "likes": {
+  "flatter": 1,
+  "needle": -1,
+  "dazzle": 0,
+  "level": 1
+ },
+ "favours": {
+  "zadik": 1,
+  "aram": 0
+ },
+ "crowd": [
+  "tourist",
+  "tourist",
+  "tourist",
+  "tourist",
+  "influencer",
+  "influencer",
+  "influencer",
+  "critic",
+  "critic",
+  "student",
+  "curator",
+  "collector"
+ ],
+ "paths": [
+  {
+   "id": "loop",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Come in. Sit. The loop started four minutes ago. That's fine.",
+      "it": "Entrate. Sedetevi. Il loop è partito quattro minuti fa. Va bene così.",
+      "hy": "Ներս եկեք։ Նստեք։ Լուպը չորս րոպե առաջ է սկսվել։ Ոչինչ։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We have a walk at five.",
+      "it": "Abbiamo una camminata alle cinque.",
+      "hy": "Ժամը հինգին քայլք ունենք։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Then you have fifty minutes. Perfect.",
+      "it": "Allora avete cinquanta minuti. Perfetto.",
+      "hy": "Ուրեմն հիսուն րոպե ունեք։ Հիանալի է։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The loop",
+      "it": "Il loop",
+      "hy": "Լուպը"
+     },
+     "them": {
+      "en": "Fifty-four minutes, the loop. Most people stay six. Why six?",
+      "it": "Cinquantaquattro minuti di loop. Quasi tutti restano sei. Perché sei?",
+      "hy": "Լուպը հիսունչորս րոպե է։ Շատերը մնում են վեցը։ Ինչո՞ւ վեց։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Six was the queue. We stayed the whole fifty-four.",
+         "it": "Sei era la coda. Noi siamo rimasti tutti e cinquantaquattro.",
+         "hy": "Վեցը հերթն էր։ Մենք մնացինք ամբողջ հիսունչորսը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The whole loop. Then you met yourself. How was it?",
+         "it": "Tutto il loop. Allora vi siete incontrati. Com'è andata?",
+         "hy": "Ամբողջ լուպը։ Ուրեմն հանդիպեցիք ինքներդ ձեզ։ Ինչպե՞ս անցավ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Awkward at first. Then fine.",
+         "it": "Imbarazzante all'inizio. Poi bene.",
+         "hy": "Սկզբում՝ անհարմար։ Հետո՝ լավ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Fifty-four minutes of pure genius.",
+         "it": "Cinquantaquattro minuti di puro genio.",
+         "hy": "Հիսունչորս րոպե մաքուր հանճարեղություն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Genius is fast. This is slow. Sit.",
+         "it": "Il genio è veloce. Questo è lento. Siediti.",
+         "hy": "Հանճարն արագ է։ Սա դանդաղ է։ Նստեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Six minutes is a lunch break here. Fifty-four is a day off.",
+         "it": "Qui sei minuti sono una pausa pranzo. Cinquantaquattro, un giorno di ferie.",
+         "hy": "Այստեղ վեց րոպեն ճաշի ընդմիջում է։ Հիսունչորսը՝ հանգստյան օր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then take the day off. In the dark. With me.",
+         "it": "Allora prenditi il giorno. Al buio. Con me.",
+         "hy": "Ուրեմն վերցրեք այդ օրը։ Մթության մեջ։ Ինձ հետ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Does it come with lunch?",
+         "it": "Pranzo incluso?",
+         "hy": "Ճաշը ներառվա՞ծ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Fifty-four minutes. Could you not cut it to ten?",
+         "it": "Cinquantaquattro minuti. Non si poteva tagliare a dieci?",
+         "hy": "Հիսունչորս րոպե։ Չէ՞ր կարելի տասի կրճատել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ten minutes is an advert. Everything is in flux. Slowly.",
+         "it": "Dieci minuti sono una pubblicità. Tutto scorre. Piano.",
+         "hy": "Տասը րոպեն գովազդ է։ Ամեն ինչ հոսում է։ Դանդաղ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venetian painters waited for the light to move. You move it for them.",
+         "it": "I pittori veneziani aspettavano che la luce si muovesse. Tu la muovi per loro.",
+         "hy": "Վենետիկցի նկարիչները սպասում էին, որ լույսը շարժվի։ Դուք եք այն շարժում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Titian waited. I have a projector. Same patience, more cables.",
+         "it": "Tiziano aspettava. Io ho un proiettore. Stessa pazienza, più cavi.",
+         "hy": "Տիցիանը սպասում էր։ Ես պրոյեկտոր ունեմ։ Նույն համբերությունը, ավելի շատ լարեր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Durational art goes back to Warhol's eight-hour Empire, so—",
+         "it": "L'arte durazionale risale a Empire di Warhol, otto ore, quindi—",
+         "hy": "Տևողական արվեստը գալիս է Ուորհոլի ութժամյա «Էմփայրից», ուրեմն—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Eight hours. Mine is kinder. You can still have dinner.",
+         "it": "Otto ore. Il mio è più gentile. Fai ancora in tempo a cena.",
+         "hy": "Ութ ժամ։ Իմը ավելի բարի է։ Ընթրիքին դեռ կհասնեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I stayed six. I'll come back for the other forty-eight.",
+         "it": "Guarda. Sono rimasto sei minuti. Torno per gli altri quarantotto.",
+         "hy": "Նայեք։ Վեց րոպե մնացի։ Կվերադառնամ մնացած քառասունութի համար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Forty-eight. You counted. That's already sitting.",
+         "it": "Quarantotto. Li hai contati. È già un modo di sedersi.",
+         "hy": "Քառասունութ։ Հաշվել եք։ Դա արդեն նստելու սկիզբն է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I fell asleep at minute twenty.",
+         "it": "Sinceramente, mi sono addormentato al minuto venti.",
+         "hy": "Անկեղծ ասած՝ քսաներորդ րոպեին քնեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Asleep is not stopping. Asleep is leaving politely.",
+         "it": "Dormire non è fermarsi. È andarsene con educazione.",
+         "hy": "Քնելը կանգ առնել չէ։ Դա քաղաքավարի հեռանալ է։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The black box",
+      "it": "La black box",
+      "hy": "Սև արկղը"
+     },
+     "them": {
+      "en": "Outside, Venice. Inside, black. Phones take very bad photos in here.",
+      "it": "Fuori, Venezia. Dentro, nero. Qui i telefoni fanno foto pessime.",
+      "hy": "Դրսում՝ Վենետիկ։ Ներսում՝ սև։ Այստեղ հեռախոսները շատ վատ են նկարում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only room in Venice nobody can photograph. A gift.",
+         "it": "L'unica sala di Venezia che nessuno riesce a fotografare. Un regalo.",
+         "hy": "Վենետիկի միակ սրահը, որ ոչ ոք չի կարողանում նկարել։ Նվեր է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A gift. Yes. They have to remember instead.",
+         "it": "Un regalo. Sì. Devono ricordare, invece.",
+         "hy": "Նվեր։ Այո։ Փոխարենը պետք է հիշեն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Remembering. Very analogue.",
+         "it": "Ricordare. Molto analogico.",
+         "hy": "Հիշել։ Շատ անալոգային է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Your black is the blackest black.",
+         "it": "Il tuo nero è il nero più nero.",
+         "hy": "Ձեր սևը ամենասև սևն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It's just dark. The colour is on the canvas.",
+         "it": "È solo buio. Il colore è sulle tele.",
+         "hy": "Պարզապես մութ է։ Գույնը կտավների վրա է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A black box, and a blazing sun outside. Brave, in July.",
+         "it": "Una black box, e fuori un sole che spacca. Coraggioso, a luglio.",
+         "hy": "Սև արկղ, իսկ դրսում՝ կիզիչ արև։ Համարձակ է՝ հուլիսին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "In here it's always evening. People come in to cool down.",
+         "it": "Qui dentro è sempre sera. La gente entra per rinfrescarsi.",
+         "hy": "Այստեղ միշտ երեկո է։ Մարդիկ ներս են գալիս զովանալու։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "So: art, and shade.",
+         "it": "Quindi: arte, e ombra.",
+         "hy": "Ուրեմն՝ արվեստ ու ստվեր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Is it dark for the art, or for the electricity bill?",
+         "it": "È buio per l'arte o per la bolletta?",
+         "hy": "Մութ է արվեստի՞ համար, թե՞ էլեկտրականության հաշվի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The projectors light up the bill too. Sit down.",
+         "it": "I proiettori illuminano anche la bolletta. Siediti.",
+         "hy": "Պրոյեկտորները հաշիվն էլ են լուսավորում։ Նստեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Caravaggio painted out of the dark. You project into it.",
+         "it": "Caravaggio dipingeva uscendo dal buio. Tu proietti dentro il buio.",
+         "hy": "Կարավաջոն նկարում էր խավարից դուրս։ Դուք պրոյեկտում եք խավարի մեջ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then we're neighbours. He'd like the seating.",
+         "it": "Allora siamo vicini di casa. I posti a sedere gli piacerebbero.",
+         "hy": "Ուրեմն հարևաններ ենք։ Նստատեղերը նրան դուր կգային։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "He'd steal the projector.",
+         "it": "Si ruberebbe il proiettore.",
+         "hy": "Պրոյեկտորը կգողանար։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The white cube is dead; the black box is its—",
+         "it": "Il white cube è morto; la black box è il suo—",
+         "hy": "Սպիտակ խորանարդը մեռած է, սև արկղը նրա—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody dies in here. They just sit. Sit.",
+         "it": "Qui dentro non muore nessuno. Ci si siede. Siediti.",
+         "hy": "Այստեղ ոչ ոք չի մեռնում։ Պարզապես նստում են։ Նստեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. My eyes took two minutes to arrive. Then the colours came.",
+         "it": "Guarda. Gli occhi ci hanno messo due minuti. Poi sono arrivati i colori.",
+         "hy": "Նայեք։ Աչքերս երկու րոպեում ընտելացան։ Հետո գույները եկան։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Two minutes. Everyone's eyes are late. That's the first gift.",
+         "it": "Due minuti. Gli occhi arrivano sempre tardi. È il primo regalo.",
+         "hy": "Երկու րոպե։ Բոլորի աչքերն են ուշանում։ Դա առաջին նվերն է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I tripped over someone sitting. Twice.",
+         "it": "Sono inciampato su uno seduto. Due volte.",
+         "hy": "Նստած մեկի վրա սայթաքեցի։ Երկու անգամ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you met two people. That's a conference.",
+         "it": "Allora hai conosciuto due persone. È una conferenza.",
+         "hy": "Ուրեմն երկու մարդու հետ ծանոթացաք։ Սա արդեն համաժողով է։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Sitting down",
+      "it": "Sedersi",
+      "hy": "Նստելը"
+     },
+     "them": {
+      "en": "Everyone in Venice stands. Queues, vaporetti, openings. Here you may sit.",
+      "it": "A Venezia tutti stanno in piedi. Code, vaporetti, inaugurazioni. Qui ci si siede.",
+      "hy": "Վենետիկում բոլորը կանգնած են՝ հերթեր, վապորետտո, բացումներ։ Այստեղ կարելի է նստել։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The best seat at the Biennale. And nobody's selling it.",
+         "it": "Il posto migliore della Biennale. E nessuno lo vende.",
+         "hy": "Բիենալեի լավագույն նստատեղը։ Ու ոչ ոք այն չի վաճառում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "And it faces a painting. In every direction.",
+         "it": "E guarda un dipinto. In ogni direzione.",
+         "hy": "Ու ամեն կողմից նկարի է նայում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Eight directions.",
+         "it": "Otto direzioni.",
+         "hy": "Ութ ուղղությամբ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Your floor is very comfortable.",
+         "it": "Il tuo pavimento è comodissimo.",
+         "hy": "Ձեր հատակը շատ հարմար է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It's a floor. The comfort is inside you. Mostly.",
+         "it": "È un pavimento. La comodità è dentro di te. Quasi sempre.",
+         "hy": "Հատակ է։ Հարմարավետությունը ձեր ներսում է։ Հիմնականում։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Everyone sits. Then everyone checks their phone in the dark.",
+         "it": "Tutti si siedono. Poi tutti guardano il telefono al buio.",
+         "hy": "Բոլորը նստում են։ Հետո բոլորը մթության մեջ հեռախոսն են նայում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Little lights in the ring. Also a constellation.",
+         "it": "Lucine nel cerchio. Anche quella è una costellazione.",
+         "hy": "Փոքրիկ լույսեր շրջանի մեջ։ Դա էլ է համաստեղություն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "With notifications.",
+         "it": "Con le notifiche.",
+         "hy": "Ծանուցումներով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "An hour on the floor. Do you rent cushions?",
+         "it": "Un'ora per terra. Noleggiate cuscini?",
+         "hy": "Մեկ ժամ հատակին։ Բարձեր վարձո՞վ եք տալիս։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No cushions. Cushions are a shortcut. Sit.",
+         "it": "Niente cuscini. I cuscini sono una scorciatoia. Siediti.",
+         "hy": "Բարձեր չկան։ Բարձը կարճ ճանապարհ է։ Նստեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "In a gondola you sit and travel. Here you sit and the colours travel.",
+         "it": "In gondola stai seduto e viaggi. Qui stai seduto e viaggiano i colori.",
+         "hy": "Գոնդոլայում նստում ես ու ճամփորդում։ Այստեղ նստում ես, ու գույներն են ճամփորդում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes. And no gondolier with a price list.",
+         "it": "Sì. E nessun gondoliere col tariffario.",
+         "hy": "Այո։ Ու ոչ մի գոնդոլավար՝ գնացուցակով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The Greeks invented the theatre seat, the theatron, so—",
+         "it": "I greci hanno inventato la seduta a teatro, il theatron, quindi—",
+         "hy": "Հույները հորինեցին թատրոնի նստատեղը՝ թեատրոնը, ուրեմն—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The Greeks had a stage. I have a ring. No front row. Sit.",
+         "it": "I greci avevano un palco. Io ho un cerchio. Niente prima fila. Siediti.",
+         "hy": "Հույներն ունեին բեմ։ Ես ունեմ շրջան։ Առաջին շարք չկա։ Նստեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I haven't sat down since April. Thank you.",
+         "it": "Guarda. Non mi siedo da aprile. Grazie.",
+         "hy": "Նայեք։ Ապրիլից ի վեր չեմ նստել։ Շնորհակալություն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Since April. Then stay. Fifty-four minutes is a start.",
+         "it": "Da aprile. Allora resta. Cinquantaquattro minuti sono un inizio.",
+         "hy": "Ապրիլի՜ց։ Ուրեմն մնացեք։ Հիսունչորս րոպեն սկիզբ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We can't sit. The plaster won't wait.",
+         "it": "Non possiamo sederci. Il gesso non aspetta.",
+         "hy": "Չենք կարող նստել։ Գիպսը չի սպասում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Plaster waits. It's you who doesn't.",
+         "it": "Il gesso aspetta. Sei tu che non aspetti.",
+         "hy": "Գիպսը սպասում է։ Դուք եք, որ չեք սպասում։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back at closing. Sit the whole loop. Then walk.",
+     "it": "Torna alla chiusura. Siediti per tutto il loop. Poi cammina.",
+     "hy": "Եկեք փակվելուց առաջ։ Նստեք ամբողջ լուպը։ Հետո քայլեք։"
+    },
+    "room": {
+     "en": "The crowd goes with you. Fine. Everything is in flux.",
+     "it": "La folla va con te. Va bene. Tutto scorre.",
+     "hy": "Ամբոխը ձեզ հետ է գնում։ Լավ։ Ամեն ինչ հոսում է։"
+    },
+    "friends": {
+     "en": "You lost them. Never mind. I've saved you a side.",
+     "it": "Li hai persi. Pazienza. Ti ho tenuto un lato.",
+     "hy": "Կորցրիք նրանց։ Ոչինչ։ Ձեզ համար մի կողմ եմ պահել։"
+    },
+    "cold": {
+     "en": "Everything is in flux. You especially. The exit is lit.",
+     "it": "Tutto scorre. Tu soprattutto. L'uscita è illuminata.",
+     "hy": "Ամեն ինչ հոսում է։ Հատկապես դուք։ Ելքը լուսավորված է։"
+    },
+    "lost": {
+     "en": "They're all sitting. The loop has them till dinner.",
+     "it": "Si sono seduti tutti. Il loop li tiene fino a cena.",
+     "hy": "Բոլորը նստել են։ Լուպը նրանց կպահի մինչև ընթրիք։"
+    },
+    "draw": {
+     "en": "A draw. Stay for the next loop; it decides.",
+     "it": "Pari. Resta per il prossimo loop: decide lui.",
+     "hy": "Ոչ-ոքի։ Մնացեք հաջորդ լուպին՝ նա կորոշի։"
+    }
+   }
+  },
+  {
+   "id": "octagon",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Armenia. You carry blocks. I stand canvases in a ring.",
+      "it": "Armenia. Voi portate blocchi. Io metto le tele in cerchio.",
+      "hy": "Հայաստա՛ն։ Դուք բլոկներ եք կրում։ Ես կտավները շրջանաձև եմ կանգնեցնում։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Eight of them. We counted on the way in.",
+      "it": "Otto. Le abbiamo contate entrando.",
+      "hy": "Ութն են։ Մտնելիս հաշվեցինք։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Everyone counts. Then they stop counting. Then it starts.",
+      "it": "Tutti contano. Poi smettono di contare. Lì comincia.",
+      "hy": "Բոլորը հաշվում են։ Հետո դադարում են։ Հենց այդ ժամանակ էլ սկսվում է։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The octagon",
+      "it": "L'ottagono",
+      "hy": "Ութանկյունը"
+     },
+     "them": {
+      "en": "Eight canvases, three metres high. No front, no back. Where do you stand?",
+      "it": "Otto tele, alte tre metri. Niente davanti, niente dietro. Dove ti metti?",
+      "hy": "Ութ կտավ՝ երեք մետր բարձրությամբ։ Ոչ առջև կա, ոչ հետև։ Որտե՞ղ եք կանգնում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "In the middle. Then every painting is looking at me.",
+         "it": "In mezzo. Così ogni quadro mi guarda.",
+         "hy": "Մեջտեղում։ Այդ ժամանակ ամեն նկար ինձ է նայում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes. And you look back. That's the conference.",
+         "it": "Sì. E tu ricambi lo sguardo. È questa la conferenza.",
+         "hy": "Այո։ Իսկ դուք էլ նրանց եք նայում։ Դա է համաժողովը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "A conference with no coffee break.",
+         "it": "Una conferenza senza pausa caffè.",
+         "hy": "Համաժողով՝ առանց սուրճի ընդմիջման։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Eight masterpieces. One for each wall.",
+         "it": "Otto capolavori. Uno per parete.",
+         "hy": "Ութ գլուխգործոց։ Ամեն պատին՝ մեկը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "There are no walls. That's the point. Sit.",
+         "it": "Non ci sono pareti. È questo il punto. Siediti.",
+         "hy": "Պատեր չկան։ Հենց դա է իմաստը։ Նստեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Eight sides. Very fair. Nobody gets the good side.",
+         "it": "Otto lati. Molto equo. Nessuno ha il lato buono.",
+         "hy": "Ութ կողմ։ Շատ արդար է։ Լավ կողմը ոչ մեկին չի հասնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Every side is the good side. Unless you're blocking it.",
+         "it": "Ogni lato è quello buono. Se non ci stai davanti tu.",
+         "hy": "Ամեն կողմն էլ լավն է։ Եթե դուք չեք փակում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Noted. Moving.",
+         "it": "Ricevuto. Mi sposto.",
+         "hy": "Հասկացա։ Տեղափոխվում եմ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "An octagon. So, a circle on a budget.",
+         "it": "Un ottagono. Cioè un cerchio low cost.",
+         "hy": "Ութանկյուն։ Այսինքն՝ խնայողական շրջան։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A circle has no corners to sit in. Think about it.",
+         "it": "Un cerchio non ha angoli dove sedersi. Pensaci.",
+         "hy": "Շրջանը անկյուններ չունի, որ նստես։ Մտածեք դրա մասին։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Castel del Monte is an octagon. Frederick II never explained it either.",
+         "it": "Castel del Monte è un ottagono. Neanche Federico II l'ha mai spiegato.",
+         "hy": "Կաստել դել Մոնտեն ութանկյուն է։ Ֆրիդրիխ II-ն էլ երբեք չբացատրեց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "He didn't need to. People still come and walk around it.",
+         "it": "Non serviva. La gente ci gira ancora intorno.",
+         "hy": "Պետք էլ չէր։ Մարդիկ մինչև հիմա գալիս ու շրջում են նրա շուրջը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Then you're in good company.",
+         "it": "Allora sei in buona compagnia.",
+         "hy": "Ուրեմն լավ ընկերակցության մեջ եք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Geometrically, eight sides at a hundred and thirty-five degrees each—",
+         "it": "Geometricamente, otto lati a centotrentacinque gradi l'uno—",
+         "hy": "Երկրաչափորեն՝ ութ կողմ, յուրաքանչյուրը հարյուր երեսունհինգ աստիճան—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody measures in the dark. Sit.",
+         "it": "Al buio nessuno misura. Siediti.",
+         "hy": "Մթության մեջ ոչ ոք չի չափում։ Նստեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I walked all the way round. Didn't want to stop.",
+         "it": "Guarda. Ho fatto tutto il giro. Non volevo fermarmi.",
+         "hy": "Նայեք։ Ամբողջ շրջանը պտտվեցի։ Չէի ուզում կանգ առնել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "You walked it like a street. Of course you did.",
+         "it": "L'hai percorso come una strada. Ovvio.",
+         "hy": "Փողոցի պես անցաք։ Իհարկե։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Eight corners, no traffic.",
+         "it": "Otto angoli, niente traffico.",
+         "hy": "Ութ անկյուն, ոչ մի խցանում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I liked the one on the left best.",
+         "it": "Mi è piaciuto di più quello a sinistra.",
+         "hy": "Ձախ կողմինն ամենաշատը հավանեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "In a ring, every one is on the left. Sit again.",
+         "it": "In un cerchio sono tutti a sinistra. Risiediti.",
+         "hy": "Շրջանի մեջ բոլորն էլ ձախ կողմում են։ Նորից նստեք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The projection",
+      "it": "La proiezione",
+      "hy": "Պրոյեկցիան"
+     },
+     "them": {
+      "en": "The projectors paint on the paintings. The canvas sees itself, a little.",
+      "it": "I proiettori dipingono sui dipinti. La tela si vede, un po'.",
+      "hy": "Պրոյեկտորները նկարում են նկարների վրա։ Կտավը մի քիչ տեսնում է ինքն իրեն։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Paint and light, arguing politely. Nobody wins. Beautiful.",
+         "it": "Pittura e luce che discutono educatamente. Nessuno vince. Bellissimo.",
+         "hy": "Ներկն ու լույսը քաղաքավարի վիճում են։ Ոչ ոք չի հաղթում։ Հրաշալի է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody wins. You understand. You can stay.",
+         "it": "Non vince nessuno. Hai capito. Puoi restare.",
+         "hy": "Ոչ ոք չի հաղթում։ Հասկացաք։ Կարող եք մնալ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Gorgeous screens. Very cinema.",
+         "it": "Schermi stupendi. Molto cinema.",
+         "hy": "Հիասքանչ էկրաններ։ Շատ կինո է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Screens? They're paintings. The light is a guest.",
+         "it": "Schermi? Sono dipinti. La luce è un'ospite.",
+         "hy": "Էկրաննե՞ր։ Նկարներ են։ Լույսը հյուր է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A painting under a projector. Never once seen plainly.",
+         "it": "Un dipinto sotto un proiettore. Mai visto al naturale.",
+         "hy": "Նկար՝ պրոյեկտորի տակ։ Ոչ մի անգամ պարզ չի երևացել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Like all of us. Who sees themselves plainly?",
+         "it": "Come tutti noi. Chi si vede al naturale?",
+         "hy": "Ինչպես բոլորս։ Ո՞վ է ինքն իրեն պարզ տեսնում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster. Plaster is very honest.",
+         "it": "Il gesso. Il gesso è molto sincero.",
+         "hy": "Գիպսը։ Գիպսը շատ անկեղծ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What if the projector bulb goes?",
+         "it": "E se si brucia la lampada del proiettore?",
+         "hy": "Իսկ եթե պրոյեկտորի լամպը այրվի՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then the paintings rest. Everyone needs a day off.",
+         "it": "Allora i quadri riposano. Tutti hanno bisogno di un giorno libero.",
+         "hy": "Այդ դեպքում նկարները կհանգստանան։ Բոլորին է հանգստյան օր պետք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Monet painted haystacks in every light. You skipped the field.",
+         "it": "Monet dipingeva i covoni in ogni luce. Tu hai saltato il campo.",
+         "hy": "Մոնեն խոտի դեզերը նկարում էր ամեն լույսի տակ։ Դուք դաշտը բաց թողեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No field, no weather. Fifty-four minutes of every light.",
+         "it": "Niente campo, niente meteo. Cinquantaquattro minuti di ogni luce.",
+         "hy": "Ոչ դաշտ, ոչ եղանակ։ Հիսունչորս րոպե՝ ամեն տեսակ լույս։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And no hay fever.",
+         "it": "E niente allergia.",
+         "hy": "Ու առանց ալերգիայի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Projection as a Lacanian mirror stage for the canvas—",
+         "it": "La proiezione come stadio dello specchio lacaniano per la tela—",
+         "hy": "Պրոյեկցիան՝ որպես կտավի լականյան հայելու փուլ—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Canvases don't need mirrors. They need dark. Sit.",
+         "it": "Le tele non hanno bisogno di specchi. Hanno bisogno di buio. Siediti.",
+         "hy": "Կտավներին հայելի պետք չէ։ Նրանց մութ է պետք։ Նստեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Red slid over the yellow and I forgot my phone.",
+         "it": "Guarda. Il rosso è scivolato sul giallo e ho scordato il telefono.",
+         "hy": "Նայեք։ Կարմիրը սահեց դեղինի վրայով, ու հեռախոսս մոռացա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "You forgot your phone. Best review I've had.",
+         "it": "Hai scordato il telefono. La recensione più bella che ho avuto.",
+         "hy": "Հեռախոսը մոռացաք։ Դա իմ ստացած լավագույն գրախոսականն է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The projector hum is louder than the art.",
+         "it": "Il ronzio del proiettore è più forte dell'opera.",
+         "hy": "Պրոյեկտորի բզզոցն արվեստից բարձր է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The hum is part of it. Listen longer.",
+         "it": "Il ronzio ne fa parte. Ascolta più a lungo.",
+         "hy": "Բզզոցն էլ դրա մասն է։ Ավելի երկար լսեք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The tape",
+      "it": "Il nastro",
+      "hy": "Ժապավենը"
+     },
+     "them": {
+      "en": "The sound is everyday life, on analogue tape. It hisses a little.",
+      "it": "Il suono è vita quotidiana, su nastro analogico. Fruscia un po'.",
+      "hy": "Ձայնը առօրյա կյանքն է՝ անալոգային ժապավենի վրա։ Մի քիչ խշխշում է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Tape! Finally a sound I can trust.",
+         "it": "Nastro! Finalmente un suono di cui fidarsi.",
+         "hy": "Ժապավե՜ն։ Վերջապես մի ձայն, որին կարելի է վստահել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Tape forgets a little each time. Like people.",
+         "it": "Il nastro dimentica un po' ogni volta. Come le persone.",
+         "hy": "Ժապավենը ամեն անգամ մի քիչ մոռանում է։ Մարդկանց պես։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our files never forget. Sadly.",
+         "it": "I nostri file non dimenticano mai. Purtroppo.",
+         "hy": "Մեր ֆայլերը երբեք չեն մոռանում։ Ցավոք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely music.",
+         "it": "Bella musica.",
+         "hy": "Գեղեցիկ երաժշտություն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It's not music. It's a Tuesday. Listen again.",
+         "it": "Non è musica. È un martedì qualunque. Riascolta.",
+         "hy": "Երաժշտություն չէ։ Սովորական երեքշաբթի է։ Նորից լսեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Everyday life on tape. In Venice we get that free, from the window.",
+         "it": "Vita quotidiana su nastro. A Venezia ce l'abbiamo gratis, dalla finestra.",
+         "hy": "Առօրյա կյանքը՝ ժապավենով։ Վենետիկում այն անվճար է՝ պատուհանից։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The window has no dark room. And no octagon.",
+         "it": "La finestra non ha la stanza buia. Né l'ottagono.",
+         "hy": "Պատուհանը մութ սենյակ չունի։ Ոչ էլ ութանկյուն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It has gulls.",
+         "it": "Ha i gabbiani.",
+         "hy": "Ճայեր ունի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Analogue? Did the digital budget run out?",
+         "it": "Analogico? È finito il budget per il digitale?",
+         "hy": "Անալոգայի՞ն։ Թվային բյուջեն վերջացա՞վ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Digital is clean. Life isn't. Listen to the hiss.",
+         "it": "Il digitale è pulito. La vita no. Ascolta il fruscio.",
+         "hy": "Թվայինը մաքուր է։ Կյանքը՝ ոչ։ Լսեք խշշոցը։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Musique concrète: Paris cut up tape to hear the street as music.",
+         "it": "Musique concrète: a Parigi tagliavano il nastro per sentire la strada come musica.",
+         "hy": "Կոնկրետ երաժշտություն. Փարիզում ժապավեն էին կտրում, որ փողոցը երաժշտության պես լսեն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "And I glued it back into a room. Thank you, Paris.",
+         "it": "E io l'ho rimesso insieme in una stanza. Grazie, Parigi.",
+         "hy": "Իսկ ես այն նորից սոսնձեցի մի սենյակի մեջ։ Շնորհակալ եմ, Փարի՛զ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Tape's frequency response rolls off around fifteen kilohertz, so—",
+         "it": "La risposta in frequenza del nastro cala verso i quindici kilohertz, quindi—",
+         "hy": "Ժապավենի հաճախականային բնութագիրն ընկնում է մոտ տասնհինգ կիլոհերցում, ուրեմն—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Life doesn't know about kilohertz. Sit.",
+         "it": "La vita non sa cosa sono i kilohertz. Siediti.",
+         "hy": "Կյանքը կիլոհերցերից տեղյակ չէ։ Նստեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. In the dark, ordinary sounds felt like news.",
+         "it": "Guarda. Al buio i suoni normali sembravano notizie.",
+         "hy": "Նայեք։ Մթության մեջ սովորական ձայները նորության պես էին հնչում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ordinary is the news. Nobody prints it.",
+         "it": "L'ordinario è la notizia. Nessuno la stampa.",
+         "hy": "Սովորականն է նորությունը։ Ոչ ոք չի տպում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We carry it round instead.",
+         "it": "Noi la portiamo in giro.",
+         "hy": "Մենք ենք այն կրում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I thought someone's phone was ringing.",
+         "it": "Pensavo squillasse un telefono.",
+         "hy": "Կարծեցի՝ ինչ-որ մեկի հեռախոսն է զանգում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Maybe it was. Everything is in the work now.",
+         "it": "Forse squillava. Ormai è tutto nell'opera.",
+         "hy": "Գուցե և զանգում էր։ Հիմա ամեն ինչ գործի մեջ է։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Bring a block to Sydney. We'll make it the ninth side.",
+     "it": "Porta un blocco a Sydney. Sarà il nono lato.",
+     "hy": "Մի բլոկ բերեք Սիդնեյ։ Իններորդ կողմը կդարձնենք։"
+    },
+    "room": {
+     "en": "The crowd goes with you. Fine. The ring stays.",
+     "it": "La folla va con te. Va bene. Il cerchio resta.",
+     "hy": "Ամբոխը ձեզ հետ է գնում։ Լավ։ Շրջանը մնում է։"
+    },
+    "friends": {
+     "en": "You lost the room. Not me. Come and sit, any loop.",
+     "it": "Hai perso la sala. Non me. Vieni a sederti, a ogni loop.",
+     "hy": "Սրահը կորցրիք, ինձ՝ ոչ։ Եկեք նստեք՝ ցանկացած լուպի ժամանակ։"
+    },
+    "cold": {
+     "en": "Eight sides, and you found the one with the exit.",
+     "it": "Otto lati, e tu hai trovato quello con l'uscita.",
+     "hy": "Ութ կողմ, ու դուք գտաք ելքով կողմը։"
+    },
+    "lost": {
+     "en": "Twelve people, eight sides. Everyone found a seat.",
+     "it": "Dodici persone, otto lati. Tutti hanno trovato posto.",
+     "hy": "Տասներկու մարդ, ութ կողմ։ Բոլորն էլ տեղ գտան։"
+    },
+    "draw": {
+     "en": "A draw. In an octagon, nobody sits at the head.",
+     "it": "Pari. In un ottagono nessuno sta a capotavola.",
+     "hy": "Ոչ-ոքի։ Ութանկյունում գլխավոր տեղ չկա։"
+    }
+   }
+  },
+  {
+   "id": "birds",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Shh. Sit. The pigeons outside are listening.",
+      "it": "Shh. Siediti. I piccioni là fuori ascoltano.",
+      "hy": "Սս՛ս։ Նստեք։ Դրսի աղավնիները լսում են։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Venice pigeons always listen. Then they eat your sandwich.",
+      "it": "I piccioni di Venezia ascoltano sempre. Poi ti mangiano il panino.",
+      "hy": "Վենետիկի աղավնիները միշտ լսում են։ Հետո ուտում են բուտերբրոդդ։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Everything is in flux. Even sandwiches.",
+      "it": "Tutto scorre. Anche i panini.",
+      "hy": "Ամեն ինչ հոսում է։ Նույնիսկ բուտերբրոդները։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The birds",
+      "it": "Gli uccelli",
+      "hy": "Թռչունները"
+     },
+     "them": {
+      "en": "The work starts from an old poem. A flock of birds sets off together.",
+      "it": "L'opera nasce da un poema antico. Uno stormo di uccelli parte insieme.",
+      "hy": "Գործը սկիզբ է առնում մի հին պոեմից։ Թռչունների երամը միասին ճամփա է ընկնում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Birds setting off together. Like our walks, with fewer feathers.",
+         "it": "Uccelli che partono insieme. Come le nostre camminate, con meno piume.",
+         "hy": "Միասին ճամփա ընկնող թռչուններ։ Մեր քայլքերի պես, միայն թե՝ քիչ փետուրով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A flock with plaster. I like your flock.",
+         "it": "Uno stormo col gesso. Mi piace il vostro stormo.",
+         "hy": "Գիպսով երամ։ Ձեր երամն ինձ դուր է գալիս։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It's slower. It carries luggage.",
+         "it": "È più lento. Porta i bagagli.",
+         "hy": "Ավելի դանդաղ է։ Բեռ է տանում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Birds! I love birds. So… free.",
+         "it": "Uccelli! Adoro gli uccelli. Così… liberi.",
+         "hy": "Թռչուննե՜ր։ Սիրում եմ թռչուններին։ Այնքա՜ն ազատ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "In the poem it's a long, hard trip. Read it first.",
+         "it": "Nel poema è un viaggio lungo e faticoso. Leggilo prima.",
+         "hy": "Պոեմում դա երկար ու դժվար ճանապարհ է։ Նախ կարդացեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A poem about birds on a journey. Venice's pigeons never leave.",
+         "it": "Un poema su uccelli in viaggio. I piccioni di Venezia non partono mai.",
+         "hy": "Պոեմ՝ ճամփորդող թռչունների մասին։ Վենետիկի աղավնիները երբեք չեն մեկնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They've arrived. They just don't know it yet.",
+         "it": "Sono già arrivati. Solo che non lo sanno.",
+         "hy": "Նրանք արդեն հասել են։ Ուղղակի դեռ չգիտեն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "They know where the sandwiches are.",
+         "it": "Sanno dove sono i panini.",
+         "hy": "Գիտեն, թե որտեղ են բուտերբրոդները։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Do the pigeons get a seat too?",
+         "it": "Anche i piccioni hanno un posto?",
+         "hy": "Աղավնիներն էլ նստատեղ ունե՞ն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Pigeons never sit still. Unlike you, soon. Sit.",
+         "it": "I piccioni non stanno mai fermi. Tu, tra poco, sì. Siediti.",
+         "hy": "Աղավնիները երբեք հանգիստ չեն նստում։ Դուք՝ շուտով։ Նստեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Hitchcock's birds attacked. Yours set off together. Much better reviews.",
+         "it": "Gli uccelli di Hitchcock attaccavano. I tuoi partono insieme. Recensioni migliori.",
+         "hy": "Հիչքոքի թռչունները հարձակվում էին։ Ձերը միասին են ճամփա ընկնում։ Ավելի լավ գրախոսականներ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "And nobody runs. Everyone sits.",
+         "it": "E nessuno scappa. Tutti si siedono.",
+         "hy": "Ու ոչ ոք չի փախչում։ Բոլորը նստում են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "A flock flying in a V saves energy, because—",
+         "it": "Uno stormo in volo a V risparmia energia, perché—",
+         "hy": "V ձևով թռչող երամը էներգիա է խնայում, որովհետև—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "This flock isn't saving energy. That's the point. Sit.",
+         "it": "Questo stormo non risparmia energie. È il punto. Siediti.",
+         "hy": "Այս երամը էներգիա չի խնայում։ Հենց դա է իմաստը։ Նստեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. A long trip together, to find out who you are. We know it.",
+         "it": "Guarda. Un lungo viaggio insieme, per scoprire chi sei. Lo conosciamo.",
+         "hy": "Նայեք։ Երկար ճանապարհ միասին՝ հասկանալու, թե ով ես։ Դա մեզ ծանոթ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you're birds too. Tired ones.",
+         "it": "Allora anche voi siete uccelli. Stanchi.",
+         "hy": "Ուրեմն դուք էլ թռչուն եք։ Հոգնած թռչուններ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Very tired. Good.",
+         "it": "Stanchissimi. Bene.",
+         "hy": "Շատ հոգնած։ Լավ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I haven't read the poem. Is it long?",
+         "it": "Non ho letto il poema. È lungo?",
+         "hy": "Պոեմը չեմ կարդացել։ Երկա՞ր է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Longer than the loop. Start with the loop.",
+         "it": "Più lungo del loop. Comincia dal loop.",
+         "hy": "Լուպից երկար է։ Սկսեք լուպից։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The lantern",
+      "it": "La lanterna",
+      "hy": "Լապտերը"
+     },
+     "them": {
+      "en": "In the Arsenale I have a lantern. Forty metres of painted canvas, round.",
+      "it": "All'Arsenale ho una lanterna. Quaranta metri di tela dipinta, in tondo.",
+      "hy": "Արսենալեում մի լապտեր ունեմ։ Քառասուն մետր ներկված կտավ՝ շրջանաձև։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Forty metres! Our Cross is thirty-six feet and we thought that was big.",
+         "it": "Quaranta metri! La nostra Croce è di trentasei piedi e ci sembrava enorme.",
+         "hy": "Քառասուն մե՜տր։ Մեր Խաչը երեսունվեց ֆուտ է, ու կարծում էինք՝ մեծ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Size is in flux. Yours walks. Mine just glows.",
+         "it": "Anche le misure scorrono. La tua cammina. La mia brilla e basta.",
+         "hy": "Չափն էլ է հոսում։ Ձերը քայլում է։ Իմը պարզապես լուսավորում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Your lantern's the best thing in the Arsenale.",
+         "it": "La tua lanterna è la cosa migliore dell'Arsenale.",
+         "hy": "Ձեր լապտերը Արսենալեի լավագույն բանն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Better than the octagon? They're one body. Careful.",
+         "it": "Meglio dell'ottagono? Sono un corpo solo. Attento.",
+         "hy": "Ութանկյունի՞ց լավ։ Նրանք մեկ ամբողջություն են։ Զգույշ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "One work, two venues. You commute more than our students.",
+         "it": "Un'opera, due sedi. Fai più il pendolare dei nostri studenti.",
+         "hy": "Մեկ գործ, երկու վայր։ Մեր ուսանողներից շատ եք երթևեկում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The walk between them is a third work.",
+         "it": "Il tragitto in mezzo è una terza opera.",
+         "hy": "Նրանց միջև քայլելը երրորդ գործն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Welcome to our genre.",
+         "it": "Benvenuto nel nostro genere.",
+         "hy": "Բարի գալուստ մեր ժանր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "A lantern. Does it come with a plug?",
+         "it": "Una lanterna. Ha la spina?",
+         "hy": "Լապտեր։ Խրոցով է՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It's a lantern made of paint. The light is your looking.",
+         "it": "È una lanterna fatta di pittura. La luce è il tuo sguardo.",
+         "hy": "Ներկից լապտեր է։ Լույսը ձեր հայացքն է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The Arsenale built ships in rows. You built a circle in a shipyard.",
+         "it": "L'Arsenale costruiva navi in fila. Tu hai costruito un cerchio in un cantiere.",
+         "hy": "Արսենալեն նավեր էր կառուցում շարքով։ Դուք նավաշինարանում շրջան կառուցեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ships leave. A circle stays. Both carry people.",
+         "it": "Le navi partono. Il cerchio resta. Entrambi portano persone.",
+         "hy": "Նավերը մեկնում են։ Շրջանը մնում է։ Երկուսն էլ մարդկանց են տանում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We carry plaster. On our backs.",
+         "it": "Noi portiamo gesso. Sulle spalle.",
+         "hy": "Մենք գիպս ենք տանում՝ մեջքներիս։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The magic lantern, sixteen-sixties, the first projector—",
+         "it": "La lanterna magica, anni sessanta del Seicento, il primo proiettore—",
+         "hy": "Կախարդական լապտերը, 1660-ականներ, առաջին պրոյեկտորը—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Mine has no magic. Only paint. Sit.",
+         "it": "La mia non ha magia. Solo pittura. Siediti.",
+         "hy": "Իմը կախարդանք չունի։ Միայն ներկ։ Նստեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Two places, one work. We do that too: studio and street.",
+         "it": "Guarda. Due luoghi, un'opera. Lo facciamo anche noi: studio e strada.",
+         "hy": "Նայեք։ Երկու վայր, մեկ գործ։ Մենք էլ ենք այդպես անում՝ արվեստանոց ու փողոց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Studio and street. Octagon and lantern. We're cousins.",
+         "it": "Studio e strada. Ottagono e lanterna. Siamo cugini.",
+         "hy": "Արվեստանոց ու փողոց։ Ութանկյուն ու լապտեր։ Մենք զարմիկներ ենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I couldn't find it. The Arsenale is huge.",
+         "it": "Non l'ho trovata. L'Arsenale è enorme.",
+         "hy": "Չգտա։ Արսենալեն հսկայական է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Forty metres, and you missed it? Slow down.",
+         "it": "Quaranta metri, e non l'hai vista? Rallenta.",
+         "hy": "Քառասուն մետր, ու չնկատեցի՞ք։ Դանդաղեցրեք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The visitors",
+      "it": "I visitatori",
+      "hy": "Այցելուները"
+     },
+     "them": {
+      "en": "Over two hundred and eighty-six thousand came. I asked them all to sit.",
+      "it": "Più di duecentottantaseimila persone. A tutte ho chiesto di sedersi.",
+      "hy": "Եկել է ավելի քան երկու հարյուր ութսունվեց հազար մարդ։ Բոլորին խնդրեցի նստել։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Two hundred and eighty-six thousand. Still it felt like a private room.",
+         "it": "Duecentottantaseimila. Eppure sembrava una stanza privata.",
+         "hy": "Երկու հարյուր ութսունվեց հազար։ Ու էլի մասնավոր սենյակի զգացողություն էր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Because each one came alone. Even in groups.",
+         "it": "Perché ognuno è venuto da solo. Anche in gruppo.",
+         "hy": "Որովհետև ամեն մեկը մենակ էր եկել։ Նույնիսկ խմբով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "A conference of one, many times over.",
+         "it": "Una conferenza di uno, moltiplicata.",
+         "hy": "Մեկ հոգու համաժողով՝ բազմապատկված։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "That's more people than live in Venice!",
+         "it": "Sono più degli abitanti di Venezia!",
+         "hy": "Դա Վենետիկի բնակիչներից շատ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Numbers are loud. I prefer the one who stayed to the end.",
+         "it": "I numeri fanno rumore. Preferisco chi è rimasto fino alla fine.",
+         "hy": "Թվերն աղմկոտ են։ Ես նախընտրում եմ նրան, ով մնաց մինչև վերջ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Two hundred and eighty-six thousand. How many stayed all fifty-four?",
+         "it": "Duecentottantaseimila. Quanti sono rimasti tutti i cinquantaquattro?",
+         "hy": "Երկու հարյուր ութսունվեց հազար։ Քանի՞սը մնացին ամբողջ հիսունչորսը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Enough. I don't count. The loop does.",
+         "it": "Abbastanza. Io non conto. Conta il loop.",
+         "hy": "Բավական։ Ես չեմ հաշվում։ Լուպն է հաշվում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The loop's a good accountant.",
+         "it": "Il loop è un bravo contabile.",
+         "hy": "Լուպը լավ հաշվապահ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "How many of them were the same person, coming back?",
+         "it": "Quanti erano la stessa persona che tornava?",
+         "hy": "Նրանցից քանի՞սն էին նույն մարդը, որ ետ էր գալիս։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Coming back is the point. Counted twice, gladly.",
+         "it": "Tornare è il punto. Contati due volte, volentieri.",
+         "hy": "Վերադառնալն է իմաստը։ Երկու անգամ հաշված՝ սիրով։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The whole first Biennale, in 1895, drew about two hundred and twenty thousand.",
+         "it": "L'intera prima Biennale, nel 1895, fece circa duecentoventimila visitatori.",
+         "hy": "Ամբողջ առաջին Բիենալեն՝ 1895-ին, ունեցավ մոտ երկու հարյուր քսան հազար այցելու։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "And nobody sat. A hundred and thirty years to get a seat.",
+         "it": "E nessuno si sedeva. Centotrent'anni per trovare posto.",
+         "hy": "Ու ոչ ոք չէր նստում։ Հարյուր երեսուն տարի պետք եղավ, որ նստեն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Footfall is the currency of the new attention economy—",
+         "it": "L'affluenza è la moneta della nuova economia dell'attenzione—",
+         "hy": "Այցելուների հոսքը ուշադրության նոր տնտեսության արժույթն է—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Attention isn't a currency here. It's a seat. Sit.",
+         "it": "Qui l'attenzione non è una moneta. È una sedia. Siediti.",
+         "hy": "Այստեղ ուշադրությունը փող չէ։ Նստատեղ է։ Նստեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. All those people, and it was quiet. That's hard.",
+         "it": "Guarda. Tutta quella gente, ed era silenzio. È difficile.",
+         "hy": "Նայեք։ Այդքան մարդ, ու լռություն էր։ Դժվար բան է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Quiet, together. That's the whole conference.",
+         "it": "Silenzio, insieme. È tutta la conferenza.",
+         "hy": "Միասին լռել։ Ամբողջ համաժողովը դա է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We count people too. Ours follow us to see where we're going.",
+         "it": "Anche noi contiamo la gente. Ci seguono per capire dove andiamo.",
+         "hy": "Մենք էլ ենք մարդկանց հաշվում։ Մեզ հետևում են՝ հասկանալու, թե ուր ենք գնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "And where are you going? Sit and find out.",
+         "it": "E dove andate? Sedetevi e scopritelo.",
+         "hy": "Իսկ ու՞ր եք գնում։ Նստեք ու պարզեք։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Fly off, then. Come back with the flock. I'll keep the lantern lit.",
+     "it": "Volate via, allora. Tornate con lo stormo. Tengo la lanterna accesa.",
+     "hy": "Թռե՛ք, ուրեմն։ Վերադարձեք երամով։ Լապտերը վառ կպահեմ։"
+    },
+    "room": {
+     "en": "The flock follows you. Of course. Birds like a walker.",
+     "it": "Lo stormo segue voi. Certo. Agli uccelli piace chi cammina.",
+     "hy": "Երամը ձեզ է հետևում։ Իհարկե։ Թռչունները քայլողներին են սիրում։"
+    },
+    "friends": {
+     "en": "The flock stayed with me. You can stay too.",
+     "it": "Lo stormo è rimasto con me. Puoi restare anche tu.",
+     "hy": "Երամն ինձ մոտ մնաց։ Դուք էլ կարող եք մնալ։"
+    },
+    "cold": {
+     "en": "Go and talk to the pigeons. They'll listen.",
+     "it": "Vai a parlare coi piccioni. Loro ascoltano.",
+     "hy": "Գնացեք աղավնիների հետ խոսեք։ Նրանք կլսեն։"
+    },
+    "lost": {
+     "en": "Twelve birds, one ring. The flock has landed.",
+     "it": "Dodici uccelli, un cerchio. Lo stormo è atterrato.",
+     "hy": "Տասներկու թռչուն, մեկ շրջան։ Երամը վայրէջք կատարեց։"
+    },
+    "draw": {
+     "en": "A draw. The birds haven't decided either. Everything is in flux.",
+     "it": "Pari. Neanche gli uccelli hanno deciso. Tutto scorre.",
+     "hy": "Ոչ-ոքի։ Թռչուններն էլ չեն որոշել։ Ամեն ինչ հոսում է։"
+    }
+   }
+  }
+ ]
+}

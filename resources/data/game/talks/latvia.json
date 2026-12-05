@@ -1,0 +1,1887 @@
+{
+ "id": "latvia",
+ "version": 4,
+ "note": "Talk shop. Them: the Latvian Pavilion's frantic, warm 90s backstage dresser (a persona, not the artists): 'darling', fitting, look, assembly, 'five minutes to curtain!'; never 'product', 'drop' or 'shop'; always looking for the other shoe; rattled, they restyle whoever they're arguing with. Jokes stay on the racks, birds, mirrors, platform shoes, gold backpack, leftover garments, the club films, the curtain room and the after-party; keep Russia, Ukraine, Soviet history, 1991, 'Death in Venice' and the Lions out. Every line under ~14 words. Three paths: the racks, the shoes, the films.",
+ "them": {
+  "avatar": "latvia",
+  "name": {
+   "en": "Latvia",
+   "it": "Lettonia",
+   "hy": "Լատվիա"
+  },
+  "voice": 0,
+  "rate": 1.14
+ },
+ "where": {
+  "en": "Outside the Latvian Pavilion, in the Artiglierie, just after the show",
+  "it": "Davanti al Padiglione Lettonia, alle Artiglierie, subito dopo la sfilata",
+  "hy": "Լատվիայի տաղավարի դիմաց՝ Արտիլյերիեում, շոուից անմիջապես հետո"
+ },
+ "likes": {
+  "flatter": 1,
+  "needle": 1,
+  "dazzle": -1,
+  "level": 0
+ },
+ "favours": {
+  "zadik": 0,
+  "aram": 1
+ },
+ "crowd": [
+  "tourist",
+  "tourist",
+  "tourist",
+  "influencer",
+  "influencer",
+  "influencer",
+  "influencer",
+  "critic",
+  "student",
+  "student",
+  "collector",
+  "curator"
+ ],
+ "paths": [
+  {
+   "id": "racks",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Darling! Five minutes to curtain! Well. There's no curtain. Come in.",
+      "it": "Tesoro! Cinque minuti al sipario! Beh. Il sipario non c’è. Entrate.",
+      "hy": "Սիրելի՛ս։ Հինգ րոպե՝ վարագույրին։ Դե… վարագույր չկա։ Ներս եկեք։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We're always five minutes from something.",
+      "it": "Noi siamo sempre a cinque minuti da qualcosa.",
+      "hy": "Մենք միշտ ինչ-որ բանից հինգ րոպե հեռու ենք։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "That's backstage, darling. Welcome home.",
+      "it": "È il backstage, tesoro. Benvenuti a casa.",
+      "hy": "Դա կուլիսներն են, սիրելիս։ Բարի գալուստ տուն։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The racks",
+      "it": "Gli stender",
+      "hy": "Կախիչները"
+     },
+     "them": {
+      "en": "Chrome racks, twisted, tangled, almost empty. The show's over. The racks stayed.",
+      "it": "Stender cromati, attorcigliati, quasi vuoti. Lo show è finito. Gli stender sono rimasti.",
+      "hy": "Քրոմե կախիչներ՝ ոլորված, խճճված, գրեթե դատարկ։ Շոուն ավարտվել է։ Կախիչները մնացել են։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best-dressed racks in Venice. And they're wearing nothing.",
+         "it": "Gli stender meglio vestiti di Venezia. E non indossano niente.",
+         "hy": "Վենետիկի ամենալավ հագնված կախիչները։ Ու ոչինչ չեն հագել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling! That's the look. Nothing, in chrome.",
+         "it": "Tesoro! È quello il look. Il niente, in cromo.",
+         "hy": "Սիրելի՛ս։ Հենց դա է կերպարը։ Ոչինչ՝ քրոմով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Very hard to iron.",
+         "it": "Difficilissimo da stirare.",
+         "hy": "Շատ դժվար է արդուկել։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely rails. Very tidy.",
+         "it": "Begli stender. Molto ordinati.",
+         "hy": "Սիրուն կախիչներ են։ Շատ կոկիկ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Tidy? Darling. They're tangled. Look again.",
+         "it": "Ordinati? Tesoro. Sono aggrovigliati. Riguardate.",
+         "hy": "Կոկի՞կ։ Սիրելիս։ Խճճված են։ Նորից նայեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Tangled racks. Your dresser had a long night.",
+         "it": "Stender aggrovigliati. Il vostro vestiarista ha fatto le ore piccole.",
+         "hy": "Խճճված կախիչներ։ Ձեր զգեստապահը երկար գիշեր է ունեցել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ten years of nights, darling. The nineties.",
+         "it": "Dieci anni di notti, tesoro. Gli anni Novanta.",
+         "hy": "Տասը տարվա գիշերներ, սիրելիս։ Իննսունականները։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Hangers never forget.",
+         "it": "Le grucce non dimenticano.",
+         "hy": "Ուսակախիչները չեն մոռանում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Almost empty. Did you sell everything?",
+         "it": "Quasi vuoti. Avete venduto tutto?",
+         "hy": "Գրեթե դատարկ են։ Ամեն ինչ վաճառե՞լ եք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Sell? Darling, no. This is not a shop. It's an assembly.",
+         "it": "Vendere? Tesoro, no. Non è un negozio. È un’assemblea.",
+         "hy": "Վաճառե՞լ։ Սիրելիս, ոչ։ Սա խանութ չէ։ Հավաք է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A rack is a drawing in the air. Calder did it with wire.",
+         "it": "Uno stender è un disegno nell’aria. Calder lo faceva col fil di ferro.",
+         "hy": "Կախիչը օդում արված գծանկար է։ Կալդերը դա մետաղալարով էր անում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Calder never had to hang a trench coat on his.",
+         "it": "Calder non doveva appenderci un trench.",
+         "hy": "Կալդերը ստիպված չէր իր գործերից անձրևանոց կախել։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Advantage, Latvia.",
+         "it": "Vantaggio Lettonia.",
+         "hy": "Առավելությունը՝ Լատվիային։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The rack is Barthes's fashion system, in steel—",
+         "it": "Lo stender è il sistema della moda di Barthes, in acciaio…",
+         "hy": "Կախիչը Բարթի «նորաձևության համակարգն» է՝ պողպատից…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling. Barthes. In my backstage. Pins, please, not footnotes.",
+         "it": "Tesoro. Barthes. Nel mio backstage. Spilli, prego, non note.",
+         "hy": "Սիրելիս։ Բա՞րթ։ Իմ կուլիսներո՞ւմ։ Քորոցներ, խնդրեմ, ոչ ծանոթագրություններ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. They look like they're still dancing.",
+         "it": "Guardi. Sembra che ballino ancora.",
+         "hy": "Նայեք։ Կարծես դեռ պարում են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They are, darling. Slowly. It's a long song.",
+         "it": "Ballano, tesoro. Piano. È una canzone lunga.",
+         "hy": "Պարում են, սիրելիս։ Դանդաղ։ Երկար երգ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I'd just straighten them.",
+         "it": "Sinceramente, io li raddrizzerei.",
+         "hy": "Անկեղծ ասած, ես դրանք կուղղեի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Straighten? Darling. Come here. Let me fix your collar.",
+         "it": "Raddrizzarli? Tesoro. Venga qui. Le sistemo il colletto.",
+         "hy": "Ուղղե՞լ։ Սիրելիս։ Եկեք այստեղ։ Թողեք ձեր օձիքն ուղղեմ։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The metal birds",
+      "it": "Gli uccelli di metallo",
+      "hy": "Մետաղե թռչունները"
+     },
+     "them": {
+      "en": "Our birds hold the fabric up. Silver. Patient. Better than any assistant.",
+      "it": "I nostri uccelli reggono i tessuti. D’argento. Pazienti. Meglio di qualsiasi assistente.",
+      "hy": "Մեր թռչունները գործվածքներն են պահում։ Արծաթե։ Համբերատար։ Ցանկացած օգնականից լավ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The best-behaved birds in Venice. No pigeon could do that job.",
+         "it": "Gli uccelli più educati di Venezia. Nessun piccione ce la farebbe.",
+         "hy": "Վենետիկի ամենադաստիարակված թռչունները։ Ոչ մի աղավնի այդ գործը չէր անի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, the pigeons applied. We said no.",
+         "it": "Tesoro, i piccioni si sono candidati. Abbiamo detto di no.",
+         "hy": "Սիրելիս, աղավնիներն էլ դիմեցին։ Մերժեցինք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Wise. They'd eat the sequins.",
+         "it": "Saggio. Si mangerebbero le paillettes.",
+         "hy": "Իմաստուն է։ Փայլազարդերը կուտեին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Cute birds. Are they for sale?",
+         "it": "Carini, gli uccelli. Sono in vendita?",
+         "hy": "Սիրունիկ թռչուններ են։ Վաճառվու՞մ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling. They're staff. Nobody sells staff.",
+         "it": "Tesoro. Sono personale. Il personale non si vende.",
+         "hy": "Սիրելիս։ Աշխատակազմ են։ Աշխատակազմը չեն վաճառում։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Metal birds doing the lifting. Do they ever get a break?",
+         "it": "Uccelli di metallo che fanno la fatica. Hanno mai la pausa?",
+         "hy": "Մետաղե թռչուններ՝ ծանր գործի վրա։ Երբևէ ընդմիջում ունենո՞ւմ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Since 1999, darling. They're on it now.",
+         "it": "Dal 1999, tesoro. Sono in pausa adesso.",
+         "hy": "1999-ից ի վեր, սիրելիս։ Հիմա էլ ընդմիջման են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Lucky birds.",
+         "it": "Uccelli fortunati.",
+         "hy": "Բախտավոր թռչուններ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Birds as hat stands. Bit of a demotion.",
+         "it": "Uccelli come attaccapanni. Un po’ una retrocessione.",
+         "hy": "Թռչուններ՝ որպես կախարան։ Մի քիչ պաշտոնի իջեցում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Promotion, darling. Before, they just flew around.",
+         "it": "Promozione, tesoro. Prima volavano e basta.",
+         "hy": "Առաջխաղացում է, սիրելիս։ Առաջ պարզապես թռչում էին։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Brâncuși's Bird in Space is one shining line. Yours hold fabric.",
+         "it": "L’Uccello nello spazio di Brâncuși è una linea lucente. I vostri reggono stoffe.",
+         "hy": "Բրանկուշիի «Թռչունը տարածության մեջ» մեկ փայլուն գիծ է։ Ձերոնք գործվածք են պահում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, beauty is easy. Ours also do overtime.",
+         "it": "Tesoro, la bellezza è facile. I nostri fanno anche gli straordinari.",
+         "hy": "Սիրելիս, գեղեցկությունը հեշտ է։ Մերոնք նաև արտաժամյա են աշխատում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The bird is the classic emblem of the soul's flight—",
+         "it": "L’uccello è l’emblema classico del volo dell’anima…",
+         "hy": "Թռչունը հոգու թռիչքի դասական խորհրդանիշն է…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling. Soul's flight. Very nice. Hold this pin.",
+         "it": "Tesoro. Il volo dell’anima. Carino. Tenga questo spillo.",
+         "hy": "Սիրելիս։ Հոգու թռիչք։ Շատ սիրուն է։ Այս քորոցը պահեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. They're holding up the past. Gently. That moved me.",
+         "it": "Guardi. Reggono il passato. Con delicatezza. Mi ha commosso.",
+         "hy": "Նայեք։ Անցյալն են պահում։ Նրբորեն։ Հուզվեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Oh, darling. Don't. My mascara is from 1996.",
+         "it": "Oh, tesoro. Non fate così. Il mio mascara è del 1996.",
+         "hy": "Օ՜, սիրելիս։ Մի՛ արեք։ Թարթիչաներկս 1996 թվականից է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I thought they were pigeons.",
+         "it": "Sinceramente, pensavo fossero piccioni.",
+         "hy": "Անկեղծ ասած, կարծեցի՝ աղավնիներ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Pigeons? Darling. Pigeons don't do fittings.",
+         "it": "Piccioni? Tesoro. I piccioni non fanno le prove.",
+         "hy": "Աղավնինե՞ր։ Սիրելիս։ Աղավնիները չափսի փորձի չեն գալիս։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The mirrors",
+      "it": "Gli specchi",
+      "hy": "Հայելիները"
+     },
+     "them": {
+      "en": "Mirrors with stickers. Models, assistants, slogans. Look in. You'll find someone.",
+      "it": "Specchi con adesivi. Modelle, assistenti, slogan. Guardate. Troverete qualcuno.",
+      "hy": "Ստիկերներով հայելիներ։ Մոդելներ, օգնականներ, կարգախոսներ։ Նայեք։ Ինչ-որ մեկին կգտնեք։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "I looked, and I was in the show. Finally.",
+         "it": "Ho guardato, ed ero nello show. Finalmente.",
+         "hy": "Նայեցի, ու շոուի մեջ էի։ Վերջապես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, you were always in the show. You just needed a sticker.",
+         "it": "Tesoro, eravate sempre nello show. Vi mancava solo un adesivo.",
+         "hy": "Սիրելիս, միշտ էլ շոուի մեջ էիք։ Պարզապես ստիկեր էր պակասում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Where do we queue for one?",
+         "it": "Dove si fa la coda per averne uno?",
+         "hy": "Որտե՞ղ են հերթ կանգնում ստիկերի համար։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Nice mirrors. I look great.",
+         "it": "Begli specchi. Sto benissimo.",
+         "hy": "Լավ հայելիներ են։ Հիանալի տեսք ունեմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, the mirror is the work. Not you. Sorry.",
+         "it": "Tesoro, l’opera è lo specchio. Non voi. Scusate.",
+         "hy": "Սիրելիս, գործը հայելին է։ Ոչ թե դուք։ Ներեցեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Mirrors covered in stickers. So, every club bathroom in 1997.",
+         "it": "Specchi pieni di adesivi. Cioè ogni bagno di discoteca del 1997.",
+         "hy": "Ստիկերներով պատված հայելիներ։ Այսինքն՝ 1997-ի ցանկացած ակումբի լվացարան։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling! Exactly! That's the research.",
+         "it": "Tesoro! Esatto! È quella la ricerca.",
+         "hy": "Սիրելի՛ս։ Ճիշտ։ Հենց դա է հետազոտությունը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We did fieldwork too.",
+         "it": "Anche noi abbiamo fatto ricerca sul campo.",
+         "hy": "Մենք էլ ենք դաշտային աշխատանք արել։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Leaning mirrors. Did nobody bring a drill?",
+         "it": "Specchi appoggiati. Nessuno aveva un trapano?",
+         "hy": "Պատին հենված հայելիներ։ Ոչ ոք գայլիկոն չէ՞ր բերել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, drills are for people who stay. We're always leaving.",
+         "it": "Tesoro, il trapano è per chi resta. Noi stiamo sempre partendo.",
+         "hy": "Սիրելիս, գայլիկոնը մնացողների համար է։ Մենք միշտ գնալու վրա ենք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Murano made Europe's finest mirrors. You improved them with stickers.",
+         "it": "Murano faceva gli specchi migliori d’Europa. Voi li avete migliorati con gli adesivi.",
+         "hy": "Մուրանոն Եվրոպայի լավագույն հայելիներն էր պատրաստում։ Դուք դրանք ստիկերներով բարելավեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Improved! Darling. Say it again. Louder. Near the critic.",
+         "it": "Migliorati! Tesoro. Ripetilo. Più forte. Vicino al critico.",
+         "hy": "Բարելավե՜լ։ Սիրելիս։ Կրկնեք։ Ավելի բարձր։ Քննադատի մոտ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lacan's mirror stage, but with stickers—",
+         "it": "Lo stadio dello specchio di Lacan, ma con gli adesivi…",
+         "hy": "Լականի «հայելու փուլը», բայց ստիկերներով…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, no psychoanalysis before the after-party.",
+         "it": "Tesoro, niente psicoanalisi prima dell’after-party.",
+         "hy": "Սիրելիս, մինչև աֆթերփարթին հոգեվերլուծություն չկա։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Everyone on those stickers helped. That's the real show.",
+         "it": "Guardi. Tutti quelli sugli adesivi hanno dato una mano. È quello lo show.",
+         "hy": "Նայեք։ Այդ ստիկերների բոլոր մարդիկ օգնել են։ Իսկական շոուն դա է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling. Yes. The assistants. Nobody thanks the assistants.",
+         "it": "Tesoro. Sì. Gli assistenti. Nessuno ringrazia mai gli assistenti.",
+         "hy": "Սիրելիս։ Այո։ Օգնականները։ Ոչ ոք օգնականներին շնորհակալություն չի ասում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Same with our students. Thank you, students.",
+         "it": "Come i nostri studenti. Grazie, studenti.",
+         "hy": "Մեր ուսանողներն էլ։ Շնորհակալություն, ուսանողնե՛ր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I couldn't see myself for stickers.",
+         "it": "Sinceramente, con tutti quegli adesivi non mi vedevo.",
+         "hy": "Անկեղծ ասած, ստիկերներից ինձ չէի տեսնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, the mirror isn't for you. It's for the nineties.",
+         "it": "Tesoro, lo specchio non è per voi. È per gli anni Novanta.",
+         "hy": "Սիրելիս, հայելին ձեզ համար չէ։ Իննսունականների համար է։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Backstage, any time, darling. Bring the Cross. We'll dress it.",
+     "it": "Backstage quando volete, tesoro. Portate la Croce. La vestiamo noi.",
+     "hy": "Կուլիսները միշտ բաց են, սիրելիս։ Խաչը բերեք։ Մենք կհագցնենք։"
+    },
+    "room": {
+     "en": "Fine, darling, the crowd's yours. The racks stay with me.",
+     "it": "Va bene, tesoro, la folla è vostra. Gli stender restano con me.",
+     "hy": "Լավ, սիրելիս, ամբոխը ձերն է։ Կախիչները մնում են ինձ հետ։"
+    },
+    "friends": {
+     "en": "You lost, darling. But you'd look fabulous on a rack.",
+     "it": "Avete perso, tesoro. Ma su uno stender stareste da favola.",
+     "hy": "Պարտվեցիք, սիրելիս։ Բայց կախիչի վրա հրաշալի տեսք կունենայիք։"
+    },
+    "cold": {
+     "en": "Darling. No. Backstage is closed.",
+     "it": "Tesoro. No. Il backstage è chiuso.",
+     "hy": "Սիրելիս։ Ոչ։ Կուլիսները փակ են։"
+    },
+    "lost": {
+     "en": "The racks win, darling. Chrome always wins.",
+     "it": "Vincono gli stender, tesoro. Il cromo vince sempre.",
+     "hy": "Կախիչներն են հաղթում, սիրելիս։ Քրոմը միշտ հաղթում է։"
+    },
+    "draw": {
+     "en": "A draw. Five minutes to curtain. Again.",
+     "it": "Pareggio. Cinque minuti al sipario. Di nuovo.",
+     "hy": "Ոչ-ոքի։ Հինգ րոպե՝ վարագույրին։ Նորից։"
+    }
+   }
+  },
+  {
+   "id": "shoes",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Darling, have you seen a shoe? Giant. Platform. Kicked off.",
+      "it": "Tesoro, avete visto una scarpa? Gigante. Con la zeppa. Calciata via.",
+      "hy": "Սիրելիս, կոշիկ չե՞ք տեսել։ Հսկա։ Բարձրաներբան։ Ոտքից շպրտված։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "There are two, by the chair.",
+      "it": "Ce ne sono due, vicino alla sedia.",
+      "hy": "Երկուսն են, աթոռի մոտ։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Two! Oh, the relief. Nobody touch them.",
+      "it": "Due! Oh, che sollievo. Nessuno le tocchi.",
+      "hy": "Երկո՜ւսը։ Օ՜, ինչ թեթևացում։ Ոչ ոք ձեռք չտա։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The platform shoes",
+      "it": "Le zeppe",
+      "hy": "Բարձրաներբան կոշիկները"
+     },
+     "them": {
+      "en": "Giant platforms, kicked off mid-party. Nobody's worn them since. They're sculpture now.",
+      "it": "Zeppe giganti, tolte a metà festa. Nessuno le ha più messe. Ora sono scultura.",
+      "hy": "Հսկա բարձրաներբան կոշիկներ՝ երեկույթի կեսին հանված։ Այդ օրվանից ոչ ոք չի հագել։ Հիմա քանդակ են։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The most famous shoes in the Arsenale. Cinderella would queue.",
+         "it": "Le scarpe più famose dell’Arsenale. Cenerentola farebbe la coda.",
+         "hy": "Արսենալեի ամենահայտնի կոշիկները։ Մոխրոտը հերթ կկանգներ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, she did. Wrong size. We sent her to the gift shop.",
+         "it": "Tesoro, l’ha fatta. Numero sbagliato. L’abbiamo mandata al bookshop.",
+         "hy": "Սիրելիս, կանգնեց։ Չափսը չհամապատասխանեց։ Ուղարկեցինք նվերների խանութ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "She'll be back at midnight.",
+         "it": "Tornerà a mezzanotte.",
+         "hy": "Կեսգիշերին կվերադառնա։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely shoes. Can I try them on?",
+         "it": "Belle scarpe. Posso provarle?",
+         "hy": "Սիրուն կոշիկներ են։ Կարո՞ղ եմ փորձել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, no. They're sculpture now. Sculpture doesn't do fittings.",
+         "it": "Tesoro, no. Ora sono scultura. La scultura non si prova.",
+         "hy": "Սիրելիս, ոչ։ Հիմա քանդակ են։ Քանդակը չեն փորձում։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Kicked off mid-party. Whoever wore them is still out there.",
+         "it": "Tolte a metà festa. Chi le portava è ancora in giro.",
+         "hy": "Երեկույթի կեսին հանված։ Ով որ հագել էր, դեռ ինչ-որ տեղ թափառում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Barefoot, darling. Since the nineties. Very relaxed.",
+         "it": "Scalzo, tesoro. Dagli anni Novanta. Rilassatissimo.",
+         "hy": "Բոբիկ, սիրելիս։ Իննսունականներից։ Շատ հանգիստ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll look out for them on our walks.",
+         "it": "Lo cercheremo nelle nostre camminate.",
+         "hy": "Մեր զբոսանքների ժամանակ կփնտրենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Those shoes look painful.",
+         "it": "Quelle scarpe sembrano una tortura.",
+         "hy": "Այդ կոշիկները տանջալից տեսք ունեն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Pain is temporary, darling. Platforms are eternal.",
+         "it": "Il dolore passa, tesoro. Le zeppe sono eterne.",
+         "hy": "Ցավն անցողիկ է, սիրելիս։ Բարձր ներբանները հավերժ են։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venetians wore chopines, platforms like stilts. You're practically local.",
+         "it": "Le veneziane portavano i calcagnini, zeppe come trampoli. Siete quasi di qui.",
+         "hy": "Վենետիկցի կանայք չոպիններ էին կրում՝ ոտնացուպերի պես բարձր։ Դուք գրեթե տեղացի եք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling! Venice did it first? Then we're in good company.",
+         "it": "Tesoro! Venezia è arrivata prima? Allora siamo in buona compagnia.",
+         "hy": "Սիրելի՛ս։ Վենետիկն առաջինն էր։ Ուրեմն լավ ընկերակցության մեջ ենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "High company.",
+         "it": "Alta compagnia.",
+         "hy": "Բարձր ընկերակցության։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The abandoned shoe: Van Gogh, Heidegger, Derrida's restitutions—",
+         "it": "La scarpa abbandonata: Van Gogh, Heidegger, le restituzioni di Derrida…",
+         "hy": "Լքված կոշիկը՝ Վան Գոգ, Հայդեգեր, Դերիդայի «վերադարձումները»…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling. Three men arguing about a shoe. Not here.",
+         "it": "Tesoro. Tre uomini che litigano per una scarpa. Non qui.",
+         "hy": "Սիրելիս։ Երեք տղամարդ, որ կոշիկի շուրջ են վիճում։ Ոչ այստեղ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Two shoes, and I can hear the whole party.",
+         "it": "Guardi. Due scarpe, e sento tutta la festa.",
+         "hy": "Նայեք։ Երկու կոշիկ, ու ամբողջ երեկույթը լսում եմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling. Yes. That's the trick. You were there.",
+         "it": "Tesoro. Sì. È quello il trucco. C’eravate anche voi.",
+         "hy": "Սիրելիս։ Այո։ Հենց դա է հնարքը։ Դուք էլ այնտեղ էիք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I'd never wear those.",
+         "it": "Sinceramente, non le metterei mai.",
+         "hy": "Անկեղծ ասած, երբեք չէի հագնի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, nobody asked you to. Clearly.",
+         "it": "Tesoro, nessuno ve l’ha chiesto. Si vede.",
+         "hy": "Սիրելիս, ոչ ոք ձեզ չի խնդրել։ Ակնհայտորեն։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The gold backpack",
+      "it": "Lo zaino d’oro",
+      "hy": "Ոսկե ուսապարկը"
+     },
+     "them": {
+      "en": "A glowing gold backpack. Everyone asks what's inside. Darling, everyone.",
+      "it": "Uno zaino d’oro che brilla. Tutti chiedono cosa c’è dentro. Tesoro, tutti.",
+      "hy": "Փայլող ոսկե ուսապարկ։ Բոլորը հարցնում են՝ ինչ կա ներսում։ Սիրելիս, բոլորը։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only backpack in Venice I'd carry over a bridge.",
+         "it": "L’unico zaino di Venezia che porterei su un ponte.",
+         "hy": "Վենետիկի միակ ուսապարկը, որ կամրջով կտանեի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, you carry a Cross over bridges. That's a compliment.",
+         "it": "Tesoro, voi portate una Croce sui ponti. È un complimento.",
+         "hy": "Սիրելիս, դուք կամուրջներով Խաչ եք տանում։ Սա հաճոյախոսություն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It was meant as one.",
+         "it": "Lo era.",
+         "hy": "Հենց այդպես էլ ասացի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Gorgeous. Is it real gold?",
+         "it": "Stupendo. È oro vero?",
+         "hy": "Հրաշք է։ Իսկական ոսկի՞ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling. Nothing backstage is real. That's why it's true.",
+         "it": "Tesoro. Nel backstage niente è vero. Per questo è autentico.",
+         "hy": "Սիրելիս։ Կուլիսներում ոչինչ իրական չէ։ Դրա համար է ճշմարիտ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "What's inside? A spare shoe?",
+         "it": "Cosa c’è dentro? Una scarpa di scorta?",
+         "hy": "Ի՞նչ կա ներսում։ Պահեստային կոշի՞կ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Pins, darling. Safety pins. Ten years of them.",
+         "it": "Spille, tesoro. Spille da balia. Dieci anni di spille.",
+         "hy": "Քորոցներ, սիրելիս։ Անգլիական քորոցներ։ Տասը տարվա պաշար։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "That's the real archive.",
+         "it": "Quello è il vero archivio.",
+         "hy": "Իսկական արխիվը դա է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "It glows. Is it charging?",
+         "it": "Brilla. Si sta caricando?",
+         "hy": "Փայլում է։ Լիցքավորվու՞մ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It's glowing, darling. Not charging. Some of us just glow.",
+         "it": "Brilla, tesoro. Non si carica. Certi brillano e basta.",
+         "hy": "Փայլում է, սիրելիս, ոչ թե լիցքավորվում։ Ոմանք պարզապես փայլում են։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The Golden Fleece, but zipped. Jason travelled light.",
+         "it": "Il vello d’oro, ma con la zip. Giasone viaggiava leggero.",
+         "hy": "Ոսկե գեղմը, բայց կայծակաճարմանդով։ Յասոնը թեթև էր ճամփորդում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, Jason never packed for an after-party.",
+         "it": "Tesoro, Giasone non ha mai fatto la valigia per un after-party.",
+         "hy": "Սիրելիս, Յասոնը երբեք աֆթերփարթիի համար ճամպրուկ չի հավաքել։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "He'd have needed a bigger boat.",
+         "it": "Gli sarebbe servita una nave più grande.",
+         "hy": "Նրան ավելի մեծ նավ կպետքեր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Gold signifies value, but here value is emptied out—",
+         "it": "L’oro significa valore, ma qui il valore si svuota…",
+         "hy": "Ոսկին արժեք է նշանակում, բայց այստեղ արժեքը դատարկվում է…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Emptied? Darling, it's packed. Don't open it.",
+         "it": "Svuotato? Tesoro, è pienissimo. Non apritelo.",
+         "hy": "Դատարկվո՞ւմ է։ Սիրելիս, լեփ-լեցուն է։ Չբացեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Everyone left something behind. That backpack is what was left.",
+         "it": "Guardi. Tutti hanno lasciato qualcosa. Quello zaino è ciò che resta.",
+         "hy": "Նայեք։ Բոլորն ինչ-որ բան թողեցին։ Այդ ուսապարկը մնացածն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Oh, darling. That's exactly it. Don't make me cry.",
+         "it": "Oh, tesoro. È proprio così. Non fatemi piangere.",
+         "hy": "Օ՜, սիրելիս։ Հենց այդպես է։ Մի՛ լացացրեք ինձ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, it's a bit flashy.",
+         "it": "Sinceramente, è un po’ vistoso.",
+         "hy": "Անկեղծ ասած, մի քիչ աչք ծակող է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, flashy is a compliment. Backstage.",
+         "it": "Tesoro, vistoso è un complimento. Nel backstage.",
+         "hy": "Սիրելիս, «աչք ծակողը» հաճոյախոսություն է։ Կուլիսներում։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The leftover clothes",
+      "it": "I vestiti rimasti",
+      "hy": "Մնացած հագուստը"
+     },
+     "them": {
+      "en": "A few garments left on the racks. Everything else went home with somebody.",
+      "it": "Pochi capi rimasti sugli stender. Il resto è andato a casa con qualcuno.",
+      "hy": "Կախիչներին մի քանի հագուստ է մնացել։ Մնացածը ինչ-որ մեկի հետ տուն է գնացել։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The garments that stayed are the best. Loyal clothes.",
+         "it": "I capi rimasti sono i migliori. Vestiti fedeli.",
+         "hy": "Մնացած հագուստներն ամենալավն են։ Հավատարիմ հագուստ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling! Loyal! The trench has been here all decade.",
+         "it": "Tesoro! Fedeli! Il trench è qui da un decennio.",
+         "hy": "Սիրելի՛ս։ Հավատարի՜մ։ Անձրևանոցն այստեղ է արդեն մի ամբողջ տասնամյակ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Give it a pension.",
+         "it": "Dategli la pensione.",
+         "hy": "Թոշակ նշանակեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Nice clothes. Where's the shop?",
+         "it": "Bei vestiti. Dov’è il negozio?",
+         "hy": "Լավ հագուստ է։ Որտե՞ղ է խանութը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling. There is no shop. Never say shop.",
+         "it": "Tesoro. Non c’è nessun negozio. Mai dire negozio.",
+         "hy": "Սիրելիս։ Խանութ չկա։ Երբեք «խանութ» մի ասեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Almost nothing left. Somebody raided the rails.",
+         "it": "Non è rimasto quasi niente. Qualcuno ha saccheggiato gli stender.",
+         "hy": "Գրեթե ոչինչ չի մնացել։ Ինչ-որ մեկը կախիչները թալանել է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The models, darling. They never give anything back.",
+         "it": "Le modelle, tesoro. Non restituiscono mai niente.",
+         "hy": "Մոդելները, սիրելիս։ Ոչինչ ետ չեն տալիս։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our students and our pencils. Same story.",
+         "it": "I nostri studenti con le matite. Stessa storia.",
+         "hy": "Մեր ուսանողներն ու մեր մատիտները։ Նույն պատմությունն է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "A few old clothes on a rail. Very charity shop.",
+         "it": "Quattro vestiti vecchi su uno stender. Molto mercatino.",
+         "hy": "Մի քանի հին շոր՝ կախիչի վրա։ Շատ նման է երկրորդ ձեռքի խանութի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling. Vintage. Say vintage, or say nothing.",
+         "it": "Tesoro. Vintage. Dite vintage, o non dite niente.",
+         "hy": "Սիրելիս։ Վինտաժ։ Ասեք «վինտաժ» կամ ոչինչ մի ասեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "An empty wardrobe says more than a full one. Ask any archaeologist.",
+         "it": "Un guardaroba vuoto racconta più di uno pieno. Chiedete a un archeologo.",
+         "hy": "Դատարկ զգեստապահարանն ավելին է պատմում, քան լիքը։ Հարցրեք ցանկացած հնագետի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, the archaeologist may try on the trench. Once.",
+         "it": "Tesoro, l’archeologo può provarsi il trench. Una volta.",
+         "hy": "Սիրելիս, հնագետը կարող է անձրևանոցը փորձել։ Մեկ անգամ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Absence is the most present thing, as in Whiteread's casts—",
+         "it": "L’assenza è la cosa più presente, come nei calchi di Whiteread…",
+         "hy": "Բացակայությունն ամենաներկա բանն է, ինչպես Ուայթրիդի ձուլվածքներում…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, absence is a missing size. Help me look.",
+         "it": "Tesoro, l’assenza è una taglia che manca. Aiutatemi a cercarla.",
+         "hy": "Սիրելիս, բացակայությունը պակասող չափսն է։ Օգնեք գտնել։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. The show's over, but the clothes still remember it.",
+         "it": "Guardi. Lo show è finito, ma i vestiti se lo ricordano.",
+         "hy": "Նայեք։ Շոուն ավարտվել է, բայց հագուստը դեռ հիշում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They do, darling. Smell the trench. Pure 1995.",
+         "it": "Se lo ricordano, tesoro. Annusate il trench. Puro 1995.",
+         "hy": "Հիշում է, սիրելիս։ Անձրևանոցի հոտը քաշեք։ Մաքուր 1995։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I expected more clothes.",
+         "it": "Sinceramente, mi aspettavo più vestiti.",
+         "hy": "Անկեղծ ասած, ավելի շատ հագուստ էի սպասում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, more clothes is a shop. This is an afterglow.",
+         "it": "Tesoro, più vestiti è un negozio. Questo è un dopo-festa.",
+         "hy": "Սիրելիս, շատ հագուստը խանութ է։ Սա երեկույթից մնացած լույսն է։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Darling, come back. If you find whoever owns those shoes, bring them.",
+     "it": "Tesoro, tornate. Se trovate chi ha perso quelle scarpe, portatelo.",
+     "hy": "Սիրելիս, նորից եկեք։ Եթե գտնեք այդ կոշիկների տիրոջը, բերեք։"
+    },
+    "room": {
+     "en": "The crowd is yours, darling. I'll find the other shoe.",
+     "it": "La folla è vostra, tesoro. Io vado a cercare l’altra scarpa.",
+     "hy": "Ամբոխը ձերն է, սիրելիս։ Ես մյուս կոշիկը կգտնեմ։"
+    },
+    "friends": {
+     "en": "You lost, darling. Take a safety pin. For luck.",
+     "it": "Avete perso, tesoro. Prendete una spilla da balia. Porta fortuna.",
+     "hy": "Պարտվեցիք, սիրելիս։ Մի քորոց վերցրեք։ Բախտի համար։"
+    },
+    "cold": {
+     "en": "Darling. No. Out. The shoes stay.",
+     "it": "Tesoro. No. Fuori. Le scarpe restano.",
+     "hy": "Սիրելիս։ Ոչ։ Դուրս։ Կոշիկները մնում են։"
+    },
+    "lost": {
+     "en": "The platforms win, darling. They always stand taller.",
+     "it": "Vincono le zeppe, tesoro. Sono sempre più alte.",
+     "hy": "Բարձր ներբաններն են հաղթում, սիրելիս։ Միշտ ավելի բարձր են։"
+    },
+    "draw": {
+     "en": "A draw. One shoe each. Nobody can walk.",
+     "it": "Pareggio. Una scarpa a testa. Nessuno può camminare.",
+     "hy": "Ոչ-ոքի։ Յուրաքանչյուրիս՝ մեկ կոշիկ։ Ոչ ոք քայլել չի կարող։"
+    }
+   }
+  },
+  {
+   "id": "films",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Darling, the films are behind the curtain. Mind the cables. Mind the nineties.",
+      "it": "Tesoro, i film sono dietro la tenda. Attenti ai cavi. Attenti agli anni Novanta.",
+      "hy": "Սիրելիս, ֆիլմերը վարագույրի ետևում են։ Զգույշ՝ լարերը։ Զգույշ՝ իննսունականները։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We film everything too. We just haven't digitised it.",
+      "it": "Anche noi filmiamo tutto. Solo che non l’abbiamo digitalizzato.",
+      "hy": "Մենք էլ ենք ամեն ինչ նկարում։ Պարզապես դեռ չենք թվայնացրել։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Darling, give it thirty years.",
+      "it": "Tesoro, dategli trent’anni.",
+      "hy": "Սիրելիս, երեսուն տարի ժամանակ տվեք։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The club films",
+      "it": "I film dei club",
+      "hy": "Ակումբային ֆիլմերը"
+     },
+     "them": {
+      "en": "Ten years of the Assemblies, digitised. Fashion, club, art. All night.",
+      "it": "Dieci anni di Assemblee, digitalizzati. Moda, club, arte. Tutta la notte.",
+      "hy": "Հավաքների տասը տարին՝ թվայնացված։ Նորաձևություն, ակումբ, արվեստ։ Ամբողջ գիշեր։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The best party in the Biennale, and it ended in 1999.",
+         "it": "La festa migliore della Biennale, ed è finita nel 1999.",
+         "hy": "Բիենալեի լավագույն երեկույթը, ու այն ավարտվել է 1999-ին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling! The best parties always end. That's what makes them best.",
+         "it": "Tesoro! Le feste migliori finiscono sempre. Per questo sono le migliori.",
+         "hy": "Սիրելի՛ս։ Լավագույն երեկույթները միշտ ավարտվում են։ Դրա համար են լավագույնը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours ends at six. The plaster sets.",
+         "it": "La nostra finisce alle sei. Il gesso fa presa.",
+         "hy": "Մերն ավարտվում է ժամը վեցին։ Գիպսը պնդանում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Fun old videos. Very retro.",
+         "it": "Video vecchi e divertenti. Molto retrò.",
+         "hy": "Զվարճալի հին տեսանյութեր են։ Շատ ռետրո։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Retro, darling? That's an archive. Retro is a shop.",
+         "it": "Retrò, tesoro? È un archivio. Il retrò è un negozio.",
+         "hy": "Ռետրո՞, սիրելիս։ Սա արխիվ է։ Ռետրոն խանութ է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Nineties club footage. Is anyone in it still awake?",
+         "it": "Riprese di club anni Novanta. Qualcuno lì dentro è ancora sveglio?",
+         "hy": "Իննսունականների ակումբային կադրեր։ Այնտեղից որևէ մեկը դեռ արթո՞ւն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, nobody sleeps at an Assembly. It's in the rules.",
+         "it": "Tesoro, all’Assemblea non si dorme. È nel regolamento.",
+         "hy": "Սիրելիս, Հավաքին չեն քնում։ Կանոններում գրված է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Same rule at the Tesa, in opening week.",
+         "it": "Stessa regola alla Tesa, nella settimana d’apertura.",
+         "hy": "Նույն կանոնը Թեզայում է՝ բացման շաբաթը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Grainy footage. Couldn't you afford 4K?",
+         "it": "Immagini sgranate. Il 4K non ve lo potevate permettere?",
+         "hy": "Հատիկավոր կադրեր։ 4K-ի փող չունեի՞ք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, 4K hadn't been invented. Grain is honesty.",
+         "it": "Tesoro, il 4K non esisteva. La grana è onestà.",
+         "hy": "Սիրելիս, 4K-ն դեռ չկար։ Հատիկը անկեղծություն է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Warhol filmed his Factory parties. You filmed a whole decade.",
+         "it": "Warhol filmava le feste della Factory. Voi un decennio intero.",
+         "hy": "Ուորհոլը իր «Ֆաբրիկայի» երեկույթներն էր նկարում։ Դուք՝ մի ամբողջ տասնամյակ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, Andy had one room. We had a city.",
+         "it": "Tesoro, Andy aveva una stanza. Noi una città.",
+         "hy": "Սիրելիս, Էնդին մեկ սենյակ ուներ։ Մենք՝ մի ամբողջ քաղաք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The archive is a technology of memory, as in Archive Fever—",
+         "it": "L’archivio è una tecnologia della memoria, come in Mal d’archivio…",
+         "hy": "Արխիվը հիշողության տեխնոլոգիա է, ինչպես «Արխիվային տենդում»…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, the only fever here was Saturday night.",
+         "it": "Tesoro, l’unica febbre qui era quella del sabato sera.",
+         "hy": "Սիրելիս, այստեղ միակ տենդը շաբաթ երեկոյանն էր։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. They're so happy in it. I wanted to be there.",
+         "it": "Guardi. Sono così felici lì dentro. Avrei voluto esserci.",
+         "hy": "Նայեք։ Այնտեղ այնքան երջանիկ են։ Ուզում էի այնտեղ լինել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Oh, darling. You are now. That's what the curtain's for.",
+         "it": "Oh, tesoro. Adesso ci siete. La tenda serve a questo.",
+         "hy": "Օ՜, սիրելիս։ Հիմա այնտեղ եք։ Վարագույրը դրա համար է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I don't really get club culture.",
+         "it": "Sinceramente, la cultura dei club non la capisco.",
+         "hy": "Անկեղծ ասած, ակումբային մշակույթը լավ չեմ հասկանում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, you don't get it. You go to it.",
+         "it": "Tesoro, non si capisce. Ci si va.",
+         "hy": "Սիրելիս, այն չեն հասկանում։ Այնտեղ գնում են։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The viewing room",
+      "it": "La saletta video",
+      "hy": "Դիտասրահը"
+     },
+     "them": {
+      "en": "A makeshift viewing room, behind a curtain. Like a changing room. With films.",
+      "it": "Una saletta di fortuna, dietro una tenda. Come un camerino. Con i film.",
+      "hy": "Ժամանակավոր դիտասրահ՝ վարագույրի ետևում։ Հանդերձարանի պես։ Ֆիլմերով։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best cinema in the Arsenale. And no popcorn on the floor.",
+         "it": "Il miglior cinema dell’Arsenale. E niente popcorn per terra.",
+         "hy": "Արսենալեի լավագույն կինոթատրոնը։ Ու հատակին ադիբուդի չկա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, only glitter. We sweep it nightly. It comes back.",
+         "it": "Tesoro, solo glitter. Lo spazziamo ogni sera. Ritorna.",
+         "hy": "Սիրելիս, միայն շողշողուն փոշի։ Ամեն գիշեր ավլում ենք։ Վերադառնում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster does the same.",
+         "it": "Il gesso fa lo stesso.",
+         "hy": "Գիպսն էլ նույնն է անում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Cosy little room.",
+         "it": "Che stanzetta accogliente.",
+         "hy": "Ինչ հարմարավետ սենյակ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, cosy is a café. This is a fitting room for memories.",
+         "it": "Tesoro, accogliente è un bar. Questo è un camerino per i ricordi.",
+         "hy": "Սիրելիս, հարմարավետը սրճարանն է։ Սա հուշերի հանդերձարան է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A curtain and some chairs. Did the budget go on the shoes?",
+         "it": "Una tenda e due sedie. Il budget è finito nelle scarpe?",
+         "hy": "Վարագույր ու մի քանի աթոռ։ Բյուջեն կոշիկների վրա՞ ծախսվեց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, the budget always goes on the shoes.",
+         "it": "Tesoro, il budget finisce sempre nelle scarpe.",
+         "hy": "Սիրելիս, բյուջեն միշտ կոշիկների վրա է ծախսվում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours goes on plaster. Less glamorous.",
+         "it": "Il nostro nel gesso. Meno glamour.",
+         "hy": "Մերը՝ գիպսի։ Ավելի քիչ շքեղ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Films behind a curtain. Is this a photo booth?",
+         "it": "Film dietro una tenda. È una cabina per fototessere?",
+         "hy": "Ֆիլմեր՝ վարագույրի ետևում։ Լուսանկարչական խցի՞կ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, a photo booth gives you four pictures. We give ten years.",
+         "it": "Tesoro, la cabina dà quattro foto. Noi dieci anni.",
+         "hy": "Սիրելիս, խցիկը չորս նկար է տալիս։ Մենք՝ տասը տարի։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Behind the curtain you're backstage, watching the show. A perfect loop.",
+         "it": "Dietro la tenda sei nel backstage, a guardare lo show. Un giro perfetto.",
+         "hy": "Վարագույրի ետևում կուլիսներում ես ու շոուն ես դիտում։ Կատարյալ օղակ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling! A loop! Pin that to the wall.",
+         "it": "Tesoro! Un giro! Appuntatelo al muro.",
+         "hy": "Սիրելի՛ս։ Օղա՜կ։ Քորոցով ամրացրեք պատին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The black box replaced the white cube, as O'Doherty—",
+         "it": "La scatola nera ha sostituito il cubo bianco, come O’Doherty…",
+         "hy": "Սև արկղը փոխարինեց սպիտակ խորանարդին, ինչպես Օ’Դոհերթին…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, our box is grey velvet. Do keep up.",
+         "it": "Tesoro, la nostra scatola è di velluto grigio. Stia al passo.",
+         "hy": "Սիրելիս, մեր արկղը մոխրագույն թավշից է։ Հետ մի մնացեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Small room, big decade. It fits.",
+         "it": "Guardi. Stanza piccola, decennio grande. Ci sta.",
+         "hy": "Նայեք։ Փոքր սենյակ, մեծ տասնամյակ։ Տեղավորվում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling. Like a perfect sample size.",
+         "it": "Tesoro. Come una taglia campione perfetta.",
+         "hy": "Սիրելիս։ Կատարյալ նմուշային չափսի պես։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I got lost behind the curtain.",
+         "it": "Sinceramente, mi sono perso dietro la tenda.",
+         "hy": "Անկեղծ ասած, վարագույրի ետևում մոլորվեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, everyone gets lost backstage. Some never come out.",
+         "it": "Tesoro, nel backstage si perdono tutti. Alcuni non escono più.",
+         "hy": "Սիրելիս, կուլիսներում բոլորն են մոլորվում։ Ոմանք այլևս դուրս չեն գալիս։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The after-party",
+      "it": "L’after-party",
+      "hy": "Աֆթերփարթին"
+     },
+     "them": {
+      "en": "Darling, the after-party. It's tonight. It's been tonight since 1990.",
+      "it": "Tesoro, l’after-party. È stasera. È stasera dal 1990.",
+      "hy": "Սիրելիս, աֆթերփարթին։ Այսօր երեկոյան է։ 1990-ից ի վեր՝ այսօր երեկոյան։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only party in Venice worth crossing the lagoon for.",
+         "it": "L’unica festa di Venezia per cui vale la pena attraversare la laguna.",
+         "hy": "Վենետիկի միակ երեկույթը, որի համար արժե ծովածոցն անցնել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling! You're on the list. I'll write you on my arm.",
+         "it": "Tesoro! Siete in lista. Vi scrivo sul braccio.",
+         "hy": "Սիրելի՛ս։ Ցուցակում եք։ Ձեր անունը ձեռքիս վրա կգրեմ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "In biro, please. Not plaster.",
+         "it": "A penna, prego. Non col gesso.",
+         "hy": "Գրիչով, խնդրեմ։ Ոչ գիպսով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Sounds fun. What time does it end?",
+         "it": "Sembra divertente. A che ora finisce?",
+         "hy": "Զվարճալի է թվում։ Ժամը քանիսի՞ն է ավարտվում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "End? Darling. You're not ready.",
+         "it": "Finisce? Tesoro. Non siete pronti.",
+         "hy": "Ավարտվո՞ւմ։ Սիրելիս։ Դուք պատրաստ չեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "An after-party since 1990. The cleaners must hate you.",
+         "it": "Un after-party dal 1990. Le pulizie vi odieranno.",
+         "hy": "1990-ից շարունակվող աֆթերփարթի։ Հավաքարարները երևի ձեզ ատում են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, the cleaners are the best dancers. Ask anyone.",
+         "it": "Tesoro, chi fa le pulizie balla meglio di tutti. Chiedete in giro.",
+         "hy": "Սիրելիս, հավաքարարները լավագույն պարողներն են։ Հարցրեք ում ուզեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours dance with a broom.",
+         "it": "I nostri ballano con la scopa.",
+         "hy": "Մերոնք ավելով են պարում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Is the dress code “whatever's left on the rack”?",
+         "it": "Il dress code è “quel che resta sullo stender”?",
+         "hy": "Հագուստի կանոնը «ինչ մնացել է կախիչին» է, հա՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, the dress code is “terrible, but committed”. You'll pass.",
+         "it": "Tesoro, il dress code è “orribile, ma convinto”. Passate.",
+         "hy": "Սիրելիս, կանոնն է՝ «սարսափելի, բայց համոզված»։ Կանցնեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice had a whole season of masked balls. Yours lasted a decade.",
+         "it": "Venezia aveva una stagione intera di balli in maschera. Il vostro è durato dieci anni.",
+         "hy": "Վենետիկը դիմակահանդեսների մի ամբողջ սեզոն ուներ։ Ձերը տասը տարի տևեց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, and nobody needed a mask. Just eyeliner.",
+         "it": "Tesoro, e nessuno aveva bisogno della maschera. Bastava l’eyeliner.",
+         "hy": "Սիրելիս, ու ոչ ոքի դիմակ պետք չէր։ Աչքի մատիտը բավական էր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The party as utopian commons, a temporary autonomous zone—",
+         "it": "La festa come bene comune utopico, zona temporaneamente autonoma…",
+         "hy": "Երեկույթը՝ որպես ուտոպիական ընդհանուր տարածք, ժամանակավոր ինքնավար գոտի…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling. Stop. You'll empty the dance floor.",
+         "it": "Tesoro. Basta. Mi svuotate la pista.",
+         "hy": "Սիրելիս։ Բավ է։ Պարահրապարակը կդատարկեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. The best part of any show is after. We know.",
+         "it": "Guardi. La parte migliore di ogni show è il dopo. Lo sappiamo.",
+         "hy": "Նայեք։ Ամեն շոուի լավագույն մասը հետոն է։ Մենք գիտենք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling, you get it. You're officially backstage.",
+         "it": "Tesoro, avete capito. Siete ufficialmente nel backstage.",
+         "hy": "Սիրելիս, հասկացաք։ Պաշտոնապես կուլիսներում եք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, we're in bed by ten. Plaster starts early.",
+         "it": "Sinceramente, alle dieci siamo a letto. Il gesso comincia presto.",
+         "hy": "Անկեղծ ասած, տասին քնած ենք։ Գիպսը վաղ է սկսվում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Darling. Ten? Come here. You need a new look.",
+         "it": "Tesoro. Alle dieci? Venite qui. Vi serve un look nuovo.",
+         "hy": "Սիրելիս։ Տասի՞ն։ Եկեք այստեղ։ Ձեզ նոր կերպար է պետք։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Darling, come to the after-party. Wear something terrible.",
+     "it": "Tesoro, venite all’after-party. Mettetevi qualcosa di orribile.",
+     "hy": "Սիրելիս, եկեք աֆթերփարթիի։ Մի սարսափելի բան հագեք։"
+    },
+    "room": {
+     "en": "The crowd is yours, darling. I'll be behind the curtain.",
+     "it": "La folla è vostra, tesoro. Io sto dietro la tenda.",
+     "hy": "Ամբոխը ձերն է, սիրելիս։ Ես վարագույրի ետևում կլինեմ։"
+    },
+    "friends": {
+     "en": "You lost, darling. But you're on the list.",
+     "it": "Avete perso, tesoro. Ma siete in lista.",
+     "hy": "Պարտվեցիք, սիրելիս։ Բայց ցուցակում եք։"
+    },
+    "cold": {
+     "en": "Darling. You're not on the list. You never were.",
+     "it": "Tesoro. Non siete in lista. Non lo siete mai stati.",
+     "hy": "Սիրելիս։ Ցուցակում չեք։ Երբեք էլ չեք եղել։"
+    },
+    "lost": {
+     "en": "The nineties win, darling. They always do.",
+     "it": "Vincono gli anni Novanta, tesoro. Vincono sempre.",
+     "hy": "Իննսունականներն են հաղթում, սիրելիս։ Միշտ էլ հաղթում են։"
+    },
+    "draw": {
+     "en": "A draw. Everyone leaves for a party nobody can find.",
+     "it": "Pareggio. Tutti vanno a una festa che nessuno trova.",
+     "hy": "Ոչ-ոքի։ Բոլորը գնում են մի երեկույթի, որը ոչ ոք չի գտնում։"
+    }
+   }
+  }
+ ]
+}

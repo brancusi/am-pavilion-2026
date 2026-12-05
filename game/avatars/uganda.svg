@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-uganda">
+<!-- Uganda (KAMPALA), talk-shop avatar (inked, hand-drawn; faces left): the pavilion's curator as a persona, a warm,
+     caffeinated city ambassador (not a portrait). An indigo jacket over a black top, an embroidered silk scarf
+     stitched in yellow and red (the show's silk and indigo), short dark hair, a big welcoming grin, a lanyard, and
+     one hand up with a cup of coffee, still steaming. Moving parts carry the shared av-* classes: av-head, av-mouth,
+     av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="ug-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="53" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-uganda .ug-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#ug-w)">
+  <!-- indigo jacket over a black top -->
+  <path class="ug-p" d="M24 240c0-52 14-82 46-92h60c32 10 46 40 46 92z" fill="#26346b"/>
+  <path class="ug-p" d="M80 148l20 34 20-34z" fill="#111111"/>
+  <path class="ug-p" d="M70 150l12 32-8 6 12 52M130 150l-12 32 8 6-12 52" fill="none"/>
+  <!-- the embroidered silk scarf -->
+  <path class="ug-p" d="M72 146c8 10 48 10 56 0l4 10c-6 14-58 14-64 0z" fill="#f3efe4"/>
+  <path class="ug-p" d="M80 156l-8 66 14 2 6-62z" fill="#f3efe4"/>
+  <path d="M79 168l3 4 3-4M78 182l3 4 3-4M77 196l3 4 3-4M76 210l3 4 3-4" fill="none" stroke="#e0b400" stroke-width="2" stroke-linecap="round"/>
+  <path d="M84 150h6M96 152h6M108 152h6" stroke="#d90000" stroke-width="2" stroke-linecap="round"/>
+  <!-- lanyard badge -->
+  <path d="M116 156c-2 26-4 40-8 52" fill="none" stroke="#fcdc04" stroke-width="3.4" stroke-linecap="round"/>
+  <rect class="ug-p" x="98" y="204" width="22" height="28" rx="2" fill="#fffcf5"/>
+  <path d="M103 214h12M103 221h8" stroke="#1b1a17" stroke-width="2" stroke-linecap="round"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="ug-p" d="M86 124h28v26c-8 4-20 4-28 0z" fill="#6e4430"/>
+    <!-- face and ear -->
+    <ellipse class="ug-p" cx="96" cy="90" rx="33" ry="40" fill="#8a5a3c"/>
+    <ellipse class="ug-p" cx="127" cy="94" rx="6" ry="9" fill="#7a4d33"/>
+    <!-- short dark hair -->
+    <path class="ug-p" d="M62 84c-6-32 12-50 36-50 26 0 40 16 36 44-4-10-10-16-18-18-16 2-34 8-54 24z" fill="#1f1a17"/>
+    <!-- bright eyes and brows -->
+    <ellipse cx="80" cy="90" rx="3.6" ry="4.2" fill="#1b1410"/><ellipse cx="102" cy="90" rx="3.8" ry="4.4" fill="#1b1410"/>
+    <circle cx="79" cy="88.4" r="1.1" fill="#fffcf5"/><circle cx="101" cy="88.4" r="1.2" fill="#fffcf5"/>
+    <path class="av-brow ug-p" d="M70 78c4-3 9-4 14-2l-1 4c-4-1-8 0-11 1z" fill="#1f1a17"/>
+    <path class="av-brow ug-p" d="M94 76c5-2 11-1 15 2l-2 4c-3-2-8-3-12-2z" fill="#1f1a17"/>
+    <!-- nose -->
+    <path d="M88 96c-5 6-6 10-3 13 2 2 7 2 9 0" fill="none" stroke="#5e3a28" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- the big welcoming grin (opens when they talk) -->
+    <path class="av-mouth ug-p" d="M70 110c11 6 26 6 36 0-2 13-9 19-18 19s-16-6-18-19z" fill="#5a1f1c"/>
+    <path d="M73 112c10 3.6 21 3.6 30 0" stroke="#fffcf5" stroke-width="3.4" stroke-linecap="round"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M56 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up with a cup of coffee, steaming -->
+  <g class="av-arm">
+    <path class="ug-p" d="M150 182c10 6 14 18 10 30l-34 8c-8-2-10-10-4-16l22-6c0-8 2-14 6-16z" fill="#26346b"/>
+    <path class="ug-p" d="M118 198c-6-2-8-8-4-12 4-4 10-2 12 2z" fill="#8a5a3c"/>
+    <path class="ug-p" d="M106 176h22l-3 14h-16z" fill="#fffcf5"/>
+    <path class="ug-p" d="M127 179c6 0 6 7 0 7" fill="none"/>
+    <path d="M110 178h14" stroke="#6f4e37" stroke-width="3" stroke-linecap="round"/>
+    <path d="M112 170c-3-4 3-6 0-10M120 170c-3-4 3-6 0-10" fill="none" stroke="#1b1a17" stroke-width="1.8" stroke-linecap="round" opacity=".6"/>
+  </g>
+</g>
+</svg>
