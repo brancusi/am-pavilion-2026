@@ -15,8 +15,8 @@ Frame: Folio's (Octane's): metres, y up, right-handed; x along the hall (entranc
 Transforms are build_scene.lua's: floor works  v' = R(turn) (v + lift) + (x, 0, z); island works
 v' = R(island turn) (R(turn) v + (along, platform + lift, out)) + (island x, 0, island z).
 
-Output: one GLB. Nodes: "hall" (meshes "hall|<material>|back" and "...|front": the window side and the far end,
-which the game cuts low), "roof", "islands", and one "work|<slug>" per work. Colours are display sRGB written
+Output: one GLB. Nodes: "hall" (meshes "hall|<material>|back" and "...|front": the island wall and the far end,
+which the game cuts low: its camera looks from the south-east, past the water door, up the canal to the north gate), "roof", "islands", and one "work|<slug>" per work. Colours are display sRGB written
 straight into baseColorFactor (the game renders without colour management); textures are the wall photographs,
 downsized. Dense meshes (the organic-warp versions) are simplified by vertex clustering.
 """
@@ -185,6 +185,9 @@ def moved(tris, f):
     return [tuple((f(p), q) for p, q in t) for t in tris]
 
 # ── The hall ─────────────────────────────────────────────────────────────
+# The near walls, which the game cuts low: the island wall (+z, south) and the far end (+x, the water door, east).
+near = lambda cx, cz: cz > 7.2 or cx > 12.6
+
 def bake_hall(g):
     mats = hall_materials()
     flat = lambda m: hexc(next(c for pat, c in HALL_FLAT if re.search(pat, m)))
@@ -193,7 +196,7 @@ def bake_hall(g):
     for f in files:
         for obj, mtl, t in read_obj(f):
             cx = sum(p[0] for p, _ in t) / 3; cz = sum(p[2] for p, _ in t) / 3
-            side = 'front' if (cz < -7.2 or cx > 12.6) and f.stem != 'floor' else 'back'
+            side = 'front' if near(cx, cz) and f.stem != 'floor' else 'back'
             by.setdefault((mtl, side), []).append(t)
     kids = []
     for (mtl, side), tris in sorted(by.items()):
@@ -215,7 +218,7 @@ def bake_hall(g):
         lum = sum(average(Image.open(SPACE / img))) / 3 if img and (SPACE / img).exists() else 0.5
         rgb = hexc(FIXTURE['fire'] if 'Fire' in mtl else FIXTURE['light'] if lum > 0.6 else FIXTURE['dark'])
         cz = (lo[2] + hi[2]) / 2; cx = (lo[0] + hi[0]) / 2
-        side = 'front' if cz < -7.2 or cx > 12.6 else 'back'
+        side = 'front' if near(cx, cz) else 'back'
         fx.setdefault((tuple(round(c, 3) for c in rgb), side), []).extend(box_tris(lo, hi))
     for (rgb, side), tris in fx.items():
         kids.append(g.mesh(f'hall|fixture|{side}', tris, g.material('fixture', rgb)))
@@ -266,7 +269,7 @@ def bake_islands(g, scene):
         if not isl.get('on', 1): continue
         h = isl['wall']['height']['in'] * IN; ph = isl['platform']['height']['in'] * IN
         fp = isl['footprint_m']
-        dst = tris_f if isl['position']['x_m'] > 9 else tris_w        # island 1 faces the doors, away from the camera
+        dst = tris_f if isl['position']['z_m'] > 7 else tris_w        # islands 2–4 stand against the island wall, nearest the camera
         dst += prism(fp['wall'], 0, h)
         for k, r in fp.items():
             if k.startswith('return'): dst += prism(r, 0, h)

@@ -2,6 +2,15 @@
 
 <!-- Append new entries above this line -->
 
+## 2026-12-05 — THE STUDIO: the Tesa the right way round
+
+- Checked against OpenStreetMap: Tesa 41 is on the west bank of the Canale delle Galeazze, water door on the
+  canal, the Navy's north water gate up the canal past the windows side. The outside world had the gate to the
+  south; it is now mirrored about the pontoon line (`tesa-world.js`), the gate brought in to 28 m past the hall.
+- The studio camera looks from the south-east, over the water door, up the canal to the gate. The hall is
+  rebaked (`game/tools/bake-studio.py`) with the island wall, islands 2–4 and the far end cut low; the windows
+  wall and the doors end stand full height. On wide screens the picture sits right of the side panel.
+
 ## 2026-12-02 — THE STUDIO: the Tesa on its canal
 
 - The studio view is now a little world: the near walls are cut at knee height with a pink section (nothing
