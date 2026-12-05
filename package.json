@@ -44,7 +44,8 @@
     "i18n:check": "node scripts/i18n-check.mjs",
     "qa:i18n": "node scripts/qa/i18n-snap.mjs",
     "game:sim:money": "node --no-warnings game/tools/sim-economy.mjs",
-    "game:city": "node game/tools/bake-city.mjs"
+    "game:city": "node game/tools/bake-city.mjs",
+    "game:site": "node game/tools/bake-tesa-site.mjs"
   },
   "dependencies": {
     "@headlessui/react": "^2.2.0",

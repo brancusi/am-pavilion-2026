@@ -81,10 +81,19 @@ go, and cards interrupt. In the evening, works come out for review, then the tic
   pigment goes into the wet mix, or what the Arsenale's tese were. The stations are the order board,
   materials, molds, the two casting tables, curing racks, finishing, storage, the skip, the water door, the
   break table on the quay, Julda's desk, and the gallery bays. Works on show are tappable too.
-- The model runs out past the water door: the quay and pontoon, the Rio delle Galeazze north to the Arsenale
-  water gate between its towers, and the lagoon beyond. Barges with plaster, the topo, Tony's water taxi, the
-  vaporetto across the gate, works leaving for walks and coming back all move on it. A small timetable shows
-  today's boats. The Navy gate and its ID queue are on the land side.
+- The model runs out into the real site (OpenStreetMap, `tools/bake-tesa-site.mjs`): the hall's glazed doors open
+  onto the quay of the Canale delle Galeazze, which is also where boats tie up (the water door). Next door, through
+  the north wall, is Tesa 42, Panama's pavilion, the only other one inside the Navy's walls. Visitors come from the
+  Biennale up through Castello to Campo della Celestia, in at the Navy's Celestia gate, across the yard and down the
+  quay, past Panama's doors to ours: the walk is drawn in pink and people walk it. The canal runs north to its mouth
+  on the lagoon, under the Fondamenta's bridge (the twin towers belong to the south water gate by the Porta Magna,
+  not this one). Barges with plaster, the topo, Tony's water taxi, the Navy's launch, a sandolo and the vaporetto
+  along the Fondamente Nove all move on it. We look in from over the canal, so the doors end, the south wall and
+  whatever stands south of the hall are cut low.
+- **Next door** (`rivals.js`): one walk brings visitors to both doors, so while we're on good terms some of
+  Panama's come on to us every day. About once a week something comes up between the two halls (their 20 m
+  hammock down at one end, our plaster dust on their indigo, the Navy shutting the Celestia gate early, a shared
+  sign at that gate), and how we answer moves the standing.
 - Everything is drawn in code and printed in riso inks (see the canvas), so a work cast in a new colour can be
   "printed" live.
 

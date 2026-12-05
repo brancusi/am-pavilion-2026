@@ -32,7 +32,7 @@ await build({
   minify: true, legalComments: 'none', chunkNames: '[name]-[hash]',
   outdir: out, logLevel: 'warning', define: { __TSG_I18N__: JSON.stringify(stamp) },
 });
-for (const f of ['venice.json', 'turf.json', 'tesa41.glb', 'pavilions.json']) cpSync(join(repo, 'game/data', f), join(out, f));
+for (const f of ['venice.json', 'turf.json', 'tesa41.glb', 'tesa-site.json', 'pavilions.json']) cpSync(join(repo, 'game/data', f), join(out, f));
 mkdirSync(join(out, 'audio'));
 for (const f of readdirSync(join(repo, 'game/audio'))) if (f.endsWith('.mp3')) cpSync(join(repo, 'game/audio', f), join(out, 'audio', f));
 // The duels' shapes (baked by bake-pavilions.mjs), fetched when a duel opens.

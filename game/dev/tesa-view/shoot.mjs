@@ -4,7 +4,8 @@
 //   node game/dev/tesa-view/shoot.mjs <out-dir> '<json job>'
 //   job: { shots: [{ name, dir: [x,y,z], at: [gx,y,gz], zoom, t, w, h, dpr, solo, labels }], frames: { name, shot, fps, secs, to, move } }
 // solo: one boat alone on open water (vap, navy, barge, topo, taxi, sandolo), for the lineup.
-// dir is the view direction in the studio's Folio frame (x along the hall to the water end, z to the island wall);
+// dir is the view direction in the studio's Folio frame (x along the hall from the doors to the far wall, z to the
+// island wall; the game's own is [-1.25, 1.3, -0.7], from over the canal);
 // at is the point looked at, in game metres. Frames land in <out-dir>/<name>/0000.png …
 import { createRequire } from 'node:module';
 import { mkdirSync } from 'node:fs';

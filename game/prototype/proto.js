@@ -2069,7 +2069,8 @@ const endPointer = e => {
   // In the studio, a tap on a pin opens its station (or the work, or the review); elsewhere closes it.
   if (view === 'studio' && dragged < 4) {
     const r = stage.getBoundingClientRect(), id = studio.pick(e.clientX - r.left, e.clientY - r.top);
-    if (id) tesa.openStation(id); else if (tesa.selected) tesa.closeStation();
+    if (id === 'place:panama') { const e = PV?.byId('panama'); if (e && $('card').hidden) openPavilion(e); }
+    else if (id) tesa.openStation(id); else if (tesa.selected) tesa.closeStation();
     return;
   }
   // A tap on Tesa 41 goes inside.

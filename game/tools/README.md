@@ -69,6 +69,32 @@ out geom;
 The bake is seeded, so the same extracts always give the same map. Map data © OpenStreetMap
 contributors, ODbL: the credit has to be shown in the game.
 
+## The Tesa's surroundings
+
+`bake-tesa-site.mjs` (`npm run game:site`) bakes `../data/tesa-site.json`, the real world outside the hall in
+the "inside the pavilion" view: the Navy's yard between the Celestia gate and the Canale delle Galeazze, its sheds
+and walls, the Celestia's houses, the canal to its mouth on the north lagoon, Panama's Tesa 42 next door, and the
+walk in (the site's own route, `resources/data/biennale_data.geojson`, the one on /visit). Everything lands in the
+studio's game metres, taken from OSM's outline of the double shed (Tesa 41 and 42) so that Folio's hall sits in it.
+It reads `game-osm-arsenale.json`, `game-osm-islands.json` and one more extract:
+
+**game-osm-tesa-extra.json** — walls, gates and entrances round the Tesa, the military area
+
+```
+[out:json][timeout:90];
+(
+  way["barrier"](45.4355,12.3475,45.4398,12.3545);
+  node["barrier"](45.4355,12.3475,45.4398,12.3545);
+  node["entrance"](45.4355,12.3475,45.4398,12.3545);
+  way["landuse"="military"](45.4300,12.3400,45.4420,12.3620);
+  rel["landuse"="military"](45.4300,12.3400,45.4420,12.3620);
+  way["man_made"](45.4355,12.3475,45.4398,12.3545);
+  way["historic"](45.4355,12.3475,45.4398,12.3545);
+  node["historic"](45.4355,12.3475,45.4398,12.3545);
+);
+out geom tags;
+```
+
 ## The studio model
 
 `bake-studio.py` bakes `../data/tesa41.glb` (about 2.3 MB, 1.3 MB gzipped) from Folio's model of Tesa 41.
