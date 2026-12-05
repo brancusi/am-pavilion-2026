@@ -2,6 +2,16 @@
 
 <!-- Append new entries above this line -->
 
+## 2026-12-05 — THE STUDIO's turf stings; map controls no longer jump
+
+- Each of the twelve turfs (the eight crews, the Old Guard and the Upstarts, the three rings) has its own sound on
+  its card, made with ElevenLabs sound effects (`game/audio/sting-*.mp3`, prompts in `game/audio/sounds.json`):
+  the Umbrellas' whistle and pigeons, the Spritz Club's glasses, the Red Dots' gavel, the Upstarts' iron shed door,
+  No Man's Land's lone gull. They load the first time a card opens.
+- /visit and /delivery: the map's zoom buttons moved into place on phones when Mapbox's stylesheet arrived after
+  them (CLS 0.004–0.006). Its layout rules for the controls are now in our own stylesheet, so they're placed from
+  the first frame.
+
 ## 2026-12-05 — THE STUDIO: the real way in to Tesa 41; Panama next door
 
 - Inside the pavilion now stands in its real site, baked from OpenStreetMap (`npm run game:site`,

@@ -61,8 +61,7 @@ export function createSound(stage) {
 
   function play(id, { gain = 1, pan = 0, rate = 1, bus = 'sfx', filter, dur } = {}) {
     if (!ctx || !on || ctx.state !== 'running') return null;
-    const b = buf.get(id);
-    if (!b) return null;
+    const b = buf.get(id) || load(id);   // the turfs' stings load on first use, not up front
     b.then(b => {
       if (!b) return;
       const s = ctx.createBufferSource(), g = ctx.createGain(), p = ctx.createStereoPanner();

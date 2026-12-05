@@ -17,7 +17,19 @@
     { "id": "ooh", "seconds": 3.5, "gain": -18, "text": "A small outdoor crowd going ooh in surprise, then brief light applause, no words." },
     { "id": "shutter", "seconds": 1.2, "gain": -20, "text": "Phone camera shutter sound, two quick clicks." },
     { "id": "barge", "seconds": 6, "gain": -20, "text": "A small work boat's diesel engine chugging closer, then idling at a quay." },
-    { "id": "click", "seconds": 0.8, "gain": -20, "text": "One crisp short tap of a wooden pencil on a wooden desk, close, dry, clearly audible." }
+    { "id": "click", "seconds": 0.8, "gain": -20, "text": "One crisp short tap of a wooden pencil on a wooden desk, close, dry, clearly audible." },
+    { "id": "sting-sanmarco", "seconds": 2.5, "gain": -16, "text": "A tour guide's whistle blows twice, then a flock of pigeons bursts up off a stone piazza in a flurry of wings. Short, bright, comic." },
+    { "id": "sting-cannaregio", "seconds": 2.5, "gain": -16, "text": "Two spritz glasses with ice clink together in a toast, a little fizz, a short warm laugh at a canal-side bar. Short and cheerful." },
+    { "id": "sting-castello", "seconds": 2.5, "gain": -16, "text": "A sheet snapping in the wind on a washing line strung between windows, a wooden peg clicking on, a distant drill whirring once. Short." },
+    { "id": "sting-dorsoduro", "seconds": 2.5, "gain": -16, "text": "A wooden auction gavel strikes once on a block, a hush, then a single small round of polite applause. Short and dry." },
+    { "id": "sting-sanpolo", "seconds": 2.5, "gain": -16, "text": "A wooden market handcart with iron wheels rattling fast over stone paving, a vendor shouting one short indistinct call. Short." },
+    { "id": "sting-santacroce", "seconds": 2.5, "gain": -16, "text": "Hard-shell suitcase wheels rolling loudly over stone paving and bumping up a step, one by one. Short and busy." },
+    { "id": "sting-giudecca", "seconds": 2.5, "gain": -16, "text": "A distant vaporetto horn across wide open water, slow lapping waves, a lone seagull. Short and calm." },
+    { "id": "sting-giardini", "seconds": 2.5, "gain": -16, "text": "A polite, restrained golf clap from a small group in a garden, then a champagne cork pops softly. Short, refined." },
+    { "id": "sting-arsenale", "seconds": 2.5, "gain": -16, "text": "A heavy iron warehouse sliding door rumbling open on old rails and clanging to a stop, echoing in a big brick shed. Short." },
+    { "id": "sting-fringe", "seconds": 2.5, "gain": -16, "text": "A smartphone camera shutter clicking several times quickly, a lanyard badge jingling, a curious murmur. Short and light." },
+    { "id": "sting-collateral", "seconds": 2.5, "gain": -16, "text": "An old palazzo door buzzer rings twice, a pause, then a heavy wooden door unlatches with a clunk. Short." },
+    { "id": "sting-wild", "seconds": 2.5, "gain": -16, "text": "Wind over an empty lagoon, one lone seagull crying far off, a rope knocking slowly on a wooden mooring pole. Short and empty." }
   ],
   "chatter": {
     "model": "eleven_multilingual_v2",
