@@ -197,6 +197,10 @@ export const CSS = ".tsg {\n  --paper: #f5f0e4; --paper-raised: #fffcf5; --paper
 .tsg[data-phase="splash"] .hud, .tsg[data-phase="splash"] .ticker, .tsg[data-phase="splash"] .unlock,
 .tsg[data-phase="splash"] .chips, .tsg[data-phase="splash"] .home-pin, .tsg[data-phase="splash"] .atlas { visibility: hidden; opacity: 0; }
 .tsg .hud, .tsg .ticker, .tsg .chips { transition: opacity .6s ease .2s; }
+/* On the website the view buttons' strip under the stage is part of the splash until Play (empty paper read as a
+   broken layout); it turns to paper as the buttons fade in. */
+.tsg[data-host="site"] { transition: background-color .6s ease .2s; }
+.tsg[data-host="site"][data-phase="splash"] { background: var(--key, #1b1a17); }
 .tsg[data-phase="intro"] .unlock { visibility: hidden; opacity: 0; }
 .tsg .unlock { transition: opacity .35s ease; }
 /* The way home: a pill at the edge of the view when the Armenian Pavilion is off screen. */
@@ -291,7 +295,7 @@ export const CSS = ".tsg {\n  --paper: #f5f0e4; --paper-raised: #fffcf5; --paper
 @media (max-width: 720px) { .tsg .duel { padding: 0; align-items: end; } .tsg .duel-card { max-height: 100%; padding: 0 12px 12px; gap: 8px; } .tsg .duel-scene { margin: 0 -12px; } .tsg .duel-they { font-size: 16px; } .tsg .duel-react { font-size: 15px; } .tsg .duel-hand { grid-template-columns: 1fr; } .tsg .duel-r { min-height: 44px; } }
 @media (prefers-reduced-motion: reduce) { .tsg .duel-fig.speaking i { animation: none; } }
 @media (max-width: 720px) { .tsg .splash[data-state="ready"] { background: radial-gradient(ellipse 90% 60% at 50% 46%, rgba(27,26,23,.9), rgba(27,26,23,.7) 60%, rgba(27,26,23,.35)); } .tsg .howto-dots { width: 100%; margin-bottom: 4px; } .tsg .howto-nav { flex-wrap: wrap; justify-content: flex-end; } .tsg .splash-sub { font-size: 15px; } .tsg .howto-body { font-size: 15px; } .tsg .howto-text { padding: 14px 16px 2px; } .tsg .howto-nav { padding: 12px 16px 16px; } }
-@media (prefers-reduced-motion: reduce) { .tsg .splash-mark i { animation: none !important; } .tsg .splash, .tsg .hud, .tsg .ticker, .tsg .chips { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .tsg .splash-mark i { animation: none !important; } .tsg .splash, .tsg .hud, .tsg .ticker, .tsg .chips, .tsg[data-host="site"] { transition: none; } }
 `;
 
 const PIGMENTS = ['#ff48b0', '#0078bf', '#ffe800', '#00a99d', '#ff6c2f', '#e8312f', '#ff48b0', '#0078bf', '#f3eee2'];

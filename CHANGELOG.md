@@ -2,6 +2,12 @@
 
 <!-- Append new entries above this line -->
 
+## 2026-12-05 — THE STUDIO: no pale strip under the title screen
+
+- In the website's overlay, the strip that holds the view buttons stayed paper-coloured and empty under the dark
+  title screen until Play, which looked broken. It's now dark with the title screen and turns paper as the buttons
+  fade in.
+
 ## 2026-12-05 — THE STUDIO's turf stings; map controls no longer jump
 
 - Each of the twelve turfs (the eight crews, the Old Guard and the Upstarts, the three rings) has its own sound on
