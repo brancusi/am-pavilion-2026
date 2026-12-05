@@ -8,8 +8,8 @@
 // colour (no photo textures; the brick is drawn by a shader), and every work where the artist placed it in the
 // studio scene (2026-11-02 studio_setup v10), at its real size and colour. The
 // scene is in Folio's frame: metres, x along the hall (entrance −x, far end +x),
-// the island wall +z, the windows −z. The window side and the far end are cut
-// low, like a dollhouse; the roof is off.
+// the island wall +z, the windows −z (on the map: the doors west, the water door east, the windows north).
+// The island wall and the far end are cut low, like a dollhouse; the roof is off.
 //
 // What the game adds (the workshop, people, paths, the walked works) is laid out
 // in "game" coordinates: gx = x + 13.5 from the doors end, gz = 8.5 − z from the
@@ -22,7 +22,7 @@ export function buildStudio({ THREE, lam, PU, ink = () => {}, toast, tick, coin,
   const sc = new THREE.Scene();
   const cam = new THREE.OrthographicCamera(-10, 10, 6, -6, -200, 400);
   const target = new THREE.Vector3(0, 0, 0), v3 = new THREE.Vector3();
-  const ISO = new THREE.Vector3(1.35, 1.15, -0.7).normalize();   // from the water end and the window side, looking up the canal
+  const ISO = new THREE.Vector3(0.7, 1.15, 1.35).normalize();    // from the south-east, over the island wall and the water end, up the canal to the north gate
   const TOP = new THREE.Vector3(0.0001, 1, 0.0002).normalize(); // the plan: straight down
   const DIR = ISO.clone();
   let zoom = 13, aspect = 16 / 9, fitted = false;
@@ -621,10 +621,10 @@ export function buildStudio({ THREE, lam, PU, ink = () => {}, toast, tick, coin,
     ctx.textAlign = 'left';
   }
   // Fit the view: in iso, the hall and the canal beside it, up toward the gate (Folio frame: the hall is x −13.5…13.5,
-  // z −8.5…8.5; the canal's far bank is at x 29.5); in plan, the hall alone.
+  // z −8.5…8.5; the canal's far bank is at x 29.5; the gate north, at z −36.7); in plan, the hall alone.
   let fitZoom = 13;
   // Wide screens take in the far quay and the canal up toward the gate; tall ones (phones) the hall and the water door.
-  const FIT_ISO = { x: [-14.5, 30], y: [0, HW], z: [-9, 26] }, FIT_TALL = { x: [-14.5, 20], y: [0, HW], z: [-9, 12] };
+  const FIT_ISO = { x: [-14.5, 40], y: [0, 12], z: [-40, 9.5] }, FIT_TALL = { x: [-14.5, 20], y: [0, HW], z: [-12, 9.5] };
   const FIT_PLAN = { x: [-15, 15.5], y: [0, HW], z: [-9, 9.2] };
   function placeCamera() {
     cam.left = -zoom * aspect; cam.right = zoom * aspect; cam.top = zoom; cam.bottom = -zoom;
@@ -638,7 +638,9 @@ export function buildStudio({ THREE, lam, PU, ink = () => {}, toast, tick, coin,
     for (const x of F.x) for (const y of F.y) for (const z of F.z) { v3.set(x, y, z).applyMatrix4(cam.matrixWorldInverse); x0 = Math.min(x0, v3.x); x1 = Math.max(x1, v3.x); y0 = Math.min(y0, v3.y); y1 = Math.max(y1, v3.y); }
     const r = new THREE.Vector3().setFromMatrixColumn(cam.matrixWorld, 0), u = new THREE.Vector3().setFromMatrixColumn(cam.matrixWorld, 1);
     target.addScaledVector(r, (x0 + x1) / 2).addScaledVector(u, (y0 + y1) / 2);
-    zoom = fitZoom = Math.max((y1 - y0) / 2, (x1 - x0) / 2 / aspect) * (F === FIT_PLAN ? 1.03 : 0.9);
+    zoom = fitZoom = Math.max((y1 - y0) / 2, (x1 - x0) / 2 / aspect) * (F === FIT_PLAN ? 1.03 : F === FIT_ISO ? 0.98 : 1.0);
+    // On wide screens the side panel covers the left quarter: move the picture right of it.
+    if (F === FIT_ISO) target.addScaledVector(r, -0.09 * 2 * zoom * aspect);
     fitted = true;
   }
   function resize(w, h) { if (h > 0 && (Math.abs(w / h - aspect) > 0.01 || !fitted)) fit(w / h); }
@@ -666,7 +668,7 @@ export function buildStudio({ THREE, lam, PU, ink = () => {}, toast, tick, coin,
       const wpp = 2 * zoom / vh;
       right.setFromMatrixColumn(cam.matrixWorld, 0); upG.setFromMatrixColumn(cam.matrixWorld, 1); upG.y = 0; upG.normalize();
       target.addScaledVector(right, -dx * wpp).addScaledVector(upG, dy * wpp / DIR.y);
-      target.x = Math.max(-18, Math.min(32, target.x)); target.z = Math.max(-13, Math.min(42, target.z));   // as far as the far quay and the gate
+      target.x = Math.max(-18, Math.min(32, target.x)); target.z = Math.max(-44, Math.min(16, target.z));   // as far as the far quay and the gate (north, −z)
     },
   };
 }

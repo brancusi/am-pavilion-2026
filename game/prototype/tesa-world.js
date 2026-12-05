@@ -4,18 +4,22 @@
 // Navy launch at the gate, a sandolo, the vaporetto out on the lagoon.
 //
 // Everything is in game metres inside the studio's group G (gx from the doors end, gz from the island wall; the hall
-// is 27 × 17, its water end at gx 27). The canal runs along gz: the gate is at gz −27 (north), the lagoon beyond.
+// is 27 × 17, its water end at gx 27). As on the map (OpenStreetMap): the doors west, the water door east on the
+// canal, the windows north, the island wall south. The canal runs along gz. The world is drawn with its own z
+// counting toward the gate (gate at −20, lagoon beyond) and mirrored about the pontoon line into the hall's frame,
+// so the gate stands north of the windows (hall gz 2 × 12.6 + 20 = 45.2) and the pontoon stays at the water door.
 // The barge and Tony's taxi follow the game (update's second argument); the other boats keep a loop of their own.
 // Printed like the rest: stock Lambert materials the press inks, and the water's own shader (PRESS_GLSL) with the
 // wakes drawn in paper behind each moving boat.
 import { PRESS_GLSL, ID } from './press.js';
 import { shapeOf, workMesh } from './art.js';
 
-export const CANAL = { x0: 29.4, x1: 43.0, gate: -27 };   // the canal's banks (gx) and the gate line (gz)
+export const CANAL = { x0: 29.4, x1: 43.0, gate: -20, pontoon: 12.6 };   // the banks (gx), the gate line (world z) and the pontoon (gz)
 export const LOOP = 24;                                     // seconds: every boat's trip fits a whole number of loops
 
 export function buildWorld({ THREE, G, lam, PU, quayPeople = true }) {
   const root = new THREE.Group(); G.add(root);
+  root.scale.z = -1; root.position.z = 2 * CANAL.pontoon;   // world z → hall gz = 25.2 − z: the gate to the north
   const mats = [];   // every ink of the world, for dusk (night())
   const mat = c => { const m = typeof c === 'string' ? lam(c) : c; mats.push(m); return m; };
   const box = (w, h, d, c, x, y, z, parent = root, ry = 0) => {
@@ -130,7 +134,7 @@ export function buildWorld({ THREE, G, lam, PU, quayPeople = true }) {
     for (let x = gx0 + 2; x < gx1 - 1; x += 4.5) box(1.1, 2.6, 0.12, '#7fb0d6', x, 3.2, gz1 + 0.02);   // windows on the calle
     return roof;
   };
-  shed(-4, 20, -22, -5); shed(-34, -9, -22, -5); shed(-34, -9, 0, 17);
+  shed(-4, 20, -17, -4); shed(-34, -9, -17, -4); shed(-34, -9, 0, 17);
   // On the quay: two students carrying plaster from the barge to the water door (in the game its own students do it);
   // a pallet; a handcart.
   if (quayPeople) for (const [x, z, shirt] of [[x0 - 1.4, 11.2, '#00a99d'], [x0 - 0.9, 14.2, '#e3a7d6']]) {
