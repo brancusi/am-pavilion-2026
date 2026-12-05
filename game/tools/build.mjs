@@ -44,10 +44,16 @@ for (const f of readdirSync(join(repo, 'game/scenes'))) if (f.endsWith('.svg')) 
 // The fonts (game/fonts), fetched by the @font-face rules stage.js writes.
 mkdirSync(join(out, 'fonts'));
 for (const f of readdirSync(join(repo, 'game/fonts'))) if (f.endsWith('.woff2')) cpSync(join(repo, 'game/fonts', f), join(out, 'fonts', f));
-// Talking shop: the scripts (game/pavilions/talks/<id>.json) and the faces (game/avatars/<who>.svg).
+// Talking shop: the scripts (game/pavilions/talks/<id>.json) and the faces (game/avatars/<who>.svg). A script's
+// `note` is the writers' brief (persona and do-not list): it stays in the repo and is never served.
 for (const [from, to, ext] of [['game/pavilions/talks', 'talks', '.json'], ['game/avatars', 'avatars', '.svg']]) {
   mkdirSync(join(out, to));
-  for (const f of readdirSync(join(repo, from))) if (f.endsWith(ext)) cpSync(join(repo, from, f), join(out, to, f));
+  for (const f of readdirSync(join(repo, from))) {
+    if (!f.endsWith(ext)) continue;
+    if (ext !== '.json') { cpSync(join(repo, from, f), join(out, to, f)); continue; }
+    const { note, ...script } = JSON.parse(readFileSync(join(repo, from, f), 'utf8'));
+    writeFileSync(join(out, to, f), JSON.stringify(script));
+  }
 }
 // The pavilions' words, one small file per pavilion and language, fetched only when that pavilion speaks.
 for (const l of LOCALES) {
