@@ -430,7 +430,7 @@
         "them",
         {
          "en": "So we both work for the weather.",
-         "it": "Allora lavoriamo tutti e due per il meteo.",
+         "it": "Allora lavoriamo per il meteo, voi e noi.",
          "hy": "Ուրեմն երկուսս էլ եղանակի համար ենք աշխատում։"
         }
        ],
@@ -819,7 +819,7 @@
         "them",
         {
          "en": "Water and light. She's cheaper than most of us.",
-         "it": "Acqua e luce. Costa meno di quasi tutti noi.",
+         "it": "Acqua e luce. Costa meno di quasi chiunque.",
          "hy": "Ջուր ու լույս։ Մեզանից շատերից էժան է։"
         }
        ]
@@ -1314,7 +1314,7 @@
    "end": {
     "both": {
      "en": "Come on the second night. She'll be pink, and I'll be less damp.",
-     "it": "Venite la seconda notte. Lei sarà rosa, io meno umido.",
+     "it": "Venite la seconda notte. Lei sarà rosa, i miei occhiali asciutti.",
      "hy": "Եկեք երկրորդ գիշերը։ Նա վարդագույն կլինի, ես՝ ավելի քիչ խոնավ։"
     },
     "room": {
@@ -1367,7 +1367,7 @@
      "them",
      {
       "en": "Then we're both borrowing. Shh.",
-      "it": "Allora siamo tutti e due in prestito. Shh.",
+      "it": "Allora viviamo di prestiti, voi e noi. Shh.",
       "hy": "Ուրեմն երկուսս էլ փոխառությամբ ենք։ Սո՜ւս։"
      }
     ]

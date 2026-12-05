@@ -35,6 +35,9 @@ const rdOpt = f => fs.existsSync(path.join(repo, f)) ? rd(f) : [];
 const duelDir = path.join(repo, 'game/pavilions/duels');
 const duels = Object.fromEntries((fs.existsSync(duelDir) ? fs.readdirSync(duelDir) : []).filter(f => f.endsWith('.json')).map(f => rd('game/pavilions/duels/' + f)).filter(d => d.version === 2).map(d => [d.id, d]));
 // A duel goes into the game only once it is written in all three languages; the rest wait (and are listed).
+// Quiet pavilions have no duel, but may have a quiet talk (game/pavilions/talks/<id>.json, kind "quiet").
+const talkDir = path.join(repo, 'game/pavilions/talks');
+const quietTalks = new Set((fs.existsSync(talkDir) ? fs.readdirSync(talkDir) : []).filter(f => f.endsWith('.json')).map(f => rd('game/pavilions/talks/' + f)).filter(t => t.kind === 'quiet').map(t => t.id));
 const waiting = Object.keys(duels).filter(id => !textsOf(duels[id]).every(([, o]) => o && o.en && o.it && o.hy));
 for (const id of waiting) delete duels[id];
 if (waiting.length) console.log(`duels waiting for it/hy: ${waiting.join(' ')}`);
@@ -97,7 +100,7 @@ for (const d of [...dossiers].sort((a, b) => (a.coordConfidence === 'venue') - (
     weak: c.weak || 'generous', q: !!c.quiet || undefined,
     s: (r => r ? ['spectacle', 'theory', 'craft', 'charm'].map(k => Math.max(c.quiet ? 3 : 1, Math.min(5, Math.round(r[k] || 3)))) : undefined)(rivalry.en[d.id]?.stats),   // the quiet ones are never scored low
     eye: c.quiet ? undefined : eyeOf(d.id),
-    d: duels[d.id] && !c.quiet ? 1 : undefined,      // has a duel (its shape: data/duels/<id>.json)
+    d: (duels[d.id] && !c.quiet) || (c.quiet && quietTalks.has(d.id)) ? 1 : undefined,   // has a duel (its shape: data/duels/<id>.json), or a quiet talk
     score: OUT_OF_RACE.has(d.id) ? null : acclaim(d),
   });
 }
@@ -105,7 +108,7 @@ index.filter(e => e.score != null).sort((a, b) => b.score - a.score).forEach((e,
 for (const e of index) delete e.score;
 fs.writeFileSync(path.join(repo, 'game/data/pavilions.json'), JSON.stringify(index));
 fs.rmSync(path.join(repo, 'game/data/duels'), { recursive: true, force: true }); fs.mkdirSync(path.join(repo, 'game/data/duels'));
-for (const e of index) if (e.d) fs.writeFileSync(path.join(repo, `game/data/duels/${e.id}.json`), JSON.stringify(shapeOf(duels[e.id])));
+for (const e of index) if (e.d && duels[e.id]) fs.writeFileSync(path.join(repo, `game/data/duels/${e.id}.json`), JSON.stringify(shapeOf(duels[e.id])));
 
 // The words.
 const FIELDS = ['who', 'title', 'what', 'said', 'aside', 'press', 'crit', 'win', 'lose', 'ours'];
@@ -119,7 +122,7 @@ for (const l of LOCALES) {
     const r = rivalry[l][e.id] || {};
     for (const f of RIVAL_FIELDS) if (r[f] && !(e.q && !QUIET_OK.has(f))) out[`${e.id}.${f}`] = r[f];
     if (!e.q) (r.claims || []).slice(0, 3).forEach((g, k) => { out[`${e.id}.claims.${k}`] = g; });
-    if (e.d) for (const [k, o] of textsOf(duels[e.id])) { const v = o && (o[l] || o.en); if (v) out[`${e.id}.duel.${k}`] = v; }
+    if (e.d && duels[e.id]) for (const [k, o] of textsOf(duels[e.id])) { const v = o && (o[l] || o.en); if (v) out[`${e.id}.duel.${k}`] = v; }
   }
   fs.writeFileSync(path.join(repo, `resources/i18n/${l}/game-pavilions.json`), JSON.stringify(out, null, 2) + '\n');
   // Names, in game.json (the old OpenStreetMap-keyed pav.* names give way to these).

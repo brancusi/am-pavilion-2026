@@ -480,7 +480,7 @@
         "us",
         {
          "en": "A boatyard! Ours was a Navy shed. We’re practically neighbours.",
-         "it": "Un cantiere! Il nostro era un capannone della Marina. Siamo quasi vicini.",
+         "it": "Un cantiere! Il nostro era un capannone della Marina. Quasi stesso vicinato.",
          "hy": "Նավաշինարա՜ն։ Մերը նավատորմի պահեստ էր։ Գրեթե հարևաններ ենք։"
         }
        ],
@@ -488,7 +488,7 @@
         "them",
         {
          "en": "Neighbours! Our numbers add up. I knew it.",
-         "it": "Vicini! I nostri numeri tornano. Lo sapevo.",
+         "it": "Stesso vicinato! I nostri numeri tornano. Lo sapevo.",
          "hy": "Հարևաննե՜ր։ Մեր թվերը համընկնում են։ Գիտեի։"
         }
        ],
@@ -823,7 +823,7 @@
         "us",
         {
          "en": "Venice ran public lotteries five hundred years ago. You’re very traditional.",
-         "it": "Venezia faceva lotterie pubbliche cinquecento anni fa. Siete tradizionalissimi.",
+         "it": "Venezia faceva lotterie pubbliche cinquecento anni fa. Siete il massimo della tradizione.",
          "hy": "Վենետիկը հինգ հարյուր տարի առաջ հանրային վիճակախաղեր ուներ։ Դուք շատ ավանդական եք։"
         }
        ],
@@ -1223,7 +1223,7 @@
         "them",
         {
          "en": "First casino, first rock. We’re cousins!",
-         "it": "Primo casinò, prima roccia. Siamo cugini!",
+         "it": "Primo casinò, prima roccia. Siamo parenti!",
          "hy": "Առաջին խաղատուն, առաջին քար։ Զարմիկներ ենք։"
         }
        ],
@@ -1231,7 +1231,7 @@
         "us",
         {
          "en": "Distant. By vaporetto.",
-         "it": "Lontani. In vaporetto.",
+         "it": "Alla lontana. In vaporetto.",
          "hy": "Հեռավոր։ Վապորետտոյով։"
         }
        ]

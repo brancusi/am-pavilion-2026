@@ -1,0 +1,1003 @@
+{
+ "id": "congo-democratic-republic",
+ "version": 4,
+ "kind": "quiet",
+ "note": "Quiet visit (no contest). Them: the pavilion's host, a blacksmith-poet: warm, big-hearted, nearly every line ends in an exclamation mark (except beside the sleeping matchstick family, where they whisper). The idea is the 'pavilion-forge': fire that transforms. Talk stays on what is in the room: the matchstick family on the breathing air mattress in its grey frame, lamp-smoke paintings, blown glass with volcanic sand, the tapestry and collages, the 15th-century monks' refectory, the three-language title with its exclamation marks. Light humour only on matches, extinguishers, punctuation, whispering, glass in Venice. Never: war, rebels, mining, minerals, extraction, colonial history, the hospital's patients, ministries, any artist as a person (none named). Lines under ~14 words.",
+ "them": {
+  "avatar": "congo-democratic-republic",
+  "name": {
+   "en": "The smith",
+   "it": "Chi batte il ferro",
+   "hy": "Դարբինը"
+  },
+  "voice": 4,
+  "rate": 0.96
+ },
+ "where": {
+  "en": "In the old monks’ refectory, warm as a forge",
+  "it": "Nell’antico refettorio dei monaci, caldo come una forgia",
+  "hy": "Վանականների հին սեղանատանը՝ դարբնոցի պես տաք"
+ },
+ "paths": [
+  {
+   "id": "breath",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Welcome to the forge! Mind the matches, they’re art!",
+      "it": "Benvenuti nella forgia! Attenti ai fiammiferi, sono arte!",
+      "hy": "Բարի գալո՜ւստ դարբնոց։ Զգո՛ւյշ լուցկիներից, դրանք արվեստ են։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "No lighters. Promise.",
+      "it": "Niente accendini. Promesso.",
+      "hy": "Կրակայրիչ չունենք։ Խոստանում ենք։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Good! Here fire is an idea, not a flame!",
+      "it": "Bene! Qui il fuoco è un’idea, non una fiamma!",
+      "hy": "Լա՜վ։ Այստեղ կրակը գաղափար է, ոչ թե բոց։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The matchstick family",
+      "it": "La famiglia di fiammiferi",
+      "hy": "Լուցկուց ընտանիքը"
+     },
+     "them": {
+      "en": "A mother and two sons, all matchsticks! Resting on an air mattress!",
+      "it": "Una madre e due figli, tutti di fiammiferi! Riposano su un materassino!",
+      "hy": "Մայր ու երկու որդի՝ ամբողջը լուցկուց։ Հանգստանում են օդային ներքնակի վրա՜։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "How many matches did it take?",
+        "it": "Quanti fiammiferi ci sono voluti?",
+        "hy": "Քանի՞ լուցկի է պետք եղել։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "How many matches? Roughly?",
+          "it": "Quanti fiammiferi? Più o meno?",
+          "hy": "Քանի՞ լուցկի։ Մոտավորապես։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "I tried to count! At an elbow I lost the count!",
+          "it": "Ho provato a contarli! Al gomito ho perso il conto!",
+          "hy": "Փորձեցի հաշվել։ Արմունկի մոտ հաշիվս կորցրի՜։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Plaster’s easier. One bucket, one unit.",
+          "it": "Il gesso è più facile. Un secchio, un’unità.",
+          "hy": "Գիպսը հեշտ է։ Մեկ դույլ՝ մեկ միավոր։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Where do I see their faces?",
+        "it": "Da dove si vedono i volti?",
+        "hy": "Որտեղի՞ց են դեմքերը երևում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Where do I stand to see their faces?",
+          "it": "Dove mi metto per vedere i volti?",
+          "hy": "Որտե՞ղ կանգնեմ, որ դեմքերը տեսնեմ։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Low! Bend down to the mattress! Everyone bows a little here!",
+          "it": "In basso! Chinatevi verso il materassino! Qui ci si inchina tutti!",
+          "hy": "Ցա՜ծր։ Կռացեք դեպի ներքնակը։ Այստեղ բոլորը մի քիչ խոնարհվում են։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Why matchsticks, do you think?",
+        "it": "Perché i fiammiferi, secondo te?",
+        "hy": "Ինչո՞ւ լուցկի, ըստ ձեզ։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Why matchsticks, of all things?",
+          "it": "Perché proprio i fiammiferi?",
+          "hy": "Ինչո՞ւ հենց լուցկի։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Each one holds a fire it hasn’t used! Imagine that!",
+          "it": "Ognuno custodisce un fuoco mai usato! Immaginate!",
+          "hy": "Ամեն մեկն իր մեջ չօգտագործված կրակ է պահում։ Պատկերացրե՜ք։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "The breath",
+      "it": "Il respiro",
+      "hy": "Շունչը"
+     },
+     "them": {
+      "en": "Watch the mattress! It rises, it falls! It breathes!",
+      "it": "Guardate il materassino! Sale, scende! Respira!",
+      "hy": "Նայե՛ք ներքնակին։ Բարձրանում է, իջնում։ Շնչո՜ւմ է։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "What makes it breathe?",
+        "it": "Cosa lo fa respirare?",
+        "hy": "Ի՞նչն է նրան շնչեցնում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Is there a pump underneath?",
+          "it": "C’è una pompa sotto?",
+          "hy": "Տակը պո՞մպ կա։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "That’s the artist’s secret! I just watch it all day!",
+          "it": "È il segreto dell’artista! Io lo guardo tutto il giorno!",
+          "hy": "Դա արվեստագետի գաղտնիքն է։ Ես ուղղակի ամբողջ օրը նայում եմ՜։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "How long should I watch?",
+        "it": "Quanto devo guardare?",
+        "hy": "Որքա՞ն պետք է նայել։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "How long should I stay with it?",
+          "it": "Quanto devo restare a guardarlo?",
+          "hy": "Որքա՞ն մնամ նրա մոտ։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Three breaths at least! Then yours slows down too!",
+          "it": "Almeno tre respiri! Poi rallenta anche il vostro!",
+          "hy": "Առնվազն երեք շունչ։ Հետո ձերն էլ է դանդաղում՜։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Do people whisper in here?",
+        "it": "Qui la gente sussurra?",
+        "hy": "Այստեղ մարդիկ շշնջո՞ւմ են։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Do people lower their voices here?",
+          "it": "Qui la gente abbassa la voce?",
+          "hy": "Այստեղ ձայնները իջեցնո՞ւմ են։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Everyone! Even me! Listen, I’m whispering exclamation marks!",
+          "it": "Tutti! Anch’io! Sentite, sussurro i punti esclamativi!",
+          "hy": "Բոլորը։ Նույնիսկ ես։ Լսեք, բացականչական նշաններն էլ եմ շշնջում՜։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "The grey frame",
+      "it": "La struttura grigia",
+      "hy": "Մոխրագույն շրջանակը"
+     },
+     "them": {
+      "en": "Around them, a grey industrial frame! Steel, holding the soft things!",
+      "it": "Intorno, una struttura industriale grigia! Acciaio che tiene le cose morbide!",
+      "hy": "Շուրջը մոխրագույն արդյունաբերական շրջանակ է՝ պողպատ, որ փափուկ բաներն է պահում՜։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "How did the frame get in?",
+        "it": "Come è entrata la struttura?",
+        "hy": "Շրջանակն ինչպե՞ս են ներս բերել։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "How does a steel frame get into a refectory?",
+          "it": "Come entra una struttura d’acciaio in un refettorio?",
+          "hy": "Պողպատե շրջանակն ինչպե՞ս է սեղանատուն մտնում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "In pieces, by boat, then by hand! Like everything in Venice!",
+          "it": "A pezzi, in barca, poi a mano! Come tutto a Venezia!",
+          "hy": "Մաս-մաս, նավակով, հետո՝ ձեռքով։ Ինչպես ամեն ինչ Վենետիկում՜։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "We know that walk.",
+          "it": "Conosciamo quel tragitto.",
+          "hy": "Այդ ճանապարհը մեզ ծանոթ է։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Soft inside hard. I like that.",
+        "it": "Morbido dentro il duro. Mi piace.",
+        "hy": "Փափուկը՝ կոշտի մեջ։ Դուր է գալիս։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Soft inside hard. That’s a good shape.",
+          "it": "Morbido dentro il duro. Bella forma.",
+          "hy": "Փափուկը՝ կոշտի ներսում։ Լավ ձև է։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Yes! The frame keeps watch, so the family can rest!",
+          "it": "Sì! La struttura veglia, così la famiglia riposa!",
+          "hy": "Այո՜։ Շրջանակը հսկում է, որ ընտանիքը հանգստանա։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Do people walk all the way round?",
+        "it": "La gente ci gira tutto intorno?",
+        "hy": "Մարդիկ ամբողջ շուրջը պտտվո՞ւմ են։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Do people go all the way round it?",
+          "it": "Si fa il giro completo?",
+          "hy": "Ամբողջ շրջանը անո՞ւմ են։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Twice! Once for the frame, once for the family!",
+          "it": "Due volte! Una per la struttura, una per la famiglia!",
+          "hy": "Երկու անգամ։ Մեկը՝ շրջանակի, մեկը՝ ընտանիքի համար՜։"
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "close": [
+    [
+     "them",
+     {
+      "en": "Go gently! And take the fire with you, the good kind!",
+      "it": "Andate piano! E portate con voi il fuoco, quello buono!",
+      "hy": "Գնացե՛ք մեղմ։ Ու կրակը ձեզ հետ տարեք՝ լավ կրակը՜։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "The warm kind. Thank you.",
+      "it": "Quello caldo. Grazie.",
+      "hy": "Տաք կրակը։ Շնորհակալություն։"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "forge",
+   "open": [
+    [
+     "them",
+     {
+      "en": "A pavilion-forge! Fire that transforms! That’s the whole idea!",
+      "it": "Un padiglione-forgia! Fuoco che trasforma! È tutta l’idea!",
+      "hy": "Տաղավար-դարբնո՜ց։ Կրակ, որ փոխակերպում է։ Ամբողջ գաղափարը դա է՜։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We cast plaster. It warms as it sets.",
+      "it": "Noi coliamo gesso. Scalda mentre fa presa.",
+      "hy": "Մենք գիպս ենք ձուլում։ Կարծրանալիս տաքանում է։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Colleagues! Come, come!",
+      "it": "Colleghi! Venite, venite!",
+      "hy": "Գործընկերնե՜ր։ Եկեք, եկեք։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "A pavilion-forge",
+      "it": "Un padiglione-forgia",
+      "hy": "Տաղավար-դարբնոց"
+     },
+     "them": {
+      "en": "Like a blacksmith’s shop! Nine artists, each at their own fire!",
+      "it": "Come la bottega di un fabbro! Nove artisti, ognuno al suo fuoco!",
+      "hy": "Դարբնի արհեստանոցի պես՝ ինը արվեստագետ, ամեն մեկն իր կրակի մոտ՜։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "Nine artists in one room?",
+        "it": "Nove artisti in una sola sala?",
+        "hy": "Ինը արվեստագետ մեկ սրահո՞ւմ։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Nine artists, one room. How does it fit?",
+          "it": "Nove artisti, una sala. Come ci si sta?",
+          "hy": "Ինը արվեստագետ, մեկ սրահ։ Ինչպե՞ս եք տեղավորվում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Like a good forge! Everyone has an anvil, nobody steals the bellows!",
+          "it": "Come in una buona forgia! Ognuno ha l’incudine, nessuno ruba il mantice!",
+          "hy": "Ինչպես լավ դարբնոցում՝ ամեն մեկն իր զնդանն ունի, փուքսը ոչ ոք չի գողանում՜։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "What gets forged in a pavilion?",
+        "it": "Cosa si forgia in un padiglione?",
+        "hy": "Տաղավարում ի՞նչ են կռում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "In a pavilion, what does a forge make?",
+          "it": "In un padiglione, cosa fa una forgia?",
+          "hy": "Տաղավարում դարբնոցն ի՞նչ է ստեղծում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Imagination! And care for each other! Heated, then shaped!",
+          "it": "Immaginazione! E cura reciproca! Prima scaldate, poi forgiate!",
+          "hy": "Երևակայությո՜ւն։ Եվ հոգատարություն իրար հանդեպ։ Նախ տաքացնում ես, հետո ձև տալիս։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "A first pavilion. How does it feel?",
+        "it": "Un primo padiglione. Che effetto fa?",
+        "hy": "Առաջին տաղավարը։ Ի՞նչ զգացում է։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Your first national pavilion. How does it feel?",
+          "it": "Il vostro primo padiglione nazionale. Che effetto fa?",
+          "hy": "Ձեր առաջին ազգային տաղավարը։ Ի՞նչ զգացում է։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Like new iron glowing for the very first time!",
+          "it": "Come ferro nuovo che si accende per la prima volta!",
+          "hy": "Ինչպես նոր երկաթը, որ առաջին անգամ է շիկանում՜։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "Painting with smoke",
+      "it": "Dipingere col fumo",
+      "hy": "Ծխով նկարել"
+     },
+     "them": {
+      "en": "These paintings are made with the smoke and flame of a kerosene lamp!",
+      "it": "Questi quadri sono fatti col fumo e la fiamma di una lampada a petrolio!",
+      "hy": "Այս նկարներն արված են նավթի լամպի ծխով ու բոցով՜։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "How do you steer smoke?",
+        "it": "Come si guida il fumo?",
+        "hy": "Ծուխն ինչպե՞ս են ուղղորդում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "How do you get smoke to go where you want?",
+          "it": "Come si porta il fumo dove si vuole?",
+          "hy": "Ինչպե՞ս են ծուխը տանում այնտեղ, ուր պետք է։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Patience! And a steady hand! Smoke listens to slow people!",
+          "it": "Pazienza! E mano ferma! Il fumo ascolta chi va piano!",
+          "hy": "Համբերությամբ։ Ու հաստատուն ձեռքով։ Ծուխը դանդաղներին է լսում՜։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Same with plaster.",
+          "it": "Come il gesso.",
+          "hy": "Գիպսն էլ է այդպես։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Up close, what do I look for?",
+        "it": "Da vicino, cosa cerco?",
+        "hy": "Մոտիկից ինչի՞ն նայեմ։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "What should I look for, up close?",
+          "it": "Da vicino, cosa devo guardare?",
+          "hy": "Մոտիկից ինչի՞ն ուշադրություն դարձնեմ։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "The soft edges! Where the smoke stopped to think!",
+          "it": "I bordi morbidi! Dove il fumo si è fermato a pensare!",
+          "hy": "Փափուկ եզրերին՜։ Որտեղ ծուխը կանգ է առել մտածելու։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "And the fire extinguishers? Nervous?",
+        "it": "E gli estintori? Agitati?",
+        "hy": "Իսկ կրակմարիչնե՞րը։ Չե՞ն անհանգստանում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Paintings made with flame. How are the extinguishers coping?",
+          "it": "Quadri fatti con la fiamma. Come stanno gli estintori?",
+          "hy": "Բոցով արված նկարներ։ Կրակմարիչներն ինչպե՞ս են դիմանում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "On high alert! But the flames finished their work long ago!",
+          "it": "In allerta! Ma le fiamme hanno finito il lavoro da tempo!",
+          "hy": "Պատրաստ են՜։ Բայց բոցերը վաղուց են իրենց գործն ավարտել։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "Glass and volcanic sand",
+      "it": "Vetro e sabbia vulcanica",
+      "hy": "Ապակի և հրաբխային ավազ"
+     },
+     "them": {
+      "en": "Blown glass, with volcanic sand inside! Fire made the glass, fire made the sand!",
+      "it": "Vetro soffiato, con dentro sabbia vulcanica! Il fuoco ha fatto il vetro e la sabbia!",
+      "hy": "Փչովի ապակի՝ ներսում հրաբխային ավազ։ Կրակն է ստեղծել և՛ ապակին, և՛ ավազը՜։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "How fragile is it?",
+        "it": "Quanto è fragile?",
+        "hy": "Որքա՞ն փխրուն է։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "How fragile is it, really?",
+          "it": "Quanto è fragile, davvero?",
+          "hy": "Իսկապես որքա՞ն փխրուն է։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Very! I walk past it like past a sleeping cat!",
+          "it": "Moltissimo! Ci passo accanto come a un gatto che dorme!",
+          "hy": "Շա՜տ։ Կողքով անցնում եմ, ինչպես քնած կատվի կողքով։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Glass, in the city of glass.",
+        "it": "Vetro, nella città del vetro.",
+        "hy": "Ապակի՝ ապակու քաղաքում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Glass, in the city of glass. Brave.",
+          "it": "Vetro nella città del vetro. Che coraggio.",
+          "hy": "Ապակի՝ ապակու քաղաքում։ Համարձակ է։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Venice knows glass! So we brought sand it hasn’t met!",
+          "it": "Venezia conosce il vetro! Allora abbiamo portato una sabbia che non conosce!",
+          "hy": "Վենետիկը ապակի գիտի՜։ Դրա համար բերեցինք ավազ, որին նա դեռ չի հանդիպել։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Where do I stand to see the sand?",
+        "it": "Dove mi metto per vedere la sabbia?",
+        "hy": "Որտե՞ղ կանգնեմ, որ ավազը տեսնեմ։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "What’s the best angle on it?",
+          "it": "Da che parte si guarda meglio?",
+          "hy": "Ո՞ր կողմից է ավելի լավ երևում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Walk round it slowly! The glass changes, the sand doesn’t!",
+          "it": "Girateci intorno piano! Il vetro cambia, la sabbia no!",
+          "hy": "Դանդաղ պտտվե՛ք շուրջը։ Ապակին փոխվում է, ավազը՝ ոչ՜։"
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "close": [
+    [
+     "them",
+     {
+      "en": "Thank you for coming to the forge! Stay warm!",
+      "it": "Grazie di essere passati dalla forgia! State al caldo!",
+      "hy": "Շնորհակալ եմ, որ եկաք դարբնոց։ Տաք մնացե՜ք։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We’ll take the heat back to the plaster.",
+      "it": "Portiamo il calore al nostro gesso.",
+      "hy": "Ջերմությունը կտանենք մեր գիպսին։"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "refectory",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Monks once ate here in silence! Now listen: a forge!",
+      "it": "Qui una volta i monaci mangiavano in silenzio! Ora ascoltate: una forgia!",
+      "hy": "Ժամանակին վանականներն այստեղ լուռ էին ճաշում։ Հիմա լսե՛ք՝ դարբնոց է՜։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "A quiet forge, though.",
+      "it": "Una forgia silenziosa, però.",
+      "hy": "Լուռ դարբնոց, սակայն։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "A polite forge! For the old walls!",
+      "it": "Una forgia educata! Per rispetto dei muri antichi!",
+      "hy": "Քաղաքավարի դարբնոց՝ հին պատերի խաթր՜։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The refectory",
+      "it": "Il refettorio",
+      "hy": "Սեղանատունը"
+     },
+     "them": {
+      "en": "Fifteenth century! This ceiling has seen every kind of dinner!",
+      "it": "Quattrocento! Questo soffitto ha visto ogni tipo di cena!",
+      "hy": "Տասնհինգերորդ դա՜ր։ Այս առաստաղը ամեն տեսակ ընթրիք է տեսել։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "How do you light a room this old?",
+        "it": "Come si illumina una sala così antica?",
+        "hy": "Ինչպե՞ս են լուսավորում այսքան հին սրահը։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "How do you light a room this old?",
+          "it": "Come si illumina una sala così antica?",
+          "hy": "Ինչպե՞ս են լուսավորում այսքան հին սրահը։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Gently! The walls are older than electricity! They’re shy!",
+          "it": "Con delicatezza! I muri sono più vecchi dell’elettricità! Sono timidi!",
+          "hy": "Նրբորեն։ Պատերը էլեկտրականությունից հին են։ Ամաչկոտ են՜։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Up at the ceiling, or the work?",
+        "it": "Il soffitto o le opere?",
+        "hy": "Առաստաղի՞ն նայեմ, թե՞ գործերին։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Where do I look first: up, or at the work?",
+          "it": "Dove guardo prima: in alto o le opere?",
+          "hy": "Առաջինն ո՞ւր նայեմ՝ վե՞ր, թե՞ գործերին։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Both! Up for the old room, down for the artists!",
+          "it": "Tutti e due! In alto la sala antica, in basso gli artisti!",
+          "hy": "Երկուսի՜ն։ Վերև՝ հին սրահի, ներքև՝ արվեստագետների համար։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Is it hard to find?",
+        "it": "È difficile da trovare?",
+        "hy": "Դժվա՞ր է գտնել։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Tucked in here. Do people find you?",
+          "it": "Così nascosti. La gente vi trova?",
+          "hy": "Այսպես թաքնված։ Մարդիկ ձեզ գտնո՞ւմ են։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Follow the campo, then the warmth! People always find a forge!",
+          "it": "Seguite il campo, poi il calore! Una forgia si trova sempre!",
+          "hy": "Հետևե՛ք հրապարակին, հետո՝ ջերմությանը։ Դարբնոցը միշտ գտնում են՜։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "The tapestry",
+      "it": "L’arazzo",
+      "hy": "Գոբելենը"
+     },
+     "them": {
+      "en": "A tapestry, and collages beside it! Threads instead of sparks!",
+      "it": "Un arazzo, e accanto dei collage! Fili invece di scintille!",
+      "hy": "Գոբելեն և կողքին կոլաժներ՜։ Կայծերի փոխարեն՝ թելեր։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "How long does a tapestry take?",
+        "it": "Quanto ci vuole per un arazzo?",
+        "hy": "Գոբելենն ինչքա՞ն ժամանակ է խլում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "How long does a tapestry like that take?",
+          "it": "Quanto tempo chiede un arazzo così?",
+          "hy": "Այսպիսի գոբելենն ինչքա՞ն ժամանակ է խլում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Longer than a forge! Fire is quick, thread is patient!",
+          "it": "Più di una forgia! Il fuoco è veloce, il filo paziente!",
+          "hy": "Դարբնոցից երկար՜։ Կրակն արագ է, թելը՝ համբերատար։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Close for threads, or far?",
+        "it": "Vicino per i fili, o lontano?",
+        "hy": "Մոտի՞կ՝ թելերի համար, թե՞ հեռու։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Close for the threads, or far for the picture?",
+          "it": "Vicino per i fili o lontano per l’immagine?",
+          "hy": "Մոտի՞կ՝ թելերի համար, թե՞ հեռու՝ պատկերի։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Far, then close! Then far again! It’s a dance!",
+          "it": "Prima lontano, poi vicino! Poi di nuovo lontano! È una danza!",
+          "hy": "Նախ հեռու, հետո մոտ, հետո նորից հեռու՜։ Պար է։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Thread, in a room of fire?",
+        "it": "Filo, in una sala di fuoco?",
+        "hy": "Թե՞լ՝ կրակի սրահում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Thread, in a forge. Doesn’t it feel out of place?",
+          "it": "Filo, in una forgia. Non è fuori posto?",
+          "hy": "Թել՝ դարբնոցում։ Անտեղի չի՞ թվում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "No! A forge needs cloth too! Who else would hold the warmth?",
+          "it": "No! Anche una forgia vuole la stoffa! Chi altro terrebbe il calore?",
+          "hy": "Ո՛չ։ Դարբնոցին էլ է կտոր պետք։ Ուրիշ ո՞վ կպահի ջերմությունը՜։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "The title",
+      "it": "Il titolo",
+      "hy": "Վերնագիրը"
+     },
+     "them": {
+      "en": "Simba Moto! Seize the Fire! Saisis le feu ! One title, three languages!",
+      "it": "Simba Moto! Seize the Fire! Saisis le feu ! Un titolo, tre lingue!",
+      "hy": "Simba Moto! Seize the Fire! Saisis le feu ! Մեկ վերնագիր, երեք լեզու՜։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "Why the space before the last one?",
+        "it": "Perché lo spazio prima dell’ultimo?",
+        "hy": "Ինչո՞ւ է վերջինից առաջ բացատ։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "There’s a space before the last exclamation mark.",
+          "it": "C’è uno spazio prima dell’ultimo punto esclamativo.",
+          "hy": "Վերջին բացականչականից առաջ բացատ կա։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "French! Even the punctuation takes a breath!",
+          "it": "Francese! Anche la punteggiatura prende fiato!",
+          "hy": "Ֆրանսերե՜ն։ Կետադրությունն էլ է շունչ քաշում։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Teach me to say the first part.",
+        "it": "Insegnami a dire la prima parte.",
+        "hy": "Սովորեցրեք առաջին մասն ասել։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "How do I say the first part properly?",
+          "it": "Come si dice bene la prima parte?",
+          "hy": "Առաջին մասն ինչպե՞ս ճիշտ ասեմ։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Sim-ba Mo-to! Louder! From the chest, like bellows!",
+          "it": "Sim-ba Mo-to! Più forte! Dal petto, come un mantice!",
+          "hy": "Սիմ-բա Մո-տո՜։ Ավելի բարձր։ Կրծքից, փուքսի պես։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Simba Moto!",
+          "it": "Simba Moto!",
+          "hy": "Սիմբա Մոտո՜։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Do you always speak in exclamations?",
+        "it": "Parli sempre a punti esclamativi?",
+        "hy": "Միշտ բացականչություններո՞վ եք խոսում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Do you ever speak without an exclamation mark?",
+          "it": "Parli mai senza punto esclamativo?",
+          "hy": "Երբևէ առանց բացականչականի խոսո՞ւմ եք։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Only beside the mattress. There, I whisper.",
+          "it": "Solo accanto al materassino. Lì sussurro.",
+          "hy": "Միայն ներքնակի մոտ։ Այնտեղ շշնջում եմ։"
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "close": [
+    [
+     "them",
+     {
+      "en": "Thank you, colleagues! Go and make something warm!",
+      "it": "Grazie, colleghi! Andate a fare qualcosa di caldo!",
+      "hy": "Շնորհակալությո՜ւն, գործընկերներ։ Գնացեք մի տաք բան ստեղծեք։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Simba Moto.",
+      "it": "Simba Moto.",
+      "hy": "Սիմբա Մոտո։"
+     }
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1011 @@
+{
+ "id": "bosnia-and-herzegovina",
+ "version": 4,
+ "kind": "quiet",
+ "note": "Quiet visit (no contest). Them: the pavilion's host in the palazzo rooms on the Grand Canal; gentle, a little homesick, hands you the photo books, shows you somebody's sofa, asks where you are really from and means where your kitchen is (warm, never about ethnicity or language). Talks about home and leaving home as everyday things: sofas, lamps, rugs, keys, kettles, photographs, the palazzo. Light humour only on touching being allowed, sofas, the palazzo, trains and the vaporetto. Never: the 1990s, war, refugees, borders, passports, entities, ethnicity, languages' names, the organiser or any ministry. Artists unnamed. Lines under ~14 words.",
+ "them": {
+  "avatar": "bosnia-and-herzegovina",
+  "name": {
+   "en": "The host of the rooms",
+   "it": "Chi apre le stanze",
+   "hy": "Սենյակների տանտերը"
+  },
+  "voice": 1,
+  "rate": 0.92
+ },
+ "where": {
+  "en": "In a palazzo room on the Grand Canal, a photo book open",
+  "it": "In una sala di palazzo sul Canal Grande, un libro di foto aperto",
+  "hy": "Մեծ ջրանցքի ափին՝ պալացցոյի մի սենյակում, բաց ֆոտոգրքի առջև"
+ },
+ "paths": [
+  {
+   "id": "books",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Come in, come in. Here, you may touch things.",
+      "it": "Entrate, entrate. Qui le cose si possono toccare.",
+      "hy": "Ներս եկեք, ներս։ Այստեղ կարելի է ձեռք տալ։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Everywhere else, a guard says no.",
+      "it": "Ovunque altrove un custode dice di no.",
+      "hy": "Ամենուր պահակն ասում է՝ չի՛ կարելի։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Here we hand you the book. Go on.",
+      "it": "Qui il libro ve lo diamo noi. Prego.",
+      "hy": "Իսկ այստեղ գիրքը մենք ենք տալիս։ Համեցե՛ք։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "Touching allowed",
+      "it": "Si può toccare",
+      "hy": "Ձեռք տալ կարելի է"
+     },
+     "them": {
+      "en": "Most art asks you to keep back. This asks for your hands.",
+      "it": "Quasi tutta l’arte chiede distanza. Questa chiede le mani.",
+      "hy": "Արվեստը սովորաբար հեռու մնալ է խնդրում։ Սա ձեռքեր է խնդրում։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "How do people hold the books?",
+        "it": "Come tengono i libri, le persone?",
+        "hy": "Մարդիկ ինչպե՞ս են գրքերը բռնում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Do people hold them carefully, or like magazines?",
+          "it": "Li tengono con cura o come riviste?",
+          "hy": "Զգուշությա՞մբ են բռնում, թե՞ ամսագրի պես։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Carefully at first. By page three, like their own albums.",
+          "it": "Con cura, all’inizio. Alla terza pagina, come album di famiglia.",
+          "hy": "Սկզբում՝ զգուշությամբ։ Երրորդ էջից՝ իրենց ալբոմի պես։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Where’s the best light for reading?",
+        "it": "Dov’è la luce migliore per leggere?",
+        "hy": "Որտե՞ղ է կարդալու լավագույն լույսը։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Where should I sit to look properly?",
+          "it": "Dove mi siedo per guardare bene?",
+          "hy": "Որտե՞ղ նստեմ, որ լավ նայեմ։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "By the window. The canal does the lighting for free.",
+          "it": "Vicino alla finestra. Il canale fa la luce gratis.",
+          "hy": "Պատուհանի մոտ։ Ջրանցքը լույսն անվճար է տալիս։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Do the pages wear out?",
+        "it": "Le pagine si consumano?",
+        "hy": "Էջերը չե՞ն մաշվում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "So many hands. Do the pages wear out?",
+          "it": "Tante mani. Le pagine si consumano?",
+          "hy": "Այսքան ձեռք։ Էջերը չե՞ն մաշվում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "A little. The corners go soft. Like at home.",
+          "it": "Un po’. Gli angoli si ammorbidiscono. Come a casa.",
+          "hy": "Մի քիչ։ Անկյունները փափկում են։ Ինչպես տանը։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Plaster too. Hands leave a shine.",
+          "it": "Anche il gesso. Le mani lasciano un lucido.",
+          "hy": "Գիպսն էլ։ Ձեռքերը փայլ են թողնում։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "Other people’s living rooms",
+      "it": "I salotti degli altri",
+      "hy": "Ուրիշների հյուրասենյակները"
+     },
+     "them": {
+      "en": "These are the living rooms of people who moved away. Look at this sofa.",
+      "it": "Sono i salotti di chi è partito. Guardate questo divano.",
+      "hy": "Սրանք հեռացած մարդկանց հյուրասենյակներն են։ Նայեք այս բազմոցին։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "What do you look at first?",
+        "it": "Tu cosa guardi per primo?",
+        "hy": "Դուք առաջինն ինչի՞ն եք նայում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "In a room like this, what do you look at first?",
+          "it": "In una stanza così, cosa guardi per primo?",
+          "hy": "Այսպիսի սենյակում առաջինն ինչի՞ն եք նայում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "The lamps. Then the little things on the shelves.",
+          "it": "Le lampade. Poi le piccole cose sugli scaffali.",
+          "hy": "Լամպերին։ Հետո՝ դարակների մանր իրերին։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "That sofa looks very comfortable.",
+        "it": "Quel divano sembra comodissimo.",
+        "hy": "Այդ բազմոցը շատ հարմարավետ է երևում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "That sofa. I’d fall asleep on it.",
+          "it": "Quel divano. Ci dormirei subito.",
+          "hy": "Այդ բազմոցը։ Իսկույն կքնեի վրան։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Everyone says so. Sofas are the most honest furniture.",
+          "it": "Lo dicono tutti. Il divano è il mobile più sincero.",
+          "hy": "Բոլորն են այդպես ասում։ Բազմոցը ամենաանկեղծ կահույքն է։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Do visitors find their own homes?",
+        "it": "I visitatori ci ritrovano casa loro?",
+        "hy": "Այցելուներն իրենց տունը գտնո՞ւմ են։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Do visitors find their own homes in here?",
+          "it": "Chi guarda ci ritrova la propria casa?",
+          "hy": "Այցելուներն այստեղ իրենց տունը գտնո՞ւմ են։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "All the time. Somebody always says: we had that rug.",
+          "it": "Sempre. Qualcuno dice sempre: avevamo quel tappeto.",
+          "hy": "Միշտ։ Մեկն անպայման ասում է՝ մենք էլ ունեինք այդ գորգը։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "The photographs",
+      "it": "Le fotografie",
+      "hy": "Լուսանկարները"
+     },
+     "them": {
+      "en": "Photographs, film, drawings. But the photographs are the ones people hold.",
+      "it": "Foto, film, disegni. Ma sono le foto che si tengono in mano.",
+      "hy": "Լուսանկար, ֆիլմ, գծանկար։ Բայց ձեռքում պահում են լուսանկարները։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "How long do people stay?",
+        "it": "Quanto si fermano le persone?",
+        "hy": "Մարդիկ որքա՞ն են մնում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "How long do people stay with one book?",
+          "it": "Quanto restano su un libro?",
+          "hy": "Մեկ գրքի վրա որքա՞ն են մնում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Longer than with a painting. A book has a next page.",
+          "it": "Più che davanti a un quadro. Un libro ha la pagina dopo.",
+          "hy": "Ավելի երկար, քան նկարի առաջ։ Գիրքը հաջորդ էջ ունի։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Can I photograph a photograph?",
+        "it": "Posso fotografare una fotografia?",
+        "hy": "Կարո՞ղ եմ լուսանկարը լուսանկարել։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "May I take a picture of a picture?",
+          "it": "Posso fare una foto a una foto?",
+          "hy": "Կարելի՞ է լուսանկարից լուսանկար անել։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Of course. Then it moves house once more.",
+          "it": "Certo. Così trasloca ancora una volta.",
+          "hy": "Իհարկե։ Այդպես այն մեկ անգամ էլ է տուն փոխում։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Which page do you go back to?",
+        "it": "A quale pagina torni sempre?",
+        "hy": "Ո՞ր էջին եք միշտ վերադառնում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Is there a page you keep going back to?",
+          "it": "C’è una pagina su cui torni sempre?",
+          "hy": "Կա՞ էջ, որին անընդհատ վերադառնում եք։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Wherever the book falls open. They have favourites now.",
+          "it": "Quella dove il libro si apre da solo. Ormai hanno le loro preferite.",
+          "hy": "Որտեղ գիրքն ինքն է բացվում։ Գրքերն արդեն սիրելի էջեր ունեն։"
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "close": [
+    [
+     "them",
+     {
+      "en": "Thank you for turning gently. Come back and turn more.",
+      "it": "Grazie per la delicatezza. Tornate a sfogliare.",
+      "hy": "Շնորհակալ եմ նուրբ ձեռքերի համար։ Եկեք նորից թերթելու։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We’ll wash the plaster off first.",
+      "it": "Prima ci laviamo via il gesso.",
+      "hy": "Նախ գիպսը կլվանանք ձեռքերից։"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "palazzo",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Mind the stairs. The palazzo is older than all our sofas.",
+      "it": "Attenzione alle scale. Il palazzo è più vecchio di tutti i nostri divani.",
+      "hy": "Զգո՛ւյշ, աստիճաններ։ Պալացցոն մեր բոլոր բազմոցներից հին է։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Big rooms, for a show about home.",
+      "it": "Stanze grandi, per una mostra sulla casa.",
+      "hy": "Մեծ սենյակներ՝ տան մասին ցուցադրության համար։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Everyone wants to move in. That’s a little bit the point.",
+      "it": "Tutti ci vorrebbero abitare. In parte è proprio questo.",
+      "hy": "Բոլորն ուզում են այստեղ ապրել։ Մասամբ հենց դա է իմաստը։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "Rooms on the Grand Canal",
+      "it": "Stanze sul Canal Grande",
+      "hy": "Սենյակներ Մեծ ջրանցքի վրա"
+     },
+     "them": {
+      "en": "Each room holds a different part: film, photographs, drawings, installations.",
+      "it": "Ogni stanza ha una parte diversa: film, foto, disegni, installazioni.",
+      "hy": "Ամեն սենյակում մի այլ մաս է՝ ֆիլմ, լուսանկար, գծանկար, ինստալյացիա։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "Which room should I start in?",
+        "it": "Da quale stanza comincio?",
+        "hy": "Ո՞ր սենյակից սկսեմ։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Is there a right order through the rooms?",
+          "it": "C’è un ordine giusto tra le stanze?",
+          "hy": "Սենյակներն անցնելու ճիշտ հերթականություն կա՞։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Like a house: you start where the door opens.",
+          "it": "Come in una casa: si comincia dove si apre la porta.",
+          "hy": "Ինչպես տանը՝ սկսում ես այնտեղից, որտեղ դուռն է բացվում։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "How do you hang work here?",
+        "it": "Come si appende, qui?",
+        "hy": "Ինչպե՞ս եք այստեղ գործերը կախում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Old walls. How do you hang anything here?",
+          "it": "Muri antichi. Come si appende qualcosa qui?",
+          "hy": "Հին պատեր։ Ինչպե՞ս եք այստեղ որևէ բան կախում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Very gently. Old walls have opinions.",
+          "it": "Con molta delicatezza. I muri antichi hanno le loro idee.",
+          "hy": "Շատ նրբորեն։ Հին պատերն իրենց կարծիքն ունեն։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Does it feel like home now?",
+        "it": "Ormai sembra casa?",
+        "hy": "Հիմա տան պես չի՞ թվում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "After weeks here, does it feel like home?",
+          "it": "Dopo settimane qui, sembra casa?",
+          "hy": "Շաբաթներ անց սա տուն չի՞ թվում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Almost. I know which floorboard sings.",
+          "it": "Quasi. So quale asse del pavimento canta.",
+          "hy": "Համարյա։ Գիտեմ, թե հատակի որ տախտակն է երգում։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "That’s home, then.",
+          "it": "Allora è casa.",
+          "hy": "Ուրեմն տուն է։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "Drawings on paper",
+      "it": "Disegni su carta",
+      "hy": "Գծանկարներ թղթի վրա"
+     },
+     "them": {
+      "en": "The drawings are quiet. People walk past, then come back.",
+      "it": "I disegni sono silenziosi. Si passa oltre, poi si torna.",
+      "hy": "Գծանկարները լուռ են։ Մարդիկ անցնում են, հետո վերադառնում։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "How close can I get?",
+        "it": "Quanto posso avvicinarmi?",
+        "hy": "Որքա՞ն մոտ կարող եմ գալ։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "How close can I get to the drawings?",
+          "it": "Quanto posso avvicinarmi ai disegni?",
+          "hy": "Որքա՞ն մոտ կարող եմ գալ գծանկարներին։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Breathing distance. Not touching distance. The books are the generous ones.",
+          "it": "Distanza di respiro, non di tocco. I generosi sono i libri.",
+          "hy": "Շնչելու հեռավորության, ոչ թե ձեռք տալու։ Առատաձեռնը գրքերն են։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Paper, by the canal. Any worries?",
+        "it": "Carta, sul canale. Preoccupa?",
+        "hy": "Թուղթ՝ ջրանցքի կողքին։ Չե՞ք անհանգստանում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Paper, a palazzo, the canal. Do you worry?",
+          "it": "Carta, palazzo, canale. C’è da preoccuparsi?",
+          "hy": "Թուղթ, պալացցո, ջրանցք։ Չե՞ք անհանգստանում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "I check the corners each morning. They behave.",
+          "it": "Ogni mattina controllo gli angoli. Si comportano bene.",
+          "hy": "Ամեն առավոտ անկյուններն եմ ստուգում։ Լավ են պահում իրենց։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Why drawings, next to photographs?",
+        "it": "Perché disegni, accanto alle foto?",
+        "hy": "Ինչո՞ւ գծանկարներ՝ լուսանկարների կողքին։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Why drawings, when there are photographs?",
+          "it": "Perché i disegni, se ci sono le foto?",
+          "hy": "Ինչո՞ւ գծանկարներ, եթե լուսանկարներ կան։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "A photo shows the room. A drawing, how you remember it.",
+          "it": "La foto mostra la stanza. Il disegno, come la ricordi.",
+          "hy": "Լուսանկարը ցույց է տալիս սենյակը, գծանկարը՝ ինչպես ես այն հիշում։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "The film",
+      "it": "Il film",
+      "hy": "Ֆիլմը"
+     },
+     "them": {
+      "en": "Next door, the film. People stay longer than they planned.",
+      "it": "Di là, il film. Si resta più a lungo del previsto.",
+      "hy": "Կողքի սենյակում ֆիլմն է։ Մարդիկ մնում են ավելի երկար, քան մտադրել էին։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "Does the canal noise get in?",
+        "it": "Il rumore del canale entra?",
+        "hy": "Ջրանցքի աղմուկը ներս գալի՞ս է։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Does the canal get into the soundtrack?",
+          "it": "Il canale entra nella colonna sonora?",
+          "hy": "Ջրանցքը ձայնի մեջ չի՞ խառնվում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "A vaporetto, now and then. Nobody minds. It sounds like leaving.",
+          "it": "Ogni tanto un vaporetto. Non disturba. Sembra una partenza.",
+          "hy": "Մերթ ընդ մերթ՝ վապորետտո։ Ոչ ոքի չի խանգարում։ Մեկնելու ձայն ունի։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Where do you watch it from?",
+        "it": "Tu da dove lo guardi?",
+        "hy": "Դուք որտեղի՞ց եք դիտում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Where do you stand when you watch it?",
+          "it": "Tu dove ti metti per guardarlo?",
+          "hy": "Որտե՞ղ եք կանգնում, երբ դիտում եք։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "By the door. Half in, half out. It suits the subject.",
+          "it": "Sulla porta. Mezzo dentro, mezzo fuori. Si addice al tema.",
+          "hy": "Դռան մոտ։ Կեսը ներսում, կեսը դրսում։ Թեմային սազում է։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Do people watch it twice?",
+        "it": "C’è chi lo guarda due volte?",
+        "hy": "Երկու անգամ դիտողներ կա՞ն։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Does anyone stay for it twice?",
+          "it": "Qualcuno resta per vederlo due volte?",
+          "hy": "Որևէ մեկը մնո՞ւմ է երկրորդ անգամ դիտելու։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Some. Usually the ones who said they had a train.",
+          "it": "Qualcuno. Di solito chi diceva di avere un treno.",
+          "hy": "Ոմանք։ Սովորաբար նրանք, ովքեր ասում էին, թե գնացքի են շտապում։"
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "close": [
+    [
+     "them",
+     {
+      "en": "Go out by the canal side. The light there is the best.",
+      "it": "Uscite dal lato del canale. Lì la luce è la migliore.",
+      "hy": "Դուրս եկեք ջրանցքի կողմից։ Այնտեղ լույսը լավագույնն է։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Thank you. We’ll walk home slowly.",
+      "it": "Grazie. Torniamo a casa piano.",
+      "hy": "Շնորհակալություն։ Տուն դանդաղ կքայլենք։"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "home",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Welcome. So, where are you from? Really from?",
+      "it": "Benvenuti. Allora, di dove siete? Ma davvero?",
+      "hy": "Բարի գալուստ։ Դե, որտեղի՞ց եք։ Իսկապես որտեղի՞ց։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "The Arsenale, this week. Tesa 41.",
+      "it": "Dall’Arsenale, questa settimana. Tesa 41.",
+      "hy": "Այս շաբաթ՝ Արսենալեից։ Տեզա 41։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "I mean, where’s your kitchen? Never mind. Come in.",
+      "it": "Intendo: dov’è la vostra cucina? Non importa. Entrate.",
+      "hy": "Նկատի ունեմ՝ ձեր խոհանոցը որտե՞ղ է։ Կարևոր չէ։ Ներս եկեք։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "Domus Diasporica",
+      "it": "Domus Diasporica",
+      "hy": "Domus Diasporica"
+     },
+     "them": {
+      "en": "The title is Latin: a home that is scattered, and still a home.",
+      "it": "Il titolo è latino: una casa sparsa, e comunque casa.",
+      "hy": "Վերնագիրը լատիներեն է՝ ցրված տուն, բայց և այնպես՝ տուն։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "Why a Latin title?",
+        "it": "Perché un titolo in latino?",
+        "hy": "Ինչո՞ւ լատիներեն վերնագիր։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Why Latin, of all languages?",
+          "it": "Perché proprio il latino?",
+          "hy": "Ինչո՞ւ հենց լատիներեն։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Nobody speaks it at home now. So everybody can move in.",
+          "it": "Oggi nessuno lo parla a casa. Così ci entrano tutti.",
+          "hy": "Այսօր տանը ոչ ոք չի խոսում այդ լեզվով։ Ուրեմն բոլորը կարող են ներս մտնել։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Can a home be scattered?",
+        "it": "Una casa può essere sparsa?",
+        "hy": "Տունը կարո՞ղ է ցրված լինել։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Can a home be in many places at once?",
+          "it": "Una casa può stare in tanti posti insieme?",
+          "hy": "Տունը կարո՞ղ է միաժամանակ շատ տեղերում լինել։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "That’s the idea: rooted and scattered at once.",
+          "it": "È l’idea: radicata e sparsa insieme.",
+          "hy": "Գաղափարը հենց դա է՝ միաժամանակ արմատավորված ու ցրված։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Our units leave on people’s backs. I see it.",
+          "it": "Le nostre unità partono sulle spalle della gente. Capisco.",
+          "hy": "Մեր միավորները մարդկանց մեջքին են հեռանում։ Հասկանում եմ։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Is a palazzo a good home for it?",
+        "it": "Un palazzo è una buona casa per l’opera?",
+        "hy": "Պալացցոն լա՞վ տուն է այս գործի համար։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Is a palazzo a good home for all this?",
+          "it": "Un palazzo è una buona casa per tutto questo?",
+          "hy": "Պալացցոն լա՞վ տուն է այս ամենի համար։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "For six months. Then it packs its bags, like everyone.",
+          "it": "Per sei mesi. Poi fa le valigie, come tutti.",
+          "hy": "Վեց ամսով։ Հետո ճամպրուկները կհավաքի, ինչպես բոլորը։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "What we carry",
+      "it": "Quello che ci si porta",
+      "hy": "Ինչ ենք մեզ հետ տանում"
+     },
+     "them": {
+      "en": "It’s about what people carry with them, and build again somewhere new.",
+      "it": "Parla di ciò che ci si porta dietro e si ricostruisce altrove.",
+      "hy": "Խոսքն այն մասին է, թե մարդիկ ինչ են իրենց հետ տանում ու նորից կառուցում այլ տեղ։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "What did you pack for Venice?",
+        "it": "Cosa hai messo in valigia per Venezia?",
+        "hy": "Վենետիկի համար ի՞նչ եք վերցրել։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "And you, what did you pack for Venice?",
+          "it": "E tu, cosa hai portato a Venezia?",
+          "hy": "Իսկ դուք ի՞նչ եք բերել Վենետիկ։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Coffee, my own cup, and the keys to a door far away.",
+          "it": "Caffè, la mia tazza e le chiavi di una porta lontana.",
+          "hy": "Սուրճ, իմ բաժակը և հեռավոր մի դռան բանալիները։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "I know those keys.",
+          "it": "Le conosco, quelle chiavi.",
+          "hy": "Ծանոթ բանալիներ են։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "What comes out of the box first?",
+        "it": "Cosa esce per primo dagli scatoloni?",
+        "hy": "Արկղերից առաջինն ի՞նչ են հանում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "In a new flat, what gets unpacked first?",
+          "it": "In una casa nuova, cosa si disfa per primo?",
+          "hy": "Նոր բնակարանում առաջինն ի՞նչ են դասավորում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "The photographs. Before the plates, before the curtains.",
+          "it": "Le fotografie. Prima dei piatti, prima delle tende.",
+          "hy": "Լուսանկարները։ Ափսեներից առաջ, վարագույրներից առաջ։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Is it always the same things?",
+        "it": "Sono sempre le stesse cose?",
+        "hy": "Միշտ նույն բաներն ե՞ն։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Do people always carry the same few things?",
+          "it": "Ci si porta sempre le stesse poche cose?",
+          "hy": "Մարդիկ միշտ նույն մի քանի բանն են տանո՞ւմ։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "A lamp, a rug, a recipe. The sofa usually stays behind.",
+          "it": "Una lampada, un tappeto, una ricetta. Il divano di solito resta.",
+          "hy": "Մի լամպ, մի գորգ, մի բաղադրատոմս։ Բազմոցը սովորաբար մնում է։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Sofas are bad travellers.",
+          "it": "I divani viaggiano male.",
+          "hy": "Բազմոցները վատ ճամփորդներ են։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "Where you are from",
+      "it": "Di dove sei",
+      "hy": "Որտեղից եք"
+     },
+     "them": {
+      "en": "I ask everyone where they’re from. Then where their kitchen is.",
+      "it": "Chiedo a tutti di dove sono. Poi dov’è la loro cucina.",
+      "hy": "Բոլորին հարցնում եմ՝ որտեղից են։ Հետո՝ որտեղ է նրանց խոհանոցը։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "Our kitchen is a plaster studio.",
+        "it": "La nostra cucina è un laboratorio di gesso.",
+        "hy": "Մեր խոհանոցը գիպսի արհեստանոց է։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Our kitchen is a plaster studio. Same kettle, though.",
+          "it": "La nostra cucina è un laboratorio di gesso. Il bollitore è lo stesso.",
+          "hy": "Մեր խոհանոցը գիպսի արհեստանոց է։ Թեյնիկը, սակայն, նույնն է։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Then you’re home. A kettle settles it.",
+          "it": "Allora siete a casa. Decide il bollitore.",
+          "hy": "Ուրեմն տանն եք։ Թեյնիկն է որոշում։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "And what do you answer?",
+        "it": "E tu cosa rispondi?",
+        "hy": "Իսկ դուք ի՞նչ եք պատասխանում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "And when people ask you?",
+          "it": "E quando lo chiedono a te?",
+          "hy": "Իսկ երբ ձեզ են հարցնում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Depends on the day. Today: from this room.",
+          "it": "Dipende dal giorno. Oggi: da questa stanza.",
+          "hy": "Կախված է օրից։ Այսօր՝ այս սենյակից։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Do visitors tell you about home?",
+        "it": "I visitatori ti raccontano casa loro?",
+        "hy": "Այցելուներն իրենց տան մասին պատմո՞ւմ են։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Do visitors end up telling you about home?",
+          "it": "I visitatori finiscono per raccontarti casa loro?",
+          "hy": "Այցելուները վերջում ձեզ իրենց տան մասին պատմո՞ւմ են։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Always. I know so many sofas by heart now.",
+          "it": "Sempre. Ormai so a memoria tantissimi divani.",
+          "hy": "Միշտ։ Հիմա արդեն այնքա՜ն բազմոց գիտեմ անգիր։"
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "close": [
+    [
+     "them",
+     {
+      "en": "Come back when you miss somewhere. The books will be here.",
+      "it": "Tornate quando vi manca un posto. I libri saranno qui.",
+      "hy": "Եկեք, երբ մի տեղ կարոտեք։ Գրքերն այստեղ կլինեն։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We will. Thank you for having us.",
+      "it": "Torneremo. Grazie dell’ospitalità.",
+      "hy": "Կգանք։ Շնորհակալություն հյուրընկալության համար։"
+     }
+    ]
+   ]
+  }
+ ]
+}

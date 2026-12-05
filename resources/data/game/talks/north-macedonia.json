@@ -649,7 +649,7 @@
     },
     "friends": {
      "en": "You lost. But you listened to the crinkle. Friends.",
-     "it": "Avete perso. Ma avete ascoltato il fruscio. Amici.",
+     "it": "Avete perso. Ma avete ascoltato il fruscio. Amicizia.",
      "hy": "Պարտվեցիք։ Բայց խշշոցին ականջ դրեցիք։ Ընկերներ ենք։"
     },
     "cold": {
@@ -1059,7 +1059,7 @@
         "them",
         {
          "en": "Cold? I’m surrounded by blankets. You only had to ask.",
-         "it": "Freddo? Sono circondato di coperte. Bastava chiedere.",
+         "it": "Freddo? Ho coperte ovunque. Bastava chiedere.",
          "hy": "Ցո՞ւրտ։ Շրջապատված եմ ծածկոցներով։ Բավական էր խնդրել։"
         }
        ]
@@ -1871,7 +1871,7 @@
     },
     "friends": {
      "en": "You lost. But you didn’t ask what’s underneath. Friends.",
-     "it": "Avete perso. Ma non avete chiesto cosa c’è sotto. Amici.",
+     "it": "Avete perso. Ma non avete chiesto cosa c’è sotto. Amicizia.",
      "hy": "Պարտվեցիք։ Բայց չհարցրիք, թե տակն ինչ կա։ Ընկերներ ենք։"
     },
     "cold": {

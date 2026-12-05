@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- The Deer (Ukraine, 2026), as a paper cutout. By the Giardini gate a parked truck's crane holds the grey concrete
+     deer, faceted like folded paper, in orange lifting straps; it hangs very still and turns a hair in the lagoon
+     wind; clouds pass, a gull glides by and thinks about landing. The paving below stays plain. One 12 s loop. -->
+<defs>
+  <filter id="ukr-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <linearGradient id="ukr-s" x2="0" y2="1"><stop offset="0" stop-color="#d9e2e6"/><stop offset="1" stop-color="#f1ede4"/></linearGradient>
+  <style>
+    .ukr-e { stroke: #fffcf5; stroke-width: 1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    @media (prefers-reduced-motion: no-preference) {
+      .ukr-deer { transform-origin: 204px 30px; animation: ukr-turn 12s ease-in-out infinite; }
+      .ukr-cl { animation: ukr-cl 12s linear infinite; }
+      .ukr-gull { animation: ukr-gull 12s ease-in-out infinite; }
+    }
+    @keyframes ukr-turn { 0%, 100% { transform: rotate(-.8deg); } 50% { transform: rotate(.8deg); } }
+    @keyframes ukr-cl { from { transform: translateX(0); } to { transform: translateX(-40px); } }
+    @keyframes ukr-gull { 0% { transform: translate(-30px, 6px); opacity: 0; } 10% { opacity: 1; } 45% { transform: translate(150px, -4px); } 55% { transform: translate(170px, 2px); } 90% { opacity: 1; } 100% { transform: translate(360px, -10px); opacity: 0; } }
+  </style>
+</defs>
+<!-- back: sky, clouds, the trees of the Giardini and the gate -->
+<rect width="320" height="180" fill="url(#ukr-s)"/>
+<g class="ukr-cl" fill="#fffcf5" opacity=".9">
+  <path d="M30 30c2-8 14-10 18-4 4-6 16-4 16 4z"/><path d="M118 16c2-6 12-8 16-2 4-4 12-2 12 2z"/><path d="M262 36c2-8 14-10 18-4 4-6 16-4 16 4z"/><path d="M330 22c2-6 12-8 16-2 4-4 12-2 12 2z"/>
+</g>
+<g filter="url(#ukr-p)" fill="#4f6b4a" class="ukr-e">
+  <path d="M-4 96c4-16 20-22 30-14 6-12 24-14 32-2 6-8 18-6 22 2v46H-4z"/>
+  <path d="M150 100c4-14 20-18 28-10 8-12 26-12 32 0 8-10 26-8 30 2 8-8 24-6 28 4 8-6 22-2 24 6 8-2 14 2 16 6v20H150z"/>
+</g>
+<g filter="url(#ukr-p)">
+  <path d="M248 84h10v44h-10zM300 84h10v44h-10z" fill="#ece6d8" class="ukr-e"/>
+  <path d="M258 100h42M258 108h42M258 116h42M266 98v30M276 98v30M286 98v30M294 98v30" stroke="#3b3a38" stroke-width="1.2"/>
+</g>
+<!-- the paving of the riva -->
+<rect y="126" width="320" height="54" fill="#cfc8ba"/>
+<path d="M0 140h320M0 158h320" stroke="#c2baab" stroke-width=".8"/>
+<!-- a lamp post on the riva and the crane's outrigger feet -->
+<g filter="url(#ukr-p)">
+  <path d="M154 128V70h3v58z" fill="#3b3a38"/>
+  <path d="M148 66h15l-3 6h-9z" fill="#3b3a38" class="ukr-e"/>
+  <path d="M60 116l-14 10h-8v4h16l12-12zM70 116l12 10h8v4H74l-10-12z" fill="#4a4d52"/>
+</g>
+<!-- the truck -->
+<g filter="url(#ukr-p)">
+  <path d="M48 108h88v16H48z" fill="#5f6266" class="ukr-e"/>
+  <path d="M14 126V98c0-4 4-8 8-8h22c4 0 6 2 6 6v30z" fill="#f1efe9" class="ukr-e"/>
+  <path d="M18 104c0-4 2-8 6-8h14v12H18z" fill="#9fb3bd"/>
+  <path d="M10 120h44v6H10z" fill="#4a4d52" class="ukr-e"/>
+  <path d="M12 98h3v8h-3z" fill="#3b3a38"/>
+  <path d="M100 108v-6h30v6" fill="none" stroke="#4a4d52" stroke-width="2"/>
+  <path d="M136 122l14 6h-6l-12-4zM46 122l-6 6h6l4-4z" fill="#4a4d52"/>
+</g>
+<g fill="#2b2b2d" stroke="#fffcf5" stroke-width="1" vector-effect="non-scaling-stroke"><circle cx="30" cy="127" r="6"/><circle cx="84" cy="127" r="6"/><circle cx="116" cy="127" r="6"/></g>
+<g fill="#9a9a96"><circle cx="30" cy="127" r="2"/><circle cx="84" cy="127" r="2"/><circle cx="116" cy="127" r="2"/></g>
+<!-- the crane: column, boom, jib -->
+<g filter="url(#ukr-p)" fill="#e9e7e1" class="ukr-e">
+  <path d="M56 108V88h12v20z"/>
+  <path d="M60 92l78-68 6 6-78 68z"/>
+  <path d="M138 22l66-4 1 7-66 4z"/>
+</g>
+<path d="M70 92l40-36" stroke="#8c8f92" stroke-width="3" stroke-linecap="round"/>
+<path d="M204 24v12" stroke="#3b3a38" stroke-width="1.4"/>
+<!-- the deer in its straps -->
+<g class="ukr-deer">
+  <path d="M202 36h5v4h-5z" fill="#3b3a38"/>
+  <path d="M204 40l-20 32M205 40l18 30" stroke="#f28c28" stroke-width="3" stroke-linecap="round"/>
+  <g filter="url(#ukr-p)">
+    <path d="M176 72l20-4 4 28h-16l-12-10z" fill="#9a9a98"/>
+    <path d="M196 68l34-2-14 30h-16z" fill="#b6b6b2"/>
+    <path d="M230 66l6 20-14 10h-6z" fill="#7d7d7b"/>
+    <path d="M226 68l10-24 10 2-8 26z" fill="#a8a8a4"/>
+    <path d="M234 46l14-4 12 8-4 5-16 1z" fill="#8d8d8b"/>
+    <path d="M248 42l12 8-4 5z" fill="#a3a3a0"/>
+    <path d="M236 44l-6-6 8 2z" fill="#7d7d7b"/>
+    <path d="M182 90l4 0 2 30h-4zM192 94h4l-1 26h-4zM218 94h4l2 26h-4zM226 90l4 0 1 28h-4z" fill="#858583"/>
+  </g>
+  <path d="M241 43l-5-12-6-6M236 31l-7-1M238 36l3-9M245 42l3-13 7-6M248 29l-3-7M250 34l7-3" fill="none" stroke="#6f6f6d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M188 70l3 28M218 67l-3 30" stroke="#f28c28" stroke-width="4"/>
+  <path d="M176 72l20-4 34-2 6 20-14 10h-38l-12-10zM196 68l4 28M216 96l14-30" fill="none" stroke="#fffcf5" stroke-width=".6" vector-effect="non-scaling-stroke"/>
+</g>
+<!-- a gull -->
+<path class="ukr-gull" d="M0 50c3-3 6-3 8 0 2-3 5-3 8 0" fill="none" stroke="#3b3a38" stroke-width="1.4" stroke-linecap="round"/>
+</svg>

@@ -318,7 +318,7 @@
         "them",
         {
          "en": "Humble? I'm furious. Politely. There's a difference.",
-         "it": "Umile? Sono furiosa. Con garbo. C'è differenza.",
+         "it": "Umile? Sono una furia. Con garbo. C'è differenza.",
          "hy": "Համե՞ստ։ Կատաղած եմ։ Քաղաքավարի։ Տարբերություն կա։"
         }
        ]
@@ -330,7 +330,7 @@
         "us",
         {
          "en": "Less ego. In Venice. In opening week. Brave.",
-         "it": "Meno ego. A Venezia. Nella settimana d'apertura. Coraggiosa.",
+         "it": "Meno ego. A Venezia. Nella settimana d'apertura. Che coraggio.",
          "hy": "Ավելի քիչ էգո։ Վենետիկում։ Բացման շաբաթին։ Համարձակ է։"
         }
        ],
@@ -673,7 +673,7 @@
     },
     "friends": {
      "en": "You lost. But you asked about the weavers. Friends.",
-     "it": "Avete perso. Ma avete chiesto delle tessitrici. Amici.",
+     "it": "Avete perso. Ma avete chiesto delle tessitrici. Amicizia.",
      "hy": "Պարտվեցիք։ Բայց ջուլհակների մասին հարցրիք։ Ընկերներ ենք։"
     },
     "cold": {
@@ -1324,7 +1324,7 @@
     },
     "friends": {
      "en": "You lost. But you looked closer. Friends.",
-     "it": "Avete perso. Ma avete guardato da vicino. Amici.",
+     "it": "Avete perso. Ma avete guardato da vicino. Pace fatta.",
      "hy": "Պարտվեցիք։ Բայց ավելի մոտիկից նայեցիք։ Ընկերներ ենք։"
     },
     "cold": {
@@ -1666,7 +1666,7 @@
         "them",
         {
          "en": "An artist. One of many. Read the wall. All of it.",
-         "it": "Un'artista. Una delle tante. Leggete il muro. Tutto.",
+         "it": "Artista, sì. Tra tante mani. Leggete il muro. Tutto.",
          "hy": "Արվեստագետներից մեկը։ Շատերից մեկը։ Պատը կարդացեք։ Ամբողջը։"
         }
        ]
@@ -1908,7 +1908,7 @@
         "them",
         {
          "en": "Got sidelined. I know. I'm still angry about it.",
-         "it": "Fu messo da parte. Lo so. Sono ancora arrabbiata.",
+         "it": "Fu messo da parte. Lo so. Mi fa ancora rabbia.",
          "hy": "Մի կողմ քաշվեց։ Գիտեմ։ Դեռ բարկացած եմ։"
         }
        ]
@@ -1975,7 +1975,7 @@
     },
     "friends": {
      "en": "You lost. But you said 'ours'. Friends.",
-     "it": "Avete perso. Ma avete detto 'nostro'. Amici.",
+     "it": "Avete perso. Ma avete detto 'nostro'. Amicizia.",
      "hy": "Պարտվեցիք։ Բայց ասացիք՝ «մերը»։ Ընկերներ ենք։"
     },
     "cold": {

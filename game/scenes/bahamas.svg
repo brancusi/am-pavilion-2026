@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- In Another Man's Yard (Bahamas, 2026), as a paper cutout. A whitewashed room at San Trovaso: along the back
+     wall hangs the long painted Junkanoo procession on loose, unstretched canvas panels, its bright figures and
+     drums stepping in a wave; below it stand the cardboard-and-wood oars, a rudder, a wheel and a wheelbarrow,
+     with a rail of cut costume strips swaying by the door. Cardboard brown, orange, aquamarine, yellow. One 12 s
+     loop. -->
+<defs>
+  <filter id="bh-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <style>
+    .bh-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .bh-k { stroke: #7a5a36; stroke-width: .8; fill: none; }
+    @media (prefers-reduced-motion: no-preference) {
+      .bh-step { transform-box: fill-box; transform-origin: 50% 100%; animation: bh-step 12s ease-in-out infinite; }
+      .bh-sway { transform-origin: 30px 84px; animation: bh-sway 12s ease-in-out infinite; }
+      .bh-whl { transform-box: fill-box; transform-origin: 50% 50%; animation: bh-whl 12s ease-in-out infinite; }
+      .bh-cv { animation: bh-cv 12s ease-in-out infinite; }
+    }
+    @keyframes bh-step { 0%, 100% { transform: translateY(0); } 10% { transform: translateY(-2.4px) rotate(-3deg); } 20% { transform: translateY(0); } 30% { transform: translateY(-2.4px) rotate(3deg); } 40%, 90% { transform: translateY(0); } }
+    @keyframes bh-sway { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(4deg); } 50% { transform: rotate(-2deg); } 75% { transform: rotate(3deg); } }
+    @keyframes bh-whl { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(40deg); } }
+    @keyframes bh-cv { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(.8px); } }
+  </style>
+</defs>
+<!-- back: whitewashed wall and beams -->
+<rect width="320" height="180" fill="#efe8dc"/>
+<path d="M0 0h320v8H0z" fill="#8a6a48"/>
+<path d="M40 8v4M120 8v4M200 8v4M280 8v4" stroke="#8a6a48" stroke-width="6"/>
+<!-- the floor -->
+<rect y="128" width="320" height="52" fill="#b9a68a"/>
+<path d="M0 138h320M0 152h320M0 168h320" stroke="#a8957a" stroke-width=".8"/>
+<!-- the long procession on loose canvas panels -->
+<g filter="url(#bh-p)" class="bh-cv">
+  <path d="M18 16h284v3H18z" fill="#6E6E6E"/>
+  <path class="bh-e" fill="#f3ead6" d="M20 19h27v58c-6 2-20 2-27 0zM48 19h27v59c-7 1-20 1-27-1zM76 19h27v58c-6 2-20 2-27 0zM104 19h27v59c-7 1-20 1-27-1zM132 19h27v58c-6 2-20 2-27 0zM160 19h27v59c-7 1-20 1-27-1zM188 19h27v58c-6 2-20 2-27 0zM216 19h27v59c-7 1-20 1-27-1zM244 19h27v58c-6 2-20 2-27 0zM272 19h28v59c-7 1-21 1-28-1z"/>
+  <path d="M20 58c40-6 80 4 140-2s100 6 140 0v18H20z" fill="#00A3AD" opacity=".35"/>
+  <g stroke="#6E6E6E" stroke-width=".6" opacity=".45"><path d="M26 20v54M58 20v50M90 20v52M118 20v48M146 20v54M174 20v50M202 20v52M230 20v48M258 20v54M286 20v50"/></g>
+</g>
+<!-- the procession: dancers, drums, bright headpieces, stepping one after another -->
+<g filter="url(#bh-p)">
+  <g class="bh-step"><circle cx="32" cy="36" r="5" fill="#F26B1D"/><path d="M26 68l3-24h6l3 24z" fill="#FFD21F"/><path d="M28 30l4-8 4 8z" fill="#00A3AD"/></g>
+  <g class="bh-step" style="animation-delay:-.6s"><circle cx="62" cy="40" r="4.4" fill="#5a3a26"/><path d="M56 68l2-22h8l2 22z" fill="#F26B1D"/><circle cx="70" cy="56" r="6" fill="#B08A5B" stroke="#6E6E6E" stroke-width=".8"/></g>
+  <g class="bh-step" style="animation-delay:-1.2s"><circle cx="90" cy="34" r="5" fill="#5a3a26"/><path d="M84 68l3-26h6l3 26z" fill="#00A3AD"/><path d="M80 30c6-12 14-12 20 0z" fill="#FFD21F"/></g>
+  <g class="bh-step" style="animation-delay:-1.8s"><circle cx="118" cy="40" r="4.4" fill="#F26B1D"/><path d="M112 68l2-22h8l2 22z" fill="#FFD21F"/><path d="M106 54l-6-8M130 54l6-8" stroke="#F26B1D" stroke-width="2" stroke-linecap="round"/></g>
+  <g class="bh-step" style="animation-delay:-2.4s"><circle cx="146" cy="36" r="5" fill="#5a3a26"/><path d="M140 68l3-24h6l3 24z" fill="#F26B1D"/><circle cx="154" cy="58" r="6" fill="#FFD21F" stroke="#6E6E6E" stroke-width=".8"/></g>
+  <g class="bh-step" style="animation-delay:-3s"><circle cx="174" cy="38" r="4.6" fill="#5a3a26"/><path d="M168 68l2-24h8l2 24z" fill="#00A3AD"/><path d="M164 32l10-12 10 12z" fill="#F26B1D"/></g>
+  <g class="bh-step" style="animation-delay:-3.6s"><circle cx="202" cy="36" r="5" fill="#F26B1D"/><path d="M196 68l3-24h6l3 24z" fill="#FFD21F"/><circle cx="210" cy="56" r="6" fill="#B08A5B" stroke="#6E6E6E" stroke-width=".8"/></g>
+  <g class="bh-step" style="animation-delay:-4.2s"><circle cx="230" cy="40" r="4.4" fill="#5a3a26"/><path d="M224 68l2-22h8l2 22z" fill="#F26B1D"/><path d="M220 34c6-10 14-10 20 0z" fill="#00A3AD"/></g>
+  <g class="bh-step" style="animation-delay:-4.8s"><circle cx="258" cy="36" r="5" fill="#5a3a26"/><path d="M252 68l3-24h6l3 24z" fill="#00A3AD"/><path d="M246 52l-6-6M270 52l6-6" stroke="#FFD21F" stroke-width="2" stroke-linecap="round"/></g>
+  <g class="bh-step" style="animation-delay:-5.4s"><circle cx="286" cy="38" r="4.6" fill="#F26B1D"/><path d="M280 68l2-24h8l2 24z" fill="#FFD21F"/><circle cx="294" cy="58" r="6" fill="#FFD21F" stroke="#6E6E6E" stroke-width=".8"/></g>
+</g>
+<!-- the rail of cut costume strips -->
+<g filter="url(#bh-p)">
+  <path d="M10 84h40" stroke="#6E6E6E" stroke-width="2"/>
+  <g class="bh-sway">
+    <path d="M12 84h4v34h-4zM18 84h4v30h-4zM24 84h4v36h-4zM30 84h4v28h-4zM36 84h4v34h-4zM42 84h4v30h-4z" fill="#F26B1D"/>
+    <path d="M15 84h3v26h-3zM27 84h3v30h-3zM39 84h3v24h-3z" fill="#FFD21F"/>
+    <path d="M21 84h3v32h-3zM33 84h3v26h-3zM45 84h3v32h-3z" fill="#00A3AD"/>
+  </g>
+</g>
+<!-- the cardboard-and-wood things: oars, a rudder, a wheel, a wheelbarrow -->
+<g filter="url(#bh-p)">
+  <path class="bh-e" d="M70 128l14-46h4l-12 46z" fill="#B08A5B"/>
+  <path class="bh-e" d="M80 96l6-14c3-2 7-2 8 2l-6 16z" fill="#c9a777"/>
+  <path class="bh-e" d="M86 128l18-50h4l-16 50z" fill="#a07a4c"/>
+  <path class="bh-e" d="M100 92l6-16c3-2 7-1 7 3l-6 17z" fill="#B08A5B"/>
+  <path class="bh-k" d="M76 118l4-12M92 116l4-12"/>
+  <path class="bh-e" d="M122 128v-38h6l14 10v28z" fill="#B08A5B"/>
+  <path class="bh-k" d="M126 96h10M126 106h14M126 116h14"/>
+  <path d="M120 92h10" stroke="#5a3a22" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g filter="url(#bh-p)">
+  <path class="bh-e" d="M196 108l70-4 8 14-12 8h-56z" fill="#B08A5B"/>
+  <path class="bh-k" d="M206 112h56M210 118h48"/>
+  <path d="M262 112l28 4M262 118l30 2" stroke="#8a6a48" stroke-width="3" stroke-linecap="round"/>
+  <path d="M210 126l-4 4M254 126l4 4" stroke="#8a6a48" stroke-width="2.4"/>
+  <g class="bh-whl"><circle cx="196" cy="118" r="10" fill="#c9a777" class="bh-e"/><path d="M186 118h20M196 108v20M189 111l14 14M203 111l-14 14" stroke="#7a5a36" stroke-width="1"/><circle cx="196" cy="118" r="2.4" fill="#5a3a22"/></g>
+</g>
+<g filter="url(#bh-p)">
+  <g class="bh-whl" style="animation-delay:-6s"><circle cx="160" cy="110" r="16" fill="#B08A5B" class="bh-e"/><circle cx="160" cy="110" r="11" fill="#c9a777"/><path d="M149 110h22M160 99v22M152 102l16 16M168 102l-16 16" stroke="#7a5a36" stroke-width="1.2"/><circle cx="160" cy="110" r="3" fill="#5a3a22"/></g>
+  <path d="M148 126h24v2h-24z" fill="#8a6a48"/>
+</g>
+<g filter="url(#bh-p)">
+  <path class="bh-e" d="M290 128l-8-40h4l10 40z" fill="#a07a4c"/>
+  <path class="bh-e" d="M280 92l-4-14c1-3 5-4 7-1l4 15z" fill="#c9a777"/>
+</g>
+</svg>

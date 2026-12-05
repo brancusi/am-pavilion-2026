@@ -1316,7 +1316,7 @@
     },
     "friends": {
      "en": "You lost. But you listened to the names. Friends.",
-     "it": "Avete perso. Ma avete ascoltato i nomi. Amici.",
+     "it": "Avete perso. Ma avete ascoltato i nomi. Amicizia.",
      "hy": "Պարտվեցիք։ Բայց անունները լսեցիք։ Ընկերներ ենք։"
     },
     "cold": {
@@ -1482,7 +1482,7 @@
         "them",
         {
          "en": "Yes! The hall remembers cloth. It sighed when we came in.",
-         "it": "Sì! La sala ricorda la stoffa. Ha sospirato quando siamo entrati.",
+         "it": "Sì! La sala ricorda la stoffa. Ha sospirato al nostro arrivo.",
          "hy": "Այո՜։ Սրահը հիշում է կտորը։ Մեր մտնելիս հառաչեց։"
         }
        ],

@@ -560,7 +560,7 @@
         "them",
         {
          "en": "It died first. Then I showed up. Order matters.",
-         "it": "È morto prima. Poi sono arrivato io. L'ordine conta.",
+         "it": "È morto prima. Poi il mio arrivo. L'ordine conta.",
          "hy": "Նախ մեռավ։ Հետո ես եկա։ Հերթականությունը կարևոր է։"
         }
        ]
@@ -572,7 +572,7 @@
         "us",
         {
          "en": "Venice stands on wooden piles. You brought it more wood. Polite.",
-         "it": "Venezia sta su pali di legno. Le avete portato altro legno. Educati.",
+         "it": "Venezia sta su pali di legno. Le avete portato altro legno. Che educazione.",
          "hy": "Վենետիկը փայտե ցցերի վրա է կանգնած։ Դուք ավելի շատ փայտ բերեցիք։ Քաղաքավարի է։"
         }
        ],
@@ -673,7 +673,7 @@
     },
     "friends": {
      "en": "You lost. Good hands, though. Friends.",
-     "it": "Avete perso. Ma buone mani. Amici.",
+     "it": "Avete perso. Ma buone mani. Amicizia.",
      "hy": "Պարտվեցիք։ Բայց լավ ձեռքեր։ Ընկերներ ենք։"
     },
     "cold": {
@@ -1324,7 +1324,7 @@
     },
     "friends": {
      "en": "You lost. But you'd do the last inch. Friends.",
-     "it": "Avete perso. Ma l'ultimo centimetro lo fareste. Amici.",
+     "it": "Avete perso. Ma l'ultimo centimetro lo fareste. Amicizia.",
      "hy": "Պարտվեցիք։ Բայց վերջին մատնաչափը կանեիք։ Ընկերներ ենք։"
     },
     "cold": {
@@ -1975,7 +1975,7 @@
     },
     "friends": {
      "en": "You lost. But you didn't say concept. Friends.",
-     "it": "Avete perso. Ma non avete detto concetto. Amici.",
+     "it": "Avete perso. Ma non avete detto concetto. Amicizia.",
      "hy": "Պարտվեցիք։ Բայց «հայեցակարգ» չասացիք։ Ընկերներ ենք։"
     },
     "cold": {

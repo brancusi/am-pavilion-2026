@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Seize the Fire! (DR Congo, 2026), as a paper cutout. The old monks' refectory as a pavilion-forge: dark beams,
+     tall windows, a warm forge glow that swells and settles. In the middle, the grey industrial frame with the air
+     mattress, and on it three soft forms built of matchsticks, rising and falling as it breathes. A tapestry on the
+     left; on the right a lamp-smoke painting and blown glass holding dark volcanic sand. One 12 s loop. -->
+<defs>
+  <filter id="dc-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".4"/></filter>
+  <filter id="dc-s" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.4"/></filter>
+  <radialGradient id="dc-glow" cx=".5" cy=".75" r=".6"><stop offset="0" stop-color="#E8551E" stop-opacity=".75"/><stop offset=".55" stop-color="#B87333" stop-opacity=".25"/><stop offset="1" stop-color="#B87333" stop-opacity="0"/></radialGradient>
+  <pattern id="dc-m" width="6" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-20)">
+    <rect width="6" height="10" fill="#a87a46"/>
+    <path d="M1.5 2v7.4M4.5 .6v7.4" stroke="#f0dcae" stroke-width="1.3"/>
+    <circle cx="1.5" cy="1.6" r="1.1" fill="#E8551E"/><circle cx="4.5" cy="8.4" r="1.1" fill="#c43d12"/>
+  </pattern>
+  <style>
+    .dc-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .dc-br { transform-origin: 160px 121px; }
+    @media (prefers-reduced-motion: no-preference) {
+      .dc-br { animation: dc-breathe 4s ease-in-out infinite; }
+      .dc-gl { animation: dc-glow 12s ease-in-out infinite; }
+      .dc-sm { animation: dc-smoke 12s ease-in-out infinite; }
+    }
+    @keyframes dc-breathe { 0%, 100% { transform: scale(1, 1); } 45% { transform: scale(1.015, 1.12); } }
+    @keyframes dc-glow { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+    @keyframes dc-smoke { 0%, 100% { transform: translateY(0); opacity: .75; } 50% { transform: translateY(-2px); opacity: .95; } }
+  </style>
+</defs>
+<!-- back: the refectory wall, the beams, the tall windows -->
+<rect width="320" height="180" fill="#3d3632"/>
+<rect class="dc-gl" width="320" height="180" fill="url(#dc-glow)"/>
+<g filter="url(#dc-p)">
+  <rect x="-2" y="-2" width="324" height="14" fill="#1E1E1E" class="dc-e"/>
+  <path d="M0 12h320" stroke="#6b4a30" stroke-width="3"/>
+  <path d="M30 12v6M80 12v6M130 12v6M190 12v6M240 12v6M290 12v6" stroke="#1E1E1E" stroke-width="7"/>
+</g>
+<g filter="url(#dc-p)" fill="#FFC145" opacity=".55">
+  <path d="M108 70V36c0-8 5-14 10-14s10 6 10 14v34z"/>
+  <path d="M192 70V36c0-8 5-14 10-14s10 6 10 14v34z"/>
+</g>
+<path d="M118 22v48M202 22v48" stroke="#3d3632" stroke-width="1.4"/>
+<!-- the tapestry -->
+<g filter="url(#dc-p)">
+  <path d="M18 26h62v76H18z" fill="#B87333" class="dc-e"/>
+  <path d="M24 34h50v8H24zM24 50h50v4H24zM24 62h50v14H24zM24 84h50v6H24z" fill="#8a4f22"/>
+  <path d="M30 66h10v6H30zM48 66h10v6H48zM66 66h6v6h-6z" fill="#FFC145"/>
+  <path d="M24 46h50M24 58h50M24 80h50" stroke="#4A4A4A" stroke-width="1.4"/>
+  <path d="M20 102v5M26 102v5M32 102v5M38 102v5M44 102v5M50 102v5M56 102v5M62 102v5M68 102v5M74 102v5" stroke="#d29a62" stroke-width="1"/>
+</g>
+<!-- collages, small, between the windows -->
+<g filter="url(#dc-p)">
+  <rect x="140" y="34" width="18" height="24" fill="#e9dfcc" class="dc-e"/><rect x="162" y="30" width="18" height="28" fill="#e9dfcc" class="dc-e"/>
+  <path d="M143 38h12v8h-12z" fill="#4A4A4A"/><path d="M144 50h6v5h-6z" fill="#FFC145"/><path d="M165 34h12v6h-12z" fill="#B87333"/><path d="M166 44h4v4h-4zM172 44h4v4h-4zM166 50h4v4h-4z" fill="#FFC145"/>
+</g>
+<!-- the lamp-smoke painting -->
+<g filter="url(#dc-p)">
+  <rect x="238" y="28" width="58" height="46" fill="#e9dfcc" class="dc-e"/>
+</g>
+<g class="dc-sm" filter="url(#dc-s)" fill="none" stroke="#1E1E1E" stroke-linecap="round">
+  <path d="M250 70c8-6 0-14 8-20s2-12 10-16" stroke-width="4" opacity=".7"/>
+  <path d="M262 70c6-4 2-10 8-14s4-10 10-12M276 70c4-6 0-10 6-14" stroke-width="2.6" opacity=".5"/>
+</g>
+<!-- blown glass with volcanic sand, on its plinth -->
+<g filter="url(#dc-p)">
+  <path d="M262 128v-30h24v30z" fill="#4A4A4A" class="dc-e"/>
+  <path d="M269 98c-6-2-8-8-6-14 2-6 6-8 8-12v-4h6v4c2 4 6 6 8 12 2 6 0 12-6 14z" fill="#f6e2c2" fill-opacity=".35" stroke="#fffcf5" stroke-width=".8"/>
+  <path d="M265 90c4 2 14 2 18 0 0 4-2 7-5 8h-8c-3-1-5-4-5-8z" fill="#1E1E1E"/>
+  <path d="M268 80c1-2 2-3 3-4" stroke="#fffcf5" stroke-width="1" stroke-linecap="round"/>
+</g>
+<!-- the floor -->
+<rect y="128" width="320" height="52" fill="#2b2622"/>
+<path d="M0 140h320M0 156h320M60 128l-14 52M160 128v52M260 128l14 52" stroke="#3a332e" stroke-width=".8"/>
+<!-- the grey industrial frame, and the breathing mattress inside it -->
+<g filter="url(#dc-p)">
+  <path d="M100 128V74h120v54" fill="none" stroke="#8d8d8d" stroke-width="4"/>
+  <path d="M100 74l14 10h92l14-10M114 84v44M206 84v44M100 100h14M206 100h14" fill="none" stroke="#6a6a6a" stroke-width="2.4"/>
+</g>
+<g transform="translate(0 3)"><g class="dc-br" filter="url(#dc-p)">
+  <path d="M116 112c0-3 2-4 6-4h76c4 0 6 1 6 4v8c0 2-2 4-6 4h-76c-4 0-6-2-6-4z" fill="#c9cfd2" class="dc-e"/>
+  <path d="M128 109v14M144 109v14M160 109v14M176 109v14M192 109v14" stroke="#aab3b8" stroke-width=".8"/>
+  <path d="M126 110c2-10 10-16 22-16s20 4 24 10c2 2 2 4 0 6z" fill="url(#dc-m)" stroke="#7a5428" stroke-width=".6"/>
+  <path d="M168 110c2-6 8-10 14-10s12 4 12 10z" fill="url(#dc-m)" stroke="#7a5428" stroke-width=".6"/>
+  <path d="M182 110c2-5 6-8 10-8s8 3 9 8z" fill="url(#dc-m)" stroke="#7a5428" stroke-width=".6"/>
+</g></g>
+</svg>

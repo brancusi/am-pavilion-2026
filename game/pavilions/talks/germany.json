@@ -1,0 +1,1171 @@
+{
+ "id": "germany",
+ "version": 4,
+ "kind": "quiet",
+ "note": "Quiet visit. Them: the pavilion's front-desk clerk (a persona, not an artist): dry and precise, answers every compliment with a footnote, files every visit under 'temporary'. Talks only about the work as made things: the 1:1 trompe-l'oeil cladding of more than 3 million marble tesserae showing a Berlin housing block; the mint-green hall pushed to overload, the halved chairs hung as a frieze, the grey-and-black relief living room, a lamp and a bust laid out like finds; the spare metal side rooms and the ladybird shapes; buildings that are gone, as architecture; the title. The hall is the artist's completed work, spoken of as hers. Never: the artist's death, the building's history or the name carved on it, the GDR, riots, contract workers, the silhouette in the side rooms, politics. Humour only on tiles, chairs, mint, filing, and a show called Ruin that is swept every morning.",
+ "them": {
+  "avatar": "germany",
+  "name": {
+   "en": "The clerk",
+   "it": "L’archivista",
+   "hy": "Գործավարը"
+  },
+  "voice": 4,
+  "rate": 0.92
+ },
+ "where": {
+  "en": "On the German Pavilion’s steps, under the tiled front",
+  "it": "Sui gradini del padiglione tedesco, sotto la facciata di tessere",
+  "hy": "Գերմանիայի տաղավարի աստիճաններին՝ խճանկարե ճակատի տակ"
+ },
+ "paths": [
+  {
+   "id": "facade",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Good morning. Name, purpose of visit. A joke. Mostly.",
+      "it": "Buongiorno. Nome, motivo della visita. Scherzo. Più o meno.",
+      "hy": "Բարի լույս։ Անուն, այցի նպատակ։ Կատակում եմ։ Մասամբ։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We came to look at the front.",
+      "it": "Siamo venuti a guardare la facciata.",
+      "hy": "Եկել ենք ճակատին նայելու։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Then you are in the correct queue.",
+      "it": "Allora siete nella fila giusta.",
+      "hy": "Ուրեմն ճիշտ հերթում եք։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The mosaic",
+      "it": "Il mosaico",
+      "hy": "Խճանկարը"
+     },
+     "them": {
+      "en": "More than three million marble tesserae. Each one placed. I did not count them.",
+      "it": "Più di tre milioni di tessere di marmo. Ognuna posata. Non le ho contate io.",
+      "hy": "Երեք միլիոնից ավելի մարմարե խճաքար։ Ամեն մեկը՝ իր տեղում։ Ես չեմ հաշվել։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "How long did the laying take?",
+        "it": "Quanto ci è voluto a posarle?",
+        "hy": "Որքա՞ն տևեց շարելը։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Three million. How long did that take?",
+          "it": "Tre milioni. Quanto ci è voluto?",
+          "hy": "Երեք միլիո՞ն։ Որքա՞ն տևեց։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "The file says three million. On hours, the file is silent.",
+          "it": "La pratica dice tre milioni. Sulle ore, tace.",
+          "hy": "Թղթապանակում գրված է՝ երեք միլիոն։ Ժամերի մասին լռում է։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "A wise file.",
+          "it": "Pratica saggia.",
+          "hy": "Իմաստուն թղթապանակ է։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Where should I stand to see it?",
+        "it": "Da dove conviene guardarla?",
+        "hy": "Որտեղի՞ց նայեմ։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Where’s the best place to stand?",
+          "it": "Qual è il punto migliore per guardare?",
+          "hy": "Որտեղի՞ց է ավելի լավ երևում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Far back, it is a building. Up close, it is only stone.",
+          "it": "Da lontano è un palazzo. Da vicino, solo pietra.",
+          "hy": "Հեռվից՝ շենք է։ Մոտիկից՝ միայն քար։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "I’ll do both. Twice.",
+          "it": "Faccio tutti e due. Due volte.",
+          "hy": "Երկուսն էլ կանեմ։ Երկու անգամ։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Do people touch the tiles?",
+        "it": "La gente tocca le tessere?",
+        "hy": "Մարդիկ դիպչո՞ւմ են խճաքարերին։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Do people try to touch it?",
+          "it": "La gente prova a toccarla?",
+          "hy": "Մարդիկ փորձո՞ւմ են ձեռք տալ։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Daily. I have a form for that. It says: please don’t.",
+          "it": "Ogni giorno. Ho un modulo apposta. Dice: per favore, no.",
+          "hy": "Ամեն օր։ Դրա համար ձև ունեմ։ Գրված է՝ խնդրում ենք, մի՛ արեք։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Anyone who works plaster understands. We touch everything.",
+          "it": "Chi lavora il gesso capisce. Noi tocchiamo tutto.",
+          "hy": "Գիպսով աշխատողը կհասկանա։ Մենք ամեն ինչի ձեռք ենք տալիս։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "Trompe-l’oeil",
+      "it": "Trompe-l’oeil",
+      "hy": "Աչքի խաբկանքը"
+     },
+     "them": {
+      "en": "One to one. Windows, balconies, all of it flat. The eye does the rest.",
+      "it": "In scala uno a uno. Finestre, balconi, tutto piatto. L’occhio fa il resto.",
+      "hy": "Մեկը մեկին է։ Պատուհաններ, պատշգամբներ՝ բոլորը հարթ։ Մնացածը աչքն է անում։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "Does anyone try the wrong door?",
+        "it": "Qualcuno prova la porta sbagliata?",
+        "hy": "Որևէ մեկը սխալ դուռը փորձո՞ւմ է։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Has anyone tried to walk in the wrong door?",
+          "it": "Qualcuno ha provato a entrare dalla porta sbagliata?",
+          "hy": "Որևէ մեկը փորձե՞լ է սխալ դռնով մտնել։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "The real door is the one that opens. Footnote: only one does.",
+          "it": "Quella vera è quella che si apre. Nota: se ne apre una sola.",
+          "hy": "Իսկականը այն է, որ բացվում է։ Ծանոթագրություն՝ միայն մեկն է բացվում։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "A good rule for any building.",
+          "it": "Buona regola per ogni edificio.",
+          "hy": "Լավ կանոն է ցանկացած շենքի համար։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Up close, is there any depth?",
+        "it": "Da vicino, c’è profondità?",
+        "hy": "Մոտիկից խորություն կա՞։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Up close, is there any depth at all?",
+          "it": "Da vicino c’è un minimo di profondità?",
+          "hy": "Մոտիկից գոնե մի քիչ խորություն կա՞։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "None. Even the shadows are tiles.",
+          "it": "Nessuna. Anche le ombre sono tessere.",
+          "hy": "Ոչ մի։ Ստվերներն էլ են խճաքար։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Shadows that never move.",
+          "it": "Ombre che non si spostano mai.",
+          "hy": "Ստվերներ, որ երբեք չեն շարժվում։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "What do people say, stepping back?",
+        "it": "Cosa dicono, facendo un passo indietro?",
+        "hy": "Ի՞նչ են ասում՝ հետ քաշվելիս։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "What do people say when they step back?",
+          "it": "Cosa dice la gente quando si allontana?",
+          "hy": "Ի՞նչ են ասում մարդիկ, երբ հետ են քաշվում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "“Oh.” Then another step back. Then “oh” again.",
+          "it": "«Oh». Poi un altro passo indietro. Poi di nuovo «oh».",
+          "hy": "«Օ՜»։ Հետո ևս մի քայլ հետ։ Հետո նորից «օ՜»։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Two ohs. That’s a good front.",
+          "it": "Due «oh». È una bella facciata.",
+          "hy": "Երկու «օ՜»։ Լավ ճակատ է։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "The block",
+      "it": "Il caseggiato",
+      "hy": "Բնակելի շենքը"
+     },
+     "them": {
+      "en": "It shows a housing block in Berlin, where the artist grew up. Life-size.",
+      "it": "Mostra un caseggiato di Berlino, dove l’artista ha passato l’infanzia. A grandezza naturale.",
+      "hy": "Պատկերված է Բեռլինի մի բնակելի շենք, որտեղ մեծացել է արվեստագետը։ Բնական չափով։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "How does a block fit the front?",
+        "it": "Come ci sta un caseggiato lì?",
+        "hy": "Ինչպե՞ս է շենքը տեղավորվում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "How do you fit a block onto a front this size?",
+          "it": "Come si fa stare un caseggiato su una facciata così?",
+          "hy": "Ինչպե՞ս է շենքը տեղավորվում այսպիսի ճակատի վրա։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "One to one, the file says. The building agreed.",
+          "it": "Uno a uno, dice la pratica. L’edificio ha acconsentito.",
+          "hy": "Մեկը մեկին, ասում է թղթապանակը։ Շենքը համաձայնեց։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Buildings never agree with me.",
+          "it": "Con me gli edifici non acconsentono mai.",
+          "hy": "Ինձ հետ շենքերը երբեք համաձայն չեն։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Which window should I look at?",
+        "it": "Quale finestra devo guardare?",
+        "hy": "Ո՞ր պատուհանին նայեմ։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Is there one window I should look at?",
+          "it": "C’è una finestra in particolare da guardare?",
+          "hy": "Կա՞ մի պատուհան, որին արժե նայել։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Choose one. Then imagine a kettle behind it.",
+          "it": "Sceglietene una. Poi immaginate un bollitore dietro.",
+          "hy": "Մեկն ընտրեք։ Հետո պատկերացրեք, որ ետևում թեյնիկ կա։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "A kettle. Now it’s a home.",
+          "it": "Un bollitore. Adesso è una casa.",
+          "hy": "Թեյնի՜կ։ Հիմա արդեն տուն է։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Do you live in a block?",
+        "it": "Lei abita in un condominio?",
+        "hy": "Դուք բազմաբնակարան շենքո՞ւմ եք ապրում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Do you live in a block like that?",
+          "it": "Lei abita in un palazzo così?",
+          "hy": "Դուք նման շենքո՞ւմ եք ապրում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "My address is not part of the exhibition.",
+          "it": "Il mio indirizzo non fa parte della mostra.",
+          "hy": "Իմ հասցեն ցուցադրության մաս չէ։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Fair. Mine isn’t either.",
+          "it": "Giusto. Nemmeno il mio.",
+          "hy": "Արդարացի է։ Իմն էլ չէ։"
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "close": [
+    [
+     "them",
+     {
+      "en": "I’ve filed your visit under temporary. They all are.",
+      "it": "Ho archiviato la visita sotto «temporanea». Lo sono tutte.",
+      "hy": "Ձեր այցը գրանցեցի «ժամանակավոր» բաժնում։ Բոլորն էլ այդպիսին են։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We’ll come back for the tiles.",
+      "it": "Torniamo per le tessere.",
+      "hy": "Խճաքարերի համար կվերադառնանք։"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "hall",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Inside, please. Mind the chairs. There is only half of each.",
+      "it": "Dentro, prego. Attenzione alle sedie. Di ognuna c’è solo metà.",
+      "hy": "Ներս, խնդրեմ։ Զգույշ՝ աթոռներ։ Ամեն մեկից միայն կեսն է։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Half a chair. I can work with half.",
+      "it": "Mezza sedia. Con mezza ci lavoro.",
+      "hy": "Կես աթոռ։ Կեսով էլ կաշխատեմ։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "Mint green",
+      "it": "Verde menta",
+      "hy": "Անանուխի կանաչը"
+     },
+     "them": {
+      "en": "The artist made this hall an interior pushed to overload. Starting with the walls.",
+      "it": "L’artista ha fatto di questa sala un interno spinto al massimo. A partire dai muri.",
+      "hy": "Արվեստագետը այս սրահը դարձրել է ծայրահեղության հասցված ինտերիեր։ Սկսած պատերից։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "How many coats of green?",
+        "it": "Quante mani di verde?",
+        "hy": "Քանի՞ շերտ կանաչ։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "How many coats did the green take?",
+          "it": "Quante mani di verde ci sono volute?",
+          "hy": "Կանաչը քանի՞ շերտով են ներկել։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Not in my file. Enough that it hums.",
+          "it": "Non è nella mia pratica. Abbastanza da ronzare.",
+          "hy": "Իմ թղթապանակում չկա։ Այնքան, որ բզզում է։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Green that hums. I know that green.",
+          "it": "Un verde che ronza. Lo conosco.",
+          "hy": "Բզզացող կանաչ։ Ծանոթ է։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "What does it remind you of?",
+        "it": "A cosa Le fa pensare?",
+        "hy": "Ձեզ ի՞նչ է հիշեցնում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "What does this green remind you of?",
+          "it": "A cosa Le fa pensare questo verde?",
+          "hy": "Այս կանաչը ձեզ ի՞նչ է հիշեցնում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "A waiting room. A dentist. Every Monday.",
+          "it": "Una sala d’attesa. Un dentista. Ogni lunedì.",
+          "hy": "Սպասասրահ։ Ատամնաբույժ։ Ամեն երկուշաբթի։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "So it works.",
+          "it": "Quindi funziona.",
+          "hy": "Ուրեմն աշխատում է։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Do people stay long in here?",
+        "it": "La gente resta a lungo qui?",
+        "hy": "Մարդիկ երկա՞ր են մնում այստեղ։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Do people stay long in the green?",
+          "it": "La gente resta a lungo nel verde?",
+          "hy": "Մարդիկ երկա՞ր են մնում այս կանաչի մեջ։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Longer than they planned. I note it, every time.",
+          "it": "Più del previsto. Lo annoto, ogni volta.",
+          "hy": "Ավելի երկար, քան մտադիր էին։ Ամեն անգամ գրանցում եմ։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "We’ll be one of the notes.",
+          "it": "Saremo una delle note.",
+          "hy": "Մենք էլ գրառումներից մեկը կլինենք։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "The half-chairs",
+      "it": "Le mezze sedie",
+      "hy": "Կես աթոռները"
+     },
+     "them": {
+      "en": "Chairs, sliced in half, hung all round the hall. A frieze you can’t sit on.",
+      "it": "Sedie tagliate a metà, appese tutto intorno. Un fregio su cui non ci si siede.",
+      "hy": "Մեջտեղից կտրված աթոռներ՝ կախված սրահի շուրջբոլորը։ Ֆրիզ, որի վրա չես նստի։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "How do you cut a chair cleanly?",
+        "it": "Come si taglia una sedia di netto?",
+        "hy": "Ինչպե՞ս են աթոռը հավասար կտրում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "How do you cut a chair that clean?",
+          "it": "Come si taglia una sedia così netta?",
+          "hy": "Ինչպե՞ս են աթոռն այդքան հավասար կտրում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Carefully, I assume. The other halves are not my department.",
+          "it": "Con cura, immagino. Le altre metà non sono di mia competenza.",
+          "hy": "Զգուշությամբ, ենթադրում եմ։ Մյուս կեսերն իմ բաժինը չեն։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Every workshop has a pile like that.",
+          "it": "Ogni laboratorio ha un mucchio così.",
+          "hy": "Ամեն արհեստանոց այդպիսի մի կույտ ունի։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Where should I stand in here?",
+        "it": "Dove conviene mettersi qui?",
+        "hy": "Այստեղ որտե՞ղ կանգնեմ։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Where’s the place to stand in here?",
+          "it": "Qual è il punto giusto qui dentro?",
+          "hy": "Այստեղ ո՞րն է ճիշտ տեղը։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "The middle. Then turn slowly. They follow you round.",
+          "it": "Il centro. Poi girate piano. Vi seguono tutto intorno.",
+          "hy": "Մեջտեղը։ Հետո դանդաղ պտտվեք։ Նրանք ձեզ հետևում են։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "A waiting room that waits for you.",
+          "it": "Una sala d’attesa che aspetta te.",
+          "hy": "Սպասասրահ, որ քեզ է սպասում։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Does anyone try to sit?",
+        "it": "Qualcuno prova a sedersi?",
+        "hy": "Որևէ մեկը փորձո՞ւմ է նստել։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Has anyone tried to sit on one?",
+          "it": "Qualcuno ha provato a sedersi?",
+          "hy": "Որևէ մեկը փորձե՞լ է նստել։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Once a day, in their head. I can see it on their faces.",
+          "it": "Una volta al giorno, col pensiero. Lo vedo dalle facce.",
+          "hy": "Օրը մեկ անգամ՝ մտքում։ Դեմքերից եմ տեսնում։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Half a visitor, for half a chair.",
+          "it": "Mezzo visitatore per mezza sedia.",
+          "hy": "Կես այցելու՝ կես աթոռի համար։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "Finds",
+      "it": "I reperti",
+      "hy": "Գտածոները"
+     },
+     "them": {
+      "en": "A lamp, a bust, ordinary things, laid out like finds from a dig.",
+      "it": "Una lampada, un busto, cose comuni, disposte come reperti di uno scavo.",
+      "hy": "Լամպ, կիսանդրի, սովորական իրեր՝ դասավորված պեղումների գտածոների պես։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "How are they laid out?",
+        "it": "Come sono disposti?",
+        "hy": "Ինչպե՞ս են դասավորված։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "How are they laid out? By size?",
+          "it": "Come sono disposti? Per grandezza?",
+          "hy": "Ինչպե՞ս են դասավորված։ Ըստ չափի՞։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Like a dig. Spaced out, untouchable. You add the labels.",
+          "it": "Come uno scavo. Distanziati, intoccabili. Le etichette le mettete voi.",
+          "hy": "Պեղումների պես։ Իրարից հեռու, անձեռնմխելի։ Պիտակները դուք եք դնում։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "We lay out tools like that. Never on purpose.",
+          "it": "Noi disponiamo gli attrezzi così. Mai apposta.",
+          "hy": "Մենք էլ գործիքներն ենք այդպես շարում։ Երբեք դիտմամբ չէ։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "And the grey living room?",
+        "it": "E il soggiorno grigio?",
+        "hy": "Իսկ մոխրագույն հյուրասենյա՞կը։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "And the grey-and-black room, there?",
+          "it": "E la stanza grigia e nera, lì?",
+          "hy": "Իսկ այն մոխրագույն ու սև սենյա՞կը։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "A whole living room in relief, grey and black. Very tidy. Nobody home.",
+          "it": "Un intero soggiorno in rilievo, grigio e nero. In ordine. Nessuno in casa.",
+          "hy": "Մի ամբողջ հյուրասենյակ՝ ռելիեֆով, մոխրագույն ու սև։ Շատ կոկիկ։ Տանը մարդ չկա։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "The tidiest living room I’ve seen.",
+          "it": "Il soggiorno più in ordine che abbia mai visto.",
+          "hy": "Իմ տեսած ամենակոկիկ հյուրասենյակն է։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "What do people look at first?",
+        "it": "Cosa guardano per prima?",
+        "hy": "Մարդիկ առաջինը ինչի՞ն են նայում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "What do people look at first?",
+          "it": "Cosa guarda la gente per prima?",
+          "hy": "Մարդիկ առաջինը ինչի՞ն են նայում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "The lamp. Then they check whether it’s switched on.",
+          "it": "La lampada. Poi controllano se è accesa.",
+          "hy": "Լամպին։ Հետո ստուգում են՝ վառվա՞ծ է։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "I’d check too.",
+          "it": "Controllerei anch’io.",
+          "hy": "Ես էլ կստուգեի։"
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "close": [
+    [
+     "them",
+     {
+      "en": "Exit to the left. The chairs will see you out.",
+      "it": "Uscita a sinistra. Le sedie vi accompagnano.",
+      "hy": "Ելքը ձախ կողմում է։ Աթոռները ձեզ կճանապարհեն։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Thank you. All of them, halves included.",
+      "it": "Grazie. A tutte, anche alle metà.",
+      "hy": "Շնորհակալություն։ Բոլորին՝ կեսերն էլ հետը։"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "gone",
+   "open": [
+    [
+     "them",
+     {
+      "en": "The side rooms are quieter. People find them by accident.",
+      "it": "Le sale laterali sono più tranquille. Ci si arriva per caso.",
+      "hy": "Կողային սրահներն ավելի հանգիստ են։ Մարդիկ դրանք պատահաբար են գտնում։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We like accidents. Show us.",
+      "it": "Ci piacciono i casi. Ci faccia vedere.",
+      "hy": "Պատահականություններ սիրում ենք։ Ցույց տվեք։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "Buildings that are gone",
+      "it": "Edifici scomparsi",
+      "hy": "Չքացած շենքերը"
+     },
+     "them": {
+      "en": "The show starts from places that are gone. A palace, a pavilion, taken down.",
+      "it": "La mostra parte da luoghi che non ci sono più. Un palazzo, un padiglione, smontati.",
+      "hy": "Ցուցադրությունը սկսվում է այլևս չեղած վայրերից։ Մի պալատ, մի տաղավար՝ քանդված։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "How do you show a missing building?",
+        "it": "Come si mostra un edificio che manca?",
+        "hy": "Ինչպե՞ս ցույց տալ չեղած շենքը։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "How do you show a building that isn’t there?",
+          "it": "Come si mostra un edificio che non c’è?",
+          "hy": "Ինչպե՞ս ցույց տաս շենք, որը չկա։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "With what was inside it. Furniture outlives walls, usually.",
+          "it": "Con ciò che c’era dentro. Di solito i mobili durano più dei muri.",
+          "hy": "Նրանով, ինչ ներսում էր։ Կահույքը սովորաբար պատերից երկար է ապրում։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Plaster too, if you let it dry.",
+          "it": "Anche il gesso, se lo lasci asciugare.",
+          "hy": "Գիպսն էլ, եթե թողնես՝ չորանա։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Which one would you rebuild?",
+        "it": "Quale ricostruirebbe?",
+        "hy": "Ո՞րը կվերակառուցեիք։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "If you could, which would you rebuild?",
+          "it": "Potendo, quale ricostruirebbe?",
+          "hy": "Եթե կարողանայիք, ո՞րը կվերակառուցեիք։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "None. I would file them properly. That is my kind of building.",
+          "it": "Nessuno. Li archivierei come si deve. È il mio modo di costruire.",
+          "hy": "Ոչ մեկը։ Կարգին կարխիվացնեի։ Դա է իմ շինարարությունը։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "A filing cabinet is architecture too.",
+          "it": "Anche uno schedario è architettura.",
+          "hy": "Պահարանն էլ է ճարտարապետություն։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Do visitors recognise them?",
+        "it": "I visitatori li riconoscono?",
+        "hy": "Այցելուները ճանաչո՞ւմ են դրանք։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Do visitors recognise any of them?",
+          "it": "I visitatori ne riconoscono qualcuno?",
+          "hy": "Այցելուները դրանցից որևէ մեկը ճանաչո՞ւմ են։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Some do. They go quiet, then they go round again.",
+          "it": "Alcuni sì. Si fanno silenziosi, poi rifanno il giro.",
+          "hy": "Ոմանք՝ այո։ Լռում են, հետո նորից են շրջան անում։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "That’s the best thing a room can do.",
+          "it": "È il meglio che una stanza possa fare.",
+          "hy": "Սենյակի համար դրանից լավ բան չկա։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "The side rooms",
+      "it": "Le sale laterali",
+      "hy": "Կողային սրահները"
+     },
+     "them": {
+      "en": "Aluminium and steel, very spare. And a wall of ladybird shapes.",
+      "it": "Alluminio e acciaio, molto essenziali. E una parete di forme a coccinella.",
+      "hy": "Ալյումին ու պողպատ՝ շատ զուսպ։ Եվ մի պատ՝ զատիկների ձևերով։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "Are the ladybirds metal too?",
+        "it": "Anche le coccinelle sono di metallo?",
+        "hy": "Զատիկներն է՞լ են մետաղից։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "The ladybirds: metal, or something else?",
+          "it": "Le coccinelle: metallo o altro?",
+          "hy": "Զատիկները մետաղի՞ց են, թե՞ այլ բանից։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Two reviews, two answers. My file says: shiny.",
+          "it": "Due recensioni, due risposte. La mia pratica dice: lucide.",
+          "hy": "Երկու գրախոսություն՝ երկու պատասխան։ Իմ թղթապանակում գրված է՝ փայլուն։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Shiny is a material. Ask any child.",
+          "it": "Lucido è un materiale. Lo sa ogni bambino.",
+          "hy": "Փայլունն էլ է նյութ։ Ցանկացած երեխա գիտի։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Why so empty after the hall?",
+        "it": "Perché così vuote dopo la sala?",
+        "hy": "Սրահից հետո ինչո՞ւ այսքան դատարկ։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "After the green hall, it’s so empty here.",
+          "it": "Dopo la sala verde, qui è così vuoto.",
+          "hy": "Կանաչ սրահից հետո այստեղ այնքա՜ն դատարկ է։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Your eyes need somewhere to sit down. Here they can.",
+          "it": "Gli occhi devono pur sedersi da qualche parte. Qui possono.",
+          "hy": "Աչքերը պիտի մի տեղ նստեն։ Այստեղ կարող են։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Like a glass of water after a meal.",
+          "it": "Come un bicchiere d’acqua dopo pranzo.",
+          "hy": "Ինչպես մի բաժակ ջուր՝ ճաշից հետո։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Can I walk round them?",
+        "it": "Posso girarci intorno?",
+        "hy": "Կարո՞ղ եմ շուրջը պտտվել։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Can I walk all the way round?",
+          "it": "Posso girarci tutto intorno?",
+          "hy": "Կարո՞ղ եմ ամբողջովին շուրջը պտտվել։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Yes. Slowly. Steel shows fingerprints, so hands behind.",
+          "it": "Sì. Piano. L’acciaio tiene le impronte: mani dietro la schiena.",
+          "hy": "Այո։ Դանդաղ։ Պողպատը մատնահետք է պահում, ձեռքերը՝ մեջքին։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Hands behind. Hardest rule there is.",
+          "it": "Mani dietro la schiena. La regola più difficile.",
+          "hy": "Ձեռքերը մեջքին։ Ամենադժվար կանոնը։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "The title",
+      "it": "Il titolo",
+      "hy": "Վերնագիրը"
+     },
+     "them": {
+      "en": "The show is called Ruin. Footnote: we sweep it every morning.",
+      "it": "La mostra si chiama Ruin. Nota: la spazziamo ogni mattina.",
+      "hy": "Ցուցադրության անունը «Ruin» է՝ «Ավերակ»։ Ծանոթագրություն՝ ամեն առավոտ ավլում ենք։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "Who sweeps a ruin?",
+        "it": "Chi spazza una rovina?",
+        "hy": "Ո՞վ է ավերակ ավլում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Who sweeps a ruin?",
+          "it": "Chi spazza una rovina?",
+          "hy": "Ո՞վ է ավերակ ավլում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "We do, at eight. The broom is on the inventory.",
+          "it": "Noi, alle otto. La scopa è in inventario.",
+          "hy": "Մենք՝ ժամը ութին։ Ավելը գույքացուցակում է։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "A ruin with an inventory.",
+          "it": "Una rovina con l’inventario.",
+          "hy": "Գույքացուցակով ավերակ։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Does the name change how you look?",
+        "it": "Il nome cambia lo sguardo?",
+        "hy": "Անունը փոխո՞ւմ է նայելը։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Does the name change how people look?",
+          "it": "Il nome cambia il modo di guardare?",
+          "hy": "Անունը փոխո՞ւմ է, թե ինչպես են նայում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "They look for cracks. They find chairs.",
+          "it": "Cercano le crepe. Trovano sedie.",
+          "hy": "Ճաքեր են փնտրում։ Աթոռներ են գտնում։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Better than cracks.",
+          "it": "Meglio delle crepe.",
+          "hy": "Ճաքերից լավ է։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Which folder is this year in?",
+        "it": "In che cartella va quest’anno?",
+        "hy": "Այս տարին ո՞ր թղթապանակում է։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "And this year? Which folder?",
+          "it": "E quest’anno? In quale cartella?",
+          "hy": "Իսկ այս տարի՞։ Ո՞ր թղթապանակում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Under “kept”. A small folder. My favourite.",
+          "it": "Sotto «conservato». Una cartella piccola. La mia preferita.",
+          "hy": "«Պահպանված»։ Փոքր թղթապանակ է։ Իմ սիրելին։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Put us under “passed by”, then.",
+          "it": "Allora noi sotto «passati di qui».",
+          "hy": "Ուրեմն մեզ էլ գրեք «այստեղով անցան» բաժնում։"
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "close": [
+    [
+     "them",
+     {
+      "en": "Visit noted. Temporary, like all of them. Come back while it lasts.",
+      "it": "Visita annotata. Temporanea, come tutte. Tornate finché c’è.",
+      "hy": "Այցը գրանցված է։ Ժամանակավոր, ինչպես բոլորը։ Եկեք, քանի դեռ կա։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We will. Thank you for the footnotes.",
+      "it": "Torneremo. Grazie per le note.",
+      "hy": "Կգանք։ Շնորհակալ ենք ծանոթագրությունների համար։"
+     }
+    ]
+   ]
+  }
+ ]
+}

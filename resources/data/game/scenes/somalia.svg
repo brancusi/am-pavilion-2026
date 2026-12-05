@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Saddexleey (Somalia, 2026), as a paper cutout. The top floor of Palazzo Caboto, under old beams: two large
+     textile landscapes wrap the walls, coloured with clay (browns, ochre, sand) and a pale shell pigment, a thin blue
+     line low on the horizon. In the air, a tercet: three lines of unreadable marks arrive one at a time, hold, and
+     fade; a soft breath of scent drifts up; the warm light leans across the cloth. One 12 s loop. -->
+<defs>
+  <filter id="so-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <filter id="so-b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+  <linearGradient id="so-g" x2="0" y2="1"><stop offset="0" stop-color="#efe5d3"/><stop offset=".45" stop-color="#e8dcc6"/><stop offset="1" stop-color="#d9c2a0"/></linearGradient>
+  <style>
+    .so-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .so-l1, .so-l2, .so-l3 { opacity: .85; }
+    .so-air { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .so-l1 { animation: so-l1 12s ease-in-out infinite; }
+      .so-l2 { animation: so-l2 12s ease-in-out infinite; }
+      .so-l3 { animation: so-l3 12s ease-in-out infinite; }
+      .so-air { animation: so-air 6s ease-out infinite; }
+      .so-lt { animation: so-lt 12s ease-in-out infinite; }
+    }
+    @keyframes so-l1 { 0%, 4% { opacity: 0; } 12%, 70% { opacity: .85; } 82%, 100% { opacity: 0; } }
+    @keyframes so-l2 { 0%, 18% { opacity: 0; } 26%, 70% { opacity: .85; } 82%, 100% { opacity: 0; } }
+    @keyframes so-l3 { 0%, 32% { opacity: 0; } 40%, 70% { opacity: .85; } 82%, 100% { opacity: 0; } }
+    @keyframes so-air { 0% { opacity: 0; transform: translate(0, 0) scale(.6); } 30% { opacity: .55; } 100% { opacity: 0; transform: translate(-10px, -34px) scale(1.5); } }
+    @keyframes so-lt { 0%, 100% { transform: translateX(0); opacity: .3; } 50% { transform: translateX(40px); opacity: .5; } }
+  </style>
+</defs>
+<!-- the room: ceiling and beams, the floor -->
+<rect width="320" height="180" fill="#5b4636"/>
+<rect y="116" width="320" height="64" fill="#8a6a4c"/>
+<path d="M0 128h320M0 146h320M0 166h320" stroke="#7d5f43" stroke-width="1"/>
+<g filter="url(#so-p)"><path d="M-4 0h328v10H-4zM-4 10h328v3H-4z" fill="#4a382b" class="so-e"/></g>
+<!-- the left cloth, turning away -->
+<g filter="url(#so-p)">
+  <path d="M0 14l66 8v94L0 124z" fill="url(#so-g)" class="so-e"/>
+  <path d="M0 64c20-6 40 2 66 0v24c-22 4-44-4-66 2z" fill="#c9a37a"/>
+  <path d="M0 84c22-4 44 4 66 2v30L0 124z" fill="#b07a4f"/>
+  <path d="M0 102c20-2 44 4 66 0" stroke="#5b4636" stroke-width="1" fill="none" opacity=".5"/>
+  <path d="M0 80c22-2 44 2 66 0" stroke="#4189dd" stroke-width=".9" fill="none" opacity=".7"/>
+</g>
+<!-- the right cloth, turning away -->
+<g filter="url(#so-p)">
+  <path d="M320 14l-66 8v94l66 8z" fill="url(#so-g)" class="so-e"/>
+  <path d="M320 58c-24-4-42 6-66 2v26c22 4 44-6 66-2z" fill="#c9a37a"/>
+  <path d="M320 80c-22-4-42 6-66 4v32l66 8z" fill="#b07a4f"/>
+  <path d="M320 104c-20-4-44 4-66 0" stroke="#5b4636" stroke-width="1" fill="none" opacity=".5"/>
+</g>
+<!-- the long cloth across the far wall: a landscape in earth bands -->
+<g filter="url(#so-p)">
+  <path d="M66 22h188v94H66z" fill="url(#so-g)" class="so-e"/>
+  <path d="M66 54c30-10 54 6 86-2s66-8 102 2v20H66z" fill="#ddc39c"/>
+  <path d="M66 70c34-8 60 6 92 0s62-8 96 0v20H66z" fill="#c9a37a"/>
+  <path d="M66 86c28-6 58 8 92 2s64-6 96-2v28H66z" fill="#b07a4f"/>
+  <path d="M66 100c32-4 66 6 100 2s60-6 88-2v14H66z" fill="#8f5f3c"/>
+  <path d="M66 76c34-6 62 4 94 0s60-6 94 0" stroke="#4189dd" stroke-width="1" fill="none" opacity=".7"/>
+  <path d="M90 22v94M130 22v94M170 22v94M210 22v94" stroke="#cdb995" stroke-width=".6" opacity=".6"/>
+  <path d="M66 22c4 3 8 3 12 0s8-3 12 0 8 3 12 0 8-3 12 0 8 3 12 0 8-3 12 0 8 3 12 0 8-3 12 0 8 3 12 0 8-3 12 0 8 3 12 0 8-3 12 0 8 3 12 0 8-3 12 0 8 3 12 0 8-3 12 0" stroke="#cdb995" stroke-width=".8" fill="none"/>
+</g>
+<!-- clay mottling and the soft folds of the cloth -->
+<g fill="#7a4f30" opacity=".22"><circle cx="128" cy="68" r="0.8"/><circle cx="83" cy="88" r="1.3"/><circle cx="175" cy="107" r="1"/><circle cx="77" cy="83" r="0.8"/><circle cx="113" cy="89" r="0.8"/><circle cx="219" cy="66" r="1"/><circle cx="184" cy="90" r="0.8"/><circle cx="174" cy="81" r="1"/><circle cx="78" cy="105" r="1.3"/><circle cx="145" cy="88" r="1.3"/><circle cx="171" cy="95" r="0.8"/><circle cx="175" cy="93" r="1.3"/><circle cx="88" cy="97" r="0.8"/><circle cx="181" cy="86" r="1.6"/><circle cx="210" cy="84" r="1.6"/><circle cx="135" cy="73" r="1"/><circle cx="196" cy="73" r="1.3"/><circle cx="165" cy="106" r="1.6"/><circle cx="122" cy="111" r="0.8"/><circle cx="162" cy="69" r="1.3"/><circle cx="97" cy="85" r="0.8"/><circle cx="243" cy="64" r="1.3"/><circle cx="131" cy="78" r="1.6"/><circle cx="174" cy="84" r="0.8"/><circle cx="240" cy="85" r="0.8"/><circle cx="81" cy="96" r="1.6"/><circle cx="121" cy="80" r="1.3"/><circle cx="74" cy="84" r="1"/></g>
+<path d="M110 22c2 30-2 60 0 94M150 22c-2 30 2 60 0 94M190 22c2 30-2 60 0 94M230 22c-2 30 2 60 0 94" stroke="#fffcf5" stroke-width="3" opacity=".12" fill="none"/>
+<path d="M120 22c2 30-2 60 0 94M200 22c-2 30 2 60 0 94" stroke="#5b4636" stroke-width="2" opacity=".08" fill="none"/>
+<!-- the light leaning across the cloth -->
+<path class="so-lt" d="M90 22h46l-20 94H70z" fill="#fff6e0" opacity=".35" filter="url(#so-b)"/>
+<!-- a tercet in the air: three lines of marks, no words -->
+<g stroke="#6e5644" stroke-width="1.3" stroke-linecap="round" fill="none">
+  <path class="so-l1" d="M128 34h6m4 0h10m4 0h5m4 0h12m4 0h7"/>
+  <path class="so-l2" d="M134 41h9m4 0h5m4 0h12m4 0h8"/>
+  <path class="so-l3" d="M126 48h4m4 0h11m4 0h7m4 0h5m4 0h9m4 0h4"/>
+</g>
+<!-- a breath of scent drifting up -->
+<g fill="#fffcf5" filter="url(#so-b)"><circle class="so-air" cx="230" cy="108" r="7"/><circle class="so-air" cx="96" cy="110" r="6" style="animation-delay:-2s"/><circle class="so-air" cx="164" cy="112" r="8" style="animation-delay:-4s"/></g>
+</svg>

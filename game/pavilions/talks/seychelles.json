@@ -302,7 +302,7 @@
         "them",
         {
          "en": "The wood isn't patient. It's wood. I'm the patient one.",
-         "it": "Il legno non è paziente. È legno. Il paziente sono io.",
+         "it": "Il legno non è paziente. È legno. La pazienza è mia.",
          "hy": "Փայտը համբերատար չէ։ Փայտ է։ Համբերատարը ես եմ։"
         }
        ]
@@ -556,7 +556,7 @@
         "them",
         {
          "en": "The hole first. So you carve the air. We're cousins.",
-         "it": "Prima il vuoto. Quindi scolpite l'aria. Siamo cugini.",
+         "it": "Prima il vuoto. Quindi scolpite l'aria. Siamo parenti.",
          "hy": "Նախ՝ դատարկությունը։ Ուրեմն օդն եք փորագրում։ Զարմիկներ ենք։"
         }
        ],
@@ -564,7 +564,7 @@
         "us",
         {
          "en": "Distant ones. Across an ocean.",
-         "it": "Lontani. Oltre un oceano.",
+         "it": "Alla lontana. Oltre un oceano.",
          "hy": "Հեռավոր։ Օվկիանոսի այն կողմից։"
         }
        ]
@@ -725,7 +725,7 @@
         "us",
         {
          "en": "You're like the tide yourself. Timeless.",
-         "it": "Sei tu stesso come la marea. Senza tempo.",
+         "it": "Anche tu sei come la marea. Senza tempo.",
          "hy": "Դու ինքդ մակընթացության պես ես։ Անժամանակ։"
         }
        ],
@@ -761,7 +761,7 @@
         "us",
         {
          "en": "You're never late. Just slow.",
-         "it": "Tu non sei mai in ritardo. Solo lento.",
+         "it": "Tu non sei mai in ritardo. Vai solo piano.",
          "hy": "Դու երբեք չես ուշանում։ Ուղղակի դանդաղ ես։"
         }
        ]
@@ -807,7 +807,7 @@
         "us",
         {
          "en": "Better manners.",
-         "it": "Più educati.",
+         "it": "Più garbo.",
          "hy": "Ավելի քաղաքավարի է։"
         }
        ]
@@ -886,7 +886,7 @@
      },
      "them": {
       "en": "Existence on an island, shown in a city of islands. People think I planned it.",
-      "it": "Esistere su un'isola, esposto in una città di isole. Pensano che l'abbia fatto apposta.",
+      "it": "Esistere su un'isola, ed esporre in una città di isole. Pensano che l'abbia fatto apposta.",
       "hy": "Կյանքը կղզում՝ ցուցադրված կղզիների քաղաքում։ Մտածում են՝ ես եմ ծրագրել։"
      },
      "flatter": {
@@ -1250,7 +1250,7 @@
    "end": {
     "both": {
      "en": "Come back at high tide. We'll sit and say nothing.",
-     "it": "Torna con l'alta marea. Staremo seduti senza dire niente.",
+     "it": "Torna con l'alta marea. Ci sederemo senza dire niente.",
      "hy": "Վերադարձիր մակընթացության ժամին։ Կնստենք ու ոչինչ չենք ասի։"
     },
     "room": {
@@ -1426,7 +1426,7 @@
         "them",
         {
          "en": "The noble floor. Hm. The wood is pleased. I'm embarrassed.",
-         "it": "Il piano nobile. Mm. Il legno è contento. Io un po' imbarazzato.",
+         "it": "Il piano nobile. Mm. Il legno è contento. Io un po' in imbarazzo.",
          "hy": "Ազնվական հարկ։ Հըմ։ Փայտը գոհ է։ Ես մի քիչ ամաչում եմ։"
         }
        ],

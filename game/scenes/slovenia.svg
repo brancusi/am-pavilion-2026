@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Soundtrack for an Invisible House (Slovenia, 2026), as a paper cutout: a low, seemingly empty platform of grey
+     rubble (the last Biennale's leftovers) in a dim Arsenale hall, with tall mirrors either side that send it back
+     again and again into the distance. The sound is drawn as soft rings: they rise from the platform and from the
+     dark one after another and fade; a pale gleam slides across the mirrors. One 12 s loop. -->
+<defs>
+  <filter id="si-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <filter id="si-b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4"/></filter>
+  <linearGradient id="si-g" x2="0" y2="1"><stop offset="0" stop-color="#3a3836"/><stop offset="1" stop-color="#5a554f"/></linearGradient>
+  <linearGradient id="si-m" x1="0" x2="1" y2="1"><stop offset="0" stop-color="#a9b0b4"/><stop offset="1" stop-color="#7f878b"/></linearGradient>
+  <clipPath id="si-cl"><rect x="10" y="18" width="66" height="122"/></clipPath>
+  <clipPath id="si-cr"><rect x="244" y="18" width="66" height="122"/></clipPath>
+  <g id="si-rub">
+    <path d="M-70 14l6-10 14-4 10 2 12-6 14 3 10-3 16 4 12-2 14 5 12 1 8 10z" fill="#8c8a85"/>
+    <path d="M-62 6l10-6 12 4-6 8zM-24 2l12-4 10 6-14 6zM10 0l14-2 8 8-16 4zM40 2l14 2 4 8-16-2z" fill="#c8c2b6"/>
+    <path d="M-40 6l8-4 6 6-8 4zM-6 4l8-2 2 7-8 1zM26 6l8-2 4 6-8 2zM56 8l6-2 4 6z" fill="#6f6c67"/>
+    <path d="M-48 10h10M-14 11h12M18 12h8M48 12h10" stroke="#a9a59c" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M-70 14h140v8H-70z" fill="#74716c"/>
+  </g>
+  <style>
+    .si-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .si-ring { fill: none; stroke: #d9dde0; stroke-width: 1.2; vector-effect: non-scaling-stroke; opacity: .35; transform-box: fill-box; transform-origin: 50% 50%; }
+    @media (prefers-reduced-motion: no-preference) {
+      .si-ring { opacity: 0; animation: si-ring 12s ease-out infinite; }
+      .si-gl { animation: si-gl 12s ease-in-out infinite; }
+    }
+    @keyframes si-ring { 0% { transform: scale(.25); opacity: 0; } 6% { opacity: .7; } 40% { transform: scale(1.5); opacity: 0; } 100% { transform: scale(1.5); opacity: 0; } }
+    @keyframes si-gl { 0%, 20% { transform: translateX(-80px); } 70%, 100% { transform: translateX(90px); } }
+  </style>
+</defs>
+<!-- back: the dim hall, brick and a beam -->
+<rect width="320" height="180" fill="url(#si-g)"/>
+<path d="M0 30h320M0 52h320M0 74h320M0 96h320M40 30v22M120 30v22M200 30v22M280 30v22M80 52v22M160 52v22M240 52v22M40 74v22M120 74v22M200 74v22M280 74v22" stroke="#4a4642" stroke-width=".8"/>
+<rect x="0" y="8" width="320" height="6" fill="#2e2c2a"/>
+<!-- the floor -->
+<rect y="118" width="320" height="62" fill="#6d6863"/>
+<path d="M0 118h320" stroke="#7d7872" stroke-width="1"/>
+<!-- the two mirrors, the platform repeated inside them -->
+<g filter="url(#si-p)">
+  <rect x="8" y="16" width="70" height="126" fill="#3a3836" class="si-e"/>
+  <rect x="242" y="16" width="70" height="126" fill="#3a3836" class="si-e"/>
+</g>
+<g clip-path="url(#si-cl)">
+  <rect x="10" y="18" width="66" height="122" fill="url(#si-m)"/>
+  <g fill="none" stroke="#5d6468" stroke-width="1.4"><rect x="40" y="34" width="40" height="78"/><rect x="58" y="46" width="24" height="52"/><rect x="68" y="54" width="14" height="34"/></g>
+  <rect x="10" y="104" width="66" height="36" fill="#9ea4a7"/>
+  <g opacity=".85"><use href="#si-rub" transform="translate(64 112) scale(.62)"/></g>
+  <g opacity=".6"><use href="#si-rub" transform="translate(34 104) scale(.4)"/></g>
+  <g opacity=".42"><use href="#si-rub" transform="translate(16 99) scale(.26)"/></g>
+  <path class="si-gl" d="M30 18h12L22 140H10z" fill="#fff" opacity=".35" filter="url(#si-b)"/>
+</g>
+<g clip-path="url(#si-cr)">
+  <rect x="244" y="18" width="66" height="122" fill="url(#si-m)"/>
+  <g fill="none" stroke="#5d6468" stroke-width="1.4"><rect x="240" y="34" width="40" height="78"/><rect x="238" y="46" width="24" height="52"/><rect x="238" y="54" width="14" height="34"/></g>
+  <rect x="244" y="104" width="66" height="36" fill="#9ea4a7"/>
+  <g opacity=".85"><use href="#si-rub" transform="translate(256 112) scale(.62)"/></g>
+  <g opacity=".6"><use href="#si-rub" transform="translate(286 104) scale(.4)"/></g>
+  <g opacity=".42"><use href="#si-rub" transform="translate(304 99) scale(.26)"/></g>
+  <path class="si-gl" d="M264 18h12L256 140h-12z" fill="#fff" opacity=".35" filter="url(#si-b)" style="animation-delay:-6s"/>
+</g>
+<!-- the platform itself, low and grey -->
+<g filter="url(#si-p)"><use href="#si-rub" transform="translate(160 100) scale(1.12)"/></g>
+<!-- the sound: soft rings, one after another -->
+<ellipse class="si-ring" cx="160" cy="92" rx="40" ry="16"/>
+<ellipse class="si-ring" cx="160" cy="92" rx="40" ry="16" style="animation-delay:-6s"/>
+<ellipse class="si-ring" cx="112" cy="40" rx="18" ry="10" style="animation-delay:-3s"/>
+<ellipse class="si-ring" cx="208" cy="34" rx="18" ry="10" style="animation-delay:-9s"/>
+<ellipse class="si-ring" cx="160" cy="28" rx="14" ry="8" style="animation-delay:-4.5s"/>
+<!-- a few small speakers hung in the dark -->
+<g fill="#2a2826"><rect x="108" y="14" width="8" height="10" rx="2"/><rect x="204" y="14" width="8" height="10" rx="2"/><rect x="156" y="14" width="8" height="8" rx="2"/></g>
+<!-- front: the floor stays calm -->
+<path d="M0 150h320" stroke="#66615c" stroke-width=".8"/>
+</svg>

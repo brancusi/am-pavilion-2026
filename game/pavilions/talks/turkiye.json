@@ -142,7 +142,7 @@
         "them",
         {
          "en": "Eight is the ceiling. I'm brave, not stupid.",
-         "it": "Otto è il soffitto. Sono coraggiosa, non scema.",
+         "it": "Otto è il soffitto. Coraggio sì, follia no.",
          "hy": "Ութը առաստաղն է։ Համարձակ եմ, ոչ թե հիմար։"
         }
        ],
@@ -276,7 +276,7 @@
         "them",
         {
          "en": "Confident? Terrified. We measured nine times.",
-         "it": "Sicuri? Terrorizzati. Abbiamo misurato nove volte.",
+         "it": "Sicuri? Che terrore. Abbiamo misurato nove volte.",
          "hy": "Ինքնավստա՞հ։ Սարսափած։ Ինը անգամ չափեցինք։"
         }
        ],
@@ -360,7 +360,7 @@
         "us",
         {
          "en": "Michelangelo had a whole ceiling. You kept twenty centimetres of yours.",
-         "it": "Michelangelo aveva un soffitto intero. Tu ti sei tenuta venti centimetri.",
+         "it": "Michelangelo aveva un soffitto intero. A te bastano venti centimetri.",
          "hy": "Միքելանջելոն մի ամբողջ առաստաղ ուներ։ Դուք ձերից քսան սանտիմետր պահեցիք։"
         }
        ],
@@ -368,7 +368,7 @@
         "them",
         {
          "en": "He spent years up there. I used a ladder. Smarter.",
-         "it": "Lui ci ha passato anni lassù. Io ho usato una scala. Più furba.",
+         "it": "Lui ci ha passato anni lassù. Io ho usato una scala. Più astuzia.",
          "hy": "Նա տարիներ անցկացրեց վերևում։ Ես սանդուղք օգտագործեցի։ Ավելի խելացի է։"
         }
        ],
@@ -995,7 +995,7 @@
         "them",
         {
          "en": "Venice leans, I lean. We're colleagues.",
-         "it": "Venezia pende, io pendo. Siamo colleghe.",
+         "it": "Venezia pende, io pendo. Stesso mestiere.",
          "hy": "Վենետիկը թեքվում է, ես թեքվում եմ։ Գործընկերներ ենք։"
         }
        ],
@@ -1291,7 +1291,7 @@
     },
     "draw": {
      "en": "A draw. Tied. Properly, with a belt.",
-     "it": "Pareggio. Legati. Come si deve, con la cintura.",
+     "it": "Pareggio. Un nodo. Come si deve, con la cintura.",
      "hy": "Ոչ-ոքի։ Կապված։ Ինչպես հարկն է՝ գոտիով։"
     }
    }
@@ -1880,7 +1880,7 @@
         "them",
         {
          "en": "…Behind a gate. Upstairs. Both hard to find. Cheers.",
-         "it": "…Dietro una porta. Al piano di sopra. Difficili da trovare entrambi. Salute.",
+         "it": "…Dietro una porta. Al piano di sopra. Introvabili, noi e voi. Salute.",
          "hy": "…Դարպասի հետևում։ Վերին հարկում։ Երկուսս էլ դժվար ենք գտնվում։ Ձեր կենացը։"
         }
        ],

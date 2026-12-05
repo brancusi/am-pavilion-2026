@@ -188,7 +188,7 @@
         "them",
         {
          "en": "Kilometres. Yes. I visited. I had to sit down. With joy.",
-         "it": "Chilometri. Sì. L'ho visitato. Mi sono dovuto sedere. Di gioia.",
+         "it": "Chilometri. Sì. L'ho visitato. Ho dovuto sedermi. Di gioia.",
          "hy": "Կիլոմետրեր։ Այո։ Այցելեցի։ Ստիպված նստեցի։ Ուրախությունից։"
         }
        ],
@@ -580,7 +580,7 @@
         "them",
         {
          "en": "I lean when I'm moved. The cards lean with me.",
-         "it": "Mi inclino quando sono commosso. Le schede con me.",
+         "it": "Mi inclino quando mi commuovo. Le schede con me.",
          "hy": "Երբ հուզվում եմ, թեքվում եմ։ Քարտերն էլ ինձ հետ։"
         }
        ],
@@ -673,7 +673,7 @@
     },
     "friends": {
      "en": "You lost. But you signed the book. Friends.",
-     "it": "Avete perso. Ma avete firmato il registro. Amici.",
+     "it": "Avete perso. Ma avete firmato il registro. Amicizia.",
      "hy": "Պարտվեցիք։ Բայց գրքում ստորագրեցիք։ Ընկերներ ենք։"
     },
     "cold": {
@@ -1324,7 +1324,7 @@
     },
     "friends": {
      "en": "You lost. But you hummed along. Friends.",
-     "it": "Avete perso. Ma avete canticchiato. Amici.",
+     "it": "Avete perso. Ma avete canticchiato. Amicizia.",
      "hy": "Պարտվեցիք։ Բայց միասին մրմնջացինք։ Ընկերներ ենք։"
     },
     "cold": {
@@ -1975,7 +1975,7 @@
     },
     "friends": {
      "en": "You lost. But you asked for my favourite. Friends.",
-     "it": "Avete perso. Ma avete chiesto la mia preferita. Amici.",
+     "it": "Avete perso. Ma avete chiesto la mia preferita. Amicizia.",
      "hy": "Պարտվեցիք։ Բայց իմ սիրելին հարցրիք։ Ընկերներ ենք։"
     },
     "cold": {

@@ -65,7 +65,7 @@
      "them",
      {
       "en": "Salt keeps, plaster sets. We’re cousins!",
-      "it": "Il sale conserva, il gesso fa presa. Siamo cugini!",
+      "it": "Il sale conserva, il gesso fa presa. Stessa famiglia!",
       "hy": "Աղը պահում է, գիպսը պնդանում։ Զարմիկներ ենք։"
      }
     ]
@@ -839,7 +839,7 @@
         "them",
         {
          "en": "So Venice is an aural sea too! We’re twinned.",
-         "it": "Allora anche Venezia è un mare da sentire! Siamo gemellati.",
+         "it": "Allora anche Venezia è un mare da sentire! Gemellaggio fatto.",
          "hy": "Ուրեմն Վենետիկն էլ է լսելի ծով։ Քույր քաղաքներ ենք։"
         }
        ],
@@ -989,7 +989,7 @@
         "them",
         {
          "en": "Mondays. We all rest on Mondays.",
-         "it": "Il lunedì. Il lunedì riposiamo tutti.",
+         "it": "Il lunedì. Il lunedì riposa tutto il padiglione.",
          "hy": "Երկուշաբթի։ Երկուշաբթի բոլորս ենք հանգստանում։"
         }
        ],
@@ -1185,7 +1185,7 @@
         "them",
         {
          "en": "Five curators. Every morning. Out loud.",
-         "it": "Cinque curatori. Ogni mattina. Ad alta voce.",
+         "it": "La curatela al completo. Ogni mattina. Ad alta voce.",
          "hy": "Հինգ համադրող։ Ամեն առավոտ։ Բարձրաձայն։"
         }
        ],
@@ -1768,7 +1768,7 @@
     {
      "topic": {
       "en": "Five curators",
-      "it": "Cinque curatori",
+      "it": "Una curatela a cinque",
       "hy": "Հինգ համադրող"
      },
      "them": {
@@ -1782,7 +1782,7 @@
         "us",
         {
          "en": "Five curators, one wall text, zero typos. Impressive.",
-         "it": "Cinque curatori, una didascalia, zero refusi. Notevole.",
+         "it": "Cinque a curare, una didascalia, zero refusi. Notevole.",
          "hy": "Հինգ համադրող, մեկ պատի տեքստ, զրո վրիպակ։ Տպավորիչ է։"
         }
        ],
@@ -1808,7 +1808,7 @@
         "us",
         {
          "en": "Five curators! You must be very organised.",
-         "it": "Cinque curatori! Sarete organizzatissimi.",
+         "it": "Cinque a curare! Che organizzazione, immagino.",
          "hy": "Հինգ համադրո՜ղ։ Երևի շատ կազմակերպված եք։"
         }
        ],
@@ -1816,7 +1816,7 @@
         "them",
         {
          "en": "Organised? We’re a choir. Choirs aren’t organised. They’re tuned.",
-         "it": "Organizzati? Siamo un coro. I cori non si organizzano. Si accordano.",
+         "it": "Organizzazione? Siamo un coro. I cori non si organizzano. Si accordano.",
          "hy": "Կազմակերպվա՞ծ։ Մենք երգչախումբ ենք։ Երգչախումբը կազմակերպված չի լինում, լարված է լինում։"
         }
        ]
@@ -1828,7 +1828,7 @@
         "us",
         {
          "en": "Five curators for seven artists. Who gets the eighth chair?",
-         "it": "Cinque curatori per sette artisti. A chi va l’ottava sedia?",
+         "it": "Cinque a curare, sette artisti. A chi va l’ottava sedia?",
          "hy": "Հինգ համադրող՝ յոթ արվեստագետի համար։ Ութերորդ աթոռն ո՞ւմ է։"
         }
        ],
@@ -1836,7 +1836,7 @@
         "them",
         {
          "en": "The hum. The hum curates the rest of us.",
-         "it": "Al ronzio. Il ronzio cura tutti noi.",
+         "it": "Al ronzio. Il ronzio cura il resto di noi.",
          "hy": "Բզզոցին։ Բզզոցն է համադրում մեզ բոլորիս։"
         }
        ],
@@ -1854,7 +1854,7 @@
         "us",
         {
          "en": "Five curators. Who carries the bags?",
-         "it": "Cinque curatori. Chi porta le borse?",
+         "it": "Cinque a curare. Chi porta le borse?",
          "hy": "Հինգ համադրող։ Իսկ պայուսակներն ո՞վ է տանում։"
         }
        ],
@@ -1862,7 +1862,7 @@
         "them",
         {
          "en": "All five. In five directions. Very efficient.",
-         "it": "Tutti e cinque. In cinque direzioni. Efficientissimi.",
+         "it": "In cinque. In cinque direzioni. Massima efficienza.",
          "hy": "Հինգս էլ։ Հինգ ուղղությամբ։ Շատ արդյունավետ։"
         }
        ]
@@ -1920,7 +1920,7 @@
         "us",
         {
          "en": "Look. You finished each other’s sentences all morning. That’s rare.",
-         "it": "Guardate. Vi siete finiti le frasi a vicenda tutta la mattina. È raro.",
+         "it": "Guardate. Tutta la mattina, una voce comincia la frase e un’altra la finisce. È raro.",
          "hy": "Նայեք։ Ամբողջ առավոտ իրար նախադասություններն էիք ավարտում։ Հազվադեպ է։"
         }
        ],
@@ -1965,7 +1965,7 @@
    "end": {
     "both": {
      "en": "Come back. All five of us will say goodbye. Separately.",
-     "it": "Tornate. Vi saluteremo tutti e cinque. Una per una.",
+     "it": "Tornate. Vi saluteremo in cinque. Separatamente.",
      "hy": "Նորից եկեք։ Հինգս էլ հրաժեշտ կտանք։ Առանձին-առանձին։"
     },
     "room": {
@@ -1975,7 +1975,7 @@
     },
     "friends": {
      "en": "You lost, but you listened to all five of us. Friends.",
-     "it": "Avete perso, ma ci avete ascoltati tutti e cinque. Amici.",
+     "it": "Avete perso, ma avete ascoltato tutte e cinque le voci. Amicizia.",
      "hy": "Պարտվեցիք, բայց հինգիս էլ լսեցիք։ Ընկերներ ենք։"
     },
     "cold": {

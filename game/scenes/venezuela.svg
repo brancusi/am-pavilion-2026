@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- The Venezuela Pavilion, closed this year (Carlo Scarpa, 1953-56), as a paper cutout seen from the Giardini
+     path. Bare concrete volumes, the long hollow roof slab on slim steel pillars, a slice of the open patio between
+     them, the wall shared with the neighbour on the right, and a small paper note taped to the grey door (no words,
+     only scribble). A patch of sun slides across the concrete, the note's corner lifts in the breeze, a leaf drifts
+     down to the gravel. One 12 s loop. -->
+<defs>
+  <filter id="vz-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <filter id="vz-b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+  <linearGradient id="vz-g" x2="0" y2="1"><stop offset="0" stop-color="#eef0ea"/><stop offset="1" stop-color="#dfe3da"/></linearGradient>
+  <clipPath id="vz-c"><path d="M36 62h108v80H36zM144 70h130v72H144z"/></clipPath>
+  <style>
+    .vz-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    @media (prefers-reduced-motion: no-preference) {
+      .vz-sun { animation: vz-sun 12s ease-in-out infinite; }
+      .vz-flap { transform-box: fill-box; transform-origin: 100% 0; animation: vz-flap 12s ease-in-out infinite; }
+      .vz-leaf { transform-box: fill-box; transform-origin: 50% 50%; animation: vz-leaf 12s ease-in infinite; }
+      .vz-sway { transform-box: fill-box; transform-origin: 50% 100%; animation: vz-sway 6s ease-in-out infinite alternate; }
+    }
+    @keyframes vz-sun { 0% { transform: translateX(-90px); opacity: 0; } 15% { opacity: .55; } 80% { opacity: .55; } 100% { transform: translateX(210px); opacity: 0; } }
+    @keyframes vz-flap { 0%, 30%, 52%, 100% { transform: rotate(0); } 38% { transform: rotate(-16deg); } 44% { transform: rotate(-6deg); } 48% { transform: rotate(-12deg); } }
+    @keyframes vz-leaf { 0%, 20% { transform: translate(0, 0) rotate(0); opacity: 0; } 24% { opacity: 1; } 50% { transform: translate(-14px, 40px) rotate(120deg); } 75% { transform: translate(4px, 82px) rotate(240deg); opacity: 1; } 86%, 100% { transform: translate(-2px, 92px) rotate(300deg); opacity: 0; } }
+    @keyframes vz-sway { from { transform: rotate(-.8deg); } to { transform: rotate(.8deg); } }
+  </style>
+</defs>
+<!-- back: sky and the Giardini trees -->
+<rect width="320" height="180" fill="url(#vz-g)"/>
+<g class="vz-sway" fill="#7f9b72">
+  <path d="M-6 74c2-20 18-30 32-22 6-16 28-18 36-4 10-10 28-6 32 8 8-6 18-2 20 8v20H-6z"/>
+  <path d="M190 58c4-18 24-26 36-14 8-14 30-14 38 0 10-8 26-4 30 8 8-4 22 2 24 12v20H190z"/>
+</g>
+<g fill="#5e7d56" opacity=".9"><path d="M-6 84c4-12 16-16 24-10 6-8 20-8 24 2l-48 14zM236 72c6-10 18-12 26-4 6-6 18-4 20 4 6-2 14 2 16 8l-62 4z"/></g>
+<!-- the neighbour's wall on the right -->
+<g filter="url(#vz-p)"><rect x="276" y="40" width="48" height="104" fill="#c9c3b6" class="vz-e"/><path d="M276 64h48M276 92h48M276 120h48" stroke="#b7b0a2" stroke-width=".8"/></g>
+<!-- mid: the building -->
+<g filter="url(#vz-p)">
+  <!-- the low hall under the roof: patio glimpsed between the pillars -->
+  <rect x="144" y="70" width="130" height="72" fill="#b5b3ab" class="vz-e"/>
+  <rect x="166" y="76" width="56" height="66" fill="#e3ded2"/>
+  <path d="M166 120c8-10 20-14 30-8 8-8 20-6 26 2v28h-56z" fill="#8fa982"/>
+  <rect x="166" y="132" width="56" height="10" fill="#d0c9b9"/>
+  <rect x="230" y="80" width="36" height="40" fill="#4c5356"/>
+  <path d="M248 80v40M230 100h36" stroke="#7c8589" stroke-width="1"/>
+  <!-- the tall cube with its window and the grey door -->
+  <rect x="36" y="56" width="108" height="86" fill="#9a9a94" class="vz-e"/>
+  <path d="M36 78h108M36 100h108M36 122h108M72 56v86M108 56v86" stroke="#8b8b85" stroke-width=".6"/>
+  <rect x="48" y="66" width="52" height="38" fill="#4c5356" class="vz-e"/>
+  <path d="M74 66v38M48 85h52" stroke="#7c8589" stroke-width="1"/>
+  <path d="M52 70l16 30M78 70l14 26" stroke="#dfe6e8" stroke-width="1.2" opacity=".35"/>
+  <rect x="110" y="96" width="24" height="46" fill="#55554f" class="vz-e"/>
+  <circle cx="129" cy="121" r="1.2" fill="#d9d5cc"/>
+</g>
+<!-- the long hollow roof slab on slim steel pillars -->
+<g filter="url(#vz-p)">
+  <path d="M150 70v72M196 70v72M226 70v72M270 70v72" stroke="#2e2e2e" stroke-width="2.2"/>
+  <rect x="128" y="58" width="150" height="5" fill="#d9d5cc" class="vz-e"/>
+  <rect x="128" y="66" width="150" height="5" fill="#d9d5cc" class="vz-e"/>
+  <path d="M134 63v3M160 63v3M186 63v3M212 63v3M238 63v3M264 63v3" stroke="#9a9a94" stroke-width="1.6"/>
+  <rect x="30" y="50" width="120" height="7" fill="#d9d5cc" class="vz-e"/>
+</g>
+<!-- the sun patch drifting over the concrete -->
+<g clip-path="url(#vz-c)"><path class="vz-sun" d="M40 58h46l-22 86H18z" fill="#fff6dc" filter="url(#vz-b)" opacity="0"/></g>
+<!-- the note on the door: tape, scribble, a corner that lifts -->
+<g filter="url(#vz-p)">
+  <path d="M113 102h17v20h-17z" fill="#fbf8ef"/>
+  <path d="M116 106h11M116 109h8M116 113h11M116 116h7M116 119h9" stroke="#2e2e2e" stroke-width=".6" opacity=".55"/>
+  <path d="M111 101l5 2M128 103l4-2" stroke="#e8d99a" stroke-width="2.4" stroke-linecap="round"/>
+  <path class="vz-flap" d="M126 118h4v4z" fill="#ece4d0"/>
+</g>
+<!-- front: the gravel path, calm -->
+<rect x="0" y="142" width="320" height="38" fill="#d8d2c4"/>
+<path d="M0 142h320" stroke="#c4bdae" stroke-width="1.2"/>
+<g fill="#c4bdae"><circle cx="22" cy="152" r=".9"/><circle cx="64" cy="166" r=".8"/><circle cx="110" cy="156" r=".9"/><circle cx="150" cy="172" r=".8"/><circle cx="196" cy="150" r=".9"/><circle cx="240" cy="168" r=".8"/><circle cx="286" cy="156" r=".9"/><circle cx="304" cy="174" r=".8"/></g>
+<g fill="#b9a46a" opacity=".8"><path d="M40 162c2-2 5-2 6 0-2 2-4 2-6 0zM232 156c2-2 5-2 6 0-2 2-4 2-6 0z"/></g>
+<!-- a leaf letting go -->
+<path class="vz-leaf" d="M226 58c3-3 7-3 9 0-3 3-6 3-9 0z" fill="#a8913f" opacity="0"/>
+</svg>
