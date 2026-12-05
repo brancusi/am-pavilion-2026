@@ -129,6 +129,10 @@ const CSS = `
 .tsg .talk-crowd span.hop { animation: tsg-hop .5s cubic-bezier(.3,1.6,.5,1); }
 @keyframes tsg-hop { 40% { transform: translateY(-40%); } }
 
+.tsg .talk[data-quiet] .talk-tug, .tsg .talk[data-quiet] .talk-regard, .tsg .talk[data-quiet] .talk-crowd, .tsg .talk[data-quiet] .talk-temper { visibility: hidden; }
+.tsg .talk[data-quiet] .talk-moves:not([data-pick]) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.tsg .talk-move.talk-ask { display: flex; align-items: center; } .tsg .talk-move.talk-ask p { font-family: var(--hand); font-size: 19px; line-height: 1.2; align-self: center; }
+@media (max-width: 600px) { .tsg .talk[data-quiet] .talk-moves:not([data-pick]) { grid-template-columns: 1fr; gap: 6px; } .tsg .talk-move.talk-ask { padding: 8px 12px; } .tsg .talk-move.talk-ask p { font-size: 16px; } }
 .tsg .talk-moves { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; padding: 10px; border-top: 3px solid #1d1a17; background: #f3eee2; }
 .tsg .talk-move { display: grid; grid-template-rows: auto 1fr auto auto; gap: 4px; text-align: left; padding: 10px 12px; border: 3px solid #1d1a17; background: #f3eee2; color: #1d1a17; box-shadow: 3px 3px 0 #1d1a17; cursor: pointer; font: inherit; min-width: 0; transition: transform .12s, box-shadow .12s, opacity .25s; }
 .tsg .talk-move:not(:disabled):hover, .tsg .talk-move:focus-visible { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 #1d1a17; background: #fff; }
@@ -273,16 +277,17 @@ export function createTalk(G) {
     try { localStorage.setItem(key, JSON.stringify((seen.length >= paths.length ? [] : seen).concat(k))); } catch {}
     const p = paths[k];
     d.path = k;
-    return { ...script, open: p.open || script.open, rounds: p.rounds, voices: p.voices || (script.paths ? {} : script.voices), end: { ...script.end, ...p.end } };
+    return { ...script, open: p.open || script.open, rounds: p.rounds, voices: p.voices || (script.paths ? {} : script.voices), end: { ...script.end, ...p.end }, close: p.close || script.close };
   }
 
   function setup(d, scene, themSvg) {
     const { e, s, tx } = d;
     box.style.setProperty('--them', e.pal?.[0] || '#0078bf');
+    d.quiet = s.kind === 'quiet'; box.toggleAttribute('data-quiet', d.quiet);
     $('art').innerHTML = scene || '';
     side('av', 'them').innerHTML = themSvg || '';
     for (const c of ['us', 'them']) { const a = side('av', c); delete a.dataset.in; delete a.dataset.mood; delete a.dataset.talking; }
-    $('kicker').textContent = t('talk.kicker') + ' · ' + (tx(s.where) || t('pav.' + e.id));
+    $('kicker').textContent = t(d.quiet ? 'talk.quiet.kicker' : 'talk.kicker') + ' · ' + (tx(s.where) || t('pav.' + e.id));
     side('name', 'them').textContent = themName(d);
     box.querySelector('.talk-tug .them').textContent = themName(d);
     box.querySelector('.talk-tug').setAttribute('aria-label', t('talk.crowd'));
@@ -293,7 +298,7 @@ export function createTalk(G) {
     $('caption').hidden = true; $('stamp').hidden = true;
     // The crowd: twelve visitors, their kinds from the script.
     const c = $('crowd'); c.replaceChildren();
-    d.people = (s.crowd || []).map((type, i) => ({ type, lean: 0 }));
+    d.people = (d.quiet ? [] : s.crowd || []).map((type, i) => ({ type, lean: 0 }));
     d.people.forEach((p, i) => { const v = el('span'); v.style.left = (i * (93 / Math.max(1, d.people.length - 1))) + '%'; v.style.setProperty('--skin', SKIN[(i * 5 + e.id.length) % SKIN.length]); v.style.bottom = (i % 2 ? 0 : 6) + '%'; v.style.zIndex = i % 2 ? 2 : 1; c.append(v); });
     setSpeaker(d, d.speaker);
     moves(d, null);
@@ -310,7 +315,7 @@ export function createTalk(G) {
     side('av', 'us').innerHTML = d.avs[w] || '';
     side('name', 'us').querySelector('span').textContent = NAMES[w];
     side('bubble', 'us').querySelector('b').textContent = NAMES[w];
-    $('who').textContent = t('talk.vs', { us: NAMES[w], them: themName(d) });
+    $('who').textContent = t(d.quiet ? 'talk.quiet.with' : 'talk.vs', { us: NAMES[w], them: themName(d) });
     d.crowd = trait(d).known ? 0 : -1; d.temper = 0;
     for (const p of d.people) p.lean = 0;
     settle(d, d.crowd, []); meters(d, true); temper(d);
@@ -339,6 +344,7 @@ export function createTalk(G) {
       const w = await pickWho(d); alive(d);
       c.hidden = true; d.pick = false; setSpeaker(d, w); moves(d, null);
     }
+    if (d.quiet) return quiet(d);
     await caption(d, t('talk.kicker'), 1.1);
     const V = voice(d), T = trait(d);
     if (!fast(d)) for (const [who, line, kind] of V.open || s.open || []) await say(d, who, tx(line), { kind });
@@ -471,6 +477,7 @@ export function createTalk(G) {
 
   // ── The four directions: always on screen, the same size; between choices they wait, greyed ──
   function moves(d, picked) {
+    if (d.quiet) return asks(d, null);
     const host = $('moves'); host.replaceChildren();
     const sk = skills(d);
     MOVES.forEach((m, i) => {
@@ -513,6 +520,57 @@ export function createTalk(G) {
     });
   }
 
+  // ── A quiet visit: no contest and no winner. Three times they say something about the work and we pick one of
+  // three things to ask or say back; the exchange plays out; then they close it. Nothing is stamped or scored. ──
+  async function quiet(d) {
+    const { s, tx } = d;
+    await caption(d, t('talk.quiet.kicker'), 1.1);
+    for (const [who, line, kind] of s.open || []) await say(d, who, tx(line), { kind: kind || 'soft' });
+    for (d.k = 0; d.k < s.rounds.length; d.k++) {
+      const r = s.rounds[d.k];
+      clearBubbles();
+      await caption(d, t('talk.quiet.round', { n: d.k + 1, of: s.rounds.length, topic: tx(r.topic) }), 1.2);
+      await say(d, 'them', tx(r.them), { hold: 0.2, kind: 'soft' });
+      const i = Number.isInteger(d.picks[d.k]) ? d.picks[d.k] : await new Promise(ok => {
+        asks(d, r.asks);
+        const bs = [...$('moves').querySelectorAll('button')];
+        for (const b of bs) { b.disabled = false; b.onclick = () => { d.choose = null; ok(+b.dataset.i); }; }
+        d.choose = m => { d.choose = null; ok(Math.min(2, Math.max(0, MOVES.indexOf(m)))); };
+        bs[0]?.focus({ preventScroll: true });
+      });
+      alive(d);
+      const a = r.asks[i] || r.asks[0];
+      d.log.push({ ask: i });
+      asks(d, r.asks, i);
+      for (let j = 0; j < a.lines.length; j++) await say(d, a.lines[j][0], tx(a.lines[j][1]), { hold: j === a.lines.length - 1 ? 0.8 : undefined, kind: a.lines[j][2] || 'soft' });
+    }
+    clearBubbles();
+    for (const [who, line, kind] of s.close || []) await say(d, who, tx(line), { hold: 0.4, kind: kind || 'soft' });
+    side('av', 'them').dataset.mood = 'smug'; side('av', 'us').dataset.mood = 'smug';
+    const fx = d.done({ quiet: true, speaker: d.speaker, log: d.log }) || [];
+    finish(d, t('talk.quiet.title', { name: themName(d) }), fx);
+  }
+  function asks(d, list, picked) {
+    const host = $('moves'); host.replaceChildren();
+    for (let i = 0; i < 3; i++) {
+      const a = list?.[i], b = el('button', 'talk-move talk-ask'); b.type = 'button'; b.dataset.i = i;
+      b.append(el('p', null, a ? d.tx(a.say) : '…'));
+      b.disabled = true;
+      if (picked === i) b.dataset.picked = '';
+      host.append(b);
+    }
+  }
+  function finish(d, title, fx) {
+    const host = $('moves'); host.replaceChildren();
+    const box2 = el('div', 'talk-end'), txt = el('div');
+    txt.append(el('h3', null, title));
+    const ul = el('ul'); for (const f of fx) ul.append(el('li', null, f)); txt.append(ul);
+    const ok = el('button', null, t('duel.leave')); ok.type = 'button'; ok.onclick = close;
+    box2.append(txt, ok); host.append(box2);
+    ok.focus({ preventScroll: true });
+    d.over = true;
+  }
+
   // ── How it ended ──
   async function end(d) {
     const { s, tx } = d;
@@ -528,14 +586,7 @@ export function createTalk(G) {
     side('av', 'us').dataset.mood = res.room === 'lost' ? 'rattled' : 'smug';
     await say(d, 'them', tx(voice(d).end?.[res.kind] || s.end?.[res.kind]), { hold: 0.3, kind: res.room === 'lost' ? 'shout' : 'say' });
     const fx = d.done(res) || [];
-    const host = $('moves'); host.replaceChildren();
-    const box2 = el('div', 'talk-end'), txt = el('div');
-    txt.append(el('h3', null, t('duel.title.' + res.kind)));
-    const ul = el('ul'); for (const f of fx) ul.append(el('li', null, f)); txt.append(ul);
-    const ok = el('button', null, t('duel.leave')); ok.type = 'button'; ok.onclick = close;
-    box2.append(txt, ok); host.append(box2);
-    ok.focus({ preventScroll: true });
-    d.over = true;
+    finish(d, t('duel.title.' + res.kind), fx);
   }
 
   function close() {

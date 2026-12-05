@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- May your tears never dry, you who weep over stones (Saudi Arabia, 2026), as a paper cutout: the hall floor laid
+     as an imagined dig site, sun-dried clay bricks in four earths set as mosaics (octagons, concentric circles,
+     pomegranates), seen from the gravel path at the front. The bricks have no binder: hairline cracks draw
+     themselves across the patterns and fade; a soft pool of light drifts over the floor. One 12 s loop. -->
+<defs>
+  <filter id="sd-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.2" stdDeviation=".6" flood-color="#1b1a17" flood-opacity=".3"/></filter>
+  <filter id="sd-b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+  <linearGradient id="sd-g" x2="0" y2="1"><stop offset="0" stop-color="#2c2521"/><stop offset="1" stop-color="#4a3d34"/></linearGradient>
+  <clipPath id="sd-c"><path d="M3.2 70H316.8L330 152H-10z"/></clipPath>
+  <style>
+    .sd-e { stroke: #fffcf5; stroke-width: 1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .sd-k { fill: none; stroke: #4a3426; stroke-width: .9; stroke-linecap: round; stroke-dasharray: 60; stroke-dashoffset: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .sd-k { stroke-dashoffset: 60; animation: sd-k 12s ease-in-out infinite; }
+      .sd-lt { animation: sd-lt 12s ease-in-out infinite alternate; }
+    }
+    @keyframes sd-k { 0%, 10% { stroke-dashoffset: 60; opacity: 1; } 55%, 80% { stroke-dashoffset: 0; opacity: 1; } 95%, 100% { stroke-dashoffset: 0; opacity: 0; } }
+    @keyframes sd-lt { from { transform: translateX(-60px); } to { transform: translateX(60px); } }
+  </style>
+</defs>
+<!-- back: the dark hall, its columns and the spill of light from above -->
+<rect width="320" height="180" fill="url(#sd-g)"/>
+<path d="M0 22h320M0 46h320" stroke="#3a302a" stroke-width="1"/>
+<g filter="url(#sd-p)" fill="#3e342d" class="sd-e"><rect x="34" y="0" width="12" height="72"/><rect x="154" y="0" width="12" height="72"/><rect x="274" y="0" width="12" height="72"/></g>
+<g fill="#fff1d2" opacity=".08"><path d="M70 0h24l26 70H44zM196 0h24l26 70h-76z"/></g>
+<!-- the floor: four earths, laid in bands and fields -->
+<g clip-path="url(#sd-c)">
+  <rect x="-10" y="68" width="340" height="90" fill="#c08a55"/>
+  <path d="M-10 70h120l-30 82H-10z" fill="#a0522d"/>
+  <path d="M206 70h120v82H252z" fill="#8a7563"/>
+  <path d="M128 70h64l12 30h-88z" fill="#d9c3a0"/>
+  <!-- concentric circles, lying on the floor -->
+  <g fill="none" stroke-width="3"><ellipse cx="70" cy="112" rx="46" ry="15" stroke="#d9c3a0"/><ellipse cx="70" cy="112" rx="32" ry="10" stroke="#8a7563"/><ellipse cx="70" cy="112" rx="18" ry="5.6" stroke="#d9c3a0"/></g>
+  <ellipse cx="70" cy="112" rx="7" ry="2.2" fill="#8a7563"/>
+  <!-- an eight-pointed star in an octagon -->
+  <path d="M228 88h28l12 7-12 7h-28l-12-7z" fill="#d9c3a0"/>
+  <path d="M242 84l7 6h10l-4 5 4 5h-10l-7 6-7-6h-10l4-5-4-5h10z" fill="#a0522d"/>
+  <!-- pomegranates -->
+  <g fill="#a0522d"><ellipse cx="224" cy="130" rx="13" ry="5"/><ellipse cx="212" cy="108" rx="9" ry="3.4"/><ellipse cx="124" cy="96" rx="8" ry="3"/></g>
+  <g fill="#6e4f39"><path d="M219 126l2-3 3 2 3-2 2 3zM208 105l2-2 2 1.4 2-1.4 2 2zM120 93.6l2-2 2 1.4 2-1.4 2 2z"/></g>
+  <g fill="#d9c3a0"><circle cx="219" cy="130" r="1.4"/><circle cx="225" cy="131" r="1.4"/><circle cx="230" cy="129" r="1.2"/><circle cx="210" cy="108" r="1"/><circle cx="215" cy="108" r="1"/><circle cx="123" cy="96" r=".9"/><circle cx="127" cy="96" r=".9"/></g>
+  <path d="M196 140c10 4 28 4 38 0" stroke="#d9c3a0" stroke-width="1.6" fill="none"/>
+  <!-- the brick joints -->
+  <path d="M0 70h320M0 74h320M0 79h320M0 85h320M0 92h320M0 100h320M0 109h320M0 119h320M0 130h320M0 142h320M0 152h320" stroke="#6e4f39" stroke-width=".6" opacity=".55"/>
+  <path d="M3 70L-1.5 74M18 70L13.5 74M32.5 70L28.5 74M47 70L43.5 74M61.5 70L58.5 74M76 70L73.5 74M90.5 70L88.5 74M105 70L103.5 74M119.5 70L118.5 74M134 70L133.5 74M149 70L148.5 74M163.5 70L163.5 74M178 70L178.5 74M192.5 70L193.5 74M207 70L208.5 74M221.5 70L223.5 74M236 70L238.5 74M250.5 70L253.5 74M265.5 70L268.5 74M280 70L283.5 74M294.5 70L298 74M309 70L313 74M6 74L1 79M21 74L16.5 79M36 74L32 79M51 74L47.5 79M66 74L63 79M81 74L78.5 79M96 74L94 79M111 74L109.5 79M126 74L125 79M141 74L140.5 79M156 74L156 79M171 74L171.5 79M186 74L187 79M201 74L202.5 79M216 74L218 79M231 74L233.5 79M246 74L249 79M261 74L264.5 79M276 74L280 79M291 74L295.5 79M305.5 74L311 79M320.5 74L326.5 79M8.5 79L2.5 85M24 79L18.5 85M39.5 79L35 85M55 79L51 85M70.5 79L67 85M86 79L83 85M101.5 79L99 85M117 79L115.5 85M132.5 79L131.5 85M148 79L147.5 85M163.5 79L163.5 85M179 79L180 85M194.5 79L196 85M210 79L212 85M225.5 79L228 85M241 79L244.5 85M256.5 79L260.5 85M272 79L276.5 85M287.5 79L292.5 85M303 79L309 85M318.5 79L325 85M10.5 85L4 92M26.5 85L20.5 92M43 85L37.5 92M59 85L54.5 92M75 85L71 92M91 85L88 92M107.5 85L105 92M123.5 85L122 92M139.5 85L138.5 92M155.5 85L155.5 92M172 85L172.5 92M188 85L189 92M204 85L206 92M220 85L223 92M236.5 85L239.5 92M252.5 85L256.5 92M268.5 85L273.5 92M284.5 85L290 92M300.5 85L307 92M317 85L324 92M12.5 92L5 100M29 92L22.5 100M46 92L40.5 100M63 92L58 100M79.5 92L75.5 100M96.5 92L93.5 100M113.5 92L111 100M130 92L128.5 100M147 92L146.5 100M164 92L164 100M180.5 92L182 100M197.5 92L199.5 100M214.5 92L217 100M231.5 92L235 100M248 92L252.5 100M265 92L270 100M282 92L288 100M298.5 92L305.5 100M315.5 92L323 100M14 100L6 109M31.5 100L24.5 109M49 100L43.5 109M67 100L62 109M84.5 100L80.5 109M102 100L99 109M120 100L118 109M137.5 100L136.5 109M155 100L155 109M173 100L173.5 109M190.5 100L192 109M208.5 100L211 109M226 100L229.5 109M243.5 100L248 109M261.5 100L266.5 109M279 100L285.5 109M296.5 100L304 109M314.5 100L322.5 109M15.5 109L7.5 119M34 109L27 119M52.5 109L46.5 119M71 109L66.5 119M90 109L86 119M108.5 109L105.5 119M127 109L125 119M145.5 109L145 119M164.5 109L164.5 119M183 109L184 119M201.5 109L204 119M220 109L223.5 119M239 109L243 119M257.5 109L263 119M276 109L282.5 119M294.5 109L302 119M313 109L322 119M17 119L9 130M37 119L29.5 130M56.5 119L50.5 130M76 119L71 130M95.5 119L92 130M115.5 119L113 130M135 119L133.5 130M154.5 119L154.5 130M174.5 119L175 130M194 119L196 130M213.5 119L217 130M233.5 119L237.5 130M253 119L258.5 130M272.5 119L279 130M292.5 119L300 130M312 119L321 130M-1.5 130L-11.5 142M19 130L11 142M40 130L33 142M61 130L55 142M81.5 130L77 142M102.5 130L99 142M123 130L121 142M144 130L143 142M165 130L165 142M185.5 130L187 142M206.5 130L209 142M227 130L231 142M248 130L253.5 142M269 130L275.5 142M289.5 130L297.5 142M310.5 130L319.5 142M-0.5 142L-8 152M22 142L15.5 152M44 142L38.5 152M66 142L61.5 152M88 142L84.5 152M110 142L107.5 152M132 142L130.5 152M154 142L154 152M176 142L177 152M198 142L200 152M220 142L223 152M242.5 142L246 152M264.5 142L269 152M286.5 142L292.5 152M308.5 142L315.5 152" stroke="#6e4f39" stroke-width=".55" opacity=".55"/>
+  <!-- hairline cracks, drying -->
+  <path class="sd-k" d="M40 104l8 4 4-2 10 6 6-1 8 5 4 6"/>
+  <path class="sd-k" d="M214 92l9 3 5 5 10 1 6 6 9 2" style="animation-delay:-2s"/>
+  <path class="sd-k" d="M200 116l10 3 6-3 9 4 6 5 12-2" style="animation-delay:-4s"/>
+  <path class="sd-k" d="M100 80l6 6 9 1 4 7 10 4" style="animation-delay:-6s"/>
+  <!-- the pool of light -->
+  <ellipse class="sd-lt" cx="160" cy="108" rx="54" ry="16" fill="#fff3d6" opacity=".22" filter="url(#sd-b)"/>
+</g>
+<!-- an earthen path running back between the fields -->
+<path d="M150 70h20l26 82h-72z" fill="#cbbfa8" opacity=".92"/>
+<g fill="#a99c84"><circle cx="160" cy="80" r=".7"/><circle cx="156" cy="96" r=".8"/><circle cx="166" cy="104" r=".8"/><circle cx="150" cy="120" r=".9"/><circle cx="172" cy="128" r=".9"/><circle cx="158" cy="140" r="1"/><circle cx="182" cy="144" r="1"/><circle cx="138" cy="146" r="1"/></g>
+<!-- front: the gravel path where you stand, calm -->
+<g filter="url(#sd-p)"><path d="M-4 152h328v32H-4z" fill="#cbbfa8" class="sd-e"/></g>
+<g fill="#b3a68e"><circle cx="18" cy="160" r="1"/><circle cx="52" cy="170" r="1.1"/><circle cx="94" cy="162" r="1"/><circle cx="130" cy="174" r="1.1"/><circle cx="176" cy="162" r="1"/><circle cx="214" cy="172" r="1.1"/><circle cx="256" cy="160" r="1"/><circle cx="298" cy="170" r="1.1"/><circle cx="76" cy="176" r=".9"/><circle cx="236" cy="178" r=".9"/></g>
+</svg>

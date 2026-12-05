@@ -1035,7 +1035,7 @@
         "them",
         {
          "en": "Of PARIS? We're Belgian! Scandal!",
-         "it": "Di PARIGI? Siamo belgi! Scandalo!",
+         "it": "Di PARIGI? È polvere BELGA! Scandalo!",
          "hy": "ՓԱՐԻԶՅԱ՞Ն։ Մենք բելգիացի ենք։ Սկանդա՜լ։"
         }
        ],
@@ -1316,7 +1316,7 @@
     },
     "friends": {
      "en": "You lost, but you cast like us. Bakers' honour.",
-     "it": "Avete perso, ma gettate come noi. Parola di fornai.",
+     "it": "Avete perso, ma gettate come noi. Parola di panetteria.",
      "hy": "Պարտվեցիք, բայց մեզ պես եք ձուլում։ Հացթուխի պատիվ։"
     },
     "cold": {
@@ -1967,7 +1967,7 @@
     },
     "friends": {
      "en": "You lost. But you liked the leftovers. Friends.",
-     "it": "Avete perso. Ma gli avanzi vi sono piaciuti. Amici.",
+     "it": "Avete perso. Ma gli avanzi vi sono piaciuti. Pace fatta.",
      "hy": "Պարտվեցիք։ Բայց մնացորդները ձեզ դուր եկան։ Ընկերներ ենք։"
     },
     "cold": {

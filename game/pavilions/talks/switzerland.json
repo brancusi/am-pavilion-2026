@@ -765,7 +765,7 @@
         "us",
         {
          "en": "Congratulations! You must be so proud.",
-         "it": "Congratulazioni! Sarete fierissimi.",
+         "it": "Congratulazioni! Che orgoglio, per voi.",
          "hy": "Շնորհավորում եմ։ Երևի շատ հպարտ եք։"
         }
        ],
@@ -773,7 +773,7 @@
         "them",
         {
          "en": "Proud is a solo emotion. We’re collectively satisfied.",
-         "it": "L’orgoglio è un’emozione solista. Noi siamo collettivamente soddisfatti.",
+         "it": "L’orgoglio è un’emozione solista. Noi proviamo una soddisfazione collettiva.",
          "hy": "Հպարտությունը մենակատար զգացում է։ Մենք կոլեկտիվ գոհ ենք։"
         }
        ]
@@ -877,7 +877,7 @@
         "us",
         {
          "en": "Look. Open calls are brave. All six of you could have lost.",
-         "it": "Guardate. Le call aperte sono coraggiose. Potevate perdere tutti e sei.",
+         "it": "Guardate. Le call aperte sono coraggiose. Potevate perdere in sei.",
          "hy": "Նայեք։ Բաց մրցույթները համարձակ են։ Վեցդ էլ կարող էիք պարտվել։"
         }
        ],
@@ -989,7 +989,7 @@
         "them",
         {
          "en": "A bridge with a veto. We’ve all worked with one.",
-         "it": "Un ponte con diritto di veto. Ci abbiamo lavorato tutti.",
+         "it": "Un ponte con diritto di veto. Ci abbiamo lavorato in sei.",
          "hy": "Վետոյի իրավունքով կամուրջ։ Բոլորս ենք նման մեկի հետ աշխատել։"
         }
        ],
@@ -1223,7 +1223,7 @@
         "us",
         {
          "en": "Michelangelo left statues half-carved for good. You put “unfinished” in the title. Honest.",
-         "it": "Michelangelo lasciava statue a metà, per sempre. Voi avete messo “incompiuto” nel titolo. Onesti.",
+         "it": "Michelangelo lasciava statue a metà, per sempre. Voi avete messo “incompiuto” nel titolo. Che onestà.",
          "hy": "Միքելանջելոն արձանները կիսատ էր թողնում ընդմիշտ։ Դուք «անավարտը» վերնագրում դրիք։ Ազնիվ է։"
         }
        ],
@@ -1231,7 +1231,7 @@
         "them",
         {
          "en": "Transparency. Unfinished, and proud. Collectively.",
-         "it": "Trasparenza. Incompiuti, e fieri. Collettivamente.",
+         "it": "Trasparenza. Incompiutezza, e orgoglio. Collettivamente.",
          "hy": "Թափանցիկություն։ Անավարտ ու հպարտ։ Կոլեկտիվ։"
         }
        ],
@@ -1314,7 +1314,7 @@
    "end": {
     "both": {
      "en": "We’ve agreed, all six: come back. That never happens.",
-     "it": "Siamo d’accordo, tutti e sei: tornate. Non succede mai.",
+     "it": "Siamo d’accordo, in sei: tornate. Non succede mai.",
      "hy": "Համաձայնեցինք, վեցով՝ նորից եկեք։ Դա երբեք չի պատահում։"
     },
     "room": {
@@ -1324,7 +1324,7 @@
     },
     "friends": {
      "en": "You lost. Five of us like you. One abstained.",
-     "it": "Avete perso. A cinque di noi piacete. Uno si è astenuto.",
+     "it": "Avete perso. A cinque di noi piacete. Un’astensione.",
      "hy": "Պարտվեցիք։ Մեզնից հինգին դուր եկաք։ Մեկը ձեռնպահ մնաց։"
     },
     "cold": {
@@ -1844,7 +1844,7 @@
         "us",
         {
          "en": "Ruthless.",
-         "it": "Spietati.",
+         "it": "Senza pietà.",
          "hy": "Անողոք եք։"
         }
        ]

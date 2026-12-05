@@ -1191,7 +1191,7 @@
         "them",
         {
          "en": "Home port. Of course. We never left; we only ran aground.",
-         "it": "Porto di casa. Certo. Non siamo mai partiti; ci siamo solo arenati.",
+         "it": "Porto di casa. Certo. Non abbiamo mai levato l’ancora; solo trovato lo scoglio.",
          "hy": "Հայրենի նավահանգիստ։ Իհարկե։ Մենք չենք էլ մեկնել, պարզապես խրվել ենք։"
         }
        ]
@@ -1303,7 +1303,7 @@
      "them",
      {
       "en": "Passengers, we have arrived. We have also stopped. Both on purpose.",
-      "it": "Signori passeggeri, siamo arrivati. Siamo anche fermi. Tutto voluto.",
+      "it": "Signori passeggeri, destinazione raggiunta. E nave ferma. Tutto voluto.",
       "hy": "Հարգելի ուղևորներ, մենք հասանք։ Նաև կանգնեցինք։ Երկուսն էլ՝ դիտմամբ։"
      }
     ],
@@ -1874,7 +1874,7 @@
     },
     "room": {
      "en": "The crowd is yours. We stay aground, with dignity.",
-     "it": "La folla è vostra. Noi restiamo arenati, con dignità.",
+     "it": "La folla è vostra. La nave resta arenata, con dignità.",
      "hy": "Ամբոխը ձերն է։ Մենք մնում ենք խրված՝ արժանապատվորեն։"
     },
     "friends": {

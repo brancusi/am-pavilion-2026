@@ -665,7 +665,7 @@
     },
     "friends": {
      "en": "You lost the room. But you saw the hands. Friends.",
-     "it": "Avete perso la sala. Ma avete visto le mani. Amici.",
+     "it": "Avete perso la sala. Ma avete visto le mani. Amicizia.",
      "hy": "Սրահը կորցրիք։ Բայց ձեռքերը տեսաք։ Ընկերներ ենք։"
     },
     "cold": {
@@ -708,7 +708,7 @@
      "them",
      {
       "en": "Two archives. Let’s be gentle with each other.",
-      "it": "Due archivi. Siamo delicati l’uno con l’altro.",
+      "it": "Due archivi. Trattiamoci con delicatezza.",
       "hy": "Երկու արխիվ։ Եկեք նուրբ լինենք իրար հետ։"
      }
     ]
@@ -1027,7 +1027,7 @@
         "them",
         {
          "en": "Centuries of tilting. Oh. We feel less alone.",
-         "it": "Secoli di teste inclinate. Oh. Ci sentiamo meno soli.",
+         "it": "Secoli di teste inclinate. Oh. Ci sentiamo in compagnia.",
          "hy": "Դարերով թեքված գլուխներ։ Օ՜։ Մեզ ավելի քիչ միայնակ ենք զգում։"
         }
        ],

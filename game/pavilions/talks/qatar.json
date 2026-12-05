@@ -785,7 +785,7 @@
         "them",
         {
          "en": "Ha! Acqua alta? We’re ready. It floats, probably.",
-         "it": "Ha! Acqua alta? Siamo pronti. Galleggia, forse.",
+         "it": "Ha! Acqua alta? Tutto pronto. Galleggia, forse.",
          "hy": "Հա՜։ Մակընթացությո՞ւն։ Պատրաստ ենք։ Երևի լողում է։"
         }
        ],
@@ -1203,7 +1203,7 @@
         "them",
         {
          "en": "If it rains, we move the soup. We’re very flexible.",
-         "it": "Se piove spostiamo la zuppa. Siamo flessibilissimi.",
+         "it": "Se piove spostiamo la zuppa. Massima flessibilità.",
          "hy": "Անձրև գա՝ ապուրը կտեղափոխենք։ Շատ ճկուն ենք։"
         }
        ]
@@ -1316,7 +1316,7 @@
     },
     "friends": {
      "en": "You lost. But you were nice to the jerrycan. Friends.",
-     "it": "Avete perso. Ma siete stati gentili con la tanica. Amici.",
+     "it": "Avete perso. Ma siete stati gentili con la tanica. Amicizia.",
      "hy": "Պարտվեցիք։ Բայց կանիստրի հետ բարի էիք։ Ընկերներ ենք։"
     },
     "cold": {
@@ -1774,7 +1774,7 @@
         "them",
         {
          "en": "Honey in the tea. A host’s secret. Take some.",
-         "it": "Miele nel tè. Segreto da padroni di casa. Prendetene.",
+         "it": "Miele nel tè. Segreto della casa. Prendetene.",
          "hy": "Թեյի մեջ մեղր։ Տանտիրոջ գաղտնիք է։ Վերցրեք։"
         }
        ],

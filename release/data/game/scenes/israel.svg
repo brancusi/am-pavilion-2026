@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Rose of Nothingness (Israel, 2026), as a paper cutout. An arched brick hall in the Arsenale; a dripper array
+     hangs on thin lines above a long rectangular pool of black water. Drops fall and rings spread; then the
+     dripping pauses, the rings die away and the surface turns into a still black mirror holding the arches upside
+     down, until the drops begin again. One 12 s loop. -->
+<defs>
+  <filter id="ip-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <clipPath id="ip-c"><path d="M46 102h228l7 26H39z"/></clipPath>
+  <linearGradient id="ip-w" x2="0" y2="1"><stop offset="0" stop-color="#151515"/><stop offset="1" stop-color="#0A0A0A"/></linearGradient>
+  <style>
+    .ip-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .ip-dr { fill: #2E2E2E; stroke: #E8E4DC; stroke-width: .5; opacity: 0; }
+    .ip-ri { fill: none; stroke: #E8E4DC; stroke-width: .6; opacity: 0; }
+    .ip-mi { opacity: .5; }
+    @media (prefers-reduced-motion: no-preference) {
+      .ip-rain { animation: ip-rain 12s linear infinite; }
+      .ip-dr { animation: ip-dr 1.8s ease-in infinite; }
+      .ip-ri { transform-box: fill-box; transform-origin: center; animation: ip-ri 1.8s ease-out infinite; }
+      .ip-mi { animation: ip-mi 12s ease-in-out infinite; }
+    }
+    @keyframes ip-rain { 0%, 52% { opacity: 1; } 58%, 96% { opacity: 0; } 100% { opacity: 1; } }
+    @keyframes ip-dr { 0% { transform: translateY(0); opacity: 0; } 10% { opacity: .95; } 92% { opacity: .95; } 100% { transform: translateY(70px); opacity: 0; } }
+    @keyframes ip-ri { 0%, 40% { opacity: 0; transform: scale(.2); } 50% { opacity: .7; } 100% { opacity: 0; transform: scale(2.4); } }
+    @keyframes ip-mi { 0%, 56% { opacity: 0; } 70%, 90% { opacity: .55; } 100% { opacity: 0; } }
+  </style>
+</defs>
+<!-- back: the brick wall and its arches -->
+<rect width="320" height="180" fill="#2a1f1a"/>
+<g filter="url(#ip-p)">
+  <rect y="0" width="320" height="98" fill="#9A6B4F"/>
+  <path d="M0 8h320M0 14h320M0 20h320M0 26h320M0 32h320M0 38h320M0 44h320M0 50h320M0 56h320M0 62h320M0 68h320M0 74h320M0 80h320M0 86h320M0 92h320M0 2v6M16 2v6M32 2v6M48 2v6M64 2v6M80 2v6M96 2v6M112 2v6M128 2v6M144 2v6M160 2v6M176 2v6M192 2v6M208 2v6M224 2v6M240 2v6M256 2v6M272 2v6M288 2v6M304 2v6M8 8v6M24 8v6M40 8v6M56 8v6M72 8v6M88 8v6M104 8v6M120 8v6M136 8v6M152 8v6M168 8v6M184 8v6M200 8v6M216 8v6M232 8v6M248 8v6M264 8v6M280 8v6M296 8v6M312 8v6M0 14v6M16 14v6M32 14v6M48 14v6M64 14v6M80 14v6M96 14v6M112 14v6M128 14v6M144 14v6M160 14v6M176 14v6M192 14v6M208 14v6M224 14v6M240 14v6M256 14v6M272 14v6M288 14v6M304 14v6M8 20v6M24 20v6M40 20v6M56 20v6M72 20v6M88 20v6M104 20v6M120 20v6M136 20v6M152 20v6M168 20v6M184 20v6M200 20v6M216 20v6M232 20v6M248 20v6M264 20v6M280 20v6M296 20v6M312 20v6M0 26v6M16 26v6M32 26v6M48 26v6M64 26v6M80 26v6M96 26v6M112 26v6M128 26v6M144 26v6M160 26v6M176 26v6M192 26v6M208 26v6M224 26v6M240 26v6M256 26v6M272 26v6M288 26v6M304 26v6M8 32v6M24 32v6M40 32v6M56 32v6M72 32v6M88 32v6M104 32v6M120 32v6M136 32v6M152 32v6M168 32v6M184 32v6M200 32v6M216 32v6M232 32v6M248 32v6M264 32v6M280 32v6M296 32v6M312 32v6M0 38v6M16 38v6M32 38v6M48 38v6M64 38v6M80 38v6M96 38v6M112 38v6M128 38v6M144 38v6M160 38v6M176 38v6M192 38v6M208 38v6M224 38v6M240 38v6M256 38v6M272 38v6M288 38v6M304 38v6M8 44v6M24 44v6M40 44v6M56 44v6M72 44v6M88 44v6M104 44v6M120 44v6M136 44v6M152 44v6M168 44v6M184 44v6M200 44v6M216 44v6M232 44v6M248 44v6M264 44v6M280 44v6M296 44v6M312 44v6M0 50v6M16 50v6M32 50v6M48 50v6M64 50v6M80 50v6M96 50v6M112 50v6M128 50v6M144 50v6M160 50v6M176 50v6M192 50v6M208 50v6M224 50v6M240 50v6M256 50v6M272 50v6M288 50v6M304 50v6M8 56v6M24 56v6M40 56v6M56 56v6M72 56v6M88 56v6M104 56v6M120 56v6M136 56v6M152 56v6M168 56v6M184 56v6M200 56v6M216 56v6M232 56v6M248 56v6M264 56v6M280 56v6M296 56v6M312 56v6M0 62v6M16 62v6M32 62v6M48 62v6M64 62v6M80 62v6M96 62v6M112 62v6M128 62v6M144 62v6M160 62v6M176 62v6M192 62v6M208 62v6M224 62v6M240 62v6M256 62v6M272 62v6M288 62v6M304 62v6M8 68v6M24 68v6M40 68v6M56 68v6M72 68v6M88 68v6M104 68v6M120 68v6M136 68v6M152 68v6M168 68v6M184 68v6M200 68v6M216 68v6M232 68v6M248 68v6M264 68v6M280 68v6M296 68v6M312 68v6M0 74v6M16 74v6M32 74v6M48 74v6M64 74v6M80 74v6M96 74v6M112 74v6M128 74v6M144 74v6M160 74v6M176 74v6M192 74v6M208 74v6M224 74v6M240 74v6M256 74v6M272 74v6M288 74v6M304 74v6M8 80v6M24 80v6M40 80v6M56 80v6M72 80v6M88 80v6M104 80v6M120 80v6M136 80v6M152 80v6M168 80v6M184 80v6M200 80v6M216 80v6M232 80v6M248 80v6M264 80v6M280 80v6M296 80v6M312 80v6M0 86v6M16 86v6M32 86v6M48 86v6M64 86v6M80 86v6M96 86v6M112 86v6M128 86v6M144 86v6M160 86v6M176 86v6M192 86v6M208 86v6M224 86v6M240 86v6M256 86v6M272 86v6M288 86v6M304 86v6M8 92v6M24 92v6M40 92v6M56 92v6M72 92v6M88 92v6M104 92v6M120 92v6M136 92v6M152 92v6M168 92v6M184 92v6M200 92v6M216 92v6M232 92v6M248 92v6M264 92v6M280 92v6M296 92v6M312 92v6" stroke="#7f5640" stroke-width=".7"/>
+  <path d="M24 98v-46a26 26 0 0 1 52 0v46zM104 98v-46a26 26 0 0 1 52 0v46zM184 98v-46a26 26 0 0 1 52 0v46zM264 98v-46a26 26 0 0 1 52 0v46z" fill="#4a3226" class="ip-e"/>
+</g>
+<path d="M0 0h320v22H0z" fill="#3a2a22" opacity=".55"/>
+<!-- the dripper array: two lines of emitters on hangers -->
+<path d="M44 0v42M276 0v42M60 30h200M48 42h224" stroke="#1b1a17" stroke-width="1.2"/>
+<path d="M62 30v5M76 30v5M90 30v5M104 30v5M118 30v5M132 30v5M146 30v5M160 30v5M174 30v5M188 30v5M202 30v5M216 30v5M230 30v5M244 30v5M258 30v5M55 42v5M69 42v5M83 42v5M97 42v5M111 42v5M125 42v5M139 42v5M153 42v5M167 42v5M181 42v5M195 42v5M209 42v5M223 42v5M237 42v5M251 42v5M265 42v5" stroke="#2E2E2E" stroke-width="1.6" stroke-linecap="round"/>
+<!-- the floor and the pool -->
+<rect y="98" width="320" height="82" fill="#5b4a40"/>
+<g filter="url(#ip-p)">
+  <path d="M40 100h240l10 32H30z" fill="#2E2E2E" class="ip-e"/>
+  <path d="M46 102h228l7 26H39z" fill="url(#ip-w)"/>
+</g>
+<!-- the still surface: the arches, upside down -->
+<g class="ip-mi" clip-path="url(#ip-c)"><rect x="30" y="100" width="260" height="30" fill="#7f5640"/><path d="M24 102v8a26 13 0 0 0 52 0v-8zM104 102v8a26 13 0 0 0 52 0v-8zM184 102v8a26 13 0 0 0 52 0v-8zM264 102v8a26 13 0 0 0 52 0v-8z" fill="#0A0A0A"/></g>
+<g class="ip-rain"><circle class="ip-dr" cx="62" cy="36" r="1.4" style="animation-delay:-0s"/><circle class="ip-dr" cx="90" cy="36" r="1.4" style="animation-delay:-0.5s"/><circle class="ip-dr" cx="118" cy="36" r="1.4" style="animation-delay:-1s"/><circle class="ip-dr" cx="146" cy="36" r="1.4" style="animation-delay:-1.5s"/><circle class="ip-dr" cx="174" cy="36" r="1.4" style="animation-delay:-0.2s"/><circle class="ip-dr" cx="202" cy="36" r="1.4" style="animation-delay:-0.7s"/><circle class="ip-dr" cx="230" cy="36" r="1.4" style="animation-delay:-1.1s"/><circle class="ip-dr" cx="258" cy="36" r="1.4" style="animation-delay:-1.6s"/><circle class="ip-dr" cx="69" cy="48" r="1.4" style="animation-delay:-0.2s"/><circle class="ip-dr" cx="97" cy="48" r="1.4" style="animation-delay:-0.7s"/><circle class="ip-dr" cx="125" cy="48" r="1.4" style="animation-delay:-1.1s"/><circle class="ip-dr" cx="153" cy="48" r="1.4" style="animation-delay:-1.6s"/><circle class="ip-dr" cx="181" cy="48" r="1.4" style="animation-delay:-0.3s"/><circle class="ip-dr" cx="209" cy="48" r="1.4" style="animation-delay:-0.8s"/><circle class="ip-dr" cx="237" cy="48" r="1.4" style="animation-delay:-1.3s"/><circle class="ip-dr" cx="265" cy="48" r="1.4" style="animation-delay:-0s"/><ellipse class="ip-ri" cx="62" cy="106" rx="6" ry="1.4" style="animation-delay:-0s"/><ellipse class="ip-ri" cx="90" cy="106" rx="6" ry="1.4" style="animation-delay:-0.5s"/><ellipse class="ip-ri" cx="118" cy="106" rx="6" ry="1.4" style="animation-delay:-1s"/><ellipse class="ip-ri" cx="146" cy="106" rx="6" ry="1.4" style="animation-delay:-1.5s"/><ellipse class="ip-ri" cx="174" cy="106" rx="6" ry="1.4" style="animation-delay:-0.2s"/><ellipse class="ip-ri" cx="202" cy="106" rx="6" ry="1.4" style="animation-delay:-0.7s"/><ellipse class="ip-ri" cx="230" cy="106" rx="6" ry="1.4" style="animation-delay:-1.1s"/><ellipse class="ip-ri" cx="258" cy="106" rx="6" ry="1.4" style="animation-delay:-1.6s"/><ellipse class="ip-ri" cx="69" cy="118" rx="6" ry="1.4" style="animation-delay:-0.2s"/><ellipse class="ip-ri" cx="97" cy="118" rx="6" ry="1.4" style="animation-delay:-0.7s"/><ellipse class="ip-ri" cx="125" cy="118" rx="6" ry="1.4" style="animation-delay:-1.1s"/><ellipse class="ip-ri" cx="153" cy="118" rx="6" ry="1.4" style="animation-delay:-1.6s"/><ellipse class="ip-ri" cx="181" cy="118" rx="6" ry="1.4" style="animation-delay:-0.3s"/><ellipse class="ip-ri" cx="209" cy="118" rx="6" ry="1.4" style="animation-delay:-0.8s"/><ellipse class="ip-ri" cx="237" cy="118" rx="6" ry="1.4" style="animation-delay:-1.3s"/><ellipse class="ip-ri" cx="265" cy="118" rx="6" ry="1.4" style="animation-delay:-0s"/></g>
+<path d="M0 150h320" stroke="#4d3e35" stroke-width="1"/>
+</svg>

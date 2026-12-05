@@ -673,7 +673,7 @@
     },
     "friends": {
      "en": "You lost. But you supported the head. Friends.",
-     "it": "Avete perso. Ma avete sostenuto la testa. Amici.",
+     "it": "Avete perso. Ma avete sostenuto la testa. Amicizia.",
      "hy": "Պարտվեցիք։ Բայց գլուխը պահեցիք։ Ընկերներ ենք։"
     },
     "cold": {
@@ -1324,7 +1324,7 @@
     },
     "friends": {
      "en": "You lost. But you got a poem. Friends.",
-     "it": "Avete perso. Ma avete avuto una poesia. Amici.",
+     "it": "Avete perso. Ma avete avuto una poesia. Amicizia.",
      "hy": "Պարտվեցիք։ Բայց բանաստեղծություն ստացաք։ Ընկերներ ենք։"
     },
     "cold": {
@@ -1586,7 +1586,7 @@
         "us",
         {
          "en": "An opera that walks! We're colleagues.",
-         "it": "Un'opera che cammina! Siamo colleghi.",
+         "it": "Un'opera che cammina! Stesso mestiere.",
          "hy": "Քայլող օպերա՜։ Գործընկերներ ենք։"
         }
        ],
@@ -1975,7 +1975,7 @@
     },
     "friends": {
      "en": "You lost. But you held the baby right. Friends.",
-     "it": "Avete perso. Ma avete tenuto bene il bebè. Amici.",
+     "it": "Avete perso. Ma avete tenuto bene il bebè. Amicizia.",
      "hy": "Պարտվեցիք։ Բայց երեխային ճիշտ գրկեցիք։ Ընկերներ ենք։"
     },
     "cold": {

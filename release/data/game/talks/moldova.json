@@ -673,7 +673,7 @@
     },
     "friends": {
      "en": "You lost. But you looked up. Friends.",
-     "it": "Avete perso. Ma avete guardato in alto. Amici.",
+     "it": "Avete perso. Ma avete guardato in alto. Amicizia.",
      "hy": "Պարտվեցիք։ Բայց վեր նայեցիք։ Ընկերներ ենք։"
     },
     "cold": {
@@ -885,7 +885,7 @@
         "them",
         {
          "en": "Brothers. Battery brothers. Sit down.",
-         "it": "Fratelli. Fratelli di batteria. Sedetevi.",
+         "it": "Siamo famiglia. Famiglia di batteria. Sedetevi.",
          "hy": "Եղբայրներ։ Մարտկոցային եղբայրներ։ Նստեք։"
         }
        ],
@@ -1324,7 +1324,7 @@
     },
     "friends": {
      "en": "You lost. But you know about batteries. Friends.",
-     "it": "Avete perso. Ma di batterie ne sapete. Amici.",
+     "it": "Avete perso. Ma di batterie ne sapete. Amicizia.",
      "hy": "Պարտվեցիք։ Բայց մարտկոցներից հասկանում եք։ Ընկերներ ենք։"
     },
     "cold": {
@@ -1416,7 +1416,7 @@
         "us",
         {
          "en": "Welcome to the Biennale! You'll love it here!",
-         "it": "Benvenuti alla Biennale! Vi piacerà tantissimo!",
+         "it": "Che bello avervi alla Biennale! Vi piacerà tantissimo!",
          "hy": "Բարի գալուստ Բիենալե։ Շատ կհավանեք։"
         }
        ],
@@ -1528,7 +1528,7 @@
         "us",
         {
          "en": "Honestly? Our first time was terrifying. You look calm.",
-         "it": "Sinceramente? La nostra prima volta è stata terrificante. Voi sembrate calmi.",
+         "it": "Sinceramente? La nostra prima volta è stata terrificante. Voi trasmettete calma.",
          "hy": "Անկեղծ՝ մեր առաջին անգամը սարսափելի էր։ Դուք հանգիստ տեսք ունեք։"
         }
        ],
@@ -1536,7 +1536,7 @@
         "them",
         {
          "en": "I'm calm until the battery beeps. Then I'm a pilot.",
-         "it": "Sono calmo finché la batteria non suona. Poi divento pilota.",
+         "it": "Mantengo la calma finché la batteria non suona. Poi divento pilota.",
          "hy": "Հանգիստ եմ, մինչև մարտկոցը ազդանշան տա։ Հետո օդաչու եմ դառնում։"
         }
        ],
@@ -1782,7 +1782,7 @@
         "us",
         {
          "en": "You must be the only licensed carpet pilot in Europe.",
-         "it": "Sarete l'unico pilota di tappeti con brevetto in Europa.",
+         "it": "Avrete l'unico brevetto da pilota di tappeti in Europa.",
          "hy": "Դուք երևի Եվրոպայի միակ արտոնագրված գորգի օդաչուն եք։"
         }
        ],
@@ -1790,7 +1790,7 @@
         "them",
         {
          "en": "The only one who admits it.",
-         "it": "L'unico che lo ammette.",
+         "it": "L'unico dichiarato.",
          "hy": "Միակը, ով դա խոստովանում է։"
         }
        ],
@@ -1975,7 +1975,7 @@
     },
     "friends": {
      "en": "You lost. Smooth landing, though. Friends.",
-     "it": "Avete perso. Ma bell'atterraggio. Amici.",
+     "it": "Avete perso. Ma bell'atterraggio. Amicizia.",
      "hy": "Պարտվեցիք։ Բայց վայրէջքը սահուն էր։ Ընկերներ ենք։"
     },
     "cold": {

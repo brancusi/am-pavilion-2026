@@ -49,7 +49,7 @@
      "them",
      {
       "en": "Oh, Armenia; you found us; nobody finds us; it's the far end.",
-      "it": "Oh, Armenia; ci avete trovati; nessuno ci trova; siamo in fondo.",
+      "it": "Oh, Armenia; ci avete trovato; nessuno ci trova; siamo in fondo.",
       "hy": "Օ՜, Հայաստան․ գտաք մեզ․ ոչ ոք մեզ չի գտնում․ ամենածայրում ենք։"
      }
     ],
@@ -855,7 +855,7 @@
         "them",
         {
          "en": "Every visitor's grandmother had one; I'm honoured; and slightly worried.",
-         "it": "La nonna di tutti ne aveva uno; sono onorata; e un po' preoccupata.",
+         "it": "La nonna di tutti ne aveva uno; che onore; e un po' di preoccupazione.",
          "hy": "Բոլորի տատիկն էլ ուներ․ պատիվ է ինձ համար․ ու մի քիչ անհանգստացնող։"
         }
        ]
@@ -1356,7 +1356,7 @@
         "them",
         {
          "en": "Nervous; yes; that's the shook; you've got it; I'm a bit annoyed.",
-         "it": "Nervosa; sì; è lo scossone; ha capito; sono un po' seccata.",
+         "it": "Nervosa; sì; è lo scossone; ha capito; mi secca un po'.",
          "hy": "Նյարդային․ այո․ դա է ցնցումը․ հասկացաք․ մի քիչ նեղացած եմ։"
         }
        ],
@@ -1742,7 +1742,7 @@
         "us",
         {
          "en": "Did they put you at the end on purpose?",
-         "it": "L'hanno messa in fondo apposta?",
+         "it": "Stare in fondo è stata una scelta?",
          "hy": "Ձեզ դիտմա՞մբ են վերջում դրել։"
         }
        ],
@@ -1862,7 +1862,7 @@
     },
     "draw": {
      "en": "A draw; oh; neither awake nor asleep; my favourite.",
-     "it": "Pareggio; oh; né svegli né addormentati; il mio preferito.",
+     "it": "Pareggio; oh; né veglia né sonno; il mio preferito.",
      "hy": "Ոչ-ոքի․ օ՜․ ոչ արթուն, ոչ քնած․ իմ սիրելին է։"
     }
    }

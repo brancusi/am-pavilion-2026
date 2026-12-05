@@ -455,7 +455,7 @@
      },
      "them": {
       "en": "A business paper called us more abrasive than usual. We framed it.",
-      "it": "Un giornale economico ci ha trovati più abrasivi del solito. L'abbiamo incorniciato.",
+      "it": "Un giornale economico ha trovato il nostro tono più abrasivo del solito. L'abbiamo incorniciato.",
       "hy": "Մի բիզնես թերթ մեզ սովորականից ավելի «քերող» անվանեց։ Շրջանակեցինք։"
      },
      "flatter": {
@@ -472,7 +472,7 @@
         "them",
         {
          "en": "Then we are colleagues in sandpaper. Enchanted.",
-         "it": "Allora siamo colleghi di carta vetrata. Piacere.",
+         "it": "Allora siamo nel ramo carta vetrata. Piacere.",
          "hy": "Ուրեմն հղկաթղթի գործընկերներ ենք։ Շատ հաճելի է։"
         }
        ]
@@ -502,7 +502,7 @@
         "us",
         {
          "en": "A business paper liked you. Should we be worried for you?",
-         "it": "Vi ha lodati un giornale economico. Dobbiamo preoccuparci?",
+         "it": "Un giornale economico vi ha fatto i complimenti. Dobbiamo preoccuparci?",
          "hy": "Ձեզ բիզնես թերթ է գովել։ Անհանգստանա՞նք ձեզ համար։"
         }
        ],
@@ -528,7 +528,7 @@
         "us",
         {
          "en": "More abrasive than usual. So usually you're… soft?",
-         "it": "Più abrasivi del solito. Quindi di solito siete… morbidi?",
+         "it": "«Più abrasivo del solito.» Quindi di solito siete… di velluto?",
          "hy": "Սովորականից ավելի քերող։ Ուրեմն սովորաբար… փափո՞ւկ եք։"
         }
        ],
@@ -536,7 +536,7 @@
         "them",
         {
          "en": "Usually we are contemplative. Today, you are testing that.",
-         "it": "Di solito siamo contemplativi. Oggi ci state mettendo alla prova.",
+         "it": "Di solito siamo in contemplazione. Oggi ci state mettendo alla prova.",
          "hy": "Սովորաբար խորհրդածող ենք։ Այսօր դուք դա փորձության եք ենթարկում։"
         }
        ]
@@ -594,7 +594,7 @@
         "us",
         {
          "en": "Look. Better abrasive than polite and forgotten.",
-         "it": "Guardate. Meglio abrasivi che educati e dimenticati.",
+         "it": "Guardate. Meglio graffiare che sparire con garbo.",
          "hy": "Նայեք։ Ավելի լավ է քերող լինել, քան քաղաքավարի ու մոռացված։"
         }
        ],
@@ -602,7 +602,7 @@
         "them",
         {
          "en": "Polite AND abrasive. It's possible. I do it daily.",
-         "it": "Educati E abrasivi. Si può. Io lo faccio ogni giorno.",
+         "it": "Garbo E graffi. Si può. Io lo faccio ogni giorno.",
          "hy": "Քաղաքավարի ՈՒ քերող։ Հնարավոր է։ Ես ամեն օր անում եմ։"
         }
        ],
@@ -1145,7 +1145,7 @@
         "us",
         {
          "en": "Clever. By the top, nobody has the breath to complain.",
-         "it": "Furbi. In cima, nessuno ha il fiato per lamentarsi.",
+         "it": "Che furbizia. In cima, nessuno ha il fiato per lamentarsi.",
          "hy": "Խելացի է։ Վերևում ոչ ոք բողոքելու շունչ չունի։"
         }
        ],

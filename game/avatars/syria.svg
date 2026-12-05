@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-syria">
+<!-- Syria (the tower in the Cotonificio courtyard), quiet-visit avatar (inked, hand-drawn; faces left): the tower's
+     keeper, a persona. Older, close grey hair at the sides, a trimmed grey moustache, kind lined eyes; a
+     sand-coloured linen jacket with umber lapels over a dark shirt; holds up the tower door's big old key. Moving
+     parts carry the shared av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="sy-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="53" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-syria .sy-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#sy-w)">
+  <!-- linen jacket over a dark shirt -->
+  <path class="sy-p" d="M24 240c0-52 14-82 46-92h60c32 10 46 40 46 92z" fill="#d9b26f"/>
+  <path class="sy-p" d="M80 148l20 34 20-34z" fill="#2b2420"/>
+  <path class="sy-p" d="M70 150l14 34-10 6 14 50M130 150l-14 34 10 6-14 50" fill="#7a5c3a"/>
+  <path d="M44 200c4 10 6 24 6 38M158 204c-4 10-6 22-6 34" fill="none" stroke="#c49a58" stroke-width="1.6" stroke-linecap="round"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="sy-p" d="M86 124h28v28c-8 4-20 4-28 0z" fill="#b8865f"/>
+    <!-- face and ear -->
+    <ellipse class="sy-p" cx="96" cy="92" rx="33" ry="40" fill="#c99a72"/>
+    <ellipse class="sy-p" cx="127" cy="96" rx="6" ry="9" fill="#b8865f"/>
+    <!-- close grey hair at the sides and back -->
+    <path class="sy-p" d="M64 82c-2-12 2-22 8-28-6 10-6 20-4 30zM118 58c12 6 18 18 16 34-2-6-6-10-10-12z" fill="#b9b5ae"/>
+    <path d="M76 58c10-6 24-8 36-4" fill="none" stroke="#a39f98" stroke-width="2" stroke-linecap="round"/>
+    <!-- kind, lined eyes -->
+    <ellipse cx="80" cy="92" rx="3.2" ry="3.4" fill="#2b2420"/><ellipse cx="104" cy="92" rx="3.4" ry="3.6" fill="#2b2420"/>
+    <path d="M72 97c3 3 7 3 10 1M96 98c3 3 8 3 11 0M110 92l5-2M110 96l5 1" fill="none" stroke="#8f6646" stroke-width="1.6" stroke-linecap="round"/>
+    <path class="av-brow sy-p" d="M70 82c4-2 9-2 14 0l-1 3c-4-1-8-1-12 0z" fill="#d8d4cc"/>
+    <path class="av-brow sy-p" d="M95 81c5-2 11-1 15 1l-1 3c-4-1-9-2-13-1z" fill="#d8d4cc"/>
+    <path d="M78 66c8-2 18-2 26 0M80 72c6-1 14-1 20 0" fill="none" stroke="#a87e5c" stroke-width="1.4" stroke-linecap="round"/>
+    <!-- nose -->
+    <path d="M90 96c-5 7-6 11-3 14 2 2 6 2 9 0" fill="none" stroke="#9e7050" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a calm mouth under a trimmed grey moustache (opens when they talk) -->
+    <path class="av-mouth sy-p" d="M80 119c7 2 15 2 21-1-2 6-6 9-11 9s-8-3-10-8z" fill="#6e2a26"/>
+    <path class="sy-p" d="M76 116c4-6 10-6 14-3 4-3 10-3 14 3-6 2-10 0-14-1-4 1-8 3-14 1z" fill="#c9c5bd"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M58 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- the big old key of the tower door -->
+  <g class="av-arm">
+    <path class="sy-p" d="M170 240c-2-22-14-40-30-50l-16 14c12 8 20 20 22 36z" fill="#d9b26f"/>
+    <path class="sy-p" d="M110 172l8 2-6 30-8-2z" fill="#7a5c3a"/>
+    <circle class="sy-p" cx="118" cy="166" r="8" fill="none" stroke-width="4.4"/>
+    <circle cx="118" cy="166" r="8" fill="none" stroke="#9c7a4e" stroke-width="2"/>
+    <path class="sy-p" d="M104 196l-8-2-1 5 8 2zM102 204l-7-2-1 5 7 2z" fill="#7a5c3a"/>
+    <path class="sy-p" d="M122 210c-8-2-12-8-10-14l4-8c4-4 12-4 16 0l2 8c0 8-4 14-12 14z" fill="#c99a72"/>
+  </g>
+</g>
+</svg>

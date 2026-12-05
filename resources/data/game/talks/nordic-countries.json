@@ -188,7 +188,7 @@
         "them",
         {
          "en": "The sea's version. — Yes. — Bells are for land. — We're mostly sea.",
-         "it": "La versione marina. — Sì. — Le campane sono di terra. — Noi siamo quasi tutti mare.",
+         "it": "La versione marina. — Sì. — Le campane sono di terra. — Noi siamo quasi solo mare.",
          "hy": "Ծովային տարբերակը։ — Այո։ — Զանգերը ցամաքի համար են։ — Մենք հիմնականում ծով ենք։"
         }
        ]
@@ -368,7 +368,7 @@
         "them",
         {
          "en": "So we're the right way up. — Finally. — One building is.",
-         "it": "Quindi noi siamo dritti. — Finalmente. — Almeno un edificio.",
+         "it": "Quindi noi stiamo per il verso giusto. — Finalmente. — Almeno un edificio.",
          "hy": "Ուրեմն մենք ուղիղ ենք։ — Վերջապես։ — Գոնե մի շենք։"
         }
        ],
@@ -1267,7 +1267,7 @@
     },
     "draw": {
      "en": "A draw. — Crumbled evenly. — Like good clay.",
-     "it": "Pareggio. — Sbriciolati in parti uguali. — Come la buona argilla.",
+     "it": "Pareggio. — Briciole in parti uguali. — Come la buona argilla.",
      "hy": "Ոչ-ոքի։ — Հավասար փշրվեցինք։ — Լավ կավի պես։"
     }
    }

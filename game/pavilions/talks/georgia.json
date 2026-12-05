@@ -606,7 +606,7 @@
         "them",
         {
          "en": "Wrong palazzo, wrong sestiere. Today the golden ones are us.",
-         "it": "Palazzo sbagliato, sestiere sbagliato. Oggi i dorati siamo noi.",
+         "it": "Palazzo sbagliato, sestiere sbagliato. Oggi l’oro ce l’abbiamo noi.",
          "hy": "Սխալ պալացցո, սխալ թաղամաս։ Այսօր ոսկեգույնը մենք ենք։"
         }
        ]
@@ -673,7 +673,7 @@
     },
     "friends": {
      "en": "We kept the crowd. But you rowed well. Friends of the ship.",
-     "it": "La folla resta a noi. Ma avete remato bene. Amici della nave.",
+     "it": "La folla resta a noi. Ma avete remato bene. Amicizia di bordo.",
      "hy": "Ամբոխը մերը մնաց։ Բայց լավ թիավարեցիք։ Նավի բարեկամներ եք։"
     },
     "cold": {
@@ -1298,7 +1298,7 @@
    "end": {
     "both": {
      "en": "You read us. Nobody reads us. Come back, the letters will have moved.",
-     "it": "Ci avete letti. Nessuno ci legge. Tornate, le lettere si saranno spostate.",
+     "it": "Ci avete letto. Nessuno ci legge. Tornate, le lettere si saranno spostate.",
      "hy": "Դուք մեզ կարդացիք։ Ոչ ոք մեզ չի կարդում։ Վերադարձեք, տառերը տեղափոխված կլինեն։"
     },
     "room": {

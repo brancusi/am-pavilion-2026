@@ -1612,7 +1612,7 @@
         "us",
         {
          "en": "You’re a hero for remembering them!",
-         "it": "Siete degli eroi a ricordarle!",
+         "it": "Ricordarle così. Che gesto eroico!",
          "hy": "Դուք հերոս եք, որ հիշում եք նրանց։"
         }
        ],
@@ -1620,7 +1620,7 @@
         "them",
         {
          "en": "No heroes. Just maintenance. Someone has to keep remembering.",
-         "it": "Niente eroi. Solo manutenzione. Qualcuno deve continuare a ricordare.",
+         "it": "Niente di eroico. Solo manutenzione. Qualcuno deve continuare a ricordare.",
          "hy": "Հերոսներ չկան։ Միայն խնամք։ Ինչ-որ մեկը պիտի շարունակի հիշել։"
         }
        ]

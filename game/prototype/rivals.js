@@ -117,7 +117,7 @@ export function createRivals(G) {
       const S0 = S(), actions = [[t('card.ok')]];
       if (!quiet && !r.weak && !st().wall.includes(e.id)) actions.push([t('rv.read', { cost: G.money(COST.wall) }), () => readWall(e), { disabled: S0.money < COST.wall }]);
       if (!st().invites.includes(e.id)) actions.push([t('rv.invite'), () => invite(e)]);
-      if (!quiet && e.d && peek(e.id).duel !== S0.day) actions.unshift([t('rv.talk'), () => duel(e)]);
+      if (e.d && peek(e.id).duel !== S0.day) actions.unshift([t(quiet ? 'rv.talkQuiet' : 'rv.talk'), () => duel(e)]);
       G.showCard({
         kicker: t('pv.kicker.' + G.VENUE[e.v]) + (rk ? ' · #' + rk : ''), title: nm(e), tone: col(e), art: PV().art(e),
         body: [['', w.title ? `«${w.title}»` + (w.who ? ' · ' + w.who : '') : w.who], ['', w.what], [t('pv.said'), w.said], [t('pv.aside'), !quiet ? w.aside : null], [t('pv.press'), w.press], [t('rv.move'), !quiet && w.crit ? q(w.crit) : null]],
@@ -167,6 +167,12 @@ export function createRivals(G) {
   const endTalk = () => talks?.then(T => T.close());
   const after = e => res => {
       if (!res) return [];
+      // A quiet visit: no contest, nobody won; they remember that you came and listened.
+      if (res.quiet) {
+        const r = meet(e); r.duel = S().day;
+        if ((r.r ?? 0) < 1) shift(e, 1);
+        return [t('talk.quiet.fx'), t('duel.fx.rel', { rel: t('rv.rel.' + REL[r.r + 2]) })];
+      }
       const S0 = S(), r = meet(e), fx = [], by = res.byType, pav = nm(e);
       r.duel = S0.day; r.weak = true;
       const won = res.room === 'won', lost = res.room === 'lost';

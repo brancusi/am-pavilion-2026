@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-timor-leste">
+<!-- Timor-Leste (Across Words), talk-shop avatar (inked, hand-drawn; faces left): the pavilion's host, a mediator
+     on duty who switches language mid-sentence. Dark hair drawn back into a low knot; an indigo shirt under an
+     ochre cardigan; a madder-red lanyard with a blank badge; one open hand, welcoming. Calm. A persona, not a
+     likeness. Moving parts carry the shared av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="tl-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="41" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-timor-leste .tl-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#tl-w)">
+  <!-- ochre cardigan over an indigo shirt -->
+  <path class="tl-p" d="M24 240c0-52 14-82 46-92h60c32 10 46 40 46 92z" fill="#C08A3E"/>
+  <path class="tl-p" d="M74 150l26 30 26-30 6 90H68z" fill="#2E3A5C"/>
+  <path class="tl-p" d="M74 150l8 20-6 70M126 150l-8 20 6 70" fill="none"/>
+  <path d="M40 200v40M52 192v48M148 192v48M160 200v40" stroke="#a87632" stroke-width="1.6"/>
+  <!-- the lanyard and its blank badge -->
+  <path d="M86 152c2 26 8 42 14 52M114 152c-2 26-8 42-14 52" fill="none" stroke="#8E2F25" stroke-width="4" stroke-linecap="round"/>
+  <rect class="tl-p" x="88" y="200" width="24" height="30" rx="2" fill="#EDE3CF"/>
+  <path d="M93 210h14M93 217h10" stroke="#8E2F25" stroke-width="2" stroke-linecap="round"/>
+  <g class="av-head">
+    <!-- the low knot of hair, behind -->
+    <circle class="tl-p" cx="134" cy="112" r="15" fill="#1f1a17"/>
+    <!-- neck -->
+    <path class="tl-p" d="M86 124h28v28c-8 4-20 4-28 0z" fill="#9c6a45"/>
+    <!-- face and ear -->
+    <ellipse class="tl-p" cx="96" cy="92" rx="33" ry="40" fill="#b07a52"/>
+    <ellipse class="tl-p" cx="127" cy="96" rx="6" ry="9" fill="#9c6a45"/>
+    <!-- hair drawn back -->
+    <path class="tl-p" d="M62 84c-4-30 14-48 38-48 24 0 40 16 36 46-2 10-6 18-10 24 0-14-2-24-8-32-10-10-22-14-34-12-10 2-18 10-22 22z" fill="#1f1a17"/>
+    <!-- eyes, calm -->
+    <path d="M74 92c3-2 7-2 10 0M98 92c3-2 7-2 10 0" fill="none" stroke="#1b1a17" stroke-width="2.4" stroke-linecap="round"/>
+    <ellipse cx="79" cy="94" rx="3" ry="3.4" fill="#1f1a17"/><ellipse cx="103" cy="94" rx="3.2" ry="3.6" fill="#1f1a17"/>
+    <path class="av-brow tl-p" d="M70 80c4-3 9-4 14-2l-1 3c-4-1-8 0-11 1z" fill="#1f1a17"/>
+    <path class="av-brow tl-p" d="M95 78c5-2 11-1 15 2l-2 3c-3-2-8-3-12-2z" fill="#1f1a17"/>
+    <!-- nose -->
+    <path d="M90 98c-4 6-5 9-3 12 2 2 6 2 8 0" fill="none" stroke="#8a5a38" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a quiet smile (opens when they talk) -->
+    <path class="av-mouth tl-p" d="M78 115c8 3 17 3 24-1-2 8-7 11-13 11s-10-3-11-10z" fill="#6e2a24"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M58 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one open hand, palm up: come in -->
+  <g class="av-arm">
+    <path class="tl-p" d="M150 184c10 6 12 18 8 28l-38 6c-8-2-10-10-4-15l24-5c0-8 4-12 10-14z" fill="#C08A3E"/>
+    <path class="tl-p" d="M118 204c-10 0-20-4-24-10 2-4 8-4 12-2l14-2c4 4 4 10-2 14z" fill="#b07a52"/>
+    <path d="M100 196c4 2 8 2 12 1" fill="none" stroke="#8a5a38" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+</g>
+</svg>

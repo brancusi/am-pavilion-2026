@@ -1011,7 +1011,7 @@
         "them",
         {
          "en": "… Then we are the first. … The Doge would have taxed it.",
-         "it": "… Allora siamo i primi. … Il Doge l'avrebbe tassata.",
+         "it": "… Allora è la prima volta. … Il Doge l'avrebbe tassata.",
          "hy": "… Ուրեմն մենք առաջինն ենք։ … Դոժը հարկ կդներ վրան։"
         }
        ],
@@ -1284,7 +1284,7 @@
     },
     "friends": {
      "en": "… You lost. … But you smelled the grass. … Friends.",
-     "it": "… Avete perso. … Ma avete annusato l'erba. … Amici.",
+     "it": "… Avete perso. … Ma avete annusato l'erba. … Amicizia.",
      "hy": "… Պարտվեցիք։ … Բայց խոտի հոտն առաք։ … Ընկերներ ենք։"
     },
     "cold": {
@@ -1311,7 +1311,7 @@
      "them",
      {
       "en": "… You carry. … We stand still. … Who is tired?",
-      "it": "… Voi portate. … Noi stiamo fermi. … Chi è stanco?",
+      "it": "… Voi portate. … Noi non ci muoviamo. … Chi è stanco?",
       "hy": "… Դուք կրում եք։ … Մենք կանգնած ենք։ … Ո՞վ է հոգնած։"
      }
     ],
@@ -1488,7 +1488,7 @@
         "them",
         {
          "en": "… Yes. … We are not so far apart. … A few rooms.",
-         "it": "… Sì. … Non siamo così lontani. … Qualche sala.",
+         "it": "… Sì. … Non c'è tanta distanza. … Qualche sala.",
          "hy": "… Այո։ … Այդքան էլ հեռու չենք։ … Մի քանի սրահ։"
         }
        ]
@@ -1584,7 +1584,7 @@
         "them",
         {
          "en": "… The other pavilions will be cold. … We will be brown and warm.",
-         "it": "… Gli altri avranno freddo. … Noi saremo marroni e caldi.",
+         "it": "… Gli altri avranno freddo. … Noi staremo al caldo, nel marrone.",
          "hy": "… Մյուս տաղավարները կմրսեն։ … Մենք շագանակագույն ու տաք կլինենք։"
         }
        ],

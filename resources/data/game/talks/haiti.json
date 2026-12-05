@@ -552,7 +552,7 @@
         "them",
         {
          "en": "The wall text is fixed. We are scientists, not anarchists.",
-         "it": "La didascalia è fissa. Siamo scienziati, non anarchici.",
+         "it": "La didascalia è fissa. Facciamo scienza, non anarchia.",
          "hy": "Պատի տեքստը ֆիքսված է։ Գիտնական ենք, ոչ թե անարխիստ։"
         }
        ]
@@ -672,7 +672,7 @@
     },
     "draw": {
      "en": "A draw. From inside the sphere, we both won.",
-     "it": "Pareggio. Dentro la sfera, abbiamo vinto entrambi.",
+     "it": "Pareggio. Dentro la sfera, abbiamo vinto noi e voi.",
      "hy": "Ոչ-ոքի։ Գնդի ներսից երկուսս էլ հաղթեցինք։"
     }
    }
@@ -777,7 +777,7 @@
         "us",
         {
          "en": "Spoken like a true Venetian.",
-         "it": "Parole da veneziano doc.",
+         "it": "Parole veneziane doc.",
          "hy": "Իսկական վենետիկցու խոսք է։"
         }
        ]
@@ -1580,7 +1580,7 @@
         "us",
         {
          "en": "Two years! You must be exhausted.",
-         "it": "Due anni! Sarete esausti.",
+         "it": "Due anni! Che fatica.",
          "hy": "Երկու տարի՜։ Երևի ուժասպառ եք։"
         }
        ],
@@ -1588,7 +1588,7 @@
         "them",
         {
          "en": "Exhausted? It's a garden, not a marathon.",
-         "it": "Esausti? È un giardino, non una maratona.",
+         "it": "Fatica? È un giardino, non una maratona.",
          "hy": "Ուժասպա՞ռ։ Այգի է, ոչ թե մարաթոն։"
         }
        ]
@@ -1726,7 +1726,7 @@
         "them",
         {
          "en": "From 20:25 to 20:26? One minute? We're more generous.",
-         "it": "Dalle 20:25 alle 20:26? Un minuto? Siamo più generosi.",
+         "it": "Dalle 20:25 alle 20:26? Un minuto? Diamo di più.",
          "hy": "20:25-ից 20:26-ը՞։ Մե՞կ րոպե։ Մենք ավելի առատաձեռն ենք։"
         }
        ]
@@ -1943,7 +1943,7 @@
     },
     "friends": {
      "en": "You lost, but you moved the panel kindly. Friends.",
-     "it": "Avete perso, ma avete spostato il pannello con garbo. Amici.",
+     "it": "Avete perso, ma avete spostato il pannello con garbo. Amicizia.",
      "hy": "Պարտվեցիք, բայց վահանակը նրբորեն տեղաշարժեցիք։ Ընկերներ ենք։"
     },
     "cold": {

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-bosnia-and-herzegovina">
+<!-- Bosnia and Herzegovina (Domus Diasporica), quiet-visit avatar (inked, hand-drawn; faces left): the host in the
+     palazzo rooms, a persona, not a likeness. A soft oatmeal cardigan over an ink-blue shirt, brown hair loosely
+     pinned up, a calm warm smile; holds an open photo book of somebody's living room. Moving parts carry the
+     shared av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="bh-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="31" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-bosnia-and-herzegovina .bh-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#bh-w)">
+  <!-- shoulders: the cardigan over a dark shirt -->
+  <path class="bh-p" d="M24 240c0-52 14-82 46-92h60c32 10 46 40 46 92z" fill="#C9B79C"/>
+  <path class="bh-p" d="M76 148l24 34 24-34z" fill="#2E3A4B"/>
+  <path class="bh-p" d="M72 150l28 46 28-46M100 196v44" fill="none"/>
+  <circle cx="100" cy="208" r="2.4" fill="#6B4F3A"/><circle cx="100" cy="224" r="2.4" fill="#6B4F3A"/>
+  <path d="M44 200c4 10 6 24 6 40M156 200c-4 10-6 24-6 40" stroke="#b5a184" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="bh-p" d="M86 124h28v28c-8 4-20 4-28 0z" fill="#ddb08c"/>
+    <!-- hair behind, pinned up -->
+    <path class="bh-p" d="M118 44c18-6 34 6 32 24-2 12-12 18-22 16z" fill="#6B4F3A"/>
+    <!-- face and ear -->
+    <ellipse class="bh-p" cx="96" cy="92" rx="33" ry="40" fill="#ecc7a4"/>
+    <ellipse class="bh-p" cx="127" cy="96" rx="6" ry="9" fill="#ddb08c"/>
+    <!-- hair in front: a soft sweep, a loose strand by the ear -->
+    <path class="bh-p" d="M62 88c-6-32 12-52 38-52 26 0 40 18 36 46-4-14-14-22-26-24-14 10-30 16-48 30z" fill="#6B4F3A"/>
+    <!-- eyes: calm, a little homesick -->
+    <path d="M74 92c3-2 7-2 10 0M96 92c3-2 7-2 10 0" fill="none" stroke="#2b2520" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="79" cy="93.5" r="2.6" fill="#2b2520"/><circle cx="101" cy="93.5" r="2.8" fill="#2b2520"/>
+    <path class="av-brow bh-p" d="M70 80c4-2 9-3 14-1l-1 4c-4-1-8 0-11 1z" fill="#5a412f"/>
+    <path class="av-brow bh-p" d="M95 78c5-2 11-1 15 2l-2 4c-3-2-8-3-12-2z" fill="#5a412f"/>
+    <!-- nose -->
+    <path d="M90 98c-4 6-5 9-3 12 2 2 6 2 8 0" fill="none" stroke="#c4936e" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a warm closed smile (opens when they talk) -->
+    <path class="av-mouth bh-p" d="M76 116c8 4 18 4 26-1-2 8-7 11-13 11s-11-3-13-10z" fill="#8a3a33"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M58 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one arm up, holding an open photo book -->
+  <g class="av-arm">
+    <path class="bh-p" d="M152 182c12 6 16 22 10 34l-14 4c-6-2-8-8-4-12l2-8c0-8 2-16 6-18z" fill="#C9B79C"/>
+    <path class="bh-p" d="M76 172l40-8 40 10-2 44-38-8-38 8z" fill="#6B4F3A"/>
+    <path class="bh-p" d="M81 176l35-7v38l-35 8zM116 169l35 8v38l-35-8z" fill="#E8E2D6"/>
+    <!-- somebody's living room: a sofa and a lamp; a window opposite -->
+    <path d="M86 202l24-5v-8l-24 5z" fill="#C9B79C" stroke="#6B4F3A" stroke-width="1.4"/>
+    <path d="M86 194v-3l24-5v3" fill="none" stroke="#6B4F3A" stroke-width="1.4"/>
+    <path d="M94 190v-12M90 179h8l-2-6h-4z" stroke="#6B4F3A" stroke-width="1.2" fill="#e0b25a"/>
+    <path d="M124 180l18 4v14l-18-4z" fill="#2E3A4B" opacity=".55"/>
+    <path d="M133 182v14M124 187l18 4" stroke="#E8E2D6" stroke-width="1"/>
+    <path class="bh-p" d="M144 214c8 2 12-4 10-8-3-4-9-3-12 1z" fill="#ecc7a4"/>
+  </g>
+</g>
+</svg>

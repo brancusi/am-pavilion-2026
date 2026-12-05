@@ -1,0 +1,971 @@
+{
+ "id": "cyprus",
+ "version": 4,
+ "kind": "quiet",
+ "note": "Quiet visit (no contest). Them: the invigilator in the brick room near the Arsenale; soft-spoken, hums along under the low copper drone, talks in little loops (says things twice), and keeps asking after the sparrow's health. Talk stays on what is in the room: the wooden replica of a 1970s nightclub's ceiling (named no further), the songs sung by elder women of the artist's family on the soundtrack, the copper cylinders turning at their own speeds, the hum, the papier-mâché sparrow flapping gently on its table, loops. Light humour only on the sparrow's work ethic, the fridge-like hum, dancing, phones, sitting on the cylinders. Never: 1974, division, the town or its fate, ghost towns, authorities, the club's name, religion (the songs are just 'old songs'), loss or death words. Artists unnamed. Lines under ~14 words.",
+ "them": {
+  "avatar": "cyprus",
+  "name": {
+   "en": "The listener",
+   "it": "Chi ascolta",
+   "hy": "Ունկնդիրը"
+  },
+  "voice": 0,
+  "rate": 0.88
+ },
+ "where": {
+  "en": "In the brick room near the Arsenale, under a wooden ceiling",
+  "it": "Nella sala di mattoni vicino all’Arsenale, sotto un soffitto di legno",
+  "hy": "Արսենալեի մոտ՝ աղյուսե սրահում, փայտե առաստաղի տակ"
+ },
+ "paths": [
+  {
+   "id": "ceiling",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Hello, hello. Have you seen the sparrow? Later. Look up first.",
+      "it": "Ciao, ciao. Avete visto il passero? Dopo. Prima guardate in alto.",
+      "hy": "Բարև, բարև։ Ճնճղուկին տեսե՞լ եք։ Հետո։ Նախ վեր նայեք։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "A ceiling. Hanging under the brick.",
+      "it": "Un soffitto. Appeso sotto i mattoni.",
+      "hy": "Առաստաղ։ Աղյուսի տակ կախված։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The wooden ceiling",
+      "it": "Il soffitto di legno",
+      "hy": "Փայտե առաստաղը"
+     },
+     "them": {
+      "en": "A ceiling from a 1970s nightclub, made again in wood.",
+      "it": "Il soffitto di un locale notturno anni Settanta, rifatto in legno.",
+      "hy": "Յոթանասունականների մի գիշերային ակումբի առաստաղն է՝ փայտից նորից պատրաստված։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "How is it held up there?",
+        "it": "Come sta su, lassù?",
+        "hy": "Ինչպե՞ս է այնտեղ պահվում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "How is it held up there?",
+          "it": "Come si regge, lassù?",
+          "hy": "Ինչպե՞ս է այնտեղ պահվում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Carefully. I check it every morning. Then I check the sparrow.",
+          "it": "Con cura. Ogni mattina lo controllo. Poi controllo il passero.",
+          "hy": "Զգուշությամբ։ Ամեն առավոտ ստուգում եմ։ Հետո՝ ճնճղուկին։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Should I stand right underneath?",
+        "it": "Devo mettermi proprio sotto?",
+        "hy": "Ուղիղ տակը կանգնե՞մ։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Is it better from right underneath?",
+          "it": "Si guarda meglio da proprio sotto?",
+          "hy": "Ուղիղ տակից ավելի լա՞վ է։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Underneath. Where the dancing was. Where the dancing was.",
+          "it": "Sotto. Dove si ballava. Dove si ballava.",
+          "hy": "Տակը։ Որտեղ պարում էին։ Որտեղ պարում էին։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Do people look up for long?",
+        "it": "La gente guarda in su a lungo?",
+        "hy": "Մարդիկ երկա՞ր են վեր նայում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Do people look up for long?",
+          "it": "Restano a lungo col naso all’insù?",
+          "hy": "Մարդիկ երկա՞ր են վեր նայում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Until their necks remind them. Then they listen instead.",
+          "it": "Finché il collo protesta. Poi ascoltano.",
+          "hy": "Մինչև պարանոցը հիշեցնի։ Հետո սկսում են լսել։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "The dance floor",
+      "it": "La pista",
+      "hy": "Պարահրապարակը"
+     },
+     "them": {
+      "en": "No dance floor underneath. The gallery floor is the dance floor now.",
+      "it": "Sotto non c’è la pista. Ora la pista è il pavimento della sala.",
+      "hy": "Տակը պարահրապարակ չկա։ Հիմա սրահի հատակն է պարահրապարակը։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "Has anyone danced in here?",
+        "it": "Qualcuno ha ballato qui?",
+        "hy": "Այստեղ որևէ մեկը պարե՞լ է։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Has anyone actually danced in here?",
+          "it": "Qualcuno ha davvero ballato qui?",
+          "hy": "Այստեղ իսկապես որևէ մեկը պարե՞լ է։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "A little sway, sometimes. Nobody admits it. I saw.",
+          "it": "A volte si ondeggia un po’. Nessuno lo ammette. Io l’ho visto.",
+          "hy": "Երբեմն մի քիչ օրորվում են։ Ոչ ոք չի խոստովանում։ Ես տեսել եմ։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "So who’s the DJ?",
+        "it": "E chi fa il DJ?",
+        "hy": "Իսկ դիջեյը ո՞վ է։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "A dance floor needs a DJ. Who’s playing?",
+          "it": "Una pista vuole un DJ. Chi suona?",
+          "hy": "Պարահրապարակին դիջեյ է պետք։ Ո՞վ է նվագում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Sisters, elder women of the artist’s family. Singing.",
+          "it": "Delle sorelle, donne anziane della famiglia dell’artista. Cantano.",
+          "hy": "Քույրեր՝ արվեստագետի ընտանիքի տարեց կանայք։ Երգում են։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Best DJs in Venice.",
+          "it": "I migliori DJ di Venezia.",
+          "hy": "Վենետիկի լավագույն դիջեյները։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Does it feel like a party?",
+        "it": "Sembra una festa?",
+        "hy": "Խնջույքի զգացում կա՞։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Does it feel like a party in here?",
+          "it": "Qui dentro sembra una festa?",
+          "hy": "Այստեղ խնջույքի պե՞ս է։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "A party heard from the next room. Soft. Soft.",
+          "it": "Una festa sentita dalla stanza accanto. Piano. Piano.",
+          "hy": "Խնջույք, որ լսվում է հարևան սենյակից։ Մեղմ։ Մեղմ։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "The brick room",
+      "it": "La sala di mattoni",
+      "hy": "Աղյուսե սրահը"
+     },
+     "them": {
+      "en": "Brick walls, near the Arsenale. Your neighbours, almost.",
+      "it": "Muri di mattoni, vicino all’Arsenale. Quasi vicini vostri.",
+      "hy": "Աղյուսե պատեր՝ Արսենալեի մոտ։ Համարյա ձեր հարևաններն ենք։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "How do we find you from Tesa 41?",
+        "it": "Come vi troviamo dalla Tesa 41?",
+        "hy": "Տեզա 41-ից ինչպե՞ս գտնենք ձեզ։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "We’re a few minutes away. Which calle?",
+          "it": "Siamo a pochi minuti. Quale calle?",
+          "hy": "Մի քանի րոպե հեռու ենք։ Ո՞ր փողոցը։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Calle del Pestrin. Follow the hum. Then the hum again.",
+          "it": "Calle del Pestrin. Seguite il ronzio. Poi ancora il ronzio.",
+          "hy": "Կալլե դել Պեստրին։ Հետևեք բզզոցին։ Հետո նորից բզզոցին։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Does brick change the sound?",
+        "it": "I mattoni cambiano il suono?",
+        "hy": "Աղյուսը ձայնը փոխո՞ւմ է։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Brick and copper. What does that do to sound?",
+          "it": "Mattoni e rame. Che succede al suono?",
+          "hy": "Աղյուս ու պղինձ։ Ի՞նչ է լինում ձայնի հետ։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "It stays. It goes round the walls and comes back.",
+          "it": "Resta. Gira lungo i muri e torna.",
+          "hy": "Մնում է։ Պտտվում է պատերով ու վերադառնում։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Is it cool in here on hot days?",
+        "it": "Qui fa fresco nei giorni caldi?",
+        "hy": "Շոգ օրերին այստեղ զո՞վ է։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Is it cool in here when Venice is hot?",
+          "it": "Qui è fresco quando Venezia scotta?",
+          "hy": "Երբ Վենետիկում շոգ է, այստեղ զո՞վ է։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Cool. The brick keeps it. The sparrow likes that, I think.",
+          "it": "Fresco. Lo tengono i mattoni. Al passero piace, credo.",
+          "hy": "Զով է։ Աղյուսն է պահում։ Ճնճղուկին դուր է գալիս, կարծում եմ։"
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "close": [
+    [
+     "them",
+     {
+      "en": "Before you go: is the sparrow still flapping? Good. Good.",
+      "it": "Prima di andare: il passero batte ancora le ali? Bene. Bene.",
+      "hy": "Գնալուց առաջ՝ ճնճղուկը դեռ թևերը թափահարո՞ւմ է։ Լավ է։ Լավ է։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Still going. Like us.",
+      "it": "Ancora in moto. Come noi.",
+      "hy": "Դեռ աշխատում է։ Մեզ պես։"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "songs",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Shh. Listen. The songs are starting again. They always start again.",
+      "it": "Shh. Ascoltate. Le canzoni ricominciano. Ricominciano sempre.",
+      "hy": "Սո՛ւս։ Լսեք։ Երգերը նորից են սկսվում։ Միշտ նորից են սկսվում։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We’ll whisper.",
+      "it": "Parliamo piano.",
+      "hy": "Կշշնջանք։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The songs",
+      "it": "Le canzoni",
+      "hy": "Երգերը"
+     },
+     "them": {
+      "en": "Old songs, sung by sisters, elder women of the artist’s family.",
+      "it": "Canzoni antiche, cantate da sorelle, donne anziane della famiglia dell’artista.",
+      "hy": "Հին երգեր՝ քույրերի կատարմամբ, արվեստագետի ընտանիքի տարեց կանանց։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "Do you know the words by now?",
+        "it": "Ormai conosci le parole?",
+        "hy": "Բառերն արդեն գիտե՞ք։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "After all these weeks, do you know the words?",
+          "it": "Dopo tante settimane, conosci le parole?",
+          "hy": "Այսքան շաբաթ անց բառերը գիտե՞ք։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "The tunes, yes. I hum them on the vaporetto.",
+          "it": "Le melodie sì. Le canticchio sul vaporetto.",
+          "hy": "Մեղեդիները՝ այո։ Վապորետտոյում մռմռում եմ։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Where should I stand to listen?",
+        "it": "Dove mi metto per ascoltare?",
+        "hy": "Որտե՞ղ կանգնեմ լսելու համար։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Where do the voices sound best?",
+          "it": "Dove si sentono meglio le voci?",
+          "hy": "Որտե՞ղ են ձայներն ավելի լավ հնչում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Under the ceiling. The voices like the wood.",
+          "it": "Sotto il soffitto. Le voci amano il legno.",
+          "hy": "Առաստաղի տակ։ Ձայները փայտը սիրում են։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Does anyone sing along?",
+        "it": "Qualcuno canta insieme?",
+        "hy": "Որևէ մեկը միանո՞ւմ է երգին։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Do visitors ever sing along?",
+          "it": "I visitatori cantano mai con loro?",
+          "hy": "Այցելուները երբևէ ձայնակցո՞ւմ են։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Sometimes an older visitor. Very quietly. I pretend not to hear.",
+          "it": "A volte un visitatore anziano. Pianissimo. Faccio finta di niente.",
+          "hy": "Երբեմն տարեց մի այցելու։ Շատ կամաց։ Ձևացնում եմ, թե չեմ լսում։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "The recording",
+      "it": "La registrazione",
+      "hy": "Ձայնագրությունը"
+     },
+     "them": {
+      "en": "Recorded in 2020, then reworked into this soundtrack.",
+      "it": "Registrate nel 2020, poi rielaborate in questa colonna sonora.",
+      "hy": "Ձայնագրվել են 2020-ին, հետո վերամշակվել այս ձայնաշարի համար։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "Can you hear the room they sang in?",
+        "it": "Si sente la stanza dove cantavano?",
+        "hy": "Լսվո՞ւմ է այն սենյակը, որտեղ երգել են։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Can you hear the room in the recording?",
+          "it": "Nella registrazione si sente la stanza?",
+          "hy": "Ձայնագրության մեջ սենյակը լսվո՞ւմ է։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "I think I hear a chair. Maybe it’s mine.",
+          "it": "Mi sembra di sentire una sedia. Forse è la mia.",
+          "hy": "Կարծես աթոռ եմ լսում։ Գուցե իմն է։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Is it different each time round?",
+        "it": "Ogni giro è diverso?",
+        "hy": "Ամեն անգամ տարբե՞ր է։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Does it sound different each time round?",
+          "it": "Ogni giro suona diverso?",
+          "hy": "Ամեն անգամ այլ կերպ է հնչո՞ւմ։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "The song is the same. I change. Then I’m the same again.",
+          "it": "La canzone è la stessa. Io cambio. Poi torno come prima.",
+          "hy": "Երգը նույնն է։ Ես եմ փոխվում։ Հետո նորից նույնն եմ։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "What do people do while listening?",
+        "it": "Cosa fa la gente mentre ascolta?",
+        "hy": "Ի՞նչ են անում մարդիկ լսելիս։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "What do people do while they listen?",
+          "it": "Cosa fanno le persone mentre ascoltano?",
+          "hy": "Մարդիկ ի՞նչ են անում, երբ լսում են։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "They stop checking their phones. That’s how I know.",
+          "it": "Smettono di guardare il telefono. Così capisco.",
+          "hy": "Դադարում են հեռախոսին նայել։ Դրանից եմ հասկանում։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "Everything loops",
+      "it": "Tutto ricomincia",
+      "hy": "Ամեն ինչ կրկնվում է"
+     },
+     "them": {
+      "en": "Everything here loops. The songs, the cylinders, the bird. Me too.",
+      "it": "Qui tutto ricomincia. Le canzoni, i cilindri, l’uccellino. Anch’io.",
+      "hy": "Այստեղ ամեն ինչ կրկնվում է՝ երգերը, գլանները, թռչունը։ Ես էլ։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "Do you ever lose count?",
+        "it": "Ti capita di perdere il conto?",
+        "hy": "Երբևէ հաշիվը կորցնո՞ւմ եք։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Do you ever lose count of the loops?",
+          "it": "Perdi mai il conto dei giri?",
+          "hy": "Կրկնությունների հաշիվը երբևէ կորցնո՞ւմ եք։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Every day by eleven. Then I count the sparrow’s flaps.",
+          "it": "Ogni giorno verso le undici. Poi conto i battiti del passero.",
+          "hy": "Ամեն օր՝ ժամը տասնմեկին մոտ։ Հետո ճնճղուկի թևաբախումներն եմ հաշվում։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Where do I start, if it never stops?",
+        "it": "Da dove comincio, se non finisce mai?",
+        "hy": "Որտեղի՞ց սկսեմ, եթե երբեք չի ավարտվում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "If it never ends, where do I begin?",
+          "it": "Se non finisce mai, da dove comincio?",
+          "hy": "Եթե չի ավարտվում, որտեղի՞ց սկսեմ։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Anywhere. You came in at the right moment. Everyone does.",
+          "it": "Da qualsiasi punto. Siete entrati al momento giusto. Succede a tutti.",
+          "hy": "Ցանկացած տեղից։ Ճիշտ պահին եք եկել։ Բոլորն են ճիշտ պահին գալիս։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Our plaster loops too.",
+        "it": "Anche il nostro gesso ricomincia.",
+        "hy": "Մեր գիպսն էլ է կրկնվում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "We loop too. Pour, set, carry, again.",
+          "it": "Anche noi. Colare, far presa, portare, daccapo.",
+          "hy": "Մենք էլ ենք կրկնվում։ Լցնել, կարծրացնել, տանել, նորից։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Then you understand. Come back and loop with us.",
+          "it": "Allora capite. Tornate a fare un giro con noi.",
+          "hy": "Ուրեմն հասկանում եք։ Եկեք նորից՝ մեզ հետ մի շրջան անենք։"
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "close": [
+    [
+     "them",
+     {
+      "en": "Go softly. And if you pass the sparrow, say hello.",
+      "it": "Andate piano. E se passate dal passero, salutatelo.",
+      "hy": "Գնացեք կամաց։ Եթե ճնճղուկի կողքով անցնեք, բարևեք։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Hello, sparrow.",
+      "it": "Ciao, passero.",
+      "hy": "Բարև, ճնճղուկ։"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "sparrow",
+   "open": [
+    [
+     "them",
+     {
+      "en": "You came for the sparrow? Everyone comes for the sparrow.",
+      "it": "Siete qui per il passero? Tutti vengono per il passero.",
+      "hy": "Ճնճղուկի՞ համար եք եկել։ Բոլորը ճնճղուկի համար են գալիս։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We heard it works very hard.",
+      "it": "Ci hanno detto che lavora sodo.",
+      "hy": "Լսել ենք, որ շատ աշխատասեր է։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Every day since May. Come, gently.",
+      "it": "Ogni giorno da maggio. Venite, piano.",
+      "hy": "Ամեն օր՝ մայիսից։ Եկեք, կամաց։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The sparrow",
+      "it": "Il passero",
+      "hy": "Ճնճղուկը"
+     },
+     "them": {
+      "en": "Small, papier-mâché, on a wooden table. It flaps, gently.",
+      "it": "Piccolo, di cartapesta, su un tavolo di legno. Batte le ali, piano.",
+      "hy": "Փոքրիկ է, թղթազանգվածից, փայտե սեղանի վրա։ Թևերը մեղմ թափահարում է։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "How does it move?",
+        "it": "Come si muove?",
+        "hy": "Ինչպե՞ս է շարժվում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Is there a motor inside the paper?",
+          "it": "C’è un motore dentro la carta?",
+          "hy": "Թղթի ներսում շարժի՞չ կա։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "A small one. It’s animatronic. It does its best.",
+          "it": "Uno piccolo. È un animatronic. Fa del suo meglio.",
+          "hy": "Փոքրիկ մի շարժիչ։ Անիմատրոնիկ է։ Անում է, ինչ կարող է։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Don’t we all.",
+          "it": "Come tutti noi.",
+          "hy": "Ինչպես բոլորս։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "How close can I lean?",
+        "it": "Quanto posso chinarmi?",
+        "hy": "Որքա՞ն մոտ կարող եմ թեքվել։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "How close can I lean in?",
+          "it": "Quanto posso avvicinarmi?",
+          "hy": "Որքա՞ն կարող եմ մոտենալ։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Close enough to hear the wings. Not to breathe on them.",
+          "it": "Abbastanza per sentire le ali. Non per soffiarci sopra.",
+          "hy": "Այնքան, որ թևերը լսեք։ Ոչ այնքան, որ վրան շնչեք։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "How is the sparrow today?",
+        "it": "Come sta il passero oggi?",
+        "hy": "Ճնճղուկն այսօր ինչպե՞ս է։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "How is the sparrow today?",
+          "it": "Come sta il passero, oggi?",
+          "hy": "Ճնճղուկն այսօր ինչպե՞ս է։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Thank you for asking. Nobody asks me. Today: steady.",
+          "it": "Grazie di chiederlo. Nessuno me lo chiede. Oggi: costante.",
+          "hy": "Շնորհակալ եմ, որ հարցնում եք։ Ինձ ոչ ոք չի հարցնում։ Այսօր՝ կայուն։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "The copper cylinders",
+      "it": "I cilindri di rame",
+      "hy": "Պղնձե գլանները"
+     },
+     "them": {
+      "en": "At the back, copper cylinders turn on the floor. Each at its own speed.",
+      "it": "In fondo, cilindri di rame girano sul pavimento. Ognuno alla sua velocità.",
+      "hy": "Հետևում պղնձե գլաններ են պտտվում հատակին։ Ամեն մեկն իր արագությամբ։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "How big is each one?",
+        "it": "Quanto è grande ognuno?",
+        "hy": "Յուրաքանչյուրը որքա՞ն մեծ է։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "How big are they, close up?",
+          "it": "Quanto sono grandi, da vicino?",
+          "hy": "Մոտիկից որքա՞ն մեծ են։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "About sixty centimetres. A good size to sit on. Please don’t.",
+          "it": "Circa sessanta centimetri. Comodi per sedersi. Per favore, no.",
+          "hy": "Մոտ վաթսուն սանտիմետր։ Նստելու հարմար չափ։ Խնդրում եմ, մի՛ նստեք։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Six months of turning. Who minds them?",
+        "it": "Sei mesi a girare. Chi ci bada?",
+        "hy": "Վեց ամիս պտտվել։ Ո՞վ է հետևում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Six months of turning. Who looks after them?",
+          "it": "Sei mesi a girare. Chi se ne occupa?",
+          "hy": "Վեց ամիս պտտվել։ Ո՞վ է խնամում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "The motors do the work. I do the worrying.",
+          "it": "Il lavoro lo fanno i motori. Le preoccupazioni sono mie.",
+          "hy": "Աշխատանքը շարժիչներն են անում, անհանգստանալը՝ ես։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Why different speeds, do you think?",
+        "it": "Perché velocità diverse, secondo te?",
+        "hy": "Ինչո՞ւ տարբեր արագություններ, ըստ ձեզ։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Why does each one turn at its own speed?",
+          "it": "Perché ognuno gira alla sua velocità?",
+          "hy": "Ինչո՞ւ է ամեն մեկն իր արագությամբ պտտվում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Like a family. Nobody keeps the same time.",
+          "it": "Come in una famiglia. Nessuno tiene lo stesso tempo.",
+          "hy": "Ինչպես ընտանիքում։ Ոչ ոք նույն տեմպը չի պահում։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "The hum",
+      "it": "Il ronzio",
+      "hy": "Բզզոցը"
+     },
+     "them": {
+      "en": "Listen under the songs. A low copper hum. Mmmm.",
+      "it": "Ascoltate sotto le canzoni. Un ronzio basso, di rame. Mmmm.",
+      "hy": "Լսեք երգերի տակից։ Պղնձի ցածր բզզոց։ Մմմմ։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "Is that the motors humming?",
+        "it": "È il ronzio dei motori?",
+        "hy": "Շարժիչնե՞րն են բզզում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Is the hum the motors, or the copper?",
+          "it": "Il ronzio sono i motori o il rame?",
+          "hy": "Բզզոցը շարժիչնե՞րն են, թե՞ պղինձը։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Both, I think. Like a fridge in a minor key.",
+          "it": "Tutti e due, credo. Come un frigo in tono minore.",
+          "hy": "Երկուսն էլ, կարծում եմ։ Ինչպես մինոր տոնայնությամբ սառնարան։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Where is the hum strongest?",
+        "it": "Dove si sente di più?",
+        "hy": "Որտե՞ղ է բզզոցն ամենաուժեղը։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Where do I feel it most?",
+          "it": "Dove lo sento di più?",
+          "hy": "Որտե՞ղ եմ այն ամենաշատը զգում։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Crouch by the cylinders. You feel it in your knees.",
+          "it": "Accovacciatevi vicino ai cilindri. Lo sentite nelle ginocchia.",
+          "hy": "Կքանստեք գլանների մոտ։ Ծնկներով եք զգում։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Do you hear it at home, after?",
+        "it": "Lo senti anche a casa, dopo?",
+        "hy": "Հետո տանն էլ լսո՞ւմ եք։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Do you still hear it after work?",
+          "it": "Lo senti ancora dopo il lavoro?",
+          "hy": "Աշխատանքից հետո էլ լսո՞ւմ եք։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Every night. Mmmm. Then a song. Then mmmm.",
+          "it": "Ogni sera. Mmmm. Poi una canzone. Poi mmmm.",
+          "hy": "Ամեն գիշեր։ Մմմմ։ Հետո մի երգ։ Հետո՝ մմմմ։"
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "close": [
+    [
+     "them",
+     {
+      "en": "Will you come back and check on the sparrow? Someone should.",
+      "it": "Tornerete a vedere come sta il passero? Qualcuno dovrebbe.",
+      "hy": "Կգա՞ք նորից ճնճղուկին տեսնելու։ Ինչ-որ մեկը պետք է գա։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We’ll come back. Tell it we asked.",
+      "it": "Torneremo. Digli che abbiamo chiesto di lui.",
+      "hy": "Կգանք։ Ասեք, որ հարցրել ենք։"
+     }
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- The tower in the courtyard (Syria, 2026), as a paper cutout. In the brick courtyard of the Cotonificio a tall,
+     square, sand-coloured tower rises past the roofs; its single door glows yellow from the painted room inside;
+     thin threads of scent drift out and up; the late sun warms the face of the tower to gold and lets it go. The
+     paving below stays plain. One 12 s loop. -->
+<defs>
+  <filter id="syr-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <filter id="syr-b" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4"/></filter>
+  <linearGradient id="syr-s" x2="0" y2="1"><stop offset="0" stop-color="#f3dcae"/><stop offset="1" stop-color="#f7ead0"/></linearGradient>
+  <pattern id="syr-br" width="12" height="6" patternUnits="userSpaceOnUse"><path d="M0 .5h12M0 3.5h12M6 .5v3M.5 3.5v3" stroke="#84452d" stroke-width=".6" fill="none"/></pattern>
+  <style>
+    .syr-e { stroke: #fffcf5; stroke-width: 1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    @media (prefers-reduced-motion: no-preference) {
+      .syr-glow { animation: syr-glow 6s ease-in-out infinite alternate; }
+      .syr-sun { animation: syr-sun 12s ease-in-out infinite; }
+      .syr-w { opacity: 0; animation: syr-w 6s ease-out infinite; }
+    }
+    @keyframes syr-glow { from { opacity: .45; } to { opacity: .9; } }
+    @keyframes syr-sun { 0%, 100% { opacity: 0; } 50% { opacity: .55; } }
+    @keyframes syr-w { 0% { opacity: 0; transform: translate(0, 0); } 25% { opacity: .8; } 100% { opacity: 0; transform: translate(-34px, -22px); } }
+  </style>
+</defs>
+<!-- back: warm sky, the brick halls of the old cotton mill -->
+<rect width="320" height="180" fill="url(#syr-s)"/>
+<g filter="url(#syr-p)">
+  <path d="M-4 50l40-12 40 12v80H-4z" fill="#a8603f" class="syr-e"/>
+  <path d="M232 46l44-14 48 14v84H232z" fill="#a8603f" class="syr-e"/>
+</g>
+<path d="M-4 50l40-12 40 12v80H-4zM232 46l44-14 48 14v84H232z" fill="url(#syr-br)" opacity=".7"/>
+<g fill="#3b2a24" class="syr-e">
+  <path d="M6 70c0-6 12-6 12 0v26H6zM30 70c0-6 12-6 12 0v26H30zM54 70c0-6 12-6 12 0v26H54z"/>
+  <path d="M244 66c0-6 12-6 12 0v28h-12zM268 66c0-6 12-6 12 0v28h-12zM292 66c0-6 12-6 12 0v28h-12z"/>
+</g>
+<!-- the upper row of small mill windows, a gutter line under each roof -->
+<g fill="#3b2a24" class="syr-e"><path d="M10 54h8v8h-8zM34 54h8v8h-8zM58 54h8v8h-8zM248 50h8v8h-8zM272 50h8v8h-8zM296 50h8v8h-8z"/></g>
+<path d="M-4 50l40-12 40 12M232 46l44-14 48 14" fill="none" stroke="#7f4630" stroke-width="2"/>
+<!-- two pots of rosemary by the door -->
+<g filter="url(#syr-p)"><path d="M120 128l2-8h10l2 8zM190 128l2-8h10l2 8z" fill="#b5653f" class="syr-e"/></g>
+<path d="M127 120c-2-6-4-8-6-10M127 120c0-6 0-8 2-12M127 120c2-5 4-7 7-8M197 120c-2-6-4-8-6-10M197 120c0-6 0-8 2-12M197 120c2-5 4-7 7-8" fill="none" stroke="#6f7d4a" stroke-width="1.6" stroke-linecap="round"/>
+<g fill="#f5d38a" opacity=".35"><path d="M8 72h8v4H8zM32 72h8v4h-8zM270 68h8v4h-8z"/></g>
+<!-- the mill chimney and a courtyard tree -->
+<g filter="url(#syr-p)">
+  <path d="M292 42l3-38h10l3 38z" fill="#96553a" class="syr-e"/>
+  <path d="M293 4h14v4h-14z" fill="#7f4630"/>
+  <path d="M212 128v-22" stroke="#6b5136" stroke-width="2.4"/>
+  <path d="M200 108c-4-10 4-18 12-16 6-8 18-4 18 6 6 4 4 14-4 14-6 6-18 6-26-4z" fill="#7f8f55" class="syr-e"/>
+</g>
+<!-- the courtyard paving and the tower's long shadow -->
+<rect y="128" width="320" height="52" fill="#d8c7a6"/>
+<path d="M190 128h30l60 22H216z" fill="#bfa982" opacity=".6"/>
+<path d="M0 146h320M0 166h320" stroke="#cbb994" stroke-width=".8"/>
+<!-- the tower -->
+<g filter="url(#syr-p)">
+  <path d="M136 128V6h44v122z" fill="#d9b26f" class="syr-e"/>
+  <path d="M180 128V6l10 4v118z" fill="#b48d55" class="syr-e"/>
+  <path d="M132 4h50l12 4H132z" fill="#c9a160" class="syr-e"/>
+</g>
+<path class="syr-sun" d="M136 6h44v122h-44z" fill="#f2c25a"/>
+<path d="M136 22h44M136 24h44M136 70h44M180 22l10 3M180 70l10 2" stroke="#b48d55" stroke-width="1"/>
+<path d="M140 32h36M140 44h36M140 56h36M140 82h36M140 96h36M140 110h36" stroke="#c9a463" stroke-width=".6"/>
+<!-- benches against the halls -->
+<g filter="url(#syr-p)" fill="#8a6a48" class="syr-e"><path d="M20 120h36v3H20zM22 123h3v5h-3zM51 123h3v5h-3zM256 120h36v3h-36zM258 123h3v5h-3zM287 123h3v5h-3z"/></g>
+<!-- a small high opening, and the single door with the yellow room behind it -->
+<g filter="url(#syr-p)"><path d="M152 36h12v16h-12z" fill="#5a4330" class="syr-e"/></g>
+<ellipse class="syr-glow" cx="158" cy="116" rx="20" ry="16" fill="#f2d544" filter="url(#syr-b)"/>
+<g filter="url(#syr-p)"><path d="M148 128v-26h20v26z" fill="#2b2420" class="syr-e"/></g>
+<path class="syr-glow" d="M150 128v-24h16v24z" fill="#f2d544"/>
+<path d="M154 128v-18h8v18z" fill="#e8b93a" opacity=".7"/>
+<!-- threads of scent drifting out of the door -->
+<g fill="none" stroke="#fff6dc" stroke-width="1.3" stroke-linecap="round">
+  <path class="syr-w" d="M150 122c-6-2-8-6-4-8s2-6-4-8"/>
+  <path class="syr-w" d="M152 126c-6-2-8-6-4-8s2-6-4-8" style="animation-delay:-2s"/>
+  <path class="syr-w" d="M148 118c-6-2-8-6-4-8s2-6-4-8" style="animation-delay:-4s"/>
+</g>
+</svg>

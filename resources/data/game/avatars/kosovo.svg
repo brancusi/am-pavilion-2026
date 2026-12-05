@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-kosovo">
+<!-- Kosovo (Santa Maria del Pianto), quiet-visit avatar (inked, hand-drawn; faces left): the pavilion's host, endlessly
+     patient, smiling through a tight grin of clenched teeth ("No rush. We'll wait."). Dark wavy hair; a red sweater
+     over a sky-blue collar, a wood-brown lanyard; one hand holds up a queue ticket. Moving parts carry the shared
+     av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="ks-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="17" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-kosovo .ks-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#ks-w)">
+  <!-- red sweater over a blue collar -->
+  <path class="ks-p" d="M24 240c0-52 14-82 46-92h60c32 10 46 40 46 92z" fill="#B3362C"/>
+  <path class="ks-p" d="M76 146l12 14 12-8 12 8 12-14-8-4H84z" fill="#5C8FC7"/>
+  <path d="M74 150c8 10 18 14 26 14s18-4 26-14" fill="none" stroke="#8f2a22" stroke-width="3" stroke-linecap="round"/>
+  <path d="M50 228v12M60 226v14M140 226v14M150 228v12" stroke="#8f2a22" stroke-width="2" stroke-linecap="round"/>
+  <!-- lanyard and badge -->
+  <path d="M88 160c2 22 6 34 12 42M112 160c-2 22-6 34-12 42" fill="none" stroke="#A67C52" stroke-width="4" stroke-linecap="round"/>
+  <rect class="ks-p" x="89" y="198" width="22" height="28" rx="2" fill="#EDE3D1"/>
+  <path d="M94 208h12M94 215h8" stroke="#1b1a17" stroke-width="2" stroke-linecap="round"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="ks-p" d="M86 124h28v26c-8 4-20 4-28 0z" fill="#dcae8a"/>
+    <!-- back of the hair, face and ear -->
+    <path class="ks-p" d="M60 90c-6-36 14-54 40-54 26 0 44 18 38 54-2 8-6 12-10 14l-4-30z" fill="#3a2a22"/>
+    <ellipse class="ks-p" cx="96" cy="92" rx="33" ry="40" fill="#eec4a0"/>
+    <ellipse class="ks-p" cx="127" cy="96" rx="6" ry="9" fill="#dcae8a"/>
+    <!-- dark wavy hair in front -->
+    <path class="ks-p" d="M62 82c-2-22 12-36 30-38 6-4 16-4 22 0 14 2 24 12 22 30-6-8-12-10-18-10 2 4 0 8-4 8-4-6-10-8-14-6 0 4-4 6-8 4-4-4-10-4-14 0-4 2-10 6-16 12z" fill="#3a2a22"/>
+    <!-- wide eyes and level brows -->
+    <circle cx="80" cy="90" r="5.4" fill="#fffcf5" stroke="#1b1a17" stroke-width="1.6"/><circle cx="103" cy="90" r="5.8" fill="#fffcf5" stroke="#1b1a17" stroke-width="1.6"/>
+    <circle cx="79" cy="90" r="2.6" fill="#2b2520"/><circle cx="102" cy="90" r="2.8" fill="#2b2520"/>
+    <path class="av-brow ks-p" d="M70 78c4-2 9-2 14-1l-1 4c-4-1-8-1-12 0z" fill="#3a2a22"/>
+    <path class="av-brow ks-p" d="M95 77c5-1 11-1 15 1l-2 4c-3-1-8-2-12-1z" fill="#3a2a22"/>
+    <!-- nose -->
+    <path d="M90 96c-5 6-6 10-4 13 2 2 6 2 8 0" fill="none" stroke="#b98a66" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- the tight grin: clenched teeth (opens when they talk) -->
+    <path class="av-mouth ks-p" d="M70 114c12 4 26 4 38-1-2 6-4 9-8 10-8 2-16 2-24 0-4-1-6-4-6-9z" fill="#fffcf5"/>
+    <path d="M71 118.6c12 2 24 2 36-1M78 115v8M85 115.6v8.4M92 115.6v8.4M99 115v8" stroke="#1b1a17" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M66 112c2 2 4 2 6 2M106 112c2 0 4-1 5-3" stroke="#1b1a17" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M58 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up, holding a queue ticket -->
+  <g class="av-arm">
+    <path class="ks-p" d="M152 180c10 6 14 18 10 30l-34 8c-8-2-10-10-4-16l22-6c0-8 2-14 6-16z" fill="#B3362C"/>
+    <rect class="ks-p" x="102" y="170" width="24" height="18" rx="1.5" fill="#EDE3D1" transform="rotate(-8 114 179)"/>
+    <text x="114" y="184" font-family="Arial, sans-serif" font-weight="700" font-size="11" text-anchor="middle" fill="#B3362C" transform="rotate(-8 114 179)">17</text>
+    <path class="ks-p" d="M118 200c-6-2-8-8-4-12 4-4 10-2 12 2z" fill="#eec4a0"/>
+  </g>
+</g>
+</svg>

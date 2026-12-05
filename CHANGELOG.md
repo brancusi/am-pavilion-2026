@@ -2,6 +2,18 @@
 
 <!-- Append new entries above this line -->
 
+## 2026-12-05 — THE STUDIO: quiet visits at the 18 quiet pavilions; neutral Italian
+
+- The 18 pavilions kept out of the contest (works about war, death, memorial, exile, or politically charged) now
+  have a quiet visit instead: "Stop and talk" on their card opens a talk with `kind: "quiet"`. Three paths each;
+  three times they say something about the work and you pick one of three questions; no odds, crowd, tug or
+  winner; they see you off and remember that you came (one step warmer). Each has its own spokesperson (a role,
+  not the country: "the keeper", "the note on the door"), face and scene, written strictly to the dossier's
+  sensitivities. EN/IT/HY; Armenian for native review.
+- In Italian, every talk-shop spokesperson is now gender-neutral (about 300 lines across 71 scripts).
+- `check-talks.mjs` checks quiet scripts and that every talk has its scene; three faces' filter ids no longer
+  clash with the scene or face they share the screen with.
+
 ## 2026-12-05 — THE STUDIO: Talk Shop at every pavilion, three ways through
 
 - A talk-shop script (`game/pavilions/talks/<id>.json`, version 4) has three paths, each its own opener, three

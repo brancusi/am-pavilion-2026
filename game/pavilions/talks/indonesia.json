@@ -673,7 +673,7 @@
     },
     "friends": {
      "en": "You lost. But your paperwork is in order. Friends.",
-     "it": "Avete perso. Ma i documenti sono in ordine. Amici.",
+     "it": "Avete perso. Ma i documenti sono in ordine. Amicizia.",
      "hy": "Պարտվեցիք։ Բայց փաստաթղթերը կարգին են։ Ընկերներ ենք։"
     },
     "cold": {
@@ -1324,7 +1324,7 @@
     },
     "friends": {
      "en": "You lost. But you did not use flash. Friends.",
-     "it": "Avete perso. Ma niente flash. Amici.",
+     "it": "Avete perso. Ma niente flash. Amicizia.",
      "hy": "Պարտվեցիք։ Բայց բռնկում չօգտագործեցիք։ Ընկերներ ենք։"
     },
     "cold": {
@@ -1367,7 +1367,7 @@
      "them",
      {
       "en": "Then we are colleagues. Do not shake hands.",
-      "it": "Allora siamo colleghi. Niente strette di mano.",
+      "it": "Allora facciamo lo stesso mestiere. Niente strette di mano.",
       "hy": "Ուրեմն գործընկերներ ենք։ Ձեռք մի սեղմեք։"
      }
     ]
@@ -1470,7 +1470,7 @@
         "them",
         {
          "en": "Homework, graded. Full marks. From ourselves.",
-         "it": "Compiti valutati. Il massimo dei voti. Da noi stessi.",
+         "it": "Compiti valutati. Il massimo dei voti. Autovalutazione.",
          "hy": "Գնահատված տնային։ Բարձրագույն գնահատական։ Ինքներս մեզնից։"
         }
        ]
@@ -1800,7 +1800,7 @@
         "us",
         {
          "en": "Fourteen! You must be exhausted.",
-         "it": "Quattordici! Sarete esausti.",
+         "it": "Quattordici! Che fatica, per voi.",
          "hy": "Տասնչո՜րս։ Երևի ուժասպառ եք։"
         }
        ],
@@ -1808,7 +1808,7 @@
         "them",
         {
          "en": "We are rested. We are organised. Unlike your schedule.",
-         "it": "Siamo riposati. Siamo organizzati. Al contrario del vostro calendario.",
+         "it": "Nessuna fatica. Solo organizzazione. Al contrario del vostro calendario.",
          "hy": "Հանգստացած ենք։ Կազմակերպված։ Ի տարբերություն ձեր գրաֆիկի։"
         }
        ]

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- The Attention (Azerbaijan, 2026), as a paper cutout. Dim brick rooms: on the left a woven piece on a plinth
+     melts off its edge in red, gold and indigo bands toward a woven puddle on the floor, a few squares of it flickering out of place;
+     through the doorway the folded woollen mountain fills the next room; on the right the black panel of the last
+     room turns its swirl of blue light. A blue velvet runner on the floor. One 12 s loop. -->
+<defs>
+  <filter id="aze-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#000" flood-opacity=".45"/></filter>
+  <filter id="aze-b" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5"/></filter>
+  <pattern id="aze-br" width="16" height="8" patternUnits="userSpaceOnUse"><path d="M0 .5h16M0 4.5h16M8 .5v4M.5 4.5v4" stroke="#24161a" stroke-width=".8" fill="none"/></pattern>
+  <linearGradient id="aze-g" x2="0" y2="1"><stop offset=".3" stop-color="#9E1B1B"/><stop offset=".3" stop-color="#D9A441"/><stop offset=".38" stop-color="#D9A441"/><stop offset=".38" stop-color="#1F2F6B"/><stop offset=".7" stop-color="#1F2F6B"/><stop offset=".7" stop-color="#9E1B1B"/></linearGradient>
+  <radialGradient id="aze-l" cx=".3" cy=".45" r=".7"><stop offset="0" stop-color="#5a3428"/><stop offset="1" stop-color="#2a1a1c"/></radialGradient>
+  <style>
+    .aze-e { stroke: #fffcf5; stroke-width: 1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    @media (prefers-reduced-motion: no-preference) {
+      .aze-drip { transform-box: fill-box; transform-origin: 50% 0; animation: aze-drip 12s ease-in-out infinite; }
+      .aze-pool { transform-box: fill-box; transform-origin: 50% 50%; animation: aze-pool 12s ease-in-out infinite; }
+      .aze-px { animation: aze-px 12s steps(1) infinite; }
+      .aze-s1 { transform-origin: 265px 68px; animation: aze-spin 12s linear infinite; }
+      .aze-s2 { transform-origin: 265px 68px; animation: aze-spin 12s linear infinite reverse; }
+      .aze-glow { animation: aze-glow 6s ease-in-out infinite alternate; }
+    }
+    @keyframes aze-drip { 0%, 100% { transform: scaleY(.82); } 50% { transform: scaleY(1.08); } }
+    @keyframes aze-pool { 0%, 100% { transform: scaleX(.85); } 55% { transform: scaleX(1.1); } }
+    @keyframes aze-px { 0%, 18%, 41%, 72%, 100% { transform: translate(0, 0); } 15%, 38% { transform: translate(3px, -2px); } 65% { transform: translate(-2px, 2px); } }
+    @keyframes aze-spin { to { transform: rotate(360deg); } }
+    @keyframes aze-glow { from { opacity: .35; } to { opacity: .75; } }
+  </style>
+</defs>
+<!-- back: the brick room, lit low -->
+<rect width="320" height="180" fill="url(#aze-l)"/>
+<rect width="320" height="128" fill="url(#aze-br)" opacity=".8"/>
+<!-- the doorway to the next room, the folded mountain inside -->
+<g filter="url(#aze-p)">
+  <path d="M128 128V58c0-14 10-22 26-22s26 8 26 22v70z" fill="#120d10" class="aze-e"/>
+</g>
+<g filter="url(#aze-p)">
+  <path d="M131 128c2-16 8-28 14-32 4-10 12-16 18-12 6-2 12 6 14 16l0 28z" fill="#6f1414"/>
+  <path d="M133 128c4-10 8-18 14-22 4-6 10-10 16-8 5 2 8 8 10 14l4 16z" fill="#1F2F6B"/>
+  <path d="M138 128c3-8 8-14 12-16 4-4 8-4 12-2 4 2 6 8 8 18z" fill="#9E1B1B"/>
+  <path d="M146 96c4-4 10-6 16-2M140 106c6-6 14-8 22-4 4 2 8 6 10 10M136 118c6-6 14-8 22-6 6 1 10 4 14 8" fill="none" stroke="#D9A441" stroke-width="1" stroke-linecap="round"/>
+</g>
+<!-- the black panel of the last room and its swirl of blue light -->
+<g filter="url(#aze-p)"><rect x="228" y="26" width="74" height="86" fill="#0B0B10" class="aze-e"/></g>
+<ellipse class="aze-glow" cx="265" cy="68" rx="24" ry="24" fill="#3FA9F5" filter="url(#aze-b)"/>
+<g class="aze-s1" fill="#bfe4ff">
+  <circle cx="265" cy="48" r="1.3"/><circle cx="283" cy="62" r="1.1"/><circle cx="277" cy="85" r="1.3"/><circle cx="252" cy="86" r="1"/><circle cx="246" cy="62" r="1.2"/>
+  <circle cx="272" cy="52" r=".8"/><circle cx="282" cy="74" r=".8"/><circle cx="263" cy="89" r=".8"/><circle cx="246" cy="74" r=".8"/><circle cx="254" cy="50" r=".8"/>
+</g>
+<g class="aze-s2" fill="#3FA9F5">
+  <circle cx="265" cy="56" r="1.2"/><circle cx="276" cy="66" r="1"/><circle cx="271" cy="79" r="1.2"/><circle cx="257" cy="78" r="1"/><circle cx="254" cy="63" r="1.1"/>
+  <circle cx="265" cy="68" r="2.2" fill="#e6f5ff"/>
+</g>
+<!-- speakers on the wall -->
+<g filter="url(#aze-p)" fill="#1b1416" class="aze-e"><rect x="196" y="34" width="12" height="16" rx="2"/><rect x="108" y="34" width="12" height="16" rx="2"/></g>
+<g fill="#3a2c2e"><circle cx="202" cy="42" r="3.6"/><circle cx="114" cy="42" r="3.6"/></g>
+<!-- the floor and the blue velvet runner -->
+<rect y="128" width="320" height="52" fill="#1a1416"/>
+<path d="M0 146h320v14H0z" fill="#1F2F6B"/>
+<path d="M0 148h320M0 158h320" stroke="#2c3f82" stroke-width=".8"/>
+<!-- the plinth and the melting piece -->
+<ellipse class="aze-pool" cx="68" cy="131" rx="30" ry="3.6" fill="#1F2F6B" stroke="#D9A441" stroke-width="1"/>
+<g filter="url(#aze-p)">
+  <path d="M28 92h72v36H28z" fill="#2b2b30" class="aze-e"/>
+  <path d="M28 92l8-8h72l-8 8z" fill="#36363c" class="aze-e"/>
+  <path d="M100 92l8-8v36l-8 8z" fill="#222227" class="aze-e"/>
+</g>
+<g filter="url(#aze-p)">
+  <path d="M30 91l7-6h68l-7 6z" fill="#9E1B1B" class="aze-e"/>
+  <path d="M38 89l3-2.4h56l-3 2.4z" fill="#1F2F6B"/>
+  <path class="aze-drip aze-e" d="M30 91h68v8c-2 6-4 10-6 10s-3-5-5-5-3 14-6 14-3-9-5-9-3 18-6 18-3-12-5-12-3 6-6 6-3-10-5-10-3 20-6 20-4-14-6-14-3 5-6 5-2-4-4-10z" fill="url(#aze-g)"/>
+  <path class="aze-drip" d="M30 95h68M33 99h12M50 99h20M76 99h18" stroke="#D9A441" stroke-width="1.2"/>
+  <path class="aze-drip" d="M36 112h4v4h-4zM58 114h4v4h-4zM80 110h4v4h-4z" fill="#D9A441"/>
+</g>
+<g class="aze-px">
+  <rect x="62" y="80" width="5" height="5" fill="#D9A441"/><rect x="88" y="76" width="4" height="4" fill="#1F2F6B"/><rect x="44" y="78" width="4" height="4" fill="#9E1B1B" class="aze-e"/>
+</g>
+</svg>

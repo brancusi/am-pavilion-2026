@@ -65,7 +65,7 @@
      "them",
      {
       "en": "Then we're colleagues. Sit.",
-      "it": "Allora siamo colleghi. Sedetevi.",
+      "it": "Allora facciamo lo stesso mestiere. Sedetevi.",
       "hy": "Ուրեմն գործընկերներ ենք։ Նստեք։"
      }
     ]
@@ -673,7 +673,7 @@
     },
     "friends": {
      "en": "You lost. But you asked who made breakfast. Friends.",
-     "it": "Avete perso. Ma avete chiesto chi ha fatto colazione. Amici.",
+     "it": "Avete perso. Ma avete chiesto chi ha fatto colazione. Amicizia.",
      "hy": "Պարտվեցիք։ Բայց հարցրիք՝ ով պատրաստեց նախաճաշը։ Ընկերներ ենք։"
     },
     "cold": {
@@ -765,7 +765,7 @@
         "us",
         {
          "en": "You must be very proud of yourselves.",
-         "it": "Sarete molto fiere di voi stesse.",
+         "it": "Dovete provare un orgoglio enorme per voi.",
          "hy": "Երևի շատ հպարտ եք ինքներդ ձեզնով։"
         }
        ],
@@ -773,7 +773,7 @@
         "them",
         {
          "en": "Of ourselves? No. Of them. Please, look at the list.",
-         "it": "Di noi? No. Di loro. Per favore, guardate la lista.",
+         "it": "Per noi? No. Per loro. Per favore, guardate la lista.",
          "hy": "Ինքներս մեզնո՞վ։ Ոչ։ Նրանցով։ Խնդրում եմ, ցանկին նայեք։"
         }
        ]
@@ -1536,7 +1536,7 @@
         "them",
         {
          "en": "We share the door, the coffee and the mop. Never been happier.",
-         "it": "Condividiamo porta, caffè e mocio. Mai state così felici.",
+         "it": "Condividiamo porta, caffè e mocio. Mai così felici.",
          "hy": "Կիսում ենք դուռը, սուրճը և շվաբրը։ Երբեք այսքան երջանիկ չենք եղել։"
         }
        ],
@@ -1965,7 +1965,7 @@
    "end": {
     "both": {
      "en": "Come back. Use either door. Both of us will thank you.",
-     "it": "Tornate. Usate la porta che volete. Vi ringrazieremo entrambi.",
+     "it": "Tornate. Usate la porta che volete. Vi ringrazieremo in due.",
      "hy": "Վերադարձեք։ Որ դռնով ուզեք։ Երկուսս էլ շնորհակալ կլինենք։"
     },
     "room": {

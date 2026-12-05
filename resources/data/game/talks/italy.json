@@ -688,7 +688,7 @@
     },
     "draw": {
      "en": "A draw. Nobody won; everyone's in the shade.",
-     "it": "Pareggio. Nessuno ha vinto; siamo tutti all'ombra.",
+     "it": "Pareggio. Nessuno ha vinto; c'è ombra per tutti.",
      "hy": "Ոչ-ոքի։ Ոչ ոք չհաղթեց. բոլորս ստվերում ենք։"
     }
    }
@@ -739,7 +739,7 @@
         "us",
         {
          "en": "The only pavilion that lets you sit. You're heroes.",
-         "it": "L'unico padiglione dove ci si siede. Siete degli eroi.",
+         "it": "L'unico padiglione dove ci si siede. Siete un mito.",
          "hy": "Միակ տաղավարը, ուր կարելի է նստել։ Հերոսներ եք։"
         }
        ],
@@ -747,7 +747,7 @@
         "them",
         {
          "en": "Heroes! No, no. Hosts. Sit, sit.",
-         "it": "Eroi! No, no. Padroni di casa. Sedetevi, sedetevi.",
+         "it": "Un mito! No, no. Facciamo gli onori di casa. Sedetevi, sedetevi.",
          "hy": "Հերոսնե՜ր։ Չէ, չէ։ Տանտերեր։ Նստեք, նստեք։"
         }
        ],
@@ -943,7 +943,7 @@
         "them",
         {
          "en": "Trees! In the Arsenale! We're very proud.",
-         "it": "Alberi! All'Arsenale! Ne siamo fierissimi.",
+         "it": "Alberi! All'Arsenale! Che orgoglio.",
          "hy": "Ծառե՜ր։ Արսենալեում։ Շատ հպարտ ենք։"
         }
        ],
@@ -1015,7 +1015,7 @@
         "them",
         {
          "en": "Good. Let it. We're not jealous of trees.",
-         "it": "Bene. Lasciatelo fare. Non siamo gelosi degli alberi.",
+         "it": "Bene. Lasciatelo fare. Gli alberi non ci fanno gelosia.",
          "hy": "Լավ։ Թող գողանա։ Ծառերին չենք նախանձում։"
         }
        ]
@@ -1339,7 +1339,7 @@
     },
     "draw": {
      "en": "A draw. Let's all sit down and call it even.",
-     "it": "Pareggio. Sediamoci tutti, e siamo pari.",
+     "it": "Pareggio. Una sedia a testa, e siamo pari.",
      "hy": "Ոչ-ոքի։ Բոլորս նստենք ու հավասար համարենք։"
     }
    }
@@ -1967,7 +1967,7 @@
     },
     "friends": {
      "en": "You lost. But you'd be good at the wheel. Friends.",
-     "it": "Avete perso. Ma al tornio sareste bravi. Amici.",
+     "it": "Avete perso. Ma al tornio sareste bravi. Amicizia.",
      "hy": "Պարտվեցիք։ Բայց դուրգի մոտ լավը կլինեիք։ Ընկերներ ենք։"
     },
     "cold": {

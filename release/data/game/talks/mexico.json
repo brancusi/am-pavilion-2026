@@ -1324,7 +1324,7 @@
     },
     "friends": {
      "en": "You lost… but you breathed with us. Friends.",
-     "it": "Avete perso… ma avete respirato con noi. Amici.",
+     "it": "Avete perso… ma avete respirato con noi. Amicizia.",
      "hy": "Պարտվեցիք… բայց մեզ հետ շնչեցիք։ Ընկերներ ենք։"
     },
     "cold": {
@@ -1928,7 +1928,7 @@
         "them",
         {
          "en": "Then… we are neighbours. Slow ones.",
-         "it": "Allora… siamo vicini. Vicini lenti.",
+         "it": "Allora… abitiamo accanto. Con calma.",
          "hy": "Ուրեմն… հարևաններ ենք։ Դանդաղ հարևաններ։"
         }
        ],
