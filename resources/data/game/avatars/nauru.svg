@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-nauru">
+<!-- Nauru, talk-shop avatar (inked, hand-drawn; faces left): one of the calm, always-plural conveners (a persona,
+     not a named curator or artist). A deep-blue jacket over a sand shirt, a grey lanyard and badge, short dark hair,
+     neat rectangular glasses, and the two-volume catalogue held to the chest. Moving parts carry the shared av-*
+     classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="nr-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="43" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-nauru .nr-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#nr-w)">
+  <!-- jacket over a sand shirt -->
+  <path class="nr-p" d="M24 240c0-52 14-82 46-92h60c32 10 46 40 46 92z" fill="#1d6fa3"/>
+  <path class="nr-p" d="M80 148l20 38 20-38z" fill="#e6dcc3"/>
+  <path class="nr-p" d="M70 150l14 36-10 6 14 48M130 150l-14 36 10 6-14 48" fill="none"/>
+  <path d="M84 150c2 28 8 44 16 54M116 150c-2 28-8 44-16 54" fill="none" stroke="#8a8f86" stroke-width="4" stroke-linecap="round"/>
+  <rect class="nr-p" x="88" y="200" width="24" height="30" rx="2" fill="#fffcf5"/>
+  <path d="M93 210h14M93 217h10" stroke="#1b1a17" stroke-width="2" stroke-linecap="round"/>
+  <g class="av-head">
+    <path class="nr-p" d="M86 126h28v28c-8 4-20 4-28 0z" fill="#8f5c3e"/>
+    <ellipse class="nr-p" cx="96" cy="94" rx="33" ry="40" fill="#a8704e"/>
+    <ellipse class="nr-p" cx="127" cy="98" rx="6" ry="9" fill="#8f5c3e"/>
+    <!-- short dark hair -->
+    <path class="nr-p" d="M63 84c-4-26 12-42 34-42 22 0 36 12 34 36-2-6-6-10-10-12-6 4-14 4-20 0-6 4-14 4-20 0-8 4-14 10-18 18z" fill="#1f1a17"/>
+    <!-- rectangular glasses -->
+    <rect x="70" y="84" width="20" height="14" rx="3" fill="#fffcf5" fill-opacity=".3" stroke="#0c2c45" stroke-width="2.4"/>
+    <rect x="94" y="84" width="20" height="14" rx="3" fill="#fffcf5" fill-opacity=".3" stroke="#0c2c45" stroke-width="2.4"/>
+    <path d="M90 90h4M114 89l12 4" stroke="#0c2c45" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="80" cy="91" r="3" fill="#1f1a17"/><circle cx="104" cy="91" r="3.2" fill="#1f1a17"/>
+    <path class="av-brow nr-p" d="M70 76c4-2 9-3 14-1l-1 4c-4-1-8 0-11 1z" fill="#1f1a17"/>
+    <path class="av-brow nr-p" d="M95 74c5-2 11-1 15 2l-2 4c-3-2-8-3-12-2z" fill="#1f1a17"/>
+    <path d="M90 100c-4 6-6 10-3 13 2 2 7 2 9 0" fill="none" stroke="#6e4329" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- an even, measured smile -->
+    <path class="av-mouth nr-p" d="M76 116c9 4 20 4 28 0-2 9-8 13-14 13s-12-4-14-13z" fill="#6a2724"/>
+    <path class="av-sweat" d="M58 68c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- the two-volume catalogue -->
+  <g class="av-arm">
+    <path class="nr-p" d="M146 178c12 8 16 22 10 34l-52 8c-8-2-10-10-4-16l38-8c0-8 2-14 8-18z" fill="#1d6fa3"/>
+    <path class="nr-p" d="M44 176l46-8 6 40-46 8z" fill="#0c2c45"/>
+    <path class="nr-p" d="M52 170l46-8 6 40-46 8z" fill="#e6dcc3"/>
+    <path d="M66 182l22-4M67 190l16-3" stroke="#1d6fa3" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M72 198v8M78 197v8" stroke="#0c2c45" stroke-width="2" stroke-linecap="round"/>
+    <path class="nr-p" d="M104 208c-8 0-12-6-10-12 3-5 10-5 14 0z" fill="#a8704e"/>
+  </g>
+</g>
+</svg>

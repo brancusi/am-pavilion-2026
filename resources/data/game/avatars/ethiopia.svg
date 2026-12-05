@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-ethiopia">
+<!-- Ethiopia (Shapes of Silence), talk-shop avatar (inked, hand-drawn; faces left): the curator of long pauses.
+     Close-cropped hair, calm half-lidded eyes, a charcoal shirt and a scarf patched from the work's cloths
+     (a knitted zigzag, striped mattress ticking, a printed dot, a smear of paint); one hand up with a small
+     coffee cup. Moving parts carry the shared av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="et-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="41" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-ethiopia .et-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#et-w)">
+  <!-- charcoal shirt -->
+  <path class="et-p" d="M24 240c0-52 14-82 46-92h60c32 10 46 40 46 92z" fill="#34363b"/>
+  <!-- the patchwork scarf: knit, ticking, print, paint -->
+  <path class="et-p" d="M64 150c10 10 62 10 72 0l6 16c-14 14-70 14-84 0z" fill="#e3b23c"/>
+  <path class="et-p" d="M66 162l20 6-6 72h-22z" fill="#eae4d6"/>
+  <path d="M64 176h20M63 186h20M62 196h20M61 206h20M60 216h20M60 226h20" stroke="#3b5ea8" stroke-width="2.4"/>
+  <path class="et-p" d="M74 156l10 4-4 10-10-4z" fill="#c4452f"/>
+  <path class="et-p" d="M120 160l14-4 8 84h-24z" fill="#c4452f"/>
+  <path d="M124 176l6-4 6 4M124 190l6-4 6 4M125 204l6-4 6 4M126 218l6-4 6 4" fill="none" stroke="#e3b23c" stroke-width="2.2" stroke-linecap="round"/>
+  <path class="et-p" d="M100 160l12 0 2 14-14 2z" fill="#2f7a6b"/>
+  <circle cx="105" cy="166" r="1.6" fill="#f3efe4"/><circle cx="110" cy="170" r="1.6" fill="#f3efe4"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="et-p" d="M86 124h28v28c-8 4-20 4-28 0z" fill="#7a4e33"/>
+    <!-- face and ear -->
+    <ellipse class="et-p" cx="96" cy="92" rx="33" ry="40" fill="#8c5a3c"/>
+    <ellipse class="et-p" cx="127" cy="96" rx="6" ry="9" fill="#7a4e33"/>
+    <!-- close-cropped hair -->
+    <path class="et-p" d="M64 80c-2-26 14-42 34-42 22 0 36 14 34 40-4-12-12-20-24-22-14-2-30 6-44 24z" fill="#1f1b18"/>
+    <path d="M78 50l2 3M90 46l1 3M104 45l1 3M116 49l1 3" stroke="#3a332e" stroke-width="1.8" stroke-linecap="round"/>
+    <!-- calm, half-lidded eyes -->
+    <path d="M73 92c3 2 7 2 10 0M97 92c3 2 8 2 11 0" fill="none" stroke="#1b1a17" stroke-width="2.6" stroke-linecap="round"/>
+    <ellipse cx="78" cy="94" rx="2.6" ry="1.8" fill="#1b1a17"/><ellipse cx="102" cy="94" rx="2.8" ry="1.8" fill="#1b1a17"/>
+    <path class="av-brow et-p" d="M70 80c4-2 9-3 14-1l-1 3c-4-1-8 0-12 1z" fill="#1f1b18"/>
+    <path class="av-brow et-p" d="M95 78c5-2 11-1 15 1l-2 3c-3-1-8-2-12-1z" fill="#1f1b18"/>
+    <!-- nose -->
+    <path d="M89 98c-4 6-5 9-3 12 2 2 7 2 9 0" fill="none" stroke="#5e3a25" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a quiet, closed smile (opens when they talk) -->
+    <path class="av-mouth et-p" d="M79 116c7 2 15 2 21-1-2 6-6 8-11 8s-9-2-10-7z" fill="#5a2622"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M58 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up, a small coffee cup -->
+  <g class="av-arm">
+    <path class="et-p" d="M154 180c10 6 14 18 10 30l-34 8c-8-2-10-10-4-16l22-6c0-8 2-14 6-16z" fill="#34363b"/>
+    <path class="et-p" d="M112 176h18c0 12-4 18-9 18s-9-6-9-18z" fill="#f3efe4"/>
+    <path d="M114 182h14" stroke="#3b5ea8" stroke-width="2"/>
+    <path d="M118 170c-2-4 2-6 0-10M124 170c-2-4 2-6 0-10" fill="none" stroke="#b9b2a2" stroke-width="2" stroke-linecap="round"/>
+    <path class="et-p" d="M118 196c-6-2-8-8-4-12 4-4 12-2 14 2z" fill="#8c5a3c"/>
+  </g>
+</g>
+</svg>

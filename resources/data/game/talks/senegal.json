@@ -1,0 +1,1999 @@
+{
+ "id": "senegal",
+ "version": 4,
+ "note": "Talk shop. Them: the Senegal Pavilion's artist as a persona (the duel's exact, calm astrophysicist-artist): answers with measurements, asks you to step to the left, never says 'precious' without 'constructed'; rattled, they correct your angle and recalculate aloud. Us: plaster people with a 36-foot Cross nobody has measured. Jokes stay on angles, mirrors, the slit, brass lines, orbits, controlled light, the asterisk, 'constructed' gold and measuring the Cross; never mining, never wealth or Kankan Musa 'richest man' jokes, and Uganda next door stays out of it. Three paths: angle (where you stand, mirrors, the slit), lines (brass lines, orbits, light), asterisk (the asterisk, wurus, measuring the Cross).",
+ "them": {
+  "avatar": "senegal",
+  "name": {
+   "en": "Senegal",
+   "it": "Senegal",
+   "hy": "Սենեգալ"
+  },
+  "voice": 2,
+  "rate": 1.02
+ },
+ "where": {
+  "en": "Outside the Senegal Pavilion, on the Riva degli Schiavoni",
+  "it": "Davanti al Padiglione Senegal, sulla Riva degli Schiavoni",
+  "hy": "Սենեգալի տաղավարի դիմաց՝ Ռիվա դելի Սկյավոնիի վրա"
+ },
+ "likes": {
+  "flatter": 1,
+  "needle": -1,
+  "dazzle": 1,
+  "level": 0
+ },
+ "favours": {
+  "zadik": 1,
+  "aram": 0
+ },
+ "crowd": [
+  "tourist",
+  "tourist",
+  "tourist",
+  "tourist",
+  "influencer",
+  "influencer",
+  "influencer",
+  "critic",
+  "critic",
+  "student",
+  "collector",
+  "curator"
+ ],
+ "paths": [
+  {
+   "id": "angle",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Welcome. One step to your left. There. Now you're correct.",
+      "it": "Benvenuti. Un passo a sinistra. Ecco. Ora siete corretti.",
+      "hy": "Բարի գալուստ։ Մեկ քայլ ձախ։ Այդպես։ Հիմա ճիշտ եք կանգնած։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We've never been correct before.",
+      "it": "Non siamo mai stati corretti prima.",
+      "hy": "Մենք երբեք ճիշտ չենք եղել։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "It depends where you stand.",
+      "it": "Dipende da dove vi trovate.",
+      "hy": "Կախված է նրանից, թե որտեղ եք կանգնած։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "Where you stand",
+      "it": "Dove vi trovate",
+      "hy": "Որտեղ եք կանգնած"
+     },
+     "them": {
+      "en": "Nothing in here is seen the same way twice. It depends where you stand.",
+      "it": "Qui dentro niente si vede due volte allo stesso modo. Dipende da dove vi trovate.",
+      "hy": "Այստեղ ոչինչ երկու անգամ նույն կերպ չի երևում։ Կախված է նրանից, թե որտեղ եք կանգնած։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only pavilion that tells you where to stand. Very generous.",
+         "it": "L'unico padiglione che ti dice dove metterti. Molto generoso.",
+         "hy": "Միակ տաղավարը, որ ասում է՝ որտեղ կանգնել։ Շատ առատաձեռն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Generous, and accurate to the centimetre. Thank you.",
+         "it": "Generoso, e preciso al centimetro. Grazie.",
+         "hy": "Առատաձեռն ու սանտիմետրի ճշտությամբ։ Շնորհակալ եմ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our Cross could use you.",
+         "it": "Alla nostra Croce servireste.",
+         "hy": "Մեր Խաչին պետք կգայիք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Any spot is nice in here.",
+         "it": "Qui dentro ogni punto è bello.",
+         "hy": "Այստեղ ամեն կետ էլ գեղեցիկ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No. Most spots are wrong. Step left.",
+         "it": "No. Quasi tutti i punti sono sbagliati. Un passo a sinistra.",
+         "hy": "Ոչ։ Կետերի մեծ մասը սխալ է։ Քայլ ձախ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Do you charge extra for the right spot?",
+         "it": "Il punto giusto si paga a parte?",
+         "hy": "Ճիշտ կետի համար առանձին վճա՞ր կա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The right spot is free. The wrong one costs you the work.",
+         "it": "Il punto giusto è gratis. Quello sbagliato vi costa l'opera.",
+         "hy": "Ճիշտ կետն անվճար է։ Սխալն արժե ամբողջ գործը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Steep.",
+         "it": "Caro.",
+         "hy": "Թանկ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We stood anywhere. It looked fine.",
+         "it": "Ci siamo messi dove capitava. Sembrava a posto.",
+         "hy": "Կանգնեցինք որտեղ պատահի։ Լավ էր երևում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "\"Fine\" is a rounding error. Recalculate.",
+         "it": "«A posto» è un errore di arrotondamento. Ricalcolate.",
+         "hy": "«Լավը» կլորացման սխալ է։ Վերահաշվեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Galileo's moons only appeared if you held the telescope just so.",
+         "it": "Le lune di Galileo apparivano solo tenendo il cannocchiale nel modo giusto.",
+         "hy": "Գալիլեյի լուսիններն երևում էին միայն, երբ աստղադիտակը ճիշտ էիր պահում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Exactly. Observation is a position. You understand.",
+         "it": "Esatto. L'osservazione è una posizione. Voi capite.",
+         "hy": "Ճիշտ է։ Դիտարկումը դիրք է։ Դուք հասկանում եք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We hold plaster just so.",
+         "it": "Noi teniamo il gesso nel modo giusto.",
+         "hy": "Մենք գիպսն ենք ճիշտ պահում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Everything is relative, as Einstein said.",
+         "it": "Tutto è relativo, come diceva Einstein.",
+         "hy": "Ամեն ինչ հարաբերական է, ինչպես ասում էր Այնշտայնը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "He never said that. Step left.",
+         "it": "Non l'ha mai detto. Un passo a sinistra.",
+         "hy": "Նա դա երբեք չի ասել։ Քայլ ձախ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I moved one step and a whole line vanished.",
+         "it": "Guarda. Ho fatto un passo ed è sparita un'intera linea.",
+         "hy": "Նայեք։ Մեկ քայլ արեցի, ու մի ամբողջ գիծ անհետացավ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes. Then it returns. You watched properly.",
+         "it": "Sì. Poi ritorna. Avete guardato bene.",
+         "hy": "Այո։ Հետո վերադառնում է։ Ճիշտ նայեցիք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We watched twice.",
+         "it": "Abbiamo guardato due volte.",
+         "hy": "Երկու անգամ նայեցինք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I just wanted to see the gold.",
+         "it": "Volevo solo vedere l'oro.",
+         "hy": "Ես պարզապես ուզում էի ոսկին տեսնել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "You saw it. From the wrong side.",
+         "it": "L'avete visto. Dal lato sbagliato.",
+         "hy": "Տեսաք։ Սխալ կողմից։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The mirrors",
+      "it": "Gli specchi",
+      "hy": "Հայելիները"
+     },
+     "them": {
+      "en": "The mirrors will introduce you to at least six of you. Most prefer the fourth.",
+      "it": "Gli specchi vi presenteranno almeno sei di voi. Quasi tutti preferiscono il quarto.",
+      "hy": "Հայելիները ձեզ կներկայացնեն ձեզնից առնվազն վեցին։ Շատերը չորրորդն են նախընտրում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Six of us, and every one flattered by your light.",
+         "it": "Sei di noi, e tutti valorizzati dalla vostra luce.",
+         "hy": "Վեցը մեզնից, ու բոլորը գեղեցկացած ձեր լույսի տակ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The light is calibrated. The flattery is yours.",
+         "it": "La luce è calibrata. Il complimento è vostro.",
+         "hy": "Լույսը չափաբերված է։ Հաճոյախոսությունը ձերն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll take it.",
+         "it": "Ce lo prendiamo.",
+         "hy": "Կընդունենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Great for selfies.",
+         "it": "Perfetto per i selfie.",
+         "hy": "Սելֆիների համար հիանալի է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A selfie is one angle. We have hundreds.",
+         "it": "Un selfie è un angolo solo. Qui ce ne sono centinaia.",
+         "hy": "Սելֆին մեկ անկյուն է։ Մենք հարյուրավոր ունենք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Six of us? The Navy only gave us one pass.",
+         "it": "Sei di noi? La Marina ci ha dato un pass solo.",
+         "hy": "Վեցը՞ մեզնից։ Նավատորմը մեզ միայն մեկ անցաթուղթ տվեց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then five wait outside. Calculated.",
+         "it": "Allora cinque aspettano fuori. Calcolato.",
+         "hy": "Ուրեմն հինգը դրսում կսպասեն։ Հաշվարկված է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "They'll queue.",
+         "it": "Faranno la coda.",
+         "hy": "Հերթ կկանգնեն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Which one of me is the real one?",
+         "it": "Quale di me è quello vero?",
+         "hy": "Իմ ո՞ր մեկն է իսկականը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The one standing in the wrong place.",
+         "it": "Quello nel posto sbagliato.",
+         "hy": "Նա, ով սխալ տեղում է կանգնած։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Murano mirrors were state secrets once. Venice guarded the recipe.",
+         "it": "Gli specchi di Murano erano segreti di Stato. Venezia custodiva la ricetta.",
+         "hy": "Մուրանոյի հայելիները մի ժամանակ պետական գաղտնիք էին։ Վենետիկը պահում էր բաղադրատոմսը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "And now anyone can see six of themselves. Progress.",
+         "it": "E ora chiunque vede sei di sé. Progresso.",
+         "hy": "Իսկ հիմա ով ասես իրենից վեցն է տեսնում։ Առաջընթաց է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Still no recipe.",
+         "it": "La ricetta, ancora niente.",
+         "hy": "Բաղադրատոմսը դեռ չկա։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lacan's mirror stage: the self is formed in reflection.",
+         "it": "Lo stadio dello specchio di Lacan: l'io si forma nel riflesso.",
+         "hy": "Լականի հայելու փուլը. «ես»-ը ձևավորվում է արտացոլման մեջ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Six selves in here. Lacan would need a bigger theory.",
+         "it": "Qui dentro, sei io. A Lacan servirebbe una teoria più grande.",
+         "hy": "Այստեղ՝ վեց «ես»։ Լականին ավելի մեծ տեսություն պետք կլիներ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? I liked the fourth one best.",
+         "it": "Sinceramente? Il quarto mi è piaciuto di più.",
+         "hy": "Անկեղծ ասա՞ծ։ Չորրորդն ամենաշատը դուր եկավ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everyone does. I've counted.",
+         "it": "Piace a tutti. Ho contato.",
+         "hy": "Բոլորին է դուր գալիս։ Հաշվել եմ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "How many?",
+         "it": "Quanti?",
+         "hy": "Քանի՞սն են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Mirrors make me dizzy.",
+         "it": "Gli specchi mi fanno girare la testa.",
+         "hy": "Հայելիներից գլուխս պտտվում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then stand still. The mirrors will do the moving.",
+         "it": "Allora state fermi. Si muovono gli specchi.",
+         "hy": "Ուրեմն անշարժ կանգնեք։ Հայելիները կշարժվեն։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The slit",
+      "it": "La fessura",
+      "hy": "Ճեղքը"
+     },
+     "them": {
+      "en": "Some openings you only look through. You bend, you sidle, you peer. On purpose.",
+      "it": "Certe aperture si guardano soltanto. Ci si piega, ci si sposta, si sbircia. Apposta.",
+      "hy": "Որոշ բացվածքների միջով միայն նայում ես։ Կռանում ես, թեքվում, աչք ածում։ Դիտմամբ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The most elegant keyhole in Venice.",
+         "it": "Il buco della serratura più elegante di Venezia.",
+         "hy": "Վենետիկի ամենանրբագեղ բանալու անցքը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not a keyhole. A threshold. But thank you.",
+         "it": "Non una serratura. Una soglia. Ma grazie.",
+         "hy": "Ոչ թե բանալու անցք, այլ շեմ։ Բայց շնորհակալ եմ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "A threshold with a view.",
+         "it": "Una soglia con vista.",
+         "hy": "Տեսարանով շեմ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Cute little window.",
+         "it": "Che finestrella carina.",
+         "hy": "Սիրուն փոքրիկ պատուհան։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not a window. A slit. Measured. Not cute.",
+         "it": "Non una finestra. Una fessura. Misurata. Non carina.",
+         "hy": "Ոչ թե պատուհան, այլ ճեղք։ Չափված։ Ոչ թե սիրուն։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "So, art you have to squint at.",
+         "it": "Quindi arte da guardare strizzando gli occhi.",
+         "hy": "Ուրեմն արվեստ, որին պետք է աչքերը կկոցած նայել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Squint, bend, shift. Like reading a star chart.",
+         "it": "Strizzare, piegarsi, spostarsi. Come leggere una carta celeste.",
+         "hy": "Կկոցել, կռանալ, տեղաշարժվել։ Աստղային քարտեզ կարդալու պես։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We read vaporetto timetables. Same thing.",
+         "it": "Noi leggiamo gli orari del vaporetto. Uguale.",
+         "hy": "Մենք վապորետտոյի չվացուցակներն ենք կարդում։ Նույնն է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Couldn't you just make a bigger hole?",
+         "it": "Non potevate fare un buco più grande?",
+         "hy": "Ավելի մեծ անցք չէի՞ք կարող անել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Bigger is easier. Easier is not the point.",
+         "it": "Più grande è più facile. Il facile non è il punto.",
+         "hy": "Ավելի մեծն ավելի հեշտ է։ Հեշտը նպատակ չէ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venetian palaces had gelosie: screens to see out, not in.",
+         "it": "I palazzi veneziani avevano le gelosie: per guardare fuori, non dentro.",
+         "hy": "Վենետիկյան պալատներն ունեին վանդակավոր փեղկեր՝ դուրս նայելու, ոչ թե ներս։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Exactly. My lattice is a gelosia. You noticed.",
+         "it": "Esatto. Il mio graticcio è una gelosia. L'avete notato.",
+         "hy": "Ճիշտ է։ Իմ վանդակաճաղը նույն փեղկն է։ Նկատեցիք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We're nosy.",
+         "it": "Siamo curiosi.",
+         "hy": "Հետաքրքրասեր ենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Duchamp's Étant donnés has a peephole too.",
+         "it": "Anche Étant donnés di Duchamp ha uno spioncino.",
+         "hy": "Դյուշանի «Étant donnés»-ն էլ դիտանցք ունի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Duchamp hid the view. I measure it. Different.",
+         "it": "Duchamp nascondeva la vista. Io la misuro. È diverso.",
+         "hy": "Դյուշանը թաքցնում էր տեսարանը։ Ես չափում եմ այն։ Տարբեր է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I bent down and saw it. It felt earned.",
+         "it": "Guarda. Mi sono chinato e l'ho visto. Me lo sono guadagnato.",
+         "hy": "Նայեք։ Կռացա ու տեսա։ Վաստակած էր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Earned. Yes. The distance is part of the work.",
+         "it": "Guadagnato. Sì. La distanza fa parte dell'opera.",
+         "hy": "Վաստակած։ Այո։ Հեռավորությունը գործի մասն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Like a walk.",
+         "it": "Come una passeggiata.",
+         "hy": "Ինչպես զբոսանքը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "My back hurt from bending.",
+         "it": "Mi faceva male la schiena a piegarmi.",
+         "hy": "Կռանալուց մեջքս ցավեց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then stand to the side. The angle's good there too. Slightly worse.",
+         "it": "Allora mettetevi di lato. Anche lì l'angolo è buono. Un po' peggio.",
+         "hy": "Ուրեմն մի կողմ կանգնեք։ Այնտեղ էլ անկյունը լավն է։ Մի քիչ ավելի վատը։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come at dusk. The angle is better. I've calculated it.",
+     "it": "Venite al tramonto. L'angolo è migliore. L'ho calcolato.",
+     "hy": "Եկեք մթնշաղին։ Անկյունն ավելի լավ է։ Հաշվարկել եմ։"
+    },
+    "room": {
+     "en": "The crowd is yours. They were standing in the wrong place anyway.",
+     "it": "Il pubblico è vostro. Tanto erano nel posto sbagliato.",
+     "hy": "Ամբոխը ձերն է։ Միևնույն է, սխալ տեղում էին կանգնած։"
+    },
+    "friends": {
+     "en": "You lost. But you stood correctly. Twice.",
+     "it": "Avete perso. Ma vi siete messi nel punto giusto. Due volte.",
+     "hy": "Պարտվեցիք։ Բայց ճիշտ կանգնեցիք։ Երկու անգամ։"
+    },
+    "cold": {
+     "en": "It depends where you stand. You're standing outside.",
+     "it": "Dipende da dove vi trovate. Voi vi trovate fuori.",
+     "hy": "Կախված է նրանից, թե որտեղ եք կանգնած։ Դուք դրսում եք կանգնած։"
+    },
+    "lost": {
+     "en": "Everyone's inside, six times each. Seventy-two of them.",
+     "it": "Tutti dentro, sei volte ciascuno. Settantadue.",
+     "hy": "Բոլորը ներսում են՝ ամեն մեկը վեց անգամ։ Յոթանասուներկու հոգի։"
+    },
+    "draw": {
+     "en": "A draw. Within the margin of error.",
+     "it": "Pareggio. Entro il margine d'errore.",
+     "hy": "Ոչ-ոքի։ Սխալի սահմաններում։"
+    }
+   }
+  },
+  {
+   "id": "lines",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Welcome. Mind the lines. They're brass, and exactly where they should be.",
+      "it": "Benvenuti. Attenti alle linee. Sono d'ottone, ed esattamente dove devono essere.",
+      "hy": "Բարի գալուստ։ Զգույշ՝ գծերը։ Արույրից են ու ճիշտ իրենց տեղում։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Unlike us.",
+      "it": "Diversamente da noi.",
+      "hy": "Ի տարբերություն մեզ։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Unlike most people. Don't take it personally.",
+      "it": "Diversamente dai più. Non prendetevela.",
+      "hy": "Ի տարբերություն շատերի։ Անձնական մի ընդունեք։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The brass lines",
+      "it": "Le linee d'ottone",
+      "hy": "Արույրե գծերը"
+     },
+     "them": {
+      "en": "Thin brass lines, hovering, crossing through the rooms. Each one placed. Precisely.",
+      "it": "Sottili linee d'ottone sospese, che attraversano le stanze. Ognuna al suo posto. Con precisione.",
+      "hy": "Բարակ արույրե գծեր՝ կախված, սենյակներով խաչվող։ Ամեն մեկը՝ իր տեղում։ Ճշգրիտ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The neatest lines in Venice. The calli could learn.",
+         "it": "Le linee più ordinate di Venezia. Le calli dovrebbero imparare.",
+         "hy": "Վենետիկի ամենակոկիկ գծերը։ Նրբանցքները կարող էին սովորել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The calli were never measured. I would.",
+         "it": "Le calli non sono mai state misurate. Io lo farei.",
+         "hy": "Նրբանցքները երբեք չափված չեն եղել։ Ես կչափեի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Please don't.",
+         "it": "Per favore, no.",
+         "hy": "Խնդրում ենք, մի արեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Like a very shiny cat's cradle.",
+         "it": "Come un ripiglino lucidissimo.",
+         "hy": "Շատ փայլուն թելախաղի պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A cat's cradle is random. These are not.",
+         "it": "Il ripiglino è casuale. Queste no.",
+         "hy": "Թելախաղը պատահական է։ Սրանք՝ ոչ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Has anyone walked into one?",
+         "it": "Qualcuno ci è mai finito contro?",
+         "hy": "Որևէ մեկը դրանցից մեկին բախվե՞լ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not yet. I calculated the gaps for that.",
+         "it": "Non ancora. Ho calcolato gli spazi apposta.",
+         "hy": "Դեռ ոչ։ Արանքները հենց դրա համար եմ հաշվարկել։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'd find a way.",
+         "it": "Noi troveremmo il modo.",
+         "hy": "Մենք ճանապարհը կգտնեինք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So it's basically a laser maze, in brass.",
+         "it": "Quindi in pratica è un labirinto laser, in ottone.",
+         "hy": "Ուրեմն ըստ էության արույրե լազերային լաբիրինթոս է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A laser maze has one way out. This has many.",
+         "it": "Un labirinto laser ha un'uscita. Questo ne ha tante.",
+         "hy": "Լազերային լաբիրինթոսն ունի մեկ ելք։ Սա՝ շատ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The Arsenale's rope-walk is three hundred metres of straight line. You'd love it.",
+         "it": "Le Corderie dell'Arsenale sono trecento metri di linea retta. Vi piacerebbero.",
+         "hy": "Արսենալեի պարանագործարանը երեք հարյուր մետր ուղիղ գիծ է։ Ձեզ դուր կգար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Three hundred and sixteen. I measured.",
+         "it": "Trecentosedici. Ho misurato.",
+         "hy": "Երեք հարյուր տասնվեց։ Չափել եմ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Of course you did.",
+         "it": "Ma certo.",
+         "hy": "Իհարկե։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Sol LeWitt drew lines from instructions.",
+         "it": "Sol LeWitt disegnava linee seguendo istruzioni.",
+         "hy": "Սոլ Լևիթը գծեր էր գծում՝ ըստ հրահանգների։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Instructions are fine. Orbits are better.",
+         "it": "Le istruzioni vanno bene. Le orbite sono meglio.",
+         "hy": "Հրահանգները լավ են։ Ուղեծրերն ավելի լավ են։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. In one spot all the lines met. Then I moved.",
+         "it": "Guarda. In un punto tutte le linee si incontravano. Poi mi sono spostato.",
+         "hy": "Նայեք։ Մի կետում բոլոր գծերը հանդիպում էին։ Հետո տեղս փոխեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "You found the node. Few people do.",
+         "it": "Avete trovato il nodo. Pochi ci riescono.",
+         "hy": "Հանգույցը գտաք։ Քչերն են գտնում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "By accident.",
+         "it": "Per caso.",
+         "hy": "Պատահաբար։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I preferred the mirrors.",
+         "it": "Preferivo gli specchi.",
+         "hy": "Հայելիներն ավելի դուր եկան։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The mirrors only work because of the lines. Recalculate.",
+         "it": "Gli specchi funzionano solo grazie alle linee. Ricalcolate.",
+         "hy": "Հայելիներն աշխատում են միայն գծերի շնորհիվ։ Վերահաշվեք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Orbits",
+      "it": "Le orbite",
+      "hy": "Ուղեծրերը"
+     },
+     "them": {
+      "en": "Astrophysics built this room. So yes: the lines keep to orbits. Roughly.",
+      "it": "Questa stanza l'ha costruita l'astrofisica. Quindi sì: le linee seguono orbite. Più o meno.",
+      "hy": "Այս սենյակը կառուցել է աստղաֆիզիկան։ Ուրեմն այո՝ գծերն ուղեծրերով են։ Մոտավորապես։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only pavilion that could guide a satellite.",
+         "it": "L'unico padiglione capace di guidare un satellite.",
+         "hy": "Միակ տաղավարը, որ կարող է արբանյակ ուղղորդել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Guide, no. Inspire, perhaps. Thank you.",
+         "it": "Guidare, no. Ispirare, forse. Grazie.",
+         "hy": "Ուղղորդել՝ ոչ։ Ոգեշնչել՝ գուցե։ Շնորհակալ եմ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our units barely guide tourists.",
+         "it": "I nostri pezzi guidano a malapena i turisti.",
+         "hy": "Մեր միավորները հազիվ զբոսաշրջիկներին են ուղղորդում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Very cosmic.",
+         "it": "Molto cosmico.",
+         "hy": "Շատ տիեզերական է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Cosmic is a mood. This is mechanics.",
+         "it": "Cosmico è uno stato d'animo. Questa è meccanica.",
+         "hy": "Տիեզերականը տրամադրություն է։ Սա մեխանիկա է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Roughly? From you, \"roughly\" sounds like a confession.",
+         "it": "Più o meno? Detto da voi, sembra una confessione.",
+         "hy": "Մոտավորապե՞ս։ Ձեր բերանից դա խոստովանություն է հնչում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Within a degree. Don't tell anyone.",
+         "it": "Entro un grado. Non ditelo a nessuno.",
+         "hy": "Մեկ աստիճանի ճշտությամբ։ Ոչ ոքի մի ասեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our Cross is off by more.",
+         "it": "La nostra Croce sbaglia di più.",
+         "hy": "Մեր Խաչն ավելի շատ է շեղվում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Do the lines ever crash?",
+         "it": "Le linee si scontrano mai?",
+         "hy": "Գծերը երբևէ բախվո՞ւմ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Orbits don't crash. People do. Step left.",
+         "it": "Le orbite non si scontrano. Le persone sì. Un passo a sinistra.",
+         "hy": "Ուղեծրերը չեն բախվում։ Մարդիկ՝ այո։ Քայլ ձախ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Kepler found orbits are ellipses, not circles. Your lines agree.",
+         "it": "Keplero scoprì che le orbite sono ellissi, non cerchi. Le vostre linee concordano.",
+         "hy": "Կեպլերը պարզեց՝ ուղեծրերն էլիպսներ են, ոչ թե շրջաններ։ Ձեր գծերը համաձայն են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Kepler would stand exactly there. One step left of you.",
+         "it": "Keplero si metterebbe esattamente lì. Un passo a sinistra di voi.",
+         "hy": "Կեպլերը կկանգներ հենց այնտեղ։ Ձեզնից մեկ քայլ ձախ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll make room.",
+         "it": "Gli facciamo posto.",
+         "hy": "Տեղ կբացենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Ptolemy put the Earth at the centre of everything.",
+         "it": "Tolomeo metteva la Terra al centro di tutto.",
+         "hy": "Պտղոմեոսը Երկիրը դնում էր ամեն ինչի կենտրոնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ptolemy also stood in the wrong place.",
+         "it": "Anche Tolomeo stava nel posto sbagliato.",
+         "hy": "Պտղոմեոսն էլ սխալ տեղում էր կանգնած։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? I understood orbits better in here than at school.",
+         "it": "Sinceramente? Qui ho capito le orbite meglio che a scuola.",
+         "hy": "Անկեղծ ասա՞ծ։ Ուղեծրերն այստեղ ավելի լավ հասկացա, քան դպրոցում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "School doesn't let you walk round the orbit.",
+         "it": "A scuola non si può girare intorno a un'orbita.",
+         "hy": "Դպրոցում չեն թողնում ուղեծրի շուրջը քայլել։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Nor did ours.",
+         "it": "Nemmeno la nostra.",
+         "hy": "Մերում էլ չէին թողնում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I'm bad at physics.",
+         "it": "Sono negato per la fisica.",
+         "hy": "Ֆիզիկայից թույլ եմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everyone is, at first. Stand here. Better.",
+         "it": "Lo sono tutti, all'inizio. Mettetevi qui. Meglio.",
+         "hy": "Սկզբում բոլորն են։ Կանգնեք այստեղ։ Ավելի լավ է։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The light",
+      "it": "La luce",
+      "hy": "Լույսը"
+     },
+     "them": {
+      "en": "Controlled light. Shadows shift as you move. You're in the equation.",
+      "it": "Luce controllata. Le ombre si spostano mentre vi muovete. Siete nell'equazione.",
+      "hy": "Կառավարվող լույս։ Ստվերները տեղաշարժվում են, երբ շարժվում եք։ Դուք հավասարման մեջ եք։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The best-lit room in Venice. And Venice has Titian's light.",
+         "it": "La stanza meglio illuminata di Venezia. E Venezia ha la luce di Tiziano.",
+         "hy": "Վենետիկի ամենալավ լուսավորված սենյակը։ Իսկ Վենետիկն ունի Տիցիանի լույսը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Titian estimated. I calculate. But thank you.",
+         "it": "Tiziano stimava. Io calcolo. Ma grazie.",
+         "hy": "Տիցիանը աչքաչափով էր գնահատում։ Ես հաշվարկում եմ։ Բայց շնորհակալ եմ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Both beautiful.",
+         "it": "Bellissime tutte e due.",
+         "hy": "Երկուսն էլ գեղեցիկ են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely mood lighting.",
+         "it": "Bella luce d'atmosfera.",
+         "hy": "Գեղեցիկ մթնոլորտային լույս է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Mood lighting is for restaurants. This is optics.",
+         "it": "La luce d'atmosfera è da ristorante. Questa è ottica.",
+         "hy": "Մթնոլորտային լույսը ռեստորանների համար է։ Սա օպտիկա է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "So we're variables. Nobody's called us that before.",
+         "it": "Quindi siamo variabili. Nessuno ci aveva mai chiamati così.",
+         "hy": "Ուրեմն մենք փոփոխականներ ենք։ Մեզ այդպես դեռ ոչ ոք չէր ասել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Variables matter. Constants are boring.",
+         "it": "Le variabili contano. Le costanti annoiano.",
+         "hy": "Փոփոխականները կարևոր են։ Հաստատունները ձանձրալի են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster is a constant.",
+         "it": "Il gesso è una costante.",
+         "hy": "Գիպսը հաստատուն է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Could you turn the lights up?",
+         "it": "Potete alzare le luci?",
+         "hy": "Լույսը կուժեղացնե՞ք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then every angle would be the same. Unacceptable.",
+         "it": "Così ogni angolo sarebbe uguale. Inaccettabile.",
+         "hy": "Այդ դեպքում ամեն անկյուն նույնը կլիներ։ Անընդունելի է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Newton split light with a prism. You split it with brass.",
+         "it": "Newton scomponeva la luce con un prisma. Voi con l'ottone.",
+         "hy": "Նյուտոնը լույսը պրիզմայով էր բաժանում։ Դուք՝ արույրով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Newton had one window. I have many angles.",
+         "it": "Newton aveva una finestra. Io ho molti angoli.",
+         "hy": "Նյուտոնը մեկ պատուհան ուներ։ Ես՝ շատ անկյուններ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And Newton never had the Riva.",
+         "it": "E Newton non aveva la Riva.",
+         "hy": "Ու Նյուտոնը Ռիվա չուներ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Light and space: very James Turrell.",
+         "it": "Luce e spazio: molto James Turrell.",
+         "hy": "Լույս ու տարածություն՝ շատ Ջեյմս Թարել է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Turrell makes light a room. I make it a measurement.",
+         "it": "Turrell fa della luce una stanza. Io una misura.",
+         "hy": "Թարելը լույսից սենյակ է սարքում։ Ես՝ չափում։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. My shadow crossed a brass line and I stopped.",
+         "it": "Guarda. La mia ombra ha attraversato una linea d'ottone e mi sono fermato.",
+         "hy": "Նայեք։ Ստվերս հատեց արույրե գիծը, ու կանգ առա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That's the moment. You and the work, one line.",
+         "it": "È quello il momento. Voi e l'opera, una linea.",
+         "hy": "Հենց այդ պահն է։ Դուք ու գործը՝ մեկ գիծ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll remember it.",
+         "it": "Ce lo ricorderemo.",
+         "hy": "Կհիշենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "It was too dark to see.",
+         "it": "Era troppo buio per vedere.",
+         "hy": "Տեսնելու համար չափազանց մութ էր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It was dark where you stood. Step left.",
+         "it": "Era buio dove eravate voi. Un passo a sinistra.",
+         "hy": "Մութ էր այնտեղ, որտեղ դուք էիք կանգնած։ Քայլ ձախ։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back at dusk. I'll show you the node.",
+     "it": "Tornate al tramonto. Vi mostro il nodo.",
+     "hy": "Եկեք մթնշաղին։ Հանգույցը ցույց կտամ։"
+    },
+    "room": {
+     "en": "The crowd is yours. I'll recalculate.",
+     "it": "Il pubblico è vostro. Ricalcolo.",
+     "hy": "Ամբոխը ձերն է։ Կվերահաշվեմ։"
+    },
+    "friends": {
+     "en": "You lost. But your angle was good. Very good.",
+     "it": "Avete perso. Ma il vostro angolo era buono. Molto buono.",
+     "hy": "Պարտվեցիք։ Բայց ձեր անկյունը լավն էր։ Շատ լավ։"
+    },
+    "cold": {
+     "en": "Your angle is wrong. All of it.",
+     "it": "Il vostro angolo è sbagliato. Tutto.",
+     "hy": "Ձեր անկյունը սխալ է։ Ամբողջությամբ։"
+    },
+    "lost": {
+     "en": "Twelve visitors, twelve correct angles. Mine.",
+     "it": "Dodici visitatori, dodici angoli corretti. Miei.",
+     "hy": "Տասներկու այցելու, տասներկու ճիշտ անկյուն։ Իմը։"
+    },
+    "draw": {
+     "en": "A draw. The lines cross exactly between us.",
+     "it": "Pareggio. Le linee si incrociano esattamente tra noi.",
+     "hy": "Ոչ-ոքի։ Գծերը հատվում են ճիշտ մեր միջև։"
+    }
+   }
+  },
+  {
+   "id": "asterisk",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Welcome. Before you ask: yes, the asterisk is deliberate.",
+      "it": "Benvenuti. Prima che chiediate: sì, l'asterisco è voluto.",
+      "hy": "Բարի գալուստ։ Մինչև կհարցնեք՝ այո, աստղանիշը դիտավորյալ է։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We weren't going to ask.",
+      "it": "Non stavamo per chiederlo.",
+      "hy": "Չէինք պատրաստվում հարցնել։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Everyone asks. Eventually.",
+      "it": "Lo chiedono tutti. Prima o poi.",
+      "hy": "Բոլորն են հարցնում։ Վերջիվերջո։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The asterisk",
+      "it": "L'asterisco",
+      "hy": "Աստղանիշը"
+     },
+     "them": {
+      "en": "WURUS, an asterisk, a dash, a subtitle, an ellipsis. Every mark is placed.",
+      "it": "WURUS, un asterisco, un trattino, un sottotitolo, i puntini. Ogni segno è al suo posto.",
+      "hy": "WURUS, աստղանիշ, գծիկ, ենթավերնագիր, բազմակետ։ Ամեն նշան իր տեղում է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The best-punctuated title in Venice. Editors weep.",
+         "it": "Il titolo meglio punteggiato di Venezia. I redattori piangono.",
+         "hy": "Վենետիկի լավագույն կետադրված վերնագիրը։ Խմբագիրները լաց են լինում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "With joy, I hope. I counted every mark.",
+         "it": "Di gioia, spero. Ho contato ogni segno.",
+         "hy": "Ուրախությունից, հուսով եմ։ Ամեն նշանը հաշվել եմ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We believe you.",
+         "it": "Vi crediamo.",
+         "hy": "Հավատում ենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Fun title.",
+         "it": "Titolo divertente.",
+         "hy": "Զվարճալի վերնագիր է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not fun. Precise. Fun is a by-product.",
+         "it": "Non divertente. Preciso. Il divertimento è un sottoprodotto.",
+         "hy": "Ոչ թե զվարճալի, այլ ճշգրիտ։ Զվարճանքը կողմնակի արդյունք է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "An asterisk. So there's small print.",
+         "it": "Un asterisco. Quindi ci sono le clausole in piccolo.",
+         "hy": "Աստղանիշ։ Ուրեմն մանրատառ պայմաններ կան։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The small print is the point. Read it at the correct distance.",
+         "it": "Le clausole in piccolo sono il punto. Leggetele alla distanza giusta.",
+         "hy": "Մանրատառն է բուն իմաստը։ Կարդացեք ճիշտ հեռավորությունից։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Thirty centimetres?",
+         "it": "Trenta centimetri?",
+         "hy": "Երեսուն սանտիմետր՞։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Is the asterisk a star, by any chance?",
+         "it": "L'asterisco è una stella, per caso?",
+         "hy": "Աստղանիշը պատահաբար աստղ չէ՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Asteriskos: little star, in Greek. Obviously. Next.",
+         "it": "Asteriskos: stellina, in greco. Ovvio. Avanti.",
+         "hy": "Asteriskos՝ «աստղիկ» հունարեն։ Ակնհայտ է։ Հաջորդը։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Aldus Manutius gave Venice the semicolon. You've given it an asterisk.",
+         "it": "Aldo Manuzio diede a Venezia il punto e virgola. Voi le date un asterisco.",
+         "hy": "Ալդուս Մանուցիուսը Վենետիկին կետ-ստորակետ տվեց։ Դուք՝ աստղանիշ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then Venice is the right city for my punctuation.",
+         "it": "Allora Venezia è la città giusta per la mia punteggiatura.",
+         "hy": "Ուրեմն Վենետիկը ճիշտ քաղաքն է իմ կետադրության համար։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Venice punctuates everything. With bridges.",
+         "it": "Venezia punteggia tutto. Coi ponti.",
+         "hy": "Վենետիկն ամեն ինչ կետադրում է։ Կամուրջներով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The real argument hides in the footnotes, scholars say.",
+         "it": "Il vero argomento si nasconde nelle note, dicono gli studiosi.",
+         "hy": "Գիտնականներն ասում են՝ իսկական փաստարկը ծանոթագրություններում է թաքնված։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then read the footnote. At the correct angle.",
+         "it": "Allora leggete la nota. All'angolo giusto.",
+         "hy": "Ուրեմն կարդացեք ծանոթագրությունը։ Ճիշտ անկյան տակ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? I'd like an asterisk for our units.",
+         "it": "Sinceramente? Vorrei un asterisco anche per i nostri pezzi.",
+         "hy": "Անկեղծ ասա՞ծ։ Մեր միավորների համար էլ աստղանիշ կուզեի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Earn it. Measure something.",
+         "it": "Guadagnatevelo. Misurate qualcosa.",
+         "hy": "Վաստակեք։ Ինչ-որ բան չափեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll measure the Cross.",
+         "it": "Misureremo la Croce.",
+         "hy": "Խաչը կչափենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I skipped the subtitle.",
+         "it": "Il sottotitolo l'ho saltato.",
+         "hy": "Ենթավերնագիրը բաց թողեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you missed half the title. Exactly half.",
+         "it": "Allora vi siete persi metà titolo. Esattamente metà.",
+         "hy": "Ուրեմն վերնագրի կեսը բաց թողեցիք։ Ճիշտ կեսը։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Wurus",
+      "it": "Wurus",
+      "hy": "Վուրուս"
+     },
+     "them": {
+      "en": "Wurus means gold, in Wolof. Precious, which is to say: constructed.",
+      "it": "Wurus vuol dire oro, in wolof. Prezioso, cioè: costruito.",
+      "hy": "Վոլոֆերենով «վուրուս» նշանակում է ոսկի։ Թանկարժեք, այսինքն՝ կառուցված։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The most honest sentence about gold in Venice.",
+         "it": "La frase più onesta sull'oro di tutta Venezia.",
+         "hy": "Վենետիկում ոսկու մասին ամենաազնիվ նախադասությունը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Honest, and measured. Thank you.",
+         "it": "Onesta, e misurata. Grazie.",
+         "hy": "Ազնիվ ու չափված։ Շնորհակալ եմ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'd say the same of plaster. Minus \"precious\".",
+         "it": "Lo diremmo anche del gesso. Senza «prezioso».",
+         "hy": "Նույնը կասեինք գիպսի մասին։ Առանց «թանկարժեքի»։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Gold! How precious.",
+         "it": "Oro! Che prezioso.",
+         "hy": "Ոսկի՜։ Ի՜նչ թանկարժեք է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Precious, constructed. Always both words.",
+         "it": "Prezioso, costruito. Sempre tutte e due le parole.",
+         "hy": "Թանկարժեք, կառուցված։ Միշտ երկու բառը միասին։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Gold that's actually brass. Very honest about what shines.",
+         "it": "Oro che in realtà è ottone. Molto onesto su ciò che luccica.",
+         "hy": "Ոսկի, որն իրականում արույր է։ Շատ ազնիվ է՝ փայլողի հարցում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Brass, mirrors, light. Gold is how you look at it.",
+         "it": "Ottone, specchi, luce. L'oro è come lo guardate.",
+         "hy": "Արույր, հայելիներ, լույս։ Ոսկին այն է, թե ինչպես եք նայում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster is how you lift it.",
+         "it": "Il gesso è come lo sollevate.",
+         "hy": "Գիպսն այն է, թե ինչպես եք բարձրացնում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So where's the real gold?",
+         "it": "E l'oro vero dov'è?",
+         "hy": "Իսկ իսկական ոսկին որտե՞ղ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Wrong question. Wrong place to stand, too.",
+         "it": "Domanda sbagliata. E anche posto sbagliato.",
+         "hy": "Սխալ հարց է։ Ու սխալ տեղ էլ եք կանգնած։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "San Marco's mosaics are gold leaf sealed in glass.",
+         "it": "I mosaici di San Marco sono foglia d'oro chiusa nel vetro.",
+         "hy": "Սան Մարկոյի խճանկարները ապակու մեջ փակված ոսկե թերթ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Gold in glass. Constructed. Venice understood.",
+         "it": "Oro nel vetro. Costruito. Venezia aveva capito.",
+         "hy": "Ոսկի՝ ապակու մեջ։ Կառուցված։ Վենետիկը հասկանում էր։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Venice constructs everything.",
+         "it": "Venezia costruisce tutto.",
+         "hy": "Վենետիկն ամեն ինչ կառուցում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Gold is born when neutron stars collide, astronomers say.",
+         "it": "L'oro nasce dallo scontro di stelle di neutroni, dicono gli astronomi.",
+         "hy": "Աստղագետներն ասում են՝ ոսկին ծնվում է նեյտրոնային աստղերի բախումից։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Correct. And irrelevant to where you're standing.",
+         "it": "Corretto. E irrilevante per dove vi trovate.",
+         "hy": "Ճիշտ է։ Ու կապ չունի այն տեղի հետ, որտեղ կանգնած եք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Our units are just plaster. But people treat them like gold.",
+         "it": "Guarda. I nostri pezzi sono solo gesso. Ma la gente li tratta come oro.",
+         "hy": "Նայեք։ Մեր միավորները պարզապես գիպս են։ Բայց մարդիկ նրանց հետ ոսկու պես են վարվում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then they're constructed precious. Like mine.",
+         "it": "Allora sono preziosi costruiti. Come i miei.",
+         "hy": "Ուրեմն կառուցված թանկարժեքներ են։ Իմերի պես։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll tell the students.",
+         "it": "Lo diremo agli studenti.",
+         "hy": "Ուսանողներին կասենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I don't really care about gold.",
+         "it": "L'oro non mi interessa granché.",
+         "hy": "Ոսկին ինձ այնքան էլ չի հետաքրքրում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nor does the work. It cares about light.",
+         "it": "Nemmeno all'opera. All'opera interessa la luce.",
+         "hy": "Գործին էլ։ Գործին լույսն է հետաքրքրում։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Measuring the Cross",
+      "it": "Misurare la Croce",
+      "hy": "Խաչը չափելը"
+     },
+     "them": {
+      "en": "Your Cross. Thirty-six feet, they say. I'd like to check.",
+      "it": "La vostra Croce. Trentasei piedi, dicono. Vorrei verificare.",
+      "hy": "Ձեր Խաչը։ Ասում են՝ երեսունվեց ֆուտ։ Կուզեի ստուգել։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Please do. Nobody's ever measured it properly.",
+         "it": "Prego. Nessuno l'ha mai misurata per bene.",
+         "hy": "Խնդրեմ։ Ոչ ոք երբեք այն ճիշտ չի չափել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then I will. With a laser, at dusk.",
+         "it": "Allora ci penso io. Col laser, al tramonto.",
+         "hy": "Ուրեմն ես կչափեմ։ Լազերով, մթնշաղին։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It's yours for an hour.",
+         "it": "Ve la prestiamo per un'ora.",
+         "hy": "Մի ժամով ձերն է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "It's big. That's the main thing.",
+         "it": "È grande. È questo che conta.",
+         "hy": "Մեծ է։ Գլխավորը դա է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Big is not a unit. Feet are. Metres, preferably.",
+         "it": "Grande non è un'unità di misura. I piedi sì. Meglio i metri.",
+         "hy": "«Մեծը» չափման միավոր չէ։ Ֆուտը՝ այո։ Ավելի լավ՝ մետրը։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Thirty-six feet, give or take a student.",
+         "it": "Trentasei piedi, studente più, studente meno.",
+         "hy": "Երեսունվեց ֆուտ՝ մի ուսանող ավել, մի ուսանող պակաս։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Give or take? I'll need the student's height.",
+         "it": "Più o meno? Mi serve l'altezza dello studente.",
+         "hy": "Ավել-պակա՞ս։ Ինձ պետք կլինի ուսանողի հասակը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It varies. Daily.",
+         "it": "Varia. Ogni giorno.",
+         "hy": "Փոփոխվում է։ Ամեն օր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Measure it yourself. If you can catch it.",
+         "it": "Misuratela voi. Se riuscite a prenderla.",
+         "hy": "Ինքներդ չափեք։ Եթե կարողանաք բռնել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "I can calculate where it'll be. You're very predictable.",
+         "it": "So calcolare dove sarà. Siete molto prevedibili.",
+         "hy": "Կարող եմ հաշվարկել՝ որտեղ կլինի։ Դուք շատ կանխատեսելի եք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice measured in feet too. The piede veneto: about thirty-five centimetres.",
+         "it": "Anche Venezia misurava in piedi. Il piede veneto: circa trentacinque centimetri.",
+         "hy": "Վենետիկն էլ ֆուտով էր չափում։ Վենետիկյան ֆուտը մոտ երեսունհինգ սանտիմետր է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Thirty-four point seven seven. Your Cross is shorter in Venetian.",
+         "it": "Trentaquattro virgola settantasette. In piedi veneti la vostra Croce è più corta.",
+         "hy": "Երեսունչորս ամբողջ յոթանասունյոթ։ Վենետիկյան ֆուտերով ձեր Խաչն ավելի կարճ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Don't tell it.",
+         "it": "Non diteglielo.",
+         "hy": "Իրեն մի ասեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Protagoras: man is the measure of all things.",
+         "it": "Protagora: l'uomo è misura di tutte le cose.",
+         "hy": "Պրոտագորաս. մարդն է բոլոր իրերի չափը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Man is a poor ruler. Brass is better.",
+         "it": "L'uomo è un pessimo righello. L'ottone è meglio.",
+         "hy": "Մարդը վատ քանոն է։ Արույրն ավելի լավն է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? We don't know its exact height. It changes with the bridge.",
+         "it": "Sinceramente? Non sappiamo l'altezza esatta. Cambia a ogni ponte.",
+         "hy": "Անկեղծ ասա՞ծ։ Չգիտենք նրա ճշգրիտ բարձրությունը։ Կամրջից կամուրջ փոխվում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then it's a variable. Like everything here.",
+         "it": "Allora è una variabile. Come tutto qui.",
+         "hy": "Ուրեմն փոփոխական է։ Ինչպես ամեն ինչ այստեղ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Like everything.",
+         "it": "Come tutto.",
+         "hy": "Ինչպես ամեն ինչ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Does it matter how long it is?",
+         "it": "Importa quanto è lunga?",
+         "hy": "Կարևո՞ր է՝ որքան երկար է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everything has a length. Ignoring it doesn't shorten it.",
+         "it": "Tutto ha una lunghezza. Ignorarla non la accorcia.",
+         "hy": "Ամեն ինչ երկարություն ունի։ Անտեսելը չի կարճացնում։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Bring the Cross at dusk. I'll bring the laser. Footnote included.",
+     "it": "Portate la Croce al tramonto. Io porto il laser. Nota inclusa.",
+     "hy": "Խաչը բերեք մթնշաղին։ Ես լազերը կբերեմ։ Ծանոթագրությունը՝ ներառված։"
+    },
+    "room": {
+     "en": "The crowd is yours. Asterisk: for now.",
+     "it": "Il pubblico è vostro. Asterisco: per ora.",
+     "hy": "Ամբոխը ձերն է։ Աստղանիշ՝ առայժմ։"
+    },
+    "friends": {
+     "en": "You lost. But you read the small print. Friends.",
+     "it": "Avete perso. Ma avete letto le clausole in piccolo. Amici.",
+     "hy": "Պարտվեցիք։ Բայց մանրատառը կարդացիք։ Ընկերներ ենք։"
+    },
+    "cold": {
+     "en": "It depends where you stand. Not here.",
+     "it": "Dipende da dove vi trovate. Non qui.",
+     "hy": "Կախված է նրանից, թե որտեղ եք կանգնած։ Ոչ այստեղ։"
+    },
+    "lost": {
+     "en": "Gold wins. Constructed, but it wins.",
+     "it": "Vince l'oro. Costruito, ma vince.",
+     "hy": "Ոսկին հաղթեց։ Կառուցված, բայց հաղթեց։"
+    },
+    "draw": {
+     "en": "A draw. Asterisk: pending recalculation.",
+     "it": "Pareggio. Asterisco: in attesa di ricalcolo.",
+     "hy": "Ոչ-ոքի։ Աստղանիշ՝ սպասում է վերահաշվարկի։"
+    }
+   }
+  }
+ ]
+}

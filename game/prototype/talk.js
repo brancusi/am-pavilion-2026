@@ -250,12 +250,30 @@ export function createTalk(G) {
       .then(async ([script, scene, ...avs]) => {
         if (D !== d) return;
         if (!script) { D = null; delete G.stage.dataset.duel; done(null); G.focus?.(); return; }
-        const themSvg = await get(`avatars/${script.them.avatar}.svg`, 'text');
+        const themSvg = await get(`avatars/${script.them.avatar || e.id}.svg`, 'text') || await get('avatars/them.svg', 'text');
         if (D !== d) return;
-        d.s = script; d.avs = Object.fromEntries(who.map((w, i) => [w, avs[i] || '']));
+        d.s = pathOf(script, d, opts.path); d.avs = Object.fromEntries(who.map((w, i) => [w, avs[i] || '']));
         setup(d, scene, themSvg);
         run(d).catch(err => { if (!(err instanceof Cancelled)) console.error(err); });
       });
+  }
+
+  // A script has three paths through (its own opener, three rounds and the way it ends), so a second or third talk
+  // with the same pavilion goes somewhere new: the next one is one you haven't had yet (remembered per pavilion,
+  // in this browser), then round again. A script without paths is one path.
+  function pathOf(script, d, forced) {
+    const paths = script.paths?.length ? script.paths : [{ open: script.open, rounds: script.rounds, voices: script.voices, end: script.end }];
+    const key = 'tsg:talk:' + d.e.id, seen = (() => { try { return JSON.parse(localStorage.getItem(key)) || []; } catch { return []; } })();
+    let k = forced ?? -1;
+    if (!(k >= 0 && k < paths.length)) {
+      const fresh = paths.map((_, i) => i).filter(i => !seen.includes(i));
+      const pool = fresh.length ? fresh : paths.map((_, i) => i).filter(i => i !== seen[seen.length - 1]);
+      k = pool[Math.floor(rand(d) * pool.length)] ?? 0;
+    }
+    try { localStorage.setItem(key, JSON.stringify((seen.length >= paths.length ? [] : seen).concat(k))); } catch {}
+    const p = paths[k];
+    d.path = k;
+    return { ...script, open: p.open || script.open, rounds: p.rounds, voices: p.voices || (script.paths ? {} : script.voices), end: { ...script.end, ...p.end } };
   }
 
   function setup(d, scene, themSvg) {

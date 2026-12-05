@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-uruguay">
+<!-- Uruguay (Antifragile), talk-shop avatar (inked, hand-drawn; faces left): the warm, unbothered assembler who
+     thanks you for every knock, a persona, not a real person. An oatmeal cardigan with a darned rust patch, a rust
+     scarf tied in a big knot, dark curly hair with a gold thread caught in it, and a rag ball bound with cord held up
+     like a gift (the work's cloth, cord and gold threads). Moving parts carry the shared av-* classes: av-head,
+     av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="uy-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="47" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-uruguay .uy-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#uy-w)">
+  <!-- oatmeal cardigan over a charcoal top -->
+  <path class="uy-p" d="M24 240c0-52 14-82 46-92h60c32 10 46 40 46 92z" fill="#c9b8a6"/>
+  <path class="uy-p" d="M80 150l20 90 20-90z" fill="#3e3e3e"/>
+  <path d="M44 196c4 14 4 30 2 44M156 196c-4 14-4 30-2 44" fill="none" stroke="#b3a08c" stroke-width="2" stroke-linecap="round"/>
+  <!-- the darned patch -->
+  <path class="uy-p" d="M140 204l18-4 4 18-18 4z" fill="#a23b2a"/>
+  <path d="M144 208l12 10M152 204l-4 16" stroke="#e8dccb" stroke-width="1.6" stroke-dasharray="3 2"/>
+  <!-- the scarf, tied in one big knot -->
+  <path class="uy-p" d="M74 148c10 10 42 10 52 0l2 12c-12 10-44 10-56 0z" fill="#a23b2a"/>
+  <circle class="uy-p" cx="92" cy="166" r="9" fill="#a23b2a"/>
+  <path class="uy-p" d="M86 172l-8 34 12 2 6-30zM96 174l6 30 10-4-8-28z" fill="#a23b2a"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="uy-p" d="M86 124h28v26c-8 4-20 4-28 0z" fill="#c99a76"/>
+    <!-- curly hair behind -->
+    <path class="uy-p" d="M58 96c-12-12-6-36 8-44 4-16 26-24 42-18 18-4 36 8 36 26 10 12 8 30-2 40-6-14-14-20-24-22-22-4-44 4-60 18z" fill="#3a2a22"/>
+    <!-- face and ear -->
+    <ellipse class="uy-p" cx="96" cy="94" rx="33" ry="39" fill="#deb28c"/>
+    <ellipse class="uy-p" cx="127" cy="98" rx="6" ry="9" fill="#c99a76"/>
+    <!-- curls in front -->
+    <path class="uy-p" d="M64 74c-4-10 4-18 12-16 0-10 12-14 18-8 6-8 20-6 22 4 8-2 16 6 12 14-12-6-28-8-42-4-8 2-16 6-22 10z" fill="#3a2a22"/>
+    <!-- the gold thread caught in the curls -->
+    <path d="M70 60c10 6 18 0 26 6s18 2 24-2" fill="none" stroke="#d9a441" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- eyes: amused, half-closed -->
+    <path d="M73 92c3-3 8-3 11 0M97 92c3-3 8-3 11 0" fill="none" stroke="#2b2520" stroke-width="3" stroke-linecap="round"/>
+    <path class="av-brow uy-p" d="M70 81c4-3 9-4 14-2l-1 4c-4-1-8 0-11 1z" fill="#3a2a22"/>
+    <path class="av-brow uy-p" d="M95 79c5-2 11-1 15 2l-2 4c-3-2-8-3-12-2z" fill="#3a2a22"/>
+    <!-- nose -->
+    <path d="M88 97c-4 6-6 10-4 13 2 2 6 2 8 0" fill="none" stroke="#b07f5c" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a broad, easy smile (opens when they talk) -->
+    <path class="av-mouth uy-p" d="M72 113c10 5 24 5 33-1-2 11-8 16-16 16s-15-5-17-15z" fill="#7a2f2a"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M54 68c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up, offering the rag ball bound in cord -->
+  <g class="av-arm">
+    <path class="uy-p" d="M152 180c10 8 14 22 8 34l-40 6c-8-4-8-12-2-16l24-6c0-8 4-14 10-18z" fill="#b8a690"/>
+    <circle class="uy-p" cx="58" cy="182" r="20" fill="#8c6a4f"/>
+    <path d="M40 176c12 6 26 6 36 0M42 190c10-4 24-4 34 2M52 164c-4 12-4 26 2 36M64 164c6 10 6 26 0 36" fill="none" stroke="#3e3e3e" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M46 170c8 8 16 20 18 30" fill="none" stroke="#d9a441" stroke-width="1.8" stroke-linecap="round"/>
+    <path class="uy-p" d="M74 196c-2-8 4-12 12-12 10 0 26 6 30 14-6 6-30 8-42-2z" fill="#deb28c"/>
+  </g>
+</g>
+</svg>

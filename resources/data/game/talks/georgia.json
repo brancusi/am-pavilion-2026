@@ -1,0 +1,1967 @@
+{
+ "id": "georgia",
+ "version": 4,
+ "note": "Talk shop. Them: the Georgian Pavilion's curators as one mythic, courteous ship's captain reading a cipher aloud: crew, never group show; vessel, palimpsest, fleece, logbook; fond of lists. Rattled, they restart the Argonauts from Iolcus. Us: Zadik or Aram, short and concrete ('Look.', plaster, the Cross, the street). Jokes stay on the Argo, the crew of seventeen, the three scripts, the cipher, the typewriters, the sourceless sound, the walls and the seawater; never government, politics, borders or neighbours. Every line under ~14 words. Three paths (the Argo, the cipher, the echo).",
+ "them": {
+  "avatar": "georgia",
+  "name": {
+   "en": "Georgia",
+   "it": "Georgia",
+   "hy": "Վրաստան"
+  },
+  "voice": 4,
+  "rate": 0.98
+ },
+ "where": {
+  "en": "Outside the Georgian Pavilion, in Calle Lunga San Barnaba",
+  "it": "Davanti al Padiglione Georgia, in Calle Lunga San Barnaba",
+  "hy": "Վրաստանի տաղավարի դիմաց՝ Կալլե Լունգա Սան Բառնաբայում"
+ },
+ "likes": {
+  "flatter": 1,
+  "needle": -1,
+  "dazzle": 1,
+  "level": 0
+ },
+ "favours": {
+  "zadik": 0,
+  "aram": 1
+ },
+ "crowd": [
+  "tourist",
+  "tourist",
+  "influencer",
+  "influencer",
+  "critic",
+  "critic",
+  "critic",
+  "student",
+  "student",
+  "collector",
+  "curator",
+  "curator"
+ ],
+ "paths": [
+  {
+   "id": "argo",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Ahoy, walkers! Welcome aboard the Argo. Mind the gangway, it’s a doorstep.",
+      "it": "Ohè, camminatori! Benvenuti a bordo dell’Argo. Attenti alla passerella: è uno scalino.",
+      "hy": "Ահո՜յ, քայլողներ։ Բարի գալուստ «Արգոյի» տախտակամած։ Զգույշ՝ նավասանդուղքը, աստիճան է։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "It’s a palazzo. In Dorsoduro.",
+      "it": "È un palazzo. A Dorsoduro.",
+      "hy": "Սա պալացցո է։ Դորսոդուրոյում։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Every palazzo is a ship. This one admits it.",
+      "it": "Ogni palazzo è una nave. Questo lo ammette.",
+      "hy": "Ամեն պալացցո նավ է։ Այս մեկը խոստովանում է։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The Argo",
+      "it": "L’Argo",
+      "hy": "«Արգոն»"
+     },
+     "them": {
+      "en": "This palazzo is a vessel. A caravanserai. A museum in motion.",
+      "it": "Questo palazzo è una nave. Un caravanserraglio. Un museo in movimento.",
+      "hy": "Այս պալացցոն նավ է։ Քարավանատուն։ Շարժվող թանգարան։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We felt the deck move on the stairs. Very seaworthy.",
+         "it": "Sulle scale abbiamo sentito il ponte muoversi. Molto marinaro.",
+         "hy": "Աստիճաններին զգացինք՝ տախտակամածը շարժվում է։ Շատ ծովունակ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The stairs! Nobody credits the stairs. Into the logbook.",
+         "it": "Le scale! Nessuno cita mai le scale. Nel giornale di bordo.",
+         "hy": "Աստիճաննե՜րը։ Ոչ ոք աստիճանները չի նշում։ Նավամատյանի մեջ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "In all three scripts, please.",
+         "it": "In tutti e tre gli alfabeti, prego.",
+         "hy": "Երեք գրերով էլ, խնդրում ենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely boat. Very… still.",
+         "it": "Bella barca. Molto… ferma.",
+         "hy": "Գեղեցիկ նավակ է։ Շատ… անշարժ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Still? It’s a voyage. You’re just not reading the swell.",
+         "it": "Ferma? È un viaggio. Siete voi che non leggete il mare.",
+         "hy": "Անշա՞րժ։ Սա ճամփորդություն է։ Ուղղակի ալիքը չեք կարդում։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A museum in motion. With a very fixed address.",
+         "it": "Un museo in movimento. Con un indirizzo molto fisso.",
+         "hy": "Շարժվող թանգարան՝ շատ անշարժ հասցեով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Dorsoduro 2691. Even the Argo had a home port.",
+         "it": "Dorsoduro 2691. Anche l’Argo aveva un porto di casa.",
+         "hy": "Դորսոդուրո 2691։ «Արգոն» էլ իր նավահանգիստն ուներ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours leaves at ten. On foot.",
+         "it": "La nostra parte alle dieci. A piedi.",
+         "hy": "Մերը մեկնում է տասին։ Ոտքով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Does the palazzo know it’s a ship?",
+         "it": "Il palazzo lo sa di essere una nave?",
+         "hy": "Պալացցոն գիտի՞, որ նավ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Check the cellar. It knows.",
+         "it": "Guardate in cantina. Lo sa.",
+         "hy": "Նկուղին նայեք։ Գիտի։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The Argo’s prow had a talking beam. Your walls talk too.",
+         "it": "La prua dell’Argo aveva una trave parlante. Anche i vostri muri parlano.",
+         "hy": "«Արգոյի» քթում խոսող գերան կար։ Ձեր պատերն էլ են խոսում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The oak of Dodona! Finally, someone who read the manual.",
+         "it": "La quercia di Dodona! Finalmente qualcuno che ha letto il manuale.",
+         "hy": "Դոդոնայի կաղնի՜ն։ Վերջապես մեկը, որ ձեռնարկը կարդացել է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours is plaster. It just sighs.",
+         "it": "Il nostro è di gesso. Sospira e basta.",
+         "hy": "Մերը գիպսից է։ Ուղղակի հառաչում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Technically, Apollonius has the Argo built at Pagasae—",
+         "it": "Tecnicamente, per Apollonio l’Argo fu costruita a Pagase—",
+         "hy": "Տեխնիկապես, ըստ Ապոլլոնիոսի, «Արգոն» Պագասայում են կառուցել—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Pagasae, Iolcus, one port! Don’t start the myth without us.",
+         "it": "Pagase, Iolco, un porto solo! Non cominciate il mito senza di noi.",
+         "hy": "Պագասա, Իոլկոս՝ մեկ նավահանգիստ է։ Առասպելն առանց մեզ մի՛ սկսեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. We came in and lost our bearings. In a good way.",
+         "it": "Guardate. Siamo entrati e abbiamo perso la bussola. In senso buono.",
+         "hy": "Նայեք։ Ներս մտանք ու կողմնորոշումը կորցրինք։ Լավ իմաստով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Lost at sea in Dorsoduro. That’s the voyage working.",
+         "it": "Dispersi in mare a Dorsoduro. È il viaggio che funziona.",
+         "hy": "Դորսոդուրոյում՝ ծովում կորած։ Ուրեմն ճամփորդությունն աշխատում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We found the exit by ear.",
+         "it": "L’uscita l’abbiamo trovata a orecchio.",
+         "hy": "Ելքը լսելով գտանք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly? It felt like a palazzo.",
+         "it": "Sinceramente? Sembrava un palazzo.",
+         "hy": "Անկեղծ՝ պալացցոյի տպավորություն թողեց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "So did the Argo, to anyone who stayed on the shore.",
+         "it": "Anche l’Argo, per chi restava a riva.",
+         "hy": "«Արգոն» էլ՝ ափին մնացածների համար։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The crew",
+      "it": "L’equipaggio",
+      "hy": "Անձնակազմը"
+     },
+     "them": {
+      "en": "Seventeen artists, six countries, one hull. And your crew? Two and some students?",
+      "it": "Diciassette artisti, sei paesi, uno scafo. E il vostro equipaggio? Due e qualche studente?",
+      "hy": "Տասնյոթ արվեստագետ, վեց երկիր, մեկ իրան։ Իսկ ձեր անձնակա՞զմը։ Երկու հոգի ու մի քանի ուսանո՞ղ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Seventeen artists and nobody fell overboard. That’s curating.",
+         "it": "Diciassette artisti e nessuno caduto in mare. Questo è curare.",
+         "hy": "Տասնյոթ արվեստագետ, ու ոչ մեկը ծովը չընկավ։ Ահա թե ինչ է համադրելը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody! We counted twice. Then a third time, in Mkhedruli.",
+         "it": "Nessuno! Abbiamo contato due volte. Poi una terza, in mkhedruli.",
+         "hy": "Ոչ ոք։ Երկու անգամ հաշվեցինք։ Հետո երրորդ անգամ՝ մխեդրուլիով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We count ours at lunch.",
+         "it": "I nostri li contiamo a pranzo.",
+         "hy": "Մերոնց ճաշին ենք հաշվում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What a lovely group show.",
+         "it": "Che bella collettiva.",
+         "hy": "Ի՜նչ գեղեցիկ խմբային ցուցահանդես է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Group show? It’s a CREW. Group shows don’t row.",
+         "it": "Collettiva? È un EQUIPAGGIO. Le collettive non remano.",
+         "hy": "Խմբայի՞ն։ Սա ԱՆՁՆԱԿԱԶՄ է։ Խմբային ցուցահանդեսները թի չեն քաշում։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Seventeen artists in one ship. Who’s steering?",
+         "it": "Diciassette artisti su una nave. Chi tiene il timone?",
+         "hy": "Տասնյոթ արվեստագետ մեկ նավում։ Ղեկին ո՞վ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everyone steers! That’s the method.",
+         "it": "Tutti al timone! È il metodo.",
+         "hy": "Բոլորը՜։ Դա է մեթոդը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "That explains the circles in the corridor.",
+         "it": "Ecco perché si gira in tondo nel corridoio.",
+         "hy": "Դրանով են բացատրվում միջանցքի պտույտները։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "There are two of us. Much quicker to list.",
+         "it": "Noi siamo in due. Si fa prima a elencarci.",
+         "hy": "Մենք երկուսն ենք։ Շատ ավելի արագ է թվարկելը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Quick lists, short voyages. Shall I read ours? From the top?",
+         "it": "Liste brevi, viaggi brevi. Leggo la nostra? Dall’inizio?",
+         "hy": "Կարճ ցուցակ՝ կարճ ճամփորդություն։ Մերը կարդա՞մ։ Սկզբի՞ց։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The Argo had fifty oars. You’ve thirty-three seats free.",
+         "it": "L’Argo aveva cinquanta remi. Vi restano trentatré posti.",
+         "hy": "«Արգոն» հիսուն թի ուներ։ Ձեզ մոտ երեսուներեք տեղ ազատ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Thirty-three. The letters of our alphabet! You did that on purpose.",
+         "it": "Trentatré. Le lettere del nostro alfabeto! L’avete fatto apposta.",
+         "hy": "Երեսուներե՜ք։ Մեր այբուբենի տառերի թիվը։ Դիտմամբ արեցիք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Pure luck. We counted on our fingers.",
+         "it": "Pura fortuna. Abbiamo contato sulle dita.",
+         "hy": "Զուտ բախտ է։ Մատների վրա հաշվեցինք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Apollonius lists every Argonaut. It takes two hundred lines—",
+         "it": "Apollonio elenca ogni argonauta. Ci mette duecento versi—",
+         "hy": "Ապոլլոնիոսը թվարկում է բոլոր արգոնավորդներին։ Երկու հարյուր տող է—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ours is seventeen names. And I’ll read every one. Now.",
+         "it": "La nostra è di diciassette nomi. E li leggo tutti. Adesso.",
+         "hy": "Մերը տասնյոթ անուն է։ Ու բոլորը կկարդամ։ Հիմա։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Our students row with their shoulders. Your crew rows with ideas.",
+         "it": "I nostri studenti remano con le spalle. Il vostro equipaggio con le idee.",
+         "hy": "Մեր ուսանողները թիավարում են ուսերով, ձեր անձնակազմը՝ մտքերով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Shoulders and a song. That was every Argonaut, really.",
+         "it": "Spalle e una canzone. Ogni argonauta era così, in fondo.",
+         "hy": "Ուսեր ու երգ։ Իրականում ամեն արգոնավորդ այդպիսին էր։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours know one song. Badly.",
+         "it": "I nostri ne sanno una. Male.",
+         "hy": "Մերոնք մի երգ գիտեն։ Վատ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, we lost count at eleven.",
+         "it": "Sinceramente, a undici abbiamo perso il conto.",
+         "hy": "Անկեղծ ասած՝ տասնմեկից հետո հաշիվը կորցրինք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then we start again. From Iolcus.",
+         "it": "Allora ricominciamo. Da Iolco.",
+         "hy": "Ուրեմն նորից սկսենք։ Իոլկոսից։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The Fleece",
+      "it": "Il Vello",
+      "hy": "Ոսկե գեղմը"
+     },
+     "them": {
+      "en": "Every voyage needs something golden at the end. Where is your Fleece?",
+      "it": "Ogni viaggio vuole qualcosa d’oro alla fine. Dov’è il vostro Vello?",
+      "hy": "Ամեն ճամփորդության վերջում ոսկե մի բան պիտի լինի։ Ո՞ւր է ձեր գեղմը։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We saw your gold leaf and forgot the rest of the calle.",
+         "it": "Abbiamo visto la vostra foglia d’oro e scordato il resto della calle.",
+         "hy": "Ձեր ոսկե թերթիկը տեսանք ու մնացած կալլեն մոռացանք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Gold leaf! The Fleece, one gram at a time.",
+         "it": "La foglia d’oro! Il Vello, un grammo alla volta.",
+         "hy": "Ոսկե թերթի՜կը։ Գեղմը՝ գրամ առ գրամ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Cheaper than a dragon.",
+         "it": "Costa meno di un drago.",
+         "hy": "Վիշապից էժան է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Your hulls are the Fleece. Obviously.",
+         "it": "I vostri scafi sono il Vello. Ovvio.",
+         "hy": "Ձեր իրաններն են գեղմը։ Ակնհայտ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Obviously? Nothing aboard is obvious. Read it twice.",
+         "it": "Ovvio? A bordo niente è ovvio. Rileggete.",
+         "hy": "Ակնհա՞յտ։ Նավում ոչինչ ակնհայտ չէ։ Երկու անգամ կարդացեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Gold leaf and a fleece. Somebody’s on theme.",
+         "it": "Foglia d’oro e un vello. Qualcuno è molto in tema.",
+         "hy": "Ոսկե թերթիկ ու գեղմ։ Ինչ-որ մեկը թեմայից չի շեղվում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "On theme is a voyage with a map. We love a map.",
+         "it": "In tema vuol dire un viaggio con la mappa. Adoriamo le mappe.",
+         "hy": "Թեմայով՝ նշանակում է քարտեզով ճամփորդություն։ Քարտեզ սիրում ենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We lost ours on Calle Lunga.",
+         "it": "Noi la nostra l’abbiamo persa in Calle Lunga.",
+         "hy": "Մենք մերը Կալլե Լունգայում կորցրինք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Is the Fleece for sale?",
+         "it": "Il Vello è in vendita?",
+         "hy": "Գեղմը վաճառվո՞ւմ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A myth is priceless. For the hulls, speak to the gallery.",
+         "it": "Un mito non ha prezzo. Per gli scafi, parlate con la galleria.",
+         "hy": "Առասպելն անգին է։ Իրանների համար խոսեք պատկերասրահի հետ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Strabo says the Fleece was a sheepskin for catching river gold.",
+         "it": "Strabone dice che il Vello era una pelle per raccogliere l’oro dei fiumi.",
+         "hy": "Ստրաբոնը գրում է՝ գեղմը ոչխարի մորթի էր՝ գետի ոսկին որսալու համար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Strabo! A practical man. The myth was a mining tool.",
+         "it": "Strabone! Un uomo pratico. Il mito era un attrezzo da miniera.",
+         "hy": "Ստրաբո՜նը։ Գործնական մարդ։ Առասպելը հանքագործի գործիք էր։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Like plaster. Very practical. Then it walks.",
+         "it": "Come il gesso. Praticissimo. Poi cammina.",
+         "hy": "Գիպսի պես։ Շատ գործնական։ Հետո քայլում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The Ca’ d’Oro was gilded once. Now only the name is.",
+         "it": "La Ca’ d’Oro un tempo era dorata. Ora lo è solo il nome.",
+         "hy": "Կա դ’Օրոն ժամանակին ոսկեզօծ էր։ Հիմա միայն անունն է ոսկե։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Wrong palazzo, wrong sestiere. Today the golden ones are us.",
+         "it": "Palazzo sbagliato, sestiere sbagliato. Oggi i dorati siamo noi.",
+         "hy": "Սխալ պալացցո, սխալ թաղամաս։ Այսօր ոսկեգույնը մենք ենք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Our Fleece is a crowd following a Cross down a calle.",
+         "it": "Guardate. Il nostro Vello è una folla dietro una Croce, in una calle.",
+         "hy": "Նայեք։ Մեր գեղմը ամբոխն է, որ կալլեով Խաչի հետևից է գնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A crowd that follows. Hm. Yes, that’s gold.",
+         "it": "Una folla che segue. Mh. Sì, quello è oro.",
+         "hy": "Հետևող ամբոխ։ Հըմ։ Այո, դա ոսկի է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Heavy, though.",
+         "it": "Pesante, però.",
+         "hy": "Ծանր է, սակայն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We don’t have one. We have plaster.",
+         "it": "Non ce l’abbiamo. Abbiamo il gesso.",
+         "hy": "Չունենք։ Գիպս ունենք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No Fleece? Then it’s a stroll, friend, not a voyage.",
+         "it": "Niente Vello? Allora è una passeggiata, amico, non un viaggio.",
+         "hy": "Գեղմ չկա՞։ Ուրեմն սա զբոսանք է, բարեկամ, ոչ թե ճամփորդություն։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come aboard any time. Bring the Cross. We’ll find it a cabin.",
+     "it": "Salite a bordo quando volete. Portate la Croce. Le troviamo una cabina.",
+     "hy": "Երբ ուզեք՝ նավ բարձրացեք։ Խաչը բերեք։ Նրա համար նավախցիկ կգտնենք։"
+    },
+    "room": {
+     "en": "The crowd is yours. It goes in the logbook. Small.",
+     "it": "La folla è vostra. Finisce nel giornale di bordo. In piccolo.",
+     "hy": "Ամբոխը ձերն է։ Նավամատյանում կգրենք։ Մանր տառերով։"
+    },
+    "friends": {
+     "en": "We kept the crowd. But you rowed well. Friends of the ship.",
+     "it": "La folla resta a noi. Ma avete remato bene. Amici della nave.",
+     "hy": "Ամբոխը մերը մնաց։ Բայց լավ թիավարեցիք։ Նավի բարեկամներ եք։"
+    },
+    "cold": {
+     "en": "A stroll. Enjoy the shore. The gangway is going up.",
+     "it": "Una passeggiata. Godetevi la riva. La passerella si alza.",
+     "hy": "Զբոսանք։ Վայելեք ափը։ Նավասանդուղքը բարձրանում է։"
+    },
+    "lost": {
+     "en": "All seventeen win. And the eighteenth: the palazzo.",
+     "it": "Vincono tutti e diciassette. E il diciottesimo: il palazzo.",
+     "hy": "Հաղթում են բոլոր տասնյոթը։ Եվ տասնութերորդը՝ պալացցոն։"
+    },
+    "draw": {
+     "en": "A draw. Calm seas. The worst weather for a myth.",
+     "it": "Pareggio. Mare calmo. Il tempo peggiore per un mito.",
+     "hy": "Ոչ-ոքի։ Խաղաղ ծով։ Առասպելի համար ամենավատ եղանակը։"
+    }
+   }
+  },
+  {
+   "id": "cipher",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Walkers! Can you read this? Nobody can. That’s the point.",
+      "it": "Camminatori! Sapete leggere questo? Nessuno ci riesce. È questo il punto.",
+      "hy": "Քայլողնե՜ր։ Կարո՞ղ եք սա կարդալ։ Ոչ ոք չի կարողանում։ Հենց դա է իմաստը։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We can’t read our own labels.",
+      "it": "Noi non leggiamo nemmeno le nostre didascalie.",
+      "hy": "Մենք մեր պիտակներն էլ չենք կարդում։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Then you’re already crew.",
+      "it": "Allora siete già dell’equipaggio.",
+      "hy": "Ուրեմն արդեն անձնակազմից եք։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The three scripts",
+      "it": "I tre alfabeti",
+      "hy": "Երեք գրերը"
+     },
+     "them": {
+      "en": "Asomtavruli, Nuskhuri, Mkhedruli. Three scripts, one ship. Say them back.",
+      "it": "Asomtavruli, nuskhuri, mkhedruli. Tre alfabeti, una nave. Ripetete.",
+      "hy": "Ասոմթավրուլի, նուսխուրի, մխեդրուլի։ Երեք գիր, մեկ նավ։ Կրկնեք։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Asomtavruli, Nuskhuri, Mkhedruli. They sound like three oars.",
+         "it": "Asomtavruli, nuskhuri, mkhedruli. Suonano come tre remi.",
+         "hy": "Ասոմթավրուլի, նուսխուրի, մխեդրուլի։ Երեք թիի պես են հնչում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Three oars! First try! You’re promoted to bosun.",
+         "it": "Tre remi! Al primo colpo! Promossi nostromi.",
+         "hy": "Երեք թի՜։ Առաջին փորձից։ Բոցման եք նշանակվում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The students are still on ‘Asom…’.",
+         "it": "Gli studenti sono ancora a ‘Asom…’.",
+         "hy": "Ուսանողները դեռ «Ասոմ…»-ի վրա են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Beautiful letters. Like little waves.",
+         "it": "Lettere bellissime. Come piccole onde.",
+         "hy": "Գեղեցիկ տառեր են։ Փոքրիկ ալիքների պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Waves? That’s one script. Which one? Hm?",
+         "it": "Onde? Quello è un alfabeto solo. Quale? Eh?",
+         "hy": "Ալիքնե՞ր։ Դա միայն մեկ գիրն է։ Ո՞րը։ Հը՞։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Three scripts. And the wall text is in English.",
+         "it": "Tre alfabeti. E la didascalia è in inglese.",
+         "hy": "Երեք գիր։ Իսկ պատի տեքստը անգլերեն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A fourth script. For the critics. They read slowly.",
+         "it": "Un quarto alfabeto. Per i critici. Leggono piano.",
+         "hy": "Չորրորդ գիր։ Քննադատների համար։ Դանդաղ են կարդում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And only the label.",
+         "it": "E solo la didascalia.",
+         "hy": "Ու միայն պիտակը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Can you read them all? Honestly?",
+         "it": "Li sapete leggere tutti? Davvero?",
+         "hy": "Բոլորը կարդո՞ւմ եք։ Անկեղծ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Fluently. Backwards, projected, while it scrambles. Next.",
+         "it": "Correntemente. Al contrario, proiettati, mentre si mescolano. Avanti.",
+         "hy": "Սահուն։ Հակառակ, պրոյեկցիայով, խառնվելիս։ Հաջորդը։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Mkhedruli doesn’t do capitals. A crew without a captain.",
+         "it": "Il mkhedruli non usa maiuscole. Un equipaggio senza capitano.",
+         "hy": "Մխեդրուլին գլխատառեր չունի։ Անձնակազմ՝ առանց նավապետի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No captain! Then who’s talking? …Ah. Me. Fine.",
+         "it": "Niente capitano! E allora chi parla? …Ah. Io. Va bene.",
+         "hy": "Առանց նավապետի՜։ Իսկ ո՞վ է խոսում։ …Ա՜։ Ես։ Լավ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "A lowercase captain.",
+         "it": "Un capitano minuscolo.",
+         "hy": "Փոքրատառ նավապետ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Linguistically, a script isn’t a language, so technically—",
+         "it": "Linguisticamente, un alfabeto non è una lingua, quindi tecnicamente—",
+         "hy": "Լեզվաբանորեն գիրը լեզու չէ, ուրեմն տեխնիկապես—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Technically, you’ve sailed off the edge of the map.",
+         "it": "Tecnicamente, siete usciti dalla mappa.",
+         "hy": "Տեխնիկապես դուք քարտեզից դուրս նավարկեցիք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. We couldn’t read a letter. We stayed an hour anyway.",
+         "it": "Guardate. Non leggevamo una lettera. Siamo rimasti un’ora lo stesso.",
+         "hy": "Նայեք։ Ոչ մի տառ չէինք կարդում։ Միևնույն է՝ մի ժամ մնացինք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "An hour! The trying is the reading. That’s the work.",
+         "it": "Un’ora! Provare è già leggere. È quella l’opera.",
+         "hy": "Մի ժա՜մ։ Փորձելն արդեն կարդալ է։ Դա է գործը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly? Like a screensaver.",
+         "it": "Sinceramente? Uno screensaver.",
+         "hy": "Անկեղծ՝ էկրանապահի նման էր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A screensaver with fifteen centuries behind it. Some respect.",
+         "it": "Uno screensaver con quindici secoli alle spalle. Un po’ di rispetto.",
+         "hy": "Տասնհինգ դարի պատմություն ունեցող էկրանապահ։ Մի քիչ հարգանք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The cipher",
+      "it": "Il cifrario",
+      "hy": "Ծածկագիրը"
+     },
+     "them": {
+      "en": "We encrypt the alphabet in light. A palimpsest. Letter over letter.",
+      "it": "Cifriamo l’alfabeto con la luce. Un palinsesto. Lettera su lettera.",
+      "hy": "Այբուբենը լույսով ենք ծածկագրում։ Պալիմպսեստ։ Տառը՝ տառի վրա։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We tried to decode it for ten minutes. It decoded us.",
+         "it": "Abbiamo provato a decifrarlo per dieci minuti. Ci ha decifrati lui.",
+         "hy": "Տասը րոպե փորձեցինք վերծանել։ Ինքը մեզ վերծանեց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It decoded you! Into the logbook. Underlined.",
+         "it": "Vi ha decifrati! Nel giornale di bordo. Sottolineato.",
+         "hy": "Ձեզ վերծանե՜ց։ Նավամատյանի մեջ։ Ընդգծված։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Gorgeous. What does it say?",
+         "it": "Stupendo. Cosa dice?",
+         "hy": "Հիասքանչ է։ Ի՞նչ է ասում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Say? A cipher doesn’t SAY. It withholds. Beautifully.",
+         "it": "Dice? Un cifrario non DICE. Trattiene. Splendidamente.",
+         "hy": "Ասո՞ւմ։ Ծածկագիրը չի ԱՍՈՒՄ։ Պահում է։ Գեղեցկորեն։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "That’s your third ‘palimpsest’ today. We’re counting.",
+         "it": "È il terzo ‘palinsesto’ di oggi. Contiamo.",
+         "hy": "Սա այսօրվա ձեր երրորդ «պալիմպսեստն» է։ Հաշվում ենք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Each one overwrites the last. So it’s still one.",
+         "it": "Ognuno sovrascrive il precedente. Quindi è sempre uno.",
+         "hy": "Ամեն մեկը նախորդի վրա է գրվում։ Ուրեմն դեռ մեկն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Lovely accounting.",
+         "it": "Che contabilità elegante.",
+         "hy": "Հիանալի հաշվապահություն է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Is the code a metaphor, or did the projector break?",
+         "it": "Il codice è una metafora o si è rotto il proiettore?",
+         "hy": "Ծածկագիրը փոխաբերությո՞ւն է, թե՞ պրոյեկտորն է փչացել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Both work perfectly. Unlike your Cross on a bridge.",
+         "it": "Funzionano benissimo tutti e due. Non come la vostra Croce su un ponte.",
+         "hy": "Երկուսն էլ հիանալի աշխատում են։ Ի տարբերություն կամրջի վրա ձեր Խաչի։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice had Europe’s first great codebreaker. Soro. You’d keep him busy.",
+         "it": "Venezia ebbe il primo grande decifratore d’Europa. Soro. Gli dareste da fare.",
+         "hy": "Վենետիկն ուներ Եվրոպայի առաջին մեծ վերծանողին՝ Սորոյին։ Նրան գործ կտայիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A Venetian codebreaker! Bring him aboard. Seventeen and a ghost.",
+         "it": "Un decifratore veneziano! A bordo. Diciassette e un fantasma.",
+         "hy": "Վենետիկցի վերծանո՜ղ։ Նավ բերեք։ Տասնյոթ ու մի ուրվական։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "He’d still be in the first room.",
+         "it": "Sarebbe ancora alla prima sala.",
+         "hy": "Նա դեռ առաջին սրահում կլիներ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Strictly, a palimpsest is scraped parchment, so a projection isn’t—",
+         "it": "A rigore il palinsesto è pergamena raschiata, quindi una proiezione non—",
+         "hy": "Խիստ ասած՝ պալիմպսեստը քերված մագաղաթ է, ուրեմն պրոյեկցիան չի—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Scrape your parchment ashore, friend. We sail in light.",
+         "it": "Raschiate la pergamena a riva, amico. Noi navighiamo nella luce.",
+         "hy": "Ձեր մագաղաթն ափին քերեք, բարեկամ։ Մենք լույսով ենք նավարկում։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Our walks are a palimpsest too. Same calli, new crowd.",
+         "it": "Guardate. Anche le nostre camminate sono un palinsesto. Stesse calli, folla nuova.",
+         "hy": "Նայեք։ Մեր քայլերթերն էլ են պալիմպսեստ։ Նույն կալլեները, նոր ամբոխ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A palimpsest in shoes. Hm. Irritatingly good.",
+         "it": "Un palinsesto con le scarpe. Mh. Irritantemente bello.",
+         "hy": "Կոշիկներով պալիմպսեստ։ Հըմ։ Նյարդայնացնելու չափ լավ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The shoes agree.",
+         "it": "Le scarpe concordano.",
+         "hy": "Կոշիկները համաձայն են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We like things you can read.",
+         "it": "A noi piacciono le cose che si leggono.",
+         "hy": "Մեզ դուր են գալիս կարդացվող բաները։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then read the exit sign. It’s in English.",
+         "it": "Allora leggete il cartello dell’uscita. È in inglese.",
+         "hy": "Ուրեմն ելքի նշանը կարդացեք։ Անգլերեն է։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The typewriters",
+      "it": "Le macchine da scrivere",
+      "hy": "Գրամեքենաները"
+     },
+     "them": {
+      "en": "Typewriters II. Three machines, painted from above. You can almost hear them.",
+      "it": "Typewriters II. Tre macchine, dipinte dall’alto. Quasi si sentono.",
+      "hy": "«Գրամեքենաներ II»։ Երեք մեքենա՝ վերևից նկարված։ Համարյա լսվում են։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We heard the bell at the end of the line. Twice.",
+         "it": "Abbiamo sentito il campanello a fine riga. Due volte.",
+         "hy": "Տողի վերջի զանգը լսեցինք։ Երկու անգամ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The bell! It’s painted! You heard paint!",
+         "it": "Il campanello! È dipinto! Avete sentito la pittura!",
+         "hy": "Զանգը՜։ Նկարված է։ Դուք ներկ լսեցիք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Good paint carries.",
+         "it": "La buona pittura si sente.",
+         "hy": "Լավ ներկը լսվում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely typewriters. Do they work?",
+         "it": "Belle macchine. Funzionano?",
+         "hy": "Գեղեցիկ գրամեքենաներ են։ Աշխատո՞ւմ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They’re a painting. They work very hard.",
+         "it": "Sono un dipinto. Lavorano moltissimo.",
+         "hy": "Նկար են։ Շատ ծանր են աշխատում։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Three typewriters. Is one of them writing your review?",
+         "it": "Tre macchine da scrivere. Una sta scrivendo la vostra recensione?",
+         "hy": "Երեք գրամեքենա։ Մեկը ձեր գրախոսականն է գրո՞ւմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "All three. In three scripts. It takes a while.",
+         "it": "Tutte e tre. In tre alfabeti. Ci vuole un po’.",
+         "hy": "Երեքն էլ։ Երեք գրով։ Ժամանակ է պահանջում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We’ll wait. We walk slowly.",
+         "it": "Aspettiamo. Camminiamo piano.",
+         "hy": "Կսպասենք։ Մենք դանդաղ ենք քայլում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Typewriters. Very analogue. Did the projector feel left out?",
+         "it": "Macchine da scrivere. Molto analogico. Il proiettore si è offeso?",
+         "hy": "Գրամեքենաներ։ Շատ անալոգային է։ Պրոյեկտորը չնեղացա՞վ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The projector reads to them at night. They’re close.",
+         "it": "Il proiettore gli legge le favole la notte. Sono molto legati.",
+         "hy": "Պրոյեկտորը գիշերները նրանց համար կարդում է։ Մտերիմ են։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice gave the world italics. Aldus, 1501. Your keys lean too.",
+         "it": "Venezia ha dato al mondo il corsivo. Aldo, 1501. Anche i vostri tasti pendono.",
+         "hy": "Վենետիկն աշխարհին շեղատառ տվեց։ Ալդոս, 1501։ Ձեր ստեղներն էլ են թեքվում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Aldus Manutius! A fellow sailor of letters. Into the logbook.",
+         "it": "Aldo Manuzio! Un collega navigatore di lettere. Nel giornale di bordo.",
+         "hy": "Ալդոս Մանուցիո՜ս։ Տառերի նավաստի եղբայր։ Նավամատյանի մեջ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "In italics, please.",
+         "it": "In corsivo, prego.",
+         "hy": "Շեղատառով, խնդրում ենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "QWERTY was designed to slow typists down, you know.",
+         "it": "Il QWERTY fu pensato per rallentare i dattilografi, sapete.",
+         "hy": "QWERTY-ն մեքենագիրներին դանդաղեցնելու համար են հորինել, գիտե՞ք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That’s a myth. We only take ancient ones.",
+         "it": "È un mito. Noi accettiamo solo quelli antichi.",
+         "hy": "Դա առասպել է։ Մենք միայն հնագույններն ենք ընդունում։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. We stood there and wanted to write a letter. On paper.",
+         "it": "Guardate. Davanti al quadro ci è venuta voglia di scrivere una lettera. Su carta.",
+         "hy": "Նայեք։ Կանգնեցինք ու ուզեցինք նամակ գրել։ Թղթի վրա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A letter! That’s the crossing. Write it to us.",
+         "it": "Una lettera! Ecco la traversata. Scrivetela a noi.",
+         "hy": "Նամա՜կ։ Ահա անցումը։ Մեզ գրեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "In which script?",
+         "it": "In quale alfabeto?",
+         "hy": "Ո՞ր գրով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I’ve never used a typewriter.",
+         "it": "Non ho mai usato una macchina da scrivere.",
+         "hy": "Երբեք գրամեքենա չեմ օգտագործել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Clearly. You’d know the bell. Every line ends in a bell.",
+         "it": "Si vede. Conoscereste il campanello. Ogni riga finisce con un campanello.",
+         "hy": "Երևում է։ Զանգը կճանաչեիք։ Ամեն տող զանգով է ավարտվում։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "You read us. Nobody reads us. Come back, the letters will have moved.",
+     "it": "Ci avete letti. Nessuno ci legge. Tornate, le lettere si saranno spostate.",
+     "hy": "Դուք մեզ կարդացիք։ Ոչ ոք մեզ չի կարդում։ Վերադարձեք, տառերը տեղափոխված կլինեն։"
+    },
+    "room": {
+     "en": "The crowd is yours. We’ll encrypt the result.",
+     "it": "La folla è vostra. Cifreremo il risultato.",
+     "hy": "Ամբոխը ձերն է։ Արդյունքը կծածկագրենք։"
+    },
+    "friends": {
+     "en": "We won, but kindly. Like a cipher with the key taped on.",
+     "it": "Abbiamo vinto, ma con garbo. Come un cifrario con la chiave attaccata.",
+     "hy": "Հաղթեցինք, բայց քնքշորեն։ Բանալին կպցրած ծածկագրի պես։"
+    },
+    "cold": {
+     "en": "Message received. And scrambled. Goodbye.",
+     "it": "Messaggio ricevuto. E mescolato. Arrivederci.",
+     "hy": "Հաղորդագրությունը ստացված է։ Եվ խառնված։ Ցտեսություն։"
+    },
+    "lost": {
+     "en": "Three scripts beat one plaster block. Read it and weep.",
+     "it": "Tre alfabeti battono un blocco di gesso. Leggete e piangete.",
+     "hy": "Երեք գիրը հաղթում է մեկ գիպսե բլոկին։ Կարդացեք ու լացեք։"
+    },
+    "draw": {
+     "en": "A draw. Illegible, but fair.",
+     "it": "Pareggio. Illeggibile, ma giusto.",
+     "hy": "Ոչ-ոքի։ Անընթեռնելի, բայց արդար։"
+    }
+   }
+  },
+  {
+   "id": "echo",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Shh. Hear that? Where’s it coming from? Exactly. Nowhere.",
+      "it": "Sss. Sentite? Da dove viene? Appunto. Da nessuna parte.",
+      "hy": "Սո՛ւս։ Լսո՞ւմ եք։ Որտեղի՞ց է գալիս։ Հենց այդպես։ Ոչ մի տեղից։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We went to the other Querini first.",
+      "it": "Siamo andati prima all’altro Querini.",
+      "hy": "Նախ մյուս Կվերինի գնացինք։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Everyone does. Scarpa’s water, our voyage. Welcome aboard.",
+      "it": "Lo fanno tutti. L’acqua di Scarpa, il nostro viaggio. Benvenuti a bordo.",
+      "hy": "Բոլորն են այդպես անում։ Սկարպայի ջուրը, մեր ճամփորդությունը։ Բարի գալուստ նավ։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The sound",
+      "it": "Il suono",
+      "hy": "Ձայնը"
+     },
+     "them": {
+      "en": "Our sound has no fixed source. Like every good myth, it comes from everywhere.",
+      "it": "Il nostro suono non ha una fonte fissa. Come ogni buon mito, viene da ovunque.",
+      "hy": "Մեր ձայնը հաստատուն աղբյուր չունի։ Ինչպես ամեն լավ առասպել՝ ամենուրեքից է գալիս։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We heard it from the calle and followed it in. Like sirens.",
+         "it": "L’abbiamo sentito dalla calle e l’abbiamo seguito. Come le sirene.",
+         "hy": "Կալլեից լսեցինք ու հետևեցինք։ Սիրենների պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Sirens! The Argo passed them too. Orpheus just sang louder.",
+         "it": "Le sirene! Anche l’Argo ci passò davanti. Orfeo cantò più forte.",
+         "hy": "Սիրեննե՜ր։ «Արգոն» էլ նրանց մոտով անցավ։ Օրփեոսը պարզապես ավելի բարձր երգեց։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our students would try that.",
+         "it": "I nostri studenti ci proverebbero.",
+         "hy": "Մեր ուսանողները կփորձեին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Gorgeous sound. Great speakers. Where are they?",
+         "it": "Suono stupendo. Ottime casse. Dove sono?",
+         "hy": "Հիասքանչ ձայն է։ Լավ բարձրախոսներ։ Որտե՞ղ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Where? That’s the one question you mustn’t ask.",
+         "it": "Dove? È l’unica domanda che non si fa.",
+         "hy": "Որտե՞ղ։ Դա միակ հարցն է, որ չի կարելի տալ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Sound from nowhere. Like the vaporetto announcements.",
+         "it": "Un suono da nessuna parte. Come gli annunci del vaporetto.",
+         "hy": "Ձայն՝ ոչ մի տեղից։ Վապորետտոյի հայտարարությունների պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Those at least have a destination. Ours is still sailing.",
+         "it": "Quelli almeno hanno una destinazione. Il nostro naviga ancora.",
+         "hy": "Դրանք գոնե նպատակակետ ունեն։ Մերը դեռ նավարկում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Next stop: Iolcus.",
+         "it": "Prossima fermata: Iolco.",
+         "hy": "Հաջորդ կանգառը՝ Իոլկոս։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We found the speaker. Behind the third wall. Sorry.",
+         "it": "Abbiamo trovato la cassa. Dietro il terzo muro. Scusate.",
+         "hy": "Բարձրախոսը գտանք։ Երրորդ պատի ետևում։ Ներողություն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That’s a radiator. Keep looking.",
+         "it": "Quello è un termosifone. Cercate ancora.",
+         "hy": "Դա ռադիատոր է։ Շարունակեք փնտրել։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Gabrieli split the choirs at San Marco so sound came from everywhere.",
+         "it": "Gabrieli divise i cori a San Marco perché il suono venisse da ovunque.",
+         "hy": "Գաբրիելին Սան Մարկոյում երգչախմբերը բաժանեց, որ ձայնն ամենուրեքից գա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Cori spezzati! Venice did surround sound first. We just carry on.",
+         "it": "Cori spezzati! Il surround l’ha inventato Venezia. Noi continuiamo.",
+         "hy": "Cori spezzati՜։ Շրջապատող ձայնը Վենետիկն է հորինել։ Մենք շարունակում ենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Without the organ. Lighter to ship.",
+         "it": "Senza l’organo. Più leggero da spedire.",
+         "hy": "Առանց երգեհոնի։ Տեղափոխելն ավելի հեշտ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Acoustically, a palazzo’s reverberation time is about—",
+         "it": "Acusticamente, il tempo di riverbero di un palazzo è circa—",
+         "hy": "Ակուստիկ առումով պալացցոյի արձագանքի տևողությունը մոտ—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "About one myth. Listen, don’t measure.",
+         "it": "Circa un mito. Ascoltate, non misurate.",
+         "hy": "Մոտ մեկ առասպել։ Լսեք, մի՛ չափեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. We stopped hunting for it and just listened. That’s rare.",
+         "it": "Guardate. Abbiamo smesso di cercarlo e abbiamo ascoltato. Capita di rado.",
+         "hy": "Նայեք։ Դադարեցինք փնտրել ու պարզապես լսեցինք։ Հազվադեպ է լինում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That’s the voyage. Most people leave looking for a socket.",
+         "it": "Ecco il viaggio. Quasi tutti escono cercando una presa.",
+         "hy": "Ահա ճամփորդությունը։ Շատերը դուրս են գալիս վարդակ փնտրելով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I thought it was the café next door.",
+         "it": "Sinceramente, pensavo fosse il bar accanto.",
+         "hy": "Անկեղծ ասած՝ կարծեցի կողքի սրճարանն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The café is very good. It’s not in the show.",
+         "it": "Il bar è ottimo. Non è in mostra.",
+         "hy": "Սրճարանը շատ լավն է։ Ցուցահանդեսի մաս չէ։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The walls",
+      "it": "I muri",
+      "hy": "Պատերը"
+     },
+     "them": {
+      "en": "Our walls fail to divide. On purpose. Rooms bleed into rooms.",
+      "it": "I nostri muri non riescono a dividere. Apposta. Le stanze sconfinano.",
+      "hy": "Մեր պատերը չեն կարողանում բաժանել։ Դիտմամբ։ Սենյակները միախառնվում են։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best walls in Dorsoduro. The ones that don’t work.",
+         "it": "I muri migliori di Dorsoduro. Quelli che non funzionano.",
+         "hy": "Դորսոդուրոյի լավագույն պատերը։ Նրանք, որ չեն աշխատում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not working IS the work! Thank you. Into the logbook.",
+         "it": "Non funzionare È l’opera! Grazie. Nel giornale di bordo.",
+         "hy": "Չաշխատելը հենց գործն է։ Շնորհակալություն։ Նավամատյանի մեջ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Such sturdy walls.",
+         "it": "Che muri solidi.",
+         "hy": "Ի՜նչ ամուր պատեր են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Sturdy? They’re failing beautifully. Look closer.",
+         "it": "Solidi? Falliscono splendidamente. Guardate meglio.",
+         "hy": "Ամո՞ւր։ Գեղեցիկ ձախողվում են։ Ավելի ուշադիր նայեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Walls that fail to divide. So, every temporary wall at the Biennale.",
+         "it": "Muri che non dividono. Cioè ogni parete provvisoria della Biennale.",
+         "hy": "Չբաժանող պատեր։ Այսինքն՝ Բիենալեի ամեն ժամանակավոր պատ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes, but ours have a wall text admitting it.",
+         "it": "Sì, ma i nostri hanno una didascalia che lo ammette.",
+         "hy": "Այո, բայց մերոնք պատի տեքստ ունեն, որ խոստովանում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Honest gypsum. We’d know.",
+         "it": "Gesso onesto. Ce ne intendiamo.",
+         "hy": "Ազնիվ գիպս։ Մենք գիտենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "If walls don’t divide, where does one artist end?",
+         "it": "Se i muri non dividono, dove finisce un artista?",
+         "hy": "Եթե պատերը չեն բաժանում, որտե՞ղ է ավարտվում մի արվեստագետը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "In the next one. A crew, not a corridor. Next.",
+         "it": "Nel successivo. Un equipaggio, non un corridoio. Avanti.",
+         "hy": "Հաջորդի մեջ։ Անձնակազմ է, ոչ թե միջանցք։ Հաջորդը։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice stands on wooden piles. Every wall here is half boat.",
+         "it": "Venezia poggia su pali di legno. Ogni muro qui è mezza barca.",
+         "hy": "Վենետիկը փայտե ցցերի վրա է կանգնած։ Այստեղ ամեն պատ կես նավ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Half boat! So the palazzo really IS the Argo.",
+         "it": "Mezza barca! Allora il palazzo È davvero l’Argo.",
+         "hy": "Կես նա՜վ։ Ուրեմն պալացցոն իսկապես «Արգոն» է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Don’t tell the landlord.",
+         "it": "Non ditelo al proprietario.",
+         "hy": "Տանտիրոջը մի՛ ասեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Like Matta-Clark cutting buildings open—",
+         "it": "Come Matta-Clark che apriva gli edifici a metà—",
+         "hy": "Մատտա-Քլարքի պես, որ շենքերը կտրում-բացում էր—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody cut anything! Put the saw down. It’s rented.",
+         "it": "Nessuno ha tagliato niente! Giù la sega. È in affitto.",
+         "hy": "Ոչ ոք ոչինչ չի կտրել։ Սղոցը ցած դրեք։ Վարձով է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Your walls fail to divide. Our Cross fails to fit. Same research.",
+         "it": "Guardate. I vostri muri non dividono. La nostra Croce non ci sta. Stessa ricerca.",
+         "hy": "Նայեք։ Ձեր պատերը չեն բաժանում, մեր Խաչը չի տեղավորվում։ Նույն հետազոտությունն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Failure as method. Two crews. We should hold a conference.",
+         "it": "Il fallimento come metodo. Due equipaggi. Facciamo un convegno.",
+         "hy": "Ձախողումը՝ որպես մեթոդ։ Երկու անձնակազմ։ Գիտաժողով անենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "In a calle. Single file.",
+         "it": "In una calle. In fila indiana.",
+         "hy": "Կալլեում։ Մեկ շարքով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I walked into one.",
+         "it": "Sinceramente, ci ho sbattuto contro.",
+         "hy": "Անկեղծ՝ մեկին բախվեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then it divided you from your dignity. It works after all.",
+         "it": "Allora vi ha diviso dalla vostra dignità. Funziona, dopotutto.",
+         "hy": "Ուրեմն ձեզ ձեր արժանապատվությունից բաժանեց։ Ի վերջո աշխատում է։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The seawater",
+      "it": "L’acqua di mare",
+      "hy": "Ծովաջուրը"
+     },
+     "them": {
+      "en": "A triptych drawn with seawater. The sea, holding the pen.",
+      "it": "Un trittico disegnato con l’acqua di mare. Il mare che tiene la penna.",
+      "hy": "Ծովաջրով նկարված եռանկար։ Գրիչը ծովն է բռնել։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Drawn with seawater. The lagoon must be jealous.",
+         "it": "Disegnato con l’acqua di mare. La laguna sarà gelosa.",
+         "hy": "Ծովաջրով է նկարված։ Ծովածոցը երևի խանդում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Centuries of trying, and not one triptych. Poor lagoon.",
+         "it": "Secoli di tentativi, e nemmeno un trittico. Povera laguna.",
+         "hy": "Դարերով փորձում է, ու ոչ մի եռանկար։ Խեղճ ծովածոց։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It does great floors, though.",
+         "it": "Però fa dei pavimenti splendidi.",
+         "hy": "Բայց հատակները լավ է անում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Beautiful. Is it watercolour?",
+         "it": "Bellissimo. È acquerello?",
+         "hy": "Գեղեցիկ է։ Ջրանե՞րկ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Seawater! Salt! The whole sea! Watercolour, they say.",
+         "it": "Acqua di mare! Sale! Il mare intero! Acquerello, dice.",
+         "hy": "Ծովաջո՜ւր։ Աղ։ Ամբողջ ծովը։ Ջրաներկ, ասում է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Seawater drawing? Every ground floor in Venice does that in November.",
+         "it": "Disegni con l’acqua di mare? A novembre ogni pianterreno di Venezia li fa.",
+         "hy": "Ծովաջրով նկա՞ր։ Նոյեմբերին Վենետիկի ամեն առաջին հարկ դա անում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes, but unsigned. Ours has a signature.",
+         "it": "Sì, ma senza firma. Il nostro è firmato.",
+         "hy": "Այո, բայց առանց ստորագրության։ Մերը ստորագրված է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "In salt.",
+         "it": "Col sale.",
+         "hy": "Աղով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Did you bring the seawater, or use the canal?",
+         "it": "L’acqua di mare l’avete portata o presa dal canale?",
+         "hy": "Ծովաջուրը բերե՞լ եք, թե՞ ջրանցքից եք վերցրել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Sea is sea. A canal is a different medium. Next.",
+         "it": "Il mare è mare. Il canale è un’altra tecnica. Avanti.",
+         "hy": "Ծովը ծով է։ Ջրանցքն այլ նյութ է։ Հաջորդը։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice got rich on salt before it got rich on anything.",
+         "it": "Venezia si è arricchita col sale prima che con qualsiasi altra cosa.",
+         "hy": "Վենետիկը նախ աղով հարստացավ, հետո՝ մնացած ամեն ինչով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Salt! So the triptych is drawn in Venice’s first currency.",
+         "it": "Il sale! Quindi il trittico è disegnato nella prima moneta di Venezia.",
+         "hy": "Ա՜ղ։ Ուրեմն եռանկարը Վենետիկի առաջին արժույթով է նկարված։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Insure it accordingly.",
+         "it": "Assicuratelo di conseguenza.",
+         "hy": "Համապատասխանաբար ապահովագրեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Turner painted Venice in watercolour, sheet after sheet—",
+         "it": "Turner dipinse Venezia ad acquerello, foglio dopo foglio—",
+         "hy": "Թըրները Վենետիկը ջրաներկով էր նկարում, թերթ թերթի հետևից—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Watercolour is water with ambitions. This is the sea.",
+         "it": "L’acquerello è acqua con ambizioni. Questo è il mare.",
+         "hy": "Ջրաներկը փառասեր ջուր է։ Սա ծովն է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Our plaster is mixed with water too. Tap, though.",
+         "it": "Guardate. Anche il nostro gesso si impasta con l’acqua. Del rubinetto, però.",
+         "hy": "Նայեք։ Մեր գիպսն էլ է ջրով շաղախվում։ Ծորակի ջրով, իհարկե։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Tap water. Humble. Still a crossing, from tap to street.",
+         "it": "Acqua del rubinetto. Umile. Ma è pur sempre una traversata, dal rubinetto alla strada.",
+         "hy": "Ծորակի ջուր։ Համեստ է։ Բայց դարձյալ անցում է՝ ծորակից փողոց։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "On shoulders.",
+         "it": "Sulle spalle.",
+         "hy": "Ուսերի վրա։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly? I couldn’t see any seawater.",
+         "it": "Sinceramente? L’acqua di mare non l’ho vista.",
+         "hy": "Անկեղծ՝ ծովաջուր չտեսա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It evaporated. That’s the drawing. Look again.",
+         "it": "È evaporata. Quello è il disegno. Guardate meglio.",
+         "hy": "Գոլորշիացել է։ Հենց դա է նկարը։ Նորից նայեք։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back at dusk. The sound gets lost then too. Like you.",
+     "it": "Tornate al tramonto. Allora anche il suono si perde. Come voi.",
+     "hy": "Մթնշաղին վերադարձեք։ Այդ ժամին ձայնն էլ է կորչում։ Ձեզ պես։"
+    },
+    "room": {
+     "en": "The crowd is yours. We’ll hear about it. From nowhere in particular.",
+     "it": "La folla è vostra. Lo sapremo. Da nessuna parte in particolare.",
+     "hy": "Ամբոխը ձերն է։ Կլսենք այդ մասին։ Ոչ մի որոշակի տեղից։"
+    },
+    "friends": {
+     "en": "We kept the crowd. You kept listening. That’s rarer.",
+     "it": "La folla l’abbiamo tenuta noi. Voi avete continuato ad ascoltare. È più raro.",
+     "hy": "Ամբոխը մենք պահեցինք։ Դուք շարունակեցիք լսել։ Դա ավելի հազվադեպ է։"
+    },
+    "cold": {
+     "en": "The exit is that way. Or that way. Hard to tell here.",
+     "it": "L’uscita è di là. O di là. Qui è difficile dirlo.",
+     "hy": "Ելքն այնտեղ է։ Կամ այնտեղ։ Այստեղ դժվար է ասել։"
+    },
+    "lost": {
+     "en": "The sound wins. Nobody knows where from.",
+     "it": "Vince il suono. Nessuno sa da dove.",
+     "hy": "Ձայնն է հաղթում։ Ոչ ոք չգիտի՝ որտեղից։"
+    },
+    "draw": {
+     "en": "A draw. The echo of a result.",
+     "it": "Pareggio. L’eco di un risultato.",
+     "hy": "Ոչ-ոքի։ Արդյունքի արձագանք։"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1983 @@
+{
+ "id": "venice",
+ "version": 4,
+ "note": "Talk shop. Them: the Venice Pavilion's curator, the home team, a gracious, faintly weary landlord who calls everyone 'our guests'; rattled, brings up the thousand years, the tide table and your residents' card. Tease the pool, the once-an-hour piano, the listening sound system, the lent everyday objects, the sediment sculptures, permits. Never city politics, the mayor, the Russian pavilion, cruise ships, overtourism or the Kabakovs (their vitrines are mentioned only as the residents' objects, kindly). Three paths (the pool, the notes, the lent things).",
+ "them": {
+  "avatar": "venice",
+  "name": {
+   "en": "Venice",
+   "it": "Venezia",
+   "hy": "Վենետիկ"
+  },
+  "voice": 5,
+  "rate": 0.95
+ },
+ "where": {
+  "en": "Outside the Venice Pavilion, beside the pool",
+  "it": "Davanti al Padiglione Venezia, accanto alla vasca",
+  "hy": "Վենետիկի տաղավարի դիմաց՝ լողավազանի կողքին"
+ },
+ "likes": {
+  "flatter": 1,
+  "needle": -1,
+  "dazzle": 1,
+  "level": 0
+ },
+ "favours": {
+  "zadik": 0,
+  "aram": 1
+ },
+ "crowd": [
+  "tourist",
+  "tourist",
+  "tourist",
+  "tourist",
+  "influencer",
+  "influencer",
+  "critic",
+  "critic",
+  "student",
+  "student",
+  "curator",
+  "collector"
+ ],
+ "paths": [
+  {
+   "id": "pool",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Ah, our guests from the Arsenale. Welcome. Mind the pool.",
+      "it": "Ah, i nostri ospiti dall'Arsenale. Benvenuti. Attenti alla vasca.",
+      "hy": "Ա՜խ, մեր հյուրերը Արսենալեից։ Բարի գալուստ։ Զգույշ՝ լողավազանից։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "A pool? In Venice?",
+      "it": "Una vasca? A Venezia?",
+      "hy": "Լողավազա՞ն։ Վենետիկո՞ւմ։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "In case anyone hadn't noticed the water.",
+      "it": "Nel caso qualcuno non avesse notato l'acqua.",
+      "hy": "Եթե հանկարծ ինչ-որ մեկը ջուրը չի նկատել։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The pool",
+      "it": "La vasca",
+      "hy": "Լողավազանը"
+     },
+     "them": {
+      "en": "Every room is a note, and the score begins with water. Hence, the pool.",
+      "it": "Ogni sala è una nota, e la partitura comincia dall'acqua. Da qui, la vasca.",
+      "hy": "Ամեն սրահ նոտա է, ու պարտիտուրը սկսվում է ջրից։ Այստեղից էլ՝ լողավազանը։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only water in Venice that stays where it's told.",
+         "it": "L'unica acqua di Venezia che resta dove le si dice.",
+         "hy": "Վենետիկի միակ ջուրը, որ մնում է այնտեղ, որտեղ ասել են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Our proudest achievement. A thousand years of trying.",
+         "it": "Il nostro vanto. Mille anni di tentativi.",
+         "hy": "Մեր ամենամեծ ձեռքբերումը։ Հազար տարվա ջանքեր։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Worth the wait.",
+         "it": "Ne è valsa la pena.",
+         "hy": "Սպասելն արժեր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely pool! Can we swim?",
+         "it": "Bella vasca! Si può fare il bagno?",
+         "hy": "Գեղեցիկ լողավազան է։ Կարելի՞ է լողալ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Our guests always ask. The answer is always no.",
+         "it": "I nostri ospiti lo chiedono sempre. La risposta è sempre no.",
+         "hy": "Մեր հյուրերը միշտ հարցնում են։ Պատասխանը միշտ ոչ է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A pool outside, a lagoon all around. Bit of a busman's holiday.",
+         "it": "Una vasca fuori, una laguna tutt'intorno. Un po' come portare acqua al mare.",
+         "hy": "Դրսում լողավազան, շուրջբոլորը՝ ծովածոց։ Մի տեսակ ծովին ջուր տանել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…The lagoon has no wall text. The pool has. Big difference.",
+         "it": "…La laguna non ha didascalia. La vasca sì. Gran differenza.",
+         "hy": "…Ծովածոցը պատի տեքստ չունի։ Լողավազանն ունի։ Մեծ տարբերություն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Point taken.",
+         "it": "Ricevuto.",
+         "hy": "Ընդունված է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Isn't a pool in Venice a bit obvious?",
+         "it": "Una vasca a Venezia non è un po' scontata?",
+         "hy": "Լողավազանը Վենետիկում մի քիչ ակնհայտ չէ՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Obvious is our tradition. A thousand years of it.",
+         "it": "L'ovvio è la nostra tradizione. Da mille anni.",
+         "hy": "Ակնհայտը մեր ավանդույթն է։ Հազար տարվա։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice drank from rain cisterns for centuries. A pool of still water is practically a monument here.",
+         "it": "Venezia ha bevuto dalle cisterne piovane per secoli. Una vasca d'acqua ferma qui è quasi un monumento.",
+         "hy": "Վենետիկը դարեր շարունակ անձրևաջրի ջրամբարներից էր խմում։ Լճացած ջրով լողավազանն այստեղ գրեթե հուշարձան է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A monument! Finally, a guest who understands.",
+         "it": "Un monumento! Finalmente un ospite che capisce.",
+         "hy": "Հուշարձա՜ն։ Վերջապես մի հյուր, որ հասկանում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll bring the well-heads next time.",
+         "it": "La prossima volta portiamo le vere da pozzo.",
+         "hy": "Հաջորդ անգամ ջրհորների քարե եզրերը կբերենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Water as metaphor, from Heraclitus' river to—",
+         "it": "L'acqua come metafora, dal fiume di Eraclito a…",
+         "hy": "Ջուրը՝ որպես փոխաբերություն, Հերակլիտեսի գետից մինչև…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Heraclitus never had to pay for a water bus.",
+         "it": "Eraclito non ha mai pagato un vaporetto.",
+         "hy": "Հերակլիտեսը երբեք վապորետտոյի համար չի վճարել։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We cast plaster with water from a Navy tap. Not as poetic.",
+         "it": "Noi coliamo il gesso con l'acqua di un rubinetto della Marina. Meno poetico.",
+         "hy": "Մենք գիպսը ռազմածովային ծորակի ջրով ենք ձուլում։ Այդքան էլ բանաստեղծական չէ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "All Venetian water is poetic. Even the Navy's.",
+         "it": "Tutta l'acqua veneziana è poetica. Anche quella della Marina.",
+         "hy": "Վենետիկի ամեն ջուր բանաստեղծական է։ Նույնիսկ ռազմածովայինը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll tell the tap.",
+         "it": "Lo diremo al rubinetto.",
+         "hy": "Ծորակին կասենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Is it heated?",
+         "it": "È riscaldata?",
+         "hy": "Տաքացվո՞ւմ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It's art. It's whatever temperature art is.",
+         "it": "È arte. Ha la temperatura dell'arte.",
+         "hy": "Արվեստ է։ Այն ջերմաստիճանն ունի, ինչ արվեստը։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The tide",
+      "it": "La marea",
+      "hy": "Մակընթացությունը"
+     },
+     "them": {
+      "en": "Before you leave, our guests should check the tide table. We always do.",
+      "it": "Prima di andare, i nostri ospiti dovrebbero guardare la tabella delle maree. Noi lo facciamo sempre.",
+      "hy": "Գնալուց առաջ մեր հյուրերը պետք է ստուգեն մակընթացությունների աղյուսակը։ Մենք միշտ ստուգում ենք։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A host who checks the tide for his guests. That's real hospitality.",
+         "it": "Un padrone di casa che controlla la marea per gli ospiti. Questa è vera ospitalità.",
+         "hy": "Տանտեր, որ հյուրերի համար մակընթացությունն է ստուգում։ Սա է իսկական հյուրընկալությունը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A thousand years of practice. We're good at it.",
+         "it": "Mille anni di pratica. Siamo bravi.",
+         "hy": "Հազար տարվա փորձ։ Լավ ենք կարողանում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It shows.",
+         "it": "Si vede.",
+         "hy": "Երևում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Oh, we don't worry about tides!",
+         "it": "Oh, noi delle maree non ci preoccupiamo!",
+         "hy": "Օ՜, մենք մակընթացություններից չենք անհանգստանում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "You will. Our guests always do. Eventually.",
+         "it": "Lo farete. I nostri ospiti lo fanno sempre. Prima o poi.",
+         "hy": "Կանհանգստանաք։ Մեր հյուրերը միշտ անհանգստանում են։ Վաղ թե ուշ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Our Cross is thirty-six feet. Even the high tide can't top that.",
+         "it": "La nostra Croce è di trentasei piedi. Nemmeno l'acqua alta ci arriva.",
+         "hy": "Մեր Խաչը երեսունվեց ֆուտ է։ Նույնիսկ բարձր ջուրը չի հասնի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…Our tide doesn't compete. It just waits. Like us.",
+         "it": "…La nostra marea non gareggia. Aspetta e basta. Come noi.",
+         "hy": "…Մեր մակընթացությունը չի մրցում։ Պարզապես սպասում է։ Մեզ պես։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll keep it on our shoulders.",
+         "it": "La teniamo sulle spalle.",
+         "hy": "Ուսերիս վրա կպահենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Can't you just switch the tide off?",
+         "it": "Non potete spegnere la marea?",
+         "hy": "Չե՞ք կարող մակընթացությունն անջատել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We're Venice, not a theme park. Read the table.",
+         "it": "Siamo Venezia, non un parco a tema. Leggete la tabella.",
+         "hy": "Մենք Վենետիկն ենք, ոչ թե զվարճանքի այգի։ Աղյուսակը կարդացեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice's tide sirens play rising notes for each level. The city already had a score.",
+         "it": "Le sirene veneziane suonano note crescenti per ogni livello. La città aveva già una partitura.",
+         "hy": "Վենետիկի ազդանշանները ամեն մակարդակի համար աճող նոտաներ են հնչեցնում։ Քաղաքն արդեն պարտիտուր ուներ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes! The first persistent notes. We just gave them a room.",
+         "it": "Sì! Le prime note persistenti. Noi abbiamo solo dato loro una sala.",
+         "hy": "Այո՜։ Առաջին հարատև նոտաները։ Մենք ընդամենը սրահ տվեցինք նրանց։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Four notes. Very modern.",
+         "it": "Quattro note. Molto moderno.",
+         "hy": "Չորս նոտա։ Շատ ժամանակակից է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The lunar cycle and the Adriatic's seiche together produce—",
+         "it": "Il ciclo lunare e la sessa dell'Adriatico insieme producono…",
+         "hy": "Լուսնային ցիկլը և Ադրիատիկի սեյշը միասին առաջացնում են…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Thank you. We know. We live here. Have you a residents' card?",
+         "it": "Grazie. Lo sappiamo. Ci viviamo. Avete la carta da residente?",
+         "hy": "Շնորհակալություն։ Գիտենք։ Այստեղ ենք ապրում։ Բնակչի քարտ ունե՞ք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly, our first walk got caught by the tide. We carried plaster in boots.",
+         "it": "Sinceramente, il nostro primo cammino l'ha preso la marea. Abbiamo portato il gesso con gli stivali.",
+         "hy": "Անկեղծ ասած, մեր առաջին քայլքին մակընթացությունը բռնեց։ Գիպսը երկարաճիտ կոշիկներով տարանք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you are almost Venetian. Almost.",
+         "it": "Allora siete quasi veneziani. Quasi.",
+         "hy": "Ուրեմն համարյա վենետիկցի եք։ Համարյա։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll take almost.",
+         "it": "Ci accontentiamo del quasi.",
+         "hy": "«Համարյան» էլ բավական է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We're only here till November anyway.",
+         "it": "Tanto restiamo solo fino a novembre.",
+         "hy": "Միևնույն է, միայն մինչև նոյեմբեր ենք այստեղ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "So is everyone. That's what our guests always say.",
+         "it": "Come tutti. È quello che dicono sempre i nostri ospiti.",
+         "hy": "Բոլորն էլ։ Մեր հյուրերը միշտ դա են ասում։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Permits",
+      "it": "I permessi",
+      "hy": "Թույլտվությունները"
+     },
+     "them": {
+      "en": "A Cross, carried over our bridges. I'm sure the permit is in order. Is it?",
+      "it": "Una Croce, portata sui nostri ponti. Sono certo che il permesso sia in regola. Lo è?",
+      "hy": "Խաչ, որ տանում են մեր կամուրջներով։ Համոզված եմ, որ թույլտվությունը կարգին է։ Կարգի՞ն է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Of course. We'd never be rude to such a gracious host.",
+         "it": "Certo. Non saremmo mai scortesi con un padrone di casa così gentile.",
+         "hy": "Իհարկե։ Երբեք այսքան ազնվական տանտիրոջ հետ անքաղաքավարի չէինք լինի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Gracious, yes. A thousand years of graciousness.",
+         "it": "Gentile, sì. Mille anni di gentilezza.",
+         "hy": "Ազնվական՝ այո։ Հազար տարվա ազնվականություն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We can tell.",
+         "it": "Si nota.",
+         "hy": "Զգացվում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Permits? We're artists!",
+         "it": "Permessi? Siamo artisti!",
+         "hy": "Թույլտվություննե՞ր։ Մենք արվեստագետ ենք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "So is everyone in Venice. They all have permits.",
+         "it": "Lo sono tutti a Venezia. Hanno tutti il permesso.",
+         "hy": "Վենետիկում բոլորն են։ Բոլորն էլ թույլտվություն ունեն։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A city of a thousand years, and it still takes three weeks to stamp a form.",
+         "it": "Una città di mille anni, e ci vogliono ancora tre settimane per un timbro.",
+         "hy": "Հազարամյա քաղաք, ու դեռ երեք շաբաթ է պետք մեկ կնիքի համար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…Three weeks is fast. We've been working on it for centuries.",
+         "it": "…Tre settimane è veloce. Ci lavoriamo da secoli.",
+         "hy": "…Երեք շաբաթն արագ է։ Դարերով ենք դրա վրա աշխատում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Lovely stamp, though.",
+         "it": "Bel timbro, però.",
+         "hy": "Բայց գեղեցիկ կնիք է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What if we just don't ask?",
+         "it": "E se semplicemente non chiedessimo?",
+         "hy": "Իսկ եթե պարզապես չհարցնե՞նք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then the bridges will ask you. Loudly.",
+         "it": "Allora ve lo chiederanno i ponti. Ad alta voce.",
+         "hy": "Այդ դեպքում կամուրջները ձեզ կհարցնեն։ Բարձրաձայն։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The Republic kept records of everything. Your archives are the envy of Europe.",
+         "it": "La Serenissima registrava tutto. I vostri archivi sono l'invidia d'Europa.",
+         "hy": "Հանրապետությունն ամեն ինչ գրանցում էր։ Ձեր արխիվները ամբողջ Եվրոպայի նախանձն են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The Frari archive! Kilometres of shelves. You've done your homework.",
+         "it": "L'Archivio ai Frari! Chilometri di scaffali. Avete fatto i compiti.",
+         "hy": "Ֆրարիի արխիվը։ Կիլոմետրերով դարակներ։ Տնային աշխատանքն արել եք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And our forms. In triplicate.",
+         "it": "E i nostri moduli. In triplice copia.",
+         "hy": "Ու մեր ձևաթղթերը։ Եռօրինակ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Public space theory distinguishes between the permitted and the—",
+         "it": "La teoria dello spazio pubblico distingue tra il permesso e il…",
+         "hy": "Հանրային տարածքի տեսությունը տարբերում է թույլատրվածը և…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Theory doesn't need a permit. Crosses do.",
+         "it": "La teoria non ha bisogno di permesso. Le croci sì.",
+         "hy": "Տեսությանը թույլտվություն պետք չէ։ Խաչերին՝ պետք է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We asked. We waited. A very patient man helped us.",
+         "it": "Abbiamo chiesto. Abbiamo aspettato. Un signore molto paziente ci ha aiutati.",
+         "hy": "Հարցրինք։ Սպասեցինք։ Մի շատ համբերատար պարոն օգնեց մեզ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That is how Venice works. Patience, and one kind clerk.",
+         "it": "Venezia funziona così. Pazienza, e un impiegato gentile.",
+         "hy": "Վենետիկն այդպես է աշխատում։ Համբերություն ու մեկ բարի աշխատակից։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Can't you just sign something for us?",
+         "it": "Non potete firmarci qualcosa voi?",
+         "hy": "Չե՞ք կարող դուք մեզ համար մի բան ստորագրել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "I curate. I don't stamp. Different floor.",
+         "it": "Io curo. Non timbro. Un altro piano.",
+         "hy": "Ես համադրում եմ։ Չեմ կնքում։ Ուրիշ հարկ է։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back, our guests. Next time, bring the permit. Framed.",
+     "it": "Tornate, cari ospiti. La prossima volta portate il permesso. Incorniciato.",
+     "hy": "Վերադարձեք, մեր հյուրեր։ Հաջորդ անգամ թույլտվությունը բերեք։ Շրջանակով։"
+    },
+    "room": {
+     "en": "The guests follow you. A thousand years, and they still follow the new thing.",
+     "it": "Gli ospiti seguono voi. Mille anni, e seguono ancora la novità.",
+     "hy": "Հյուրերը ձեր հետևից են գնում։ Հազար տարի է, իսկ նրանք դեռ նորի հետևից են գնում։"
+    },
+    "friends": {
+     "en": "You lost, but graciously. Almost Venetian.",
+     "it": "Avete perso, ma con garbo. Quasi veneziani.",
+     "hy": "Պարտվեցիք, բայց ազնվաբար։ Համարյա վենետիկցի եք։"
+    },
+    "cold": {
+     "en": "Mind the pool on your way out. And the tide.",
+     "it": "Attenti alla vasca, uscendo. E alla marea.",
+     "hy": "Դուրս գալիս զգույշ՝ լողավազանից։ Ու մակընթացությունից։"
+    },
+    "lost": {
+     "en": "Our guests stay with us. As they have for a thousand years.",
+     "it": "I nostri ospiti restano con noi. Come da mille anni.",
+     "hy": "Մեր հյուրերը մեզ հետ են մնում։ Ինչպես հազար տարի շարունակ։"
+    },
+    "draw": {
+     "en": "A draw. In Venice, everything ends level. Eventually, with the water.",
+     "it": "Pareggio. A Venezia tutto finisce in pari. Prima o poi, con l'acqua.",
+     "hy": "Ոչ-ոքի։ Վենետիկում ամեն ինչ հավասարվում է։ Վաղ թե ուշ՝ ջրի հետ։"
+    }
+   }
+  },
+  {
+   "id": "notes",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Our guests! Wait. Listen. No. Not yet. Once an hour.",
+      "it": "I nostri ospiti! Aspettate. Ascoltate. No. Non ancora. Una volta all'ora.",
+      "hy": "Մեր հյուրե՜րը։ Սպասեք։ Լսեք։ Ոչ։ Դեռ ոչ։ Ժամը մեկ անգամ։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "What happens once an hour?",
+      "it": "Cosa succede una volta all'ora?",
+      "hy": "Ի՞նչ է լինում ժամը մեկ անգամ։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "The piece plays. You've just missed it. Naturally.",
+      "it": "Il brano suona. L'avete appena perso. Naturalmente.",
+      "hy": "Ստեղծագործությունը հնչում է։ Հենց նոր բաց թողեցիք։ Բնականաբար։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The hourly piece",
+      "it": "Il brano orario",
+      "hy": "Ամեն ժամվա ստեղծագործությունը"
+     },
+     "them": {
+      "en": "A composition that sinks into water, and plays only once an hour. Very Venetian.",
+      "it": "Una composizione che affonda nell'acqua e suona solo una volta all'ora. Molto veneziano.",
+      "hy": "Ստեղծագործություն, որ ընկղմվում է ջրի մեջ ու հնչում է միայն ժամը մեկ անգամ։ Շատ վենետիկյան է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The most reliable timetable in Venice. Better than the vaporetto.",
+         "it": "L'orario più affidabile di Venezia. Meglio del vaporetto.",
+         "hy": "Վենետիկի ամենահուսալի չվացուցակը։ Վապորետտոյից լավ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Better than the vaporetto. Please, put that in the guestbook.",
+         "it": "Meglio del vaporetto. Vi prego, scrivetelo nel libro degli ospiti.",
+         "hy": "Վապորետտոյից լավ։ Խնդրում եմ, գրեք հյուրերի գրքում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "In ink.",
+         "it": "A penna.",
+         "hy": "Թանաքով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Can you play it again now? Just for us?",
+         "it": "Potete suonarlo adesso? Solo per noi?",
+         "hy": "Կարո՞ղ եք հիմա նորից միացնել։ Միայն մեզ համար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Our guests always ask. Fifty-one minutes. Wait like everyone.",
+         "it": "I nostri ospiti lo chiedono sempre. Cinquantuno minuti. Aspettate come tutti.",
+         "hy": "Մեր հյուրերը միշտ հարցնում են։ Հիսունմեկ րոպե։ Սպասեք բոլորի պես։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Once an hour. So the rest of the time, a very expensive silence.",
+         "it": "Una volta all'ora. Il resto del tempo, un silenzio costosissimo.",
+         "hy": "Ժամը մեկ անգամ։ Մնացած ժամանակ՝ շատ թանկ լռություն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…Silence in Venice is the most expensive thing there is. Ask any hotel.",
+         "it": "…A Venezia il silenzio è la cosa più cara che ci sia. Chiedete a un albergo.",
+         "hy": "…Վենետիկում լռությունն ամենաթանկ բանն է։ Հարցրեք ցանկացած հյուրանոցի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Fair.",
+         "it": "Giusto.",
+         "hy": "Արդար է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Doesn't the pianist get bored?",
+         "it": "Il pianista non si annoia?",
+         "hy": "Դաշնակահարը չի՞ ձանձրանում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The pianist is recorded. Sinking. He doesn't mind.",
+         "it": "Il pianista è registrato. Mentre affonda. Non gli dispiace.",
+         "hy": "Դաշնակահարը ձայնագրված է։ Ընկղմվելիս։ Դեմ չէ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The Venetians invented the public opera house. Now you've given the city an hourly concert.",
+         "it": "I veneziani hanno inventato il teatro d'opera pubblico. Ora avete dato alla città un concerto ogni ora.",
+         "hy": "Վենետիկցիները հորինեցին հանրային օպերային թատրոնը։ Հիմա քաղաքին ամեն ժամ համերգ եք տվել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "1637, San Cassiano. You know your history. Welcome, welcome.",
+         "it": "1637, San Cassiano. Conoscete la storia. Benvenuti, benvenuti.",
+         "hy": "1637, Սան Կասսիանո։ Պատմությունը գիտեք։ Բարի գալուստ, բարի գալուստ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And we bought tickets.",
+         "it": "E abbiamo pagato il biglietto.",
+         "hy": "Ու տոմս էլ ենք գնել։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The sunken piano recalls Cage's prepared piano, which—",
+         "it": "Il pianoforte sommerso ricorda il pianoforte preparato di Cage, che…",
+         "hy": "Ընկղմված դաշնամուրը հիշեցնում է Քեյջի նախապատրաստված դաշնամուրը, որը…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Cage didn't have a tide. Next question, please.",
+         "it": "Cage non aveva la marea. Prossima domanda, prego.",
+         "hy": "Քեյջը մակընթացություն չուներ։ Հաջորդ հարցը, խնդրեմ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Our studio makes a noise once an hour too. Usually a dropped block.",
+         "it": "Anche il nostro studio fa un rumore ogni ora. Di solito un blocco che cade.",
+         "hy": "Մեր արվեստանոցն էլ ժամը մեկ ձայն է հանում։ Սովորաբար՝ ընկած բլոկ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A persistent note! You're part of the score. Welcome.",
+         "it": "Una nota persistente! Fate parte della partitura. Benvenuti.",
+         "hy": "Հարատև նոտա՜։ Դուք պարտիտուրի մասն եք։ Բարի գալուստ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Mostly percussion.",
+         "it": "Soprattutto percussioni.",
+         "hy": "Հիմնականում՝ հարվածային։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We can't wait an hour. We have a walk.",
+         "it": "Non possiamo aspettare un'ora. Abbiamo un cammino.",
+         "hy": "Մեկ ժամ սպասել չենք կարող։ Քայլք ունենք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you'll never hear it. Like most of our guests.",
+         "it": "Allora non lo sentirete mai. Come quasi tutti i nostri ospiti.",
+         "hy": "Ուրեմն երբեք չեք լսի։ Մեր հյուրերի մեծ մասի պես։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The listening system",
+      "it": "Il sistema che ascolta",
+      "hy": "Լսող համակարգը"
+     },
+     "them": {
+      "en": "A generative system listens to our guests and to the city's data, and answers in sound.",
+      "it": "Un sistema generativo ascolta i nostri ospiti e i dati della città, e risponde con il suono.",
+      "hy": "Գեներատիվ համակարգը լսում է մեր հյուրերին ու քաղաքի տվյալները և պատասխանում է ձայնով։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Finally, someone in Venice who listens to the visitors.",
+         "it": "Finalmente qualcuno a Venezia che ascolta i visitatori.",
+         "hy": "Վերջապես Վենետիկում մեկը, որ լսում է այցելուներին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A machine, yes. But a well-mannered machine. Venetian manners.",
+         "it": "Una macchina, sì. Ma una macchina educata. Educazione veneziana.",
+         "hy": "Մեքենա է, այո։ Բայց դաստիարակված մեքենա։ Վենետիկյան դաստիարակությամբ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Does it say 'prego'?",
+         "it": "Dice 'prego'?",
+         "hy": "«Պրեգո» ասո՞ւմ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Amazing! Can it talk?",
+         "it": "Fantastico! Parla?",
+         "hy": "Հիանալի է։ Խոսո՞ւմ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It listens. Talking is for guests. Listening is for hosts.",
+         "it": "Ascolta. Parlare è per gli ospiti. Ascoltare è per i padroni di casa.",
+         "hy": "Լսում է։ Խոսելը հյուրերի համար է։ Լսելը՝ տանտերերի։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "It listens to the city. What does it hear? Mostly pigeons?",
+         "it": "Ascolta la città. Cosa sente? Soprattutto piccioni?",
+         "hy": "Լսում է քաղաքը։ Ի՞նչ է լսում։ Հիմնականում աղավնինե՞ր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…And bells. And gulls. And, lately, a Cross bumping on a bridge.",
+         "it": "…E campane. E gabbiani. E, ultimamente, una Croce che sbatte su un ponte.",
+         "hy": "…Ու զանգեր։ Ու ճայեր։ Ու վերջերս՝ կամրջին խփվող մի Խաչ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "That's us. You're welcome.",
+         "it": "Siamo noi. Prego.",
+         "hy": "Մենք ենք։ Խնդրեմ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What if it hears something rude?",
+         "it": "E se sente qualcosa di maleducato?",
+         "hy": "Իսկ եթե ինչ-որ անքաղաքավարի բան լսի՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It's Venetian. It has heard everything. For a thousand years.",
+         "it": "È veneziano. Ha sentito di tutto. Da mille anni.",
+         "hy": "Վենետիկցի է։ Ամեն ինչ լսել է։ Հազար տարի։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice was famous for its ears once. Reports from everywhere reached the Doge.",
+         "it": "Venezia un tempo era famosa per le sue orecchie. I dispacci arrivavano al Doge da ogni dove.",
+         "hy": "Ժամանակին Վենետիկը հայտնի էր իր ականջներով։ Զեկուցագրեր ամեն տեղից հասնում էին Դոժին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The ambassadors' dispatches! Yes. We always listened. Now with a microphone.",
+         "it": "I dispacci degli ambasciatori! Sì. Abbiamo sempre ascoltato. Ora con un microfono.",
+         "hy": "Դեսպանների զեկուցագրերը։ Այո։ Միշտ լսել ենք։ Հիմա՝ խոսափողով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Progress.",
+         "it": "Il progresso.",
+         "hy": "Առաջընթաց։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Machine listening raises questions of authorship that—",
+         "it": "L'ascolto automatico solleva questioni di autorialità che…",
+         "hy": "Մեքենայական լսողությունը հեղինակության հարցեր է բարձրացնում, որոնք…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It's listening to you right now. It sounds bored.",
+         "it": "Vi sta ascoltando proprio ora. Sembra annoiato.",
+         "hy": "Հենց հիմա ձեզ է լսում։ Ձանձրացած է հնչում։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "I record sound on every walk. I'd love to know what yours makes of it.",
+         "it": "Registro il suono a ogni cammino. Mi piacerebbe sapere cosa ne pensa il vostro.",
+         "hy": "Ամեն քայլքի ժամանակ ձայն եմ ձայնագրում։ Կուզեի իմանալ՝ ձերն ինչ կմտածեր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Bring it! Our guests' sounds are welcome. Within reason.",
+         "it": "Portatelo! I suoni dei nostri ospiti sono benvenuti. Con moderazione.",
+         "hy": "Բերեք։ Մեր հյուրերի ձայներն ընդունելի են։ Չափավոր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I don't trust machines that listen.",
+         "it": "Non mi fido delle macchine che ascoltano.",
+         "hy": "Չեմ վստահում լսող մեքենաներին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then don't speak near it. Or near me.",
+         "it": "Allora non parlateci vicino. Né vicino a me.",
+         "hy": "Ուրեմն դրա մոտ մի խոսեք։ Ոչ էլ իմ մոտ։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The score",
+      "it": "La partitura",
+      "hy": "Պարտիտուրը"
+     },
+     "them": {
+      "en": "Persistent Notes. Every room is a note. Together, the city's song.",
+      "it": "Note persistenti. Ogni sala è una nota. Insieme, il canto della città.",
+      "hy": "«Հարատև նոտաներ»։ Ամեն սրահ նոտա է։ Միասին՝ քաղաքի երգը։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only pavilion you can hum on the way out.",
+         "it": "L'unico padiglione che si può canticchiare all'uscita.",
+         "hy": "Միակ տաղավարը, որ կարելի է դուրս գալիս մրմնջալ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "You may hum. Quietly. The neighbours are resting.",
+         "it": "Potete canticchiare. Piano. I vicini riposano.",
+         "hy": "Կարող եք մրմնջալ։ Կամաց։ Հարևանները հանգստանում են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Pianissimo.",
+         "it": "Pianissimo.",
+         "hy": "Պիանիսիմո։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So musical! Like an opera!",
+         "it": "Che musicale! Come un'opera!",
+         "hy": "Ի՜նչ երաժշտական է։ Օպերայի պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "An opera has a plot. We have a city. Bigger.",
+         "it": "Un'opera ha una trama. Noi abbiamo una città. Più grande.",
+         "hy": "Օպերան սյուժե ունի։ Մենք քաղաք ունենք։ Ավելի մեծ է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The pavilion building is from 1932. Some notes are more persistent than others.",
+         "it": "L'edificio del padiglione è del 1932. Alcune note sono più persistenti di altre.",
+         "hy": "Տաղավարի շենքը 1932 թվականից է։ Որոշ նոտաներ մյուսներից ավելի հարատև են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…Persistence is our speciality. Ask the foundations.",
+         "it": "…La persistenza è la nostra specialità. Chiedete alle fondamenta.",
+         "hy": "…Հարատևությունը մեր մասնագիտությունն է։ Հարցրեք հիմքերին։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "On wooden piles. Very persistent.",
+         "it": "Su pali di legno. Molto persistenti.",
+         "hy": "Փայտե ցցերի վրա։ Շատ հարատև են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Which room is the wrong note?",
+         "it": "Quale sala è la nota stonata?",
+         "hy": "Ո՞ր սրահն է կեղծ նոտան։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "None. Some of our guests, however…",
+         "it": "Nessuna. Alcuni dei nostri ospiti, invece…",
+         "hy": "Ոչ մեկը։ Իսկ մեր հյուրերից ոմանք…"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice gave the world Vivaldi and Monteverdi. A city that keeps playing.",
+         "it": "Venezia ha dato al mondo Vivaldi e Monteverdi. Una città che continua a suonare.",
+         "hy": "Վենետիկն աշխարհին տվեց Վիվալդիին ու Մոնտեվերդիին։ Քաղաք, որ շարունակում է նվագել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "And Gabrieli! Two choirs across San Marco. We were stereo first.",
+         "it": "E Gabrieli! Due cori ai lati di San Marco. Siamo stati stereo per primi.",
+         "hy": "Ու Գաբրիելին։ Երկու երգչախումբ Սան Մարկոյի երկու կողմերում։ Մենք առաջինն էինք ստերեո։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Of course you were.",
+         "it": "Ovviamente.",
+         "hy": "Իհարկե։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "A score in which each room is a note implies a performer, but who—",
+         "it": "Una partitura in cui ogni sala è una nota implica un esecutore, ma chi…",
+         "hy": "Պարտիտուրը, որտեղ ամեն սրահ նոտա է, ենթադրում է կատարող, բայց ո՞վ…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The performer is you, walking. Please walk. Out.",
+         "it": "L'esecutore siete voi, camminando. Camminate, prego. Fuori.",
+         "hy": "Կատարողը դուք եք՝ քայլելիս։ Քայլեք, խնդրեմ։ Դուրս։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Our walks have a rhythm. Six people, one Cross, step, step, bridge.",
+         "it": "I nostri cammini hanno un ritmo. Sei persone, una Croce, passo, passo, ponte.",
+         "hy": "Մեր քայլքերն իրենց ռիթմն ունեն։ Վեց մարդ, մեկ Խաչ, քայլ, քայլ, կամուրջ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Step, step, bridge. That's the Venetian time signature.",
+         "it": "Passo, passo, ponte. È il tempo veneziano.",
+         "hy": "Քայլ, քայլ, կամուրջ։ Դա վենետիկյան չափն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "In three-four.",
+         "it": "In tre quarti.",
+         "hy": "Երեք քառորդով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I'm tone deaf, honestly.",
+         "it": "Sono stonato, sinceramente.",
+         "hy": "Անկեղծ ասած, լսողություն չունեմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then the rooms will sound the same. Lucky you.",
+         "it": "Allora le sale vi sembreranno uguali. Beato voi.",
+         "hy": "Ուրեմն բոլոր սրահները նույնը կհնչեն։ Երանի ձեզ։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back on the hour, our guests. We'll play it just for you. Once.",
+     "it": "Tornate allo scoccare dell'ora, cari ospiti. Lo suoniamo solo per voi. Una volta.",
+     "hy": "Եկեք ժամը լրանալիս, մեր հյուրեր։ Միայն ձեզ համար կնվագենք։ Մեկ անգամ։"
+    },
+    "room": {
+     "en": "The guests have gone with you. The piece will play to an empty room. Again.",
+     "it": "Gli ospiti sono andati con voi. Il brano suonerà a una sala vuota. Di nuovo.",
+     "hy": "Հյուրերը ձեզ հետ գնացին։ Ստեղծագործությունը նորից դատարկ սրահի համար կհնչի։"
+    },
+    "friends": {
+     "en": "You lost, but you listened. A rare guest.",
+     "it": "Avete perso, ma avete ascoltato. Ospiti rari.",
+     "hy": "Պարտվեցիք, բայց լսեցիք։ Հազվագյուտ հյուրեր եք։"
+    },
+    "cold": {
+     "en": "The piece plays in fifty minutes. You'll be gone.",
+     "it": "Il brano suona tra cinquanta minuti. Sarete già andati.",
+     "hy": "Ստեղծագործությունը կհնչի հիսուն րոպեից։ Դուք արդեն գնացած կլինեք։"
+    },
+    "lost": {
+     "en": "All our guests are staying for the hour. As they should.",
+     "it": "Tutti i nostri ospiti restano per l'ora. Come si deve.",
+     "hy": "Մեր բոլոր հյուրերը մնում են մինչև ժամը լրանա։ Ինչպես հարկն է։"
+    },
+    "draw": {
+     "en": "A draw. A chord, then. Two notes, both persistent.",
+     "it": "Pareggio. Un accordo, allora. Due note, entrambe persistenti.",
+     "hy": "Ոչ-ոքի։ Ուրեմն՝ ակորդ։ Երկու նոտա, երկուսն էլ հարատև։"
+    }
+   }
+  },
+  {
+   "id": "things",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Our guests. Come, see the most precious objects in Venice.",
+      "it": "Cari ospiti. Venite a vedere gli oggetti più preziosi di Venezia.",
+      "hy": "Մեր հյուրեր։ Եկեք, տեսեք Վենետիկի ամենաթանկ առարկաները։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Gold? Glass? Tintorettos?",
+      "it": "Oro? Vetro? Tintoretto?",
+      "hy": "Ոսկի՞։ Ապակի՞։ Տինտորետտո՞։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Teacups. Keys. A radio. Lent by residents.",
+      "it": "Tazze da tè. Chiavi. Una radio. Prestate dai residenti.",
+      "hy": "Թեյի բաժակներ։ Բանալիներ։ Մի ռադիո։ Բնակիչների կողմից տրամադրված։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The lent things",
+      "it": "Gli oggetti prestati",
+      "hy": "Տրամադրված իրերը"
+     },
+     "them": {
+      "en": "Everyday objects lent by Venetians, in vitrines. Their owners visit them on Sundays.",
+      "it": "Oggetti quotidiani prestati dai veneziani, in vetrina. I proprietari vengono a trovarli la domenica.",
+      "hy": "Վենետիկցիների տրամադրած առօրյա իրեր՝ ցուցափեղկերում։ Տերերը կիրակի օրերին այցելում են նրանց։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The most moving vitrines at the Biennale. A teacup with a home.",
+         "it": "Le vetrine più commoventi della Biennale. Una tazza con una casa.",
+         "hy": "Բիենալեի ամենահուզիչ ցուցափեղկերը։ Տուն ունեցող թեյի բաժակ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A home, yes. And it goes back there in November.",
+         "it": "Una casa, sì. E ci torna a novembre.",
+         "hy": "Տուն, այո։ Ու նոյեմբերին այնտեղ է վերադառնում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Lucky cup.",
+         "it": "Tazza fortunata.",
+         "hy": "Բախտավոր բաժակ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Cute stuff! Is it for sale?",
+         "it": "Che carini! Sono in vendita?",
+         "hy": "Սիրունիկ բաներ են։ Վաճառվո՞ւմ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "For sale? Our guests always ask. It's somebody's grandmother's.",
+         "it": "In vendita? I nostri ospiti lo chiedono sempre. È della nonna di qualcuno.",
+         "hy": "Վաճառվո՞ւմ են։ Մեր հյուրերը միշտ հարցնում են։ Մեկի տատիկինն է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Lent by residents. So the keys in that case. Is somebody locked out?",
+         "it": "Prestate dai residenti. Quindi quelle chiavi. C'è qualcuno chiuso fuori?",
+         "hy": "Բնակիչներն են տրամադրել։ Ուրեմն այն բանալիները… Ինչ-որ մեկը դրսո՞ւմ է մնացել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…They have a spare. Probably. We'll check.",
+         "it": "…Hanno un doppione. Probabilmente. Controlliamo.",
+         "hy": "…Պահեստային ունեն։ Հավանաբար։ Կստուգենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ring them.",
+         "it": "Chiamateli.",
+         "hy": "Զանգեք նրանց։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Isn't it just a junk shop with lighting?",
+         "it": "Non è solo un rigattiere con le luci?",
+         "hy": "Սա պարզապես լուսավորությամբ հնոտիքի խանո՞ւթ չէ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Mind your words. The owners are standing behind you.",
+         "it": "Attenti a come parlate. I proprietari sono dietro di voi.",
+         "hy": "Զգույշ՝ խոսքերից։ Տերերը ձեր հետևում կանգնած են։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice built the first great collections. Relics, paintings, curiosities. Now teacups take their turn.",
+         "it": "Venezia ha costruito le prime grandi collezioni. Reliquie, dipinti, curiosità. Ora tocca alle tazze.",
+         "hy": "Վենետիկն ստեղծեց առաջին մեծ հավաքածուները։ Մասունքներ, նկարներ, հետաքրքրաշարժ իրեր։ Հիմա թեյի բաժակների հերթն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Exactly. Grimani had his statues. We have the Signora's cup.",
+         "it": "Esatto. Grimani aveva le sue statue. Noi abbiamo la tazza della signora.",
+         "hy": "Հենց այդպես։ Գրիմանին իր արձաններն ուներ։ Մենք ունենք տիկնոջ բաժակը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Equally priceless.",
+         "it": "Di pari valore.",
+         "hy": "Նույնքան անգին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The everyday object as artwork goes back to Duchamp's readymade—",
+         "it": "L'oggetto quotidiano come opera risale al readymade di Duchamp…",
+         "hy": "Առօրյա առարկան՝ որպես արվեստի գործ, գալիս է Դյուշանի ռեդիմեյդից…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Duchamp bought his. Ours were lent, with love. Different thing.",
+         "it": "Duchamp li comprava. I nostri sono prestati, con amore. Altra cosa.",
+         "hy": "Դյուշանը գնում էր իրենը։ Մերը տրամադրված են՝ սիրով։ Ուրիշ բան է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Our units go home with people too. I'd love a vitrine for one, someday.",
+         "it": "Anche i nostri moduli vanno a casa delle persone. Un giorno mi piacerebbe vederne uno in vetrina.",
+         "hy": "Մեր բլոկներն էլ մարդկանց տուն են գնում։ Մի օր կուզեի դրանցից մեկը ցուցափեղկում տեսնել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Lend it to a Venetian. In twenty years, it may come back here.",
+         "it": "Prestatelo a un veneziano. Tra vent'anni magari torna qui.",
+         "hy": "Տրամադրեք մի վենետիկցու։ Քսան տարի հետո գուցե այստեղ վերադառնա։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll wait.",
+         "it": "Aspetteremo.",
+         "hy": "Կսպասենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I can see teacups at home.",
+         "it": "Le tazze le vedo anche a casa.",
+         "hy": "Թեյի բաժակներ տանն էլ եմ տեսնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not Venetian ones. Lent. With a story.",
+         "it": "Non veneziane. Prestate. Con una storia.",
+         "hy": "Վենետիկյան չեն։ Տրամադրված։ Պատմությամբ։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The sediment",
+      "it": "Il sedimento",
+      "hy": "Նստվածքը"
+     },
+     "them": {
+      "en": "Sculptures fused from sand, glass, pigment and waste. What lies under the city, brought up.",
+      "it": "Sculture fuse da sabbia, vetro, pigmenti e scarti. Ciò che giace sotto la città, riportato su.",
+      "hy": "Ավազից, ապակուց, պիգմենտից ու թափոններից ձուլված քանդակներ։ Այն, ինչ քաղաքի տակ է, վեր հանված։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only things from under Venice that got a proper invitation.",
+         "it": "Le uniche cose da sotto Venezia che abbiano ricevuto un invito vero.",
+         "hy": "Վենետիկի տակից եկած միակ բաները, որոնք պատշաճ հրավեր են ստացել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Exactly. Everything else comes up uninvited. With the tide.",
+         "it": "Esatto. Tutto il resto sale senza invito. Con la marea.",
+         "hy": "Հենց այդպես։ Մնացած ամեն ինչ առանց հրավերի է բարձրանում։ Մակընթացության հետ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Lovely manners, these ones.",
+         "it": "Queste hanno buone maniere.",
+         "hy": "Սրանք լավ դաստիարակված են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Pretty rocks!",
+         "it": "Che bei sassi!",
+         "hy": "Ի՜նչ գեղեցիկ քարեր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not rocks. Sediment. A thousand years of it. Please.",
+         "it": "Non sassi. Sedimento. Mille anni di sedimento. Per favore.",
+         "hy": "Քարեր չեն։ Նստվածք է։ Հազար տարվա։ Խնդրեմ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Sculpture from what's under the lagoon. Did anyone check for lost phones?",
+         "it": "Sculture da ciò che c'è sotto la laguna. Qualcuno ha cercato i telefoni persi?",
+         "hy": "Ծովածոցի տակ եղածից քանդակներ։ Որևէ մեկը կորած հեռախոսներ փնտրե՞լ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…Several. They're part of the work now. Ring them and see.",
+         "it": "…Diversi. Ora fanno parte dell'opera. Chiamateli e vedrete.",
+         "hy": "…Մի քանիսը։ Հիմա գործի մաս են։ Զանգեք ու կտեսնեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It's ringing.",
+         "it": "Squilla.",
+         "hy": "Զանգում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Isn't that just recycled rubbish?",
+         "it": "Non è solo spazzatura riciclata?",
+         "hy": "Սա պարզապես վերամշակված աղբ չէ՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Venetian rubbish. With a thousand-year pedigree.",
+         "it": "Spazzatura veneziana. Con un pedigree di mille anni.",
+         "hy": "Վենետիկյան աղբ։ Հազարամյա ծագումնաբանությամբ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Murano melted sand into glass for centuries. Your sculptor is just finishing the job.",
+         "it": "Murano ha fuso la sabbia in vetro per secoli. Il vostro scultore sta solo finendo il lavoro.",
+         "hy": "Մուրանոն դարերով ավազը հալեցնում էր ապակու։ Ձեր քանդակագործը պարզապես ավարտում է գործը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Finishing the job! Yes. Murano will be pleased.",
+         "it": "Finendo il lavoro! Sì. Murano sarà contenta.",
+         "hy": "Ավարտում է գործը։ Այո։ Մուրանոն գոհ կլինի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Murano is always pleased with itself.",
+         "it": "Murano è sempre contenta di sé.",
+         "hy": "Մուրանոն միշտ գոհ է ինքն իրենից։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The Anthropocene's stratigraphic signature, in which waste becomes—",
+         "it": "La firma stratigrafica dell'Antropocene, in cui lo scarto diventa…",
+         "hy": "Անթրոպոցենի շերտագրական ստորագրությունը, որում թափոնը դառնում է…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Thank you. Our sediment needs no introduction. It's been here longer.",
+         "it": "Grazie. Il nostro sedimento non ha bisogno di presentazioni. È qui da più tempo.",
+         "hy": "Շնորհակալություն։ Մեր նստվածքը ներկայացման կարիք չունի։ Ավելի վաղուց է այստեղ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Our plaster dust ends up in the canal sometimes. Sorry.",
+         "it": "La nostra polvere di gesso a volte finisce nel canale. Scusate.",
+         "hy": "Մեր գիպսի փոշին երբեմն ջրանցք է ընկնում։ Ներեցեք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then in a thousand years, you'll be in the show.",
+         "it": "Allora tra mille anni sarete nella mostra.",
+         "hy": "Ուրեմն հազար տարի հետո ցուցադրության մեջ կլինեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Worth the wait.",
+         "it": "Ne vale la pena.",
+         "hy": "Արժե սպասել։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I prefer the pretty glass, honestly.",
+         "it": "Preferisco il vetro bello, sinceramente.",
+         "hy": "Անկեղծ ասած, գեղեցիկ ապակին եմ նախընտրում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Murano is that way. Take the vaporetto. Mind the tide.",
+         "it": "Murano è da quella parte. Prendete il vaporetto. Attenti alla marea.",
+         "hy": "Մուրանոն այն կողմում է։ Նստեք վապորետտո։ Զգույշ՝ մակընթացությունից։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The young artists",
+      "it": "I giovani artisti",
+      "hy": "Երիտասարդ արվեստագետները"
+     },
+     "them": {
+      "en": "The last room is for the city's young artists. Prize-winners. Our future.",
+      "it": "L'ultima sala è per i giovani artisti della città. I premiati. Il nostro futuro.",
+      "hy": "Վերջին սրահը քաղաքի երիտասարդ արվեստագետների համար է։ Մրցանակակիրներ։ Մեր ապագան։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Ending with the young ones. A host who saves the best for last.",
+         "it": "Finire con i giovani. Un padrone di casa che tiene il meglio per ultimo.",
+         "hy": "Ավարտել երիտասարդներով։ Տանտեր, որ լավագույնը վերջին պահին է թողնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Always. Like a good dinner. Dessert last.",
+         "it": "Sempre. Come una buona cena. Il dolce alla fine.",
+         "hy": "Միշտ։ Լավ ընթրիքի պես։ Աղանդերը՝ վերջում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Tiramisù.",
+         "it": "Il tiramisù.",
+         "hy": "Տիրամիսու։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "How cute! Do they get pocket money?",
+         "it": "Che carini! Ricevono la paghetta?",
+         "hy": "Ի՜նչ սիրունիկ է։ Գրպանի փող ստանո՞ւմ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They're artists, not children. They get a room. Better.",
+         "it": "Sono artisti, non bambini. Hanno una sala. Meglio.",
+         "hy": "Արվեստագետներ են, ոչ թե երեխաներ։ Սրահ են ստանում։ Ավելի լավ է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The young artists get the last room. Next to the exit. Subtle.",
+         "it": "Ai giovani tocca l'ultima sala. Vicino all'uscita. Sottile.",
+         "hy": "Երիտասարդներին բաժին է հասնում վերջին սրահը։ Ելքի մոտ։ Նրբանկատ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…The exit is the door to the future. That's how we see it.",
+         "it": "…L'uscita è la porta verso il futuro. Noi la vediamo così.",
+         "hy": "…Ելքը դուռն է դեպի ապագա։ Մենք այդպես ենք տեսնում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Nicely saved.",
+         "it": "Bel recupero.",
+         "hy": "Լավ դուրս եկաք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Can anyone enter the competition?",
+         "it": "Chiunque può partecipare al concorso?",
+         "hy": "Ցանկացա՞ծը կարող է մասնակցել մրցույթին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The young. You are not, I'm afraid.",
+         "it": "I giovani. Voi no, temo.",
+         "hy": "Երիտասարդները։ Դուք՝ ոչ, ցավոք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Titian was apprenticed in Venice as a boy. Every great Venetian started in a last room somewhere.",
+         "it": "Tiziano era a bottega a Venezia da ragazzo. Ogni grande veneziano ha cominciato in un'ultima sala.",
+         "hy": "Տիցիանը մանուկ հասակում աշակերտ էր Վենետիկում։ Ամեն մեծ վենետիկցի ինչ-որ վերջին սրահից է սկսել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Titian in the last room! I'll tell them. They'll be unbearable.",
+         "it": "Tiziano nell'ultima sala! Glielo dirò. Diventeranno insopportabili.",
+         "hy": "Տիցիանը վերջին սրահո՜ւմ։ Կասեմ նրանց։ Անտանելի կդառնան։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Good. Artists should be.",
+         "it": "Bene. Gli artisti devono esserlo.",
+         "hy": "Լավ է։ Արվեստագետները պետք է այդպիսին լինեն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Emerging artist schemes often reproduce institutional hierarchies by—",
+         "it": "I programmi per artisti emergenti spesso riproducono le gerarchie istituzionali…",
+         "hy": "Սկսնակ արվեստագետների ծրագրերը հաճախ վերարտադրում են ինստիտուցիոնալ հիերարխիաները…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Our young artists are in the next room. Shall I tell them you said so?",
+         "it": "I nostri giovani artisti sono nella sala accanto. Glielo dico che l'avete detto?",
+         "hy": "Մեր երիտասարդ արվեստագետները հարևան սրահում են։ Ասե՞մ նրանց, որ այդպես ասացիք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Our studio is full of young people too. They make the work. We carry it.",
+         "it": "Anche il nostro studio è pieno di giovani. Fanno l'opera. Noi la portiamo.",
+         "hy": "Մեր արվեստանոցն էլ լիքն է երիտասարդներով։ Նրանք են գործը սարքում։ Մենք տանում ենք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then we agree. The young make, the old carry. Venice approves.",
+         "it": "Allora siamo d'accordo. I giovani fanno, i vecchi portano. Venezia approva.",
+         "hy": "Ուրեմն համաձայն ենք։ Երիտասարդները սարքում են, մեծերը տանում։ Վենետիկը հավանություն է տալիս։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our backs disagree.",
+         "it": "La nostra schiena non è d'accordo.",
+         "hy": "Մեր մեջքերը համաձայն չեն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I skipped that room, to be honest.",
+         "it": "Quella sala l'ho saltata, a dire il vero.",
+         "hy": "Ճիշտն ասած, այդ սրահը բաց թողեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you skipped the future. Our guests often do.",
+         "it": "Allora avete saltato il futuro. I nostri ospiti lo fanno spesso.",
+         "hy": "Ուրեմն ապագան բաց թողեցիք։ Մեր հյուրերը հաճախ են այդպես անում։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back, our guests. Lend us something. A block, perhaps.",
+     "it": "Tornate, cari ospiti. Prestateci qualcosa. Un blocco, magari.",
+     "hy": "Վերադարձեք, մեր հյուրեր։ Մի բան տրամադրեք մեզ։ Գուցե՝ մի բլոկ։"
+    },
+    "room": {
+     "en": "The guests have gone with you. The teacups stay. They always stay.",
+     "it": "Gli ospiti sono andati con voi. Le tazze restano. Restano sempre.",
+     "hy": "Հյուրերը ձեզ հետ գնացին։ Թեյի բաժակները մնում են։ Միշտ մնում են։"
+    },
+    "friends": {
+     "en": "You lost, but kindly. Leave your name in the guestbook.",
+     "it": "Avete perso, ma con garbo. Lasciate il nome nel libro degli ospiti.",
+     "hy": "Պարտվեցիք, բայց բարությամբ։ Ձեր անունը թողեք հյուրերի գրքում։"
+    },
+    "cold": {
+     "en": "Thank you for visiting. The exit is past the young artists.",
+     "it": "Grazie della visita. L'uscita è dopo i giovani artisti.",
+     "hy": "Շնորհակալություն այցելության համար։ Ելքը երիտասարդ արվեստագետներից հետո է։"
+    },
+    "lost": {
+     "en": "All our guests are with the teacups now. As they should be.",
+     "it": "Tutti i nostri ospiti sono con le tazze ora. Come si deve.",
+     "hy": "Մեր բոլոր հյուրերը հիմա թեյի բաժակների մոտ են։ Ինչպես հարկն է։"
+    },
+    "draw": {
+     "en": "A draw. Like the tide. Up a bit, down a bit, nobody wins.",
+     "it": "Pareggio. Come la marea. Un po' su, un po' giù, non vince nessuno.",
+     "hy": "Ոչ-ոքի։ Մակընթացության պես։ Մի քիչ վեր, մի քիչ վար, ոչ ոք չի հաղթում։"
+    }
+   }
+  }
+ ]
+}

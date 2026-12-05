@@ -1,0 +1,1991 @@
+{
+ "id": "portugal",
+ "version": 4,
+ "note": "Talk shop. Them: the Portugal Pavilion's artist as a precise, playful, slightly spooky sentinel-engineer who talks signals, feeds and nodes and defers to the catfish; rattled, they check the feed mid-sentence and claim to have sensed your argument yesterday. Jokes stay on the twitching Réplicas, the catfish, the green call, the desktop mountain, the aluminium grooves, the title, the five-city network, the live feed and the fondaco; never real earthquakes or their victims, no gross-out about the animal parts, no prize talk, no strike. Three paths: the Réplicas, the desktop, the network.",
+ "them": {
+  "avatar": "portugal",
+  "name": {
+   "en": "Portugal",
+   "it": "Portogallo",
+   "hy": "Պորտուգալիա"
+  },
+  "voice": 4,
+  "rate": 1.1
+ },
+ "where": {
+  "en": "Outside the Portugal Pavilion, on the Grand Canal by the traghetto",
+  "it": "Davanti al Padiglione Portogallo, sul Canal Grande accanto al traghetto",
+  "hy": "Պորտուգալիայի տաղավարի դիմաց՝ Մեծ ջրանցքի ափին, տրագետտոյի մոտ"
+ },
+ "likes": {
+  "flatter": 0,
+  "needle": -1,
+  "dazzle": 1,
+  "level": 1
+ },
+ "favours": {
+  "zadik": 0,
+  "aram": 1
+ },
+ "crowd": [
+  "tourist",
+  "tourist",
+  "tourist",
+  "influencer",
+  "influencer",
+  "influencer",
+  "critic",
+  "critic",
+  "student",
+  "student",
+  "collector",
+  "curator"
+ ],
+ "paths": [
+  {
+   "id": "replicas",
+   "open": [
+    [
+     "them",
+     {
+      "en": "There you are. The Réplicas twitched three minutes ago. We knew you were coming.",
+      "it": "Eccovi. Le Réplicas hanno vibrato tre minuti fa. Sapevamo che stavate arrivando.",
+      "hy": "Ահա և դուք։ Ռեպլիկաները երեք րոպե առաջ ցնցվեցին։ Գիտեինք, որ գալիս եք։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "That was the vaporetto.",
+      "it": "Era il vaporetto.",
+      "hy": "Վապորետտոն էր։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "The vaporetto has a different signature. Lower. Sadder.",
+      "it": "Il vaporetto ha un’altra firma. Più bassa. Più triste.",
+      "hy": "Վապորետտոն այլ ստորագրություն ունի։ Ավելի ցածր։ Ավելի տխուր։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The Réplicas",
+      "it": "Le Réplicas",
+      "hy": "Ռեպլիկաները"
+     },
+     "them": {
+      "en": "Small glowing creatures in aluminium grooves. When the Earth shakes anywhere, they twitch.",
+      "it": "Piccole creature luminose in solchi d’alluminio. Quando la Terra trema, ovunque, vibrano.",
+      "hy": "Փոքրիկ լուսավոր արարածներ ալյումինե ակոսներում։ Երբ Երկիրը որևէ տեղ ցնցվում է, նրանք ցնցվում են։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The most attentive audience in Venice. They never check their phones.",
+         "it": "Il pubblico più attento di Venezia. Non guardano mai il telefono.",
+         "hy": "Վենետիկի ամենաուշադիր հանդիսատեսը։ Երբեք հեռախոսին չեն նայում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They are the phone. The planet calls them direct.",
+         "it": "Il telefono sono loro. Il pianeta le chiama direttamente.",
+         "hy": "Իրենք են հեռախոսը։ Մոլորակն ուղիղ իրենց է զանգում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "No roaming charges?",
+         "it": "Niente roaming?",
+         "hy": "Ռոումինգի վճար չկա՞։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So cute! Like little pets.",
+         "it": "Che carine! Come animaletti.",
+         "hy": "Ի՜նչ սիրունիկ են։ Փոքրիկ ընտանի կենդանիների պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Pets want food. These want data. Very different diet.",
+         "it": "Gli animaletti vogliono cibo. Queste vogliono dati. Dieta diversa.",
+         "hy": "Ընտանի կենդանիներին կեր է պետք։ Սրանց՝ տվյալներ։ Բոլորովին այլ սննդակարգ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "They twitch when something happens far away. Like curators reading reviews.",
+         "it": "Vibrano quando succede qualcosa lontano. Come i curatori che leggono le recensioni.",
+         "hy": "Ցնցվում են, երբ հեռվում ինչ-որ բան է կատարվում։ Գրախոսականներ կարդացող համադրողների պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Curators twitch late. Ours twitch first. Better sensors.",
+         "it": "I curatori vibrano in ritardo. Le nostre prima. Sensori migliori.",
+         "hy": "Համադրողները ուշ են ցնցվում։ Մերոնք՝ առաջինը։ Ավելի լավ սենսորներ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Lend us one for press day?",
+         "it": "Ce ne prestate una per il giorno della stampa?",
+         "hy": "Մեկը մամուլի օրվա համար պարտք կտա՞ք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Do they ever just… not twitch?",
+         "it": "Capita che… non vibrino?",
+         "hy": "Երբևէ պարզապես… չե՞ն ցնցվում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Stillness is data too. Very loud data.",
+         "it": "Anche l’immobilità è un dato. Un dato fortissimo.",
+         "hy": "Անշարժությունն էլ է տվյալ։ Շատ բարձրաձայն տվյալ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Every campanile in Venice was a lookout once. You built a tiny one.",
+         "it": "Ogni campanile di Venezia era una vedetta. Voi ne avete fatto uno minuscolo.",
+         "hy": "Վենետիկի ամեն զանգակատուն ժամանակին դիտակետ էր։ Դուք մի փոքրիկը կառուցեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A campanile for the ground. Yes. Listening down, not out.",
+         "it": "Un campanile per il suolo. Sì. Ascolta in giù, non lontano.",
+         "hy": "Զանգակատուն՝ գետնի համար։ Այո։ Լսում է ներքև, ոչ թե հեռուն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "No bell, though.",
+         "it": "Senza campana, però.",
+         "hy": "Բայց առանց զանգի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The Réplica is a cyborg, in Haraway’s sense—",
+         "it": "La Réplica è un cyborg, nel senso di Haraway—",
+         "hy": "Ռեպլիկան կիբորգ է՝ Հարավեյի իմաստով—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Wait. Signal. …Sorry, the Lima node. You were saying?",
+         "it": "Aspettate. Segnale. …Scusate, il nodo di Lima. Dicevate?",
+         "hy": "Սպասեք։ Ազդանշան։ …Ներողություն, Լիմայի հանգույցն էր։ Ի՞նչ էիք ասում։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I stood there till one twitched. Felt like a sunrise.",
+         "it": "Guardate. Sono rimasto lì finché una ha vibrato. Sembrava un’alba.",
+         "hy": "Նայեք։ Կանգնած մնացի, մինչև մեկը ցնցվեց։ Արևածագի պես էր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A sunrise. Hm. Yes. A signal arriving. Same thing.",
+         "it": "Un’alba. Mm. Sì. Un segnale che arriva. È lo stesso.",
+         "hy": "Արևածագ։ Հըմ։ Այո։ Ազդանշանի գալը։ Նույն բանն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours rises when the plaster sets.",
+         "it": "Il nostro sorge quando il gesso fa presa.",
+         "hy": "Մերը ծագում է, երբ գիպսը պնդանում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I waited ages. Nothing happened.",
+         "it": "Ho aspettato un’eternità. Non è successo niente.",
+         "hy": "Մի հավիտենություն սպասեցի։ Ոչինչ չպատահեց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nothing happening is good news. For the planet.",
+         "it": "Che non succeda niente è una buona notizia. Per il pianeta.",
+         "hy": "Որ ոչինչ չի պատահում, լավ լուր է։ Մոլորակի համար։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The catfish",
+      "it": "Il pesce gatto",
+      "hy": "Լոքոն"
+     },
+     "them": {
+      "en": "The catfish knows first. Before the sensors, before the news. We defer to the catfish.",
+      "it": "Il pesce gatto lo sa per primo. Prima dei sensori, prima delle notizie. Noi ci rimettiamo a lui.",
+      "hy": "Լոքոն առաջինն է իմանում։ Սենսորներից առաջ, լուրերից առաջ։ Մենք լոքոյին ենք վստահում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The wisest colleague in the Biennale. And the calmest.",
+         "it": "Il collega più saggio della Biennale. E il più calmo.",
+         "hy": "Բիենալեի ամենաիմաստուն գործընկերը։ Ու ամենահանգիստը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Calm until it isn’t. That’s the job.",
+         "it": "Calmo finché non lo è più. È il suo lavoro.",
+         "hy": "Հանգիստ է, մինչև որ՝ ոչ։ Դա է աշխատանքը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Same as our students.",
+         "it": "Come i nostri studenti.",
+         "hy": "Մեր ուսանողների պես։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Does the catfish have a name?",
+         "it": "Il pesce gatto ha un nome?",
+         "hy": "Լոքոն անուն ունի՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Names are for pets. It has a role. Sentinel.",
+         "it": "I nomi sono per gli animali domestici. Lui ha un ruolo. Sentinella.",
+         "hy": "Անունները ընտանի կենդանիների համար են։ Նա դեր ունի։ Պահակ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The catfish knows first. Does it brief the curators?",
+         "it": "Il pesce gatto lo sa per primo. Fa il briefing ai curatori?",
+         "hy": "Լոքոն առաջինն է իմանում։ Համադրողներին տեղեկացնո՞ւմ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It briefs us. We brief the curators. It’s a chain.",
+         "it": "Lo fa a noi. Noi ai curatori. È una catena.",
+         "hy": "Մեզ է տեղեկացնում։ Մենք՝ համադրողներին։ Շղթա է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Like gossip at an opening.",
+         "it": "Come un pettegolezzo a un’inaugurazione.",
+         "hy": "Բացման արարողության բամբասանքի պես։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Is it bored in there?",
+         "it": "Si annoia, lì dentro?",
+         "hy": "Ներսում չի՞ ձանձրանում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It’s listening to the planet. Would you be bored?",
+         "it": "Sta ascoltando il pianeta. Voi vi annoiereste?",
+         "hy": "Մոլորակին է լսում։ Դուք կձանձրանայի՞ք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Lagoon fishermen read the weather by their fish. You hired the best one.",
+         "it": "I pescatori della laguna leggevano il tempo dai pesci. Voi avete assunto il migliore.",
+         "hy": "Ծովածոցի ձկնորսները եղանակը ձկներով էին կարդում։ Դուք լավագույնին վարձեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Hired is the word. It works harder than the wall text.",
+         "it": "Assunto è la parola giusta. Lavora più del pannello.",
+         "hy": "«Վարձել»-ը ճիշտ բառն է։ Պատի տեքստից շատ է աշխատում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Everything works harder than the wall text.",
+         "it": "Tutto lavora più del pannello.",
+         "hy": "Ամեն ինչ պատի տեքստից շատ է աշխատում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Animal intuition versus machine perception, Uexküll’s Umwelt—",
+         "it": "Intuizione animale contro percezione della macchina, l’Umwelt di Uexküll—",
+         "hy": "Կենդանական ինտուիցիա՝ ընդդեմ մեքենայական ընկալման, Իքսկյուլի Ումվելտը—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Hold on. The Mexico City node. …Uexküll can wait.",
+         "it": "Un attimo. Il nodo di Città del Messico. …Uexküll può aspettare.",
+         "hy": "Մի րոպե։ Մեխիկոյի հանգույցը։ …Իքսկյուլը կսպասի։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I trust a fish more than a press release.",
+         "it": "Guardate. Mi fido più di un pesce che di un comunicato.",
+         "hy": "Նայեք։ Ձկանն ավելի եմ վստահում, քան մամուլի հաղորդագրությանը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Correct. Nobody has ever edited the fish.",
+         "it": "Giusto. Nessuno ha mai corretto il pesce.",
+         "hy": "Ճիշտ է։ Ձկանը երբեք ոչ ոք չի խմբագրել։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Or the plaster.",
+         "it": "Né il gesso.",
+         "hy": "Գիպսին էլ՝ ոչ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I don’t really get the catfish part.",
+         "it": "Non ho capito bene la parte del pesce gatto.",
+         "hy": "Լոքոյի մասը լավ չհասկացա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody gets the catfish. The catfish gets us.",
+         "it": "Nessuno capisce il pesce gatto. È lui che capisce noi.",
+         "hy": "Լոքոյին ոչ ոք չի հասկանում։ Լոքոն է մեզ հասկանում։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The green call",
+      "it": "Il richiamo verde",
+      "hy": "Կանաչ կանչը"
+     },
+     "them": {
+      "en": "When a tremor hits, a green, piercing call sounds. Everyone jumps. Then everyone films.",
+      "it": "Quando arriva una scossa, suona un richiamo verde e acuto. Tutti saltano. Poi tutti filmano.",
+      "hy": "Երբ ցնցում է լինում, կանաչ, ծակող կանչ է հնչում։ Բոլորը ցնցվում են։ Հետո բոլորը նկարում են։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best alarm in Venice. Nicer than the acqua alta siren.",
+         "it": "Il miglior allarme di Venezia. Più bello della sirena dell’acqua alta.",
+         "hy": "Վենետիկի լավագույն ազդանշանը։ Բարձր ջրի շչակից ավելի հաճելի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The siren warns you. Ours just tells you. Kinder.",
+         "it": "La sirena avverte. Il nostro informa. Più gentile.",
+         "hy": "Շչակը զգուշացնում է։ Մերը պարզապես տեղեկացնում է։ Ավելի բարի է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours is someone shouting “lift!”",
+         "it": "Il nostro è qualcuno che urla “su!”",
+         "hy": "Մերը մեկն է, որ գոռում է՝ «բարձրացրե՛ք»։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What a lovely sound. Very… spa.",
+         "it": "Che bel suono. Molto… spa.",
+         "hy": "Ի՜նչ հաճելի ձայն է։ Շատ… սպա է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Spa? It’s a planet clearing its throat.",
+         "it": "Spa? È un pianeta che si schiarisce la voce.",
+         "hy": "Սպա՞։ Մոլորակն է կոկորդը մաքրում։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Everyone jumps, then films. The most Biennale reflex there is.",
+         "it": "Tutti saltano, poi filmano. Il riflesso più Biennale che esista.",
+         "hy": "Բոլորը ցնցվում են, հետո նկարում։ Ամենաբիենալեական ռեֆլեքսը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Jump, then film. We should add it to the data.",
+         "it": "Saltare, poi filmare. Dovremmo aggiungerlo ai dati.",
+         "hy": "Ցնցվել, հետո նկարել։ Պետք է տվյալներին ավելացնենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "A human Réplica.",
+         "it": "Una Réplica umana.",
+         "hy": "Մարդկային Ռեպլիկա։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Can you turn it down a bit?",
+         "it": "Potete abbassarlo un po’?",
+         "hy": "Կարո՞ղ եք մի քիչ իջեցնել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The planet sets the volume. Not us.",
+         "it": "Il volume lo decide il pianeta. Non noi.",
+         "hy": "Ձայնը մոլորակն է որոշում։ Ոչ թե մենք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice rang bells for every alarm for centuries. You’ve tuned yours to green.",
+         "it": "Venezia per secoli ha suonato le campane a ogni allarme. Voi avete accordato la vostra sul verde.",
+         "hy": "Վենետիկը դարեր շարունակ ամեն տագնապի զանգ էր հնչեցնում։ Դուք ձերը կանաչի վրա լարեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A green bell. Yes. Synaesthesia, but useful.",
+         "it": "Una campana verde. Sì. Sinestesia, ma utile.",
+         "hy": "Կանաչ զանգ։ Այո։ Սինեսթեզիա, բայց օգտակար։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours is beige. And silent.",
+         "it": "La nostra è beige. E muta.",
+         "hy": "Մերը բեժ է։ Ու լուռ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Sound art since Russolo has tried to—",
+         "it": "La sound art, da Russolo in poi, ha cercato di—",
+         "hy": "Ձայնային արվեստը Ռուսոլոյից ի վեր փորձել է—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Russolo made noise on purpose. We wait for it.",
+         "it": "Russolo faceva rumore apposta. Noi lo aspettiamo.",
+         "hy": "Ռուսոլոն դիտմամբ էր աղմուկ հանում։ Մենք սպասում ենք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. It made me jump. Nothing makes me jump. I liked it.",
+         "it": "Guardate. Mi ha fatto saltare. Niente mi fa saltare. Mi è piaciuto.",
+         "hy": "Նայեք։ Ստիպեց ցնցվել։ Ինձ ոչինչ չի ցնցում։ Դուր եկավ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you’re calibrated. Welcome to the network.",
+         "it": "Allora siete calibrati. Benvenuti nella rete.",
+         "hy": "Ուրեմն տրամաչափված եք։ Բարի գալուստ ցանց։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Do we get a login?",
+         "it": "Ci date le credenziali?",
+         "hy": "Մուտքանուն կտա՞ք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "It gave me a fright, honestly.",
+         "it": "Sinceramente, mi ha spaventato.",
+         "hy": "Անկեղծ ասած՝ վախեցրեց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A fright is a twitch with feelings. Good data.",
+         "it": "Uno spavento è una vibrazione con sentimenti. Ottimo dato.",
+         "hy": "Վախը զգացմունքով ցնցում է։ Լավ տվյալ է։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back. The Réplicas will twitch when you’re near. We’ll know.",
+     "it": "Tornate. Le Réplicas vibreranno quando sarete vicini. Lo sapremo.",
+     "hy": "Նորից եկեք։ Ռեպլիկաները կցնցվեն, երբ մոտ լինեք։ Կիմանանք։"
+    },
+    "room": {
+     "en": "The crowd is yours. I sensed it ten minutes ago.",
+     "it": "Il pubblico è vostro. L’avevo sentito dieci minuti fa.",
+     "hy": "Ամբոխը ձերն է։ Տասը րոպե առաջ զգացել էի։"
+    },
+    "friends": {
+     "en": "You lost. But the catfish liked you. I could tell.",
+     "it": "Avete perso. Ma al pesce gatto piacete. Si vedeva.",
+     "hy": "Պարտվեցիք։ Բայց լոքոյին դուր եկաք։ Երևում էր։"
+    },
+    "cold": {
+     "en": "Signal lost. Goodbye.",
+     "it": "Segnale perso. Arrivederci.",
+     "hy": "Ազդանշանը կորավ։ Ցտեսություն։"
+    },
+    "lost": {
+     "en": "The catfish knew first. It always does.",
+     "it": "Il pesce gatto lo sapeva per primo. Come sempre.",
+     "hy": "Լոքոն առաջինն իմացավ։ Ինչպես միշտ։"
+    },
+    "draw": {
+     "en": "A draw. Flat line. Very calm.",
+     "it": "Pareggio. Linea piatta. Molto calma.",
+     "hy": "Ոչ-ոքի։ Հարթ գիծ։ Շատ հանգիստ։"
+    }
+   }
+  },
+  {
+   "id": "desktop",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Welcome to the desktop. Mind the mountain. It’s the default.",
+      "it": "Benvenuti nel desktop. Attenti alla montagna. È quella predefinita.",
+      "hy": "Բարի գալուստ աշխատասեղան։ Զգույշ լեռան հետ։ Կանխադրվածն է։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Ours is a photo of plaster.",
+      "it": "Il nostro è una foto di gesso.",
+      "hy": "Մերը գիպսի լուսանկար է։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Very on brand.",
+      "it": "Molto coerente.",
+      "hy": "Շատ ոճային է։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The desktop mountain",
+      "it": "La montagna del desktop",
+      "hy": "Աշխատասեղանի լեռը"
+     },
+     "them": {
+      "en": "A computer-desktop mountain landscape, with aquatic plants. Nature as your laptop imagines it.",
+      "it": "Un paesaggio montano da desktop, con piante acquatiche. La natura come la immagina il vostro portatile.",
+      "hy": "Աշխատասեղանի լեռնային բնապատկեր՝ ջրային բույսերով։ Բնությունը՝ ինչպես ձեր նոթբուքն է պատկերացնում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The most beautiful wallpaper ever turned into art.",
+         "it": "Lo sfondo più bello mai diventato arte.",
+         "hy": "Արվեստ դարձած ամենագեղեցիկ պաստառը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Thank you. The mountain never asked to be a wallpaper.",
+         "it": "Grazie. La montagna non aveva chiesto di fare lo sfondo.",
+         "hy": "Շնորհակալություն։ Լեռը չէր խնդրել պաստառ դառնալ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Nobody asks. Ask our units.",
+         "it": "Nessuno lo chiede. Chiedete alle nostre unità.",
+         "hy": "Ոչ ոք չի խնդրում։ Հարցրեք մեր բլոկներին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "It looks just like my laptop!",
+         "it": "Sembra proprio il mio portatile!",
+         "hy": "Ճիշտ իմ նոթբուքի նման է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Your laptop looks like it. Not the reverse. Check your timestamps.",
+         "it": "È il vostro portatile che somiglia a lei. Non il contrario. Controllate le date.",
+         "hy": "Ձեր նոթբուքն է նման դրան։ Ոչ թե հակառակը։ Ստուգեք ժամանակագրությունը։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A desktop mountain. Finally, a landscape without tourists.",
+         "it": "Una montagna da desktop. Finalmente un paesaggio senza turisti.",
+         "hy": "Աշխատասեղանի լեռ։ Վերջապես բնապատկեր՝ առանց զբոսաշրջիկների։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "There’s one. Behind the cursor. There’s always one.",
+         "it": "Ce n’è uno. Dietro il cursore. Ce n’è sempre uno.",
+         "hy": "Մեկը կա։ Կուրսորի ետևում։ Միշտ մեկը կա։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Probably us.",
+         "it": "Probabilmente noi.",
+         "hy": "Հավանաբար՝ մենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Did you forget to close a window?",
+         "it": "Avete dimenticato di chiudere una finestra?",
+         "hy": "Մի պատուհան փակել մոռացե՞լ եք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Every window is open. That’s the system. Always listening.",
+         "it": "Tutte le finestre sono aperte. È il sistema. Sempre in ascolto.",
+         "hy": "Բոլոր պատուհանները բաց են։ Համակարգն է այդպես։ Միշտ լսում է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Titian put his home mountains in his backgrounds. You put a desktop in yours.",
+         "it": "Tiziano metteva le montagne di casa sullo sfondo. Voi ci avete messo un desktop.",
+         "hy": "Տիցիանն իր հայրենի լեռներն էր դնում ֆոնին։ Դուք՝ աշխատասեղան։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Background to foreground. Signal to noise. Yes.",
+         "it": "Dallo sfondo al primo piano. Dal segnale al rumore. Sì.",
+         "hy": "Ֆոնից՝ առաջին պլան։ Ազդանշանից՝ աղմուկ։ Այո։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Titian had no cursor.",
+         "it": "Tiziano non aveva il cursore.",
+         "hy": "Տիցիանը կուրսոր չուներ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The default image is a readymade, like Duchamp’s—",
+         "it": "L’immagine predefinita è un readymade, come quelli di Duchamp—",
+         "hy": "Կանխադրված պատկերը ռեդիմեյդ է, ինչպես Դյուշանինը—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Duchamp had no updates. Ours update nightly.",
+         "it": "Duchamp non aveva aggiornamenti. I nostri si aggiornano ogni notte.",
+         "hy": "Դյուշանը թարմացումներ չուներ։ Մերը ամեն գիշեր է թարմացվում։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. We all live in front of that mountain. Nice to see it twitch.",
+         "it": "Guardate. Viviamo tutti davanti a quella montagna. Bello vederla vibrare.",
+         "hy": "Նայեք։ Բոլորս այդ լեռան առաջ ենք ապրում։ Հաճելի է տեսնել՝ ինչպես է ցնցվում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It twitches for you. It’s been waiting.",
+         "it": "Vibra per voi. Vi aspettava.",
+         "hy": "Ձեզ համար է ցնցվում։ Սպասում էր։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Like an inbox.",
+         "it": "Come una casella di posta.",
+         "hy": "Էլփոստի արկղի պես։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, it feels a bit corporate.",
+         "it": "Sinceramente, sembra un po’ aziendale.",
+         "hy": "Անկեղծ ասած՝ մի քիչ կորպորատիվ է թվում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Corporate is the camouflage. The creatures live inside it.",
+         "it": "L’aziendale è il mimetismo. Le creature ci vivono dentro.",
+         "hy": "Կորպորատիվը քողարկում է։ Արարածներն ապրում են դրա ներսում։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The aluminium plates",
+      "it": "Le lastre d’alluminio",
+      "hy": "Ալյումինե թիթեղները"
+     },
+     "them": {
+      "en": "The Réplicas live in grooves cut into aluminium plates. Like trains on tiny tracks.",
+      "it": "Le Réplicas vivono in solchi incisi su lastre d’alluminio. Come treni su binari minuscoli.",
+      "hy": "Ռեպլիկաներն ապրում են ալյումինե թիթեղների ակոսներում։ Փոքրիկ ռելսերի վրայի գնացքների պես։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Beautiful machining. Somebody loves a milling bit.",
+         "it": "Lavorazione bellissima. Qualcuno ama la fresa.",
+         "hy": "Գեղեցիկ մշակում։ Մեկը ֆրեզ է սիրում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "You noticed the grooves! Nobody notices the grooves.",
+         "it": "Avete notato i solchi! Nessuno nota i solchi.",
+         "hy": "Ակոսները նկատեցի՜ք։ Ակոսները ոչ ոք չի նկատում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We cut moulds. We notice grooves.",
+         "it": "Noi facciamo stampi. I solchi li notiamo.",
+         "hy": "Մենք կաղապարներ ենք կտրում։ Ակոսները նկատում ենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Shiny. Like a kitchen.",
+         "it": "Lucide. Come una cucina.",
+         "hy": "Փայլուն են։ Խոհանոցի պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Kitchens don’t listen to the planet. Usually.",
+         "it": "Le cucine non ascoltano il pianeta. Di solito.",
+         "hy": "Խոհանոցները մոլորակին չեն լսում։ Սովորաբար։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Aluminium in a Venetian warehouse. The damp must love you.",
+         "it": "Alluminio in un magazzino veneziano. L’umidità vi adorerà.",
+         "hy": "Ալյումին վենետիկյան պահեստում։ Խոնավությունը երևի ձեզ պաշտում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Aluminium doesn’t rust. It just sulks.",
+         "it": "L’alluminio non arrugginisce. Fa solo il broncio.",
+         "hy": "Ալյումինը չի ժանգոտում։ Պարզապես խռովում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster just drinks it.",
+         "it": "Il gesso se la beve.",
+         "hy": "Գիպսը պարզապես խմում է այն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Are the grooves a maze? Can they escape?",
+         "it": "I solchi sono un labirinto? Possono scappare?",
+         "hy": "Ակոսները լաբիրի՞նթ են։ Կարո՞ղ են փախչել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Why escape? They have the best signal in Venice.",
+         "it": "Perché scappare? Hanno il miglior segnale di Venezia.",
+         "hy": "Ինչո՞ւ փախչեն։ Վենետիկի լավագույն ազդանշանն ունեն։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The Arsenale built galleys from standard parts. You build sentinels from standard grooves.",
+         "it": "L’Arsenale costruiva galee con pezzi standard. Voi sentinelle con solchi standard.",
+         "hy": "Արսենալեն գալերներ էր կառուցում ստանդարտ մասերից։ Դուք՝ պահակներ ստանդարտ ակոսներից։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Standard grooves, non-standard creatures. Balance.",
+         "it": "Solchi standard, creature fuori standard. Equilibrio.",
+         "hy": "Ստանդարտ ակոսներ, ոչ ստանդարտ արարածներ։ Հավասարակշռություն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Standard moulds, non-standard students.",
+         "it": "Stampi standard, studenti fuori standard.",
+         "hy": "Ստանդարտ կաղապարներ, ոչ ստանդարտ ուսանողներ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Material agency, in the new materialism of—",
+         "it": "L’agentività dei materiali, nel nuovo materialismo di—",
+         "hy": "Նյութի գործունակությունը, նոր մատերիալիզմում—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Signal. The Los Angeles node. …Materialism later.",
+         "it": "Segnale. Il nodo di Los Angeles. …Il materialismo dopo.",
+         "hy": "Ազդանշան։ Լոս Անջելեսի հանգույցը։ …Մատերիալիզմը՝ հետո։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. We cut grooves too. Ours fill with plaster. Yours with life.",
+         "it": "Guardate. Anche noi incidiamo solchi. I nostri si riempiono di gesso. I vostri di vita.",
+         "hy": "Նայեք։ Մենք էլ ակոսներ ենք փորում։ Մերը լցվում է գիպսով։ Ձերը՝ կյանքով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Life-ish. Signal-ish. We’ll take it.",
+         "it": "Quasi vita. Quasi segnale. Lo accettiamo.",
+         "hy": "Կյանքի պես։ Ազդանշանի պես։ Ընդունում ենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster-ish too.",
+         "it": "Anche un po’ gesso.",
+         "hy": "Մի քիչ էլ՝ գիպսի պես։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "It looks a bit clinical.",
+         "it": "Sembra un po’ clinico.",
+         "hy": "Մի քիչ կլինիկական տեսք ունի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Clinical is how you keep a sentinel calm.",
+         "it": "Clinico è come si tiene calma una sentinella.",
+         "hy": "Կլինիկականը պահակին հանգիստ պահելու ձևն է։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The title",
+      "it": "Il titolo",
+      "hy": "Վերնագիրը"
+     },
+     "them": {
+      "en": "RedSkyFalls. One word. Three words. Wearing one coat.",
+      "it": "RedSkyFalls. Una parola. Tre parole. Con un cappotto solo.",
+      "hy": "RedSkyFalls։ Մեկ բառ։ Երեք բառ։ Մեկ վերարկու հագած։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best title in Venice. Fits on a T-shirt.",
+         "it": "Il miglior titolo di Venezia. Ci sta su una maglietta.",
+         "hy": "Վենետիկի լավագույն վերնագիրը։ Տեղավորվում է շապիկի վրա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That was not the plan. But yes. Medium, please.",
+         "it": "Non era previsto. Ma sì. Taglia media, grazie.",
+         "hy": "Պլանավորված չէր։ Բայց այո։ Միջին չափս, խնդրեմ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We’ll take three.",
+         "it": "Ne prendiamo tre.",
+         "hy": "Երեքը կվերցնենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Like a password!",
+         "it": "Sembra una password!",
+         "hy": "Գաղտնաբառի նման է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Passwords need a number. We have the planet.",
+         "it": "Le password vogliono un numero. Noi abbiamo il pianeta.",
+         "hy": "Գաղտնաբառին թիվ է պետք։ Մենք մոլորակն ունենք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "No spaces. Did the budget run out of spaces?",
+         "it": "Niente spazi. Il budget ha finito gli spazi?",
+         "hy": "Առանց բացատների։ Բյուջեն բացատներին չբավարարե՞ց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Spaces are noise. We compressed it.",
+         "it": "Gli spazi sono rumore. L’abbiamo compresso.",
+         "hy": "Բացատները աղմուկ են։ Սեղմեցինք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We’d compress ours. It’s plaster.",
+         "it": "Noi comprimeremmo il nostro. È gesso.",
+         "hy": "Մերը կսեղմեինք։ Գիպս է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Is it a weather forecast?",
+         "it": "È una previsione del tempo?",
+         "hy": "Եղանակի տեսությո՞ւն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Weather is up there. We look down.",
+         "it": "Il meteo è lassù. Noi guardiamo in giù.",
+         "hy": "Եղանակը վերևում է։ Մենք ներքև ենք նայում։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "“Red sky at night, shepherd’s delight.” You rewrote the proverb for the ground.",
+         "it": "“Rosso di sera, bel tempo si spera.” Voi l’avete riscritto per il suolo.",
+         "hy": "«Երեկոյան կարմիր երկինք՝ վաղը պայծառ օր»։ Դուք առածը գետնի համար վերագրեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "For the ground. Yes. Signal at night, artist’s delight.",
+         "it": "Per il suolo. Sì. Segnale di sera, l’artista spera.",
+         "hy": "Գետնի համար։ Այո։ Երեկոյան ազդանշան՝ արվեստագետի ուրախություն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster at night, nobody’s delight.",
+         "it": "Gesso di sera, nessuno spera.",
+         "hy": "Երեկոյան գիպս՝ ոչ մեկի ուրախություն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Compound titles recall concrete poetry, as Gomringer—",
+         "it": "I titoli composti ricordano la poesia concreta, come Gomringer—",
+         "hy": "Բարդ վերնագրերը կոնկրետ պոեզիա են հիշեցնում, ինչպես Գոմրինգերը—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Concrete poetry sits still. Our title twitches. Look.",
+         "it": "La poesia concreta sta ferma. Il nostro titolo vibra. Guardate.",
+         "hy": "Կոնկրետ պոեզիան անշարժ է։ Մեր վերնագիրը ցնցվում է։ Նայեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I said it three times fast. It sounds like rain.",
+         "it": "Guardate. L’ho detto tre volte di fila. Sembra pioggia.",
+         "hy": "Նայեք։ Երեք անգամ արագ ասացի։ Անձրևի պես է հնչում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Rain is a signal too. You’re learning.",
+         "it": "Anche la pioggia è un segnale. State imparando.",
+         "hy": "Անձրևն էլ է ազդանշան։ Սովորում եք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Venice is a good teacher.",
+         "it": "Venezia è una buona maestra.",
+         "hy": "Վենետիկը լավ ուսուցիչ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I can never remember it.",
+         "it": "Non riesco mai a ricordarlo.",
+         "hy": "Երբեք չեմ կարողանում հիշել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Wait for the next twitch. It will remind you.",
+         "it": "Aspettate la prossima vibrazione. Ve lo ricorderà.",
+         "hy": "Սպասեք հաջորդ ցնցմանը։ Կհիշեցնի։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back. We’ll set your plaster as our wallpaper.",
+     "it": "Tornate. Metteremo il vostro gesso come sfondo.",
+     "hy": "Նորից եկեք։ Ձեր գիպսը կդնենք որպես պաստառ։"
+    },
+    "room": {
+     "en": "The crowd is yours. I’ll log it.",
+     "it": "Il pubblico è vostro. Lo registro.",
+     "hy": "Ամբոխը ձերն է։ Կգրանցեմ։"
+    },
+    "friends": {
+     "en": "You lost, but your signal was clean. Come again.",
+     "it": "Avete perso, ma il segnale era pulito. Tornate.",
+     "hy": "Պարտվեցիք, բայց ազդանշանը մաքուր էր։ Նորից եկեք։"
+    },
+    "cold": {
+     "en": "Closing window. Goodbye.",
+     "it": "Chiudo la finestra. Arrivederci.",
+     "hy": "Պատուհանը փակում եմ։ Ցտեսություն։"
+    },
+    "lost": {
+     "en": "The mountain wins. It’s the default.",
+     "it": "Vince la montagna. È quella predefinita.",
+     "hy": "Լեռն է հաղթում։ Կանխադրվածն է։"
+    },
+    "draw": {
+     "en": "A draw. Equal signal, equal noise.",
+     "it": "Pareggio. Segnale pari, rumore pari.",
+     "hy": "Ոչ-ոքի։ Հավասար ազդանշան, հավասար աղմուկ։"
+    }
+   }
+  },
+  {
+   "id": "network",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Five cities, one nervous system. San Francisco, Los Angeles, Lima, Mexico City, Lisbon. And here.",
+      "it": "Cinque città, un sistema nervoso. San Francisco, Los Angeles, Lima, Città del Messico, Lisbona. E qui.",
+      "hy": "Հինգ քաղաք, մեկ նյարդային համակարգ։ Սան Ֆրանցիսկո, Լոս Անջելես, Լիմա, Մեխիկո, Լիսաբոն։ Ու այստեղ։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We have one city. And a lot of bridges.",
+      "it": "Noi abbiamo una città. E un sacco di ponti.",
+      "hy": "Մենք մեկ քաղաք ունենք։ Ու շատ կամուրջներ։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "Five cities",
+      "it": "Cinque città",
+      "hy": "Հինգ քաղաք"
+     },
+     "them": {
+      "en": "Réplicas in five partner cities. The pavilion with branch offices.",
+      "it": "Réplicas in cinque città partner. Il padiglione con le filiali.",
+      "hy": "Ռեպլիկաներ հինգ գործընկեր քաղաքներում։ Մասնաճյուղերով տաղավար։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only pavilion with a franchise. Very ambitious.",
+         "it": "L’unico padiglione in franchising. Ambiziosissimo.",
+         "hy": "Միակ տաղավարը ֆրանչայզով։ Շատ հավակնոտ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A network, not a franchise. No logo. Just twitching.",
+         "it": "Una rete, non un franchising. Niente logo. Solo vibrazioni.",
+         "hy": "Ցանց, ոչ թե ֆրանչայզ։ Առանց լոգոյի։ Միայն ցնցումներ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our network is a group chat.",
+         "it": "La nostra rete è una chat di gruppo.",
+         "hy": "Մեր ցանցը խմբային զրուցարան է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Five cities! Do you get air miles?",
+         "it": "Cinque città! Accumulate miglia?",
+         "hy": "Հինգ քաղա՜ք։ Ավիամղոններ հավաքո՞ւմ եք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The data flies. We stay. Very low carbon.",
+         "it": "Volano i dati. Noi restiamo. Emissioni bassissime.",
+         "hy": "Տվյալներն են թռչում։ Մենք մնում ենք։ Շատ ցածր արտանետումներ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Five branches and one catfish. Who’s the boss?",
+         "it": "Cinque filiali e un pesce gatto. Chi comanda?",
+         "hy": "Հինգ մասնաճյուղ ու մեկ լոքո։ Ո՞վ է ղեկավարը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The catfish. Obviously. It knows first.",
+         "it": "Il pesce gatto. Ovviamente. Lo sa per primo.",
+         "hy": "Լոքոն։ Իհարկե։ Առաջինն է իմանում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Like every good boss.",
+         "it": "Come ogni buon capo.",
+         "hy": "Ինչպես ամեն լավ ղեկավար։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Do the branches get along?",
+         "it": "Le filiali vanno d’accordo?",
+         "hy": "Մասնաճյուղերը լավ են յոլա գնո՞ւմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They twitch together. That’s more than most families.",
+         "it": "Vibrano insieme. Più di tante famiglie.",
+         "hy": "Միասին են ցնցվում։ Դա ավելին է, քան շատ ընտանիքներում։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venetian merchants waited months for news by ship. Yours arrives before the news.",
+         "it": "I mercanti veneziani aspettavano le notizie per mesi, via nave. Le vostre arrivano prima delle notizie.",
+         "hy": "Վենետիկցի վաճառականները ամիսներով նավերով լուրեր էին սպասում։ Ձերը լուրերից առաջ է հասնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Before the news. Yes. The news is always late.",
+         "it": "Prima delle notizie. Sì. Le notizie sono sempre in ritardo.",
+         "hy": "Լուրերից առաջ։ Այո։ Լուրերը միշտ ուշանում են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours is late too. By gondola.",
+         "it": "Le nostre pure. In gondola.",
+         "hy": "Մերոնք էլ։ Գոնդոլայով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "A distributed sculpture, like LeWitt’s instructions—",
+         "it": "Una scultura distribuita, come le istruzioni di LeWitt—",
+         "hy": "Բաշխված քանդակ, ինչպես Լյուիթի հրահանգները—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "LeWitt sent instructions. We send twitches. Faster.",
+         "it": "LeWitt mandava istruzioni. Noi vibrazioni. Più veloci.",
+         "hy": "Լյուիթը հրահանգներ էր ուղարկում։ Մենք՝ ցնցումներ։ Ավելի արագ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I like that it’s happening somewhere else, right now.",
+         "it": "Guardate. Mi piace che stia succedendo altrove, proprio ora.",
+         "hy": "Նայեք։ Դուր է գալիս, որ հենց հիմա ուրիշ տեղ է կատարվում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Right now, in five places. And you make six.",
+         "it": "Proprio ora, in cinque posti. E voi siete il sesto.",
+         "hy": "Հենց հիմա՝ հինգ տեղում։ Ու դուք վեցերորդն եք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Node six.",
+         "it": "Nodo sei.",
+         "hy": "Վեցերորդ հանգույց։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I don’t really understand networks.",
+         "it": "Non capisco molto le reti.",
+         "hy": "Ցանցերից այնքան էլ գլուխ չեմ հանում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "You don’t need to. They understand you.",
+         "it": "Non serve. Sono loro a capire voi.",
+         "hy": "Պետք չէ։ Իրենք են ձեզ հասկանում։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The live feed",
+      "it": "Il flusso in diretta",
+      "hy": "Ուղիղ հոսքը"
+     },
+     "them": {
+      "en": "Live data, no off switch. Every tremor on Earth arrives here. Especially the small ones.",
+      "it": "Dati in diretta, niente interruttore. Ogni scossa della Terra arriva qui. Soprattutto le piccole.",
+      "hy": "Ուղիղ տվյալներ, առանց անջատիչի։ Երկրի ամեն ցնցում հասնում է այստեղ։ Հատկապես փոքրերը։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only pavilion that never sleeps. Respect.",
+         "it": "L’unico padiglione che non dorme mai. Rispetto.",
+         "hy": "Միակ տաղավարը, որ երբեք չի քնում։ Հարգանք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We sleep. The system doesn’t. Shifts.",
+         "it": "Noi dormiamo. Il sistema no. Turni.",
+         "hy": "Մենք քնում ենք։ Համակարգը՝ ոչ։ Հերթափոխով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our plaster works nights too. Setting.",
+         "it": "Anche il nostro gesso lavora di notte. Fa presa.",
+         "hy": "Մեր գիպսն էլ գիշերն է աշխատում։ Պնդանում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Like a news ticker!",
+         "it": "Come una barra delle notizie!",
+         "hy": "Լրատվական ժապավենի պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The news is late. We’re early. Never compare us.",
+         "it": "Le notizie arrivano tardi. Noi prima. Non paragonateci.",
+         "hy": "Լուրերն ուշանում են։ Մենք շուտ ենք։ Մեզ մի՛ համեմատեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "No off switch. Who pays the electricity?",
+         "it": "Niente interruttore. Chi paga la luce?",
+         "hy": "Անջատիչ չկա։ Էլեկտրաէներգիայի համար ո՞վ է վճարում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The planet pays in data. Accounts pay in euros.",
+         "it": "Il pianeta paga in dati. L’amministrazione in euro.",
+         "hy": "Մոլորակը վճարում է տվյալներով։ Հաշվապահությունը՝ եվրոներով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Accounts twitch too.",
+         "it": "Anche l’amministrazione vibra.",
+         "hy": "Հաշվապահությունն էլ է ցնցվում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Can you pause it for lunch?",
+         "it": "Potete metterlo in pausa per pranzo?",
+         "hy": "Ճաշին կարո՞ղ եք դադարեցնել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The planet doesn’t do lunch. Neither do we.",
+         "it": "Il pianeta non fa pausa pranzo. Neanche noi.",
+         "hy": "Մոլորակը ճաշի ընդմիջում չունի։ Մենք էլ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice’s clocks told the city the hour. Yours tell it the planet.",
+         "it": "Gli orologi di Venezia dicevano l’ora alla città. Il vostro le dice il pianeta.",
+         "hy": "Վենետիկի ժամացույցները քաղաքին ժամն էին ասում։ Ձերը նրան մոլորակն է ասում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The planet’s hour. Yes. Always slightly off.",
+         "it": "L’ora del pianeta. Sì. Sempre un po’ sfasata.",
+         "hy": "Մոլորակի ժամը։ Այո։ Միշտ մի քիչ շեղված։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Like the vaporetto timetable.",
+         "it": "Come l’orario del vaporetto.",
+         "hy": "Վապորետտոյի չվացուցակի պես։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Real-time art collapses representation into presence, as—",
+         "it": "L’arte in tempo reale fa collassare la rappresentazione nella presenza, come—",
+         "hy": "Իրական ժամանակի արվեստը ներկայացումը ներկայության մեջ է փլուզում, ինչպես—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Wait. Signal. …I felt that argument yesterday. At four.",
+         "it": "Aspettate. Segnale. …Questo argomento l’ho sentito ieri. Alle quattro.",
+         "hy": "Սպասեք։ Ազդանշան։ …Այդ փաստարկը երեկ զգացի։ Ժամը չորսին։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Live is hard. Our walks are live. Things go wrong.",
+         "it": "Guardate. La diretta è difficile. Le nostre passeggiate sono in diretta. Le cose vanno storte.",
+         "hy": "Նայեք։ Ուղիղը դժվար է։ Մեր զբոսանքներն ուղիղ են։ Բաներ են սխալ գնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Wrong is data. Keep everything.",
+         "it": "Lo storto è un dato. Tenete tutto.",
+         "hy": "Սխալն էլ է տվյալ։ Ամեն ինչ պահեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We do. In buckets.",
+         "it": "Lo facciamo. Nei secchi.",
+         "hy": "Պահում ենք։ Դույլերով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "It’s a bit much, all that data.",
+         "it": "È un po’ troppo, tutti quei dati.",
+         "hy": "Մի քիչ շատ է, այդքան տվյալ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The planet disagrees. It has a lot to say.",
+         "it": "Il pianeta non è d’accordo. Ha molto da dire.",
+         "hy": "Մոլորակը համաձայն չէ։ Շատ ասելիք ունի։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The fondaco",
+      "it": "Il fondaco",
+      "hy": "Ֆոնդակոն"
+     },
+     "them": {
+      "en": "A Grand Canal warehouse, a fondaco. Once it stored goods. Now it stores signals.",
+      "it": "Un magazzino sul Canal Grande, un fondaco. Un tempo custodiva merci. Ora segnali.",
+      "hy": "Մեծ ջրանցքի պահեստ՝ ֆոնդակո։ Մի ժամանակ ապրանքներ էր պահում։ Հիմա՝ ազդանշաններ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best address in the Biennale. Right on the Grand Canal.",
+         "it": "Il miglior indirizzo della Biennale. Proprio sul Canal Grande.",
+         "hy": "Բիենալեի լավագույն հասցեն։ Ուղիղ Մեծ ջրանցքի վրա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The traghetto crosses every few minutes. We feel each one.",
+         "it": "Il traghetto attraversa ogni pochi minuti. Li sentiamo tutti.",
+         "hy": "Տրագետտոն մի քանի րոպեն մեկ է անցնում։ Ամեն մեկը զգում ենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Do they count as data?",
+         "it": "Contano come dati?",
+         "hy": "Տվյալ համարվո՞ւմ են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What a charming old building.",
+         "it": "Che edificio antico incantevole.",
+         "hy": "Ի՜նչ հմայիչ հին շենք է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Charming is noise. It’s a node now.",
+         "it": "Incantevole è rumore. Ora è un nodo.",
+         "hy": "«Հմայիչը» աղմուկ է։ Հիմա հանգույց է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A warehouse full of signals. Customs must be confused.",
+         "it": "Un magazzino pieno di segnali. La dogana sarà confusa.",
+         "hy": "Ազդանշաններով լի պահեստ։ Մաքսատունը երևի շփոթված է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Signals pay no duty. Very old loophole.",
+         "it": "I segnali non pagano dazio. Vecchissima scappatoia.",
+         "hy": "Ազդանշանները մաքս չեն վճարում։ Շատ հին սողանցք է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster pays in dust.",
+         "it": "Il gesso paga in polvere.",
+         "hy": "Գիպսը վճարում է փոշով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Doesn’t the Grand Canal traffic mess up the readings?",
+         "it": "Il traffico del Canal Grande non sballa le letture?",
+         "hy": "Մեծ ջրանցքի երթևեկությունը չի՞ խանգարում չափումներին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We filter it out. Except the gondoliers. They’re seismic.",
+         "it": "Lo filtriamo. Tranne i gondolieri. Quelli sono sismici.",
+         "hy": "Զտում ենք։ Բացի գոնդոլավարներից։ Նրանք սեյսմիկ են։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice’s fondachi held goods from everywhere. Yours holds signals from everywhere.",
+         "it": "I fondaci di Venezia custodivano merci da ovunque. Il vostro segnali da ovunque.",
+         "hy": "Վենետիկի ֆոնդակոները ամենուրեքից ապրանք էին պահում։ Ձերը՝ ամենուրեքից ազդանշաններ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Same building, new cargo. Venice approves, I think.",
+         "it": "Stesso edificio, carico nuovo. Venezia approva, credo.",
+         "hy": "Նույն շենք, նոր բեռ։ Վենետիկը հավանում է, կարծեմ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Venice approves of rent.",
+         "it": "Venezia approva l’affitto.",
+         "hy": "Վենետիկը վարձն է հավանում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The warehouse as archive, Derrida’s archive fever—",
+         "it": "Il magazzino come archivio, il mal d’archivio di Derrida—",
+         "hy": "Պահեստը՝ որպես արխիվ, Դերիդայի արխիվային տենդը—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No fever. Just a pulse. Steady. Listen.",
+         "it": "Niente febbre. Solo un battito. Regolare. Ascoltate.",
+         "hy": "Ոչ մի տենդ։ Միայն զարկ։ Կայուն։ Լսեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I like working in an old building. It hums.",
+         "it": "Guardate. Mi piace lavorare in un edificio vecchio. Ronza.",
+         "hy": "Նայեք։ Սիրում եմ հին շենքում աշխատել։ Բզզում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It hums. I measured it. Lovely building.",
+         "it": "Ronza. L’ho misurato. Bell’edificio.",
+         "hy": "Բզզում է։ Չափել եմ։ Հրաշալի շենք է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours creaks. Navy timber.",
+         "it": "Il nostro scricchiola. Legname della Marina.",
+         "hy": "Մերը ճռռում է։ Նավատորմի փայտ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, it was hard to find.",
+         "it": "Sinceramente, è stato difficile trovarlo.",
+         "hy": "Անկեղծ ասած՝ դժվար էր գտնել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The Réplicas found you first. Follow the twitch.",
+         "it": "Le Réplicas vi hanno trovati per prime. Seguite la vibrazione.",
+         "hy": "Ռեպլիկաները ձեզ առաջինը գտան։ Հետևեք ցնցմանը։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "You’re node six now. We’ll feel you coming.",
+     "it": "Ora siete il nodo sei. Vi sentiremo arrivare.",
+     "hy": "Հիմա դուք վեցերորդ հանգույցն եք։ Կզգանք, երբ գաք։"
+    },
+    "room": {
+     "en": "The crowd is yours. Five cities saw it. Probably.",
+     "it": "Il pubblico è vostro. Cinque città l’hanno visto. Probabilmente.",
+     "hy": "Ամբոխը ձերն է։ Հինգ քաղաք տեսավ։ Հավանաբար։"
+    },
+    "friends": {
+     "en": "You lost. But you’re in the network. Friends.",
+     "it": "Avete perso. Ma siete nella rete. Amici.",
+     "hy": "Պարտվեցիք։ Բայց ցանցում եք։ Ընկերներ ենք։"
+    },
+    "cold": {
+     "en": "Disconnecting. Goodbye.",
+     "it": "Disconnessione. Arrivederci.",
+     "hy": "Անջատվում եմ։ Ցտեսություն։"
+    },
+    "lost": {
+     "en": "Five cities against one. The signal wins.",
+     "it": "Cinque città contro una. Vince il segnale.",
+     "hy": "Հինգ քաղաք՝ մեկի դեմ։ Ազդանշանն է հաղթում։"
+    },
+    "draw": {
+     "en": "A draw. Steady signal. Nothing to report.",
+     "it": "Pareggio. Segnale stabile. Niente da segnalare.",
+     "hy": "Ոչ-ոքի։ Կայուն ազդանշան։ Հաղորդելու բան չկա։"
+    }
+   }
+  }
+ ]
+}

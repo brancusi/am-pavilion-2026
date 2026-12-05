@@ -1,0 +1,1999 @@
+{
+ "id": "oman",
+ "version": 4,
+ "note": "Talk shop. Them: the Oman Pavilion's artist, who is also its curator (a persona, as in the duel): a soft, measured silversmith of attention who builds sentences as 'not this, but that' and refuses 'spectacle'; rattled, they explain the lasers and motors that were meant to stay invisible. Us: loud walkers with plaster dust on our shoes. Jokes stay on the sand, footprints, the dark passage, the chimes, the bass in the middle, the lasers, being the horse, the etched silver and the artist-curator double role; never Omani customs. Three paths: sand (desert sand, footprints, dark passage), chime (chimes, low notes, lasers), horse (being the horse, etching, artist and curator).",
+ "them": {
+  "avatar": "oman",
+  "name": {
+   "en": "Oman",
+   "it": "Oman",
+   "hy": "Օման"
+  },
+  "voice": 3,
+  "rate": 0.92
+ },
+ "where": {
+  "en": "Outside the Oman Pavilion, where the sand stops",
+  "it": "Davanti al Padiglione Oman, dove finisce la sabbia",
+  "hy": "Օմանի տաղավարի դիմաց՝ այնտեղ, ուր ավազն ավարտվում է"
+ },
+ "likes": {
+  "flatter": 1,
+  "needle": -1,
+  "dazzle": 0,
+  "level": 1
+ },
+ "favours": {
+  "zadik": 0,
+  "aram": 1
+ },
+ "crowd": [
+  "tourist",
+  "tourist",
+  "tourist",
+  "tourist",
+  "influencer",
+  "influencer",
+  "influencer",
+  "critic",
+  "student",
+  "student",
+  "collector",
+  "curator"
+ ],
+ "paths": [
+  {
+   "id": "sand",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Shh. Step softly. You're not on Venice now, but on Oman.",
+      "it": "Shh. Passo leggero. Non siete più su Venezia, ma sull'Oman.",
+      "hy": "Շշ։ Մեղմ քայլեք։ Հիմա ոչ թե Վենետիկի, այլ Օմանի վրա եք։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We've got Venetian dust on our shoes.",
+      "it": "Abbiamo polvere veneziana sulle scarpe.",
+      "hy": "Կոշիկներներիս վենետիկյան փոշի կա։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "The sand… forgives. Mostly.",
+      "it": "La sabbia… perdona. Quasi sempre.",
+      "hy": "Ավազը… ներում է։ Հիմնականում։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The desert sand",
+      "it": "La sabbia del deserto",
+      "hy": "Անապատի ավազը"
+     },
+     "them": {
+      "en": "Real sand, from an Omani desert. Not a gesture, but a ground.",
+      "it": "Sabbia vera, da un deserto dell'Oman. Non un gesto, ma un terreno.",
+      "hy": "Իսկական ավազ՝ Օմանի անապատից։ Ոչ թե ժեստ, այլ հող։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice's only beach is indoors, and it's yours.",
+         "it": "L'unica spiaggia di Venezia è al chiuso, ed è vostra.",
+         "hy": "Վենետիկի միակ լողափը փակ տարածքում է, ու ձերն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not a beach, but… yes. Thank you. No towels, please.",
+         "it": "Non una spiaggia, ma… sì. Grazie. Niente asciugamani, prego.",
+         "hy": "Ոչ թե լողափ, այլ… այո։ Շնորհակալ եմ։ Առանց սրբիչների, խնդրում եմ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll leave the deckchairs outside.",
+         "it": "Le sdraio le lasciamo fuori.",
+         "hy": "Շեզլոնգները դրսում կթողնենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely sand. Very golden.",
+         "it": "Bella sabbia. Molto dorata.",
+         "hy": "Գեղեցիկ ավազ է։ Շատ ոսկեգույն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not golden, but… sand-coloured. It's honest.",
+         "it": "Non dorata, ma… color sabbia. È onesta.",
+         "hy": "Ոչ թե ոսկեգույն, այլ… ավազագույն։ Ազնիվ է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Shipping sand to Venice. Like bringing water to the lagoon.",
+         "it": "Spedire sabbia a Venezia. Come portare acqua in laguna.",
+         "hy": "Ավազ ուղարկել Վենետիկ։ Ծովածոց ջուր տանելու պես է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not water, but ground. Venice is short of ground.",
+         "it": "Non acqua, ma terra. A Venezia la terra manca.",
+         "hy": "Ոչ թե ջուր, այլ հող։ Վենետիկում հողը պակաս է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Fair. Very fair.",
+         "it": "Giusto. Giustissimo.",
+         "hy": "Արդարացի է։ Շատ արդարացի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Did customs check every grain?",
+         "it": "La dogana ha controllato ogni granello?",
+         "hy": "Մաքսատունը ամեն հատիկ ստուգե՞ց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not every grain, but… many. Please don't ask.",
+         "it": "Non ogni granello, ma… molti. Non chiedete, per favore.",
+         "hy": "Ոչ ամեն հատիկ, բայց… շատերը։ Խնդրում եմ, մի հարցրեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice was born on islands of sand and mud. You brought it a cousin.",
+         "it": "Venezia è nata su isole di sabbia e fango. Voi le avete portato una cugina.",
+         "hy": "Վենետիկը ծնվել է ավազի ու ցեխի կղզիների վրա։ Դուք նրան զարմիկ բերեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not a cousin, but… a guest. Yes.",
+         "it": "Non una cugina, ma… un'ospite. Sì.",
+         "hy": "Ոչ թե զարմիկ, այլ… հյուր։ Այո։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Venice loves a guest.",
+         "it": "Venezia ama gli ospiti.",
+         "hy": "Վենետիկը հյուրեր է սիրում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Geologically, every grain of sand is a tiny mountain.",
+         "it": "Geologicamente, ogni granello di sabbia è una piccola montagna.",
+         "hy": "Երկրաբանորեն ամեն ավազահատիկ փոքրիկ սար է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not a mountain, but a grain. Let it be small.",
+         "it": "Non una montagna, ma un granello. Lasciatelo piccolo.",
+         "hy": "Ոչ թե սար, այլ հատիկ։ Թողեք՝ փոքր մնա։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I stood on it and my shoulders dropped.",
+         "it": "Guarda. Ci sono salito e mi si sono sciolte le spalle.",
+         "hy": "Նայեք։ Վրան կանգնեցի ու ուսերս իջան։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not tired, but… arrived. That's the sand.",
+         "it": "Non stanchezza, ma… arrivo. È la sabbia.",
+         "hy": "Ոչ թե հոգնածություն, այլ… տեղ հասնել։ Ավազն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster does the opposite.",
+         "it": "Il gesso fa il contrario.",
+         "hy": "Գիպսը հակառակն է անում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "It got in my shoes.",
+         "it": "Mi è entrata nelle scarpe.",
+         "hy": "Կոշիկներիս մեջ մտավ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not in your shoes, but… with you. A souvenir.",
+         "it": "Non nelle scarpe, ma… con voi. Un ricordo.",
+         "hy": "Ոչ թե կոշիկներիդ մեջ, այլ… ձեզ հետ։ Հուշանվեր։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Footprints",
+      "it": "Le impronte",
+      "hy": "Հետքերը"
+     },
+     "them": {
+      "en": "The sand records every passage. By evening, a map of everyone.",
+      "it": "La sabbia registra ogni passaggio. A sera, una mappa di tutti.",
+      "hy": "Ավազը գրանցում է ամեն անցում։ Երեկոյան՝ բոլորի քարտեզը։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The best guestbook in Venice. Nobody has to sign.",
+         "it": "Il miglior libro degli ospiti di Venezia. Nessuno deve firmare.",
+         "hy": "Վենետիկի լավագույն հյուրերի գիրքը։ Ոչ ոք ստորագրելու կարիք չունի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not a guestbook, but… yes. A guestbook.",
+         "it": "Non un libro degli ospiti, ma… sì. Un libro degli ospiti.",
+         "hy": "Ոչ թե հյուրերի գիրք, այլ… այո։ Հյուրերի գիրք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours is plaster dust on the floor.",
+         "it": "Il nostro è la polvere di gesso sul pavimento.",
+         "hy": "Մերը հատակի գիպսի փոշին է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What a perfectly smooth floor.",
+         "it": "Che pavimento perfettamente liscio.",
+         "hy": "Ի՜նչ կատարյալ հարթ հատակ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not perfect, but… patient. Wait an hour.",
+         "it": "Non perfetto, ma… paziente. Aspettate un'ora.",
+         "hy": "Ոչ թե կատարյալ, այլ… համբերատար։ Մի ժամ սպասեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "By evening it's mostly influencer footprints.",
+         "it": "A sera sono soprattutto impronte di influencer.",
+         "hy": "Երեկոյան հիմնականում ինֆլուենսերների հետքեր են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not mostly, but… often. They stand very still.",
+         "it": "Non soprattutto, ma… spesso. Stanno fermissimi.",
+         "hy": "Ոչ թե հիմնականում, այլ… հաճախ։ Շատ անշարժ են կանգնում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "For the photo.",
+         "it": "Per la foto.",
+         "hy": "Լուսանկարի համար։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Our walkers would wreck it in a minute.",
+         "it": "I nostri camminatori la distruggerebbero in un minuto.",
+         "hy": "Մեր քայլողները մի րոպեում կավերեին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not wreck, but… write. Heavily.",
+         "it": "Non distruggere, ma… scrivere. Pesantemente.",
+         "hy": "Ոչ թե ավերել, այլ… գրել։ Ծանր ձեռքով։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The Laetoli footprints are 3.6 million years old. Yours last till closing.",
+         "it": "Le impronte di Laetoli hanno 3,6 milioni di anni. Le vostre durano fino alla chiusura.",
+         "hy": "Լաետոլիի հետքերը 3,6 միլիոն տարեկան են։ Ձերը տևում են մինչև փակվելը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not forever, but… today. Today is enough.",
+         "it": "Non per sempre, ma… oggi. Oggi basta.",
+         "hy": "Ոչ թե հավերժ, այլ… այսօր։ Այսօրը բավական է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Today is a lot.",
+         "it": "Oggi è tanto.",
+         "hy": "Այսօրը շատ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Richard Long made art by walking a line.",
+         "it": "Richard Long faceva arte camminando in linea.",
+         "hy": "Ռիչարդ Լոնգը արվեստ էր ստեղծում՝ գծով քայլելով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not one line, but… everyone's lines. Tangled.",
+         "it": "Non una linea, ma… le linee di tutti. Aggrovigliate.",
+         "hy": "Ոչ թե մեկ գիծ, այլ… բոլորի գծերը։ Խճճված։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? I looked back at my own footprints. Strange.",
+         "it": "Sinceramente? Mi sono voltato a guardare le mie impronte. Strano.",
+         "hy": "Անկեղծ ասա՞ծ։ Ետ նայեցի իմ հետքերին։ Տարօրինակ էր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not strange, but… rare. Most people don't look back.",
+         "it": "Non strano, ma… raro. Quasi nessuno si volta.",
+         "hy": "Ոչ թե տարօրինակ, այլ… հազվադեպ։ Շատերը ետ չեն նայում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We carry things. We have to.",
+         "it": "Noi portiamo cose. Dobbiamo voltarci.",
+         "hy": "Մենք բեռ ենք տանում։ Ստիպված ենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Someone stepped on my footprint.",
+         "it": "Qualcuno ha calpestato la mia impronta.",
+         "hy": "Ինչ-որ մեկը ոտք դրեց իմ հետքին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not on yours, but… beside yours. Company.",
+         "it": "Non sulla vostra, ma… accanto. Compagnia.",
+         "hy": "Ոչ թե ձերի վրա, այլ… կողքին։ Ընկերակցություն։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The dark passage",
+      "it": "Il passaggio buio",
+      "hy": "Մութ անցումը"
+     },
+     "them": {
+      "en": "You enter through a narrow, dim passage. Not to hide, but to arrive.",
+      "it": "Si entra da un passaggio stretto e buio. Non per nascondersi, ma per arrivare.",
+      "hy": "Մտնում եք նեղ, կիսամութ անցումով։ Ոչ թե թաքնվելու, այլ հասնելու համար։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The best entrance in the Arsenale. We forgot the queue.",
+         "it": "L'ingresso più bello dell'Arsenale. Ci siamo dimenticati la coda.",
+         "hy": "Արսենալեի ամենագեղեցիկ մուտքը։ Հերթը մոռացանք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not forgot, but… left it outside.",
+         "it": "Non dimenticata, ma… lasciata fuori.",
+         "hy": "Ոչ թե մոռացաք, այլ… դրսում թողեցիք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It's still there. Waiting.",
+         "it": "È ancora lì. Che aspetta.",
+         "hy": "Դեռ այնտեղ է։ Սպասում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Very atmospheric corridor.",
+         "it": "Corridoio molto suggestivo.",
+         "hy": "Շատ մթնոլորտային միջանցք է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not atmospheric, but… necessary. Eyes need time.",
+         "it": "Non suggestivo, ma… necessario. Gli occhi hanno bisogno di tempo.",
+         "hy": "Ոչ թե մթնոլորտային, այլ… անհրաժեշտ։ Աչքերին ժամանակ է պետք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A dark passage, then a ceiling that rings. Very haunted house.",
+         "it": "Un passaggio buio, poi un soffitto che suona. Molto casa stregata.",
+         "hy": "Մութ անցում, հետո զնգացող առաստաղ։ Շատ ուրվականներով տուն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not haunted, but… attentive. The ceiling is shy.",
+         "it": "Non stregata, ma… attenta. Il soffitto è timido.",
+         "hy": "Ոչ թե ուրվականներով, այլ… ուշադիր։ Առաստաղն ամաչկոտ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Shy, but nosy.",
+         "it": "Timido, ma curioso.",
+         "hy": "Ամաչկոտ, բայց հետաքրքրասեր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I bumped my head.",
+         "it": "Ho sbattuto la testa.",
+         "hy": "Գլուխս խփեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not your head, but… your hurry.",
+         "it": "Non la testa, ma… la fretta.",
+         "hy": "Ոչ թե գլուխը, այլ… շտապողականությունը։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice's calli squeeze you, then a campo opens. You built a calle.",
+         "it": "A Venezia le calli ti stringono, poi si apre un campo. Avete costruito una calle.",
+         "hy": "Վենետիկում նրբանցքները սեղմում են, հետո բացվում է հրապարակը։ Դուք նրբանցք եք կառուցել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not a calle, but… yes. A calle to the desert.",
+         "it": "Non una calle, ma… sì. Una calle verso il deserto.",
+         "hy": "Ոչ թե նրբանցք, այլ… այո։ Նրբանցք դեպի անապատ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Best route in Venice.",
+         "it": "Il percorso più bello di Venezia.",
+         "hy": "Վենետիկի լավագույն երթուղին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "In anthropology, the threshold is a liminal space…",
+         "it": "In antropologia, la soglia è uno spazio liminale…",
+         "hy": "Մարդաբանության մեջ շեմը սահմանային տարածք է…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not liminal, but… dark. Mind the step.",
+         "it": "Non liminale, ma… buio. Attenti al gradino.",
+         "hy": "Ոչ թե սահմանային, այլ… մութ։ Զգույշ՝ աստիճան։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Coming out of the dark, the silver almost hurt. In a good way.",
+         "it": "Guarda. Uscendo dal buio, l'argento quasi faceva male. In senso buono.",
+         "hy": "Նայեք։ Մթությունից դուրս գալիս արծաթը գրեթե ցավեցնում էր։ Լավ իմաստով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not hurt, but… woke you. Yes.",
+         "it": "Non male, ma… vi ha svegliati. Sì.",
+         "hy": "Ոչ թե ցավեցրեց, այլ… արթնացրեց։ Այո։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We were awake. Now more so.",
+         "it": "Eravamo svegli. Ora di più.",
+         "hy": "Արթուն էինք։ Հիմա՝ ավելի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The corridor made me nervous.",
+         "it": "Il corridoio mi ha messo ansia.",
+         "hy": "Միջանցքն ինձ անհանգստացրեց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not nervous, but… careful. That's welcome.",
+         "it": "Non ansia, ma… cautela. Ben venga.",
+         "hy": "Ոչ թե անհանգստություն, այլ… զգուշություն։ Բարի է։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back at closing. The sand is quiet then. You can be the horse.",
+     "it": "Tornate all'ora di chiusura. La sabbia è quieta. Potete fare il cavallo.",
+     "hy": "Եկեք փակվելու ժամին։ Ավազն այդ ժամին լուռ է։ Կարող եք ձի լինել։"
+    },
+    "room": {
+     "en": "The crowd is yours. Not lost, but… lent.",
+     "it": "Il pubblico è vostro. Non perso, ma… prestato.",
+     "hy": "Ամբոխը ձերն է։ Ոչ թե կորցրած, այլ… փոխ տրված։"
+    },
+    "friends": {
+     "en": "You lost. Not badly, but… softly. Come again.",
+     "it": "Avete perso. Non male, ma… piano. Tornate.",
+     "hy": "Պարտվեցիք։ Ոչ թե վատ, այլ… մեղմ։ Նորից եկեք։"
+    },
+    "cold": {
+     "en": "Not a goodbye, but… yes. Goodbye.",
+     "it": "Non un addio, ma… sì. Arrivederci.",
+     "hy": "Ոչ թե հրաժեշտ, այլ… այո։ Ցտեսություն։"
+    },
+    "lost": {
+     "en": "The sand keeps everyone's footprints. Not yours, today.",
+     "it": "La sabbia tiene le impronte di tutti. Non le vostre, oggi.",
+     "hy": "Ավազը պահում է բոլորի հետքերը։ Ոչ ձերը՝ այսօր։"
+    },
+    "draw": {
+     "en": "A draw. Not a tie, but… a balance.",
+     "it": "Pareggio. Non un pari, ma… un equilibrio.",
+     "hy": "Ոչ-ոքի։ Ոչ թե հավասարություն, այլ… հավասարակշռություն։"
+    }
+   }
+  },
+  {
+   "id": "chime",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Shh. The ceiling heard you coming. From the water gate.",
+      "it": "Shh. Il soffitto vi ha sentiti arrivare. Dalla porta d'acqua.",
+      "hy": "Շշ։ Առաստաղը լսեց՝ ինչպես էիք գալիս։ Ջրային դարպասից։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We're not quiet walkers.",
+      "it": "Non camminiamo in silenzio.",
+      "hy": "Մենք լուռ չենք քայլում։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Not quiet, but… honest. The ceiling likes honest.",
+      "it": "Non in silenzio, ma… onesti. Al soffitto piace l'onestà.",
+      "hy": "Ոչ թե լուռ, այլ… ազնիվ։ Առաստաղն ազնիվներին է սիրում։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The chimes",
+      "it": "I rintocchi",
+      "hy": "Զնգոցները"
+     },
+     "them": {
+      "en": "Silver overhead. It sways and chimes when you move. Not a show, but an answer.",
+      "it": "Argento sopra la testa. Oscilla e suona quando vi muovete. Non uno spettacolo, ma una risposta.",
+      "hy": "Արծաթ՝ գլխավերևում։ Օրորվում ու զնգում է, երբ շարժվում եք։ Ոչ թե շոու, այլ պատասխան։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The politest ceiling in Venice. It answers everyone.",
+         "it": "Il soffitto più educato di Venezia. Risponde a tutti.",
+         "hy": "Վենետիկի ամենաքաղաքավարի առաստաղը։ Բոլորին պատասխանում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not polite, but… attentive. Thank you.",
+         "it": "Non educato, ma… attento. Grazie.",
+         "hy": "Ոչ թե քաղաքավարի, այլ… ուշադիր։ Շնորհակալ եմ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours just echoes.",
+         "it": "Il nostro fa solo eco.",
+         "hy": "Մերը միայն արձագանքում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Like a very fancy wind chime.",
+         "it": "Come uno scacciapensieri molto elegante.",
+         "hy": "Քամու շատ շքեղ զանգակների պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not a wind chime, but… a listener. There's no wind in here.",
+         "it": "Non uno scacciapensieri, ma… un ascoltatore. Qui dentro non c'è vento.",
+         "hy": "Ոչ թե քամու զանգակ, այլ… ունկնդիր։ Այստեղ քամի չկա։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "So sneaking through quietly is impossible.",
+         "it": "Quindi passare di soppiatto è impossibile.",
+         "hy": "Ուրեմն աննկատ անցնելն անհնար է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not impossible, but… noticed. Everything is noticed.",
+         "it": "Non impossibile, ma… notato. Tutto viene notato.",
+         "hy": "Ոչ թե անհնար, այլ… նկատելի։ Ամեն ինչ նկատվում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our kind of room.",
+         "it": "La stanza che fa per noi.",
+         "hy": "Մեր սենյակն է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Can I make it play a tune?",
+         "it": "Posso fargli suonare una canzone?",
+         "hy": "Կարո՞ղ եմ մի մեղեդի նվագել տալ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not a tune, but… a presence. Please stop jumping.",
+         "it": "Non una canzone, ma… una presenza. Smettete di saltare, per favore.",
+         "hy": "Ոչ թե մեղեդի, այլ… ներկայություն։ Խնդրում եմ, մի ցատկեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice ran on bells. The Marangona called the Arsenale to work.",
+         "it": "Venezia viveva di campane. La Marangona chiamava al lavoro l'Arsenale.",
+         "hy": "Վենետիկն ապրում էր զանգերով։ «Մարանգոնան» Արսենալեին աշխատանքի էր կանչում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not a summons, but… a reply. Ours answers you.",
+         "it": "Non una chiamata, ma… una risposta. La nostra vi risponde.",
+         "hy": "Ոչ թե կանչ, այլ… պատասխան։ Մերը ձեզ է պատասխանում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The Marangona never did.",
+         "it": "La Marangona non l'ha mai fatto.",
+         "hy": "«Մարանգոնան» երբեք չէր պատասխանում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Like a gamelan, all those shimmering overtones…",
+         "it": "Come un gamelan, tutti quegli armonici che luccicano…",
+         "hy": "Գամելանի պես՝ այդ փայլող բոլոր օբերտոնները…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not a gamelan, but silver. Please don't compare.",
+         "it": "Non un gamelan, ma argento. Non fate paragoni, per favore.",
+         "hy": "Ոչ թե գամելան, այլ արծաթ։ Խնդրում եմ, մի համեմատեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I stood still and it went quiet. I breathed and it rang.",
+         "it": "Guarda. Sono rimasto fermo e si è zittito. Ho respirato e ha suonato.",
+         "hy": "Նայեք։ Անշարժ կանգնեցի ու լռեց։ Շունչ քաշեցի ու զնգաց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not magic, but… attention. Yours and its.",
+         "it": "Non magia, ma… attenzione. La vostra e la sua.",
+         "hy": "Ոչ թե կախարդանք, այլ… ուշադրություն։ Ձերն ու իրենը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Nice ceiling.",
+         "it": "Bel soffitto.",
+         "hy": "Լավ առաստաղ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The jingling got on my nerves.",
+         "it": "Quel tintinnio mi dava sui nervi.",
+         "hy": "Զնգզնգոցը նյարդերիս էր ազդում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not your nerves, but… your hurry again.",
+         "it": "Non i nervi, ma… di nuovo la fretta.",
+         "hy": "Ոչ թե նյարդերին, այլ… նորից շտապողականությանը։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The low notes",
+      "it": "Le note basse",
+      "hy": "Ցածր նոտաները"
+     },
+     "them": {
+      "en": "Deep tones in the middle, lighter at the edges. Everyone drifts to the centre.",
+      "it": "Toni profondi al centro, più leggeri ai bordi. Tutti scivolano verso il centro.",
+      "hy": "Խորը հնչյուններ՝ մեջտեղում, թեթևները՝ եզրերին։ Բոլորը դեպի կենտրոն են սահում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best bass in the Arsenale. Better than the parties.",
+         "it": "I bassi migliori dell'Arsenale. Meglio delle feste.",
+         "hy": "Արսենալեի լավագույն բասը։ Երեկույթներից լավ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not bass, but… depth. But yes. Thank you.",
+         "it": "Non bassi, ma… profondità. Ma sì. Grazie.",
+         "hy": "Ոչ թե բաս, այլ… խորություն։ Բայց այո։ Շնորհակալ եմ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our mics loved it.",
+         "it": "I nostri microfoni l'hanno adorato.",
+         "hy": "Մեր խոսափողները հիացած էին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The edges sound pretty too.",
+         "it": "Anche i bordi suonano carini.",
+         "hy": "Եզրերն էլ են սիրուն հնչում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not pretty, but… light. Nobody stays at the edges.",
+         "it": "Non carini, ma… leggeri. Ai bordi non resta nessuno.",
+         "hy": "Ոչ թե սիրուն, այլ… թեթև։ Եզրերում ոչ ոք չի մնում։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Everyone in the middle for the bass. Like any nightclub.",
+         "it": "Tutti in mezzo per i bassi. Come in qualsiasi discoteca.",
+         "hy": "Բոլորը մեջտեղում՝ բասի համար։ Ինչպես ցանկացած գիշերային ակումբում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not a nightclub, but… yes. The same physics.",
+         "it": "Non una discoteca, ma… sì. La stessa fisica.",
+         "hy": "Ոչ թե ակումբ, այլ… այո։ Նույն ֆիզիկան է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Without the bouncer.",
+         "it": "Senza buttafuori.",
+         "hy": "Առանց թիկնապահի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The edges are basically the cheap seats.",
+         "it": "I bordi sono in pratica i posti economici.",
+         "hy": "Եզրերը փաստորեն էժան տեղերն են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not cheap, but… quiet. Some prefer them.",
+         "it": "Non economici, ma… quieti. C'è chi li preferisce.",
+         "hy": "Ոչ թե էժան, այլ… հանգիստ։ Ոմանք դրանք են նախընտրում։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Pythagoras found longer strings sing lower. Your centre is the long string.",
+         "it": "Pitagora scoprì che le corde più lunghe suonano più basse. Il vostro centro è la corda lunga.",
+         "hy": "Պյութագորասը պարզեց՝ երկար լարերն ավելի ցածր են հնչում։ Ձեր կենտրոնը երկար լարն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not a string, but a field. Pythagoras would stand in the middle.",
+         "it": "Non una corda, ma un campo. Pitagora starebbe in mezzo.",
+         "hy": "Ոչ թե լար, այլ դաշտ։ Պյութագորասը մեջտեղում կկանգներ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "With everyone else.",
+         "it": "Con tutti gli altri.",
+         "hy": "Բոլորի հետ միասին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Low frequencies are felt more than heard, acousticians say.",
+         "it": "Le basse frequenze si sentono col corpo più che con le orecchie, dicono gli acustici.",
+         "hy": "Ցածր հաճախականություններն ավելի շատ զգացվում են, քան լսվում, ասում են ակուստիկները։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not felt, but… shared. Stand in the middle and see.",
+         "it": "Non col corpo, ma… insieme. Mettetevi in mezzo e vedrete.",
+         "hy": "Ոչ թե զգացվում, այլ… կիսվում։ Կանգնեք մեջտեղում ու կտեսնեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? I stood in the middle and felt it in my chest.",
+         "it": "Sinceramente? Mi sono messo in mezzo e l'ho sentito nel petto.",
+         "hy": "Անկեղծ ասա՞ծ։ Կանգնեցի մեջտեղում ու կրծքովս զգացի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not in your chest, but… in your attention. Both.",
+         "it": "Non nel petto, ma… nell'attenzione. Tutti e due.",
+         "hy": "Ոչ թե կրծքով, այլ… ուշադրությամբ։ Երկուսով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Both, then.",
+         "it": "Tutti e due, allora.",
+         "hy": "Ուրեմն՝ երկուսով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I preferred the edges. Fewer people.",
+         "it": "Preferivo i bordi. Meno gente.",
+         "hy": "Եզրերն ավելի դուր եկան։ Ավելի քիչ մարդ կար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not fewer people, but… lonelier. As you like.",
+         "it": "Non meno gente, ma… più solitudine. Come preferite.",
+         "hy": "Ոչ թե քիչ մարդ, այլ… ավելի միայնակ։ Ինչպես կուզեք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The lasers",
+      "it": "I laser",
+      "hy": "Լազերները"
+     },
+     "them": {
+      "en": "Sensors see you. Motors move the silver. You weren't meant to know that.",
+      "it": "I sensori vi vedono. I motori muovono l'argento. Non avreste dovuto saperlo.",
+      "hy": "Սենսորները ձեզ տեսնում են։ Շարժիչները շարժում են արծաթը։ Դուք չպետք է դա իմանայիք։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We didn't notice the tech at all. That's a compliment.",
+         "it": "La tecnologia non l'abbiamo proprio notata. È un complimento.",
+         "hy": "Տեխնիկան բոլորովին չնկատեցինք։ Սա հաճոյախոսություն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not a compliment, but… the highest one. Thank you.",
+         "it": "Non un complimento, ma… il più alto. Grazie.",
+         "hy": "Ոչ թե հաճոյախոսություն, այլ… ամենաբարձրը։ Շնորհակալ եմ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Well, we noticed one cable. Habit.",
+         "it": "Be', un cavo l'abbiamo visto. Deformazione professionale.",
+         "hy": "Դե, մի մալուխ նկատեցինք։ Սովորություն է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Such clever technology!",
+         "it": "Che tecnologia intelligente!",
+         "hy": "Ի՜նչ խելացի տեխնոլոգիա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not clever, but… hidden. Please don't look for the wires.",
+         "it": "Non intelligente, ma… nascosta. Per favore, non cercate i fili.",
+         "hy": "Ոչ թե խելացի, այլ… թաքնված։ Խնդրում եմ, լարերը մի փնտրեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "So it's not magic. It's motors.",
+         "it": "Quindi non è magia. Sono motori.",
+         "hy": "Ուրեմն կախարդանք չէ։ Շարժիչներ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not motors, but… yes, motors. Small ones. Very gentle.",
+         "it": "Non motori, ma… sì, motori. Piccoli. Delicatissimi.",
+         "hy": "Ոչ թե շարժիչներ, այլ… այո, շարժիչներ։ Փոքրիկ։ Շատ նուրբ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours are students. Also gentle.",
+         "it": "I nostri sono studenti. Delicati anche loro.",
+         "hy": "Մերոնք ուսանողներն են։ Նրանք էլ են նուրբ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What happens if the lasers break?",
+         "it": "E se i laser si rompono?",
+         "hy": "Իսկ եթե լազերները փչանա՞ն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not break, but… pause. Like everyone. Please don't test it.",
+         "it": "Non si rompono, ma… si fermano. Come tutti. Non provateci, per favore.",
+         "hy": "Ոչ թե փչանան, այլ… դադար առնեն։ Ինչպես բոլորը։ Խնդրում եմ, մի ստուգեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venetian theatres hid their machines under the stage. You hid yours in the ceiling.",
+         "it": "I teatri veneziani nascondevano le macchine sotto il palco. Voi nel soffitto.",
+         "hy": "Վենետիկյան թատրոնները մեքենաները բեմի տակ էին թաքցնում։ Դուք՝ առաստաղում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not a stage, but… a ceiling. Same secret, better manners.",
+         "it": "Non un palco, ma… un soffitto. Stesso segreto, maniere migliori.",
+         "hy": "Ոչ թե բեմ, այլ… առաստաղ։ Նույն գաղտնիքը, ավելի լավ բարեկրթությամբ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "No trapdoors?",
+         "it": "Niente botole?",
+         "hy": "Առանց գաղտնադռների՞։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Cybernetic art: Nicolas Schöffer, the sixties…",
+         "it": "Arte cibernetica: Nicolas Schöffer, gli anni Sessanta…",
+         "hy": "Կիբեռնետիկ արվեստ՝ Նիկոլա Շյոֆեր, վաթսունականներ…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not cybernetic, but… silver. Please, no diagrams.",
+         "it": "Non cibernetica, ma… argento. Per favore, niente diagrammi.",
+         "hy": "Ոչ թե կիբեռնետիկ, այլ… արծաթ։ Խնդրում եմ, առանց դիագրամների։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? Knowing about the motors made me like it more.",
+         "it": "Sinceramente? Sapere dei motori me l'ha fatto piacere di più.",
+         "hy": "Անկեղծ ասա՞ծ։ Շարժիչների մասին իմանալուց հետո ավելի դուր եկավ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not more, but… differently. I'll accept that.",
+         "it": "Non di più, ma… diversamente. Lo accetto.",
+         "hy": "Ոչ թե ավելի, այլ… այլ կերպ։ Ընդունում եմ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We like a good motor.",
+         "it": "A noi piace un buon motore.",
+         "hy": "Մենք լավ շարժիչ սիրում ենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I'd rather not have known.",
+         "it": "Avrei preferito non saperlo.",
+         "hy": "Կնախընտրեի չիմանալ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not knowing, but… now knowing. Forget it softly.",
+         "it": "Non saperlo, ma… ora lo sapete. Dimenticatelo piano.",
+         "hy": "Չիմանալ… բայց հիմա գիտեք։ Մեղմ մոռացեք։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back at closing. I'll let the ceiling ring for you.",
+     "it": "Tornate a fine giornata. Farò suonare il soffitto per voi.",
+     "hy": "Եկեք օրվա վերջում։ Առաստաղը ձեզ համար կզնգա։"
+    },
+    "room": {
+     "en": "The crowd is yours. The ceiling is very still now.",
+     "it": "Il pubblico è vostro. Il soffitto adesso è immobile.",
+     "hy": "Ամբոխը ձերն է։ Առաստաղը հիմա շատ անշարժ է։"
+    },
+    "friends": {
+     "en": "You lost. But the ceiling chimed for you. Once.",
+     "it": "Avete perso. Ma il soffitto ha suonato per voi. Una volta.",
+     "hy": "Պարտվեցիք։ Բայց առաստաղը ձեզ համար զնգաց։ Մեկ անգամ։"
+    },
+    "cold": {
+     "en": "No chime. Not this time.",
+     "it": "Nessun rintocco. Non stavolta.",
+     "hy": "Ոչ մի զնգոց։ Ոչ այս անգամ։"
+    },
+    "lost": {
+     "en": "Everyone under the silver. The ceiling sings. Not for you.",
+     "it": "Tutti sotto l'argento. Il soffitto canta. Non per voi.",
+     "hy": "Բոլորն արծաթի տակ են։ Առաստաղը երգում է։ Ոչ ձեզ համար։"
+    },
+    "draw": {
+     "en": "A draw. The ceiling hums, undecided.",
+     "it": "Pareggio. Il soffitto ronza, indeciso.",
+     "hy": "Ոչ-ոքի։ Առաստաղը մռմռում է՝ անվճռական։"
+    }
+   }
+  },
+  {
+   "id": "horse",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Welcome. Here you are not the visitor, but the horse.",
+      "it": "Benvenuti. Qui non siete i visitatori, ma il cavallo.",
+      "hy": "Բարի գալուստ։ Այստեղ դուք ոչ թե այցելու եք, այլ ձին։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We've been called worse.",
+      "it": "Ci hanno chiamati in modi peggiori.",
+      "hy": "Մեզ ավելի վատ բաներ են ասել։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Not worse, but… adorned. Step in.",
+      "it": "Non peggio, ma… adornati. Entrate.",
+      "hy": "Ոչ թե վատ, այլ… զարդարված։ Ներս եկեք։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "Being the horse",
+      "it": "Fare il cavallo",
+      "hy": "Ձի լինելը"
+     },
+     "them": {
+      "en": "The silver comes from jewellery made for horses. Here, the visitor wears it.",
+      "it": "L'argento viene da gioielli fatti per i cavalli. Qui lo indossa il visitatore.",
+      "hy": "Արծաթը ձիերի համար պատրաստված զարդերից է։ Այստեղ այն կրում է այցելուն։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best accessory in Venice. And we didn't have to buy it.",
+         "it": "L'accessorio più bello di Venezia. E non abbiamo dovuto comprarlo.",
+         "hy": "Վենետիկի լավագույն աքսեսուարը։ Ու գնելու կարիք չեղավ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not buy, but… receive. That's the point.",
+         "it": "Non comprarlo, ma… riceverlo. È questo il punto.",
+         "hy": "Ոչ թե գնել, այլ… ստանալ։ Իմաստը դա է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll wear it on the walk.",
+         "it": "Lo porteremo alla passeggiata.",
+         "hy": "Զբոսանքին կկրենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely shiny decorations.",
+         "it": "Belle decorazioni luccicanti.",
+         "hy": "Գեղեցիկ փայլուն զարդեր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not decoration, but… recognition. The wall text says so. I wrote it.",
+         "it": "Non decorazione, ma… riconoscimento. Lo dice la didascalia. L'ho scritta io.",
+         "hy": "Ոչ թե զարդ, այլ… ճանաչում։ Պատի տեքստում է գրված։ Ես եմ գրել։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "So in the end, we're the horse.",
+         "it": "Quindi, alla fine, il cavallo siamo noi.",
+         "hy": "Ուրեմն, վերջիվերջո, ձին մենք ենք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not the horse, but… the one adorned. Yes. The horse.",
+         "it": "Non il cavallo, ma… chi viene adornato. Sì. Il cavallo.",
+         "hy": "Ոչ թե ձին, այլ… զարդարվողը։ Այո։ Ձին։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We've carried heavier.",
+         "it": "Abbiamo portato di peggio.",
+         "hy": "Ավելի ծանր բաներ ենք տարել։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Does the horse get a ticket too?",
+         "it": "Anche il cavallo paga il biglietto?",
+         "hy": "Ձին էլ տոմս է գնո՞ւմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not a ticket, but… dignity. Free.",
+         "it": "Non un biglietto, ma… dignità. Gratis.",
+         "hy": "Ոչ թե տոմս, այլ… արժանապատվություն։ Անվճար։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice's four famous horses stand on a façade. You've brought them riders.",
+         "it": "I quattro cavalli famosi di Venezia stanno su una facciata. Voi gli avete portato dei cavalieri.",
+         "hy": "Վենետիկի չորս հայտնի ձիերը ճակատի վրա են կանգնած։ Դուք նրանց հեծյալներ բերեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not riders, but… guests. Many guests.",
+         "it": "Non cavalieri, ma… ospiti. Tanti ospiti.",
+         "hy": "Ոչ թե հեծյալներ, այլ… հյուրեր։ Շատ հյուրեր։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours carry plaster.",
+         "it": "I nostri portano gesso.",
+         "hy": "Մերոնք գիպս են տանում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Adolf Loos wrote Ornament and Crime.",
+         "it": "Adolf Loos scrisse Ornamento e delitto.",
+         "hy": "Ադոլֆ Լոոսը գրել է «Զարդ և հանցագործություն»։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not crime, but… care. Loos never met a horse.",
+         "it": "Non delitto, ma… cura. Loos non ha mai conosciuto un cavallo.",
+         "hy": "Ոչ թե հանցագործություն, այլ… հոգատարություն։ Լոոսը ձիու հետ ծանոթ չէր։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? I felt… dressed up. In a good way.",
+         "it": "Sinceramente? Mi sono sentito… elegante. In senso buono.",
+         "hy": "Անկեղծ ասա՞ծ։ Ինձ… զարդարված զգացի։ Լավ իմաստով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not dressed up, but… seen. That's adornment.",
+         "it": "Non elegante, ma… visto. Questo è l'ornamento.",
+         "hy": "Ոչ թե զարդարված, այլ… տեսնված։ Դա է զարդը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Then thank you.",
+         "it": "Allora grazie.",
+         "hy": "Ուրեմն շնորհակալություն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I don't feel like a horse.",
+         "it": "Non mi sento un cavallo.",
+         "hy": "Ինձ ձի չեմ զգում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not a horse, but… worthy. Try again.",
+         "it": "Non un cavallo, ma… degno. Riprovate.",
+         "hy": "Ոչ թե ձի, այլ… արժանի։ Նորից փորձեք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The etching",
+      "it": "Le incisioni",
+      "hy": "Փորագրությունները"
+     },
+     "them": {
+      "en": "Students and young artists from a workshop in Muscat etched drawings into the metal.",
+      "it": "Studenti e giovani artisti di un laboratorio di Mascate hanno inciso disegni nel metallo.",
+      "hy": "Մասկատի արհեստանոցի ուսանողներն ու երիտասարդ արվեստագետները մետաղի վրա գծանկարներ են փորագրել։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Your students and ours should meet. Ours cast, yours etch.",
+         "it": "I vostri studenti e i nostri dovrebbero conoscersi. I nostri gettano, i vostri incidono.",
+         "hy": "Ձեր ու մեր ուսանողները պետք է ծանոթանան։ Մերոնք ձուլում են, ձերոնք՝ փորագրում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not meet, but… correspond. Yes. Please.",
+         "it": "Non conoscersi, ma… corrispondere. Sì. Per favore.",
+         "hy": "Ոչ թե ծանոթանան, այլ… նամակագրեն։ Այո։ Խնդրում եմ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll bring plaster.",
+         "it": "Portiamo il gesso.",
+         "hy": "Գիպս կբերենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Nice doodles.",
+         "it": "Begli scarabocchi.",
+         "hy": "Լավ խզբզանքներ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not doodles, but… drawings. Etched. Permanently.",
+         "it": "Non scarabocchi, ma… disegni. Incisi. Per sempre.",
+         "hy": "Ոչ թե խզբզանքներ, այլ… գծանկարներ։ Փորագրված։ Ընդմիշտ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Many hands, one ceiling. And one name on the wall.",
+         "it": "Tante mani, un soffitto. E un nome sul muro.",
+         "hy": "Շատ ձեռքեր, մեկ առաստաղ։ Ու պատին՝ մեկ անուն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not one name, but… one signature. Many hands.",
+         "it": "Non un nome, ma… una firma. Tante mani.",
+         "hy": "Ոչ թե մեկ անուն, այլ… մեկ ստորագրություն։ Շատ ձեռքեր։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Same at ours.",
+         "it": "Da noi uguale.",
+         "hy": "Մեզ մոտ էլ նույնն է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Can visitors add their own etching?",
+         "it": "I visitatori possono aggiungere la loro incisione?",
+         "hy": "Այցելուները կարո՞ղ են իրենց փորագրությունն ավելացնել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not add, but… look. Please put the key away.",
+         "it": "Non aggiungere, ma… guardare. Mettete via la chiave, per favore.",
+         "hy": "Ոչ թե ավելացնել, այլ… նայել։ Խնդրում եմ, բանալին հեռու դրեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venetian engravers printed the world's maps from copper. You etched drawings in silver.",
+         "it": "Gli incisori veneziani stampavano le mappe del mondo dal rame. Voi incidete disegni nell'argento.",
+         "hy": "Վենետիկցի փորագրողները աշխարհի քարտեզները պղնձից էին տպում։ Դուք գծանկարներ եք փորագրում արծաթի վրա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not maps, but… maps of hands. Yes.",
+         "it": "Non mappe, ma… mappe di mani. Sì.",
+         "hy": "Ոչ թե քարտեզներ, այլ… ձեռքերի քարտեզներ։ Այո։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Hand-drawn territory.",
+         "it": "Territorio disegnato a mano.",
+         "hy": "Ձեռքով գծված տարածք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Dürer engraved copper: the burin, the cross-hatching…",
+         "it": "Dürer incideva il rame: il bulino, il tratteggio incrociato…",
+         "hy": "Դյուրերը պղնձի վրա էր փորագրում՝ կտրիչ, խաչաձև գծիկներ…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not Dürer, but… students. Better, perhaps.",
+         "it": "Non Dürer, ma… studenti. Forse meglio.",
+         "hy": "Ոչ թե Դյուրեր, այլ… ուսանողներ։ Գուցե՝ ավելի լավ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I found one tiny drawing up there and stared for ages.",
+         "it": "Guarda. Ho trovato un disegnino lassù e l'ho fissato a lungo.",
+         "hy": "Նայեք։ Վերևում մի փոքրիկ գծանկար գտա ու երկար նայեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not stared, but… met someone. A student, far away.",
+         "it": "Non fissato, ma… avete conosciuto qualcuno. Uno studente, lontano.",
+         "hy": "Ոչ թե նայեցիք, այլ… մեկին հանդիպեցիք։ Մի ուսանողի՝ հեռվում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Tell them hello.",
+         "it": "Salutatelo da parte nostra.",
+         "hy": "Մեր բարևը փոխանցեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I couldn't see the etchings from below.",
+         "it": "Da sotto le incisioni non si vedevano.",
+         "hy": "Ներքևից փորագրությունները չէի տեսնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not see, but… sense. Some things stay above.",
+         "it": "Non vederle, ma… intuirle. Certe cose restano in alto.",
+         "hy": "Ոչ թե տեսնել, այլ… զգալ։ Որոշ բաներ վերևում են մնում։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Artist and curator",
+      "it": "Artista e curatore",
+      "hy": "Արվեստագետ և համադրող"
+     },
+     "them": {
+      "en": "I made the work. I also curated it. Not a conflict, but a conversation.",
+      "it": "Ho fatto l'opera. L'ho anche curata. Non un conflitto, ma una conversazione.",
+      "hy": "Ես եմ ստեղծել գործը։ Ես էլ համադրել եմ։ Ոչ թե հակասություն, այլ զրույց։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only pavilion with no artist-curator rows. Efficient.",
+         "it": "L'unico padiglione senza liti tra artista e curatore. Efficiente.",
+         "hy": "Միակ տաղավարը՝ առանց արվեստագետ-համադրող վեճերի։ Արդյունավետ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not efficient, but… quiet. Mostly.",
+         "it": "Non efficiente, ma… tranquillo. Quasi sempre.",
+         "hy": "Ոչ թե արդյունավետ, այլ… հանգիստ։ Հիմնականում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Mostly?",
+         "it": "Quasi?",
+         "hy": "Հիմնականո՞ւմ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Two jobs! You must be so busy.",
+         "it": "Due lavori! Sarete impegnatissimo.",
+         "hy": "Երկու աշխատա՜նք։ Երևի շատ զբաղված եք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not busy, but… double. Like the chimes.",
+         "it": "Non impegnato, ma… doppio. Come i rintocchi.",
+         "hy": "Ոչ թե զբաղված, այլ… կրկնակի։ Զնգոցների պես։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "So if the hang's wrong, who gets the blame?",
+         "it": "Quindi se l'allestimento è sbagliato, di chi è la colpa?",
+         "hy": "Ուրեմն եթե տեղադրումը սխալ է, ո՞վ է մեղավոր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not blame, but… discuss. With myself. Aloud, at night.",
+         "it": "Non colpa, ma… discussione. Con me stesso. Ad alta voce, di notte.",
+         "hy": "Ոչ թե մեղք, այլ… քննարկում։ Ինքս ինձ հետ։ Բարձրաձայն, գիշերը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Who wins?",
+         "it": "E chi vince?",
+         "hy": "Ո՞վ է հաղթում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Did the curator approve the artist's budget?",
+         "it": "Il curatore ha approvato il budget dell'artista?",
+         "hy": "Համադրողը հաստատե՞ց արվեստագետի բյուջեն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not approved, but… sighed. Next question.",
+         "it": "Non approvato, ma… sospirato. Prossima domanda.",
+         "hy": "Ոչ թե հաստատեց, այլ… հառաչեց։ Հաջորդ հարցը։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Palladio built villas, then wrote the book on them. Venice loves a double role.",
+         "it": "Palladio costruiva ville, poi scriveva il libro su di esse. Venezia ama i doppi ruoli.",
+         "hy": "Պալլադիոն վիլլաներ էր կառուցում, հետո դրանց մասին գիրք գրում։ Վենետիկը կրկնակի դերեր է սիրում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not a book, but… a wall text. Yes. I wrote that too.",
+         "it": "Non un libro, ma… una didascalia. Sì. Ho scritto anche quella.",
+         "hy": "Ոչ թե գիրք, այլ… պատի տեքստ։ Այո։ Այն էլ եմ ես գրել։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Of course you did.",
+         "it": "Ma certo.",
+         "hy": "Իհարկե։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The death of the author, Barthes…",
+         "it": "La morte dell'autore, Barthes…",
+         "hy": "Հեղինակի մահը, Բարթ…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not dead, but… double-booked.",
+         "it": "Non morto, ma… impegnato due volte.",
+         "hy": "Ոչ թե մեռած, այլ… կրկնակի զբաղված։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? We do everything ourselves too. Cast, carry, film.",
+         "it": "Sinceramente? Anche noi facciamo tutto da soli. Gettare, portare, filmare.",
+         "hy": "Անկեղծ ասա՞ծ։ Մենք էլ ամեն ինչ ինքներս ենք անում։ Ձուլում, տանում, նկարահանում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not alone, but… together. Like me and me.",
+         "it": "Non da soli, ma… insieme. Come me e me.",
+         "hy": "Ոչ թե մենակ, այլ… միասին։ Ինչպես ես ու ես։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ha. Fair.",
+         "it": "Ah. Giusto.",
+         "hy": "Հա։ Արդարացի է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Isn't that a bit lonely?",
+         "it": "Non è un po' solitario?",
+         "hy": "Մի քիչ միայնակ չէ՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not lonely, but… quiet. I have the ceiling.",
+         "it": "Non solitario, ma… quieto. Ho il soffitto.",
+         "hy": "Ոչ թե միայնակ, այլ… հանգիստ։ Առաստաղն ունեմ։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "My curator will call you. Which is me. I'll call.",
+     "it": "Vi chiamerà il mio curatore. Cioè io. Vi chiamo.",
+     "hy": "Իմ համադրողը կզանգի ձեզ։ Այսինքն՝ ես։ Կզանգեմ։"
+    },
+    "room": {
+     "en": "The crowd is yours. The silver will wait for them.",
+     "it": "Il pubblico è vostro. L'argento li aspetterà.",
+     "hy": "Ամբոխը ձերն է։ Արծաթը նրանց կսպասի։"
+    },
+    "friends": {
+     "en": "You lost. But the silver suited you.",
+     "it": "Avete perso. Ma l'argento vi stava bene.",
+     "hy": "Պարտվեցիք։ Բայց արծաթը ձեզ սազում էր։"
+    },
+    "cold": {
+     "en": "Not rude, but… finished. Thank you.",
+     "it": "Non scortese, ma… finito. Grazie.",
+     "hy": "Ոչ թե կոպիտ, այլ… ավարտված։ Շնորհակալ եմ։"
+    },
+    "lost": {
+     "en": "Everyone adorned. Everyone mine. Not a spectacle, but a win.",
+     "it": "Tutti adornati. Tutti miei. Non uno spettacolo, ma una vittoria.",
+     "hy": "Բոլորը զարդարված են։ Բոլորն իմն են։ Ոչ թե շոու, այլ հաղթանակ։"
+    },
+    "draw": {
+     "en": "A draw. The artist and the curator agree, for once.",
+     "it": "Pareggio. L'artista e il curatore, per una volta, sono d'accordo.",
+     "hy": "Ոչ-ոքի։ Արվեստագետն ու համադրողը մեկ անգամ համաձայն են։"
+    }
+   }
+  }
+ ]
+}

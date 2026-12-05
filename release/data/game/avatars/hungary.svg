@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-hungary">
+<!-- Hungary, talk-shop avatar (inked, hand-drawn; faces left): the earnest, meandering breath researcher (a persona,
+     not the artist). A grey-blue lab coat with pencils in the pocket, silver hair in tufts round a bald crown, round
+     wire glasses, bushy white brows, and a length of silver ventilation duct held like a pet. Moving parts carry
+     the shared av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="hu-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="29" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-hungary .hu-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#hu-w)">
+  <!-- lab coat over a grey jumper -->
+  <path class="hu-p" d="M24 240c0-52 14-82 46-92h60c32 10 46 40 46 92z" fill="#e8ecef"/>
+  <path class="hu-p" d="M78 148l22 36 22-36z" fill="#7a8c99"/>
+  <path class="hu-p" d="M70 150l12 36-8 4 12 50M130 150l-12 36 8 4-12 50" fill="none"/>
+  <path class="hu-p" d="M120 206h22v20h-22z" fill="#d6dce1"/>
+  <path d="M126 206v-10M132 206v-12M138 206v-8" stroke="#1b1a17" stroke-width="2.2" stroke-linecap="round"/>
+  <g class="av-head">
+    <path class="hu-p" d="M86 126h28v28c-8 4-20 4-28 0z" fill="#dcb497"/>
+    <ellipse class="hu-p" cx="96" cy="94" rx="33" ry="41" fill="#ecc7a8"/>
+    <ellipse class="hu-p" cx="127" cy="98" rx="6" ry="9" fill="#dcb497"/>
+    <!-- silver tufts round a bald crown -->
+    <path class="hu-p" d="M62 86c-8-4-10-14-4-20 2 8 6 10 10 10-4 4-6 6-6 10zM120 66c10-4 20 2 22 12 4 2 6 8 2 12-4-2-6-2-10 0 0-8-6-16-14-24z" fill="#e8ecef"/>
+    <path d="M74 60c6-8 22-12 36-6" fill="none" stroke="#c9a88c" stroke-width="2" stroke-linecap="round"/>
+    <!-- round wire glasses -->
+    <circle cx="80" cy="92" r="9.5" fill="#fffcf5" fill-opacity=".35" stroke="#7a8c99" stroke-width="2.2"/>
+    <circle cx="103" cy="92" r="9.5" fill="#fffcf5" fill-opacity=".35" stroke="#7a8c99" stroke-width="2.2"/>
+    <path d="M89.5 91h4M112.5 91l14 3" stroke="#7a8c99" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="80" cy="93" r="3" fill="#2b2520"/><circle cx="103" cy="93" r="3.2" fill="#2b2520"/>
+    <path class="av-brow hu-p" d="M68 80c5-5 12-6 18-2l-2 5c-5-3-10-2-14 0z" fill="#f4f6f8"/>
+    <path class="av-brow hu-p" d="M92 77c7-4 14-3 19 2l-3 4c-4-3-9-4-14-2z" fill="#f4f6f8"/>
+    <path d="M90 100c-4 7-6 11-3 14 2 2 6 2 8 0" fill="none" stroke="#b98c6c" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a long, wondering "ahh" -->
+    <path class="av-mouth hu-p" d="M78 118c7 3 16 3 22 0-1 9-5 14-11 14s-10-5-11-14z" fill="#7a2f2a"/>
+    <path class="av-sweat" d="M56 70c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- a length of silver duct -->
+  <g class="av-arm">
+    <g class="hu-p" fill="#b8bec4">
+      <ellipse cx="60" cy="226" rx="12" ry="6"/><ellipse cx="58" cy="214" rx="12" ry="6"/><ellipse cx="58" cy="202" rx="12" ry="6"/>
+      <ellipse cx="61" cy="190" rx="12" ry="6" transform="rotate(-12 61 190)"/><ellipse cx="66" cy="179" rx="12" ry="6" transform="rotate(-24 66 179)"/>
+      <ellipse cx="74" cy="169" rx="12" ry="6" transform="rotate(-36 74 169)"/>
+    </g>
+    <ellipse cx="74" cy="169" rx="6" ry="2.6" transform="rotate(-36 74 169)" fill="#4b5862"/>
+    <path class="hu-p" d="M150 186c8 8 10 20 4 30l-60 4c-8-2-10-10-4-16l46-6c2-6 8-10 14-12z" fill="#e8ecef"/>
+    <path class="hu-p" d="M92 206c-8 0-12-6-10-12 3-5 10-5 14 0z" fill="#ecc7a8"/>
+  </g>
+</g>
+</svg>

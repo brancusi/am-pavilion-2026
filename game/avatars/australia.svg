@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-australia">
+<!-- Australia (conference of one's self), talk-shop avatar (inked, hand-drawn; faces left): the pavilion's artist as a
+     persona, calm and unhurried, eyes half-closed, asking you to sit. Dressed for the black box: a charcoal
+     work jacket flecked with the canvases' red, ochre and blue; a soft ochre beanie; a scarf striped like projected
+     light. One hand holds up a cassette of the analogue-tape soundscape. Moving parts carry the shared av-* classes:
+     av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="au-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="31" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-australia .au-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#au-w)">
+  <!-- charcoal work jacket, paint-flecked -->
+  <path class="au-p" d="M24 240c0-52 14-82 46-92h60c32 10 46 40 46 92z" fill="#2a2a33"/>
+  <path class="au-p" d="M76 150l24 44 24-44z" fill="#0d0d12"/>
+  <path class="au-p" d="M70 152l12 40-8 6 10 42M130 152l-12 40 8 6-10 42" fill="none"/>
+  <circle cx="52" cy="200" r="3" fill="#c8402b"/><circle cx="60" cy="214" r="2.2" fill="#e3b23c"/>
+  <circle cx="146" cy="222" r="2.6" fill="#3a6ea5"/><circle cx="138" cy="206" r="2" fill="#c8402b"/>
+  <!-- the scarf, striped like slow projected light -->
+  <path class="au-p" d="M72 146c16 10 40 10 56 0l4 14c-20 12-44 12-64 0z" fill="#e3b23c"/>
+  <path d="M82 154l4 8M96 157l2 8M110 156l-1 8" stroke="#c8402b" stroke-width="3" stroke-linecap="round"/>
+  <path class="au-p" d="M84 160l-6 46 14 2 4-44z" fill="#3a6ea5"/>
+  <path d="M82 178l12 2M80 192l12 2" stroke="#e3b23c" stroke-width="2.6"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="au-p" d="M86 124h28v24c-8 4-20 4-28 0z" fill="#c8946c"/>
+    <!-- face and ear -->
+    <ellipse class="au-p" cx="96" cy="94" rx="33" ry="40" fill="#dcaa80"/>
+    <ellipse class="au-p" cx="127" cy="98" rx="6" ry="9" fill="#c8946c"/>
+    <!-- grey at the temples, under the beanie -->
+    <path class="au-p" d="M124 70c6 4 8 12 6 20-4-6-6-10-10-12z" fill="#8d8a86"/>
+    <!-- the soft ochre beanie, folded brim -->
+    <path class="au-p" d="M62 74c-6-30 12-50 36-52 20-2 36 8 44 22 6 10 4 20-2 28z" fill="#e3b23c"/>
+    <path class="au-p" d="M58 72c10-6 24-8 40-8 18 0 32 2 42 8 2 4 0 10-2 12-12-6-26-8-40-8s-28 2-38 8c-2-4-3-8-2-12z" fill="#c99a2e"/>
+    <path d="M68 70v10M78 67v11M88 66v11M98 66v11M108 66v11M118 67v11M128 69v10" stroke="#a87e1f" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M86 40c6-4 16-6 24-2M80 52c10-6 26-8 40-2" fill="none" stroke="#c99a2e" stroke-width="2" stroke-linecap="round"/>
+    <!-- eyes half-closed, contemplative -->
+    <path d="M72 96c4 3 9 3 13 0M95 96c4 3 10 3 14 0" fill="none" stroke="#1b1a17" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M73 97c4 2 8 2 11 0M96 97c4 2 9 2 12 0" fill="none" stroke="#3a2a22" stroke-width="1.6"/>
+    <path class="av-brow au-p" d="M70 86c4-2 9-3 14-1l-1 3c-4-1-8-1-12 1z" fill="#6f6a66"/>
+    <path class="av-brow au-p" d="M94 84c5-2 11-1 15 1l-1 4c-4-2-9-2-13-1z" fill="#6f6a66"/>
+    <!-- nose -->
+    <path d="M88 100c-4 6-6 10-4 13 2 2 6 2 8 0" fill="none" stroke="#b07c58" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a slow, kind smile (opens when they talk) -->
+    <path class="av-mouth au-p" d="M76 118c8 4 18 4 26-1-2 8-7 12-13 12s-11-4-13-11z" fill="#7a2f2a"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M58 70c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up, holding a cassette of the tape soundscape -->
+  <g class="av-arm">
+    <path class="au-p" d="M152 184c10 6 14 18 10 30l-34 8c-8-2-10-10-4-16l22-6c0-8 2-14 6-16z" fill="#2a2a33"/>
+    <path class="au-p" d="M120 200c-6-2-8-8-4-12 4-4 10-2 12 2z" fill="#dcaa80"/>
+    <rect class="au-p" x="98" y="176" width="34" height="22" rx="2" fill="#0d0d12"/>
+    <rect x="103" y="181" width="24" height="7" rx="1" fill="#c8402b"/>
+    <circle cx="109" cy="192" r="2.6" fill="#f2efe6"/><circle cx="121" cy="192" r="2.6" fill="#f2efe6"/>
+  </g>
+</g>
+</svg>

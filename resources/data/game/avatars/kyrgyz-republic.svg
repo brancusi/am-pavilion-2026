@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-kyrgyz-republic">
+<!-- Kyrgyz Republic (Belek), talk-shop avatar (inked, hand-drawn; faces left): the hospitable sculptor who pours
+     water for everyone. Bald crown with bushy sides, big brows, a smudge of unfired clay on the cheek, a
+     Veronese-green shirt under an earth-coloured work apron streaked with clay; one hand up with a brimming glass.
+     Moving parts carry the shared av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="kg-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="61" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-kyrgyz-republic .kg-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#kg-w)">
+  <!-- broad shoulders, Veronese-green shirt -->
+  <path class="kg-p" d="M18 240c0-54 16-84 50-94h64c34 10 50 40 50 94z" fill="#3e6b5a"/>
+  <path class="kg-p" d="M80 146l20 22 20-22" fill="none"/>
+  <!-- the clay-streaked apron -->
+  <path class="kg-p" d="M60 240l6-62c10-6 22-8 34-8s24 2 34 8l6 62z" fill="#b08d6a"/>
+  <path class="kg-p" d="M68 178l-6-30M132 178l6-30" fill="none"/>
+  <path d="M78 196c6 4 10 2 14 6M104 212c4-2 10 0 12 4M84 224c4 2 8 0 10 4" fill="none" stroke="#8a6a4c" stroke-width="3" stroke-linecap="round"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="kg-p" d="M84 122h32v28c-10 4-22 4-32 0z" fill="#d6a47c"/>
+    <!-- face and ear -->
+    <ellipse class="kg-p" cx="96" cy="92" rx="35" ry="40" fill="#e6b68c"/>
+    <ellipse class="kg-p" cx="129" cy="96" rx="6" ry="9" fill="#d6a47c"/>
+    <!-- bald crown, bushy sides -->
+    <path class="kg-p" d="M118 64c12-2 20 8 18 22-2 8-4 10-8 10 2-10-2-22-10-32z" fill="#4a3a2e"/>
+    <path d="M78 58c8-4 18-4 26 0" fill="none" stroke="#fff3e2" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+    <!-- big expressive brows -->
+    <path class="av-brow kg-p" d="M66 78c6-6 14-7 20-3l-2 5c-6-3-11-2-16 2z" fill="#3a2e24"/>
+    <path class="av-brow kg-p" d="M94 74c7-4 16-3 21 2l-3 5c-5-4-11-4-17-2z" fill="#3a2e24"/>
+    <!-- eyes -->
+    <ellipse cx="78" cy="90" rx="3.6" ry="4.2" fill="#2b2520"/><ellipse cx="103" cy="89" rx="3.8" ry="4.4" fill="#2b2520"/>
+    <circle cx="77" cy="88.6" r="1.1" fill="#fffcf5"/><circle cx="102" cy="87.6" r="1.2" fill="#fffcf5"/>
+    <!-- nose -->
+    <path d="M88 94c-6 8-8 12-5 15 3 2 8 2 10 0" fill="none" stroke="#b07f58" stroke-width="2.6" stroke-linecap="round"/>
+    <!-- clay smudge on the cheek -->
+    <path d="M108 104c4-2 9-1 12 2" stroke="#b08d6a" stroke-width="4" stroke-linecap="round"/>
+    <!-- a broad, welcoming grin (opens when they talk) -->
+    <path class="av-mouth kg-p" d="M70 112c12 6 28 6 38-1-2 13-10 19-19 19s-17-6-19-18z" fill="#7a2f2a"/>
+    <path d="M73 114c10 3.6 23 3.6 32-.5" stroke="#fffcf5" stroke-width="3.2" stroke-linecap="round"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M54 62c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up, a brimming glass of water -->
+  <g class="av-arm">
+    <path class="kg-p" d="M162 176c10 6 16 20 12 34l-38 8c-8-2-10-10-4-16l24-6c0-8 2-16 6-20z" fill="#3e6b5a"/>
+    <path class="kg-p" d="M108 160h22l-3 32h-16z" fill="#cfe3ea" fill-opacity=".85"/>
+    <path d="M110 170h18l-2 20h-14z" fill="#9fd3e6"/>
+    <path d="M112 166c2-2 4-2 6 0s4 2 6 0" fill="none" stroke="#fffcf5" stroke-width="2" stroke-linecap="round"/>
+    <path class="kg-p" d="M120 202c-7-2-9-9-5-14 4-5 12-3 15 2z" fill="#e6b68c"/>
+  </g>
+</g>
+</svg>

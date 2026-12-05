@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-guatemala">
+<!-- Guatemala (Las Invisibles), talk-shop avatar (inked, hand-drawn; faces left): the keeper of unseen hands, a
+     curator persona who thanks everyone first. A grey-streaked bob, reading glasses on a cord, a clay-brown
+     cardigan over a corn-gold shirt; holds out a small round clay comal with three warm tortillas. Moving parts
+     carry the shared av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="gt-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="17" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-guatemala .gt-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#gt-w)">
+  <!-- shoulders: clay cardigan over a corn-gold shirt -->
+  <path class="gt-p" d="M26 240c0-52 14-82 46-92h56c32 10 46 40 46 92z" fill="#8b4a2b"/>
+  <path class="gt-p" d="M74 150l26 30 26-30 2 90h-56z" fill="#e3b23c"/>
+  <path class="gt-p" d="M74 150l10 34-6 4 8 52M126 150l-10 34 6 4-8 52" fill="none"/>
+  <circle cx="100" cy="196" r="2" fill="#2e2a26"/><circle cx="100" cy="214" r="2" fill="#2e2a26"/>
+  <!-- glasses cord -->
+  <path d="M68 104c-6 30 4 52 24 66" fill="none" stroke="#2e2a26" stroke-width="1.6" stroke-linecap="round"/>
+  <g class="av-head">
+    <!-- bob, behind -->
+    <path class="gt-p" d="M58 96c-6-40 14-62 40-62s46 18 42 56c2 18 2 30-2 40-8 2-14 0-18-4h-42c-6 4-12 4-20 0-4-10-2-18 0-30z" fill="#4a423b"/>
+    <!-- neck -->
+    <path class="gt-p" d="M86 124h28v28c-8 4-20 4-28 0z" fill="#b07e5a"/>
+    <!-- face and ear -->
+    <ellipse class="gt-p" cx="96" cy="92" rx="32" ry="40" fill="#c4906a"/>
+    <ellipse class="gt-p" cx="126" cy="96" rx="6" ry="9" fill="#b07e5a"/>
+    <!-- fringe with a grey streak -->
+    <path class="gt-p" d="M62 88c-2-26 14-42 36-42s38 14 36 38c-10-10-22-16-36-16-14 2-26 8-36 20z" fill="#4a423b"/>
+    <path d="M110 50c6 4 12 12 16 22" fill="none" stroke="#c9c3bb" stroke-width="3.4" stroke-linecap="round"/>
+    <!-- reading glasses, low on the nose -->
+    <path d="M70 98h16c0 6-2 9-8 9s-8-3-8-9zM94 98h16c0 6-2 9-8 9s-8-3-8-9zM86 99h8M110 98l14-2" fill="#fffcf5" fill-opacity=".35" stroke="#2e2a26" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- eyes, looking over the glasses, and brows -->
+    <ellipse cx="79" cy="88" rx="3.2" ry="3.8" fill="#2e2a26"/><ellipse cx="102" cy="88" rx="3.4" ry="4" fill="#2e2a26"/>
+    <circle cx="78" cy="86.8" r="1" fill="#fffcf5"/><circle cx="101" cy="86.8" r="1" fill="#fffcf5"/>
+    <path class="av-brow gt-p" d="M70 78c4-3 9-3 14-1l-1 3c-4-1-8 0-11 1z" fill="#4a423b"/>
+    <path class="av-brow gt-p" d="M95 77c5-2 11-1 15 2l-2 3c-3-2-8-2-12-1z" fill="#4a423b"/>
+    <!-- nose -->
+    <path d="M88 94c-3 7-4 10-2 13 2 2 6 2 8 0" fill="none" stroke="#956548" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a warm, measured smile (opens when they talk) -->
+    <path class="av-mouth gt-p" d="M76 116c8 4 18 4 26-1-2 9-7 13-13 13s-11-4-13-12z" fill="#7a2f2a"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M56 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- holding out the clay comal with three tortillas -->
+  <g class="av-arm">
+    <path class="gt-p" d="M160 180c12 8 14 22 8 34l-34 6c-8-2-10-10-4-16l20-6c0-8 4-14 10-18z" fill="#8b4a2b"/>
+    <path class="gt-p" d="M110 206c-2-6 2-10 8-10h18c6 0 8 6 4 10-8 4-22 4-30 0z" fill="#c4906a"/>
+    <ellipse class="gt-p" cx="120" cy="194" rx="30" ry="8" fill="#a85a34"/>
+    <ellipse class="gt-p" cx="120" cy="188" rx="20" ry="5" fill="#ecd9a8"/>
+    <ellipse class="gt-p" cx="120" cy="184" rx="20" ry="5" fill="#f0dfb2"/>
+    <ellipse class="gt-p" cx="120" cy="180" rx="20" ry="5" fill="#f4e6bd"/>
+    <circle cx="112" cy="180" r="1.4" fill="#b98a3e"/><circle cx="126" cy="179" r="1.6" fill="#b98a3e"/><circle cx="120" cy="182" r="1.2" fill="#b98a3e"/>
+    <path d="M110 168c-2-4 2-6 0-10M120 166c-2-4 2-6 0-10M130 168c-2-4 2-6 0-10" fill="none" stroke="#d9c9a8" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</g>
+</svg>

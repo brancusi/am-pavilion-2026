@@ -1,0 +1,1999 @@
+{
+ "id": "japan",
+ "version": 4,
+ "note": "Talk shop. Them: the Japan Pavilion's curators as one persona, a warm, quick, slightly frazzled carer-in-chief who speaks in invitations and hands you a doll mid-sentence; proud of 208 dolls carried, changed and photographed. Rattled, they giggle, hand you something to hold or hum the opera. Jokes only on the dolls, nappies, QR poems, gold sunglasses, rotas, the pilotis, the 20-minute opera and collectors; never the artist's family or parenthood, queerness, fertility, twins, the doll birthdays' dates, Japan–Korea history or the 8 May pause. Three paths: dolls (the dolls, holding, the rota), nappies (changing station, QR poem, sunglasses), garden (the pilotis, the opera, the collectors).",
+ "them": {
+  "avatar": "japan",
+  "name": {
+   "en": "Japan",
+   "it": "Giappone",
+   "hy": "Ճապոնիա"
+  },
+  "voice": 0,
+  "rate": 1.12
+ },
+ "where": {
+  "en": "Under the Japan Pavilion’s pilotis, by the doll handout",
+  "it": "Sotto i pilotis del Padiglione Giappone, dove distribuiscono le bambole",
+  "hy": "Ճապոնիայի տաղավարի սյուների տակ՝ տիկնիկներ բաժանելու տեղում"
+ },
+ "likes": {
+  "flatter": 0,
+  "needle": -1,
+  "dazzle": 1,
+  "level": 1
+ },
+ "favours": {
+  "zadik": 0,
+  "aram": 1
+ },
+ "crowd": [
+  "tourist",
+  "tourist",
+  "tourist",
+  "influencer",
+  "influencer",
+  "influencer",
+  "collector",
+  "collector",
+  "student",
+  "student",
+  "critic",
+  "curator"
+ ],
+ "paths": [
+  {
+   "id": "dolls",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Oh! Walkers! Perfect. Hold this one? Support the head. There.",
+      "it": "Oh! I camminatori! Perfetto. Me la tenete? Sostenete la testa. Ecco.",
+      "hy": "Օ՜, քայլողնե՜րը։ Հիանալի է։ Կպահե՞ք սրան։ Գլուխը պահեք։ Այդպես։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We carry plaster. This is lighter.",
+      "it": "Noi portiamo il gesso. Questa è più leggera.",
+      "hy": "Մենք գիպս ենք տանում։ Սա ավելի թեթև է։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Lighter, but it judges you.",
+      "it": "Più leggera, ma vi giudica.",
+      "hy": "Թեթև է, բայց ձեզ դատում է։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The dolls",
+      "it": "Le bambole",
+      "hy": "Տիկնիկները"
+     },
+     "them": {
+      "en": "Two hundred and eight dolls, out every day. Not one has cried.",
+      "it": "Duecentootto bambole, fuori ogni giorno. Nessuna ha mai pianto.",
+      "hy": "Երկու հարյուր ութ տիկնիկ՝ ամեն օր դրսում։ Ոչ մեկը չի լացել։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best-behaved crowd at the Biennale. Better than the critics.",
+         "it": "Il pubblico più educato della Biennale. Meglio dei critici.",
+         "hy": "Բիենալեի ամենադաստիարակված հանդիսատեսը։ Քննադատներից լավ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The critics cried. Two of them. At the changing station.",
+         "it": "I critici hanno pianto. Due. Al fasciatoio.",
+         "hy": "Քննադատները լացեցին։ Երկուսը։ Տակաշոր փոխելու սեղանի մոտ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours cry at the plaster bill.",
+         "it": "I nostri piangono per il conto del gesso.",
+         "hy": "Մերոնք գիպսի հաշվի վրա են լացում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "They're so realistic! Creepy, almost.",
+         "it": "Sono così realistiche! Quasi inquietanti.",
+         "hy": "Այնքա՜ն իրական են։ Համարյա սարսափելի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Creepy? Shh. They can hear you. They have QR codes.",
+         "it": "Inquietanti? Shh. Vi sentono. Hanno il QR code.",
+         "hy": "Սարսափելի՞։ Սո՛ւս։ Լսում են։ QR կոդ ունեն։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Two hundred and eight. Who does the paperwork?",
+         "it": "Duecentootto. Chi fa le pratiche?",
+         "hy": "Երկու հարյուր ութ։ Թղթաբանությունն ո՞վ է անում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Each one has a QR code. The paperwork does itself.",
+         "it": "Ognuna ha un QR code. Le pratiche si fanno da sole.",
+         "hy": "Ամեն մեկը QR կոդ ունի։ Թղթաբանությունն ինքն իրեն է անում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours has a stamp. From the Navy. In triplicate.",
+         "it": "La nostra ha un timbro. Della Marina. In triplice copia.",
+         "hy": "Մերը կնիք ունի։ Ռազմածովայիններից։ Երեք օրինակով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Do they come with batteries?",
+         "it": "Hanno le pile?",
+         "hy": "Մարտկոցով ե՞ն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No batteries. That's the point. You're the battery.",
+         "it": "Niente pile. È proprio quello. La pila siete voi.",
+         "hy": "Առանց մարտկոցի։ Հենց դա է իմաստը։ Մարտկոցը դուք եք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice is full of painted putti. You finally let them out for a walk.",
+         "it": "Venezia è piena di putti dipinti. Voi finalmente li portate a spasso.",
+         "hy": "Վենետիկը լի է նկարված պուտտիներով։ Դուք վերջապես նրանց զբոսանքի հանեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "In sunglasses! The putti never had sunglasses.",
+         "it": "Con gli occhiali da sole! I putti non li avevano.",
+         "hy": "Արևային ակնոցներո՜վ։ Պուտտիները ակնոց չունեին։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The ceilings would've looked cooler.",
+         "it": "I soffitti sarebbero stati più cool.",
+         "hy": "Առաստաղներն ավելի ոճային կլինեին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The doll as uncanny double, Freud's essay on—",
+         "it": "La bambola come doppio perturbante, il saggio di Freud…",
+         "hy": "Տիկնիկը՝ որպես տարօրինակ կրկնակ, Ֆրոյդի էսսեն…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Freud later. Nappy first. Hold this one.",
+         "it": "Freud dopo. Prima il pannolino. Tenete questa.",
+         "hy": "Ֆրոյդը՝ հետո։ Նախ՝ տակաշորը։ Սրան պահեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? Holding one made the whole room slow down.",
+         "it": "Sinceramente? Tenerne una ha rallentato tutta la sala.",
+         "hy": "Անկեղծ՝ երբ մեկին գրկեցի, ամբողջ սրահը դանդաղեց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes! Everyone walks slower with a baby. Even collectors.",
+         "it": "Sì! Con un bebè tutti camminano piano. Anche i collezionisti.",
+         "hy": "Այո՛։ Երեխան գրկին բոլորը դանդաղ են քայլում։ Նույնիսկ կոլեկցիոներները։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our units do the same.",
+         "it": "I nostri blocchi fanno lo stesso.",
+         "hy": "Մեր բլոկներն էլ նույնն են անում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I'm scared I'll drop it.",
+         "it": "Sinceramente, ho paura di farla cadere.",
+         "hy": "Անկեղծ՝ վախենում եմ՝ վայր գցեմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Don't say that near them. They remember everything. QR codes.",
+         "it": "Non ditelo davanti a loro. Si ricordano tutto. QR code.",
+         "hy": "Նրանց մոտ դա մի՛ ասեք։ Ամեն ինչ հիշում են։ QR կոդեր։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Holding the baby",
+      "it": "Tenere il bebè",
+      "hy": "Երեխային գրկելը"
+     },
+     "them": {
+      "en": "Support the head. Two hands. Then walk. Can you do it?",
+      "it": "Sostenete la testa. Due mani. Poi camminate. Ce la fate?",
+      "hy": "Գլուխը պահեք։ Երկու ձեռքով։ Հետո քայլեք։ Կկարողանա՞ք։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "You hand them out like a pro. Ten seconds, no tears.",
+         "it": "Le distribuite da professionisti. Dieci secondi, niente lacrime.",
+         "hy": "Պրոֆեսիոնալի պես եք բաժանում։ Տասը վայրկյան, առանց արցունքի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Practice! Two hundred and eight times a day. Some twice.",
+         "it": "Pratica! Duecentootto volte al giorno. Alcune due volte.",
+         "hy": "Փորձ է։ Օրական երկու հարյուր ութ անգամ։ Մի քանիսին՝ երկու։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We hand out plaster dust. Less popular.",
+         "it": "Noi distribuiamo polvere di gesso. Meno richiesta.",
+         "hy": "Մենք գիպսի փոշի ենք բաժանում։ Պակաս սիրված։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I'm a natural. Look at me.",
+         "it": "Sono un talento naturale. Guardatemi.",
+         "hy": "Ես բնածին տաղանդ եմ։ Նայեք ինձ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "You're holding it upside down. Lovely confidence, though.",
+         "it": "La state tenendo a testa in giù. Bella sicurezza, però.",
+         "hy": "Գլխիվայր եք բռնել։ Բայց վստահությունը հրաշալի է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Two hands. So nobody can hold a spritz. Clever.",
+         "it": "Due mani. Così nessuno tiene lo spritz. Furbo.",
+         "hy": "Երկու ձեռքով։ Ուրեմն ոչ ոք սպրից չի բռնի։ Խելացի է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The spritz waits. The baby doesn't. Rule one.",
+         "it": "Lo spritz aspetta. Il bebè no. Regola numero uno.",
+         "hy": "Սպրիցը կսպասի։ Երեխան՝ ոչ։ Առաջին կանոն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Rule two: the spritz is for after.",
+         "it": "Regola due: lo spritz è per dopo.",
+         "hy": "Երկրորդ կանոն՝ սպրիցը հետո է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Can I just watch? I'm more of a watcher.",
+         "it": "Posso solo guardare? Sono più uno che guarda.",
+         "hy": "Կարո՞ղ եմ պարզապես նայել։ Ես ավելի շատ դիտող եմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody just watches here. Hold. Hold! There.",
+         "it": "Qui nessuno guarda e basta. Tenete. Tenete! Ecco.",
+         "hy": "Այստեղ ոչ ոք պարզապես չի նայում։ Պահեք։ Պահե՛ք։ Այդպես։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A gondolier's whole art is balance. You've made everyone a gondolier.",
+         "it": "Tutta l'arte del gondoliere è l'equilibrio. Avete reso tutti gondolieri.",
+         "hy": "Գոնդոլավարի ողջ արվեստը հավասարակշռությունն է։ Դուք բոլորին գոնդոլավար դարձրիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A gondolier with a nappy bag. Yes. Very Venetian.",
+         "it": "Un gondoliere con la borsa dei pannolini. Sì. Molto veneziano.",
+         "hy": "Գոնդոլավար՝ տակաշորերի պայուսակով։ Այո։ Շատ վենետիկյան է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Singing optional.",
+         "it": "Il canto è facoltativo.",
+         "hy": "Երգելը՝ ըստ ցանկության։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Holding as relational aesthetics, as Bourriaud would call—",
+         "it": "Tenere come estetica relazionale, come la chiamerebbe Bourriaud…",
+         "hy": "Գրկելը՝ որպես հարաբերական էսթետիկա, ինչպես Բուրիոն կանվաներ…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Theory later. The head! Support the head!",
+         "it": "La teoria dopo. La testa! Sostenete la testa!",
+         "hy": "Տեսությունը՝ հետո։ Գլուխը՜։ Գլուխը պահեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? First time this week my hands weren't full of kit.",
+         "it": "Sinceramente? Prima volta in settimana che non ho le mani piene di attrezzatura.",
+         "hy": "Անկեղծ՝ այս շաբաթ առաջին անգամն է, որ ձեռքերս սարքավորումներով լի չեն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Now they're full of baby. Much better kit.",
+         "it": "Ora sono piene di bebè. Attrezzatura migliore.",
+         "hy": "Հիմա երեխայով են լի։ Շատ ավելի լավ սարքավորում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "No battery to charge.",
+         "it": "Niente batteria da caricare.",
+         "hy": "Լիցքավորելու մարտկոց չկա։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I'd rather hold the camera.",
+         "it": "Sinceramente, preferisco tenere la videocamera.",
+         "hy": "Անկեղծ՝ նախընտրում եմ տեսախցիկը բռնել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The camera doesn't need a nappy. That's the problem.",
+         "it": "La videocamera non ha bisogno del pannolino. È quello il problema.",
+         "hy": "Տեսախցիկին տակաշոր պետք չէ։ Հենց դա է խնդիրը։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The rota",
+      "it": "I turni",
+      "hy": "Հերթափոխը"
+     },
+     "them": {
+      "en": "There's a rota. Who rocks, who feeds, who counts at midnight.",
+      "it": "C'è un turno. Chi culla, chi dà la pappa, chi conta a mezzanotte.",
+      "hy": "Հերթափոխ կա։ Ով է օրորում, ով՝ կերակրում, ով՝ կեսգիշերին հաշվում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best-run nursery in Venice. Better run than the vaporetto.",
+         "it": "L'asilo meglio organizzato di Venezia. Meglio del vaporetto.",
+         "hy": "Վենետիկի ամենալավ կազմակերպված մանկապարտեզը։ Վապորետտոյից լավ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The vaporetto has no rota. It has moods.",
+         "it": "Il vaporetto non ha turni. Ha umori.",
+         "hy": "Վապորետտոն հերթափոխ չունի։ Տրամադրություններ ունի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "So does plaster.",
+         "it": "Anche il gesso.",
+         "hy": "Գիպսն էլ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I'd love to volunteer! Mornings only, though.",
+         "it": "Mi piacerebbe fare volontariato! Solo di mattina, però.",
+         "hy": "Կուզենայի կամավոր լինել։ Միայն առավոտները, իհարկե։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Mornings are full. Midnight's free. Shall I write you in?",
+         "it": "Le mattine sono piene. La mezzanotte è libera. Vi segno?",
+         "hy": "Առավոտները զբաղված են։ Կեսգիշերն ազատ է։ Գրե՞մ ձեզ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Who's on the midnight count? Please say the curator.",
+         "it": "Chi fa il conto di mezzanotte? Dite il curatore, vi prego.",
+         "hy": "Կեսգիշերային հաշվարկն ո՞վ է անում։ Խնդրում եմ, ասեք՝ համադրողը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everyone. Nobody. Whoever's still awake. Usually me.",
+         "it": "Tutti. Nessuno. Chi è ancora sveglio. Di solito io.",
+         "hy": "Բոլորը։ Ոչ ոք։ Ով դեռ արթուն է։ Սովորաբար՝ ես։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours is whoever has the keys.",
+         "it": "Da noi, chi ha le chiavi.",
+         "hy": "Մեզ մոտ՝ ով բանալիներն ունի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "A rota for dolls? Seems a lot.",
+         "it": "I turni per le bambole? Mi pare eccessivo.",
+         "hy": "Հերթափոխ՝ տիկնիկների՞ համար։ Չափազանց է թվում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Says the one carrying plaster across Venice.",
+         "it": "Lo dice chi porta il gesso per tutta Venezia.",
+         "hy": "Ասում է նա, ով գիպս է տանում ամբողջ Վենետիկով։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The Arsenale ran shifts so well it built a galley a day.",
+         "it": "L'Arsenale organizzava i turni così bene da fare una galea al giorno.",
+         "hy": "Արսենալն այնքան լավ էր հերթափոխերը կազմակերպում, որ օրական մի գալեա էր կառուցում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A galley a day! We do two hundred and eight nappies.",
+         "it": "Una galea al giorno! Noi duecentootto pannolini.",
+         "hy": "Օրական մի գալե՜ա։ Մենք՝ երկու հարյուր ութ տակաշոր։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Similar paperwork.",
+         "it": "Burocrazia simile.",
+         "hy": "Նման թղթաբանություն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Care as infrastructure, as the theorists say, is—",
+         "it": "La cura come infrastruttura, come dicono i teorici, è…",
+         "hy": "Խնամքը՝ որպես ենթակառուցվածք, ինչպես տեսաբաններն են ասում…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Infrastructure! Yes! Can you do Tuesday?",
+         "it": "Infrastruttura! Sì! Martedì potete?",
+         "hy": "Ենթակառուցվա՜ծք։ Այո՛։ Երեքշաբթի կարո՞ղ եք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? Our studio runs on a rota too. Nobody sees it.",
+         "it": "Sinceramente? Anche il nostro studio va a turni. Nessuno lo vede.",
+         "hy": "Անկեղծ՝ մեր արվեստանոցն էլ հերթափոխով է աշխատում։ Ոչ ոք չի տեսնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody sees the rota. That's how you know it works.",
+         "it": "Nessuno vede i turni. È così che si capisce che funzionano.",
+         "hy": "Հերթափոխը ոչ ոք չի տեսնում։ Այդպես է երևում, որ աշխատում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Until somebody's late.",
+         "it": "Finché qualcuno non arriva tardi.",
+         "hy": "Մինչև մեկն ուշանա։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I'm terrible with schedules.",
+         "it": "Sinceramente, sono un disastro con gli orari.",
+         "hy": "Անկեղծ՝ ժամանակացույցերի հետ բոլորովին չեմ ընկերանում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you're on midnight. Midnight forgives.",
+         "it": "Allora vi tocca mezzanotte. La mezzanotte perdona.",
+         "hy": "Ուրեմն կեսգիշերը ձերն է։ Կեսգիշերը ներում է։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back tomorrow. I'll save you a baby. The quiet one.",
+     "it": "Tornate domani. Vi tengo un bebè. Quello tranquillo.",
+     "hy": "Վաղը վերադարձեք։ Ձեզ համար մի երեխա կպահեմ։ Հանգիստը։"
+    },
+    "room": {
+     "en": "Fine, the crowd's yours. But they're all holding my babies.",
+     "it": "Va bene, la folla è vostra. Ma tengono tutti i miei bebè.",
+     "hy": "Լավ, ամբոխը ձերն է։ Բայց բոլորն իմ երեխաներին են գրկել։"
+    },
+    "friends": {
+     "en": "You lost. But you supported the head. Friends.",
+     "it": "Avete perso. Ma avete sostenuto la testa. Amici.",
+     "hy": "Պարտվեցիք։ Բայց գլուխը պահեցիք։ Ընկերներ ենք։"
+    },
+    "cold": {
+     "en": "Please return the doll at the exit. Gently.",
+     "it": "Restituite la bambola all'uscita, per favore. Con delicatezza.",
+     "hy": "Խնդրում եմ, տիկնիկը վերադարձրեք ելքի մոտ։ Զգուշորեն։"
+    },
+    "lost": {
+     "en": "Two hundred and eight to one. Babies win.",
+     "it": "Duecentootto a uno. Vincono i bebè.",
+     "hy": "Երկու հարյուր ութը՝ մեկի դեմ։ Երեխաները հաղթեցին։"
+    },
+    "draw": {
+     "en": "A draw. Hold this one while we decide.",
+     "it": "Pareggio. Tenete questa mentre decidiamo.",
+     "hy": "Ոչ-ոքի։ Սրան պահեք, մինչ որոշենք։"
+    }
+   }
+  },
+  {
+   "id": "nappies",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Just in time for the changing station. Wipes?",
+      "it": "Giusto in tempo per il fasciatoio. Salviette?",
+      "hy": "Ճիշտ ժամանակին եք՝ տակաշոր փոխելու համար։ Անձեռոցի՞կ։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We came for the art.",
+      "it": "Siamo venuti per l'arte.",
+      "hy": "Մենք արվեստի համար ենք եկել։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "This is the art. Left hand under. Gently.",
+      "it": "Questa è l'arte. Mano sinistra sotto. Piano.",
+      "hy": "Արվեստը սա է։ Ձախ ձեռքը՝ տակը։ Զգույշ։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The changing station",
+      "it": "Il fasciatoio",
+      "hy": "Տակաշոր փոխելու սեղանը"
+     },
+     "them": {
+      "en": "Every visit ends here. You change the nappy. Then you get a poem.",
+      "it": "Ogni visita finisce qui. Cambiate il pannolino. Poi ricevete una poesia.",
+      "hy": "Ամեն այց այստեղ է ավարտվում։ Տակաշորը փոխում եք։ Հետո բանաստեղծություն եք ստանում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best exit in Venice. Most end in a gift shop.",
+         "it": "L'uscita migliore di Venezia. Quasi tutte finiscono nel bookshop.",
+         "hy": "Վենետիկի լավագույն ելքը։ Մյուսներն ավարտվում են խանութով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ours ends in a poem. Cheaper. Messier.",
+         "it": "La nostra finisce con una poesia. Costa meno. Sporca di più.",
+         "hy": "Մերն ավարտվում է բանաստեղծությամբ։ Ավելի էժան։ Ավելի խառնաշփոթ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Like plaster.",
+         "it": "Come il gesso.",
+         "hy": "Գիպսի պես։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I've never changed a nappy in my life! Fun!",
+         "it": "Non ho mai cambiato un pannolino in vita mia! Che bello!",
+         "hy": "Կյանքում տակաշոր չեմ փոխել։ Զվարճալի է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We can tell. Other way round. Other way. Yes.",
+         "it": "Si vede. Al contrario. Al contrario. Sì.",
+         "hy": "Երևում է։ Հակառակը։ Հակառա՛կը։ Այո։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Collectors in designer black, changing nappies. Photo of the week.",
+         "it": "Collezionisti in nero firmato che cambiano pannolini. Foto della settimana.",
+         "hy": "Կոլեկցիոներներ՝ սև դիզայներական հագուստով, տակաշոր փոխելիս։ Շաբաթվա լուսանկարը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Black is very practical. Nothing shows.",
+         "it": "Il nero è praticissimo. Non si vede niente.",
+         "hy": "Սևը շատ գործնական է։ Ոչինչ չի երևում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster shows on black. Ask us.",
+         "it": "Il gesso sul nero si vede. Chiedetelo a noi.",
+         "hy": "Սևի վրա գիպսը երևում է։ Մեզ հարցրեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Is there a fast lane? I've got a dinner.",
+         "it": "C'è una corsia veloce? Ho una cena.",
+         "hy": "Արագ գիծ կա՞։ Ընթրիքի եմ գնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Babies don't do fast lanes. Nor does dinner, in Venice.",
+         "it": "I bebè non fanno corsie veloci. E nemmeno le cene, a Venezia.",
+         "hy": "Երեխաները արագ գիծ չունեն։ Վենետիկում ընթրիքն էլ չունի։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice had rituals: the Doge wedding the sea. Yours: a nappy.",
+         "it": "Venezia aveva i suoi riti: il Doge sposava il mare. Il vostro: un pannolino.",
+         "hy": "Վենետիկն իր ծեսերն ուներ՝ դոժը ծովի հետ էր ամուսնանում։ Ձերը՝ տակաշորը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Both involve water. Ours, less ceremony.",
+         "it": "Tutti e due con l'acqua. Il nostro, meno cerimonia.",
+         "hy": "Երկուսն էլ ջրի հետ են։ Մերը՝ քիչ արարողությամբ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Same number of photographers.",
+         "it": "Stesso numero di fotografi.",
+         "hy": "Լուսանկարիչների թիվը նույնն է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The changing table as a site of abjection, Kristeva—",
+         "it": "Il fasciatoio come luogo dell'abietto, Kristeva…",
+         "hy": "Տակաշոր փոխելու սեղանը՝ որպես զզվանքի վայր, Կրիստևան…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Abjection! No, no. It's clean. They're dolls. Relax.",
+         "it": "Abiezione! No, no. È pulito. Sono bambole. Tranquilli.",
+         "hy": "Զզվա՞նք։ Ո՛չ, ո՛չ։ Մաքուր է։ Տիկնիկներ են։ Հանգիստ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? I didn't expect to be moved by a nappy.",
+         "it": "Sinceramente? Non pensavo di commuovermi per un pannolino.",
+         "hy": "Անկեղծ՝ չէի սպասում, որ տակաշորը կհուզի ինձ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody does. Then the poem comes.",
+         "it": "Nessuno se lo aspetta. Poi arriva la poesia.",
+         "hy": "Ոչ ոք չի սպասում։ Հետո գալիս է բանաստեղծությունը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It was a good poem.",
+         "it": "Era una bella poesia.",
+         "hy": "Լավ բանաստեղծություն էր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I skipped the nappy part.",
+         "it": "Sinceramente, la parte del pannolino l'ho saltata.",
+         "hy": "Անկեղծ՝ տակաշորի մասը բաց թողեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you skipped the poem. No nappy, no poem.",
+         "it": "Allora avete saltato la poesia. Niente pannolino, niente poesia.",
+         "hy": "Ուրեմն բանաստեղծությունն էլ բաց թողեցիք։ Առանց տակաշորի՝ առանց բանաստեղծության։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The QR poem",
+      "it": "La poesia QR",
+      "hy": "QR բանաստեղծությունը"
+     },
+     "them": {
+      "en": "Every doll has a QR code. Scan it, and you get its poem.",
+      "it": "Ogni bambola ha un QR code. Lo scansionate e avete la sua poesia.",
+      "hy": "Ամեն տիկնիկ QR կոդ ունի։ Սկանավորում եք ու ստանում նրա բանաստեղծությունը։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Most digitised nursery in Venice. And the most literary.",
+         "it": "L'asilo più digitale di Venezia. E il più letterario.",
+         "hy": "Վենետիկի ամենաթվայնացված մանկապարտեզը։ Եվ ամենագրականը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Every baby a poet! Every poet a QR code!",
+         "it": "Ogni bebè un poeta! Ogni poeta un QR code!",
+         "hy": "Ամեն երեխա՝ բանաստեղծ։ Ամեն բանաստեղծ՝ QR կոդ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours have a stamp underneath. Less romantic.",
+         "it": "I nostri hanno un timbro sotto. Meno romantico.",
+         "hy": "Մերոնք տակից կնիք ունեն։ Պակաս ռոմանտիկ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Poems by QR. How very modern.",
+         "it": "Poesie via QR. Che moderno.",
+         "hy": "Բանաստեղծություն՝ QR-ով։ Ի՜նչ ժամանակակից է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Modern? It's a nappy and a poem. Very old, actually.",
+         "it": "Moderno? È un pannolino e una poesia. Antichissimo, in realtà.",
+         "hy": "Ժամանակակի՞ց։ Տակաշոր է ու բանաստեղծություն։ Իրականում շատ հին բան է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "I scanned the doll before I changed it. Cheating?",
+         "it": "Ho scansionato la bambola prima di cambiarla. Ho barato?",
+         "hy": "Տիկնիկին սկանավորեցի՝ տակաշորը փոխելուց առաջ։ Խաբեությո՞ւն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes. Give it back. Change first. Then poetry.",
+         "it": "Sì. Ridatemela. Prima il cambio. Poi la poesia.",
+         "hy": "Այո։ Ետ տվեք։ Նախ փոխեք։ Հետո՝ պոեզիա։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Like the Biennale. Labour first, prosecco later.",
+         "it": "Come la Biennale. Prima il lavoro, poi il prosecco.",
+         "hy": "Բիենալեի պես։ Նախ՝ աշխատանք, հետո՝ պրոսեկո։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What if the Wi-Fi's down? No poem?",
+         "it": "E se cade il Wi-Fi? Niente poesia?",
+         "hy": "Իսկ եթե Wi-Fi-ն անջատվի՞։ Առանց բանաստեղծությա՞ն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you make one up. The doll won't mind.",
+         "it": "Allora ve la inventate. La bambola non si offende.",
+         "hy": "Ուրեմն ինքներդ հորինեք։ Տիկնիկը չի նեղանա։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice printed the first pocket books. Now: pocket poems for dolls.",
+         "it": "Venezia stampò i primi libri tascabili. Ora: poesie tascabili per bambole.",
+         "hy": "Վենետիկը տպեց առաջին գրպանի գրքերը։ Հիմա՝ գրպանի բանաստեղծություններ տիկնիկների համար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Pocket poems! I'll tell the dolls. They'll be insufferable.",
+         "it": "Poesie tascabili! Lo dico alle bambole. Saranno insopportabili.",
+         "hy": "Գրպանի բանաստեղծություննե՜ր։ Տիկնիկներին կասեմ։ Անտանելի կդառնան։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Like critics.",
+         "it": "Come i critici.",
+         "hy": "Քննադատների պես։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The QR code as the new ekphrasis, really—",
+         "it": "Il QR code come nuova ekphrasis, in fondo…",
+         "hy": "QR կոդը՝ որպես նոր էկֆրասիս, իրականում…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ekphrasis! Lovely word. Hold this one while you say it.",
+         "it": "Ekphrasis! Che bella parola. Tenete questa mentre la dite.",
+         "hy": "Էկֆրասի՜ս։ Հրաշալի բառ է։ Սա պահեք, մինչ ասում եք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? I read my poem twice. Then again on the bridge.",
+         "it": "Sinceramente? Ho letto la poesia due volte. Poi di nuovo sul ponte.",
+         "hy": "Անկեղծ՝ իմ բանաստեղծությունը երկու անգամ կարդացի։ Հետո մեկ էլ՝ կամրջի վրա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That's three times more than any wall text gets.",
+         "it": "È tre volte più di qualsiasi didascalia.",
+         "hy": "Դա երեք անգամ ավելի է, քան որևէ պատի տեքստ է ստանում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Wall text doesn't need changing.",
+         "it": "La didascalia non va cambiata.",
+         "hy": "Պատի տեքստին տակաշոր պետք չէ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I don't really read poetry.",
+         "it": "Sinceramente, non leggo molta poesia.",
+         "hy": "Անկեղծ՝ ես համարյա պոեզիա չեմ կարդում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then the doll will read it to you. Hold still.",
+         "it": "Allora ve la legge la bambola. Fermi.",
+         "hy": "Ուրեմն տիկնիկը ձեզ կկարդա։ Անշարժ մնացեք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The sunglasses",
+      "it": "Gli occhiali da sole",
+      "hy": "Արևային ակնոցները"
+     },
+     "them": {
+      "en": "Some dolls wear gold sunglasses. Opening week. They're very famous.",
+      "it": "Alcune bambole hanno occhiali da sole dorati. Settimana d'apertura. Famosissime.",
+      "hy": "Որոշ տիկնիկներ ոսկեգույն արևային ակնոց ունեն։ Բացման շաբաթ է։ Շատ հայտնի են։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best-dressed guests at the Biennale. Better than the collectors.",
+         "it": "Gli ospiti meglio vestiti della Biennale. Meglio dei collezionisti.",
+         "hy": "Բիենալեի ամենալավ հագնված հյուրերը։ Կոլեկցիոներներից լավ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The collectors asked where we got them. We said: backstage.",
+         "it": "I collezionisti hanno chiesto dove li abbiamo presi. Abbiamo detto: dietro le quinte.",
+         "hy": "Կոլեկցիոներները հարցրին՝ որտեղից ենք առել։ Ասացինք՝ կուլիսներից։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours wear plaster dust. Matte finish.",
+         "it": "I nostri portano polvere di gesso. Finitura opaca.",
+         "hy": "Մերոնք գիպսի փոշի են կրում։ Փայլատ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Cute! Like little influencers.",
+         "it": "Carine! Come piccoli influencer.",
+         "hy": "Սիրունիկ են։ Փոքրիկ ինֆլուենսերների պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Don't say influencer. They'll start posting.",
+         "it": "Non dite influencer. Cominceranno a postare.",
+         "hy": "«Ինֆլուենսեր» մի՛ ասեք։ Կսկսեն հրապարակել։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Sunglasses indoors. Very art world.",
+         "it": "Occhiali da sole al chiuso. Molto art world.",
+         "hy": "Արևային ակնոց՝ սենյակում։ Շատ արվեստաշխարհային է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They're hiding from the critics. Like everyone.",
+         "it": "Si nascondono dai critici. Come tutti.",
+         "hy": "Քննադատներից են թաքնվում։ Բոլորի պես։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We hide behind the units. Bigger.",
+         "it": "Noi dietro i blocchi. Più grandi.",
+         "hy": "Մենք՝ բլոկների հետևում։ Ավելի մեծ են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Are they hungover?",
+         "it": "Hanno i postumi della sbornia?",
+         "hy": "Խումհա՞ր են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They're babies! It's the light. Venice is very bright.",
+         "it": "Sono bebè! È la luce. Venezia è luminosissima.",
+         "hy": "Երեխաներ են։ Լույսն է։ Վենետիկը շատ պայծառ է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venetians wore masks to go out unseen. Your dolls chose gold sunglasses.",
+         "it": "I veneziani mettevano la maschera per non farsi vedere. Le vostre bambole, occhiali dorati.",
+         "hy": "Վենետիկցիները դիմակ էին կրում՝ աննկատ մնալու համար։ Ձեր տիկնիկները՝ ոսկե ակնոց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Unseen? Never. Everyone photographs the sunglasses.",
+         "it": "Non visti? Mai. Tutti fotografano gli occhiali.",
+         "hy": "Աննկա՞տ։ Երբեք։ Բոլորն ակնոցներն են լուսանկարում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Carnival, with nappies.",
+         "it": "Carnevale, coi pannolini.",
+         "hy": "Կառնավալ՝ տակաշորերով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The gaze withheld, Lacan would say, the screen—",
+         "it": "Lo sguardo negato, direbbe Lacan, lo schermo…",
+         "hy": "Զլացված հայացքը, կասեր Լականը, էկրանը…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It's sunglasses. On a baby. It's just funny. Laugh.",
+         "it": "Sono occhiali da sole. Su un bebè. Fa ridere e basta. Ridete.",
+         "hy": "Արևային ակնոց է։ Երեխայի վրա։ Պարզապես ծիծաղելի է։ Ծիծաղեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? The sunglasses made me laugh out loud. In a pavilion.",
+         "it": "Sinceramente? Gli occhiali mi hanno fatto ridere forte. In un padiglione.",
+         "hy": "Անկեղծ՝ ակնոցները բարձրաձայն ծիծաղեցրին ինձ։ Տաղավարում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Good! Joy can be serious. Write that down.",
+         "it": "Bene! La gioia può essere seria. Scrivetelo.",
+         "hy": "Լավ է։ Ուրախությունը կարող է լուրջ լինել։ Գրեք դա։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "On a unit. In plaster.",
+         "it": "Su un blocco. Nel gesso.",
+         "hy": "Բլոկի վրա։ Գիպսով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, the sunglasses felt like a gimmick.",
+         "it": "Sinceramente, gli occhiali mi sono sembrati un trucchetto.",
+         "hy": "Անկեղծ՝ ակնոցներն ինձ էժան հնարք թվացին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A gimmick that filled the pilotis. Hold this one.",
+         "it": "Un trucchetto che ha riempito i pilotis. Tenete questa.",
+         "hy": "Հնարք, որ լցրեց սյուների տակը։ Սրան պահեք։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back. You're on the rota now. Tuesdays.",
+     "it": "Tornate. Ora siete nei turni. Il martedì.",
+     "hy": "Վերադարձեք։ Հիմա հերթափոխում եք։ Երեքշաբթի օրերին։"
+    },
+    "room": {
+     "en": "Fine, the crowd's yours. A doll each. Changed, please.",
+     "it": "Va bene, la folla è vostra. Una bambola a testa. Cambiata, prego.",
+     "hy": "Լավ, ամբոխը ձերն է։ Ամեն մեկին մի տիկնիկ։ Տակաշորը փոխած, խնդրեմ։"
+    },
+    "friends": {
+     "en": "You lost. But you got a poem. Friends.",
+     "it": "Avete perso. Ma avete avuto una poesia. Amici.",
+     "hy": "Պարտվեցիք։ Բայց բանաստեղծություն ստացաք։ Ընկերներ ենք։"
+    },
+    "cold": {
+     "en": "Wipes are at the exit. So is the exit.",
+     "it": "Le salviette sono all'uscita. Anche l'uscita.",
+     "hy": "Անձեռոցիկները ելքի մոտ են։ Ելքն էլ։"
+    },
+    "lost": {
+     "en": "Nappies one, plaster nil.",
+     "it": "Pannolini uno, gesso zero.",
+     "hy": "Տակաշորեր՝ մեկ, գիպս՝ զրո։"
+    },
+    "draw": {
+     "en": "A draw. Somebody still needs changing.",
+     "it": "Pareggio. Qualcuno va ancora cambiato.",
+     "hy": "Ոչ-ոքի։ Մեկի տակաշորը դեռ պետք է փոխել։"
+    }
+   }
+  },
+  {
+   "id": "garden",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Under the pilotis! It's shady. Everyone gets a baby here.",
+      "it": "Sotto i pilotis! C'è ombra. Qui tutti ricevono un bebè.",
+      "hy": "Սյուների տակ։ Ստվեր է։ Այստեղ բոլորը երեխա են ստանում։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Do we have to give it back?",
+      "it": "Bisogna restituirlo?",
+      "hy": "Պետք է ետ տա՞նք։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Eventually. Changed.",
+      "it": "Prima o poi. Cambiato.",
+      "hy": "Վաղ թե ուշ։ Տակաշորը փոխած։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The pilotis",
+      "it": "I pilotis",
+      "hy": "Սյուները"
+     },
+     "them": {
+      "en": "The building turns seventy this year. Stilts, a garden, two hundred and eight babies.",
+      "it": "L'edificio compie settant'anni. Pilotis, un giardino, duecentootto bebè.",
+      "hy": "Շենքն այս տարի յոթանասուն է դառնում։ Սյուներ, այգի, երկու հարյուր ութ երեխա։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Seventy, and it's never looked busier.",
+         "it": "Settant'anni, e non è mai stato così vivace.",
+         "hy": "Յոթանասուն տարեկան, ու երբեք այսքան աշխույժ չի եղել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It's thrilled. It was a quiet building. Now it's a nursery.",
+         "it": "È felicissimo. Era un edificio tranquillo. Ora è un asilo.",
+         "hy": "Շատ ուրախ է։ Հանգիստ շենք էր։ Հիմա մանկապարտեզ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours is a studio. Same noise level.",
+         "it": "Il nostro è uno studio. Stesso rumore.",
+         "hy": "Մերն արվեստանոց է։ Նույն աղմուկը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Happy birthday to the building! Seventy!",
+         "it": "Buon compleanno all'edificio! Settanta!",
+         "hy": "Շնորհավոր ծնունդդ, շենք։ Յոթանասո՜ւն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Shh, the babies are napping under it. Whisper the birthday.",
+         "it": "Shh, i bebè dormono qua sotto. Gli auguri sottovoce.",
+         "hy": "Սո՛ւս, երեխաները տակը քնած են։ Շնորհավորեք շշուկով։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A building on stilts, in Venice. Did it know about the water?",
+         "it": "Un edificio sui pilotis, a Venezia. Sapeva dell'acqua?",
+         "hy": "Սյուների վրա շենք՝ Վենետիկում։ Ջրի մասին գիտե՞ր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It's ready for anything. High water, crowds, babies.",
+         "it": "È pronto a tutto. Acqua alta, folle, bebè.",
+         "hy": "Ամեն ինչի պատրաստ է։ Բարձր ջուր, ամբոխ, երեխաներ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "In that order?",
+         "it": "In quest'ordine?",
+         "hy": "Այդ հերթականությա՞մբ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Nice building. Shame you can't see it for the crowd.",
+         "it": "Bell'edificio. Peccato che con la folla non si veda.",
+         "hy": "Լավ շենք է։ Ափսոս, ամբոխից չի երևում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It loves the crowd. It's seventy. It wants company.",
+         "it": "Adora la folla. Ha settant'anni. Vuole compagnia.",
+         "hy": "Ամբոխը սիրում է։ Յոթանասուն տարեկան է։ Ընկերություն է ուզում։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice stands on wooden piles. Your pavilion just shows its legs.",
+         "it": "Venezia sta su pali di legno. Il vostro padiglione mostra le gambe.",
+         "hy": "Վենետիկը փայտե ցցերի վրա է կանգնած։ Ձեր տաղավարը պարզապես ոտքերն է ցույց տալիս։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Honest architecture! We like honest. Hold this.",
+         "it": "Architettura onesta! Ci piace l'onestà. Tenete.",
+         "hy": "Ազնիվ ճարտարապետություն։ Մենք ազնիվը սիրում ենք։ Պահեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our plaster's honest too. Shows every crack.",
+         "it": "Anche il nostro gesso è onesto. Mostra ogni crepa.",
+         "hy": "Մեր գիպսն էլ է ազնիվ։ Ամեն ճաք ցույց է տալիս։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Pilotis: point one of Le Corbusier's five—",
+         "it": "Pilotis: il primo dei cinque punti di Le Corbusier…",
+         "hy": "Սյուներ՝ Լը Կորբյուզիեի հինգ կետերից առաջինը…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes, yes. He never had to shade two hundred and eight babies.",
+         "it": "Sì, sì. Lui non ha mai dovuto fare ombra a duecentootto bebè.",
+         "hy": "Այո, այո։ Նա երբեք ստիպված չի եղել երկու հարյուր ութ երեխայի ստվեր տալ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? The shade under there is the best seat in the Giardini.",
+         "it": "Sinceramente? L'ombra lì sotto è il posto migliore dei Giardini.",
+         "hy": "Անկեղծ՝ այնտեղի ստվերը Ջարդինիի լավագույն տեղն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Don't tell anyone. We'll need more dolls.",
+         "it": "Non ditelo a nessuno. Ci serviranno più bambole.",
+         "hy": "Ոչ մեկին չասեք։ Էլի տիկնիկներ պետք կլինեն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll tell nobody. Well, the students.",
+         "it": "Non lo diremo a nessuno. Be', agli studenti.",
+         "hy": "Ոչ մեկին չենք ասի։ Դե, միայն ուսանողներին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I walked right past the stilts.",
+         "it": "Sinceramente, sono passato oltre i pilotis senza vederli.",
+         "hy": "Անկեղծ՝ սյուների կողքով անցա ու չնկատեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Past two hundred babies? Impressive. Rude.",
+         "it": "Davanti a duecento bebè? Notevole. Maleducato.",
+         "hy": "Երկու հարյուր երեխայի կողքո՞վ։ Տպավորիչ է։ Անքաղաքավարի։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The opera",
+      "it": "L'opera",
+      "hy": "Օպերան"
+     },
+     "them": {
+      "en": "There's a little opera. It starts here, then walks next door.",
+      "it": "C'è una piccola opera. Comincia qui, poi va dai vicini.",
+      "hy": "Մի փոքրիկ օպերա կա։ Սկսվում է այստեղ, հետո գնում է հարևանների մոտ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "An opera that walks! We're colleagues.",
+         "it": "Un'opera che cammina! Siamo colleghi.",
+         "hy": "Քայլող օպերա՜։ Գործընկերներ ենք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Walkers! Yes! Do yours sing?",
+         "it": "Camminatori! Sì! I vostri cantano?",
+         "hy": "Քայլողնե՜ր։ Այո՛։ Ձերոնք երգո՞ւմ են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Only on the bridges. Badly.",
+         "it": "Solo sui ponti. Male.",
+         "hy": "Միայն կամուրջների վրա։ Վատ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "An opera! How long? Three hours?",
+         "it": "Un'opera! Quanto dura? Tre ore?",
+         "hy": "Օպերա՜։ Որքա՞ն է տևում։ Երեք ժա՞մ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Twenty minutes. The babies have a schedule.",
+         "it": "Venti minuti. I bebè hanno degli orari.",
+         "hy": "Քսան րոպե։ Երեխաները ժամանակացույց ունեն։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Twenty minutes, two pavilions. Shortest opera in Venice.",
+         "it": "Venti minuti, due padiglioni. L'opera più corta di Venezia.",
+         "hy": "Քսան րոպե, երկու տաղավար։ Վենետիկի ամենակարճ օպերան։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "La Fenice is jealous. Theirs have intervals.",
+         "it": "La Fenice è gelosa. Le loro hanno l'intervallo.",
+         "hy": "Ֆենիչեն նախանձում է։ Նրանցն ընդմիջումներ ունեն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours has no interval. Ask the carriers.",
+         "it": "La nostra non ha intervallo. Chiedete a chi porta.",
+         "hy": "Մերն ընդմիջում չունի։ Տանողներին հարցրեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Does the opera come back, or stay next door?",
+         "it": "L'opera torna o resta dai vicini?",
+         "hy": "Օպերան վերադառնո՞ւմ է, թե՞ մնում է հարևանների մոտ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It comes back. Like the dolls. Usually.",
+         "it": "Torna. Come le bambole. Di solito.",
+         "hy": "Վերադառնում է։ Տիկնիկների պես։ Սովորաբար։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice opened the first public opera house. You opened the walking one.",
+         "it": "Venezia aprì il primo teatro d'opera pubblico. Voi quello che cammina.",
+         "hy": "Վենետիկը բացեց առաջին հանրային օպերային թատրոնը։ Դուք՝ քայլողը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Four centuries apart. Same applause.",
+         "it": "A quattro secoli di distanza. Stessi applausi.",
+         "hy": "Չորս դարի տարբերությամբ։ Նույն ծափահարությունները։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Fewer feathers.",
+         "it": "Meno piume.",
+         "hy": "Ավելի քիչ փետուրներ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Opera as Gesamtkunstwerk, Wagner's total work of art—",
+         "it": "L'opera come Gesamtkunstwerk, l'opera d'arte totale di Wagner…",
+         "hy": "Օպերան՝ որպես Gesamtkunstwerk, Վագների համապարփակ արվեստ…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Wagner took four hours. Ours takes twenty minutes. Pick a side.",
+         "it": "Wagner ci metteva quattro ore. Noi venti minuti. Scegliete.",
+         "hy": "Վագները չորս ժամ էր տևում։ Մերը՝ քսան րոպե։ Ընտրեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? I followed it next door and forgot which pavilion I was in.",
+         "it": "Sinceramente? L'ho seguita dai vicini e ho scordato in che padiglione ero.",
+         "hy": "Անկեղծ՝ հետևեցի նրան հարևանների մոտ ու մոռացա՝ որ տաղավարում եմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Good. That was the whole idea. Don't tell the map.",
+         "it": "Bene. Era proprio l'idea. Non ditelo alla mappa.",
+         "hy": "Լավ է։ Հենց դա էր գաղափարը։ Քարտեզին չասեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The map's been lost since Tuesday.",
+         "it": "La mappa è persa da martedì.",
+         "hy": "Քարտեզը երեքշաբթիից կորած է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I'm not an opera person.",
+         "it": "Sinceramente, non sono tipo da opera.",
+         "hy": "Անկեղծ՝ օպերայից չեմ հասկանում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Twenty minutes. Holding a baby. You'll survive.",
+         "it": "Venti minuti. Con un bebè in braccio. Sopravvivrete.",
+         "hy": "Քսան րոպե։ Երեխան գրկին։ Կդիմանաք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The collectors",
+      "it": "I collezionisti",
+      "hy": "Կոլեկցիոներները"
+     },
+     "them": {
+      "en": "A collector asked to take a doll home. We said no. They're on loan.",
+      "it": "Un collezionista voleva portarsi a casa una bambola. Abbiamo detto no. Sono in prestito.",
+      "hy": "Մի կոլեկցիոներ ուզեց տիկնիկը տուն տանել։ Ասացինք՝ ոչ։ Փոխառությամբ են։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Art you can only borrow. The rarest edition in Venice.",
+         "it": "Arte che si può solo prendere in prestito. L'edizione più rara di Venezia.",
+         "hy": "Արվեստ, որը կարելի է միայն փոխ առնել։ Վենետիկի ամենահազվագյուտ տպաքանակը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "An edition of two hundred and eight. All on loan.",
+         "it": "Edizione di duecentootto. Tutte in prestito.",
+         "hy": "Երկու հարյուր ութ օրինակ։ Բոլորը՝ փոխառությամբ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours: a new edition every afternoon.",
+         "it": "La nostra: un'edizione nuova ogni pomeriggio.",
+         "hy": "Մերը՝ ամեն կեսօրից հետո նոր տպաքանակ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "You could make a fortune selling them.",
+         "it": "Potreste fare una fortuna vendendole.",
+         "hy": "Վաճառելով կհարստանայիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Please. Not near the dolls. They get ideas.",
+         "it": "Vi prego. Non davanti alle bambole. Si fanno idee.",
+         "hy": "Խնդրում եմ։ Տիկնիկների մոտ՝ ոչ։ Մտքեր են ունենում։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Collectors holding something they can't buy. Best performance in the Giardini.",
+         "it": "Collezionisti con in braccio qualcosa che non possono comprare. La performance migliore dei Giardini.",
+         "hy": "Կոլեկցիոներներ՝ գրկած մի բան, որ չեն կարող գնել։ Ջարդինիի լավագույն պերֆորմանսը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Look how gently they hold it. More care than most paintings get.",
+         "it": "Guardate con che delicatezza. Più cura di quanta ne abbiano i quadri.",
+         "hy": "Տեսեք՝ ինչ զգույշ են գրկել։ Շատ նկարներ այդքան խնամք չեն ստանում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours carry plaster. Just as gently.",
+         "it": "I nostri portano il gesso. Con la stessa delicatezza.",
+         "hy": "Մերոնք գիպս են տանում։ Նույնքան զգույշ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Can I buy the sunglasses, at least?",
+         "it": "Posso comprare almeno gli occhiali?",
+         "hy": "Գոնե ակնոցները կարո՞ղ եմ գնել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No. They're part of the baby. Read the label.",
+         "it": "No. Fanno parte del bebè. Leggete l'etichetta.",
+         "hy": "Ոչ։ Երեխայի մասն են։ Պիտակը կարդացեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice's collectors kept cabinets of curiosities. Yours want a doll for theirs.",
+         "it": "I collezionisti veneziani avevano gabinetti di curiosità. I vostri ci vogliono una bambola.",
+         "hy": "Վենետիկցի կոլեկցիոներները հետաքրքրությունների պահարաններ ունեին։ Ձերոնք այնտեղ տիկնիկ են ուզում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A cabinet! No. They need air. And a garden.",
+         "it": "Un gabinetto! No. Hanno bisogno d'aria. E di un giardino.",
+         "hy": "Պահարա՞ն։ Ոչ։ Օդ է պետք։ Ու այգի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And a rota.",
+         "it": "E dei turni.",
+         "hy": "Ու հերթափոխ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The doll as commodity fetish, Marx would argue—",
+         "it": "La bambola come feticcio della merce, direbbe Marx…",
+         "hy": "Տիկնիկը՝ որպես ապրանքային ֆետիշ, կպնդեր Մարքսը…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Marx can hold one too. Two hands. Support the head.",
+         "it": "Anche Marx può tenerne una. Due mani. La testa.",
+         "hy": "Մարքսն էլ կարող է մեկին պահել։ Երկու ձեռքով։ Գլուխը պահեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? Seeing collectors so careful with something was lovely.",
+         "it": "Sinceramente? Vedere i collezionisti così attenti a qualcosa è stato bello.",
+         "hy": "Անկեղծ՝ հաճելի էր տեսնել, թե ինչպես են կոլեկցիոներները ինչ-որ բանի զգույշ վերաբերվում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They're best with the dolls. Then they go back to bidding.",
+         "it": "Con le bambole sono bravissimi. Poi tornano alle aste.",
+         "hy": "Տիկնիկների հետ ամենալավն են։ Հետո վերադառնում են աճուրդներին։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Bring a doll to the auction.",
+         "it": "Portate una bambola all'asta.",
+         "hy": "Տիկնիկ տարեք աճուրդ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I'd keep one. Nobody would notice.",
+         "it": "Sinceramente, io me ne terrei una. Nessuno se ne accorgerebbe.",
+         "hy": "Անկեղծ՝ մեկը կպահեի ինձ։ Ոչ ոք չէր նկատի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We count at midnight. We would notice.",
+         "it": "Contiamo a mezzanotte. Ce ne accorgeremmo.",
+         "hy": "Կեսգիշերին հաշվում ենք։ Կնկատեինք։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back for the opera. We'll give you a baby each.",
+     "it": "Tornate per l'opera. Un bebè a testa.",
+     "hy": "Վերադարձեք օպերայի համար։ Ամեն մեկին մի երեխա կտանք։"
+    },
+    "room": {
+     "en": "Fine, the crowd's yours. Mind the pilotis on the way out.",
+     "it": "Va bene, la folla è vostra. Attenti ai pilotis, uscendo.",
+     "hy": "Լավ, ամբոխը ձերն է։ Դուրս գալիս զգույշ՝ սյուները։"
+    },
+    "friends": {
+     "en": "You lost. But you held the baby right. Friends.",
+     "it": "Avete perso. Ma avete tenuto bene il bebè. Amici.",
+     "hy": "Պարտվեցիք։ Բայց երեխային ճիշտ գրկեցիք։ Ընկերներ ենք։"
+    },
+    "cold": {
+     "en": "Babies back under the pilotis, please. Thank you. Bye.",
+     "it": "I bebè tornano sotto i pilotis, prego. Grazie. Ciao.",
+     "hy": "Երեխաներին՝ սյուների տակ, խնդրեմ։ Շնորհակալություն։ Ցտեսություն։"
+    },
+    "lost": {
+     "en": "Seventy years, two hundred and eight babies, one opera. No chance.",
+     "it": "Settant'anni, duecentootto bebè, un'opera. Nessuna speranza.",
+     "hy": "Յոթանասուն տարի, երկու հարյուր ութ երեխա, մեկ օպերա։ Շանս չունեիք։"
+    },
+    "draw": {
+     "en": "A draw. The opera will sort it out. Next door.",
+     "it": "Pareggio. Ci pensa l'opera. Dai vicini.",
+     "hy": "Ոչ-ոքի։ Օպերան կլուծի։ Հարևանների մոտ։"
+    }
+   }
+  }
+ ]
+}

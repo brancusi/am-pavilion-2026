@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-grenada">
+<!-- Grenada, talk-shop avatar (inked, hand-drawn; faces left): the pavilion's courtly letter-writer ("yours in
+     relation"), a persona, not a portrait. Close grey hair and a trim grey beard, reading glasses on a chain, a navy
+     blazer and crimson scarf; one hand holds out an envelope with a pink seal. Moving parts carry the shared av-*
+     classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="gd-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="23" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-grenada .gd-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#gd-w)">
+  <!-- shoulders: navy blazer with lapels, crimson scarf -->
+  <path class="gd-p" d="M26 240c0-52 14-82 46-92h56c32 10 46 40 46 92z" fill="#1f4e9c"/>
+  <path class="gd-p" d="M72 148l14 48-6 44M128 148l-14 48 6 44" fill="none"/>
+  <path class="gd-p" d="M78 146c8 10 36 10 44 0l2 14c-10 10-38 10-48 0z" fill="#b3122e"/>
+  <path class="gd-p" d="M92 160l-6 50 12-4 4-44z" fill="#b3122e"/>
+  <g class="av-head">
+    <path class="gd-p" d="M86 124h28v24c-8 4-20 4-28 0z" fill="#7a4a30"/>
+    <ellipse class="gd-p" cx="96" cy="92" rx="33" ry="40" fill="#8d5a3b"/>
+    <ellipse class="gd-p" cx="127" cy="96" rx="6" ry="9" fill="#7a4a30"/>
+    <!-- close grey hair, receding -->
+    <path class="gd-p" d="M70 66c2-20 16-30 32-30 20 0 34 14 32 36-2 6-4 10-6 14-2-14-6-24-14-30-10 4-24 2-32-2-6 2-10 6-12 12z" fill="#b8b4ac"/>
+    <!-- trim grey beard -->
+    <path class="gd-p" d="M64 100c2 20 14 32 32 32s26-12 28-28c-4 6-10 8-16 6-8 6-22 6-30 0-6 2-10-2-14-10z" fill="#c9c5bd"/>
+    <!-- reading glasses on a chain, low on the nose -->
+    <ellipse cx="81" cy="90" rx="4.6" ry="5" fill="#fffcf5" stroke="#1b1a17" stroke-width="2"/><ellipse cx="104" cy="90" rx="5" ry="5.4" fill="#fffcf5" stroke="#1b1a17" stroke-width="2"/>
+    <circle cx="79.6" cy="91" r="2.4" fill="#2b2520"/><circle cx="102.6" cy="91" r="2.6" fill="#2b2520"/>
+    <path d="M71 92h19c0 6-4 9-9.5 9S71 98 71 92zM95 92h20c0 6-4 9-10 9s-10-3-10-9zM90 93h5" fill="#dfeef2" fill-opacity=".35" stroke="#1b1a17" stroke-width="2"/>
+    <path d="M71 94c-6 16-4 32 4 50M115 94c10 12 14 28 12 46" fill="none" stroke="#c9a227" stroke-width="1.6" stroke-dasharray="2 2"/>
+    <path class="av-brow gd-p" d="M70 77c4-3 9-4 14-2l-1 4c-4-1-8 0-11 1z" fill="#d8d4cc"/>
+    <path class="av-brow gd-p" d="M95 75c5-2 11-1 15 2l-2 4c-3-2-8-3-12-2z" fill="#d8d4cc"/>
+    <path d="M90 94c-4 4-5 8-2 10" fill="none" stroke="#5e3a26" stroke-width="2.4" stroke-linecap="round"/>
+    <path class="av-mouth gd-p" d="M78 114c8 3 18 3 24-1-2 8-7 11-13 11s-10-3-11-10z" fill="#5a2220"/>
+    <path class="av-sweat" d="M58 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand holds out an envelope with a pink seal -->
+  <g class="av-arm">
+    <g transform="rotate(-10 76 196)">
+      <rect class="gd-p" x="44" y="178" width="64" height="40" rx="2" fill="#f6f1e4"/>
+      <path d="M44 178l32 22 32-22" fill="none" stroke="#1b1a17" stroke-width="2"/>
+      <circle class="gd-p" cx="76" cy="200" r="7" fill="#e88aa8"/>
+    </g>
+    <path class="gd-p" d="M150 182c10 8 12 22 4 32l-44 4c-6-4-6-12 0-16l30-4c0-8 4-14 10-16z" fill="#1f4e9c"/>
+    <path class="gd-p" d="M112 200c-6-2-8-8-4-12 4-4 10-2 12 2z" fill="#8d5a3b"/>
+  </g>
+</g>
+</svg>

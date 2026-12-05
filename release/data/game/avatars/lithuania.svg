@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-lithuania">
+<!-- Lithuania (animism sings anarchy), talk-shop avatar (inked, hand-drawn; faces left): the pavilion's soft,
+     collective animist who always says "we" and answers in lower case. A persona, not a portrait. Long loose
+     hair, eyes closed mid-hum, a sand linen smock under a sea-green shawl (the Apulian rock and sea), tremble
+     lines at the shoulders, a taped photocopy of a goddess pinned to the chest, and one hand holding up a small
+     terracotta figurine. Moving parts carry the shared av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="lt-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="37" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-lithuania .lt-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#lt-w)">
+  <!-- tremble lines either side of the shoulders -->
+  <path d="M18 170c-4 5-4 10 0 15M10 164c-7 8-7 19 0 27M182 170c4 5 4 10 0 15M190 164c7 8 7 19 0 27" fill="none" stroke="#1b1a17" stroke-width="2" stroke-linecap="round"/>
+  <!-- shoulders: a loose sand linen smock -->
+  <path class="lt-p" d="M26 240c0-50 14-80 44-90h60c30 10 44 40 44 90z" fill="#d9cbb0"/>
+  <path class="lt-p" d="M80 150c4 12 12 18 20 18s16-6 20-18z" fill="#e6c4a2"/>
+  <path d="M74 176c2 20 2 40 0 62M128 176c-2 20-2 40 0 62" stroke="#c4b598" stroke-width="1.8" fill="none"/>
+  <!-- the sea-green shawl, draped -->
+  <path class="lt-p" d="M28 214c6-34 22-56 48-64 6 26 4 60-6 90H30c-3-8-3-17-2-26z" fill="#6f8f8a"/>
+  <path class="lt-p" d="M172 214c-6-34-22-56-48-64-6 26-4 60 6 90h40c3-8 3-17 2-26z" fill="#6f8f8a"/>
+  <path d="M44 236l6-10 6 10M150 236l6-10 6 10" fill="none" stroke="#2e3b3a" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- a photocopied goddess, taped on -->
+  <g transform="rotate(-7 100 204)">
+    <rect class="lt-p" x="87" y="186" width="26" height="34" fill="#f4f1ea"/>
+    <path d="M100 191c-3 0-4 4-3 7-4 3-5 9-2 14h10c3-5 2-11-2-14 1-3 0-7-3-7z" fill="#8c8a84"/>
+    <rect x="92" y="181" width="16" height="7" fill="#efe3a8" fill-opacity=".85" stroke="#1b1a17" stroke-width="1"/>
+  </g>
+  <g class="av-head">
+    <!-- long hair behind -->
+    <path class="lt-p" d="M58 90c-6-38 16-62 42-62s50 22 46 60c6 26 8 52 2 70-12 4-22 2-30-6H86c-8 8-20 10-30 6-6-20-4-44 2-68z" fill="#5b4a3d"/>
+    <!-- neck -->
+    <path class="lt-p" d="M86 126h28v26c-8 4-20 4-28 0z" fill="#dcb592"/>
+    <!-- face and ear -->
+    <ellipse class="lt-p" cx="96" cy="94" rx="33" ry="41" fill="#ecc7a4"/>
+    <ellipse class="lt-p" cx="127" cy="98" rx="6" ry="9" fill="#dcb592"/>
+    <!-- hair in front, parted, falling past the cheek -->
+    <path class="lt-p" d="M100 52c-22 0-38 14-40 42 6-18 18-30 34-34zM102 52c18 0 32 12 34 34-4-12-14-22-26-26z" fill="#6b5847"/>
+    <path class="lt-p" d="M62 88c-8 24-8 52-2 74 6-1 10-5 12-10-6-20-8-42-10-64zM134 82c8 26 10 54 2 78-6-2-9-6-10-12 6-22 8-44 8-66z" fill="#6b5847"/>
+    <!-- eyes closed, humming -->
+    <path d="M73 92c3 3 8 3 11 0M95 92c3 3 8 3 11 0" fill="none" stroke="#1b1a17" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M73 92l-2 2M95 92l-2 2" stroke="#1b1a17" stroke-width="1.6" stroke-linecap="round"/>
+    <path class="av-brow lt-p" d="M70 80c4-2 9-3 14-1l-1 3c-4-1-8-1-12 1z" fill="#4d3e33"/>
+    <path class="av-brow lt-p" d="M94 79c5-2 10-2 14 1l-1 3c-4-2-8-2-12-1z" fill="#4d3e33"/>
+    <!-- nose -->
+    <path d="M86 96c-4 6-6 10-4 13 2 2 6 2 8 0" fill="none" stroke="#c39a78" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a small round humming mouth (opens when they talk) -->
+    <path class="av-mouth lt-p" d="M80 116c3-3 9-3 12 0 2 4 0 9-6 9s-8-5-6-9z" fill="#8a3a30"/>
+    <!-- the hum, drifting left -->
+    <path d="M50 112c-3-2-5 2-8 0s-5 2-8 0M48 121c-3-2-5 2-8 0s-5 2-8 0" fill="none" stroke="#1b1a17" stroke-width="1.6" stroke-linecap="round"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M58 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up, holding a little terracotta goddess -->
+  <g class="av-arm">
+    <path class="lt-p" d="M30 240c-2-22 4-40 18-52l18 8c-10 10-14 26-14 44z" fill="#d9cbb0"/>
+    <path class="lt-p" d="M48 190c-4-8 0-16 8-18 8-2 16 2 16 10 0 6-6 10-14 12z" fill="#ecc7a4"/>
+    <path class="lt-p" d="M60 176c-8-4-9-15-4-22h8c5 7 4 18-4 22z" fill="#c97b5a"/>
+    <circle class="lt-p" cx="60" cy="147" r="6" fill="#c97b5a"/>
+    <path class="lt-p" d="M54 172c-3-4-3-10 0-13M66 172c3-4 3-10 0-13" fill="none"/>
+  </g>
+</g>
+</svg>

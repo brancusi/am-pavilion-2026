@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-spain">
+<!-- Spain, talk-shop avatar (inked, hand-drawn; faces left): the soft-spoken, wry flea-market archivist who
+     answers with a postcard (a persona, not the artist). A sky-blue shirt under a teal cardigan, short grey hair
+     and stubble, reading glasses low on the nose, one brow up, and a faded beach postcard (with a starfish) held
+     out. Moving parts carry the shared av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="es-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="89" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-spain .es-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#es-w)">
+  <!-- cardigan over a sky-blue shirt -->
+  <path class="es-p" d="M24 240c0-52 14-82 46-92h60c32 10 46 40 46 92z" fill="#2f7f8f"/>
+  <path class="es-p" d="M76 148l24 44 24-44z" fill="#6fa8dc"/>
+  <path class="es-p" d="M88 150l12 14 12-14" fill="none"/>
+  <path class="es-p" d="M72 150l28 52 28-52" fill="none"/>
+  <g fill="#e9d8b4" stroke="#1b1a17" stroke-width="1.6"><circle cx="100" cy="214" r="3.4"/><circle cx="100" cy="230" r="3.4"/></g>
+  <g class="av-head">
+    <path class="es-p" d="M86 126h28v28c-8 4-20 4-28 0z" fill="#c8946c"/>
+    <ellipse class="es-p" cx="96" cy="94" rx="33" ry="41" fill="#d9a67e"/>
+    <ellipse class="es-p" cx="127" cy="98" rx="6" ry="9" fill="#c8946c"/>
+    <!-- short grey hair -->
+    <path class="es-p" d="M62 84c-4-28 14-44 36-44s36 14 34 38c-4-8-10-12-16-12-14-2-36 4-54 18z" fill="#9a9894"/>
+    <!-- stubble -->
+    <g fill="#7d746c"><circle cx="74" cy="120" r="1"/><circle cx="80" cy="126" r="1"/><circle cx="88" cy="130" r="1"/><circle cx="98" cy="131" r="1"/><circle cx="108" cy="127" r="1"/><circle cx="114" cy="120" r="1"/><circle cx="70" cy="112" r="1"/><circle cx="118" cy="112" r="1"/><circle cx="94" cy="136" r="1"/><circle cx="104" cy="134" r="1"/></g>
+    <ellipse cx="80" cy="90" rx="3" ry="3.6" fill="#2b2520"/><ellipse cx="102" cy="90" rx="3.2" ry="3.8" fill="#2b2520"/>
+    <!-- reading glasses, low on the nose -->
+    <path d="M70 100h18v6c0 4-3 6-9 6s-9-2-9-6zM94 100h18v6c0 4-3 6-9 6s-9-2-9-6z" fill="#fffcf5" fill-opacity=".3" stroke="#3a2f26" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M88 101h6M112 101l14-5" stroke="#3a2f26" stroke-width="2.2" stroke-linecap="round"/>
+    <path class="av-brow es-p" d="M70 80c4-2 9-3 14-1l-1 4c-4-1-8 0-11 1z" fill="#6f6c68"/>
+    <path class="av-brow es-p" d="M94 74c5-4 11-4 15-1l-2 4c-3-2-8-2-12 1z" fill="#6f6c68"/>
+    <path d="M90 94c-4 6-5 9-3 12 2 2 6 2 8 0" fill="none" stroke="#a8764f" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a wry, lopsided "hm" -->
+    <path class="av-mouth es-p" d="M78 120c8 1 16 0 22-4-1 8-6 12-12 12s-9-3-10-8z" fill="#6a2724"/>
+    <path class="av-sweat" d="M58 70c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- a faded beach postcard, held out -->
+  <g class="av-arm">
+    <path class="es-p" d="M36 200c-4 16 4 30 20 32l38-8c6-6 4-14-4-18l-24 2c-2-8-14-12-30-8z" fill="#2f7f8f"/>
+    <path class="es-p" d="M40 156l50-6 4 34-50 6z" fill="#f4f1ea"/>
+    <path d="M43 158l45-5 1.6 13-45 5z" fill="#6fa8dc"/>
+    <path d="M44.6 171l45-5 2.4 16-45 5z" fill="#e9d8b4"/>
+    <path d="M62 176l2 4 4 0-3 3 1 4-4-2-3 2 1-4-3-3 4 0z" fill="#d9774b" stroke="#1b1a17" stroke-width=".8" stroke-linejoin="round"/>
+    <path class="es-p" d="M90 206c-8 0-12-6-10-12 3-5 10-5 14 0z" fill="#d9a67e"/>
+  </g>
+</g>
+</svg>

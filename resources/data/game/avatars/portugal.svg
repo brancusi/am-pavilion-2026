@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-portugal">
+<!-- Portugal (a fondaco on the Grand Canal), talk-shop avatar (inked, hand-drawn; faces left): the
+     sentinel-engineer artist who listens to the planet and defers to the catfish. An aluminium-grey jacket over a black
+     shirt with a red seismograph zigzag, a green glowing clip, headphones round the neck, hair standing up; one hand up
+     with a small sensor and its green light. A persona, not a portrait.
+     Moving parts carry the shared av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="pt-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="53" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-portugal .pt-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#pt-w)">
+<!-- aluminium-grey jacket, black shirt with a red zigzag, a green glowing clip -->
+  <path class="pt-p" d="M24 240c0-52 14-82 46-92h60c32 10 46 40 46 92z" fill="#b8bcc2"/>
+  <path class="pt-p" d="M76 148l24 92 24-92z" fill="#1a1a1a"/>
+  <path d="M84 182l6-6 4 12 5-16 4 20 5-12 4 6 4-4" fill="none" stroke="#c8102e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="pt-p" d="M70 150l14 34-10 6 14 50M130 150l-14 34 10 6-14 50" fill="none"/>
+  <circle cx="66" cy="196" r="9" fill="#9ad14b" fill-opacity=".35"/>
+  <rect class="pt-p" x="61" y="191" width="10" height="10" rx="2" fill="#9ad14b"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="pt-p" d="M86 124h28v28c-8 4-20 4-28 0z" fill="#cf9e79"/>
+    <!-- headphones round the neck -->
+    <path d="M76 142c6 14 42 14 48 0" fill="none" stroke="#1b1a17" stroke-width="5" stroke-linecap="round"/>
+    <rect class="pt-p" x="66" y="136" width="13" height="18" rx="5" fill="#2a2a2a"/>
+    <rect class="pt-p" x="121" y="136" width="13" height="18" rx="5" fill="#2a2a2a"/>
+    <!-- face and ear -->
+    <ellipse class="pt-p" cx="96" cy="92" rx="33" ry="40" fill="#e3b48f"/>
+    <ellipse class="pt-p" cx="127" cy="96" rx="6" ry="9" fill="#cf9e79"/>
+    <!-- hair standing up -->
+    <path class="pt-p" d="M62 86c-6-24 6-40 26-44l-4-12 12 8 4-12 8 12 10-8-2 12c12 6 20 18 18 36-8-14-20-20-34-20-12 6-26 14-38 28z" fill="#2a2522"/>
+    <circle cx="80" cy="91" r="4.2" fill="#fffcf5" stroke="#1b1a17" stroke-width="1.6"/><circle cx="104" cy="91" r="4.4" fill="#fffcf5" stroke="#1b1a17" stroke-width="1.6"/>
+    <circle cx="79" cy="91" r="2" fill="#2b2520"/><circle cx="103" cy="91" r="2.1" fill="#2b2520"/>
+    <path class="av-brow pt-p" d="M70 78c4-3 9-4 14-2l-1 4c-4-1-8 0-11 1z" fill="#2a2522"/>
+    <path class="av-brow pt-p" d="M95 76c5-2 11-1 15 2l-2 4c-3-2-8-3-12-2z" fill="#2a2522"/>
+    <!-- nose -->
+    <path d="M90 98c-4 6-5 9-3 12 2 2 6 2 8 0" fill="none" stroke="#b0805e" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a precise, slightly spooky smile (opens when they talk) -->
+    <path class="av-mouth pt-p" d="M78 114c8 3 18 3 24-1-2 8-6 12-12 12s-10-4-12-11z" fill="#7a2f2a"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M58 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up, holding a small sensor with a green light -->
+  <g class="av-arm">
+    <path class="pt-p" d="M150 182c10 6 14 18 10 30l-34 8c-8-2-10-10-4-16l22-6c0-8 2-14 6-16z" fill="#b8bcc2"/>
+    <path d="M124 170l6-14" stroke="#1b1a17" stroke-width="2" stroke-linecap="round"/>
+    <rect class="pt-p" x="108" y="168" width="20" height="16" rx="3" fill="#d4d7db"/>
+    <circle cx="114" cy="176" r="3" fill="#9ad14b" stroke="#1b1a17" stroke-width="1.4"/>
+    <path class="pt-p" d="M118 198c-6-2-8-8-4-12 4-4 10-2 12 2z" fill="#e3b48f"/>
+  </g>
+</g>
+</svg>

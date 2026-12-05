@@ -1,0 +1,1983 @@
+{
+ "id": "grenada",
+ "version": 4,
+ "note": "Talk shop. Them: the Grenada Pavilion's curator as in the duel, the correspondent of relation: courteous, epistolary, thanks you, signs off 'yours in relation', quotes Glissant and Ingold before the art. Us: walkers who carry their letters on their backs. Jokes stay on letters and replies, the murmur, the shared doorbell, the canal, the long walk to the Mendicanti, the crimson tree, Doctor Bob's park and the theorists; never pay-to-play, the hurricane, or where artists come from. Three paths: letters (correspondence, murmur, reply), doorbell (doorbell, canal, the long walk), garden (crimson tree, Doctor Bob, theorists).",
+ "them": {
+  "avatar": "grenada",
+  "name": {
+   "en": "Grenada",
+   "it": "Grenada",
+   "hy": "Գրենադա"
+  },
+  "voice": 4,
+  "rate": 0.94
+ },
+ "where": {
+  "en": "Outside the Grenada Pavilion, on the Rio dei Mendicanti",
+  "it": "Davanti al Padiglione Grenada, sul Rio dei Mendicanti",
+  "hy": "Գրենադայի տաղավարի դիմաց՝ Մենդիկանտի ջրանցքի ափին"
+ },
+ "likes": {
+  "flatter": 1,
+  "needle": -1,
+  "dazzle": 0,
+  "level": 1
+ },
+ "favours": {
+  "zadik": 0,
+  "aram": 1
+ },
+ "crowd": [
+  "critic",
+  "critic",
+  "critic",
+  "student",
+  "student",
+  "student",
+  "curator",
+  "curator",
+  "tourist",
+  "tourist",
+  "influencer",
+  "collector"
+ ],
+ "paths": [
+  {
+   "id": "letters",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Dear colleagues. Thank you for coming. We were about to write.",
+      "it": "Cari colleghi. Grazie di essere venuti. Stavamo per scrivervi.",
+      "hy": "Հարգելի գործընկերներ։ Շնորհակալ ենք, որ եկաք։ Պատրաստվում էինք ձեզ գրել։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We walked. Faster than the post.",
+      "it": "Siamo venuti a piedi. Più veloci della posta.",
+      "hy": "Ոտքով եկանք։ Փոստից արագ։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Most things are. Warmly noted.",
+      "it": "Quasi tutto lo è. Preso nota, con affetto.",
+      "hy": "Շատ բան է փոստից արագ։ Ջերմորեն նշված է։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The correspondence",
+      "it": "La corrispondenza",
+      "hy": "Նամակագրությունը"
+     },
+     "them": {
+      "en": "Ingold says social life is one long correspondence. We took it literally.",
+      "it": "Secondo Ingold la vita sociale è una lunga corrispondenza. L'abbiamo preso alla lettera.",
+      "hy": "Ըստ Ինգոլդի՝ հասարակական կյանքը մեկ երկար նամակագրություն է։ Բառացի հասկացանք։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Your title alone deserves a reply. By hand.",
+         "it": "Già solo il titolo merita una risposta. A mano.",
+         "hy": "Միայն վերնագիրը արդեն պատասխանի է արժանի։ Ձեռագիր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "By hand! Oh, colleagues. I'm moved. Yours in relation.",
+         "it": "A mano! Oh, colleghi. Sono commosso. Vostro in relazione.",
+         "hy": "Ձեռագի՜ր։ Օ՜, գործընկերներ։ Հուզված եմ։ Ձերդ՝ հարաբերության մեջ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Yours in plaster.",
+         "it": "Vostri in gesso.",
+         "hy": "Ձերդ՝ գիպսի մեջ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely stationery.",
+         "it": "Bella carta da lettere.",
+         "hy": "Գեղեցիկ նամակաթուղթ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Stationery is a surface. Correspondence is a depth.",
+         "it": "La carta da lettere è una superficie. La corrispondenza è una profondità.",
+         "hy": "Նամակաթուղթը մակերես է։ Նամակագրությունը՝ խորություն։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "One long correspondence. Do you ever get to the point?",
+         "it": "Una lunga corrispondenza. Arrivate mai al punto?",
+         "hy": "Մեկ երկար նամակագրություն։ Երբևէ բուն նյութին հասնո՞ւմ եք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The point is never to get there. Regards.",
+         "it": "Il punto è non arrivarci mai. Cordiali saluti.",
+         "hy": "Իմաստը հենց չհասնելն է։ Հարգանքով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Kind regards back.",
+         "it": "Cordialmente, a voi.",
+         "hy": "Փոխադարձ հարգանքով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So it's an email chain with paintings.",
+         "it": "Quindi è una catena di email con dei quadri.",
+         "hy": "Ուրեմն նկարներով էլնամակների շղթա է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "An email chain has no breath. Ours breathes.",
+         "it": "Una catena di email non respira. La nostra sì.",
+         "hy": "Էլնամակների շղթան շունչ չունի։ Մերը շնչում է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice's ambassadors wrote the best letters in Europe. Ask any historian.",
+         "it": "Gli ambasciatori veneziani scrivevano le lettere migliori d'Europa. Chiedete a uno storico.",
+         "hy": "Վենետիկի դեսպանները Եվրոպայի լավագույն նամակներն էին գրում։ Հարցրեք ցանկացած պատմաբանի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The relazioni! You know the relazioni! Yours, deeply.",
+         "it": "Le relazioni! Conoscete le relazioni! Vostro, profondamente.",
+         "hy": "Զեկույցնե՜րը։ Դուք գիտեք զեկույցները։ Ձերդ՝ խորապես։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours are postcards. From bridges.",
+         "it": "Le nostre sono cartoline. Dai ponti.",
+         "hy": "Մերը բացիկներ են։ Կամուրջներից։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Derrida wrote a whole book of postcards.",
+         "it": "Derrida ha scritto un libro intero di cartoline.",
+         "hy": "Դերիդան մի ամբողջ գիրք է գրել բացիկներից։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Did anyone reply? Exactly.",
+         "it": "Qualcuno gli ha risposto? Appunto.",
+         "hy": "Որևէ մեկը պատասխանե՞ց։ Հենց այդ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. We carry our letters. On our backs, through the city.",
+         "it": "Guarda. Le nostre lettere le portiamo noi. In spalla, per la città.",
+         "hy": "Նայեք։ Մեր նամակները մենք ենք տանում։ Մեջքներիս՝ քաղաքով մեկ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Hand-delivered! The highest form. Yours, in awe.",
+         "it": "Consegnate a mano! La forma più alta. Vostro, ammirato.",
+         "hy": "Ձեռքով առաքու՜մ։ Բարձրագույն ձևը։ Ձերդ՝ հիացմունքով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Heavy post.",
+         "it": "Posta pesante.",
+         "hy": "Ծանր փոստ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I never write letters.",
+         "it": "Io non scrivo mai lettere.",
+         "hy": "Ես երբեք նամակ չեմ գրում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then how do people know you exist? Concerned regards.",
+         "it": "E allora come fa la gente a sapere che esistete? Saluti preoccupati.",
+         "hy": "Իսկ մարդիկ ինչպե՞ս են իմանում, որ գոյություն ունեք։ Մտահոգ հարգանքով։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The murmur",
+      "it": "Il mormorio",
+      "hy": "Մրմունջը"
+     },
+     "them": {
+      "en": "Our wall text says the works don't proclaim. They murmur.",
+      "it": "La nostra didascalia dice che le opere non proclamano. Mormorano.",
+      "hy": "Մեր պատի տեքստն ասում է՝ գործերը չեն հռչակում։ Մրմնջում են։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The most elegant murmur in Cannaregio. We leaned in.",
+         "it": "Il mormorio più elegante di Cannaregio. Ci siamo sporti.",
+         "hy": "Կաննարեջոյի ամենանրբագեղ մրմունջը։ Մոտեցանք՝ լսելու։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "You leaned in! That's relation! Gratefully yours.",
+         "it": "Vi siete sporti! Questa è relazione! Vostro, con gratitudine.",
+         "hy": "Մոտեցա՜ք։ Սա հարաբերություն է։ Ձերդ՝ երախտագիտությամբ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our necks agree.",
+         "it": "Il collo conferma.",
+         "hy": "Վզներս համաձայն են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Very quiet works. Nice and quiet.",
+         "it": "Opere molto silenziose. Belle tranquille.",
+         "hy": "Շատ լուռ գործեր են։ Հանգիստ ու լավ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not quiet. Murmuring. There's a whole theory.",
+         "it": "Non silenziose. Mormoranti. C'è tutta una teoria.",
+         "hy": "Ոչ թե լուռ, այլ մրմնջացող։ Մի ամբողջ տեսություն կա։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We murmured back. Nobody heard us either.",
+         "it": "Abbiamo mormorato anche noi. Nessuno ci ha sentiti.",
+         "hy": "Մենք էլ մրմնջացինք։ Մեզ էլ ոչ ոք չլսեց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then we're in relation! Silently! Yours.",
+         "it": "Allora siamo in relazione! In silenzio! Vostro.",
+         "hy": "Ուրեմն հարաբերության մեջ ենք։ Լուռ։ Ձերդ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Speak up.",
+         "it": "Più forte.",
+         "hy": "Ավելի բարձր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Murmuring. So, mumbling.",
+         "it": "Mormorare. Cioè, borbottare.",
+         "hy": "Մրմնջալ։ Այսինքն՝ փնթփնթալ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Mumbling has no footnotes. Ours has two theorists.",
+         "it": "Il borbottio non ha note. Il nostro ha due teorici.",
+         "hy": "Փնթփնթոցը ծանոթագրություն չունի։ Մերն ունի երկու տեսաբան։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice had stone letterboxes for whispers. The bocche di leone.",
+         "it": "Venezia aveva cassette di pietra per i sussurri. Le bocche di leone.",
+         "hy": "Վենետիկը շշուկների համար քարե փոստարկղեր ուներ՝ «առյուծի բերաններ»։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Anonymous correspondence! The purest murmur! Discreetly yours.",
+         "it": "Corrispondenza anonima! Il mormorio più puro! Vostro, discretamente.",
+         "hy": "Անանուն նամակագրությո՜ւն։ Ամենամաքուր մրմունջը։ Ձերդ՝ գաղտնի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Unsigned, of course.",
+         "it": "Senza firma, naturalmente.",
+         "hy": "Առանց ստորագրության, իհարկե։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Silence is the loudest statement. Cage proved it.",
+         "it": "Il silenzio è la dichiarazione più forte. L'ha dimostrato Cage.",
+         "hy": "Լռությունն ամենաբարձր հայտարարությունն է։ Քեյջն ապացուցեց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Cage proclaimed his silence. We merely murmur.",
+         "it": "Cage il silenzio l'ha proclamato. Noi mormoriamo e basta.",
+         "hy": "Քեյջն իր լռությունը հռչակեց։ Մենք պարզապես մրմնջում ենք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? A quiet room in August was a gift.",
+         "it": "Sinceramente? Una stanza silenziosa ad agosto è stata un regalo.",
+         "hy": "Անկեղծ ասա՞ծ։ Օգոստոսին լուռ սենյակը նվեր էր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A gift. Yes. Receive it slowly. Yours.",
+         "it": "Un regalo. Sì. Ricevetelo piano. Vostro.",
+         "hy": "Նվեր։ Այո։ Դանդաղ ընդունեք։ Ձերդ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll reply in September.",
+         "it": "Risponderemo a settembre.",
+         "hy": "Սեպտեմբերին կպատասխանենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I couldn't hear anything.",
+         "it": "Non sentivo niente.",
+         "hy": "Ոչինչ չէի լսում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you were listening correctly. Regards.",
+         "it": "Allora ascoltavate nel modo giusto. Saluti.",
+         "hy": "Ուրեմն ճիշտ էիք լսում։ Հարգանքով։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The reply",
+      "it": "La risposta",
+      "hy": "Պատասխանը"
+     },
+     "them": {
+      "en": "We write to everyone. Critics, museums, the moon. Do they reply? Eventually.",
+      "it": "Scriviamo a tutti. Critici, musei, la luna. Rispondono? Prima o poi.",
+      "hy": "Բոլորին ենք գրում։ Քննադատներին, թանգարաններին, լուսնին։ Պատասխանո՞ւմ են։ Վերջիվերջո։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We'd reply the same day. On foot.",
+         "it": "Noi risponderemmo in giornata. A piedi.",
+         "hy": "Մենք նույն օրը կպատասխանեինք։ Ոտքով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The same day! Colleagues, you restore my faith in the post.",
+         "it": "In giornata! Colleghi, mi ridate fiducia nella posta.",
+         "hy": "Նույն օրը՜։ Գործընկերներ, փոստի հանդեպ հավատս վերադարձնում եք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Stamps are extra.",
+         "it": "Il francobollo è a parte.",
+         "hy": "Նամականիշը՝ առանձին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I'm sure they'll write back.",
+         "it": "Sono sicuro che risponderanno.",
+         "hy": "Վստահ եմ՝ կպատասխանեն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Sure? Nobody's sure. That's what makes it correspondence.",
+         "it": "Sicuro? Nessuno è sicuro. È questo che la rende corrispondenza.",
+         "hy": "Վստա՞հ։ Ոչ ոք վստահ չէ։ Դա է այն նամակագրություն դարձնում։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The moon replied?",
+         "it": "La luna ha risposto?",
+         "hy": "Լուսինը պատասխանե՞ց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The moon is… considering it. Hopefully yours.",
+         "it": "La luna sta… valutando. Speranzosamente vostro.",
+         "hy": "Լուսինը… քննարկում է։ Ձերդ՝ հույսով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Tides take time.",
+         "it": "Le maree hanno i loro tempi.",
+         "hy": "Մակընթացությունները ժամանակ են ուզում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Maybe they're in the spam folder.",
+         "it": "Forse sono finite nello spam.",
+         "hy": "Գուցե սպամի թղթապանակում են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Letters have no spam folder. Only patience.",
+         "it": "Le lettere non hanno lo spam. Solo la pazienza.",
+         "hy": "Նամակները սպամ չունեն։ Միայն համբերություն։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Petrarch wrote letters to Cicero, dead for centuries.",
+         "it": "Petrarca scriveva lettere a Cicerone, morto da secoli.",
+         "hy": "Պետրարկան նամակներ էր գրում Ցիցերոնին, որ դարեր առաջ էր մահացել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "And Cicero never replied! Still, a correspondence. Yours, eternally.",
+         "it": "E Cicerone non ha mai risposto! Eppure, corrispondenza. Vostro in eterno.",
+         "hy": "Ու Ցիցերոնը երբեք չպատասխանեց։ Բայց և այնպես՝ նամակագրություն։ Ձերդ՝ հավերժ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Petrarch lived on the Riva, too.",
+         "it": "E Petrarca abitava sulla Riva.",
+         "hy": "Պետրարկան էլ Ռիվայում էր ապրում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Waiting for Godot is a correspondence too, in a way.",
+         "it": "Anche Aspettando Godot è una corrispondenza, in un certo senso.",
+         "hy": "«Գոդոյին սպասելիս»-ն էլ ինչ-որ իմաստով նամակագրություն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Godot never wrote. Rude. Next point.",
+         "it": "Godot non ha mai scritto. Maleducato. Punto successivo.",
+         "hy": "Գոդոն երբեք չգրեց։ Անքաղաքավարի է։ Հաջորդ կետը։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? We'd write. Nobody's written to us since May.",
+         "it": "Sinceramente? Vi scriveremmo. A noi non scrive nessuno da maggio.",
+         "hy": "Անկեղծ ասա՞ծ։ Կգրեինք։ Մայիսից մեզ ոչ ոք չի գրել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then we'll write first. Today. In ink.",
+         "it": "Allora scriviamo noi per primi. Oggi. Con l'inchiostro.",
+         "hy": "Ուրեմն առաջինը մենք կգրենք։ Այսօր։ Թանաքով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll carry the reply.",
+         "it": "La risposta la portiamo noi.",
+         "hy": "Պատասխանը մենք կբերենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Letters are a bit old-fashioned.",
+         "it": "Le lettere sono un po' all'antica.",
+         "hy": "Նամակները մի քիչ հնաոճ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "So is Venice. And yet, here you are.",
+         "it": "Anche Venezia. Eppure eccovi qui.",
+         "hy": "Վենետիկն էլ։ Բայց ահա՝ այստեղ եք։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Do write. We'll reply the same day. Well, that week.",
+     "it": "Scriveteci. Rispondiamo in giornata. Be', in settimana.",
+     "hy": "Գրեք։ Նույն օրը կպատասխանենք։ Դե, նույն շաբաթը։"
+    },
+    "room": {
+     "en": "The crowd is yours. A gracious letter will follow.",
+     "it": "Il pubblico è vostro. Seguirà una lettera garbata.",
+     "hy": "Ամբոխը ձերն է։ Կհետևի քաղաքավարի նամակ։"
+    },
+    "friends": {
+     "en": "You lost, colleagues. But warmly. Yours in relation.",
+     "it": "Avete perso, colleghi. Ma con calore. Vostro in relazione.",
+     "hy": "Պարտվեցիք, գործընկերներ։ Բայց ջերմորեն։ Ձերդ՝ հարաբերության մեջ։"
+    },
+    "cold": {
+     "en": "Regards. Just regards.",
+     "it": "Saluti. Solo saluti.",
+     "hy": "Հարգանքով։ Պարզապես՝ հարգանքով։"
+    },
+    "lost": {
+     "en": "The murmur wins. It usually does. Kindest regards.",
+     "it": "Vince il mormorio. Di solito vince. Cordialissimi saluti.",
+     "hy": "Մրմունջը հաղթեց։ Սովորաբար հաղթում է։ Ամենաջերմ հարգանքով։"
+    },
+    "draw": {
+     "en": "A draw. Minutes to follow, by post.",
+     "it": "Pareggio. Seguirà verbale, per posta.",
+     "hy": "Ոչ-ոքի։ Արձանագրությունը՝ փոստով։"
+    }
+   }
+  },
+  {
+   "id": "doorbell",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Dear friends! You rang the right bell. Most ring Guatemala.",
+      "it": "Cari amici! Avete suonato il campanello giusto. Quasi tutti suonano al Guatemala.",
+      "hy": "Սիրելի բարեկամներ։ Ճիշտ զանգն եք տվել։ Շատերը Գվատեմալային են զանգում։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We rang both. To be safe.",
+      "it": "Li abbiamo suonati tutti e due. Per sicurezza.",
+      "hy": "Երկուսին էլ զանգեցինք։ Ապահովության համար։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Ah. Guatemala sends its regards.",
+      "it": "Ah. Il Guatemala vi saluta.",
+      "hy": "Ա՜։ Գվատեմալան իր բարևներն է հղում։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The shared doorbell",
+      "it": "Il campanello in comune",
+      "hy": "Ընդհանուր զանգը"
+     },
+     "them": {
+      "en": "Two countries, one doorbell. It's very relational. And confusing.",
+      "it": "Due paesi, un campanello. Molto relazionale. E un po' confuso.",
+      "hy": "Երկու երկիր, մեկ զանգ։ Շատ հարաբերական է։ Ու շփոթեցնող։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The most diplomatic doorbell in Venice.",
+         "it": "Il campanello più diplomatico di Venezia.",
+         "hy": "Վենետիկի ամենադիվանագիտական զանգը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Diplomatic! Yes! It rings for both of us, equally.",
+         "it": "Diplomatico! Sì! Suona per tutti e due, alla pari.",
+         "hy": "Դիվանագիտակա՜ն։ Այո։ Երկուսիս համար հավասարապես է հնչում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Treaty-grade.",
+         "it": "Da trattato internazionale.",
+         "hy": "Պայմանագրի մակարդակի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely bell.",
+         "it": "Bel campanello.",
+         "hy": "Գեղեցիկ զանգ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The bell is not the work. Though some think so.",
+         "it": "Il campanello non è l'opera. Anche se qualcuno lo crede.",
+         "hy": "Զանգը ստեղծագործություն չէ։ Թեև ոմանք այդպես են կարծում։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Who answers? Whoever's closer?",
+         "it": "Chi risponde? Chi è più vicino?",
+         "hy": "Ո՞վ է պատասխանում։ Ով ավելի մո՞տ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Whoever's more open to relation. Usually us. Don't tell them.",
+         "it": "Chi è più aperto alla relazione. Di solito noi. Non diteglielo.",
+         "hy": "Ով ավելի բաց է հարաբերության համար։ Սովորաբար՝ մենք։ Նրանց մի ասեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Sealed lips.",
+         "it": "Bocca cucita.",
+         "hy": "Շուրթերս կնքված են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Do you split the electricity bill?",
+         "it": "Vi dividete la bolletta della luce?",
+         "hy": "Էլեկտրաէներգիայի հաշիվը կիսո՞ւմ եք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We split the murmur. The bill is another letter.",
+         "it": "Ci dividiamo il mormorio. La bolletta è un'altra lettera.",
+         "hy": "Մրմունջն ենք կիսում։ Հաշիվը մեկ ուրիշ նամակ է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "In Venice one well served a whole campo. You share a bell.",
+         "it": "A Venezia un pozzo bastava a tutto il campo. Voi condividete un campanello.",
+         "hy": "Վենետիկում մեկ ջրհորը մի ամբողջ հրապարակի էր բավականացնում։ Դուք զանգ եք կիսում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The well! Relation at the source! Yours, refreshed.",
+         "it": "Il pozzo! La relazione alla fonte! Vostro, rinfrescato.",
+         "hy": "Ջրհո՜րը։ Հարաբերությունն՝ ակունքից։ Ձերդ՝ թարմացած։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours is a water gate.",
+         "it": "Noi abbiamo una porta d'acqua.",
+         "hy": "Մերը ջրային դարպաս է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Sartre said hell is other people.",
+         "it": "Sartre diceva che l'inferno sono gli altri.",
+         "hy": "Սարտրն ասում էր՝ դժոխքը ուրիշներն են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Sartre never shared a doorbell. Paradise is other people. Mostly.",
+         "it": "Sartre non ha mai condiviso un campanello. Il paradiso sono gli altri. Quasi sempre.",
+         "hy": "Սարտրը երբեք զանգ չի կիսել։ Դրախտը ուրիշներն են։ Հիմնականում։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We share a water gate with the Navy. We know.",
+         "it": "Noi dividiamo una porta d'acqua con la Marina. Lo sappiamo bene.",
+         "hy": "Մենք ջրային դարպասը կիսում ենք նավատորմի հետ։ Գիտենք՝ ինչ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you understand. Relation, in uniform.",
+         "it": "Allora capite. Relazione, in divisa.",
+         "hy": "Ուրեմն հասկանում եք։ Հարաբերություն՝ համազգեստով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "With opening hours.",
+         "it": "Con orari di apertura.",
+         "hy": "Աշխատանքային ժամերով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I'd get a second bell.",
+         "it": "Io metterei un secondo campanello.",
+         "hy": "Ես երկրորդ զանգ կդնեի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A second bell is a second relation. We're not ready.",
+         "it": "Un secondo campanello è una seconda relazione. Non siamo pronti.",
+         "hy": "Երկրորդ զանգը երկրորդ հարաբերություն է։ Պատրաստ չենք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The canal",
+      "it": "Il canale",
+      "hy": "Ջրանցքը"
+     },
+     "them": {
+      "en": "The canal is right there, beside the paintings. We keep a respectful distance.",
+      "it": "Il canale è proprio lì, accanto ai quadri. Manteniamo una rispettosa distanza.",
+      "hy": "Ջրանցքը հենց այնտեղ է՝ նկարների կողքին։ Հարգալից հեռավորություն ենք պահում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The best view of any pavilion. Boats deliver the light.",
+         "it": "La vista più bella di tutti i padiglioni. Le barche consegnano la luce.",
+         "hy": "Բոլոր տաղավարներից ամենագեղեցիկ տեսարանը։ Նավակներն են լույսն առաքում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Boats, delivering! You see the correspondence! Yours, afloat.",
+         "it": "Barche che consegnano! Vedete la corrispondenza! Vostro, a galla.",
+         "hy": "Առաքող նավակնե՜ր։ Տեսնում եք նամակագրությունը։ Ձերդ՝ ջրի երեսին։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Express post.",
+         "it": "Posta prioritaria.",
+         "hy": "Շտապ փոստ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely canal. Very Venetian.",
+         "it": "Bel canale. Molto veneziano.",
+         "hy": "Գեղեցիկ ջրանցք է։ Շատ վենետիկյան։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "All canals are Venetian here. Be specific. Kindly.",
+         "it": "Qui tutti i canali sono veneziani. Siate precisi. Gentilmente.",
+         "hy": "Այստեղ բոլոր ջրանցքներն են վենետիկյան։ Կոնկրետ եղեք։ Խնդրում եմ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Do the paintings get seasick?",
+         "it": "I quadri soffrono il mal di mare?",
+         "hy": "Կտավներին ծովախտ չի՞ բռնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Only at high tide. They murmur louder.",
+         "it": "Solo con l'alta marea. Mormorano più forte.",
+         "hy": "Միայն մակընթացության ժամին։ Ավելի բարձր են մրմնջում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours just get damp.",
+         "it": "I nostri prendono solo umido.",
+         "hy": "Մերոնք պարզապես խոնավանում են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Can visitors come by boat?",
+         "it": "Si può arrivare in barca?",
+         "hy": "Կարելի՞ է նավակով գալ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Only if they ring first. The bell, you know.",
+         "it": "Solo se suonano prima. Il campanello, sapete.",
+         "hy": "Միայն եթե նախապես զանգեն։ Զանգը, գիտեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Canaletto's canals went home with English travellers. Postcards before postcards.",
+         "it": "I canali di Canaletto partivano con i viaggiatori inglesi. Cartoline prima delle cartoline.",
+         "hy": "Կանալետտոյի ջրանցքները անգլիացի ճամփորդների հետ տուն էին գնում։ Բացիկներ՝ բացիկներից առաջ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Postcards before postcards! I'll cite you. Yours, indebted.",
+         "it": "Cartoline prima delle cartoline! Vi citerò. Vostro, in debito.",
+         "hy": "Բացիկներ՝ բացիկներից առա՜ջ։ Կմեջբերեմ ձեզ։ Ձերդ՝ պարտական։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Footnote us.",
+         "it": "Citateci in nota.",
+         "hy": "Ծանոթագրության մեջ նշեք մեզ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Heraclitus: you can't step in the same canal twice.",
+         "it": "Eraclito: non ci si bagna mai due volte nello stesso canale.",
+         "hy": "Հերակլիտ. նույն ջրանցքը երկու անգամ մտնել չի լինի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody steps in a canal. Not on purpose.",
+         "it": "Nessuno entra in un canale. Non apposta.",
+         "hy": "Ոչ ոք ջրանցք չի մտնում։ Դիտմամբ՝ ոչ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. The light off the water moves on the walls. Lovely.",
+         "it": "Guarda. La luce dell'acqua si muove sulle pareti. Bellissimo.",
+         "hy": "Նայեք։ Ջրից անդրադարձած լույսը շարժվում է պատերին։ Հրաշալի է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "You noticed. Most people photograph the window.",
+         "it": "L'avete notato. Quasi tutti fotografano la finestra.",
+         "hy": "Նկատեցիք։ Մեծ մասը պատուհանն է լուսանկարում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We filmed both.",
+         "it": "Noi abbiamo filmato entrambi.",
+         "hy": "Մենք երկուսն էլ նկարահանեցինք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I'd worry about the damp.",
+         "it": "Io mi preoccuperei per l'umidità.",
+         "hy": "Ես խոնավության համար կանհանգստանայի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We do. Constantly. Thank you for reminding me.",
+         "it": "Infatti. Di continuo. Grazie di avermelo ricordato.",
+         "hy": "Անհանգստանում ենք։ Անընդհատ։ Շնորհակալ եմ, որ հիշեցրիք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The long walk",
+      "it": "La lunga camminata",
+      "hy": "Երկար ճանապարհը"
+     },
+     "them": {
+      "en": "Thank you for walking all the way to the Mendicanti. Most never do.",
+      "it": "Grazie di essere arrivati a piedi fino ai Mendicanti. Quasi nessuno lo fa.",
+      "hy": "Շնորհակալ ենք, որ ոտքով եկաք մինչև Մենդիկանտի։ Շատերը երբեք չեն գալիս։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Worth every bridge. And we carried a unit.",
+         "it": "Ne valeva ogni ponte. E avevamo un pezzo in spalla.",
+         "hy": "Արժեր ամեն կամուրջը։ Ու մի միավոր էլ էինք տանում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "With a unit! For us! I'll write you a letter about it.",
+         "it": "Con un pezzo! Per noi! Vi scriverò una lettera.",
+         "hy": "Միավորո՜վ։ Մեզ համար։ Ձեզ նամակ կգրեմ այդ մասին։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Send it to Tesa 41.",
+         "it": "Mandatela alla Tesa 41.",
+         "hy": "Ուղարկեք Tesa 41։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Not that far, really.",
+         "it": "Non è così lontano, in fondo.",
+         "hy": "Այնքան էլ հեռու չէ, իրականում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Far is relational. For most, this is another country.",
+         "it": "La distanza è relazionale. Per i più, questo è un altro paese.",
+         "hy": "Հեռավորությունը հարաբերական է։ Շատերի համար սա ուրիշ երկիր է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Is the far end of Cannaregio a curatorial choice?",
+         "it": "Il fondo di Cannaregio è una scelta curatoriale?",
+         "hy": "Կաննարեջոյի հեռավոր ծայրը համադրողական ընտրությո՞ւն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everything is a curatorial choice. Even the bridges.",
+         "it": "Tutto è una scelta curatoriale. Anche i ponti.",
+         "hy": "Ամեն ինչ համադրողական ընտրություն է։ Կամուրջներն էլ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Especially the steps.",
+         "it": "Soprattutto i gradini.",
+         "hy": "Հատկապես աստիճանները։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We nearly gave up at the third bridge.",
+         "it": "Al terzo ponte stavamo per arrenderci.",
+         "hy": "Երրորդ կամրջին քիչ էր մնում հանձնվեինք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Giving up is a correspondence too. Unanswered.",
+         "it": "Anche arrendersi è una corrispondenza. Senza risposta.",
+         "hy": "Հանձնվելն էլ է նամակագրություն։ Անպատասխան։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Ruskin measured Venice stone by stone, calle by calle. You'd get a chapter.",
+         "it": "Ruskin misurò Venezia pietra per pietra, calle per calle. Avreste un capitolo.",
+         "hy": "Ռասկինը Վենետիկը քար առ քար, նրբանցք առ նրբանցք չափեց։ Մի գլուխ կունենայիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A chapter! The Stones of Cannaregio! Yours, humbly.",
+         "it": "Un capitolo! Le pietre di Cannaregio! Vostro, umilmente.",
+         "hy": "Մի գլո՜ւխ։ «Կաննարեջոյի քարերը»։ Ձերդ՝ խոնարհաբար։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The Situationists drifted through cities on purpose.",
+         "it": "I situazionisti andavano alla deriva per le città, apposta.",
+         "hy": "Սիտուացիոնիստները դիտմամբ էին քաղաքներով թափառում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Drifting is not corresponding. One needs an address.",
+         "it": "La deriva non è corrispondenza. Serve un indirizzo.",
+         "hy": "Թափառելը նամակագրություն չէ։ Հասցե է պետք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? This quiet end of town is the best part.",
+         "it": "Sinceramente? Questa parte tranquilla della città è la migliore.",
+         "hy": "Անկեղծ ասա՞ծ։ Քաղաքի այս հանգիստ ծայրը ամենալավն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes. Here Venice reads its post.",
+         "it": "Sì. Qui Venezia legge la sua posta.",
+         "hy": "Այո։ Այստեղ Վենետիկը կարդում է իր փոստը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Slowly.",
+         "it": "Con calma.",
+         "hy": "Դանդաղ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, my feet hurt.",
+         "it": "Sinceramente, mi fanno male i piedi.",
+         "hy": "Անկեղծ ասած՝ ոտքերս ցավում են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Feet are correspondents too. Write to them.",
+         "it": "Anche i piedi sono corrispondenti. Scrivetegli.",
+         "hy": "Ոտքերն էլ են նամակագիրներ։ Գրեք նրանց։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Ring any time. We'll answer before Guatemala does.",
+     "it": "Suonate quando volete. Risponderemo prima del Guatemala.",
+     "hy": "Զանգեք երբ ուզեք։ Գվատեմալայից առաջ կպատասխանենք։"
+    },
+    "room": {
+     "en": "The crowd's yours. We'll let Guatemala know.",
+     "it": "Il pubblico è vostro. Lo diremo al Guatemala.",
+     "hy": "Ամբոխը ձերն է։ Գվատեմալային կտեղեկացնենք։"
+    },
+    "friends": {
+     "en": "You lost. But you walked all this way. Friends.",
+     "it": "Avete perso. Ma siete arrivati fin qui a piedi. Amici.",
+     "hy": "Պարտվեցիք։ Բայց ոտքով մինչև այստեղ եկաք։ Ընկերներ ենք։"
+    },
+    "cold": {
+     "en": "Do mind the bridges on the way back. Regards.",
+     "it": "Attenti ai ponti, al ritorno. Saluti.",
+     "hy": "Վերադարձին զգույշ՝ կամուրջներ են։ Հարգանքով։"
+    },
+    "lost": {
+     "en": "The bell rings for us today. Warmest regards.",
+     "it": "Oggi il campanello suona per noi. Saluti calorosissimi.",
+     "hy": "Այսօր զանգը մեզ համար է հնչում։ Ամենաջերմ հարգանքով։"
+    },
+    "draw": {
+     "en": "A draw. Someone's at the bell. For us, or for them?",
+     "it": "Pareggio. Suonano. Per noi o per loro?",
+     "hy": "Ոչ-ոքի։ Ինչ-որ մեկը զանգում է։ Մե՞զ, թե՞ նրանց։"
+    }
+   }
+  },
+  {
+   "id": "garden",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Friends, before the paintings, two theorists. It's customary.",
+      "it": "Amici, prima dei quadri, due teorici. È consuetudine.",
+      "hy": "Բարեկամներ, նկարներից առաջ՝ երկու տեսաբան։ Ընդունված է։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We'll stand.",
+      "it": "Restiamo in piedi.",
+      "hy": "Կանգնած կմնանք։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Wise. Glissant first. Then Ingold. Then the tree.",
+      "it": "Saggio. Prima Glissant. Poi Ingold. Poi l'albero.",
+      "hy": "Իմաստուն է։ Նախ՝ Գլիսան։ Հետո՝ Ինգոլդ։ Հետո՝ ծառը։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The crimson tree",
+      "it": "L'albero cremisi",
+      "hy": "Բոսորագույն ծառը"
+     },
+     "them": {
+      "en": "The crimson tree, in a remembered garden. Colour that remembers, not describes.",
+      "it": "L'albero cremisi, in un giardino ricordato. Colore che ricorda, non descrive.",
+      "hy": "Բոսորագույն ծառը՝ հիշված այգում։ Գույն, որ հիշում է, ոչ թե նկարագրում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The reddest thing in Cannaregio. And Venice loves red.",
+         "it": "La cosa più rossa di Cannaregio. E Venezia ama il rosso.",
+         "hy": "Կաննարեջոյի ամենակարմիր բանը։ Իսկ Վենետիկը կարմիր է սիրում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Venice loves red! Yes! Yours, in crimson.",
+         "it": "Venezia ama il rosso! Sì! Vostro, in cremisi.",
+         "hy": "Վենետիկը կարմիր է սիրում։ Այո՜։ Ձերդ՝ բոսորով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our pigments are jealous.",
+         "it": "I nostri pigmenti sono gelosi.",
+         "hy": "Մեր պիգմենտները նախանձում են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Pretty tree.",
+         "it": "Bell'albero.",
+         "hy": "Սիրուն ծառ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Pretty? It's a memory. Memories are rarely pretty. Regards.",
+         "it": "Bello? È un ricordo. I ricordi sono di rado belli. Saluti.",
+         "hy": "Սիրո՞ւն։ Հիշողություն է։ Հիշողությունները հազվադեպ են սիրուն լինում։ Հարգանքով։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A tree, in Venice. The rarest thing on the lagoon.",
+         "it": "Un albero, a Venezia. La cosa più rara della laguna.",
+         "hy": "Ծառ՝ Վենետիկում։ Ծովածոցի ամենահազվագյուտ բանը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Exactly why it had to be painted. Yours.",
+         "it": "Proprio per questo andava dipinto. Vostro.",
+         "hy": "Հենց դրա համար էլ պետք էր նկարել։ Ձերդ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And watered?",
+         "it": "E annaffiato?",
+         "hy": "Ու ջրե՞լ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The colours are a bit loud, for a murmur.",
+         "it": "I colori sono un po' forti, per un mormorio.",
+         "hy": "Գույները մի քիչ բարձրաձայն են՝ մրմունջի համար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Colour murmurs. You just hear it loudly.",
+         "it": "Il colore mormora. Siete voi che lo sentite forte.",
+         "hy": "Գույնը մրմնջում է։ Պարզապես դուք եք բարձր լսում։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice sold Europe its reds. Titian painted with them.",
+         "it": "Venezia vendeva i rossi a tutta Europa. Tiziano ci dipingeva.",
+         "hy": "Վենետիկը ողջ Եվրոպային կարմիր ներկեր էր վաճառում։ Տիցիանը դրանցով էր նկարում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then the tree has come home! Oh, colleagues. Yours, in pigment.",
+         "it": "Allora l'albero è tornato a casa! Oh, colleghi. Vostro, in pigmento.",
+         "hy": "Ուրեմն ծառը տուն է վերադարձել։ Օ՜, գործընկերներ։ Ձերդ՝ պիգմենտով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Baudelaire's Correspondences: perfumes, colours and sounds respond.",
+         "it": "Le Corrispondenze di Baudelaire: profumi, colori e suoni si rispondono.",
+         "hy": "Բոդլերի «Համապատասխանություններ»-ը. բույրերը, գույներն ու ձայներն արձագանքում են իրար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A third theorist. Our limit is two.",
+         "it": "Un terzo teorico. Il nostro limite è due.",
+         "hy": "Երրորդ տեսաբա՞ն։ Մեր սահմանը երկուսն է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I stood there and remembered a garden I'd forgotten.",
+         "it": "Guarda. Sono rimasto lì e mi è tornato in mente un giardino dimenticato.",
+         "hy": "Նայեք։ Կանգնել էի ու հիշեցի մի այգի, որ մոռացել էի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then it worked. That's all it wanted.",
+         "it": "Allora ha funzionato. Non chiedeva altro.",
+         "hy": "Ուրեմն ստացվեց։ Ուրիշ ոչինչ չէր ուզում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It's a good garden.",
+         "it": "È un bel giardino.",
+         "hy": "Լավ այգի է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I prefer green trees.",
+         "it": "Io preferisco gli alberi verdi.",
+         "hy": "Ես կանաչ ծառերն եմ նախընտրում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Most trees agree with you. This one doesn't.",
+         "it": "Quasi tutti gli alberi sono d'accordo con voi. Questo no.",
+         "hy": "Ծառերի մեծ մասը համաձայն է ձեզ հետ։ Այս մեկը՝ ոչ։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Doctor Bob",
+      "it": "Il Dottor Bob",
+      "hy": "Դոկտոր Բոբը"
+     },
+     "them": {
+      "en": "A Walk in the Park with Doctor Bob. A park! In Venice! Bold.",
+      "it": "A Walk in the Park with Doctor Bob. Un parco! A Venezia! Audace.",
+      "hy": "«Զբոսանք այգում դոկտոր Բոբի հետ»։ Այգի՜։ Վենետիկում։ Համարձակ է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best title in Cannaregio. We want to meet Doctor Bob.",
+         "it": "Il titolo più bello di Cannaregio. Vogliamo conoscere il Dottor Bob.",
+         "hy": "Կաննարեջոյի լավագույն վերնագիրը։ Ուզում ենք ծանոթանալ դոկտոր Բոբի հետ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everyone does. He's… in the painting. Cordially.",
+         "it": "Tutti lo vogliono. È… nel quadro. Cordialmente.",
+         "hy": "Բոլորն են ուզում։ Նա… նկարի մեջ է։ Սրտանց։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll write to him.",
+         "it": "Gli scriveremo.",
+         "hy": "Նրան կգրենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "A walk in the park! How relaxing.",
+         "it": "Una passeggiata nel parco! Che rilassante.",
+         "hy": "Զբոսանք այգում։ Ի՜նչ հանգստացնող է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Relaxing? It's a memory. Memories walk you.",
+         "it": "Rilassante? È un ricordo. I ricordi ti portano a spasso.",
+         "hy": "Հանգստացնո՞ղ։ Հիշողություն է։ Հիշողություններն են քեզ զբոսանքի տանում։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A park, in a city with almost none. Ambitious.",
+         "it": "Un parco, in una città che quasi non ne ha. Ambizioso.",
+         "hy": "Այգի՝ մի քաղաքում, ուր գրեթե չկան։ Հավակնոտ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ambition is relational too. Yours, slightly stung.",
+         "it": "Anche l'ambizione è relazionale. Vostro, leggermente punto.",
+         "hy": "Հավակնությունն էլ է հարաբերական։ Ձերդ՝ թեթևակի վիրավորված։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We walk the Giardini. Does that count?",
+         "it": "Noi giriamo per i Giardini. Vale?",
+         "hy": "Մենք Ջարդինիով ենք քայլում։ Հաշվվո՞ւմ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Is Doctor Bob a real doctor?",
+         "it": "Il Dottor Bob è un dottore vero?",
+         "hy": "Դոկտոր Բոբն իսկական դոկտո՞ր է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We don't discuss Doctor Bob's credentials. Regards.",
+         "it": "Le credenziali del Dottor Bob non si discutono. Saluti.",
+         "hy": "Դոկտոր Բոբի որակավորումը չենք քննարկում։ Հարգանքով։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Napoleon gave Venice the Giardini. Bob gave it a second park.",
+         "it": "Napoleone diede a Venezia i Giardini. Bob le ha dato un secondo parco.",
+         "hy": "Նապոլեոնը Վենետիկին Ջարդինին տվեց։ Բոբը՝ երկրորդ այգին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Doctor Bob and Napoleon, in one sentence! Yours, overwhelmed.",
+         "it": "Il Dottor Bob e Napoleone, in una frase sola! Vostro, sopraffatto.",
+         "hy": "Դոկտոր Բոբն ու Նապոլեոնը՝ մի նախադասությա՜ն մեջ։ Ձերդ՝ ցնցված։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Bob's is nicer.",
+         "it": "Quello di Bob è più bello.",
+         "hy": "Բոբինն ավելի գեղեցիկ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Benjamin's flâneur walks to read the city.",
+         "it": "Il flâneur di Benjamin cammina per leggere la città.",
+         "hy": "Բենյամինի ֆլաներն քայլում է՝ քաղաքը կարդալու համար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Benjamin never met Doctor Bob. Our loss. Or his.",
+         "it": "Benjamin non ha mai conosciuto il Dottor Bob. Peccato per noi. O per lui.",
+         "hy": "Բենյամինը երբեք դոկտոր Բոբին չի հանդիպել։ Մեր կորուստն է։ Կամ՝ իրենը։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? Our whole show is a walk. We felt at home.",
+         "it": "Sinceramente? Tutta la nostra mostra è una passeggiata. Ci siamo sentiti a casa.",
+         "hy": "Անկեղծ ասա՞ծ։ Մեր ամբողջ ցուցադրությունը զբոսանք է։ Մեզ տանը զգացինք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you're in correspondence with Bob. Lovely.",
+         "it": "Allora siete in corrispondenza con Bob. Che bello.",
+         "hy": "Ուրեմն նամակագրության մեջ եք Բոբի հետ։ Հրաշալի է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Tell him to drop by.",
+         "it": "Ditegli di passare.",
+         "hy": "Ասեք՝ թող հյուր գա։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Who's Doctor Bob?",
+         "it": "Chi è il Dottor Bob?",
+         "hy": "Ո՞վ է դոկտոր Բոբը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A question for the wall text. Which, I'm afraid, quotes Glissant.",
+         "it": "Domanda per la didascalia. Che, temo, cita Glissant.",
+         "hy": "Հարց՝ պատի տեքստին։ Որը, ցավոք, Գլիսանին է մեջբերում։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The theorists",
+      "it": "I teorici",
+      "hy": "Տեսաբանները"
+     },
+     "them": {
+      "en": "Glissant, Ingold. We quote both before the first painting. Too many?",
+      "it": "Glissant, Ingold. Li citiamo tutti e due prima del primo quadro. Troppi?",
+      "hy": "Գլիսան, Ինգոլդ։ Երկուսին էլ մեջբերում ենք առաջին նկարից առաջ։ Շա՞տ է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Two theorists before a painting? Generous. Most give five.",
+         "it": "Due teorici prima di un quadro? Generosi. Di solito sono cinque.",
+         "hy": "Նկարից առաջ երկու տեսաբա՞ն։ Առատաձեռն է։ Սովորաբար հինգն են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Five! We showed restraint. Thank you for noticing.",
+         "it": "Cinque! Abbiamo mostrato misura. Grazie di averlo notato.",
+         "hy": "Հի՜նգ։ Մենք զսպվածություն ցուցաբերեցինք։ Շնորհակալ ենք, որ նկատեցիք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Very murmured.",
+         "it": "Molto mormorato.",
+         "hy": "Շատ մրմնջալով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Both very wise men.",
+         "it": "Due uomini molto saggi.",
+         "hy": "Երկուսն էլ շատ իմաստուն մարդիկ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Wise is a summary. They deserve a correspondence.",
+         "it": "Saggio è un riassunto. Meritano una corrispondenza.",
+         "hy": "«Իմաստունն» ամփոփում է։ Նրանք նամակագրության են արժանի։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "And a group called Holzwege. Paths that lead nowhere. In Venice.",
+         "it": "E un gruppo che si chiama Holzwege. Sentieri che non portano da nessuna parte. A Venezia.",
+         "hy": "Ու Holzwege անունով մի խումբ։ Ոչ մի տեղ չտանող արահետներ։ Վենետիկում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "In Venice every path leads nowhere. Then to a bar.",
+         "it": "A Venezia ogni sentiero non porta da nessuna parte. Poi a un bar.",
+         "hy": "Վենետիկում ամեն արահետ ոչ մի տեղ չի տանում։ Հետո՝ բար։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Then to us.",
+         "it": "Poi da noi.",
+         "hy": "Հետո՝ մեզ մոտ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Do the artists get a quote too?",
+         "it": "E agli artisti tocca una citazione?",
+         "hy": "Արվեստագետներին էլ մեջբերում հասնո՞ւմ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The artists get the walls. The theorists get the door.",
+         "it": "Agli artisti le pareti. Ai teorici la porta.",
+         "hy": "Արվեստագետներին՝ պատերը։ Տեսաբաններին՝ դուռը։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice printed Aristotle first, in Greek. Theory before pictures is tradition.",
+         "it": "Venezia stampò per prima Aristotele in greco. La teoria prima delle immagini è tradizione.",
+         "hy": "Վենետիկն առաջինը տպեց Արիստոտելին՝ հունարեն։ Տեսությունը նկարներից առաջ՝ ավանդույթ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then we're traditional! How reassuring. Yours, in Aldine type.",
+         "it": "Allora siamo tradizionali! Che sollievo. Vostro, in caratteri aldini.",
+         "hy": "Ուրեմն ավանդական ենք։ Ի՜նչ թեթևացում։ Ձերդ՝ ալդյան տառատեսակով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "In italics, even.",
+         "it": "Anzi, in corsivo.",
+         "hy": "Նույնիսկ՝ շեղատառով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Ingold wrote about lines too. Walking is a line.",
+         "it": "Ingold ha scritto anche delle linee. Camminare è una linea.",
+         "hy": "Ինգոլդը գծերի մասին էլ է գրել։ Քայլելը գիծ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We quote one book at a time. Next.",
+         "it": "Citiamo un libro alla volta. Avanti.",
+         "hy": "Մի անգամում մեկ գիրք ենք մեջբերում։ Հաջորդը։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? Ours would just say \"plaster\". Full stop.",
+         "it": "Sinceramente? Il nostro direbbe solo «gesso». Punto.",
+         "hy": "Անկեղծ ասա՞ծ։ Մերը պարզապես կասեր՝ «գիպս»։ Վերջակետ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Just plaster? How brave. How… unrelational. Yours, envious.",
+         "it": "Solo gesso? Che coraggio. Che… poco relazionale. Vostro, invidioso.",
+         "hy": "Միայն գի՞պս։ Ի՜նչ համարձակ է։ Ի՜նչ… ոչ հարաբերական։ Ձերդ՝ նախանձով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It saves ink.",
+         "it": "Si risparmia inchiostro.",
+         "hy": "Թանաք ենք խնայում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I skipped the wall text.",
+         "it": "La didascalia l'ho saltata.",
+         "hy": "Պատի տեքստը բաց թողեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you skipped the first painting. Regards.",
+         "it": "Allora avete saltato il primo quadro. Saluti.",
+         "hy": "Ուրեմն առաջին նկարը բաց թողեցիք։ Հարգանքով։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back for the tree. I'll skip the theorists. Once.",
+     "it": "Tornate per l'albero. Salterò i teorici. Per una volta.",
+     "hy": "Վերադարձեք ծառի համար։ Տեսաբանները բաց կթողնեմ։ Մեկ անգամ։"
+    },
+    "room": {
+     "en": "The crowd's yours. They're off to find a park.",
+     "it": "Il pubblico è vostro. Vanno a cercare un parco.",
+     "hy": "Ամբոխը ձերն է։ Այգի գտնելու են գնում։"
+    },
+    "friends": {
+     "en": "You lost. But Doctor Bob would like you. Cordially.",
+     "it": "Avete perso. Ma al Dottor Bob piacereste. Cordialmente.",
+     "hy": "Պարտվեցիք։ Բայց դոկտոր Բոբին դուր կգայիք։ Սրտանց։"
+    },
+    "cold": {
+     "en": "Per Glissant, per Ingold: goodbye.",
+     "it": "Secondo Glissant, secondo Ingold: arrivederci.",
+     "hy": "Ըստ Գլիսանի, ըստ Ինգոլդի՝ ցտեսություն։"
+    },
+    "lost": {
+     "en": "The crimson tree wins. It murmurs louder than you'd think.",
+     "it": "Vince l'albero cremisi. Mormora più forte di quanto pensiate.",
+     "hy": "Բոսորագույն ծառը հաղթեց։ Ավելի բարձր է մրմնջում, քան կարծում եք։"
+    },
+    "draw": {
+     "en": "A draw. Let's correspond about it.",
+     "it": "Pareggio. Parliamone per lettera.",
+     "hy": "Ոչ-ոքի։ Եկեք նամակներով քննարկենք։"
+    }
+   }
+  }
+ ]
+}

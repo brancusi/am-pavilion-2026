@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-georgia">
+<!-- Georgia (Modern Argonauts, Palazzo Querini), talk-shop avatar (inked, hand-drawn; faces left): the curators as
+     one courteous ship's captain reading a cipher aloud. A persona, not a portrait. Navy pea coat with gold buttons,
+     a deep red scarf, a peaked cap with a tiny gold fleece on the band, a short grey beard; holds up a chart of
+     scrambled letters. Moving parts carry the shared av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="ge-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="37" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-georgia .ge-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#ge-w)">
+  <!-- pea coat over a cream shirt -->
+  <path class="ge-p" d="M24 240c0-52 14-82 46-92h60c32 10 46 40 46 92z" fill="#1F2A44"/>
+  <path class="ge-p" d="M80 148l20 36 20-36z" fill="#E8E1D3"/>
+  <path class="ge-p" d="M70 150l14 36-12 8 16 46M130 150l-14 36 12 8-16 46" fill="none"/>
+  <!-- double row of gold buttons -->
+  <circle class="ge-p" cx="72" cy="208" r="4" fill="#C9A227"/><circle class="ge-p" cx="76" cy="228" r="4" fill="#C9A227"/>
+  <circle class="ge-p" cx="128" cy="208" r="4" fill="#C9A227"/><circle class="ge-p" cx="124" cy="228" r="4" fill="#C9A227"/>
+  <!-- the red scarf, knotted, one tail down -->
+  <path class="ge-p" d="M78 144c8 9 36 9 44 0l4 11c-12 10-40 10-52 0z" fill="#7A1E1E"/>
+  <path class="ge-p" d="M106 154l12 40-11 3-9-40z" fill="#7A1E1E"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="ge-p" d="M86 124h28v26c-8 4-20 4-28 0z" fill="#d9ab86"/>
+    <!-- face and ear -->
+    <ellipse class="ge-p" cx="96" cy="94" rx="33" ry="40" fill="#e9bf98"/>
+    <ellipse class="ge-p" cx="127" cy="98" rx="6" ry="9" fill="#d9ab86"/>
+    <!-- grey side hair under the cap -->
+    <path class="ge-p" d="M116 72c10 2 16 10 16 22l-6 6c-1-10-4-18-10-22z" fill="#a9a59c"/>
+    <!-- short grey beard and moustache -->
+    <path class="ge-p" d="M64 102c1 22 15 36 32 36 16 0 28-10 30-28-5 8-12 12-20 12-6-6-20-6-28 0-6-4-11-10-14-20z" fill="#a9a59c"/>
+    <path class="ge-p" d="M72 112c6-5 13-5 17-1 4-4 11-4 16 1-6 4-12 4-16 1-4 3-11 3-17-1z" fill="#8f8b82"/>
+    <!-- eyes and brows -->
+    <ellipse cx="80" cy="92" rx="3.4" ry="4" fill="#2b2520"/><ellipse cx="102" cy="92" rx="3.6" ry="4.2" fill="#2b2520"/>
+    <circle cx="79" cy="90.6" r="1" fill="#fffcf5"/><circle cx="101" cy="90.6" r="1.1" fill="#fffcf5"/>
+    <path class="av-brow ge-p" d="M70 82c4-3 9-4 14-2l-1 4c-4-1-8 0-11 1z" fill="#8f8b82"/>
+    <path class="av-brow ge-p" d="M94 80c5-2 11-1 15 2l-2 4c-3-2-8-3-12-2z" fill="#8f8b82"/>
+    <!-- nose -->
+    <path d="M88 96c-4 6-6 9-4 12 2 2 6 2 8 0" fill="none" stroke="#b98a66" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- mouth, in the beard (opens when they talk) -->
+    <path class="av-mouth ge-p" d="M78 118c7 3 16 3 22 0-2 8-6 11-11 11s-9-3-11-11z" fill="#7a2f2a"/>
+    <!-- the peaked cap: crown, gold band, visor forward (left) -->
+    <path class="ge-p" d="M58 72c-4-20 16-34 44-34 26 0 44 10 40 30-2 6-10 8-18 8H72c-8 0-13-1-14-4z" fill="#1F2A44"/>
+    <path class="ge-p" d="M60 66c26 5 54 5 82 0l-1 10c-26 5-54 5-80 0z" fill="#C9A227"/>
+    <path class="ge-p" d="M62 74c-12 1-22 5-28 12 14 3 30 1 42-6z" fill="#141c30"/>
+    <!-- the tiny golden fleece on the band -->
+    <path class="ge-p" d="M92 56c3-4 9-5 12-1 4-1 7 3 5 6-1 3-5 4-8 2-3 2-8 2-10-1-3 0-3-4 1-6z" fill="#e3c25a" stroke-width="1.6"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M54 88c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up, holding out a chart of scrambled letters -->
+  <g class="av-arm">
+    <path class="ge-p" d="M150 182c10 6 14 18 10 30l-34 8c-8-2-10-10-4-16l22-6c0-8 2-14 6-16z" fill="#1F2A44"/>
+    <path d="M152 186c6 4 9 10 9 16" fill="none" stroke="#C9A227" stroke-width="3" stroke-linecap="round"/>
+    <path class="ge-p" d="M84 170l40-8 6 30-40 8z" fill="#E8E1D3"/>
+    <path class="ge-p" d="M82 168c-3 1-4 5-2 8l6 30c3 2 6 1 7-1l-6-30c-1-4-3-7-5-7z" fill="#d8cfbd"/>
+    <path d="M94 176c3-3 5 1 8-2M106 174c2 3 5 0 7 2M95 184c2-2 4 2 6 0 2-3 4 0 6-2M112 181c3 1 4-2 6 0M98 192c3-2 6 1 9-1" fill="none" stroke="#1F2A44" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M110 190c2-2 4 1 6-1" fill="none" stroke="#7A1E1E" stroke-width="1.8" stroke-linecap="round"/>
+    <path class="ge-p" d="M118 198c-6-2-8-8-4-12 4-4 10-2 12 2z" fill="#e9bf98"/>
+  </g>
+</g>
+</svg>

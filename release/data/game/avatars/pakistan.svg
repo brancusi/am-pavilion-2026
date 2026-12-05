@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-pakistan">
+<!-- Pakistan (Punj•AB), talk-shop avatar (inked, hand-drawn; faces left): the weaver, a warm, quick, lightly
+     combative persona who credits the workshops first. Dark hair in a low knot with a pencil through it, a teal
+     linen shirt under an indigo-and-saffron woven wrap, a tape measure round the neck; holds up a wooden loom
+     shuttle trailing a red thread. Moving parts carry the shared av-* classes: av-head, av-mouth, av-brow, av-arm,
+     av-sweat. -->
+<defs>
+  <filter id="pk-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="53" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-pakistan .pk-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#pk-w)">
+  <!-- shoulders: teal shirt, woven wrap over one shoulder -->
+  <path class="pk-p" d="M26 240c0-52 14-82 46-92h56c32 10 46 40 46 92z" fill="#1f5e5b"/>
+  <path class="pk-p" d="M86 150l14 16 14-16" fill="#f2ead8"/>
+  <path class="pk-p" d="M128 148c26 8 40 34 44 92h-40c-2-34-8-62-4-92z" fill="#2c3f6b"/>
+  <path d="M136 160l30 14M134 180l36 14M134 200l38 14M134 220l40 12" stroke="#e7c46a" stroke-width="3" stroke-dasharray="6 4"/>
+  <path d="M140 170l26 10M136 190l34 12M136 210l36 12" stroke="#b5352c" stroke-width="2" stroke-dasharray="2 6"/>
+  <!-- tape measure round the neck -->
+  <path class="pk-p" d="M78 148c-4 30-2 60 2 92h8c-4-32-6-62-2-92zM120 148c2 24 2 40 0 52h-7c2-12 2-28 0-52z" fill="#e7c46a"/>
+  <path d="M80 160h5M80 172h5M81 184h5M82 196h5M82 208h5M83 220h5M114 160h5M114 172h5M114 184h5" stroke="#1b1a17" stroke-width="1.2"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="pk-p" d="M86 122h28v24c-8 4-20 4-28 0z" fill="#b98560"/>
+    <!-- face and ear -->
+    <ellipse class="pk-p" cx="96" cy="90" rx="30" ry="38" fill="#c8946c"/>
+    <ellipse class="pk-p" cx="124" cy="94" rx="6" ry="9" fill="#b98560"/>
+    <circle cx="125" cy="106" r="2.6" fill="#e7c46a" stroke="#1b1a17" stroke-width="1.2"/>
+    <!-- dark hair swept back into a low knot, a pencil through it -->
+    <path class="pk-p" d="M66 86c-6-30 10-48 32-48 22 0 36 16 32 42-4-14-14-22-26-24-14 2-26 12-38 30z" fill="#1f1a18"/>
+    <circle class="pk-p" cx="134" cy="70" r="13" fill="#1f1a18"/>
+    <path class="pk-p" d="M122 56l26 26" stroke-width="3.4"/>
+    <path d="M146 80l4 4" stroke="#e7c46a" stroke-width="3" stroke-linecap="round"/>
+    <!-- quick, bright eyes -->
+    <ellipse cx="80" cy="90" rx="3.4" ry="3.8" fill="#1f1a18"/><ellipse cx="103" cy="90" rx="3.6" ry="4" fill="#1f1a18"/>
+    <circle cx="81" cy="89" r="1" fill="#f2ead8"/><circle cx="104" cy="89" r="1" fill="#f2ead8"/>
+    <path class="av-brow pk-p" d="M70 80c4-4 9-5 14-3l-1 4c-4-1-8-1-11 1z" fill="#1f1a18"/>
+    <path class="av-brow pk-p" d="M95 77c5-3 11-3 15 0l-2 4c-3-2-8-2-12-1z" fill="#1f1a18"/>
+    <!-- nose -->
+    <path d="M88 94c-4 7-5 11-3 13 2 2 6 2 8 1" fill="none" stroke="#9a6a48" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a quick, warm grin (opens when they talk) -->
+    <path class="av-mouth pk-p" d="M78 112c8 2 18 1 26-3-1 8-7 13-14 13s-10-4-12-10z" fill="#7a2a24"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M58 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- the shuttle, trailing a red thread -->
+  <g class="av-arm">
+    <path class="pk-p" d="M160 180c12 8 14 22 8 34l-34 6c-8-2-10-10-4-16l20-6c0-8 4-14 10-18z" fill="#1f5e5b"/>
+    <path class="pk-p" d="M84 196c14-8 44-10 62-4-14 8-46 10-62 4z" fill="#a8743f"/>
+    <ellipse cx="114" cy="194" rx="9" ry="2.6" fill="#f2ead8" stroke="#1b1a17" stroke-width="1.4"/>
+    <path d="M86 196c-10 6-14 18-10 30 3 8 0 12-4 14" fill="none" stroke="#b5352c" stroke-width="2.4" stroke-linecap="round"/>
+    <path class="pk-p" d="M110 206c-2-6 2-10 8-10h18c6 0 8 6 4 10-8 4-22 4-30 0z" fill="#c8946c"/>
+  </g>
+</g>
+</svg>

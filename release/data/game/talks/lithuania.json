@@ -1,0 +1,1991 @@
+{
+ "id": "lithuania",
+ "version": 4,
+ "note": "Talk shop. Them: the Lithuanian Pavilion's artist as the duel has them, a soft, collective animist who always says 'we' and speaks in lower case on purpose (their lines stay lower case in all three languages): trembling, humming, unlearning, polyphony; winces at podiums and certainty. Us: Zadik or Aram, short and concrete. Jokes stay on the trembling, the forty minutes, the lower-case title, the photocopied and 3D-printed goddesses, the 16mm, the Apulian rock and the goddess's air miles; never Russia, governments, activism or Biennale politics, and no jokes on belief. Every line under ~14 words. Three paths: tremble, goddess, chord.",
+ "them": {
+  "avatar": "lithuania",
+  "name": {
+   "en": "Lithuania",
+   "it": "Lituania",
+   "hy": "Լիտվա"
+  },
+  "voice": 1,
+  "rate": 0.94
+ },
+ "where": {
+  "en": "In Campo San Lorenzo, outside the Lithuanian Pavilion",
+  "it": "In Campo San Lorenzo, davanti al Padiglione Lituania",
+  "hy": "Սան Լորենցո կամպոյում՝ Լիտվայի տաղավարի դիմաց"
+ },
+ "likes": {
+  "flatter": -1,
+  "needle": 0,
+  "dazzle": 1,
+  "level": 1
+ },
+ "favours": {
+  "zadik": 1,
+  "aram": 0
+ },
+ "crowd": [
+  "tourist",
+  "tourist",
+  "influencer",
+  "critic",
+  "critic",
+  "critic",
+  "student",
+  "student",
+  "student",
+  "collector",
+  "curator",
+  "curator"
+ ],
+ "paths": [
+  {
+   "id": "tremble",
+   "open": [
+    [
+     "them",
+     {
+      "en": "hello, walkers. you’re standing very still. we can help with that.",
+      "it": "ciao, camminatori. state fermissimi. possiamo aiutarvi.",
+      "hy": "բարև, քայլողներ։ շատ անշարժ եք կանգնած։ կարող ենք օգնել։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We walked here from the Arsenale. Our legs are already trembling.",
+      "it": "Siamo venuti a piedi dall’Arsenale. Le gambe tremano già.",
+      "hy": "Արսենալեից ենք քայլել։ Ոտքերս արդեն դողում են։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "lovely. you’re halfway into the film.",
+      "it": "che bello. siete già a metà del film.",
+      "hy": "հրաշալի է։ արդեն ֆիլմի կեսին եք։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The trembling",
+      "it": "Il tremore",
+      "hy": "Դողը"
+     },
+     "them": {
+      "en": "our singers tremble together on a rock. have you ever trembled in unison?",
+      "it": "i nostri cantanti tremano insieme su una roccia. avete mai tremato all’unisono?",
+      "hy": "մեր երգիչները միասին դողում են ժայռի վրա։ երբևէ միաձայն դողացե՞լ եք։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We watched the rock scene twice. The second time, the bench trembled.",
+         "it": "Abbiamo visto la scena della roccia due volte. La seconda tremava la panca.",
+         "hy": "Ժայռի տեսարանը երկու անգամ նայեցինք։ Երկրորդ անգամ նստարանն էր դողում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "the bench! we hoped the furniture would join in.",
+         "it": "la panca! speravamo che si unissero anche i mobili.",
+         "hy": "նստարա՜նը։ հույս ունեինք, որ կահույքն էլ կմիանա։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It’s a very committed bench.",
+         "it": "È una panca molto impegnata.",
+         "hy": "Շատ նվիրված նստարան է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Wonderful trembling. Truly world-class shaking.",
+         "it": "Tremore stupendo. Un tremolio di livello mondiale.",
+         "hy": "Հրաշալի դող։ Իսկական համաշխարհային կարգի ցնցում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "world-class. that’s a podium. we’re unlearning podiums.",
+         "it": "di livello mondiale. è un podio. stiamo disimparando i podi.",
+         "hy": "համաշխարհային կարգի։ դա պատվանդան է։ մենք ապասովորում ենք պատվանդանները։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We tremble too. It’s called carrying plaster over the Rialto.",
+         "it": "Anche noi tremiamo. Si chiama portare il gesso sul ponte di Rialto.",
+         "hy": "Մենք էլ ենք դողում։ Դա կոչվում է գիպսը Ռիալտոյի կամրջով տանել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…that’s a choreography. did you rehearse?",
+         "it": "…è una coreografia. avete fatto le prove?",
+         "hy": "…դա խորեոգրաֆիա է։ փորձեր արե՞լ եք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Every day. Nobody claps.",
+         "it": "Ogni giorno. Nessuno applaude.",
+         "hy": "Ամեն օր։ Ոչ ոք չի ծափահարում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Trembling for art. We call that the opening-week espresso.",
+         "it": "Tremare per l’arte. Noi lo chiamiamo il caffè della vernice.",
+         "hy": "Դողալ հանուն արվեստի։ Մենք դա անվանում ենք բացման շաբաթվա էսպրեսո։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "caffeine is a lonely tremble. ours is collective.",
+         "it": "la caffeina è un tremore solitario. il nostro è collettivo.",
+         "hy": "կոֆեինը միայնակ դող է։ մերը կոլեկտիվ է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice stands on wooden piles. The whole city has trembled for centuries.",
+         "it": "Venezia poggia su pali di legno. Tutta la città trema da secoli.",
+         "hy": "Վենետիկը կանգնած է փայտե ցցերի վրա։ Ամբողջ քաղաքը դարերով դողում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "oh. so we’re not visitors here. we’re relatives.",
+         "it": "oh. allora qui non siamo ospiti. siamo parenti.",
+         "hy": "օ՜։ ուրեմն այստեղ հյուր չենք։ ազգական ենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Distant ones. Damp ones.",
+         "it": "Lontani. Umidi.",
+         "hy": "Հեռավոր։ Խոնավ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The tremolo is a Baroque trick. Monteverdi called it stile concitato—",
+         "it": "Il tremolo è un artificio barocco. Monteverdi lo chiamava stile concitato—",
+         "hy": "Տրեմոլոն բարոկկոյի հնարք է։ Մոնտեվերդին այն անվանում էր stile concitato—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "concitato means agitated. we are not agitated. we are porous.",
+         "it": "concitato vuol dire agitato. noi non siamo agitati. siamo porosi.",
+         "hy": "concitato նշանակում է հուզված։ մենք հուզված չենք։ մենք ծակոտկեն ենք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I sat down tired and stood up shaking. Something worked.",
+         "it": "Guardate. Mi sono seduto stanco e mi sono alzato tremando. Qualcosa ha funzionato.",
+         "hy": "Նայեք։ Նստեցի հոգնած, վեր կացա դողալով։ Ինչ-որ բան ստացվեց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…that’s all we wanted. one visitor, a little changed.",
+         "it": "…volevamo solo questo. un visitatore, un po’ cambiato.",
+         "hy": "…միայն դա էինք ուզում։ մի այցելու՝ մի քիչ փոխված։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "A little. Don’t tell the plaster.",
+         "it": "Un pochino. Non ditelo al gesso.",
+         "hy": "Մի քիչ։ Գիպսին չասեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly? I couldn’t tell if the film was shaking or the projector.",
+         "it": "Sinceramente? Non capivo se tremava il film o il proiettore.",
+         "hy": "Անկեղծ՝ չհասկացա՝ ֆիլմն էր դողում, թե՞ պրոյեկտորը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "the projector is steady. 4k doesn’t tremble. only we do.",
+         "it": "il proiettore è fermo. il 4k non trema. solo noi.",
+         "hy": "պրոյեկտորը կայուն է։ 4k-ն չի դողում։ միայն մենք ենք դողում։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The forty minutes",
+      "it": "I quaranta minuti",
+      "hy": "Քառասուն րոպեն"
+     },
+     "them": {
+      "en": "the film is forty minutes. most visitors give us four. what do you give?",
+      "it": "il film dura quaranta minuti. quasi tutti ce ne danno quattro. voi quanti?",
+      "hy": "ֆիլմը քառասուն րոպե է։ այցելուների մեծ մասը մեզ տալիս է չորսը։ դուք քանի՞սն եք տալիս։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "All forty. Then five more, in case it changed its mind.",
+         "it": "Tutti e quaranta. Poi altri cinque, caso mai cambiasse idea.",
+         "hy": "Բոլոր քառասունը։ Հետո ևս հինգ՝ եթե հանկարծ միտքը փոխի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "oh. the last five are the best. they’re the first five again.",
+         "it": "oh. gli ultimi cinque sono i migliori. sono di nuovo i primi cinque.",
+         "hy": "օ՜։ վերջին հինգն ամենալավն են։ դրանք նորից առաջին հինգն են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Then we saw the best part twice.",
+         "it": "Allora la parte migliore l’abbiamo vista due volte.",
+         "hy": "Ուրեմն լավագույն մասը երկու անգամ տեսանք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Forty minutes? It felt like ten!",
+         "it": "Quaranta minuti? Sembravano dieci!",
+         "hy": "Քառասո՞ւն րոպե։ Կարծես տասը լիներ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "it should feel like forty. we worked hard on every one.",
+         "it": "dovrebbero sembrare quaranta. ci abbiamo lavorato uno per uno.",
+         "hy": "պետք է քառասունի պես զգացվի։ ամեն մեկի վրա շատ ենք աշխատել։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Forty minutes. About what plaster takes to set. We watch that too.",
+         "it": "Quaranta minuti. Più o meno quanto ci mette il gesso a far presa. Guardiamo anche quello.",
+         "hy": "Քառասուն րոպե։ Մոտ այնքան, որքան գիպսին պետք է պնդանալու համար։ Դա էլ ենք նայում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…so you also make people wait for matter to change. hm.",
+         "it": "…quindi anche voi fate aspettare la gente che la materia cambi. mm.",
+         "hy": "…ուրեմն դուք էլ եք մարդկանց ստիպում սպասել, որ նյութը փոխվի։ հըմ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours has no soundtrack.",
+         "it": "Il nostro senza colonna sonora.",
+         "hy": "Մերը երաժշտություն չունի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Forty minutes. In opening week that’s three pavilions and a spritz.",
+         "it": "Quaranta minuti. In settimana di vernice sono tre padiglioni e uno spritz.",
+         "hy": "Քառասուն րոպե։ Բացման շաբաթին դա երեք տաղավար է ու մեկ սպրից։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "then skip the spritz. it doesn’t tremble.",
+         "it": "allora saltate lo spritz. lui non trema.",
+         "hy": "ուրեմն սպրիցը բաց թողեք։ այն չի դողում։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Warhol’s Sleep runs over five hours. Forty minutes is a trailer.",
+         "it": "Sleep di Warhol dura più di cinque ore. Quaranta minuti sono un trailer.",
+         "hy": "Ուորհոլի «Քունը» հինգ ժամից ավելի է տևում։ Քառասուն րոպեն թրեյլեր է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "a trailer! we’ll put that in the wall text.",
+         "it": "un trailer! lo mettiamo nella didascalia.",
+         "hy": "թրեյլե՜ր։ կգրենք պատի տեքստում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "In lower case.",
+         "it": "In minuscolo.",
+         "hy": "Փոքրատառով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Duration is a medium. Since Fluxus, the durational turn has—",
+         "it": "La durata è un medium. Dopo Fluxus, la svolta durazionale ha—",
+         "hy": "Տևողությունը միջոց է։ Ֆլյուքսուսից ի վեր տևողական շրջադարձը—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "shh. you’re using up our forty minutes.",
+         "it": "shh. ci state consumando i quaranta minuti.",
+         "hy": "շշշ։ մեր քառասուն րոպեն եք ծախսում։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "I gave it four. Then I came back and gave it forty.",
+         "it": "Gliene ho dati quattro. Poi sono tornato e gliene ho dati quaranta.",
+         "hy": "Չորսը տվեցի։ Հետո վերադարձա ու քառասունը տվեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "coming back. that’s the gesture we were filming for.",
+         "it": "tornare. è il gesto per cui abbiamo girato.",
+         "hy": "վերադառնալը։ հենց այդ ժեստի համար էինք նկարում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Four, honestly. The bench was full.",
+         "it": "Quattro, sinceramente. La panca era piena.",
+         "hy": "Չորսը, անկեղծ։ Նստարանը լիքն էր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "a full bench is many people giving four. it adds up.",
+         "it": "una panca piena è tanta gente che ne dà quattro. i conti tornano.",
+         "hy": "լիքը նստարանը շատ մարդիկ են, որ չորսական են տալիս։ գումարվում է։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The lower case",
+      "it": "Il minuscolo",
+      "hy": "Փոքրատառը"
+     },
+     "them": {
+      "en": "our title is all lower case. your wall text has capitals. why so loud?",
+      "it": "il nostro titolo è tutto minuscolo. la vostra didascalia ha le maiuscole. perché urlare?",
+      "hy": "մեր վերնագիրն ամբողջովին փոքրատառ է։ ձեր պատի տեքստը մեծատառեր ունի։ ինչո՞ւ այդքան բարձր։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Yours is the only title in Castello that doesn’t shout.",
+         "it": "Il vostro è l’unico titolo di Castello che non urla.",
+         "hy": "Ձերը Կաստելլոյի միակ վերնագիրն է, որ չի գոռում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "it whispers ‘anarchy’. very softly. it’s a strategy.",
+         "it": "sussurra ‘anarchia’. pianissimo. è una strategia.",
+         "hy": "շշնջում է «անարխիա»։ շատ կամաց։ ռազմավարություն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It worked. We leaned in.",
+         "it": "Ha funzionato. Ci siamo avvicinati.",
+         "hy": "Ստացվեց։ Մոտեցանք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We love your title. Animism sings… something. Beautifully.",
+         "it": "Adoriamo il vostro titolo. Animism sings… qualcosa. Bellissimo.",
+         "hy": "Սիրում ենք ձեր վերնագիրը։ Animism sings… ինչ-որ բան։ Գեղեցիկ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "anarchy. it sings anarchy. you have to read to the end.",
+         "it": "anarchy. canta l’anarchia. bisogna leggere fino in fondo.",
+         "hy": "anarchy։ երգում է անարխիա։ պետք է մինչև վերջ կարդալ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A lower-case title that says ‘anarchy’. A whisper with a megaphone.",
+         "it": "Un titolo minuscolo che dice ‘anarchia’. Un sussurro col megafono.",
+         "hy": "Փոքրատառ վերնագիր, որ ասում է «անարխիա»։ Շշուկ՝ բարձրախոսով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…a soft megaphone. hand-knitted. we’d allow that.",
+         "it": "…un megafono morbido. fatto a maglia. lo concediamo.",
+         "hy": "…փափուկ բարձրախոս։ ձեռագործ։ թույլ կտանք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We’ll knit you one.",
+         "it": "Ve ne facciamo uno a maglia.",
+         "hy": "Ձեզ համար մեկը կգործենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lower case. Did the printer run out of capitals?",
+         "it": "Minuscolo. La tipografia ha finito le maiuscole?",
+         "hy": "Փոքրատառ։ Տպարանում մեծատառերը վերջացե՞լ էին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "printers never run out. ask our goddesses.",
+         "it": "le stampanti non finiscono mai. chiedete alle nostre dee.",
+         "hy": "տպիչները երբեք չեն վերջանում։ հարցրեք մեր աստվածուհիներին։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "e. e. cummings and bell hooks both lived in lower case. Good company.",
+         "it": "e. e. cummings e bell hooks vivevano in minuscolo. Ottima compagnia.",
+         "hy": "Է. Է. Քամինգսն ու բել հուքսն էլ էին փոքրատառով ապրում։ Լավ ընկերակցություն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "two lower cases already. that’s a chorus. we’ll be the third voice.",
+         "it": "già due minuscoli. è un coro. noi saremo la terza voce.",
+         "hy": "արդեն երկու փոքրատառ։ դա երգչախումբ է։ մենք կլինենք երրորդ ձայնը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Polyphony, by typeface.",
+         "it": "Polifonia, per carattere tipografico.",
+         "hy": "Բազմաձայնություն՝ տառատեսակով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "In Roman inscriptions everything was capitals. Trajan’s Column—",
+         "it": "Nelle iscrizioni romane era tutto maiuscolo. La Colonna Traiana—",
+         "hy": "Հռոմեական արձանագրություններում ամեն ինչ մեծատառ էր։ Տրայանոսի սյունը—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "rome is all capitals. we filmed there anyway. quietly.",
+         "it": "roma è tutta maiuscole. ci abbiamo girato lo stesso. piano.",
+         "hy": "հռոմն ամբողջովին մեծատառ է։ միևնույն է՝ այնտեղ նկարեցինք։ կամաց։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Our units have no words on them at all. Just colour.",
+         "it": "Guardate. I nostri elementi non hanno parole. Solo colore.",
+         "hy": "Նայեք։ Մեր միավորների վրա ընդհանրապես բառեր չկան։ Միայն գույն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "no words. not even lower case. that’s further than us.",
+         "it": "niente parole. nemmeno minuscole. siete andati più in là di noi.",
+         "hy": "ոչ մի բառ։ նույնիսկ փոքրատառ։ մեզնից առաջ եք անցել։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Further, and heavier.",
+         "it": "Più in là, e più pesanti.",
+         "hy": "Առաջ, ու ավելի ծանր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, capitals help people find the door.",
+         "it": "Sinceramente, le maiuscole aiutano a trovare la porta.",
+         "hy": "Անկեղծ՝ մեծատառերն օգնում են դուռը գտնել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "the door is lower case too. people find it. eventually.",
+         "it": "anche la porta è minuscola. la gente la trova. prima o poi.",
+         "hy": "դուռն էլ է փոքրատառ։ մարդիկ գտնում են։ վերջիվերջո։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "come and tremble with us. bring a unit. it can sit on the bench.",
+     "it": "venite a tremare con noi. portate un elemento. può sedersi sulla panca.",
+     "hy": "եկեք մեզ հետ դողալու։ մի միավոր բերեք։ կարող է նստարանին նստել։"
+    },
+    "room": {
+     "en": "the crowd is yours. we’ll hum until they come back.",
+     "it": "il pubblico è vostro. canticchieremo finché non torna.",
+     "hy": "հանդիսատեսը ձերն է։ կմռմռանք, մինչև վերադառնան։"
+    },
+    "friends": {
+     "en": "you lost the campo. but you trembled. that counts.",
+     "it": "avete perso il campo. ma avete tremato. conta.",
+     "hy": "կամպոն կորցրիք։ բայց դողացիք։ դա հաշվվում է։"
+    },
+    "cold": {
+     "en": "we’re unlearning this conversation. slowly. starting now.",
+     "it": "stiamo disimparando questa conversazione. piano. da adesso.",
+     "hy": "ապասովորում ենք այս զրույցը։ դանդաղ։ հենց այս պահից։"
+    },
+    "lost": {
+     "en": "you were very steady. that’s why you lost. hm-mm-mm.",
+     "it": "eravate fermissimi. per questo avete perso. mm-mm-mm.",
+     "hy": "շատ կայուն էիք։ դրա համար պարտվեցիք։ մմ-մմ-մմ։"
+    },
+    "draw": {
+     "en": "a draw. we both trembled. nobody fell.",
+     "it": "pareggio. abbiamo tremato tutti. nessuno è caduto.",
+     "hy": "ոչ-ոքի։ երկուսս էլ դողացինք։ ոչ ոք չընկավ։"
+    }
+   }
+  },
+  {
+   "id": "goddess",
+   "open": [
+    [
+     "them",
+     {
+      "en": "careful. the goddesses are on the plinth. one of them is still warm.",
+      "it": "attenzione. le dee sono sul piedistallo. una è ancora calda.",
+      "hy": "զգույշ։ աստվածուհիները պատվանդանին են։ մեկը դեռ տաք է։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Warm?",
+      "it": "Calda?",
+      "hy": "Տա՞ք։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "from the photocopier. goddesses come out warm.",
+      "it": "dalla fotocopiatrice. le dee escono calde.",
+      "hy": "պատճենահանող սարքից։ աստվածուհիները տաք են դուրս գալիս։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The photocopies",
+      "it": "Le fotocopie",
+      "hy": "Պատճենները"
+     },
+     "them": {
+      "en": "our goddesses are photocopies. is that ancient enough for you?",
+      "it": "le nostre dee sono fotocopie. vi sembrano abbastanza antiche?",
+      "hy": "մեր աստվածուհիները պատճեններ են։ ձեզ համար բավականաչափ հի՞ն են։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The most precious thing in Venice that came out of an office printer.",
+         "it": "La cosa più preziosa di Venezia uscita da una stampante d’ufficio.",
+         "hy": "Վենետիկի ամենաթանկ բանը, որ գրասենյակային տպիչից է դուրս եկել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "thank you. the office is very proud.",
+         "it": "grazie. l’ufficio è orgogliosissimo.",
+         "hy": "շնորհակալություն։ գրասենյակը շատ հպարտ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Tell the toner.",
+         "it": "Ditelo al toner.",
+         "hy": "Տոներին էլ ասեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "They look exactly like the real ones!",
+         "it": "Sembrano proprio quelle vere!",
+         "hy": "Ճիշտ իսկականների նման են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "they are the real ones. just… thinner.",
+         "it": "sono quelle vere. solo… più sottili.",
+         "hy": "իսկականներն են։ պարզապես… ավելի բարակ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Our plaster costs a fortune. Your goddesses cost ten cents a page.",
+         "it": "Il nostro gesso costa una fortuna. Le vostre dee dieci centesimi a pagina.",
+         "hy": "Մեր գիպսը մի ամբողջ հարստություն արժե։ Ձեր աստվածուհիները՝ տաս ցենտ էջը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "ten cents, and they still get the best light in the room.",
+         "it": "dieci centesimi, e hanno comunque la luce migliore della sala.",
+         "hy": "տաս ցենտ, բայց սրահի լավագույն լույսը միևնույն է իրենցն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Lighting is the expensive part.",
+         "it": "La luce è la parte cara.",
+         "hy": "Լույսն է թանկ մասը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Do you need a stapler for the altar?",
+         "it": "Vi serve una spillatrice per l’altare?",
+         "hy": "Փոքրիկ զոհասեղանի համար կարիչ պե՞տք է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "tape. we use tape. staples are so… final.",
+         "it": "scotch. usiamo lo scotch. le graffette sono così… definitive.",
+         "hy": "ժապավեն։ մենք կպչուն ժապավեն ենք օգտագործում։ կարիչն այնքան… վերջնական է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Benjamin said copies lose their aura. Yours seem to have gained some.",
+         "it": "Benjamin diceva che la copia perde l’aura. Le vostre sembrano averne guadagnata.",
+         "hy": "Բենյամինն ասում էր՝ պատճենը կորցնում է աուրան։ Ձերոնք կարծես ձեռք են բերել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "the aura comes back if you sing to it. benjamin never tried.",
+         "it": "l’aura torna se le canti. benjamin non ci ha mai provato.",
+         "hy": "աուրան վերադառնում է, եթե երգես նրան։ բենյամինը երբեք չի փորձել։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "He didn’t have a choir.",
+         "it": "Non aveva un coro.",
+         "hy": "Նա երգչախումբ չուներ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Technically a photocopy is xerography. Dry writing, from the Greek—",
+         "it": "Tecnicamente la fotocopia è xerografia. Scrittura a secco, dal greco—",
+         "hy": "Տեխնիկապես պատճենը քսերոգրաֆիա է։ Չոր գրություն՝ հունարենից—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "dry. exactly what our goddesses are not. we filmed them by the sea.",
+         "it": "a secco. proprio quello che le nostre dee non sono. le abbiamo girate al mare.",
+         "hy": "չոր։ ճիշտ այն, ինչ մեր աստվածուհիները չեն։ նրանց ծովի ափին ենք նկարել։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. We make copies too. Plaster, from a mould, one after another.",
+         "it": "Guardate. Anche noi facciamo copie. Gesso, da uno stampo, uno dopo l’altro.",
+         "hy": "Նայեք։ Մենք էլ ենք պատճեններ անում։ Գիպս, կաղապարից, մեկը մյուսի հետևից։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…so we both make goddesses. yours are just heavier.",
+         "it": "…quindi facciamo dee tutti e due. le vostre pesano di più.",
+         "hy": "…ուրեմն երկուսս էլ աստվածուհիներ ենք սարքում։ ձերոնք պարզապես ավելի ծանր են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And less patient.",
+         "it": "E meno pazienti.",
+         "hy": "Ու ավելի անհամբեր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly? I thought they were the wall text.",
+         "it": "Sinceramente? Credevo fossero la didascalia.",
+         "hy": "Անկեղծ՝ կարծում էի՝ պատի տեքստն են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "the wall text is the one without a face.",
+         "it": "la didascalia è quella senza volto.",
+         "hy": "պատի տեքստն այն է, որ դեմք չունի։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The figurines",
+      "it": "Le statuine",
+      "hy": "Արձանիկները"
+     },
+     "them": {
+      "en": "our figurines are 3d-printed. the neolithic, one thin layer at a time.",
+      "it": "le nostre statuine sono stampate in 3d. il neolitico, uno strato sottile alla volta.",
+      "hy": "մեր արձանիկները 3d տպված են։ նեոլիթը՝ բարակ շերտ առ շերտ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "They look older than the printer. That’s craftsmanship.",
+         "it": "Sembrano più vecchie della stampante. Questo è mestiere.",
+         "hy": "Տպիչից ավելի հին տեսք ունեն։ Սա է վարպետությունը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "the printer is very young. she is very old. we introduced them.",
+         "it": "la stampante è giovanissima. lei è antichissima. le abbiamo presentate.",
+         "hy": "տպիչը շատ երիտասարդ է։ նա՝ շատ հին։ ծանոթացրինք իրար։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Did they get on?",
+         "it": "Sono andate d’accordo?",
+         "hy": "Լա՞վ յոլա գնացին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So detailed! Can we buy one?",
+         "it": "Che dettagli! Possiamo comprarne una?",
+         "hy": "Ի՜նչ մանրամասներ։ Կարո՞ղ ենք մեկը գնել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "she’s an altar, not a souvenir. the bookshop is in the giardini.",
+         "it": "è un altare, non un souvenir. il bookshop è ai giardini.",
+         "hy": "նա զոհասեղան է, ոչ թե հուշանվեր։ գրախանութը ջարդինիում է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Plastic goddesses. In Venice. Next to the glass shops.",
+         "it": "Dee di plastica. A Venezia. Accanto ai negozi di vetro.",
+         "hy": "Պլաստիկե աստվածուհիներ։ Վենետիկում։ Ապակու խանութների կողքին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…the glass is jealous. we’ve seen it. it glints at us.",
+         "it": "…il vetro è geloso. l’abbiamo visto. ci luccica contro.",
+         "hy": "…ապակին խանդում է։ տեսել ենք։ մեզ վրա է փայլատակում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Murano doesn’t do layers.",
+         "it": "Murano non lavora a strati.",
+         "hy": "Մուրանոն շերտերով չի աշխատում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What if the printer jams? Does the goddess come out cross?",
+         "it": "E se la stampante s’inceppa? La dea esce arrabbiata?",
+         "hy": "Իսկ եթե տպիչը խցանվի՞։ Աստվածուհին բարկացա՞ծ դուրս կգա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "she comes out unfinished. like every good idea.",
+         "it": "esce incompiuta. come ogni buona idea.",
+         "hy": "դուրս է գալիս անավարտ։ ինչպես ամեն լավ միտք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Canova’s plaster models fill a whole museum in Possagno.",
+         "it": "I gessi di Canova riempiono un intero museo a Possagno.",
+         "hy": "Կանովայի գիպսե մոդելները մի ամբողջ թանգարան են լցնում Պոսսանյոյում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "a museum of drafts. we’d love that. we’ll send our printer.",
+         "it": "un museo delle bozze. che bello. vi mandiamo la nostra stampante.",
+         "hy": "սևագրերի թանգարան։ կսիրեինք։ մեր տպիչը կուղարկենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster first, please. It was there before.",
+         "it": "Prima il gesso, per favore. C’era prima lui.",
+         "hy": "Նախ գիպսը, խնդրում ենք։ Նա ավելի վաղ էր այնտեղ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Neolithic figurines are usually fired clay. Thermoluminescence dating—",
+         "it": "Le statuine neolitiche sono di solito in argilla cotta. La datazione per termoluminescenza—",
+         "hy": "Նեոլիթյան արձանիկները սովորաբար թրծված կավից են։ Ջերմալյումինեսցենտային թվագրումը—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "ours would date to tuesday. please stop.",
+         "it": "le nostre risalgono a martedì. per favore, basta.",
+         "hy": "մերոնք կթվագրվեն երեքշաբթիով։ խնդրում ենք, բավական է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "They’re small. People bend down to look. Good thing to make people do.",
+         "it": "Sono piccole. La gente si china a guardare. È bello farglielo fare.",
+         "hy": "Փոքր են։ Մարդիկ կռանում են, որ նայեն։ Լավ բան է՝ մարդկանց դա անել տալը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…yes. a small bow. nobody asks for it. it just happens.",
+         "it": "…sì. un piccolo inchino. nessuno lo chiede. succede e basta.",
+         "hy": "…այո։ մի փոքր խոնարհում։ ոչ ոք չի խնդրում։ պարզապես լինում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours make people step aside. Less elegant.",
+         "it": "I nostri fanno spostare la gente. Meno elegante.",
+         "hy": "Մերոնք ստիպում են մարդկանց մի կողմ քաշվել։ Պակաս նրբագեղ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I’d have used clay.",
+         "it": "Sinceramente, io avrei usato l’argilla.",
+         "hy": "Անկեղծ՝ ես կավ կօգտագործեի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "clay is a voice. plastic is a voice. we host both.",
+         "it": "l’argilla è una voce. la plastica è una voce. le ospitiamo entrambe.",
+         "hy": "կավը ձայն է։ պլաստիկը ձայն է։ երկուսին էլ հյուրընկալում ենք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The air miles",
+      "it": "Le miglia",
+      "hy": "Թռիչքային մղոնները"
+     },
+     "them": {
+      "en": "a museum in rome, a rock in apulia, venice. the goddess travels.",
+      "it": "un museo a roma, una roccia in puglia, venezia. la dea viaggia.",
+      "hy": "թանգարան հռոմում, ժայռ ապուլիայում, վենետիկ։ աստվածուհին ճամփորդում է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "She’s travelled so far and there’s not a single crease.",
+         "it": "Ha viaggiato tanto e non ha una piega.",
+         "hy": "Այսքան ճամփա է անցել, ու ոչ մի ծալք չունի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "one crease. at the knee. we call it a gesture.",
+         "it": "una piega. al ginocchio. noi la chiamiamo gesto.",
+         "hy": "մի ծալք կա։ ծնկի մոտ։ մենք այն ժեստ ենք անվանում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "A very elegant gesture.",
+         "it": "Un gesto elegantissimo.",
+         "hy": "Շատ նրբագեղ ժեստ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Rome, Apulia, Venice. What a beautiful tour!",
+         "it": "Roma, Puglia, Venezia. Che bel tour!",
+         "hy": "Հռոմ, Ապուլիա, Վենետիկ։ Ի՜նչ գեղեցիկ շրջագայություն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "it’s not a tour. it’s a wandering. tours have t-shirts.",
+         "it": "non è un tour. è un vagare. i tour hanno le magliette.",
+         "hy": "շրջագայություն չէ։ թափառում է։ շրջագայությունները շապիկներ ունեն։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Ours travel too. On a back. Over every bridge in Castello.",
+         "it": "Anche i nostri viaggiano. Su una schiena. Sopra ogni ponte di Castello.",
+         "hy": "Մերոնք էլ են ճամփորդում։ Մեջքի վրա։ Կաստելլոյի բոլոր կամուրջներով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…on a back. no flights. that’s very low carbon of you.",
+         "it": "…su una schiena. niente voli. molto a basse emissioni.",
+         "hy": "…մեջքի վրա։ առանց թռիչքների։ շատ էկոլոգիական է ձեր կողմից։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Very high complaints, though.",
+         "it": "Altissime emissioni di lamentele, però.",
+         "hy": "Փոխարենը՝ շատ բողոքներ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The goddess has more stamps than our passports.",
+         "it": "La dea ha più timbri dei nostri passaporti.",
+         "hy": "Աստվածուհին մեր անձնագրերից ավելի շատ կնիքներ ունի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "she doesn’t need a passport. she folds into the catalogue.",
+         "it": "non le serve il passaporto. si piega nel catalogo.",
+         "hy": "նրան անձնագիր պետք չէ։ ծալվում է կատալոգի մեջ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Grotta Scaloria was a water-cult site. Venice is one too, with an entry fee.",
+         "it": "La Grotta Scaloria era un luogo di culto delle acque. Venezia pure, col ticket d’ingresso.",
+         "hy": "Գրոտա Սկալորիան ջրի պաշտամունքի վայր էր։ Վենետիկն էլ է՝ մուտքի վճարով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…so the goddess came home. to a bigger cave.",
+         "it": "…allora la dea è tornata a casa. in una grotta più grande.",
+         "hy": "…ուրեմն աստվածուհին տուն է եկել։ ավելի մեծ քարանձավ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "With vaporetti.",
+         "it": "Con i vaporetti.",
+         "hy": "Վապորետտոներով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Technically, Neolithic obsidian already crossed the Mediterranean, so the route—",
+         "it": "Tecnicamente l’ossidiana neolitica attraversava già il Mediterraneo, quindi la rotta—",
+         "hy": "Տեխնիկապես նեոլիթյան օբսիդիանն արդեն անցնում էր Միջերկրականով, ուրեմն ուղին—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "obsidian doesn’t sing. next question, softly.",
+         "it": "l’ossidiana non canta. prossima domanda, piano.",
+         "hy": "օբսիդիանը չի երգում։ հաջորդ հարցը, կամաց։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. She came a long way for a little plinth. I respect that.",
+         "it": "Guardate. Ha fatto tanta strada per stare su un piccolo piedistallo. Lo rispetto.",
+         "hy": "Նայեք։ Երկար ճամփա է եկել, որ փոքրիկ պատվանդանին կանգնի։ Հարգում եմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…a little plinth. she prefers it. big plinths are lonely.",
+         "it": "…un piccolo piedistallo. lo preferisce. quelli grandi sono solitari.",
+         "hy": "…փոքրիկ պատվանդան։ նախընտրում է։ մեծերը միայնակ են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours prefer the street.",
+         "it": "I nostri preferiscono la strada.",
+         "hy": "Մերոնք փողոցն են նախընտրում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, a lot of travelling for a photocopy.",
+         "it": "Sinceramente, tanto viaggiare per una fotocopia.",
+         "hy": "Անկեղծ՝ շատ ճամփորդություն մեկ պատճենի համար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "a photocopy can be anywhere. that’s her gift. she’s never late.",
+         "it": "una fotocopia può stare ovunque. è il suo dono. non arriva mai in ritardo.",
+         "hy": "պատճենը կարող է ամենուր լինել։ դա նրա շնորհն է։ երբեք չի ուշանում։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "take a photocopy for the studio. she’ll keep the plaster company.",
+     "it": "prendete una fotocopia per lo studio. farà compagnia al gesso.",
+     "hy": "մի պատճեն վերցրեք արվեստանոցի համար։ գիպսին ընկերություն կանի։"
+    },
+    "room": {
+     "en": "the crowd follows you. the goddesses don’t mind. they’re used to waiting.",
+     "it": "il pubblico segue voi. le dee non si offendono. sono abituate ad aspettare.",
+     "hy": "հանդիսատեսը ձեզ է հետևում։ աստվածուհիները չեն նեղանում։ սովոր են սպասել։"
+    },
+    "friends": {
+     "en": "you lost, but you bent down to look. that’s enough.",
+     "it": "avete perso, ma vi siete chinati a guardare. basta così.",
+     "hy": "պարտվեցիք, բայց կռացաք, որ նայեք։ դա բավական է։"
+    },
+    "cold": {
+     "en": "the goddesses are tired now. so are we. hm.",
+     "it": "le dee adesso sono stanche. anche noi. mm.",
+     "hy": "աստվածուհիներն արդեն հոգնած են։ մենք էլ։ հըմ։"
+    },
+    "lost": {
+     "en": "ten cents a page, and she still won. paper is patient.",
+     "it": "dieci centesimi a pagina, e ha vinto lei. la carta è paziente.",
+     "hy": "տաս ցենտ էջը, ու միևնույն է՝ նա հաղթեց։ թուղթը համբերատար է։"
+    },
+    "draw": {
+     "en": "a draw. like a copy of a copy. fainter, but still there.",
+     "it": "pareggio. come la fotocopia di una fotocopia. più sbiadita, ma c’è.",
+     "hy": "ոչ-ոքի։ պատճենի պատճենի պես։ ավելի գունատ, բայց կա։"
+    }
+   }
+  },
+  {
+   "id": "chord",
+   "open": [
+    [
+     "them",
+     {
+      "en": "shh. the singers are on the second voice. wait for the third.",
+      "it": "shh. i cantanti sono alla seconda voce. aspettate la terza.",
+      "hy": "շշշ։ երգիչները երկրորդ ձայնի վրա են։ սպասեք երրորդին։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We’re carrying a unit. It’s heavy. Can it wait too?",
+      "it": "Stiamo portando un elemento. È pesante. Può aspettare anche lui?",
+      "hy": "Մի միավոր ենք տանում։ Ծանր է։ Նա էլ կարո՞ղ է սպասել։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "everything can wait. hurry is the first thing we unlearn.",
+      "it": "tutto può aspettare. la fretta è la prima cosa che disimpariamo.",
+      "hy": "ամեն ինչ կարող է սպասել։ շտապելն առաջինն է, որ ապասովորում ենք։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The three voices",
+      "it": "Le tre voci",
+      "hy": "Երեք ձայնը"
+     },
+     "them": {
+      "en": "we sing in parts. nobody gets the melody. can you live with that?",
+      "it": "cantiamo a più voci. nessuno ha la melodia. riuscite a sopportarlo?",
+      "hy": "մենք բազմաձայն ենք երգում։ մեղեդին ոչ ոքինը չէ։ կարո՞ղ եք դրա հետ ապրել։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "No melody, and we hummed it all the way back to the Arsenale.",
+         "it": "Niente melodia, e l’abbiamo canticchiata fino all’Arsenale.",
+         "hy": "Ոչ մի մեղեդի, բայց մինչև Արսենալե մռմռում էինք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "which part? there are three. you can’t hum them all.",
+         "it": "quale voce? sono tre. non si possono canticchiare tutte.",
+         "hy": "ո՞ր ձայնը։ երեքն են։ բոլորը չես կարող մռմռալ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We took turns.",
+         "it": "A turno.",
+         "hy": "Հերթով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What a beautiful melody!",
+         "it": "Che bella melodia!",
+         "hy": "Ի՜նչ գեղեցիկ մեղեդի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "there isn’t one. you made it up. that’s sweet, but wrong.",
+         "it": "non c’è. ve la siete inventata. carino, ma sbagliato.",
+         "hy": "չկա։ դուք եք հորինել։ քաղցր է, բայց սխալ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Three voices, no melody. Sounds like our planning meetings.",
+         "it": "Tre voci, nessuna melodia. Come le nostre riunioni di produzione.",
+         "hy": "Երեք ձայն, ոչ մի մեղեդի։ Մեր պլանավորման ժողովների պես է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…do your meetings resolve?",
+         "it": "…e le vostre riunioni si risolvono?",
+         "hy": "…ձեր ժողովները լուծվո՞ւմ են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Never. Then someone lifts a block.",
+         "it": "Mai. Poi qualcuno solleva un blocco.",
+         "hy": "Երբեք։ Հետո մեկը բլոկ է բարձրացնում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Three voices. We’d settle for one in tune.",
+         "it": "Tre voci. A noi ne basterebbe una intonata.",
+         "hy": "Երեք ձայն։ Մեզ մեկն էլ կբավարարեր, եթե կեղծ չհնչեր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "in tune is a kind of obedience. we’re out of practice.",
+         "it": "essere intonati è una forma di obbedienza. siamo fuori allenamento.",
+         "hy": "ճիշտ երգելը հնազանդության տեսակ է։ մենք կորցրել ենք սովորությունը։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Gabrieli put choirs in opposite lofts of San Marco. Chords from all sides.",
+         "it": "Gabrieli metteva i cori in cantorie opposte a San Marco. Accordi da ogni lato.",
+         "hy": "Գաբրիելին երգչախմբերը Սան Մարկոյի դիմացդիմաց պատշգամբներում էր դնում։ Ակորդներ՝ ամեն կողմից։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "so the city already knows the song. we only brought the rock.",
+         "it": "allora la città conosce già il canto. noi abbiamo portato solo la roccia.",
+         "hy": "ուրեմն քաղաքն արդեն գիտի երգը։ մենք միայն ժայռն ենք բերել։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And three screens instead of lofts.",
+         "it": "E tre schermi al posto delle cantorie.",
+         "hy": "Ու պատշգամբների փոխարեն՝ երեք էկրան։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "In counterpoint, parallel fifths are forbidden, so technically—",
+         "it": "Nel contrappunto le quinte parallele sono vietate, quindi tecnicamente—",
+         "hy": "Կոնտրապունկտում զուգահեռ կվինտաներն արգելված են, ուրեմն տեխնիկապես—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "forbidden is a capital-letter word. we don’t use those.",
+         "it": "vietato è una parola maiuscola. non le usiamo.",
+         "hy": "արգելվածը մեծատառ բառ է։ մենք այդպիսիք չենք օգտագործում։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Four of us under the Cross. One stops, all stop. Same thing.",
+         "it": "Guardate. Quattro di noi sotto la Croce. Se uno si ferma, si fermano tutti. Uguale.",
+         "hy": "Նայեք։ Մեզնից չորսը Խաչի տակ են։ Մեկը կանգնի՝ բոլորը կկանգնեն։ Նույն բանն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…a cross in four parts. that’s polyphony with a weight.",
+         "it": "…una croce a quattro voci. è polifonia con un peso.",
+         "hy": "…քառաձայն խաչ։ դա բազմաձայնություն է՝ ծանրությամբ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Mostly the weight.",
+         "it": "Soprattutto il peso.",
+         "hy": "Հիմնականում՝ ծանրությունը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I prefer one voice. You can follow it.",
+         "it": "Sinceramente, preferisco una voce sola. La puoi seguire.",
+         "hy": "Անկեղծ՝ մեկ ձայն եմ նախընտրում։ Կարող ես հետևել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "following is the problem. try floating.",
+         "it": "seguire è il problema. provate a galleggiare.",
+         "hy": "հետևելն է խնդիրը։ փորձեք ծփալ։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The 16mm",
+      "it": "Il 16 millimetri",
+      "hy": "16 միլիմետրանոցը"
+     },
+     "them": {
+      "en": "we shot on 16mm film. real grain. you shoot on phones, we hear.",
+      "it": "abbiamo girato in pellicola 16mm. grana vera. voi girate col telefono, ci dicono.",
+      "hy": "մենք 16 մմ ժապավենով ենք նկարել։ իսկական հատիկ։ դուք հեռախոսով եք նկարում, լսել ենք։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Real grain. You can almost hear the sea in it.",
+         "it": "Grana vera. Ci si sente quasi il mare dentro.",
+         "hy": "Իսկական հատիկ։ Մեջը գրեթե ծովն է լսվում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "that’s the sea. and a little grain. they get on.",
+         "it": "quello è il mare. e un po’ di grana. vanno d’accordo.",
+         "hy": "դա ծովն է։ ու մի քիչ հատիկ։ լավ են յոլա գնում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Like plaster and dust.",
+         "it": "Come il gesso e la polvere.",
+         "hy": "Գիպսի ու փոշու պես։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "16mm! So retro! So analogue!",
+         "it": "16mm! Che vintage! Che analogico!",
+         "hy": "16 մմ։ Ի՜նչ ռետրո։ Ի՜նչ անալոգային։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "retro is a shop. film is a skin that remembers light.",
+         "it": "il vintage è un negozio. la pellicola è una pelle che ricorda la luce.",
+         "hy": "ռետրոն խանութ է։ ժապավենը լույսը հիշող մաշկ է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Shot on 16mm, shown in 4K. So the grain came by digital courier.",
+         "it": "Girato in 16mm, proiettato in 4k. Quindi la grana è arrivata per corriere digitale.",
+         "hy": "Նկարված է 16 մմ-ով, ցուցադրվում է 4k-ով։ Ուրեմն հատիկը թվային սուրհանդակով է եկել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…the grain survived the transfer. it’s stubborn. like us.",
+         "it": "…la grana è sopravvissuta al trasferimento. è testarda. come noi.",
+         "hy": "…հատիկը փոխանցումից ողջ դուրս եկավ։ համառ է։ մեր նման։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our files are stubborn too. Mostly about opening.",
+         "it": "Anche i nostri file sono testardi. Soprattutto ad aprirsi.",
+         "hy": "Մեր ֆայլերն էլ են համառ։ Հիմնականում՝ բացվելու հարցում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Film. Expensive, and you can’t see it till Thursday.",
+         "it": "Pellicola. Cara, e la vedi solo giovedì.",
+         "hy": "Ժապավեն։ Թանկ է, ու մինչև հինգշաբթի չես տեսնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "waiting till thursday is the whole method. you’d hate it.",
+         "it": "aspettare giovedì è tutto il metodo. lo odiereste.",
+         "hy": "մինչև հինգշաբթի սպասելն է ամբողջ մեթոդը։ կատեիք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice opened the first public opera house. You opened a three-screen grotto.",
+         "it": "Venezia aprì il primo teatro d’opera pubblico. Voi avete aperto una grotta a tre schermi.",
+         "hy": "Վենետիկը բացեց առաջին հանրային օպերային թատրոնը։ Դուք բացեցիք եռաէկրան քարանձավ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "a grotto with a bench. and no interval. the singers insist.",
+         "it": "una grotta con la panca. e senza intervallo. i cantanti insistono.",
+         "hy": "նստարանով քարանձավ։ ու առանց ընդմիջման։ երգիչները պնդում են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Opera would never.",
+         "it": "L’opera non lo farebbe mai.",
+         "hy": "Օպերան երբեք չէր համաձայնի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "16mm, Super 16, the aspect ratio of—",
+         "it": "16mm, Super 16, il formato di—",
+         "hy": "16 մմ, Super 16, կողմերի հարաբերակցությունը—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "ratios are for rectangles. our singers are not rectangles.",
+         "it": "i formati sono per i rettangoli. i nostri cantanti non sono rettangoli.",
+         "hy": "հարաբերակցությունները ուղղանկյունների համար են։ մեր երգիչներն ուղղանկյուն չեն։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We film everything in 4K. Your grain made us jealous.",
+         "it": "Noi giriamo tutto in 4k. La vostra grana ci ha fatto invidia.",
+         "hy": "Մենք ամեն ինչ 4k-ով ենք նկարում։ Ձեր հատիկը մեզ նախանձեցրեց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…jealousy is a tremble. you’re closer than you think.",
+         "it": "…l’invidia è un tremore. siete più vicini di quanto pensiate.",
+         "hy": "…նախանձը դող է։ ավելի մոտ եք, քան կարծում եք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We’ll add grain in the edit.",
+         "it": "La grana la mettiamo al montaggio.",
+         "hy": "Հատիկը մոնտաժում կավելացնենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly? Our phones look sharper.",
+         "it": "Sinceramente? I nostri telefoni sono più nitidi.",
+         "hy": "Անկեղծ՝ մեր հեռախոսներն ավելի հստակ են նկարում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "sharp is easy. soft takes forty minutes.",
+         "it": "nitido è facile. morbido richiede quaranta minuti.",
+         "hy": "հստակը հեշտ է։ մեղմը քառասուն րոպե է պահանջում։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The rock",
+      "it": "La roccia",
+      "hy": "Ժայռը"
+     },
+     "them": {
+      "en": "we filmed on the salt rocks of apulia. hot stone, sea water, very honest.",
+      "it": "abbiamo girato sugli scogli salati della puglia. pietra calda, acqua di mare, molto onesto.",
+      "hy": "նկարել ենք ապուլիայի աղի ժայռերին։ տաք քար, ծովի ջուր, շատ ազնիվ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "That rock steals the show. Give it a credit.",
+         "it": "Quella roccia ruba la scena. Mettetela nei titoli.",
+         "hy": "Այդ ժայռը գողանում է ամբողջ ուշադրությունը։ Տիտրերում նշեք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "it should be first in the credits. it was there first.",
+         "it": "dovrebbe essere prima nei titoli. c’era prima.",
+         "hy": "տիտրերում պետք է առաջինը լինի։ նա առաջինն էր այնտեղ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "By a few million years.",
+         "it": "Di qualche milione d’anni.",
+         "hy": "Մի քանի միլիոն տարով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Apulia! Gorgeous. Did you try the beach clubs?",
+         "it": "La Puglia! Splendida. Siete andati ai lidi?",
+         "hy": "Ապուլիա՜։ Հրաշալի է։ Լողափնյա ակումբներ գնացի՞ք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "we went to the rock. the rock doesn’t have a club.",
+         "it": "siamo andati sulla roccia. la roccia non ha il lido.",
+         "hy": "մենք ժայռ գնացինք։ ժայռն ակումբ չունի։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A rock in Apulia. Our studio is a Navy shed. Both damp.",
+         "it": "Una roccia in Puglia. Il nostro studio è un capannone della Marina. Umidi tutti e due.",
+         "hy": "Ժայռ Ապուլիայում։ Մեր արվեստանոցը ռազմածովային պահեստ է։ Երկուսն էլ խոնավ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…damp is good. damp means something is listening.",
+         "it": "…l’umido è buono. l’umido vuol dire che qualcosa ascolta.",
+         "hy": "…խոնավը լավ է։ խոնավը նշանակում է՝ ինչ-որ բան լսում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our plaster listens. Then it won’t set.",
+         "it": "Il nostro gesso ascolta. E poi non fa presa.",
+         "hy": "Մեր գիպսը լսում է։ Հետո չի պնդանում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "You went to Apulia to film a rock. Venice has steps.",
+         "it": "Siete andati in Puglia per filmare una roccia. Venezia ha i gradini.",
+         "hy": "Ապուլիա եք գնացել ժայռ նկարելու։ Վենետիկն աստիճաններ ունի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "steps are a rock that was told what to do.",
+         "it": "i gradini sono una roccia a cui hanno detto cosa fare.",
+         "hy": "աստիճանները ժայռ են, որին ասել են՝ ինչ անի։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Istrian stone holds Venice up. Apulian stone holds your singers. Same sea.",
+         "it": "La pietra d’Istria regge Venezia. La pietra pugliese regge i vostri cantanti. Stesso mare.",
+         "hy": "Իստրիական քարն է Վենետիկը պահում։ Ապուլիական քարը՝ ձեր երգիչներին։ Նույն ծովն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…the adriatic as a choir. we’ll have to unlearn our map.",
+         "it": "…l’adriatico come coro. dovremo disimparare la nostra mappa.",
+         "hy": "…ադրիատիկը՝ որպես երգչախումբ։ ստիպված կապասովորենք մեր քարտեզը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours is all bridges.",
+         "it": "La nostra è tutta ponti.",
+         "hy": "Մերը ամբողջովին կամուրջներ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Plaster is calcium sulphate. Sea salt is sodium chloride. Technically, both—",
+         "it": "Il gesso è solfato di calcio. Il sale è cloruro di sodio. Tecnicamente, entrambi—",
+         "hy": "Գիպսը կալցիումի սուլֆատ է։ Ծովի աղը՝ նատրիումի քլորիդ։ Տեխնիկապես երկուսն էլ—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "chemistry is one voice. the rock has three. at least.",
+         "it": "la chimica è una voce sola. la roccia ne ha tre. almeno.",
+         "hy": "քիմիան մեկ ձայն է։ ժայռը երեքն ունի։ առնվազն։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Stone, water, a few people singing. We’d have gone too.",
+         "it": "Guardate. Pietra, acqua, qualcuno che canta. Ci saremmo andati anche noi.",
+         "hy": "Նայեք։ Քար, ջուր, մի քանի երգող մարդ։ Մենք էլ կգնայինք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…you’d have brought a unit. the rock would have liked it.",
+         "it": "…avreste portato un elemento. alla roccia sarebbe piaciuto.",
+         "hy": "…մի միավոր կբերեիք։ ժայռին դուր կգար։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The unit would have complained.",
+         "it": "L’elemento si sarebbe lamentato.",
+         "hy": "Միավորը կբողոքեր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, it looked hot. Did anyone bring water?",
+         "it": "Sinceramente, sembrava caldissimo. Qualcuno aveva l’acqua?",
+         "hy": "Անկեղծ՝ շատ շոգ էր երևում։ Ջուր բերե՞լ էր որևէ մեկը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "there was a whole sea. we came prepared.",
+         "it": "c’era un mare intero. eravamo attrezzati.",
+         "hy": "մի ամբողջ ծով կար։ պատրաստված էինք։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "come and sing the third part. you can carry it, if you like.",
+     "it": "venite a cantare la terza voce. potete portarla, se volete.",
+     "hy": "եկեք երրորդ ձայնը երգելու։ կարող եք այն տանել, եթե ուզում եք։"
+    },
+    "room": {
+     "en": "the campo sings your part now. we’ll take the harmony.",
+     "it": "ora il campo canta la vostra parte. noi teniamo l’armonia.",
+     "hy": "կամպոն հիմա ձեր մասն է երգում։ մենք ներդաշնակությունը կվերցնենք։"
+    },
+    "friends": {
+     "en": "you lost the crowd but kept the pitch. that’s rare.",
+     "it": "avete perso il pubblico ma tenuto l’intonazione. è raro.",
+     "hy": "հանդիսատեսին կորցրիք, բայց տոնը պահեցիք։ հազվադեպ է։"
+    },
+    "cold": {
+     "en": "we’ll go back to the rock now. it doesn’t argue.",
+     "it": "torniamo alla roccia. lei non discute.",
+     "hy": "հիմա կվերադառնանք ժայռին։ նա չի վիճում։"
+    },
+    "lost": {
+     "en": "three voices beat one. it’s just arithmetic. hm-mm-mm.",
+     "it": "tre voci battono una. è aritmetica. mm-mm-mm.",
+     "hy": "երեք ձայնը հաղթում է մեկին։ պարզ թվաբանություն է։ մմ-մմ-մմ։"
+    },
+    "draw": {
+     "en": "a draw. an unresolved chord. our favourite kind.",
+     "it": "pareggio. un accordo sospeso. il nostro preferito.",
+     "hy": "ոչ-ոքի։ չլուծված ակորդ։ մեր սիրելին։"
+    }
+   }
+  }
+ ]
+}

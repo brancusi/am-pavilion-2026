@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-indonesia">
+<!-- Indonesia (Printing the Unprinted), talk-shop avatar (inked, hand-drawn; faces left): the courteous, deadpan
+     curator who runs the pavilion like a ship's log and a customs desk. Neat short black hair, a pencil behind the
+     ear, narrow reading glasses; a black printer's apron over a cream shirt; one hand
+     holds up a rubber stamp, red ink on its face, the gold of the big book's embossing on its handle. A persona,
+     not a portrait. Moving parts carry the shared av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="id-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="53" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-indonesia .id-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#id-w)">
+  <!-- cream shirt, black apron with its straps and pocket -->
+  <path class="id-p" d="M26 240c0-52 14-82 46-92h56c32 10 46 40 46 92z" fill="#f2ebdd"/>
+  <path class="id-p" d="M84 150l16 16 16-16" fill="none"/>
+  <path class="id-p" d="M62 240l4-62c10-8 22-10 34-10s24 2 34 10l4 62z" fill="#1a1a1a"/>
+  <path d="M74 176l6-26M126 176l-6-26" stroke="#1a1a1a" stroke-width="6" stroke-linecap="round"/>
+  <path class="id-p" d="M84 206h32v20h-32z" fill="#2a2a2a"/>
+  <path d="M90 204v-14M98 204v-10" stroke="#b8860b" stroke-width="3" stroke-linecap="round"/>
+  <path d="M106 190c4 2 6 6 4 10" fill="none" stroke="#8c1c13" stroke-width="2.4" stroke-linecap="round"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="id-p" d="M86 124h28v26c-8 4-20 4-28 0z" fill="#a8744c"/>
+    <!-- face and ear -->
+    <ellipse class="id-p" cx="96" cy="92" rx="32" ry="40" fill="#bf8a5e"/>
+    <!-- the pencil behind the ear -->
+    <path class="id-p" d="M118 70l6-3 14 36-6 3z" fill="#f2c21b"/>
+    <path d="M132 106l6-3-1 8z" fill="#1b1a17"/>
+    <ellipse class="id-p" cx="126" cy="96" rx="6" ry="9" fill="#a8744c"/>
+    <!-- neat short black hair, side part -->
+    <path class="id-p" d="M64 84c-6-30 12-46 34-46 24 0 38 14 34 42-4-10-10-16-18-18-14 0-36 6-50 22z" fill="#1a1a1a"/>
+    <path d="M78 48c10-4 22-4 32 2" fill="none" stroke="#3a3a3a" stroke-width="2" stroke-linecap="round"/>
+    <!-- narrow reading glasses -->
+    <rect x="68" y="85" width="20" height="11" rx="3" fill="#fffcf5" fill-opacity=".35" stroke="#1b1a17" stroke-width="2.4"/>
+    <rect x="93" y="85" width="20" height="11" rx="3" fill="#fffcf5" fill-opacity=".35" stroke="#1b1a17" stroke-width="2.4"/>
+    <path d="M88 90h5M113 89l13 3" stroke="#1b1a17" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="78" cy="91" r="3" fill="#1a1a1a"/><circle cx="103" cy="91" r="3.2" fill="#1a1a1a"/>
+    <!-- level brows -->
+    <path class="av-brow id-p" d="M68 78c5-2 11-2 16 0l-1 4c-5-1-10-1-14 0z" fill="#1a1a1a"/>
+    <path class="av-brow id-p" d="M94 78c5-2 11-2 16 0l-1 4c-5-1-10-1-14 0z" fill="#1a1a1a"/>
+    <!-- nose -->
+    <path d="M88 98c-4 6-5 9-3 12 2 2 6 2 8 0" fill="none" stroke="#8e5f3d" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a flat, deadpan mouth (opens when they talk) -->
+    <path class="av-mouth id-p" d="M78 116c8 2 16 2 24 0-1 6-6 9-12 9s-11-3-12-9z" fill="#6e2a24"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M58 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up, holding a rubber stamp -->
+  <g class="av-arm">
+    <path class="id-p" d="M36 240c-4-22 0-38 12-50l12 4c-8 12-10 26-8 46z" fill="#f2ebdd"/>
+    <ellipse class="id-p" cx="51" cy="148" rx="9" ry="7" fill="#b8860b"/>
+    <path class="id-p" d="M46 152h10v30h-10z" fill="#b8860b"/>
+    <path class="id-p" d="M36 182h30v8h-30z" fill="#6b4a2b"/>
+    <path class="id-p" d="M38 190h26v5h-26z" fill="#8c1c13"/>
+    <path class="id-p" d="M44 178c-6-2-8-10-2-14 6-4 16-2 16 6 0 6-6 10-14 8z" fill="#bf8a5e"/>
+</g>
+</g>
+</svg>

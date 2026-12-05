@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-equatorial-guinea">
+<!-- Equatorial Guinea (The Forest The Undergrowth), talk-shop avatar (inked, hand-drawn; faces left): one voice of the
+     forest committee, serene, eyes half shut, 'please, inhabit it'. A moss-green wrap over a cream top, a terracotta
+     scarf, a small marble pebble on a cord, hair in a loose bun with a twig through it and a leaf caught in it; one hand
+     up with a leafy sprig like a pointer. A persona, not a portrait. Moving parts carry the shared av-* classes:
+     av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="eq-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="37" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-equatorial-guinea .eq-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#eq-w)">
+  <!-- moss-green wrap over a cream top -->
+  <path class="eq-p" d="M24 240c0-52 14-82 46-92h60c32 10 46 40 46 92z" fill="#2e5e3a"/>
+  <path class="eq-p" d="M76 148c6 22 16 34 24 40 8-6 18-18 24-40z" fill="#e8e4dc"/>
+  <path d="M58 172c6 24 8 46 6 68M142 172c-6 24-8 46-6 68M100 196v44" fill="none" stroke="#1f4228" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- terracotta scarf, one end hanging -->
+  <path class="eq-p" d="M70 150c10 10 50 10 60 0l4 10c-12 14-56 14-68 0z" fill="#b5653d"/>
+  <path class="eq-p" d="M120 160l10 42-12 3-8-38z" fill="#b5653d"/>
+  <path d="M120 196l10-2M118 186l9-2" stroke="#8e4a2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- the marble pebble on a cord -->
+  <path d="M90 164c2 10 6 16 10 20" fill="none" stroke="#7a5230" stroke-width="1.8"/>
+  <ellipse class="eq-p" cx="101" cy="190" rx="7" ry="5.5" fill="#efece6"/>
+  <path d="M97 189c2 1 4 0 6 2" fill="none" stroke="#b8b2a6" stroke-width="1.4"/>
+  <g class="av-head">
+    <!-- the bun behind, a twig through it -->
+    <circle class="eq-p" cx="122" cy="50" r="18" fill="#2f241b"/>
+    <path d="M104 36l40 28" stroke="#7a5230" stroke-width="3.2" stroke-linecap="round"/>
+    <path class="eq-p" d="M142 62c7-3 12-1 14 4-6 3-11 1-14-4z" fill="#4f8a4a"/>
+    <!-- neck -->
+    <path class="eq-p" d="M86 124h28v28c-8 4-20 4-28 0z" fill="#8a5a3c"/>
+    <!-- face and ear -->
+    <ellipse class="eq-p" cx="96" cy="92" rx="33" ry="40" fill="#a06e4b"/>
+    <ellipse class="eq-p" cx="127" cy="96" rx="6" ry="9" fill="#8a5a3c"/>
+    <!-- hair swept back to the bun -->
+    <path class="eq-p" d="M62 86c-3-30 14-46 36-46 22 0 37 14 36 40-8-14-20-22-36-22-14 0-26 10-36 28z" fill="#2f241b"/>
+    <!-- a leaf caught in the hair -->
+    <path class="eq-p" d="M72 56c8-7 17-5 19 1-8 5-15 5-19-1z" fill="#4f8a4a"/>
+    <!-- eyes half shut, serene -->
+    <path d="M72 92c4 3.4 9 3.4 13 0M96 92c4 3.4 9 3.4 13 0" fill="none" stroke="#1b1a17" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M73 95c3 1.4 8 1.4 11 0M97 95c3 1.4 8 1.4 11 0" fill="none" stroke="#7d5237" stroke-width="1.6" stroke-linecap="round"/>
+    <path class="av-brow eq-p" d="M70 80c4-3 9-4 14-2l-1 4c-4-1-8 0-11 1z" fill="#2f241b"/>
+    <path class="av-brow eq-p" d="M95 78c5-2 11-1 15 2l-2 4c-3-2-8-3-12-2z" fill="#2f241b"/>
+    <!-- nose -->
+    <path d="M88 98c-4 6-5 9-3 12 2 2 6 2 8 0" fill="none" stroke="#6e4630" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a calm small smile (opens when they talk) -->
+    <path class="av-mouth eq-p" d="M78 116c8 3 17 3 24-1-2 8-7 11-12 11s-10-3-12-10z" fill="#5e2622"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M58 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up, a leafy sprig held like a pointer -->
+  <g class="av-arm">
+    <path class="eq-p" d="M150 182c10 6 14 18 10 30l-34 8c-8-2-10-10-4-16l22-6c0-8 2-14 6-16z" fill="#2e5e3a"/>
+    <path d="M114 190l-12-36" stroke="#7a5230" stroke-width="2.6" stroke-linecap="round"/>
+    <path class="eq-p" d="M110 178c-8-1-12-6-11-11 6 0 10 4 11 11z" fill="#4f8a4a"/>
+    <path class="eq-p" d="M108 168c5-5 11-5 14-2-4 5-10 5-14 2z" fill="#3f7a3c"/>
+    <path class="eq-p" d="M104 158c-3-6-1-11 3-13 3 4 1 9-3 13z" fill="#4f8a4a"/>
+    <path class="eq-p" d="M118 198c-6-2-8-8-4-12 4-4 10-2 12 2z" fill="#a06e4b"/>
+  </g>
+</g>
+</svg>

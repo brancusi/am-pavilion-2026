@@ -1,0 +1,1959 @@
+{
+ "id": "luxembourg",
+ "version": 4,
+ "note": "Talk shop. Them: the Luxembourg Pavilion's host (a persona, not the artist): impeccably polite, unflappable, calm French manners, drops the title like a punchline and never apologises for it; circulation, flow, blockage; never says 'toilet humour'. Rattled: ever more polite, and the title quietly stops coming up. PG. Jokes stay on the title, the tote bag, the felt creature, the bus, the mirrors, E.T., the stairs and the sound; never the artist's body, femininity, the Lions, the strike or the budget. Three paths (the title, the mirror, the creature).",
+ "them": {
+  "avatar": "luxembourg",
+  "name": {
+   "en": "Luxembourg",
+   "it": "Lussemburgo",
+   "hy": "Լյուքսեմբուրգ"
+  },
+  "voice": 1,
+  "rate": 0.96
+ },
+ "where": {
+  "en": "Outside the Luxembourg Pavilion, at the top of the Sale d’Armi stairs",
+  "it": "Davanti al Padiglione Lussemburgo, in cima alle scale delle Sale d’Armi",
+  "hy": "Լյուքսեմբուրգի տաղավարի դիմաց՝ Սալե դ’Արմիի աստիճանների վերևում"
+ },
+ "likes": {
+  "flatter": 1,
+  "needle": -1,
+  "dazzle": 0,
+  "level": 1
+ },
+ "favours": {
+  "zadik": 0,
+  "aram": 1
+ },
+ "crowd": [
+  "tourist",
+  "tourist",
+  "tourist",
+  "influencer",
+  "influencer",
+  "influencer",
+  "critic",
+  "critic",
+  "critic",
+  "student",
+  "collector",
+  "curator"
+ ],
+ "paths": [
+  {
+   "id": "title",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Bonjour, do come up. You've seen the banner. Everyone has seen the banner.",
+      "it": "Bonjour, salite pure. Avete visto lo striscione. Tutti hanno visto lo striscione.",
+      "hy": "Bonjour, բարձրացեք։ Պաստառը տեսաք։ Բոլորն են տեսել պաստառը։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "From the vaporetto. In capitals.",
+      "it": "Dal vaporetto. In maiuscolo.",
+      "hy": "Վապորետտոյից։ Մեծատառերով։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Clarity is a courtesy.",
+      "it": "La chiarezza è una cortesia.",
+      "hy": "Պարզությունը քաղաքավարություն է։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The title",
+      "it": "Il titolo",
+      "hy": "Վերնագիրը"
+     },
+     "them": {
+      "en": "One word, one article. People laugh, then they come upstairs.",
+      "it": "Una parola, un articolo. La gente ride, poi sale le scale.",
+      "hy": "Մեկ բառ, մեկ հոդ։ Մարդիկ ծիծաղում են, հետո բարձրանում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best title in Venice. Ours is a sentence nobody remembers.",
+         "it": "Il miglior titolo di Venezia. Il nostro è una frase che nessuno ricorda.",
+         "hy": "Վենետիկի լավագույն վերնագիրը։ Մերը նախադասություն է, ոչ ոք չի հիշում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "You are very kind. Short titles travel. Like gossip.",
+         "it": "Molto gentili. I titoli brevi viaggiano. Come i pettegolezzi.",
+         "hy": "Շատ բարի եք։ Կարճ վերնագրերը հեռու են գնում։ Բամբասանքի պես։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours travels on foot.",
+         "it": "Il nostro viaggia a piedi.",
+         "hy": "Մերը ոտքով է գնում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Such a brave, cheeky little title!",
+         "it": "Che titolo coraggioso e birichino!",
+         "hy": "Ինչ համարձակ, չարաճճի վերնագիր է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Cheeky? It is precise. Cheeky is for postcards.",
+         "it": "Birichino? È preciso. Birichino è per le cartoline.",
+         "hy": "Չարաճճի՞։ Ճշգրիտ է։ Չարաճճին բացիկների համար է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Your arts council printed it on everything. Even the envelopes?",
+         "it": "Il vostro consiglio delle arti l'ha stampato ovunque. Anche sulle buste?",
+         "hy": "Ձեր արվեստի խորհուրդն այն ամենուր է տպել։ Ծրարների վրա՞ էլ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Especially the envelopes. The post office has never been so cheerful.",
+         "it": "Soprattutto sulle buste. Le poste non sono mai state così allegre.",
+         "hy": "Հատկապես ծրարներին։ Փոստը երբեք այսքան ուրախ չի եղել։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours just say 'fragile'.",
+         "it": "Sulle nostre c'è scritto solo 'fragile'.",
+         "hy": "Մերոնց վրա գրված է միայն «փխրուն»։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "A rude word as a title. Very easy, no?",
+         "it": "Una parolaccia come titolo. Facile, no?",
+         "hy": "Կոպիտ բառ՝ որպես վերնագիր։ Հեշտ է, չէ՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Easy? Try making the guards say it politely.",
+         "it": "Facile? Provate a farla dire con garbo ai custodi.",
+         "hy": "Հե՞շտ։ Փորձեք ստիպել պահակներին այն քաղաքավարի ասել։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Manzoni canned his. You put yours on a banner. Progress.",
+         "it": "Manzoni l'ha messa in scatola. Voi su uno striscione. Progresso.",
+         "hy": "Մանձոնին իրենը պահածոյացրեց։ Դուք՝ պաստառին։ Առաջընթաց է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Manzoni sold his by weight. Ours is free. Very modern.",
+         "it": "Manzoni la vendeva a peso. La nostra è gratis. Modernissima.",
+         "hy": "Մանձոնին իրենը քաշով էր վաճառում։ Մերն անվճար է։ Շատ ժամանակակից։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster's sold by the kilo. Still cheaper.",
+         "it": "Il gesso si vende al chilo. Costa ancora meno.",
+         "hy": "Գիպսը կիլոգրամով է։ Էլի ավելի էժան է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "In theatre, 'merde' is also how actors say good luck.",
+         "it": "In teatro, 'merde' è anche un augurio.",
+         "hy": "Թատրոնում «merde»-ն նաև հաջողության մաղթանք է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes, thank you, we know. Everyone tells us. Every day.",
+         "it": "Sì, grazie, lo sappiamo. Ce lo dicono tutti. Ogni giorno.",
+         "hy": "Այո, շնորհակալություն, գիտենք։ Բոլորն են ասում։ Ամեն օր։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I laughed at the banner. Then the film went quiet on me.",
+         "it": "Guardate. Ho riso allo striscione. Poi il film mi ha zittito.",
+         "hy": "Նայեք։ Պաստառի վրա ծիծաղեցի։ Հետո ֆիլմը լռեցրեց ինձ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That is the order. Laugh at the door, quiet inside.",
+         "it": "È l'ordine giusto. Si ride alla porta, si tace dentro.",
+         "hy": "Ճիշտ հերթականությունն է։ Դռան մոտ ծիծաղում ես, ներսում՝ լռում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours is the opposite. Quiet studio, loud street.",
+         "it": "Da noi è il contrario. Studio silenzioso, strada rumorosa.",
+         "hy": "Մեզ մոտ հակառակն է։ Լուռ արվեստանոց, աղմկոտ փողոց։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I can't say it in front of my mother.",
+         "it": "Sinceramente, davanti a mia madre non riesco a dirlo.",
+         "hy": "Անկեղծ, մայրիկիս մոտ չեմ կարող ասել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Bring her. Mothers say it best. No fuss at all.",
+         "it": "Portatela. Le madri lo dicono meglio. Senza storie.",
+         "hy": "Բերեք նրան։ Մայրերն ամենալավն են ասում։ Առանց քաշվելու։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The tote bag",
+      "it": "La tote bag",
+      "hy": "Տոպրակը"
+     },
+     "them": {
+      "en": "You saw our tote bag? People wear the title all over Venice.",
+      "it": "Avete visto la nostra tote bag? La gente porta il titolo per tutta Venezia.",
+      "hy": "Տեսե՞լ եք մեր տոպրակը։ Մարդիկ վերնագիրը կրում են ամբողջ Վենետիկով։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Saw one on a vaporetto. The whole boat read it twice.",
+         "it": "L'ho vista su un vaporetto. Tutta la barca l'ha letta due volte.",
+         "hy": "Վապորետտոյում տեսա։ Ամբողջ նավը երկու անգամ կարդաց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Wonderful. Circulation by water. Venice was made for it.",
+         "it": "Meraviglioso. Circolazione via acqua. Venezia è nata per questo.",
+         "hy": "Հիանալի է։ Շրջանառություն ջրով։ Վենետիկը հենց դրա համար է ստեղծված։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Can we have five? For our grandmothers.",
+         "it": "Ce ne date cinque? Per le nonne.",
+         "hy": "Հինգ հատ կտա՞ք։ Տատիկների համար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "One per visitor. Even grandmothers queue.",
+         "it": "Una a persona. Anche le nonne fanno la fila.",
+         "hy": "Մեկական։ Տատիկներն էլ են հերթ կանգնում։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "People carry your title. We make students carry plaster.",
+         "it": "La gente porta il vostro titolo. Noi facciamo portare il gesso agli studenti.",
+         "hy": "Մարդիկ ձեր վերնագիրն են կրում։ Մենք ուսանողներին գիպս ենք կրել տալիս։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yours is heavier. Ours is harder to explain at customs.",
+         "it": "Il vostro pesa di più. Il nostro è più difficile da spiegare alla dogana.",
+         "hy": "Ձերն ավելի ծանր է։ Մերն ավելի դժվար է մաքսատանը բացատրել։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Try customs with a Cross.",
+         "it": "Provate la dogana con una Croce.",
+         "hy": "Փորձեք մաքսատունը Խաչով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So the tote bag is the real work?",
+         "it": "Quindi la vera opera è la tote bag?",
+         "hy": "Ուրեմն իսկական գործը տոպրա՞կն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The tote bag is the receipt. The work is upstairs.",
+         "it": "La tote bag è lo scontrino. L'opera è di sopra.",
+         "hy": "Տոպրակը կտրոնն է։ Գործը վերևում է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Words on shopping bags. Very Barbara Kruger, with better manners.",
+         "it": "Parole sulle borse della spesa. Molto Barbara Kruger, ma più educata.",
+         "hy": "Բառեր գնումների տոպրակին։ Շատ Բարբարա Կրյուգեր է, բայց ավելի քաղաքավարի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "With manners, yes. And a few words fewer.",
+         "it": "Con le buone maniere, sì. E qualche parola in meno.",
+         "hy": "Քաղաքավարությամբ, այո։ Եվ մի քանի բառ պակաս։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours has no words. Just colour.",
+         "it": "Il nostro niente parole. Solo colore.",
+         "hy": "Մերը բառեր չունի։ Միայն գույն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Marx would call that bag a commodity fetish.",
+         "it": "Marx la chiamerebbe feticcio della merce.",
+         "hy": "Մարքսն այդ տոպրակը ապրանքային ֆետիշ կանվաներ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Marx never ran a merch table in May.",
+         "it": "Marx non ha mai fatto il banco del merchandising a maggio.",
+         "hy": "Մարքսը մայիսին երբեք հուշանվերի սեղանի մոտ չի կանգնել։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? I'd wear it. On the walk. Facing forward.",
+         "it": "Sinceramente? La porterei. Durante la camminata. Ben in vista.",
+         "hy": "Անկեղծ՝ կկրեի։ Զբոսանքի ժամանակ։ Առջևից։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Facing forward. That is the only correct way.",
+         "it": "Ben in vista. È l'unico modo corretto.",
+         "hy": "Առջևից։ Միակ ճիշտ ձևն է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I'd wear it. Inside out.",
+         "it": "La porterei. Al rovescio.",
+         "hy": "Կկրեի։ Շուռ տված։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Inside out. How very… discreet.",
+         "it": "Al rovescio. Che… discrezione.",
+         "hy": "Շուռ տված։ Ինչ… զուսպ է։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The reviews",
+      "it": "Le recensioni",
+      "hy": "Գրախոսությունները"
+     },
+     "them": {
+      "en": "A business paper called us more abrasive than usual. We framed it.",
+      "it": "Un giornale economico ci ha trovati più abrasivi del solito. L'abbiamo incorniciato.",
+      "hy": "Մի բիզնես թերթ մեզ սովորականից ավելի «քերող» անվանեց։ Շրջանակեցինք։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Abrasive is a compliment. Plaster is abrasive. Ask our hands.",
+         "it": "Abrasivo è un complimento. Anche il gesso lo è. Chiedete alle nostre mani.",
+         "hy": "«Քերողը» հաճոյախոսություն է։ Գիպսն էլ է քերում։ Հարցրեք մեր ձեռքերին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then we are colleagues in sandpaper. Enchanted.",
+         "it": "Allora siamo colleghi di carta vetrata. Piacere.",
+         "hy": "Ուրեմն հղկաթղթի գործընկերներ ենք։ Շատ հաճելի է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "You deserve better reviews.",
+         "it": "Meritate recensioni migliori.",
+         "hy": "Ավելի լավ գրախոսությունների եք արժանի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Better than 'abrasive'? There is nothing better than abrasive.",
+         "it": "Meglio di 'abrasivo'? Non esiste niente di meglio.",
+         "hy": "«Քերողից» լա՞վ։ Ավելի լավ բան չկա։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A business paper liked you. Should we be worried for you?",
+         "it": "Vi ha lodati un giornale economico. Dobbiamo preoccuparci?",
+         "hy": "Ձեզ բիզնես թերթ է գովել։ Անհանգստանա՞նք ձեզ համար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Merde. You are right. I'll call our accountant.",
+         "it": "Merde. Avete ragione. Chiamo il commercialista.",
+         "hy": "Merde։ Ճիշտ եք։ Հաշվապահին կզանգեմ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours only reviews receipts.",
+         "it": "Il nostro recensisce solo scontrini.",
+         "hy": "Մերը միայն կտրոններ է գրախոսում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "More abrasive than usual. So usually you're… soft?",
+         "it": "Più abrasivi del solito. Quindi di solito siete… morbidi?",
+         "hy": "Սովորականից ավելի քերող։ Ուրեմն սովորաբար… փափո՞ւկ եք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Usually we are contemplative. Today, you are testing that.",
+         "it": "Di solito siamo contemplativi. Oggi ci state mettendo alla prova.",
+         "hy": "Սովորաբար խորհրդածող ենք։ Այսօր դուք դա փորձության եք ենթարկում։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Paris called Manet rude in 1863. Now he has a gift shop.",
+         "it": "Nel 1863 Parigi trovava Manet maleducato. Ora ha un bookshop.",
+         "hy": "1863-ին Փարիզը Մանեին անպարկեշտ էր համարում։ Հիմա նա նվերների խանութ ունի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "So abrasive just means early. I will tell the press office.",
+         "it": "Quindi abrasivo vuol dire solo 'in anticipo'. Lo dico all'ufficio stampa.",
+         "hy": "Ուրեմն «քերողը» պարզապես «վաղ» է։ Մամուլի գրասենյակին կասեմ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Tell them in capitals.",
+         "it": "Ditelo in maiuscolo.",
+         "hy": "Մեծատառերով ասեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Kristeva says the abject is what we cast off to—",
+         "it": "Kristeva dice che l'abietto è ciò che espelliamo per—",
+         "hy": "Կրիստևան ասում է, որ վանելին այն է, ինչ դեն ենք նետում, որ—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes, yes. Everyone has read the first chapter. Next.",
+         "it": "Sì, sì. Tutti hanno letto il primo capitolo. Avanti.",
+         "hy": "Այո, այո։ Բոլորն են կարդացել առաջին գլուխը։ Հաջորդը։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Better abrasive than polite and forgotten.",
+         "it": "Guardate. Meglio abrasivi che educati e dimenticati.",
+         "hy": "Նայեք։ Ավելի լավ է քերող լինել, քան քաղաքավարի ու մոռացված։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Polite AND abrasive. It's possible. I do it daily.",
+         "it": "Educati E abrasivi. Si può. Io lo faccio ogni giorno.",
+         "hy": "Քաղաքավարի ՈՒ քերող։ Հնարավոր է։ Ես ամեն օր անում եմ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We noticed.",
+         "it": "Ce ne siamo accorti.",
+         "hy": "Նկատեցինք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We don't read reviews. We read the weather.",
+         "it": "Non leggiamo recensioni. Leggiamo il meteo.",
+         "hy": "Գրախոսություններ չենք կարդում։ Եղանակն ենք կարդում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The weather never called you abrasive. Pity.",
+         "it": "Il meteo non vi ha mai chiamati abrasivi. Peccato.",
+         "hy": "Եղանակը ձեզ երբեք քերող չի անվանել։ Ափսոս։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back with the Cross. We'll print it a tote bag.",
+     "it": "Tornate con la Croce. Le stampiamo una tote bag.",
+     "hy": "Եկեք Խաչով։ Նրա համար տոպրակ կտպենք։"
+    },
+    "room": {
+     "en": "The crowd is yours. Merde. I mean: congratulations.",
+     "it": "La folla è vostra. Merde. Volevo dire: complimenti.",
+     "hy": "Ամբոխը ձերն է։ Merde։ Այսինքն՝ շնորհավորում եմ։"
+    },
+    "friends": {
+     "en": "You lost, but beautifully. Do take a tote bag.",
+     "it": "Avete perso, ma con eleganza. Prendete una tote bag.",
+     "hy": "Պարտվեցիք, բայց գեղեցիկ։ Տոպրակ վերցրեք։"
+    },
+    "cold": {
+     "en": "Thank you for your visit. The stairs are that way.",
+     "it": "Grazie della visita. Le scale sono di là.",
+     "hy": "Շնորհակալություն այցի համար։ Աստիճանները այնտեղ են։"
+    },
+    "lost": {
+     "en": "The title wins. It always does. One word, and the room.",
+     "it": "Vince il titolo. Sempre. Una parola, e tutta la sala.",
+     "hy": "Վերնագիրը հաղթեց։ Միշտ է հաղթում։ Մեկ բառ, ու ամբողջ սրահը։"
+    },
+    "draw": {
+     "en": "A draw. In French we have a word for that. Not that one.",
+     "it": "Pareggio. In francese c'è una parola per questo. Non quella.",
+     "hy": "Ոչ-ոքի։ Ֆրանսերենում դրա համար բառ կա։ Ոչ այն մեկը։"
+    }
+   }
+  },
+  {
+   "id": "mirror",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Welcome. Mind the mirrors. Everyone walks into themselves once.",
+      "it": "Benvenuti. Attenti agli specchi. Tutti finiscono addosso a se stessi, prima o poi.",
+      "hy": "Բարի գալուստ։ Զգույշ՝ հայելիներ։ Բոլորը գոնե մեկ անգամ բախվում են իրենց։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "I did. I apologised. To me.",
+      "it": "Io sì. Mi sono scusato. Con me.",
+      "hy": "Ես բախվեցի։ Ներողություն խնդրեցի։ Ինքս ինձնից։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Very well brought up. Both of you.",
+      "it": "Molto educato. Tutti e due.",
+      "hy": "Շատ դաստիարակված եք։ Երկուսդ էլ։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The mirrors",
+      "it": "Gli specchi",
+      "hy": "Հայելիները"
+     },
+     "them": {
+      "en": "Two-way glass. You come to see the work. You see yourself.",
+      "it": "Vetro a due vie. Venite a vedere l'opera. Vedete voi stessi.",
+      "hy": "Երկկողմանի ապակի։ Գալիս եք գործը տեսնելու, տեսնում եք ինքներդ ձեզ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best portrait I've had in years. And free.",
+         "it": "Il miglior ritratto da anni. E gratis.",
+         "hy": "Տարիների լավագույն դիմանկարս։ Ու անվճար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Please don't tell the collectors it was free.",
+         "it": "Vi prego, non dite ai collezionisti che era gratis.",
+         "hy": "Խնդրում եմ, կոլեկցիոներներին մի ասեք, որ անվճար էր։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Not a word. Like plaster.",
+         "it": "Muti. Come il gesso.",
+         "hy": "Ոչ մի բառ։ Գիպսի պես։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I look wonderful in your mirrors.",
+         "it": "Sto benissimo nei vostri specchi.",
+         "hy": "Ձեր հայելիներում հիանալի եմ երևում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everyone does. That is rather the problem.",
+         "it": "Ci stanno tutti benissimo. È proprio questo il problema.",
+         "hy": "Բոլորն են հիանալի երևում։ Հենց դա է խնդիրը։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Who's behind the two-way glass? The press office?",
+         "it": "Chi c'è dietro il vetro? L'ufficio stampa?",
+         "hy": "Ո՞վ է ապակու հետևում։ Մամուլի գրասենյա՞կը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody. That is the horror. And the press office is at lunch.",
+         "it": "Nessuno. È questo l'orrore. E l'ufficio stampa è a pranzo.",
+         "hy": "Ոչ ոք։ Սարսափը դա է։ Իսկ մամուլի գրասենյակը ճաշի է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours too. Since May.",
+         "it": "Anche il nostro. Da maggio.",
+         "hy": "Մերն էլ։ Մայիսից։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Mirrors. The influencers must adore you.",
+         "it": "Specchi. Gli influencer vi adoreranno.",
+         "hy": "Հայելիներ։ Ինֆլյուենսերները երևի պաշտում են ձեզ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They adore themselves. We merely provide the glass.",
+         "it": "Adorano se stessi. Noi forniamo solo il vetro.",
+         "hy": "Իրենք իրենց են պաշտում։ Մենք միայն ապակին ենք տալիս։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice perfected the mirror. Murano guarded the secret for centuries.",
+         "it": "Venezia ha perfezionato lo specchio. Murano ne ha custodito il segreto per secoli.",
+         "hy": "Վենետիկը կատարելագործեց հայելին։ Մուրանոն դարերով պահում էր գաղտնիքը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "So we brought the mirrors home. With a twist.",
+         "it": "Quindi abbiamo riportato gli specchi a casa. Con una sorpresa.",
+         "hy": "Ուրեմն հայելիները տուն վերադարձրինք։ Անակնկալով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The twist is standing in front of them.",
+         "it": "La sorpresa ci sta davanti.",
+         "hy": "Անակնկալը կանգնած է նրանց դիմաց։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lacan's mirror stage, of course. The infant sees—",
+         "it": "Lo stadio dello specchio di Lacan. Il bambino vede—",
+         "hy": "Լականի հայելու փուլը, իհարկե։ Մանուկը տեսնում է—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The infant sees a long queue. Do keep moving.",
+         "it": "Il bambino vede una lunga fila. Proseguite, prego.",
+         "hy": "Մանուկը երկար հերթ է տեսնում։ Առաջ անցեք, խնդրեմ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I came for a laugh. The mirror made me stand still.",
+         "it": "Guardate. Ero venuto per ridere. Lo specchio mi ha fermato.",
+         "hy": "Նայեք։ Ծիծաղելու էի եկել։ Հայելին կանգնեցրեց ինձ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then it worked. Most people only fix their hair.",
+         "it": "Allora ha funzionato. Quasi tutti si sistemano i capelli.",
+         "hy": "Ուրեմն ստացվեց։ Մեծ մասը միայն մազերն է ուղղում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, mirrors make me shy.",
+         "it": "Sinceramente, gli specchi mi intimidiscono.",
+         "hy": "Անկեղծ, հայելիներից ամաչում եմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Shy is good. But you are blocking the circulation.",
+         "it": "La timidezza va bene. Ma bloccate la circolazione.",
+         "hy": "Ամաչելը լավ է։ Բայց շրջանառությունը փակում եք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "E.T.",
+      "it": "E.T.",
+      "hy": "Այլմոլորակայինը"
+     },
+     "them": {
+      "en": "Our E.T. phoned home. The plumber answered.",
+      "it": "Il nostro E.T. ha telefonato a casa. Ha risposto l'idraulico.",
+      "hy": "Մեր E.T.-ն տուն զանգեց։ Սանտեխնիկը պատասխանեց։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Most patient figure in the Arsenale. Staring since May.",
+         "it": "La figura più paziente dell'Arsenale. Fissa lo specchio da maggio.",
+         "hy": "Արսենալեի ամենահամբերատար կերպարը։ Մայիսից նայում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "He's waiting for his reflection to blink first.",
+         "it": "Aspetta che il riflesso sbatta le palpebre per primo.",
+         "hy": "Սպասում է, որ արտացոլանքն առաջինը թարթի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our plaster does the same. Never blinks.",
+         "it": "Il nostro gesso uguale. Mai un battito di ciglia.",
+         "hy": "Մեր գիպսն էլ։ Երբեք չի թարթում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "He's adorable. Can I pat him?",
+         "it": "È adorabile. Posso accarezzarlo?",
+         "hy": "Շատ սիրուն է։ Կարո՞ղ եմ շոյել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Please, no touching. He is shy with strangers.",
+         "it": "Per favore, non si tocca. È timido con gli estranei.",
+         "hy": "Խնդրում եմ, մի դիպչեք։ Օտարներից ամաչում է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "He phoned home. Who paid the roaming?",
+         "it": "Ha telefonato a casa. Chi ha pagato il roaming?",
+         "hy": "Տուն է զանգել։ Ռոումինգը ո՞վ վճարեց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Reverse charges. Home is still deciding.",
+         "it": "A carico del destinatario. Casa ci sta ancora pensando.",
+         "hy": "Վճարում է ստացողը։ Տունը դեռ մտածում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours call collect too. From the calli.",
+         "it": "Anche i nostri chiamano a carico. Dalle calli.",
+         "hy": "Մերոնք էլ են այդպես զանգում։ Կալլեներից։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "E.T., but sad. Hollywood would never.",
+         "it": "E.T., ma triste. Hollywood non lo farebbe mai.",
+         "hy": "E.T., բայց տխուր։ Հոլիվուդը երբեք չէր անի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Hollywood made a whole cinema cry. We are milder.",
+         "it": "Hollywood ha fatto piangere un cinema intero. Noi siamo più miti.",
+         "hy": "Հոլիվուդն ամբողջ դահլիճին լացացրեց։ Մենք ավելի մեղմ ենք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Narcissus stared into water. Yours got upgraded to glass.",
+         "it": "Narciso fissava l'acqua. Il vostro è passato al vetro.",
+         "hy": "Նարկիսը ջրին էր նայում։ Ձերը ապակու է անցել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "And he can't fall in. Health and safety.",
+         "it": "E non può caderci dentro. Norme di sicurezza.",
+         "hy": "Ու չի կարող ներս ընկնել։ Անվտանգության կանոններ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Venice would've used a canal.",
+         "it": "Venezia avrebbe usato un canale.",
+         "hy": "Վենետիկը ջրանցք կօգտագործեր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Technically, the extraterrestrial as a figure of otherness—",
+         "it": "Tecnicamente, l'extraterrestre come figura dell'alterità—",
+         "hy": "Տեխնիկապես, այլմոլորակայինը՝ որպես այլության կերպար—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Otherness is upstairs. You are still on the landing.",
+         "it": "L'alterità è di sopra. Voi siete ancora sul pianerottolo.",
+         "hy": "Այլությունը վերևում է։ Դուք դեռ հարթակին եք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. He's facing himself. Hardest thing in any building.",
+         "it": "Guardate. Si guarda in faccia. La cosa più difficile in qualsiasi edificio.",
+         "hy": "Նայեք։ Ինքն իրեն է նայում։ Ցանկացած շենքում ամենադժվար բանը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…Yes. Most visitors turn round. He doesn't.",
+         "it": "…Sì. Quasi tutti si girano. Lui no.",
+         "hy": "…Այո։ Այցելուների մեծ մասը շրջվում է։ Նա՝ ոչ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Brave E.T.",
+         "it": "Coraggioso, E.T.",
+         "hy": "Քաջ E.T.։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I preferred the original. With the bicycle.",
+         "it": "Preferivo l'originale. Quello con la bici.",
+         "hy": "Բնօրինակն էի գերադասում։ Հեծանիվով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The original never took the stairs. Ours did.",
+         "it": "L'originale non ha mai fatto le scale. Il nostro sì.",
+         "hy": "Բնօրինակը երբեք աստիճաններով չի բարձրացել։ Մերը՝ այո։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The stairs",
+      "it": "Le scale",
+      "hy": "Աստիճանները"
+     },
+     "them": {
+      "en": "First floor of the Sale d'Armi. Everyone arrives slightly out of breath.",
+      "it": "Primo piano delle Sale d'Armi. Arrivano tutti un po' senza fiato.",
+      "hy": "Սալե դ'Արմիի առաջին հարկ։ Բոլորը գալիս են մի քիչ շնչակտուր։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Worth every step. We'd carry a block up here for you.",
+         "it": "Vale ogni gradino. Per voi porteremmo un blocco fin quassù.",
+         "hy": "Ամեն աստիճանն արժե։ Ձեզ համար բլոկ կբարձրացնեինք այստեղ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Up these stairs? Merci. The guards would faint.",
+         "it": "Su queste scale? Merci. I custodi sverrebbero.",
+         "hy": "Այս աստիճաններո՞վ։ Merci։ Պահակները ուշաթափ կլինեին։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "They'd get used to it. Ours did.",
+         "it": "Si abituerebbero. I nostri si sono abituati.",
+         "hy": "Կսովորեին։ Մերոնք սովորեցին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely stairs. Very… vertical.",
+         "it": "Che belle scale. Molto… verticali.",
+         "hy": "Գեղեցիկ աստիճաններ են։ Շատ… ուղղահայաց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We did not make the stairs. The Serenissima did.",
+         "it": "Le scale non le abbiamo fatte noi. Le ha fatte la Serenissima.",
+         "hy": "Աստիճանները մենք չենք սարքել։ Սերենիսիման է սարքել։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Clever. By the top, nobody has the breath to complain.",
+         "it": "Furbi. In cima, nessuno ha il fiato per lamentarsi.",
+         "hy": "Խելացի է։ Վերևում ոչ ոք բողոքելու շունչ չունի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Out of breath is the correct state for abjection.",
+         "it": "Senza fiato è lo stato giusto per l'abiezione.",
+         "hy": "Շնչակտուր լինելը վանելիության ճիշտ վիճակն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Then a 36-foot Cross is pure theory.",
+         "it": "Allora una Croce di 36 piedi è pura teoria.",
+         "hy": "Ուրեմն 36 ֆուտանոց Խաչը մաքուր տեսություն է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The stairs were the best part, honestly.",
+         "it": "Le scale erano la parte migliore, sinceramente.",
+         "hy": "Ճիշտն ասած, աստիճաններն էին ամենալավը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then do go down them again. Slowly. Thank you.",
+         "it": "Allora riscendetele. Piano. Grazie.",
+         "hy": "Ուրեմն նորից իջեք։ Դանդաղ։ Շնորհակալություն։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "These halls held the Republic's weapons. Now they hold abjection.",
+         "it": "Queste sale custodivano le armi della Repubblica. Ora custodiscono l'abiezione.",
+         "hy": "Այս սրահներում Հանրապետության զենքերն էին պահվում։ Հիմա՝ վանելին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Progress. Fewer swords, more mirrors.",
+         "it": "Progresso. Meno spade, più specchi.",
+         "hy": "Առաջընթաց է։ Քիչ սուր, շատ հայելի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And one E.T.",
+         "it": "E un E.T.",
+         "hy": "Ու մեկ E.T.։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Dante measured Hell in circles. You did it in steps.",
+         "it": "Dante misurava l'Inferno in cerchi. Voi in gradini.",
+         "hy": "Դանթեն դժոխքը շրջաններով էր չափում։ Դուք՝ աստիճաններով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Dante had no handrail. Do use ours.",
+         "it": "Dante non aveva il corrimano. Usate il nostro.",
+         "hy": "Դանթեն բազրիք չուներ։ Օգտվեք մերից։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly, we're used to stairs. We carry things over bridges.",
+         "it": "Sinceramente, siamo abituati alle scale. Portiamo cose sui ponti.",
+         "hy": "Անկեղծ, աստիճաններին սովոր ենք։ Կամուրջներով բաներ ենք տանում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Bridges. Of course. Venice is a staircase with water.",
+         "it": "I ponti. Certo. Venezia è una scala con l'acqua.",
+         "hy": "Կամուրջներ։ Իհարկե։ Վենետիկը ջրով աստիճանավանդակ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Four hundred of them.",
+         "it": "Quattrocento.",
+         "hy": "Չորս հարյուր հատ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I took them two at a time.",
+         "it": "Le ho fatte due alla volta.",
+         "hy": "Երկուական եմ բարձրացել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you missed half the experience.",
+         "it": "Allora vi siete persi metà dell'esperienza.",
+         "hy": "Ուրեմն փորձառության կեսը բաց թողեցիք։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back any time. The mirrors will remember you.",
+     "it": "Tornate quando volete. Gli specchi si ricorderanno di voi.",
+     "hy": "Եկեք, երբ ուզեք։ Հայելիները ձեզ կհիշեն։"
+    },
+    "room": {
+     "en": "The crowd chose you. They'll still look at themselves.",
+     "it": "La folla ha scelto voi. Ma guarderà comunque se stessa.",
+     "hy": "Ամբոխը ձեզ ընտրեց։ Միևնույն է՝ իրեն կնայի։"
+    },
+    "friends": {
+     "en": "You lost the room. Not my esteem. Merci.",
+     "it": "Avete perso la sala. Non la mia stima. Merci.",
+     "hy": "Սրահը կորցրիք։ Իմ հարգանքը՝ ոչ։ Merci։"
+    },
+    "cold": {
+     "en": "How interesting. Do look at yourselves on the way out.",
+     "it": "Interessante. Guardatevi pure, uscendo.",
+     "hy": "Ինչ հետաքրքիր է։ Դուրս գալիս ձեզ նայեք, խնդրեմ։"
+    },
+    "lost": {
+     "en": "The mirror wins. It always has the last word. Silently.",
+     "it": "Vince lo specchio. Ha sempre l'ultima parola. In silenzio.",
+     "hy": "Հայելին հաղթեց։ Վերջին խոսքը միշտ նրանն է։ Լուռ։"
+    },
+    "draw": {
+     "en": "A draw. Two reflections, facing. Very symmetrical.",
+     "it": "Pareggio. Due riflessi, uno di fronte all'altro. Molto simmetrico.",
+     "hy": "Ոչ-ոքի։ Երկու արտացոլանք՝ դեմ առ դեմ։ Շատ համաչափ։"
+    }
+   }
+  },
+  {
+   "id": "creature",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Have you met our hero? Felt, googly eyes, on a 4.5-metre screen.",
+      "it": "Avete conosciuto il nostro eroe? Feltro, occhi ballerini, su uno schermo di 4,5 metri.",
+      "hy": "Ծանոթացե՞լ եք մեր հերոսին։ Թաղիք, խաղալիք աչքեր, 4,5 մետրանոց էկրանին։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We saw him take the bus.",
+      "it": "L'abbiamo visto prendere l'autobus.",
+      "hy": "Տեսանք, թե ինչպես է ավտոբուս նստում։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Nobody sat next to him. Very realistic.",
+      "it": "Nessuno gli si è seduto accanto. Molto realistico.",
+      "hy": "Ոչ ոք կողքը չնստեց։ Շատ իրատեսական է։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The creature",
+      "it": "La creatura",
+      "hy": "Արարածը"
+     },
+     "them": {
+      "en": "He tries so hard to be clean. Society does not make it easy.",
+      "it": "Si sforza tanto di essere pulito. La società non lo aiuta.",
+      "hy": "Այնքան է ջանում մաքուր լինել։ Հասարակությունը դա չի հեշտացնում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best actor at the Biennale. Not one line, all eyes.",
+         "it": "Il miglior attore della Biennale. Nessuna battuta, tutto sguardo.",
+         "hy": "Բիենալեի լավագույն դերասանը։ Ոչ մի տող, միայն աչքեր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Googly eyes. The hardest technique in cinema.",
+         "it": "Occhi ballerini. La tecnica più difficile del cinema.",
+         "hy": "Խաղալիք աչքեր։ Կինոյի ամենադժվար տեխնիկան։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'd cast him. In plaster.",
+         "it": "Noi lo scritturiamo. In gesso.",
+         "hy": "Մենք էլ կձուլեինք նրան։ Գիպսից։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "He's so cute!",
+         "it": "È così carino!",
+         "hy": "Ինչ սիրունն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Cute? He is a social construct in crisis.",
+         "it": "Carino? È un costrutto sociale in crisi.",
+         "hy": "Սիրո՞ւն։ Նա ճգնաժամի մեջ գտնվող սոցիալական կառույց է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Felt? For that character? Brave choice of fabric.",
+         "it": "Feltro? Per quel personaggio? Scelta di tessuto coraggiosa.",
+         "hy": "Թաղի՞ք։ Այդ կերպարի համա՞ր։ Կտորի համարձակ ընտրություն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Felt absorbs everything. Even criticism.",
+         "it": "Il feltro assorbe tutto. Anche le critiche.",
+         "hy": "Թաղիքն ամեն ինչ կլանում է։ Քննադատությունն էլ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster too. Then it cracks.",
+         "it": "Anche il gesso. Poi si crepa.",
+         "hy": "Գիպսն էլ։ Հետո ճաքում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So the film is about… you know. That.",
+         "it": "Quindi il film parla di… insomma. Quella.",
+         "hy": "Ուրեմն ֆիլմը… դե, դրա՞ մասին է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Say it. The title is on the door. Be brave.",
+         "it": "Ditelo. Il titolo è sulla porta. Coraggio.",
+         "hy": "Ասեք։ Վերնագիրը դռանն է։ Համարձակ եղեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Shame is a social construct. You gave it googly eyes.",
+         "it": "La vergogna è un costrutto sociale. Voi le avete dato gli occhi ballerini.",
+         "hy": "Ամոթը սոցիալական կառույց է։ Դուք նրան խաղալիք աչքեր տվիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Exactly. Constructs should see where they're going.",
+         "it": "Esatto. Anche i costrutti devono vedere dove vanno.",
+         "hy": "Ճիշտ է։ Կառույցներն էլ պետք է տեսնեն, թե ուր են գնում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours can't. We carry them.",
+         "it": "I nostri no. Li portiamo noi.",
+         "hy": "Մերոնք չեն տեսնում։ Մենք ենք տանում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Very Mary Douglas. Dirt as matter out of place—",
+         "it": "Molto Mary Douglas. Lo sporco come materia fuori posto—",
+         "hy": "Շատ Մերի Դուգլաս է։ Կեղտը՝ որպես տեղից դուրս նյութ—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Matter out of place. Like you, in front of the screen.",
+         "it": "Materia fuori posto. Come voi, davanti allo schermo.",
+         "hy": "Տեղից դուրս նյութ։ Ձեզ պես՝ էկրանի առաջ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I felt sorry for him in the classroom. Really.",
+         "it": "Guardate. In classe mi ha fatto pena. Davvero.",
+         "hy": "Նայեք։ Դասարանում խղճացի նրան։ Իրոք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…Thank you. People laugh first. Then the classroom happens.",
+         "it": "…Grazie. Prima si ride. Poi arriva la classe.",
+         "hy": "…Շնորհակալություն։ Սկզբում ծիծաղում են։ Հետո գալիս է դասարանը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We all had that classroom.",
+         "it": "Quella classe l'abbiamo avuta tutti.",
+         "hy": "Այդ դասարանը բոլորս ենք ունեցել։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I didn't get it. Is he okay?",
+         "it": "Non l'ho capito. Sta bene?",
+         "hy": "Չհասկացա։ Նա լա՞վ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody is okay in a classroom. Watch it again.",
+         "it": "In classe nessuno sta bene. Riguardatelo.",
+         "hy": "Դասարանում ոչ ոք լավ չէ։ Նորից դիտեք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The bus",
+      "it": "L'autobus",
+      "hy": "Ավտոբուսը"
+     },
+     "them": {
+      "en": "He takes public transport. Like a good citizen. With a ticket.",
+      "it": "Prende i mezzi pubblici. Da buon cittadino. Col biglietto.",
+      "hy": "Հանրային տրանսպորտով է երթևեկում։ Լավ քաղաքացու պես։ Տոմսով։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "More civic than most of the Biennale. He validated.",
+         "it": "Più civile di mezza Biennale. Ha obliterato.",
+         "hy": "Բիենալեի մեծ մասից ավելի օրինապաշտ է։ Տոմսը դակեց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "He always validates. It's the only rule he understands.",
+         "it": "Oblitera sempre. È l'unica regola che capisce.",
+         "hy": "Միշտ դակում է։ Միակ կանոնն է, որ հասկանում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Better than the vaporetto crowd.",
+         "it": "Meglio di quelli del vaporetto.",
+         "hy": "Վապորետտոյի ամբոխից լավ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What a lovely bus.",
+         "it": "Che bell'autobus.",
+         "hy": "Ինչ գեղեցիկ ավտոբուս է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The bus is not the point. Though it is a nice bus.",
+         "it": "Il punto non è l'autobus. Anche se è carino.",
+         "hy": "Ավտոբուսը չէ գլխավորը։ Թեև սիրուն ավտոբուս է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "And the ticket inspector? What did he make of him?",
+         "it": "E il controllore? Che ne pensava?",
+         "hy": "Իսկ տոմսստուգի՞չը։ Ի՞նչ կարծեց նրա մասին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "There is always an inspector. That is the film, really.",
+         "it": "C'è sempre un controllore. In fondo il film è questo.",
+         "hy": "Տոմսստուգիչ միշտ կա։ Ըստ էության, ֆիլմը դա է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours is called the Navy.",
+         "it": "Il nostro si chiama Marina Militare.",
+         "hy": "Մերը կոչվում է Ռազմածովային նավատորմ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "In Venice he'd take the vaporetto. Nobody would notice.",
+         "it": "A Venezia prenderebbe il vaporetto. Nessuno se ne accorgerebbe.",
+         "hy": "Վենետիկում վապորետտո կնստեր։ Ոչ ոք չէր նկատի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everybody notices. That is the film.",
+         "it": "Se ne accorgono tutti. È questo il film.",
+         "hy": "Բոլորն են նկատում։ Ֆիլմը դա է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice has moved its waste by boat for centuries. Your hero commutes.",
+         "it": "Venezia porta via i rifiuti in barca da secoli. Il vostro eroe fa il pendolare.",
+         "hy": "Վենետիկը դարերով աղբը նավակով է տեղափոխում։ Ձեր հերոսը երթևեկում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Circulation! Finally someone says circulation.",
+         "it": "Circolazione! Finalmente qualcuno dice circolazione.",
+         "hy": "Շրջանառությո՜ւն։ Վերջապես մեկն ասաց՝ շրջանառություն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We say it too. On foot.",
+         "it": "Anche noi. A piedi.",
+         "hy": "Մենք էլ ենք ասում։ Ոտքով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Public transport as a Foucauldian disciplinary space—",
+         "it": "Il trasporto pubblico come spazio disciplinare foucaultiano—",
+         "hy": "Հանրային տրանսպորտը՝ որպես ֆուկոյական կարգապահական տարածք—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Lovely. This is our stop.",
+         "it": "Bello. Questa è la nostra fermata.",
+         "hy": "Հրաշալի է։ Սա մեր կանգառն է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly, the bus scene. Everyone's been that passenger.",
+         "it": "Sinceramente, la scena dell'autobus. Ognuno è stato quel passeggero.",
+         "hy": "Անկեղծ՝ ավտոբուսի տեսարանը։ Բոլորս ենք եղել այդ ուղևորը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes. The bus is where it hits. Every time.",
+         "it": "Sì. È sull'autobus che colpisce. Sempre.",
+         "hy": "Այո։ Ավտոբուսում է հարվածում։ Ամեն անգամ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "For us, it's the last vaporetto home.",
+         "it": "Per noi è l'ultimo vaporetto verso casa.",
+         "hy": "Մեզ համար՝ տուն տանող վերջին վապորետտոն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I always walk. Buses make me sad.",
+         "it": "Io cammino sempre. Gli autobus mi intristiscono.",
+         "hy": "Ես միշտ ոտքով եմ։ Ավտոբուսները տխրեցնում են ինձ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you understood the film. Without seeing it.",
+         "it": "Allora avete capito il film. Senza vederlo.",
+         "hy": "Ուրեմն ֆիլմը հասկացաք։ Առանց դիտելու։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The sound",
+      "it": "Il suono",
+      "hy": "Ձայնը"
+     },
+     "them": {
+      "en": "The sound moves round the room, live. You hear him behind you.",
+      "it": "Il suono gira per la sala, dal vivo. Lo sentite alle spalle.",
+      "hy": "Ձայնը շրջում է սրահով, կենդանի։ Նրան լսում ես թիկունքիցդ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best sound in the Arsenale. I turned round twice.",
+         "it": "Il miglior suono dell'Arsenale. Mi sono girato due volte.",
+         "hy": "Արսենալեի լավագույն ձայնը։ Երկու անգամ շրջվեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Twice! That is the correct number. Merci.",
+         "it": "Due volte! È il numero giusto. Merci.",
+         "hy": "Երկու անգա՜մ։ Ճիշտ թիվն է։ Merci։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Third time, I'll bring a chair.",
+         "it": "Alla terza mi porto una sedia.",
+         "hy": "Երրորդ անգամ աթոռ կբերեմ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely music.",
+         "it": "Bella musica.",
+         "hy": "Գեղեցիկ երաժշտություն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It is not music. It is him. Moving.",
+         "it": "Non è musica. È lui. Che si muove.",
+         "hy": "Երաժշտություն չէ։ Նա է։ Շարժվում է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Spatialised sound. So you can't escape him either?",
+         "it": "Suono spazializzato. Quindi non si scappa nemmeno da lui?",
+         "hy": "Տարածական ձայն։ Ուրեմն նրանից էլ չես փախչի՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody escapes. That is rather the thesis.",
+         "it": "Nessuno scappa. È un po' questa la tesi.",
+         "hy": "Ոչ ոք չի փախչում։ Հենց դա է թեզը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our plaster dust says the same.",
+         "it": "La nostra polvere di gesso dice lo stesso.",
+         "hy": "Մեր գիպսափոշին էլ նույնն է ասում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Can you turn it down? It's following me.",
+         "it": "Potete abbassarlo? Mi sta seguendo.",
+         "hy": "Կարո՞ղ եք իջեցնել։ Ինձ հետևում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We can't. Shame has no volume knob.",
+         "it": "Non si può. La vergogna non ha il volume.",
+         "hy": "Չենք կարող։ Ամոթը ձայնի կոճակ չունի։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice had surround sound first. Gabrieli split his choirs across San Marco.",
+         "it": "Il surround l'ha inventato Venezia. Gabrieli divideva i cori in San Marco.",
+         "hy": "Շրջապատող ձայնը Վենետիկն է հորինել։ Գաբրիելին երգչախմբերը բաժանում էր Սան Մարկոյում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "So our creature has a Venetian choir. He'll be thrilled.",
+         "it": "Quindi la nostra creatura ha un coro veneziano. Sarà felice.",
+         "hy": "Ուրեմն մեր արարածը վենետիկյան երգչախումբ ունի։ Ուրախ կլինի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Tell him Armenia says hello.",
+         "it": "Ditegli che l'Armenia lo saluta.",
+         "hy": "Ասեք՝ Հայաստանից բարևներ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Acousmatic sound, Pierre Schaeffer, the hidden source—",
+         "it": "Suono acusmatico, Pierre Schaeffer, la fonte nascosta—",
+         "hy": "Ակուզմատիկ ձայն, Պիեռ Շեֆեր, թաքնված աղբյուր—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The source is not hidden. He is on a very big screen.",
+         "it": "La fonte non è nascosta. È su uno schermo enorme.",
+         "hy": "Աղբյուրը թաքնված չէ։ Նա շատ մեծ էկրանին է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I heard him behind me and felt watched. Good work.",
+         "it": "Guardate. L'ho sentito alle spalle e mi sono sentito osservato. Bel lavoro.",
+         "hy": "Նայեք։ Լսեցի նրան թիկունքիցս ու զգացի, որ ինձ նայում են։ Լավ գործ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Watched. Yes. Like in the classroom. You were paying attention.",
+         "it": "Osservati. Sì. Come in classe. Eravate attenti.",
+         "hy": "Նայում էին։ Այո։ Ինչպես դասարանում։ Ուշադիր էիք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I couldn't hear much. The stairs were loud.",
+         "it": "Non sentivo molto. Le scale facevano rumore.",
+         "hy": "Շատ բան չլսեցի։ Աստիճաններն աղմկոտ էին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The stairs are not on the soundtrack. Come back.",
+         "it": "Le scale non sono nella colonna sonora. Tornate.",
+         "hy": "Աստիճանները ձայնագրության մեջ չեն։ Վերադարձեք։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come again. He'd like to meet the Cross. On the bus.",
+     "it": "Tornate. Vorrebbe conoscere la Croce. In autobus.",
+     "hy": "Նորից եկեք։ Նա կուզեր Խաչին ծանոթանալ։ Ավտոբուսում։"
+    },
+    "room": {
+     "en": "The room is yours. He'll sulk on screen. Very professionally.",
+     "it": "La sala è vostra. Lui terrà il broncio sullo schermo. Con professionalità.",
+     "hy": "Սրահը ձերն է։ Նա էկրանին կնեղանա։ Շատ պրոֆեսիոնալ։"
+    },
+    "friends": {
+     "en": "You lost. He still waves goodbye. With his eyes.",
+     "it": "Avete perso. Lui vi saluta lo stesso. Con gli occhi.",
+     "hy": "Պարտվեցիք։ Նա, միևնույն է, հրաժեշտ է տալիս։ Աչքերով։"
+    },
+    "cold": {
+     "en": "Your ticket, please. Ah. It has expired.",
+     "it": "Il biglietto, prego. Ah. È scaduto.",
+     "hy": "Ձեր տոմսը, խնդրեմ։ Ա՜։ Ժամկետն անցել է։"
+    },
+    "lost": {
+     "en": "He wins. The underdog always wins in the third act.",
+     "it": "Vince lui. Lo sfavorito vince sempre al terzo atto.",
+     "hy": "Նա հաղթեց։ Թույլը միշտ երրորդ գործողության մեջ է հաղթում։"
+    },
+    "draw": {
+     "en": "A draw. Everybody gets off at the same stop.",
+     "it": "Pareggio. Scendiamo tutti alla stessa fermata.",
+     "hy": "Ոչ-ոքի։ Բոլորս նույն կանգառում ենք իջնում։"
+    }
+   }
+  }
+ ]
+}

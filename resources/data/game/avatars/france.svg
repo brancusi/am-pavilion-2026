@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-france">
+<!-- France (the Giardini), talk-shop avatar (inked, hand-drawn; faces left): the slow, punning dyer who
+     glosses every word. A faded striped wool shawl (yellow, pink, violet), a loose chestnut bun with a pencil through
+     it, sleepy half-closed eyes; one hand up with a dyed wool swatch. A persona, not a portrait.
+     Moving parts carry the shared av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="fr-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="37" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-france .fr-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#fr-w)">
+<!-- a faded striped wool shawl over a violet top -->
+  <path class="fr-p" d="M24 240c0-52 14-82 46-92h60c32 10 46 40 46 92z" fill="#e9c97a"/>
+  <path d="M30 220c40-12 100-12 140 0M40 192c36-12 84-12 120 0" fill="none" stroke="#e7a7b6" stroke-width="7"/>
+  <path d="M34 206c40-12 96-12 132 0M48 178c32-10 72-10 104 0" fill="none" stroke="#a991c6" stroke-width="5"/>
+  <path class="fr-p" d="M80 148l20 22 20-22z" fill="#5b3f6b"/>
+  <g class="av-head">
+    <!-- the loose bun and its pencil -->
+    <path d="M106 34l40 26" stroke="#f0c419" stroke-width="5" stroke-linecap="round"/>
+    <path class="fr-p" d="M146 60l6 4-7 0z" fill="#e8c39e"/>
+    <circle class="fr-p" cx="124" cy="46" r="16" fill="#8a5a3c"/>
+    <!-- neck -->
+    <path class="fr-p" d="M86 124h28v28c-8 4-20 4-28 0z" fill="#e2bc9c"/>
+    <!-- face and ear -->
+    <ellipse class="fr-p" cx="96" cy="92" rx="33" ry="40" fill="#f2d3b8"/>
+    <ellipse class="fr-p" cx="127" cy="96" rx="6" ry="9" fill="#e2bc9c"/>
+    <path class="fr-p" d="M62 88c-6-30 12-50 36-50 24 0 40 16 36 44-8-14-20-22-34-24-10 10-24 18-38 30z" fill="#8a5a3c"/>
+    <path d="M63 90c-5 12-5 24 1 36" fill="none" stroke="#8a5a3c" stroke-width="3" stroke-linecap="round"/>
+    <!-- sleepy, half-closed eyes -->
+    <path d="M75 92a5 4.4 0 0 0 10 0z" fill="#3a2a22"/><path d="M99 92a5.4 4.6 0 0 0 11 0z" fill="#3a2a22"/>
+    <path d="M73 91.6h14M97 91.6h15" stroke="#1b1a17" stroke-width="2.6" stroke-linecap="round"/>
+    <path class="av-brow fr-p" d="M70 80c4-2 9-3 14-1l-1 3c-4-1-8 0-11 1z" fill="#7a4e33"/>
+    <path class="av-brow fr-p" d="M95 79c5-1 11 0 15 2l-2 3c-3-2-8-2-12-1z" fill="#7a4e33"/>
+    <!-- nose -->
+    <path d="M90 98c-4 6-5 9-3 12 2 2 6 2 8 0" fill="none" stroke="#c49a7a" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a slow, amused little mouth (opens when they talk) -->
+    <path class="av-mouth fr-p" d="M80 114c6 2 14 2 20-1-2 8-6 11-10 11s-8-3-10-10z" fill="#7a2f2a"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M58 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up, holding a dyed wool swatch -->
+  <g class="av-arm">
+    <path class="fr-p" d="M150 182c10 6 14 18 10 30l-34 8c-8-2-10-10-4-16l22-6c0-8 2-14 6-16z" fill="#e9c97a"/>
+    <path class="fr-p" d="M104 168l22-4 4 22-22 4z" fill="#d36b8e"/>
+    <path d="M110 190l1 5M115 189l1 5M120 188l1 5M125 187l1 5" stroke="#d36b8e" stroke-width="2" stroke-linecap="round"/>
+    <path class="fr-p" d="M118 198c-6-2-8-8-4-12 4-4 10-2 12 2z" fill="#f2d3b8"/>
+  </g>
+</g>
+</svg>

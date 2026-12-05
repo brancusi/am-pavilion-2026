@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-belgium">
+<!-- Belgium (IT NEVER SSST), talk-shop avatar (inked, hand-drawn; faces left): the pavilion's loud curator, a persona,
+     not a portrait. Cropped dark hair and a black crew-neck, both dusted white with plaster; mouth wide open mid-chant;
+     one hand holds up a cracked plaster tablet that says SSST. Moving parts carry the shared av-* classes:
+     av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="be-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="31" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-belgium .be-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#be-w)">
+  <!-- shoulders: black crew-neck, plaster-dusted -->
+  <path class="be-p" d="M26 240c0-52 14-82 46-92h56c32 10 46 40 46 92z" fill="#1a1a1a"/>
+  <path class="be-p" d="M80 150c6 8 14 12 20 12s14-4 20-12" fill="none" stroke="#f2efe8"/>
+  <g fill="#f2efe8" opacity=".75"><ellipse cx="70" cy="186" rx="9" ry="5"/><ellipse cx="140" cy="200" rx="12" ry="6"/><ellipse cx="112" cy="222" rx="7" ry="4"/><circle cx="58" cy="214" r="3"/><circle cx="150" cy="176" r="2.6"/><circle cx="96" cy="196" r="2.2"/></g>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="be-p" d="M86 124h28v28c-8 4-20 4-28 0z" fill="#dcae8a"/>
+    <!-- face and ear -->
+    <ellipse class="be-p" cx="96" cy="92" rx="33" ry="40" fill="#ecc6a2"/>
+    <ellipse class="be-p" cx="127" cy="96" rx="6" ry="9" fill="#dcae8a"/>
+    <!-- cropped hair, messy on top, dusted -->
+    <path class="be-p" d="M63 84c-6-30 10-50 36-50 26 0 40 16 36 44-4-8-8-12-14-14l-4-10-8 8-8-10-8 10-10-8-4 12c-8 4-12 10-16 18z" fill="#3a2e26"/>
+    <g fill="#f2efe8"><circle cx="84" cy="46" r="2"/><circle cx="102" cy="42" r="2.4"/><circle cx="118" cy="52" r="1.8"/><circle cx="74" cy="60" r="1.6"/><circle cx="128" cy="66" r="2"/></g>
+    <!-- plaster smudge on the cheek -->
+    <ellipse cx="114" cy="106" rx="8" ry="4" fill="#f2efe8" opacity=".8"/>
+    <!-- eyes, wide -->
+    <ellipse cx="80" cy="88" rx="5" ry="5.6" fill="#fffcf5" stroke="#1b1a17" stroke-width="2"/><ellipse cx="104" cy="88" rx="5.4" ry="6" fill="#fffcf5" stroke="#1b1a17" stroke-width="2"/>
+    <circle cx="78.6" cy="88.6" r="2.6" fill="#2b2520"/><circle cx="102.4" cy="88.8" r="2.8" fill="#2b2520"/>
+    <path class="av-brow be-p" d="M70 76c4-5 10-6 15-3l-1 4c-4-2-9-1-12 2z" fill="#3a2e26"/>
+    <path class="av-brow be-p" d="M95 72c5-3 12-2 16 2l-2 4c-4-3-9-3-13-2z" fill="#3a2e26"/>
+    <!-- nose -->
+    <path d="M90 96c-4 6-6 10-3 12 2 2 6 2 8 0" fill="none" stroke="#bd8f6c" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- the chant: mouth wide open (opens more when they talk) -->
+    <path class="av-mouth be-p" d="M74 112c8-3 22-3 30 0 0 12-6 20-15 20s-15-8-15-20z" fill="#7a2f2a"/>
+    <path d="M77 114c7-1.6 17-1.6 24 0" stroke="#fffcf5" stroke-width="3" stroke-linecap="round"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M58 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one arm up, holding a cracked SSST tablet toward us -->
+  <g class="av-arm">
+    <g transform="rotate(-8 70 190)">
+      <rect class="be-p" x="30" y="170" width="80" height="40" rx="3" fill="#f2efe8"/>
+      <text x="70" y="197" text-anchor="middle" font-family="Arial Black, Helvetica, sans-serif" font-weight="900" font-size="19" fill="#1a1a1a">SSST</text>
+      <path d="M62 170l6 12-5 8 7 8-3 12" fill="none" stroke="#1b1a17" stroke-width="2"/>
+    </g>
+    <path class="be-p" d="M150 182c10 8 12 22 4 32l-50 4c-6-4-6-12 0-16l36-4c0-8 4-14 10-16z" fill="#1a1a1a"/>
+    <path class="be-p" d="M106 200c-6-2-8-8-4-12 4-4 10-2 12 2z" fill="#ecc6a2"/>
+  </g>
+</g>
+</svg>

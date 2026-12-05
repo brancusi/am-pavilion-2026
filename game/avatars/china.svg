@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-china">
+<!-- China (Tesa 18, Arsenale), talk-shop avatar (inked, hand-drawn; faces left): the curator who always
+     says "we" and speaks in balanced pairs. A black turtleneck, a cream scarf over one shoulder, a small sunflower
+     pin, rectangular glasses, a neat black fringe; one hand up with a calligraphy brush. A persona, not a portrait.
+     Moving parts carry the shared av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="cn-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="31" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-china .cn-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#cn-w)">
+<!-- black turtleneck, cream scarf, sunflower pin -->
+  <path class="cn-p" d="M24 240c0-52 14-82 46-92h60c32 10 46 40 46 92z" fill="#1c1c1c"/>
+  <path class="cn-p" d="M80 138c8 6 32 6 40 0l2 16c-12 6-32 6-44 0z" fill="#262626"/>
+  <path class="cn-p" d="M112 150c16 4 26 22 24 48l-4 42h-16l4-44c2-20-2-34-8-40z" fill="#efe6d2"/>
+  <path d="M122 172l-2 60M130 182l-2 54" stroke="#d9cfb8" stroke-width="1.6"/>
+  <circle cx="70" cy="178" r="7" fill="none" stroke="#f2b705" stroke-width="7" stroke-dasharray="3.4 2.2"/>
+  <circle class="cn-p" cx="70" cy="178" r="4" fill="#5a3a1a"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="cn-p" d="M86 124h28v28c-8 4-20 4-28 0z" fill="#d4a883"/>
+    <!-- face and ear -->
+    <ellipse class="cn-p" cx="96" cy="92" rx="33" ry="40" fill="#e8c39e"/>
+    <ellipse class="cn-p" cx="127" cy="96" rx="6" ry="9" fill="#d4a883"/>
+    <!-- a neat black fringe -->
+    <path class="cn-p" d="M62 86c-4-30 14-46 36-46 22 0 38 12 36 40l-6-8c-16-6-42-6-66 14z" fill="#141414"/>
+    <!-- rectangular glasses -->
+    <rect x="69" y="84" width="21" height="15" rx="3" fill="#fffcf5" fill-opacity=".3" stroke="#1b1a17" stroke-width="2.6"/>
+    <rect x="94" y="84" width="21" height="15" rx="3" fill="#fffcf5" fill-opacity=".3" stroke="#1b1a17" stroke-width="2.6"/>
+    <path d="M90 90h4M115 89l12 3" stroke="#1b1a17" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="80" cy="91" r="3" fill="#2b2520"/><circle cx="104" cy="91" r="3.2" fill="#2b2520"/>
+    <path class="av-brow cn-p" d="M70 78c4-3 9-4 14-2l-1 4c-4-1-8 0-11 1z" fill="#141414"/>
+    <path class="av-brow cn-p" d="M95 76c5-2 11-1 15 2l-2 4c-3-2-8-3-12-2z" fill="#141414"/>
+    <!-- nose -->
+    <path d="M90 98c-4 6-5 9-3 12 2 2 6 2 8 0" fill="none" stroke="#b98a66" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a calm, measured smile (opens when they talk) -->
+    <path class="av-mouth cn-p" d="M76 114c9 4 20 4 28-2-2 10-8 14-15 14s-12-4-13-12z" fill="#7a2f2a"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M58 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up, holding a calligraphy brush -->
+  <g class="av-arm">
+    <path class="cn-p" d="M150 182c10 6 14 18 10 30l-34 8c-8-2-10-10-4-16l22-6c0-8 2-14 6-16z" fill="#1c1c1c"/>
+    <path d="M121 192l10-36" stroke="#c9a464" stroke-width="5" stroke-linecap="round"/>
+    <path class="cn-p" d="M129 160c0-8 2-14 6-20 3 7 3 14-1 21z" fill="#1b1a17"/>
+    <path class="cn-p" d="M118 198c-6-2-8-8-4-12 4-4 10-2 12 2z" fill="#e8c39e"/>
+  </g>
+</g>
+</svg>

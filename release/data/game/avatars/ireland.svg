@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-ireland">
+<!-- Ireland (Dreamshook), talk-shop avatar (inked, hand-drawn; faces left): the pavilion's artist as a persona, a
+     half-awake dreamer in wool. A shaggy cardigan in the tapestry's 1950s Technicolor (yellow, with pink and yellow
+     diamonds), dark hair in a loose bun with a pencil through it (the little drawings), sleepy eyes, and a tiny blue
+     pocket book held up like Aldo's octavos, a red ribbon marking the page. Moving parts carry the shared av-*
+     classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="ie-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="47" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-ireland .ie-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#ie-w)">
+  <!-- shaggy cardigan over a cream top -->
+  <path class="ie-p" d="M22 240c0-52 14-82 48-92h60c34 10 48 40 48 92z" fill="#F4C430"/>
+  <path class="ie-p" d="M80 150c4 8 12 12 20 12s16-4 20-12l-4 90H84z" fill="#F5F1E8"/>
+  <path class="ie-p" d="M44 196l10-14 10 14-10 14zM146 196l-10-14-10 14 10 14z" fill="#F2A7C3"/>
+  <path class="ie-p" d="M52 226l8-10 8 10-8 10zM148 226l-8-10-8 10 8 10z" fill="#C8102E"/>
+  <path d="M34 214c3-3 6 3 9 0s6 3 9 0M150 214c3-3 6 3 9 0s6 3 9 0M60 170c3-3 6 3 9 0M132 170c3-3 6 3 9 0" fill="none" stroke="#c99a14" stroke-width="1.6" stroke-linecap="round"/>
+  <g class="av-head">
+    <!-- the bun, with a pencil through it -->
+    <path d="M118 24l30 30" stroke="#1b1a17" stroke-width="7" stroke-linecap="round"/>
+    <path d="M119 25l28 28" stroke="#F4C430" stroke-width="4" stroke-linecap="round"/>
+    <circle class="ie-p" cx="128" cy="44" r="16" fill="#4a3428"/>
+    <path d="M120 38c6-4 12-2 14 4M122 50c4 2 10 0 12-4" fill="none" stroke="#2e201a" stroke-width="1.6" stroke-linecap="round"/>
+    <!-- neck -->
+    <path class="ie-p" d="M86 124h28v28c-8 4-20 4-28 0z" fill="#e7c2a6"/>
+    <!-- face and ear -->
+    <ellipse class="ie-p" cx="96" cy="94" rx="33" ry="40" fill="#f2d5bd"/>
+    <ellipse class="ie-p" cx="127" cy="98" rx="6" ry="9" fill="#e7c2a6"/>
+    <!-- hair swept back, a few strands loose -->
+    <path class="ie-p" d="M62 88c-6-30 12-50 36-52 22-2 38 12 38 36-8-14-20-20-36-20-14 6-24 18-38 36z" fill="#4a3428"/>
+    <path d="M64 92c-4 10-4 20 0 28M68 84c-2 8-2 14 2 20" fill="none" stroke="#4a3428" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- sleepy half-lidded eyes -->
+    <path d="M71 92c3 3 8 3 11 0" fill="none" stroke="#1b1a17" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M95 91c3 3 9 3 12 0" fill="none" stroke="#1b1a17" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M72 89h10M96 88h11" stroke="#1b1a17" stroke-width="2" stroke-linecap="round"/>
+    <path class="av-brow ie-p" d="M69 80c4-2 9-3 14-1l-1 4c-4-1-8-1-12 0z" fill="#4a3428"/>
+    <path class="av-brow ie-p" d="M94 78c5-1 11 0 15 3l-2 3c-4-2-8-3-12-2z" fill="#4a3428"/>
+    <!-- nose and a little flush -->
+    <path d="M88 96c-4 6-5 10-3 12 2 2 6 2 8 0" fill="none" stroke="#c99c80" stroke-width="2.4" stroke-linecap="round"/>
+    <ellipse cx="72" cy="106" rx="6" ry="3.4" fill="#F2A7C3" fill-opacity=".7"/>
+    <!-- a small wondering mouth (opens when they talk) -->
+    <path class="av-mouth ie-p" d="M78 116c7 2 14 2 20-1-1 8-5 12-10 12s-9-4-10-11z" fill="#7a2f2a"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M56 68c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up, holding a tiny pocket book -->
+  <g class="av-arm">
+    <path class="ie-p" d="M150 180c12 6 16 20 10 32l-36 8c-8-2-10-10-4-16l22-6c0-8 4-16 8-18z" fill="#F4C430"/>
+    <path class="ie-p" d="M96 168l26-4 4 28-26 4z" fill="#1F3A93"/>
+    <path d="M100 172l18-3M101 178l14-2" stroke="#F5F1E8" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M112 166l2 34" stroke="#C8102E" stroke-width="2.4" stroke-linecap="round"/>
+    <path class="ie-p" d="M118 200c-6-2-8-8-4-12 4-4 10-2 12 2z" fill="#f2d5bd"/>
+  </g>
+</g>
+</svg>

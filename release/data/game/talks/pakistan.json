@@ -1,0 +1,1999 @@
+{
+ "id": "pakistan",
+ "version": 4,
+ "note": "Talk shop. Them: the Pakistan Pavilion's artist as a persona, a warm, quick, lightly combative weaver who credits the weavers and workshops before any compliment and never calls it 'my pavilion'. Rattled, they list workshops faster, steer to cotton and correct the headline. Jokes only on threads, cotton, credits, the old pharmacy, the rain, the five rivers, the dot in the title and craft-versus-art labels; never Partition, borders, religion, the calligraphy, or the artisans as anything but collaborators. Three paths: pharmacy (the pharmacy, the prescription, the rain), threads (the weaves, hand-spun cotton, the five rivers), credits (the dot, not my pavilion, craft or art).",
+ "them": {
+  "avatar": "pakistan",
+  "name": {
+   "en": "Pakistan",
+   "it": "Pakistan",
+   "hy": "Պակիստան"
+  },
+  "voice": 1,
+  "rate": 1.08
+ },
+ "where": {
+  "en": "Outside the Pakistan Pavilion, at the old pharmacy’s window",
+  "it": "Davanti al Padiglione Pakistan, alla vetrina della vecchia farmacia",
+  "hy": "Պակիստանի տաղավարի դիմաց՝ հին դեղատան ցուցափեղկի մոտ"
+ },
+ "likes": {
+  "flatter": -1,
+  "needle": 0,
+  "dazzle": 1,
+  "level": 1
+ },
+ "favours": {
+  "zadik": 1,
+  "aram": 0
+ },
+ "crowd": [
+  "tourist",
+  "tourist",
+  "tourist",
+  "tourist",
+  "influencer",
+  "influencer",
+  "critic",
+  "critic",
+  "student",
+  "student",
+  "collector",
+  "curator"
+ ],
+ "paths": [
+  {
+   "id": "pharmacy",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Armenia! Come in out of the rain. This was a pharmacy.",
+      "it": "Armenia! Entrate, che piove. Questa era una farmacia.",
+      "hy": "Հայաստա՜ն։ Ներս եկեք, անձրև է։ Սա դեղատուն էր։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "What do you prescribe?",
+      "it": "Cosa prescrivete?",
+      "hy": "Ի՞նչ եք նշանակում։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Cotton. Twice daily. With patience.",
+      "it": "Cotone. Due volte al giorno. Con pazienza.",
+      "hy": "Բամբակ։ Օրը երկու անգամ։ Համբերությամբ։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The pharmacy",
+      "it": "La farmacia",
+      "hy": "Դեղատունը"
+     },
+     "them": {
+      "en": "We kept the old shelves. The textiles fit like they always lived here.",
+      "it": "Abbiamo tenuto i vecchi scaffali. I tessuti ci stanno come se ci avessero sempre vissuto.",
+      "hy": "Հին դարակները պահեցինք։ Գործվածքներն այնպես են տեղավորվել, կարծես միշտ այստեղ են ապրել։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best-stocked pharmacy in Venice. Nothing expires.",
+         "it": "La farmacia più fornita di Venezia. Niente scade.",
+         "hy": "Վենետիկի ամենահարուստ դեղատունը։ Ոչինչ չի ժամկետանց լինում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Cotton doesn't expire. It just softens. Like a good critic.",
+         "it": "Il cotone non scade. Si ammorbidisce. Come un buon critico.",
+         "hy": "Բամբակը չի ժամկետանց լինում։ Պարզապես փափկում է։ Լավ քննադատի պես։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We haven't met one yet.",
+         "it": "Non ne abbiamo ancora incontrato uno.",
+         "hy": "Դեռ մեկին չենք հանդիպել։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What a beautiful old shop!",
+         "it": "Che bella bottega antica!",
+         "hy": "Ի՜նչ գեղեցիկ հին խանութ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Shop? Nothing's for sale. Well. Ask me later.",
+         "it": "Bottega? Non si vende niente. Be'. Chiedetemelo dopo.",
+         "hy": "Խանո՞ւթ։ Ոչինչ չի վաճառվում։ Դե՛։ Հետո հարցրեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A pharmacy with no medicine. Very Biennale.",
+         "it": "Una farmacia senza medicine. Molto Biennale.",
+         "hy": "Դեղատուն՝ առանց դեղերի։ Շատ բիենալեական է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "There's medicine. You're standing in it. Five rivers' worth.",
+         "it": "Le medicine ci sono. Ci state in mezzo. Cinque fiumi.",
+         "hy": "Դեղ կա։ Մեջն եք կանգնած։ Հինգ գետի չափ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Side effects?",
+         "it": "Effetti collaterali?",
+         "hy": "Կողմնակի ազդեցություննե՞ր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Have you got anything for sore feet?",
+         "it": "Avete qualcosa per i piedi stanchi?",
+         "hy": "Հոգնած ոտքերի համար բան ունե՞ք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A chair. Not for sale. Sit. Read the wall.",
+         "it": "Una sedia. Non in vendita. Sedetevi. Leggete il muro.",
+         "hy": "Աթոռ։ Չի վաճառվում։ Նստեք։ Պատը կարդացեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice's theriac had sixty-odd ingredients. You use one: cotton.",
+         "it": "La teriaca veneziana aveva una sessantina di ingredienti. Voi uno: il cotone.",
+         "hy": "Վենետիկյան թերիակը վաթսունից ավելի բաղադրիչ ուներ։ Դուք՝ մեկը՝ բամբակ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "One ingredient. Many hands. Better recipe.",
+         "it": "Un ingrediente. Tante mani. Ricetta migliore.",
+         "hy": "Մեկ բաղադրիչ։ Շատ ձեռքեր։ Ավելի լավ բաղադրատոմս։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster: two ingredients. Still a recipe.",
+         "it": "Il gesso: due ingredienti. È comunque una ricetta.",
+         "hy": "Գիպսը՝ երկու բաղադրիչ։ Միևնույն է բաղադրատոմս է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Foucault would call the pharmacy a disciplinary space—",
+         "it": "Foucault chiamerebbe la farmacia uno spazio disciplinare…",
+         "hy": "Ֆուկոն դեղատունը կանվաներ կարգապահական տարածք…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "This one's disciplined by cotton. Try again.",
+         "it": "Questa è disciplinata dal cotone. Riprovate.",
+         "hy": "Այս մեկը բամբակով է կարգապահված։ Նորից փորձեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? It smells like an old shop and new cotton. I loved it.",
+         "it": "Sinceramente? Sa di bottega antica e cotone nuovo. Mi è piaciuto tanto.",
+         "hy": "Անկեղծ՝ հին խանութի ու նոր բամբակի հոտ ունի։ Շատ հավանեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That's the weavers. And the shelves. Mostly the weavers.",
+         "it": "Sono le tessitrici. E gli scaffali. Soprattutto le tessitrici.",
+         "hy": "Դա ջուլհակներն են։ Ու դարակները։ Հիմնականում՝ ջուլհակները։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Thank them for the smell.",
+         "it": "Ringraziatele per il profumo.",
+         "hy": "Բույրի համար նրանց շնորհակալություն հայտնեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I thought it was still a pharmacy.",
+         "it": "Sinceramente, pensavo fosse ancora una farmacia.",
+         "hy": "Անկեղծ՝ կարծում էի՝ դեռ դեղատուն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "You came in for aspirin? You're getting five thousand years.",
+         "it": "Siete entrati per un'aspirina? Vi beccate cinquemila anni.",
+         "hy": "Ասպիրինի՞ համար մտաք։ Հինգ հազար տարի եք ստանում։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The prescription",
+      "it": "La ricetta",
+      "hy": "Դեղատոմսը"
+     },
+     "them": {
+      "en": "My prescription for the art world: more cotton, less ego.",
+      "it": "La mia ricetta per il mondo dell'arte: più cotone, meno ego.",
+      "hy": "Իմ դեղատոմսն արվեստի աշխարհի համար՝ ավելի շատ բամբակ, ավելի քիչ էգո։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best prescription at the Biennale. Is it covered by insurance?",
+         "it": "La migliore ricetta della Biennale. La passa la mutua?",
+         "hy": "Բիենալեի լավագույն դեղատոմսը։ Ապահովագրությունը ծածկո՞ւմ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Fully covered. By hand. In ikat.",
+         "it": "Coperta del tutto. A mano. In ikat.",
+         "hy": "Ամբողջովին ծածկված է։ Ձեռքով։ Իքաթով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our plan only covers plaster.",
+         "it": "La nostra copre solo il gesso.",
+         "hy": "Մերը միայն գիպսն է ծածկում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "You're so humble. It's inspiring.",
+         "it": "Siete così umile. È d'ispirazione.",
+         "hy": "Այնքա՜ն համեստ եք։ Ոգեշնչող է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Humble? I'm furious. Politely. There's a difference.",
+         "it": "Umile? Sono furiosa. Con garbo. C'è differenza.",
+         "hy": "Համե՞ստ։ Կատաղած եմ։ Քաղաքավարի։ Տարբերություն կա։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Less ego. In Venice. In opening week. Brave.",
+         "it": "Meno ego. A Venezia. Nella settimana d'apertura. Coraggiosa.",
+         "hy": "Ավելի քիչ էգո։ Վենետիկում։ Բացման շաբաթին։ Համարձակ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "I didn't say it would work. I said it was the prescription.",
+         "it": "Non ho detto che funzionasse. Ho detto che è la ricetta.",
+         "hy": "Չասացի, թե կօգնի։ Ասացի՝ դեղատոմսն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Like most prescriptions.",
+         "it": "Come quasi tutte le ricette.",
+         "hy": "Ինչպես դեղատոմսերի մեծ մասը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "More cotton? Venice is damp enough already.",
+         "it": "Più cotone? Venezia è già abbastanza umida.",
+         "hy": "Ավելի շատ բամբա՞կ։ Վենետիկն առանց այն էլ խոնավ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Cotton loves damp. It's the art world that shrinks.",
+         "it": "Il cotone ama l'umido. È il mondo dell'arte che si restringe.",
+         "hy": "Բամբակը խոնավություն է սիրում։ Արվեստի աշխարհն է կծկվում։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice wrote rules for its pharmacists in 1258. You wrote the art world's.",
+         "it": "Venezia scrisse le regole degli speziali nel 1258. Voi quelle del mondo dell'arte.",
+         "hy": "Վենետիկը դեղագործների կանոնները գրեց 1258-ին։ Դուք՝ արվեստի աշխարհինը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Rule one: credit the hands. Rule two: see rule one.",
+         "it": "Regola uno: dare credito alle mani. Regola due: vedi regola uno.",
+         "hy": "Կանոն առաջին՝ հիշել ձեռքերը։ Կանոն երկրորդ՝ տե՛ս առաջինը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Short. We like it.",
+         "it": "Breve. Ci piace.",
+         "hy": "Կարճ է։ Դուր է գալիս։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The pharmakon, as Derrida says, is both cure and poison—",
+         "it": "Il pharmakon, come dice Derrida, è insieme cura e veleno…",
+         "hy": "Ֆարմակոնը, ինչպես Դերիդան է ասում, և՛ դեղ է, և՛ թույն…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Cotton is only the cure. Theory can keep the poison.",
+         "it": "Il cotone è solo la cura. Il veleno se lo tenga la teoria.",
+         "hy": "Բամբակը միայն դեղ է։ Թույնը թող տեսությունը պահի։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? Opening week gave us the ego. We'll take the cotton.",
+         "it": "Sinceramente? La settimana d'apertura ci ha dato l'ego. Prendiamo il cotone.",
+         "hy": "Անկեղծ՝ բացման շաբաթն էգո տվեց։ Բամբակը կվերցնենք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Good. Take it with water. And with the students.",
+         "it": "Bene. Prendetelo con acqua. E con gli studenti.",
+         "hy": "Լավ է։ Ջրով ընդունեք։ Ու ուսանողների հետ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster comes with water anyway.",
+         "it": "Il gesso si prende già con l'acqua.",
+         "hy": "Գիպսն առանց այն էլ ջրով է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, a little ego never hurt anyone.",
+         "it": "Sinceramente, un po' di ego non ha mai fatto male a nessuno.",
+         "hy": "Անկեղծ՝ մի քիչ էգոն ոչ մեկին չի վնասել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Spoken like someone whose name is on the wall.",
+         "it": "Lo dice chi ha il nome sul muro.",
+         "hy": "Այդպես է ասում նա, ում անունը պատին է։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The rain",
+      "it": "La pioggia",
+      "hy": "Անձրևը"
+     },
+     "them": {
+      "en": "When it rains, people run in. Then they stay for the cotton.",
+      "it": "Quando piove, la gente corre dentro. Poi resta per il cotone.",
+      "hy": "Երբ անձրև է գալիս, մարդիկ ներս են վազում։ Հետո մնում են բամբակի համար։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best umbrella in Venice. And it's art.",
+         "it": "Il miglior ombrello di Venezia. Ed è arte.",
+         "hy": "Վենետիկի լավագույն անձրևանոցը։ Ու արվեստ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The weavers would love that. An umbrella of five rivers.",
+         "it": "Alle tessitrici piacerebbe. Un ombrello di cinque fiumi.",
+         "hy": "Ջուլհակներին դուր կգար։ Հինգ գետերի անձրևանոց։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Waterproof?",
+         "it": "Impermeabile?",
+         "hy": "Անջրանցի՞կ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lucky the rain sends you visitors!",
+         "it": "Che fortuna che la pioggia vi mandi visitatori!",
+         "hy": "Ի՜նչ բախտ է, որ անձրևն այցելուներ է ուղարկում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Lucky? They'd come anyway. The rain is just faster.",
+         "it": "Fortuna? Verrebbero comunque. La pioggia è solo più veloce.",
+         "hy": "Բա՞խտ։ Միևնույն է կգային։ Անձրևը պարզապես արագացնում է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Five rivers, and you still needed the Venetian rain.",
+         "it": "Cinque fiumi, e vi serviva ancora la pioggia veneziana.",
+         "hy": "Հինգ գետ, ու դեռ վենետիկյան անձրև էր պետք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Six rivers now. One's on my floor.",
+         "it": "Sei fiumi, adesso. Uno è sul mio pavimento.",
+         "hy": "Հիմա՝ վեց գետ։ Մեկը իմ հատակին է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "That's site-specific.",
+         "it": "Questo è site-specific.",
+         "hy": "Դա տեղին հատուկ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Doesn't damp ruin textiles?",
+         "it": "L'umidità non rovina i tessuti?",
+         "hy": "Խոնավությունը գործվածքները չի՞ փչացնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Venetian damp against Punjabi cotton? Cotton wins. Next.",
+         "it": "L'umido veneziano contro il cotone punjabi? Vince il cotone. Avanti.",
+         "hy": "Վենետիկյան խոնավությունը՝ փենջաբյան բամբակի դե՞մ։ Բամբակը կհաղթի։ Հաջորդը։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice has lived with water for fifteen centuries. You brought five more rivers.",
+         "it": "Venezia convive con l'acqua da quindici secoli. Voi avete portato altri cinque fiumi.",
+         "hy": "Վենետիկը տասնհինգ դար ջրի հետ է ապրում։ Դուք հինգ գետ էլ բերեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Woven, so they stay put. Not like the lagoon.",
+         "it": "Tessuti, così stanno al loro posto. Non come la laguna.",
+         "hy": "Գործված են, որ տեղում մնան։ Ոչ թե ծովալճի պես։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The lagoon goes where it likes.",
+         "it": "La laguna va dove vuole.",
+         "hy": "Ծովալիճը գնում է՝ ուր ուզում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Water as a metaphor for flow, the Heraclitean river—",
+         "it": "L'acqua come metafora del flusso, il fiume di Eraclito…",
+         "hy": "Ջուրը՝ որպես հոսքի փոխաբերություն, Հերակլիտի գետը…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Heraclitus had one river. We have five. Keep up.",
+         "it": "Eraclito aveva un fiume. Noi cinque. Stateci dietro.",
+         "hy": "Հերակլիտն ուներ մեկ գետ։ Մենք՝ հինգ։ Հետևե՛ք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? We came in for the rain and stayed an hour.",
+         "it": "Sinceramente? Siamo entrati per la pioggia e siamo rimasti un'ora.",
+         "hy": "Անկեղծ՝ անձրևից փախանք ներս ու մի ժամ մնացինք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The best kind of visit. Accidental, then devoted.",
+         "it": "La visita migliore. Per caso, poi per amore.",
+         "hy": "Լավագույն այցն է։ Պատահական, հետո՝ նվիրված։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Like plaster. You don't plan to love it.",
+         "it": "Come il gesso. Non pensi di innamorartene.",
+         "hy": "Գիպսի պես։ Չես պլանավորում սիրել։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I mostly came in to dry off.",
+         "it": "Sinceramente, sono entrato soprattutto per asciugarmi.",
+         "hy": "Անկեղծ՝ հիմնականում չորանալու համար մտա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then dry off facing the weavers' portraits. Politely.",
+         "it": "Allora asciugatevi davanti ai ritratti delle tessitrici. Con garbo.",
+         "hy": "Ուրեմն չորացեք ջուլհակների դիմանկարների առաջ։ Քաղաքավարի։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back. Refill in a week. Cotton, twice daily.",
+     "it": "Tornate. Ricarica tra una settimana. Cotone, due volte al giorno.",
+     "hy": "Վերադարձեք։ Մեկ շաբաթից՝ նոր չափաբաժին։ Բամբակ, օրը երկու անգամ։"
+    },
+    "room": {
+     "en": "The crowd's yours. Make them read our wall on the way.",
+     "it": "La folla è vostra. Che leggano il nostro muro, uscendo.",
+     "hy": "Ամբոխը ձերն է։ Թող ճանապարհին մեր պատը կարդան։"
+    },
+    "friends": {
+     "en": "You lost. But you asked about the weavers. Friends.",
+     "it": "Avete perso. Ma avete chiesto delle tessitrici. Amici.",
+     "hy": "Պարտվեցիք։ Բայց ջուլհակների մասին հարցրիք։ Ընկերներ ենք։"
+    },
+    "cold": {
+     "en": "The pharmacy is closing. For you.",
+     "it": "La farmacia chiude. Per voi.",
+     "hy": "Դեղատունը փակվում է։ Ձեզ համար։"
+    },
+    "lost": {
+     "en": "Prescription filled. You lost. Take it with water.",
+     "it": "Ricetta eseguita. Avete perso. Prendetela con acqua.",
+     "hy": "Դեղատոմսը կատարված է։ Պարտվեցիք։ Ջրով ընդունեք։"
+    },
+    "draw": {
+     "en": "A draw. Same dose each.",
+     "it": "Pareggio. Stessa dose a testa.",
+     "hy": "Ոչ-ոքի։ Յուրաքանչյուրին՝ նույն չափաբաժինը։"
+    }
+   }
+  },
+  {
+   "id": "threads",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Look closer. No, closer. That's a knot. Someone tied that.",
+      "it": "Guardate meglio. No, più vicino. Quello è un nodo. Qualcuno l'ha fatto.",
+      "hy": "Ավելի մոտիկից նայեք։ Ո՛չ, ավելի մոտ։ Դա հանգույց է։ Մեկը կապել է։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We have knots too. In our schedule.",
+      "it": "Anche noi abbiamo nodi. Nel calendario.",
+      "hy": "Մենք էլ հանգույցներ ունենք։ Մեր ժամանակացույցում։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Untie them with cotton.",
+      "it": "Scioglieteli col cotone.",
+      "hy": "Բամբակով արձակեք։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The weaves",
+      "it": "Le trame",
+      "hy": "Գործվածքները"
+     },
+     "them": {
+      "en": "Dhurrie, ikat, jacquard, hand-spun cotton. Workshop after workshop.",
+      "it": "Dhurrie, ikat, jacquard, cotone filato a mano. Laboratorio dopo laboratorio.",
+      "hy": "Դհուրի, իքաթ, ժակար, ձեռքով մանված բամբակ։ Արհեստանոց առ արհեստանոց։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Four techniques in one room. Most pavilions can't manage one idea.",
+         "it": "Quattro tecniche in una sala. Molti padiglioni non arrivano a un'idea.",
+         "hy": "Չորս տեխնիկա՝ մեկ սրահում։ Շատ տաղավարներ մեկ գաղափարի էլ չեն հասնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Don't thank me. Thank the workshops. All of them. Hold on.",
+         "it": "Non ringraziate me. Ringraziate i laboratori. Tutti. Aspettate.",
+         "hy": "Ինձ շնորհակալություն մի՛ հայտնեք։ Արհեստանոցներին հայտնեք։ Բոլորին։ Սպասեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll wait. We've got all afternoon.",
+         "it": "Aspettiamo. Abbiamo tutto il pomeriggio.",
+         "hy": "Կսպասենք։ Ամբողջ կեսօրն ունենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Such pretty fabrics!",
+         "it": "Che bei tessuti!",
+         "hy": "Ի՜նչ սիրուն գործվածքներ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Pretty? Each one took many hands. Say 'serious'.",
+         "it": "Carini? Ognuno ha richiesto tante mani. Dite 'serio'.",
+         "hy": "Սիրո՞ւն։ Ամեն մեկը շատ ձեռքեր է պահանջել։ Ասեք՝ «լուրջ»։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Ikat's dyed before it's woven. Planned chaos. Like our schedule.",
+         "it": "L'ikat si tinge prima di tessere. Caos pianificato. Come il nostro calendario.",
+         "hy": "Իքաթը ներկում են գործելուց առաջ։ Պլանավորված քաոս։ Մեր ժամանակացույցի պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Your schedule has never been dyed. I can tell.",
+         "it": "Il vostro calendario non è mai stato tinto. Si vede.",
+         "hy": "Ձեր ժամանակացույցը երբեք չի ներկվել։ Երևում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It's been through the wash.",
+         "it": "È passato in lavatrice.",
+         "hy": "Լվացքի մեքենայով անցել է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Jacquard? Isn't that just a machine?",
+         "it": "Jacquard? Non è solo una macchina?",
+         "hy": "Ժակա՞ր։ Պարզապես մեքենա չէ՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A machine with a weaver standing next to it. Always.",
+         "it": "Una macchina con una tessitrice accanto. Sempre.",
+         "hy": "Մեքենա, որի կողքին ջուլհակ է կանգնած։ Միշտ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice wove silk velvet for kings. You weave cotton for everyone.",
+         "it": "Venezia tesseva velluti di seta per i re. Voi cotone per tutti.",
+         "hy": "Վենետիկը թագավորների համար մետաքսե թավիշ էր գործում։ Դուք բամբակ եք գործում բոլորի համար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Kings never paid on time. Everyone does. Sometimes.",
+         "it": "I re non pagavano mai in tempo. Tutti gli altri sì. A volte.",
+         "hy": "Թագավորները երբեք ժամանակին չէին վճարում։ Մնացածը վճարում են։ Երբեմն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster's the same. Cash on delivery.",
+         "it": "Il gesso è uguale. Contrassegno.",
+         "hy": "Գիպսն էլ նույնն է։ Վճարում՝ առաքման պահին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Anni Albers wrote that weaving is—",
+         "it": "Anni Albers scrisse che tessere è…",
+         "hy": "Աննի Ալբերսը գրել է, որ գործելը…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Anni Albers. Yes. Now name a weaver from Punjab.",
+         "it": "Anni Albers. Sì. Ora nominatemi una tessitrice del Punjab.",
+         "hy": "Աննի Ալբերս։ Այո։ Իսկ հիմա Փենջաբից մի ջուլհակի անուն տվեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? I wanted to touch every one. I kept my hands in my pockets.",
+         "it": "Sinceramente? Volevo toccarli tutti. Ho tenuto le mani in tasca.",
+         "hy": "Անկեղծ՝ ուզում էի բոլորին դիպչել։ Ձեռքերս գրպաններումս պահեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Good. Look with your eyes. Then visit a workshop. Touch there.",
+         "it": "Bene. Guardate con gli occhi. Poi andate in un laboratorio. Lì si tocca.",
+         "hy": "Լավ է։ Աչքերով նայեք։ Հետո արհեստանոց գնացեք։ Այնտեղ կդիպչեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Deal. Can we bring plaster?",
+         "it": "Affare fatto. Possiamo portare il gesso?",
+         "hy": "Պայմանավորվեցինք։ Գիպս կարո՞ղ ենք բերել։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I can't tell ikat from jacquard.",
+         "it": "Sinceramente, non distinguo l'ikat dal jacquard.",
+         "hy": "Անկեղծ՝ իքաթը ժակարից չեմ տարբերում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The weavers can. Ask them. Not me. Them.",
+         "it": "Le tessitrici sì. Chiedete a loro. Non a me. A loro.",
+         "hy": "Ջուլհակները տարբերում են։ Նրանց հարցրեք։ Ոչ ինձ։ Նրանց։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Hand-spun cotton",
+      "it": "Il cotone filato a mano",
+      "hy": "Ձեռքով մանված բամբակը"
+     },
+     "them": {
+      "en": "Every thread spun by hand, in Pakistan, before it ever saw a loom.",
+      "it": "Ogni filo filato a mano, in Pakistan, prima ancora di vedere un telaio.",
+      "hy": "Ամեն թել ձեռքով է մանված՝ Պակիստանում, դեռ ջուլհակահաստոց չտեսած։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "You can feel the hands in it from across the room.",
+         "it": "Le mani si sentono da un capo all'altro della sala.",
+         "hy": "Սրահի մյուս ծայրից էլ զգում ես ձեռքերը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes! That's exactly it. Tell the critics. Use those words.",
+         "it": "Sì! È esattamente così. Ditelo ai critici. Con queste parole.",
+         "hy": "Այո՛։ Հենց այդպես է։ Քննադատներին ասեք։ Հենց այդ բառերով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "They'll say 'textural'.",
+         "it": "Diranno 'materico'.",
+         "hy": "Կասեն՝ «ֆակտուրային»։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Hand-spun! You must have very patient hands.",
+         "it": "Filato a mano! Avrete mani pazientissime.",
+         "hy": "Ձեռքո՞վ մանված։ Ձեր ձեռքերը երևի շատ համբերատար են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not mine. Theirs. Please. Read the wall.",
+         "it": "Non le mie. Le loro. Per favore. Leggete il muro.",
+         "hy": "Ոչ իմը։ Նրանցը։ Խնդրում եմ։ Պատը կարդացեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Hand-spun, then shipped to Venice. The thread's travelled further than us.",
+         "it": "Filato a mano, poi spedito a Venezia. Il filo ha viaggiato più di noi.",
+         "hy": "Ձեռքով մանված, հետո Վենետիկ ուղարկված։ Թելն ավելի հեռու է ճամփորդել, քան մենք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "And it arrived on time. Unlike your lanyards.",
+         "it": "Ed è arrivato in orario. Non come i vostri pass.",
+         "hy": "Ու ժամանակին հասավ։ Ոչ թե ձեր բեյջերի պես։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours are still in customs.",
+         "it": "I nostri sono ancora in dogana.",
+         "hy": "Մերոնք դեռ մաքսատանն են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Couldn't a machine do it faster?",
+         "it": "Una macchina non farebbe prima?",
+         "hy": "Մեքենան ավելի արագ չէ՞ր անի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Faster. Worse. Cheaper. Pick one and leave.",
+         "it": "Più veloce. Peggio. Più economico. Sceglietene uno e andate.",
+         "hy": "Ավելի արագ։ Ավելի վատ։ Ավելի էժան։ Մեկն ընտրեք ու գնացեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice's wealth ran on thread. Then it forgot the spinners.",
+         "it": "La ricchezza di Venezia correva sul filo. Poi ha scordato le filatrici.",
+         "hy": "Վենետիկի հարստությունը թելի վրա էր։ Հետո մոռացավ մանողներին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everyone forgets the spinners. We put them on the wall. With portraits.",
+         "it": "Tutti dimenticano le filatrici. Noi le abbiamo messe sul muro. Coi ritratti.",
+         "hy": "Բոլորը մոռանում են մանողներին։ Մենք նրանց պատին դրեցինք։ Դիմանկարներով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Venice owes you a thank-you note.",
+         "it": "Venezia vi deve un biglietto di ringraziamento.",
+         "hy": "Վենետիկը ձեզ շնորհակալագիր է պարտք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Rumpelstiltskin spun straw into gold, so in theory—",
+         "it": "Tremotino filava la paglia in oro, quindi in teoria…",
+         "hy": "Ռումպելշտիլցխենը ծղոտից ոսկի էր մանում, ուրեմն տեսականորեն…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Rumpelstiltskin never credited the miller's daughter. Next.",
+         "it": "Tremotino non ha mai dato merito alla figlia del mugnaio. Avanti.",
+         "hy": "Ռումպելշտիլցխենը ջրաղացպանի աղջկա անունը երբեք չտվեց։ Հաջորդը։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? Our students would love to learn spinning. Plaster gets lonely.",
+         "it": "Sinceramente? I nostri studenti vorrebbero imparare a filare. Il gesso è solitario.",
+         "hy": "Անկեղծ՝ մեր ուսանողները կուզենային մանել սովորել։ Գիպսը միայնակ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then bring them. The weavers teach. Bring patience.",
+         "it": "Allora portateli. Le tessitrici insegnano. Portate pazienza.",
+         "hy": "Ուրեմն բերեք։ Ջուլհակներն են սովորեցնում։ Համբերություն բերեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And biscuits.",
+         "it": "E biscotti.",
+         "hy": "Ու թխվածքաբլիթ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I thought all cotton was the same.",
+         "it": "Sinceramente, pensavo che il cotone fosse tutto uguale.",
+         "hy": "Անկեղծ՝ կարծում էի՝ բոլոր բամբակները նույնն են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "And all plaster is the same? Careful.",
+         "it": "E il gesso è tutto uguale? Attenti.",
+         "hy": "Իսկ բոլոր գիպսե՞րն են նույնը։ Զգույշ։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The five rivers",
+      "it": "I cinque fiumi",
+      "hy": "Հինգ գետերը"
+     },
+     "them": {
+      "en": "Punjab means five rivers. We wove them. They run through the whole show.",
+      "it": "Punjab vuol dire cinque fiumi. Li abbiamo tessuti. Attraversano tutta la mostra.",
+      "hy": "Փենջաբ նշանակում է հինգ գետ։ Գործեցինք դրանք։ Ամբողջ ցուցահանդեսով են հոսում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Five rivers, and not one flooded the floor. Venice is jealous.",
+         "it": "Cinque fiumi, e nessuno ha allagato il pavimento. Venezia è gelosa.",
+         "hy": "Հինգ գետ, ու ոչ մեկը հատակը չողողեց։ Վենետիկը նախանձում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Woven rivers behave. The weavers made sure.",
+         "it": "I fiumi tessuti si comportano bene. Ci hanno pensato le tessitrici.",
+         "hy": "Գործված գետերը լավ են պահում իրենց։ Ջուլհակները հոգացել են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Teach the lagoon.",
+         "it": "Insegnatelo alla laguna.",
+         "hy": "Ծովալճին սովորեցրեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Rivers! How poetic!",
+         "it": "Fiumi! Che poesia!",
+         "hy": "Գետե՜ր։ Ի՜նչ բանաստեղծական է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not poetic. Geography. And cotton. And a lot of workshops.",
+         "it": "Non poesia. Geografia. E cotone. E tanti laboratori.",
+         "hy": "Բանաստեղծական չէ։ Աշխարհագրություն է։ Ու բամբակ։ Ու բազմաթիվ արհեստանոցներ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Five rivers in a city of a hundred canals. Outnumbered.",
+         "it": "Cinque fiumi in una città di cento canali. In minoranza.",
+         "hy": "Հինգ գետ՝ հարյուր ջրանցքի քաղաքում։ Փոքրամասնություն եք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Outnumbered, but longer. Much longer. Check the map.",
+         "it": "In minoranza, ma più lunghi. Molto più lunghi. Guardate la mappa.",
+         "hy": "Փոքրամասնություն, բայց ավելի երկար։ Շատ ավելի երկար։ Քարտեզին նայեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Venice prefers short and wet.",
+         "it": "Venezia li preferisce corti e bagnati.",
+         "hy": "Վենետիկը կարճ ու թաց է նախընտրում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Which river is the best one?",
+         "it": "Qual è il fiume migliore?",
+         "hy": "Ո՞ր գետն է լավագույնը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ask a weaver which thread is best. Exactly. Next.",
+         "it": "Chiedete a una tessitrice il filo migliore. Appunto. Avanti.",
+         "hy": "Ջուլհակին հարցրեք՝ որ թելն է լավագույնը։ Հենց այդպես։ Հաջորդը։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice's canals were rivers once, before they were streets. Yours became cloth.",
+         "it": "I canali di Venezia erano fiumi, prima di diventare strade. I vostri sono diventati stoffa.",
+         "hy": "Վենետիկի ջրանցքները մի ժամանակ գետեր էին, մինչև փողոց դառնալը։ Ձերը կտոր դարձան։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Rivers to streets, rivers to cloth. Both carry people.",
+         "it": "Fiumi in strade, fiumi in stoffa. Entrambi portano persone.",
+         "hy": "Գետերից՝ փողոցներ, գետերից՝ կտոր։ Երկուսն էլ մարդկանց են տանում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours carry plaster.",
+         "it": "Le nostre portano gesso.",
+         "hy": "Մերոնք գիպս են տանում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The Indus Valley grew the first cotton, archaeologists think—",
+         "it": "La valle dell'Indo coltivò il primo cotone, pensano gli archeologi…",
+         "hy": "Ինդոսի հովտում է աճեցվել առաջին բամբակը, կարծում են հնագետները…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They think. The weavers know. Ask them.",
+         "it": "Pensano. Le tessitrici lo sanno. Chiedete a loro.",
+         "hy": "Կարծում են։ Ջուլհակները գիտեն։ Նրանց հարցրեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? I followed one river round the room and lost track of time.",
+         "it": "Sinceramente? Ho seguito un fiume per tutta la sala e ho perso la nozione del tempo.",
+         "hy": "Անկեղծ՝ մի գետի հետևից շրջեցի սրահով ու ժամանակը մոռացա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That's what rivers do. Five thousand years of it.",
+         "it": "È quello che fanno i fiumi. Da cinquemila anni.",
+         "hy": "Գետերն այդպես են անում։ Հինգ հազար տարի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And plaster sets in twenty minutes. Humbling.",
+         "it": "E il gesso fa presa in venti minuti. Che lezione.",
+         "hy": "Իսկ գիպսը քսան րոպեում է պնդանում։ Խոնարհեցնող է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I only counted four rivers.",
+         "it": "Sinceramente, ho contato solo quattro fiumi.",
+         "hy": "Անկեղծ՝ միայն չորս գետ հաշվեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then go round again. The fifth one is shy.",
+         "it": "Allora rifate il giro. Il quinto è timido.",
+         "hy": "Ուրեմն նորից պտտվեք։ Հինգերորդն ամաչկոտ է։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back. Bring the students. The weavers will teach them.",
+     "it": "Tornate. Portate gli studenti. Le tessitrici gli insegneranno.",
+     "hy": "Վերադարձեք։ Ուսանողներին բերեք։ Ջուլհակները կսովորեցնեն։"
+    },
+    "room": {
+     "en": "The crowd's yours. Tell them every thread had a name.",
+     "it": "La folla è vostra. Ditegli che ogni filo aveva un nome.",
+     "hy": "Ամբոխը ձերն է։ Ասեք նրանց, որ ամեն թել անուն ուներ։"
+    },
+    "friends": {
+     "en": "You lost. But you looked closer. Friends.",
+     "it": "Avete perso. Ma avete guardato da vicino. Amici.",
+     "hy": "Պարտվեցիք։ Բայց ավելի մոտիկից նայեցիք։ Ընկերներ ենք։"
+    },
+    "cold": {
+     "en": "That thread you're pulling? It's holding everything. Stop.",
+     "it": "Quel filo che state tirando? Regge tutto. Basta.",
+     "hy": "Այն թելը, որ քաշում եք, ամեն ինչ պահում է։ Բավակա՛ն է։"
+    },
+    "lost": {
+     "en": "Cotton wins. Five rivers to one plaster.",
+     "it": "Vince il cotone. Cinque fiumi contro un gesso.",
+     "hy": "Բամբակը հաղթեց։ Հինգ գետ՝ մեկ գիպսի դեմ։"
+    },
+    "draw": {
+     "en": "A draw. Tie it off. Neatly.",
+     "it": "Pareggio. Facciamo il nodo. Bene.",
+     "hy": "Ոչ-ոքի։ Հանգույցը կապենք։ Կոկիկ։"
+    }
+   }
+  },
+  {
+   "id": "credits",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Before you say anything: not my pavilion. The Pakistan Pavilion. Many hands.",
+      "it": "Prima che diciate niente: non è il mio padiglione. È il Padiglione Pakistan. Tante mani.",
+      "hy": "Մինչ որևէ բան կասեք՝ իմ տաղավարը չէ։ Պակիստանի տաղավարն է։ Շատ ձեռքեր։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We were going to say hello.",
+      "it": "Volevamo dire buongiorno.",
+      "hy": "Բարև էինք ուզում ասել։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Hello. Not my pavilion.",
+      "it": "Buongiorno. Non è il mio padiglione.",
+      "hy": "Բարև։ Իմ տաղավարը չէ։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The dot in the title",
+      "it": "Il punto nel titolo",
+      "hy": "Կետը վերնագրում"
+     },
+     "them": {
+      "en": "Punj•AB. A dot in the middle of a word. Everyone asks.",
+      "it": "Punj•AB. Un punto in mezzo a una parola. Lo chiedono tutti.",
+      "hy": "Punj•AB։ Կետ՝ բառի մեջտեղում։ Բոլորը հարցնում են։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best punctuation in Venice. Even the wall text paused.",
+         "it": "La punteggiatura migliore di Venezia. Anche la didascalia si è fermata.",
+         "hy": "Վենետիկի լավագույն կետադրությունը։ Պատի տեքստն անգամ դադար առավ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A dot is a pause. Pauses are where the hands rest.",
+         "it": "Un punto è una pausa. Nelle pause le mani riposano.",
+         "hy": "Կետը դադար է։ Դադարներում ձեռքերը հանգստանում են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our students need more dots.",
+         "it": "Ai nostri studenti servono più punti.",
+         "hy": "Մեր ուսանողներին ավելի շատ կետեր են պետք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely little dot! Very design.",
+         "it": "Che bel puntino! Molto design.",
+         "hy": "Ի՜նչ սիրուն կետիկ է։ Շատ դիզայներական։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Design? It's a knot. Seen from the front.",
+         "it": "Design? È un nodo. Visto di fronte.",
+         "hy": "Դիզայնե՞ր։ Հանգույց է։ Դիմացից տեսած։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only title in Venice you can't say out loud.",
+         "it": "L'unico titolo di Venezia che non si può dire ad alta voce.",
+         "hy": "Վենետիկի միակ վերնագիրը, որ չես կարող բարձրաձայն ասել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "You say the dot by breathing. Try. Punj. Breathe. AB.",
+         "it": "Il punto si dice respirando. Provate. Punj. Respiro. AB.",
+         "hy": "Կետն արտասանում են շնչելով։ Փորձեք։ Punj։ Շունչ։ AB։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Punj. Breathe. AB. It works.",
+         "it": "Punj. Respiro. AB. Funziona.",
+         "hy": "Punj։ Շունչ։ AB։ Ստացվում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Is that a typo?",
+         "it": "È un refuso?",
+         "hy": "Տառասխա՞լ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It's a bullet point that refused to leave. Like me.",
+         "it": "È un punto elenco che non se n'è voluto andare. Come me.",
+         "hy": "Կետանշան է, որ հրաժարվեց գնալ։ Ինձ պես։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice's printers popularised the semicolon. You gave the dot a job.",
+         "it": "I tipografi veneziani diffusero il punto e virgola. Voi avete dato un lavoro al punto.",
+         "hy": "Վենետիկի տպագրիչները տարածեցին կետ-ստորակետը։ Դուք կետին աշխատանք տվեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Full-time. With credit. On the wall.",
+         "it": "A tempo pieno. Col suo nome. Sul muro.",
+         "hy": "Լրիվ դրույքով։ Անունով։ Պատին։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Better than most interns.",
+         "it": "Meglio della maggior parte degli stagisti.",
+         "hy": "Պրակտիկանտների մեծ մասից լավ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The dot as a semiotic rupture, a caesura in the signifier—",
+         "it": "Il punto come rottura semiotica, una cesura nel significante…",
+         "hy": "Կետը՝ որպես նշանագիտական խզում, կեսուրա նշանակիչում…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It's a knot. I keep telling everyone. A knot.",
+         "it": "È un nodo. Lo dico a tutti. Un nodo.",
+         "hy": "Հանգույց է։ Բոլորին ասում եմ։ Հանգույց։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? The dot made me stop and read it twice. That's rare.",
+         "it": "Sinceramente? Il punto mi ha fatto fermare e rileggere. È raro.",
+         "hy": "Անկեղծ՝ կետը ստիպեց կանգնել ու երկու անգամ կարդալ։ Հազվադեպ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Good. That's all a title should do. Slow you down.",
+         "it": "Bene. È tutto ciò che un titolo deve fare. Rallentarvi.",
+         "hy": "Լավ է։ Վերնագիրը միայն դա պետք է անի՝ դանդաղեցնի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster does that too. You stop and wait.",
+         "it": "Anche il gesso. Ti fermi e aspetti.",
+         "hy": "Գիպսն էլ է այդպես։ Կանգնում ես ու սպասում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I thought it was a smudge.",
+         "it": "Sinceramente, pensavo fosse una macchia.",
+         "hy": "Անկեղծ՝ կարծում էի՝ բիծ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A smudge with a typographer. Look again.",
+         "it": "Una macchia con un tipografo. Guardate meglio.",
+         "hy": "Տպագրիչ ունեցող բիծ։ Կրկին նայեք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Not my pavilion",
+      "it": "Non il mio padiglione",
+      "hy": "Իմ տաղավարը չէ"
+     },
+     "them": {
+      "en": "Every interview, I correct the headline. Not mine. Ours.",
+      "it": "A ogni intervista correggo il titolo. Non mio. Nostro.",
+      "hy": "Ամեն հարցազրույցում վերնագիրն եմ ուղղում։ Ոչ իմը։ Մերը։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The most generous sentence at the Biennale.",
+         "it": "La frase più generosa della Biennale.",
+         "hy": "Բիենալեի ամենաառատաձեռն նախադասությունը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Generous? It's accurate. Count the hands. I'll wait.",
+         "it": "Generosa? È esatta. Contate le mani. Aspetto.",
+         "hy": "Առատաձե՞ռն։ Ճշգրիտ է։ Հաշվեք ձեռքերը։ Կսպասեմ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll need a calculator.",
+         "it": "Ci serve una calcolatrice.",
+         "hy": "Հաշվիչ պետք կլինի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "But it's your vision, surely!",
+         "it": "Ma è la vostra visione, no?",
+         "hy": "Բայց սա ձեր տեսլականն է, չէ՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "My vision. Their hands. Their eyes too. Next.",
+         "it": "La mia visione. Le loro mani. Anche i loro occhi. Avanti.",
+         "hy": "Իմ տեսլականը։ Նրանց ձեռքերը։ Նրանց աչքերն էլ։ Հաջորդը։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Not yours. So who signs the insurance forms?",
+         "it": "Non è vostro. Allora chi firma l'assicurazione?",
+         "hy": "Ձերը չէ։ Իսկ ապահովագրության թղթերն ո՞վ է ստորագրում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Me. Of course me. Credit is shared. Paperwork isn't.",
+         "it": "Io. Ovviamente io. Il merito si divide. Le carte no.",
+         "hy": "Ես։ Իհարկե ես։ Պատիվը կիսվում է։ Թղթաբանությունը՝ ոչ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Same with us. Exactly the same.",
+         "it": "Da noi uguale. Identico.",
+         "hy": "Մեզ մոտ էլ նույնն է։ Ճիշտ նույնը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "But you are the artist, though.",
+         "it": "Però l'artista siete voi.",
+         "hy": "Բայց արվեստագետը դուք եք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "An artist. One of many. Read the wall. All of it.",
+         "it": "Un'artista. Una delle tante. Leggete il muro. Tutto.",
+         "hy": "Արվեստագետներից մեկը։ Շատերից մեկը։ Պատը կարդացեք։ Ամբողջը։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice's scuole were built by whole brotherhoods, not one man. Yours is a scuola.",
+         "it": "Le scuole veneziane le costruivano intere confraternite, non un uomo solo. La vostra è una scuola.",
+         "hy": "Վենետիկի սկուոլաները կառուցում էին ամբողջ եղբայրություններ, ոչ թե մեկ մարդ։ Ձերը սկուոլա է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A scuola with looms. And a pharmacy. And no single founder.",
+         "it": "Una scuola coi telai. E una farmacia. E senza un fondatore solo.",
+         "hy": "Սկուոլա՝ ջուլհակահաստոցներով։ Ու դեղատնով։ Ու առանց մեկ հիմնադրի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Better turnout than most scuole.",
+         "it": "Più affluenza di molte scuole.",
+         "hy": "Շատ սկուոլաներից մարդաշատ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The myth of the solitary genius, as theory long since showed—",
+         "it": "Il mito del genio solitario, come la teoria ha mostrato da tempo…",
+         "hy": "Միայնակ հանճարի առասպելը, ինչպես տեսությունը վաղուց ցույց է տվել…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Theory showed it. Weavers lived it. Long before theory.",
+         "it": "La teoria l'ha mostrato. Le tessitrici l'hanno vissuto. Molto prima.",
+         "hy": "Տեսությունը ցույց տվեց։ Ջուլհակներն ապրեցին։ Տեսությունից շատ առաջ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? Our work is the students' too. We should say it more.",
+         "it": "Sinceramente? Il nostro lavoro è anche degli studenti. Dovremmo dirlo di più.",
+         "hy": "Անկեղծ՝ մեր գործը նաև ուսանողներինն է։ Պետք է ավելի հաճախ ասենք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Say it every interview. They won't listen. Say it anyway.",
+         "it": "Ditelo a ogni intervista. Non ascolteranno. Ditelo comunque.",
+         "hy": "Ամեն հարցազրույցում ասեք։ Չեն լսի։ Միևնույն է ասեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Every interview. Promise.",
+         "it": "A ogni intervista. Promesso.",
+         "hy": "Ամեն հարցազրույցում։ Խոստանում ենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, a name sells better. That's just the market.",
+         "it": "Sinceramente, un nome vende di più. È il mercato.",
+         "hy": "Անկեղծ՝ անունն ավելի լավ է վաճառվում։ Շուկան է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The market can read the wall too. If it tries.",
+         "it": "Anche il mercato sa leggere il muro. Se ci prova.",
+         "hy": "Շուկան էլ կարող է պատը կարդալ։ Եթե փորձի։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Craft or art",
+      "it": "Artigianato o arte",
+      "hy": "Արհեստ, թե՞ արվեստ"
+     },
+     "them": {
+      "en": "Why is a carpet 'craft' and a stripe on canvas 'art'? Who decided?",
+      "it": "Perché un tappeto è 'artigianato' e una striscia su tela 'arte'? Chi l'ha deciso?",
+      "hy": "Ինչո՞ւ է գորգը «արհեստ», իսկ կտավի վրա շերտը՝ «արվեստ»։ Ո՞վ է որոշել։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Nobody who's ever tied a knot.",
+         "it": "Nessuno che abbia mai fatto un nodo.",
+         "hy": "Մեկը, ով երբեք հանգույց չի կապել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Exactly! Somebody in a very cold museum. With a label maker.",
+         "it": "Esatto! Qualcuno in un museo freddissimo. Con un'etichettatrice.",
+         "hy": "Ճիշտ է։ Մեկը շատ սառը թանգարանում։ Պիտակ տպող սարքով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll steal the label maker.",
+         "it": "Gli rubiamo l'etichettatrice.",
+         "hy": "Պիտակ տպող սարքը կգողանանք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Your carpets are definitely art. Absolutely.",
+         "it": "I vostri tappeti sono arte, senz'altro. Assolutamente.",
+         "hy": "Ձեր գորգերը հաստատ արվեստ են։ Բացարձակապես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Don't reassure me. Change the label. Then we'll talk.",
+         "it": "Non rassicuratemi. Cambiate l'etichetta. Poi ne parliamo.",
+         "hy": "Ինձ մի՛ հանգստացրեք։ Պիտակը փոխեք։ Հետո կխոսենք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Stripes on canvas sell for millions. Carpets get walked on.",
+         "it": "Le strisce su tela valgono milioni. I tappeti si calpestano.",
+         "hy": "Կտավի շերտերը միլիոններով են վաճառվում։ Գորգերի վրա քայլում են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Walked on for centuries and still beautiful. Try that, canvas.",
+         "it": "Calpestati per secoli e ancora belli. Provaci tu, tela.",
+         "hy": "Դարերով տրորված, ու դեռ գեղեցիկ։ Փորձի՛ր, կտավ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster gets carried. Different insult.",
+         "it": "Il gesso lo portano in spalla. Altro insulto.",
+         "hy": "Գիպսը ուսերին են տանում։ Այլ վիրավորանք է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Isn't weaving a bit… decorative?",
+         "it": "Tessere non è un po'… decorativo?",
+         "hy": "Գործելը մի քիչ… դեկորատիվ չէ՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Say decorative again. I dare you. In this pharmacy.",
+         "it": "Ridite decorativo. Vi sfido. In questa farmacia.",
+         "hy": "Կրկին ասեք «դեկորատիվ»։ Համարձակվեք։ Այս դեղատանը։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice treated glass as art for centuries. Murano had its own nobility.",
+         "it": "Venezia ha trattato il vetro come arte per secoli. Murano aveva la sua nobiltà.",
+         "hy": "Վենետիկը դարերով ապակին արվեստ էր համարում։ Մուրանոն իր ազնվականությունն ուներ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then Venice already knew. Craft is art with better hands.",
+         "it": "Allora Venezia lo sapeva già. L'artigianato è arte con mani migliori.",
+         "hy": "Ուրեմն Վենետիկն արդեն գիտեր։ Արհեստը լավ ձեռքերով արվեստ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster agrees. Quietly.",
+         "it": "Il gesso è d'accordo. In silenzio.",
+         "hy": "Գիպսը համաձայն է։ Լուռ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The Bauhaus tried to dissolve that hierarchy, but its weaving workshop—",
+         "it": "Il Bauhaus provò a scioglierla, ma il suo laboratorio di tessitura…",
+         "hy": "Բաուհաուսը փորձեց վերացնել այդ հիերարխիան, բայց նրա ջուլհակության արհեստանոցը…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Got sidelined. I know. I'm still angry about it.",
+         "it": "Fu messo da parte. Lo so. Sono ancora arrabbiata.",
+         "hy": "Մի կողմ քաշվեց։ Գիտեմ։ Դեռ բարկացած եմ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? Plaster is a 'craft' material too. We get it.",
+         "it": "Sinceramente? Anche il gesso è un materiale 'da artigiani'. Vi capiamo.",
+         "hy": "Անկեղծ՝ գիպսն էլ «արհեստավորի» նյութ է։ Հասկանում ենք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then we're on the same side. Craft gang. Sit.",
+         "it": "Allora siamo dalla stessa parte. La banda dell'artigianato. Sedetevi.",
+         "hy": "Ուրեմն նույն կողմում ենք։ Արհեստավորների խումբ։ Նստեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll make badges. In plaster.",
+         "it": "Faremo le spille. Di gesso.",
+         "hy": "Կրծքանշաններ կսարքենք։ Գիպսից։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, does the label really matter?",
+         "it": "Sinceramente, l'etichetta conta davvero?",
+         "hy": "Անկեղծ՝ պիտակն իսկապե՞ս կարևոր է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ask the price tag. It reads the label.",
+         "it": "Chiedetelo al cartellino del prezzo. Lui l'etichetta la legge.",
+         "hy": "Գնապիտակին հարցրեք։ Նա պիտակը կարդում է։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back. Not my pavilion, but you're welcome in it.",
+     "it": "Tornate. Non è il mio padiglione, ma siete i benvenuti.",
+     "hy": "Վերադարձեք։ Իմ տաղավարը չէ, բայց ձեզ սպասում ենք։"
+    },
+    "room": {
+     "en": "The crowd's yours. Share them. It's the only way.",
+     "it": "La folla è vostra. Condividetela. È l'unico modo.",
+     "hy": "Ամբոխը ձերն է։ Կիսվեք։ Միակ ճանապարհն է։"
+    },
+    "friends": {
+     "en": "You lost. But you said 'ours'. Friends.",
+     "it": "Avete perso. Ma avete detto 'nostro'. Amici.",
+     "hy": "Պարտվեցիք։ Բայց ասացիք՝ «մերը»։ Ընկերներ ենք։"
+    },
+    "cold": {
+     "en": "Thank you. Read the wall on your way out. All of it.",
+     "it": "Grazie. Leggete il muro uscendo. Tutto.",
+     "hy": "Շնորհակալություն։ Դուրս գալիս պատը կարդացեք։ Ամբողջը։"
+    },
+    "lost": {
+     "en": "We won. Not me. We. Many hands.",
+     "it": "Abbiamo vinto. Non io. Noi. Tante mani.",
+     "hy": "Հաղթեցինք։ Ոչ թե ես։ Մենք։ Շատ ձեռքեր։"
+    },
+    "draw": {
+     "en": "A draw. Shared credit. My favourite kind.",
+     "it": "Pareggio. Merito condiviso. Il mio preferito.",
+     "hy": "Ոչ-ոքի։ Կիսված պատիվ։ Իմ սիրելին։"
+    }
+   }
+  }
+ ]
+}

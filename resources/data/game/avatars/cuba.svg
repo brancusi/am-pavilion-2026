@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-cuba">
+<!-- Cuba (Hombres libres / Free Men), talk-shop avatar (inked, hand-drawn; faces left): the pavilion's curator, the
+     slow, weighty mender who leaves every seam showing. A persona, not a portrait. Close-cropped grey hair and a
+     short grey beard, heavy brows, a steady stare; a rust-brown work jacket patched in timber-brown and dark
+     metal, its seams stitched and riveted in plain sight (the heads' materials); one hand holds up a hammer.
+     Moving parts carry the shared av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="cu-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="41" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-cuba .cu-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#cu-w)">
+  <!-- patched work jacket over a white shirt -->
+  <path class="cu-p" d="M22 240c0-54 14-84 48-94h60c34 10 48 40 48 94z" fill="#8b3a1a"/>
+  <path class="cu-p" d="M80 146l20 34 20-34z" fill="#e9e6df"/>
+  <path class="cu-p" d="M70 146l12 32 10-6M130 146l-12 32-10-6" fill="none"/>
+  <!-- patches, stitched and riveted -->
+  <path class="cu-p" d="M34 194l30-4 4 30-32 4z" fill="#a67b5b"/>
+  <path d="M39 198l23-3M65 197l3 21M41 221l24-3M38 200l2 19" fill="none" stroke="#e9e6df" stroke-width="1.6" stroke-dasharray="3 3"/>
+  <path class="cu-p" d="M138 168l26 6-6 26-24-4z" fill="#5a4a42"/>
+  <g fill="#c9c2b8" stroke="#1b1a17" stroke-width="1.2"><circle cx="141" cy="172" r="2.2"/><circle cx="160" cy="177" r="2.2"/><circle cx="156" cy="197" r="2.2"/><circle cx="137" cy="193" r="2.2"/></g>
+  <!-- an open seam down the front, riveted -->
+  <path d="M60 156c4 22 2 52 6 84" fill="none" stroke="#e9e6df" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <g fill="#c9c2b8" stroke="#1b1a17" stroke-width="1.2"><circle cx="62" cy="168" r="2"/><circle cx="63" cy="188" r="2"/><circle cx="64" cy="208" r="2"/><circle cx="66" cy="228" r="2"/></g>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="cu-p" d="M86 124h28v28c-8 4-20 4-28 0z" fill="#8f6243"/>
+    <!-- face and ear -->
+    <ellipse class="cu-p" cx="96" cy="92" rx="33" ry="40" fill="#a8744f"/>
+    <ellipse class="cu-p" cx="127" cy="96" rx="6" ry="9" fill="#8f6243"/>
+    <!-- close-cropped grey hair -->
+    <path class="cu-p" d="M63 80c-2-26 14-40 35-40 24 0 38 14 36 40-4-10-10-16-18-18-14-4-36 0-53 18z" fill="#8a8580"/>
+    <!-- short grey beard and moustache -->
+    <path class="cu-p" d="M126 104c-2 18-14 28-30 28s-28-10-32-24c4 4 8 6 12 6 6 6 22 6 30 0 8 0 14-4 20-10z" fill="#b5b0a8"/>
+    <path class="cu-p" d="M74 112c6-4 18-5 28-1-2 4-6 5-10 4-6-1-12 0-18-3z" fill="#b5b0a8"/>
+    <!-- a steady stare -->
+    <ellipse cx="80" cy="92" rx="3.4" ry="4" fill="#1f1a16"/><ellipse cx="102" cy="92" rx="3.6" ry="4.2" fill="#1f1a16"/>
+    <circle cx="79" cy="90.6" r="1" fill="#fffcf5"/><circle cx="101" cy="90.6" r="1.1" fill="#fffcf5"/>
+    <path class="av-brow cu-p" d="M68 82c5-4 11-5 17-3l-1 5c-5-1-10 0-14 2z" fill="#8a8580"/>
+    <path class="av-brow cu-p" d="M93 79c6-3 13-2 18 2l-2 5c-4-2-10-3-14-2z" fill="#8a8580"/>
+    <!-- nose -->
+    <path d="M88 96c-5 7-7 11-4 14 3 2 8 2 10 0" fill="none" stroke="#7d5236" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- mouth under the moustache (opens when they talk) -->
+    <path class="av-mouth cu-p" d="M78 118c8 2 16 2 22-1-2 6-6 9-11 9s-9-3-11-8z" fill="#5a2a20"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M58 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up, holding a hammer -->
+  <g class="av-arm">
+    <path class="cu-p" d="M152 180c10 6 14 18 10 30l-30 8c-8-2-10-10-4-16l18-6c0-8 2-14 6-16z" fill="#8b3a1a"/>
+    <path d="M150 190l6 18" fill="none" stroke="#e9e6df" stroke-width="1.6" stroke-dasharray="3 3"/>
+    <path class="cu-p" d="M114 160h7v38h-7z" fill="#a67b5b"/>
+    <path class="cu-p" d="M102 150h30v11h-30z" fill="#5a4a42"/>
+    <path class="cu-p" d="M120 198c-6-2-8-8-4-12 4-4 10-2 12 2z" fill="#a8744f"/>
+  </g>
+</g>
+</svg>

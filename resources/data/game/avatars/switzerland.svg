@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-switzerland">
+<!-- Switzerland (the Giardini), talk-shop avatar (inked, hand-drawn; faces left): the polite, procedural
+     collective's on-air host, restaging a 1970s TV debate. A wide-lapelled orange-brown blazer, a cream shirt with a
+     big pointed collar, a brown kipper tie, a tidy side-parted bob; one hand up with a handheld studio mic. A persona,
+     not a portrait.
+     Moving parts carry the shared av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="ch-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="59" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-switzerland .ch-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#ch-w)">
+<!-- a 1970s blazer, big-collared shirt and wide tie -->
+  <path class="ch-p" d="M24 240c0-52 14-82 46-92h60c32 10 46 40 46 92z" fill="#c8642b"/>
+  <path class="ch-p" d="M76 148l24 44 24-44z" fill="#e8e2d0"/>
+  <path class="ch-p" d="M94 160h12l6 74-12 6-12-6z" fill="#5a4636"/>
+  <path class="ch-p" d="M80 146l-16 34 16-2 14-20zM120 146l16 34-16-2-14-20z" fill="#e8e2d0"/>
+  <path class="ch-p" d="M68 152l-12 40 20 6 10-14zM132 152l12 40-20 6-10-14z" fill="#a8521f"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="ch-p" d="M86 124h28v28c-8 4-20 4-28 0z" fill="#ddb595"/>
+    <!-- face and ear -->
+    <ellipse class="ch-p" cx="96" cy="92" rx="33" ry="40" fill="#f0cdb2"/>
+    <ellipse class="ch-p" cx="127" cy="96" rx="6" ry="9" fill="#ddb595"/>
+    <!-- a tidy side-parted bob -->
+    <path class="ch-p" d="M62 84c-6 20-6 40 0 54 6-2 10-6 11-12-5-14-7-28-11-42zM134 80c6 20 6 40 0 56-6-2-10-6-11-12 5-14 7-30 11-44z" fill="#5a4636"/>
+    <path class="ch-p" d="M60 92c-4-34 14-52 40-52 22 0 38 14 36 40-6-14-14-20-24-22-18 0-36 10-52 34z" fill="#5a4636"/>
+    <circle cx="80" cy="91" r="3.2" fill="#2b2520"/><circle cx="104" cy="91" r="3.4" fill="#2b2520"/>
+    <circle cx="79" cy="89.6" r="1" fill="#fffcf5"/><circle cx="103" cy="89.6" r="1.1" fill="#fffcf5"/>
+    <path class="av-brow ch-p" d="M70 78c4-3 9-4 14-2l-1 4c-4-1-8 0-11 1z" fill="#5a4636"/>
+    <path class="av-brow ch-p" d="M95 76c5-2 11-1 15 2l-2 4c-3-2-8-3-12-2z" fill="#5a4636"/>
+    <!-- nose -->
+    <path d="M90 98c-4 6-5 9-3 12 2 2 6 2 8 0" fill="none" stroke="#c09a7c" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- the host’s professional smile (opens when they talk) -->
+    <path class="av-mouth ch-p" d="M76 113c9 4 20 4 28-1-2 10-8 14-15 14s-12-4-13-13z" fill="#7a2f2a"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M58 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up, holding a handheld studio mic -->
+  <g class="av-arm">
+    <path class="ch-p" d="M150 182c10 6 14 18 10 30l-34 8c-8-2-10-10-4-16l22-6c0-8 2-14 6-16z" fill="#c8642b"/>
+    <path d="M114 196c-6 14 4 26-4 42" fill="none" stroke="#1b1a17" stroke-width="2.4" stroke-linecap="round"/>
+    <path class="ch-p" d="M112 194l7-24 8 2-7 24z" fill="#b8bcc2"/>
+    <circle class="ch-p" cx="124" cy="166" r="7" fill="#3a3a3a"/>
+    <path class="ch-p" d="M118 198c-6-2-8-8-4-12 4-4 10-2 12 2z" fill="#f0cdb2"/>
+  </g>
+</g>
+</svg>

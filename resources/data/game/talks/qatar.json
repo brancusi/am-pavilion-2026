@@ -1,0 +1,1983 @@
+{
+ "id": "qatar",
+ "version": 4,
+ "note": "Talk shop. Them: the Qatar Pavilion's host, a relaxed, generous collective 'we' (as in the duel) who shrug at objects, answer questions with invitations and never let anyone leave hungry; rattled, they offer food mid-argument and say 'untitled'. Jokes stay on the tent, the hollow jerrycan, the long table, the soup, the guest list, the lattice, the concerts, the film and 'untitled'. Never: the state, money or wealth, soft power, the plot's politics, labour, religion, Palestine or any national food. Every line under ~14 words. Three paths (the table, the jerrycan, the tent).",
+ "them": {
+  "avatar": "qatar",
+  "name": {
+   "en": "Qatar",
+   "it": "Qatar",
+   "hy": "Կատար"
+  },
+  "voice": 1,
+  "rate": 1.04
+ },
+ "where": {
+  "en": "Outside the Qatar Pavilion, in the maroon tent’s shade",
+  "it": "Davanti al Padiglione Qatar, all’ombra della tenda vinaccia",
+  "hy": "Կատարի տաղավարի դիմաց՝ բալագույն վրանի ստվերում"
+ },
+ "likes": {
+  "flatter": 0,
+  "needle": -1,
+  "dazzle": 1,
+  "level": 1
+ },
+ "favours": {
+  "zadik": 1,
+  "aram": 0
+ },
+ "crowd": [
+  "tourist",
+  "tourist",
+  "tourist",
+  "influencer",
+  "influencer",
+  "influencer",
+  "collector",
+  "collector",
+  "critic",
+  "critic",
+  "curator",
+  "student"
+ ],
+ "paths": [
+  {
+   "id": "table",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Armenia! Come in. Have you eaten? You haven’t eaten.",
+      "it": "Armenia! Entrate. Avete mangiato? Non avete mangiato.",
+      "hy": "Հայաստա՛ն։ Ներս եկեք։ Կերե՞լ եք։ Չեք կերել։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We had a sandwich. On the walk.",
+      "it": "Un panino. Camminando.",
+      "hy": "Մի սենդվիչ ենք կերել։ Զբոսանքի ժամանակ։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "A sandwich is not a meal. It’s a rumour. Sit.",
+      "it": "Un panino non è un pasto. È una diceria. Sedete.",
+      "hy": "Սենդվիչը ճաշ չէ։ Ասեկոսե է։ Նստեք։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The soup",
+      "it": "La zuppa",
+      "hy": "Ապուրը"
+     },
+     "them": {
+      "en": "The soup is the work. The bowl is the wall text.",
+      "it": "La zuppa è l’opera. La ciotola è il pannello.",
+      "hy": "Ապուրն է գործը։ Ամանը՝ պատի տեքստը։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best wall text in the Giardini. We read it twice.",
+         "it": "Il pannello migliore dei Giardini. L’abbiamo letto due volte.",
+         "hy": "Ջարդինիի լավագույն պատի տեքստը։ Երկու անգամ կարդացինք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Twice! A second bowl. You’re critics.",
+         "it": "Due volte! Un bis. Siete critici.",
+         "hy": "Երկու անգա՜մ։ Երկրորդ աման։ Դուք քննադատ եք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Hungry ones.",
+         "it": "Critici affamati.",
+         "hy": "Սոված քննադատներ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely soup. Very… liquid.",
+         "it": "Che zuppa. Molto… liquida.",
+         "hy": "Հրաշալի ապուր։ Շատ… հեղուկ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Liquid? It’s a gathering in a bowl. Eat.",
+         "it": "Liquida? È un raduno in una ciotola. Mangiate.",
+         "hy": "Հեղո՞ւկ։ Ամանի մեջ հավաք է։ Կերեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Soup as art. So the critics review the salt?",
+         "it": "Zuppa come opera. Quindi i critici recensiscono il sale?",
+         "hy": "Ապուրը՝ արվեստ։ Ուրեմն քննադատներն աղի՞ն են գրախոսում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They try. Then they ask for more. Review over.",
+         "it": "Ci provano. Poi chiedono il bis. Recensione finita.",
+         "hy": "Փորձում են։ Հետո ավելին են խնդրում։ Գրախոսականն ավարտվեց։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Five stars. One spoon.",
+         "it": "Cinque stelle. Un cucchiaio.",
+         "hy": "Հինգ աստղ։ Մեկ գդալ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Soup in the Giardini. Bold. Next year, sandwiches?",
+         "it": "Zuppa ai Giardini. Audace. L’anno prossimo, panini?",
+         "hy": "Ապուր Ջարդինիում։ Համարձակ է։ Հաջորդ տարի՝ սենդվիչնե՞ր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Sandwiches are rumours. We told you. Sit down.",
+         "it": "I panini sono dicerie. Ve l’abbiamo detto. Sedete.",
+         "hy": "Սենդվիչները ասեկոսե են։ Ասել ենք։ Նստեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Relational aesthetics. Since the nineties, the soup counts as the art.",
+         "it": "Estetica relazionale. Dagli anni Novanta la zuppa conta come opera.",
+         "hy": "Հարաբերությունների գեղագիտություն։ Իննսունականներից ապուրը արվեստ է համարվում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Someone who read the book! The theorist’s portion for you.",
+         "it": "Qualcuno che ha letto il libro! Porzione da teorici.",
+         "hy": "Մեկը, որ գիրքը կարդացել է։ Տեսաբանի բաժինը՝ ձեզ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Extra bread for the footnotes.",
+         "it": "Pane in più per le note.",
+         "hy": "Ծանոթագրությունների համար՝ հավելյալ հաց։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Soup, from Latin ‘suppa’, bread soaked in broth—",
+         "it": "Zuppa, dal latino ‘suppa’, pane inzuppato nel brodo—",
+         "hy": "Ապուր, լատիներեն suppa-ից՝ արգանակում թրջած հաց—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Etymology gets cold. So does soup. Eat.",
+         "it": "L’etimologia si fredda. Anche la zuppa. Mangiate.",
+         "hy": "Ստուգաբանությունը սառչում է։ Ապուրն էլ։ Կերեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? First time we’ve sat down all week.",
+         "it": "Sinceramente? È la prima volta che ci sediamo in tutta la settimana.",
+         "hy": "Անկեղծ ասա՞ծ։ Ամբողջ շաբաթում առաջին անգամ ենք նստում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then stay. That’s the whole work. Sitting down.",
+         "it": "Allora restate. È tutta l’opera: sedersi.",
+         "hy": "Ուրեմն մնացեք։ Ամբողջ գործը դա է՝ նստելը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our blocks wait in the moulds. Now we wait too.",
+         "it": "I blocchi aspettano negli stampi. Ora aspettiamo anche noi.",
+         "hy": "Մեր բլոկները կաղապարներում են սպասում։ Հիմա մենք էլ ենք սպասում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We’re not hungry, really.",
+         "it": "Non abbiamo fame, davvero.",
+         "hy": "Իսկապես սոված չենք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody is hungry until the bowl arrives. Bowl.",
+         "it": "Nessuno ha fame finché non arriva la ciotola. Ciotola.",
+         "hy": "Ոչ ոք սոված չէ, մինչև ամանը գա։ Աման։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The guest list",
+      "it": "La lista ospiti",
+      "hy": "Հյուրերի ցուցակը"
+     },
+     "them": {
+      "en": "Last night: musicians, filmmakers, a table of strangers. Who are you bringing?",
+      "it": "Ieri sera: musicisti, registi, una tavolata di sconosciuti. Voi chi portate?",
+      "hy": "Երեկ՝ երաժիշտներ, կինոգործիչներ, մի սեղան անծանոթներ։ Դուք ո՞ւմ եք բերում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Anyone you seat us next to. Your seating is famous.",
+         "it": "Chiunque ci mettiate accanto. I vostri posti a tavola sono famosi.",
+         "hy": "Ում կողքին էլ նստեցնեք։ Ձեր նստեցնելը հայտնի է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Famous! We do spend all afternoon on it.",
+         "it": "Famosi! In effetti ci lavoriamo tutto il pomeriggio.",
+         "hy": "Հայտնի՜։ Իրոք, ամբողջ ցերեկը դրա վրա ենք անցկացնում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It shows. No two elbows touch.",
+         "it": "Si vede. Nessun gomito si tocca.",
+         "hy": "Երևում է։ Ոչ մի արմունկ չի դիպչում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We’ll bring anyone famous we can find.",
+         "it": "Porteremo qualunque famoso troviamo.",
+         "hy": "Ինչ հայտնի մարդ գտնենք, կբերենք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Famous is not a dish. Bring someone hungry.",
+         "it": "Famoso non è una portata. Portate qualcuno con appetito.",
+         "hy": "Հայտնին ուտեստ չէ։ Սոված մեկին բերեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "An untitled work with a guest list. Is the list titled?",
+         "it": "Un’opera senza titolo con la lista ospiti. La lista ha un titolo?",
+         "hy": "Անվերնագիր գործ՝ հյուրերի ցուցակով։ Ցուցակն ունի՞ վերնագիր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The list is untitled too. We write it in pencil.",
+         "it": "Anche la lista è senza titolo. La scriviamo a matita.",
+         "hy": "Ցուցակն էլ է անվերնագիր։ Մատիտով ենք գրում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Pencil. Very temporary. Like the tent.",
+         "it": "A matita. Molto provvisorio. Come la tenda.",
+         "hy": "Մատիտով։ Շատ ժամանակավոր։ Վրանի պես։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We’d bring our curator, but they only eat press releases.",
+         "it": "Porteremmo chi ci cura, ma mangia solo comunicati stampa.",
+         "hy": "Մեր համադրողին կբերեինք, բայց միայն մամլո հաղորդագրություններ է ուտում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Bring them. We’ll seat them far from you. Kindly.",
+         "it": "Portatelo. Lo mettiamo lontano da voi. Con gentilezza.",
+         "hy": "Բերեք։ Ձեզնից հեռու կնստեցնենք։ Սիրով։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice brought the fork to Europe. You brought back the long table.",
+         "it": "Venezia ha portato la forchetta in Europa. Voi le avete ridato la tavolata.",
+         "hy": "Վենետիկը Եվրոպային պատառաքաղ տվեց։ Դուք երկար սեղանը վերադարձրիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The fork! Put it on the list. Guest of honour.",
+         "it": "La forchetta! In lista. Ospite d’onore.",
+         "hy": "Պատառաքա՜ղը։ Ցուցակում գրեք։ Պատվավոր հյուր է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Seat it next to the spoon.",
+         "it": "Mettetela accanto al cucchiaio.",
+         "hy": "Գդալի կողքին նստեցրեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "A guest list is a curated archive of absence—",
+         "it": "Una lista ospiti è un archivio curato dell’assenza—",
+         "hy": "Հյուրերի ցուցակը բացակայության համադրված արխիվ է—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Absence? Nobody is absent. They’re late. Pass the bread.",
+         "it": "Assenza? Nessuno è assente. È in ritardo. Passate il pane.",
+         "hy": "Բացակայությո՞ւն։ Ոչ ոք բացակա չէ։ Ուշանում են։ Հացը փոխանցեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We’d bring the students. They’ve eaten nothing but plaster dust.",
+         "it": "Porteremmo gli studenti. Hanno mangiato solo polvere di gesso.",
+         "hy": "Ուսանողներին կբերեինք։ Գիպսի փոշուց բացի ոչինչ չեն կերել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Students! Head of the table. That’s a rule. A new one.",
+         "it": "Studenti! A capotavola. È una regola. Nuova.",
+         "hy": "Ուսանողնե՜ր։ Սեղանի գլխին։ Կանոն է։ Նոր կանոն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, we don’t know anyone.",
+         "it": "Sinceramente, non conosciamo nessuno.",
+         "hy": "Անկեղծ ասած՝ ոչ ոքի չենք ճանաչում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody? Then you’re the strangers. End of the table.",
+         "it": "Nessuno? Allora gli sconosciuti siete voi. In fondo al tavolo.",
+         "hy": "Ոչ ո՞ք։ Ուրեմն անծանոթները դուք եք։ Սեղանի ծայրին։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Untitled",
+      "it": "Senza titolo",
+      "hy": "Անվերնագիր"
+     },
+     "them": {
+      "en": "Our title is ‘untitled’. Then, in brackets, we call you remarkable.",
+      "it": "Il titolo è «untitled». Poi, tra parentesi, vi chiamiamo notevoli.",
+      "hy": "Մեր վերնագիրն «անվերնագիր» է։ Հետո, փակագծում, ձեզ ուշագրավ ենք կոչում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Kindest wall text in Venice. We felt remarkable all day.",
+         "it": "Il pannello più gentile di Venezia. Ci siamo sentiti notevoli tutto il giorno.",
+         "hy": "Վենետիկի ամենաբարի պատի տեքստը։ Ամբողջ օրը մեզ ուշագրավ զգացինք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "You are! It’s in brackets. Brackets are binding.",
+         "it": "Lo siete! È tra parentesi. Le parentesi sono vincolanti.",
+         "hy": "Ուշագրավ եք։ Փակագծում է գրված։ Փակագծերը պարտադիր են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We’ll frame the brackets.",
+         "it": "Incorniceremo le parentesi.",
+         "hy": "Փակագծերը շրջանակի մեջ կդնենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What a title. Er, non-title. Lovely… brackets.",
+         "it": "Che titolo. Cioè, non-titolo. Belle… parentesi.",
+         "hy": "Ի՜նչ վերնագիր։ Այսինքն՝ ոչ-վերնագիր։ Սիրուն… փակագծեր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Don’t praise the brackets. Praise the people inside.",
+         "it": "Non lodate le parentesi. Lodate chi c’è dentro.",
+         "hy": "Փակագծերը մի՛ գովեք։ Ներսի մարդկանց գովեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "If everyone’s remarkable, who gets remarked on?",
+         "it": "Se tutti sono notevoli, chi si nota?",
+         "hy": "Եթե բոլորն են ուշագրավ, ո՞ւմ վրա է ուշադրությունը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody. Everyone sits down and eats. Untitled.",
+         "it": "Nessuno. Tutti si siedono e mangiano. Senza titolo.",
+         "hy": "Ոչ ոքի։ Բոլորը նստում են ու ուտում։ Անվերնագիր։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Untitled soup.",
+         "it": "Zuppa senza titolo.",
+         "hy": "Անվերնագիր ապուր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Untitled. So the wall text team had the week off?",
+         "it": "Senza titolo. Chi scrive i pannelli era in ferie?",
+         "hy": "Անվերնագիր։ Պատի տեքստ գրողներն արձակուրդո՞ւմ էին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They wrote the brackets. Brackets are hard. Be nice.",
+         "it": "Hanno scritto le parentesi. Le parentesi sono difficili. Siate gentili.",
+         "hy": "Փակագծերն են գրել։ Փակագծերը դժվար են։ Բարի՛ եղեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Untitled: the most popular title in modern art. You gave it guests.",
+         "it": "«Senza titolo»: il titolo più diffuso dell’arte moderna. Voi gli avete dato ospiti.",
+         "hy": "«Անվերնագիր»՝ ժամանակակից արվեստի ամենատարածված վերնագիրը։ Դուք նրան հյուրեր տվիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Exactly! Untitled, but never alone. Write that down.",
+         "it": "Esatto! Senza titolo, ma mai solo. Scrivetelo.",
+         "hy": "Հենց այդպես։ Անվերնագիր, բայց երբեք մենակ։ Գրեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "On a napkin.",
+         "it": "Su un tovagliolo.",
+         "hy": "Անձեռոցիկի վրա։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The bracket, typographically, is a parenthetical embrace—",
+         "it": "La parentesi, tipograficamente, è un abbraccio incidentale—",
+         "hy": "Փակագիծը, տպագրական առումով, միջանկյալ գրկախառնություն է—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "An embrace? Wonderful. Now embrace this bowl.",
+         "it": "Un abbraccio? Bene. Ora abbracciate questa ciotola.",
+         "hy": "Գրկախառնությո՞ւն։ Հրաշալի է։ Հիմա այս ամանը գրկեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We never know what to call our blocks. Untitled helps.",
+         "it": "Non sappiamo mai come chiamare i blocchi. «Senza titolo» aiuta.",
+         "hy": "Երբեք չգիտենք՝ մեր բլոկներին ինչ անվանենք։ «Անվերնագիրն» օգնում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Call them nothing. Call the students remarkable. Done.",
+         "it": "Non chiamateli niente. Chiamate notevoli gli studenti. Fatto.",
+         "hy": "Ոչինչ մի՛ կոչեք։ Ուսանողներին ուշագրավ կոչեք։ Վերջ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Done. In brackets.",
+         "it": "Fatto. Tra parentesi.",
+         "hy": "Վերջ։ Փակագծում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, we’d want a title. Something to google.",
+         "it": "Sinceramente, vorremmo un titolo. Qualcosa da cercare.",
+         "hy": "Անկեղծ ասած՝ վերնագիր կուզեինք։ Մի բան, որ որոնենք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Google doesn’t eat. We don’t cook for Google.",
+         "it": "Google non mangia. Per Google non cuciniamo.",
+         "hy": "Google-ը չի ուտում։ Google-ի համար չենք եփում։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come Thursday. Long table. You sit at the front. That’s a rule.",
+     "it": "Venite giovedì. Tavolata. Voi davanti. È la regola.",
+     "hy": "Հինգշաբթի եկեք։ Երկար սեղան։ Դուք՝ առջևում։ Կանոն է։"
+    },
+    "room": {
+     "en": "Fine, the crowd is yours. Feed them, at least.",
+     "it": "Va bene, il pubblico è vostro. Almeno sfamatelo.",
+     "hy": "Լավ, հանդիսատեսը ձերն է։ Գոնե կերակրեք։"
+    },
+    "friends": {
+     "en": "You lost. But you finished the soup. That counts more.",
+     "it": "Avete perso. Ma avete finito la zuppa. Conta di più.",
+     "hy": "Պարտվեցիք։ Բայց ապուրը վերջացրիք։ Դա ավելի կարևոր է։"
+    },
+    "cold": {
+     "en": "There’s soup for everyone. Almost everyone.",
+     "it": "C’è zuppa per tutti. Quasi tutti.",
+     "hy": "Ապուր բոլորի համար կա։ Գրեթե բոլորի։"
+    },
+    "lost": {
+     "en": "The soup wins. The soup always wins. Seconds?",
+     "it": "Vince la zuppa. Vince sempre. Bis?",
+     "hy": "Ապուրը հաղթեց։ Ապուրը միշտ է հաղթում։ Էլի՞։"
+    },
+    "draw": {
+     "en": "A draw. Like a shared plate: nobody’s, everybody’s.",
+     "it": "Pareggio. Come un piatto in comune: di nessuno, di tutti.",
+     "hy": "Ոչ-ոքի։ Ընդհանուր ափսեի պես՝ ոչ մեկինը, բոլորինը։"
+    }
+   }
+  },
+  {
+   "id": "jerrycan",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Armenia! Lean your Cross on the jerrycan. It doesn’t mind.",
+      "it": "Armenia! Appoggiate la Croce alla tanica. Non le dà fastidio.",
+      "hy": "Հայաստա՛ն։ Խաչը հենեք կանիստրին։ Դեմ չէ։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Is it strong enough?",
+      "it": "Regge?",
+      "hy": "Կդիմանա՞։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "It’s hollow. Hollow things are very understanding.",
+      "it": "È vuota. Le cose vuote sono molto comprensive.",
+      "hy": "Դատարկ է։ Դատարկ բաները շատ ըմբռնող են։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The jerrycan",
+      "it": "La tanica",
+      "hy": "Կանիստրը"
+     },
+     "them": {
+      "en": "A water jerrycan the size of a building. Hollow. Light as a thought.",
+      "it": "Una tanica d’acqua grande come un palazzo. Vuota. Leggera come un pensiero.",
+      "hy": "Ջրի կանիստր՝ շենքի չափ։ Դատարկ։ Մտքի պես թեթև։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only building in the Giardini we could lift.",
+         "it": "L’unico edificio dei Giardini che potremmo sollevare.",
+         "hy": "Ջարդինիի միակ շենքը, որ կկարողանայինք բարձրացնել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Please don’t. But thank you. It’s flattered.",
+         "it": "Per favore no. Ma grazie. È lusingata.",
+         "hy": "Խնդրում ենք՝ մի՛ բարձրացրեք։ Բայց շնորհակալություն։ Շոյված է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We carry things for a living.",
+         "it": "Portare cose è il nostro mestiere.",
+         "hy": "Մեր գործը բաներ տանելն է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What a gorgeous… canister.",
+         "it": "Che splendido… bidone.",
+         "hy": "Ինչ գեղեցիկ… տարա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Canister? It’s a jerrycan. At architectural scale.",
+         "it": "Bidone? È una tanica. In scala architettonica.",
+         "hy": "Տարա՞։ Կանիստր է։ Ճարտարապետական մասշտաբով։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A giant water can, in the one city with too much water.",
+         "it": "Una tanica gigante, nell’unica città con troppa acqua.",
+         "hy": "Հսկա ջրի կանիստր՝ միակ քաղաքում, որտեղ ջուրն ավելորդ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ha! Acqua alta? We’re ready. It floats, probably.",
+         "it": "Ha! Acqua alta? Siamo pronti. Galleggia, forse.",
+         "hy": "Հա՜։ Մակընթացությո՞ւն։ Պատրաստ ենք։ Երևի լողում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The Giardini’s lifeboat.",
+         "it": "La scialuppa dei Giardini.",
+         "hy": "Ջարդինիի փրկարար նավակը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Hollow. So, like most pavilions.",
+         "it": "Vuota. Come quasi tutti i padiglioni.",
+         "hy": "Դատարկ։ Ինչպես տաղավարների մեծ մասը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Hollow on purpose. The others are hollow by accident.",
+         "it": "Vuota apposta. Gli altri lo sono per caso.",
+         "hy": "Դիտմամբ դատարկ։ Մյուսները պատահաբար են դատարկ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice drank rain from a well in every campo. You built the bucket.",
+         "it": "Venezia beveva pioggia dai pozzi di ogni campo. Voi avete fatto il secchio.",
+         "hy": "Վենետիկը խմում էր անձրևաջուր՝ ամեն հրապարակի ջրհորից։ Դուք դույլը կառուցեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The wells! Ooh. A gathering around water. That’s us.",
+         "it": "I pozzi! Ooh. Un raduno attorno all’acqua. Siamo noi.",
+         "hy": "Ջրհորնե՜րը։ Օ՜։ Հավաք ջրի շուրջ։ Մենք ենք դա։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Bring the soup to the well.",
+         "it": "Portate la zuppa al pozzo.",
+         "hy": "Ապուրը ջրհորի մոտ բերեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Oldenburg made giant objects too. A clothespin, a—",
+         "it": "Anche Oldenburg faceva oggetti giganti. Una molletta, un—",
+         "hy": "Օլդենբուրգն էլ էր հսկա իրեր անում։ Լվացքի ամրակ, մի—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Was his hollow? Did anyone eat beside it? Exactly.",
+         "it": "La sua era vuota? Qualcuno ci mangiava accanto? Appunto.",
+         "hy": "Նրանը դատարկ է՞ր։ Կողքին որևէ մեկը ճաշո՞ւմ էր։ Ահա։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We make solid blocks. Hollow takes nerve.",
+         "it": "Noi facciamo blocchi pieni. Per il vuoto ci vuole coraggio.",
+         "hy": "Մենք լեցուն բլոկներ ենք անում։ Դատարկի համար սիրտ է պետք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nerve, and good resin. Your blocks look honest, though.",
+         "it": "Coraggio, e buona resina. Ma i vostri blocchi sono onesti.",
+         "hy": "Սիրտ ու լավ խեժ։ Բայց ձեր բլոկներն ազնիվ տեսք ունեն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Solid all the way through.",
+         "it": "Pieni fino in fondo.",
+         "hy": "Մինչև վերջ լեցուն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, what’s inside?",
+         "it": "Sinceramente, cosa c’è dentro?",
+         "hy": "Անկեղծ ասած՝ ներսում ի՞նչ կա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nothing. That’s the inside. Please don’t knock.",
+         "it": "Niente. È quello, il dentro. Non bussate, per favore.",
+         "hy": "Ոչինչ։ Դա է ներսը։ Խնդրում ենք, մի՛ թակեք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Objects",
+      "it": "Gli oggetti",
+      "hy": "Իրերը"
+     },
+     "them": {
+      "en": "Objects, honestly, we shrug at. People matter. Do your blocks feed anyone?",
+      "it": "Agli oggetti alziamo le spalle. Contano le persone. I vostri blocchi sfamano qualcuno?",
+      "hy": "Իրերի առաջ ուսներս ենք թոթվում։ Մարդիկ են կարևոր։ Ձեր բլոկները որևէ մեկին կերակրո՞ւմ են։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "You shrug so well. Your shrug’s the best object here.",
+         "it": "Alzate le spalle benissimo. È l’oggetto migliore qui.",
+         "hy": "Այնքան լավ եք ուսերը թոթվում։ Այստեղի լավագույն իրը ձեր թոթվումն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A shrug as an object! We’ll put it in the programme.",
+         "it": "Un’alzata di spalle come oggetto! La mettiamo in programma.",
+         "hy": "Թոթվումը՝ որպես իր։ Ծրագրում կդնենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Untitled shrug.",
+         "it": "Alzata senza titolo.",
+         "hy": "Անվերնագիր թոթվում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "People matter. Especially people with a jerrycan.",
+         "it": "Contano le persone. Soprattutto quelle con una tanica.",
+         "hy": "Մարդիկ են կարևոր։ Հատկապես՝ կանիստր ունեցողները։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That sounded nice and wasn’t. We noticed. Bread?",
+         "it": "Sembrava gentile e non lo era. Ce ne siamo accorti. Pane?",
+         "hy": "Բարի հնչեց, բայց բարի չէր։ Նկատեցինք։ Հա՞ց։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "You shrug at objects, beside the biggest object in the Giardini.",
+         "it": "Snobbate gli oggetti, accanto al più grande dei Giardini.",
+         "hy": "Իրերի առաջ ուսներդ եք թոթվում՝ Ջարդինիի ամենամեծ իրի կողքին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It’s hollow! Hollow barely counts. Ask anyone.",
+         "it": "È vuoto! Il vuoto conta poco. Chiedete in giro.",
+         "hy": "Դատարկ է։ Դատարկը համարյա չի հաշվվում։ Ում ուզեք՝ հարցրեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We asked the jerrycan. It shrugged.",
+         "it": "Abbiamo chiesto alla tanica. Ha alzato le spalle.",
+         "hy": "Կանիստրին հարցրինք։ Ուսերը թոթվեց։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Our blocks don’t need feeding. Low maintenance. Unlike guests.",
+         "it": "I nostri blocchi non vanno nutriti. Poca manutenzione. Non come gli ospiti.",
+         "hy": "Մեր բլոկներին կերակրել պետք չէ։ Քիչ խնամք։ Ոչ հյուրերի պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Guests are the maintenance. That’s the art. Sit, guests.",
+         "it": "Gli ospiti sono la manutenzione. È l’arte. Sedete, ospiti.",
+         "hy": "Հյուրերն են խնամքը։ Դա է արվեստը։ Նստե՛ք, հյուրեր։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Beuys: everyone is an artist. You: everyone is remarkable. A promotion.",
+         "it": "Beuys: ognuno è un artista. Voi: ognuno è notevole. Una promozione.",
+         "hy": "Բոյս՝ ամեն մարդ արվեստագետ է։ Դուք՝ ամեն մարդ ուշագրավ է։ Առաջխաղացում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Promoted! Everyone up a level. And a bowl each.",
+         "it": "Promossi! Tutti su di un livello. E una ciotola a testa.",
+         "hy": "Առաջխաղացո՜ւմ։ Բոլորը մի աստիճան վեր։ Ու մեկական աման։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Even the critics?",
+         "it": "Anche i critici?",
+         "hy": "Նույնիսկ քննադատնե՞րը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The object is merely a pretext for the encounter, as the theory—",
+         "it": "L’oggetto è solo un pretesto per l’incontro, come dice la teoria—",
+         "hy": "Իրը ընդամենը հանդիպման պատրվակ է, ինչպես տեսությունն է ասում—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The theory can wait. The encounter is now. Bowl.",
+         "it": "La teoria aspetta. L’incontro è adesso. Ciotola.",
+         "hy": "Տեսությունը կսպասի։ Հանդիպումը հիմա է։ Աման։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Ours feed the walk. People stop, then help carry.",
+         "it": "I nostri nutrono la passeggiata. La gente si ferma, poi aiuta a portare.",
+         "hy": "Մերոնք զբոսանքն են կերակրում։ Մարդիկ կանգնում են, հետո օգնում տանել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Carrying together! That’s a gathering. A heavy one.",
+         "it": "Portare insieme! È un raduno. Pesante.",
+         "hy": "Միասին տանե՜լ։ Դա հավաք է։ Ծանր հավաք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Lighter with soup.",
+         "it": "Più leggero con la zuppa.",
+         "hy": "Ապուրով՝ ավելի թեթև։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, we like objects. We make them all day.",
+         "it": "Sinceramente, a noi gli oggetti piacciono. Li facciamo tutto il giorno.",
+         "hy": "Անկեղծ ասած՝ իրեր սիրում ենք։ Ամբողջ օրը սարքում ենք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "All day, alone with objects? That’s what worries us.",
+         "it": "Tutto il giorno, soli con gli oggetti? È questo che ci preoccupa.",
+         "hy": "Ամբողջ օրը՝ մենակ իրերի հե՞տ։ Հենց դա է մեզ անհանգստացնում։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The lattice",
+      "it": "Il traforo",
+      "hy": "Ցանցանախշը"
+     },
+     "them": {
+      "en": "The light comes through the lattice in pieces. Everyone gets some.",
+      "it": "La luce passa dal traforo a pezzetti. Ce n’è per tutti.",
+      "hy": "Լույսը ցանցանախշից կտոր-կտոր է անցնում։ Բոլորին էլ բաժին է հասնում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Even the light comes in portions here. Generous tent.",
+         "it": "Qui anche la luce si serve a porzioni. Tenda generosa.",
+         "hy": "Այստեղ լույսն էլ է բաժիններով։ Առատաձեռն վրան է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Portions! Yes. Nobody leaves without their piece.",
+         "it": "Porzioni! Sì. Nessuno va via senza il suo pezzo.",
+         "hy": "Բաժիննե՜ր։ Այո։ Ոչ ոք առանց իր կտորի չի գնում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We’ll take ours to go.",
+         "it": "Il nostro lo prendiamo da asporto.",
+         "hy": "Մերը հետներս կտանենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Pretty holes. Very… airy.",
+         "it": "Bei buchi. Molto… ariosi.",
+         "hy": "Սիրուն անցքեր։ Շատ… օդային։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They’re not holes. It’s a pattern that lets air in.",
+         "it": "Non sono buchi. È un disegno che fa entrare l’aria.",
+         "hy": "Անցքեր չեն։ Նախշ է, որ օդ է ներս թողնում։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Light in pieces. Our Wi-Fi works the same way.",
+         "it": "Luce a pezzetti. Anche il nostro wi-fi funziona così.",
+         "hy": "Կտոր-կտոր լույս։ Մեր Wi-Fi-ն էլ է այդպես աշխատում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ha! Bring your Wi-Fi to dinner. We’ll fix it.",
+         "it": "Ha! Portate il wi-fi a cena. Lo sistemiamo.",
+         "hy": "Հա՜։ Ձեր Wi-Fi-ն ընթրիքի բերեք։ Կուղղենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It won’t come. It never connects.",
+         "it": "Non verrà. Non si connette mai.",
+         "hy": "Չի գա։ Երբեք չի միանում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "A tent with holes. Hope it doesn’t rain.",
+         "it": "Una tenda coi buchi. Speriamo non piova.",
+         "hy": "Անցքերով վրան։ Հուսանք՝ անձրև չի գա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "If it rains, we move the soup. We’re very flexible.",
+         "it": "Se piove spostiamo la zuppa. Siamo flessibilissimi.",
+         "hy": "Անձրև գա՝ ապուրը կտեղափոխենք։ Շատ ճկուն ենք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The Ca’ d’Oro made lace out of stone. You made it out of tent.",
+         "it": "La Ca’ d’Oro ha fatto pizzo di pietra. Voi di tenda.",
+         "hy": "Կա դ’Օրոն քարից ժանյակ արեց։ Դուք՝ վրանից։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Lace you can fold! Venice will be jealous.",
+         "it": "Pizzo pieghevole! Venezia sarà gelosa.",
+         "hy": "Ծալվող ժանյակ։ Վենետիկը կնախանձի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Fitting. Here a lattice shutter is called a ‘gelosia’. Jealousy.",
+         "it": "Giusto: qui la persiana a grata si chiama proprio gelosia.",
+         "hy": "Տեղին է։ Այստեղ վանդակավոր փեղկը «ջելոզիա» է կոչվում՝ խանդ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "In pattern theory, a lattice is a grid that learned to dance—",
+         "it": "Per la teoria, un traforo è una griglia che ha imparato a ballare—",
+         "hy": "Ըստ տեսության՝ ցանցանախշը պարել սովորած ցանց է—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Dancing is Thursday. Tonight is soup. Keep up.",
+         "it": "Si balla giovedì. Stasera zuppa. Stateci dietro.",
+         "hy": "Պարը հինգշաբթի է։ Այսօր ապուր է։ Հետ մի՛ մնացեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We stood in the shade for ten minutes. Best ten of the day.",
+         "it": "Dieci minuti all’ombra. I migliori della giornata.",
+         "hy": "Տասը րոպե ստվերում կանգնեցինք։ Օրվա լավագույն տասը րոպեն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ten minutes is just the door. Stay an hour.",
+         "it": "Dieci minuti sono solo la porta. Restate un’ora.",
+         "hy": "Տասը րոպեն պարզապես դուռն է։ Մի ժամ մնացեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The blocks won’t carry themselves.",
+         "it": "I blocchi non si portano da soli.",
+         "hy": "Բլոկներն իրենք իրենց չեն տանի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, it’s a bit dark in here.",
+         "it": "Sinceramente, qui è un po’ buio.",
+         "hy": "Անկեղծ ասած՝ այստեղ մի քիչ մութ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Dark is cosy. Cosy is the brief. Sit closer.",
+         "it": "Il buio è intimo. L’intimità è il programma. Avvicinatevi.",
+         "hy": "Մութը հարմարավետ է։ Հարմարավետությունն է առաջադրանքը։ Մոտ նստեք։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back. Lean the Cross on the jerrycan. They’ll get on.",
+     "it": "Tornate. Appoggiate la Croce alla tanica. Andranno d’accordo.",
+     "hy": "Նորից եկեք։ Խաչը կանիստրին հենեք։ Կընկերանան։"
+    },
+    "room": {
+     "en": "The crowd is yours. The jerrycan doesn’t mind. Hollow, see.",
+     "it": "Il pubblico è vostro. Alla tanica non importa. È vuota.",
+     "hy": "Հանդիսատեսը ձերն է։ Կանիստրը դեմ չէ։ Դատարկ է, տեսնո՞ւմ եք։"
+    },
+    "friends": {
+     "en": "You lost. But you were nice to the jerrycan. Friends.",
+     "it": "Avete perso. Ma siete stati gentili con la tanica. Amici.",
+     "hy": "Պարտվեցիք։ Բայց կանիստրի հետ բարի էիք։ Ընկերներ ենք։"
+    },
+    "cold": {
+     "en": "Objects, we shrug at. Now we’re shrugging at you.",
+     "it": "Agli oggetti alziamo le spalle. Ora anche a voi.",
+     "hy": "Իրերի առաջ ուսներս ենք թոթվում։ Հիմա՝ նաև ձեր առաջ։"
+    },
+    "lost": {
+     "en": "Hollow beats solid. Lighter, see? Easier to win.",
+     "it": "Il vuoto batte il pieno. È più leggero. Vince prima.",
+     "hy": "Դատարկը հաղթում է լեցունին։ Ավելի թեթև է, տեսնո՞ւմ եք։"
+    },
+    "draw": {
+     "en": "A draw. Hollow and solid. Nice pair. Sit together.",
+     "it": "Pareggio. Vuoto e pieno. Bella coppia. Sedete vicini.",
+     "hy": "Ոչ-ոքի։ Դատարկն ու լեցունը։ Լավ զույգ են։ Միասին նստեք։"
+    }
+   }
+  },
+  {
+   "id": "tent",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Armenia! Welcome to our tent. The building comes later.",
+      "it": "Armenia! Benvenuti nella tenda. L’edificio arriva dopo.",
+      "hy": "Հայաստա՛ն։ Բարի գալուստ մեր վրան։ Շենքը հետո կգա։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Ours is an old Navy shed. It came first.",
+      "it": "Il nostro è un vecchio capannone della Marina. È arrivato prima.",
+      "hy": "Մերը նավատորմի հին պահեստ է։ Նա շատ վաղուց է եկել։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Then you know. A good room is mostly who’s inside.",
+      "it": "Allora lo sapete. Una bella stanza è soprattutto chi c’è dentro.",
+      "hy": "Ուրեմն գիտեք։ Լավ սենյակը հիմնականում ներսում եղողներն են։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The tent",
+      "it": "La tenda",
+      "hy": "Վրանը"
+     },
+     "them": {
+      "en": "Our tent stands where the permanent pavilion will rise. Coming soon.",
+      "it": "La tenda sta dove sorgerà il padiglione permanente. Prossimamente.",
+      "hy": "Վրանը կանգնած է այնտեղ, ուր մշտական տաղավարը կբարձրանա։ Շուտով։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best placeholder in Venice. Few buildings look this good.",
+         "it": "Il miglior segnaposto di Venezia. Pochi edifici sono così belli.",
+         "hy": "Վենետիկի լավագույն տեղապահը։ Քիչ շենքեր են այսքան գեղեցիկ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Placeholder! We love that. A place that holds.",
+         "it": "Segnaposto! Ci piace. Un posto che tiene.",
+         "hy": "Տեղապա՜հ։ Սիրում ենք։ Տեղ, որ պահում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Holds a lot of soup.",
+         "it": "Tiene un sacco di zuppa.",
+         "hy": "Շատ ապուր է պահում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Such a lovely… gazebo.",
+         "it": "Che bel… gazebo.",
+         "hy": "Ինչ սիրուն… կրպակ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Gazebo? It’s a pavilion. A tent-shaped pavilion.",
+         "it": "Gazebo? È un padiglione. A forma di tenda.",
+         "hy": "Կրպա՞կ։ Տաղավար է։ Վրանաձև տաղավար։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A pavilion that’s still loading. We know the spinning wheel.",
+         "it": "Un padiglione ancora in caricamento. Conosciamo la rotellina.",
+         "hy": "Դեռ բեռնվող տաղավար։ Պտտվող անիվը մեզ ծանոթ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Loading, yes! Meanwhile, snacks. Every good wait has snacks.",
+         "it": "Caricamento, sì! Intanto, snack. Ogni bella attesa ha gli snack.",
+         "hy": "Բեռնվում է, այո։ Մինչ այդ՝ խորտիկներ։ Ամեն լավ սպասում խորտիկ ունի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours has plaster dust.",
+         "it": "La nostra ha la polvere di gesso.",
+         "hy": "Մերինը գիպսի փոշի ունի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "A tent in the Giardini. Did you lose the keys?",
+         "it": "Una tenda ai Giardini. Avete perso le chiavi?",
+         "hy": "Վրան Ջարդինիում։ Բանալիները կորցրե՞լ եք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Tents don’t need keys. Everyone just comes in. Like you.",
+         "it": "Le tende non hanno chiavi. Si entra e basta. Come voi.",
+         "hy": "Վրանը բանալի չունի։ Բոլորը պարզապես ներս են մտնում։ Ձեզ պես։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "‘Pavilion’ comes from ‘papilio’: butterfly, then tent. You went back to the source.",
+         "it": "«Padiglione» viene da «papilio»: farfalla, poi tenda. Siete tornati all’origine.",
+         "hy": "«Պավիլիոն» բառը գալիս է «papilio»-ից՝ թիթեռ, հետո՝ վրան։ Դուք վերադարձաք ակունքին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A butterfly! Then the building is the… caterpillar? No. Wait.",
+         "it": "Una farfalla! Allora l’edificio è il… bruco? No. Aspettate.",
+         "hy": "Թիթե՜ռ։ Ուրեմն շենքը… թրթո՞ւրն է։ Չէ։ Սպասեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The tent is the butterfly. Enjoy it now.",
+         "it": "La farfalla è la tenda. Godetevela ora.",
+         "hy": "Թիթեռը վրանն է։ Հիմա վայելեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Architecture, after Semper, begins with the textile—",
+         "it": "L’architettura, secondo Semper, nasce dal tessuto—",
+         "hy": "Ըստ Զեմպերի՝ ճարտարապետությունը սկսվում է գործվածքից—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Semper can sit at the end. Next to the bread.",
+         "it": "Semper si siede in fondo. Vicino al pane.",
+         "hy": "Զեմպերը թող ծայրին նստի։ Հացի կողքին։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Our studio is borrowed too. A borrowed room, you look after.",
+         "it": "Anche il nostro studio è in prestito. Una stanza in prestito si cura.",
+         "hy": "Մեր արվեստանոցն էլ է փոխառված։ Փոխառված սենյակին խնամում ես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes. Exactly. You look after it, and everyone in it.",
+         "it": "Sì. Esatto. La curi, e curi chi c’è dentro.",
+         "hy": "Այո։ Հենց այդպես։ Խնամում ես իրեն ու ներսում եղողներին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, we’d rather see the real building.",
+         "it": "Sinceramente, preferiremmo vedere l’edificio vero.",
+         "hy": "Անկեղծ ասած՝ իսկական շենքը կնախընտրեինք տեսնել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "This IS real. The building’s just shy. Come back later.",
+         "it": "Questo È vero. L’edificio è timido. Tornate più avanti.",
+         "hy": "Սա ՀԵՆՑ իսկականն է։ Շենքը պարզապես ամաչկոտ է։ Հետո եկեք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The concerts",
+      "it": "I concerti",
+      "hy": "Համերգները"
+     },
+     "them": {
+      "en": "Tonight, an improvised concert, built from field recordings of the coast.",
+      "it": "Stasera un concerto improvvisato, costruito da registrazioni della costa.",
+      "hy": "Այսօր՝ իմպրովիզացված համերգ՝ ծովափի դաշտային ձայնագրություններից։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Improvised and perfectly timed. That’s the hardest kind.",
+         "it": "Improvvisato e perfettamente a tempo. Il più difficile.",
+         "hy": "Իմպրովիզացված ու կատարյալ ժամանակին։ Ամենադժվարն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Thank you! The timing is: whenever the soup’s ready.",
+         "it": "Grazie! Il tempo è: quando è pronta la zuppa.",
+         "hy": "Շնորհակալությո՜ւն։ Ժամանակը՝ երբ ապուրը պատրաստ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Best conductor in the Giardini.",
+         "it": "Il miglior direttore dei Giardini.",
+         "hy": "Ջարդինիի լավագույն դիրիժորը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We love music. Any music. Even this.",
+         "it": "Amiamo la musica. Qualsiasi. Anche questa.",
+         "hy": "Երաժշտություն սիրում ենք։ Ցանկացած։ Նույնիսկ սա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "‘Even this.’ We heard that. So did the microphones.",
+         "it": "«Anche questa». L’abbiamo sentito. Anche i microfoni.",
+         "hy": "«Նույնիսկ սա»։ Լսեցինք։ Խոսափողներն էլ լսեցին։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Field recordings of the coast. In Venice we just open a window.",
+         "it": "Registrazioni della costa. A Venezia basta aprire la finestra.",
+         "hy": "Ծովափի ձայնագրություններ։ Վենետիկում պարզապես պատուհանն ենք բացում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "And in comes a vaporetto. We’d improvise with that.",
+         "it": "E arriva un vaporetto. Ci improvviseremmo sopra.",
+         "hy": "Ու վապորետտո է լսվում։ Դրա հետ էլ կիմպրովիզացնեինք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It plays on schedule. Mostly.",
+         "it": "Suona in orario. Quasi sempre.",
+         "hy": "Ժամանակացույցով է նվագում։ Հիմնականում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Improvised. So nobody rehearsed?",
+         "it": "Improvvisato. Quindi nessuno ha provato?",
+         "hy": "Իմպրովիզացված։ Ուրեմն ոչ ոք չի՞ փորձել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Years of rehearsing, to sound like no rehearsing. Sit.",
+         "it": "Anni di prove, per sembrare senza prove. Sedete.",
+         "hy": "Տարիների փորձ՝ որ առանց փորձի հնչի։ Նստեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice was printing music in 1501. You skipped the paper.",
+         "it": "Venezia stampava musica nel 1501. Voi avete saltato la carta.",
+         "hy": "Վենետիկը նոտաներ էր տպում դեռ 1501-ին։ Դուք թուղթը շրջանցեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No paper! Only ears. And maybe a napkin for notes.",
+         "it": "Niente carta! Solo orecchie. E un tovagliolo per gli appunti.",
+         "hy": "Ոչ մի թուղթ։ Միայն ականջներ։ Ու գուցե անձեռոցիկ՝ նշումների համար։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Napkin scores. Collectable.",
+         "it": "Partiture su tovagliolo. Da collezione.",
+         "hy": "Անձեռոցիկի պարտիտուրներ։ Կոլեկցիոներները կուզեն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Cage showed any sound is music, even a chair scraping—",
+         "it": "Cage ha mostrato che ogni suono è musica, anche una sedia che stride—",
+         "hy": "Քեյջը ցույց տվեց, որ ամեն ձայն երաժշտություն է, նույնիսկ աթոռի ճռռոցը—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then stop scraping the chair. Shh. It’s starting.",
+         "it": "Allora smettete di strisciare la sedia. Ssh. Comincia.",
+         "hy": "Ուրեմն դադարեք աթոռը ճռռացնել։ Սս՜ս։ Սկսվում է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We record our studio all day. It’s mostly buckets.",
+         "it": "Registriamo lo studio tutto il giorno. Sono soprattutto secchi.",
+         "hy": "Ամբողջ օրը մեր արվեստանոցն ենք ձայնագրում։ Հիմնականում դույլեր են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Buckets! Bring the files. A bucket is a small sea.",
+         "it": "Secchi! Portate i file. Un secchio è un piccolo mare.",
+         "hy": "Դույլե՜ր։ Ֆայլերը բերեք։ Դույլը փոքրիկ ծով է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "A very small sea.",
+         "it": "Un mare molto piccolo.",
+         "hy": "Շատ փոքրիկ ծով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly? It sounded like waves and a fridge.",
+         "it": "Sinceramente? Sembravano onde e un frigorifero.",
+         "hy": "Անկեղծ ասա՞ծ։ Ալիքների ու սառնարանի ձայն էր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The fridge is ours. The waves are the work. Shh.",
+         "it": "Il frigo è nostro. Le onde sono l’opera. Ssh.",
+         "hy": "Սառնարանը մերն է։ Ալիքներն են գործը։ Սս՜ս։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The film",
+      "it": "Il film",
+      "hy": "Ֆիլմը"
+     },
+     "them": {
+      "en": "In the film, a TV journalist loses her voice. Very relatable, by Thursday.",
+      "it": "Nel film una giornalista tv perde la voce. Il giovedì, la capiamo bene.",
+      "hy": "Ֆիլմում հեռուստալրագրողը կորցնում է ձայնը։ Հինգշաբթի օրը՝ շատ հասկանալի է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We lost ours on day two. You’ve kept yours beautifully.",
+         "it": "Noi l’abbiamo persa il secondo giorno. Voi la tenete benissimo.",
+         "hy": "Մենք մերը երկրորդ օրը կորցրինք։ Դուք ձերը հրաշալի եք պահել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Honey in the tea. A host’s secret. Take some.",
+         "it": "Miele nel tè. Segreto da padroni di casa. Prendetene.",
+         "hy": "Թեյի մեջ մեղր։ Տանտիրոջ գաղտնիք է։ Վերցրեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Untitled tea?",
+         "it": "Tè senza titolo?",
+         "hy": "Անվերնագիր թե՞յ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What a film. So… televisual.",
+         "it": "Che film. Così… televisivo.",
+         "hy": "Ինչ ֆիլմ։ Այնքան… հեռուստատեսային։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Televisual is the subject, not a compliment. Try again.",
+         "it": "Televisivo è il soggetto, non un complimento. Riprovate.",
+         "hy": "Հեռուստատեսայինը թեման է, ոչ թե հաճոյախոսություն։ Նորից փորձեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A journalist who can’t talk. Every press officer’s dream.",
+         "it": "Una giornalista che non può parlare. Il sogno di ogni ufficio stampa.",
+         "hy": "Լրագրող, որ չի կարող խոսել։ Ամեն մամլո քարտուղարի երազանքը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ha! Our press office laughed. Then lost its voice too.",
+         "it": "Ha! Il nostro ufficio stampa ha riso. Poi ha perso la voce.",
+         "hy": "Հա՜։ Մեր մամլո ծառայությունը ծիծաղեց։ Հետո ինքն էլ ձայնը կորցրեց։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Send them soup.",
+         "it": "Mandategli una zuppa.",
+         "hy": "Ապուր ուղարկեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "A film in a tent. Where do the popcorn people sit?",
+         "it": "Un film in una tenda. Dove si siede chi vuole i popcorn?",
+         "hy": "Ֆիլմ վրանում։ Ադիբուդի ուզողներն ո՞ւր են նստում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Popcorn? We serve real food. Popcorn is a rumour.",
+         "it": "Popcorn? Qui si mangia sul serio. Il popcorn è una diceria.",
+         "hy": "Ադիբուդի՞։ Մենք իսկական ուտելիք ենք տալիս։ Ադիբուդին ասեկոսե է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice cried its news from a stone in San Marco. No voice, no news.",
+         "it": "Venezia leggeva le notizie dalla pietra del bando. Senza voce, niente notizie.",
+         "hy": "Վենետիկը լուրերը բարձրաձայն էր կարդում Սան Մարկոյի քարից։ Ձայն չկա՝ լուր չկա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A stone for the news! We’ll put one by the soup.",
+         "it": "Una pietra per le notizie! Ne mettiamo una vicino alla zuppa.",
+         "hy": "Քար՝ լուրերի համար։ Մի հատ ապուրի կողքին կդնենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Headline: there is soup.",
+         "it": "Titolo: c’è la zuppa.",
+         "hy": "Վերնագիր՝ ապուր կա։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Losing the voice deconstructs the very idea of the newsreader—",
+         "it": "Perdere la voce decostruisce l’idea stessa di conduttore—",
+         "hy": "Ձայնը կորցնելը ապակառուցում է հաղորդավարի գաղափարն ինքնին—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Shh. The film’s on. You’re the newsreader now.",
+         "it": "Ssh. C’è il film. Il conduttore ora siete voi.",
+         "hy": "Սս՜ս։ Ֆիլմը գնում է։ Հիմա հաղորդավարը դուք եք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We once filmed a speech with no sound. People still got it.",
+         "it": "Una volta abbiamo filmato un discorso senza audio. Si capiva lo stesso.",
+         "hy": "Մի անգամ ելույթ նկարեցինք առանց ձայնի։ Մարդիկ միևնույն է հասկացան։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes! Without the voice, you listen harder. Strange, but true.",
+         "it": "Sì! Senza voce si ascolta di più. Strano, ma vero.",
+         "hy": "Այո։ Առանց ձայնի ավելի ուշադիր ես լսում։ Տարօրինակ է, բայց ճիշտ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Like the studio, mid-cast.",
+         "it": "Come lo studio durante una colata.",
+         "hy": "Արվեստանոցի պես՝ ձուլման պահին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, we missed the film. We were at the soup.",
+         "it": "Sinceramente, il film l’abbiamo perso. Eravamo alla zuppa.",
+         "hy": "Անկեղծ ասած՝ ֆիլմը բաց թողեցինք։ Ապուրի մոտ էինք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Wrong order. Film first, then soup. Rules.",
+         "it": "Ordine sbagliato. Prima il film, poi la zuppa. Regole.",
+         "hy": "Սխալ հերթականություն։ Նախ ֆիլմ, հետո ապուր։ Կանոն է։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back when the building’s up. You’re on the first guest list.",
+     "it": "Tornate quando c’è l’edificio. Siete nella prima lista ospiti.",
+     "hy": "Եկեք, երբ շենքը կանգնի։ Առաջին հյուրերի ցուցակում եք։"
+    },
+    "room": {
+     "en": "Fine, the crowd’s yours. The tent was getting full anyway.",
+     "it": "Va bene, il pubblico è vostro. La tenda era piena comunque.",
+     "hy": "Լավ, հանդիսատեսը ձերն է։ Վրանն առանց այդ էլ լցվում էր։"
+    },
+    "friends": {
+     "en": "You lost. Stay for the concert. Losers get the front row.",
+     "it": "Avete perso. Restate per il concerto. Chi perde sta in prima fila.",
+     "hy": "Պարտվեցիք։ Համերգին մնացեք։ Պարտվողներն առաջին շարքում են։"
+    },
+    "cold": {
+     "en": "The tent is open to everyone. The way out, too.",
+     "it": "La tenda è aperta a tutti. Anche l’uscita.",
+     "hy": "Վրանը բաց է բոլորի համար։ Ելքն էլ։"
+    },
+    "lost": {
+     "en": "The tent wins. Temporary, but today it wins.",
+     "it": "Vince la tenda. Provvisoria, ma oggi vince.",
+     "hy": "Վրանը հաղթեց։ Ժամանակավոր է, բայց այսօր հաղթեց։"
+    },
+    "draw": {
+     "en": "A draw. Improvised. Nobody rehearsed this.",
+     "it": "Pareggio. Improvvisato. Nessuno l’aveva provato.",
+     "hy": "Ոչ-ոքի։ Իմպրովիզ։ Ոչ ոք չէր փորձել։"
+    }
+   }
+  }
+ ]
+}

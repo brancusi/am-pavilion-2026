@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-moldova">
+<!-- Moldova (On the Thousand and Second Night), talk-shop avatar (inked, hand-drawn; faces left): the carpet
+     pilot, a dry, slightly tired persona. Short dark hair going grey at the side, heavy-lidded eyes, stubble, a
+     deep green work jacket with ear defenders round the neck; holds a remote with a battery readout while a tiny
+     red rug hovers above it on four little propellers. Moving parts carry the shared av-* classes: av-head,
+     av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="md-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="41" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-moldova .md-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#md-w)">
+  <!-- shoulders: green work jacket over a cream tee -->
+  <path class="md-p" d="M26 240c0-52 14-82 46-92h56c32 10 46 40 46 92z" fill="#2f4b3a"/>
+  <path class="md-p" d="M80 150l20 22 20-22z" fill="#e9e2d0"/>
+  <path class="md-p" d="M72 150l12 26-8 6 6 58M128 150l-12 26 8 6-6 58" fill="none"/>
+  <rect class="md-p" x="40" y="196" width="22" height="16" rx="2" fill="#3c5c48"/>
+  <!-- ear defenders round the neck -->
+  <path d="M74 146c4 14 48 14 52 0" fill="none" stroke="#1b1a17" stroke-width="4" stroke-linecap="round"/>
+  <rect class="md-p" x="66" y="138" width="14" height="20" rx="6" fill="#d8b56a"/>
+  <rect class="md-p" x="120" y="138" width="14" height="20" rx="6" fill="#d8b56a"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="md-p" d="M86 122h28v22c-8 4-20 4-28 0z" fill="#dcae8c"/>
+    <!-- face and ear -->
+    <ellipse class="md-p" cx="96" cy="90" rx="31" ry="39" fill="#ebc19f"/>
+    <ellipse class="md-p" cx="125" cy="94" rx="6" ry="9" fill="#dcae8c"/>
+    <!-- stubble -->
+    <path d="M70 108c4 14 14 22 26 22s22-8 26-20" fill="none" stroke="#b39279" stroke-width="7" stroke-linecap="round" stroke-dasharray="1 3"/>
+    <!-- short dark hair, grey at the side -->
+    <path class="md-p" d="M64 82c-4-28 12-44 34-44s36 14 32 40c-4-8-10-14-18-16-14 0-30 6-48 20z" fill="#2b2522"/>
+    <path d="M120 66c4 4 6 10 6 16" fill="none" stroke="#a9a39b" stroke-width="3.6" stroke-linecap="round"/>
+    <!-- heavy-lidded, tired eyes -->
+    <path d="M73 90c3-2 8-2 11 0M96 90c3-2 9-2 12 0" fill="none" stroke="#1b1a17" stroke-width="2.6" stroke-linecap="round"/>
+    <ellipse cx="79" cy="92.6" rx="3" ry="2.4" fill="#2b2522"/><ellipse cx="102" cy="92.6" rx="3.2" ry="2.6" fill="#2b2522"/>
+    <path d="M74 98c3 2 7 2 10 0M97 98c3 2 8 2 11 0" fill="none" stroke="#c89a7a" stroke-width="1.6" stroke-linecap="round"/>
+    <path class="av-brow md-p" d="M70 82c4-2 9-2 14 0l-1 3c-4-1-8-1-12 0z" fill="#2b2522"/>
+    <path class="av-brow md-p" d="M95 82c5-2 11-2 15 0l-1 3c-4-1-9-1-13 0z" fill="#2b2522"/>
+    <!-- nose -->
+    <path d="M88 96c-4 7-5 10-3 13 2 2 6 2 8 0" fill="none" stroke="#b88866" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a dry, lopsided half-smile (opens when they talk) -->
+    <path class="av-mouth md-p" d="M78 115c8 1 17-1 24-5-1 8-6 12-12 12s-10-3-12-7z" fill="#6a2a26"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M58 64c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- the remote with its battery readout, and the tiny flying rug -->
+  <g class="av-arm">
+    <path class="md-p" d="M160 180c12 8 14 22 8 34l-34 6c-8-2-10-10-4-16l20-6c0-8 4-14 10-18z" fill="#2f4b3a"/>
+    <rect class="md-p" x="108" y="186" width="34" height="22" rx="4" fill="#3a3632"/>
+    <rect x="114" y="191" width="16" height="8" rx="1" fill="#e9e2d0" stroke="#1b1a17" stroke-width="1.4"/>
+    <rect x="130" y="193" width="2" height="4" fill="#1b1a17"/>
+    <rect x="115.5" y="192.5" width="8" height="5" fill="#7fb069"/>
+    <path class="md-p" d="M110 212c-2-6 2-10 8-10h16c6 0 8 6 4 10-8 4-20 4-28 0z" fill="#ebc19f"/>
+    <path class="md-p" d="M142 120l36-4 4 12-36 4z" fill="#8e1b1b"/>
+    <path d="M148 122l26-3M149 126l26-3" stroke="#d8b56a" stroke-width="1.6" stroke-dasharray="3 2"/>
+    <path d="M142 118v-6M178 114v-6M146 132v-4M182 128v-4" stroke="#1b1a17" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M136 111h12M172 107h12" stroke="#1b1a17" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M156 138c2 4 0 6 2 10M166 137c2 4 0 6 2 10" fill="none" stroke="#9fb3a6" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+</g>
+</svg>

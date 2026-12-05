@@ -1,0 +1,1991 @@
+{
+ "id": "zimbabwe",
+ "version": 4,
+ "note": "Talk shop. Them: the Zimbabwe Pavilion's curator as a brisk, professorial regular (eighth Biennale in a row) who slips into brain science, rewire, pathway, fragments, and answers a question with a better question; rattled, they sketch synapses and quote the curatorial question in full. Jokes stay on the neuroscience framing, the title's vertical bar, the pink and scarlet banners, the red tail on the parquet, the paper figure, the church they share and the eight Biennales; never the works' colonial or body subjects, never government. Three paths: the pathway, the church, the banners.",
+ "them": {
+  "avatar": "zimbabwe",
+  "name": {
+   "en": "Zimbabwe",
+   "it": "Zimbabwe",
+   "hy": "Զիմբաբվե"
+  },
+  "voice": 1,
+  "rate": 1.08
+ },
+ "where": {
+  "en": "Outside the Zimbabwe Pavilion, by Vivaldi’s church on the Riva",
+  "it": "Davanti al Padiglione Zimbabwe, vicino alla chiesa di Vivaldi sulla Riva",
+  "hy": "Զիմբաբվեի տաղավարի դիմաց՝ Ռիվայի վրա, Վիվալդիի եկեղեցու մոտ"
+ },
+ "likes": {
+  "flatter": 1,
+  "needle": -1,
+  "dazzle": 1,
+  "level": 0
+ },
+ "favours": {
+  "zadik": 1,
+  "aram": 0
+ },
+ "crowd": [
+  "tourist",
+  "tourist",
+  "influencer",
+  "influencer",
+  "critic",
+  "critic",
+  "critic",
+  "student",
+  "student",
+  "collector",
+  "curator",
+  "curator"
+ ],
+ "paths": [
+  {
+   "id": "pathway",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Armenia again! Same route as yesterday? Every repetition strengthens the pathway.",
+      "it": "Di nuovo Armenia! Stesso percorso di ieri? Ogni ripetizione rafforza la connessione.",
+      "hy": "Նորից Հայաստա՜ն։ Նույն երթուղի՞ն, ինչ երեկ։ Ամեն կրկնություն ամրացնում է ուղին։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We call it habit.",
+      "it": "Noi la chiamiamo abitudine.",
+      "hy": "Մենք դա սովորություն ենք կոչում։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Habit is a pathway that stopped asking questions.",
+      "it": "L’abitudine è una connessione che ha smesso di fare domande.",
+      "hy": "Սովորությունը ուղի է, որ դադարել է հարցեր տալ։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The vertical bar",
+      "it": "La barra verticale",
+      "hy": "Ուղղահայաց գիծը"
+     },
+     "them": {
+      "en": "Second Nature, vertical bar, Manyonga. The bar is a synapse. Two words, one gap, a spark.",
+      "it": "Second Nature, barra verticale, Manyonga. La barra è una sinapsi. Due parole, un vuoto, una scintilla.",
+      "hy": "Second Nature, ուղղահայաց գիծ, Manyonga։ Գիծը սինապս է։ Երկու բառ, մեկ բացվածք, մեկ կայծ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The best punctuation in Venice. We’re jealous of a bar.",
+         "it": "La punteggiatura migliore di Venezia. Siamo gelosi di una barra.",
+         "hy": "Վենետիկի լավագույն կետադրությունը։ Մի գծի նախանձում ենք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Jealousy is a strong signal. Use it. Get a bar.",
+         "it": "La gelosia è un segnale forte. Usatela. Prendetevi una barra.",
+         "hy": "Նախանձը ուժեղ ազդանշան է։ Օգտագործեք։ Ձեզ գիծ վերցրեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours would be a crack.",
+         "it": "Il nostro sarebbe una crepa.",
+         "hy": "Մերը ճաք կլիներ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Nice font.",
+         "it": "Bel carattere.",
+         "hy": "Լավ տառատեսակ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Font? Better question: why do you notice fonts before ideas?",
+         "it": "Carattere? Domanda migliore: perché notate i caratteri prima delle idee?",
+         "hy": "Տառատեսա՞կ։ Ավելի լավ հարց՝ ինչո՞ւ եք տառատեսակը գաղափարից առաջ նկատում։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A bar in the title. Typesetters must love you.",
+         "it": "Una barra nel titolo. I tipografi vi adoreranno.",
+         "hy": "Գիծ վերնագրում։ Շարվածքագետները երևի ձեզ պաշտում են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They learned. Pathways form. Even in typesetters.",
+         "it": "Hanno imparato. Le connessioni si formano. Anche nei tipografi.",
+         "hy": "Սովորեցին։ Ուղիները ձևավորվում են։ Նույնիսկ շարվածքագետների մոտ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our press kit still breaks lines.",
+         "it": "Il nostro press kit va ancora a capo male.",
+         "hy": "Մեր մամուլի փաթեթը դեռ սխալ է տողադարձ անում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Is the bar a typo?",
+         "it": "La barra è un refuso?",
+         "hy": "Գիծը վրիպա՞կ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Better question: is every gap a mistake? Think about it.",
+         "it": "Domanda migliore: ogni vuoto è un errore? Pensateci.",
+         "hy": "Ավելի լավ հարց՝ ամեն բացվածք սխա՞լ է։ Մտածեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venetian printers invented the italic. You invented the meaningful bar.",
+         "it": "I tipografi veneziani hanno inventato il corsivo. Voi la barra che significa.",
+         "hy": "Վենետիկցի տպագրողները շեղատառն են հորինել։ Դուք՝ իմաստալից գիծը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The italic leans. The bar stands. Both are pathways.",
+         "it": "Il corsivo si inclina. La barra sta dritta. Sono connessioni entrambe.",
+         "hy": "Շեղատառը թեքվում է։ Գիծը կանգնած է։ Երկուսն էլ ուղիներ են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours slouches. Like the Cross on a trolley.",
+         "it": "Il nostro si accascia. Come la Croce sul carrello.",
+         "hy": "Մերը կուչ է գալիս։ Սայլակի վրայի Խաչի պես։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The slash as Derrida’s différance, the trace between—",
+         "it": "La barra come différance di Derrida, la traccia tra—",
+         "hy": "Գիծը՝ որպես Դերիդայի դիֆերանս, հետքը միջև—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not a slash. A bar. Vertical. Let me draw it. … There.",
+         "it": "Non uno slash. Una barra. Verticale. Ve la disegno. … Ecco.",
+         "hy": "Թեք գիծ չէ։ Ուղղահայաց է։ Թույլ տվեք նկարեմ։ … Ահա։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Two words and a line between them. Like two people on a bridge.",
+         "it": "Guardate. Due parole e una linea in mezzo. Come due persone su un ponte.",
+         "hy": "Նայեք։ Երկու բառ ու մի գիծ մեջտեղում։ Կամրջի վրա երկու մարդու պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A bridge. Yes. That’s a pathway with a view.",
+         "it": "Un ponte. Sì. È una connessione con vista.",
+         "hy": "Կամուրջ։ Այո։ Դա տեսարանով ուղի է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Venice is all bars, then.",
+         "it": "Allora Venezia è tutta barre.",
+         "hy": "Ուրեմն Վենետիկը ամբողջովին գծեր է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I don’t know how to pronounce the bar.",
+         "it": "Non so come si pronuncia la barra.",
+         "hy": "Չգիտեմ, թե գիծն ինչպես է արտասանվում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A pause. You did it just now. Well done.",
+         "it": "Una pausa. L’avete appena fatto. Bravi.",
+         "hy": "Դադար։ Հենց հիմա արեցիք։ Ապրեք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Second nature",
+      "it": "Seconda natura",
+      "hy": "Երկրորդ բնություն"
+     },
+     "them": {
+      "en": "Second nature: what you do without thinking. We ask what it does to you.",
+      "it": "Seconda natura: quello che fate senza pensarci. Noi chiediamo cosa fa a voi.",
+      "hy": "Երկրորդ բնություն՝ այն, ինչ անում եք առանց մտածելու։ Մենք հարցնում ենք՝ դա ի՞նչ է անում ձեզ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The cleverest title in the Biennale. It thinks while we don’t.",
+         "it": "Il titolo più intelligente della Biennale. Pensa mentre noi no.",
+         "hy": "Բիենալեի ամենախելացի վերնագիրը։ Մտածում է, երբ մենք չենք մտածում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That’s the idea. You’ve understood without trying. Second nature.",
+         "it": "È l’idea. Avete capito senza sforzo. Seconda natura.",
+         "hy": "Գաղափարն էլ դա է։ Առանց ջանքի հասկացաք։ Երկրորդ բնություն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We’ve been rewired.",
+         "it": "Ci avete ricablati.",
+         "hy": "Մեզ վերակապակցեցիք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Second nature! Like riding a bike!",
+         "it": "Seconda natura! Come andare in bici!",
+         "hy": "Երկրորդ բնությո՜ւն։ Հեծանիվ քշելու պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "In Venice? Better question: when did you last see a bike here?",
+         "it": "A Venezia? Domanda migliore: quando avete visto una bici qui?",
+         "hy": "Վենետիկո՞ւմ։ Ավելի լավ հարց՝ վերջին անգամ երբ եք այստեղ հեծանիվ տեսել։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Second nature. Our second nature is carrying things. Badly.",
+         "it": "Seconda natura. La nostra è portare cose. Male.",
+         "hy": "Երկրորդ բնություն։ Մերը իրեր տեղափոխելն է։ Վատ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Badly, repeatedly, then well. That’s how pathways form.",
+         "it": "Male, più volte, poi bene. Così si formano le connessioni.",
+         "hy": "Վատ, կրկին ու կրկին, հետո՝ լավ։ Այդպես են ուղիները ձևավորվում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We’re still in the “badly” phase.",
+         "it": "Siamo ancora nella fase “male”.",
+         "hy": "Մենք դեռ «վատ» փուլում ենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Isn’t everything second nature after a while?",
+         "it": "Dopo un po’ non diventa tutto seconda natura?",
+         "hy": "Որոշ ժամանակ անց ամեն ինչ երկրորդ բնություն չի՞ դառնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Better question: who decided what was first nature?",
+         "it": "Domanda migliore: chi ha deciso cos’era la prima natura?",
+         "hy": "Ավելի լավ հարց՝ ո՞վ որոշեց, թե որն էր առաջին բնությունը։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Aristotle said habit becomes like nature. You gave him a Biennale.",
+         "it": "Aristotele diceva che l’abitudine diventa come la natura. Voi gli avete dato una Biennale.",
+         "hy": "Արիստոտելն ասում էր՝ սովորությունը բնության պես է դառնում։ Դուք նրան Բիենալե տվեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "He’d have liked the pink. Probably. Good pathways, Aristotle.",
+         "it": "Il rosa gli sarebbe piaciuto. Probabilmente. Buone connessioni, Aristotele.",
+         "hy": "Վարդագույնը նրան դուր կգար։ Հավանաբար։ Լավ ուղիներ ուներ Արիստոտելը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Better than his footnotes.",
+         "it": "Meglio delle sue note.",
+         "hy": "Իր ծանոթագրություններից լավ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Habitus, in Bourdieu’s sense, structures—",
+         "it": "L’habitus, nel senso di Bourdieu, struttura—",
+         "hy": "Հաբիտուսը՝ Բուրդյեի իմաստով, կառուցում է—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "“What remains of the human when the machine becomes second nature?” That’s the question.",
+         "it": "“Cosa resta dell’umano quando la macchina diventa seconda natura?” Questa è la domanda.",
+         "hy": "«Ի՞նչ է մնում մարդուց, երբ մեքենան դառնում է երկրորդ բնություն»։ Ահա հարցը։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Our students cast without thinking now. Took four months.",
+         "it": "Guardate. I nostri studenti ormai colano senza pensarci. Ci sono voluti quattro mesi.",
+         "hy": "Նայեք։ Մեր ուսանողներն այժմ ձուլում են առանց մտածելու։ Չորս ամիս տևեց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Four months. That’s a pathway. I’d like to see their hands.",
+         "it": "Quattro mesi. È una connessione. Vorrei vedere come lavorano.",
+         "hy": "Չորս ամիս։ Դա ուղի է։ Կուզեի տեսնել՝ ինչպես են աշխատում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Come by. Bring an apron.",
+         "it": "Passate. Portate un grembiule.",
+         "hy": "Եկեք։ Գոգնոց բերեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I don’t think about my second nature.",
+         "it": "Non ci penso, alla mia seconda natura.",
+         "hy": "Իմ երկրորդ բնության մասին չեմ մտածում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Exactly. That’s why we built a pavilion about it.",
+         "it": "Esatto. Per questo ci abbiamo fatto un padiglione.",
+         "hy": "Հենց այդպես։ Դրա համար էլ դրա մասին տաղավար սարքեցինք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Rewiring",
+      "it": "Ricablare",
+      "hy": "Վերակապակցում"
+     },
+     "them": {
+      "en": "Neuroplasticity: the brain rewires itself. So can a city. So can a pavilion.",
+      "it": "Neuroplasticità: il cervello si ricabla. Anche una città può farlo. Anche un padiglione.",
+      "hy": "Նեյրոպլաստիկություն՝ ուղեղը վերակապակցվում է։ Քաղաքն էլ կարող է։ Տաղավարն էլ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The most hopeful idea in the Biennale. Everything can change.",
+         "it": "L’idea più speranzosa della Biennale. Tutto può cambiare.",
+         "hy": "Բիենալեի ամենահուսադրող գաղափարը։ Ամեն ինչ կարող է փոխվել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everything can. Slowly. With practice. And coffee.",
+         "it": "Tutto può. Lentamente. Con la pratica. E il caffè.",
+         "hy": "Ամեն ինչ կարող է։ Դանդաղ։ Վարժանքով։ Ու սուրճով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Mostly coffee.",
+         "it": "Soprattutto caffè.",
+         "hy": "Հիմնականում՝ սուրճով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So it’s a science pavilion?",
+         "it": "Quindi è un padiglione di scienza?",
+         "hy": "Ուրեմն գիտության տաղավա՞ր է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Better question: when did art stop being research?",
+         "it": "Domanda migliore: quando l’arte ha smesso di essere ricerca?",
+         "hy": "Ավելի լավ հարց՝ արվեստը երբ դադարեց հետազոտություն լինել։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "If Venice rewires, does the vaporetto finally run on time?",
+         "it": "Se Venezia si ricabla, il vaporetto arriva finalmente in orario?",
+         "hy": "Եթե Վենետիկը վերակապակցվի, վապորետտոն վերջապես ժամանակին կգա՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Some pathways are protected. The vaporetto is one.",
+         "it": "Alcune connessioni sono protette. Il vaporetto è una di quelle.",
+         "hy": "Որոշ ուղիներ պաշտպանված են։ Վապորետտոն դրանցից մեկն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "A heritage delay.",
+         "it": "Un ritardo storico.",
+         "hy": "Պատմական ուշացում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Can you rewire my sense of direction?",
+         "it": "Potete ricablare il mio senso dell’orientamento?",
+         "hy": "Կարո՞ղ եք ուղղությունների իմ զգացողությունը վերակապակցել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "In Venice? Better question: does anyone have one?",
+         "it": "A Venezia? Domanda migliore: qualcuno ce l’ha?",
+         "hy": "Վենետիկո՞ւմ։ Ավելի լավ հարց՝ որևէ մեկն ունի՞։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice rewired its canals for centuries. Filled some in, cut others. Plastic city.",
+         "it": "Venezia ha ricablato i canali per secoli. Alcuni interrati, altri scavati. Città plastica.",
+         "hy": "Վենետիկը դարեր շարունակ վերակապակցել է իր ջրանցքները։ Մի քանիսը լցրել, մյուսները փորել։ Պլաստիկ քաղաք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Rio terà: a canal that became a street. A rewired pathway. Yes!",
+         "it": "Rio terà: un canale diventato strada. Una connessione ricablata. Sì!",
+         "hy": "Ռիո տերա՝ փողոց դարձած ջրանցք։ Վերակապակցված ուղի։ Այո՜։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We walk them daily.",
+         "it": "Li percorriamo ogni giorno.",
+         "hy": "Ամեն օր դրանցով ենք քայլում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Malabou’s plasticity, as against flexibility—",
+         "it": "La plasticità di Malabou, contro la flessibilità—",
+         "hy": "Մալաբուի պլաստիկությունը՝ ճկունության դեմ—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Let me draw it. Neuron. Neuron. Gap. There. That’s the whole book.",
+         "it": "Ve lo disegno. Neurone. Neurone. Vuoto. Ecco. È tutto il libro.",
+         "hy": "Թույլ տվեք նկարեմ։ Նեյրոն։ Նեյրոն։ Բացվածք։ Ահա։ Ամբողջ գիրքը սա է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Every walk changes our route a bit. The city teaches us.",
+         "it": "Guardate. Ogni passeggiata cambia un po’ il percorso. La città ci insegna.",
+         "hy": "Նայեք։ Ամեն զբոսանք մի քիչ փոխում է մեր երթուղին։ Քաղաքն է մեզ սովորեցնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That’s it exactly. You’re being rewired. By bridges.",
+         "it": "Esattamente. Vi state ricablando. Grazie ai ponti.",
+         "hy": "Հենց այդպես։ Ձեզ վերակապակցում են։ Կամուրջները։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our knees disagree.",
+         "it": "Le ginocchia non sono d’accordo.",
+         "hy": "Ծնկներս համաձայն չեն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I’m too old to be rewired.",
+         "it": "Sono troppo vecchio per ricablarmi.",
+         "hy": "Ես վերակապակցվելու համար շատ ծեր եմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Better question: who told you that? Rewire them.",
+         "it": "Domanda migliore: chi ve l’ha detto? Ricablate loro.",
+         "hy": "Ավելի լավ հարց՝ ո՞վ ձեզ դա ասաց։ Նրանց վերակապակցեք։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Same time tomorrow? Repetition strengthens the pathway.",
+     "it": "Domani alla stessa ora? La ripetizione rafforza la connessione.",
+     "hy": "Վաղը նույն ժամի՞ն։ Կրկնությունն ամրացնում է ուղին։"
+    },
+    "room": {
+     "en": "The crowd went with you. A new pathway. I’ll note it.",
+     "it": "Il pubblico è venuto con voi. Una nuova connessione. Lo annoto.",
+     "hy": "Ամբոխը ձեզ հետ գնաց։ Նոր ուղի է։ Կնշեմ։"
+    },
+    "friends": {
+     "en": "You lost. But you asked good questions. That’s a win.",
+     "it": "Avete perso. Ma avete fatto buone domande. È una vittoria.",
+     "hy": "Պարտվեցիք։ Բայց լավ հարցեր տվեցիք։ Դա էլ հաղթանակ է։"
+    },
+    "cold": {
+     "en": "Better question: why are you still here? Goodbye.",
+     "it": "Domanda migliore: perché siete ancora qui? Arrivederci.",
+     "hy": "Ավելի լավ հարց՝ ինչո՞ւ եք դեռ այստեղ։ Ցտեսություն։"
+    },
+    "lost": {
+     "en": "Eight Biennales of practice. Pathways win.",
+     "it": "Otto Biennali di pratica. Vincono le connessioni.",
+     "hy": "Ութ Բիենալեի վարժանք։ Ուղիներն են հաղթում։"
+    },
+    "draw": {
+     "en": "A draw. Two neurons, one gap. Balanced.",
+     "it": "Pareggio. Due neuroni, un vuoto. In equilibrio.",
+     "hy": "Ոչ-ոքի։ Երկու նեյրոն, մեկ բացվածք։ Հավասարակշռված։"
+    }
+   }
+  },
+  {
+   "id": "pieta",
+   "open": [
+    [
+     "them",
+     {
+      "en": "You found the Pietà! Vivaldi’s church. Our home. Shared, of course.",
+      "it": "Avete trovato la Pietà! La chiesa di Vivaldi. Casa nostra. Condivisa, s’intende.",
+      "hy": "Պիետան գտա՜ք։ Վիվալդիի եկեղեցին։ Մեր տունը։ Կիսված, իհարկե։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "With whom?",
+      "it": "Con chi?",
+      "hy": "Ո՞ւմ հետ։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "New Zealand. Very good neighbours. Quiet in the mornings.",
+      "it": "La Nuova Zelanda. Ottimi vicini. Silenziosi la mattina.",
+      "hy": "Նոր Զելանդիայի։ Շատ լավ հարևաններ են։ Առավոտները՝ հանգիստ։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "Vivaldi’s church",
+      "it": "La chiesa di Vivaldi",
+      "hy": "Վիվալդիի եկեղեցին"
+     },
+     "them": {
+      "en": "Vivaldi taught music here. Now five artists. The acoustics still rewire you.",
+      "it": "Vivaldi qui insegnava musica. Ora ci sono cinque artisti. L’acustica vi ricabla ancora.",
+      "hy": "Վիվալդին այստեղ երաժշտություն էր դասավանդում։ Հիմա՝ հինգ արվեստագետ։ Ակուստիկան դեռ վերակապակցում է ձեզ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The best address on the Riva. And the best soundtrack.",
+         "it": "Il miglior indirizzo della Riva. E la miglior colonna sonora.",
+         "hy": "Ռիվայի լավագույն հասցեն։ Ու լավագույն երաժշտությունը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The soundtrack is now silent. But the walls remember.",
+         "it": "La colonna sonora ora tace. Ma i muri ricordano.",
+         "hy": "Երաժշտությունն այժմ լռում է։ Բայց պատերը հիշում են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours remember the Navy. Loudly.",
+         "it": "I nostri ricordano la Marina. Ad alta voce.",
+         "hy": "Մերը հիշում են նավատորմը։ Բարձրաձայն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I love the Four Seasons!",
+         "it": "Adoro le Quattro Stagioni!",
+         "hy": "Շատ եմ սիրում «Տարվա եղանակները»։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everyone does. Better question: which season is this pavilion?",
+         "it": "Tutti le adorano. Domanda migliore: che stagione è questo padiglione?",
+         "hy": "Բոլորն են սիրում։ Ավելի լավ հարց՝ այս տաղավարը տարվա ո՞ր եղանակն է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Vivaldi wrote four seasons. You got the one with the queue.",
+         "it": "Vivaldi ha scritto quattro stagioni. A voi è toccata quella con la coda.",
+         "hy": "Վիվալդին չորս եղանակ գրեց։ Ձեզ բաժին հասավ հերթով եղանակը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The queue is a pathway. Very well trodden.",
+         "it": "La coda è una connessione. Molto battuta.",
+         "hy": "Հերթն էլ ուղի է։ Շատ տրորված։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours is a single tourist. Lost.",
+         "it": "La nostra è un turista solo. Perso.",
+         "hy": "Մերը մեկ զբոսաշրջիկ է։ Մոլորված։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Do people come for the art or the church?",
+         "it": "La gente viene per l’arte o per la chiesa?",
+         "hy": "Մարդիկ արվեստի՞ համար են գալիս, թե՞ եկեղեցու։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Better question: does it matter which door rewires you?",
+         "it": "Domanda migliore: importa da quale porta vi ricablate?",
+         "hy": "Ավելի լավ հարց՝ կարևո՞ր է, թե որ դուռն է ձեզ վերակապակցում։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Vivaldi drilled the Pietà’s orchestra by daily repetition. Neuroplasticity, with violins.",
+         "it": "Vivaldi allenava l’orchestra della Pietà con la ripetizione quotidiana. Neuroplasticità, coi violini.",
+         "hy": "Վիվալդին Պիետայի նվագախումբը վարժեցնում էր ամենօրյա կրկնությամբ։ Նեյրոպլաստիկություն՝ ջութակներով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes! The original pathway lab. We’re just the sequel.",
+         "it": "Sì! Il primo laboratorio di connessioni. Noi siamo il seguito.",
+         "hy": "Այո՜։ Ուղիների առաջին լաբորատորիան։ Մենք պարզապես շարունակությունն ենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "With louder colours.",
+         "it": "Con colori più forti.",
+         "hy": "Ավելի բարձրաձայն գույներով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The church as a white cube’s ancestor, in O’Doherty’s—",
+         "it": "La chiesa come antenata del white cube, secondo O’Doherty—",
+         "hy": "Եկեղեցին՝ որպես սպիտակ խորանարդի նախահայր, ըստ Օ՛Դոհերթիի—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Wait. I’ll draw it. Church. Cube. Synapse. There. Done.",
+         "it": "Aspettate. Lo disegno. Chiesa. Cubo. Sinapsi. Ecco. Fatto.",
+         "hy": "Սպասեք։ Կնկարեմ։ Եկեղեցի։ Խորանարդ։ Սինապս։ Ահա։ Պատրաստ է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. A music school turned into a show. We’re a navy shed turned studio.",
+         "it": "Guardate. Una scuola di musica diventata mostra. Noi siamo un capannone della Marina diventato studio.",
+         "hy": "Նայեք։ Երաժշտական դպրոց, որ դարձավ ցուցադրություն։ Մենք նավատորմի պահեստ ենք, որ դարձավ արվեստանոց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Both rewired buildings. We should exchange floor plans.",
+         "it": "Edifici ricablati, tutti e due. Scambiamoci le piante.",
+         "hy": "Երկուսն էլ վերակապակցված շենքեր են։ Հատակագծեր փոխանակենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours is mostly puddles.",
+         "it": "La nostra è quasi tutta pozzanghere.",
+         "hy": "Մերը հիմնականում ջրափոսեր է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "It’s a bit grand for me.",
+         "it": "È un po’ troppo solenne per me.",
+         "hy": "Ինձ համար մի քիչ շքեղ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Grandeur is a pathway too. Walk it twice. It shrinks.",
+         "it": "Anche la solennità è una connessione. Percorretela due volte. Si rimpicciolisce.",
+         "hy": "Շքեղությունն էլ է ուղի։ Երկու անգամ անցեք։ Փոքրանում է։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The neighbours",
+      "it": "I vicini",
+      "hy": "Հարևանները"
+     },
+     "them": {
+      "en": "New Zealand shares the building. We pass on the stairs. Very good for the pathways.",
+      "it": "La Nuova Zelanda condivide l’edificio. Ci incrociamo sulle scale. Ottimo per le connessioni.",
+      "hy": "Նոր Զելանդիան կիսում է շենքը։ Աստիճաններին հանդիպում ենք։ Շատ օգտակար է ուղիների համար։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The friendliest building in Venice. Two pavilions, no border.",
+         "it": "L’edificio più cordiale di Venezia. Due padiglioni, nessun confine.",
+         "hy": "Վենետիկի ամենաընկերական շենքը։ Երկու տաղավար, ոչ մի սահման։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Only a staircase. And a very polite nod.",
+         "it": "Solo una scala. E un cenno molto educato.",
+         "hy": "Միայն աստիճանավանդակ։ Ու շատ քաղաքավարի գլխի շարժում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We share a tap with a whole Tesa.",
+         "it": "Noi dividiamo un rubinetto con tutta la Tesa.",
+         "hy": "Մենք մի ծորակ ենք կիսում ամբողջ Տեզայի հետ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Do you two compete?",
+         "it": "Fate a gara, voi due?",
+         "hy": "Դուք երկուսով մրցո՞ւմ եք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Better question: why must neighbours compete? Next question.",
+         "it": "Domanda migliore: perché i vicini dovrebbero competere? Avanti.",
+         "hy": "Ավելի լավ հարց՝ ինչո՞ւ պետք է հարևանները մրցեն։ Հաջորդ հարցը։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Sharing a building. Who gets the good light?",
+         "it": "Condividere un edificio. A chi tocca la luce buona?",
+         "hy": "Մեկ շենք կիսել։ Լավ լույսն ո՞ւմ է բաժին հասնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We have the pink. Pink makes its own light.",
+         "it": "Noi abbiamo il rosa. Il rosa fa luce da sé.",
+         "hy": "Մենք վարդագույն ունենք։ Վարդագույնն ինքն իր լույսն է ստեղծում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Like a fridge door.",
+         "it": "Come lo sportello del frigo.",
+         "hy": "Սառնարանի դռան պես։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Do you ever get each other’s visitors?",
+         "it": "Vi capita di scambiarvi i visitatori?",
+         "hy": "Երբևէ իրար այցելուներին ստանո՞ւմ եք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Constantly. Better question: is a lost visitor a found one?",
+         "it": "Di continuo. Domanda migliore: un visitatore perso è un visitatore trovato?",
+         "hy": "Անընդհատ։ Ավելի լավ հարց՝ մոլորված այցելուն գտնված այցելու չէ՞։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venetian scuole shared buildings for centuries. Floors split by guild. You’re a modern scuola.",
+         "it": "Le scuole veneziane hanno condiviso edifici per secoli. Piani divisi per arte. Siete una scuola moderna.",
+         "hy": "Վենետիկյան սկուոլաները դարեր շարունակ շենքեր էին կիսում։ Հարկերը՝ ըստ համքարության։ Դուք ժամանակակից սկուոլա եք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A scuola of pathways. I like that. I’ll steal it.",
+         "it": "Una scuola di connessioni. Mi piace. Ve la rubo.",
+         "hy": "Ուղիների սկուոլա։ Դուր է գալիս։ Կգողանամ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Rewire it first.",
+         "it": "Prima ricablatela.",
+         "hy": "Նախ վերակապակցեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Co-location as Lefebvre’s production of space—",
+         "it": "La coabitazione come produzione dello spazio di Lefebvre—",
+         "hy": "Համատեղ տեղակայումը՝ որպես Լեֆևրի տարածության արտադրություն—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Neuron, neighbour, staircase. Let me draw it. … Simpler, no?",
+         "it": "Neurone, vicino, scala. Ve lo disegno. … Più semplice, no?",
+         "hy": "Նեյրոն, հարևան, աստիճան։ Թույլ տվեք նկարեմ։ … Ավելի պարզ է, չէ՞։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. We share a whole Arsenale. Good neighbours help you lift.",
+         "it": "Guardate. Noi condividiamo un Arsenale intero. I buoni vicini ti aiutano a sollevare.",
+         "hy": "Նայեք։ Մենք մի ամբողջ Արսենալե ենք կիսում։ Լավ հարևանները օգնում են բարձրացնել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Lifting together. That’s a strong pathway. Literally.",
+         "it": "Sollevare insieme. È una connessione forte. Letteralmente.",
+         "hy": "Միասին բարձրացնել։ Դա ուժեղ ուղի է։ Բառացիորեն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And a strong back.",
+         "it": "E una schiena forte.",
+         "hy": "Ու ուժեղ մեջք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I’d hate to share.",
+         "it": "Io odierei condividere.",
+         "hy": "Ես կատեի կիսել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Better question: what would you be protecting?",
+         "it": "Domanda migliore: cosa vorreste proteggere?",
+         "hy": "Ավելի լավ հարց՝ ի՞նչը կպաշտպանեիք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Eight in a row",
+      "it": "Otto di fila",
+      "hy": "Ութը անընդմեջ"
+     },
+     "them": {
+      "en": "Our eighth Biennale in a row. Since 2011. Venice is a pathway for us now.",
+      "it": "La nostra ottava Biennale di fila. Dal 2011. Venezia ormai per noi è una connessione.",
+      "hy": "Մեր ութերորդ Բիենալեն անընդմեջ։ 2011-ից։ Վենետիկն այժմ մեզ համար ուղի է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Eight in a row. That’s not a pavilion, that’s a tradition.",
+         "it": "Otto di fila. Non è un padiglione, è una tradizione.",
+         "hy": "Ութը անընդմեջ։ Սա տաղավար չէ, ավանդույթ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A tradition is a pathway you’re proud of. Thank you.",
+         "it": "Una tradizione è una connessione di cui si va fieri. Grazie.",
+         "hy": "Ավանդույթը ուղի է, որով հպարտանում ես։ Շնորհակալություն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We’re aiming for two.",
+         "it": "Noi puntiamo a due.",
+         "hy": "Մենք երկուսի ենք ձգտում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Eight! Do they give you a loyalty card?",
+         "it": "Otto! Vi danno la tessera fedeltà?",
+         "hy": "Ո՜ւթ։ Հավատարմության քարտ տալի՞ս են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Better question: what would the tenth stamp get us?",
+         "it": "Domanda migliore: cosa ci darebbero al decimo timbro?",
+         "hy": "Ավելի լավ հարց՝ տասներորդ կնիքով ի՞նչ կստանայինք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Eight Biennales. You must know every shortcut in Castello.",
+         "it": "Otto Biennali. Conoscerete ogni scorciatoia di Castello.",
+         "hy": "Ութ Բիենալե։ Երևի Կաստելլոյի բոլոր կարճ ճանապարհները գիտեք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Every one. Our feet don’t need us anymore.",
+         "it": "Tutte. I nostri piedi non hanno più bisogno di noi.",
+         "hy": "Բոլորը։ Մեր ոտքերն այլևս մեր կարիքը չունեն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Lend us your feet.",
+         "it": "Prestateci i piedi.",
+         "hy": "Ձեր ոտքերը պարտք տվեք մեզ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Doesn’t it get repetitive?",
+         "it": "Non diventa ripetitivo?",
+         "hy": "Կրկնվող չի՞ դառնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Repetition is the point. Better question: what changes each time?",
+         "it": "La ripetizione è il punto. Domanda migliore: cosa cambia ogni volta?",
+         "hy": "Կրկնությունն է իմաստը։ Ավելի լավ հարց՝ ի՞նչ է փոխվում ամեն անգամ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venetian glassmakers repeated one gesture for a lifetime. Eight Biennales is a good start.",
+         "it": "I vetrai veneziani ripetevano un gesto per tutta la vita. Otto Biennali è un buon inizio.",
+         "hy": "Վենետիկցի ապակեգործները ամբողջ կյանքում մեկ շարժում էին կրկնում։ Ութ Բիենալեն լավ սկիզբ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A good start! At eight. I love that. Pathways have no finish line.",
+         "it": "Un buon inizio! A otto. Mi piace. Le connessioni non hanno traguardo.",
+         "hy": "Լավ սկի՜զբ։ Ութում։ Հավանում եմ։ Ուղիները վերջնագիծ չունեն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Neither does plaster.",
+         "it": "Neanche il gesso.",
+         "hy": "Գիպսն էլ չունի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Seriality as Deleuze’s difference and repetition—",
+         "it": "La serialità come differenza e ripetizione di Deleuze—",
+         "hy": "Սերիականությունը՝ որպես Դելյոզի տարբերություն և կրկնություն—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "“What remains of the human when the machine becomes second nature?” Eight times asked.",
+         "it": "“Cosa resta dell’umano quando la macchina diventa seconda natura?” Chiesto otto volte.",
+         "hy": "«Ի՞նչ է մնում մարդուց, երբ մեքենան դառնում է երկրորդ բնություն»։ Ութ անգամ հարցված։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Coming back is the hard part. Respect.",
+         "it": "Guardate. Tornare è la parte difficile. Rispetto.",
+         "hy": "Նայեք։ Վերադառնալն է դժվար մասը։ Հարգանք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Thank you. Come back yourselves. We’ll compare notes.",
+         "it": "Grazie. Tornate anche voi. Confronteremo gli appunti.",
+         "hy": "Շնորհակալություն։ Դուք էլ վերադարձեք։ Նշումները կհամեմատենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours are plaster-stained.",
+         "it": "I nostri sono macchiati di gesso.",
+         "hy": "Մերը գիպսոտ են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I lose count of Biennales.",
+         "it": "Io perdo il conto delle Biennali.",
+         "hy": "Ես Բիենալեների հաշիվը կորցնում եմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Better question: which one rewired you?",
+         "it": "Domanda migliore: quale vi ha ricablati?",
+         "hy": "Ավելի լավ հարց՝ ո՞րը ձեզ վերակապակցեց։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back next time. And the time after. That’s how it works.",
+     "it": "Tornate la prossima volta. E quella dopo. Funziona così.",
+     "hy": "Եկեք հաջորդ անգամ։ Ու դրանից հետո։ Այդպես է աշխատում։"
+    },
+    "room": {
+     "en": "The Riva went with you. New pathway. Well done.",
+     "it": "La Riva è venuta con voi. Nuova connessione. Bravi.",
+     "hy": "Ռիվան ձեզ հետ գնաց։ Նոր ուղի։ Ապրեք։"
+    },
+    "friends": {
+     "en": "You lost. But you’re welcome on our staircase.",
+     "it": "Avete perso. Ma siete i benvenuti sulla nostra scala.",
+     "hy": "Պարտվեցիք։ Բայց մեր աստիճաններին բարի եք գալիս։"
+    },
+    "cold": {
+     "en": "Better question: is the Riva long enough? Goodbye.",
+     "it": "Domanda migliore: la Riva è abbastanza lunga? Arrivederci.",
+     "hy": "Ավելի լավ հարց՝ Ռիվան բավական երկա՞ր է։ Ցտեսություն։"
+    },
+    "lost": {
+     "en": "Eight Biennales against one. Practice wins.",
+     "it": "Otto Biennali contro una. Vince la pratica.",
+     "hy": "Ութ Բիենալե՝ մեկի դեմ։ Վարժանքն է հաղթում։"
+    },
+    "draw": {
+     "en": "A draw. Same time next Biennale?",
+     "it": "Pareggio. Alla prossima Biennale?",
+     "hy": "Ոչ-ոքի։ Կհանդիպենք հաջորդ Բիենալեի՞ն։"
+    }
+   }
+  },
+  {
+   "id": "banners",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Mind the tail. It’s red, it’s long, and it gets everywhere.",
+      "it": "Attenti alla coda. È rossa, è lunga e va dappertutto.",
+      "hy": "Զգույշ պոչի հետ։ Կարմիր է, երկար, ու ամենուր է հասնում։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Ours is a dust trail.",
+      "it": "La nostra è una scia di polvere.",
+      "hy": "Մերը փոշու հետք է։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The red tail",
+      "it": "La coda rossa",
+      "hy": "Կարմիր պոչը"
+     },
+     "them": {
+      "en": "A red tail snakes across the parquet. Visitors follow it. Instantly. No signage needed.",
+      "it": "Una coda rossa serpeggia sul parquet. I visitatori la seguono. Subito. Niente cartelli.",
+      "hy": "Կարմիր պոչը օձապտույտ անցնում է մանրահատակով։ Այցելուները հետևում են։ Անմիջապես։ Ցուցանակ պետք չէ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The best wayfinding in Venice. We need one for our walks.",
+         "it": "La miglior segnaletica di Venezia. Ne vorremmo una per le nostre passeggiate.",
+         "hy": "Վենետիկի լավագույն ուղեցույցը։ Մեր զբոսանքների համար էլ է պետք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Take it. It’s just a pathway you can see.",
+         "it": "Prendetela. È solo una connessione visibile.",
+         "hy": "Վերցրեք։ Դա պարզապես տեսանելի ուղի է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours would get wet.",
+         "it": "La nostra si bagnerebbe.",
+         "hy": "Մերը կթրջվեր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Like a red carpet! Very glamorous.",
+         "it": "Come un tappeto rosso! Molto glamour.",
+         "hy": "Կարմիր գորգի պես։ Շատ փայլուն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Better question: does a red carpet wander? Ours does.",
+         "it": "Domanda migliore: un tappeto rosso vaga? Il nostro sì.",
+         "hy": "Ավելի լավ հարց՝ կարմիր գորգը թափառո՞ւմ է։ Մերը՝ այո։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Everyone follows the tail. Has anyone found the end?",
+         "it": "Tutti seguono la coda. Qualcuno ha trovato la fine?",
+         "hy": "Բոլորը հետևում են պոչին։ Որևէ մեկը վերջը գտե՞լ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Twice. They looked disappointed. The journey was better.",
+         "it": "Due volte. Sembravano delusi. Il viaggio era meglio.",
+         "hy": "Երկու անգամ։ Հիասթափված տեսք ունեին։ Ճամփորդությունն ավելի լավն էր։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Like every Biennale.",
+         "it": "Come ogni Biennale.",
+         "hy": "Ինչպես ամեն Բիենալե։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Doesn’t anyone trip on it?",
+         "it": "Nessuno ci inciampa?",
+         "hy": "Ոչ ոք չի՞ սայթաքում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Once. Then never again. Better question: why? Learning.",
+         "it": "Una volta. Poi mai più. Domanda migliore: perché? Apprendimento.",
+         "hy": "Մեկ անգամ։ Հետո՝ երբեք։ Ավելի լավ հարց՝ ինչո՞ւ։ Սովորում են։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Theseus followed a thread out of the labyrinth. Your visitors follow a tail in.",
+         "it": "Teseo seguiva un filo per uscire dal labirinto. I vostri visitatori seguono una coda per entrare.",
+         "hy": "Թեսևսը թելին հետևելով լաբիրինթոսից դուրս եկավ։ Ձեր այցելուները պոչին հետևելով ներս են մտնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "In, not out. Yes. The pathway pulls. Good.",
+         "it": "Dentro, non fuori. Sì. La connessione tira. Bene.",
+         "hy": "Ներս, ոչ թե դուրս։ Այո։ Ուղին քաշում է։ Լավ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Venice is the labyrinth.",
+         "it": "Il labirinto è Venezia.",
+         "hy": "Լաբիրինթոսը Վենետիկն է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The line as Klee’s “a walk for a walk’s sake”—",
+         "it": "La linea come la “passeggiata fine a sé stessa” di Klee—",
+         "hy": "Գիծը՝ որպես Կլեի «զբոսանք հանուն զբոսանքի»—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Klee! Let me draw it. Line, line, synapse. … You see?",
+         "it": "Klee! Ve lo disegno. Linea, linea, sinapsi. … Vedete?",
+         "hy": "Կլե՜ն։ Թույլ տվեք նկարեմ։ Գիծ, գիծ, սինապս։ … Տեսնո՞ւմ եք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. A line on a floor and everyone follows. That’s all a walk is.",
+         "it": "Guardate. Una linea sul pavimento e tutti la seguono. Una passeggiata è solo questo.",
+         "hy": "Նայեք։ Մի գիծ հատակին, ու բոլորը հետևում են։ Զբոսանքը միայն դա է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "All a walk is. Yes. You should write that on a wall.",
+         "it": "Una passeggiata è solo questo. Sì. Scrivetelo su un muro.",
+         "hy": "Զբոսանքը միայն դա է։ Այո։ Պետք է պատին գրեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "In red.",
+         "it": "In rosso.",
+         "hy": "Կարմիրով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I didn’t notice the tail.",
+         "it": "Non ho notato la coda.",
+         "hy": "Պոչը չնկատեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "You followed it, though. That’s second nature.",
+         "it": "Ma l’avete seguita. Questa è seconda natura.",
+         "hy": "Բայց հետևեցիք։ Դա է երկրորդ բնությունը։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The pink banners",
+      "it": "Gli striscioni rosa",
+      "hy": "Վարդագույն պաստառները"
+     },
+     "them": {
+      "en": "Scarlet and hot-pink banners. Fluorescent pink travels. The retina can’t ignore it.",
+      "it": "Striscioni scarlatti e rosa acceso. Il rosa fluo viaggia. La retina non può ignorarlo.",
+      "hy": "Ալ ու վառ վարդագույն պաստառներ։ Ֆլուորեսցենտ վարդագույնը հեռու է հասնում։ Ցանցաթաղանթը չի կարող անտեսել։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We saw your pink from the vaporetto. Louder than the gondoliers.",
+         "it": "Abbiamo visto il vostro rosa dal vaporetto. Più forte dei gondolieri.",
+         "hy": "Ձեր վարդագույնը վապորետտոյից տեսանք։ Գոնդոլավարներից բարձրաձայն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not decoration. Neuroscience. But thank you.",
+         "it": "Non decorazione. Neuroscienza. Ma grazie.",
+         "hy": "Զարդ չէ։ Նեյրոգիտություն է։ Բայց շնորհակալություն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our beige whispers.",
+         "it": "Il nostro beige sussurra.",
+         "hy": "Մեր բեժը շշնջում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Pink! Like bubblegum!",
+         "it": "Rosa! Come una gomma da masticare!",
+         "hy": "Վարդագու՜յն։ Մաստակի պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Better question: why does pink always remind people of sweets? Rewire that.",
+         "it": "Domanda migliore: perché il rosa ricorda sempre i dolci? Ricablatelo.",
+         "hy": "Ավելի լավ հարց՝ ինչո՞ւ է վարդագույնը միշտ քաղցրավենիք հիշեցնում։ Վերակապակցեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Hot pink in Vivaldi’s church. Does the organ approve?",
+         "it": "Rosa acceso nella chiesa di Vivaldi. L’organo approva?",
+         "hy": "Վառ վարդագույն Վիվալդիի եկեղեցում։ Երգեհոնը հավանո՞ւմ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The organ is silent. Silence is consent. Probably.",
+         "it": "L’organo tace. Chi tace acconsente. Probabilmente.",
+         "hy": "Երգեհոնը լռում է։ Լռությունը համաձայնություն է։ Հավանաբար։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours creaks. That’s a no.",
+         "it": "Il nostro scricchiola. È un no.",
+         "hy": "Մերը ճռռում է։ Դա «ոչ» է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Isn’t it a bit loud?",
+         "it": "Non è un po’ troppo forte?",
+         "hy": "Մի քիչ բարձրաձայն չէ՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Loud is how a pathway starts. Quiet comes later.",
+         "it": "Il forte è come inizia una connessione. Il silenzio viene dopo.",
+         "hy": "Բարձրաձայնը ուղու սկիզբն է։ Լռությունը հետո է գալիս։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venetian painters chased colour that glowed. You found one that shouts.",
+         "it": "I pittori veneziani cercavano il colore che brilla. Voi ne avete trovato uno che grida.",
+         "hy": "Վենետիկցի նկարիչները փայլող գույն էին փնտրում։ Դուք գտաք մեկը, որ գոռում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Titian glowed. We shout. Different centuries, same retina.",
+         "it": "Tiziano brillava. Noi gridiamo. Secoli diversi, stessa retina.",
+         "hy": "Տիցիանը փայլում էր։ Մենք գոռում ենք։ Տարբեր դարեր, նույն ցանցաթաղանթ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours mumbles in beige.",
+         "it": "Il nostro borbotta in beige.",
+         "hy": "Մերը բեժով է մրթմրթում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Colour as Kristeva’s semiotic chora—",
+         "it": "Il colore come chora semiotica di Kristeva—",
+         "hy": "Գույնը՝ որպես Կրիստևայի սեմիոտիկ խորա—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Hold on. Retina, nerve, brain. Let me draw it. There. Pink.",
+         "it": "Un attimo. Retina, nervo, cervello. Ve lo disegno. Ecco. Rosa.",
+         "hy": "Մի րոպե։ Ցանցաթաղանթ, նյարդ, ուղեղ։ Թույլ տվեք նկարեմ։ Ահա։ Վարդագույն։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I closed my eyes and still saw the pink.",
+         "it": "Guardate. Ho chiuso gli occhi e vedevo ancora il rosa.",
+         "hy": "Նայեք։ Աչքերս փակեցի, ու դեռ վարդագույնն էի տեսնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Afterimage. Your retina rewired for a second. Welcome.",
+         "it": "Immagine residua. La retina si è ricablata per un attimo. Benvenuti.",
+         "hy": "Հետքային պատկեր։ Ցանցաթաղանթդ մի պահ վերակապակցվեց։ Բարի գալուստ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It’s still there.",
+         "it": "C’è ancora.",
+         "hy": "Դեռ այնտեղ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Too bright for me.",
+         "it": "Troppo acceso per me.",
+         "hy": "Ինձ համար շատ վառ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Better question: what were your eyes expecting?",
+         "it": "Domanda migliore: cosa si aspettavano i vostri occhi?",
+         "hy": "Ավելի լավ հարց՝ ձեր աչքերն ի՞նչ էին ակնկալում։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The paper figure",
+      "it": "La figura di carta",
+      "hy": "Թղթե կերպարը"
+     },
+     "them": {
+      "en": "A striped paper figure. Flat, fragile, standing anyway. Fragments, held together.",
+      "it": "Una figura di carta a righe. Piatta, fragile, eppure in piedi. Frammenti, tenuti insieme.",
+      "hy": "Գծավոր թղթե կերպար։ Հարթ, փխրուն, բայց կանգնած։ Հատվածներ՝ միասին պահված։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The bravest thing in the room. Paper, standing up in Venice.",
+         "it": "La cosa più coraggiosa della sala. Carta, in piedi, a Venezia.",
+         "hy": "Սրահի ամենահամարձակ բանը։ Թուղթ՝ կանգնած Վենետիկում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "In the humidity, too. That’s resilience. Or good glue.",
+         "it": "Con quest’umidità, poi. È resilienza. O buona colla.",
+         "hy": "Ու այս խոնավությամբ։ Դա դիմացկունություն է։ Կամ լավ սոսինձ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our plaster envies it.",
+         "it": "Il nostro gesso la invidia.",
+         "hy": "Մեր գիպսը նախանձում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Like a paper doll!",
+         "it": "Come una bambola di carta!",
+         "hy": "Թղթե տիկնիկի պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Better question: why do we call fragile things toys?",
+         "it": "Domanda migliore: perché chiamiamo giocattoli le cose fragili?",
+         "hy": "Ավելի լավ հարց՝ ինչո՞ւ ենք փխրուն բաները խաղալիք կոչում։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Paper in a Venetian church. Brave. Our plaster melts at a look.",
+         "it": "Carta in una chiesa veneziana. Coraggioso. Il nostro gesso si scioglie a guardarlo.",
+         "hy": "Թուղթ վենետիկյան եկեղեցում։ Համարձակ է։ Մեր գիպսը մի հայացքից հալվում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then don’t look. Better: look twice. It strengthens.",
+         "it": "Allora non guardatelo. Meglio: guardatelo due volte. Si rafforza.",
+         "hy": "Ուրեմն մի նայեք։ Ավելի լավ՝ երկու անգամ նայեք։ Ամրանում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We’ll try that on the Cross.",
+         "it": "Lo proveremo con la Croce.",
+         "hy": "Խաչի վրա կփորձենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Does it ever fall over?",
+         "it": "Cade mai?",
+         "hy": "Երբևէ ընկնո՞ւմ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Better question: what holds anything up?",
+         "it": "Domanda migliore: cosa tiene in piedi qualsiasi cosa?",
+         "hy": "Ավելի լավ հարց՝ ի՞նչն է ընդհանրապես որևէ բան կանգուն պահում։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice is built on wooden piles. Fragments, standing anyway. Like your figure.",
+         "it": "Venezia è costruita su pali di legno. Frammenti, eppure in piedi. Come la vostra figura.",
+         "hy": "Վենետիկը կառուցված է փայտե ցցերի վրա։ Հատվածներ, բայց կանգուն։ Ձեր կերպարի պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Venice as a paper figure. Yes. Held up by habit.",
+         "it": "Venezia come figura di carta. Sì. Tenuta su dall’abitudine.",
+         "hy": "Վենետիկը՝ որպես թղթե կերպար։ Այո։ Սովորությամբ է կանգուն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And mooring ropes.",
+         "it": "E le cime d’ormeggio.",
+         "hy": "Ու կառանման պարաններով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The stripe as Buren’s degree zero of painting—",
+         "it": "La riga come grado zero della pittura di Buren—",
+         "hy": "Շերտը՝ որպես Բյուրենի գեղանկարչության զրոյական աստիճան—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "“What remains of the human when the machine becomes second nature?” Stripes remain.",
+         "it": "“Cosa resta dell’umano quando la macchina diventa seconda natura?” Le righe restano.",
+         "hy": "«Ի՞նչ է մնում մարդուց, երբ մեքենան դառնում է երկրորդ բնություն»։ Շերտերը մնում են։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Our units are fragments too. Stack enough, you get a Cross.",
+         "it": "Guardate. Anche le nostre unità sono frammenti. Impilatene abbastanza e avete una Croce.",
+         "hy": "Նայեք։ Մեր բլոկներն էլ են հատվածներ։ Բավականաչափ դարսեք՝ Խաչ կստանաք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Fragments into a whole. That’s our whole show. Shake hands.",
+         "it": "Frammenti che fanno un tutto. È tutta la nostra mostra. Qua la mano.",
+         "hy": "Հատվածներից՝ ամբողջ։ Մեր ամբողջ ցուցադրությունը դա է։ Ձեռքսեղմում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Careful, plaster dust.",
+         "it": "Attenzione, polvere di gesso.",
+         "hy": "Զգույշ, գիպսի փոշի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I walked right past it.",
+         "it": "Ci sono passato davanti senza vederla.",
+         "hy": "Կողքով անցա ու չնկատեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Better question: what else did you walk past today?",
+         "it": "Domanda migliore: cos’altro avete superato senza vedere, oggi?",
+         "hy": "Ավելի լավ հարց՝ էլ ինչի կողքով անցաք այսօր։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Follow the tail out. Then follow it back tomorrow.",
+     "it": "Seguite la coda per uscire. Poi seguitela per tornare domani.",
+     "hy": "Պոչին հետևելով դուրս եկեք։ Վաղը՝ հետևելով վերադարձեք։"
+    },
+    "room": {
+     "en": "The crowd followed you, not the tail. Rewired.",
+     "it": "Il pubblico ha seguito voi, non la coda. Ricablato.",
+     "hy": "Ամբոխը ձեզ հետևեց, ոչ թե պոչին։ Վերակապակցված է։"
+    },
+    "friends": {
+     "en": "You lost. But the pink likes you. I can tell.",
+     "it": "Avete perso. Ma al rosa piacete. Si vede.",
+     "hy": "Պարտվեցիք։ Բայց վարդագույնին դուր եկաք։ Երևում է։"
+    },
+    "cold": {
+     "en": "The tail leads out. That way. Goodbye.",
+     "it": "La coda porta fuori. Di là. Arrivederci.",
+     "hy": "Պոչը դուրս է տանում։ Այն կողմ։ Ցտեսություն։"
+    },
+    "lost": {
+     "en": "The pink wins. The retina can’t ignore it.",
+     "it": "Vince il rosa. La retina non può ignorarlo.",
+     "hy": "Վարդագույնն է հաղթում։ Ցանցաթաղանթը չի կարող անտեսել։"
+    },
+    "draw": {
+     "en": "A draw. Fragments, held together. Fine.",
+     "it": "Pareggio. Frammenti, tenuti insieme. Va bene.",
+     "hy": "Ոչ-ոքի։ Հատվածներ՝ միասին պահված։ Լավ է։"
+    }
+   }
+  }
+ ]
+}

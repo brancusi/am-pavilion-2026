@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-latvia">
+<!-- Latvia, talk-shop avatar (inked, hand-drawn; faces left): the frantic, warm backstage dresser of a 90s club
+     night (a persona, not the artists). A black top with a chrome zip, a yellow tape measure round the neck, a high
+     auburn bun stuck with a pencil, a gold hoop, pins in the corner of the mouth, and a gold hanger held high.
+     Moving parts carry the shared av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="lv-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="13" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-latvia .lv-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#lv-w)">
+  <!-- black top, chrome zip -->
+  <path class="lv-p" d="M28 240c0-50 12-80 42-90h60c30 10 42 40 42 90z" fill="#1a1a1a"/>
+  <path d="M100 160v80" stroke="#c0c6cc" stroke-width="4"/>
+  <path d="M96 168h8M96 180h8M96 192h8M96 204h8M96 216h8M96 228h8" stroke="#c0c6cc" stroke-width="1.6"/>
+  <!-- tape measure round the neck -->
+  <path class="lv-p" d="M78 148c-6 30-8 58-4 92h10c-2-32 0-60 4-88zM122 148c6 30 8 58 4 92h-10c2-32 0-60-4-88z" fill="#e8c547"/>
+  <path d="M77 164h5M76 176h5M75 188h5M75 200h5M75 212h5M118 164h5M119 176h5M120 188h5M120 200h5M120 212h5" stroke="#1b1a17" stroke-width="1.4"/>
+  <g class="av-head">
+    <!-- high bun with a pencil through it -->
+    <path d="M110 14l-14 30" stroke="#d4af37" stroke-width="4" stroke-linecap="round"/>
+    <circle class="lv-p" cx="102" cy="40" r="17" fill="#8a3b22"/>
+    <path class="lv-p" d="M86 126h28v28c-8 4-20 4-28 0z" fill="#e2bb9c"/>
+    <ellipse class="lv-p" cx="96" cy="94" rx="32" ry="40" fill="#f0cfb0"/>
+    <path class="lv-p" d="M62 88c-2-24 14-38 36-38 20 0 34 12 34 34-8-14-20-20-34-20-12 4-24 12-36 24z" fill="#a14a2a"/>
+    <path class="lv-p" d="M66 76c-6 6-8 14-6 22M132 80c4 6 4 12 2 18" fill="none"/>
+    <ellipse class="lv-p" cx="127" cy="98" rx="6" ry="9" fill="#e2bb9c"/>
+    <circle cx="128" cy="112" r="5" fill="none" stroke="#d4af37" stroke-width="2.4"/>
+    <!-- wide, busy eyes -->
+    <ellipse cx="80" cy="92" rx="5" ry="5.6" fill="#fffcf5" stroke="#1b1a17" stroke-width="1.8"/><ellipse cx="103" cy="92" rx="5.2" ry="5.8" fill="#fffcf5" stroke="#1b1a17" stroke-width="1.8"/>
+    <circle cx="79" cy="93" r="2.6" fill="#2f4a3e"/><circle cx="102" cy="93" r="2.7" fill="#2f4a3e"/>
+    <path class="av-brow lv-p" d="M70 80c4-4 10-5 15-3l-1 4c-4-1-9 0-12 2z" fill="#7a3218"/>
+    <path class="av-brow lv-p" d="M95 77c5-3 11-2 15 1l-2 4c-3-2-8-3-12-1z" fill="#7a3218"/>
+    <path d="M90 98c-4 6-5 9-3 12 2 2 6 2 8 0" fill="none" stroke="#c99c78" stroke-width="2.4" stroke-linecap="round"/>
+    <path class="av-mouth lv-p" d="M78 116c8 3 17 3 24-1-1 9-6 13-12 13s-11-4-12-12z" fill="#7a2f2a"/>
+    <!-- pins in the corner of the mouth -->
+    <path d="M78 118l-14 4M79 120l-13 8" stroke="#9aa3ad" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="63" cy="122" r="2.2" fill="#d4af37"/><circle cx="65" cy="128" r="2.2" fill="#c0392b"/>
+    <path class="av-sweat" d="M58 70c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- a gold hanger, held up high -->
+  <g class="av-arm">
+    <path class="lv-p" d="M150 240c10-20 14-40 8-62l-20-16c-8 0-12 6-10 12l16 20c-2 18-6 32-12 46z" fill="#1a1a1a"/>
+    <path d="M150 140c0-8 8-8 8-2" fill="none" stroke="#d4af37" stroke-width="3" stroke-linecap="round"/>
+    <path d="M154 146l-26 18h52z" fill="none" stroke="#d4af37" stroke-width="3.4" stroke-linejoin="round"/>
+    <path class="lv-p" d="M128 170c-6-6-2-14 6-14 6 0 10 6 6 12z" fill="#f0cfb0"/>
+  </g>
+</g>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-poland">
+<!-- Poland, talk-shop avatar (inked, hand-drawn; faces left): the calm, precise, collective "we" of the pool-blue
+     pavilion (a persona, not the artists or performers). A pool-blue hoodie, swim goggles pushed up on a short
+     dark-blond bob, a pale-blue lanyard, and a clipboard with the lane timetable. Moving parts carry the shared av-*
+     classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="pl-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="73" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-poland .pl-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#pl-w)">
+  <!-- hoodie -->
+  <path class="pl-p" d="M26 240c0-52 14-82 46-92h56c32 10 46 40 46 92z" fill="#1f6fb2"/>
+  <path class="pl-p" d="M66 152c10 14 58 14 68 0l6 10c-14 18-66 18-80 0z" fill="#0a2a4a"/>
+  <path d="M90 166l-4 30M110 166l4 30" stroke="#9fd8e8" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M82 152c2 28 8 46 18 56M118 152c-2 28-8 46-18 56" fill="none" stroke="#9fd8e8" stroke-width="4" stroke-linecap="round"/>
+  <rect class="pl-p" x="88" y="204" width="24" height="30" rx="2" fill="#f2f7fa"/>
+  <path d="M93 214h14M93 221h10" stroke="#1b1a17" stroke-width="2" stroke-linecap="round"/>
+  <g class="av-head">
+    <path class="pl-p" d="M86 124h28v28c-8 4-20 4-28 0z" fill="#e3bfa2"/>
+    <!-- bob, behind -->
+    <path class="pl-p" d="M58 92c-4-36 16-56 42-56s44 18 40 54c2 16 0 30-6 38H64c-6-10-8-22-6-36z" fill="#b8925a"/>
+    <ellipse class="pl-p" cx="96" cy="94" rx="32" ry="39" fill="#f1d2b8"/>
+    <ellipse class="pl-p" cx="127" cy="98" rx="6" ry="9" fill="#e3bfa2"/>
+    <path class="pl-p" d="M62 86c4-22 18-32 36-32 18 0 32 10 34 30-10-8-22-12-36-10-12 2-24 6-34 12z" fill="#c9a46a"/>
+    <!-- goggles pushed up -->
+    <path d="M60 66c20-10 62-12 82 0" fill="none" stroke="#0a2a4a" stroke-width="3.4" stroke-linecap="round"/>
+    <ellipse class="pl-p" cx="80" cy="62" rx="11" ry="8" fill="#9fd8e8"/>
+    <ellipse class="pl-p" cx="106" cy="61" rx="11" ry="8" fill="#9fd8e8"/>
+    <path d="M91 62h4" stroke="#0a2a4a" stroke-width="3"/>
+    <path d="M75 59l4-2M101 58l4-2" stroke="#f2f7fa" stroke-width="2" stroke-linecap="round"/>
+    <!-- steady eyes -->
+    <ellipse cx="80" cy="92" rx="3.4" ry="4" fill="#1f3f5e"/><ellipse cx="102" cy="92" rx="3.6" ry="4.2" fill="#1f3f5e"/>
+    <circle cx="79" cy="90.6" r="1" fill="#fffcf5"/><circle cx="101" cy="90.6" r="1.1" fill="#fffcf5"/>
+    <path class="av-brow pl-p" d="M70 82c4-2 9-3 14-1l-1 3c-4-1-8 0-11 1z" fill="#9c7a46"/>
+    <path class="av-brow pl-p" d="M94 80c5-2 11-1 15 2l-2 3c-3-2-8-3-12-2z" fill="#9c7a46"/>
+    <path d="M88 98c-4 6-5 9-3 12 2 2 6 2 8 0" fill="none" stroke="#c99c82" stroke-width="2.4" stroke-linecap="round"/>
+    <path class="av-mouth pl-p" d="M78 116c8 3 16 3 22 0-1 8-5 12-11 12s-10-4-11-12z" fill="#7a2f2a"/>
+    <path class="av-sweat" d="M56 96c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- the lane timetable on a clipboard -->
+  <g class="av-arm">
+    <path class="pl-p" d="M38 196c-4 18 4 32 20 34l40-8c6-6 4-14-4-18l-26 2c-2-8-14-14-30-10z" fill="#1f6fb2"/>
+    <path class="pl-p" d="M50 160l40-4 4 50-40 4z" fill="#f2f7fa"/>
+    <path class="pl-p" d="M62 154l16-2 1 7-16 2z" fill="#0a2a4a"/>
+    <path d="M60 170l26-2M61 182l26-2M62 194l26-2" stroke="#1f6fb2" stroke-width="2" stroke-dasharray="4 3"/>
+    <path class="pl-p" d="M94 214c-8 0-12-6-10-12 3-5 10-5 14 0z" fill="#f1d2b8"/>
+  </g>
+</g>
+</svg>

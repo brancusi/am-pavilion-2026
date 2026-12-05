@@ -1,0 +1,1983 @@
+{
+ "id": "holy-see",
+ "version": 4,
+ "note": "Talk shop. Them: the Holy See Pavilion's curators (they speak as 'we'), soft-spoken, whispering, shushing, handing out spare headphones and listing the line-up alphabetically; rattled, they go alphabetical and slower. Jokes stay on headphones, bookings, the two sites, the line-up, the plants in the band, the walled garden; never faith, prayer, clergy, the nuns, the Carmelites, the Madonna, the cardinal or Hildegard herself, and no invented anecdotes about the artists. Three paths (the headphones, the garden, the two sites).",
+ "them": {
+  "avatar": "holy-see",
+  "name": {
+   "en": "Holy See",
+   "it": "Santa Sede",
+   "hy": "Սուրբ Աթոռ"
+  },
+  "voice": 3,
+  "rate": 0.9
+ },
+ "where": {
+  "en": "Outside the Holy See Pavilion, by the Scalzi steps at the station",
+  "it": "Davanti al Padiglione della Santa Sede, sui gradini degli Scalzi in stazione",
+  "hy": "Սուրբ Աթոռի տաղավարի դիմաց՝ կայարանի մոտ, Սկալցիի աստիճաններին"
+ },
+ "likes": {
+  "flatter": 1,
+  "needle": -1,
+  "dazzle": 1,
+  "level": 0
+ },
+ "favours": {
+  "zadik": 0,
+  "aram": 1
+ },
+ "crowd": [
+  "tourist",
+  "tourist",
+  "tourist",
+  "influencer",
+  "influencer",
+  "influencer",
+  "critic",
+  "critic",
+  "student",
+  "collector",
+  "curator",
+  "curator"
+ ],
+ "paths": [
+  {
+   "id": "headphones",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Shh. Welcome. Headphones first, conversation after.",
+      "it": "Shh. Benvenuti. Prima le cuffie, poi la conversazione.",
+      "hy": "Սո՜ւս։ Բարի գալուստ։ Նախ՝ ականջակալները, հետո՝ զրույցը։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We brought our own. Full of plaster dust.",
+      "it": "Abbiamo le nostre. Piene di polvere di gesso.",
+      "hy": "Մերն ունենք։ Լիքը գիպսի փոշի։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Lovely. Take a spare pair anyway.",
+      "it": "Che bello. Prendete comunque un paio di riserva.",
+      "hy": "Հիանալի է։ Միևնույն է, պահեստային զույգն էլ վերցրեք։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The headphones",
+      "it": "Le cuffie",
+      "hy": "Ականջակալները"
+     },
+     "them": {
+      "en": "Everyone walks around in headphones. Nobody hears anybody. It's very peaceful.",
+      "it": "Tutti girano con le cuffie. Nessuno sente nessuno. È molto rilassante.",
+      "hy": "Բոլորը ականջակալներով են քայլում։ Ոչ ոք ոչ ոքի չի լսում։ Շատ խաղաղ է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only garden in Venice where nobody hears the tour guides.",
+         "it": "L'unico giardino di Venezia dove non si sentono le guide.",
+         "hy": "Վենետիկի միակ այգին, որտեղ էքսկուրսավարներին չեն լսում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We didn't plan that. But we'll take it.",
+         "it": "Non era previsto. Ma lo prendiamo.",
+         "hy": "Չէինք ծրագրել։ Բայց ընդունում ենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Put it in the catalogue.",
+         "it": "Mettetelo in catalogo.",
+         "hy": "Կատալոգում գրեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Such nice headphones! What brand?",
+         "it": "Che belle cuffie! Che marca?",
+         "hy": "Ի՜նչ լավ ականջակալներ։ Ո՞ր ապրանքանիշն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Shh. Brands are noise.",
+         "it": "Shh. Le marche sono rumore.",
+         "hy": "Սո՜ւս։ Ապրանքանիշերն աղմուկ են։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "So the most sociable pavilion is the one where nobody can talk.",
+         "it": "Quindi il padiglione più socievole è quello dove nessuno può parlare.",
+         "hy": "Ուրեմն ամենաշփվող տաղավարն այն է, որտեղ ոչ ոք չի կարող խոսել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…Yes. Everyone gets along beautifully.",
+         "it": "…Sì. Vanno tutti d'accordo, benissimo.",
+         "hy": "…Այո։ Բոլորը հրաշալի համերաշխ են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Try that at the press dinner.",
+         "it": "Provateci alla cena stampa.",
+         "hy": "Փորձեք մամուլի ընթրիքին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Do people steal the headphones?",
+         "it": "La gente ruba le cuffie?",
+         "hy": "Մարդիկ ականջակալները գողանո՞ւմ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Only the critics. We let them.",
+         "it": "Solo i critici. Li lasciamo fare.",
+         "hy": "Միայն քննադատները։ Թույլ ենք տալիս։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The ear as the eye: a show you watch with your ears.",
+         "it": "L'orecchio come occhio: una mostra che si guarda con le orecchie.",
+         "hy": "Ականջը՝ որպես աչք։ Ցուցադրություն, որը ականջով են դիտում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…Exactly. We'll whisper that to the press.",
+         "it": "…Esatto. Lo sussurreremo alla stampa.",
+         "hy": "…Հենց այդպես։ Մամուլին կշշնջանք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "They'll need headphones.",
+         "it": "Serviranno le cuffie anche a loro.",
+         "hy": "Նրանց էլ ականջակալներ պետք կլինեն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Binaural audio uses head-related transfer functions to—",
+         "it": "L'audio binaurale usa le funzioni di trasferimento della testa per…",
+         "hy": "Բինաուրալ ձայնն օգտագործում է գլխի փոխանցման ֆունկցիաները, որպեսզի…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Shh. You're louder than the bees.",
+         "it": "Shh. Siete più rumorosi delle api.",
+         "hy": "Սո՜ւս։ Մեղուներից աղմկոտ եք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? I took them off a minute. Just the garden. Also good.",
+         "it": "Sinceramente? Le ho tolte un minuto. Solo il giardino. Bello anche così.",
+         "hy": "Անկեղծ ասած՝ մի րոպե հանեցի։ Միայն այգին։ Դա էլ է լավ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…Don't tell anyone. But yes. Also good.",
+         "it": "…Non ditelo a nessuno. Ma sì. Bello anche così.",
+         "hy": "…Ոչ ոքի մի ասեք։ Բայց այո։ Դա էլ է լավ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I prefer speakers, honestly.",
+         "it": "Preferisco le casse, sinceramente.",
+         "hy": "Անկեղծ ասած, բարձրախոսներն ավելի եմ սիրում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Speakers share. Headphones confide.",
+         "it": "Le casse condividono. Le cuffie confidano.",
+         "hy": "Բարձրախոսները կիսում են։ Ականջակալները՝ գաղտնիք պատմում։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The line-up",
+      "it": "Il cast",
+      "hy": "Կազմը"
+     },
+     "them": {
+      "en": "Eno, Laraaji, Meredith Monk, Patti Smith, Terry Riley… and that's just the start.",
+      "it": "Eno, Laraaji, Meredith Monk, Patti Smith, Terry Riley… ed è solo l'inizio.",
+      "hy": "Էնո, Լարաջի, Մերեդիթ Մոնք, Փեթի Սմիթ, Թերի Ռայլի… ու սա դեռ սկիզբն է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The starriest line-up in Venice, and all of them invisible.",
+         "it": "Il cast più stellare di Venezia, e tutti invisibili.",
+         "hy": "Վենետիկի ամենաաստղային կազմը, ու բոլորն անտեսանելի են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Invisible, and very well mixed. Thank you.",
+         "it": "Invisibili, e mixati benissimo. Grazie.",
+         "hy": "Անտեսանելի ու շատ լավ միքսված։ Շնորհակալություն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Like a good studio.",
+         "it": "Come in un buon studio.",
+         "hy": "Լավ ստուդիայի պես։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Wow. Could you get us an autograph?",
+         "it": "Wow. Ci procurate un autografo?",
+         "hy": "Վա՜յ։ Մեզ ինքնագիր կճարե՞ք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It's a sound walk, not a signing. Shh.",
+         "it": "È una passeggiata sonora, non un firmacopie. Shh.",
+         "hy": "Սա ձայնային զբոսանք է, ոչ թե ինքնագրերի բաժանում։ Սո՜ւս։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Twenty-five artists, for a show about stillness. Busy stillness.",
+         "it": "Venticinque artisti per una mostra sulla quiete. Una quiete affollata.",
+         "hy": "Քսանհինգ արվեստագետ՝ անդորրի մասին ցուցադրության համար։ Խիտ անդորր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…Busy, but in single file. Alphabetically.",
+         "it": "…Affollata, ma in fila indiana. In ordine alfabetico.",
+         "hy": "…Խիտ, բայց մեկ շարքով։ Այբբենական կարգով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Very orderly stillness.",
+         "it": "Una quiete molto ordinata.",
+         "hy": "Շատ կարգապահ անդորր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Who's your headliner?",
+         "it": "Chi è il nome di punta?",
+         "hy": "Ձեր գլխավոր աստղն ո՞վ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No headliner. Everyone is one sound. Alphabetically.",
+         "it": "Nessuno. Tutti sono un unico suono. In ordine alfabetico.",
+         "hy": "Գլխավոր չկա։ Բոլորը մեկ ձայն են։ Այբբենական կարգով։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Satie wrote furniture music. You've written garden music.",
+         "it": "Satie scrisse musica d'arredamento. Voi musica da giardino.",
+         "hy": "Սատին կահույքի երաժշտություն գրեց։ Դուք՝ այգու երաժշտություն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…Music you live inside. Yes. Exactly.",
+         "it": "…Musica in cui abitare. Sì. Esatto.",
+         "hy": "…Երաժշտություն, որի ներսում ապրում ես։ Այո։ Հենց այդպես։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours is studio music. Mostly buckets.",
+         "it": "La nostra è musica da studio. Soprattutto secchi.",
+         "hy": "Մերն արվեստանոցային երաժշտություն է։ Հիմնականում՝ դույլեր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Ambient music was really born in 1975, when—",
+         "it": "La musica ambient in realtà nasce nel 1975, quando…",
+         "hy": "Էմբիենթ երաժշտությունն իրականում ծնվեց 1975-ին, երբ…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Shh. History is in the headphones. Listen to it.",
+         "it": "Shh. La storia è nelle cuffie. Ascoltatela.",
+         "hy": "Սո՜ւս։ Պատմությունն ականջակալների մեջ է։ Լսեք այն։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We have one artist and some students. They hum while they work.",
+         "it": "Noi abbiamo un artista e degli studenti. Canticchiano mentre lavorano.",
+         "hy": "Մենք մեկ արվեստագետ ու մի քանի ուսանող ունենք։ Աշխատելիս մռմռում են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…Humming students. Could we record them?",
+         "it": "…Studenti che canticchiano. Possiamo registrarli?",
+         "hy": "…Մռմռացող ուսանողներ։ Կարո՞ղ ենք ձայնագրել։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Get in line. Alphabetically.",
+         "it": "Mettetevi in fila. In ordine alfabetico.",
+         "hy": "Հերթ կանգնեք։ Այբբենական կարգով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I only know about half of those names.",
+         "it": "Di quei nomi ne conosco forse la metà.",
+         "hy": "Այդ անուններից հազիվ կեսը գիտեմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then listen to the other half. Shh.",
+         "it": "Allora ascoltate l'altra metà. Shh.",
+         "hy": "Ուրեմն մյուս կեսը լսեք։ Սո՜ւս։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The booking",
+      "it": "La prenotazione",
+      "hy": "Ամրագրումը"
+     },
+     "them": {
+      "en": "The garden is by reservation only. Even the silence is booked.",
+      "it": "Il giardino è solo su prenotazione. Anche il silenzio è prenotato.",
+      "hy": "Այգին միայն ամրագրմամբ է։ Լռությունն էլ է ամրագրված։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Sold-out silence. Every pavilion's dream.",
+         "it": "Silenzio tutto esaurito. Il sogno di ogni padiglione.",
+         "hy": "Սպառված լռություն։ Ամեն տաղավարի երազանքը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…We do have a waiting list. A quiet one.",
+         "it": "…Abbiamo una lista d'attesa. Silenziosa.",
+         "hy": "…Սպասման ցուցակ էլ ունենք։ Լուռ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Put us on it. Under A.",
+         "it": "Metteteci in lista. Alla A.",
+         "hy": "Մեզ էլ գրեք։ «Ա» տառի տակ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We'd love to book! When's free?",
+         "it": "Prenoteremmo volentieri! Quando c'è posto?",
+         "hy": "Սիրով կամրագրեինք։ Ե՞րբ կա ազատ տեղ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Online. Quietly. Not now.",
+         "it": "Online. In silenzio. Non adesso.",
+         "hy": "Առցանց։ Լուռ։ Ոչ հիմա։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "You can't book our walk. It just happens to you.",
+         "it": "Il nostro cammino non si prenota. Ti capita e basta.",
+         "hy": "Մեր քայլքը չես ամրագրի։ Պարզապես պատահում է քեզ հետ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…Like weather. Or acqua alta.",
+         "it": "…Come il meteo. O l'acqua alta.",
+         "hy": "…Եղանակի պես։ Կամ acqua alta-ի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Exactly. Free, though.",
+         "it": "Esatto. Però gratis.",
+         "hy": "Հենց այդպես։ Բայց անվճար։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Can't we just climb the wall?",
+         "it": "Non possiamo scavalcare il muro?",
+         "hy": "Չե՞նք կարող պարզապես պատի վրայով անցնել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The wall is very old. And has opinions.",
+         "it": "Il muro è antichissimo. E ha le sue opinioni.",
+         "hy": "Պատը շատ հին է։ Ու կարծիքներ ունի։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice opened the first public opera house. You've opened the first booked silence.",
+         "it": "Venezia aprì il primo teatro d'opera pubblico. Voi il primo silenzio su prenotazione.",
+         "hy": "Վենետիկը բացեց առաջին հանրային օպերային թատրոնը։ Դուք՝ առաջին ամրագրվող լռությունը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…The first booked silence. We'll print that on the ticket.",
+         "it": "…Il primo silenzio su prenotazione. Lo stamperemo sul biglietto.",
+         "hy": "…Առաջին ամրագրվող լռությունը։ Տոմսի վրա կտպենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Small print, please.",
+         "it": "In piccolo, per favore.",
+         "hy": "Մանր տառերով, խնդրում եմ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Scarcity drives perceived value, as any economist—",
+         "it": "La scarsità aumenta il valore percepito, come ogni economista…",
+         "hy": "Սակավությունը մեծացնում է ընկալվող արժեքը, ինչպես ցանկացած տնտեսագետ…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Shh. Economists have to book too.",
+         "it": "Shh. Anche gli economisti devono prenotare.",
+         "hy": "Սո՜ւս։ Տնտեսագետներն էլ պիտի ամրագրեն։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We were turned away yesterday. Sat on the steps. Listened anyway.",
+         "it": "Ieri ci hanno mandati via. Ci siamo seduti sui gradini. Abbiamo ascoltato lo stesso.",
+         "hy": "Երեկ մեզ ներս չթողեցին։ Նստեցինք աստիճաններին։ Միևնույն է՝ լսեցինք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…The steps count. That's the free version.",
+         "it": "…I gradini valgono. È la versione gratuita.",
+         "hy": "…Աստիճաններն էլ են հաշվվում։ Անվճար տարբերակն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Trains and pigeons. Very good mix.",
+         "it": "Treni e piccioni. Ottimo mix.",
+         "hy": "Գնացքներ ու աղավնիներ։ Շատ լավ միքս։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Booking is a bit elitist, no?",
+         "it": "Prenotare è un po' elitario, no?",
+         "hy": "Ամրագրումը մի քիչ էլիտար չէ՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It's for the bees. They hate crowds. Shh.",
+         "it": "È per le api. Odiano la folla. Shh.",
+         "hy": "Մեղուների համար է։ Ամբոխ չեն սիրում։ Սո՜ւս։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Keep the headphones. Bring them back in a year. Shh.",
+     "it": "Tenete le cuffie. Riportatele fra un anno. Shh.",
+     "hy": "Ականջակալները պահեք։ Մի տարուց հետ կբերեք։ Սո՜ւս։"
+    },
+    "room": {
+     "en": "The crowd is yours. We'll list who left. Alphabetically.",
+     "it": "La folla è vostra. Faremo l'elenco di chi è andato via. In ordine alfabetico.",
+     "hy": "Ամբոխը ձերն է։ Գնացողների ցուցակը կկազմենք։ Այբբենական կարգով։"
+    },
+    "friends": {
+     "en": "You lost. Take a spare pair anyway.",
+     "it": "Avete perso. Prendete comunque un paio di riserva.",
+     "hy": "Պարտվեցիք։ Միևնույն է, պահեստային զույգը վերցրեք։"
+    },
+    "cold": {
+     "en": "Both ears on. We can't hear you. On purpose.",
+     "it": "Cuffie su tutte e due le orecchie. Non vi sentiamo. Apposta.",
+     "hy": "Երկու ականջն էլ փակ է։ Ձեզ չենք լսում։ Դիտմամբ։"
+    },
+    "lost": {
+     "en": "Twelve pairs of headphones, twelve happy guests. Shh.",
+     "it": "Dodici paia di cuffie, dodici ospiti felici. Shh.",
+     "hy": "Տասներկու զույգ ականջակալ, տասներկու գոհ հյուր։ Սո՜ւս։"
+    },
+    "draw": {
+     "en": "A draw. It sounded lovely, though.",
+     "it": "Pareggio. Però suonava benissimo.",
+     "hy": "Ոչ-ոքի։ Բայց շատ գեղեցիկ հնչեց։"
+    }
+   }
+  },
+  {
+   "id": "garden",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Welcome. Mind the lettuce. It's in the band.",
+      "it": "Benvenuti. Attenti alla lattuga. Fa parte della band.",
+      "hy": "Բարի գալուստ։ Զգույշ՝ հազարից։ Նա խմբի անդամ է։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Which instrument?",
+      "it": "Che strumento suona?",
+      "hy": "Ի՞նչ գործիք է նվագում։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Bioelectric. Very shy. Shh.",
+      "it": "Bioelettrico. Timidissimo. Shh.",
+      "hy": "Կենսաէլեկտրական։ Շատ ամաչկոտ է։ Սո՜ւս։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The vegetables",
+      "it": "Gli ortaggi",
+      "hy": "Բանջարեղենը"
+     },
+     "them": {
+      "en": "An instrument turns the plants' signals into sound. The garden is playing.",
+      "it": "Uno strumento trasforma i segnali delle piante in suono. Il giardino suona.",
+      "hy": "Մի գործիք բույսերի ազդանշանները ձայնի է վերածում։ Այգին նվագում է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only band at the Biennale that never asks for a fee.",
+         "it": "L'unica band della Biennale che non chiede un cachet.",
+         "hy": "Բիենալեի միակ խումբը, որ երբեք հոնորար չի պահանջում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Only water. And a little compost.",
+         "it": "Solo acqua. E un po' di compost.",
+         "hy": "Միայն ջուր։ Ու մի քիչ պարարտանյութ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Easier than most riders.",
+         "it": "Più facile di tante richieste da camerino.",
+         "hy": "Աստղերի պահանջների ցանկից հեշտ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The vegetables sound wonderful!",
+         "it": "Gli ortaggi suonano benissimo!",
+         "hy": "Բանջարեղենը հրաշալի է հնչում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Those are the bees. The vegetables are resting.",
+         "it": "Quelle sono le api. Gli ortaggi riposano.",
+         "hy": "Դրանք մեղուներն են։ Բանջարեղենը հանգստանում է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "So if someone picks the basil, the music stops?",
+         "it": "Quindi se qualcuno coglie il basilico, la musica si ferma?",
+         "hy": "Ուրեմն եթե ինչ-որ մեկը ռեհանը պոկի, երաժշտությունը կդադարի՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…Please don't pick the basil. It has a solo.",
+         "it": "…Per favore, non cogliete il basilico. Ha un assolo.",
+         "hy": "…Խնդրում եմ, ռեհանը մի պոկեք։ Մենանվագ ունի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll wait for the encore.",
+         "it": "Aspetteremo il bis.",
+         "hy": "Բիսին կսպասենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Plants making music. Next, a potato with a podcast?",
+         "it": "Piante che fanno musica. E poi una patata col podcast?",
+         "hy": "Երաժշտություն ստեղծող բույսեր։ Հետո՝ փոդքասթով կարտոֆի՞լ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Shh. Potatoes are underground. No signal.",
+         "it": "Shh. Le patate stanno sottoterra. Niente campo.",
+         "hy": "Սո՜ւս։ Կարտոֆիլը հողի տակ է։ Կապ չկա։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Cage once played a cactus. You've cast the whole garden.",
+         "it": "Cage una volta suonò un cactus. Voi avete scritturato tutto il giardino.",
+         "hy": "Քեյջը մի անգամ կակտուս նվագեց։ Դուք ամբողջ այգուն դեր եք տվել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…The whole garden. Even the lettuce got a part.",
+         "it": "…Tutto il giardino. Anche la lattuga ha una parte.",
+         "hy": "…Ամբողջ այգուն։ Հազարն էլ դեր ստացավ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Small part. Good lettuce.",
+         "it": "Parte piccola. Ottima lattuga.",
+         "hy": "Փոքր դեր։ Լավ հազար։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Plant electrophysiology measures action potentials across—",
+         "it": "L'elettrofisiologia vegetale misura i potenziali d'azione attraverso…",
+         "hy": "Բույսերի էլեկտրաֆիզիոլոգիան չափում է գործողության պոտենցիալները…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Shh. You're interfering with the courgettes.",
+         "it": "Shh. Disturbate le zucchine.",
+         "hy": "Սո՜ւս։ Ցուկկինիներին խանգարում եք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Our plaster is alive in a way. It warms up as it sets.",
+         "it": "Il nostro gesso è un po' vivo. Si scalda mentre fa presa.",
+         "hy": "Մեր գիպսն էլ մի տեսակ կենդանի է։ Պնդանալիս տաքանում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…A warm material. Could we listen to it?",
+         "it": "…Un materiale caldo. Potremmo ascoltarlo?",
+         "hy": "…Տաք նյութ։ Կարո՞ղ ենք լսել։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Bring headphones. Come at nine.",
+         "it": "Portate le cuffie. Venite alle nove.",
+         "hy": "Ականջակալներ բերեք։ Եկեք ժամը իննին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I couldn't tell plants from synths.",
+         "it": "Sinceramente, non distinguevo le piante dai sintetizzatori.",
+         "hy": "Անկեղծ ասած, բույսերը սինթեզատորներից չէի տարբերում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That's the point. Shh.",
+         "it": "È proprio questo il punto. Shh.",
+         "hy": "Հենց դա է իմաստը։ Սո՜ւս։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The walls",
+      "it": "I muri",
+      "hy": "Պատերը"
+     },
+     "them": {
+      "en": "A walled garden. Outside, the station. Inside, the bees. Very good walls.",
+      "it": "Un giardino murato. Fuori, la stazione. Dentro, le api. Ottimi muri.",
+      "hy": "Պարսպապատ այգի։ Դրսում՝ կայարանը։ Ներսում՝ մեղուները։ Շատ լավ պատեր։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best acoustics in Venice, and nobody built a concert hall.",
+         "it": "La migliore acustica di Venezia, e nessuno ha costruito una sala.",
+         "hy": "Վենետիկի լավագույն ակուստիկան, ու ոչ ոք համերգասրահ չի կառուցել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The walls did it. We just whispered.",
+         "it": "L'hanno fatto i muri. Noi abbiamo solo sussurrato.",
+         "hy": "Պատերն արեցին։ Մենք միայն շշնջացինք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Good walls, good whispers.",
+         "it": "Buoni muri, buoni sussurri.",
+         "hy": "Լավ պատեր, լավ շշուկներ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely walls. Very… bricky.",
+         "it": "Che bei muri. Molto… di mattoni.",
+         "hy": "Գեղեցիկ պատեր։ Շատ… աղյուսային։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Walls are for listening, not admiring.",
+         "it": "I muri servono ad ascoltare, non ad ammirare.",
+         "hy": "Պատերը լսելու համար են, ոչ թե հիանալու։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "You can hear the trains from inside. Part of the mix?",
+         "it": "Da dentro si sentono i treni. Fanno parte del mix?",
+         "hy": "Ներսից գնացքները լսվում են։ Միքսի մա՞սն են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…The 10:42 to Padua is in the credits now.",
+         "it": "…Ormai il 10:42 per Padova è nei titoli.",
+         "hy": "…Պադուա գնացող 10:42-ն արդեն տիտրերում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Under T.",
+         "it": "Alla T.",
+         "hy": "«Գ» տառի տակ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "A wall around a garden. Bit unfriendly?",
+         "it": "Un muro intorno a un giardino. Un po' scortese?",
+         "hy": "Պատ՝ այգու շուրջը։ Մի քիչ անբարյացակամ չէ՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It keeps the noise out. You're still here, though.",
+         "it": "Tiene fuori il rumore. Voi però siete ancora qui.",
+         "hy": "Աղմուկը դրսում է պահում։ Բայց դուք դեռ այստեղ եք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Every garden in Venice hides behind a wall. Yours hides an orchestra.",
+         "it": "Ogni giardino di Venezia si nasconde dietro un muro. Il vostro nasconde un'orchestra.",
+         "hy": "Վենետիկի ամեն այգի պատի հետևում է թաքնված։ Ձերը նվագախումբ է թաքցնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…Twenty-five players and a lettuce. Yes.",
+         "it": "…Venticinque musicisti e una lattuga. Sì.",
+         "hy": "…Քսանհինգ կատարող ու մեկ հազար։ Այո։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The lettuce is first violin.",
+         "it": "La lattuga è primo violino.",
+         "hy": "Հազարն առաջին ջութակն է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Acoustically, a walled space produces early reflections at—",
+         "it": "Acusticamente, uno spazio murato produce prime riflessioni a…",
+         "hy": "Ակուստիկ առումով պարսպապատ տարածքը վաղ անդրադարձումներ է տալիս…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Shh. Reflect quietly.",
+         "it": "Shh. Riflettete in silenzio.",
+         "hy": "Սո՜ւս։ Լուռ անդրադարձեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Our studio has the Navy's walls. Very thick. Nobody hears us.",
+         "it": "Il nostro studio ha i muri della Marina. Spessissimi. Nessuno ci sente.",
+         "hy": "Մեր արվեստանոցը Ռազմածովային ուժերի պատերն ունի։ Շատ հաստ։ Ոչ ոք մեզ չի լսում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…Then you need a walk. So the city hears.",
+         "it": "…Allora vi serve un cammino. Così la città vi sente.",
+         "hy": "…Ուրեմն ձեզ քայլք է պետք։ Որ քաղաքը լսի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "That's exactly what we do.",
+         "it": "È esattamente quello che facciamo.",
+         "hy": "Հենց դա էլ անում ենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I didn't notice the walls, honestly.",
+         "it": "Non ho notato i muri, sinceramente.",
+         "hy": "Անկեղծ ասած, պատերը չնկատեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Good walls don't want to be noticed. Unlike some walks.",
+         "it": "I buoni muri non vogliono farsi notare. A differenza di certi cammini.",
+         "hy": "Լավ պատերը չեն ուզում, որ իրենց նկատեն։ Ի տարբերություն որոշ քայլքերի։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The sound walk",
+      "it": "La passeggiata sonora",
+      "hy": "Ձայնային զբոսանքը"
+     },
+     "them": {
+      "en": "You walk. We walk. But ours is slow, and in headphones.",
+      "it": "Voi camminate. Noi camminiamo. Ma il nostro è lento, e in cuffia.",
+      "hy": "Դուք քայլում եք։ Մենք քայլում ենք։ Բայց մերը դանդաղ է ու ականջակալներով։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Yours is the most beautiful walk in Venice. Ours is the heaviest.",
+         "it": "Il vostro è il cammino più bello di Venezia. Il nostro il più pesante.",
+         "hy": "Ձերը Վենետիկի ամենագեղեցիկ քայլքն է։ Մերը՝ ամենածանրը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…Heavy is also beautiful. Quietly.",
+         "it": "…Anche pesante è bello. In silenzio.",
+         "hy": "…Ծանրն էլ է գեղեցիկ։ Լուռ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Not on the bridges.",
+         "it": "Non sui ponti.",
+         "hy": "Կամուրջների վրա՝ ոչ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Your walk is so… peaceful.",
+         "it": "Il vostro cammino è così… sereno.",
+         "hy": "Ձեր քայլքն այնքա՜ն… խաղաղ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "'Peaceful' is what people say before they leave.",
+         "it": "'Sereno' è quello che si dice prima di andarsene.",
+         "hy": "«Խաղաղ» ասում են գնալուց առաջ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Ours has a Cross and a crowd. Yours has a map and a playlist.",
+         "it": "Il nostro ha una Croce e una folla. Il vostro una mappa e una playlist.",
+         "hy": "Մերն ունի Խաչ ու ամբոխ։ Ձերը՝ քարտեզ ու փլեյլիստ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…A very good playlist.",
+         "it": "…Una playlist ottima.",
+         "hy": "…Շատ լավ փլեյլիստ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And a very good Cross.",
+         "it": "E una Croce ottima.",
+         "hy": "Իսկ մերը՝ շատ լավ Խաչ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Does anyone actually walk, or just stand and nod?",
+         "it": "Qualcuno cammina davvero, o stanno lì ad annuire?",
+         "hy": "Որևէ մեկն իսկապե՞ս քայլում է, թե՞ կանգնած գլխով են անում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nodding is walking, for the head. Shh.",
+         "it": "Annuire è camminare, per la testa. Shh.",
+         "hy": "Գլխով անելը գլխի քայլքն է։ Սո՜ւս։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Oliveros taught deep listening. You've made it walkable.",
+         "it": "Oliveros insegnava il deep listening. Voi l'avete reso percorribile.",
+         "hy": "Օլիվերոսը խոր լսել էր սովորեցնում։ Դուք այն քայլելի դարձրիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…Walkable listening. Yes. Mind the herbs.",
+         "it": "…Ascolto percorribile. Sì. Attenti alle erbe.",
+         "hy": "…Քայլելի լսողություն։ Այո։ Զգույշ՝ կանաչիներից։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours is carryable listening. Heavier.",
+         "it": "Il nostro è ascolto portatile. Più pesante.",
+         "hy": "Մերը տանելի լսողություն է։ Ավելի ծանր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The flâneur, Benjamin says, botanises on the asphalt—",
+         "it": "Il flâneur, dice Benjamin, erborizza sull'asfalto…",
+         "hy": "Ֆլանյորը, ասում է Բենյամինը, ասֆալտի վրա բուսաբանություն է անում…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We have real botany. No asphalt. Shh.",
+         "it": "Noi abbiamo la botanica vera. Niente asfalto. Shh.",
+         "hy": "Մենք իսկական բուսաբանություն ունենք։ Առանց ասֆալտի։ Սո՜ւս։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Our walks are loud. Yours made me want a quiet one.",
+         "it": "I nostri cammini sono rumorosi. Il vostro mi ha fatto venir voglia di uno silenzioso.",
+         "hy": "Մեր քայլքերն աղմկոտ են։ Ձերից հետո մի լուռ քայլք ուզեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…Do one. Carry nothing. Listen.",
+         "it": "…Fatene uno. Non portate niente. Ascoltate.",
+         "hy": "…Արեք։ Ոչինչ մի տարեք։ Լսեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The students would love that.",
+         "it": "Gli studenti ne sarebbero felici.",
+         "hy": "Ուսանողները շատ կուրախանային։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We walk faster, though. More efficient.",
+         "it": "Noi però camminiamo più veloci. Più efficienti.",
+         "hy": "Մենք ավելի արագ ենք քայլում։ Ավելի արդյունավետ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Efficient. Shh. That word isn't allowed in here.",
+         "it": "Efficienti. Shh. Qui dentro quella parola non è ammessa.",
+         "hy": "Արդյունավե՞տ։ Սո՜ւս։ Այդ բառն այստեղ արգելված է։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back when the basil plays its solo. Shh.",
+     "it": "Tornate quando il basilico fa l'assolo. Shh.",
+     "hy": "Վերադարձեք, երբ ռեհանն իր մենանվագը նվագի։ Սո՜ւս։"
+    },
+    "room": {
+     "en": "The crowd's yours. The lettuce didn't notice.",
+     "it": "La folla è vostra. La lattuga non se n'è accorta.",
+     "hy": "Ամբոխը ձերն է։ Հազարը չնկատեց։"
+    },
+    "friends": {
+     "en": "You lost. The garden forgives. So do we.",
+     "it": "Avete perso. Il giardino perdona. Anche noi.",
+     "hy": "Պարտվեցիք։ Այգին ներում է։ Մենք էլ։"
+    },
+    "cold": {
+     "en": "The gate is closing. Gently. Goodbye.",
+     "it": "Il cancello si chiude. Piano. Arrivederci.",
+     "hy": "Դարպասը փակվում է։ Նրբորեն։ Ցտեսություն։"
+    },
+    "lost": {
+     "en": "They're all among the herbs now. Listening. Shh.",
+     "it": "Ora sono tutti tra le erbe. In ascolto. Shh.",
+     "hy": "Հիմա բոլորը կանաչիների մեջ են։ Լսում են։ Սո՜ւս։"
+    },
+    "draw": {
+     "en": "A draw. The bees abstained.",
+     "it": "Pareggio. Le api si sono astenute.",
+     "hy": "Ոչ-ոքի։ Մեղուները ձեռնպահ մնացին։"
+    }
+   }
+  },
+  {
+   "id": "two-sites",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Welcome to one of our two sites. The other is across town.",
+      "it": "Benvenuti in uno dei nostri due siti. L'altro è dall'altra parte della città.",
+      "hy": "Բարի գալուստ մեր երկու վայրերից մեկը։ Մյուսը քաղաքի մյուս ծայրում է։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We know. We walked from it.",
+      "it": "Lo sappiamo. Siamo venuti a piedi da lì.",
+      "hy": "Գիտենք։ Այնտեղից ոտքով ենք եկել։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Then you've done the whole pavilion. Shh. Well done.",
+      "it": "Allora avete fatto tutto il padiglione. Shh. Bravi.",
+      "hy": "Ուրեմն ամբողջ տաղավարն անցել եք։ Սո՜ւս։ Ապրեք։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The two sites",
+      "it": "I due siti",
+      "hy": "Երկու վայրը"
+     },
+     "them": {
+      "en": "A garden by the station, an archive in Castello. Opposite ends of Venice.",
+      "it": "Un giardino alla stazione, un archivio a Castello. I due capi di Venezia.",
+      "hy": "Այգի՝ կայարանի մոտ, արխիվ՝ Կաստելլոյում։ Վենետիկի երկու ծայրերը։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only pavilion with the commute built in.",
+         "it": "L'unico padiglione con il tragitto incluso.",
+         "hy": "Միակ տաղավարը, որի մեջ ճանապարհն էլ է ներառված։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…A commute, beautifully mixed. Thank you.",
+         "it": "…Un tragitto, mixato benissimo. Grazie.",
+         "hy": "…Ճանապարհ՝ հրաշալի միքսված։ Շնորհակալություն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our students do it with a Cross.",
+         "it": "I nostri studenti lo fanno con una Croce.",
+         "hy": "Մեր ուսանողներն այն Խաչով են անում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Two sites! Twice the fun!",
+         "it": "Due siti! Doppio divertimento!",
+         "hy": "Երկու վայր։ Կրկնակի ուրախություն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Twice the quiet. Fun is a different pavilion.",
+         "it": "Doppia quiete. Il divertimento è un altro padiglione.",
+         "hy": "Կրկնակի անդորր։ Ուրախությունն այլ տաղավարում է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Two sites. So the vaporetto is part of the work?",
+         "it": "Due siti. Quindi il vaporetto fa parte dell'opera?",
+         "hy": "Երկու վայր։ Ուրեմն վապորետտոն էլ գործի մա՞սն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…If it hums in tune, yes.",
+         "it": "…Se ronza intonato, sì.",
+         "hy": "…Եթե ճիշտ տոնով բզզա, այո։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Line 1 is always flat.",
+         "it": "La linea 1 è sempre calante.",
+         "hy": "Առաջին գիծը միշտ ցածր է հնչում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Couldn't you afford one big site?",
+         "it": "Non potevate permettervi un unico grande spazio?",
+         "hy": "Մեկ մեծ վայրի համար գումար չունեի՞ք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Shh. Budgets are noise too.",
+         "it": "Shh. Anche i budget sono rumore.",
+         "hy": "Սո՜ւս։ Բյուջեներն էլ են աղմուկ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Station left, Castello right: you've put Venice in stereo.",
+         "it": "Stazione a sinistra, Castello a destra: avete messo Venezia in stereo.",
+         "hy": "Կայարանը՝ ձախ, Կաստելլոն՝ աջ։ Վենետիկը ստերեոյի եք վերածել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…Stereo Venice. Yes. We're writing it down. Softly.",
+         "it": "…Venezia in stereo. Sì. Lo annotiamo. Piano.",
+         "hy": "…Ստերեո Վենետիկ։ Այո։ Գրի ենք առնում։ Կամացուկ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The Arsenale is the subwoofer.",
+         "it": "L'Arsenale fa da subwoofer.",
+         "hy": "Արսենալեն սաբվուֆերն է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Site-specificity, as Kwon argued, is itself mobile—",
+         "it": "Il site-specific, come sosteneva Kwon, è esso stesso mobile…",
+         "hy": "Վայրին կապված լինելը, ինչպես պնդում էր Քվոնը, ինքնին շարժուն է…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Shh. So is the vaporetto. Catch it.",
+         "it": "Shh. Anche il vaporetto. Prendetelo.",
+         "hy": "Սո՜ւս։ Վապորետտոն էլ։ Հասեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We carry our work across town too. It's the best part.",
+         "it": "Anche noi portiamo l'opera da un capo all'altro. È la parte migliore.",
+         "hy": "Մենք էլ մեր գործը քաղաքով մեկ ենք տանում։ Ամենալավ մասն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…The between. Yes. The between is the work.",
+         "it": "…Il tra. Sì. Il tra è l'opera.",
+         "hy": "…Արանքը։ Այո։ Գործը հենց արանքն է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Which site is the real one?",
+         "it": "Qual è il sito vero?",
+         "hy": "Ո՞ր վայրն է իսկականը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Both. Neither. Shh. Wrong question.",
+         "it": "Entrambi. Nessuno. Shh. Domanda sbagliata.",
+         "hy": "Երկուսն էլ։ Ոչ մեկը։ Սո՜ւս։ Սխալ հարց է։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The archive",
+      "it": "L'archivio",
+      "hy": "Արխիվը"
+     },
+     "them": {
+      "en": "In Castello, a building under restoration becomes a living archive. Dust and all.",
+      "it": "A Castello, un edificio in restauro diventa un archivio vivente. Polvere compresa.",
+      "hy": "Կաստելլոյում վերականգնվող շենքը կենդանի արխիվ է դառնում։ Փոշով հանդերձ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "An archive with dust on it. Finally, an honest one.",
+         "it": "Un archivio con la polvere. Finalmente uno onesto.",
+         "hy": "Փոշոտ արխիվ։ Վերջապես մի ազնիվ արխիվ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…Restoration dust. The best kind.",
+         "it": "…Polvere di restauro. La migliore.",
+         "hy": "…Վերականգնման փոշի։ Ամենալավ տեսակը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours is plaster dust. Close second.",
+         "it": "La nostra è polvere di gesso. Seconda di poco.",
+         "hy": "Մերը գիպսի փոշի է։ Քիչ է զիջում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "A living archive! How alive?",
+         "it": "Un archivio vivente! Quanto vivente?",
+         "hy": "Կենդանի արխի՜վ։ Ինչքա՞ն կենդանի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Quietly alive. Like a library at lunchtime.",
+         "it": "Vivo in silenzio. Come una biblioteca all'ora di pranzo.",
+         "hy": "Լուռ կենդանի։ Ճաշի ժամին գրադարանի պես։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A building under restoration. So, a pavilion in scaffolding.",
+         "it": "Un edificio in restauro. Quindi, un padiglione coi ponteggi.",
+         "hy": "Վերականգնվող շենք։ Ուրեմն՝ փայտամածով տաղավար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…The scaffolding is very well behaved.",
+         "it": "…I ponteggi si comportano benissimo.",
+         "hy": "…Փայտամածը շատ լավ է իրեն պահում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Lend it to us. Our Cross needs a rest.",
+         "it": "Prestateceli. La nostra Croce ha bisogno di riposo.",
+         "hy": "Մեզ փոխ տվեք։ Մեր Խաչին հանգիստ է պետք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Archives are where art goes to retire.",
+         "it": "Gli archivi sono dove l'arte va in pensione.",
+         "hy": "Արխիվն այն տեղն է, ուր արվեստը թոշակի է գնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then retire quietly. Shh.",
+         "it": "Allora andate in pensione in silenzio. Shh.",
+         "hy": "Ուրեմն լուռ թոշակի գնացեք։ Սո՜ւս։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The Marciana has kept Venice's books since 1468. Yours keeps sounds.",
+         "it": "La Marciana custodisce i libri di Venezia dal 1468. Il vostro custodisce suoni.",
+         "hy": "Մարչանան 1468 թվականից պահում է Վենետիկի գրքերը։ Ձերը՝ ձայներ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…Sounds, and the hands that write them down.",
+         "it": "…Suoni, e le mani che li trascrivono.",
+         "hy": "…Ձայներ և դրանք գրի առնող ձեռքեր։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We keep hands too. In plaster.",
+         "it": "Anche noi conserviamo mani. In gesso.",
+         "hy": "Մենք էլ ենք ձեռքեր պահում։ Գիպսի մեջ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Derrida's archive fever, mal d'archive, the compulsion to—",
+         "it": "La febbre d'archivio di Derrida, il mal d'archive, la compulsione a…",
+         "hy": "Դերիդայի արխիվային տենդը, mal d'archive-ը, մոլուցքը…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Shh. No fevers. Just archives.",
+         "it": "Shh. Niente febbri. Solo archivi.",
+         "hy": "Սո՜ւս։ Առանց տենդի։ Միայն արխիվներ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Our studio is a working room too. People watch plaster dry.",
+         "it": "Anche il nostro studio è una stanza di lavoro. La gente guarda il gesso asciugare.",
+         "hy": "Մեր արվեստանոցն էլ աշխատանքային սենյակ է։ Մարդիկ նայում են, թե ինչպես է գիպսը չորանում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…And do they stay?",
+         "it": "…E restano?",
+         "hy": "…Եվ մնո՞ւմ են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Longer than you'd think.",
+         "it": "Più di quanto pensiate.",
+         "hy": "Ավելի երկար, քան կկարծեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I'm more of a garden person.",
+         "it": "Io preferisco il giardino.",
+         "hy": "Ես ավելի շատ այգու մարդ եմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then take the vaporetto. Line 1. Shh.",
+         "it": "Allora prendete il vaporetto. Linea 1. Shh.",
+         "hy": "Ուրեմն վապորետտո նստեք։ Առաջին գիծ։ Սո՜ւս։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Listening",
+      "it": "L'ascolto",
+      "hy": "Լսելը"
+     },
+     "them": {
+      "en": "We ask people to listen. Just listen. It's surprisingly hard.",
+      "it": "Chiediamo alla gente di ascoltare. Solo ascoltare. È sorprendentemente difficile.",
+      "hy": "Մարդկանց խնդրում ենք լսել։ Պարզապես լսել։ Զարմանալիորեն դժվար է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "You're the best listeners in Venice. You even heard us coming.",
+         "it": "Siete i migliori ascoltatori di Venezia. Ci avete perfino sentiti arrivare.",
+         "hy": "Դուք Վենետիկի լավագույն լսողներն եք։ Մեր գալն էլ լսեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…Everyone heard you coming. But thank you.",
+         "it": "…Tutti vi hanno sentiti arrivare. Ma grazie.",
+         "hy": "…Բոլորը լսեցին ձեր գալը։ Բայց շնորհակալություն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster isn't subtle.",
+         "it": "Il gesso non è discreto.",
+         "hy": "Գիպսը նրբանկատ չէ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Listening is so important. So, so important.",
+         "it": "Ascoltare è così importante. Così, così importante.",
+         "hy": "Լսելը շատ կարևոր է։ Շա՜տ, շա՜տ կարևոր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then stop talking about it. Shh.",
+         "it": "Allora smettete di parlarne. Shh.",
+         "hy": "Ուրեմն դադարեք դրա մասին խոսել։ Սո՜ւս։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Hard to listen with twenty-five artists in your ear.",
+         "it": "Difficile ascoltare con venticinque artisti nell'orecchio.",
+         "hy": "Դժվար է լսել, երբ ականջիդ մեջ քսանհինգ արվեստագետ կա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…They take turns. Mostly.",
+         "it": "…Fanno a turno. Quasi sempre.",
+         "hy": "…Հերթով են։ Հիմնականում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Better than a panel discussion.",
+         "it": "Meglio di una tavola rotonda.",
+         "hy": "Կլոր սեղանից լավ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What if I hear nothing?",
+         "it": "E se non sento niente?",
+         "hy": "Իսկ եթե ոչինչ չլսե՞մ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Check the volume. Then check your patience.",
+         "it": "Controllate il volume. Poi la pazienza.",
+         "hy": "Ստուգեք ձայնը։ Հետո՝ համբերությունը։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Cage said there's no such thing as silence. You proved it with bees.",
+         "it": "Cage diceva che il silenzio non esiste. Voi l'avete dimostrato con le api.",
+         "hy": "Քեյջն ասում էր՝ լռություն գոյություն չունի։ Դուք դա մեղուներով ապացուցեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…And a very expensive set of headphones.",
+         "it": "…E con cuffie molto costose.",
+         "hy": "…Ու շատ թանկ ականջակալներով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Bees are cheaper.",
+         "it": "Le api costano meno.",
+         "hy": "Մեղուներն ավելի էժան են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Psychoacoustically, attention filters the auditory scene by—",
+         "it": "In psicoacustica, l'attenzione filtra la scena uditiva tramite…",
+         "hy": "Հոգեակուստիկայում ուշադրությունը զտում է լսողական տեսարանը…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Shh. You're the auditory scene now.",
+         "it": "Shh. Ora la scena uditiva siete voi.",
+         "hy": "Սո՜ւս։ Հիմա լսողական տեսարանը դուք եք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "At the studio, the best moment is when the mixing stops.",
+         "it": "In studio il momento migliore è quando si smette di mescolare.",
+         "hy": "Արվեստանոցում ամենալավ պահն այն է, երբ խառնելը դադարում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…And everyone listens to the plaster set?",
+         "it": "…E tutti ascoltano il gesso fare presa?",
+         "hy": "…Ու բոլորը լսո՞ւմ են, թե ինչպես է գիպսը պնդանում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We hear ourselves breathe. Then we pour.",
+         "it": "Sentiamo il nostro respiro. Poi versiamo.",
+         "hy": "Մեր շնչառությունն ենք լսում։ Հետո լցնում ենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I listen to podcasts when I walk. Same thing?",
+         "it": "Io ascolto podcast quando cammino. È uguale?",
+         "hy": "Քայլելիս փոդքասթներ եմ լսում։ Նույն բա՞նն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No. Shh. Very no.",
+         "it": "No. Shh. Proprio no.",
+         "hy": "Ոչ։ Սո՜ւս։ Բացարձակապես ոչ։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come to both sites. Then come again. Shh. Thursdays.",
+     "it": "Venite in tutti e due i siti. Poi tornate. Shh. Il giovedì.",
+     "hy": "Եկեք երկու վայրն էլ։ Հետո նորից եկեք։ Սո՜ւս։ Հինգշաբթի օրերին։"
+    },
+    "room": {
+     "en": "The crowd is yours. They'll hear about it in Castello.",
+     "it": "La folla è vostra. Lo sapranno anche a Castello.",
+     "hy": "Ամբոխը ձերն է։ Կաստելլոյում էլ կլսեն։"
+    },
+    "friends": {
+     "en": "You lost, but you listened. That counts.",
+     "it": "Avete perso, ma avete ascoltato. Conta.",
+     "hy": "Պարտվեցիք, բայց լսեցիք։ Դա հաշվվում է։"
+    },
+    "cold": {
+     "en": "We'll be at the other site. The far one.",
+     "it": "Saremo nell'altro sito. Quello lontano.",
+     "hy": "Մենք մյուս վայրում կլինենք։ Հեռավորում։"
+    },
+    "lost": {
+     "en": "Twelve guests, two sites, one long quiet walk. Shh.",
+     "it": "Dodici ospiti, due siti, una lunga passeggiata silenziosa. Shh.",
+     "hy": "Տասներկու հյուր, երկու վայր, մեկ երկար ու լուռ զբոսանք։ Սո՜ւս։"
+    },
+    "draw": {
+     "en": "A draw. Panned dead centre.",
+     "it": "Pareggio. Perfettamente al centro, in stereo.",
+     "hy": "Ոչ-ոքի։ Ստերեոյի ճիշտ կենտրոնում։"
+    }
+   }
+  }
+ ]
+}

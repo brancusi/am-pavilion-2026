@@ -1,0 +1,1895 @@
+{
+ "id": "nordic-countries",
+ "version": 4,
+ "note": "Talk shop. Them: the Nordic Pavilion's curator (a persona), who talks like three people finishing each other's riddles (dashes mark the turns): fairy-tale cadence, deadpan, then gleeful; never says 'cute', never explains a joke. Rattled: blames the foghorn or starts an angel riddle. The tree figure only 'shimmies up a tree'; the head on its stilts looks at nobody in particular; no Norse-myth kitsch, no trolls, no politics, no neighbours, no wealth, no Lions, no strike. Three paths (the foghorn, the head, the angels).",
+ "them": {
+  "avatar": "nordic-countries",
+  "name": {
+   "en": "Nordic Countries",
+   "it": "Paesi Nordici",
+   "hy": "Հյուսիսային երկրներ"
+  },
+  "voice": 4,
+  "rate": 1.04
+ },
+ "where": {
+  "en": "Outside the Nordic Pavilion, five minutes before the foghorn",
+  "it": "Davanti al Padiglione dei Paesi Nordici, cinque minuti prima della sirena",
+  "hy": "Հյուսիսային տաղավարի դիմաց՝ շչակից հինգ րոպե առաջ"
+ },
+ "likes": {
+  "flatter": -1,
+  "needle": 1,
+  "dazzle": 1,
+  "level": 0
+ },
+ "favours": {
+  "zadik": 1,
+  "aram": 0
+ },
+ "crowd": [
+  "tourist",
+  "tourist",
+  "tourist",
+  "tourist",
+  "influencer",
+  "influencer",
+  "critic",
+  "critic",
+  "student",
+  "student",
+  "collector",
+  "curator"
+ ],
+ "paths": [
+  {
+   "id": "foghorn",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Visitors! — From the Arsenale. — On foot. — Just before the foghorn.",
+      "it": "Visite! — Dall'Arsenale. — A piedi. — Giusto prima della sirena.",
+      "hy": "Հյուրե՜ր։ — Արսենալեից։ — Ոտքով։ — Ճիշտ շչակից առաջ։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We heard the last one from the Arsenale.",
+      "it": "L'ultima l'abbiamo sentita dall'Arsenale.",
+      "hy": "Նախորդը Արսենալեից լսեցինք։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Good. — It carries. — That's its job.",
+      "it": "Bene. — Arriva lontano. — È il suo lavoro.",
+      "hy": "Լավ է։ — Հեռու է հասնում։ — Դա իր գործն է։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The foghorn",
+      "it": "La sirena",
+      "hy": "Շչակը"
+     },
+     "them": {
+      "en": "Every hour, a foghorn. — In a garden. — In May. — For safety.",
+      "it": "Ogni ora, una sirena da nebbia. — In un giardino. — A maggio. — Per sicurezza.",
+      "hy": "Ամեն ժամ՝ մառախուղի շչակ։ — Այգում։ — Մայիսին։ — Անվտանգության համար։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best sound in the Giardini. The critics finally know where they are.",
+         "it": "Il miglior suono dei Giardini. I critici finalmente sanno dove sono.",
+         "hy": "Ջարդինիի լավագույն ձայնը։ Քննադատները վերջապես գիտեն, թե որտեղ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Navigational safety. — For lost critics. — There are many.",
+         "it": "Sicurezza della navigazione. — Per critici smarriti. — Sono tanti.",
+         "hy": "Նավագնացության անվտանգություն։ — Մոլորված քննադատների համար։ — Շատ են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We lose ours in the calli.",
+         "it": "Noi i nostri li perdiamo nelle calli.",
+         "hy": "Մենք մերոնց կալլեներում ենք կորցնում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Such a cute little horn!",
+         "it": "Che sirenetta carina!",
+         "hy": "Ինչ սիրունիկ շչակ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Little. — Cute. — Two words we don't use. — Wait for the hour.",
+         "it": "Piccola. — Carina. — Due parole che non usiamo. — Aspettate l'ora.",
+         "hy": "Փոքրիկ։ — Սիրունիկ։ — Երկու բառ, որ չենք օգտագործում։ — Սպասեք ժամին։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Does the foghorn ever drown out the guided tours?",
+         "it": "La sirena copre mai le visite guidate?",
+         "hy": "Շչակը երբևէ խլացնո՞ւմ է էքսկուրսիաները։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Only the long ones. — It's a service. — Free of charge.",
+         "it": "Solo quelle lunghe. — È un servizio. — Gratuito.",
+         "hy": "Միայն երկարները։ — Ծառայություն է։ — Անվճար։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Can we hire it for our next talk?",
+         "it": "Possiamo noleggiarla per il nostro prossimo talk?",
+         "hy": "Կարո՞ղ ենք վարձել մեր հաջորդ զրույցի համար։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "A foghorn. Subtle.",
+         "it": "Una sirena. Sottile.",
+         "hy": "Շչակ։ Նրբանկատ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Subtle is for fog. — There is no fog. — So: loud.",
+         "it": "La sottigliezza è per la nebbia. — Non c'è nebbia. — Quindi: forte.",
+         "hy": "Նրբությունը մառախուղի համար է։ — Մառախուղ չկա։ — Ուրեմն՝ բարձր։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice ran on bells for centuries. You brought the sea's version.",
+         "it": "Venezia è vissuta di campane per secoli. Voi avete portato la versione marina.",
+         "hy": "Վենետիկը դարերով զանգերով է ապրել։ Դուք բերեցիք ծովային տարբերակը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The sea's version. — Yes. — Bells are for land. — We're mostly sea.",
+         "it": "La versione marina. — Sì. — Le campane sono di terra. — Noi siamo quasi tutti mare.",
+         "hy": "Ծովային տարբերակը։ — Այո։ — Զանգերը ցամաքի համար են։ — Մենք հիմնականում ծով ենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "A foghorn's pitch is chosen to carry over—",
+         "it": "L'altezza di una sirena è scelta per arrivare oltre—",
+         "hy": "Շչակի տոնը ընտրված է, որ հասնի—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Don't explain the foghorn. — Never explain the foghorn.",
+         "it": "Non spiegate la sirena. — Mai spiegare la sirena.",
+         "hy": "Շչակը մի բացատրեք։ — Երբեք մի բացատրեք շչակը։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. It went off and the whole garden stopped. Me too.",
+         "it": "Guardate. È suonata e tutto il giardino si è fermato. Anch'io.",
+         "hy": "Նայեք։ Հնչեց, ու ամբողջ այգին կանգ առավ։ Ես էլ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Stopped. — Good. — Then you heard the trees after.",
+         "it": "Fermato. — Bene. — Allora dopo avete sentito gli alberi.",
+         "hy": "Կանգ առաք։ — Լավ է։ — Ուրեմն հետո ծառերին լսեցիք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And a pigeon complaining.",
+         "it": "E un piccione che protestava.",
+         "hy": "Ու բողոքող աղավնի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, it made me drop my coffee.",
+         "it": "Sinceramente, mi ha fatto cadere il caffè.",
+         "hy": "Անկեղծ, դրանից սուրճս թափվեց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Coffee is temporary. — The foghorn is hourly.",
+         "it": "Il caffè passa. — La sirena torna ogni ora.",
+         "hy": "Սուրճը ժամանակավոր է։ — Շչակը՝ ամեն ժամ։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The trees",
+      "it": "Gli alberi",
+      "hy": "Ծառերը"
+     },
+     "them": {
+      "en": "Living trees, through the roof. — Fehn let them in. — In 1962.",
+      "it": "Alberi vivi, attraverso il tetto. — Fehn li ha fatti entrare. — Nel 1962.",
+      "hy": "Կենդանի ծառեր՝ տանիքի միջով։ — Ֆենը ներս թողեց։ — 1962-ին։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Most beautiful roof in the Giardini. It has leaves.",
+         "it": "Il tetto più bello dei Giardini. Ha le foglie.",
+         "hy": "Ջարդինիի ամենագեղեցիկ տանիքը։ Տերևներ ունի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "And birds. — Uninvited. — Like critics. — But quieter.",
+         "it": "E uccelli. — Non invitati. — Come i critici. — Ma più silenziosi.",
+         "hy": "Եվ թռչուններ։ — Չհրավիրված։ — Քննադատների պես։ — Բայց ավելի լուռ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Your trees are so well behaved.",
+         "it": "I vostri alberi sono così educati.",
+         "hy": "Ձեր ծառերն այնքան դաստիարակված են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Well behaved? — Someone is shimmying up one right now.",
+         "it": "Educati? — Proprio adesso qualcuno si sta arrampicando su uno.",
+         "hy": "Դաստիարակվա՞ծ։ — Հենց հիմա մեկը վրան է մագլցում։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Trees through the roof. Who mops when it rains?",
+         "it": "Alberi nel tetto. Chi asciuga quando piove?",
+         "hy": "Ծառեր՝ տանիքի միջով։ Անձրևին ո՞վ է հատակը սրբում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody. — It's the work. — Damp is a lifestyle.",
+         "it": "Nessuno. — È l'opera. — L'umido è uno stile di vita.",
+         "hy": "Ոչ ոք։ — Գործն է։ — Խոնավությունը կենսակերպ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our plaster disagrees.",
+         "it": "Il nostro gesso non è d'accordo.",
+         "hy": "Մեր գիպսը համաձայն չէ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Trees indoors. Bit of a cliché by now?",
+         "it": "Alberi al chiuso. Un po' un cliché, ormai?",
+         "hy": "Ծառեր ներսում։ Արդեն մի քիչ ծեծված չէ՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Since 1962. — We are the cliché. — Everyone else copied.",
+         "it": "Dal 1962. — Il cliché siamo noi. — Gli altri hanno copiato.",
+         "hy": "1962-ից։ — Ծեծվածը մենք ենք։ — Մնացածներն են ընդօրինակել։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice stands on a forest upside down. Larch piles under everything.",
+         "it": "Venezia poggia su una foresta capovolta. Pali di larice sotto tutto.",
+         "hy": "Վենետիկը շրջված անտառի վրա է կանգնած։ Ամեն ինչի տակ կենու ցցեր են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "So we're the right way up. — Finally. — One building is.",
+         "it": "Quindi noi siamo dritti. — Finalmente. — Almeno un edificio.",
+         "hy": "Ուրեմն մենք ուղիղ ենք։ — Վերջապես։ — Գոնե մի շենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And ours walks.",
+         "it": "E il nostro cammina.",
+         "hy": "Իսկ մերը քայլում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Fehn's concrete beams act as a brise-soleil, which—",
+         "it": "Le travi di cemento di Fehn fanno da frangisole, e—",
+         "hy": "Ֆենի բետոնե հեծաններն արևապաշտպանի դեր են խաղում, և—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We know. — We work under them. — Look up, not at us.",
+         "it": "Lo sappiamo. — Ci lavoriamo sotto. — Guardate su, non noi.",
+         "hy": "Գիտենք։ — Տակն ենք աշխատում։ — Վեր նայեք, ոչ թե մեզ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly, I'd like a studio with a tree in it.",
+         "it": "Sinceramente, vorrei uno studio con un albero dentro.",
+         "hy": "Անկեղծ, կուզեի արվեստանոց՝ ներսում ծառով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Plant one. — Wait sixty years. — Then call us.",
+         "it": "Piantatene uno. — Aspettate sessant'anni. — Poi chiamateci.",
+         "hy": "Տնկեք։ — Սպասեք վաթսուն տարի։ — Հետո զանգեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll cast it in plaster first.",
+         "it": "Prima lo facciamo in gesso.",
+         "hy": "Նախ գիպսից կձուլենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I prefer trees outside, honestly.",
+         "it": "Preferisco gli alberi fuori, sinceramente.",
+         "hy": "Անկեղծ, ծառերը դրսում եմ նախընտրում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They are outside. — And inside. — Both. — Keep up.",
+         "it": "Sono fuori. — E dentro. — Tutti e due. — Stateci dietro.",
+         "hy": "Դրսում են։ — Եվ ներսում։ — Երկուսն էլ։ — Հետ մի մնացեք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The flat-share",
+      "it": "La coabitazione",
+      "hy": "Համատեղ բնակարանը"
+     },
+     "them": {
+      "en": "Three countries, three artists, one roof. — Who does the dishes? — The foghorn.",
+      "it": "Tre paesi, tre artisti, un tetto. — Chi lava i piatti? — La sirena.",
+      "hy": "Երեք երկիր, երեք արվեստագետ, մեկ տանիք։ — Ո՞վ է սպասք լվանում։ — Շչակը։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Three countries, no arguments. The Biennale should study you.",
+         "it": "Tre paesi, zero litigi. La Biennale dovrebbe studiarvi.",
+         "hy": "Երեք երկիր, ոչ մի վեճ։ Բիենալեն պետք է ձեզ ուսումնասիրի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No arguments? — Hm. — We argue. — In riddles. — Nobody notices.",
+         "it": "Zero litigi? — Mh. — Litighiamo. — Per indovinelli. — Nessuno se ne accorge.",
+         "hy": "Ոչ մի վե՞ճ։ — Հըմ։ — Վիճում ենք։ — Հանելուկներով։ — Ոչ ոք չի նկատում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "You're the perfect family!",
+         "it": "Siete la famiglia perfetta!",
+         "hy": "Կատարյալ ընտանիք եք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Perfect. — No. — Families have a fourth one. — Ours is concrete.",
+         "it": "Perfetta. — No. — Le famiglie hanno un quarto. — Il nostro è di cemento.",
+         "hy": "Կատարյա՞լ։ — Ոչ։ — Ընտանիքներն ունեն չորրորդը։ — Մերը բետոնից է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Three countries sharing. Who got the room with the tree?",
+         "it": "Tre paesi in condivisione. Chi ha preso la stanza con l'albero?",
+         "hy": "Երեք երկիր՝ մի հարկի տակ։ Ծառով սենյակը ո՞վ վերցրեց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everyone. — That's the problem. — The tree doesn't share.",
+         "it": "Tutti. — È questo il problema. — L'albero non condivide.",
+         "hy": "Բոլորը։ — Հենց դա է խնդիրը։ — Ծառը չի կիսվում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our Cross won't share a calle either.",
+         "it": "Neanche la nostra Croce divide una calle.",
+         "hy": "Մեր Խաչն էլ կալլեն չի կիսում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So who gets the last word?",
+         "it": "E l'ultima parola a chi spetta?",
+         "hy": "Իսկ վերջին խոսքը ո՞ւմն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The foghorn. — Always. — On the hour.",
+         "it": "Alla sirena. — Sempre. — Allo scoccare dell'ora.",
+         "hy": "Շչակինը։ — Միշտ։ — Ժամը լրանալիս։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Fairy tales come in threes. Three countries was always the plot.",
+         "it": "Le fiabe vanno a tre. Tre paesi era già la trama.",
+         "hy": "Հեքիաթները երեքով են լինում։ Երեք երկիրը հենց սյուժեն էր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes! — The third one wins. — Always the third. — Which one is third?",
+         "it": "Sì! — Vince il terzo. — Sempre il terzo. — Chi è il terzo?",
+         "hy": "Այո՜։ — Երրորդն է հաղթում։ — Միշտ երրորդը։ — Ո՞վ է երրորդը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The one with the tree.",
+         "it": "Quello con l'albero.",
+         "hy": "Ծառ ունեցողը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Collective authorship, ever since the Bauhaus, has—",
+         "it": "La paternità collettiva, dal Bauhaus in poi, ha—",
+         "hy": "Կոլեկտիվ հեղինակությունը Բաուհաուզից ի վեր—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The Bauhaus had no foghorn. — Or trees. — Next.",
+         "it": "Il Bauhaus non aveva la sirena. — Né alberi. — Avanti.",
+         "hy": "Բաուհաուզը շչակ չուներ։ — Ոչ էլ ծառեր։ — Հաջորդը։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Sharing a studio is hard. We share ours with plaster dust.",
+         "it": "Guardate. Dividere uno studio è dura. Noi lo dividiamo con la polvere di gesso.",
+         "hy": "Նայեք։ Արվեստանոց կիսելը դժվար է։ Մենք մերը գիպսափոշու հետ ենք կիսում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Dust is a good flatmate. — Quiet. — Pays nothing. — Stays forever.",
+         "it": "La polvere è una buona coinquilina. — Silenziosa. — Non paga. — Resta per sempre.",
+         "hy": "Փոշին լավ հարևան է։ — Լուռ։ — Ոչինչ չի վճարում։ — Մնում է ընդմիշտ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I could never share a pavilion.",
+         "it": "Io non potrei mai dividere un padiglione.",
+         "hy": "Ես երբեք չէի կարող տաղավար կիսել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody asked you to. — Yet. — Ominous foghorn.",
+         "it": "Nessuno ve l'ha chiesto. — Per ora. — Sirena minacciosa.",
+         "hy": "Ոչ ոք չի խնդրել։ — Դեռ։ — Չարագուշակ շչակ։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back on the hour. — We'll sound it for you. — Twice.",
+     "it": "Tornate allo scoccare dell'ora. — La suoniamo per voi. — Due volte.",
+     "hy": "Եկեք ժամը լրանալիս։ — Ձեզ համար կհնչեցնենք։ — Երկու անգամ։"
+    },
+    "room": {
+     "en": "The crowd is yours. — Until the foghorn. — Then it's ours.",
+     "it": "La folla è vostra. — Fino alla sirena. — Poi è nostra.",
+     "hy": "Ամբոխը ձերն է։ — Մինչև շչակը։ — Հետո՝ մերը։"
+    },
+    "friends": {
+     "en": "You lost. — But nicely. — Come back next hour.",
+     "it": "Avete perso. — Ma con garbo. — Tornate all'ora prossima.",
+     "hy": "Պարտվեցիք։ — Բայց գեղեցիկ։ — Եկեք հաջորդ ժամին։"
+    },
+    "cold": {
+     "en": "Hm. — Hm. — The exit is where the foghorn points.",
+     "it": "Mh. — Mh. — L'uscita è dove punta la sirena.",
+     "hy": "Հըմ։ — Հըմ։ — Ելքն այնտեղ է, ուր շչակն է նայում։"
+    },
+    "lost": {
+     "en": "The foghorn wins. — It always wins. — BWAAAAH.",
+     "it": "Vince la sirena. — Vince sempre. — BUUUUUH.",
+     "hy": "Շչակը հաղթեց։ — Միշտ է հաղթում։ — ԲՈՒ՜Ո՜Ո՜Ւ։"
+    },
+    "draw": {
+     "en": "A draw. — Blame the foghorn. — We always do.",
+     "it": "Pareggio. — Colpa della sirena. — Come sempre.",
+     "hy": "Ոչ-ոքի։ — Շչակն է մեղավոր։ — Ինչպես միշտ։"
+    }
+   }
+  },
+  {
+   "id": "head",
+   "open": [
+    [
+     "them",
+     {
+      "en": "You saw the head? — On its stilts. — Outside. — It saw you.",
+      "it": "Avete visto la testa? — Sui trampoli. — Fuori. — Lei vi ha visti.",
+      "hy": "Գլուխը տեսա՞ք։ — Ոտնացուպերի վրա։ — Դրսում։ — Նա ձեզ տեսավ։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "It didn't blink.",
+      "it": "Non ha battuto ciglio.",
+      "hy": "Չթարթեց։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "It can't. — Stakes. — Don't ask.",
+      "it": "Non può. — Paletti. — Non chiedete.",
+      "hy": "Չի կարող։ — Ցցեր։ — Մի հարցրեք։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The bronze head",
+      "it": "La testa di bronzo",
+      "hy": "Բրոնզե գլուխը"
+     },
+     "them": {
+      "en": "A bronze head on steel piles. — Looking at nobody in particular. — Ever.",
+      "it": "Una testa di bronzo su pali d'acciaio. — Non guarda nessuno in particolare. — Mai.",
+      "hy": "Բրոնզե գլուխ՝ պողպատե ցցերի վրա։ — Ոչ ոքի առանձնապես չի նայում։ — Երբեք։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "One critic called the outdoor part the strongest. That's the head.",
+         "it": "Un critico ha detto che il meglio è fuori. Cioè la testa.",
+         "hy": "Մի քննադատ ասաց՝ ամենաուժեղը դրսի մասն է։ Այսինքն՝ գլուխը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Outdoors. — Yes. — We built a whole pavilion. — The best bit's in the garden.",
+         "it": "Fuori. — Sì. — Abbiamo fatto un padiglione intero. — Il meglio è in giardino.",
+         "hy": "Դրսում։ — Այո։ — Ամբողջ տաղավար սարքեցինք։ — Լավագույնը այգում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We know the feeling. Ours is in the street.",
+         "it": "Conosciamo la sensazione. Il nostro è in strada.",
+         "hy": "Ծանոթ զգացում է։ Մերը փողոցում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What a handsome head!",
+         "it": "Che bella testa!",
+         "hy": "Ինչ գեղեցիկ գլուխ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Handsome. — With stakes. — You have unusual taste.",
+         "it": "Bella. — Coi paletti. — Avete gusti particolari.",
+         "hy": "Գեղեցի՞կ։ — Ցցերո՞վ։ — Յուրահատուկ ճաշակ ունեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Three steel piles. Did the engineers want a fourth?",
+         "it": "Tre pali d'acciaio. Gli ingegneri ne volevano un quarto?",
+         "hy": "Երեք պողպատե ցից։ Ինժեներները չորրորդը չէի՞ն ուզում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Engineers always want more. — Fairy tales use three. — Fairy tales won.",
+         "it": "Gli ingegneri ne vogliono sempre di più. — Le fiabe ne usano tre. — Hanno vinto le fiabe.",
+         "hy": "Ինժեներները միշտ ավելին են ուզում։ — Հեքիաթներում երեքն է։ — Հեքիաթները հաղթեցին։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours stands on students. They wobble more.",
+         "it": "La nostra sta sugli studenti. Traballano di più.",
+         "hy": "Մերը ուսանողների վրա է կանգնած։ Նրանք ավելի են երերում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Bronze on stilts. Bit Halloween, no?",
+         "it": "Bronzo sui trampoli. Un po' Halloween, no?",
+         "hy": "Բրոնզ՝ ոտնացուպերի վրա։ Մի քիչ Հելոուին չէ՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Halloween is October. — We close in November. — Close.",
+         "it": "Halloween è a ottobre. — Chiudiamo a novembre. — Quasi.",
+         "hy": "Հելոուինը հոկտեմբերին է։ — Մենք նոյեմբերին ենք փակվում։ — Մոտ է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice stands on piles. You put a head on them.",
+         "it": "Venezia sta sui pali. Voi ci avete messo sopra una testa.",
+         "hy": "Վենետիկը ցցերի վրա է կանգնած։ Դուք դրանց վրա գլուխ դրիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The city had the body. — We added the head. — Teamwork.",
+         "it": "La città aveva il corpo. — Noi la testa. — Lavoro di squadra.",
+         "hy": "Քաղաքը մարմինն ուներ։ — Մենք գլուխն ավելացրինք։ — Թիմային աշխատանք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Venice approves.",
+         "it": "Venezia approva.",
+         "hy": "Վենետիկը հավանում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Like Brâncuși's Sleeping Muse, but awake—",
+         "it": "Come la Musa dormiente di Brâncuși, ma sveglia—",
+         "hy": "Բրանկուշիի «Քնած մուսայի» պես, բայց արթուն—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not Brâncuși. — Never Brâncuși. — It hasn't slept since May.",
+         "it": "Niente Brâncuși. — Mai Brâncuși. — Non dorme da maggio.",
+         "hy": "Ոչ Բրանկուշի։ — Երբեք Բրանկուշի։ — Մայիսից չի քնել։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? First thing here that scared me a bit.",
+         "it": "Sinceramente? La prima cosa che mi ha fatto un po' paura.",
+         "hy": "Անկեղծ՝ այստեղ առաջին բանն է, որ ինձ մի քիչ վախեցրեց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Good. — Fairy tales should. — A bit. — Then a snack.",
+         "it": "Bene. — Le fiabe devono. — Un po'. — Poi la merenda.",
+         "hy": "Լավ է։ — Հեքիաթները պետք է վախեցնեն։ — Մի քիչ։ — Հետո՝ նախուտեստ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I didn't really look at it.",
+         "it": "Non l'ho guardata molto.",
+         "hy": "Իրականում չնայեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It looked at you. — That's enough. — For both of you.",
+         "it": "Lei sì. — Basta così. — Per tutti e due.",
+         "hy": "Նա նայեց ձեզ։ — Բավական է։ — Երկուսի համար։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The clay city",
+      "it": "La città d'argilla",
+      "hy": "Կավե քաղաքը"
+     },
+     "them": {
+      "en": "Raw clay, built on site. — It cracks. — It crumbles. — On purpose.",
+      "it": "Argilla cruda, costruita qui. — Si crepa. — Si sbriciola. — Apposta.",
+      "hy": "Չթրծված կավ՝ տեղում կառուցված։ — Ճաքում է։ — Փշրվում է։ — Դիտմամբ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Bravest work in the Giardini. Falling apart on schedule.",
+         "it": "L'opera più coraggiosa dei Giardini. Si sbriciola puntuale.",
+         "hy": "Ջարդինիի ամենահամարձակ գործը։ Փլվում է ըստ ժամանակացույցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Like preview week. — Everyone crumbles. — Only ours is art.",
+         "it": "Come la settimana dell'inaugurazione. — Crollano tutti. — Solo noi siamo arte.",
+         "hy": "Բացման շաբաթվա պես։ — Բոլորը փշրվում են։ — Միայն մերն է արվեստ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "It's holding up very well!",
+         "it": "Regge benissimo!",
+         "hy": "Շատ լավ է դիմանում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Holding up? — Oh no. — Someone get a hammer. — Joking.",
+         "it": "Regge? — Oh no. — Qualcuno prenda un martello. — Scherzo.",
+         "hy": "Դիմանո՞ւմ է։ — Ո՜չ։ — Մուրճ բերեք։ — Կատակում եմ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Crumbling under a roof, with a guard. That's not decay. That's a spa.",
+         "it": "Si sbriciola sotto un tetto, col custode. Non è degrado. È una spa.",
+         "hy": "Փշրվում է տանիքի տակ, պահակով։ Դա քայքայում չէ։ Սպա է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A spa. — Rude. — Accurate. — The clay does look relaxed.",
+         "it": "Una spa. — Maleducati. — Esatto. — L'argilla in effetti è rilassata.",
+         "hy": "Սպա։ — Կոպիտ է։ — Ճիշտ է։ — Կավն իսկապես հանգիստ տեսք ունի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Who sweeps up the bits?",
+         "it": "Chi spazza i pezzetti?",
+         "hy": "Փշուրներն ո՞վ է ավլում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody. — The bits are the work. — Don't touch the work.",
+         "it": "Nessuno. — I pezzetti sono l'opera. — Non toccate l'opera.",
+         "hy": "Ոչ ոք։ — Փշուրները գործն են։ — Գործին մի դիպչեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice has crumbled beautifully for six centuries. You're catching up.",
+         "it": "Venezia si sgretola con stile da sei secoli. Vi state mettendo in pari.",
+         "hy": "Վենետիկը վեց դար գեղեցիկ փշրվում է։ Դուք հասնում եք նրան։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Catching up. — In one summer. — We're very efficient.",
+         "it": "In pari. — In un'estate. — Siamo molto efficienti.",
+         "hy": "Հասնում ենք։ — Մեկ ամռանը։ — Շատ արդյունավետ ենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster does the opposite. It sets.",
+         "it": "Il gesso fa il contrario. Fa presa.",
+         "hy": "Գիպսը հակառակն է անում։ Պնդանում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Ruskin's Stones of Venice says the Gothic—",
+         "it": "Le Pietre di Venezia di Ruskin dicono che il gotico—",
+         "hy": "Ռասկինի «Վենետիկի քարերը» ասում է, որ գոթիկան—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ruskin. — Stones. — We do clay. — Softer reading.",
+         "it": "Ruskin. — Pietre. — Noi facciamo argilla. — Lettura più morbida.",
+         "hy": "Ռասկին։ — Քարեր։ — Մենք կավ ենք անում։ — Ավելի փափուկ ընթերցանություն։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. We cast plaster so it lasts. Watching yours go is moving.",
+         "it": "Guardate. Noi facciamo gesso perché duri. Vedere il vostro andarsene commuove.",
+         "hy": "Նայեք։ Մենք գիպս ենք ձուլում, որ մնա։ Ձերի գնալը տեսնելը հուզիչ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Moving. — Yes. — Slowly. — Downwards.",
+         "it": "Si muove. — Sì. — Piano. — Verso il basso.",
+         "hy": "Հուզիչ։ — Այո։ — Դանդաղ։ — Դեպի ներքև։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours goes sideways. Through the calli.",
+         "it": "Il nostro va di lato. Per le calli.",
+         "hy": "Մերը կողքի է գնում։ Կալլեներով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Isn't it sad, though? All that work.",
+         "it": "Ma non è triste? Tutto quel lavoro.",
+         "hy": "Բայց տխուր չէ՞։ Այդքան աշխատանք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Sad is a sculpture that never changes. — No offence.",
+         "it": "Triste è una scultura che non cambia mai. — Senza offesa.",
+         "hy": "Տխուրն այն քանդակն է, որ երբեք չի փոխվում։ — Չնեղանաք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The owl",
+      "it": "Il gufo",
+      "hy": "Բուն"
+     },
+     "them": {
+      "en": "The owl outside is a disguise. — Who's inside? — Nobody knows.",
+      "it": "Il gufo fuori è un travestimento. — Chi c'è dentro? — Nessuno lo sa.",
+      "hy": "Դրսի բուն քողարկում է։ — Ներսում ո՞վ է։ — Ոչ ոք չգիտի։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best-dressed figure in the Giardini. Feathers, no lanyard.",
+         "it": "La figura più elegante dei Giardini. Piume, niente badge.",
+         "hy": "Ջարդինիի ամենալավ հագնված կերպարը։ Փետուրներ, առանց բեյջի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No lanyard! — It sneaks in. — Every morning. — Security knows.",
+         "it": "Niente badge! — Entra di nascosto. — Ogni mattina. — La sicurezza lo sa.",
+         "hy": "Առանց բեյջի՜։ — Գաղտագողի է մտնում։ — Ամեն առավոտ։ — Անվտանգությունը գիտի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The owl is so sweet!",
+         "it": "Il gufo è così dolce!",
+         "hy": "Բուն այնքան քաղցր է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Sweet. — It's a disguise. — You've been fooled. — Like everyone.",
+         "it": "Dolce. — È un travestimento. — Vi ha fregati. — Come tutti.",
+         "hy": "Քաղցր։ — Քողարկում է։ — Ձեզ խաբեց։ — Բոլորի պես։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "An owl in disguise. Undercover critic?",
+         "it": "Un gufo travestito. Critico in incognito?",
+         "hy": "Քողարկված բու։ Գաղտնի քննադա՞տ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Worse. — Collector. — It's been eyeing the apple.",
+         "it": "Peggio. — Collezionista. — Ha messo gli occhi sulla mela.",
+         "hy": "Ավելի վատ։ — Կոլեկցիոներ։ — Աչքը խնձորին է դրել։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours eye our blocks. Not for sale.",
+         "it": "I nostri puntano i blocchi. Non sono in vendita.",
+         "hy": "Մերոնք էլ բլոկներին են նայում։ Վաճառքի չեն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Is it an owl, or a bird in an owl costume?",
+         "it": "È un gufo o un uccello vestito da gufo?",
+         "hy": "Բո՞ւ է, թե՞ բվի զգեստով թռչուն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes. — Next question. — Not about the owl.",
+         "it": "Sì. — Prossima domanda. — Non sul gufo.",
+         "hy": "Այո։ — Հաջորդ հարցը։ — Ոչ բվի մասին։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Athena's owl meant wisdom. Yours is wisdom in a costume.",
+         "it": "La civetta di Atena era saggezza. La vostra è saggezza in costume.",
+         "hy": "Աթենասի բուն իմաստություն էր։ Ձերը՝ զգեստավորված իմաստություն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Wisdom in costume. — That's every curator. — Shh.",
+         "it": "Saggezza in costume. — Come ogni curatore. — Shh.",
+         "hy": "Զգեստավորված իմաստություն։ — Ամեն համադրող էլ այդպես է։ — Սս՛։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We won't tell.",
+         "it": "Non lo diremo.",
+         "hy": "Չենք ասի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Minerva's owl flies only at dusk, Hegel said—",
+         "it": "La nottola di Minerva, diceva Hegel, si leva al crepuscolo—",
+         "hy": "Մինևրայի բուն, ասում էր Հեգելը, թռչում է միայն մթնշաղին—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We close before dusk. — Poor owl.",
+         "it": "Chiudiamo prima del crepuscolo. — Povero gufo.",
+         "hy": "Մթնշաղից առաջ ենք փակվում։ — Խեղճ բու։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. It watched me the whole way round. I liked that.",
+         "it": "Guardate. Mi ha seguito con gli occhi per tutto il giro. Mi è piaciuto.",
+         "hy": "Նայեք։ Ամբողջ ճանապարհին ինձ էր նայում։ Դուր եկավ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It likes you too. — Probably. — Owls are hard to read.",
+         "it": "Anche voi gli piacete. — Forse. — I gufi sono difficili da leggere.",
+         "hy": "Դուք էլ եք նրան դուր գալիս։ — Երևի։ — Բվերին դժվար է հասկանալ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I thought it was a bin, honestly.",
+         "it": "Sinceramente, pensavo fosse un cestino.",
+         "hy": "Անկեղծ, կարծեցի՝ աղբաման է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A bin. — In disguise. — Even better. — No.",
+         "it": "Un cestino. — Travestito. — Ancora meglio. — No.",
+         "hy": "Աղբաման։ — Քողարկված։ — Ավելի լավ։ — Ոչ։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back. — The head will be watching. — Nobody in particular. — You.",
+     "it": "Tornate. — La testa guarderà. — Nessuno in particolare. — Voi.",
+     "hy": "Եկեք նորից։ — Գլուխը կնայի։ — Ոչ ոքի առանձնապես։ — Ձեզ։"
+    },
+    "room": {
+     "en": "Fine. — The crowd is yours. — The head didn't blink.",
+     "it": "Va bene. — La folla è vostra. — La testa non ha battuto ciglio.",
+     "hy": "Լավ։ — Ամբոխը ձերն է։ — Գլուխը չթարթեց։"
+    },
+    "friends": {
+     "en": "You lost. — The owl forgives you. — Probably.",
+     "it": "Avete perso. — Il gufo vi perdona. — Forse.",
+     "hy": "Պարտվեցիք։ — Բուն ձեզ ներում է։ — Երևի։"
+    },
+    "cold": {
+     "en": "Hm. — The garden is big. — Use all of it.",
+     "it": "Mh. — Il giardino è grande. — Usatelo tutto.",
+     "hy": "Հըմ։ — Այգին մեծ է։ — Ամբողջն օգտագործեք։"
+    },
+    "lost": {
+     "en": "The head wins. — It never blinks first.",
+     "it": "Vince la testa. — Non batte mai ciglio per prima.",
+     "hy": "Գլուխը հաղթեց։ — Երբեք առաջինը չի թարթում։"
+    },
+    "draw": {
+     "en": "A draw. — Crumbled evenly. — Like good clay.",
+     "it": "Pareggio. — Sbriciolati in parti uguali. — Come la buona argilla.",
+     "hy": "Ոչ-ոքի։ — Հավասար փշրվեցինք։ — Լավ կավի պես։"
+    }
+   }
+  },
+  {
+   "id": "angels",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Riddle. — How many angels can dance on the head of a pin? — Go.",
+      "it": "Indovinello. — Quanti angeli possono ballare sulla capocchia di uno spillo? — Via.",
+      "hy": "Հանելուկ։ — Քանի՞ հրեշտակ կարող է պարել քորոցի գլխին։ — Սկսեք։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Depends on the pin.",
+      "it": "Dipende dallo spillo.",
+      "hy": "Կախված է քորոցից։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Good start. — Wrong. — Come in.",
+      "it": "Buon inizio. — Sbagliato. — Entrate.",
+      "hy": "Լավ սկիզբ է։ — Սխալ է։ — Ներս եկեք։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The angels",
+      "it": "Gli angeli",
+      "hy": "Հրեշտակները"
+     },
+     "them": {
+      "en": "Our title asks about angels. — Inside, there are none. — Plenty of creatures.",
+      "it": "Il titolo parla di angeli. — Dentro non ce n'è nessuno. — Creature, tante.",
+      "hy": "Վերնագիրը հրեշտակների մասին է։ — Ներսում ոչ մեկը չկա։ — Արարածներ՝ շատ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best title in the Giardini. Nobody can answer it.",
+         "it": "Il miglior titolo dei Giardini. Nessuno sa rispondere.",
+         "hy": "Ջարդինիի լավագույն վերնագիրը։ Ոչ ոք չի կարող պատասխանել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody. — Since the Middle Ages. — Job security.",
+         "it": "Nessuno. — Dal Medioevo. — Posto fisso.",
+         "hy": "Ոչ ոք։ — Միջնադարից ի վեր։ — Աշխատանքի երաշխիք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What a sweet, dreamy title.",
+         "it": "Che titolo dolce e sognante.",
+         "hy": "Ինչ քաղցր, երազկոտ վերնագիր է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Dreamy. — There's a head on stakes outside. — Dreamy.",
+         "it": "Sognante. — Fuori c'è una testa sui pali. — Sognante.",
+         "hy": "Երազկո՞տ։ — Դրսում ցցերի վրա գլուխ կա։ — Երազկոտ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "As many as the students can carry. Angels are light. Plaster isn't.",
+         "it": "Quanti ne portano gli studenti. Gli angeli sono leggeri. Il gesso no.",
+         "hy": "Այնքան, որքան ուսանողները կտանեն։ Հրեշտակները թեթև են։ Գիպսը՝ ոչ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That's a riddle now. — It's ours. — Thank you.",
+         "it": "Ora è un indovinello. — È nostro. — Grazie.",
+         "hy": "Հիմա սա հանելուկ է։ — Մերն է։ — Շնորհակալություն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Zero angels. So the title's false advertising?",
+         "it": "Zero angeli. Quindi è pubblicità ingannevole?",
+         "hy": "Զրո հրեշտակ։ Ուրեմն վերնագիրը կեղծ գովա՞զդ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It's a question. — Questions can't lie. — Ask a lawyer.",
+         "it": "È una domanda. — Le domande non mentono. — Chiedete a un avvocato.",
+         "hy": "Հարց է։ — Հարցերը չեն ստում։ — Իրավաբանին հարցրեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The scholastics never asked it. It's a later joke about them.",
+         "it": "Gli scolastici non l'hanno mai chiesto. È una battuta posteriore su di loro.",
+         "hy": "Սխոլաստիկները երբեք չեն հարցրել։ Դա հետագայում նրանց մասին հորինված կատակ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A joke about theory. — As a title. — For a Biennale. — Perfect.",
+         "it": "Una battuta sulla teoria. — Come titolo. — Per una Biennale. — Perfetto.",
+         "hy": "Կատակ տեսության մասին։ — Որպես վերնագիր։ — Բիենալեի համար։ — Կատարյալ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Aquinas, on angelic substance, holds that—",
+         "it": "Tommaso d'Aquino, sulla sostanza angelica, sostiene che—",
+         "hy": "Թովմաս Աքվինացին հրեշտակային էության մասին պնդում է, որ—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Aquinas. — No foghorn. — No answer. — Next.",
+         "it": "L'Aquinate. — Niente sirena. — Niente risposta. — Avanti.",
+         "hy": "Աքվինացի։ — Շչակ չկա։ — Պատասխան չկա։ — Հաջորդը։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? I don't need the answer. I liked asking.",
+         "it": "Sinceramente? Non mi serve la risposta. Mi è piaciuto chiedere.",
+         "hy": "Անկեղծ՝ պատասխանը պետք չէ։ Հարցնելն էր հաճելի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Oh. — That's the answer. — Don't tell anyone.",
+         "it": "Oh. — È questa la risposta. — Non ditelo a nessuno.",
+         "hy": "Օ՜։ — Սա է պատասխանը։ — Ոչ մեկին մի ասեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll only tell the plaster.",
+         "it": "Lo diremo solo al gesso.",
+         "hy": "Միայն գիպսին կասենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I'm not good at riddles.",
+         "it": "Non sono bravo con gli indovinelli.",
+         "hy": "Հանելուկներում ուժեղ չեմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody is. — That's what makes them riddles.",
+         "it": "Nessuno lo è. — Per questo sono indovinelli.",
+         "hy": "Ոչ ոք ուժեղ չէ։ — Դրա համար էլ հանելուկ են։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The fallen tree",
+      "it": "L'albero caduto",
+      "hy": "Ընկած ծառը"
+     },
+     "them": {
+      "en": "A fallen trunk, crawling with creatures. — A grinning apple. — A spruce in heeled boots.",
+      "it": "Un tronco caduto, pieno di creature. — Una mela che ghigna. — Un abete con gli stivali col tacco.",
+      "hy": "Ընկած բուն՝ արարածներով լի։ — Քմծիծաղող խնձոր։ — Կրունկավոր երկարաճիտքով եղևնի։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "That apple has the best grin in the Biennale.",
+         "it": "Quella mela ha il miglior ghigno della Biennale.",
+         "hy": "Այդ խնձորը Բիենալեի լավագույն քմծիծաղն ունի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It practises. — Every morning. — In the glass.",
+         "it": "Si esercita. — Ogni mattina. — Davanti al vetro.",
+         "hy": "Վարժվում է։ — Ամեն առավոտ։ — Ապակու առաջ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours practise standing still.",
+         "it": "I nostri si esercitano a stare fermi.",
+         "hy": "Մերոնք անշարժ կանգնել են վարժվում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The little apple is adorable!",
+         "it": "La melina è adorabile!",
+         "hy": "Փոքրիկ խնձորը սիրունիկ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Adorable. — It's grinning. — Look closer. — No, not that close.",
+         "it": "Adorabile. — Ghigna. — Guardate meglio. — No, non così vicino.",
+         "hy": "Սիրունի՞կ։ — Քմծիծաղում է։ — Ավելի մոտիկից նայեք։ — Ոչ, ոչ այդքան։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A spruce in heels. Nordic minimalism has left the building.",
+         "it": "Un abete coi tacchi. Il minimalismo nordico ha lasciato l'edificio.",
+         "hy": "Կրունկներով եղևնի։ Հյուսիսային մինիմալիզմը լքել է շենքը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It left in heels. — Very fast. — Didn't say goodbye.",
+         "it": "Se n'è andato coi tacchi. — Velocissimo. — Senza salutare.",
+         "hy": "Կրունկներով հեռացավ։ — Շատ արագ։ — Առանց հրաժեշտի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours left on foot. Carrying plaster.",
+         "it": "Il nostro se n'è andato a piedi. Col gesso in spalla.",
+         "hy": "Մերը ոտքով հեռացավ։ Գիպսը ուսին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "A spruce in heels. Can it manage Venetian paving?",
+         "it": "Un abete coi tacchi. Ce la fa sui masegni?",
+         "hy": "Կրունկներով եղևնի։ Վենետիկի սալահատակին կդիմանա՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It doesn't walk. — It poses. — Different career.",
+         "it": "Non cammina. — Posa. — Altra carriera.",
+         "hy": "Չի քայլում։ — Պոզա է տալիս։ — Այլ կարիերա է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Pure Bosch. A garden of earthly delights, on one log.",
+         "it": "Puro Bosch. Un giardino delle delizie, su un tronco solo.",
+         "hy": "Մաքուր Բոսխ է։ Երկրային հաճույքների այգի՝ մեկ գերանի վրա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "On one log. — Smaller garden. — Same mischief.",
+         "it": "Su un tronco. — Giardino più piccolo. — Stesse marachelle.",
+         "hy": "Մեկ գերանի վրա։ — Ավելի փոքր այգի։ — Նույն չարաճճիությունները։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Venice has its own Bosch. At Palazzo Grimani.",
+         "it": "Venezia ha i suoi Bosch. A Palazzo Grimani.",
+         "hy": "Վենետիկն էլ իր Բոսխն ունի։ Գրիմանի պալատում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "In Norse myth, Yggdrasil, the world tree—",
+         "it": "Nel mito norreno, Yggdrasil, l'albero del mondo—",
+         "hy": "Սկանդինավյան առասպելում Իգդրասիլը՝ աշխարհի ծառը—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No Norse myth. — Please. — We avoid it on purpose.",
+         "it": "Niente mito norreno. — Per favore. — Lo evitiamo apposta.",
+         "hy": "Առանց սկանդինավյան առասպելի։ — Խնդրում ենք։ — Դիտմամբ ենք խուսափում։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I laughed at the apple, then felt it watching me.",
+         "it": "Guardate. Ho riso della mela, poi ho sentito che mi guardava.",
+         "hy": "Նայեք։ Խնձորի վրա ծիծաղեցի, հետո զգացի, որ ինձ է նայում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Laugh, then shiver. — That's the recipe. — Old recipe.",
+         "it": "Ridere, poi un brivido. — È la ricetta. — Ricetta antica.",
+         "hy": "Ծիծաղ, հետո դող։ — Բաղադրատոմսն է։ — Հին բաղադրատոմս։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Grandmother's.",
+         "it": "Della nonna.",
+         "hy": "Տատիկինը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Too many creatures for me, honestly.",
+         "it": "Troppe creature per me, sinceramente.",
+         "hy": "Անկեղծ, ինձ համար շատ արարածներ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "There are never too many. — Fairy-tale rule.",
+         "it": "Non sono mai troppe. — Regola delle fiabe.",
+         "hy": "Երբեք շատ չեն լինում։ — Հեքիաթի կանոն է։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The sails",
+      "it": "Le vele",
+      "hy": "Առագաստները"
+     },
+     "them": {
+      "en": "Tall white figures, sewn from old sails. — Headless. — Linked through the building.",
+      "it": "Figure bianche e alte, cucite da vecchie vele. — Senza testa. — Intrecciate per tutto l'edificio.",
+      "hy": "Բարձր սպիտակ կերպարներ՝ հին առագաստներից կարված։ — Անգլուխ։ — Միահյուսված ամբողջ շենքով։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Old sails in Venice. That's coming home.",
+         "it": "Vecchie vele a Venezia. È un ritorno a casa.",
+         "hy": "Հին առագաստներ Վենետիկում։ Սա տուն վերադառնալ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Home. — Yes. — They smell of harbour. — In a good way.",
+         "it": "Casa. — Sì. — Sanno di porto. — In senso buono.",
+         "hy": "Տուն։ — Այո։ — Նավահանգստի հոտ ունեն։ — Լավ իմաստով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours smell of plaster. Also good.",
+         "it": "I nostri sanno di gesso. Buono anche quello.",
+         "hy": "Մերոնք գիպսի հոտ ունեն։ Դա էլ է լավ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Such pretty dresses!",
+         "it": "Che bei vestiti!",
+         "hy": "Ինչ գեղեցիկ զգեստներ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Dresses. — They're sails. — Ask a sailor. — Not a tailor.",
+         "it": "Vestiti. — Sono vele. — Chiedete a un marinaio. — Non a un sarto.",
+         "hy": "Զգեստնե՞ր։ — Առագաստներ են։ — Նավաստուն հարցրեք։ — Ոչ թե դերձակին։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Headless figures in a pavilion. Is that the curators?",
+         "it": "Figure senza testa in un padiglione. Sono i curatori?",
+         "hy": "Անգլուխ կերպարներ տաղավարում։ Համադրողնե՞րն են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ha. — In install week? — Exactly.",
+         "it": "Ah. — Durante l'allestimento? — Esatto.",
+         "hy": "Հա՛։ — Մոնտաժի շաբաթվա՞ն։ — Հենց այդպես։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours keep theirs. Barely.",
+         "it": "I nostri la tengono. A fatica.",
+         "hy": "Մերոնք պահում են։ Հազիվ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Recycled sails. Very on-trend.",
+         "it": "Vele riciclate. Molto di tendenza.",
+         "hy": "Վերամշակված առագաստներ։ Շատ նորաձև է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Trend? — Sails are older than trends. — Much older.",
+         "it": "Tendenza? — Le vele sono più vecchie delle tendenze. — Molto.",
+         "hy": "Նորաձև՞։ — Առագաստներն ավելի հին են, քան նորաձևությունը։ — Շատ ավելի։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The Arsenale sewed sails for the whole fleet. Yours retired here.",
+         "it": "L'Arsenale cuciva le vele per tutta la flotta. Le vostre sono andate in pensione qui.",
+         "hy": "Արսենալեն ամբողջ նավատորմի առագաստներն էր կարում։ Ձերոնք այստեղ թոշակի անցան։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Retired giants. — Still standing. — Still holding on.",
+         "it": "Giganti in pensione. — Ancora in piedi. — Ancora intrecciati.",
+         "hy": "Թոշակառու հսկաներ։ — Դեռ կանգուն։ — Դեռ միահյուսված։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our studio's in the Arsenale. Tell them to visit.",
+         "it": "Il nostro studio è all'Arsenale. Che vengano a trovarci.",
+         "hy": "Մեր արվեստանոցը Արսենալեում է։ Թող այցելեն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Textile as architecture, since Semper's theory of the wall—",
+         "it": "Il tessile come architettura, dalla teoria della parete di Semper—",
+         "hy": "Տեքստիլը՝ որպես ճարտարապետություն, Զեմպերի պատի տեսությունից ի վեր—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Semper. — Sails. — Wind. — It's simpler than that.",
+         "it": "Semper. — Vele. — Vento. — È più semplice.",
+         "hy": "Զեմպեր։ — Առագաստներ։ — Քամի։ — Ավելի պարզ է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly, I walked between them and went quiet.",
+         "it": "Sinceramente, ci sono passato in mezzo e sono rimasto zitto.",
+         "hy": "Անկեղծ, նրանց միջով անցա ու լռեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Quiet. — Good. — Until the foghorn.",
+         "it": "Zitto. — Bene. — Fino alla sirena.",
+         "hy": "Լռեցիք։ — Լավ է։ — Մինչև շչակը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I didn't see them. Were they upstairs?",
+         "it": "Non le ho viste. Erano di sopra?",
+         "hy": "Չտեսա։ Վերևո՞ւմ էին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "There's no upstairs. — They're very tall. — Look up.",
+         "it": "Non c'è un piano di sopra. — Sono altissime. — Guardate su.",
+         "hy": "Վերևի հարկ չկա։ — Շատ բարձր են։ — Վեր նայեք։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back with an answer. — Any answer. — We'll take it.",
+     "it": "Tornate con una risposta. — Una qualsiasi. — La prendiamo.",
+     "hy": "Եկեք պատասխանով։ — Ցանկացած պատասխանով։ — Կընդունենք։"
+    },
+    "room": {
+     "en": "The crowd is yours. — We counted. — No angels.",
+     "it": "La folla è vostra. — L'abbiamo contata. — Nessun angelo.",
+     "hy": "Ամբոխը ձերն է։ — Հաշվեցինք։ — Ոչ մի հրեշտակ։"
+    },
+    "friends": {
+     "en": "You lost. — But you asked well. — That counts. — In riddles.",
+     "it": "Avete perso. — Ma avete chiesto bene. — Conta. — Negli indovinelli.",
+     "hy": "Պարտվեցիք։ — Բայց լավ հարցրիք։ — Դա հաշվի է առնվում։ — Հանելուկներում։"
+    },
+    "cold": {
+     "en": "Hm. — Riddle: what leaves now? — You.",
+     "it": "Mh. — Indovinello: chi se ne va adesso? — Voi.",
+     "hy": "Հըմ։ — Հանելուկ՝ ո՞վ է հիմա գնում։ — Դուք։"
+    },
+    "lost": {
+     "en": "We win. — How many angels? — All of them. — On our side.",
+     "it": "Vinciamo noi. — Quanti angeli? — Tutti. — Dalla nostra parte.",
+     "hy": "Մենք հաղթեցինք։ — Քանի՞ հրեշտակ։ — Բոլորը։ — Մեր կողմում։"
+    },
+    "draw": {
+     "en": "A draw. — Like the riddle. — No answer. — Since the Middle Ages.",
+     "it": "Pareggio. — Come l'indovinello. — Nessuna risposta. — Dal Medioevo.",
+     "hy": "Ոչ-ոքի։ — Հանելուկի պես։ — Պատասխան չկա։ — Միջնադարից ի վեր։"
+    }
+   }
+  }
+ ]
+}

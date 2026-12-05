@@ -1,0 +1,1991 @@
+{
+ "id": "netherlands",
+ "version": 4,
+ "note": "Talk shop. Them: the Dutch Pavilion's curator as a calm, articulate bunker moralist who drops into a growl ('Grrr'); proud of the shutters, the buttresses, the darkness and the iron no-phones plaque; distrusts sunshine, comfort and 'cosy'; rattled, they say 'a portrait, not a critique'. Jokes stay on the shutters, the hour, the buttresses, the dark, the sun strip, the doors, the plaque, the growling and Tuesdays; nothing political or topical, no royals. Three paths: the shutters, the dark, the plaque.",
+ "them": {
+  "avatar": "netherlands",
+  "name": {
+   "en": "The Netherlands",
+   "it": "Paesi Bassi",
+   "hy": "Նիդեռլանդներ"
+  },
+  "voice": 3,
+  "rate": 0.92
+ },
+ "where": {
+  "en": "Outside the Dutch Pavilion, ten minutes before the hour",
+  "it": "Davanti al Padiglione Paesi Bassi, dieci minuti prima dell’ora",
+  "hy": "Նիդեռլանդների տաղավարի դիմաց՝ ժամը խփելուց տասը րոպե առաջ"
+ },
+ "likes": {
+  "flatter": -1,
+  "needle": 1,
+  "dazzle": 0,
+  "level": 1
+ },
+ "favours": {
+  "zadik": 1,
+  "aram": 0
+ },
+ "crowd": [
+  "critic",
+  "critic",
+  "critic",
+  "tourist",
+  "tourist",
+  "tourist",
+  "influencer",
+  "influencer",
+  "student",
+  "student",
+  "curator",
+  "collector"
+ ],
+ "paths": [
+  {
+   "id": "shutters",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Ah. The walkers. Next session is on the hour. Read the plaque while there’s light.",
+      "it": "Ah. I camminatori. La prossima sessione è allo scoccare dell’ora. Leggete la targa finché c’è luce.",
+      "hy": "Ա՜հ, քայլողները։ Հաջորդ սեանսը ժամը խփելուն է։ Կարդացեք ցուցանակը, քանի դեռ լույս կա։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We read it. It’s very firm.",
+      "it": "L’abbiamo letta. È molto decisa.",
+      "hy": "Կարդացինք։ Շատ խիստ է։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Iron is firm. That’s why we chose iron.",
+      "it": "Il ferro è deciso. Per questo abbiamo scelto il ferro.",
+      "hy": "Երկաթը խիստ է։ Դրա համար ենք երկաթ ընտրել։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The shutters",
+      "it": "Le saracinesche",
+      "hy": "Փեղկերը"
+     },
+     "them": {
+      "en": "Steel shutters, closing slowly. Rietveld built it for light. We built the opposite.",
+      "it": "Saracinesche d’acciaio che si chiudono piano. Rietveld l’ha fatto per la luce. Noi il contrario.",
+      "hy": "Պողպատե փեղկեր, որ դանդաղ փակվում են։ Ռիտվելդը սա լույսի համար էր կառուցել։ Մենք՝ հակառակը։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The most beautiful shutters in the Giardini.",
+         "it": "Le saracinesche più belle dei Giardini.",
+         "hy": "Ջարդինիի ամենագեղեցիկ փեղկերը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Beautiful is suspicious. But thank you. Quietly.",
+         "it": "Bello è sospetto. Ma grazie. Sottovoce.",
+         "hy": "Գեղեցիկը կասկածելի է։ Բայց շնորհակալություն։ Կամացուկ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Quietly. Got it.",
+         "it": "Sottovoce. Ricevuto.",
+         "hy": "Կամացուկ։ Հասկացա։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So cosy in the dark!",
+         "it": "Che accogliente, al buio!",
+         "hy": "Մթության մեջ ի՜նչ հարմարավետ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Cosy. That word again. Grrr. It is not cosy.",
+         "it": "Accogliente. Ancora quella parola. Grrr. Non è accogliente.",
+         "hy": "Հարմարավետ։ Էլի այդ բառը։ Գռռռ։ Հարմարավետ չէ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Shutters that close on the hour. Like every shop in Venice at lunch.",
+         "it": "Saracinesche che si chiudono all’ora. Come ogni negozio di Venezia a pranzo.",
+         "hy": "Ժամին փակվող փեղկեր։ Ինչպես Վենետիկի ամեն խանութ՝ ճաշին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The shops open again. Ours open… eventually.",
+         "it": "I negozi riaprono. Le nostre… prima o poi.",
+         "hy": "Խանութները նորից բացվում են։ Մերը… մի օր։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Same as the post office.",
+         "it": "Come l’ufficio postale.",
+         "hy": "Փոստի պես։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Do they ever jam?",
+         "it": "Si inceppano mai?",
+         "hy": "Երբևէ խրվո՞ւմ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A jammed shutter is still shut. The work survives.",
+         "it": "Una saracinesca inceppata è comunque chiusa. L’opera sopravvive.",
+         "hy": "Խրված փեղկը միևնույն է փակ է։ Գործը գոյատևում է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Rietveld made chairs you can’t relax in. You made a pavilion to match.",
+         "it": "Rietveld faceva sedie su cui non ci si rilassa. Voi un padiglione intonato.",
+         "hy": "Ռիտվելդը աթոռներ էր սարքում, որոնց վրա չես հանգստանա։ Դուք նրանց համահունչ տաղավար սարքեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Exactly. He understood discomfort. We just added steel.",
+         "it": "Esatto. Lui capiva il disagio. Noi abbiamo solo aggiunto l’acciaio.",
+         "hy": "Ճիշտ։ Նա անհարմարությունը հասկանում էր։ Մենք միայն պողպատ ավելացրինք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And the hour.",
+         "it": "E l’orario.",
+         "hy": "Ու ժամը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The shutter is a camera aperture, the cut, as Bazin—",
+         "it": "La saracinesca è un diaframma, il taglio, come Bazin—",
+         "hy": "Փեղկը տեսախցիկի դիաֆրագմա է, կտրվածք, ինչպես Բազենը—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Bazin needed light. We don’t. Grrr.",
+         "it": "Bazin aveva bisogno di luce. Noi no. Grrr.",
+         "hy": "Բազենին լույս էր պետք։ Մեզ՝ ոչ։ Գռռռ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I heard them close from outside. I didn’t like it. That’s good, right?",
+         "it": "Guardate. Le ho sentite chiudersi da fuori. Non mi è piaciuto. È un bene, no?",
+         "hy": "Նայեք։ Դրսից լսեցի, թե ինչպես են փակվում։ Դուր չեկավ։ Դա լավ է, չէ՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Exactly right. Not liking it is the entry fee.",
+         "it": "Giustissimo. Non gradirlo è il biglietto d’ingresso.",
+         "hy": "Հենց այդպես։ Դուր չգալն է մուտքավճարը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Cheaper than most.",
+         "it": "Più economico di tanti.",
+         "hy": "Շատերից էժան է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, it scared me.",
+         "it": "Sinceramente, mi ha fatto paura.",
+         "hy": "Անկեղծ ասած՝ վախեցրեց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Fear is a beginning. Most people stop at mild discomfort.",
+         "it": "La paura è un inizio. Quasi tutti si fermano al lieve disagio.",
+         "hy": "Վախը սկիզբ է։ Շատերը կանգ են առնում թեթև անհարմարության վրա։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "On the hour",
+      "it": "Allo scoccare dell’ora",
+      "hy": "Ժամը խփելուն"
+     },
+     "them": {
+      "en": "Six sessions a day, on the hour. Like a cuckoo clock. With steel instead of a bird.",
+      "it": "Sei sessioni al giorno, allo scoccare dell’ora. Come un cucù. Con l’acciaio al posto dell’uccellino.",
+      "hy": "Օրական վեց սեանս՝ ժամը խփելուն։ Կկվով ժամացույցի պես։ Թռչնի փոխարեն՝ պողպատ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only pavilion in Venice that runs on time. Remarkable.",
+         "it": "L’unico padiglione di Venezia puntuale. Notevole.",
+         "hy": "Վենետիկի միակ տաղավարը, որ ժամանակին է աշխատում։ Ուշագրավ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Punctuality is just discomfort, organised. Thank you.",
+         "it": "La puntualità è disagio organizzato. Grazie.",
+         "hy": "Ճշտապահությունը կազմակերպված անհարմարություն է։ Շնորհակալություն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our timetable is the tide.",
+         "it": "Il nostro orario è la marea.",
+         "hy": "Մեր ժամանակացույցը մակընթացությունն է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Like a cuckoo clock. Adorable.",
+         "it": "Come un cucù. Adorabile.",
+         "hy": "Կկվով ժամացույցի պես։ Սքանչելի է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Adorable is for birds. We have steel. Grrr.",
+         "it": "Adorabile si dice degli uccellini. Noi abbiamo l’acciaio. Grrr.",
+         "hy": "Սքանչելին թռչունների համար է։ Մենք պողպատ ունենք։ Գռռռ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Six times a day. Same as our coffee.",
+         "it": "Sei volte al giorno. Come il nostro caffè.",
+         "hy": "Օրական վեց անգամ։ Ինչպես մեր սուրճը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Coffee is comfort. Cut it to five.",
+         "it": "Il caffè è conforto. Scendete a cinque.",
+         "hy": "Սուրճը հարմարավետություն է։ Կրճատեք հինգի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Never.",
+         "it": "Mai.",
+         "hy": "Երբեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What if we’re late?",
+         "it": "E se arriviamo in ritardo?",
+         "hy": "Իսկ եթե ուշանա՞նք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you wait outside. That is also the work.",
+         "it": "Allora aspettate fuori. Anche quello è l’opera.",
+         "hy": "Ուրեմն դրսում կսպասեք։ Դա էլ է գործը։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "San Marco’s clock tower has bronze figures striking the bell. Yours strike the light.",
+         "it": "La torre dell’orologio di San Marco ha figure di bronzo che battono la campana. Le vostre battono la luce.",
+         "hy": "Սան Մարկոյի ժամացույցի աշտարակին բրոնզե արձաններ են զանգը խփում։ Ձերը լույսն է խփում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Strike the light. Yes. That goes in the catalogue.",
+         "it": "Battere la luce. Sì. Va nel catalogo.",
+         "hy": "Խփել լույսին։ Այո։ Կատալոգ է մտնում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Small print, please.",
+         "it": "In piccolo, per favore.",
+         "hy": "Մանր տառերով, խնդրեմ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Time-based art, the durational turn, as Bergson—",
+         "it": "L’arte nel tempo, la svolta della durata, come Bergson—",
+         "hy": "Ժամանակային արվեստ, տևողական շրջադարձ, ինչպես Բերգսոնը—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Bergson liked duration. We prefer twenty-five minutes. Exactly.",
+         "it": "A Bergson piaceva la durata. Noi preferiamo venticinque minuti. Esatti.",
+         "hy": "Բերգսոնը տևողություն էր սիրում։ Մենք նախընտրում ենք քսանհինգ րոպե։ Ճիշտ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. A fixed hour is a kindness. People can plan.",
+         "it": "Guardate. Un orario fisso è una gentilezza. La gente si può organizzare.",
+         "hy": "Նայեք։ Հաստատուն ժամը բարություն է։ Մարդիկ կարող են պլանավորել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Kindness. Hm. I’ll allow it. For logistics.",
+         "it": "Gentilezza. Mm. Lo concedo. Per la logistica.",
+         "hy": "Բարություն։ Հըմ։ Թույլ եմ տալիս։ Լոգիստիկայի համար։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Logistics is our love language.",
+         "it": "La logistica è la nostra lingua dell’amore.",
+         "hy": "Լոգիստիկան մեր սիրո լեզուն է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I don’t like being told when to come.",
+         "it": "Non mi piace che mi si dica quando venire.",
+         "hy": "Չեմ սիրում, երբ ասում են՝ երբ գալ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody does. That’s why it works.",
+         "it": "A nessuno piace. Per questo funziona.",
+         "hy": "Ոչ ոք չի սիրում։ Դրա համար էլ աշխատում է։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The buttresses",
+      "it": "I contrafforti",
+      "hy": "Հենապատերը"
+     },
+     "them": {
+      "en": "Buttresses on three sides, propping up a building made mostly of good intentions.",
+      "it": "Contrafforti su tre lati, a reggere un edificio fatto quasi solo di buone intenzioni.",
+      "hy": "Հենապատեր երեք կողմից՝ հենելու մի շենք, որ հիմնականում բարի մտադրություններից է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best buttresses in Venice since the Gothic.",
+         "it": "I migliori contrafforti di Venezia dai tempi del gotico.",
+         "hy": "Վենետիկի լավագույն հենապատերը՝ գոթականից ի վեր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The Gothic had better weather. Thank you. Grudgingly.",
+         "it": "Il gotico aveva il tempo migliore. Grazie. A malincuore.",
+         "hy": "Գոթականն ավելի լավ եղանակ ուներ։ Շնորհակալություն։ Ակամա։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And longer deadlines.",
+         "it": "E scadenze più lunghe.",
+         "hy": "Ու ավելի երկար ժամկետներ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "They look very sturdy. Very flat-pack.",
+         "it": "Sembrano solidissimi. Molto da montare.",
+         "hy": "Շատ ամուր տեսք ունեն։ Շատ հավաքովի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Flat-pack is comfort in a box. These are a warning.",
+         "it": "I mobili da montare sono conforto in scatola. Questi sono un avvertimento.",
+         "hy": "Հավաքովի կահույքը արկղի մեջ հարմարավետություն է։ Սրանք զգուշացում են։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Buttresses for a pavilion. Is it worried about falling over?",
+         "it": "Contrafforti per un padiglione. Ha paura di cadere?",
+         "hy": "Հենապատեր տաղավարի համար։ Վախենո՞ւմ է, որ կընկնի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everything here is worried. That’s the honesty.",
+         "it": "Qui tutto è preoccupato. È questa l’onestà.",
+         "hy": "Այստեղ ամեն ինչ անհանգիստ է։ Ազնվությունն էլ դա է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our Cross worries at every bridge.",
+         "it": "La nostra Croce si preoccupa a ogni ponte.",
+         "hy": "Մեր Խաչն ամեն կամրջի վրա անհանգստանում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Did the buttresses get a building permit?",
+         "it": "I contrafforti hanno avuto il permesso?",
+         "hy": "Հենապատերը շինթույլտվություն ստացե՞լ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They are the permit. Leaning on the paperwork.",
+         "it": "Il permesso sono loro. Appoggiati alle scartoffie.",
+         "hy": "Նրանք են թույլտվությունը։ Թղթաբանության վրա հենված։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice stands on wooden piles. Everything here leans on something.",
+         "it": "Venezia sta su pali di legno. Qui tutto si appoggia a qualcosa.",
+         "hy": "Վենետիկը փայտե ցցերի վրա է։ Այստեղ ամեն ինչ ինչ-որ բանի է հենված։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Leaning, not standing. Yes. That is the whole portrait.",
+         "it": "Appoggiarsi, non stare in piedi. Sì. È tutto il ritratto.",
+         "hy": "Հենվել, ոչ թե կանգնել։ Այո։ Դա է ամբողջ դիմանկարը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We lean on students.",
+         "it": "Noi ci appoggiamo agli studenti.",
+         "hy": "Մենք ուսանողների վրա ենք հենվում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Flying buttresses redistribute lateral thrust, which—",
+         "it": "Gli archi rampanti ridistribuiscono la spinta laterale, che—",
+         "hy": "Թռչող հենապատերը վերաբաշխում են կողային ճնշումը, որը—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ours don’t fly. They lean. Moodily.",
+         "it": "I nostri non volano. Si appoggiano. Di malumore.",
+         "hy": "Մերոնք չեն թռչում։ Հենվում են։ Մռայլ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. We need props too. The Cross has a stand.",
+         "it": "Guardate. Anche a noi servono sostegni. La Croce ha un cavalletto.",
+         "hy": "Նայեք։ Մեզ էլ են հենարաններ պետք։ Խաչն ունի տակդիր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you understand. Nothing stands alone. Grrr. Kindly.",
+         "it": "Allora capite. Niente sta in piedi da solo. Grrr. Con affetto.",
+         "hy": "Ուրեմն հասկանում եք։ Ոչինչ ինքնուրույն չի կանգնում։ Գռռռ։ Բարյացակամ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "A kind growl. Rare.",
+         "it": "Un ringhio gentile. Raro.",
+         "hy": "Բարի մռնչյուն։ Հազվադեպ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, they look temporary.",
+         "it": "Sinceramente, sembrano provvisori.",
+         "hy": "Անկեղծ ասած՝ ժամանակավոր տեսք ունեն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everything here is temporary. Especially comfort.",
+         "it": "Qui tutto è provvisorio. Soprattutto il conforto.",
+         "hy": "Այստեղ ամեն ինչ ժամանակավոր է։ Հատկապես հարմարավետությունը։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back on the hour. Bring the Cross. Leave the phones.",
+     "it": "Tornate allo scoccare dell’ora. Portate la Croce. Lasciate i telefoni.",
+     "hy": "Եկեք ժամը խփելուն։ Խաչը բերեք։ Հեռախոսները թողեք։"
+    },
+    "room": {
+     "en": "The crowd is yours. For now. The shutters close at three.",
+     "it": "Il pubblico è vostro. Per ora. Le saracinesche si chiudono alle tre.",
+     "hy": "Ամբոխը ձերն է։ Առայժմ։ Փեղկերը փակվում են ժամը երեքին։"
+    },
+    "friends": {
+     "en": "You lost. But you never said “cosy”. Respect.",
+     "it": "Avete perso. Ma non avete mai detto “accogliente”. Rispetto.",
+     "hy": "Պարտվեցիք։ Բայց ոչ մի անգամ «հարմարավետ» չասացիք։ Հարգանք։"
+    },
+    "cold": {
+     "en": "The shutters are closing. On this conversation.",
+     "it": "Le saracinesche si chiudono. Su questa conversazione.",
+     "hy": "Փեղկերը փակվում են։ Այս զրույցի վրա։"
+    },
+    "lost": {
+     "en": "Steel wins. Grrr.",
+     "it": "Vince l’acciaio. Grrr.",
+     "hy": "Պողպատն է հաղթում։ Գռռռ։"
+    },
+    "draw": {
+     "en": "A draw. Half open, half shut. Very honest.",
+     "it": "Pareggio. Mezzo aperto, mezzo chiuso. Molto onesto.",
+     "hy": "Ոչ-ոքի։ Կիսաբաց, կիսափակ։ Շատ ազնիվ է։"
+    }
+   }
+  },
+  {
+   "id": "dark",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Twenty-five minutes. Then total darkness. Then the doors. In that order.",
+      "it": "Venticinque minuti. Poi il buio totale. Poi le porte. In quest’ordine.",
+      "hy": "Քսանհինգ րոպե։ Հետո՝ կատարյալ մթություն։ Հետո՝ դռները։ Այդ հերթականությամբ։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Our studio runs in the opposite order.",
+      "it": "Il nostro studio va nell’ordine opposto.",
+      "hy": "Մեր արվեստանոցում հերթականությունը հակառակն է։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The darkness",
+      "it": "Il buio",
+      "hy": "Մթությունը"
+     },
+     "them": {
+      "en": "Total darkness. No light, no phones, no faces. Just you and a hundred strangers.",
+      "it": "Buio totale. Niente luce, niente telefoni, niente facce. Solo voi e cento sconosciuti.",
+      "hy": "Կատարյալ մթություն։ Ոչ լույս, ոչ հեռախոս, ոչ դեմքեր։ Միայն դուք ու հարյուր անծանոթ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The best-curated darkness in the Giardini.",
+         "it": "Il buio meglio curato dei Giardini.",
+         "hy": "Ջարդինիի լավագույն համադրված մթությունը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Curated. Yes. Darkness needs a curator. Or it’s just night.",
+         "it": "Curato. Sì. Il buio ha bisogno di un curatore. Sennò è solo notte.",
+         "hy": "Համադրված։ Այո։ Մթությանը համադրող է պետք։ Թե չէ պարզապես գիշեր է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Night doesn’t have a plaque.",
+         "it": "La notte non ha una targa.",
+         "hy": "Գիշերը ցուցանակ չունի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Darkness is so relaxing.",
+         "it": "Il buio è così rilassante.",
+         "hy": "Մթությունն այնքա՜ն է հանգստացնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Relaxing? Then you weren’t listening. Grrr.",
+         "it": "Rilassante? Allora non stavate ascoltando. Grrr.",
+         "hy": "Հանգստացնո՞ւմ է։ Ուրեմն չէիք լսում։ Գռռռ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A hundred strangers in the dark. That’s the vaporetto at eight.",
+         "it": "Cento sconosciuti al buio. È il vaporetto delle otto.",
+         "hy": "Հարյուր անծանոթ մթության մեջ։ Ժամը ութի վապորետտոն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The vaporetto has lights. And hope. We removed both.",
+         "it": "Il vaporetto ha le luci. E la speranza. Noi le abbiamo tolte entrambe.",
+         "hy": "Վապորետտոն լույս ունի։ Ու հույս։ Մենք երկուսն էլ հանեցինք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And the ticket inspector?",
+         "it": "E il controllore?",
+         "hy": "Իսկ տոմսի ստուգի՞չը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Do people fall asleep?",
+         "it": "La gente si addormenta?",
+         "hy": "Մարդիկ քնո՞ւմ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not with the growling. Nobody sleeps through that.",
+         "it": "Non con i ringhi. Nessuno ci dorme sopra.",
+         "hy": "Այդ մռնչյունի տակ՝ ոչ։ Ոչ ոք չի կարող քնել։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Caravaggio painted out of the darkness. You painted with it.",
+         "it": "Caravaggio dipingeva uscendo dal buio. Voi col buio.",
+         "hy": "Կարավաջոն մթությունից դուրս էր նկարում։ Դուք՝ մթությամբ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Without the painting. Yes. Just the dark part.",
+         "it": "Senza il dipinto. Sì. Solo la parte buia.",
+         "hy": "Առանց նկարի։ Այո։ Միայն մութ մասը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The hard part.",
+         "it": "La parte difficile.",
+         "hy": "Դժվար մասը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Darkness as Tanizaki’s praise of shadows—",
+         "it": "Il buio come l’elogio dell’ombra di Tanizaki—",
+         "hy": "Մթությունը՝ որպես Տանիձակիի «Ստվերների գովքը»—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Shadows need light. We don’t. Grrr.",
+         "it": "Le ombre hanno bisogno di luce. Noi no. Grrr.",
+         "hy": "Ստվերներին լույս է պետք։ Մեզ՝ ոչ։ Գռռռ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. In the dark, I listened properly. First time all week.",
+         "it": "Guardate. Al buio ho ascoltato davvero. La prima volta in tutta la settimana.",
+         "hy": "Նայեք։ Մթության մեջ իսկապես լսեցի։ Ամբողջ շաբաթվա մեջ առաջին անգամ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That is the whole point. Thank you. Quietly.",
+         "it": "È tutto qui. Grazie. Piano.",
+         "hy": "Ամբողջ իմաստը դա է։ Շնորհակալություն։ Կամաց։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Quietly.",
+         "it": "Piano.",
+         "hy": "Կամաց։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I don’t like the dark, honestly.",
+         "it": "Sinceramente, il buio non mi piace.",
+         "hy": "Անկեղծ ասած՝ մթություն չեմ սիրում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody likes it. That’s why you need twenty-five minutes of it.",
+         "it": "A nessuno piace. Per questo ve ne servono venticinque minuti.",
+         "hy": "Ոչ ոք չի սիրում։ Դրա համար է ձեզ քսանհինգ րոպե պետք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The last strip of sun",
+      "it": "L’ultima striscia di sole",
+      "hy": "Արևի վերջին շերտը"
+     },
+     "them": {
+      "en": "One performer follows the last strip of sun across the wall. Like a moth. Then it’s gone.",
+      "it": "Un performer segue l’ultima striscia di sole sul muro. Come una falena. Poi non c’è più.",
+      "hy": "Մի կատարող հետևում է պատի վրա արևի վերջին շերտին։ Գիշերաթիթեռի պես։ Հետո այն չկա։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The saddest, most beautiful thing in the Giardini.",
+         "it": "La cosa più triste e più bella dei Giardini.",
+         "hy": "Ջարդինիի ամենատխուր ու ամենագեղեցիկ բանը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Sad, yes. Beautiful is your problem.",
+         "it": "Triste, sì. Bello è un problema vostro.",
+         "hy": "Տխուր, այո։ Գեղեցիկը ձեր խնդիրն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We’ll keep it.",
+         "it": "Ce lo teniamo.",
+         "hy": "Կպահենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What a lovely sunbeam.",
+         "it": "Che bel raggio di sole.",
+         "hy": "Ի՜նչ գեղեցիկ արևի շող։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Lovely. It’s leaving. Watch it leave.",
+         "it": "Bello. Se ne sta andando. Guardatelo andare.",
+         "hy": "Գեղեցիկ է։ Հեռանում է։ Նայեք, թե ինչպես է հեռանում։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Chasing the last bit of sun. We call that Venice in November.",
+         "it": "Inseguire l’ultimo raggio di sole. Noi lo chiamiamo Venezia a novembre.",
+         "hy": "Արևի վերջին շողին հետապնդել։ Մենք դա նոյեմբերյան Վենետիկ ենք անվանում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Venice in November is our dress rehearsal. Grrr. Fondly.",
+         "it": "Venezia a novembre è la nostra prova generale. Grrr. Con affetto.",
+         "hy": "Նոյեմբերյան Վենետիկը մեր գլխավոր փորձն է։ Գռռռ։ Սիրով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Bring a coat.",
+         "it": "Portatevi il cappotto.",
+         "hy": "Վերարկու բերեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Can’t you just open a window?",
+         "it": "Non potete aprire una finestra?",
+         "hy": "Չե՞ք կարող պարզապես պատուհան բացել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We came here to close them. Grrr.",
+         "it": "Siamo venuti apposta per chiuderle. Grrr.",
+         "hy": "Հենց փակելու համար ենք եկել։ Գռռռ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Monet chased the light round Venice for weeks. Your moth gets twenty-five minutes.",
+         "it": "Monet ha inseguito la luce di Venezia per settimane. La vostra falena ha venticinque minuti.",
+         "hy": "Մոնեն շաբաթներով հետապնդում էր Վենետիկի լույսը։ Ձեր գիշերաթիթեռն ունի քսանհինգ րոպե։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Monet had light to spare. We schedule its absence.",
+         "it": "Monet di luce ne aveva da vendere. Noi ne programmiamo l’assenza.",
+         "hy": "Մոնեն լույսի պակաս չուներ։ Մենք դրա բացակայությունն ենք պլանավորում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "On the hour.",
+         "it": "Allo scoccare dell’ora.",
+         "hy": "Ժամը խփելուն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Light as presence, darkness as absence, as Heidegger—",
+         "it": "La luce come presenza, il buio come assenza, come Heidegger—",
+         "hy": "Լույսը՝ որպես ներկայություն, մթությունը՝ բացակայություն, ինչպես Հայդեգերը—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Too many words for a moth. It just follows.",
+         "it": "Troppe parole per una falena. Lei segue e basta.",
+         "hy": "Չափից շատ բառեր գիշերաթիթեռի համար։ Նա պարզապես հետևում է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I wanted the moth to catch it. Really wanted.",
+         "it": "Guardate. Volevo che la falena lo raggiungesse. Lo volevo davvero.",
+         "hy": "Նայեք։ Ուզում էի, որ գիշերաթիթեռը հասներ։ Իսկապես ուզում էի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everyone does. It never does. That’s the portrait.",
+         "it": "Lo vogliono tutti. Non succede mai. È questo il ritratto.",
+         "hy": "Բոլորն են ուզում։ Երբեք չի հասնում։ Դա է դիմանկարը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We always catch the vaporetto. Just.",
+         "it": "Noi il vaporetto lo prendiamo sempre. Per un pelo.",
+         "hy": "Մենք վապորետտոյին միշտ հասնում ենք։ Հազիվ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "That part was a bit sad.",
+         "it": "Quella parte era un po’ triste.",
+         "hy": "Այդ հատվածը մի քիչ տխուր էր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A bit? Then we’ll make it longer.",
+         "it": "Un po’? Allora la faremo più lunga.",
+         "hy": "Մի քի՞չ։ Ուրեմն ավելի երկար կանենք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The side doors",
+      "it": "Le porte laterali",
+      "hy": "Կողային դռները"
+     },
+     "them": {
+      "en": "At the end, two side doors open. Daylight floods in. Everyone blinks, like they’ve been away.",
+      "it": "Alla fine si aprono due porte laterali. Entra la luce. Tutti sbattono le palpebre, come tornati da lontano.",
+      "hy": "Վերջում երկու կողային դուռ է բացվում։ Լույսը ներխուժում է։ Բոլորը աչք են թարթում, կարծես հեռվից են եկել։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The best exit in the Biennale. Most just drop you in a bookshop.",
+         "it": "L’uscita migliore della Biennale. Quasi tutte ti scaricano in un bookshop.",
+         "hy": "Բիենալեի լավագույն ելքը։ Մեծ մասը քեզ պարզապես գրախանութ է նետում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Bookshops are comfort with a till. Grrr.",
+         "it": "I bookshop sono conforto con la cassa. Grrr.",
+         "hy": "Գրախանութները դրամարկղով հարմարավետություն են։ Գռռռ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We have no till. Just a sink.",
+         "it": "Noi non abbiamo la cassa. Solo un lavandino.",
+         "hy": "Մենք դրամարկղ չունենք։ Միայն լվացարան։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The daylight at the end is so uplifting!",
+         "it": "La luce alla fine è così confortante!",
+         "hy": "Վերջում ցերեկային լույսն այնքա՜ն է ոգևորում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Uplifting. Grrr. It’s an exit, not a reward.",
+         "it": "Confortante. Grrr. È un’uscita, non un premio.",
+         "hy": "Ոգևորում է։ Գռռռ։ Ելք է, ոչ թե պարգև։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The doors open and everyone runs for a spritz. Very moving.",
+         "it": "Le porte si aprono e tutti corrono allo spritz. Commovente.",
+         "hy": "Դռները բացվում են, ու բոլորը վազում են սպրիցի։ Շատ հուզիչ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The spritz is part of the work. The aftermath.",
+         "it": "Lo spritz fa parte dell’opera. Le conseguenze.",
+         "hy": "Սպրիցը գործի մասն է։ Հետևանքը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours too. Daily.",
+         "it": "Anche il nostro. Ogni giorno.",
+         "hy": "Մերն էլ։ Ամեն օր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Is there an emergency exit?",
+         "it": "C’è un’uscita di emergenza?",
+         "hy": "Վթարային ելք կա՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Of course. Even nightmares follow fire regulations.",
+         "it": "Certo. Anche gli incubi rispettano le norme antincendio.",
+         "hy": "Իհարկե։ Մղձավանջներն էլ են հակահրդեհային կանոններին ենթարկվում։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Plato’s prisoners left the cave and the light hurt. You built the cave and the doors.",
+         "it": "I prigionieri di Platone uscivano dalla caverna e la luce faceva male. Voi avete fatto caverna e porte.",
+         "hy": "Պլատոնի կալանավորները դուրս էին գալիս քարանձավից, ու լույսը ցավեցնում էր։ Դուք կառուցեցիք և՛ քարանձավը, և՛ դռները։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Plato forgot the doors. We didn’t. Health and safety.",
+         "it": "Platone si è scordato le porte. Noi no. Sicurezza.",
+         "hy": "Պլատոնը մոռացել էր դռները։ Մենք՝ ոչ։ Անվտանգություն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And a plaque.",
+         "it": "E una targa.",
+         "hy": "Ու ցուցանակ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The exit as catharsis, Aristotle’s purge—",
+         "it": "L’uscita come catarsi, la purificazione di Aristotele—",
+         "hy": "Ելքը՝ որպես կատարսիս, Արիստոտելի մաքրումը—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No catharsis. Just daylight. And your own face again.",
+         "it": "Niente catarsi. Solo luce. E di nuovo la vostra faccia.",
+         "hy": "Ոչ մի կատարսիս։ Միայն լույս։ Ու նորից ձեր դեմքը։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. When the doors opened, I didn’t want to leave.",
+         "it": "Guardate. Quando si sono aperte le porte, non volevo uscire.",
+         "hy": "Նայեք։ Երբ դռները բացվեցին, չէի ուզում դուրս գալ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "…That’s the best thing anyone has said. Don’t tell the press.",
+         "it": "…È la cosa più bella che mi abbiano detto. Non ditelo alla stampa.",
+         "hy": "…Սա ամենալավ բանն է, որ որևէ մեկն ասել է։ Մամուլին չասեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Sealed. Like your shutters.",
+         "it": "Acqua in bocca. Come le vostre saracinesche.",
+         "hy": "Կնքված է։ Ձեր փեղկերի պես։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I was glad to get out, honestly.",
+         "it": "Sinceramente, ero contento di uscire.",
+         "hy": "Անկեղծ ասած՝ ուրախ էի, որ դուրս եկա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Glad. Good. Then you were somewhere.",
+         "it": "Contento. Bene. Allora eravate da qualche parte.",
+         "hy": "Ուրախ էիք։ Լավ է։ Ուրեմն ինչ-որ տեղ էիք։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come into the dark with us. We’ll leave a door open. Slightly.",
+     "it": "Venite al buio con noi. Lasceremo una porta aperta. Appena.",
+     "hy": "Եկեք մեզ հետ մթության մեջ։ Մի դուռ բաց կթողնենք։ Թեթևակի։"
+    },
+    "room": {
+     "en": "The crowd is yours. Out in the sun. Enjoy it while it lasts.",
+     "it": "Il pubblico è vostro. Fuori, al sole. Godetevelo finché dura.",
+     "hy": "Ամբոխը ձերն է։ Դրսում՝ արևի տակ։ Վայելեք, քանի դեռ կա։"
+    },
+    "friends": {
+     "en": "You lost. But you stayed for the whole dark. Respect.",
+     "it": "Avete perso. Ma siete rimasti per tutto il buio. Rispetto.",
+     "hy": "Պարտվեցիք։ Բայց ամբողջ մթությանը մնացիք։ Հարգանք։"
+    },
+    "cold": {
+     "en": "Lights out. For you.",
+     "it": "Luci spente. Per voi.",
+     "hy": "Լույսերը մարեցին։ Ձեզ համար։"
+    },
+    "lost": {
+     "en": "The dark wins. It always wins at the end. Grrr.",
+     "it": "Vince il buio. Vince sempre, alla fine. Grrr.",
+     "hy": "Մթությունն է հաղթում։ Վերջում միշտ է հաղթում։ Գռռռ։"
+    },
+    "draw": {
+     "en": "A draw. Dusk. Very honest light.",
+     "it": "Pareggio. Crepuscolo. Luce onestissima.",
+     "hy": "Ոչ-ոքի։ Մթնշաղ։ Շատ ազնիվ լույս։"
+    }
+   }
+  },
+  {
+   "id": "plaque",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Phones off. Lights off. No talking. It’s on the plaque. In iron.",
+      "it": "Telefoni spenti. Luci spente. Silenzio. È sulla targa. In ferro.",
+      "hy": "Հեռախոսներն անջատված։ Լույսերը՝ մարված։ Չխոսել։ Ցուցանակին է գրված։ Երկաթով։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We’re talking now.",
+      "it": "Ma stiamo parlando.",
+      "hy": "Մենք հիմա խոսում ենք։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Outside. Outside is lawless.",
+      "it": "Fuori. Fuori non c’è legge.",
+      "hy": "Դրսում ենք։ Դրսում օրենք չկա։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The house rules",
+      "it": "Il regolamento",
+      "hy": "Ներքին կանոնները"
+     },
+     "them": {
+      "en": "Limited capacity. No lighting. No phones. The plaque decides everything. Calmly.",
+      "it": "Capienza limitata. Niente luce. Niente telefoni. Decide tutto la targa. Con calma.",
+      "hy": "Սահմանափակ տեղեր։ Առանց լույսի։ Առանց հեռախոսի։ Ամեն ինչ ցուցանակն է որոշում։ Հանգիստ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The clearest wall text in Venice. Three lines. Iron.",
+         "it": "Il pannello più chiaro di Venezia. Tre righe. Ferro.",
+         "hy": "Վենետիկի ամենահստակ պատի տեքստը։ Երեք տող։ Երկաթ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Wall texts explain. Plaques decide.",
+         "it": "I pannelli spiegano. Le targhe decidono.",
+         "hy": "Պատի տեքստերը բացատրում են։ Ցուցանակները որոշում են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours says “wet plaster”.",
+         "it": "Il nostro dice “gesso fresco”.",
+         "hy": "Մերը գրում է՝ «թաց գիպս»։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Such a pretty plaque.",
+         "it": "Che bella targa.",
+         "hy": "Ի՜նչ գեղեցիկ ցուցանակ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "“Pretty” is not on the plaque. Read it again.",
+         "it": "“Bella” non è sulla targa. Rileggete.",
+         "hy": "«Գեղեցիկ» բառը ցուցանակին չկա։ Նորից կարդացեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "No phones? The influencers are in mourning outside.",
+         "it": "Niente telefoni? Gli influencer sono in lutto, qui fuori.",
+         "hy": "Առանց հեռախոսի՞։ Ինֆլուենսերները դրսում սգում են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Good. Let them grieve their feed. Twenty-five minutes.",
+         "it": "Bene. Che piangano il loro feed. Venticinque minuti.",
+         "hy": "Լավ է։ Թող սգան իրենց լրահոսը։ Քսանհինգ րոպե։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "They’ll post about it after.",
+         "it": "Poi ci faranno un post.",
+         "hy": "Հետո դրա մասին կգրառեն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Can I film just a little bit?",
+         "it": "Posso filmare solo un pochino?",
+         "hy": "Կարո՞ղ եմ մի քիչ նկարել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A little bit of light is still light. No.",
+         "it": "Un po’ di luce è sempre luce. No.",
+         "hy": "Մի քիչ լույսն էլ է լույս։ Ոչ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice read its laws out from a stone, the Pietra del Bando. You revived the format.",
+         "it": "Venezia leggeva le sue leggi da una pietra, la Pietra del Bando. Voi avete ripreso il formato.",
+         "hy": "Վենետիկն իր օրենքները մի քարից էր հռչակում՝ Պիետրա դել Բանդոյից։ Դուք վերակենդանացրիք ձևաչափը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A stone that decides. Yes. Very calm.",
+         "it": "Una pietra che decide. Sì. Molto calma.",
+         "hy": "Որոշող քար։ Այո։ Շատ հանգիստ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours is plaster. It just sets.",
+         "it": "La nostra è di gesso. Fa presa e basta.",
+         "hy": "Մերը գիպսից է։ Պարզապես պնդանում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Rules as discipline, the panopticon, as Foucault—",
+         "it": "Le regole come disciplina, il panottico, come Foucault—",
+         "hy": "Կանոնները՝ որպես կարգապահություն, պանօպտիկոն, ինչպես Ֆուկոն—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A panopticon needs light to watch. We switched it off.",
+         "it": "Il panottico ha bisogno di luce per guardare. Noi l’abbiamo spenta.",
+         "hy": "Պանօպտիկոնին լույս է պետք՝ հսկելու համար։ Մենք անջատեցինք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. No phones was the best part. I actually saw the room.",
+         "it": "Guardate. Niente telefoni è stata la parte migliore. Ho visto davvero la sala.",
+         "hy": "Նայեք։ Առանց հեռախոսի լինելը լավագույն մասն էր։ Իսկապես տեսա սրահը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "You saw it. In the dark. That’s a rare skill.",
+         "it": "L’avete vista. Al buio. Un talento raro.",
+         "hy": "Տեսաք։ Մթության մեջ։ Հազվագյուտ հմտություն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster training.",
+         "it": "Allenamento col gesso.",
+         "hy": "Գիպսով մարզում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I need my phone for work, honestly.",
+         "it": "Sinceramente, il telefono mi serve per lavoro.",
+         "hy": "Անկեղծ ասած՝ հեռախոսն աշխատանքի համար է պետք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everyone needs it. That’s exactly why it stays outside.",
+         "it": "Serve a tutti. Proprio per questo resta fuori.",
+         "hy": "Բոլորին է պետք։ Հենց դրա համար էլ դրսում է մնում։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The growling",
+      "it": "I ringhi",
+      "hy": "Մռնչյունը"
+     },
+     "them": {
+      "en": "Thirteen performers, taking turns, growling low like death metal. Inside a modernist classic.",
+      "it": "Tredici performer, a turno, ringhiano basso come nel death metal. In un classico del modernismo.",
+      "hy": "Տասներեք կատարող՝ հերթով, ցածր մռնչում են դեթ-մետալի պես։ Մոդեռնիզմի դասական գործի ներսում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best voices in the Giardini. Nobody else goes that low.",
+         "it": "Le voci migliori dei Giardini. Nessuno scende così in basso.",
+         "hy": "Ջարդինիի լավագույն ձայները։ Ոչ ոք այդքան ցածր չի իջնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Low is honest. High notes are for comfort. Grrr.",
+         "it": "Il basso è onesto. Le note alte sono per il conforto. Grrr.",
+         "hy": "Ցածրն ազնիվ է։ Բարձր նոտաները հարմարավետության համար են։ Գռռռ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Grrr. Agreed.",
+         "it": "Grrr. D’accordo.",
+         "hy": "Գռռռ։ Համաձայն ենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "It sounded like a lovely choir.",
+         "it": "Sembrava un bel coro.",
+         "hy": "Գեղեցիկ երգչախմբի էր նման։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A choir? Grrr. Didn’t you hear the sandpaper?",
+         "it": "Un coro? Grrr. Non avete sentito la carta vetrata?",
+         "hy": "Երգչախո՞ւմբ։ Գռռռ։ Հղկաթուղթը չլսեցի՞ք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Death metal in a Rietveld. His chairs would never.",
+         "it": "Death metal in un Rietveld. Le sue sedie non lo farebbero mai.",
+         "hy": "Դեթ-մետալ Ռիտվելդի շենքում։ Նրա աթոռները երբեք չէին անի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "His chairs were uncomfortable. They’d understand.",
+         "it": "Le sue sedie erano scomode. Capirebbero.",
+         "hy": "Նրա աթոռներն անհարմար էին։ Կհասկանային։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Fair.",
+         "it": "Giusto.",
+         "hy": "Արդար է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Do they warm up with scales?",
+         "it": "Fanno riscaldamento con le scale?",
+         "hy": "Գամմաներով տաքանո՞ւմ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They warm up by reading reviews. Grrr.",
+         "it": "Si scaldano leggendo le recensioni. Grrr.",
+         "hy": "Տաքանում են գրախոսականներ կարդալով։ Գռռռ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice opened the first public opera house. You’ve given it a very low register.",
+         "it": "Venezia aprì il primo teatro d’opera pubblico. Voi gli avete dato un registro bassissimo.",
+         "hy": "Վենետիկը բացեց առաջին հանրային օպերային թատրոնը։ Դուք նրան շատ ցածր ռեգիստր տվեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Opera for the people. Grrr for the people. Progress.",
+         "it": "L’opera per il popolo. Il grrr per il popolo. Progresso.",
+         "hy": "Օպերա՝ ժողովրդի համար։ Գռռռ՝ ժողովրդի համար։ Առաջընթաց։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Fewer arias.",
+         "it": "Meno arie.",
+         "hy": "Ավելի քիչ արիաներ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The growl is the voice of the abject, Kristeva—",
+         "it": "Il ringhio è la voce dell’abietto, Kristeva—",
+         "hy": "Մռնչյունը զզվելիի ձայնն է, Կրիստևան—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The growl doesn’t read Kristeva. It just growls.",
+         "it": "Il ringhio non legge Kristeva. Ringhia e basta.",
+         "hy": "Մռնչյունը Կրիստևա չի կարդում։ Պարզապես մռնչում է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I felt the growl in the floor. That’s rare in art.",
+         "it": "Guardate. Ho sentito il ringhio nel pavimento. È raro, nell’arte.",
+         "hy": "Նայեք։ Մռնչյունը հատակի մեջ զգացի։ Արվեստում դա հազվադեպ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "In the floor. Yes. That’s where it’s aimed.",
+         "it": "Nel pavimento. Sì. È lì che punta.",
+         "hy": "Հատակի մեջ։ Այո։ Հենց այնտեղ է ուղղված։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our floor just gets plaster.",
+         "it": "Il nostro pavimento prende solo gesso.",
+         "hy": "Մեր հատակին միայն գիպս է հասնում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, it was too loud for me.",
+         "it": "Sinceramente, per me era troppo forte.",
+         "hy": "Անկեղծ ասած՝ ինձ համար չափից բարձր էր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Too loud is the right volume for a nightmare.",
+         "it": "Troppo forte è il volume giusto per un incubo.",
+         "hy": "Չափից բարձրը մղձավանջի ճիշտ ձայնն է։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Tuesdays",
+      "it": "Il martedì",
+      "hy": "Երեքշաբթիները"
+     },
+     "them": {
+      "en": "On Tuesdays the closed pavilion is shown as a sculpture. Our day off is art.",
+      "it": "Il martedì il padiglione chiuso si mostra come scultura. Il nostro giorno libero è arte.",
+      "hy": "Երեքշաբթի օրերին փակ տաղավարը ցուցադրվում է որպես քանդակ։ Մեր հանգստյան օրն արվեստ է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The most productive day off in Venice.",
+         "it": "Il giorno libero più produttivo di Venezia.",
+         "hy": "Վենետիկի ամենաարդյունավետ հանգստյան օրը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Productive. Hm. Don’t tell the performers.",
+         "it": "Produttivo. Mm. Non ditelo ai performer.",
+         "hy": "Արդյունավետ։ Հըմ։ Կատարողներին չասեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our secret.",
+         "it": "Resta tra noi.",
+         "hy": "Մեր գաղտնիքն է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So Tuesdays are a nice rest for everyone.",
+         "it": "Quindi il martedì è un bel riposo per tutti.",
+         "hy": "Ուրեմն երեքշաբթին բոլորի համար հաճելի հանգիստ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Rest is comfort. It’s a sculpture. Grrr.",
+         "it": "Il riposo è conforto. È una scultura. Grrr.",
+         "hy": "Հանգիստը հարմարավետություն է։ Սա քանդակ է։ Գռռռ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Closed, as art. Our studio tried that once. It was just closed.",
+         "it": "Chiuso, come arte. Il nostro studio ci ha provato. Era solo chiuso.",
+         "hy": "Փակ՝ որպես արվեստ։ Մեր արվեստանոցը մի անգամ փորձեց։ Պարզապես փակ էր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "You lacked a plaque.",
+         "it": "Vi mancava una targa.",
+         "hy": "Ցուցանակ չունեիք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We had a note on the door.",
+         "it": "Avevamo un biglietto sulla porta.",
+         "hy": "Դռանը գրություն ունեինք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So Tuesday visitors get… a shut box?",
+         "it": "Quindi chi viene di martedì trova… una scatola chiusa?",
+         "hy": "Ուրեմն երեքշաբթի օրվա այցելուները… փակ արկղ են ստանո՞ւմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A shut box is the purest version. Lucky Tuesdays.",
+         "it": "Una scatola chiusa è la versione più pura. Fortunati, quelli del martedì.",
+         "hy": "Փակ արկղն ամենամաքուր տարբերակն է։ Բախտավոր երեքշաբթիներ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice shuts palazzi for decades and calls it heritage. You do it weekly.",
+         "it": "Venezia chiude i palazzi per decenni e lo chiama patrimonio. Voi lo fate ogni settimana.",
+         "hy": "Վենետիկը պալացոները տասնամյակներով փակում է ու դա ժառանգություն անվանում։ Դուք՝ ամեն շաբաթ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Heritage on a timer. Yes. More honest.",
+         "it": "Patrimonio a tempo. Sì. Più onesto.",
+         "hy": "Ժառանգություն՝ ժամանակաչափով։ Այո։ Ավելի ազնիվ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Weekly is very honest.",
+         "it": "Ogni settimana è onestissimo.",
+         "hy": "Ամեն շաբաթը շատ ազնիվ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The closed museum, like Broodthaers’ fictional—",
+         "it": "Il museo chiuso, come quello fittizio di Broodthaers—",
+         "hy": "Փակ թանգարանը, ինչպես Բրոդթարսի հորինված—"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Broodthaers had eagles. We have a shutter. Simpler.",
+         "it": "Broodthaers aveva le aquile. Noi una saracinesca. Più semplice.",
+         "hy": "Բրոդթարսն արծիվներ ուներ։ Մենք՝ փեղկ։ Ավելի պարզ է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Our studio on a Tuesday is a sculpture too. Of buckets.",
+         "it": "Guardate. Anche il nostro studio di martedì è una scultura. Di secchi.",
+         "hy": "Նայեք։ Մեր արվեստանոցն էլ երեքշաբթի օրը քանդակ է։ Դույլերից։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Buckets at rest. That’s a portrait. Not a critique.",
+         "it": "Secchi a riposo. È un ritratto. Non una critica.",
+         "hy": "Հանգստացող դույլեր։ Դիմանկար է։ Ոչ թե քննադատություն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Noted.",
+         "it": "Preso nota.",
+         "hy": "Նշված է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I came on a Tuesday. I was confused.",
+         "it": "Sono venuto di martedì. Ero confuso.",
+         "hy": "Ես երեքշաբթի եկա։ Շփոթվեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Confused is the correct response. Grrr. Welcome.",
+         "it": "Confuso è la risposta giusta. Grrr. Benvenuti.",
+         "hy": "Շփոթմունքը ճիշտ արձագանքն է։ Գռռռ։ Բարի գալուստ։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back on the hour. Phones off. We’ll growl you a welcome.",
+     "it": "Tornate allo scoccare dell’ora. Telefoni spenti. Vi accoglieremo con un ringhio.",
+     "hy": "Եկեք ժամը խփելուն։ Հեռախոսներն անջատած։ Մռնչյունով կդիմավորենք։"
+    },
+    "room": {
+     "en": "The crowd is yours. They’re all filming you. Grrr.",
+     "it": "Il pubblico è vostro. Vi stanno filmando tutti. Grrr.",
+     "hy": "Ամբոխը ձերն է։ Բոլորը ձեզ են նկարում։ Գռռռ։"
+    },
+    "friends": {
+     "en": "You lost. But you turned your phone off. I saw.",
+     "it": "Avete perso. Ma avete spento il telefono. L’ho visto.",
+     "hy": "Պարտվեցիք։ Բայց հեռախոսն անջատեցիք։ Տեսա։"
+    },
+    "cold": {
+     "en": "It’s on the plaque. Read it on your way out.",
+     "it": "È sulla targa. Leggetela uscendo.",
+     "hy": "Ցուցանակին է գրված։ Դուրս գալիս կարդացեք։"
+    },
+    "lost": {
+     "en": "The plaque has spoken. In iron.",
+     "it": "La targa ha parlato. In ferro.",
+     "hy": "Ցուցանակը խոսեց։ Երկաթով։"
+    },
+    "draw": {
+     "en": "A draw. Not a critique. A portrait.",
+     "it": "Pareggio. Non una critica. Un ritratto.",
+     "hy": "Ոչ-ոքի։ Ոչ թե քննադատություն։ Դիմանկար։"
+    }
+   }
+  }
+ ]
+}
