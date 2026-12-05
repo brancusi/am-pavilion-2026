@@ -731,6 +731,8 @@ body { font-family: var(--font-text); -webkit-font-smoothing: antialiased; }
 .ap-game__still:hover .ap-game__go { transform: scale(1.08); background: var(--g-yellow); }
 :root[lang="hy"] .ap-game__play { font-family: "Noto Sans Armenian", sans-serif; font-stretch: 62.5%; font-size: 19px; letter-spacing: .01em; }
 @media (prefers-reduced-motion: reduce) { .ap-game__play[aria-busy="true"] { animation: none; } .ap-game__go, .ap-game__play { transition: none; } }
+/* The game is for wide screens for now: on phones the whole block is left out. */
+@media (max-width: 767px) { .ap-game { display: none; } }
 @media (min-width: 960px) {
   .ap-game { padding-block: var(--space-24); }
   .ap-game__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr); column-gap: var(--space-16); }

@@ -51,12 +51,15 @@ for (let i = 0, p = 0; i < TURF.rle.length; i += 2) { TZ.fill(TURF.rle[i], p, p 
 const BLOB = Uint8Array.from(atob(TURF.blob.data), c => c.charCodeAt(0));
 const CREW = TURF.zones;                                      // ['none', 'cannaregio', …, 'sangiorgio', 'biennale']
 const TURF_INK = { none: '#d6d1c6', cannaregio: '#19aea1', castello: '#6d66a2', sanmarco: INK.yellow, sanpolo: '#31a227', santacroce: '#aeaba3',
-  dorsoduro: '#df413c', giudecca: '#f37945', sangiorgio: '#d6d1c6', biennale: INK.pink };
+  dorsoduro: '#df413c', giudecca: '#f37945', sangiorgio: '#d6d1c6', biennale: INK.pink, giardini: INK.pink, arsenale: '#c2477e' };
 const TURF_ANG = { cannaregio: ANGLE.teal, castello: ANGLE.blue, sanmarco: ANGLE.yellow, sanpolo: ANGLE.teal, santacroce: ANGLE.key, dorsoduro: ANGLE.red, giudecca: ANGLE.orange, biennale: ANGLE.pink };
 const blobAt = (x, y) => { const bx = Math.max(0, Math.min(TURF.blob.w - 1, (x / 2) | 0)), by = Math.max(0, Math.min(TURF.blob.h - 1, (y / 2) | 0)); return BLOB[by * TURF.blob.w + bx] / 255; };
 const inBiennale = (x, y) => blobAt(x, y) > 0.44;
 const zoneAt = (x, y) => (x < 0 || y < 0 || x >= W || y >= H) ? 0 : inBiennale(x, y) ? CREW.indexOf('biennale') : TZ[(y | 0) * W + (x | 0)];
-const crewAt = (x, y) => CREW[zoneAt(x, y)];
+// The Biennale is one pink turf (the Lanyards) run by two sub-gangs: the Giardini, the Old Guard (pavilions built and
+// owned since 1907), south of the Riva; the Arsenale, the Upstarts (renting the Navy's sheds since 1980), north of it.
+const VENUE_SPLIT = 255;                                      // map row between the two
+const crewAt = (x, y) => { const z = CREW[zoneAt(x, y)]; return z === 'biennale' ? (y < VENUE_SPLIT ? 'arsenale' : 'giardini') : z; };
 // What each crew does to a walk on its turf (proposals, from the design canvas's crews board). see: how fast
 // people notice the procession; follow: how many tag along; buzz: what a pair of eyes is worth; tell: how fast word
 // of mouth spreads from here; vigili: how near and how quick the vigili are; jam: suitcases stuck on bridges.
@@ -64,13 +67,74 @@ const CREW_PLAY = {
   sanmarco:   { see: 1.5, follow: 1.6, buzz: 0.8, tell: 0.7, vigili: 1.6 },   // the Umbrellas: the biggest crowd, and fined by someone
   cannaregio: { tell: 1.5, follow: 1.2 },                                    // the Spritz Club: word of mouth starts here, and it's kind
   castello:   { see: 0.9, tell: 1.3, buzz: 1.1 },                            // the Laundry Lines: our neighbours
-  biennale:   { see: 0.8, buzz: 1.6, tell: 1.2 },                            // the Lanyards: fewer eyes, but they count
+  giardini:   { see: 0.7, buzz: 1.9, tell: 1.1 },                            // the Old Guard: members only, but critics' eyes
+  arsenale:   { follow: 1.4, buzz: 1.4, tell: 1.3, jam: 1.5 },               // the Upstarts: curious crowds, long halls
   dorsoduro:  { buzz: 1.3 },                                                 // the Red Dots: collectors
   sanpolo:    { see: 1.1, tell: 1.8 },                                       // the Market: the gossip hub
   santacroce: { see: 0.8, tell: 0.6, jam: 2.5 },                             // the Arrivals: suitcases on every bridge
   giudecca:   { see: 0.6, tell: 0.8 },                                       // the Far Side: quiet
 };
 const play = (z, k) => CREW_PLAY[z]?.[k] ?? 1;
+// How far from the Biennale (map cells of 8 m, out from the edge of either venue): the closer, the more a pair of eyes
+// is worth. Inside: the venue's own gang. The Fringe (to 320 m): lanyards still on. Collateral Country (to 880 m):
+// palazzi with a buzzer and an A4 sign. Beyond: No Man's Land, where you're on your own.
+const BANDS = [{ id: 'fringe', to: 40, buzz: 1.15 }, { id: 'collateral', to: 110, buzz: 1 }, { id: 'wild', to: 1e9, buzz: 0.8 }];
+const DV = (() => {
+  const d = new Float32Array(W * H).fill(1e6);
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) if (inBiennale(x, y)) d[y * W + x] = 0;
+  // Chamfer distance, two passes (3–4 weights, so /3 is cells).
+  const f = (i, j, w) => { if (d[j] + w < d[i]) d[i] = d[j] + w; };
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { const i = y * W + x;
+    if (x > 0) f(i, i - 1, 3); if (y > 0) { f(i, i - W, 3); if (x > 0) f(i, i - W - 1, 4); if (x < W - 1) f(i, i - W + 1, 4); } }
+  for (let y = H - 1; y >= 0; y--) for (let x = W - 1; x >= 0; x--) { const i = y * W + x;
+    if (x < W - 1) f(i, i + 1, 3); if (y < H - 1) { f(i, i + W, 3); if (x < W - 1) f(i, i + W + 1, 4); if (x > 0) f(i, i + W - 1, 4); } }
+  for (let i = 0; i < W * H; i++) d[i] /= 3;
+  return d;
+})();
+const distBiennale = (x, y) => DV[Math.max(0, Math.min(H - 1, y | 0)) * W + Math.max(0, Math.min(W - 1, x | 0))];
+const bandAt = (x, y) => { const d = distBiennale(x, y); return d <= 0 ? null : BANDS.find(b => d <= b.to); };
+const bandBuzz = (x, y) => bandAt(x, y)?.buzz ?? 1;
+// Contour lines of a field (marching squares, joined into polylines), in map cells: the venues' borders and the rings.
+function contours(val, w, h, level, scale = 1) {
+  const seg = [], P = (x, y) => [x * scale, y * scale];
+  const at = (x, y) => val(x, y);
+  for (let y = 0; y < h - 1; y++) for (let x = 0; x < w - 1; x++) {
+    const a = at(x, y), b = at(x + 1, y), c = at(x + 1, y + 1), d = at(x, y + 1);
+    const k = (a > level) | (b > level) << 1 | (c > level) << 2 | (d > level) << 3;
+    if (k === 0 || k === 15) continue;
+    const e = (p, q, u, v) => { const t = (level - p) / (q - p); return u ? P(x + t, y + v) : P(x + v, y + t); };
+    const T = e(a, b, 1, 0), R = [(x + 1) * scale, (y + (level - b) / (c - b)) * scale], B = [(x + (level - d) / (c - d)) * scale, (y + 1) * scale], L = e(a, d, 0, 0);
+    const pairs = { 1: [[L, T]], 2: [[T, R]], 3: [[L, R]], 4: [[R, B]], 5: [[L, T], [R, B]], 6: [[T, B]], 7: [[L, B]], 8: [[B, L]], 9: [[B, T]], 10: [[T, R], [B, L]], 11: [[B, R]], 12: [[R, L]], 13: [[R, T]], 14: [[T, L]] }[k];
+    for (const pr of pairs) seg.push(pr);
+  }
+  // Join the segments end to end.
+  const key = p => Math.round(p[0] * 100) + ',' + Math.round(p[1] * 100), ends = new Map();
+  seg.forEach((s, i) => { for (const p of s) { const k = key(p); (ends.get(k) || ends.set(k, []).get(k)).push(i); } });
+  const used = new Uint8Array(seg.length), lines = [];
+  for (let i = 0; i < seg.length; i++) {
+    if (used[i]) continue; used[i] = 1; const line = [...seg[i]];
+    for (const dir of [1, 0]) for (;;) {
+      const tip = dir ? line[line.length - 1] : line[0], next = (ends.get(key(tip)) || []).find(j => !used[j]);
+      if (next == null) break; used[next] = 1;
+      const [p, q] = seg[next], far = key(p) === key(tip) ? q : p;
+      dir ? line.push(far) : line.unshift(far);
+    }
+    if (line.length > 6) lines.push(line.filter((_, k) => k % 2 === 0 || k === line.length - 1));
+  }
+  return lines;
+}
+let VENUE_LINES = null, BAND_LINES = null;   // made the first time the atlas draws
+function atlasLines() {
+  if (VENUE_LINES) return;
+  const bw = TURF.blob.w, bh = TURF.blob.h, raw = (x, y) => BLOB[y * bw + x] / 255;
+  VENUE_LINES = {
+    a: contours((x, y) => y * 2 < VENUE_SPLIT ? raw(x, y) : 0, bw, bh, 0.44, 2),
+    g: contours((x, y) => y * 2 >= VENUE_SPLIT ? raw(x, y) : 0, bw, bh, 0.44, 2),
+  };
+  // The rings at quarter resolution: smooth enough, and quick.
+  const q = 4, qw = (W / q) | 0, qh = (H / q) | 0;
+  BAND_LINES = BANDS.slice(0, -1).map(b => contours((x, y) => -distBiennale(x * q, y * q), qw, qh, -b.to, q));
+}
 const COST = new Uint8Array(16);
 COST[K.MAIN] = 10; COST[K.CALLE] = 11; COST[K.CAMPO] = 10; COST[K.BRIDGE] = 16; COST[K.QUAY] = 10; COST[K.GRASS] = 13;
 const walk = (x, y) => COST[kAt(x, y)] > 0;
@@ -1584,6 +1648,7 @@ function sim(dt) {
   const nearProc = (x, y) => { let d = 1e9; for (const [px, py] of probes) d = Math.min(d, Math.hypot(x - px, y - py)); return d; };
   const scale = Math.sqrt(P.n);
   const hz = h.state === 'idle' ? null : crewAt(h.x, h.y);   // whose turf the walk is on
+  const hb = h.state === 'idle' ? 1 : bandBuzz(h.x, h.y);    // and how far from the Biennale
   if (S.walk && hz && hz !== 'none' && !(S.walk.turfs ||= new Set()).has(hz)) {
     S.walk.turfs.add(hz); if (hz !== 'sangiorgio') toast({ name: t(`crew.${hz}.name`), colour: TURF_INK[hz] }, t(`crew.${hz}.line`));
   }
@@ -1647,13 +1712,13 @@ function sim(dt) {
     // Seeing the procession.
     const dl = nearProc(A.x[i], A.y[i]);
     if (h.state === 'walk' && dl < 2.6 + scale * 0.5 && A.op[i] < 2 && rnd() < dt * 1.5 * play(hz, 'see')) {
-      if (A.op[i] === 0) S.heard++; A.op[i] = 2; S.saw++; S.buzz += play(hz, 'buzz');
+      if (A.op[i] === 0) S.heard++; A.op[i] = 2; S.saw++; S.buzz += play(hz, 'buzz') * hb;
       if (ty === 6 && rnd() < 0.6) { const n = lines('city.us.local').length, k = (rnd() * n) | 0; if (n) say(i, t(`city.us.local.${k}`), 4, 'yellow', t(`city.us.local.${k}.sub`)); }
       else say(i, pick(rnd() < 0.4 ? LINES[P.lines] : rnd() < 0.5 ? LINES.wow : pool('city.us.tourist')), 3, 'yellow');
       if (rnd() < (0.08 + P.n * 0.006) * play(hz, 'follow') && ty !== 2) { A.follow[i] = 30; A.tgt[i] = P.plan[Math.min(h.step, P.plan.length - 1)][0]; }
     }
     if (h.state === 'show' && dl < 8 + scale && A.op[i] < 3 && rnd() < dt * 2 * play(hz, 'see')) {
-      A.watch[i] = 8 + rnd() * 8; if (A.op[i] === 0) S.heard++; A.op[i] = Math.max(A.op[i], 2); S.saw++; S.buzz += play(hz, 'buzz');
+      A.watch[i] = 8 + rnd() * 8; if (A.op[i] === 0) S.heard++; A.op[i] = Math.max(A.op[i], 2); S.saw++; S.buzz += play(hz, 'buzz') * hb;
       if (rnd() < 0.3) say(i, pick(LINES[P.lines]), 3, 'yellow');
     }
     if (!A.bub[i] && rnd() < dt * 0.003) say(i, A.op[i] === 1 ? pick(LINES.heard) : ty === 5 ? pick(pool('insider', 'city.tourist.insider')) : rnd() < 0.5 ? pick(LINES[season]) : pick(pool(...TOURIST[0])), 2.6);
@@ -2017,6 +2082,12 @@ const endPointer = e => {
       let best = null, bd = Math.max(22, 240 / cam.h * 4);
       for (const p of PV.all) { const [px, py, pz] = toScreen(p.at[0], p.at[1], 0.8, vw, vh); const d = Math.hypot(px - tx, py - ty); if (pz < 1 && d < bd) { bd = d; best = p; } }
       if (best) openPavilion(best);
+      // Far out, a crew's tag or its streets open the crew's card.
+      else if (cam.h > 150) {
+        const hit = crewHits.find(({ r }) => tx > r[0] && tx < r[2] && ty > r[1] && ty < r[3]), at = hit ? null : fromScreen(tx, ty, vw, vh);
+        const z = hit ? hit.z : at && crewAt(at[0], at[1]);
+        if (z && CREW_SFX[z]) crewCard(z);
+      }
     }
   }
 };
@@ -2228,12 +2299,17 @@ function label(x, y, text, big) {
 // The crews' tags, far out: the turf in stencil on a key tab, the crew's name shouted on its own ink.
 // Where a tag sits, where the baked anchor is under something: Castello clear of the Tesa, the Lanyards out on
 // the water off the Giardini.
-const CREW_AT = { castello: [372, 196], biennale: [520, 336] };
-const CREW_TILT = { cannaregio: -3, santacroce: 2, sanpolo: -2, sanmarco: 3, dorsoduro: -3, giudecca: 2, castello: -4, biennale: 3 };
+// The Biennale's two sub-gangs each have a tag: the Old Guard out on the water off the Giardini, the Upstarts
+// on the Arsenale's basin.
+const CREW_AT = { castello: [372, 196], giardini: [520, 336], arsenale: [470, 232] };
+const CREW_TILT = { cannaregio: -3, santacroce: 2, sanpolo: -2, sanmarco: 3, dorsoduro: -3, giudecca: 2, castello: -4, giardini: 3, arsenale: -2 };
+const crewHits = [];                                 // where the tags were printed this frame, for taps
 function crewTags(vw, vh) {
   // Smaller the further out; a tag that would land on one already printed slides down (or up) out of its way.
   const k = Math.max(0.78, Math.min(1, vw / 1100) * Math.min(1, 300 / cam.h)), drawn = [];
-  for (const [z, at] of Object.entries({ ...TURF.anchors, ...CREW_AT })) {
+  crewHits.length = 0;
+  const { biennale, ...anchors } = TURF.anchors;
+  for (const [z, at] of Object.entries({ ...anchors, ...CREW_AT })) {
     let [sx, sy, sz] = toScreen(at[0], at[1], 0, vw, vh);
     if (sz >= 1 || sx < -120 || sx > vw + 120 || sy < -40 || sy > vh + 40) continue;
     const ink = TURF_INK[z], dark = ['castello', 'dorsoduro'].includes(z), hy = locale() === 'hy';
@@ -2245,7 +2321,7 @@ function crewTags(vw, vh) {
     const hit = r => drawn.some(d => r[0] < d[2] && r[2] > d[0] && r[1] < d[3] && r[3] > d[1]);
     const dy = [0, 52 * k, -52 * k, 104 * k].find(o => !hit(box(o)));
     if (dy === undefined) continue;
-    sy += dy; drawn.push(box(0).map((v, i) => i % 2 ? v + dy : v));
+    sy += dy; drawn.push(box(0).map((v, i) => i % 2 ? v + dy : v)); crewHits.push({ z, r: drawn[drawn.length - 1] });
     ctx.save(); ctx.translate(Math.round(sx), Math.round(sy)); ctx.rotate((CREW_TILT[z] || 0) * Math.PI / 180); ctx.scale(k, k);
     ctx.fillStyle = INK.key; ctx.fillRect(-w / 2 + 4, 4, w, 30);
     ctx.fillStyle = ink; ctx.fillRect(-w / 2, 0, w, 30); ctx.strokeStyle = INK.key; ctx.lineWidth = 2.5; ctx.strokeRect(-w / 2, 0, w, 30);
@@ -2255,6 +2331,42 @@ function crewTags(vw, vh) {
     tab(-w / 2, 0, turf, { size: 11, fill: INK.key, ink: INK.paper, align: 'left' });
     ctx.restore();
   }
+}
+// A turf's card: who runs it, a little history, what it does to a walk (▲ the help, ▼ the trouble), and its sting.
+// The stings are stand-ins from the game's own sounds until each crew has its own.
+const CREW_SFX = { sanmarco: 'pigeons', cannaregio: 'bell', castello: 'click', dorsoduro: 'coins', sanpolo: 'whistle', santacroce: 'suitcase',
+  giudecca: 'vaporetto', giardini: 'ooh', arsenale: 'stamp', fringe: 'shutter', collateral: 'click', wild: 'vaporetto' };
+const BAND_INK = { fringe: '#ffb3d9', collateral: '#e8dccb', wild: '#d6d1c6' };
+const crewArt = (name, turf, ink, dark) => g => {
+  g.fillStyle = 'rgba(29,26,23,.06)'; g.fillRect(0, 0, 280, 96);
+  const hy = locale() === 'hy';
+  g.font = hy ? '900 24px "Noto Sans Armenian", sans-serif' : '400 26px "Rubik Dirt", sans-serif';
+  const nm = hy ? name : name.toUpperCase(), w = Math.min(250, g.measureText(nm).width + 22);
+  g.save(); g.translate(140, 52); g.rotate(-0.04);
+  g.fillStyle = INK.key; g.fillRect(-w / 2 + 5, -14, w, 36);
+  g.fillStyle = ink; g.fillRect(-w / 2, -19, w, 36); g.strokeStyle = INK.key; g.lineWidth = 2.5; g.strokeRect(-w / 2, -19, w, 36);
+  g.fillStyle = dark ? INK.paper : INK.key; g.textAlign = 'center'; g.fillText(nm, 0, 9, w - 12);
+  g.font = '700 11px "Space Mono", monospace'; const tw = g.measureText(turf.toUpperCase()).width + 12;
+  g.fillStyle = INK.key; g.fillRect(-w / 2, -35, tw, 17); g.fillStyle = INK.paper; g.textAlign = 'left'; g.fillText(turf.toUpperCase(), -w / 2 + 6, -22);
+  g.restore();
+};
+function crewCard(z) {
+  const band = BANDS.some(b => b.id === z), ink = band ? BAND_INK[z] : TURF_INK[z] || TURF_INK.none, dark = ['castello', 'dorsoduro', 'arsenale'].includes(z);
+  const pre = band ? 'band.' : 'crew.', name = t(pre + z + '.name'), turf = band ? t('band.kicker') : t('crew.' + z + '.turf');
+  const venue = z === 'giardini' ? 'g' : z === 'arsenale' ? 'a' : null;
+  queueCard({
+    kicker: band ? t('band.kicker') : t('crew.card.kicker', { turf }), title: t('pv.quote', { line: t(pre + z + '.line') }), tone: band ? INK.key : ink,
+    art: crewArt(name, turf, ink, dark && !band),
+    body: [[null, t(pre + z + '.story')], [t('crew.card.up'), t(pre + z + '.up')], [t('crew.card.down'), t(pre + z + '.down')]],
+    actions: [[t('crew.card.ok'), null], ...(venue && atlas.on ? [[t('crew.card.show'), () => $('atlas-tabs').querySelector(`[data-venue="${venue}"]`)?.click()]] : [])],
+  });
+  setTimeout(() => sound.play(CREW_SFX[z] || 'card', { gain: 0.6, dur: 2.5 }), 160);
+}
+// Where a tap on the stage lands on the ground (the water level), in map cells.
+const ray = new THREE.Raycaster(), groundPlane = new THREE.Plane(new THREE.Vector3(0, 1, 0), 0), hitV = new THREE.Vector3();
+function fromScreen(sx, sy, vw, vh) {
+  ray.setFromCamera(new THREE.Vector2(sx / vw * 2 - 1, 1 - sy / vh * 2), camera);
+  return ray.ray.intersectPlane(groundPlane, hitV) ? [hitV.x, hitV.z] : null;
 }
 const PLACES = [['Piazza San Marco', 'sanMarco'], ['Rialto', 'rialto'], ['Ferrovia', 'ferrovia'], ['Piazzale Roma', 'piazzaleRoma'], ['Accademia', 'accademia'], ['Giardini', 'giardini'], ['Arsenale', 'arsenaleGate', 8, -16], ['Salute', 'salute'], ['Strada Nova', 'stradaNova'], ['Zanipolo', 'zanipolo']];
 function overlay(time) {
@@ -2462,23 +2574,49 @@ $('atlas-tabs').addEventListener('click', ev => {
 $('atlas-list').addEventListener('click', ev => { const b = ev.target.closest('[data-id]'); if (b) atlasGo(PV.byId(b.dataset.id)); });
 $('atlas-list').addEventListener('pointerover', ev => { const b = ev.target.closest('[data-id]'); atlas.hot = b ? b.dataset.id : null; });
 $('atlas-list').addEventListener('pointerleave', () => { atlas.hot = null; });
+// The rings' names, and what an old map would say lives out there: [id, x, y, tilt, here-be?]. Map cells.
+const ATLAS_NOTES = [['fringe', 452, 262, -6], ['collateral', 398, 302, 4], ['wild', 92, 118, -5],
+  ['tourists', 318, 236, 3, 1], ['suitcases', 112, 192, -4, 1], ['collectors', 214, 268, 2, 1], ['nobody', 160, 352, -3, 1], ['lanyards', 598, 304, 5, 1]];
 // The map, in this mode: drawn over the 3D city by overlay().
 function drawAtlas(vw, vh) {
   if ((atlas.refreshT -= 1 / 60) < 0) { atlas.refreshT = 3; const { rank } = standing(); if (rank !== atlas.rank) atlasList(); }
   ctx.fillStyle = 'rgba(245,240,228,.62)'; ctx.fillRect(0, 0, vw, vh);
-  // The two venues, drawn round.
+  atlasLines();
+  const path = line => { ctx.beginPath(); line.forEach(([x, y], k) => { const [sx, sy] = toScreen(x, y, 0, vw, vh); k ? ctx.lineTo(sx, sy) : ctx.moveTo(sx, sy); }); };
+  // The rings out from the Biennale: the Fringe, Collateral Country, and past the last one No Man's Land.
+  ctx.lineJoin = 'round'; ctx.lineCap = 'round';
+  BAND_LINES.forEach((lines, k) => {
+    for (const line of lines) {
+      path(line); ctx.strokeStyle = INK.paper; ctx.lineWidth = 6; ctx.setLineDash([]); ctx.stroke();
+      ctx.strokeStyle = k ? INK.key : INK.pink; ctx.lineWidth = k ? 2 : 2.4; ctx.setLineDash(k ? [2, 6] : [10, 6]); ctx.stroke();
+    }
+  });
+  ctx.setLineDash([]);
+  // Where the rings are, and the old-map notes on what lives out there.
+  if (cam.h > 120) for (const [id, x, y, rot, here] of ATLAS_NOTES) {
+    if (here && vw < 700) continue;                 // phones: the rings' names only
+    const [sx, sy, sz] = toScreen(x, y, 0, vw, vh); if (sz >= 1 || sx < -100 || sx > vw + 100 || sy < -30 || sy > vh + 30) continue;
+    ctx.save(); ctx.translate(sx, sy); ctx.rotate(rot * Math.PI / 180);
+    if (here) { ctx.font = 'italic 700 13px "Space Mono", monospace'; ctx.textAlign = 'center'; ctx.lineWidth = 4; ctx.strokeStyle = INK.paper; const s = t('atlas.here.' + id); ctx.strokeText(s, 0, 0); ctx.fillStyle = INK.key; ctx.fillText(s, 0, 0); }
+    else tab(0, 0, t('band.' + id + '.name'), { size: 13, fill: id === 'fringe' ? INK.pink : INK.key, ink: id === 'fringe' ? INK.key : INK.paper, align: 'center' });
+    ctx.restore();
+  }
+  // The two venues, by their own borders: the Giardini (the Old Guard) and the Arsenale (the Upstarts).
   atlas.zones = [];
   for (const v of ['g', 'a']) {
     const ps = PV.all.filter(e => e.v === v); if (!ps.length) continue;
-    const pts = ps.map(e => toScreen(e.at[0], e.at[1], 0, vw, vh));
-    const x0 = Math.min(...pts.map(p => p[0])) - 16, x1 = Math.max(...pts.map(p => p[0])) + 16, y0 = Math.min(...pts.map(p => p[1])) - 26, y1 = Math.max(...pts.map(p => p[1])) + 12;
-    const dim = atlas.venue !== 'all' && atlas.venue !== v;
+    const dim = atlas.venue !== 'all' && atlas.venue !== v, z = v === 'g' ? 'giardini' : 'arsenale';
     ctx.globalAlpha = dim ? 0.35 : 1;
-    ctx.fillStyle = 'rgba(243,238,226,.55)'; ctx.strokeStyle = INK.key; ctx.lineWidth = 2; ctx.setLineDash([7, 5]);
-    ctx.beginPath(); ctx.rect(x0, y0, x1 - x0, y1 - y0); ctx.fill(); ctx.stroke(); ctx.setLineDash([]);
-    tab(x0, y0 - 1, t('atlas.zone', { venue: t('atlas.' + ZONE[v]), n: ps.length }), { size: 14, fill: INK.key, ink: INK.paper, align: 'left' });
+    let top = [0, 1e9];
+    for (const line of VENUE_LINES[v]) {
+      path(line); ctx.closePath();
+      ctx.fillStyle = v === 'g' ? 'rgba(255,72,176,.16)' : 'rgba(194,71,126,.16)'; ctx.fill();
+      ctx.strokeStyle = INK.key; ctx.lineWidth = 4.5; ctx.stroke(); ctx.strokeStyle = TURF_INK[z]; ctx.lineWidth = 2.2; ctx.stroke();
+      for (const [x, y] of line) { const [sx, sy] = toScreen(x, y, 0, vw, vh); if (sy < top[1]) top = [sx, sy]; }
+    }
+    tab(top[0], top[1] - 4, vw < 700 ? t('crew.' + z + '.name') : t('atlas.zone', { venue: t('atlas.' + ZONE[v]), n: ps.length }) + ' · ' + t('crew.' + z + '.name'), { size: vw < 700 ? 12 : 14, fill: INK.key, ink: INK.paper, align: 'center' });
     ctx.globalAlpha = 1;
-    atlas.zones.push({ v, r: [x0, y0 - 22, x1, y1], ps });
+    atlas.zones.push({ v, z, ps });
   }
   // Pins, the race's leaders on top; names where they fit.
   const list = PV.all.map(e => { const [sx, sy, sz] = toScreen(e.at[0], e.at[1], 0, vw, vh); return { e, sx, sy, ok: sz < 1 && sx > -20 && sx < vw + 20 && sy > -20 && sy < vh + 20, n: atlas.num.get(e.id) ?? 999 }; }).filter(p => p.ok);
@@ -2512,8 +2650,11 @@ function atlasTap(x, y, vw, vh) {
   let best = null, bd = 16;
   for (const e of PV.all) { if (!inVenue(e)) continue; const [px, py, pz] = toScreen(e.at[0], e.at[1], 0, vw, vh); const d = Math.hypot(px - x, py - y); if (pz < 1 && d < bd) { bd = d; best = e; } }
   if (best) { atlasGo(best); return true; }
-  const z = cam.h > 110 && atlas.zones.find(({ r }) => x > r[0] && x < r[2] && y > r[1] && y < r[3]);
-  if (z) { $('atlas-tabs').querySelector(`[data-venue="${z.v}"]`).click(); return true; }
+  // Elsewhere: a venue opens its gang's card (and its list); out in the rings, the ring's card.
+  const at = fromScreen(x, y, vw, vh); if (!at) return false;
+  const c = crewAt(at[0], at[1]);
+  if (c === 'giardini' || c === 'arsenale') { crewCard(c); $('atlas-tabs').querySelector(`[data-venue="${c[0]}"]`)?.click(); return true; }
+  const b = bandAt(at[0], at[1]); if (b) { crewCard(b.id); return true; }
   return false;
 }
 glCanvas.addEventListener('pointermove', e => {
@@ -2707,7 +2848,7 @@ function frame(now) {
 newGame();
 setView('city');
 // ?debug: the state, for tests and balancing.
-if (new URLSearchParams(location.search).has('debug')) window.tsgDebug = { get S() { return S; }, press, tesa: () => tesa, MK, workshop, get A() { return A; }, jams, say, venetian, setView, studio, rialto: M.pois.rialto, get PV() { return PV; }, get R() { return R; }, cam, setCam, sound, openPavilion, standing, endOfDay, startWalk, get speed() { return speed; }, set speed(v) { speed = v; } };
+if (new URLSearchParams(location.search).has('debug')) window.tsgDebug = { get S() { return S; }, press, tesa: () => tesa, MK, workshop, get A() { return A; }, jams, say, venetian, setView, studio, rialto: M.pois.rialto, get PV() { return PV; }, get R() { return R; }, cam, setCam, sound, openPavilion, crewCard, get crewHits() { return crewHits; }, standing, endOfDay, startWalk, get speed() { return speed; }, set speed(v) { speed = v; } };
 // ?dev: the dev server's state channel (npm run game, npm run game:state <preset>; see game/dev/README.md).
 // The page boots into the state last pushed and takes new ones live; a change to a file reloads it.
 const isReady = new Promise(ok => ROOT.addEventListener('tsg:ready', ok, { once: true }));

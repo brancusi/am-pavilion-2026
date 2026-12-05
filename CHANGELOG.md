@@ -2,6 +2,18 @@
 
 <!-- Append new entries above this line -->
 
+## 2026-12-05 — THE STUDIO: turf cards, the Biennale's gangs, and No Man's Land
+
+- Far out on the Venice map, a crew's tag or streets open its card: the crew's line, a short history, what its
+  turf does to a walk (▲ help, ▼ trouble, the real numbers from `CREW_PLAY`) and a sound sting (stand-ins from the
+  game's own sounds until proper stings are made).
+- The Biennale's pink turf is two sub-gangs: the Giardini, the Old Guard, and the Arsenale, the Upstarts, each with
+  its own effects on a walk.
+- The Pavilions view draws each venue by its own border and rings out from them: the Fringe (to 320 m, eyes ×1.15),
+  Collateral Country (to 880 m) and No Man's Land beyond (eyes ×0.8), with old-map "here be…" notes; tapping a
+  venue or a ring opens its card. Copy in EN/IT/HY (Armenian for native review).
+- The home page's game block is hidden on phones (below 768 px) for now.
+
 ## 2026-12-05 — THE STUDIO: the Tesa the right way round
 
 - Checked against OpenStreetMap: Tesa 41 is on the west bank of the Canale delle Galeazze, water door on the
