@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-zimbabwe">
+<!-- Zimbabwe (Santa Maria della Pietà, on the Riva), talk-shop avatar (inked, hand-drawn; faces left): the
+     brisk, professorial regular who answers a question with a better question. Round glasses, close-cropped hair, a
+     scarlet jacket over a hot-pink top (the banners' colours), a small gold stud; one hand up with a notepad and its
+     synapse doodle. A persona, not a portrait.
+     Moving parts carry the shared av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="zw-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="61" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-zimbabwe .zw-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#zw-w)">
+<!-- a scarlet jacket over a hot-pink top -->
+  <path class="zw-p" d="M24 240c0-52 14-82 46-92h60c32 10 46 40 46 92z" fill="#de2010"/>
+  <path class="zw-p" d="M78 148l22 40 22-40z" fill="#ff4fa3"/>
+  <path class="zw-p" d="M70 150l14 34-10 6 14 50M130 150l-14 34 10 6-14 50" fill="none"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="zw-p" d="M86 124h28v28c-8 4-20 4-28 0z" fill="#774a2f"/>
+    <!-- face and ear -->
+    <ellipse class="zw-p" cx="96" cy="92" rx="33" ry="40" fill="#8d5a3b"/>
+    <ellipse class="zw-p" cx="127" cy="96" rx="6" ry="9" fill="#774a2f"/>
+    <!-- close-cropped hair -->
+    <path class="zw-p" d="M62 84c-2-28 14-44 36-44 22 0 38 12 36 38-8-12-20-18-36-18-14 0-28 8-36 24z" fill="#1f1a17"/>
+    <circle cx="128" cy="106" r="2.2" fill="#ffd200" stroke="#1b1a17" stroke-width="1"/>
+    <!-- round glasses -->
+    <circle cx="80" cy="91" r="10" fill="#fffcf5" fill-opacity=".3" stroke="#1b1a17" stroke-width="2.6"/>
+    <circle cx="104" cy="91" r="10" fill="#fffcf5" fill-opacity=".3" stroke="#1b1a17" stroke-width="2.6"/>
+    <path d="M90 90h4M114 90l12 3" stroke="#1b1a17" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="80" cy="91" r="3.2" fill="#1b1a17"/><circle cx="104" cy="91" r="3.4" fill="#1b1a17"/>
+    <path class="av-brow zw-p" d="M70 78c4-3 9-4 14-2l-1 4c-4-1-8 0-11 1z" fill="#1f1a17"/>
+    <path class="av-brow zw-p" d="M95 76c5-2 11-1 15 2l-2 4c-3-2-8-3-12-2z" fill="#1f1a17"/>
+    <!-- nose -->
+    <path d="M90 98c-4 6-5 9-3 12 2 2 6 2 8 0" fill="none" stroke="#5e3a24" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a brisk, open smile (opens when they talk) -->
+    <path class="av-mouth zw-p" d="M74 112c10 5 22 5 30-1-2 11-8 16-15 16s-13-5-15-15z" fill="#7a2f2a"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M58 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up, holding a notepad with a synapse doodle -->
+  <g class="av-arm">
+    <path class="zw-p" d="M150 182c10 6 14 18 10 30l-34 8c-8-2-10-10-4-16l22-6c0-8 2-14 6-16z" fill="#de2010"/>
+    <rect class="zw-p" x="102" y="160" width="24" height="30" rx="2" fill="#fffcf5" transform="rotate(-8 114 175)"/>
+    <path d="M108 172c4-4 8 4 12 0" fill="none" stroke="#ff4fa3" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="107" cy="173" r="2.6" fill="#ff4fa3"/><circle cx="121" cy="170" r="2.6" fill="#ff4fa3"/>
+    <path class="zw-p" d="M118 198c-6-2-8-8-4-12 4-4 10-2 12 2z" fill="#8d5a3b"/>
+  </g>
+</g>
+</svg>

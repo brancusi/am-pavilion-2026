@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-north-macedonia">
+<!-- North Macedonia (Pietà in the Emergency Blankets), talk-shop avatar (inked, hand-drawn; faces left): the
+     pavilion's artist as a persona, not a portrait of the real artist. A compact, philosophical sculptor of the
+     provisional: silver crop and a short silver beard, a dark brown work shirt, a crinkled gold survival-foil
+     blanket over the shoulders like a cape (silver on the inside), one hand holding out a folded foil packet:
+     have a blanket. Moving parts carry the shared av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="mk-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="51" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-north-macedonia .mk-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#mk-w)">
+  <!-- the work shirt -->
+  <path class="mk-p" d="M28 240c0-50 12-80 42-90h60c30 10 42 40 42 90z" fill="#3a2f28"/>
+  <path class="mk-p" d="M84 150l16 22 16-22" fill="none"/>
+  <!-- the foil cape: gold outside, a silver edge turned in, crinkle marks -->
+  <path class="mk-p" d="M20 240c2-40 10-74 34-92l20-4c-6 30-8 64-4 96z" fill="#d4a017"/>
+  <path class="mk-p" d="M180 240c-2-40-10-74-34-92l-20-4c6 30 8 64 4 96z" fill="#d4a017"/>
+  <path class="mk-p" d="M74 144c-6 30-8 64-4 96h-8c-4-32-2-66 4-94z" fill="#c0c0c0"/>
+  <path class="mk-p" d="M126 144c6 30 8 64 4 96h8c4-32 2-66-4-94z" fill="#c0c0c0"/>
+  <path d="M36 186l8 6-4 8M30 216l10 4M50 160l6 8M160 176l-8 8 4 6M168 210l-10 6M148 158l-4 10" fill="none" stroke="#8a6a10" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M42 176l6-2M58 208l4-8M150 194l6 2M142 222l-4-8" fill="none" stroke="#f3e3a0" stroke-width="2.4" stroke-linecap="round"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="mk-p" d="M86 124h28v28c-8 4-20 4-28 0z" fill="#d6a882"/>
+    <!-- face and ear -->
+    <ellipse class="mk-p" cx="96" cy="92" rx="33" ry="40" fill="#e6bc96"/>
+    <ellipse class="mk-p" cx="127" cy="96" rx="6" ry="9" fill="#d6a882"/>
+    <!-- silver crop, high at the temples -->
+    <path class="mk-p" d="M64 78c-2-24 14-38 34-38 22 0 36 12 36 34-4-8-10-12-18-12-6-6-18-8-30-4-10 4-18 10-22 20z" fill="#c0c0c0"/>
+    <path class="mk-p" d="M128 74c4 6 6 14 4 20-2-2-4-4-6-4z" fill="#c0c0c0"/>
+    <!-- short silver beard -->
+    <path class="mk-p" d="M64 104c0 22 14 34 32 34 16 0 28-10 30-26-4 6-8 8-12 8-6-6-14-8-22-6-10-2-18 0-24 4-2-4-3-8-4-14z" fill="#c9c9c9"/>
+    <!-- eyes, calm, a little narrowed -->
+    <path d="M74 90c3-2 7-2 10 0M98 90c3-2 7-2 10 0" fill="none" stroke="#2b2520" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="79" cy="92" r="2.4" fill="#2b2520"/><circle cx="103" cy="92" r="2.6" fill="#2b2520"/>
+    <path class="av-brow mk-p" d="M70 80c4-2 9-3 14-1l-1 4c-4-1-8-1-12 0z" fill="#9a9a9a"/>
+    <path class="av-brow mk-p" d="M95 78c5-2 11-1 15 2l-2 4c-3-2-8-3-12-2z" fill="#9a9a9a"/>
+    <!-- nose -->
+    <path d="M90 96c-4 7-6 11-3 14 2 2 6 2 8 0" fill="none" stroke="#b98a66" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a small, thoughtful mouth in the beard (opens when they talk) -->
+    <path class="av-mouth mk-p" d="M80 118c6 2 13 2 19-1-1 7-5 10-10 10s-8-3-9-9z" fill="#7a2f2a"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M58 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand held out, offering a folded foil packet -->
+  <g class="av-arm">
+    <path class="mk-p" d="M76 240c-4-20-2-36 6-48l26-2c4 4 4 10 0 14l-16 6c-2 10-2 20 0 30z" fill="#3a2f28"/>
+    <path class="mk-p" d="M104 190c8-2 16 0 18 6 2 6-4 10-12 10l-8-2z" fill="#e6bc96"/>
+    <path class="mk-p" d="M96 170l26-4 4 24-26 4z" fill="#d4a017"/>
+    <path d="M100 178l22-3M102 186l20-3" fill="none" stroke="#8a6a10" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M104 174l6-1" stroke="#f3e3a0" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+</g>
+</svg>

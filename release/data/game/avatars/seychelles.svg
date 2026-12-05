@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-seychelles">
+<!-- Seychelles (Existence on an island, Palazzo Mora), talk-shop avatar (inked, hand-drawn; faces left): the
+     unhurried carver with a teacher's patience. A lagoon-teal shirt under a brown canvas work apron dusted with
+     curled wood shavings, a flat carpenter's pencil behind the ear, a calm closed smile, and a chisel held up like
+     a pointer. A persona, not a portrait. Moving parts carry the shared av-* classes: av-head, av-mouth, av-brow,
+     av-arm, av-sweat. -->
+<defs>
+  <filter id="sc-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="17" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-seychelles .sc-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#sc-w)">
+  <!-- shoulders in a teal shirt -->
+  <path class="sc-p" d="M24 240c0-52 14-82 46-92h60c32 10 46 40 46 92z" fill="#2a8c82"/>
+  <path class="sc-p" d="M82 148l18 18 18-18" fill="#e9d8a6"/>
+  <!-- the canvas apron and its straps -->
+  <path class="sc-p" d="M74 150l8 30M126 150l-8 30" fill="none"/>
+  <path class="sc-p" d="M66 240l10-62h48l10 62z" fill="#6b4226"/>
+  <path class="sc-p" d="M86 196h28v18h-28z" fill="#7d5233"/>
+  <!-- wood shavings caught on the apron -->
+  <path d="M78 222c4-6 10-6 12 0-2 4-8 4-8 0M112 228c4-5 9-4 10 1-2 3-7 3-6-1M98 184c3-4 8-4 9 0-2 3-6 3-5 0" fill="#e9d8a6" stroke="#1b1a17" stroke-width="1.6" stroke-linecap="round"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="sc-p" d="M86 124h28v28c-8 4-20 4-28 0z" fill="#7a4c30"/>
+    <!-- face and ear -->
+    <ellipse class="sc-p" cx="96" cy="92" rx="33" ry="40" fill="#8c5a3a"/>
+    <ellipse class="sc-p" cx="127" cy="96" rx="6" ry="9" fill="#7a4c30"/>
+    <!-- short dark hair, close cropped -->
+    <path class="sc-p" d="M62 82c-2-28 14-42 36-42 22 0 36 14 36 36-6-10-14-16-24-18-12 6-28 8-48 24z" fill="#1f1914"/>
+    <!-- a shaving curl caught in the hair -->
+    <path d="M84 46c4-5 11-4 12 2-2 4-8 4-8 0" fill="#e9d8a6" stroke="#1b1a17" stroke-width="1.6" stroke-linecap="round"/>
+    <!-- the flat carpenter's pencil behind the ear -->
+    <path class="sc-p" d="M116 80l26 10-2 5-26-10z" fill="#c9a24a"/>
+    <path d="M141 90l5 3-3 2z" fill="#1b1a17"/>
+    <!-- calm, patient eyes -->
+    <path d="M73 91c4-4 9-4 13 0M96 91c4-4 10-4 14 0" fill="none" stroke="#1b1a17" stroke-width="2.6" stroke-linecap="round"/>
+    <ellipse cx="80" cy="93" rx="3" ry="2.4" fill="#2b2520"/><ellipse cx="103" cy="93" rx="3.2" ry="2.4" fill="#2b2520"/>
+    <path class="av-brow sc-p" d="M70 80c4-2 9-3 14-1l-1 4c-4-1-8 0-11 1z" fill="#1f1914"/>
+    <path class="av-brow sc-p" d="M95 78c5-1 11 0 15 3l-2 4c-3-2-8-3-12-3z" fill="#1f1914"/>
+    <!-- nose -->
+    <path d="M88 98c-4 6-5 9-3 12 2 2 6 2 8 0" fill="none" stroke="#6b4226" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a quiet closed smile (opens when they talk) -->
+    <path class="av-mouth sc-p" d="M76 115c8 4 18 4 26-1-2 7-7 10-13 10s-11-3-13-9z" fill="#5e2522"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M56 66c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up, holding a chisel like a pointer -->
+  <g class="av-arm">
+    <path class="sc-p" d="M44 182c-10 6-14 18-10 30l34 8c8-2 10-10 4-16l-22-6c0-8-2-14-6-16z" fill="#2a8c82"/>
+    <path class="sc-p" d="M74 198c6-2 9-8 5-12-4-4-10-2-12 2z" fill="#8c5a3a"/>
+    <path class="sc-p" d="M66 196l12-24 6 3-12 24z" fill="#a87a4c"/>
+    <path class="sc-p" d="M79 173l12-24 4 2-11 24z" fill="#b9bec4"/>
+  </g>
+</g>
+</svg>

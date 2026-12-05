@@ -1,0 +1,1855 @@
+{
+ "id": "spain",
+ "version": 4,
+ "note": "Talk shop. Them: the Spanish Pavilion's soft-spoken, wry flea-market archivist (a persona, not the artist) who shrugs at prestige ('Hm.'), proud of postcards hung without hierarchy in an anti-museum; rattled, hands you a postcard instead of an answer. Jokes stay on the postcards, the walls, starfish beaches, the flea market, the cards not shown, the handwritten backs, the unannounced stranger, the cliché and the new building; never the 8 May closure, the Lions, juries or prizes, nor readings of the cards' backs about colonial history. Every line under ~14 words. Three paths: the walls, the market, the stranger.",
+ "them": {
+  "avatar": "spain",
+  "name": {
+   "en": "Spain",
+   "it": "Spagna",
+   "hy": "Իսպանիա"
+  },
+  "voice": 4,
+  "rate": 0.93
+ },
+ "where": {
+  "en": "Outside the Spanish Pavilion, by the postcard stand",
+  "it": "Davanti al Padiglione Spagna, accanto al chiosco delle cartoline",
+  "hy": "Իսպանիայի տաղավարի դիմաց՝ բացիկների կրպակի մոտ"
+ },
+ "likes": {
+  "flatter": -1,
+  "needle": 1,
+  "dazzle": 0,
+  "level": 1
+ },
+ "favours": {
+  "zadik": 1,
+  "aram": 0
+ },
+ "crowd": [
+  "tourist",
+  "tourist",
+  "tourist",
+  "student",
+  "student",
+  "student",
+  "critic",
+  "critic",
+  "influencer",
+  "influencer",
+  "curator",
+  "collector"
+ ],
+ "paths": [
+  {
+   "id": "walls",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Ah. Come in. Nothing is for sale. That confuses people.",
+      "it": "Ah. Entrate. Niente è in vendita. La gente si confonde.",
+      "hy": "Ա՜։ Ներս եկեք։ Ոչինչ չի վաճառվում։ Մարդիկ շփոթվում են։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "In Venice? That's the most radical thing here.",
+      "it": "A Venezia? È la cosa più radicale che ci sia.",
+      "hy": "Վենետիկո՞ւմ։ Սա այստեղի ամենաարմատական բանն է։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "The souvenir stand by the gate agrees. Sadly.",
+      "it": "Il chiosco dei souvenir al cancello è d’accordo. Purtroppo.",
+      "hy": "Դարպասի մոտի հուշանվերների կրպակը համաձայն է։ Ցավոք։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The walls",
+      "it": "Le pareti",
+      "hy": "Պատերը"
+     },
+     "them": {
+      "en": "About fifty thousand postcards. Floor to ceiling. No hierarchy. No chronology.",
+      "it": "Circa cinquantamila cartoline. Dal pavimento al soffitto. Niente gerarchia. Niente cronologia.",
+      "hy": "Մոտ հիսուն հազար բացիկ։ Հատակից առաստաղ։ Առանց հիերարխիայի։ Առանց ժամանակագրության։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Fifty thousand cards and not one hung badly.",
+         "it": "Cinquantamila cartoline e nessuna appesa male.",
+         "hy": "Հիսուն հազար բացիկ, ու ոչ մեկը վատ կախված չէ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Hm. One is crooked. I'm not telling you which.",
+         "it": "Mah. Una è storta. Non vi dico quale.",
+         "hy": "Հըմ։ Մեկը ծուռ է։ Չեմ ասի՝ որը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll be here all week.",
+         "it": "Staremo qui tutta la settimana.",
+         "hy": "Ամբողջ շաբաթ այստեղ կլինենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Wow. A masterpiece.",
+         "it": "Wow. Un capolavoro.",
+         "hy": "Վա՜յ։ Գլուխգործոց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Masterpieces are next door. These cost a few cents each.",
+         "it": "I capolavori sono qui accanto. Queste costavano pochi centesimi.",
+         "hy": "Գլուխգործոցները կողքի տաղավարում են։ Սրանք մի քանի ցենտ արժեին։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "No hierarchy. So which wall is the gift shop?",
+         "it": "Niente gerarchia. Quindi quale parete è il bookshop?",
+         "hy": "Առանց հիերարխիայի։ Իսկ ո՞ր պատն է նվերների խանութը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "All of them. And none. Here, take a card.",
+         "it": "Tutte. E nessuna. Tenga, una cartolina.",
+         "hy": "Բոլորը։ Եվ ոչ մեկը։ Ահա, մի բացիկ վերցրեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It's a beach. Of course it's a beach.",
+         "it": "È una spiaggia. Certo che è una spiaggia.",
+         "hy": "Լողափ է։ Իհարկե լողափ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "How long did it take to pin them all?",
+         "it": "Quanto ci è voluto ad appenderle tutte?",
+         "hy": "Որքա՞ն տևեց բոլորն ամրացնելը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Longer than your question. Shorter than your walk.",
+         "it": "Più della sua domanda. Meno della sua camminata.",
+         "hy": "Ձեր հարցից երկար։ Ձեր զբոսանքից կարճ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A cabinet of wonders, except every wonder is the same beach.",
+         "it": "Una Wunderkammer, solo che ogni meraviglia è la stessa spiaggia.",
+         "hy": "Հրաշքների սենյակ, միայն թե ամեն հրաշք նույն լողափն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes. Repeat a wonder enough, it becomes wallpaper. Then art again.",
+         "it": "Sì. Ripeti una meraviglia abbastanza e diventa carta da parati. Poi di nuovo arte.",
+         "hy": "Այո։ Կրկնիր հրաշքը բավականաչափ, ու պաստառ կդառնա։ Հետո՝ նորից արվեստ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The Paris Salon hang, frames right up to the ceiling—",
+         "it": "L’allestimento del Salon di Parigi, cornici fino al soffitto…",
+         "hy": "Փարիզյան Սալոնի կախումը, շրջանակները մինչև առաստաղ…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The Salon had a hierarchy. Here, there is none. Next card.",
+         "it": "Il Salon aveva una gerarchia. Qui non c’è. Prossima cartolina.",
+         "hy": "Սալոնն իր հիերարխիան ուներ։ Այստեղ այն չկա։ Հաջորդ բացիկը։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I lost an hour in one blue wall.",
+         "it": "Guardi. Ho perso un’ora in una parete blu.",
+         "hy": "Նայեք։ Մի կապույտ պատի մեջ մեկ ժամ կորցրի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Good. That hour is on the wall now. Somewhere.",
+         "it": "Bene. Quell’ora adesso è sulla parete. Da qualche parte.",
+         "hy": "Լավ է։ Այդ ժամն այժմ պատին է։ Ինչ-որ տեղ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, after a while they all look the same.",
+         "it": "Sinceramente, dopo un po’ sembrano tutte uguali.",
+         "hy": "Անկեղծ ասած, մի քիչ հետո բոլորը նույնն են թվում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They are the same. That was the point. You got there late.",
+         "it": "Sono uguali. Era quello il punto. C’è arrivato tardi.",
+         "hy": "Նույնն են։ Իմաստը դա էր։ Ուշ հասաք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The starfish",
+      "it": "Le stelle marine",
+      "hy": "Ծովաստղերը"
+     },
+     "them": {
+      "en": "One wall is beaches with starfish. Every starfish thinks it's unique.",
+      "it": "Una parete è di spiagge con stelle marine. Ognuna si crede unica.",
+      "hy": "Մի պատը ծովաստղերով լողափեր են։ Ամեն ծովաստղ կարծում է, թե եզակի է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The starfish wall. I'd frame it.",
+         "it": "La parete delle stelle marine. La incornicerei.",
+         "hy": "Ծովաստղերի պատը։ Կշրջանակեի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Framing would be hierarchy. But thank you. Quietly.",
+         "it": "Incorniciarla sarebbe gerarchia. Ma grazie. Sottovoce.",
+         "hy": "Շրջանակելը հիերարխիա կլիներ։ Բայց շնորհակալություն։ Կամացուկ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Quietly framed, then.",
+         "it": "Incorniciata sottovoce, allora.",
+         "hy": "Ուրեմն՝ կամացուկ շրջանակված։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So pretty. I want to go to that beach.",
+         "it": "Che carina. Voglio andare su quella spiaggia.",
+         "hy": "Ինչ սիրուն է։ Ուզում եմ այդ լողափը գնալ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Which one? They're all that beach.",
+         "it": "Quale? Sono tutte quella spiaggia.",
+         "hy": "Ո՞րը։ Բոլորն էլ այդ լողափն են։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A wall of starfish. Did any of them write home?",
+         "it": "Una parete di stelle marine. Qualcuna ha scritto a casa?",
+         "hy": "Ծովաստղերի պատ։ Որևէ մեկը տուն նամա՞կ է գրել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "All of them. “Weather lovely. Wish you were here.”",
+         "it": "Tutte. “Tempo bellissimo. Vorrei che fossi qui.”",
+         "hy": "Բոլորը։ «Եղանակը հրաշալի է։ Երանի այստեղ լինեիր»։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Nobody ever writes “bring plaster”.",
+         "it": "Nessuno scrive mai “porta il gesso”.",
+         "hy": "Ոչ ոք երբեք չի գրում՝ «գիպս բեր»։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Starfish. Very deep.",
+         "it": "Stelle marine. Molto profondo.",
+         "hy": "Ծովաստղեր։ Շատ խորն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They live in shallow water. Like most opinions.",
+         "it": "Vivono in acque basse. Come quasi tutte le opinioni.",
+         "hy": "Նրանք ծանծաղ ջրում են ապրում։ Կարծիքների մեծ մասի պես։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Warhol repeated soup cans. You repeated the seaside.",
+         "it": "Warhol ripeteva le zuppe in scatola. Voi la spiaggia.",
+         "hy": "Ուորհոլը ապուրի բանկաներն էր կրկնում։ Դուք՝ ծովափը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Soup is cheaper. But the seaside sends postcards.",
+         "it": "La zuppa costa meno. Ma la spiaggia manda cartoline.",
+         "hy": "Ապուրն ավելի էժան է։ Բայց ծովափը բացիկներ է ուղարկում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The starfish regenerates, and so does the cliché, as in Mythologies—",
+         "it": "La stella marina si rigenera, e anche il cliché, come in Miti d’oggi…",
+         "hy": "Ծովաստղը վերականգնվում է, կլիշեն էլ, ինչպես «Առասպելաբանություններում»…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Here. A postcard. It says less.",
+         "it": "Tenga. Una cartolina. Dice meno.",
+         "hy": "Ահա։ Մի բացիկ։ Ավելի քիչ է ասում։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. The same starfish, again and again, and I still smiled.",
+         "it": "Guardi. La stessa stella marina, ancora e ancora, e ho sorriso lo stesso.",
+         "hy": "Նայեք։ Նույն ծովաստղը՝ նորից ու նորից, ու միևնույն է՝ ժպտացի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That smile is why the flea market exists.",
+         "it": "Quel sorriso è il motivo per cui esiste il mercatino.",
+         "hy": "Այդ ժպիտի համար է հնաշուկան գոյություն ունենում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I prefer real starfish.",
+         "it": "Sinceramente, preferisco le stelle marine vere.",
+         "hy": "Անկեղծ ասած, իսկական ծովաստղերն եմ նախընտրում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Real starfish don't fit in an envelope.",
+         "it": "Quelle vere non entrano in una busta.",
+         "hy": "Իսկականները ծրարի մեջ չեն տեղավորվում։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The anti-museum",
+      "it": "L’anti-museo",
+      "hy": "Հակաթանգարանը"
+     },
+     "them": {
+      "en": "We call it an anti-museum. A surrogate museum. The building only just reopened.",
+      "it": "Lo chiamiamo anti-museo. Un museo surrogato. L’edificio ha appena riaperto.",
+      "hy": "Մենք այն հակաթանգարան ենք կոչում։ Փոխարինող թանգարան։ Շենքը նոր է վերաբացվել։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A freshly renovated building, and you called it an anti-museum. Brave.",
+         "it": "Un edificio appena rinnovato, e l’avete chiamato anti-museo. Coraggio.",
+         "hy": "Նոր վերանորոգված շենք, ու դուք այն հակաթանգարան կոչեցիք։ Համարձակ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The fresh paint didn't mind. It's under the postcards.",
+         "it": "La pittura fresca non si è offesa. È sotto le cartoline.",
+         "hy": "Թարմ ներկը չնեղացավ։ Բացիկների տակ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Hidden, like all good paint.",
+         "it": "Nascosta, come ogni buona pittura.",
+         "hy": "Թաքնված, ինչպես ամեն լավ ներկ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "It's like a real museum!",
+         "it": "Sembra un museo vero!",
+         "hy": "Իսկական թանգարանի նման է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That's the problem. We'll fix it.",
+         "it": "È quello il problema. Lo sistemiamo.",
+         "hy": "Խնդիրն էլ դա է։ Կուղղենք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A new pavilion, wallpapered on day one. The decorators must be thrilled.",
+         "it": "Un padiglione nuovo, tappezzato dal primo giorno. Gli imbianchini saranno felici.",
+         "hy": "Նոր տաղավար՝ առաջին իսկ օրը պաստառված։ Ներկարարները երևի ուրախ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They saved on paint. Here, a postcard of a wall.",
+         "it": "Hanno risparmiato sulla pittura. Tenga, una cartolina di un muro.",
+         "hy": "Ներկի վրա խնայեցին։ Ահա, մի բացիկ՝ պատի նկարով։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Thank you. It's beige.",
+         "it": "Grazie. È beige.",
+         "hy": "Շնորհակալություն։ Բեժ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Anti-museum. Do you charge anti-admission?",
+         "it": "Anti-museo. Fate pagare un anti-biglietto?",
+         "hy": "Հակաթանգարան։ Հակամուտքավճար կա՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Admission is the Biennale's business. Ask at the gate.",
+         "it": "Il biglietto è affare della Biennale. Chieda al cancello.",
+         "hy": "Մուտքը Բիենալեի գործն է։ Դարպասի մոտ հարցրեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Malraux dreamt of a museum without walls. You made walls without a museum.",
+         "it": "Malraux sognava un museo senza pareti. Voi avete fatto pareti senza museo.",
+         "hy": "Մալրոն պատեր չունեցող թանգարան էր երազում։ Դուք թանգարան չունեցող պատեր սարքեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes. His museum was photographs too. We just went cheaper.",
+         "it": "Sì. Anche il suo museo era di fotografie. Noi siamo solo più economici.",
+         "hy": "Այո։ Նրա թանգարանն էլ լուսանկարներից էր։ Մենք պարզապես ավելի էժան ենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The anti-museum is institutional critique, after Broodthaers—",
+         "it": "L’anti-museo è critica istituzionale, dopo Broodthaers…",
+         "hy": "Հակաթանգարանը ինստիտուցիոնալ քննադատություն է՝ Բրոդթարսից հետո…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Broodthaers had eagles. I have beaches. Here.",
+         "it": "Broodthaers aveva le aquile. Io ho le spiagge. Tenga.",
+         "hy": "Բրոդթարսն արծիվներ ուներ։ Ես լողափեր ունեմ։ Ահա։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Nothing here is precious, and it's all precious.",
+         "it": "Guardi. Niente qui è prezioso, ed è tutto prezioso.",
+         "hy": "Նայեք։ Այստեղ ոչինչ թանկարժեք չէ, ու ամեն ինչ թանկ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Hm. Yes. That's it. Here, keep this one.",
+         "it": "Mah. Sì. È così. Tenga, questa se la tenga.",
+         "hy": "Հըմ։ Այո։ Հենց այդպես։ Ահա, այս մեկը պահեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I'd rather see a proper museum.",
+         "it": "Sinceramente, preferirei un museo vero e proprio.",
+         "hy": "Անկեղծ ասած, կնախընտրեի իսկական թանգարան։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Plenty of those. Turn left. Long queue.",
+         "it": "Ce ne sono tanti. Giri a sinistra. Coda lunga.",
+         "hy": "Այդպիսիք շատ կան։ Թեքվեք ձախ։ Երկար հերթ է։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back. You're on a wall somewhere. We'll find you.",
+     "it": "Tornate. Siete su una parete, da qualche parte. Vi troveremo.",
+     "hy": "Վերադարձեք։ Դուք ինչ-որ պատի վրա եք։ Կգտնենք ձեզ։"
+    },
+    "room": {
+     "en": "The crowd is yours. Here, a postcard of a crowd.",
+     "it": "La folla è vostra. Tenga, una cartolina di una folla.",
+     "hy": "Ամբոխը ձերն է։ Ահա, ամբոխի բացիկ։"
+    },
+    "friends": {
+     "en": "You lost. Take a starfish. For the walk home.",
+     "it": "Avete perso. Prendete una stella marina. Per la strada di casa.",
+     "hy": "Պարտվեցիք։ Մի ծովաստղ վերցրեք։ Տուն գնալու ճամփի համար։"
+    },
+    "cold": {
+     "en": "Here. A postcard. It says goodbye.",
+     "it": "Tenga. Una cartolina. Dice arrivederci.",
+     "hy": "Ահա։ Մի բացիկ։ «Ցտեսություն» է գրված։"
+    },
+    "lost": {
+     "en": "Fifty thousand to one. The wall wins.",
+     "it": "Cinquantamila a uno. Vince la parete.",
+     "hy": "Հիսուն հազար՝ մեկի դեմ։ Պատն է հաղթում։"
+    },
+    "draw": {
+     "en": "A draw. Third row from the top. Next to the starfish.",
+     "it": "Pareggio. Terza fila dall’alto. Accanto alle stelle marine.",
+     "hy": "Ոչ-ոքի։ Վերևից երրորդ շարքը։ Ծովաստղերի կողքին։"
+    }
+   }
+  },
+  {
+   "id": "market",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Ah. You walk the streets? Then you know the flea markets.",
+      "it": "Ah. Camminate per le strade? Allora conoscete i mercatini.",
+      "hy": "Ա՜։ Փողոցներո՞վ եք քայլում։ Ուրեմն հնաշուկաները գիտեք։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We know every stall between here and the Arsenale.",
+      "it": "Conosciamo ogni bancarella da qui all’Arsenale.",
+      "hy": "Այստեղից մինչև Արսենալե բոլոր վաճառասեղանները գիտենք։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Then you are colleagues. Sit. Well, stand. No chairs.",
+      "it": "Allora siete colleghi. Sedetevi. Anzi, in piedi. Niente sedie.",
+      "hy": "Ուրեմն գործընկերներ եք։ Նստեք։ Ավելի ճիշտ՝ կանգնեք։ Աթոռներ չկան։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The flea market",
+      "it": "Il mercatino",
+      "hy": "Հնաշուկան"
+     },
+     "them": {
+      "en": "Every card came from a flea market. The show is in praise of the market.",
+      "it": "Ogni cartolina viene da un mercatino. La mostra è un elogio del mercatino.",
+      "hy": "Ամեն բացիկ հնաշուկայից է։ Ցուցադրությունը հնաշուկայի գովքն է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The first pavilion to thank the flea market. Long overdue.",
+         "it": "Il primo padiglione che ringrazia il mercatino. Era ora.",
+         "hy": "Առաջին տաղավարը, որ շնորհակալություն է հայտնում հնաշուկային։ Վաղուց ժամանակն էր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Hm. The stallholders deserve a pavilion. They got a wall.",
+         "it": "Mah. I bancarellisti meriterebbero un padiglione. Hanno avuto una parete.",
+         "hy": "Հըմ։ Վաճառողներն արժանի են տաղավարի։ Ստացան պատ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "That's more than most get.",
+         "it": "È più di quanto ottengano i più.",
+         "hy": "Դա ավելին է, քան շատերն են ստանում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "You must have spent a fortune.",
+         "it": "Avrà speso una fortuna.",
+         "hy": "Երևի մի ամբողջ կարողություն եք ծախսել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A few cents at a time. That's the whole point.",
+         "it": "Pochi centesimi alla volta. È tutto qui il punto.",
+         "hy": "Ամեն անգամ՝ մի քանի ցենտ։ Ամբողջ իմաստը դա է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Flea market rule: never pay the first price. Did you haggle with the Biennale?",
+         "it": "Regola del mercatino: mai pagare il primo prezzo. Avete trattato con la Biennale?",
+         "hy": "Հնաշուկայի կանոն՝ առաջին գինը երբեք չվճարել։ Բիենալեի հետ սակարկե՞լ եք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Always. They threw in a pavilion. Freshly painted.",
+         "it": "Sempre. Ci hanno aggiunto un padiglione. Appena verniciato.",
+         "hy": "Միշտ։ Վրան մի տաղավար էլ տվեցին։ Թարմ ներկված։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Good deal.",
+         "it": "Un affare.",
+         "hy": "Լավ գործարք է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Isn't it just hoarding, beautifully done?",
+         "it": "Non è solo accumulo, fatto bene?",
+         "hy": "Սա պարզապես կուտակելը չէ՞, գեղեցիկ ձևով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Hoarders keep things. I share them. Here.",
+         "it": "Chi accumula tiene. Io condivido. Tenga.",
+         "hy": "Կուտակողը պահում է։ Ես կիսվում եմ։ Ահա։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The Rialto was Europe's market. You brought one into the Giardini.",
+         "it": "Il Rialto era il mercato d’Europa. Voi ne avete portato uno ai Giardini.",
+         "hy": "Ռիալտոն Եվրոպայի շուկան էր։ Դուք մեկը Ջարդինի բերեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Without the fish. The fish would not fit the hang.",
+         "it": "Senza il pesce. Il pesce non stava nell’allestimento.",
+         "hy": "Առանց ձկան։ Ձուկը կախմանը չէր համապատասխանի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The flea market is capitalism's unconscious, Benjamin's ragpicker—",
+         "it": "Il mercatino è l’inconscio del capitalismo, il cenciaiolo di Benjamin…",
+         "hy": "Հնաշուկան կապիտալիզմի անգիտակցականն է, Բենյամինի լաթահավաքը…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The ragpicker found things. You found a footnote.",
+         "it": "Il cenciaiolo trovava cose. Lei ha trovato una nota.",
+         "hy": "Լաթահավաքը իրեր էր գտնում։ Դուք ծանոթագրություն գտաք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Every card was someone's holiday. That's a lot of holidays.",
+         "it": "Guardi. Ogni cartolina era la vacanza di qualcuno. Sono tante vacanze.",
+         "hy": "Նայեք։ Ամեն բացիկ մեկի արձակուրդն էր։ Շատ արձակուրդներ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes. And someone threw each one away. We picked them up.",
+         "it": "Sì. E qualcuno le ha buttate via. Noi le abbiamo raccolte.",
+         "hy": "Այո։ Ու մեկը դրանք դեն է նետել։ Մենք հավաքեցինք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, flea markets make me sneeze.",
+         "it": "Sinceramente, i mercatini mi fanno starnutire.",
+         "hy": "Անկեղծ ասած, հնաշուկաներում փռշտում եմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then don't sneeze on the walls. Please.",
+         "it": "Allora non starnutisca sulle pareti. Per favore.",
+         "hy": "Ուրեմն պատերի վրա մի՛ փռշտացեք։ Խնդրում եմ։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The cards not shown",
+      "it": "Le cartoline non esposte",
+      "hy": "Չցուցադրված բացիկները"
+     },
+     "them": {
+      "en": "The collection is over two hundred thousand. Fifty thousand made the walls.",
+      "it": "La collezione supera le duecentomila. Cinquantamila sono finite sulle pareti.",
+      "hy": "Հավաքածուն երկու հարյուր հազարից ավելի է։ Հիսուն հազարը պատերին է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Fifty thousand on show. The rest are waiting their turn. Patiently.",
+         "it": "Cinquantamila esposte. Le altre aspettano il loro turno. Pazienti.",
+         "hy": "Հիսուն հազարը ցուցադրված է։ Մնացածն իրենց հերթին են սպասում։ Համբերատար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They've waited decades. A few more months is nothing.",
+         "it": "Hanno aspettato decenni. Qualche mese in più non è niente.",
+         "hy": "Տասնամյակներ են սպասել։ Մի քանի ամիս էլ ոչինչ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Like our units, waiting for a walk.",
+         "it": "Come le nostre unità che aspettano una camminata.",
+         "hy": "Մեր բլոկների պես, որ զբոսանքի են սպասում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Two hundred thousand! You must love postcards.",
+         "it": "Duecentomila! Deve amare le cartoline.",
+         "hy": "Երկու հարյուր հազա՜ր։ Երևի շատ եք սիրում բացիկները։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Love is a strong word. Habit. Sundays.",
+         "it": "Amare è una parola grossa. Abitudine. Domeniche.",
+         "hy": "Սերը ուժեղ բառ է։ Սովորություն։ Կիրակիներ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "And the other hundred and fifty thousand? Still in the van?",
+         "it": "E le altre centocinquantamila? Ancora nel furgone?",
+         "hy": "Իսկ մնացած հարյուր հիսուն հազա՞րը։ Դեռ ֆուրգոնո՞ւմ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "In boxes. Labelled “beaches, more”.",
+         "it": "Nelle scatole. Etichetta: “spiagge, altre”.",
+         "hy": "Արկղերում։ Պիտակով՝ «լողափեր, էլի»։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The best label in Venice.",
+         "it": "L’etichetta più bella di Venezia.",
+         "hy": "Վենետիկի լավագույն պիտակը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Couldn't fit them all? We'd have taken a few.",
+         "it": "Non ci stavano tutte? Qualcuna l’avremmo presa noi.",
+         "hy": "Բոլորը չտեղավորվեցի՞ն։ Մի քանիսը մենք կվերցնեինք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "You have plaster. Plaster doesn't need postcards.",
+         "it": "Avete il gesso. Il gesso non ha bisogno di cartoline.",
+         "hy": "Դուք գիպս ունեք։ Գիպսին բացիկներ պետք չեն։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice's archives keep centuries of letters. Yours keep “wish you were here”.",
+         "it": "Gli archivi di Venezia custodiscono secoli di lettere. I vostri, “vorrei che fossi qui”.",
+         "hy": "Վենետիկի արխիվները դարերի նամակներ են պահում։ Ձերը՝ «երանի այստեղ լինեիր»։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The same message, a hundred thousand times. Still true.",
+         "it": "Lo stesso messaggio, centomila volte. Ancora vero.",
+         "hy": "Նույն ուղերձը՝ հարյուր հազար անգամ։ Դեռ ճշմարիտ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The unexhibited reserve is the museum's repressed—",
+         "it": "La riserva non esposta è il rimosso del museo…",
+         "hy": "Չցուցադրված պահոցը թանգարանի ճնշվածն է…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It's boxes. Under a bed. Here, have a card.",
+         "it": "Sono scatole. Sotto un letto. Tenga, una cartolina.",
+         "hy": "Արկղեր են։ Մահճակալի տակ։ Ահա, մի բացիկ վերցրեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Fifty thousand is already more than anyone can see. That's generous.",
+         "it": "Guardi. Cinquantamila sono già più di quante se ne possano vedere. È generoso.",
+         "hy": "Նայեք։ Հիսուն հազարն արդեն ավելին է, քան մարդ կարող է տեսնել։ Առատաձեռն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Hm. Nobody calls it generous. Thank you.",
+         "it": "Mah. Nessuno lo chiama generoso. Grazie.",
+         "hy": "Հըմ։ Ոչ ոք դա առատաձեռն չի անվանում։ Շնորհակալություն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, fifty thousand was plenty.",
+         "it": "Sinceramente, cinquantamila bastavano.",
+         "hy": "Անկեղծ ասած, հիսուն հազարն էլ բավական էր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It was a selection. You should see the rest.",
+         "it": "Era una selezione. Dovrebbe vedere il resto.",
+         "hy": "Ընտրանի էր։ Մնացածը տեսնեիք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The backs",
+      "it": "Il retro",
+      "hy": "Ետևի կողմը"
+     },
+     "them": {
+      "en": "Turn one over. The backs are the best part. Someone's handwriting. Someone's weather.",
+      "it": "Girane una. Il retro è la parte migliore. La calligrafia di qualcuno. Il meteo di qualcuno.",
+      "hy": "Շրջեք մեկը։ Ետևի կողմն ամենալավ մասն է։ Ինչ-որ մեկի ձեռագիրը։ Ինչ-որ մեկի եղանակը։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The backs are a whole second exhibition. And it's handwritten.",
+         "it": "Il retro è una seconda mostra. E scritta a mano.",
+         "hy": "Ետևի կողմերը մի ամբողջ երկրորդ ցուցահանդես են։ Ու ձեռագիր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Hm. The best wall text in the Giardini. Nobody wrote it for us.",
+         "it": "Mah. Il miglior testo in sala dei Giardini. Nessuno l’ha scritto per noi.",
+         "hy": "Հըմ։ Ջարդինիի լավագույն պատի տեքստը։ Ոչ ոք մեզ համար չի գրել։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely handwriting. Very old-fashioned.",
+         "it": "Bella calligrafia. Molto d’altri tempi.",
+         "hy": "Սիրուն ձեռագիր է։ Շատ հնաոճ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It's not the handwriting. It's Aunt Pilar's opinion of the hotel.",
+         "it": "Non è la calligrafia. È l’opinione di zia Pilar sull’albergo.",
+         "hy": "Ձեռագիրը չէ։ Պիլար մորաքրոջ կարծիքն է հյուրանոցի մասին։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Everybody wrote “weather lovely”. Did it ever rain?",
+         "it": "Tutti hanno scritto “tempo bellissimo”. Pioveva mai?",
+         "hy": "Բոլորը գրել են՝ «եղանակը հրաշալի է»։ Երբևէ անձրև եկե՞լ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Always. Nobody writes the rain. That's the cliché.",
+         "it": "Sempre. Nessuno scrive la pioggia. È questo il cliché.",
+         "hy": "Միշտ։ Ոչ ոք անձրևի մասին չի գրում։ Հենց դա է կլիշեն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'd write “plaster lovely”.",
+         "it": "Noi scriveremmo “gesso bellissimo”.",
+         "hy": "Մենք կգրեինք՝ «գիպսը հրաշալի է»։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Reading other people's postcards. Isn't that a bit nosy?",
+         "it": "Leggere le cartoline degli altri. Non è un po’ da ficcanaso?",
+         "hy": "Ուրիշների բացիկները կարդալ։ Մի քիչ անհամեստ չէ՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They were sent to be read. The postman read them first.",
+         "it": "Erano fatte per essere lette. Il postino le ha lette per primo.",
+         "hy": "Ուղարկվել են, որ կարդան։ Փոստատարն առաջինը կարդաց։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Canaletto painted Venice for travellers to take home. Almost the first postcards.",
+         "it": "Canaletto dipingeva Venezia per i viaggiatori. Quasi le prime cartoline.",
+         "hy": "Կանալետտոն Վենետիկը նկարում էր ճամփորդների համար։ Համարյա առաջին բացիկները։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes. And the backs were blank. Expensive and silent.",
+         "it": "Sì. E il retro era bianco. Costose e silenziose.",
+         "hy": "Այո։ Իսկ ետևի կողմը դատարկ էր։ Թանկ ու լուռ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Yours talk back.",
+         "it": "Le vostre rispondono.",
+         "hy": "Ձերը պատասխանում են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The verso is the image's repressed, its supplement—",
+         "it": "Il verso è il rimosso dell’immagine, il suo supplemento…",
+         "hy": "Ետևի կողմը պատկերի ճնշվածն է, նրա հավելումը…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The verso says “arrived safely, hotel fine”. Here.",
+         "it": "Il retro dice “arrivati bene, albergo ok”. Tenga.",
+         "hy": "Ետևում գրված է՝ «հասանք բարեհաջող, հյուրանոցը լավն է»։ Ահա։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. The pictures are all the same. The words never are.",
+         "it": "Guardi. Le immagini sono tutte uguali. Le parole mai.",
+         "hy": "Նայեք։ Պատկերները բոլորը նույնն են։ Բառերը՝ երբեք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "You read the backs. Most people never turn them over.",
+         "it": "Ha letto il retro. Quasi nessuno le gira.",
+         "hy": "Ետևի կողմերը կարդացիք։ Շատերը երբեք չեն շրջում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I couldn't read the handwriting.",
+         "it": "Sinceramente, non riuscivo a leggere la calligrafia.",
+         "hy": "Անկեղծ ասած, ձեռագիրը չկարողացա կարդալ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Neither could the recipient. They kept it anyway.",
+         "it": "Neanche il destinatario. L’ha tenuta lo stesso.",
+         "hy": "Ստացողն էլ չէր կարողանում։ Միևնույն է՝ պահեց։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come to the market on Sunday. Bring nothing. Leave with boxes.",
+     "it": "Venite al mercatino domenica. Non portate niente. Uscirete con le scatole.",
+     "hy": "Կիրակի եկեք հնաշուկա։ Ոչինչ մի բերեք։ Արկղերով դուրս կգաք։"
+    },
+    "room": {
+     "en": "The crowd is yours. Here, a postcard of what you missed.",
+     "it": "La folla è vostra. Tenga, una cartolina di quello che si è perso.",
+     "hy": "Ամբոխը ձերն է։ Ահա, բացիկ այն բանի, ինչ բաց թողեցիք։"
+    },
+    "friends": {
+     "en": "You lost. But you turned the cards over. That counts.",
+     "it": "Avete perso. Ma avete girato le cartoline. Conta.",
+     "hy": "Պարտվեցիք։ Բայց բացիկները շրջեցիք։ Դա հաշվի է առնվում։"
+    },
+    "cold": {
+     "en": "Here. Weather lovely. Don't come back.",
+     "it": "Tenga. Tempo bellissimo. Non tornate.",
+     "hy": "Ահա։ Եղանակը հրաշալի է։ Մի՛ վերադարձեք։"
+    },
+    "lost": {
+     "en": "The flea market wins. On Sundays it always does.",
+     "it": "Vince il mercatino. La domenica vince sempre.",
+     "hy": "Հնաշուկան է հաղթում։ Կիրակի օրերին միշտ հաղթում է։"
+    },
+    "draw": {
+     "en": "A draw. Wish you were here. You are.",
+     "it": "Pareggio. Vorrei che foste qui. Ci siete.",
+     "hy": "Ոչ-ոքի։ Երանի այստեղ լինեիք։ Այստեղ եք։"
+    }
+   }
+  },
+  {
+   "id": "stranger",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Careful. Someone may show you a postcard and walk away. Don't follow.",
+      "it": "Attenzione. Qualcuno potrebbe mostrarvi una cartolina e andarsene. Non seguitelo.",
+      "hy": "Զգույշ։ Ինչ-որ մեկը կարող է ձեզ բացիկ ցույց տալ ու հեռանալ։ Մի՛ հետևեք։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "That happened to us on a bridge.",
+      "it": "Ci è successo su un ponte.",
+      "hy": "Մեզ հետ կամրջի վրա պատահեց։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Then you've seen the work. Most people haven't.",
+      "it": "Allora avete visto l’opera. Quasi nessuno l’ha vista.",
+      "hy": "Ուրեմն գործը տեսել եք։ Շատերը չեն տեսել։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The stranger",
+      "it": "Lo sconosciuto",
+      "hy": "Անծանոթը"
+     },
+     "them": {
+      "en": "The Phantom of Liberty, after Buñuel. One performer, one postcard, no words. Unannounced.",
+      "it": "Il fantasma della libertà, da Buñuel. Un performer, una cartolina, nessuna parola. Senza preavviso.",
+      "hy": "«Ազատության ուրվականը»՝ Բունյուելի հետքերով։ Մեկ կատարող, մեկ բացիկ, ոչ մի բառ։ Առանց նախազգուշացման։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The best performance in Venice, and nobody can book it.",
+         "it": "La miglior performance di Venezia, e nessuno può prenotarla.",
+         "hy": "Վենետիկի լավագույն պերֆորմանսը, ու ոչ ոք չի կարող ամրագրել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Exactly. No schedule. No queue. No influencers. Mostly.",
+         "it": "Esatto. Niente orari. Niente coda. Niente influencer. Quasi.",
+         "hy": "Ճիշտ։ Ժամանակացույց չկա։ Հերթ չկա։ Ինֆլուենսերներ չկան։ Գրեթե։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our walks have influencers. Following the Cross.",
+         "it": "Le nostre camminate hanno gli influencer. Dietro la Croce.",
+         "hy": "Մեր զբոսանքներն ինֆլուենսերներ ունեն։ Խաչի հետևից։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "When's the next one? We'll be there early.",
+         "it": "Quando c’è la prossima? Arriveremo presto.",
+         "hy": "Հաջորդը ե՞րբ է։ Շուտ կգանք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "If I told you, it wouldn't be a phantom.",
+         "it": "Se ve lo dicessi, non sarebbe un fantasma.",
+         "hy": "Եթե ասեի, ուրվական չէր լինի։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A stranger flashes a postcard and leaves. Like every tout at Rialto.",
+         "it": "Uno sconosciuto mostra una cartolina e se ne va. Come ogni venditore a Rialto.",
+         "hy": "Անծանոթը բացիկ է ցույց տալիս ու հեռանում։ Ռիալտոյի ամեն փողոցային վաճառողի պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ours doesn't ask for five euros. That's the art.",
+         "it": "Il nostro non chiede cinque euro. È questa l’arte.",
+         "hy": "Մերը հինգ եվրո չի խնդրում։ Արվեստն այդ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Five euros is the Rialto rate?",
+         "it": "Cinque euro è la tariffa di Rialto?",
+         "hy": "Ռիալտոյի գինը հինգ եվրո՞ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Isn't that just someone being rude?",
+         "it": "Non è solo qualcuno maleducato?",
+         "hy": "Սա պարզապես անքաղաքավարություն չէ՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Rude would be talking. Here. This card. Goodbye.",
+         "it": "Maleducato sarebbe parlare. Tenga. Questa cartolina. Arrivederci.",
+         "hy": "Անքաղաքավարությունը խոսելն է։ Ահա։ Այս բացիկը։ Ցտեսություն։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Buñuel's Phantom of Liberty never finishes a story. Neither does your stranger.",
+         "it": "Il fantasma della libertà di Buñuel non finisce mai una storia. Nemmeno il vostro sconosciuto.",
+         "hy": "Բունյուելի «Ազատության ուրվականը» ոչ մի պատմություն չի ավարտում։ Ձեր անծանոթն էլ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes. The story walks off. With the postcard.",
+         "it": "Sì. La storia se ne va. Con la cartolina.",
+         "hy": "Այո։ Պատմությունը հեռանում է։ Բացիկի հետ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The encounter is relational aesthetics, Bourriaud's—",
+         "it": "L’incontro è estetica relazionale, quella di Bourriaud…",
+         "hy": "Հանդիպումը հարաբերական գեղագիտություն է, Բուրիոյի…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "There's no relation. That's the point. They leave.",
+         "it": "Non c’è relazione. È questo il punto. Se ne va.",
+         "hy": "Հարաբերություն չկա։ Իմաստը դա է։ Հեռանում է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. A stranger showed me a card. I thought about it all day.",
+         "it": "Guardi. Uno sconosciuto mi ha mostrato una cartolina. Ci ho pensato tutto il giorno.",
+         "hy": "Նայեք։ Մի անծանոթ ինձ բացիկ ցույց տվեց։ Ամբողջ օրը մտածում էի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then it worked. Don't tell anyone where.",
+         "it": "Allora ha funzionato. Non dica a nessuno dove.",
+         "hy": "Ուրեմն ստացվեց։ Ոչ ոքի մի ասեք՝ որտեղ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I'd have asked them what it meant.",
+         "it": "Sinceramente, gli avrei chiesto cosa significava.",
+         "hy": "Անկեղծ ասած, կհարցնեի՝ ինչ է նշանակում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They'd have left anyway. Without a word.",
+         "it": "Se ne sarebbe andato comunque. Senza una parola.",
+         "hy": "Միևնույն է՝ կգնար։ Առանց մի բառի։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The cliché",
+      "it": "Il cliché",
+      "hy": "Կլիշեն"
+     },
+     "them": {
+      "en": "Repeat a cliché enough and it falls apart. Like a word said fifty times.",
+      "it": "Ripeti un cliché abbastanza e si sfalda. Come una parola detta cinquanta volte.",
+      "hy": "Կրկնիր կլիշեն բավականաչափ, ու այն կքանդվի։ Ինչպես հիսուն անգամ ասված բառը։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "You broke the beach. Nobody's managed that before.",
+         "it": "Avete rotto la spiaggia. Non c’era mai riuscito nessuno.",
+         "hy": "Դուք լողափը կոտրեցիք։ Մինչ այժմ ոչ ոքի չէր հաջողվել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The sunset is next. It's resisting.",
+         "it": "Il prossimo è il tramonto. Resiste.",
+         "hy": "Հաջորդը մայրամուտն է։ Դիմադրում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Sunsets are tough.",
+         "it": "I tramonti sono duri.",
+         "hy": "Մայրամուտները համառ են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "It's all so beautiful!",
+         "it": "È tutto così bello!",
+         "hy": "Ամեն ինչ այնքան գեղեցիկ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That's the cliché talking. Look again. Longer.",
+         "it": "È il cliché che parla. Riguardi. Più a lungo.",
+         "hy": "Կլիշեն է խոսում։ Նորից նայեք։ Ավելի երկար։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Fifty thousand clichés in Venice. The gondoliers are nervous.",
+         "it": "Cinquantamila cliché a Venezia. I gondolieri sono nervosi.",
+         "hy": "Հիսուն հազար կլիշե՝ Վենետիկում։ Գոնդոլավարները նյարդայնանում են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They should be. They're next. Here, a gondola card.",
+         "it": "Fanno bene. Sono i prossimi. Tenga, una cartolina con gondola.",
+         "hy": "Իրավացի են։ Հաջորդը նրանք են։ Ահա, գոնդոլով բացիկ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It's already falling apart.",
+         "it": "Si sta già sfaldando.",
+         "hy": "Արդեն քանդվում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Isn't calling it a cliché a cliché?",
+         "it": "Chiamarlo cliché non è un cliché?",
+         "hy": "Կլիշե անվանելն ինքնին կլիշե չէ՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes. That one's on the third wall.",
+         "it": "Sì. Quello è sulla terza parete.",
+         "hy": "Այո։ Այդ մեկը երրորդ պատին է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Stein said a rose is a rose is a rose. You did it with beaches.",
+         "it": "Stein diceva che una rosa è una rosa è una rosa. Voi con le spiagge.",
+         "hy": "Սթայնն ասում էր՝ վարդը վարդ է վարդ է վարդ։ Դուք դա լողափերով արեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A beach is a beach is a beach. Is a wall.",
+         "it": "Una spiaggia è una spiaggia è una spiaggia. È una parete.",
+         "hy": "Լողափը լողափ է լողափ է լողափ։ Պատ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Difference and repetition, as Deleuze—",
+         "it": "Differenza e ripetizione, come Deleuze…",
+         "hy": "Տարբերություն և կրկնություն, ինչպես Դելյոզը…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Here. Two identical cards. Find the difference.",
+         "it": "Tenga. Due cartoline identiche. Trovi la differenza.",
+         "hy": "Ահա։ Երկու նույնական բացիկ։ Գտեք տարբերությունը։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I saw the same beach so often I finally saw it.",
+         "it": "Guardi. Ho visto la stessa spiaggia così tante volte che finalmente l’ho vista.",
+         "hy": "Նայեք։ Նույն լողափն այնքան շատ տեսա, որ վերջապես տեսա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes. That's the trick. Thank you.",
+         "it": "Sì. È quello il trucco. Grazie.",
+         "hy": "Այո։ Հնարքն այդ է։ Շնորհակալություն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I like clichés.",
+         "it": "Sinceramente, a me i cliché piacciono.",
+         "hy": "Անկեղծ ասած, կլիշեներ սիրում եմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everyone does. That's how they got onto the walls.",
+         "it": "Piacciono a tutti. È così che sono finiti sui muri.",
+         "hy": "Բոլորն են սիրում։ Այդպես էլ հայտնվել են պատերին։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The new building",
+      "it": "Il padiglione nuovo",
+      "hy": "Նոր շենքը"
+     },
+     "them": {
+      "en": "The pavilion was renovated in 2025. We're the first show. Every wall, covered.",
+      "it": "Il padiglione è stato rinnovato nel 2025. Siamo la prima mostra. Ogni parete, coperta.",
+      "hy": "Տաղավարը վերանորոգվել է 2025-ին։ Մենք առաջին ցուցադրությունն ենք։ Բոլոր պատերը՝ ծածկված։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The best way to open a building: greetings from everywhere.",
+         "it": "Il modo migliore per inaugurare un edificio: saluti da ovunque.",
+         "hy": "Շենքը բացելու լավագույն ձևը՝ ողջույններ ամենուրեքից։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Greetings from everywhere. Yes. That should be the sign.",
+         "it": "Saluti da ovunque. Sì. Dovrebbe essere l’insegna.",
+         "hy": "Ողջույններ ամենուրեքից։ Այո։ Դա պետք է ցուցանակը լինի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "In postcard font.",
+         "it": "Con il carattere da cartolina.",
+         "hy": "Բացիկային տառատեսակով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The renovation is gorgeous!",
+         "it": "La ristrutturazione è splendida!",
+         "hy": "Վերանորոգումը հիասքանչ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "I wouldn't know. It's under the postcards.",
+         "it": "Non saprei. È sotto le cartoline.",
+         "hy": "Չգիտեմ։ Բացիկների տակ է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Brand-new walls, and you hid every one.",
+         "it": "Pareti nuove di zecca, e le avete nascoste tutte.",
+         "hy": "Նորովի պատեր, ու դուք բոլորը թաքցրիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "New walls are shy. They needed company.",
+         "it": "Le pareti nuove sono timide. Avevano bisogno di compagnia.",
+         "hy": "Նոր պատերն ամաչկոտ են։ Ընկերակցություն էր պետք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Fifty thousand friends.",
+         "it": "Cinquantamila amici.",
+         "hy": "Հիսուն հազար ընկեր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Did the renovation budget include the pins?",
+         "it": "Il budget della ristrutturazione includeva le puntine?",
+         "hy": "Վերանորոգման բյուջեն ասեղնակներն էլ ներառո՞ւմ էր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Pins are the cheap part. Here, a card of a hardware shop.",
+         "it": "Le puntine sono la parte economica. Tenga, la cartolina di una ferramenta.",
+         "hy": "Ասեղնակներն էժան մասն են։ Ահա, երկաթեղենի խանութի բացիկ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venetian palazzi hid brick behind marble. You hid fresh paint behind postcards.",
+         "it": "I palazzi veneziani nascondevano il mattone dietro il marmo. Voi la pittura fresca dietro le cartoline.",
+         "hy": "Վենետիկյան պալացցոները աղյուսը մարմարի ետևում էին թաքցնում։ Դուք թարմ ներկը՝ բացիկների։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The Venetian method. Cheaper marble.",
+         "it": "Il metodo veneziano. Marmo più economico.",
+         "hy": "Վենետիկյան մեթոդ։ Ավելի էժան մարմար։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The white cube, renovated and then negated—",
+         "it": "Il cubo bianco, rinnovato e poi negato…",
+         "hy": "Սպիտակ խորանարդը՝ վերանորոգված, հետո ժխտված…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Negated is a big word. Covered. Just covered.",
+         "it": "Negato è una parola grossa. Coperto. Solo coperto.",
+         "hy": "«Ժխտված»-ը մեծ բառ է։ Ծածկված։ Պարզապես ծածկված։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. A new building full of old cards. It already feels lived in.",
+         "it": "Guardi. Un edificio nuovo pieno di cartoline vecchie. Sembra già abitato.",
+         "hy": "Նայեք։ Նոր շենք՝ հին բացիկներով լի։ Արդեն բնակված է թվում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Hm. Yes. Like a holiday flat. Thank you.",
+         "it": "Mah. Sì. Come una casa vacanze. Grazie.",
+         "hy": "Հըմ։ Այո։ Արձակուրդային բնակարանի պես։ Շնորհակալություն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I wanted to see the architecture.",
+         "it": "Sinceramente, volevo vedere l’architettura.",
+         "hy": "Անկեղծ ասած, ճարտարապետությունն էի ուզում տեսնել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Here. A postcard of it. From before we arrived.",
+         "it": "Tenga. Una cartolina. Di prima che arrivassimo.",
+         "hy": "Ահա։ Նրա բացիկը։ Մեր գալուց առաջվա։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back. Someone will show you a card. Don't ask.",
+     "it": "Tornate. Qualcuno vi mostrerà una cartolina. Non chiedete.",
+     "hy": "Վերադարձեք։ Մեկը ձեզ բացիկ ցույց կտա։ Մի՛ հարցրեք։"
+    },
+    "room": {
+     "en": "The crowd is yours. I'll show them a postcard on their way out.",
+     "it": "La folla è vostra. Le mostrerò una cartolina all’uscita.",
+     "hy": "Ամբոխը ձերն է։ Դուրս գալիս մի բացիկ ցույց կտամ։"
+    },
+    "friends": {
+     "en": "You lost. Here. A card. Read it later.",
+     "it": "Avete perso. Tenga. Una cartolina. La legga dopo.",
+     "hy": "Պարտվեցիք։ Ահա։ Մի բացիկ։ Հետո կարդացեք։"
+    },
+    "cold": {
+     "en": "A postcard, shown. Then, without a word, I leave.",
+     "it": "Una cartolina, mostrata. Poi, senza una parola, me ne vado.",
+     "hy": "Բացիկը ցույց տրված է։ Հետո, առանց մի բառի, գնում եմ։"
+    },
+    "lost": {
+     "en": "The cliché wins. It always comes back.",
+     "it": "Vince il cliché. Torna sempre.",
+     "hy": "Կլիշեն է հաղթում։ Միշտ վերադառնում է։"
+    },
+    "draw": {
+     "en": "A draw. Same beach, both sides.",
+     "it": "Pareggio. Stessa spiaggia, tutti e due.",
+     "hy": "Ոչ-ոքի։ Նույն լողափը՝ երկու կողմից։"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1999 @@
+{
+ "id": "estonia",
+ "version": 4,
+ "note": "Talk shop. Them: the Estonian Pavilion’s curator as a persona (same as the duel): calm, always mid-task, trails off to finish a stroke; says living, becoming, care, maintenance; never ‘finished’, ‘masterpiece’ or ‘genius’ (flattery that uses them misses). Jokes stay on the painting, the blank start, the buckets, ladders, tiles, court lines, bench and the leaking sky; never the painter’s family or motherhood, never politics; the painter is referred to only as ‘the painter’, with no invented words. Three paths: the paint, the tiles, the sky.",
+ "them": {
+  "avatar": "estonia",
+  "name": {
+   "en": "Estonia",
+   "it": "Estonia",
+   "hy": "Էստոնիա"
+  },
+  "voice": 2,
+  "rate": 0.96
+ },
+ "where": {
+  "en": "Outside the Estonian Pavilion, a church door off Via Garibaldi",
+  "it": "Davanti al Padiglione Estonia, una porta di chiesa vicino a Via Garibaldi",
+  "hy": "Էստոնիայի տաղավարի դիմաց՝ եկեղեցու դուռ Վիա Գարիբալդիի մոտ"
+ },
+ "likes": {
+  "flatter": -1,
+  "needle": 0,
+  "dazzle": 1,
+  "level": 1
+ },
+ "favours": {
+  "zadik": 0,
+  "aram": 1
+ },
+ "crowd": [
+  "tourist",
+  "tourist",
+  "tourist",
+  "influencer",
+  "influencer",
+  "critic",
+  "critic",
+  "student",
+  "student",
+  "student",
+  "collector",
+  "curator"
+ ],
+ "paths": [
+  {
+   "id": "paint",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Hello, come in, mind the buckets. We’re mid-stroke.",
+      "it": "Ciao, entrate, attenti ai secchi. Siamo a metà pennellata.",
+      "hy": "Բարև, ներս եկեք, դույլերին զգույշ։ Վրձնահարվածի կեսին ենք։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Still?",
+      "it": "Ancora?",
+      "hy": "Դե՞ռ։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Always. That’s the whole idea.",
+      "it": "Sempre. È tutta lì l’idea.",
+      "hy": "Միշտ։ Ամբողջ միտքը դա է։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "Watching paint dry",
+      "it": "Guardare la vernice asciugare",
+      "hy": "Ներկի չորանալը դիտելը"
+     },
+     "them": {
+      "en": "People say you watch paint dry here. As if that’s bad.",
+      "it": "Dicono che qui si guarda la vernice asciugare. Come fosse un male.",
+      "hy": "Ասում են՝ այստեղ դիտում ես, թե ինչպես է ներկը չորանում։ Ասես վատ բան լինի։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best show in Venice. And it changes every day.",
+         "it": "Lo spettacolo migliore di Venezia. E cambia ogni giorno.",
+         "hy": "Վենետիկի լավագույն ներկայացումն է։ Ու ամեն օր փոխվում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It does. Come Thursday, there’s a new blue.",
+         "it": "È vero. Venite giovedì, c’è un blu nuovo.",
+         "hy": "Իրոք։ Եկեք հինգշաբթի, նոր կապույտ կլինի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We’ll book the blue.",
+         "it": "Prenotiamo il blu.",
+         "hy": "Կապույտը կամրագրենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "A masterpiece in the making!",
+         "it": "Un capolavoro in divenire!",
+         "hy": "Գլուխգործոց՝ ստեղծման ընթացքում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not a masterpiece. Never a masterpiece. Just… making.",
+         "it": "Non un capolavoro. Mai un capolavoro. Solo… fare.",
+         "hy": "Ոչ գլուխգործոց։ Երբեք գլուխգործոց։ Պարզապես… ստեղծում։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We watch plaster set all day. Drying paint is the glamorous version.",
+         "it": "Noi guardiamo il gesso fare presa. La vernice è la versione glamour.",
+         "hy": "Մենք ամբողջ օրը գիպսի պնդանալն ենք դիտում։ Ներկը դրա շքեղ տարբերակն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Plaster! A sister medium. Does it sulk in the damp too?",
+         "it": "Il gesso! Un medium fratello. Anche lui si offende con l’umido?",
+         "hy": "Գիպս։ Քույր նյութ է։ Նա՞ էլ է խոնավությունից նեղանում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "All of November.",
+         "it": "Tutto novembre.",
+         "hy": "Ամբողջ նոյեմբեր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Watching paint dry. Finally, a show my uncle gets.",
+         "it": "Guardare la vernice asciugare. Finalmente una mostra che capisce mio zio.",
+         "hy": "Ներկի չորանալը դիտել։ Վերջապես մի ցուցահանդես, որ քեռիս էլ կհասկանա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then bring him. Uncles stay four hours. They always do.",
+         "it": "Allora portatelo. Gli zii restano quattro ore. Sempre.",
+         "hy": "Ուրեմն բերեք։ Քեռիները չորս ժամ են մնում։ Միշտ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Pollock poured paint on the floor for one film crew. You let in the city.",
+         "it": "Pollock colava sul pavimento per una troupe. Voi fate entrare la città.",
+         "hy": "Փոլոքը հատակին ներկ էր լցնում մի նկարահանող խմբի համար։ Դուք ամբողջ քաղաքն եք ներս թողնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Every day. No director. Just the buckets.",
+         "it": "Ogni giorno. Nessun regista. Solo i secchi.",
+         "hy": "Ամեն օր։ Առանց ռեժիսորի։ Միայն դույլերը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And Venice as the crew.",
+         "it": "E Venezia come troupe.",
+         "hy": "Ու Վենետիկը՝ որպես նկարահանող խումբ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Duration as medium, after Bergson’s durée—",
+         "it": "La durata come medium, dalla durée di Bergson…",
+         "hy": "Տևողությունը որպես միջոց՝ Բերգսոնի durée-ից…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Lovely. Hold this brush? No, the other end.",
+         "it": "Bellissimo. Mi tenete il pennello? No, dall’altra parte.",
+         "hy": "Հիանալի է։ Կպահե՞ք վրձինը։ Ոչ, մյուս ծայրից։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I came back twice to see what changed. It changed.",
+         "it": "Guardate. Sono tornato due volte per vedere cosa cambiava. Cambiava.",
+         "hy": "Նայեք։ Երկու անգամ վերադարձա՝ տեսնելու, թե ինչ է փոխվել։ Փոխվել էր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That’s the best review we’ve had. Come a third time.",
+         "it": "È la recensione migliore che abbiamo avuto. Venite una terza volta.",
+         "hy": "Դա մեր ստացած լավագույն գրախոսությունն է։ Եկեք երրորդ անգամ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We’ll walk here.",
+         "it": "Veniamo a piedi.",
+         "hy": "Ոտքով կգանք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I couldn’t tell what was new.",
+         "it": "Sinceramente, non ho capito cosa fosse nuovo.",
+         "hy": "Անկեղծ ասած՝ չհասկացա, թե ինչն է նոր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Some days, neither can we. That’s maintenance.",
+         "it": "Certi giorni neanche noi. Si chiama manutenzione.",
+         "hy": "Որոշ օրեր մենք էլ չենք հասկանում։ Դա խնամք է։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The blank canvas",
+      "it": "La tela bianca",
+      "hy": "Սպիտակ կտավը"
+     },
+     "them": {
+      "en": "We opened with a blank canvas. Twenty-two of them, actually.",
+      "it": "Abbiamo aperto con una tela bianca. Anzi, ventidue.",
+      "hy": "Բացվեցինք սպիտակ կտավով։ Ավելի ճիշտ՝ քսաներկուսով։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Bravest opening in Venice. Everyone else hung something.",
+         "it": "L’apertura più coraggiosa di Venezia. Tutti gli altri avevano appeso qualcosa.",
+         "hy": "Վենետիկի ամենահամարձակ բացումը։ Մյուսները բոլորը ինչ-որ բան էին կախել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We hung nothing. Then something. Slowly.",
+         "it": "Noi niente. Poi qualcosa. Piano.",
+         "hy": "Մենք ոչինչ չկախեցինք։ Հետո ինչ-որ բան։ Դանդաղ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Slowly is brave.",
+         "it": "Piano è coraggioso.",
+         "hy": "Դանդաղը համարձակ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Twenty-two canvases! Pure genius!",
+         "it": "Ventidue tele! Puro genio!",
+         "hy": "Քսաներկու կտա՜վ։ Մաքուր հանճարեղություն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not genius. Please. ‘Genius’ is how painters get forgotten.",
+         "it": "Non genio. Per favore. È col ‘genio’ che i pittori vengono dimenticati.",
+         "hy": "Ոչ հանճար, խնդրում եմ։ «Հանճարով» են նկարիչներին մոռանում։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Opening with blank canvases. Our press office would faint.",
+         "it": "Aprire con le tele bianche. Il nostro ufficio stampa sverrebbe.",
+         "hy": "Բացվել սպիտակ կտավներով։ Մեր մամուլի ծառայությունը ուշագնաց կլիներ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ours fanned itself with the curatorial essay.",
+         "it": "Il nostro si è fatto aria col saggio curatoriale.",
+         "hy": "Մերը համադրողական էսսեով էր հովհարվում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Finally, a use for one.",
+         "it": "Finalmente un uso.",
+         "hy": "Վերջապես մի կիրառություն գտավ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Blank canvas. So the critics reviewed the floor?",
+         "it": "Tela bianca. Quindi i critici hanno recensito il pavimento?",
+         "hy": "Սպիտակ կտավ։ Ուրեմն քննադատները հատակի՞ մասին գրեցին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The floor deserved it. Twenty-five thousand tiles.",
+         "it": "Il pavimento se lo meritava. Venticinquemila piastrelle.",
+         "hy": "Հատակն արժանի էր։ Քսանհինգ հազար սալիկ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Rauschenberg erased a drawing to make a work. You’re going the other way.",
+         "it": "Rauschenberg cancellò un disegno per fare un’opera. Voi andate al contrario.",
+         "hy": "Ռաուշենբերգը նկար ջնջեց՝ գործ ստեղծելու համար։ Դուք հակառակ ուղղությամբ եք գնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes. Un-erasing. Stroke by stroke.",
+         "it": "Sì. Scancellare. Pennellata dopo pennellata.",
+         "hy": "Այո։ Չջնջել։ Վրձնահարված առ վրձնահարված։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The slow direction.",
+         "it": "La direzione lenta.",
+         "hy": "Դանդաղ ուղղությունը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Malevich’s white on white—",
+         "it": "Il bianco su bianco di Malevič…",
+         "hy": "Մալևիչի սպիտակը սպիտակի վրա…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Was finished. Ours isn’t. A very different white.",
+         "it": "Era finito. Il nostro no. Un bianco molto diverso.",
+         "hy": "Ավարտված էր։ Մերը՝ ոչ։ Բոլորովին այլ սպիտակ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly, starting from nothing in public scares me.",
+         "it": "Sinceramente, partire dal niente in pubblico mi fa paura.",
+         "hy": "Անկեղծ ասած՝ հանրության առաջ զրոյից սկսելը ինձ վախեցնում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Us too. Every Wednesday. Then we pick up a brush.",
+         "it": "Anche a noi. Ogni mercoledì. Poi prendiamo un pennello.",
+         "hy": "Մեզ էլ։ Ամեն չորեքշաբթի։ Հետո վրձինն ենք վերցնում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We pick up a bucket.",
+         "it": "Noi un secchio.",
+         "hy": "Մենք՝ դույլը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Blank is easy. Anyone can do blank.",
+         "it": "Il bianco è facile. Il bianco lo sanno fare tutti.",
+         "hy": "Դատարկը հեշտ է։ Դատարկ ամեն մեկը կարող է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Anyone can. Few dare to stand in front of it.",
+         "it": "Tutti possono. Pochi osano starci davanti.",
+         "hy": "Ամեն մեկը կարող է։ Քչերն են համարձակվում կանգնել դիմացը։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Office hours",
+      "it": "Orario d’ufficio",
+      "hy": "Աշխատանքային ժամեր"
+     },
+     "them": {
+      "en": "We paint Wednesday to Sunday. Monday and Tuesday the painting rests.",
+      "it": "Dipingiamo da mercoledì a domenica. Lunedì e martedì il quadro riposa.",
+      "hy": "Նկարում ենք չորեքշաբթիից կիրակի։ Երկուշաբթի ու երեքշաբթի նկարը հանգստանում է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best schedule at the Biennale. Even the painting gets a weekend.",
+         "it": "L’orario migliore della Biennale. Anche il quadro ha il weekend.",
+         "hy": "Բիենալեի լավագույն գրաֆիկը։ Նկարն էլ հանգստյան օրեր ունի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Care includes the canvas. And the brushes.",
+         "it": "La cura comprende la tela. E i pennelli.",
+         "hy": "Խնամքը կտավին էլ է վերաբերում։ Ու վրձիններին։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And the buckets.",
+         "it": "E i secchi.",
+         "hy": "Ու դույլերին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lucky painting. I want its contract.",
+         "it": "Quadro fortunato. Voglio il suo contratto.",
+         "hy": "Բախտավոր նկար է։ Նրա պայմանագիրն եմ ուզում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It isn’t luck. It’s care. Read the essay.",
+         "it": "Non è fortuna. È cura. Leggete il saggio.",
+         "hy": "Բախտ չէ։ Խնամք է։ Էսսեն կարդացեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "So on Mondays, visitors watch paint not dry.",
+         "it": "Quindi il lunedì si guarda la vernice non asciugare.",
+         "hy": "Ուրեմն երկուշաբթի այցելուները դիտում են, թե ինչպես ներկը չի չորանում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Monday is for the tiles. They don’t need us.",
+         "it": "Il lunedì è per le piastrelle. Non hanno bisogno di noi.",
+         "hy": "Երկուշաբթին սալիկներինն է։ Մեր կարիքը չունեն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Lucky tiles.",
+         "it": "Piastrelle fortunate.",
+         "hy": "Բախտավոր սալիկներ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Office hours? Like a bank.",
+         "it": "Orario d’ufficio? Come una banca.",
+         "hy": "Աշխատանքային ժամե՞ր։ Բանկի պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Banks close. We just… pause, mid-stroke.",
+         "it": "Le banche chiudono. Noi solo… ci fermiamo, a metà pennellata.",
+         "hy": "Բանկերը փակվում են։ Մենք պարզապես… կանգ ենք առնում վրձնահարվածի կեսին։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venetian workshops ran on the guild calendar. You’ve brought it back.",
+         "it": "Le botteghe veneziane seguivano il calendario delle arti. L’avete riportato.",
+         "hy": "Վենետիկյան արհեստանոցներն ապրում էին համքարությունների օրացույցով։ Դուք այն վերադարձրիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Repetition is the medium. The week is our frame.",
+         "it": "La ripetizione è il medium. La settimana è la nostra cornice.",
+         "hy": "Կրկնությունն է միջոցը։ Շաբաթը մեր շրջանակն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours is a mould.",
+         "it": "La nostra è uno stampo.",
+         "hy": "Մերը կաղապարն է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Time-based practice, after Kaprow’s happenings—",
+         "it": "Pratica basata sul tempo, dopo gli happening di Kaprow…",
+         "hy": "Ժամանակային պրակտիկա՝ Կապրոուի հեփենինգներից հետո…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Kaprow, yes— sorry, mid-stroke. Tell us on Wednesday.",
+         "it": "Kaprow, sì… scusate, a metà pennellata. Ditecelo mercoledì.",
+         "hy": "Կապրոու, այո… ներեցեք, վրձնահարվածի կեսին եմ։ Չորեքշաբթի կասեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Rest days are part of the work. Plaster taught us that.",
+         "it": "Guardate. I giorni di riposo fanno parte dell’opera. Ce l’ha insegnato il gesso.",
+         "hy": "Նայեք։ Հանգստի օրերը գործի մաս են։ Դա մեզ գիպսը սովորեցրեց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Plaster and paint agree. How rare.",
+         "it": "Gesso e pittura d’accordo. Che rarità.",
+         "hy": "Գիպսն ու ներկը համաձայն են։ Ինչ հազվադեպ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Don’t tell the critics.",
+         "it": "Non ditelo ai critici.",
+         "hy": "Քննադատներին չասեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Personally, I’d paint every day.",
+         "it": "Io, personalmente, dipingerei ogni giorno.",
+         "hy": "Ես անձամբ ամեն օր կնկարեի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you’d finish. We’re trying not to.",
+         "it": "Allora finireste. Noi cerchiamo di non farlo.",
+         "hy": "Ուրեմն կավարտեիք։ Մենք փորձում ենք չավարտել։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come on a Wednesday. There’s a ladder with your name on it.",
+     "it": "Venite di mercoledì. C’è una scala col vostro nome.",
+     "hy": "Եկեք չորեքշաբթի։ Ձեր անունով սանդուղք կա։"
+    },
+    "room": {
+     "en": "The crowd’s yours today. The painting will still be here. Changing.",
+     "it": "Oggi la folla è vostra. Il quadro sarà ancora qui. Cambiato.",
+     "hy": "Այսօր ամբոխը ձերն է։ Նկարը դեռ այստեղ կլինի։ Փոխվելով։"
+    },
+    "friends": {
+     "en": "You lost. But you came back to look. That’s the whole thing.",
+     "it": "Avete perso. Ma siete tornati a guardare. È tutto lì.",
+     "hy": "Պարտվեցիք։ Բայց վերադարձաք նայելու։ Ամբողջ իմաստը դա է։"
+    },
+    "cold": {
+     "en": "Mind the buckets on your way out. Mid-stroke, sorry.",
+     "it": "Attenti ai secchi, uscendo. A metà pennellata, scusate.",
+     "hy": "Դուրս գալիս դույլերին զգույշ։ Վրձնահարվածի կեսին եմ, ներեցեք։"
+    },
+    "lost": {
+     "en": "The paint won. It always outlasts the talking.",
+     "it": "Ha vinto la pittura. Dura sempre più delle chiacchiere.",
+     "hy": "Ներկը հաղթեց։ Նա միշտ խոսակցությունից երկար է ապրում։"
+    },
+    "draw": {
+     "en": "A draw. Like the painting: still becoming.",
+     "it": "Pari. Come il quadro: ancora in divenire.",
+     "hy": "Ոչ-ոքի։ Նկարի պես՝ դեռ կայանում է։"
+    }
+   }
+  },
+  {
+   "id": "tiles",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Careful where you step. Every tile was painted by hand.",
+      "it": "Attenti a dove mettete i piedi. Ogni piastrella è dipinta a mano.",
+      "hy": "Զգույշ քայլեք։ Ամեն սալիկ ձեռքով է նկարված։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "All of them?",
+      "it": "Tutte?",
+      "hy": "Բոլո՞րը։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Twenty-five thousand. Here, shoes are a form of criticism.",
+      "it": "Venticinquemila. Qui le scarpe sono una forma di critica.",
+      "hy": "Քսանհինգ հազար։ Այստեղ կոշիկները քննադատության ձև են։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The tiles",
+      "it": "Le piastrelle",
+      "hy": "Սալիկները"
+     },
+     "them": {
+      "en": "Over twenty-five thousand tiles. Glazed, painted, laid one by one.",
+      "it": "Più di venticinquemila piastrelle. Smaltate, dipinte, posate una per una.",
+      "hy": "Քսանհինգ հազարից ավելի սալիկ։ Ջնարակած, նկարած, մեկ առ մեկ դրված։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best floor in Venice. San Marco’s is just older.",
+         "it": "Il pavimento più bello di Venezia. Quello di San Marco è solo più vecchio.",
+         "hy": "Վենետիկի լավագույն հատակն է։ Սան Մարկոյինը պարզապես ավելի հին է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Older, and finished. Ours is still being walked in.",
+         "it": "Più vecchio, e finito. Il nostro si sta ancora rodando.",
+         "hy": "Ավելի հին է ու ավարտված։ Մերը դեռ քայլերով է կայանում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Gently.",
+         "it": "Con delicatezza.",
+         "hy": "Զգուշորեն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Each one a little masterpiece!",
+         "it": "Ognuna un piccolo capolavoro!",
+         "hy": "Ամեն մեկը՝ փոքրիկ գլուխգործոց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Each one a tile. That’s the point. Nothing little about a tile.",
+         "it": "Ognuna una piastrella. È questo il punto. Una piastrella non è poco.",
+         "hy": "Ամեն մեկը՝ սալիկ։ Իմաստը դա է։ Սալիկը փոքր բան չէ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Did you count them, or does it just feel like twenty-five thousand?",
+         "it": "Le avete contate, o sembrano solo venticinquemila?",
+         "hy": "Հաշվե՞լ եք, թե՞ պարզապես քսանհինգ հազար է թվում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The brushes counted. Ask the brushes.",
+         "it": "Le hanno contate i pennelli. Chiedete a loro.",
+         "hy": "Վրձիններն են հաշվել։ Նրանց հարցրեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our buckets count blocks.",
+         "it": "I nostri secchi contano i blocchi.",
+         "hy": "Մեր դույլերն էլ բլոկներն են հաշվում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Any spare tiles for the gift shop?",
+         "it": "Avanzano piastrelle per il bookshop?",
+         "hy": "Ավելորդ սալիկներ կա՞ն խանութի համար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No gift shop. The floor is the gift. Please don’t pry.",
+         "it": "Niente bookshop. Il regalo è il pavimento. Non staccatele.",
+         "hy": "Խանութ չկա։ Նվերը հատակն է։ Խնդրում ենք, մի պոկեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "San Marco’s floor tells stories underfoot. So does yours.",
+         "it": "Il pavimento di San Marco racconta storie sotto i piedi. Anche il vostro.",
+         "hy": "Սան Մարկոյի հատակը ոտքերի տակ պատմություններ է պատմում։ Ձերն էլ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Vessels, creation myths, women artists. Walk softly, you’re reading.",
+         "it": "Vasi, miti della creazione, artiste. Camminate piano, state leggendo.",
+         "hy": "Անոթներ, արարման առասպելներ, կին արվեստագետներ։ Կամաց քայլեք, կարդում եք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Reading with our feet.",
+         "it": "Leggiamo coi piedi.",
+         "hy": "Ոտքերով ենք կարդում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The tile as module, the grid as a modernist—",
+         "it": "La piastrella come modulo, la griglia come modernista…",
+         "hy": "Սալիկը որպես մոդուլ, ցանցը որպես մոդեռնիստական…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not a grid. A crowd. Every tile is someone.",
+         "it": "Non una griglia. Una folla. Ogni piastrella è qualcuno.",
+         "hy": "Ցանց չէ։ Ամբոխ է։ Ամեն սալիկ մեկն է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Repeating one small thing until it’s a floor. We know that.",
+         "it": "Guardate. Ripetere una piccola cosa finché diventa un pavimento. Lo conosciamo.",
+         "hy": "Նայեք։ Մի փոքր բան կրկնել, մինչև հատակ դառնա։ Մենք դա գիտենք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Your units, our tiles. Same faith in repetition.",
+         "it": "Le vostre unità, le nostre piastrelle. Stessa fede nella ripetizione.",
+         "hy": "Ձեր միավորները, մեր սալիկները։ Նույն հավատը կրկնության հանդեպ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Same buckets.",
+         "it": "Stessi secchi.",
+         "hy": "Նույն դույլերը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I didn’t notice the floor.",
+         "it": "Sinceramente, il pavimento non l’ho notato.",
+         "hy": "Անկեղծ ասած՝ հատակը չնկատեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Most people don’t. That’s the history of floors.",
+         "it": "Quasi nessuno lo nota. È la storia dei pavimenti.",
+         "hy": "Շատերը չեն նկատում։ Դա է հատակների պատմությունը։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The court",
+      "it": "Il campo",
+      "hy": "Խաղադաշտը"
+     },
+     "them": {
+      "en": "This was a gym once. The basketball lines are still under the tiles.",
+      "it": "Qui c’era una palestra. Le linee del basket sono ancora sotto le piastrelle.",
+      "hy": "Սա ժամանակին մարզադահլիճ էր։ Բասկետբոլի գծերը դեռ սալիկների տակ են։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A church, a gym, a studio. Best conversion in Venice.",
+         "it": "Una chiesa, una palestra, uno studio. La riconversione migliore di Venezia.",
+         "hy": "Եկեղեցի, մարզադահլիճ, արվեստանոց։ Վենետիկի լավագույն վերափոխումը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "And still a community centre. The neighbours still come in.",
+         "it": "E ancora un centro civico. I vicini entrano ancora.",
+         "hy": "Ու դեռ համայնքային կենտրոն է։ Հարևանները դեռ ներս են գալիս։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Now they watch paint.",
+         "it": "Ora guardano la pittura.",
+         "hy": "Հիմա ներկ են դիտում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Great hoop!",
+         "it": "Bel canestro!",
+         "hy": "Լավ օղակ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The hoop is retired. Please don’t throw anything.",
+         "it": "Il canestro è in pensione. Non tirate niente, per favore.",
+         "hy": "Օղակը թոշակի է անցել։ Խնդրում ենք, ոչինչ մի նետեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Does anyone still try a free throw?",
+         "it": "Qualcuno tenta ancora un tiro libero?",
+         "hy": "Մեկնումեկը դեռ տուգանային նետում փորձո՞ւմ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Once a week. We pretend not to see.",
+         "it": "Una volta a settimana. Facciamo finta di non vedere.",
+         "hy": "Շաբաթը մեկ։ Ձևացնում ենք, թե չենք տեսնում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Two points for care.",
+         "it": "Due punti per la cura.",
+         "hy": "Երկու միավոր՝ խնամքի համար։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "A gym. So painting here counts as cardio.",
+         "it": "Una palestra. Quindi dipingere qui vale come cardio.",
+         "hy": "Մարզադահլիճ։ Ուրեմն այստեղ նկարելը կարդիո է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Painting is painting. The ladder is the cardio.",
+         "it": "La pittura è pittura. Il cardio è la scala.",
+         "hy": "Նկարելը նկարել է։ Կարդիոն սանդուղքն է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice is always rebuilding inside old shells. Nothing’s thrown away.",
+         "it": "Venezia ricostruisce sempre dentro vecchi gusci. Non si butta niente.",
+         "hy": "Վենետիկը միշտ վերակառուցում է հին պատյանների ներսում։ Ոչինչ չեն նետում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Exactly. A building is maintenance too.",
+         "it": "Esatto. Anche un edificio è manutenzione.",
+         "hy": "Ճիշտ այդպես։ Շենքն էլ խնամք է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours was the Navy’s.",
+         "it": "Il nostro era della Marina.",
+         "hy": "Մերը նավատորմինն էր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The palimpsest of use, layered like a—",
+         "it": "Il palinsesto dell’uso, stratificato come un…",
+         "hy": "Կիրառության պալիմպսեստ՝ շերտավորված ինչպես…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Like tiles. We say it shorter. Mid-stroke, sorry.",
+         "it": "Come piastrelle. Lo diciamo più breve. A metà pennellata, scusate.",
+         "hy": "Սալիկների պես։ Ավելի կարճ ենք ասում։ Վրձնահարվածի կեսին եմ, ներեցեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly, I love that the old lines show through.",
+         "it": "Sinceramente, mi piace che le vecchie linee si vedano ancora.",
+         "hy": "Անկեղծ ասած՝ սիրում եմ, որ հին գծերը երևում են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nothing here gets erased. That’s the rule.",
+         "it": "Qui non si cancella niente. È la regola.",
+         "hy": "Այստեղ ոչինչ չի ջնջվում։ Կանոնն այդպիսին է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Good rule.",
+         "it": "Bella regola.",
+         "hy": "Լավ կանոն է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Shame about the gym.",
+         "it": "Peccato per la palestra.",
+         "hy": "Ափսոս մարզադահլիճը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Why? It’s still a gym. For brushes.",
+         "it": "Perché? È ancora una palestra. Per pennelli.",
+         "hy": "Ինչու՞։ Դեռ մարզադահլիճ է։ Վրձինների համար։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The bench",
+      "it": "La panca",
+      "hy": "Նստարանը"
+     },
+     "them": {
+      "en": "Twenty-six metres of bench. People sit and watch the painting grow.",
+      "it": "Ventisei metri di panca. La gente si siede e guarda il quadro crescere.",
+      "hy": "Քսանվեց մետր նստարան։ Մարդիկ նստում ու դիտում են, թե ինչպես է նկարը աճում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The longest bench in Venice, and it’s full.",
+         "it": "La panca più lunga di Venezia, ed è piena.",
+         "hy": "Վենետիկի ամենաերկար նստարանն է, ու լիքն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Fuller than some pavilions. We won’t say which.",
+         "it": "Più piena di certi padiglioni. Non diciamo quali.",
+         "hy": "Որոշ տաղավարներից ավելի լիքը։ Չենք ասի՝ որոնցից։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We won’t ask.",
+         "it": "Non chiediamo.",
+         "hy": "Չենք հարցնի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Beautiful seat. Very comfy!",
+         "it": "Bella seduta. Comodissima!",
+         "hy": "Գեղեցիկ նստատեղ է։ Շատ հարմար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Comfy isn’t the word. Attentive is the word.",
+         "it": "Comoda non è la parola. La parola è attenta.",
+         "hy": "«Հարմարը» ճիշտ բառը չէ։ Ճիշտ բառը «ուշադիրն» է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Twenty-six metres. Longer than our queue.",
+         "it": "Ventisei metri. Più lunga della nostra fila.",
+         "hy": "Քսանվեց մետր։ Մեր հերթից երկար է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everyone’s queue is shorter than our bench.",
+         "it": "Tutte le file sono più corte della nostra panca.",
+         "hy": "Բոլորի հերթն էլ մեր նստարանից կարճ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours is a walk.",
+         "it": "La nostra è una camminata.",
+         "hy": "Մերը զբոսանք է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Do people sleep on it?",
+         "it": "Ci dorme qualcuno?",
+         "hy": "Մարդիկ վրան քնո՞ւմ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They rest. Resting is watching slowly.",
+         "it": "Riposano. Riposare è guardare piano.",
+         "hy": "Հանգստանում են։ Հանգստանալը դանդաղ դիտելն է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "In Venice, the bench by the door is the oldest theatre.",
+         "it": "A Venezia la panca davanti alla porta è il teatro più antico.",
+         "hy": "Վենետիկում դռան մոտի նստարանը ամենահին թատրոնն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then we brought the street inside. With a painter in it.",
+         "it": "Allora abbiamo portato la calle dentro. Con una pittrice.",
+         "hy": "Ուրեմն մենք փողոցը ներս բերեցինք։ Նկարչուհու հետ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "With better light.",
+         "it": "Con una luce migliore.",
+         "hy": "Ավելի լավ լույսով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The spectator as co-producer, relational aesthetics—",
+         "it": "Lo spettatore come coproduttore, l’estetica relazionale…",
+         "hy": "Հանդիսատեսը որպես համահեղինակ, հարաբերական գեղագիտություն…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes, yes. Could you shift left? Someone’s coming.",
+         "it": "Sì, sì. Vi spostate a sinistra? Arriva qualcuno.",
+         "hy": "Այո, այո։ Մի քիչ ձախ կտեղափոխվե՞ք։ Մեկը գալիս է։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. People sit beside strangers here, quietly. That’s rare.",
+         "it": "Guardate. Qui la gente si siede accanto a sconosciuti, in silenzio. È raro.",
+         "hy": "Նայեք։ Այստեղ մարդիկ անծանոթների կողքին են նստում, լուռ։ Դա հազվադեպ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Care is contagious. So is sitting.",
+         "it": "La cura è contagiosa. Anche lo stare seduti.",
+         "hy": "Խնամքը վարակիչ է։ Նստելն էլ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We’ll bring the students.",
+         "it": "Porteremo gli studenti.",
+         "hy": "Ուսանողներին կբերենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I don’t sit down in galleries.",
+         "it": "Io nelle gallerie non mi siedo.",
+         "hy": "Ես պատկերասրահներում չեմ նստում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you miss the slow part. That’s most of it.",
+         "it": "Allora vi perdete la parte lenta. Cioè quasi tutto.",
+         "hy": "Ուրեմն դանդաղ մասը բաց եք թողնում։ Այսինքն՝ գրեթե ամեն ինչ։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Take a tile with your eyes. Come back and find it.",
+     "it": "Prendete una piastrella con gli occhi. Tornate a cercarla.",
+     "hy": "Մի սալիկ աչքերով վերցրեք։ Վերադարձեք ու գտեք այն։"
+    },
+    "room": {
+     "en": "The crowd is yours. The bench will keep their seats.",
+     "it": "La folla è vostra. La panca terrà loro il posto.",
+     "hy": "Ամբոխը ձերն է։ Նստարանը նրանց տեղերը կպահի։"
+    },
+    "friends": {
+     "en": "You lost. But you walked softly. The tiles noticed.",
+     "it": "Avete perso. Ma avete camminato piano. Le piastrelle se ne sono accorte.",
+     "hy": "Պարտվեցիք։ Բայց կամաց քայլեցիք։ Սալիկները նկատեցին։"
+    },
+    "cold": {
+     "en": "Please don’t scuff the floor on your way out.",
+     "it": "Per favore, non graffiate il pavimento uscendo.",
+     "hy": "Խնդրում ենք, դուրս գալիս հատակը մի քերծեք։"
+    },
+    "lost": {
+     "en": "Twenty-five thousand tiles against one talk. The tiles win.",
+     "it": "Venticinquemila piastrelle contro una chiacchierata. Vincono le piastrelle.",
+     "hy": "Քսանհինգ հազար սալիկ՝ մեկ զրույցի դեմ։ Սալիկները հաղթեցին։"
+    },
+    "draw": {
+     "en": "A draw. Like a court line: still under everything.",
+     "it": "Pari. Come una linea del campo: ancora sotto tutto.",
+     "hy": "Ոչ-ոքի։ Խաղադաշտի գծի պես՝ դեռ ամեն ինչի տակ։"
+    }
+   }
+  },
+  {
+   "id": "sky",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Look up. The sky is painted. Ours leaks.",
+      "it": "Guardate su. Il cielo è dipinto. Il nostro gocciola.",
+      "hy": "Վեր նայեք։ Երկինքը նկարված է։ Մերը կաթում է։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Venice’s leaks too. Every November.",
+      "it": "Anche quello di Venezia. Ogni novembre.",
+      "hy": "Վենետիկինն էլ է կաթում։ Ամեն նոյեմբեր։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Ours leaks on purpose. Slowly.",
+      "it": "Il nostro apposta. Piano.",
+      "hy": "Մերը դիտմամբ է կաթում։ Դանդաղ։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The leaking sky",
+      "it": "Il cielo che gocciola",
+      "hy": "Կաթող երկինքը"
+     },
+     "them": {
+      "en": "The House of Leaking Sky. The colour comes down, a little each day.",
+      "it": "La Casa del Cielo che Gocciola. Il colore scende, un po’ ogni giorno.",
+      "hy": "Կաթող երկնքի տունը։ Գույնն իջնում է՝ ամեն օր մի քիչ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only leak in Venice anybody wants.",
+         "it": "L’unica infiltrazione di Venezia che tutti vogliono.",
+         "hy": "Վենետիկի միակ կաթոցը, որ բոլորն ուզում են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We’ll put that on the door.",
+         "it": "Lo scriviamo sulla porta.",
+         "hy": "Դա դռան վրա կգրենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Under the flood siren.",
+         "it": "Sotto la sirena dell’acqua alta.",
+         "hy": "Ջրհեղեղի ազդանշանի տակ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What a gorgeous title!",
+         "it": "Che titolo stupendo!",
+         "hy": "Ինչ հիասքանչ վերնագիր է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It isn’t decoration. It’s a description. Look up.",
+         "it": "Non è decorazione. È una descrizione. Guardate su.",
+         "hy": "Զարդ չէ։ Նկարագրություն է։ Վեր նայեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A leaking sky, in Venice. Did you clear it with the tide office?",
+         "it": "Un cielo che gocciola, a Venezia. Avete avvisato il centro maree?",
+         "hy": "Կաթող երկինք՝ Վենետիկում։ Մակընթացության գրասենյակի հետ համաձայնեցրե՞լ եք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They said November is fully booked.",
+         "it": "Hanno detto che novembre è al completo.",
+         "hy": "Ասացին՝ նոյեմբերն ամբողջությամբ զբաղված է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "So is our studio.",
+         "it": "Anche il nostro studio.",
+         "hy": "Մեր արվեստանոցն էլ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Is the drip in the budget?",
+         "it": "La goccia è a bilancio?",
+         "hy": "Կաթոցը բյուջեո՞ւմ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everything drips. Budgets most of all.",
+         "it": "Tutto gocciola. I bilanci più di tutto.",
+         "hy": "Ամեն ինչ կաթում է։ Բյուջեներն՝ ամենից շատ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Tiepolo opened Venetian ceilings into skies. You let yours drip.",
+         "it": "Tiepolo apriva i soffitti veneziani in cieli. Voi fate gocciolare il vostro.",
+         "hy": "Տիեպոլոն վենետիկյան առաստաղները երկինք էր դարձնում։ Դուք ձերը կաթեցնում եք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes. A sky that comes down to meet us.",
+         "it": "Sì. Un cielo che scende a incontrarci.",
+         "hy": "Այո։ Երկինք, որ իջնում է մեզ ընդառաջ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Halfway.",
+         "it": "A metà strada.",
+         "hy": "Կես ճանապարհին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The sublime, in Burke’s sense, is a ceiling that—",
+         "it": "Il sublime, nel senso di Burke, è un soffitto che…",
+         "hy": "Վեհը, Բըրքի իմաստով, առաստաղ է, որը…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That leaks. Burke never stood under one. Mind the drip.",
+         "it": "Che gocciola. Burke non c’è mai stato sotto. Attenti alla goccia.",
+         "hy": "Որը կաթում է։ Բըրքը դրա տակ չի կանգնել։ Կաթոցին զգույշ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? I looked up and forgot to film.",
+         "it": "Sinceramente? Ho guardato su e ho dimenticato di filmare.",
+         "hy": "Անկեղծ ասա՞ծ։ Վեր նայեցի ու մոռացա նկարել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That’s the leak working. It gets everyone.",
+         "it": "È l’infiltrazione che lavora. Prende tutti.",
+         "hy": "Կաթոցն է աշխատում։ Բոլորին է բռնում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It got me twice.",
+         "it": "Me due volte.",
+         "hy": "Ինձ երկու անգամ բռնեց։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Looks like water damage to me.",
+         "it": "A me sembra un danno da umidità.",
+         "hy": "Ինձ թվում է՝ ջրից վնասված է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Water damage is just a very slow painter.",
+         "it": "Il danno da umidità è solo un pittore molto lento.",
+         "hy": "Ջրի վնասը պարզապես շատ դանդաղ նկարիչ է։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The painter without works",
+      "it": "La pittrice senza opere",
+      "hy": "Առանց գործերի նկարչուհին"
+     },
+     "them": {
+      "en": "It’s for the painter without works. All the women history forgot to keep.",
+      "it": "È per la pittrice senza opere. Tutte le donne che la storia ha dimenticato.",
+      "hy": "Սա առանց գործերի նկարչուհու համար է։ Բոլոր այն կանանց, որոնց պատմությունը մոռացավ պահել։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The most generous wall in Venice. It holds other people too.",
+         "it": "Il muro più generoso di Venezia. Ospita anche altre persone.",
+         "hy": "Վենետիկի ամենաառատաձեռն պատն է։ Ուրիշներին էլ է տեղ տալիս։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That’s it. A painting with guests.",
+         "it": "Proprio così. Un quadro con ospiti.",
+         "hy": "Հենց այդպես։ Հյուրերով նկար։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Room for more.",
+         "it": "C’è posto per altri.",
+         "hy": "Դեռ տեղ կա։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "You’re a hero for remembering them!",
+         "it": "Siete degli eroi a ricordarle!",
+         "hy": "Դուք հերոս եք, որ հիշում եք նրանց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No heroes. Just maintenance. Someone has to keep remembering.",
+         "it": "Niente eroi. Solo manutenzione. Qualcuno deve continuare a ricordare.",
+         "hy": "Հերոսներ չկան։ Միայն խնամք։ Ինչ-որ մեկը պիտի շարունակի հիշել։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Art history: great with frames, bad with names.",
+         "it": "La storia dell’arte: brava con le cornici, pessima coi nomi.",
+         "hy": "Արվեստի պատմություն․ շրջանակներում ուժեղ է, անուններում՝ թույլ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "So some of the names went on the floor.",
+         "it": "Così alcuni nomi sono finiti sul pavimento.",
+         "hy": "Դրա համար որոշ անուններ հատակին հայտնվեցին։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Harder to lose underfoot.",
+         "it": "Sotto i piedi è più difficile perderli.",
+         "hy": "Ոտքերի տակ ավելի դժվար է կորցնել։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So the wall text is longer than the painting?",
+         "it": "Quindi il testo in sala è più lungo del quadro?",
+         "hy": "Ուրեմն պատի տեքստը նկարից երկա՞ր է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not yet. Give us till November.",
+         "it": "Non ancora. Dateci tempo fino a novembre.",
+         "hy": "Դեռ ոչ։ Մինչև նոյեմբեր ժամանակ տվեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice had Marietta Robusti, Tintoretto’s daughter. Almost no works survive with her name.",
+         "it": "Venezia ebbe Marietta Robusti, figlia di Tintoretto. Quasi nessuna opera porta il suo nome.",
+         "hy": "Վենետիկն ուներ Մարիետա Ռոբուստիին՝ Տինտորետոյի դստերը։ Նրա անունով գրեթե ոչ մի գործ չի պահպանվել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A painter without works. Yes. She belongs in this room.",
+         "it": "Una pittrice senza opere. Sì. Appartiene a questa stanza.",
+         "hy": "Առանց գործերի նկարչուհի։ Այո։ Նրա տեղն այս սրահում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Near the light.",
+         "it": "Vicino alla luce.",
+         "hy": "Լույսի մոտ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Nochlin asked why there have been no great women artists—",
+         "it": "Nochlin si chiedeva perché non ci siano state grandi artiste…",
+         "hy": "Նոքլինը հարցնում էր, թե ինչու մեծ կին արվեստագետներ չեն եղել…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We know the essay. We’d rather paint the answer.",
+         "it": "Lo conosciamo, il saggio. Preferiamo dipingere la risposta.",
+         "hy": "Էսսեն գիտենք։ Նախընտրում ենք պատասխանը նկարել։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. You can’t give them back their works. You can give them a floor.",
+         "it": "Guardate. Non si possono restituire le opere. Si può dare un pavimento.",
+         "hy": "Նայեք։ Նրանց գործերը չես վերադարձնի։ Բայց կարող ես հատակ տալ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "And a day. Every day we paint is theirs too.",
+         "it": "E un giorno. Ogni giorno che dipingiamo è anche loro.",
+         "hy": "Ու մի օր։ Ամեն օր, որ նկարում ենք, նրանցն էլ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Good use of days.",
+         "it": "Un buon uso dei giorni.",
+         "hy": "Օրերի լավ օգտագործում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Isn’t it sad, working for people who are gone?",
+         "it": "Non è triste, lavorare per chi non c’è più?",
+         "hy": "Տխուր չէ՞ աշխատել նրանց համար, ովքեր այլևս չկան։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It isn’t sad. It’s care. Care isn’t sad.",
+         "it": "Non è triste. È cura. La cura non è triste.",
+         "hy": "Տխուր չէ։ Խնամք է։ Խնամքը տխուր չէ։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The buckets",
+      "it": "I secchi",
+      "hy": "Դույլերը"
+     },
+     "them": {
+      "en": "Ladders, buckets, platforms: all in use. Nothing here is a prop.",
+      "it": "Scale, secchi, pedane: tutto in uso. Qui niente è scenografia.",
+      "hy": "Սանդուղքներ, դույլեր, հարթակներ․ ամեն ինչ գործածվում է։ Այստեղ ոչինչ դեկոր չէ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best-kept tools in Venice. Ours are in a crate.",
+         "it": "Gli attrezzi più curati di Venezia. I nostri sono in una cassa.",
+         "hy": "Վենետիկի ամենախնամված գործիքները։ Մերը արկղի մեջ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody ever washes the buckets. Don’t tell anyone.",
+         "it": "Nessuno lava mai i secchi. Non ditelo a nessuno.",
+         "hy": "Դույլերը ոչ ոք չի լվանում։ Ոչ մեկին չասեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours neither. Plaster wins.",
+         "it": "Neanche i nostri. Vince il gesso.",
+         "hy": "Մերն էլ։ Գիպսն է հաղթում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Such sculptural ladders!",
+         "it": "Che scale scultoree!",
+         "hy": "Ինչ քանդակային սանդուղքներ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They’re ladders. Please don’t make them art. They have work to do.",
+         "it": "Sono scale. Non fatele diventare arte. Hanno da lavorare.",
+         "hy": "Սանդուղքներ են։ Խնդրում ենք, արվեստ մի դարձրեք։ Գործ ունեն անելու։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Is the wobble in the ladder part of the work?",
+         "it": "Il traballare della scala fa parte dell’opera?",
+         "hy": "Սանդուղքի երերալը գործի՞ մասն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It’s maintenance. Pending.",
+         "it": "È manutenzione. In attesa.",
+         "hy": "Խնամք է։ Սպասման մեջ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours has been pending since May.",
+         "it": "La nostra è in attesa da maggio.",
+         "hy": "Մերը մայիսից է սպասման մեջ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Can we borrow a ladder? Ours is in a crate.",
+         "it": "Ci prestate una scala? La nostra è in una cassa.",
+         "hy": "Մի սանդուղք կտա՞ք։ Մերը արկղում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not mid-stroke. Ask again in November.",
+         "it": "Non a metà pennellata. Richiedete a novembre.",
+         "hy": "Վրձնահարվածի կեսին՝ ոչ։ Նոյեմբերին նորից հարցրեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice’s great ceilings were painted from scaffolds for years. You kept the scaffold in.",
+         "it": "I grandi soffitti di Venezia si dipingevano per anni dai ponteggi. Voi il ponteggio l’avete tenuto.",
+         "hy": "Վենետիկի մեծ առաստաղները տարիներով նկարվում էին փայտամածներից։ Դուք փայտամածը պահեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes. The scaffold is the honest part.",
+         "it": "Sì. Il ponteggio è la parte onesta.",
+         "hy": "Այո։ Փայտամածն է ազնիվ մասը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours is a street.",
+         "it": "Il nostro è una strada.",
+         "hy": "Մերը փողոցն է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The tool as an index of labour, in the Marxist—",
+         "it": "L’attrezzo come indice del lavoro, in senso marxista…",
+         "hy": "Գործիքը որպես աշխատանքի ցուցիչ, մարքսիստական…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Hand me the blue bucket, would you? Thanks. Go on—",
+         "it": "Mi passate il secchio blu? Grazie. Dicevate…",
+         "hy": "Կապույտ դույլը կտա՞ք։ Շնորհակալություն։ Շարունակեք…"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Leaving the tools out says someone is coming back.",
+         "it": "Guardate. Lasciare gli attrezzi fuori vuol dire che qualcuno torna.",
+         "hy": "Նայեք։ Գործիքները դրսում թողնելը նշանակում է՝ ինչ-որ մեկը վերադառնալու է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Every Wednesday. That’s the promise.",
+         "it": "Ogni mercoledì. È la promessa.",
+         "hy": "Ամեն չորեքշաբթի։ Դա է խոստումը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We keep ours too.",
+         "it": "Anche noi manteniamo la nostra.",
+         "hy": "Մենք էլ ենք մերը պահում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, it looks a bit messy.",
+         "it": "Sinceramente, sembra un po’ in disordine.",
+         "hy": "Անկեղծ ասած՝ մի քիչ խառնաշփոթ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Messy is how work looks. Tidy is how it ends.",
+         "it": "Il disordine è l’aspetto del lavoro. L’ordine è come finisce.",
+         "hy": "Խառնաշփոթն աշխատանքի տեսքն է։ Կարգուկանոնը՝ ավարտի։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back under the sky. It’ll have leaked a little further.",
+     "it": "Tornate sotto il cielo. Sarà gocciolato un po’ di più.",
+     "hy": "Վերադարձեք երկնքի տակ։ Մի քիչ էլ կկաթած լինի։"
+    },
+    "room": {
+     "en": "The crowd’s yours. The sky is still ours.",
+     "it": "La folla è vostra. Il cielo resta nostro.",
+     "hy": "Ամբոխը ձերն է։ Երկինքը դեռ մերն է։"
+    },
+    "friends": {
+     "en": "You lost. But you looked up. Most people don’t.",
+     "it": "Avete perso. Ma avete guardato in su. Quasi nessuno lo fa.",
+     "hy": "Պարտվեցիք։ Բայց վեր նայեցիք։ Շատերը չեն նայում։"
+    },
+    "cold": {
+     "en": "Mind the drip. And the buckets. And the door.",
+     "it": "Attenti alla goccia. E ai secchi. E alla porta.",
+     "hy": "Կաթոցին զգույշ։ Ու դույլերին։ Ու դռանը։"
+    },
+    "lost": {
+     "en": "The sky came down on our side.",
+     "it": "Il cielo è sceso dalla nostra parte.",
+     "hy": "Երկինքը մեր կողմն իջավ։"
+    },
+    "draw": {
+     "en": "A draw. Half sky, half floor.",
+     "it": "Pari. Metà cielo, metà pavimento.",
+     "hy": "Ոչ-ոքի։ Կեսը երկինք, կեսը հատակ։"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-canada">
+<!-- Canada (Entre chien et loup), talk-shop avatar (inked, hand-drawn; faces left): the greenhouse keeper who
+     apologises for the humidity. Soft wavy hair, round glasses fogged white with one wiped stripe, a deep-green
+     cardigan over a pale shirt, a small lily-pad badge with its crimson rim; one hand up with a plant mister.
+     Moving parts carry the shared av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="ca-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="31" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-canada .ca-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#ca-w)">
+  <!-- cardigan over a pale shirt -->
+  <path class="ca-p" d="M24 240c0-52 14-82 46-92h60c32 10 46 40 46 92z" fill="#1e3b3a"/>
+  <path class="ca-p" d="M76 148l24 34 24-34z" fill="#e8eeea"/>
+  <path class="ca-p" d="M76 150l10 90M124 150l-10 90" fill="none"/>
+  <circle cx="92" cy="200" r="2.6" fill="#e8eeea"/><circle cx="91" cy="222" r="2.6" fill="#e8eeea"/>
+  <!-- lily-pad badge, crimson rim -->
+  <circle class="ca-p" cx="58" cy="188" r="11" fill="#3e7d3a"/>
+  <circle cx="58" cy="188" r="8" fill="none" stroke="#8e2b3a" stroke-width="2.4"/>
+  <path class="ca-p" d="M58 188l9-6" fill="none"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="ca-p" d="M86 124h28v28c-8 4-20 4-28 0z" fill="#e0b48e"/>
+    <!-- face and ear -->
+    <ellipse class="ca-p" cx="96" cy="92" rx="33" ry="40" fill="#f0c9a4"/>
+    <ellipse class="ca-p" cx="127" cy="96" rx="6" ry="9" fill="#e0b48e"/>
+    <!-- soft wavy hair, a little frizzed by the steam -->
+    <path class="ca-p" d="M60 90c-8-34 12-56 38-56 28 0 44 20 38 50-4-6-8-10-12-10 2-8-2-14-8-16-4 6-12 8-20 6-6 6-14 8-20 6-6 6-12 12-16 20z" fill="#8a6a4a"/>
+    <path d="M70 50c4-4 8-4 10 0M96 40c4-3 9-2 10 2M118 48c4-2 8 0 8 4" fill="none" stroke="#1b1a17" stroke-width="2" stroke-linecap="round"/>
+    <!-- round glasses, fogged, one wiped stripe -->
+    <circle cx="80" cy="92" r="11" fill="#fffcf5" fill-opacity=".82" stroke="#1b1a17" stroke-width="2.6"/>
+    <circle cx="105" cy="92" r="11" fill="#fffcf5" fill-opacity=".82" stroke="#1b1a17" stroke-width="2.6"/>
+    <path d="M91 91h3M116 90l11 3" stroke="#1b1a17" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M73 96l12-10M98 97l13-11" stroke="#cfe3ea" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="79" cy="93" r="2.6" fill="#2b2520" fill-opacity=".45"/><circle cx="104" cy="93" r="2.8" fill="#2b2520" fill-opacity=".45"/>
+    <path class="av-brow ca-p" d="M69 76c4-3 9-4 14-2l-1 4c-4-1-8 0-11 1z" fill="#6e5238"/>
+    <path class="av-brow ca-p" d="M95 74c5-2 11-1 15 2l-2 4c-3-2-8-3-12-2z" fill="#6e5238"/>
+    <!-- nose -->
+    <path d="M90 100c-4 6-5 9-3 12 2 2 6 2 8 0" fill="none" stroke="#c0906a" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a polite, apologetic smile (opens when they talk) -->
+    <path class="av-mouth ca-p" d="M78 116c8 3 18 3 25-1-2 9-7 12-13 12s-11-3-12-11z" fill="#7a2f2a"/>
+    <!-- a wisp of steam off the glasses -->
+    <path d="M70 70c-4-6 4-8 0-14M62 74c-4-5 3-7 0-12" fill="none" stroke="#e8eeea" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M56 64c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up with a plant mister -->
+  <g class="av-arm">
+    <path class="ca-p" d="M156 176c10 6 14 20 10 34l-32 8c-8-2-10-10-4-16l18-6c0-8 4-16 8-20z" fill="#1e3b3a"/>
+    <rect class="ca-p" x="104" y="160" width="22" height="36" rx="5" fill="#cfe3ea"/>
+    <path d="M107 176h16v16h-16z" fill="#9fd3e6"/>
+    <path class="ca-p" d="M106 160h18v-8h-6l-2-7h-11l-7 4v5h8z" fill="#3e7d3a"/>
+    <path class="ca-p" d="M120 152l6 10" fill="none"/>
+    <path d="M92 146l-8-4M92 150h-9M92 154l-8 4" stroke="#9fd3e6" stroke-width="2.2" stroke-linecap="round"/>
+    <path class="ca-p" d="M114 196c-4-8 2-14 10-14 8 0 12 6 10 12-2 6-8 8-12 8s-6-2-8-6z" fill="#f0c9a4"/>
+    <path d="M118 186c2 3 2 6 0 9M124 186c2 3 2 6 0 9" stroke="#c0906a" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+  </g>
+</g>
+</svg>

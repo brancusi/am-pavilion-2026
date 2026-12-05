@@ -1,0 +1,1991 @@
+{
+ "id": "belgium",
+ "version": 4,
+ "note": "Talk shop. Them: the Belgian Pavilion's curator as in the duel, a loud, chanting plaster demolisher who insists it's sculpture, not theatre; proud of the dust, the daily recasting, the bleachers and the queue; says 'ssst' at everyone. Us: fellow plaster people (we keep ours, they break theirs). Jokes stay on the plaster, the noise, the bleachers, the dust and the tour; never performers' bodies, the 8 May closure or the Lions withdrawal. Three paths: ssst (title, drums, bleachers), bakery (recasting, dust, queue), aftermath (quiet weeks, words, Brussels).",
+ "them": {
+  "avatar": "belgium",
+  "name": {
+   "en": "Belgium",
+   "it": "Belgio",
+   "hy": "Բելգիա"
+  },
+  "voice": 0,
+  "rate": 1.14
+ },
+ "where": {
+  "en": "Outside the Belgian Pavilion, a little dusty",
+  "it": "Davanti al Padiglione Belgio, un po’ impolverati",
+  "hy": "Բելգիայի տաղավարի դիմաց՝ մի քիչ փոշոտ"
+ },
+ "likes": {
+  "flatter": 0,
+  "needle": 1,
+  "dazzle": -1,
+  "level": 1
+ },
+ "favours": {
+  "zadik": 1,
+  "aram": 0
+ },
+ "crowd": [
+  "tourist",
+  "tourist",
+  "tourist",
+  "influencer",
+  "influencer",
+  "influencer",
+  "critic",
+  "critic",
+  "student",
+  "student",
+  "collector",
+  "curator"
+ ],
+ "paths": [
+  {
+   "id": "ssst",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Plaster people! Ssst! No, come in. Loudly.",
+      "it": "Gente del gesso! Ssst! No, entrate. Rumorosamente.",
+      "hy": "Գիպսի մարդի՜կ։ Սսստ։ Չէ, ներս եկեք։ Աղմուկով։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We brought our own dust.",
+      "it": "La polvere ce la siamo portata.",
+      "hy": "Մեր փոշին մենք ենք բերել։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Amateur dust. Ours is professional.",
+      "it": "Polvere dilettante. La nostra è professionale.",
+      "hy": "Սիրողական փոշի։ Մերը պրոֆեսիոնալ է։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The title",
+      "it": "Il titolo",
+      "hy": "Վերնագիրը"
+     },
+     "them": {
+      "en": "IT NEVER SSST. Best title in the Giardini. Say it with me!",
+      "it": "IT NEVER SSST. Il titolo più bello dei Giardini. Dite con me!",
+      "hy": "IT NEVER SSST։ Ջարդինիի լավագույն վերնագիրը։ Կրկնեք ինձ հետ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best title in Venice. You can hear it from the Arsenale.",
+         "it": "Il titolo più bello di Venezia. Si sente fino all'Arsenale.",
+         "hy": "Վենետիկի լավագույն վերնագիրը։ Մինչև Արսենալե է լսվում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The ARSENALE! Did you hear that? SSST travels!",
+         "it": "L'ARSENALE! Avete sentito? Lo SSST viaggia!",
+         "hy": "ԱՐՍԵՆԱԼԵ՜։ Լսեցի՞ք։ ՍՍՍՏ-ը ճամփորդում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It came in through our water gate.",
+         "it": "È entrato dalla nostra porta d'acqua.",
+         "hy": "Մեր ջրային դարպասից ներս մտավ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Such a gentle title. Very calm.",
+         "it": "Che titolo delicato. Molto calmo.",
+         "hy": "Ի՜նչ նուրբ վերնագիր։ Շատ հանգիստ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Gentle?! It's a shush with a drum kit!",
+         "it": "Delicato?! È uno ssst con la batteria!",
+         "hy": "Նո՞ւրբ։ Դա թմբուկներով սսստ է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A shush that needs a drum kit. Bold.",
+         "it": "Uno ssst che ha bisogno della batteria. Coraggioso.",
+         "hy": "Թմբուկ պահանջող սսստ։ Համարձակ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ssst is loud! That's the whole joke! SSST!",
+         "it": "Ssst è rumoroso! Lo scherzo è tutto lì! SSST!",
+         "hy": "Սսստ-ը աղմկոտ է։ Ամբողջ կատակը դա է։ ՍՍՍՏ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We're whispering. Can you tell?",
+         "it": "Stiamo sussurrando. Si nota?",
+         "hy": "Մենք շշնջում ենք։ Նկատելի՞ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Did a librarian name it?",
+         "it": "L'ha scelto una bibliotecaria?",
+         "hy": "Անունը գրադարանավարուհի՞ն է դրել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A librarian would faint. Next question, LOUDER.",
+         "it": "Una bibliotecaria sverrebbe. Prossima domanda, PIÙ FORTE.",
+         "hy": "Գրադարանավարուհին ուշաթափ կլիներ։ Հաջորդ հարցը՝ ԱՎԵԼԻ ԲԱՐՁՐ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The Futurists wrote noise poems. You cast them in plaster.",
+         "it": "I futuristi scrivevano poesie di rumore. Voi le gettate in gesso.",
+         "hy": "Ֆուտուրիստները աղմուկի պոեմներ էին գրում։ Դուք դրանք գիպսից եք ձուլում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Noise you can hold! And then drop! Yes!",
+         "it": "Rumore da tenere in mano! E poi da far cadere! Sì!",
+         "hy": "Ձեռքում պահվող աղմուկ։ Հետո՝ գցվող։ Այո՜։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Marinetti never swept up after.",
+         "it": "Marinetti dopo non ha mai spazzato.",
+         "hy": "Մարինետին հետո երբեք չէր ավլում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Wittgenstein: whereof one cannot speak, one must be silent.",
+         "it": "Wittgenstein: su ciò di cui non si può parlare, si deve tacere.",
+         "hy": "Վիտգենշտայն. ինչի մասին չի կարելի խոսել, պետք է լռել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Silent? We broke that tablet on Tuesday.",
+         "it": "Tacere? Quella tavoletta l'abbiamo rotta martedì.",
+         "hy": "Լռե՞լ։ Այդ սալիկը երեքշաբթի ենք ջարդել։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I stood at the back and my ears rang. Good.",
+         "it": "Guarda. Stavo in fondo e mi fischiavano le orecchie. Bene.",
+         "hy": "Նայեք։ Հետևում էի կանգնած, ականջներս զնգում էին։ Լավ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Good? GOOD! Ringing is a review!",
+         "it": "Bene? BENE! Il fischio è una recensione!",
+         "hy": "Լա՞վ։ ԼԱ՜Վ։ Զնգոցը գրախոսական է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Five stars. In decibels.",
+         "it": "Cinque stelle. In decibel.",
+         "hy": "Հինգ աստղ։ Դեցիբելներով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I prefer quiet.",
+         "it": "Sinceramente, preferisco il silenzio.",
+         "hy": "Անկեղծ ասած՝ լռությունն եմ նախընտրում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then wait outside. Everyone else is inside. Ssst.",
+         "it": "Allora aspettate fuori. Tutti gli altri sono dentro. Ssst.",
+         "hy": "Ուրեմն դրսում սպասեք։ Մնացածը ներսում են։ Սսստ։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The drums",
+      "it": "La batteria",
+      "hy": "Թմբուկները"
+     },
+     "them": {
+      "en": "Drums on the top tier. Every word gets a beat. Do yours?",
+      "it": "La batteria sul gradone più alto. Ogni parola ha il suo colpo. E le vostre?",
+      "hy": "Թմբուկները վերին աստիճանին են։ Ամեն բառ իր զարկն ունի։ Իսկ ձերը՞։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We cast faster when your drums are on. Truly.",
+         "it": "Quando suonate voi, gettiamo più in fretta. Davvero.",
+         "hy": "Երբ ձեր թմբուկները նվագում են, ավելի արագ ենք ձուլում։ Իրոք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Plaster with rhythm! I want that on a T-shirt!",
+         "it": "Gesso a tempo! Lo voglio su una maglietta!",
+         "hy": "Ռիթմով գիպս։ Ուզում եմ դա շապիկի վրա։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Medium: gypsum, four-four.",
+         "it": "Tecnica: gesso, quattro quarti.",
+         "hy": "Տեխնիկա՝ գիպս, չորս քառորդ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely drums. Very… rhythmic.",
+         "it": "Bella batteria. Molto… ritmica.",
+         "hy": "Գեղեցիկ թմբուկներ։ Շատ… ռիթմիկ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Rhythmic is a metronome. This is a stampede.",
+         "it": "Ritmico è un metronomo. Questa è una mandria in corsa.",
+         "hy": "Ռիթմիկը մետրոնոմն է։ Սա վազող նախիր է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Do the neighbours ever complain?",
+         "it": "I vicini si lamentano mai?",
+         "hy": "Հարևաններն երբևէ բողոքո՞ւմ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They clap. In self-defence.",
+         "it": "Applaudono. Per legittima difesa.",
+         "hy": "Ծափ են տալիս։ Ինքնապաշտպանության համար։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Smart neighbours.",
+         "it": "Vicini furbi.",
+         "hy": "Խելացի հարևաններ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Drums. So it's a concert, really.",
+         "it": "La batteria. Quindi in fondo è un concerto.",
+         "hy": "Թմբուկներ։ Ուրեմն, ըստ էության, համերգ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It's SCULPTURE. With a beat. Write that down.",
+         "it": "È SCULTURA. A tempo. Scrivetelo.",
+         "hy": "ՔԱՆԴԱԿ է։ Ռիթմով։ Գրի առեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Dante put the Arsenale's racket in his Inferno. You'd make Paradise.",
+         "it": "Dante mise il baccano dell'Arsenale nell'Inferno. Voi finireste in Paradiso.",
+         "hy": "Դանթեն Արսենալեի աղմուկը «Դժոխքում» դրեց։ Դուք «Դրախտ» կընկնեիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Dante! Hell was LOUD! I knew it!",
+         "it": "Dante! L'Inferno era RUMOROSO! Lo sapevo!",
+         "hy": "Դանթե՜։ Դժոխքն ԱՂՄԿՈՏ էր։ Գիտեի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And sticky. Pitch everywhere.",
+         "it": "E appiccicoso. Pece dappertutto.",
+         "hy": "Ու կպչուն։ Ամենուր ձյութ էր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Satie wrote music meant to be ignored, like furniture.",
+         "it": "Satie scriveva musica da ignorare, come un mobile.",
+         "hy": "Սատին երաժշտություն էր գրում, որ պետք է չնկատել, կահույքի պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ignore THIS. I dare you.",
+         "it": "Ignorate QUESTO. Vi sfido.",
+         "hy": "ՍԱ՛ չնկատեք։ Համարձակվեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Our walks have no drum. People hear the feet.",
+         "it": "Le nostre passeggiate non hanno tamburi. Si sentono i passi.",
+         "hy": "Մեր զբոսանքները թմբուկ չունեն։ Լսվում են ոտնաձայները։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Feet! The oldest drum there is! We'll add feet.",
+         "it": "I piedi! Il tamburo più antico! Aggiungiamo i piedi.",
+         "hy": "Ոտքե՜ր։ Ամենահին թմբուկը։ Ոտքեր կավելացնենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Bring boots.",
+         "it": "Portate gli scarponi.",
+         "hy": "Կոշիկներ բերեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The drums made my coffee shake.",
+         "it": "Con la batteria mi tremava il caffè.",
+         "hy": "Թմբուկներից սուրճս դողում էր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then drink faster. This is a performance space.",
+         "it": "Allora bevete più in fretta. Questo è uno spazio performativo.",
+         "hy": "Ուրեմն ավելի արագ խմեք։ Սա պերֆորմանսի տարածք է։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The bleachers",
+      "it": "Le gradinate",
+      "hy": "Տրիբունաները"
+     },
+     "them": {
+      "en": "Wooden bleachers, full of words. A stadium! The sport? Breaking vocabulary.",
+      "it": "Gradinate di legno, piene di parole. Uno stadio! Lo sport? Rompere il vocabolario.",
+      "hy": "Փայտե տրիբունաներ՝ լի բառերով։ Մարզադաշտ։ Մարզաձևը՞։ Բառապաշարի ջարդ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The best stand in Venice. Even the words have season tickets.",
+         "it": "La tribuna più bella di Venezia. Anche le parole hanno l'abbonamento.",
+         "hy": "Վենետիկի լավագույն տրիբունան։ Բառերն էլ աբոնեմենտ ունեն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Season tickets! Until we break them!",
+         "it": "L'abbonamento! Finché non le rompiamo!",
+         "hy": "Աբոնեմե՜նտ։ Մինչև չջարդենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Short season.",
+         "it": "Stagione breve.",
+         "hy": "Կարճ մրցաշրջան։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Comfortable seats, at least.",
+         "it": "Almeno i posti sono comodi.",
+         "hy": "Գոնե նստատեղերը հարմար են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Comfortable? It's wood! Comfort is for the opera.",
+         "it": "Comodi? È legno! La comodità è roba da opera.",
+         "hy": "Հարմա՞ր։ Փայտ է։ Հարմարությունը օպերայի համար է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Who's winning? The words or the floor?",
+         "it": "Chi vince? Le parole o il pavimento?",
+         "hy": "Ո՞վ է հաղթում։ Բառե՞րը, թե՞ հատակը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The floor. Always the floor.",
+         "it": "Il pavimento. Sempre il pavimento.",
+         "hy": "Հատակը։ Միշտ հատակը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster never wins away from home.",
+         "it": "Il gesso non vince mai in trasferta.",
+         "hy": "Գիպսը արտագնա խաղերում երբեք չի հաղթում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Bleachers. So it's basically football.",
+         "it": "Gradinate. Quindi in pratica è calcio.",
+         "hy": "Տրիբունաներ։ Ուրեմն ըստ էության ֆուտբոլ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Football has rules. We have dust.",
+         "it": "Il calcio ha delle regole. Noi abbiamo la polvere.",
+         "hy": "Ֆուտբոլը կանոններ ունի։ Մենք՝ փոշի։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Greek theatres seated the town in tiers. You seated the words.",
+         "it": "I teatri greci facevano sedere la città sulle gradinate. Voi ci avete messo le parole.",
+         "hy": "Հունական թատրոնները քաղաքն էին նստեցնում աստիճաններին։ Դուք՝ բառերը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The words are the audience! Oh, that's good.",
+         "it": "Le parole sono il pubblico! Oh, questa è buona.",
+         "hy": "Բառերն են հանդիսատեսը։ Օ՜, լավն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Tough crowd. Very hard.",
+         "it": "Pubblico duro. Durissimo.",
+         "hy": "Դաժան հանդիսատես։ Շատ կարծր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Bleachers are very Colosseum, no?",
+         "it": "Le gradinate fanno molto Colosseo, no?",
+         "hy": "Տրիբունաները շատ Կոլիզեյ են, չէ՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The Colosseum had no wall text. Amateurs.",
+         "it": "Il Colosseo non aveva didascalie. Dilettanti.",
+         "hy": "Կոլիզեյը պատի տեքստ չուներ։ Սիրողներ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. People sat on wood and leaned forward. All of them.",
+         "it": "Guarda. Gente seduta sul legno, tutta sporta in avanti.",
+         "hy": "Նայեք։ Մարդիկ փայտին նստած՝ առաջ էին թեքվել։ Բոլորը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Leaning forward is the best review. Better than stars.",
+         "it": "Sporgersi è la recensione migliore. Meglio delle stelle.",
+         "hy": "Առաջ թեքվելը լավագույն գրախոսականն է։ Աստղերից լավ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We count leans too.",
+         "it": "Anche noi contiamo chi si sporge.",
+         "hy": "Մենք էլ ենք թեքվողներին հաշվում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I got a splinter.",
+         "it": "Mi sono preso una scheggia.",
+         "hy": "Ձեռքս փայտի փուշ մտավ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A souvenir! Most people only take dust.",
+         "it": "Un souvenir! Di solito ci si porta via solo polvere.",
+         "hy": "Հուշանվե՜ր։ Սովորաբար միայն փոշի են տանում։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Front row tomorrow. We'll shush you by name.",
+     "it": "Domani in prima fila. Vi zittiamo per nome.",
+     "hy": "Վաղը՝ առաջին շարքում։ Ձեզ անունով կսսստացնենք։"
+    },
+    "room": {
+     "en": "Fine, the crowd's yours. We'll get them back at the smash.",
+     "it": "D'accordo, il pubblico è vostro. Ce lo riprendiamo allo schianto.",
+     "hy": "Լավ, ամբոխը ձերն է։ Ջարդի պահին հետ կբերենք։"
+    },
+    "friends": {
+     "en": "You lost. But you shush well. Come and drum.",
+     "it": "Avete perso. Ma zittite bene. Venite a suonare.",
+     "hy": "Պարտվեցիք։ Բայց լավ եք սսստացնում։ Եկեք թմբուկ զարկելու։"
+    },
+    "cold": {
+     "en": "Ssst. That one's for you.",
+     "it": "Ssst. Questo è per voi.",
+     "hy": "Սսստ։ Սա ձեզ համար էր։"
+    },
+    "lost": {
+     "en": "SSST! And they're all ours.",
+     "it": "SSST! E sono tutti nostri.",
+     "hy": "ՍՍՍՏ։ Ու բոլորը մերն են։"
+    },
+    "draw": {
+     "en": "A draw. We'll smash it out at four.",
+     "it": "Pareggio. Lo risolviamo alle quattro, a colpi di gesso.",
+     "hy": "Ոչ-ոքի։ Ժամը չորսին գիպսով կպարզենք։"
+    }
+   }
+  },
+  {
+   "id": "bakery",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Plaster people! You CAST? We cast! Every day! Then we break it!",
+      "it": "Gente del gesso! Voi GETTATE? Anche noi! Ogni giorno! Poi lo rompiamo!",
+      "hy": "Գիպսի մարդի՜կ։ Ձուլո՞ւմ եք։ Մենք էլ ենք ձուլում։ Ամեն օր։ Հետո ջարդում ենք։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We cast every day too. Then we keep it.",
+      "it": "Anche noi gettiamo ogni giorno. Poi lo teniamo.",
+      "hy": "Մենք էլ ենք ամեն օր ձուլում։ Հետո պահում ենք։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Keep it? Hoarders.",
+      "it": "Lo tenete? Accaparratori.",
+      "hy": "Պահո՞ւմ եք։ Կուտակողներ։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The recasting",
+      "it": "Le nuove colate",
+      "hy": "Վերաձուլումը"
+     },
+     "them": {
+      "en": "A sculptor casts new words every day. Fresh from the mould!",
+      "it": "Uno scultore getta parole nuove ogni giorno. Fresche di stampo!",
+      "hy": "Քանդակագործն ամեն օր նոր բառեր է ձուլում։ Թարմ-թարմ, կաղապարից։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A word bakery. The best one in Venice.",
+         "it": "Una panetteria di parole. La migliore di Venezia.",
+         "hy": "Բառերի փուռ։ Վենետիկի լավագույնը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Fresh SSST every morning! Still warm!",
+         "it": "SSST fresco ogni mattina! Ancora caldo!",
+         "hy": "Ամեն առավոտ թարմ ՍՍՍՏ։ Դեռ տաք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster does warm up as it sets. True.",
+         "it": "Il gesso si scalda davvero mentre fa presa.",
+         "hy": "Գիպսը պնդանալիս իսկապես տաքանում է։ Ճիշտ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Your moulds are lovely.",
+         "it": "Belli i vostri stampi.",
+         "hy": "Գեղեցիկ կաղապարներ ունեք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Moulds are tools. Talk to me about the WORDS.",
+         "it": "Gli stampi sono attrezzi. Parlatemi delle PAROLE.",
+         "hy": "Կաղապարը գործիք է։ ԲԱՌԵՐԻ մասին խոսեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Your sculptor makes them, you break them. Who's the artist?",
+         "it": "Lo scultore le fa, voi le rompete. Chi è l'artista?",
+         "hy": "Քանդակագործը ստեղծում է, դուք ջարդում եք։ Ո՞վ է արվեստագետը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Both! The artist is whoever's dustiest!",
+         "it": "Tutti e due! L'artista è il più impolverato!",
+         "hy": "Երկուսն էլ։ Արվեստագետն ամենափոշոտն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "So, everyone.",
+         "it": "Quindi tutti.",
+         "hy": "Ուրեմն՝ բոլորը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Isn't that a bit wasteful?",
+         "it": "Non è un po' uno spreco?",
+         "hy": "Մի քիչ վատնում չէ՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Waste is when nobody watches. Here everyone watches.",
+         "it": "Lo spreco è quando nessuno guarda. Qui guardano tutti.",
+         "hy": "Վատնումն այն է, երբ ոչ ոք չի նայում։ Այստեղ բոլորն են նայում։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Gutenberg cast letters in metal to keep words. You cast to lose them.",
+         "it": "Gutenberg fondeva lettere nel metallo per conservare le parole. Voi per perderle.",
+         "hy": "Գուտենբերգը մետաղից տառեր էր ձուլում՝ բառերը պահելու համար։ Դուք՝ կորցնելու։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Anti-Gutenberg! Put it on the poster!",
+         "it": "Anti-Gutenberg! Mettetelo sul manifesto!",
+         "hy": "Հակա-Գուտենբե՜րգ։ Գրեք պաստառի վրա։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Movable type. Very movable.",
+         "it": "Caratteri mobili. Molto mobili.",
+         "hy": "Շարժական տառեր։ Շատ շարժական։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Venice was Europe's printing capital. Aldus Manutius…",
+         "it": "Venezia era la capitale europea della stampa. Aldo Manuzio…",
+         "hy": "Վենետիկը Եվրոպայի տպագրության մայրաքաղաքն էր։ Ալդուս Մանուցիուսը…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Did Aldus drum? No? Next.",
+         "it": "Aldo suonava la batteria? No? Avanti.",
+         "hy": "Ալդուսը թմբուկ զարկո՞ւմ էր։ Ո՞չ։ Հաջորդը։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. We cast every day too. It never gets old.",
+         "it": "Guarda. Anche noi gettiamo ogni giorno. Non stanca mai.",
+         "hy": "Նայեք։ Մենք էլ ենք ամեն օր ձուլում։ Երբեք չի ձանձրացնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Never! The mould opens and it's your birthday!",
+         "it": "Mai! Si apre lo stampo ed è il tuo compleanno!",
+         "hy": "Երբե՛ք։ Կաղապարը բացվում է, ու ծննդյանդ օրն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Every morning.",
+         "it": "Ogni mattina.",
+         "hy": "Ամեն առավոտ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We'd never break ours.",
+         "it": "Noi i nostri non li romperemmo mai.",
+         "hy": "Մենք մերը երբեք չէինք ջարդի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Never? Then how do you know it's finished?",
+         "it": "Mai? E allora come fate a sapere che è finito?",
+         "hy": "Երբե՞ք։ Իսկ ինչպե՞ս գիտեք, որ ավարտված է։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The dust",
+      "it": "La polvere",
+      "hy": "Փոշին"
+     },
+     "them": {
+      "en": "By the end, everyone's white. The dust is the costume.",
+      "it": "Alla fine sono tutti bianchi. La polvere è il costume.",
+      "hy": "Վերջում բոլորը սպիտակ են։ Փոշին է զգեստը։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best costume designer in Venice: gravity.",
+         "it": "Il miglior costumista di Venezia: la gravità.",
+         "hy": "Վենետիկի լավագույն զգեստների դիզայները՝ ձգողությունը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Gravity and a drummer! Yes!",
+         "it": "La gravità e un batterista! Sì!",
+         "hy": "Ձգողությունն ու թմբկահարը։ Այո՜։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Neither of them in the credits.",
+         "it": "Nessuno dei due nei titoli.",
+         "hy": "Ոչ մեկի անունը տիտրերում չկա։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Very elegant, the black and white.",
+         "it": "Molto elegante, il bianco e nero.",
+         "hy": "Շատ էլեգանտ է՝ սևն ու սպիտակը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Elegant?! It's a mess with a palette.",
+         "it": "Elegante?! È un disastro con una tavolozza.",
+         "hy": "Էլեգա՞նտ։ Սա գունապնակով խառնաշփոթ է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Our studio's dustier. And nobody claps.",
+         "it": "Il nostro studio è più impolverato. E nessuno applaude.",
+         "hy": "Մեր արվեստանոցն ավելի փոշոտ է։ Ու ոչ ոք ծափ չի տալիս։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody CLAPS? Get a drummer!",
+         "it": "Nessuno APPLAUDE? Prendetevi un batterista!",
+         "hy": "Ոչ ոք ԾԱՓ չի՞ տալիս։ Թմբկահար վերցրեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We have a broom.",
+         "it": "Abbiamo una scopa.",
+         "hy": "Ավել ունենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Who does the hoovering?",
+         "it": "Chi passa l'aspirapolvere?",
+         "hy": "Ո՞վ է փոշեկուլ քաշում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The hoover is not part of the work. Ssst.",
+         "it": "L'aspirapolvere non fa parte dell'opera. Ssst.",
+         "hy": "Փոշեկուլը ստեղծագործության մաս չէ։ Սսստ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "They call it plaster of Paris. Your dust has a passport.",
+         "it": "Lo chiamano gesso di Parigi. La vostra polvere ha il passaporto.",
+         "hy": "Անգլերեն ասում են՝ «փարիզյան գիպս»։ Ձեր փոշին անձնագիր ունի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Of PARIS? We're Belgian! Scandal!",
+         "it": "Di PARIGI? Siamo belgi! Scandalo!",
+         "hy": "ՓԱՐԻԶՅԱ՞Ն։ Մենք բելգիացի ենք։ Սկանդա՜լ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "It travels light.",
+         "it": "Viaggia leggera.",
+         "hy": "Թեթև է ճամփորդում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Dust is matter remembering it was a mountain.",
+         "it": "La polvere è materia che ricorda di essere stata montagna.",
+         "hy": "Փոշին նյութ է, որ հիշում է՝ մի ժամանակ սար է եղել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Very poetic. Very quiet. Not here.",
+         "it": "Molto poetico. Molto silenzioso. Non qui.",
+         "hy": "Շատ բանաստեղծական է։ Շատ հանգիստ։ Ոչ այստեղ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Our students go home white too. Mothers ask questions.",
+         "it": "Anche i nostri studenti tornano a casa bianchi. Le mamme fanno domande.",
+         "hy": "Մեր ուսանողներն էլ են տուն սպիտակ գնում։ Մայրերը հարցեր են տալիս։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Same! The laundry is the real performance!",
+         "it": "Uguale! Il bucato è la vera performance!",
+         "hy": "Նույնը։ Լվացքն է իսկական պերֆորմանսը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Unpaid, as always.",
+         "it": "Non pagata, come sempre.",
+         "hy": "Չվճարվող, ինչպես միշտ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The dust gets in the camera.",
+         "it": "La polvere entra nella telecamera.",
+         "hy": "Փոշին տեսախցիկի մեջ է մտնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then film faster. Dust waits for nobody.",
+         "it": "Allora filmate più in fretta. La polvere non aspetta nessuno.",
+         "hy": "Ուրեմն ավելի արագ նկարեք։ Փոշին ոչ մեկին չի սպասում։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The queue in the rain",
+      "it": "La coda sotto la pioggia",
+      "hy": "Հերթը՝ անձրևի տակ"
+     },
+     "them": {
+      "en": "Opening week, pouring rain, the queue never moved. Well, it moved in.",
+      "it": "Settimana d'apertura, diluvio, la coda non si muoveva. Anzi: entrava.",
+      "hy": "Բացման շաբաթ, տեղատարափ, հերթը տեղից չէր շարժվում։ Ավելի ճիշտ՝ ներս էր շարժվում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A queue in the rain, for plaster. We're jealous.",
+         "it": "Una coda sotto la pioggia, per il gesso. Siamo gelosi.",
+         "hy": "Անձրևի տակ հերթ՝ գիպսի համար։ Նախանձում ենք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Jealous is good! Jealous is LOUD!",
+         "it": "La gelosia va bene! La gelosia è RUMOROSA!",
+         "hy": "Նախանձը լավ է։ Նախանձն ԱՂՄԿՈՏ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours queue behind a unit on a bridge.",
+         "it": "La nostra coda si forma dietro un pezzo, su un ponte.",
+         "hy": "Մեզ մոտ հերթը կամրջի վրա է՝ մի միավորի հետևից։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What a well-behaved queue.",
+         "it": "Che coda educata.",
+         "hy": "Ի՜նչ դաստիարակված հերթ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Well-behaved outside. Inside, we fix that.",
+         "it": "Educata fuori. Dentro rimediamo.",
+         "hy": "Դրսում՝ դաստիարակված։ Ներսում ուղղում ենք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Did they hear it from the queue and stay anyway?",
+         "it": "L'hanno sentito dalla coda e sono rimasti lo stesso?",
+         "hy": "Հերթից լսեցին ու, միևնույն է, մնացի՞ն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They heard it and RAN in!",
+         "it": "L'hanno sentito e sono CORSI dentro!",
+         "hy": "Լսեցին ու ՆԵՐՍ ՎԱԶԵՑԻՆ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Brave people.",
+         "it": "Gente coraggiosa.",
+         "hy": "Քաջ մարդիկ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Maybe they just wanted shelter.",
+         "it": "Forse cercavano solo un riparo.",
+         "hy": "Գուցե պարզապես ապաստան էին փնտրում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "From rain into plaster dust? That's not shelter, that's art.",
+         "it": "Dalla pioggia alla polvere di gesso? Non è un riparo, è arte.",
+         "hy": "Անձրևից՝ գիպսի փոշո՞ւ մեջ։ Դա ապաստան չէ, արվեստ է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Wet plaster sets. Wet visitors set too: into fans.",
+         "it": "Il gesso bagnato fa presa. Anche i visitatori bagnati: diventano fan.",
+         "hy": "Թաց գիպսը պնդանում է։ Թաց այցելուներն էլ՝ դառնում են երկրպագու։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Visitors that SET! I'm telling the sculptor!",
+         "it": "Visitatori che fanno PRESA! Lo dico allo scultore!",
+         "hy": "ՊՆԴԱՑՈՂ այցելուներ։ Քանդակագործին կասեմ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "A queue is a sentence. Each visitor a word, in order…",
+         "it": "Una coda è una frase. Ogni visitatore una parola, in ordine…",
+         "hy": "Հերթը նախադասություն է։ Ամեն այցելու՝ մի բառ, հերթով…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "And we break sentences. Next!",
+         "it": "E noi le frasi le rompiamo. Avanti!",
+         "hy": "Իսկ մենք նախադասություններ ենք ջարդում։ Հաջորդը։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? We'd queue for it again.",
+         "it": "Sinceramente? Rifaremmo la coda.",
+         "hy": "Անկեղծ ասա՞ծ։ Նորից հերթ կկանգնեինք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Again! You'll get wetter!",
+         "it": "Di nuovo! Vi bagnerete di più!",
+         "hy": "Նորի՜ց։ Ավելի կթրջվեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll bring a towel.",
+         "it": "Porteremo un asciugamano.",
+         "hy": "Սրբիչ կբերենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We don't love queues.",
+         "it": "Le code non ci piacciono.",
+         "hy": "Հերթեր չենք սիրում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then don't come at four. Come at never.",
+         "it": "Allora non venite alle quattro. Venite a mai.",
+         "hy": "Ուրեմն ժամը չորսին մի եկեք։ Եկեք՝ երբեք։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come to the studio. We'll swap moulds. Then break yours.",
+     "it": "Venite in studio. Ci scambiamo gli stampi. Poi rompiamo i vostri.",
+     "hy": "Եկեք արվեստանոց։ Կաղապարներ կփոխանակենք։ Հետո ձերը կջարդենք։"
+    },
+    "room": {
+     "en": "Fine, the crowd's yours. Fresh words tomorrow.",
+     "it": "D'accordo, il pubblico è vostro. Domani parole fresche.",
+     "hy": "Լավ, ամբոխը ձերն է։ Վաղը՝ թարմ բառեր։"
+    },
+    "friends": {
+     "en": "You lost, but you cast like us. Bakers' honour.",
+     "it": "Avete perso, ma gettate come noi. Parola di fornai.",
+     "hy": "Պարտվեցիք, բայց մեզ պես եք ձուլում։ Հացթուխի պատիվ։"
+    },
+    "cold": {
+     "en": "Keep your plaster. We'll break ours.",
+     "it": "Tenetevi il vostro gesso. Noi rompiamo il nostro.",
+     "hy": "Ձեր գիպսը պահեք։ Մենք մերը կջարդենք։"
+    },
+    "lost": {
+     "en": "Fresh words, fresh crowd. Straight out of the oven.",
+     "it": "Parole fresche, pubblico fresco. Appena sfornati.",
+     "hy": "Թարմ բառեր, թարմ ամբոխ։ Հենց նոր՝ փռից։"
+    },
+    "draw": {
+     "en": "A draw. Like plaster: it'll set by tomorrow.",
+     "it": "Pareggio. Come il gesso: domani avrà fatto presa.",
+     "hy": "Ոչ-ոքի։ Գիպսի պես՝ վաղը կպնդանա։"
+    }
+   }
+  },
+  {
+   "id": "aftermath",
+   "open": [
+    [
+     "them",
+     {
+      "en": "You missed the show! Come back next performance week!",
+      "it": "Vi siete persi lo spettacolo! Tornate alla prossima settimana di performance!",
+      "hy": "Ներկայացումը բաց թողեցիք։ Եկեք հաջորդ պերֆորմանսի շաբաթին։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We came for the leftovers.",
+      "it": "Siamo venuti per gli avanzi.",
+      "hy": "Մենք մնացորդների համար ենք եկել։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "The leftovers are ART. Mind the words.",
+      "it": "Gli avanzi sono ARTE. Attenti alle parole.",
+      "hy": "Մնացորդներն ԱՐՎԵՍՏ են։ Զգույշ՝ բառերը։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The quiet weeks",
+      "it": "Le settimane di quiete",
+      "hy": "Լուռ շաբաթները"
+     },
+     "them": {
+      "en": "Between performances it's an installation. The debris rests. Like a party, after.",
+      "it": "Tra una performance e l'altra è un'installazione. I detriti riposano. Come una festa, dopo.",
+      "hy": "Պերֆորմանսների միջև ինստալյացիա է։ Բեկորները հանգստանում են։ Ինչպես խնջույքը՝ դրանից հետո։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The best after-party in the Giardini. Nobody's tidied.",
+         "it": "Il miglior dopofesta dei Giardini. Nessuno ha messo in ordine.",
+         "hy": "Ջարդինիի լավագույն «խնջույքից հետոն»։ Ոչ ոք չի հավաքել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Tidying is forbidden! It's the WORK!",
+         "it": "Mettere in ordine è vietato! È l'OPERA!",
+         "hy": "Հավաքելն արգելված է։ Դա է ՍՏԵՂԾԱԳՈՐԾՈՒԹՅՈՒՆԸ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Every studio's dream.",
+         "it": "Il sogno di ogni studio.",
+         "hy": "Ամեն արվեստանոցի երազանքը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "It's so peaceful now.",
+         "it": "Adesso è così tranquillo.",
+         "hy": "Հիմա ի՜նչ խաղաղ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Peaceful? The words are resting. Don't wake them.",
+         "it": "Tranquillo? Le parole riposano. Non svegliatele.",
+         "hy": "Խաղա՞ղ։ Բառերը հանգստանում են։ Մի արթնացրեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "So half the time it's a very loud room, on mute.",
+         "it": "Quindi metà del tempo è una stanza rumorosissima, col muto.",
+         "hy": "Ուրեմն ժամանակի կեսը շատ աղմկոտ սենյակ է՝ անջատված ձայնով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "On MUTE! Ha! Ssst!",
+         "it": "Col MUTO! Ah! Ssst!",
+         "hy": "Անջատված ձայնո՜վ։ Հա՜։ Սսստ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll hold the remote.",
+         "it": "Il telecomando lo teniamo noi.",
+         "hy": "Հեռակառավարիչը մենք կպահենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So we came on the wrong week.",
+         "it": "Quindi siamo venuti la settimana sbagliata.",
+         "hy": "Ուրեմն սխալ շաբաթ ենք եկել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "There's no wrong week. Only a quieter one.",
+         "it": "Non esiste la settimana sbagliata. Solo una più silenziosa.",
+         "hy": "Սխալ շաբաթ չկա։ Կա պարզապես ավելի հանգիստը։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venetian painters sold ruins to Grand Tourists. Capricci.",
+         "it": "I pittori veneziani vendevano rovine ai viaggiatori del Grand Tour. Capricci.",
+         "hy": "Վենետիկցի նկարիչները ավերակներ էին վաճառում Գրանդ Թուրի ճամփորդներին։ Կապրիչչոներ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We're a ruin! A fresh one! Monthly!",
+         "it": "Siamo una rovina! Fresca! Ogni mese!",
+         "hy": "Մենք ավերակ ենք։ Թարմ։ Ամեն ամիս։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ruins on subscription.",
+         "it": "Rovine in abbonamento.",
+         "hy": "Ավերակներ՝ բաժանորդագրությամբ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Robert Smithson called it entropy. Everything runs down.",
+         "it": "Robert Smithson la chiamava entropia. Tutto si consuma.",
+         "hy": "Ռոբերտ Սմիթսոնն այն էնտրոպիա էր անվանում։ Ամեն ինչ մաշվում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Smithson never had a drum kit. Next!",
+         "it": "Smithson non aveva la batteria. Avanti!",
+         "hy": "Սմիթսոնը թմբուկներ չուներ։ Հաջորդը։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. The broken words are better than the whole ones.",
+         "it": "Guarda. Le parole rotte sono meglio di quelle intere.",
+         "hy": "Նայեք։ Կոտրված բառերն ամբողջականներից լավն են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes! \"Ss\" and \"st\" on separate tiers. Poetry!",
+         "it": "Sì! «Ss» e «st» su due gradoni diversi. Poesia!",
+         "hy": "Այո՜։ «Սս»-ն ու «ստ»-ն՝ տարբեր աստիճաններին։ Պոեզիա՜։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster haiku.",
+         "it": "Haiku di gesso.",
+         "hy": "Գիպսե հայկու։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I liked it better with the drums.",
+         "it": "Mi piaceva di più con la batteria.",
+         "hy": "Թմբուկներով ավելի էր դուր գալիս։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "So come back! We're not doing it out HERE.",
+         "it": "E allora tornate! Mica la facciamo QUI fuori.",
+         "hy": "Դե վերադարձեք։ ԱՅՍՏԵՂ՝ դրսում, չենք անելու։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The words",
+      "it": "Le parole",
+      "hy": "Բառերը"
+     },
+     "them": {
+      "en": "Words in many languages on the tablets. Which one would you smash?",
+      "it": "Parole in tante lingue sulle tavolette. Quale rompereste?",
+      "hy": "Սալիկներին՝ բառեր շատ լեզուներով։ Ո՞րը կջարդեիք։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "None. Every tablet's too beautiful to break.",
+         "it": "Nessuna. Ogni tavoletta è troppo bella da rompere.",
+         "hy": "Ոչ մեկը։ Ամեն սալիկ չափազանց գեղեցիկ է ջարդելու համար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Oh. Oh, stop. We're still breaking them.",
+         "it": "Oh. Oh, smettetela. Le rompiamo lo stesso.",
+         "hy": "Օ՜։ Օ՜, բավ է։ Միևնույն է՝ ջարդելու ենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll look away.",
+         "it": "Guarderemo altrove.",
+         "hy": "Մենք այլ կողմ կնայենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "All your words are lovely.",
+         "it": "Tutte le vostre parole sono deliziose.",
+         "hy": "Ձեր բոլոր բառերը սքանչելի են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "\"Lovely\" isn't a word we cast. Too soft.",
+         "it": "«Deliziose» non la gettiamo. Troppo morbida.",
+         "hy": "«Սքանչելի» բառը չենք ձուլում։ Չափազանց փափուկ է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "\"Curatorial\". Smash \"curatorial\".",
+         "it": "«Curatoriale». Rompete «curatoriale».",
+         "hy": "«Համադրողական»։ Ջարդեք «համադրողականը»։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ha! As curator, I say no. I mean yes.",
+         "it": "Ah! In veste curatoriale dico no. Intendo sì.",
+         "hy": "Հա՜։ Որպես համադրող՝ ասում եմ ոչ։ Նկատի ունեմ՝ այո։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll hold it. You swing.",
+         "it": "Noi la teniamo, voi colpite.",
+         "hy": "Մենք կպահենք, դուք զարկեք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Smash \"Biennale\".",
+         "it": "Rompete «Biennale».",
+         "hy": "Ջարդեք «Բիենալեն»։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We'd need a bigger tablet. And a lawyer.",
+         "it": "Servirebbe una tavoletta più grande. E un avvocato.",
+         "hy": "Ավելի մեծ սալիկ պետք կլիներ։ Ու փաստաբան։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The Rialto spoke a dozen languages. All of them shouting.",
+         "it": "A Rialto si parlavano decine di lingue. Tutte urlate.",
+         "hy": "Ռիալտոյում տասնյակ լեզուներով էին խոսում։ Բոլորը՝ գոռալով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The Rialto was a pavilion! Loud, multilingual, dusty!",
+         "it": "Rialto era un padiglione! Rumoroso, multilingue, impolverato!",
+         "hy": "Ռիալտոն տաղավար էր։ Աղմկոտ, բազմալեզու, փոշոտ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And no wall text.",
+         "it": "E senza didascalie.",
+         "hy": "Ու առանց պատի տեքստի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Mallarmé: a throw of the dice will never abolish chance.",
+         "it": "Mallarmé: un colpo di dadi non abolirà mai il caso.",
+         "hy": "Մալարմե. զառերի նետումը երբեք չի վերացնի պատահականությունը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Dice? We throw TABLETS. Heavier odds.",
+         "it": "Dadi? Noi lanciamo TAVOLETTE. Più pesanti.",
+         "hy": "Զառե՞ր։ Մենք ՍԱԼԻԿՆԵՐ ենք նետում։ Ավելի ծանր։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We'd smash \"sorry\". We say it too much on bridges.",
+         "it": "Romperemmo «scusi». Lo diciamo troppo sui ponti.",
+         "hy": "«Ներողությունը» կջարդեինք։ Կամուրջներին չափից շատ ենք ասում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "SORRY! Yes! Every walker's word!",
+         "it": "SCUSI! Sì! La parola di chi cammina!",
+         "hy": "ՆԵՐՈՂՈՒԹՅՈՒ՜Ն։ Այո՜։ Ամեն քայլողի բառը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And \"permesso\". That one too.",
+         "it": "E «permesso». Anche quella.",
+         "hy": "Ու «թույլ տվեք»-ը։ Դա էլ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I can't read half of them.",
+         "it": "Metà non riesco a leggerle.",
+         "hy": "Կեսը չեմ կարողանում կարդալ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody can. That's why we break them.",
+         "it": "Nessuno ci riesce. Per questo le rompiamo.",
+         "hy": "Ոչ ոք չի կարողանում։ Դրա համար էլ ջարդում ենք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "After Venice",
+      "it": "Dopo Venezia",
+      "hy": "Վենետիկից հետո"
+     },
+     "them": {
+      "en": "After Venice it all moves to Brussels. Every tablet. Well, the whole ones.",
+      "it": "Dopo Venezia si trasferisce tutto a Bruxelles. Ogni tavoletta. Be', quelle intere.",
+      "hy": "Վենետիկից հետո ամեն ինչ տեղափոխվում է Բրյուսել։ Ամեն սալիկ։ Դե՝ ամբողջականները։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Brussels is lucky. Venice will miss the noise.",
+         "it": "Fortunata Bruxelles. A Venezia mancherà il rumore.",
+         "hy": "Բրյուսելի բախտը բերել է։ Վենետիկը կկարոտի աղմուկը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Venice will finally sleep! You're sweet.",
+         "it": "Venezia finalmente dormirà! Siete dolci.",
+         "hy": "Վենետիկը վերջապես կքնի։ Քաղցր եք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Venice will have to shush itself.",
+         "it": "Venezia dovrà zittirsi da sola.",
+         "hy": "Վենետիկը ստիպված ինքն իրեն կսսստացնի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Brussels is so lovely in the rain.",
+         "it": "Bruxelles è così bella sotto la pioggia.",
+         "hy": "Բրյուսելն անձրևի տակ այնքա՜ն գեղեցիկ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Every city's lovely in the rain. Talk tablets.",
+         "it": "Ogni città è bella sotto la pioggia. Parliamo di tavolette.",
+         "hy": "Ամեն քաղաք է անձրևի տակ գեղեցիկ։ Սալիկներից խոսեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "How do you ship broken words? Bubble wrap?",
+         "it": "Come si spediscono parole rotte? Col pluriball?",
+         "hy": "Ինչպե՞ս եք կոտրված բառեր ուղարկում։ Պղպջակավոր թաղանթո՞վ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Bubble wrap is a percussion instrument!",
+         "it": "Il pluriball è uno strumento a percussione!",
+         "hy": "Պղպջակավոր թաղանթը հարվածային գործիք է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Of course it is.",
+         "it": "Ma certo.",
+         "hy": "Իհարկե։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Will the dust need a visa?",
+         "it": "La polvere avrà bisogno del visto?",
+         "hy": "Փոշուն վիզա՞ պետք կլինի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Dust travels free. It's already everywhere.",
+         "it": "La polvere viaggia gratis. È già dappertutto.",
+         "hy": "Փոշին անվճար է ճամփորդում։ Արդեն ամենուր է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venetian glass sailed to every port. Now, Venetian dust.",
+         "it": "Il vetro veneziano salpava per ogni porto. Ora, la polvere veneziana.",
+         "hy": "Վենետիկյան ապակին նավերով գնում էր ամեն նավահանգիստ։ Հիմա՝ վենետիկյան փոշին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Export dust! Made in the Giardini!",
+         "it": "Polvere da esportazione! Made in Giardini!",
+         "hy": "Արտահանման փոշի՜։ Արտադրված է Ջարդինիում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Handle with drums.",
+         "it": "Fragile: contiene batteria.",
+         "hy": "Զգույշ՝ թմբուկներ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Duchamp let dust gather on the Large Glass for months.",
+         "it": "Duchamp lasciò posare la polvere sul Grande Vetro per mesi.",
+         "hy": "Դյուշանն ամիսներով թողնում էր, որ «Մեծ ապակու» վրա փոշի կուտակվի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Months? We do it in half an hour.",
+         "it": "Mesi? Noi ci mettiamo mezz'ora.",
+         "hy": "Ամիսնե՞ր։ Մենք դա կես ժամում ենք անում։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Our units stay in Venice. Honestly? I envy you the tour.",
+         "it": "I nostri pezzi restano a Venezia. Sinceramente? Vi invidio la tournée.",
+         "hy": "Մեր միավորները Վենետիկում են մնում։ Անկեղծ ասած՝ շրջագայությանը նախանձում եմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Envy! I accept envy! Come to Brussels!",
+         "it": "Invidia! L'invidia la accetto! Venite a Bruxelles!",
+         "hy": "Նախանձ։ Նախանձն ընդունում եմ։ Եկեք Բրյուսել։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "On foot?",
+         "it": "A piedi?",
+         "hy": "Ոտքո՞վ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Will it be the same there?",
+         "it": "Sarà uguale, là?",
+         "hy": "Այնտեղ նույնը կլինի՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Same? Nothing's the same twice. That's the point.",
+         "it": "Uguale? Niente è uguale due volte. È questo il punto.",
+         "hy": "Նո՞ւյնը։ Ոչինչ երկու անգամ նույնը չի լինում։ Իմաստը դա է։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come to the next performance week. Front row. Bring a broom.",
+     "it": "Venite alla prossima settimana di performance. Prima fila. Portate una scopa.",
+     "hy": "Եկեք պերֆորմանսի հաջորդ շաբաթին։ Առաջին շարք։ Ավել բերեք։"
+    },
+    "room": {
+     "en": "Fine, the crowd's yours. The debris stays with me.",
+     "it": "D'accordo, il pubblico è vostro. I detriti restano a me.",
+     "hy": "Լավ, ամբոխը ձերն է։ Բեկորները ինձ են մնում։"
+    },
+    "friends": {
+     "en": "You lost. But you liked the leftovers. Friends.",
+     "it": "Avete perso. Ma gli avanzi vi sono piaciuti. Amici.",
+     "hy": "Պարտվեցիք։ Բայց մնացորդները ձեզ դուր եկան։ Ընկերներ ենք։"
+    },
+    "cold": {
+     "en": "Ssst. The debris is resting. So should you.",
+     "it": "Ssst. I detriti riposano. Dovreste farlo anche voi.",
+     "hy": "Սսստ։ Բեկորները հանգստանում են։ Դուք էլ հանգստացեք։"
+    },
+    "lost": {
+     "en": "The aftermath wins. It always gets the last word.",
+     "it": "Vincono i resti. L'ultima parola è sempre loro.",
+     "hy": "Մնացորդները հաղթեցին։ Վերջին բառը միշտ նրանցն է։"
+    },
+    "draw": {
+     "en": "A draw. We'll leave it on the tiers, with the rest.",
+     "it": "Pareggio. Lo lasciamo sulle gradinate, con il resto.",
+     "hy": "Ոչ-ոքի։ Կթողնենք աստիճաններին՝ մնացածի հետ։"
+    }
+   }
+  }
+ ]
+}

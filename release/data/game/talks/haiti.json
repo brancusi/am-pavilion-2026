@@ -1,0 +1,1967 @@
+{
+ "id": "haiti",
+ "version": 4,
+ "note": "Talk shop. Them: the Haiti Pavilion's curator as a gentle lab-coat cosmologist: courtly and earnest, a scientist's precision with a romantic's adjectives (spacetime, curvature, 'friend'); never 'just a pretty sunset'; offers you a seat in the hexagon. Generous, likes praise and a clever idea, bristles at needling. Three paths: the sphere (sphere, hexagon, point of view), the sunsets (sunsets, round canvases, a garden with no plants), the panel (movable panel, the dated title, the quantum video). Jokes stay on the work's concepts; never Haiti's crisis, the artist's age or past career, or who Yelena is. Every line under ~14 words.",
+ "them": {
+  "avatar": "haiti",
+  "name": {
+   "en": "Haiti",
+   "it": "Haiti",
+   "hy": "Հայիթի"
+  },
+  "voice": 4,
+  "rate": 0.96
+ },
+ "where": {
+  "en": "Outside the Haiti Pavilion, just off the Strada Nova",
+  "it": "Davanti al Padiglione Haiti, appena fuori dalla Strada Nova",
+  "hy": "Հայիթիի տաղավարի դիմաց՝ Ստրադա Նովայից մի քայլ այն կողմ"
+ },
+ "likes": {
+  "flatter": 1,
+  "needle": -1,
+  "dazzle": 1,
+  "level": 0
+ },
+ "favours": {
+  "zadik": 0,
+  "aram": 1
+ },
+ "crowd": [
+  "tourist",
+  "tourist",
+  "tourist",
+  "tourist",
+  "influencer",
+  "influencer",
+  "critic",
+  "critic",
+  "student",
+  "student",
+  "collector",
+  "curator"
+ ],
+ "paths": [
+  {
+   "id": "sphere",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Armenia! Come, come. Look into the sphere. You're upside down. Welcome.",
+      "it": "Armenia! Venite, venite. Guardate nella sfera. Siete capovolti. Benvenuti.",
+      "hy": "Հայաստա՜ն։ Եկեք, եկեք։ Նայեք գնդի մեջ։ Գլխիվայր եք։ Բարի գալուստ։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Upside down. Like a unit coming out of the mould.",
+      "it": "Capovolti. Come un blocco appena sformato.",
+      "hy": "Գլխիվայր։ Ինչպես կաղապարից նոր հանված բլոկը։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The glass sphere",
+      "it": "La sfera di vetro",
+      "hy": "Ապակե գունդը"
+     },
+     "them": {
+      "en": "The sphere bends the whole room. Every point of view is relative here.",
+      "it": "La sfera piega tutta la sala. Qui ogni punto di vista è relativo.",
+      "hy": "Գունդը ծռում է ամբողջ սրահը։ Այստեղ ամեն տեսանկյուն հարաբերական է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The most beautiful blue in Cannaregio. I checked every window.",
+         "it": "Il blu più bello di Cannaregio. Ho controllato ogni finestra.",
+         "hy": "Կաննարեջոյի ամենագեղեցիկ կապույտը։ Բոլոր պատուհանները ստուգեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Cobalt! You noticed the cobalt. Most people only notice themselves.",
+         "it": "Cobalto! Avete notato il cobalto. Quasi tutti notano solo sé stessi.",
+         "hy": "Կոբա՜լտ։ Նկատեցիք կոբալտը։ Մեծ մասը միայն իրենց է նկատում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We noticed ourselves too. Upside down, we look rested.",
+         "it": "Anche noi ci siamo notati. Capovolti sembriamo riposati.",
+         "hy": "Մենք էլ մեզ նկատեցինք։ Գլխիվայր հանգստացած ենք երևում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely ball. Very… shiny.",
+         "it": "Bella palla. Molto… lucida.",
+         "hy": "Սիրուն գնդակ է։ Շատ… փայլուն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ball? It is a lens on spacetime. Please do not bounce it.",
+         "it": "Palla? È una lente sullo spaziotempo. Per favore, non fatela rimbalzare.",
+         "hy": "Գնդա՞կ։ Դա ոսպնյակ է տարածաժամանակի վրա։ Խնդրում եմ, մի՛ ցատկեցրեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Relativity of every point of view. Also an excellent paperweight.",
+         "it": "Relatività di ogni punto di vista. E un ottimo fermacarte.",
+         "hy": "Ամեն տեսանկյան հարաբերականություն։ Եվ հիանալի թղթակալ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A paperweight holds paper against wind. Ours holds the room against certainty.",
+         "it": "Un fermacarte tiene la carta contro il vento. Il nostro tiene la sala contro le certezze.",
+         "hy": "Թղթակալը թուղթը պահում է քամուց։ Մերը սրահն է պահում վստահությունից։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Can it hold our press release? It keeps blowing away.",
+         "it": "Può tenere il nostro comunicato stampa? Continua a volare via.",
+         "hy": "Մեր մամուլի հաղորդագրությունը կպահի՞։ Անընդհատ թռչում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So it's a fishbowl with no fish.",
+         "it": "Quindi è una boccia senza pesci.",
+         "hy": "Ուրեմն ակվարիում է՝ առանց ձկների։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The fish is you, friend. Look again. Mouth open.",
+         "it": "Il pesce siete voi, amici. Guardate meglio. Bocca aperta.",
+         "hy": "Ձուկը դուք եք, բարեկամս։ Նորից նայեք։ Բերանը բաց։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Murano made glass spheres for princes. Yours is for physics.",
+         "it": "Murano faceva sfere di vetro per i principi. La vostra è per la fisica.",
+         "hy": "Մուրանոն ապակե գնդեր էր սարքում իշխանների համար։ Ձերը ֆիզիկայի համար է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "For physics, and for princes who like physics. Both welcome.",
+         "it": "Per la fisica, e per i principi che amano la fisica. Benvenuti tutti.",
+         "hy": "Ֆիզիկայի, և ֆիզիկա սիրող իշխանների։ Բոլորը բարով են եկել։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours is plaster. Nobody blows plaster. You just wait.",
+         "it": "Il nostro è gesso. Il gesso non si soffia. Si aspetta.",
+         "hy": "Մերը գիպս է։ Գիպսը չեն փչում։ Պարզապես սպասում են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Light bends near mass. So the sphere is very… massive?",
+         "it": "La luce si piega vicino alla massa. Quindi la sfera è molto… massiccia?",
+         "hy": "Լույսը թեքվում է զանգվածի մոտ։ Ուրեմն գունդը շատ… զանգվածե՞ղ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That is refraction, not gravity. Sit. I will draw you a diagram.",
+         "it": "Quella è rifrazione, non gravità. Sedetevi. Vi faccio un disegnino.",
+         "hy": "Դա բեկում է, ոչ թե ձգողություն։ Նստեք։ Ձեզ համար գծապատկեր կնկարեմ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I saw the old fresco in it, upside down. Never noticed it upright.",
+         "it": "Guardate. Ci ho visto l'affresco, capovolto. Dritto non l'avevo mai notato.",
+         "hy": "Նայեք։ Նրա մեջ հին որմնանկարը տեսա՝ գլխիվայր։ Ուղիղ վիճակում չէի նկատել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes! The ceiling waited all this time for someone to look down.",
+         "it": "Sì! Il soffitto ha aspettato tanto che qualcuno guardasse in basso.",
+         "hy": "Այո՜։ Առաստաղն այսքան ժամանակ սպասում էր, որ մեկը ներքև նայի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Looking down is our whole method. Plaster lives on the floor.",
+         "it": "Guardare in basso è tutto il nostro metodo. Il gesso sta per terra.",
+         "hy": "Ներքև նայելը մեր ամբողջ մեթոդն է։ Գիպսը հատակին է ապրում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, it made my head spin a bit.",
+         "it": "Sinceramente, mi ha fatto girare un po' la testa.",
+         "hy": "Անկեղծ ասած՝ գլուխս մի քիչ պտտվեց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "In Venice, a spinning head is only the city saying hello. Sit down.",
+         "it": "A Venezia, la testa che gira è solo la città che vi saluta. Sedetevi.",
+         "hy": "Վենետիկում գլխապտույտը պարզապես քաղաքի բարևն է։ Նստեք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The hexagon",
+      "it": "L'esagono",
+      "hy": "Վեցանկյունը"
+     },
+     "them": {
+      "en": "An open hexagon of canvases. Stand in the middle. Turn slowly.",
+      "it": "Un esagono aperto di tele. Mettetevi al centro. Giratevi piano.",
+      "hy": "Կտավների բաց վեցանկյուն։ Կանգնեք մեջտեղում։ Դանդաղ պտտվեք։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Bees would be jealous. Six sides and no wax.",
+         "it": "Le api sarebbero gelose. Sei lati e niente cera.",
+         "hy": "Մեղուները կնախանձեին։ Վեց կողմ, ու ոչ մի մոմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The bees approved. One came in on Tuesday and stayed.",
+         "it": "Le api hanno approvato. Una è entrata martedì ed è rimasta.",
+         "hy": "Մեղուները հավանեցին։ Մեկը երեքշաբթի ներս մտավ ու մնաց։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Best review you'll get all year.",
+         "it": "La miglior recensione dell'anno.",
+         "hy": "Տարվա ձեր լավագույն գրախոսականն է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So many sides! Like a lovely… stop sign.",
+         "it": "Quanti lati! Come un bel… segnale di stop.",
+         "hy": "Այսքան կողմ։ Ինչպես մի սիրուն… «Կանգ» նշան։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A stop sign has eight. We stopped at six. Restraint.",
+         "it": "Lo stop ne ha otto. Noi ci siamo fermati a sei. Misura.",
+         "hy": "«Կանգ» նշանն ութ կողմ ունի։ Մենք կանգ առանք վեցի վրա։ Չափավորություն։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We went round it twice looking for the exit.",
+         "it": "Ci abbiamo girato intorno due volte cercando l'uscita.",
+         "hy": "Երկու անգամ շուրջը պտտվեցինք՝ ելքը փնտրելով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "In a curved universe, the exit is wherever you give up.",
+         "it": "In un universo curvo, l'uscita è dove vi arrendete.",
+         "hy": "Կոր տիեզերքում ելքն այնտեղ է, որտեղ հանձնվում ես։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And the bookshop is wherever we give in.",
+         "it": "E il bookshop è dove cediamo.",
+         "hy": "Իսկ գրախանութն այնտեղ է, որտեղ տեղի ենք տալիս։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Hexagons are just circles that gave up.",
+         "it": "Gli esagoni sono cerchi che si sono arresi.",
+         "hy": "Վեցանկյունները հանձնված շրջաններ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Our circles are on the walls. They did not give up. They're cosmic.",
+         "it": "I nostri cerchi sono alle pareti. Non si sono arresi. Sono cosmici.",
+         "hy": "Մեր շրջանները պատերին են։ Չեն հանձնվել։ Տիեզերական են։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Bees, basalt, Saturn's north pole. And now Cannaregio.",
+         "it": "Api, basalto, il polo nord di Saturno. E ora Cannaregio.",
+         "hy": "Մեղուներ, բազալտ, Սատուրնի հյուսիսային բևեռը։ Եվ հիմա՝ Կաննարեջոն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "You know Saturn's hexagon! Sit, sit. You have the best seat.",
+         "it": "Conoscete l'esagono di Saturno! Sedete, sedete. Avete il posto migliore.",
+         "hy": "Սատուրնի վեցանկյունը գիտե՞ք։ Նստեք, նստեք։ Լավագույն տեղը ձերն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Saturn never needed a permit.",
+         "it": "Saturno non ha mai chiesto permessi.",
+         "hy": "Սատուրնին թույլտվություն երբեք պետք չի եկել։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Palladio would have added a portico.",
+         "it": "Palladio ci avrebbe messo un portico.",
+         "hy": "Պալլադիոն սյունասրահ կավելացներ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Palladio never painted the cosmos. Different priorities.",
+         "it": "Palladio non ha mai dipinto il cosmo. Altre priorità.",
+         "hy": "Պալլադիոն երբեք տիեզերքը չի նկարել։ Այլ առաջնահերթություններ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Standing in the middle, I stopped checking my phone.",
+         "it": "Guardate. In mezzo, ho smesso di guardare il telefono.",
+         "hy": "Նայեք։ Մեջտեղում կանգնած՝ դադարեցի հեռախոսս նայել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That is the garden. A mental space. You grew something.",
+         "it": "Questo è il giardino. Uno spazio mentale. Avete fatto crescere qualcosa.",
+         "hy": "Ահա և այգին։ Մտավոր տարածք։ Ինչ-որ բան աճեցրիք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Patience. Plaster teaches the same.",
+         "it": "Pazienza. Il gesso insegna lo stesso.",
+         "hy": "Համբերություն։ Գիպսն էլ նույնն է սովորեցնում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I prefer a straight line.",
+         "it": "Sinceramente, preferisco una linea retta.",
+         "hy": "Անկեղծ ասած՝ ուղիղ գիծն եմ նախընտրում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Straight lines are a local illusion. Walk far enough, friend.",
+         "it": "Le rette sono un'illusione locale. Camminate abbastanza, amici.",
+         "hy": "Ուղիղ գծերը տեղային պատրանք են։ Բավական երկար քայլեք, բարեկամս։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Point of view",
+      "it": "Il punto di vista",
+      "hy": "Տեսանկյունը"
+     },
+     "them": {
+      "en": "No fixed viewpoint here. Where you stand changes the work.",
+      "it": "Qui non c'è un punto di vista fisso. Dove state cambia l'opera.",
+      "hy": "Այստեղ ֆիքսված տեսանկյուն չկա։ Որտեղ կանգնես, գործն էլ կփոխվի։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Then we stood in the best spot. Obviously.",
+         "it": "Allora siamo nel punto migliore. Ovviamente.",
+         "hy": "Ուրեմն լավագույն կետում ենք կանգնած։ Իհարկե։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Every spot is the best spot. That is the generosity of curvature.",
+         "it": "Ogni punto è il migliore. È la generosità della curvatura.",
+         "hy": "Ամեն կետ լավագույնն է։ Դա կորության առատաձեռնությունն է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Generous. Tell our accountant.",
+         "it": "Generoso. Ditelo al nostro commercialista.",
+         "hy": "Առատաձեռն է։ Ասեք մեր հաշվապահին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Every angle is your good side.",
+         "it": "Ogni angolo è il vostro lato migliore.",
+         "hy": "Ամեն անկյուն ձեր լավ կողմն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It is not a portrait, friend. It is spacetime.",
+         "it": "Non è un ritratto, amici. È spaziotempo.",
+         "hy": "Դիմանկար չէ, բարեկամս։ Տարածաժամանակ է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "No fixed viewpoint. Handy when a critic asks for one.",
+         "it": "Nessun punto di vista fisso. Comodo quando un critico ne chiede uno.",
+         "hy": "Ֆիքսված տեսանկյուն չկա։ Հարմար է, երբ քննադատը մեկն է պահանջում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Critics are welcome. They are also relative.",
+         "it": "I critici sono benvenuti. Anche loro sono relativi.",
+         "hy": "Քննադատներին բարի գալուստ։ Նրանք էլ են հարաբերական։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Some more than others.",
+         "it": "Alcuni più di altri.",
+         "hy": "Ոմանք՝ ավելի, քան մյուսները։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So the wall text is relative too?",
+         "it": "Quindi anche la didascalia è relativa?",
+         "hy": "Ուրեմն պատի տեքստն էլ է հարաբերակա՞ն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The wall text is fixed. We are scientists, not anarchists.",
+         "it": "La didascalia è fissa. Siamo scienziati, non anarchici.",
+         "hy": "Պատի տեքստը ֆիքսված է։ Գիտնական ենք, ոչ թե անարխիստ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venetian painters moved the vanishing point. You removed it.",
+         "it": "I pittori veneziani spostavano il punto di fuga. Voi l'avete tolto.",
+         "hy": "Վենետիկցի նկարիչները տեղափոխում էին անհետացման կետը։ Դուք այն հանեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Removed it! Yes. Write that down. In ink, please.",
+         "it": "Tolto! Sì. Scrivetelo. A penna, per favore.",
+         "hy": "Հանեցի՜նք։ Այո։ Գրեք։ Թանաքով, խնդրեմ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll cast it in plaster. Lasts longer.",
+         "it": "Lo coliamo in gesso. Dura di più.",
+         "hy": "Գիպսից կձուլենք։ Ավելի երկար կմնա։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Cubism already did every viewpoint at once.",
+         "it": "Il cubismo ha già fatto tutti i punti di vista insieme.",
+         "hy": "Կուբիզմն արդեն բոլոր տեսանկյուններն իրար հետ արել է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Cubism had no sphere. And far fewer sunsets.",
+         "it": "Il cubismo non aveva la sfera. E molti meno tramonti.",
+         "hy": "Կուբիզմը գունդ չուներ։ Եվ շատ ավելի քիչ մայրամուտ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Our walks work the same. Every street sees a different block.",
+         "it": "Guardate. Le nostre passeggiate pure. Ogni calle vede un blocco diverso.",
+         "hy": "Նայեք։ Մեր քայլքերն էլ այդպես են։ Ամեն փողոց ուրիշ բլոկ է տեսնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then your walk is a moving viewpoint. A worldline. Lovely.",
+         "it": "Allora la passeggiata è un punto di vista in moto. Una linea d'universo. Bellissimo.",
+         "hy": "Ուրեմն ձեր քայլքը շարժվող տեսանկյուն է։ Համաշխարհային գիծ։ Հրաշալի է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "My point of view: it's warm in here.",
+         "it": "Il mio punto di vista: qui fa caldo.",
+         "hy": "Իմ տեսանկյունից՝ այստեղ շոգ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Warm is also relative. Stand by the sphere. It's cooler.",
+         "it": "Anche il caldo è relativo. Mettetevi vicino alla sfera. È più fresco.",
+         "hy": "Շոգն էլ է հարաբերական։ Կանգնեք գնդի մոտ։ Ավելի զով է։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back at sunset. Any sunset. Bring the students.",
+     "it": "Tornate al tramonto. Qualsiasi tramonto. Portate gli studenti.",
+     "hy": "Եկեք մայրամուտին։ Ցանկացած մայրամուտի։ Ուսանողներին էլ բերեք։"
+    },
+    "room": {
+     "en": "The crowd is yours. From here, it looks upside down.",
+     "it": "Il pubblico è vostro. Da qui, sembra capovolto.",
+     "hy": "Հանդիսատեսը ձերն է։ Այստեղից գլխիվայր է երևում։"
+    },
+    "friends": {
+     "en": "You lost, friend. But you looked into the sphere. Come again.",
+     "it": "Avete perso, amici. Ma avete guardato nella sfera. Tornate.",
+     "hy": "Պարտվեցիք, բարեկամս։ Բայց նայեցիք գնդի մեջ։ Նորից եկեք։"
+    },
+    "cold": {
+     "en": "The exit is that way. Relatively.",
+     "it": "L'uscita è di là. Relativamente.",
+     "hy": "Ելքն այն կողմ է։ Հարաբերականորեն։"
+    },
+    "lost": {
+     "en": "The sphere wins. It always has the last angle.",
+     "it": "Vince la sfera. Ha sempre l'ultima angolazione.",
+     "hy": "Գունդը հաղթեց։ Վերջին անկյունը միշտ նրանն է։"
+    },
+    "draw": {
+     "en": "A draw. From inside the sphere, we both won.",
+     "it": "Pareggio. Dentro la sfera, abbiamo vinto entrambi.",
+     "hy": "Ոչ-ոքի։ Գնդի ներսից երկուսս էլ հաղթեցինք։"
+    }
+   }
+  },
+  {
+   "id": "sunsets",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Armenia! You're just in time. It is sunset. In here, it always is.",
+      "it": "Armenia! Siete in tempo. È il tramonto. Qui dentro lo è sempre.",
+      "hy": "Հայաստա՜ն։ Ճիշտ ժամանակին եք։ Մայրամուտ է։ Այստեղ միշտ մայրամուտ է։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Convenient. Ours depends on the vaporetto.",
+      "it": "Comodo. Il nostro dipende dal vaporetto.",
+      "hy": "Հարմար է։ Մերը վապորետտոյից է կախված։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The sunsets",
+      "it": "I tramonti",
+      "hy": "Մայրամուտները"
+     },
+     "them": {
+      "en": "Each canvas is a phase of the sunset. Not a picture. A measurement.",
+      "it": "Ogni tela è una fase del tramonto. Non un quadro. Una misura.",
+      "hy": "Ամեն կտավ մայրամուտի մի փուլ է։ Ոչ թե նկար։ Չափում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A measurement in a romantic's colours. The best kind.",
+         "it": "Una misura coi colori di un romantico. La migliore.",
+         "hy": "Չափում՝ ռոմանտիկի գույներով։ Լավագույն տեսակը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Precise and romantic! You understand. Have a chair.",
+         "it": "Preciso e romantico! Avete capito. Prendete una sedia.",
+         "hy": "Ճշգրիտ և ռոմանտիկ։ Հասկացաք։ Աթոռ վերցրեք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our plaster is precise and grumpy.",
+         "it": "Il nostro gesso è preciso e brontolone.",
+         "hy": "Մեր գիպսը ճշգրիտ է ու տրտնջան։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So pretty. Like postcards.",
+         "it": "Che carini. Come cartoline.",
+         "hy": "Ինչ սիրուն են։ Բացիկների պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Postcards? Never just a pretty sunset. Please.",
+         "it": "Cartoline? Mai solo un bel tramonto. Vi prego.",
+         "hy": "Բացիկնե՞ր։ Երբեք պարզապես սիրուն մայրամուտ չէ։ Խնդրում եմ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A sunset that never sets. Venice's hotels would pay for that.",
+         "it": "Un tramonto che non tramonta mai. Gli alberghi di Venezia pagherebbero.",
+         "hy": "Մայրամուտ, որ երբեք մայր չի մտնում։ Վենետիկի հյուրանոցները կվճարեին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Let them ask. The sun is not for rent.",
+         "it": "Che chiedano pure. Il sole non si affitta.",
+         "hy": "Թող հարցնեն։ Արևը վարձով չի տրվում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Spoken like a true Venetian.",
+         "it": "Parole da veneziano doc.",
+         "hy": "Իսկական վենետիկցու խոսք է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "We saw a sunset outside. Free, and it moved.",
+         "it": "Fuori abbiamo visto un tramonto. Gratis, e si muoveva.",
+         "hy": "Դրսում մայրամուտ տեսանք։ Անվճար էր, ու շարժվում էր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Outside, it leaves. Ours waits for you. Very polite.",
+         "it": "Fuori se ne va. Il nostro vi aspetta. Molto educato.",
+         "hy": "Դրսինը հեռանում է։ Մերը ձեզ սպասում է։ Շատ քաղաքավարի։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Turner chased sunsets his whole life. You lined them up.",
+         "it": "Turner ha inseguito tramonti tutta la vita. Voi li avete messi in fila.",
+         "hy": "Թըրները ամբողջ կյանքում մայրամուտներ հալածեց։ Դուք դրանք շարքով դասավորեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Turner had the light. We have the equations. And the light.",
+         "it": "Turner aveva la luce. Noi le equazioni. E la luce.",
+         "hy": "Թըրները լույս ուներ։ Մենք՝ հավասարումներ։ Եվ լույս։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And a longer wall text.",
+         "it": "E una didascalia più lunga.",
+         "hy": "Եվ ավելի երկար պատի տեքստ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "A sunset is just Rayleigh scattering, really.",
+         "it": "Un tramonto è solo diffusione di Rayleigh, in fondo.",
+         "hy": "Մայրամուտը պարզապես Ռելեյի ցրում է, իրականում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Just? Nothing is just. Not even scattering.",
+         "it": "Solo? Niente è solo. Nemmeno la diffusione.",
+         "hy": "Պարզապե՞ս։ Ոչինչ պարզապես չէ։ Նույնիսկ ցրումը։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. The orange one is the colour of our wettest plaster.",
+         "it": "Guardate. Quello arancione ha il colore del nostro gesso più bagnato.",
+         "hy": "Նայեք։ Նարնջագույնը մեր ամենաթաց գիպսի գույնն ունի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then plaster sets like the sun. Slowly, and once a day.",
+         "it": "Allora il gesso fa presa come il sole tramonta. Piano, una volta al giorno.",
+         "hy": "Ուրեմն գիպսը կարծրանում է, ինչպես արևն է մայր մտնում։ Դանդաղ, օրը մեկ անգամ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Twice, if the students hurry.",
+         "it": "Due, se gli studenti si sbrigano.",
+         "hy": "Երկու, եթե ուսանողները շտապեն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I'm more of a sunrise person.",
+         "it": "Sinceramente, io sono più tipo da alba.",
+         "hy": "Անկեղծ ասած՝ ես ավելի շատ արևածագի մարդ եմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A sunrise is a sunset seen from the other side. Same ticket.",
+         "it": "L'alba è un tramonto visto dall'altra parte. Stesso biglietto.",
+         "hy": "Արևածագը մայրամուտ է՝ մյուս կողմից դիտած։ Նույն տոմսը։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The round canvases",
+      "it": "Le tele rotonde",
+      "hy": "Կլոր կտավները"
+     },
+     "them": {
+      "en": "Rectangles for the everyday. Circles for the cosmos. Obviously.",
+      "it": "Rettangoli per il quotidiano. Cerchi per il cosmo. Ovviamente.",
+      "hy": "Ուղղանկյուններ՝ առօրյայի համար։ Շրջաններ՝ տիեզերքի։ Ակնհայտ է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Round canvases are brave. Every framer in Venice is weeping.",
+         "it": "Tele rotonde, che coraggio. Ogni corniciaio di Venezia piange.",
+         "hy": "Կլոր կտավները համարձակություն են։ Վենետիկի բոլոր շրջանակագործները լացում են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We hung them ourselves. With a compass and great patience.",
+         "it": "Le abbiamo appese noi. Con un compasso e tanta pazienza.",
+         "hy": "Ինքներս ենք կախել։ Կարկինով ու մեծ համբերությամբ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours are blocks. The framers just laugh.",
+         "it": "I nostri sono blocchi. I corniciai ridono e basta.",
+         "hy": "Մերը բլոկներ են։ Շրջանակագործները պարզապես ծիծաղում են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely plates. Very decorative.",
+         "it": "Bei piatti. Molto decorativi.",
+         "hy": "Սիրուն ափսեներ են։ Շատ դեկորատիվ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Plates? Those are galaxies. Please don't serve anything on them.",
+         "it": "Piatti? Sono galassie. Per favore, non serviteci niente sopra.",
+         "hy": "Ափսենե՞ր։ Գալակտիկաներ են։ Խնդրում եմ, վրան ոչինչ մի՛ մատուցեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The cosmos fits in a circle? Our budget won't fit in a spreadsheet.",
+         "it": "Il cosmo sta in un cerchio? Il nostro budget non sta in un foglio Excel.",
+         "hy": "Տիեզերքը շրջանի մե՞ջ է տեղավորվում։ Մեր բյուջեն աղյուսակում չի տեղավորվում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then your budget is expanding. Like the universe. Congratulations.",
+         "it": "Allora il budget si espande. Come l'universo. Complimenti.",
+         "hy": "Ուրեմն բյուջեն ընդարձակվում է։ Տիեզերքի պես։ Շնորհավորում եմ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The accountant disagrees.",
+         "it": "Il commercialista non è d'accordo.",
+         "hy": "Հաշվապահը համաձայն չէ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Is that a galaxy or a very good pizza?",
+         "it": "È una galassia o un'ottima pizza?",
+         "hy": "Դա գալակտիկա՞ է, թե՞ շատ լավ պիցցա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "In Italy, I will not answer that question.",
+         "it": "In Italia, a questa domanda non rispondo.",
+         "hy": "Իտալիայում այդ հարցին չեմ պատասխանի։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The tondo! Renaissance Florence loved a round painting.",
+         "it": "Il tondo! La Firenze del Rinascimento adorava i quadri rotondi.",
+         "hy": "Թոնդո՜։ Վերածննդի Ֆլորենցիան սիրում էր կլոր նկարներ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes! The tondo, for the cosmos this time. The frame remembers.",
+         "it": "Sì! Il tondo, stavolta per il cosmo. La cornice si ricorda.",
+         "hy": "Այո՜։ Թոնդո, այս անգամ՝ տիեզերքի համար։ Շրջանակը հիշում է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster remembers too. Mostly fingerprints.",
+         "it": "Anche il gesso si ricorda. Soprattutto le impronte.",
+         "hy": "Գիպսն էլ է հիշում։ Հիմնականում՝ մատնահետքերը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Circles have no corners. So nowhere to hide.",
+         "it": "I cerchi non hanno angoli. Quindi nessun posto per nascondersi.",
+         "hy": "Շրջանները անկյուն չունեն։ Ուրեմն թաքնվելու տեղ չկա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Why would the cosmos hide? It has nothing to be ashamed of.",
+         "it": "Perché il cosmo dovrebbe nascondersi? Non ha niente di cui vergognarsi.",
+         "hy": "Ինչո՞ւ պիտի տիեզերքը թաքնվի։ Ամաչելու բան չունի։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I stood under the round one and felt very small. Nicely.",
+         "it": "Guardate. Sotto quello rotondo mi sono sentito piccolo. In senso buono.",
+         "hy": "Նայեք։ Կլորի տակ կանգնած՝ ինձ շատ փոքր զգացի։ Հաճելիորեն։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Small, nicely. That is the whole cosmology. Thank you.",
+         "it": "Piccoli, in senso buono. È tutta la cosmologia. Grazie.",
+         "hy": "Փոքր՝ հաճելիորեն։ Ահա ամբողջ տիեզերաբանությունը։ Շնորհակալ եմ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I don't really get space.",
+         "it": "Sinceramente, lo spazio non lo capisco molto.",
+         "hy": "Անկեղծ ասած՝ տիեզերքից գլուխ չեմ հանում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody gets space. That is why we paint it round.",
+         "it": "Nessuno capisce lo spazio. Per questo lo dipingiamo tondo.",
+         "hy": "Տիեզերքից ոչ ոք գլուխ չի հանում։ Դրա համար էլ կլոր ենք նկարում։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "A garden with no plants",
+      "it": "Un giardino senza piante",
+      "hy": "Այգի՝ առանց բույսերի"
+     },
+     "them": {
+      "en": "It is a garden of the mind. Care, growth. No watering needed.",
+      "it": "È un giardino della mente. Cura, crescita. Non serve annaffiare.",
+      "hy": "Մտքի այգի է։ Խնամք, աճ։ Ջրել պետք չէ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best garden in Venice. No mosquitoes.",
+         "it": "Il miglior giardino di Venezia. Niente zanzare.",
+         "hy": "Վենետիկի լավագույն այգին է։ Մոծակ չկա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No mosquitoes! Put that in the guidebook.",
+         "it": "Niente zanzare! Mettetelo nella guida.",
+         "hy": "Մոծակ չկա՜։ Գրեք ուղեցույցում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Above the opening hours.",
+         "it": "Sopra gli orari d'apertura.",
+         "hy": "Աշխատանքային ժամերից վերև։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely garden. Where are the flowers?",
+         "it": "Bel giardino. Dove sono i fiori?",
+         "hy": "Սիրուն այգի է։ Ծաղիկներն ո՞ւր են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "In your head, friend. If not, water it.",
+         "it": "Nella vostra testa, amici. Se non ci sono, annaffiate.",
+         "hy": "Ձեր գլխում, բարեկամս։ Եթե չկան՝ ջրեք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A garden you never water. The Biennale's dream: no maintenance budget.",
+         "it": "Un giardino da non annaffiare. Il sogno della Biennale: zero manutenzione.",
+         "hy": "Այգի, որ ջրել պետք չէ։ Բիենալեի երազանքը՝ զրո սպասարկում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The gardener is the visitor. Unpaid. Very contemporary.",
+         "it": "Il giardiniere è il visitatore. Non pagato. Molto contemporaneo.",
+         "hy": "Այգեպանը այցելուն է։ Անվճար։ Շատ ժամանակակից է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We know. Ours carry blocks.",
+         "it": "Lo sappiamo. I nostri portano blocchi.",
+         "hy": "Գիտենք։ Մերոնք բլոկներ են տանում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Plastic flowers would have been cheaper.",
+         "it": "Fiori di plastica sarebbero costati meno.",
+         "hy": "Պլաստմասե ծաղիկներն ավելի էժան կլինեին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Cheaper, and dead. We grow ideas. They're perennial.",
+         "it": "Meno cari, e morti. Noi coltiviamo idee. Perenni.",
+         "hy": "Ավելի էժան ու մեռած։ Մենք գաղափարներ ենք աճեցնում։ Բազմամյա են։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice hides gardens behind walls. Yours is behind the eyes.",
+         "it": "Venezia nasconde giardini dietro i muri. Il vostro è dietro gli occhi.",
+         "hy": "Վենետիկը այգիներ է թաքցնում պատերի ետևում։ Ձերը՝ աչքերի ետևում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Behind the eyes! May I borrow that for the catalogue?",
+         "it": "Dietro gli occhi! Posso prenderlo in prestito per il catalogo?",
+         "hy": "Աչքերի ետևո՜ւմ։ Կարո՞ղ եմ վերցնել կատալոգի համար։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Credit the Arsenale.",
+         "it": "Citate l'Arsenale.",
+         "hy": "Նշեք Արսենալեն։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Voltaire said cultivate your garden.",
+         "it": "Voltaire diceva di coltivare il proprio giardino.",
+         "hy": "Վոլտերն ասում էր՝ մշակիր քո այգին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Voltaire had soil. We have spacetime. Harder to dig.",
+         "it": "Voltaire aveva la terra. Noi lo spaziotempo. Più duro da vangare.",
+         "hy": "Վոլտերը հող ուներ։ Մենք՝ տարածաժամանակ։ Ավելի դժվար է փորել։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. A studio is a garden too. Things grow if you show up.",
+         "it": "Guardate. Anche uno studio è un giardino. Le cose crescono se ci sei.",
+         "hy": "Նայեք։ Արվեստանոցն էլ է այգի։ Բաներն աճում են, եթե ներկա ես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes. Care and growth. You understood the title.",
+         "it": "Sì. Cura e crescita. Avete capito il titolo.",
+         "hy": "Այո։ Խնամք և աճ։ Վերնագիրը հասկացաք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster grows slower. But it stays.",
+         "it": "Il gesso cresce più piano. Ma resta.",
+         "hy": "Գիպսն ավելի դանդաղ է աճում։ Բայց մնում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I wanted real flowers.",
+         "it": "Sinceramente, volevo fiori veri.",
+         "hy": "Անկեղծ ասած՝ իսկական ծաղիկներ էի ուզում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Real flowers wilt by June. Ours bloom till November.",
+         "it": "I fiori veri appassiscono a giugno. I nostri fioriscono fino a novembre.",
+         "hy": "Իսկական ծաղիկները հունիսին թառամում են։ Մերը ծաղկում են մինչև նոյեմբեր։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back for the next sunset. It's in five minutes. Always.",
+     "it": "Tornate per il prossimo tramonto. È tra cinque minuti. Sempre.",
+     "hy": "Եկեք հաջորդ մայրամուտին։ Հինգ րոպեից է։ Միշտ։"
+    },
+    "room": {
+     "en": "The crowd is yours. The sun, however, stays with us.",
+     "it": "Il pubblico è vostro. Il sole, però, resta qui.",
+     "hy": "Հանդիսատեսը ձերն է։ Արևը, սակայն, մեզ մոտ է մնում։"
+    },
+    "friends": {
+     "en": "You lost. But you saw the colours. That is enough.",
+     "it": "Avete perso. Ma avete visto i colori. Basta così.",
+     "hy": "Պարտվեցիք։ Բայց գույները տեսաք։ Դա բավական է։"
+    },
+    "cold": {
+     "en": "Just a pretty sunset, you said. The door is to the east.",
+     "it": "Solo un bel tramonto, avete detto. La porta è a est.",
+     "hy": "«Պարզապես սիրուն մայրամուտ», ասացիք։ Դուռն արևելքում է։"
+    },
+    "lost": {
+     "en": "The sun sets. You set with it. Goodnight.",
+     "it": "Il sole tramonta. E voi con lui. Buonanotte.",
+     "hy": "Արևը մայր է մտնում։ Դուք էլ՝ նրա հետ։ Բարի գիշեր։"
+    },
+    "draw": {
+     "en": "A draw. Like dusk: neither day nor night.",
+     "it": "Pareggio. Come il crepuscolo: né giorno né notte.",
+     "hy": "Ոչ-ոքի։ Մթնշաղի պես՝ ո՛չ ցերեկ, ո՛չ գիշեր։"
+    }
+   }
+  },
+  {
+   "id": "panel",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Armenia! Please, rearrange our panel. Everyone does. It's encouraged.",
+      "it": "Armenia! Prego, ricomponete il nostro pannello. Lo fanno tutti. È incoraggiato.",
+      "hy": "Հայաստա՜ն։ Խնդրեմ, վերադասավորեք մեր վահանակը։ Բոլորն են անում։ Խրախուսվում է։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "A pavilion that lets you redo the hang? Dangerous.",
+      "it": "Un padiglione dove puoi rifare l'allestimento? Pericoloso.",
+      "hy": "Տաղավար, որտեղ կարող ես ցուցադրությունը վերադասավորե՞լ։ Վտանգավոր է։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Dangerous, and double-sided.",
+      "it": "Pericoloso, e a doppia faccia.",
+      "hy": "Վտանգավոր է, և երկկողմանի։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The movable panel",
+      "it": "Il pannello mobile",
+      "hy": "Շարժական վահանակը"
+     },
+     "them": {
+      "en": "A double-sided panel in the middle. Visitors recompose the images.",
+      "it": "Un pannello a doppia faccia al centro. I visitatori ricompongono le immagini.",
+      "hy": "Կենտրոնում երկկողմանի վահանակ է։ Այցելուները վերադասավորում են պատկերները։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Generous. Most curators won't let you move a chair.",
+         "it": "Generoso. Quasi tutti i curatori non ti fanno spostare una sedia.",
+         "hy": "Առատաձեռն է։ Համադրողների մեծ մասն աթոռ անգամ տեղաշարժել չի թողնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Chairs too! Move the chairs. Everything is negotiable here.",
+         "it": "Anche le sedie! Spostate le sedie. Qui tutto è negoziabile.",
+         "hy": "Աթոռներն էլ։ Տեղաշարժեք աթոռները։ Այստեղ ամեն ինչ քննարկելի է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Except the sphere.",
+         "it": "Tranne la sfera.",
+         "hy": "Բացի գնդից։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I'd never touch it. Too precious.",
+         "it": "Non lo toccherei mai. Troppo prezioso.",
+         "hy": "Երբեք չէի դիպչի։ Չափազանց թանկ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Precious is the problem. Touch it. That is the work.",
+         "it": "Prezioso è il problema. Toccatelo. È quella l'opera.",
+         "hy": "«Թանկը» հենց խնդիրն է։ Դիպչեք։ Դա է գործը։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We moved it. Then a collector moved it back. Twice.",
+         "it": "L'abbiamo spostato. Poi un collezionista l'ha rimesso a posto. Due volte.",
+         "hy": "Տեղաշարժեցինք։ Հետո մի կոլեկցիոներ ետ դրեց։ Երկու անգամ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Collectors like things where they first saw them.",
+         "it": "Ai collezionisti piacciono le cose dove le hanno viste la prima volta.",
+         "hy": "Կոլեկցիոներները սիրում են, որ իրերը մնան այնտեղ, որտեղ առաջին անգամ տեսել են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours like them on someone else's back.",
+         "it": "I nostri le preferiscono sulle spalle di qualcun altro.",
+         "hy": "Մերոնք նախընտրում են ուրիշի մեջքին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So the visitors are doing the curator's job?",
+         "it": "Quindi i visitatori fanno il lavoro del curatore?",
+         "hy": "Ուրեմն այցելուներն են համադրողի գործն անու՞մ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Better than some curators. And for free.",
+         "it": "Meglio di certi curatori. E gratis.",
+         "hy": "Որոշ համադրողներից լավ։ Եվ անվճար։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Calder made sculpture move. You've made painting move.",
+         "it": "Calder ha fatto muovere la scultura. Voi la pittura.",
+         "hy": "Քալդերը քանդակը շարժեց։ Դուք՝ գեղանկարը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "And with no wind! Only visitors. Far less predictable.",
+         "it": "E senza vento! Solo visitatori. Molto meno prevedibili.",
+         "hy": "Եվ առանց քամու։ Միայն այցելուներ։ Շատ ավելի անկանխատեսելի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours move with students. Also unpredictable.",
+         "it": "I nostri si muovono con gli studenti. Altrettanto imprevedibili.",
+         "hy": "Մերը շարժվում է ուսանողների հետ։ Նույնքան անկանխատեսելի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Duchamp would call it a readymade arrangement.",
+         "it": "Duchamp lo chiamerebbe un allestimento readymade.",
+         "hy": "Դյուշանը սա պատրաստի դասավորություն կանվաներ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Duchamp never had to put it back at closing time.",
+         "it": "Duchamp non doveva rimetterlo a posto alla chiusura.",
+         "hy": "Դյուշանը փակվելիս ետ դնելու կարիք չուներ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I moved one image and the whole room changed.",
+         "it": "Guardate. Ho spostato un'immagine e tutta la sala è cambiata.",
+         "hy": "Նայեք։ Մի պատկեր տեղաշարժեցի, ու ամբողջ սրահը փոխվեց։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes. One small change, and the whole universe answers.",
+         "it": "Sì. Un piccolo cambiamento, e risponde tutto l'universo.",
+         "hy": "Այո։ Մի փոքր փոփոխություն, ու ամբողջ տիեզերքն է պատասխանում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Same with one wet unit on the rack.",
+         "it": "Come un blocco bagnato sullo scaffale.",
+         "hy": "Ինչպես դարակի վրա մեկ թաց բլոկը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I didn't want to break anything.",
+         "it": "Sinceramente, non volevo rompere niente.",
+         "hy": "Անկեղծ ասած՝ չէի ուզում որևէ բան կոտրել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "You cannot break it. Only rearrange it. Try again.",
+         "it": "Non si rompe. Si ricompone e basta. Riprovate.",
+         "hy": "Չես կարող կոտրել։ Միայն վերադասավորել։ Նորից փորձեք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The dates in the title",
+      "it": "Le date nel titolo",
+      "hy": "Տարեթվերը վերնագրում"
+     },
+     "them": {
+      "en": "Yelena's Garden 2025–2026. The years are part of the title.",
+      "it": "Yelena's Garden 2025–2026. Gli anni fanno parte del titolo.",
+      "hy": "«Յելենայի այգի 2025–2026»։ Տարեթվերը վերնագրի մաս են։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Very wise. Ours should have dates. Then we'd know when we're done.",
+         "it": "Saggio. Anche il nostro dovrebbe averle. Sapremmo quando abbiamo finito.",
+         "hy": "Շատ իմաստուն է։ Մերն էլ պիտի տարեթվեր ունենար։ Կիմանայինք՝ երբ ենք ավարտում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A garden is never done. But it can be dated.",
+         "it": "Un giardino non è mai finito. Ma si può datare.",
+         "hy": "Այգին երբեք չի ավարտվում։ Բայց կարելի է թվագրել։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Like plaster. Never done. Always dated.",
+         "it": "Come il gesso. Mai finito. Sempre datato.",
+         "hy": "Գիպսի պես։ Երբեք չի ավարտվում։ Միշտ թվագրված է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Two years! You must be exhausted.",
+         "it": "Due anni! Sarete esausti.",
+         "hy": "Երկու տարի՜։ Երևի ուժասպառ եք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Exhausted? It's a garden, not a marathon.",
+         "it": "Esausti? È un giardino, non una maratona.",
+         "hy": "Ուժասպա՞ռ։ Այգի է, ոչ թե մարաթոն։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "2025–2026. Like software. When's the update?",
+         "it": "2025–2026. Come un software. Quando esce l'aggiornamento?",
+         "hy": "2025–2026։ Ծրագրի պես։ Թարմացումը ե՞րբ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Patience. Version numbers are for apps. Gardens get seasons.",
+         "it": "Pazienza. I numeri di versione sono per le app. I giardini hanno stagioni.",
+         "hy": "Համբերություն։ Տարբերակի համարները հավելվածների համար են։ Այգիները եղանակներ ունեն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours just crashes. Every day around five.",
+         "it": "Il nostro si blocca e basta. Ogni giorno verso le cinque.",
+         "hy": "Մերը պարզապես կախվում է։ Ամեն օր, մոտ հինգին։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So next year it's out of date?",
+         "it": "Quindi l'anno prossimo è scaduto?",
+         "hy": "Ուրեմն հաջորդ տարի ժամկետանց կլինի՞։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Gardens don't expire, friend. Yoghurt expires.",
+         "it": "I giardini non scadono, amici. Lo yogurt scade.",
+         "hy": "Այգիները ժամկետ չունեն, բարեկամս։ Մածունն ունի։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Monet painted haystacks by the hour. You dated the whole garden.",
+         "it": "Monet dipingeva i covoni ora per ora. Voi avete datato il giardino intero.",
+         "hy": "Մոնեն խոտի դեզերը ժամ առ ժամ էր նկարում։ Դուք ամբողջ այգին թվագրեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Monet! Series, phases, time. You see the method.",
+         "it": "Monet! Serie, fasi, tempo. Vedete il metodo.",
+         "hy": "Մոնե՜։ Շարքեր, փուլեր, ժամանակ։ Մեթոդը տեսնում եք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We see it every morning. Same block, new day.",
+         "it": "Lo vediamo ogni mattina. Stesso blocco, giorno nuovo.",
+         "hy": "Ամեն առավոտ ենք տեսնում։ Նույն բլոկ, նոր օր։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Time is a flat circle, someone said.",
+         "it": "Il tempo è un cerchio piatto, ha detto qualcuno.",
+         "hy": "Ժամանակը հարթ շրջան է, ինչ-որ մեկն ասել է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Someone on television. Physics says it is not flat.",
+         "it": "Qualcuno in televisione. La fisica dice che non è piatto.",
+         "hy": "Ինչ-որ մեկը հեռուստացույցով։ Ֆիզիկան ասում է՝ հարթ չէ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. Putting the dates in is honest. Work takes time.",
+         "it": "Guardate. Mettere le date è onesto. Il lavoro richiede tempo.",
+         "hy": "Նայեք։ Տարեթվերը նշելն ազնիվ է։ Գործը ժամանակ է պահանջում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Thank you. Most titles pretend it all happened overnight.",
+         "it": "Grazie. Quasi tutti i titoli fingono che sia successo in una notte.",
+         "hy": "Շնորհակալ եմ։ Վերնագրերի մեծ մասը ձևացնում է, թե ամեն ինչ մի գիշերում եղավ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Plaster sets overnight. The rest takes years.",
+         "it": "Il gesso fa presa in una notte. Il resto richiede anni.",
+         "hy": "Գիպսը մի գիշերում է կարծրանում։ Մնացածը տարիներ է տևում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "I thought those were the opening hours.",
+         "it": "Pensavo fossero gli orari di apertura.",
+         "hy": "Կարծում էի՝ աշխատանքային ժամերն են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "From 20:25 to 20:26? One minute? We're more generous.",
+         "it": "Dalle 20:25 alle 20:26? Un minuto? Siamo più generosi.",
+         "hy": "20:25-ից 20:26-ը՞։ Մե՞կ րոպե։ Մենք ավելի առատաձեռն ենք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The quantum video",
+      "it": "Il video quantistico",
+      "hy": "Քվանտային տեսանյութը"
+     },
+     "them": {
+      "en": "Our video is inspired by Loop Quantum Gravity. Spacetime, in little loops.",
+      "it": "Il video si ispira alla gravità quantistica a loop. Spaziotempo, ad anelli.",
+      "hy": "Տեսանյութը ոգեշնչված է օղակային քվանտային ձգողությունից։ Տարածաժամանակ՝ փոքրիկ օղակներով։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only pavilion where sunsets and quantum gravity share a room.",
+         "it": "L'unico padiglione dove tramonti e gravità quantistica dividono la sala.",
+         "hy": "Միակ տաղավարը, որտեղ մայրամուտներն ու քվանտային ձգողությունը նույն սրահում են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They get along! The sunsets are very tolerant.",
+         "it": "Vanno d'accordo! I tramonti sono molto tolleranti.",
+         "hy": "Լավ են յոլա գնում։ Մայրամուտները շատ հանդուրժող են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Better than most flatmates in Venice.",
+         "it": "Meglio di tanti coinquilini a Venezia.",
+         "hy": "Վենետիկի շատ համակեցողներից լավ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Fascinating. I understood every word.",
+         "it": "Affascinante. Ho capito ogni parola.",
+         "hy": "Հետաքրքիր է։ Ամեն բառը հասկացա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Every word? Then you understood more than physics does.",
+         "it": "Ogni parola? Allora avete capito più della fisica.",
+         "hy": "Ամեն բառը՞։ Ուրեմն ֆիզիկայից շատ եք հասկացել։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The press says the ideas still await proof. Very suspenseful.",
+         "it": "La stampa dice che le idee attendono ancora una prova. Che suspense.",
+         "hy": "Մամուլը գրում է՝ գաղափարները դեռ ապացույցի են սպասում։ Շատ ինտրիգային է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "So does half of physics. We're in excellent company.",
+         "it": "Anche mezza fisica. Siamo in ottima compagnia.",
+         "hy": "Ֆիզիկայի կեսն էլ է սպասում։ Հիանալի ընկերակցության մեջ ենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our proof is on the rack. It dries Thursday.",
+         "it": "La nostra prova è sullo scaffale. Si asciuga giovedì.",
+         "hy": "Մեր ապացույցը դարակին է։ Հինգշաբթի կչորանա։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Quantum anything sells tickets now.",
+         "it": "Oggi qualsiasi cosa quantistica fa biglietti.",
+         "hy": "Հիմա «քվանտային» ամեն ինչ տոմս է վաճառում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Quantum is not a brand, friend. It is very small and very serious.",
+         "it": "Quantistico non è un marchio, amici. È piccolissimo e serissimo.",
+         "hy": "Քվանտայինը ապրանքանիշ չէ, բարեկամս։ Շատ փոքր է ու շատ լուրջ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Loops of spacetime. Venice is loops of canals. Same map, smaller.",
+         "it": "Anelli di spaziotempo. Venezia è anelli di canali. Stessa mappa, più piccola.",
+         "hy": "Տարածաժամանակի օղակներ։ Վենետիկը ջրանցքների օղակներ է։ Նույն քարտեզը՝ փոքր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Venice as a spin network! I need to sit down.",
+         "it": "Venezia come rete di spin! Devo sedermi.",
+         "hy": "Վենետիկը՝ որպես սպինային ցա՜նց։ Պետք է նստեմ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Sit in the hexagon. It's open.",
+         "it": "Sedetevi nell'esagono. È aperto.",
+         "hy": "Նստեք վեցանկյան մեջ։ Բաց է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So, like string theory?",
+         "it": "Quindi, tipo la teoria delle stringhe?",
+         "hy": "Ուրեմն լարերի տեսության պե՞ս։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Please. Never say strings in this room.",
+         "it": "Vi prego. Mai dire stringhe in questa sala.",
+         "hy": "Խնդրում եմ։ Այս սրահում երբեք «լարեր» մի՛ ասեք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. I didn't get the physics. I got the feeling.",
+         "it": "Guardate. La fisica non l'ho capita. La sensazione sì.",
+         "hy": "Նայեք։ Ֆիզիկան չհասկացա։ Զգացողությունը հասկացա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "That is the correct order. Feeling first, equations after lunch.",
+         "it": "È l'ordine giusto. Prima la sensazione, le equazioni dopo pranzo.",
+         "hy": "Դա է ճիշտ հերթականությունը։ Նախ զգացողություն, հավասարումները՝ ճաշից հետո։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Same in the studio. Hands first.",
+         "it": "Come in studio. Prima le mani.",
+         "hy": "Արվեստանոցում էլ է այդպես։ Նախ ձեռքերը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I dozed off during the video.",
+         "it": "Sinceramente, mi sono appisolato durante il video.",
+         "hy": "Անկեղծ ասած՝ տեսանյութի ժամանակ նիրհեցի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you entered a superposition. Asleep and attending.",
+         "it": "Allora siete entrati in sovrapposizione. Addormentati e presenti.",
+         "hy": "Ուրեմն վերադրման վիճակ մտաք։ Քնած ու ներկա։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back and rearrange us again. You have good hands.",
+     "it": "Tornate a ricomporci. Avete buone mani.",
+     "hy": "Եկեք ու նորից վերադասավորեք մեզ։ Լավ ձեռքեր ունեք։"
+    },
+    "room": {
+     "en": "The crowd is yours. For this version.",
+     "it": "Il pubblico è vostro. Per questa versione.",
+     "hy": "Հանդիսատեսը ձերն է։ Այս տարբերակի համար։"
+    },
+    "friends": {
+     "en": "You lost, but you moved the panel kindly. Friends.",
+     "it": "Avete perso, ma avete spostato il pannello con garbo. Amici.",
+     "hy": "Պարտվեցիք, բայց վահանակը նրբորեն տեղաշարժեցիք։ Ընկերներ ենք։"
+    },
+    "cold": {
+     "en": "Please put the panel back as you found it.",
+     "it": "Per favore, rimettete il pannello come l'avete trovato.",
+     "hy": "Խնդրում եմ, վահանակը դրեք այնպես, ինչպես գտաք։"
+    },
+    "lost": {
+     "en": "Version 2025–2026 wins. Update pending.",
+     "it": "Vince la versione 2025–2026. Aggiornamento in arrivo.",
+     "hy": "Հաղթեց 2025–2026 տարբերակը։ Թարմացումը սպասվում է։"
+    },
+    "draw": {
+     "en": "A draw. In a loop, everyone ends where they began.",
+     "it": "Pareggio. In un loop, tutti finiscono dove hanno iniziato.",
+     "hy": "Ոչ-ոքի։ Օղակում բոլորն ավարտում են այնտեղ, որտեղից սկսել են։"
+    }
+   }
+  }
+ ]
+}

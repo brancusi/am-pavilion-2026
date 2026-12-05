@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-nordic-countries">
+<!-- Nordic Countries (How Many Angels Can Dance on the Head of a Pin?), talk-shop avatar (inked, hand-drawn; faces
+     left): the curator who talks in riddles for three. Wild ash-blond hair with a leaf caught in it (trees through
+     the roof), a sailcloth-white chunky knit, a clay-brown scarf, a grinning red apple pin, and a little bronze
+     foghorn held up, ready for the hour. A persona, not a portrait. Moving parts carry the shared av-* classes:
+     av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="nc-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="41" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-nordic-countries .nc-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#nc-w)">
+  <!-- sailcloth-white chunky knit -->
+  <path class="nc-p" d="M22 240c0-54 14-84 48-94h60c34 10 48 40 48 94z" fill="#f4f1e8"/>
+  <path d="M50 190c4 8 4 16 0 24M66 176c4 10 4 22 0 34M136 176c-4 10-4 22 0 34M152 190c-4 8-4 16 0 24" fill="none" stroke="#d8d2c2" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M40 228h120" stroke="#d8d2c2" stroke-width="2.2" stroke-dasharray="4 4"/>
+  <!-- clay-brown scarf -->
+  <path class="nc-p" d="M70 142c18 12 42 12 60 0l4 14c-20 14-48 14-68 0z" fill="#b07a4f"/>
+  <path class="nc-p" d="M78 152l-6 50 16 4 6-48z" fill="#b07a4f"/>
+  <path d="M74 200l-2 10M80 202l-1 10M86 204l-1 9" stroke="#7a5a3a" stroke-width="2" stroke-linecap="round"/>
+  <!-- the grinning red apple pin -->
+  <circle class="nc-p" cx="54" cy="180" r="9" fill="#c8302b"/>
+  <path d="M54 171c0-4 2-6 4-7" fill="none" stroke="#1b1a17" stroke-width="2" stroke-linecap="round"/>
+  <path d="M49 181c3 3 7 3 10 0" fill="none" stroke="#fffcf5" stroke-width="1.8" stroke-linecap="round"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="nc-p" d="M86 122h28v26c-8 4-20 4-28 0z" fill="#e8c6a6"/>
+    <!-- face and ear -->
+    <ellipse class="nc-p" cx="96" cy="92" rx="33" ry="40" fill="#f3d4b6"/>
+    <ellipse class="nc-p" cx="127" cy="96" rx="6" ry="9" fill="#e8c6a6"/>
+    <!-- wild ash-blond hair, a leaf caught in it -->
+    <path class="nc-p" d="M60 88c-10-14-4-30 8-36-2-12 12-22 24-16 8-10 26-8 32 2 14-2 22 12 18 24 8 8 6 22-2 28-4-14-10-22-20-26-6 6-16 8-26 6-8 6-18 10-34 18z" fill="#d9ccae"/>
+    <path d="M78 50c4 4 6 8 6 12M100 44c2 5 2 10 0 14M120 52c-2 4-2 8 0 12" fill="none" stroke="#b5a681" stroke-width="2" stroke-linecap="round"/>
+    <path class="nc-p" d="M128 44c8-6 18-6 22 0-6 6-14 8-22 0z" fill="#6f8f4e"/>
+    <path d="M128 44c6-1 12-1 20 0" stroke="#1b1a17" stroke-width="1.4"/>
+    <!-- bright eyes -->
+    <circle cx="80" cy="92" r="3.6" fill="#2f4a5e"/><circle cx="103" cy="92" r="3.8" fill="#2f4a5e"/>
+    <circle cx="79" cy="90.6" r="1" fill="#fffcf5"/><circle cx="102" cy="90.6" r="1.1" fill="#fffcf5"/>
+    <path class="av-brow nc-p" d="M70 80c4-4 10-5 15-2l-1 4c-4-2-9-1-12 1z" fill="#b5a681"/>
+    <path class="av-brow nc-p" d="M94 77c5-3 12-2 16 2l-2 3.6c-4-2-9-3-13-2z" fill="#b5a681"/>
+    <!-- nose and a flush of garden air -->
+    <path d="M90 98c-5 6-6 10-3 12 2 2 6 2 8 0" fill="none" stroke="#c99c78" stroke-width="2.4" stroke-linecap="round"/>
+    <ellipse cx="74" cy="106" rx="6" ry="3.4" fill="#e9a58c" opacity=".55"/>
+    <!-- a deadpan line that turns gleeful (opens when they talk) -->
+    <path class="av-mouth nc-p" d="M76 116c9 2 20 2 28-3-2 9-8 13-15 13s-11-4-13-10z" fill="#7a2f2a"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M56 64c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- one hand up with a little bronze foghorn, bell toward us -->
+  <g class="av-arm">
+    <path class="nc-p" d="M152 180c12 6 16 20 10 32l-34 8c-8-2-10-10-4-16l22-6c0-8 2-14 6-18z" fill="#f4f1e8"/>
+    <path class="nc-p" d="M120 200c-6-2-8-8-4-12 4-4 10-2 12 2z" fill="#f3d4b6"/>
+    <path class="nc-p" d="M124 190l-4-10 6-3 4 10z" fill="#7a5a3a"/>
+    <path class="nc-p" d="M124 180l-30-14c-4 6-4 14 0 22z" fill="#b07a4f"/>
+    <ellipse class="nc-p" cx="94" cy="177" rx="5" ry="11" fill="#7a5a3a"/>
+    <path d="M112 176l6 2" stroke="#e7c9a0" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</g>
+</svg>

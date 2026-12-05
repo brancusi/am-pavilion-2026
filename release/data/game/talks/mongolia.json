@@ -1,0 +1,1951 @@
+{
+ "id": "mongolia",
+ "version": 4,
+ "note": "Talk shop. Them: the pavilion's curators as one calm, hospitable, long-view voice: routes, exchange, entanglement; tea and a seven-century anecdote before the point; dry. Rattled, they go back to Marco Polo, say the colon out loud and pour more tea. Us: Zadik or Aram (plaster, hands, the street; kit and wit). Jokes stay on the colon, the tea, the boatyard and its hanging textile boat, the felt with holes, lapis, binary code and the wall text; never 'remote' or 'exotic', no steppe, nomad or yurt clichés, no religion. Three paths (the colon, the boatyard, binary).",
+ "them": {
+  "avatar": "mongolia",
+  "name": {
+   "en": "Mongolia",
+   "it": "Mongolia",
+   "hy": "Մոնղոլիա"
+  },
+  "voice": 5,
+  "rate": 0.95
+ },
+ "where": {
+  "en": "Outside the Mongolian Pavilion, at the old boatyard’s water door",
+  "it": "Davanti al Padiglione Mongolia, alla porta d’acqua del vecchio cantiere",
+  "hy": "Մոնղոլիայի տաղավարի մոտ՝ հին նավաշինարանի ջրային դռան առաջ"
+ },
+ "likes": {
+  "flatter": 0,
+  "needle": -1,
+  "dazzle": 1,
+  "level": 1
+ },
+ "favours": {
+  "zadik": 0,
+  "aram": 1
+ },
+ "crowd": [
+  "tourist",
+  "tourist",
+  "tourist",
+  "influencer",
+  "critic",
+  "critic",
+  "student",
+  "student",
+  "collector",
+  "collector",
+  "curator",
+  "curator"
+ ],
+ "paths": [
+  {
+   "id": "colon",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Welcome. Sit. Tea first. Then the title. It is long.",
+      "it": "Benvenuti. Sedete. Prima il tè. Poi il titolo. È lungo.",
+      "hy": "Բարի գալուստ։ Նստեք։ Նախ՝ թեյ։ Հետո՝ վերնագիրը։ Երկար է։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We've got all afternoon.",
+      "it": "Abbiamo tutto il pomeriggio.",
+      "hy": "Ամբողջ կեսօրն ունենք։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "Good. The colon alone takes ten minutes.",
+      "it": "Bene. Solo i due punti richiedono dieci minuti.",
+      "hy": "Լավ է։ Միայն երկու կետը տասը րոպե է տևում։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The colon",
+      "it": "I due punti",
+      "hy": "Երկու կետը"
+     },
+     "them": {
+      "en": "Entanglements, colon, Connectivities Across Borders. Say it with us.",
+      "it": "Entanglements, due punti, Connectivities Across Borders. Ditelo con noi.",
+      "hy": "Entanglements, երկու կետ, Connectivities Across Borders։ Կրկնեք մեզ հետ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The best colon in Venice. It holds the whole title up.",
+         "it": "I due punti migliori di Venezia. Reggono tutto il titolo.",
+         "hy": "Վենետիկի լավագույն երկու կետը։ Ամբողջ վերնագիրն են պահում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Thank you. Most people skip it. It is a border crossing.",
+         "it": "Grazie. Quasi tutti li saltano. Sono un valico di frontiera.",
+         "hy": "Շնորհակալություն։ Շատերը բաց են թողնում։ Դա սահմանային անցակետ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "No passport needed.",
+         "it": "Senza passaporto.",
+         "hy": "Առանց անձնագրի։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely title. Very… long.",
+         "it": "Bel titolo. Molto… lungo.",
+         "hy": "Սիրուն վերնագիր է։ Շատ… երկար։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Long is a distance. We are fond of distance.",
+         "it": "Lungo è una distanza. Le distanze ci piacciono.",
+         "hy": "Երկարը հեռավորություն է։ Մենք հեռավորություն սիրում ենք։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Three abstract nouns and a colon. The full curatorial combo.",
+         "it": "Tre nomi astratti e due punti. Il menù curatoriale completo.",
+         "hy": "Երեք վերացական գոյական ու երկու կետ։ Համադրողի լրիվ ճաշացանկը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "With tea. The combo comes with tea.",
+         "it": "Con il tè. Il menù comprende il tè.",
+         "hy": "Թեյով։ Ճաշացանկը թեյով է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Then we'll take the combo.",
+         "it": "Allora prendiamo il menù.",
+         "hy": "Ուրեմն ճաշացանկը կվերցնենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "It sounds like a conference panel.",
+         "it": "Sembra il titolo di un convegno.",
+         "hy": "Գիտաժողովի պանելի է նման։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Conferences have coffee. We have tea. Another century.",
+         "it": "I convegni hanno il caffè. Noi il tè. Altro secolo.",
+         "hy": "Գիտաժողովներում սուրճ են տալիս։ Մենք՝ թեյ։ Այլ դար է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Aldus Manutius printed the first semicolon right here in Venice.",
+         "it": "Aldo Manuzio stampò il primo punto e virgola proprio qui a Venezia.",
+         "hy": "Ալդուս Մանուցիուսը առաջին կետ-ստորակետը տպեց հենց այստեղ՝ Վենետիկում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then the colon is coming home. Half of it, at least.",
+         "it": "Allora i due punti tornano a casa. Almeno metà.",
+         "hy": "Ուրեմն երկու կետը տուն է գալիս։ Գոնե մի կետը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "The other half is in our wall text.",
+         "it": "L'altra metà è nel nostro testo in sala.",
+         "hy": "Մյուս կետը մեր պատի տեքստում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Semiotically, the colon is a promise of what follows—",
+         "it": "Semioticamente, i due punti promettono ciò che segue—",
+         "hy": "Նշանագիտորեն երկու կետը խոստում է այն, ինչ հետևում է…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "And what follows is tea. Every time.",
+         "it": "E quello che segue è il tè. Sempre.",
+         "hy": "Իսկ հետևում է թեյը։ Ամեն անգամ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly? The colon made me read the rest.",
+         "it": "Sinceramente? Per i due punti ho letto il resto.",
+         "hy": "Անկեղծ՝ երկու կետի պատճառով մնացածը կարդացի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then it worked. A colon is a door left open.",
+         "it": "Allora ha funzionato. I due punti sono una porta socchiusa.",
+         "hy": "Ուրեմն աշխատեց։ Երկու կետը կիսաբաց դուռ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We walked through.",
+         "it": "Siamo entrati.",
+         "hy": "Ներս մտանք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I just say 'the Mongolian one'.",
+         "it": "Sinceramente, io dico 'quello della Mongolia'.",
+         "hy": "Անկեղծ՝ ես ուղղակի ասում եմ «մոնղոլականը»։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everyone does. The colon forgives you. Slowly.",
+         "it": "Lo dicono tutti. I due punti vi perdonano. Lentamente.",
+         "hy": "Բոլորն են այդպես ասում։ Երկու կետը ներում է։ Դանդաղ։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Marco Polo",
+      "it": "Marco Polo",
+      "hy": "Մարկո Պոլոն"
+     },
+     "them": {
+      "en": "In 1271 a Venetian set out east. Twenty-four years. You have time?",
+      "it": "Nel 1271 un veneziano partì verso est. Ventiquattro anni. Avete tempo?",
+      "hy": "1271-ին մի վենետիկցի ճամփա ընկավ դեպի արևելք։ Քսանչորս տարի։ Ժամանակ ունե՞ք։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Twenty-four years, and he came home with a story. Like you.",
+         "it": "Ventiquattro anni, e tornò con una storia. Come voi.",
+         "hy": "Քսանչորս տարի, ու տուն եկավ մի պատմությամբ։ Ձեզ պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "With several. We tell them in order. Sugar?",
+         "it": "Con parecchie. Le raccontiamo in ordine. Zucchero?",
+         "hy": "Մի քանիսով։ Հերթով ենք պատմում։ Շաքա՞ր։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Two, please. For the journey.",
+         "it": "Due, grazie. Per il viaggio.",
+         "hy": "Երկու կտոր, խնդրեմ։ Ճանապարհի համար։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Marco Polo! Like the airport.",
+         "it": "Marco Polo! Come l'aeroporto.",
+         "hy": "Մարկո Պոլո՜։ Օդանավակայանի պես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The airport took his name. Not his patience.",
+         "it": "L'aeroporto ha preso il suo nome. Non la sua pazienza.",
+         "hy": "Օդանավակայանը նրա անունը վերցրեց։ Ոչ թե համբերությունը։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Marco went overland. You flew in. Who's the explorer now?",
+         "it": "Marco andò via terra. Voi in aereo. Chi è l'esploratore adesso?",
+         "hy": "Մարկոն ցամաքով գնաց։ Դուք ինքնաթիռով եկաք։ Հիմա ո՞վ է ճանապարհորդը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The tea. The tea came overland too. Long ago.",
+         "it": "Il tè. Anche il tè è arrivato via terra. Tanto tempo fa.",
+         "hy": "Թեյը։ Թեյն էլ է ցամաքով եկել։ Վաղուց։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "And still hot.",
+         "it": "E ancora caldo.",
+         "hy": "Ու դեռ տաք է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Marco Polo again? He's done a lot of Biennales.",
+         "it": "Ancora Marco Polo? Ne ha fatte di Biennali.",
+         "hy": "Էլի՞ Մարկո Պոլո։ Շատ բիենալե է տեսել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "He has been everywhere. That was his job. Tea?",
+         "it": "È stato ovunque. Era il suo mestiere. Tè?",
+         "hy": "Նա ամենուր է եղել։ Դա իր գործն էր։ Թե՞յ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "He dictated the whole book in a Genoese prison. A residency, basically.",
+         "it": "Dettò tutto il libro in un carcere genovese. Una residenza, in pratica.",
+         "hy": "Ամբողջ գիրքը թելադրեց Ջենովայի բանտում։ Ըստ էության՝ ռեզիդենցիա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "With a co-author. Every great journey needs an editor.",
+         "it": "Con un coautore. Ogni grande viaggio ha bisogno di un editor.",
+         "hy": "Համահեղինակով։ Ամեն մեծ ճամփորդության խմբագիր է պետք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours needs a sound recordist.",
+         "it": "Il nostro ha bisogno di un fonico.",
+         "hy": "Մերին ձայնային օպերատոր է պետք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Some historians doubt he ever reached China—",
+         "it": "Alcuni storici dubitano che sia mai arrivato in Cina—",
+         "hy": "Որոշ պատմաբաններ կասկածում են, որ նա Չինաստան հասել է…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Some historians doubt tea. We pour anyway.",
+         "it": "Alcuni storici dubitano del tè. Noi versiamo lo stesso.",
+         "hy": "Որոշ պատմաբաններ թեյին էլ են կասկածում։ Մենք, միևնույն է, լցնում ենք։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly, I only ever pictured him coming back. Never going.",
+         "it": "Sinceramente, l'ho sempre immaginato al ritorno. Mai all'andata.",
+         "hy": "Անկեղծ՝ միշտ պատկերացրել եմ նրա վերադարձը։ Երբեք՝ գնալը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Venice tells the return. We tell the going.",
+         "it": "Venezia racconta il ritorno. Noi raccontiamo l'andata.",
+         "hy": "Վենետիկը վերադարձն է պատմում։ Մենք՝ գնալը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Same road, other end.",
+         "it": "Stessa strada, altro capo.",
+         "hy": "Նույն ճանապարհը, մյուս ծայրից։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, history isn't my thing. I'm more plaster.",
+         "it": "Sinceramente, la storia non fa per me. Io sono più gesso.",
+         "hy": "Անկեղծ՝ պատմությունն իմը չէ։ Ես ավելի շատ գիպս եմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Plaster is history that sets faster. More tea.",
+         "it": "Il gesso è storia che fa presa prima. Altro tè.",
+         "hy": "Գիպսը պատմություն է, որ ավելի արագ է պնդանում։ Էլի թեյ։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Tea",
+      "it": "Il tè",
+      "hy": "Թեյը"
+     },
+     "them": {
+      "en": "Before the point, tea. The point can wait. The tea cannot.",
+      "it": "Prima del punto, il tè. Il punto può aspettare. Il tè no.",
+      "hy": "Մինչև բուն խոսքը՝ թեյ։ Բուն խոսքը կսպասի։ Թեյը՝ ոչ։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Best tea at the Biennale. The Giardini only has espresso.",
+         "it": "Il miglior tè della Biennale. Ai Giardini c'è solo espresso.",
+         "hy": "Բիենալեի լավագույն թեյը։ Ջարդինիում միայն էսպրեսո կա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Espresso is a sprint. Tea is a route.",
+         "it": "L'espresso è uno sprint. Il tè è una rotta.",
+         "hy": "Էսպրեսոն սպրինտ է։ Թեյը՝ երթուղի։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'll take the route.",
+         "it": "Prendiamo la rotta.",
+         "hy": "Երթուղին կընտրենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Lovely tea. Is it from a bag?",
+         "it": "Tè buonissimo. È in bustina?",
+         "hy": "Հրաշալի թեյ է։ Տոպրակո՞վ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A bag? Please. It crossed a continent.",
+         "it": "In bustina? Per favore. Ha attraversato un continente.",
+         "hy": "Տոպրա՞կ։ Խնդրում եմ։ Մի ամբողջ մայրցամաք է անցել։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Tea and seven centuries before hello. Do the guards get the short version?",
+         "it": "Tè e sette secoli prima del ciao. Ai custodi la versione breve?",
+         "hy": "Թեյ ու յոթ դար՝ մինչև բարևը։ Պահակներին կարճ տարբերա՞կն է հասնում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The guards get the long one. They are here till November.",
+         "it": "Ai custodi la lunga. Restano fino a novembre.",
+         "hy": "Պահակներին՝ երկարը։ Մինչև նոյեմբեր այստեղ են։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Lucky guards.",
+         "it": "Custodi fortunati.",
+         "hy": "Բախտավոր պահակներ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Your cup's overflowing.",
+         "it": "La tazza trabocca.",
+         "hy": "Բաժակը լցվել-թափվում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Generosity spills. Bring a napkin next time.",
+         "it": "La generosità trabocca. La prossima volta, un tovagliolo.",
+         "hy": "Առատաձեռնությունը թափվում է։ Հաջորդ անգամ անձեռոցիկ բերեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice opened some of Europe's first coffee houses. Tea is the counter-move.",
+         "it": "Venezia aprì alcune delle prime botteghe del caffè d'Europa. Il tè è la contromossa.",
+         "hy": "Վենետիկը բացեց Եվրոպայի առաջին սրճարաններից մի քանիսը։ Թեյը պատասխան քայլն է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A slow counter-move. Seven centuries is nothing for tea.",
+         "it": "Una contromossa lenta. Sette secoli non sono niente per il tè.",
+         "hy": "Դանդաղ պատասխան քայլ։ Յոթ դարը թեյի համար ոչինչ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Florian should be worried.",
+         "it": "Il Florian dovrebbe preoccuparsi.",
+         "hy": "Ֆլորիանը թող անհանգստանա։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Tea as relational aesthetics, like Tiravanija's cooking—",
+         "it": "Il tè come estetica relazionale, come la cucina di Tiravanija—",
+         "hy": "Թեյը որպես հարաբերական էսթետիկա, ինչպես Տիրավանիջայի խոհանոցը…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "He cooked. We pour. Another route.",
+         "it": "Lui cucinava. Noi versiamo. Altra rotta.",
+         "hy": "Նա ճաշ էր եփում։ Մենք թեյ ենք լցնում։ Այլ երթուղի։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly, this is the first time I've sat down since May.",
+         "it": "Sinceramente, è la prima volta che mi siedo da maggio.",
+         "hy": "Անկեղծ՝ մայիսից ի վեր առաջին անգամ եմ նստում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then stay. The point is not going anywhere.",
+         "it": "Allora restate. Il punto non scappa.",
+         "hy": "Ուրեմն մնացեք։ Բուն խոսքը ոչ մի տեղ չի փախչում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Neither are we.",
+         "it": "Nemmeno noi.",
+         "hy": "Մենք էլ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I'd rather have coffee.",
+         "it": "Sinceramente, preferirei un caffè.",
+         "hy": "Անկեղծ՝ սուրճ կնախընտրեի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you need the long version. Sit.",
+         "it": "Allora vi serve la versione lunga. Sedete.",
+         "hy": "Ուրեմն ձեզ երկար տարբերակն է պետք։ Նստեք։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back for the second cup. We'll tell you the rest of the title.",
+     "it": "Tornate per la seconda tazza. Vi diremo il resto del titolo.",
+     "hy": "Եկեք երկրորդ բաժակի։ Վերնագրի մնացածը կպատմենք։"
+    },
+    "room": {
+     "en": "The crowd follows you. Fine. Crowds are routes too.",
+     "it": "Il pubblico vi segue. Va bene. Anche il pubblico è una rotta.",
+     "hy": "Հանդիսատեսը ձեր հետևից է գնում։ Լավ։ Հանդիսատեսն էլ է երթուղի։"
+    },
+    "friends": {
+     "en": "You lost, but you drank the tea. That counts.",
+     "it": "Avete perso, ma avete bevuto il tè. Conta.",
+     "hy": "Պարտվեցիք, բայց թեյը խմեցիք։ Դա հաշվի է։"
+    },
+    "cold": {
+     "en": "The tea is finished. So is the anecdote.",
+     "it": "Il tè è finito. Anche l'aneddoto.",
+     "hy": "Թեյը վերջացավ։ Պատմությունն էլ։"
+    },
+    "lost": {
+     "en": "The colon wins. It always comes before the last word.",
+     "it": "Vincono i due punti. Vengono sempre prima dell'ultima parola.",
+     "hy": "Երկու կետը հաղթեց։ Միշտ վերջին բառից առաջ է գալիս։"
+    },
+    "draw": {
+     "en": "A draw. Like a colon: two equal dots.",
+     "it": "Pari. Come i due punti: due punti uguali.",
+     "hy": "Ոչ-ոքի։ Երկու կետի պես՝ երկու հավասար կետ։"
+    }
+   }
+  },
+  {
+   "id": "boatyard",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Welcome to the squero. Boats were built here. Now, entanglements.",
+      "it": "Benvenuti nello squero. Qui si facevano barche. Ora, intrecci.",
+      "hy": "Բարի գալուստ սքուերո։ Այստեղ նավակներ էին կառուցում։ Հիմա՝ միահյուսումներ։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "We came by boat. It felt right.",
+      "it": "Siamo venuti in barca. Ci sembrava giusto.",
+      "hy": "Նավակով եկանք։ Ճիշտ թվաց։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The boatyard",
+      "it": "Lo squero",
+      "hy": "Նավաշինարանը"
+     },
+     "them": {
+      "en": "No coastline, and a boatyard. People laugh. We call it logical.",
+      "it": "Niente costa, e uno squero. La gente ride. Noi lo chiamiamo logico.",
+      "hy": "Ծովափ չունենք, բայց նավաշինարանում ենք։ Մարդիկ ծիծաղում են։ Մենք դա տրամաբանական ենք համարում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The best room in Castello. Timber roof, water door, tea.",
+         "it": "La sala più bella di Castello. Tetto di legno, porta d'acqua, tè.",
+         "hy": "Կաստելլոյի լավագույն սրահը։ Փայտե տանիք, ջրային դուռ, թեյ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "In that order. The tea was our addition.",
+         "it": "In quest'ordine. Il tè l'abbiamo aggiunto noi.",
+         "hy": "Հենց այդ հերթականությամբ։ Թեյը մենք ավելացրինք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "It's so authentic. So… Venetian.",
+         "it": "È così autentico. Così… veneziano.",
+         "hy": "Այնքա՜ն իսկական է։ Այնքա՜ն… վենետիկյան։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It is a boatyard. It was never trying to be authentic.",
+         "it": "È uno squero. Non ha mai cercato di essere autentico.",
+         "hy": "Նավաշինարան է։ Երբեք չի ջանացել իսկական լինել։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A country with no sea, in a boatyard. Did you bring the boat?",
+         "it": "Un paese senza mare, in uno squero. La barca l'avete portata voi?",
+         "hy": "Անծով երկիր՝ նավաշինարանում։ Նավակը դո՞ւք բերեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes. It doesn't float. That is the point.",
+         "it": "Sì. Non galleggia. È questo il punto.",
+         "hy": "Այո։ Ջրի վրա չի մնում։ Հենց դա է իմաստը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours doesn't either. It's a Cross.",
+         "it": "Neanche la nostra. È una Croce.",
+         "hy": "Մերն էլ չի մնում։ Խաչ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Is it hard, curating next to water you can't use?",
+         "it": "È difficile curare accanto a un'acqua che non usate?",
+         "hy": "Դժվա՞ր է համադրել ջրի կողքին, որից չեք օգտվում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "We use it. For the view. And the damp.",
+         "it": "La usiamo. Per la vista. E per l'umidità.",
+         "hy": "Օգտվում ենք։ Տեսարանի համար։ Ու խոնավության։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Squeri built the boats, boats built Venice, Venice went east. You closed the loop.",
+         "it": "Gli squeri fecero le barche, le barche Venezia, Venezia andò a est. Cerchio chiuso.",
+         "hy": "Սքուերոները նավակներ սարքեցին, նավակները՝ Վենետիկը, Վենետիկը գնաց արևելք։ Շրջանը փակեցիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Closed the loop. Yes. Entangled it, even.",
+         "it": "Chiuso il cerchio. Sì. Anzi, intrecciato.",
+         "hy": "Փակեցինք շրջանը։ Այո։ Նույնիսկ միահյուսեցինք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "With a colon.",
+         "it": "Con due punti.",
+         "hy": "Երկու կետով։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Foucault called the ship the heterotopia par excellence—",
+         "it": "Foucault chiamava la nave l'eterotopia per eccellenza—",
+         "hy": "Ֆուկոն նավը կոչում էր հետերոտոպիայի գերազանց օրինակ…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Foucault never sat in this boatyard. Sugar?",
+         "it": "Foucault non si è mai seduto in questo squero. Zucchero?",
+         "hy": "Ֆուկոն երբեք այս նավաշինարանում չի նստել։ Շաքա՞ր։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly, a boatyard is a studio. We'd feel at home here.",
+         "it": "Sinceramente, uno squero è uno studio. Qui ci sentiremmo a casa.",
+         "hy": "Անկեղծ՝ նավաշինարանն արվեստանոց է։ Այստեղ մեզ տանը կզգայինք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Of course. Things are made, then they leave. Like yours.",
+         "it": "Certo. Le cose si fanno, poi partono. Come le vostre.",
+         "hy": "Իհարկե։ Իրերը պատրաստվում են, հետո մեկնում։ Ձերոնց պես։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours leave on foot.",
+         "it": "Le nostre partono a piedi.",
+         "hy": "Մերոնք ոտքով են մեկնում։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I thought it was a garage.",
+         "it": "Sinceramente, pensavo fosse un garage.",
+         "hy": "Անկեղծ՝ կարծեցի ավտոտնակ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "In Venice? A garage? Have some tea. Sit down.",
+         "it": "A Venezia? Un garage? Prendete un tè. Sedetevi.",
+         "hy": "Վենետիկո՞ւմ։ Ավտոտնա՞կ։ Թեյ խմեք։ Նստեք։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The boat",
+      "it": "La barca",
+      "hy": "Նավակը"
+     },
+     "them": {
+      "en": "Our textile boat hangs from the roof. It sails nowhere. Beautifully.",
+      "it": "La nostra barca di stoffa pende dal tetto. Non naviga. Benissimo.",
+      "hy": "Մեր գործվածքե նավակը կախված է առաստաղից։ Ոչ մի տեղ չի նավարկում։ Գեղեցիկ է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only boat in Venice with no mooring problem.",
+         "it": "L'unica barca di Venezia senza problemi di ormeggio.",
+         "hy": "Վենետիկի միակ նավակը, որ կառանման խնդիր չունի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "None. It found its berth on the first day.",
+         "it": "Nessuno. Ha trovato posto il primo giorno.",
+         "hy": "Ոչ մի։ Առաջին իսկ օրը գտավ իր տեղը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our Cross is still looking.",
+         "it": "La nostra Croce cerca ancora.",
+         "hy": "Մեր Խաչը դեռ փնտրում է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Gorgeous! Does it go out on the lagoon?",
+         "it": "Stupenda! Esce in laguna?",
+         "hy": "Հիասքանչ է։ Ծովածոց դուրս գալի՞ս է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It is cloth. It goes out in a crate.",
+         "it": "È di stoffa. Esce in una cassa.",
+         "hy": "Կտորից է։ Արկղով է դուրս գալիս։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "A boat that can't float, in a yard that stopped making boats. Honest.",
+         "it": "Una barca che non galleggia, in uno squero che non fa più barche. Onesto.",
+         "hy": "Չլողացող նավակ՝ նավաշինարանում, որն այլևս նավակ չի սարքում։ Ազնիվ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Two retirements. One exhibition. Very efficient.",
+         "it": "Due pensionamenti. Una mostra. Molto efficiente.",
+         "hy": "Երկու թոշակառու։ Մեկ ցուցահանդես։ Շատ արդյունավետ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Like our crane.",
+         "it": "Come la nostra gru.",
+         "hy": "Մեր կռունկի պես։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Can anyone get in it?",
+         "it": "Ci si può salire?",
+         "hy": "Մեջը մարդ նստել կարո՞ղ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ideas. Many ideas. Few people.",
+         "it": "Idee. Molte idee. Poche persone.",
+         "hy": "Գաղափարներ։ Շատ գաղափարներ։ Քիչ մարդ։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venetians hung model ships in their churches for safe passage. You chose a boatyard.",
+         "it": "I veneziani appendevano modellini di navi nelle chiese. Voi in uno squero.",
+         "hy": "Վենետիկցիները եկեղեցիներում նավերի մակետներ էին կախում։ Դուք՝ նավաշինարանում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Same wish. Safe passage. Another ceiling.",
+         "it": "Stesso voto. Buon viaggio. Altro soffitto.",
+         "hy": "Նույն ցանկությունը՝ բարի ճանապարհ։ Այլ առաստաղ։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Better beams.",
+         "it": "Travi migliori.",
+         "hy": "Ավելի լավ գերաններ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "The boat as a signifier of transit, cut loose from water—",
+         "it": "La barca come significante del transito, sganciata dall'acqua—",
+         "hy": "Նավակը որպես տարանցման նշանակիչ՝ ջրից անջատված…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It is a boat. On a rope. Tea?",
+         "it": "È una barca. Su una corda. Tè?",
+         "hy": "Նավակ է։ Պարանից կախված։ Թե՞յ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly, I'd like to see it on the water. Once.",
+         "it": "Sinceramente, vorrei vederla in acqua. Una volta.",
+         "hy": "Անկեղծ՝ կուզեի մեկ անգամ ջրի վրա տեսնել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "So would we. But then it would only be a boat.",
+         "it": "Anche noi. Ma allora sarebbe solo una barca.",
+         "hy": "Մենք էլ։ Բայց այդ դեպքում ուղղակի նավակ կլիներ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "It's smaller than I imagined.",
+         "it": "È più piccola di come la immaginavo.",
+         "hy": "Պատկերացրածիցս փոքր է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everything is, after Marco Polo.",
+         "it": "Tutto lo è, dopo Marco Polo.",
+         "hy": "Մարկո Պոլոյից հետո ամեն ինչ է փոքր։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "Lapis",
+      "it": "Il lapislazzuli",
+      "hy": "Լաջվարդը"
+     },
+     "them": {
+      "en": "Lapis in our felt. Lapis crossed half the world to be blue.",
+      "it": "Lapislazzuli nel nostro feltro. Ha attraversato mezzo mondo per essere blu.",
+      "hy": "Մեր թաղիքում լաջվարդ կա։ Կես աշխարհ է անցել՝ կապույտ լինելու համար։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Your blue is the bluest thing in Castello. Canal included.",
+         "it": "Il vostro blu è la cosa più blu di Castello. Canale compreso.",
+         "hy": "Ձեր կապույտը Կաստելլոյի ամենակապույտ բանն է։ Ջրանցքն էլ հետը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The canal is green. But thank you.",
+         "it": "Il canale è verde. Ma grazie.",
+         "hy": "Ջրանցքը կանաչ է։ Բայց շնորհակալություն։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "That's why we included it.",
+         "it": "Per questo l'abbiamo incluso.",
+         "hy": "Դրա համար էլ հաշվեցինք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "What a lovely navy blue.",
+         "it": "Che bel blu marina.",
+         "hy": "Ինչ սիրուն ծովային կապույտ է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Navy is a uniform. This is a journey.",
+         "it": "La marina è un'uniforme. Questo è un viaggio.",
+         "hy": "Ծովայինը համազգեստ է։ Սա ճամփորդություն է։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Lapis in felt. The most expensive way to keep warm.",
+         "it": "Lapislazzuli nel feltro. Il modo più caro di stare al caldo.",
+         "hy": "Լաջվարդ՝ թաղիքի մեջ։ Տաք մնալու ամենաթանկ ձևը։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Warm was cheap. The blue was the journey.",
+         "it": "Il caldo costava poco. Il blu era il viaggio.",
+         "hy": "Տաքը էժան էր։ Կապույտն էր ճամփորդությունը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Our pigment comes in sacks. From a shop.",
+         "it": "Il nostro pigmento arriva in sacchi. Da un negozio.",
+         "hy": "Մեր պիգմենտը պարկերով է գալիս։ Խանութից։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Is it real lapis, or blue paint with a backstory?",
+         "it": "È vero lapislazzuli o vernice blu con una storia?",
+         "hy": "Իսկական լաջվա՞րդ է, թե՞ պատմությամբ կապույտ ներկ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Every blue has a backstory. Ours is just longer.",
+         "it": "Ogni blu ha una storia. La nostra è solo più lunga.",
+         "hy": "Ամեն կապույտ պատմություն ունի։ Մերը պարզապես ավելի երկար է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Ultramarine came into Europe through Venice. Dearer than gold.",
+         "it": "L'oltremare entrava in Europa da Venezia. Più caro dell'oro.",
+         "hy": "Ուլտրամարինը Եվրոպա էր մտնում Վենետիկով։ Ոսկուց թանկ էր։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "So the blue is visiting family. We only drove.",
+         "it": "Allora il blu è in visita dai parenti. Noi abbiamo solo guidato.",
+         "hy": "Ուրեմն կապույտը հարազատներին է այցելում։ Մենք միայն վարորդն ենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Long drive.",
+         "it": "Bel viaggio.",
+         "hy": "Երկար ճանապարհ է։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Yves Klein named a blue after himself, you know—",
+         "it": "Yves Klein diede il suo nome a un blu, sapete—",
+         "hy": "Իվ Քլայնը, գիտեք, կապույտին իր անունը տվեց…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Lapis never needed a name. It had a route.",
+         "it": "Il lapislazzuli non ha mai avuto bisogno di un nome. Aveva una rotta.",
+         "hy": "Լաջվարդին անուն պետք չէր։ Երթուղի ուներ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. We mix pigment into plaster every morning. I know what blue costs.",
+         "it": "Guarda. Ogni mattina mescoliamo pigmento nel gesso. So quanto costa il blu.",
+         "hy": "Նայեք։ Ամեն առավոտ պիգմենտ ենք խառնում գիպսին։ Գիտեմ՝ կապույտն ինչ արժե։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you understand the felt. Sit. More tea.",
+         "it": "Allora capite il feltro. Sedete. Altro tè.",
+         "hy": "Ուրեմն թաղիքը հասկանում եք։ Նստեք։ Էլի թեյ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, I'm more of a red person.",
+         "it": "Sinceramente, io sono più tipo da rosso.",
+         "hy": "Անկեղծ՝ ես ավելի շատ կարմիրի մարդ եմ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Red travels badly. It arrives brown.",
+         "it": "Il rosso viaggia male. Arriva marrone.",
+         "hy": "Կարմիրը վատ է ճամփորդում։ Շագանակագույն է հասնում։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come by water next time. The squero door is always open.",
+     "it": "La prossima volta venite in barca. La porta dello squero è sempre aperta.",
+     "hy": "Հաջորդ անգամ ջրով եկեք։ Սքուերոյի դուռը միշտ բաց է։"
+    },
+    "room": {
+     "en": "They follow you out. Boats leave boatyards. It is natural.",
+     "it": "Vi seguono fuori. Le barche lasciano gli squeri. È naturale.",
+     "hy": "Ձեր հետևից դուրս են գալիս։ Նավակները լքում են նավաշինարանը։ Բնական է։"
+    },
+    "friends": {
+     "en": "You lost. But you sat down. In boatyards, most people stand.",
+     "it": "Avete perso. Ma vi siete seduti. Negli squeri si sta in piedi.",
+     "hy": "Պարտվեցիք։ Բայց նստեցիք։ Նավաշինարանում սովորաբար կանգնած են մնում։"
+    },
+    "cold": {
+     "en": "The water door is that way. Mind the step.",
+     "it": "La porta d'acqua è di là. Attenti al gradino.",
+     "hy": "Ջրային դուռն այն կողմում է։ Զգույշ, աստիճան։"
+    },
+    "lost": {
+     "en": "The boat wins. It never even left the roof.",
+     "it": "Vince la barca. Senza nemmeno lasciare il tetto.",
+     "hy": "Նավակը հաղթեց։ Առաստաղից անգամ չիջավ։"
+    },
+    "draw": {
+     "en": "A draw. Two boats, one tide.",
+     "it": "Pari. Due barche, una marea.",
+     "hy": "Ոչ-ոքի։ Երկու նավակ, մեկ մակընթացություն։"
+    }
+   }
+  },
+  {
+   "id": "binary",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Welcome. Tea, felt, binary code. In that order.",
+      "it": "Benvenuti. Tè, feltro, codice binario. In quest'ordine.",
+      "hy": "Բարի գալուստ։ Թեյ, թաղիք, երկուական կոդ։ Այդ հերթականությամբ։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Can we skip to the code?",
+      "it": "Possiamo saltare al codice?",
+      "hy": "Կարելի՞ է միանգամից կոդին անցնել։"
+     }
+    ],
+    [
+     "them",
+     {
+      "en": "No. The code is slow too.",
+      "it": "No. Anche il codice è lento.",
+      "hy": "Ոչ։ Կոդն էլ է դանդաղ։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "Binary",
+      "it": "Il codice binario",
+      "hy": "Երկուական կոդը"
+     },
+     "them": {
+      "en": "Ones and zeros beside old scripts. Is code just another alphabet?",
+      "it": "Uni e zeri accanto a scritture antiche. Il codice è solo un altro alfabeto?",
+      "hy": "Մեկեր ու զրոներ՝ հին գրերի կողքին։ Կոդը պարզապես մեկ այլ այբուբե՞ն է։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The only pavilion where the code and the felt get along.",
+         "it": "L'unico padiglione dove codice e feltro vanno d'accordo.",
+         "hy": "Միակ տաղավարը, ուր կոդն ու թաղիքը համերաշխ են։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They had tea first. Everything gets along after tea.",
+         "it": "Prima hanno preso il tè. Dopo il tè vanno tutti d'accordo.",
+         "hy": "Նախ թեյ խմեցին։ Թեյից հետո բոլորը համերաշխ են։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "So techy! Very Silicon Valley.",
+         "it": "Che tecnologico! Molto Silicon Valley.",
+         "hy": "Ինչ տեխնոլոգիական է։ Շատ Սիլիկոնյան հովիտ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The valley is young. Scripts are old. Please.",
+         "it": "La valle è giovane. Le scritture sono antiche. Per favore.",
+         "hy": "Հովիտը երիտասարդ է։ Գրերը՝ հին։ Խնդրում եմ։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Code in a boatyard. Did the Wi-Fi come by gondola?",
+         "it": "Codice in uno squero. Il Wi-Fi è arrivato in gondola?",
+         "hy": "Կոդ՝ նավաշինարանում։ Wi-Fi-ը գոնդոլո՞վ եկավ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "It comes and goes. Like the tide. Like Marco.",
+         "it": "Va e viene. Come la marea. Come Marco.",
+         "hy": "Գալիս-գնում է։ Մակընթացության պես։ Մարկոյի պես։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours comes when the Navy says so.",
+         "it": "Il nostro arriva quando lo dice la Marina.",
+         "hy": "Մերը գալիս է, երբ նավատորմն է թույլ տալիս։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Can anyone actually read it?",
+         "it": "Qualcuno lo sa leggere davvero?",
+         "hy": "Ինչ-որ մեկն իսկապե՞ս կարդում է դա։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Nobody reads it. Everybody feels it. Like a wall text.",
+         "it": "Nessuno lo legge. Tutti lo sentono. Come un testo in sala.",
+         "hy": "Ոչ ոք չի կարդում։ Բոլորը զգում են։ Պատի տեքստի պես։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We made an alphabet in 405. Thirty-six letters. Still running.",
+         "it": "Noi abbiamo fatto un alfabeto nel 405. Trentasei lettere. Funziona ancora.",
+         "hy": "Մենք այբուբեն ստեղծեցինք 405-ին։ Երեսունվեց տառ։ Դեռ աշխատում է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "No updates in sixteen centuries? That is stable code.",
+         "it": "Nessun aggiornamento in sedici secoli? Codice stabile.",
+         "hy": "Տասնվեց դար՝ առանց թարմացման։ Կայուն կոդ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Two patches. Medieval.",
+         "it": "Due patch. Medievali.",
+         "hy": "Երկու թարմացում։ Միջնադարյան։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Leibniz saw binary in the I Ching, famously—",
+         "it": "Leibniz vide il binario nell'I Ching, come noto—",
+         "hy": "Լայբնիցը, հայտնի է, «Ի Ցզին»-ում երկուական համակարգ տեսավ…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Famously. Everyone says famously. Tea?",
+         "it": "Come noto. Tutti dicono come noto. Tè?",
+         "hy": "Հայտնի է։ Բոլորն են ասում՝ հայտնի է։ Թե՞յ։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Our plaster's binary too. It sets, or it doesn't.",
+         "it": "Anche il nostro gesso è binario. Fa presa, o no.",
+         "hy": "Մեր գիպսն էլ է երկուական։ Կամ պնդանում է, կամ ոչ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "One or zero. A very honest material.",
+         "it": "Uno o zero. Un materiale onestissimo.",
+         "hy": "Մեկ կամ զրո։ Շատ ազնիվ նյութ է։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Mostly one. Some Mondays, zero.",
+         "it": "Quasi sempre uno. Certi lunedì, zero.",
+         "hy": "Հիմնականում՝ մեկ։ Որոշ երկուշաբթիներ՝ զրո։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, code scares me. I like things you can lift.",
+         "it": "Sinceramente, il codice mi spaventa. Mi piacciono le cose da sollevare.",
+         "hy": "Անկեղծ՝ կոդից վախենում եմ։ Սիրում եմ այն, ինչ կարելի է բարձրացնել։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Code is heavy too. Ask anyone carrying a laptop.",
+         "it": "Anche il codice pesa. Chiedete a chi porta un portatile.",
+         "hy": "Կոդն էլ է ծանր։ Հարցրեք նրան, ով նոութբուք է կրում։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The felt",
+      "it": "Il feltro",
+      "hy": "Թաղիքը"
+     },
+     "them": {
+      "en": "Our felt is full of holes. On purpose. Borders are porous.",
+      "it": "Il nostro feltro è pieno di buchi. Apposta. I confini sono porosi.",
+      "hy": "Մեր թաղիքը լիքն է անցքերով։ Դիտմամբ։ Սահմանները ծակոտկեն են։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "The most generous holes in Venice. Every one an argument.",
+         "it": "I buchi più generosi di Venezia. Ognuno è una tesi.",
+         "hy": "Վենետիկի ամենաառատաձեռն անցքերը։ Ամեն մեկը՝ մի փաստարկ։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Thank you. Most people ask about moths.",
+         "it": "Grazie. Quasi tutti chiedono delle tarme.",
+         "hy": "Շնորհակալություն։ Շատերը ցեցի մասին են հարցնում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'd never.",
+         "it": "Mai.",
+         "hy": "Երբե՛ք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Such soft felt. Perfect for slippers.",
+         "it": "Che feltro morbido. Perfetto per le pantofole.",
+         "hy": "Ինչ փափուկ թաղիք է։ Հողաթափերի համար հիանալի է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Slippers do not cross borders. Ideas do.",
+         "it": "Le pantofole non attraversano i confini. Le idee sì.",
+         "hy": "Հողաթափերը սահման չեն անցնում։ Գաղափարները՝ այո։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Felt with holes. Somewhere, a moth is taking the credit.",
+         "it": "Feltro bucato. Da qualche parte, una tarma si prende il merito.",
+         "hy": "Ծակոտած թաղիք։ Ինչ-որ տեղ մի ցեց իրեն հեղինակ է համարում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "The moth is not in the wall text. We checked.",
+         "it": "La tarma non è nel testo in sala. Abbiamo controllato.",
+         "hy": "Ցեցը պատի տեքստում չկա։ Ստուգել ենք։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Unfair to the moth.",
+         "it": "Ingiusto per la tarma.",
+         "hy": "Անարդար է ցեցի հանդեպ։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Porous borders. So, a leaky felt?",
+         "it": "Confini porosi. Quindi un feltro che perde?",
+         "hy": "Ծակոտկեն սահմաններ։ Ուրեմն՝ ծակ թաղի՞ք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "A felt that breathes. You should try it.",
+         "it": "Un feltro che respira. Provateci anche voi.",
+         "hy": "Շնչող թաղիք։ Դուք էլ փորձեք։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Venice ran an empire from a porous lagoon. And a very good customs house.",
+         "it": "Venezia governò un impero da una laguna porosa. E da un'ottima Dogana.",
+         "hy": "Վենետիկը կայսրություն էր կառավարում ծակոտկեն ծովածոցից։ Ու հիանալի մաքսատնից։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Porous, but with a ledger. Yes. That is exchange.",
+         "it": "Poroso, ma con un registro. Sì. Questo è scambio.",
+         "hy": "Ծակոտկեն, բայց մատյանով։ Այո։ Դա է փոխանակումը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Felt with a ledger. Next show.",
+         "it": "Feltro con registro. Prossima mostra.",
+         "hy": "Մատյանով թաղիք։ Հաջորդ ցուցահանդեսը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Deleuze and Guattari called felt a smooth space—",
+         "it": "Deleuze e Guattari chiamavano il feltro uno spazio liscio—",
+         "hy": "Դելյոզն ու Գվատարին թաղիքը հարթ տարածություն էին կոչում…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "They wrote it. Someone still had to make it.",
+         "it": "L'hanno scritto. Qualcuno doveva pur farlo.",
+         "hy": "Գրել են։ Բայց մեկը պետք է պատրաստեր։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Look. The lamp shines through the holes. I stood there ten minutes.",
+         "it": "Guarda. La lampada passa dai buchi. Sono rimasto lì dieci minuti.",
+         "hy": "Նայեք։ Լամպը փայլում է անցքերի միջով։ Տասը րոպե կանգնած էի։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Ten minutes is a crossing. You crossed.",
+         "it": "Dieci minuti sono una traversata. L'avete fatta.",
+         "hy": "Տասը րոպեն անցում է։ Դուք անցաք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, from far away it looks like a sponge.",
+         "it": "Sinceramente, da lontano sembra una spugna.",
+         "hy": "Անկեղծ՝ հեռվից սպունգի է նման։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then come closer. Borders look different up close.",
+         "it": "Allora avvicinatevi. Da vicino i confini cambiano.",
+         "hy": "Ուրեմն մոտեցեք։ Մոտիկից սահմաններն ուրիշ են երևում։"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "topic": {
+      "en": "The merchant",
+      "it": "Il mercante",
+      "hy": "Վաճառականը"
+     },
+     "them": {
+      "en": "Before Marco, another Venetian merchant went east. Nobody asks about him.",
+      "it": "Prima di Marco, un altro mercante veneziano andò a est. Nessuno chiede di lui.",
+      "hy": "Մարկոյից առաջ մեկ ուրիշ վենետիկցի վաճառական գնաց արևելք։ Նրա մասին ոչ ոք չի հարցնում։"
+     },
+     "flatter": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "We're asking. Tell us about Pietro.",
+         "it": "Noi chiediamo. Raccontateci di Pietro.",
+         "hy": "Մենք ենք հարցնում։ Պատմեք Պիետրոյի մասին։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Finally. Pour yourself a cup. This takes a while.",
+         "it": "Finalmente. Versatevi una tazza. Ci vorrà un po'.",
+         "hy": "Վերջապե՜ս։ Մի բաժակ լցրեք։ Երկար է լինելու։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We have till November.",
+         "it": "Abbiamo tempo fino a novembre.",
+         "hy": "Մինչև նոյեմբեր ժամանակ ունենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Another Marco Polo! How exciting.",
+         "it": "Un altro Marco Polo! Che emozione.",
+         "hy": "Մեկ այլ Մարկո Պոլո՜։ Ինչ հետաքրքիր է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Not another Marco. That is his whole problem.",
+         "it": "Non un altro Marco. È tutto il suo problema.",
+         "hy": "Ոչ թե մեկ այլ Մարկո։ Դա է նրա ամբողջ խնդիրը։"
+        }
+       ]
+      ]
+     },
+     "needle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "He went before Marco, and nobody remembers. Very Venice.",
+         "it": "Partì prima di Marco, e nessuno lo ricorda. Molto veneziano.",
+         "hy": "Մարկոյից առաջ գնաց, ու ոչ ոք չի հիշում։ Շատ վենետիկյան է։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Venice remembers the ones who come back. And write books.",
+         "it": "Venezia ricorda chi torna. E scrive libri.",
+         "hy": "Վենետիկը հիշում է նրանց, ով վերադառնում է։ Ու գրքեր գրում։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "We'd better write ours.",
+         "it": "Allora scriviamo il nostro.",
+         "hy": "Ուրեմն մերը գրենք։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Is he in the wall text, or just in the tea talk?",
+         "it": "È nel testo in sala, o solo nelle chiacchiere col tè?",
+         "hy": "Նա պատի տեքստո՞ւմ է, թե՞ միայն թեյի զրույցում։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Both. The tea talk is longer.",
+         "it": "In entrambi. Le chiacchiere sono più lunghe.",
+         "hy": "Երկուսում էլ։ Թեյի զրույցն ավելի երկար է։"
+        }
+       ]
+      ]
+     },
+     "dazzle": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "His will survives, doesn't it? Everything he carried, listed.",
+         "it": "Il suo testamento è sopravvissuto, no? Tutto ciò che portava, elencato.",
+         "hy": "Նրա կտակը պահպանվել է, չէ՞։ Ինչ կրում էր՝ ամենը ցուցակով։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "An inventory. The oldest wall text in Venice.",
+         "it": "Un inventario. Il testo in sala più antico di Venezia.",
+         "hy": "Գույքացուցակ։ Վենետիկի ամենահին պատի տեքստը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Ours would be shorter. And wetter.",
+         "it": "Il nostro sarebbe più corto. E più bagnato.",
+         "hy": "Մերն ավելի կարճ կլիներ։ Ու ավելի թաց։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Trade routes were basically the first internet—",
+         "it": "Le rotte commerciali erano in pratica il primo internet—",
+         "hy": "Առևտրային ճանապարհներն, ըստ էության, առաջին ինտերնետն էին…"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Everyone says that. The internet has no tea.",
+         "it": "Lo dicono tutti. Internet non ha il tè.",
+         "hy": "Բոլորն են այդպես ասում։ Ինտերնետը թեյ չունի։"
+        }
+       ]
+      ]
+     },
+     "level": {
+      "hit": [
+       [
+        "us",
+        {
+         "en": "Honestly, I like that he's forgotten. Most makers are.",
+         "it": "Sinceramente, mi piace che sia dimenticato. Come quasi chiunque faccia le cose.",
+         "hy": "Անկեղծ՝ ինձ դուր է գալիս, որ մոռացված է։ Ստեղծողների մեծ մասն է այդպես։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Yes. The route remembers them. Not the guidebook.",
+         "it": "Sì. La rotta li ricorda. Non la guida.",
+         "hy": "Այո։ Ճանապարհն է նրանց հիշում։ Ոչ թե ուղեցույցը։"
+        }
+       ],
+       [
+        "us",
+        {
+         "en": "Like whoever built this boatyard.",
+         "it": "Come chi ha costruito questo squero.",
+         "hy": "Ինչպես նրան, ով կառուցել է այս նավաշինարանը։"
+        }
+       ]
+      ],
+      "miss": [
+       [
+        "us",
+        {
+         "en": "Honestly, one Venetian traveller is plenty for me.",
+         "it": "Sinceramente, un viaggiatore veneziano mi basta.",
+         "hy": "Անկեղծ՝ ինձ մեկ վենետիկցի ճամփորդն էլ է հերիք։"
+        }
+       ],
+       [
+        "them",
+        {
+         "en": "Then you will miss the better story. More tea?",
+         "it": "Allora vi perdete la storia migliore. Altro tè?",
+         "hy": "Ուրեմն ավելի լավ պատմությունը բաց կթողնեք։ Էլի թե՞յ։"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "both": {
+     "en": "Come back. We'll translate your walk into binary. Slowly.",
+     "it": "Tornate. Tradurremo la vostra passeggiata in binario. Piano.",
+     "hy": "Վերադարձեք։ Ձեր քայլքը երկուական կոդի կթարգմանենք։ Դանդաղ։"
+    },
+    "room": {
+     "en": "They follow you. One route wins today. Tomorrow, another.",
+     "it": "Vi seguono. Oggi vince una rotta. Domani un'altra.",
+     "hy": "Ձեր հետևից են գնում։ Այսօր մի երթուղի է հաղթում։ Վաղը՝ մեկ ուրիշը։"
+    },
+    "friends": {
+     "en": "Zero today. But you sat for the merchant. That is a one.",
+     "it": "Zero oggi. Ma siete rimasti per il mercante. Questo vale uno.",
+     "hy": "Այսօր՝ զրո։ Բայց վաճառականի համար նստեցիք։ Դա մեկ է։"
+    },
+    "cold": {
+     "en": "Zero. The tea is cold. So are we.",
+     "it": "Zero. Il tè è freddo. Anche noi.",
+     "hy": "Զրո։ Թեյը սառել է։ Մենք էլ։"
+    },
+    "lost": {
+     "en": "One to us. Zero to you. Very binary.",
+     "it": "Uno a noi. Zero a voi. Molto binario.",
+     "hy": "Մեկ՝ մեզ։ Զրո՝ ձեզ։ Շատ երկուական է։"
+    },
+    "draw": {
+     "en": "One and one. In binary that makes ten. Still a draw.",
+     "it": "Uno più uno. In binario fa dieci. Sempre pari.",
+     "hy": "Մեկ ու մեկ։ Երկուական կոդով՝ տասը։ Միևնույն է՝ ոչ-ոքի։"
+    }
+   }
+  }
+ ]
+}
