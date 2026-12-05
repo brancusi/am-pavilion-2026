@@ -1,0 +1,955 @@
+{
+ "id": "syria",
+ "version": 4,
+ "kind": "quiet",
+ "note": "Quiet visit. Them: the tower's keeper, a persona (not the artist, the curator or any official). Grave and courteous, speaks slowly, a faint smell of desert herbs; never answers what it doesn't know (materials, why nine sides, the scent's recipe) and says so gently. Us: Zadik or Aram, listening and looking. Talk only about the tower's size (about 15 m, full scale), its building and courtyard, the single nine-sided chamber, the paintings' scale (about four metres) and their yellow, the sound (wind over stone, dripping water, low voices) and the scent made in Damascus's old souk. 'Palmyra' is named once, as where the tower's form comes from. NEVER: destruction, looting, war, the political transition, 'tomb', burial, the dead, ruins; no religion; no named people.",
+ "them": {
+  "avatar": "syria",
+  "name": {
+   "en": "The keeper",
+   "it": "Chi custodisce la torre",
+   "hy": "Պահապանը"
+  },
+  "voice": 5,
+  "rate": 0.86
+ },
+ "where": {
+  "en": "In the Cotonificio courtyard, at the tower door",
+  "it": "Nel cortile del Cotonificio, alla porta della torre",
+  "hy": "Կոտոնիֆիչոյի բակում, աշտարակի դռան մոտ"
+ },
+ "paths": [
+  {
+   "id": "tower",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Welcome. Look up first. The door can wait.",
+      "it": "Benvenuti. Prima guardate in alto. La porta può aspettare.",
+      "hy": "Բարի գալուստ։ Նախ վեր նայեք։ Դուռը կսպասի։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Up. Yes. That's high.",
+      "it": "In alto. Sì. È alta.",
+      "hy": "Վեր։ Այո։ Բարձր է։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "Fifteen metres",
+      "it": "Quindici metri",
+      "hy": "Տասնհինգ մետր"
+     },
+     "them": {
+      "en": "About fifteen metres. Full scale, as a tower of Palmyra stood.",
+      "it": "Circa quindici metri. A grandezza reale, come stava una torre di Palmira.",
+      "hy": "Մոտ տասնհինգ մետր։ Բնական չափով, ինչպես կանգնած էր Պալմիրայի աշտարակը։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "How do you get permission for that?",
+        "it": "Come si ottiene il permesso?",
+        "hy": "Ինչպե՞ս են սրա համար թույլտվություն ստանում։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Fifteen metres. In Venice. With permits?",
+          "it": "Quindici metri. A Venezia. Con i permessi?",
+          "hy": "Տասնհինգ մետր։ Վենետիկում։ Թույլտվություններո՞վ։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "In a city where changing a window is an adventure. Yes. With patience.",
+          "it": "In una città dove cambiare una finestra è un’avventura. Sì. Con pazienza.",
+          "hy": "Մի քաղաքում, որտեղ պատուհան փոխելն արկած է։ Այո։ Համբերությամբ։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Where should I stand to see it?",
+        "it": "Da dove la guardo?",
+        "hy": "Որտեղի՞ց նայեմ։"
+       },
+       "lines": [
+        [
+         "them",
+         {
+          "en": "From the far corner of the courtyard. Then walk toward it, slowly.",
+          "it": "Dall’angolo più lontano del cortile. Poi avvicinatevi, piano.",
+          "hy": "Բակի ամենահեռավոր անկյունից։ Հետո դանդաղ մոտեցեք։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "It grows as I walk.",
+          "it": "Cresce mentre cammino.",
+          "hy": "Քայլելիս մեծանում է։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Can people see it from the water?",
+        "it": "Si vede dall’acqua?",
+        "hy": "Ջրից երևո՞ւմ է։"
+       },
+       "lines": [
+        [
+         "them",
+         {
+          "en": "From the water, yes. People arrive already looking up.",
+          "it": "Dall’acqua, sì. La gente arriva già con gli occhi in alto.",
+          "hy": "Ջրից՝ այո։ Մարդիկ գալիս են արդեն վեր նայելով։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "We did. From the boat.",
+          "it": "Noi sì. Dalla barca.",
+          "hy": "Մենք էլ։ Նավակից։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "The building",
+      "it": "La costruzione",
+      "hy": "Կառույցը"
+     },
+     "them": {
+      "en": "Square, sand-coloured, a single door. Simple outside. You will see.",
+      "it": "Quadrata, color sabbia, una porta sola. Semplice fuori. Vedrete.",
+      "hy": "Քառակուսի, ավազագույն, մեկ դուռ։ Դրսից պարզ է։ Կտեսնեք։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "What is it made of?",
+        "it": "Di cosa è fatta?",
+        "hy": "Ինչի՞ց է պատրաստված։"
+       },
+       "lines": [
+        [
+         "us",
+         {
+          "en": "Is it stone? It looks like stone.",
+          "it": "È pietra? Sembra pietra.",
+          "hy": "Քա՞ր է։ Քարի է նման։"
+         }
+        ],
+        [
+         "them",
+         {
+          "en": "Ask the hands that built it. I only keep the door.",
+          "it": "Chiedetelo alle mani che l’hanno costruita. Io custodisco solo la porta.",
+          "hy": "Հարցրեք այն ձեռքերին, որ կառուցել են։ Ես միայն դուռն եմ պահում։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "It looks right. That's what counts.",
+          "it": "Sembra giusta. È quello che conta.",
+          "hy": "Ճիշտ տեսք ունի։ Դա է կարևորը։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Can I touch the wall?",
+        "it": "Posso toccare il muro?",
+        "hy": "Կարո՞ղ եմ պատին դիպչել։"
+       },
+       "lines": [
+        [
+         "them",
+         {
+          "en": "Gently, with the flat of the hand. By afternoon it is warm.",
+          "it": "Piano, con il palmo. Nel pomeriggio è tiepido.",
+          "hy": "Զգույշ, ափով։ Կեսօրից հետո տաք է լինում։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Warm. As if it had always been here.",
+          "it": "Tiepido. Come se fosse qui da sempre.",
+          "hy": "Տաք է։ Կարծես միշտ այստեղ է եղել։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Why only one door?",
+        "it": "Perché una porta sola?",
+        "hy": "Ինչո՞ւ միայն մեկ դուռ։"
+       },
+       "lines": [
+        [
+         "them",
+         {
+          "en": "So you go in one by one. The room is better that way.",
+          "it": "Così si entra uno alla volta. La sala è migliore così.",
+          "hy": "Որ մեկ առ մեկ մտնեք։ Սրահն այդպես ավելի լավն է։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "One by one. I'll wait my turn.",
+          "it": "Uno alla volta. Aspetto il mio turno.",
+          "hy": "Մեկ առ մեկ։ Կսպասեմ իմ հերթին։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "The courtyard",
+      "it": "Il cortile",
+      "hy": "Բակը"
+     },
+     "them": {
+      "en": "A university courtyard. Students, backpacks, coffee, and this tower among them.",
+      "it": "Un cortile universitario. Studenti, zaini, caffè, e questa torre in mezzo.",
+      "hy": "Համալսարանի բակ։ Ուսանողներ, ուսապարկեր, սուրճ, ու այս աշտարակը նրանց մեջ։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "Why here, in a university?",
+        "it": "Perché qui, in un’università?",
+        "hy": "Ինչո՞ւ այստեղ՝ համալսարանում։"
+       },
+       "lines": [
+        [
+         "them",
+         {
+          "en": "Architects learn here. A tower is a good teacher.",
+          "it": "Qui si studia architettura. Una torre è una buona maestra.",
+          "hy": "Այստեղ ճարտարապետություն են սովորում։ Աշտարակը լավ ուսուցիչ է։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "A teacher who doesn't need a microphone.",
+          "it": "Una maestra che non ha bisogno del microfono.",
+          "hy": "Ուսուցիչ, որին խոսափող պետք չէ։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "When is the best time to come?",
+        "it": "Qual è l’ora migliore per venire?",
+        "hy": "Օրվա ո՞ր ժամին գալ։"
+       },
+       "lines": [
+        [
+         "them",
+         {
+          "en": "Late afternoon. The sand colour turns gold, and the courtyard is quiet.",
+          "it": "Tardo pomeriggio. Il color sabbia diventa oro, e il cortile è quieto.",
+          "hy": "Կեսօրից հետո։ Ավազագույնը ոսկեգույն է դառնում, բակը՝ լուռ։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Gold, then. We'll come back.",
+          "it": "Oro, allora. Torneremo.",
+          "hy": "Ուրեմն՝ ոսկի։ Կվերադառնանք։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "What do the students make of it?",
+        "it": "Cosa ne pensano gli studenti?",
+        "hy": "Ուսանողներն ի՞նչ են կարծում։"
+       },
+       "lines": [
+        [
+         "them",
+         {
+          "en": "They eat lunch in its shade. The best review.",
+          "it": "Pranzano alla sua ombra. La migliore recensione.",
+          "hy": "Նրա ստվերում են ճաշում։ Լավագույն գնահատականը։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Shade, in a Venetian summer. High praise.",
+          "it": "L’ombra, d’estate a Venezia. Un grande elogio.",
+          "hy": "Ստվեր՝ վենետիկյան ամռանը։ Մեծ գովասանք է։"
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "close": [
+    [
+     "them",
+     {
+      "en": "Now the door. Go in slowly; let your eyes adjust.",
+      "it": "Ora la porta. Entrate piano; lasciate che gli occhi si abituino.",
+      "hy": "Հիմա՝ դուռը։ Դանդաղ մտեք, թողեք աչքերը սովորեն։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Slowly. Thank you.",
+      "it": "Piano. Grazie.",
+      "hy": "Դանդաղ։ Շնորհակալություն։"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "chamber",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Inside there is one room. Only one. Nine sides.",
+      "it": "Dentro c’è una sala. Una sola. Nove lati.",
+      "hy": "Ներսում մեկ սրահ կա։ Միայն մեկ։ Ինը կողմ։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Huge outside, one room inside.",
+      "it": "Enorme fuori, una sala dentro.",
+      "hy": "Դրսից հսկայական, ներսում՝ մեկ սրահ։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "Nine sides",
+      "it": "Nove lati",
+      "hy": "Ինը կողմ"
+     },
+     "them": {
+      "en": "A nine-sided chamber. You stand in the middle and the walls surround you.",
+      "it": "Una camera a nove lati. State al centro e le pareti vi circondano.",
+      "hy": "Իննանիստ սրահ։ Կանգնում եք մեջտեղում, և պատերը շրջապատում են ձեզ։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "Why nine sides?",
+        "it": "Perché nove lati?",
+        "hy": "Ինչո՞ւ ինը կողմ։"
+       },
+       "lines": [
+        [
+         "them",
+         {
+          "en": "Count them yourself. Then ask again, if you still want to.",
+          "it": "Contateli voi. Poi chiedetelo di nuovo, se vorrete ancora.",
+          "hy": "Ինքներդ հաշվեք։ Հետո նորից հարցրեք, եթե դեռ ուզենաք։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Nine. Counted twice. I won't ask.",
+          "it": "Nove. Contati due volte. Non lo chiedo più.",
+          "hy": "Ինը։ Երկու անգամ հաշվեցի։ Էլ չեմ հարցնի։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Where's the centre?",
+        "it": "Dov’è il centro?",
+        "hy": "Որտե՞ղ է կենտրոնը։"
+       },
+       "lines": [
+        [
+         "them",
+         {
+          "en": "Where you stop wanting to turn round. You'll know it.",
+          "it": "Dove smettete di volervi girare. Lo sentirete.",
+          "hy": "Այնտեղ, որտեղ այլևս չեք ուզում շրջվել։ Կզգաք։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Here. I've stopped turning.",
+          "it": "Qui. Ho smesso di girarmi.",
+          "hy": "Այստեղ։ Դադարեցի շրջվել։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Do people walk round or stand?",
+        "it": "La gente gira o resta ferma?",
+        "hy": "Մարդիկ շրջո՞ւմ են, թե՞ կանգնում։"
+       },
+       "lines": [
+        [
+         "them",
+         {
+          "en": "First they walk round. Then they stand, and turn only their heads.",
+          "it": "Prima girano. Poi si fermano e girano solo la testa.",
+          "hy": "Սկզբում շրջում են։ Հետո կանգնում են ու միայն գլուխն են շրջում։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Turning my head now. Yes.",
+          "it": "Ora giro solo la testa. Sì.",
+          "hy": "Հիմա միայն գլուխս եմ շրջում։ Այո։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "The paintings",
+      "it": "I dipinti",
+      "hy": "Կտավները"
+     },
+     "them": {
+      "en": "The paintings rise four metres around you. Faces from ancient portraits, painted anew.",
+      "it": "I dipinti salgono per quattro metri intorno a voi. Volti da ritratti antichi, dipinti di nuovo.",
+      "hy": "Կտավները չորս մետր բարձրանում են ձեր շուրջը։ Հին դիմանկարների դեմքեր՝ նորովի նկարված։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "How do you paint four metres?",
+        "it": "Come si dipingono quattro metri?",
+        "hy": "Ինչպե՞ս են չորս մետր նկարում։"
+       },
+       "lines": [
+        [
+         "them",
+         {
+          "en": "With scaffolding, long brushes and a strong back, I imagine.",
+          "it": "Con impalcature, pennelli lunghi e una buona schiena, immagino.",
+          "hy": "Փայտամածով, երկար վրձիններով ու ամուր մեջքով, կարծում եմ։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "And a lot of stepping back.",
+          "it": "E molti passi indietro.",
+          "hy": "Ու բազմաթիվ քայլեր դեպի ետ։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Where do I stand to see a face?",
+        "it": "Dove mi metto per vedere un volto?",
+        "hy": "Որտե՞ղ կանգնեմ՝ դեմքը տեսնելու համար։"
+       },
+       "lines": [
+        [
+         "them",
+         {
+          "en": "Against the opposite wall. Then the eyes find you.",
+          "it": "Contro la parete di fronte. Allora gli occhi vi trovano.",
+          "hy": "Դիմացի պատի մոտ։ Այդ ժամանակ աչքերը ձեզ են գտնում։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "They found me. Very big eyes.",
+          "it": "Mi hanno trovato. Occhi grandissimi.",
+          "hy": "Գտան ինձ։ Շատ մեծ աչքեր են։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Do people talk in here?",
+        "it": "Qui dentro si parla?",
+        "hy": "Այստեղ խոսո՞ւմ են։"
+       },
+       "lines": [
+        [
+         "them",
+         {
+          "en": "Softly. The faces seem to be listening.",
+          "it": "Piano. I volti sembrano ascoltare.",
+          "hy": "Կամաց։ Կարծես դեմքերը լսում են։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Then I'll keep my voice down.",
+          "it": "Allora parlo piano.",
+          "hy": "Ուրեմն կամաց կխոսեմ։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "The yellow",
+      "it": "Il giallo",
+      "hy": "Դեղինը"
+     },
+     "them": {
+      "en": "So much yellow. In the dim room it glows, as if lit from inside.",
+      "it": "Tanto giallo. Nella penombra brilla, come illuminato da dentro.",
+      "hy": "Այնքան շատ դեղին։ Կիսամութ սրահում փայլում է, կարծես ներսից լուսավորված։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "Is it the paint or the light?",
+        "it": "È la pittura o la luce?",
+        "hy": "Ներկն է, թե՞ լույսը։"
+       },
+       "lines": [
+        [
+         "them",
+         {
+          "en": "Both. And your eyes, after the bright courtyard.",
+          "it": "Tutti e due. E i vostri occhi, dopo il cortile pieno di sole.",
+          "hy": "Երկուսն էլ։ Ու ձեր աչքերը՝ արևոտ բակից հետո։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "My eyes are still arriving.",
+          "it": "I miei occhi stanno ancora arrivando.",
+          "hy": "Աչքերս դեռ հարմարվում են։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Where is the yellow strongest?",
+        "it": "Dove il giallo è più forte?",
+        "hy": "Որտե՞ղ է դեղինն ամենաուժեղը։"
+       },
+       "lines": [
+        [
+         "them",
+         {
+          "en": "Look up, near the top of the paintings. Then come back down, slowly.",
+          "it": "Guardate in alto, verso la cima dei dipinti. Poi tornate giù, piano.",
+          "hy": "Վեր նայեք՝ կտավների վերին մասին։ Հետո դանդաղ իջեք ցած։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Up, then down. Like the tower outside.",
+          "it": "Su, poi giù. Come la torre fuori.",
+          "hy": "Վեր, հետո ցած։ Ինչպես դրսի աշտարակը։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "What does the yellow do to visitors?",
+        "it": "Cosa fa il giallo ai visitatori?",
+        "hy": "Դեղինն ի՞նչ է անում այցելուների հետ։"
+       },
+       "lines": [
+        [
+         "them",
+         {
+          "en": "It warms them. People come out quieter, and a little gold.",
+          "it": "Li scalda. La gente esce più quieta, e un po’ dorata.",
+          "hy": "Ջերմացնում է։ Մարդիկ ավելի լուռ են դուրս գալիս, մի քիչ ոսկեգույն։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "A little gold. I'll take that.",
+          "it": "Un po’ dorati. Ci sto.",
+          "hy": "Մի քիչ ոսկեգույն։ Համաձայն եմ։"
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "close": [
+    [
+     "them",
+     {
+      "en": "Stay as long as the room keeps you. The courtyard will wait.",
+      "it": "Restate finché la sala vi trattiene. Il cortile aspetterà.",
+      "hy": "Մնացեք այնքան, որքան սրահը ձեզ պահում է։ Բակը կսպասի։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Thank you. We'll stay a while.",
+      "it": "Grazie. Restiamo ancora un po’.",
+      "hy": "Շնորհակալություն։ Մի քիչ էլ կմնանք։"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "senses",
+   "open": [
+    [
+     "them",
+     {
+      "en": "Breathe in at the door. The tower has its own scent.",
+      "it": "Respirate sulla porta. La torre ha un profumo tutto suo.",
+      "hy": "Դռան մոտ խոր շունչ քաշեք։ Աշտարակն իր բույրն ունի։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "I noticed. Before I saw anything.",
+      "it": "L’ho sentito. Prima di vedere qualsiasi cosa.",
+      "hy": "Նկատեցի։ Դեռ ոչինչ չտեսած։"
+     }
+    ]
+   ],
+   "rounds": [
+    {
+     "topic": {
+      "en": "The scent",
+      "it": "Il profumo",
+      "hy": "Բույրը"
+     },
+     "them": {
+      "en": "Made for this tower by perfumers in the old souk of Damascus.",
+      "it": "Creato per questa torre da profumieri del vecchio suq di Damasco.",
+      "hy": "Այն այս աշտարակի համար ստեղծել են Դամասկոսի հին շուկայի օծանելիքագործները։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "What's in the scent?",
+        "it": "Cosa c’è nel profumo?",
+        "hy": "Ի՞նչ կա բույրի մեջ։"
+       },
+       "lines": [
+        [
+         "them",
+         {
+          "en": "That is the perfumers' secret. I only know it suits the room.",
+          "it": "È il segreto dei profumieri. So solo che si addice alla sala.",
+          "hy": "Դա օծանելիքագործների գաղտնիքն է։ Գիտեմ միայն, որ սրահին սազում է։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "A secret. Fair enough.",
+          "it": "Un segreto. Giusto così.",
+          "hy": "Գաղտնիք։ Արդարացի է։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Where is it strongest?",
+        "it": "Dove si sente di più?",
+        "hy": "Որտե՞ղ է ամենաուժեղ զգացվում։"
+       },
+       "lines": [
+        [
+         "them",
+         {
+          "en": "Just inside the door, before your eyes adjust.",
+          "it": "Appena dentro la porta, prima che gli occhi si abituino.",
+          "hy": "Դռնից անմիջապես ներս, մինչև աչքերը կսովորեն։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Nose first, then eyes. Good order.",
+          "it": "Prima il naso, poi gli occhi. Buon ordine.",
+          "hy": "Նախ քիթը, հետո աչքերը։ Լավ հերթականություն է։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Do people remember the smell?",
+        "it": "La gente ricorda il profumo?",
+        "hy": "Մարդիկ հիշո՞ւմ են բույրը։"
+       },
+       "lines": [
+        [
+         "them",
+         {
+          "en": "Longest of all. Some come back just to breathe in.",
+          "it": "Più di tutto. Qualcuno torna solo per respirarlo.",
+          "hy": "Ամենից երկար։ Ոմանք վերադառնում են միայն այն շնչելու համար։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "The one pavilion I could find blindfolded.",
+          "it": "L’unico padiglione che troverei a occhi chiusi.",
+          "hy": "Միակ տաղավարը, որ փակ աչքերով կգտնեի։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "The sound",
+      "it": "Il suono",
+      "hy": "Ձայնը"
+     },
+     "them": {
+      "en": "Listen. Wind over stone, water dripping, low voices.",
+      "it": "Ascoltate. Vento sulla pietra, acqua che gocciola, voci basse.",
+      "hy": "Լսեք։ Քամի՝ քարի վրայով, կաթկթող ջուր, ցածր ձայներ։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "Where does the sound come from?",
+        "it": "Da dove viene il suono?",
+        "hy": "Որտեղի՞ց է գալիս ձայնը։"
+       },
+       "lines": [
+        [
+         "them",
+         {
+          "en": "From everywhere, softly. You are inside it, not in front of it.",
+          "it": "Da ovunque, piano. Ci siete dentro, non davanti.",
+          "hy": "Ամենուրեքից, կամաց։ Դուք նրա ներսում եք, ոչ թե դիմացը։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Inside the sound. Yes, I feel it.",
+          "it": "Dentro il suono. Sì, lo sento.",
+          "hy": "Ձայնի ներսում։ Այո, զգում եմ։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Should I close my eyes?",
+        "it": "Devo chiudere gli occhi?",
+        "hy": "Աչքերս փակե՞մ։"
+       },
+       "lines": [
+        [
+         "them",
+         {
+          "en": "For a moment. Then open them on the yellow.",
+          "it": "Per un momento. Poi apriteli sul giallo.",
+          "hy": "Մի պահ։ Հետո բացեք դեղինի վրա։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Wind, then yellow. Like a whole day.",
+          "it": "Vento, poi giallo. Come una giornata intera.",
+          "hy": "Քամի, հետո դեղին։ Ինչպես մի ամբողջ օր։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Do the voices say anything?",
+        "it": "Le voci dicono qualcosa?",
+        "hy": "Ձայներն ինչ-որ բան ասո՞ւմ են։"
+       },
+       "lines": [
+        [
+         "them",
+         {
+          "en": "Too low to follow. You hear their warmth, not their words.",
+          "it": "Troppo basse per seguirle. Se ne sente il calore, non le parole.",
+          "hy": "Չափազանց ցածր են՝ հետևելու համար։ Լսում ես ջերմությունը, ոչ թե բառերը։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Warmth I can hear.",
+          "it": "Il calore lo sento.",
+          "hy": "Ջերմությունը լսում եմ։"
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "topic": {
+      "en": "The door",
+      "it": "La porta",
+      "hy": "Դուռը"
+     },
+     "them": {
+      "en": "Outside, fifteen metres. Inside, one room. People step out and look up again.",
+      "it": "Fuori, quindici metri. Dentro, una sala. La gente esce e guarda di nuovo in alto.",
+      "hy": "Դրսից՝ տասնհինգ մետր։ Ներսում՝ մեկ սրահ։ Մարդիկ դուրս են գալիս ու նորից վեր նայում։"
+     },
+     "asks": [
+      {
+       "say": {
+        "en": "Is it bigger inside or out?",
+        "it": "È più grande dentro o fuori?",
+        "hy": "Ներսո՞ւմ է ավելի մեծ, թե՞ դրսում։"
+       },
+       "lines": [
+        [
+         "them",
+         {
+          "en": "Outside it is bigger. Inside it feels bigger. Both are true.",
+          "it": "Fuori è più grande. Dentro sembra più grande. Sono vere tutte e due.",
+          "hy": "Դրսից ավելի մեծ է։ Ներսում ավելի մեծ է թվում։ Երկուսն էլ ճիշտ են։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Both true. I like that.",
+          "it": "Tutte e due vere. Mi piace.",
+          "hy": "Երկուսն էլ ճիշտ։ Դուր է գալիս։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "Can we go in again?",
+        "it": "Possiamo rientrare?",
+        "hy": "Կարո՞ղ ենք նորից մտնել։"
+       },
+       "lines": [
+        [
+         "them",
+         {
+          "en": "Always. The second time the scent comes first, and you know it.",
+          "it": "Sempre. La seconda volta il profumo arriva per primo, e lo riconoscete.",
+          "hy": "Միշտ։ Երկրորդ անգամ բույրն է առաջինը գալիս, ու դուք ճանաչում եք այն։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "Then once more. Slowly.",
+          "it": "Allora un’altra volta. Piano.",
+          "hy": "Ուրեմն ևս մեկ անգամ։ Դանդաղ։"
+         }
+        ]
+       ]
+      },
+      {
+       "say": {
+        "en": "What do people say coming out?",
+        "it": "Cosa dice la gente, uscendo?",
+        "hy": "Մարդիկ դուրս գալիս ի՞նչ են ասում։"
+       },
+       "lines": [
+        [
+         "them",
+         {
+          "en": "Very little. They stand in the courtyard and breathe.",
+          "it": "Molto poco. Restano nel cortile a respirare.",
+          "hy": "Շատ քիչ։ Կանգնում են բակում ու շնչում։"
+         }
+        ],
+        [
+         "us",
+         {
+          "en": "We'll do the same.",
+          "it": "Faremo lo stesso.",
+          "hy": "Մենք էլ նույնը կանենք։"
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "close": [
+    [
+     "them",
+     {
+      "en": "Thank you for coming slowly. Most people hurry. The tower notices.",
+      "it": "Grazie di essere venuti con calma. Quasi tutti corrono. La torre se ne accorge.",
+      "hy": "Շնորհակալ եմ, որ դանդաղ եկաք։ Շատերը շտապում են։ Աշտարակը նկատում է։"
+     }
+    ],
+    [
+     "us",
+     {
+      "en": "Thank you for keeping the door.",
+      "it": "Grazie di custodire la porta.",
+      "hy": "Շնորհակալություն՝ դուռը պահելու համար։"
+     }
+    ]
+   ]
+  }
+ ]
+}

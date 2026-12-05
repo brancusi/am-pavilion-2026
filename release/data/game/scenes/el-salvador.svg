@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Children of the World (El Salvador, 2026), as a paper cutout. A room in Palazzo Mora: old beams, warm plaster,
+     a tall window. Grey concrete figures from intimate to monumental: a small one bent under a bundle, a middling one
+     leaning, a tall one with pressed-down shoulders, and one hung from the beam on two wires. The window light crawls
+     across wall and floor, dust turns in it, the hung figure sways a hair. One 12 s loop. -->
+<defs>
+  <filter id="es-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <filter id="es-b" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3"/></filter>
+  <linearGradient id="es-g" x2="0" y2="1"><stop offset="0" stop-color="#e2d8c8"/><stop offset="1" stop-color="#cfc3b0"/></linearGradient>
+  <style>
+    .es-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .es-c { fill: #9e9e9a; }
+    .es-s { fill: #6e6a64; }
+    .es-dust { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .es-lt { animation: es-lt 12s ease-in-out infinite; }
+      .es-dust { animation: es-dust 6s ease-in-out infinite; }
+    }
+    @keyframes es-lt { 0%, 100% { transform: translateX(0); opacity: .5; } 50% { transform: translateX(-34px); opacity: .8; } }
+    @keyframes es-dust { 0% { opacity: 0; transform: translate(0, 0); } 30%, 70% { opacity: .9; } 100% { opacity: 0; transform: translate(-8px, 14px); } }
+  </style>
+</defs>
+<!-- the wall, the beams, the floor -->
+<rect width="320" height="180" fill="url(#es-g)"/>
+<rect y="108" width="320" height="6" fill="#bcae98"/>
+<rect y="114" width="320" height="66" fill="#b3a48c"/>
+<g fill="#a59680"><circle cx="30" cy="140" r="1"/><circle cx="74" cy="160" r="1.2"/><circle cx="122" cy="146" r="1"/><circle cx="168" cy="166" r="1.1"/><circle cx="214" cy="138" r="1"/><circle cx="262" cy="156" r="1.2"/><circle cx="300" cy="170" r="1"/><circle cx="52" cy="172" r="1"/><circle cx="140" cy="174" r="1.1"/></g>
+<g filter="url(#es-p)">
+  <rect x="-4" y="0" width="328" height="8" fill="#6e4b2a" class="es-e"/>
+  <rect x="14" y="8" width="8" height="10" fill="#5e3f22" class="es-e"/><rect x="100" y="8" width="8" height="10" fill="#5e3f22" class="es-e"/><rect x="186" y="8" width="8" height="10" fill="#5e3f22" class="es-e"/><rect x="272" y="8" width="8" height="10" fill="#5e3f22" class="es-e"/>
+  <rect x="-4" y="18" width="328" height="3" fill="#8a6440"/>
+</g>
+<!-- a doorway through to the next show, a blank wall label, the skirting -->
+<g filter="url(#es-p)">
+  <path d="M10 108V44c0-8 6-12 14-12s14 4 14 12v64z" fill="#7a6a58" class="es-e"/>
+  <path d="M14 108V45c0-6 4-9 10-9s10 3 10 9v63z" fill="#c9d6dc"/>
+  <path d="M14 92h20v16H14z" fill="#d9a48c"/>
+  <rect x="150" y="76" width="16" height="11" fill="#f6f2ea" class="es-e"/>
+</g>
+<path d="M156 80h7M156 83h5" stroke="#9e9e9a" stroke-width="1"/>
+<rect y="106" width="320" height="2" fill="#a8977f"/>
+<!-- the tall window -->
+<g filter="url(#es-p)">
+  <path d="M248 106V40c0-12 9-20 20-20s20 8 20 20v66z" fill="#7a6a58" class="es-e"/>
+  <path d="M252 102V41c0-10 7-16 16-16s16 6 16 16v61z" fill="#f4efe2"/>
+  <path d="M268 25v77M252 60h32M252 82h32" stroke="#7a6a58" stroke-width="2"/>
+</g>
+<!-- its light on the wall and floor -->
+<g class="es-lt">
+  <path d="M236 40l-60 10v58l60-2z" fill="#fff8e6" opacity=".45" filter="url(#es-b)"/>
+  <path d="M244 114h34l-50 66h-62z" fill="#fff8e6" opacity=".5"/>
+  <g fill="#fffcf5"><circle class="es-dust" cx="226" cy="60" r=".9"/><circle class="es-dust" cx="210" cy="74" r=".7" style="animation-delay:-2s"/><circle class="es-dust" cx="232" cy="88" r=".8" style="animation-delay:-4s"/><circle class="es-dust" cx="198" cy="56" r=".7" style="animation-delay:-3s"/></g>
+</g>
+<!-- plinths -->
+<g filter="url(#es-p)">
+  <rect x="48" y="104" width="42" height="12" fill="#cdc9c0" class="es-e"/>
+  <rect x="114" y="110" width="38" height="8" fill="#cdc9c0" class="es-e"/>
+</g>
+<!-- the small one, bent under a bundle -->
+<g filter="url(#es-p)">
+  <path d="M60 104l2-10c-2-6 0-12 6-14l12-2c6 2 8 8 6 14l-2 12z" class="es-c es-e"/>
+  <circle cx="62" cy="84" r="5" class="es-c es-e"/>
+  <ellipse cx="78" cy="78" rx="11" ry="8" fill="#8c8a84" class="es-e"/>
+  <path d="M68 76c6 2 14 2 20-1" fill="none" stroke="#b87333" stroke-width="1.4"/>
+</g>
+<!-- the middling one, leaning -->
+<g filter="url(#es-p)">
+  <path d="M124 110l4-24c0-8 4-14 10-16 6 0 10 4 10 12l-2 28z" class="es-c es-e"/>
+  <circle cx="132" cy="66" r="7" class="es-c es-e"/>
+  <path d="M128 82c-6 4-8 10-6 16M146 82c4 6 4 12 2 18" fill="none" stroke="#6e6a64" stroke-width="2.4" stroke-linecap="round"/>
+</g>
+<!-- the monumental one: the same bent child, grown tall, a great bundle on its back -->
+<g filter="url(#es-p)">
+  <path d="M184 118l1-24h8l1 24zM198 118l1-24h8l1 24z" class="es-s es-e"/>
+  <path d="M180 96c-2-14 0-30 4-40 4-8 12-12 20-10 8 4 10 12 10 22l-2 28z" class="es-c es-e"/>
+  <ellipse cx="212" cy="50" rx="18" ry="16" fill="#8c8a84" class="es-e"/>
+  <path d="M196 44c10 3 22 3 32-1M196 56c10 3 22 3 32-1" fill="none" stroke="#b87333" stroke-width="1.6"/>
+  <circle cx="180" cy="48" r="10" class="es-c es-e"/>
+  <path d="M184 64c-6 8-8 16-6 24" fill="none" stroke="#86847e" stroke-width="2.6" stroke-linecap="round"/>
+</g>
+<!-- a slim one, lifted clear of its plinth on a steel rod -->
+<g filter="url(#es-p)">
+  <rect x="88" y="112" width="20" height="6" fill="#cdc9c0" class="es-e"/>
+  <path d="M98 112V78" stroke="#4a4744" stroke-width="1.2"/>
+  <path d="M92 78c-2-8 0-14 6-16 6 2 8 8 6 16z" class="es-c es-e"/>
+  <circle cx="98" cy="56" r="4.4" class="es-c es-e"/>
+</g>
+<!-- a small copper piece on the floor, low and quiet -->
+<g filter="url(#es-p)">
+  <path d="M272 120c0-5 3-7 7-7s7 2 7 7l-1 6h-12z" fill="#b87333" class="es-e"/>
+  <circle cx="276" cy="112" r="3.4" fill="#b87333" class="es-e"/>
+</g>
+</svg>

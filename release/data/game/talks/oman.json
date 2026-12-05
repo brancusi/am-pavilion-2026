@@ -1768,7 +1768,7 @@
     {
      "topic": {
       "en": "Artist and curator",
-      "it": "Artista e curatore",
+      "it": "Artista e curatela",
       "hy": "Արվեստագետ և համադրող"
      },
      "them": {
@@ -1782,7 +1782,7 @@
         "us",
         {
          "en": "The only pavilion with no artist-curator rows. Efficient.",
-         "it": "L'unico padiglione senza liti tra artista e curatore. Efficiente.",
+         "it": "L'unico padiglione senza liti tra artista e curatela. Efficiente.",
          "hy": "Միակ տաղավարը՝ առանց արվեստագետ-համադրող վեճերի։ Արդյունավետ է։"
         }
        ],
@@ -1808,7 +1808,7 @@
         "us",
         {
          "en": "Two jobs! You must be so busy.",
-         "it": "Due lavori! Sarete impegnatissimo.",
+         "it": "Due lavori! Che impegno.",
          "hy": "Երկու աշխատա՜նք։ Երևի շատ զբաղված եք։"
         }
        ],
@@ -1816,7 +1816,7 @@
         "them",
         {
          "en": "Not busy, but… double. Like the chimes.",
-         "it": "Non impegnato, ma… doppio. Come i rintocchi.",
+         "it": "Non impegno, ma… raddoppio. Come i rintocchi.",
          "hy": "Ոչ թե զբաղված, այլ… կրկնակի։ Զնգոցների պես։"
         }
        ]
@@ -1836,7 +1836,7 @@
         "them",
         {
          "en": "Not blame, but… discuss. With myself. Aloud, at night.",
-         "it": "Non colpa, ma… discussione. Con me stesso. Ad alta voce, di notte.",
+         "it": "Non colpa, ma… discussione. Tra me e me. Ad alta voce, di notte.",
          "hy": "Ոչ թե մեղք, այլ… քննարկում։ Ինքս ինձ հետ։ Բարձրաձայն, գիշերը։"
         }
        ],
@@ -1854,7 +1854,7 @@
         "us",
         {
          "en": "Did the curator approve the artist's budget?",
-         "it": "Il curatore ha approvato il budget dell'artista?",
+         "it": "La curatela ha approvato il budget dell'artista?",
          "hy": "Համադրողը հաստատե՞ց արվեստագետի բյուջեն։"
         }
        ],
@@ -1908,7 +1908,7 @@
         "them",
         {
          "en": "Not dead, but… double-booked.",
-         "it": "Non morto, ma… impegnato due volte.",
+         "it": "Non morte, ma… doppio impegno.",
          "hy": "Ոչ թե մեռած, այլ… կրկնակի զբաղված։"
         }
        ]
@@ -1965,7 +1965,7 @@
    "end": {
     "both": {
      "en": "My curator will call you. Which is me. I'll call.",
-     "it": "Vi chiamerà il mio curatore. Cioè io. Vi chiamo.",
+     "it": "Vi chiamerà la mia curatela. Cioè io. Vi chiamo.",
      "hy": "Իմ համադրողը կզանգի ձեզ։ Այսինքն՝ ես։ Կզանգեմ։"
     },
     "room": {
@@ -1990,7 +1990,7 @@
     },
     "draw": {
      "en": "A draw. The artist and the curator agree, for once.",
-     "it": "Pareggio. L'artista e il curatore, per una volta, sono d'accordo.",
+     "it": "Pareggio. Artista e curatela, per una volta, sono d'accordo.",
      "hy": "Ոչ-ոքի։ Արվեստագետն ու համադրողը մեկ անգամ համաձայն են։"
     }
    }

@@ -1122,7 +1122,7 @@
      },
      "them": {
       "en": "Read the label. Oil and plaster on canvas. Plaster! We're colleagues.",
-      "it": "Leggete l'etichetta. Olio e gesso su tela. Gesso! Siamo colleghi.",
+      "it": "Leggete l'etichetta. Olio e gesso su tela. Gesso! Stesso mestiere.",
       "hy": "Կարդացեք պիտակը։ Յուղաներկ և գիպս՝ կտավի վրա։ Գիպս։ Գործընկերներ ենք։"
      },
      "flatter": {
@@ -1231,7 +1231,7 @@
         "them",
         {
          "en": "Old trick, new canvas. We're very traditional liars.",
-         "it": "Trucco vecchio, tela nuova. Siamo bugiardi molto tradizionali.",
+         "it": "Trucco vecchio, tela nuova. Mentiamo secondo tradizione.",
          "hy": "Հին հնարք, նոր կտավ։ Մենք շատ ավանդական ստախոսներ ենք։"
         }
        ],
@@ -1324,7 +1324,7 @@
     },
     "friends": {
      "en": "You lost, but you didn't lean on the walls. Friends.",
-     "it": "Avete perso, ma non vi siete appoggiati ai muri. Amici.",
+     "it": "Avete perso, ma non vi siete appoggiati ai muri. Amicizia.",
      "hy": "Պարտվեցիք, բայց պատերին չհենվեցիք։ Ընկերներ ենք։"
     },
     "cold": {
@@ -1975,7 +1975,7 @@
     },
     "friends": {
      "en": "You lost. But you found the beginning, I think. Friends.",
-     "it": "Avete perso. Ma avete trovato l'inizio, credo. Amici.",
+     "it": "Avete perso. Ma avete trovato l'inizio, credo. Amicizia.",
      "hy": "Պարտվեցիք։ Բայց կարծես սկիզբը գտաք։ Ընկերներ ենք։"
     },
     "cold": {

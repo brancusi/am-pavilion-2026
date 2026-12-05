@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-ukraine">
+<!-- Ukraine (the Deer), quiet-visit avatar (inked, hand-drawn; faces left): the driver who stays with the truck, a
+     persona. A charcoal knit beanie, short stubble, a level look and a flat, dry mouth; a grey work jacket under an
+     orange hi-vis vest with silver bands (the straps' orange); one hand holds the cup of a flask. Moving parts carry
+     the shared av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="ua-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="41" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-ukraine .ua-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#ua-w)">
+  <!-- grey work jacket, hi-vis vest -->
+  <path class="ua-p" d="M22 240c0-52 14-84 48-94h60c34 10 48 42 48 94z" fill="#6f7072"/>
+  <path class="ua-p" d="M38 240c2-40 10-66 30-80l14 4 6 76zM162 240c-2-40-10-66-30-80l-14 4-6 76z" fill="#f28c28"/>
+  <path d="M42 206l44 4M158 206l-44 4" stroke="#e4e4e0" stroke-width="7"/>
+  <path d="M42 206l44 4M158 206l-44 4" stroke="#b9b9b4" stroke-width="1.2" stroke-dasharray="2 4"/>
+  <path class="ua-p" d="M84 146l16 26 16-26" fill="#8d8d8d"/>
+  <path class="ua-p" d="M100 172v68" fill="none"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="ua-p" d="M84 124h30v28c-8 4-22 4-30 0z" fill="#d7a582"/>
+    <!-- face and ear -->
+    <ellipse class="ua-p" cx="96" cy="94" rx="33" ry="40" fill="#e7b896"/>
+    <ellipse class="ua-p" cx="127" cy="98" rx="6" ry="9" fill="#d7a582"/>
+    <!-- stubble -->
+    <path d="M68 112c6 16 18 22 30 22s22-6 26-18" fill="none" stroke="#9c8a7c" stroke-width="5" stroke-linecap="round" stroke-dasharray=".1 4.2" opacity=".8"/>
+    <path d="M74 120c6 8 14 11 24 11" fill="none" stroke="#9c8a7c" stroke-width="4" stroke-linecap="round" stroke-dasharray=".1 4" opacity=".7"/>
+    <!-- the beanie -->
+    <path class="ua-p" d="M60 80c-2-30 16-48 40-48s40 18 38 48c-26-6-52-6-78 0z" fill="#3a3b3e"/>
+    <path class="ua-p" d="M58 82c26-8 54-8 82 0l-1 12c-26-7-54-7-80 0z" fill="#2c2d30"/>
+    <path d="M76 44v32M90 38v36M104 38v36M118 44v32" stroke="#4a4b4f" stroke-width="2"/>
+    <!-- level eyes, one brow a touch up -->
+    <ellipse cx="80" cy="102" rx="3.2" ry="3.6" fill="#2b2520"/><ellipse cx="104" cy="102" rx="3.4" ry="3.8" fill="#2b2520"/>
+    <circle cx="79" cy="100.8" r=".9" fill="#fffcf5"/><circle cx="103" cy="100.8" r="1" fill="#fffcf5"/>
+    <path class="av-brow ua-p" d="M70 94c4-1 9-1 14 0v3c-5-1-9-1-14 0z" fill="#5a4c42"/>
+    <path class="av-brow ua-p" d="M95 90c5-2 11-2 15 0l-1 3c-4-1-9-1-13 0z" fill="#5a4c42"/>
+    <!-- nose -->
+    <path d="M90 106c-4 6-5 9-3 12 2 2 6 2 8 0" fill="none" stroke="#b98a66" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a flat, dry mouth (opens when they talk) -->
+    <path class="av-mouth ua-p" d="M80 124c7 1 15 1 21-1-1 5-5 7-10 7s-9-2-11-6z" fill="#7a2f2a"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M58 70c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- the flask cup -->
+  <g class="av-arm">
+    <path class="ua-p" d="M172 240c-2-22-14-40-30-50l-18 14c12 8 20 20 22 36z" fill="#6f7072"/>
+    <path class="ua-p" d="M120 214c-8-2-12-8-10-14l4-8c4-4 12-4 16 0l2 8c0 8-4 14-12 14z" fill="#e7b896"/>
+    <path class="ua-p" d="M108 174h22l-3 22h-16z" fill="#b9bcbf"/>
+    <path d="M110 180h18" stroke="#8a8d90" stroke-width="2"/>
+    <path d="M114 168c-3-4 3-6 0-10M123 168c-3-4 3-6 0-10" fill="none" stroke="#c9c9c4" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+</g>
+</svg>

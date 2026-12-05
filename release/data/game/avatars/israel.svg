@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" class="av av-israel">
+<!-- Israel (Rose of Nothingness), talk-shop avatar for a quiet visit (inked, hand-drawn; faces left): the
+     invigilator of the hall, a persona who speaks very quietly, one drop at a time. Short silver hair, eyes
+     lowered, a calm closed mouth; a charcoal roll-neck and a black cardigan (the black water), a plain cream
+     lanyard with a blank card, small brick-red studs (the arches); hands folded. Moving parts carry the shared
+     av-* classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
+<defs>
+  <filter id="il-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="53" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs>
+<style>
+  .av-israel .il-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+</style>
+<g filter="url(#il-w)">
+  <!-- black cardigan over a charcoal roll-neck -->
+  <path class="il-p" d="M28 240c0-50 14-80 44-90h56c30 10 44 40 44 90z" fill="#1d1d1d"/>
+  <path class="il-p" d="M78 150c4-6 40-6 44 0l-6 90H84z" fill="#2E2E2E"/>
+  <path class="il-p" d="M82 140h36v14c-10 6-26 6-36 0z" fill="#3a3a3a"/>
+  <path d="M84 146h32" stroke="#4a4a4a" stroke-width="1.6"/>
+  <!-- the lanyard, a blank card -->
+  <path d="M86 154c2 26 8 40 14 48M114 154c-2 26-8 40-14 48" fill="none" stroke="#E8E4DC" stroke-width="3" stroke-linecap="round"/>
+  <rect class="il-p" x="90" y="198" width="20" height="26" rx="2" fill="#E8E4DC"/>
+  <g class="av-head">
+    <!-- neck -->
+    <path class="il-p" d="M88 124h26v20c-8 4-18 4-26 0z" fill="#d6a987"/>
+    <!-- face and ear -->
+    <ellipse class="il-p" cx="96" cy="92" rx="31" ry="39" fill="#e8bf9c"/>
+    <ellipse class="il-p" cx="125" cy="96" rx="6" ry="9" fill="#d6a987"/>
+    <circle cx="125" cy="106" r="2.4" fill="#9A6B4F" stroke="#1b1a17" stroke-width="1.2"/>
+    <!-- short silver hair -->
+    <path class="il-p" d="M64 86c-6-30 10-48 34-48 24 0 38 16 34 44-2 8-4 12-8 14 0-14-4-24-10-28-12 6-30 8-50 18z" fill="#cfcac2"/>
+    <path d="M84 50c8 2 18 8 22 16M100 46c8 4 16 10 18 20" fill="none" stroke="#b2aca2" stroke-width="2" stroke-linecap="round"/>
+    <!-- lowered eyes -->
+    <path d="M74 92c3 2 7 2 10 0M96 92c3 2 7 2 10 0" fill="none" stroke="#2E2E2E" stroke-width="2.6" stroke-linecap="round"/>
+    <path class="av-brow il-p" d="M70 82c4-2 9-3 14-1l-1 3.4c-4-1-8-1-12 0z" fill="#a9a39a"/>
+    <path class="av-brow il-p" d="M94 80c5-1 10 0 14 2l-2 3.4c-3-2-7-2-11-2z" fill="#a9a39a"/>
+    <!-- nose -->
+    <path d="M90 96c-4 6-5 9-3 12 2 2 6 2 8 0" fill="none" stroke="#bf8f6c" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- a calm, closed mouth (opens a little when they talk) -->
+    <path class="av-mouth il-p" d="M80 116c6 2 14 2 20 0-2 5-5 7-10 7s-8-2-10-7z" fill="#7a2f2a"/>
+    <!-- sweat: rattled -->
+    <path class="av-sweat" d="M60 68c3 5 5 8 5 10a5 5 0 0 1-10 0c0-2 2-5 5-10z" fill="#9fd3e6" stroke="#1b1a17" stroke-width="1.4"/>
+  </g>
+  <!-- hands folded in front -->
+  <g class="av-arm">
+    <path class="il-p" d="M44 182c-4 18 2 32 16 36l48-4c4-6 2-12-4-14l-38-2c-4-8-10-14-22-16z" fill="#1d1d1d"/>
+    <path class="il-p" d="M156 182c4 18-2 32-16 36l-44-2c-4-6-2-12 4-14l36-4c4-8 10-14 20-16z" fill="#262626"/>
+    <path class="il-p" d="M90 206c-2-6 4-10 12-10s14 4 12 10c-2 6-8 8-12 8s-10-2-12-8z" fill="#e8bf9c"/>
+    <path d="M98 200v10M104 200v10" stroke="#bf8f6c" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+</g>
+</svg>

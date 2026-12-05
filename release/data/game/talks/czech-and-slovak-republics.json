@@ -1398,7 +1398,7 @@
         "them",
         {
          "en": "Mm. Fresh renovation. We’re very proud. Quietly.",
-         "it": "Mm. Restauro fresco. Siamo molto fieri. In silenzio.",
+         "it": "Mm. Restauro fresco. Tanto orgoglio. In silenzio.",
          "hy": "Մմ։ Թարմ վերանորոգում։ Շատ հպարտ ենք։ Լուռ։"
         }
        ],
@@ -1406,7 +1406,7 @@
         "us",
         {
          "en": "Proud is allowed.",
-         "it": "Essere fieri è permesso.",
+         "it": "L’orgoglio è permesso.",
          "hy": "Հպարտանալը թույլատրված է։"
         }
        ]
@@ -1620,7 +1620,7 @@
         "them",
         {
          "en": "Mm. Family is a big word. Colleagues. In a burrow.",
-         "it": "Mm. Famiglia è una parola grossa. Colleghi. In una tana.",
+         "it": "Mm. Famiglia è una parola grossa. Condominio. In una tana.",
          "hy": "Մմ։ Ընտանիքը մեծ բառ է։ Գործընկերներ ենք։ Մի բնում։"
         }
        ]
@@ -1648,7 +1648,7 @@
         "us",
         {
          "en": "Clever.",
-         "it": "Furbi.",
+         "it": "Che furbizia.",
          "hy": "Խելացի է։"
         }
        ]
@@ -1965,7 +1965,7 @@
    "end": {
     "both": {
      "en": "Come back in a hundred years. We’ll be quieter still.",
-     "it": "Tornate fra cent’anni. Saremo ancora più silenziosi.",
+     "it": "Tornate fra cent’anni. Faremo ancora meno rumore.",
      "hy": "Եկեք հարյուր տարի հետո։ Էլ ավելի լուռ կլինենք։"
     },
     "room": {

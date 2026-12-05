@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+<!-- Across Words (Timor-Leste, 2026), as a paper cutout. The Artiglierie at the Arsenale: old brick, timber
+     trusses, a warm spotlight. At the centre hangs the tall handwoven cotton cloth in natural-dye bands and
+     abstract stripes only (no names, no text), held still, with quiet respect. Around it, screens drift through
+     soft colour fields, and small wordless speech bubbles in many colours rise from the speakers and fade: the
+     sound of many languages. The cloth never moves. One 12 s loop. -->
+<defs>
+  <filter id="tl-p" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1.4" stdDeviation=".7" flood-color="#1b1a17" flood-opacity=".32"/></filter>
+  <linearGradient id="tl-g" x2="0" y2="1"><stop offset="0" stop-color="#7d4532"/><stop offset="1" stop-color="#9a5a40"/></linearGradient>
+  <linearGradient id="tl-l" x2="0" y2="1"><stop offset="0" stop-color="#fff4d8" stop-opacity=".34"/><stop offset="1" stop-color="#fff4d8" stop-opacity="0"/></linearGradient>
+  <style>
+    .tl-e { stroke: #fffcf5; stroke-width: 1.1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+    .tl-s2, .tl-s3 { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .tl-s2 { animation: tl-a 12s ease-in-out infinite; }
+      .tl-s3 { animation: tl-b 12s ease-in-out infinite; }
+      .tl-bub { opacity: 0; transform-box: fill-box; transform-origin: 50% 100%; animation: tl-up 12s ease-out infinite; }
+      .tl-hum { transform-box: fill-box; transform-origin: 50% 50%; animation: tl-hum 4s ease-in-out infinite; }
+    }
+    @keyframes tl-a { 0%, 25% { opacity: 0; } 35%, 60% { opacity: 1; } 70%, 100% { opacity: 0; } }
+    @keyframes tl-b { 0%, 58% { opacity: 0; } 68%, 92% { opacity: 1; } 100% { opacity: 0; } }
+    @keyframes tl-up { 0% { opacity: 0; transform: translateY(6px) scale(.6); } 8% { opacity: .95; } 30% { opacity: .9; } 45%, 100% { opacity: 0; transform: translateY(-40px) scale(1); } }
+    @keyframes tl-hum { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.12); } }
+  </style>
+</defs>
+<!-- back: the brick hall and its trusses -->
+<rect width="320" height="180" fill="url(#tl-g)"/>
+<g stroke="#6c3a29" stroke-width=".7" opacity=".7">
+  <path d="M0 22h320M0 34h320M0 46h320M0 58h320M0 70h320M0 82h320M0 94h320M0 106h320M0 118h320"/>
+  <path d="M20 22v12M60 22v12M100 22v12M220 22v12M260 22v12M300 22v12M40 34v12M80 34v12M240 34v12M280 34v12M20 46v12M60 46v12M260 46v12M300 46v12M40 58v12M80 58v12M240 58v12M280 58v12M20 70v12M60 70v12M260 70v12M300 70v12M40 82v12M280 82v12M20 94v12M300 94v12M40 106v12M280 106v12"/>
+</g>
+<g filter="url(#tl-p)">
+  <path d="M0 0h320v12H0z" fill="#3b2a20" class="tl-e"/>
+  <path d="M0 12L60 2l60 10 40-8 40 8 60-10 60 10" fill="none" stroke="#3b2a20" stroke-width="3"/>
+</g>
+<!-- the spotlight on the cloth -->
+<path d="M150 0h20l46 128H104z" fill="url(#tl-l)"/>
+<!-- the floor -->
+<rect y="128" width="320" height="52" fill="#6b5a4c"/>
+<path d="M0 140h320M0 156h320" stroke="#5f4f43" stroke-width=".8"/>
+<!-- screens on the left and right, drifting through colour fields -->
+<g filter="url(#tl-p)">
+  <rect x="22" y="40" width="64" height="38" fill="#1b1a17" class="tl-e"/>
+  <rect x="234" y="40" width="64" height="38" fill="#1b1a17" class="tl-e"/>
+  <rect x="40" y="86" width="44" height="26" fill="#1b1a17" class="tl-e"/>
+  <rect x="236" y="86" width="44" height="26" fill="#1b1a17" class="tl-e"/>
+  <path d="M30 128l24-16M76 128l-22-16M244 128l22-16M290 128l-24-16" stroke="#2b2520" stroke-width="2"/>
+</g>
+<g>
+  <rect x="25" y="43" width="58" height="32" fill="#3f7f8c"/><path d="M25 62c14-6 30-4 58-2v15H25z" fill="#2E3A5C"/>
+  <rect class="tl-s2" x="25" y="43" width="58" height="32" fill="#C08A3E"/>
+  <rect class="tl-s3" x="25" y="43" width="58" height="32" fill="#8E2F25"/>
+  <rect x="237" y="43" width="58" height="32" fill="#d9b874"/><path d="M237 58c20-10 38-8 58 0v17h-58z" fill="#5b7a3c"/>
+  <rect class="tl-s3" x="237" y="43" width="58" height="32" fill="#3f7f8c"/>
+  <rect class="tl-s2" x="237" y="43" width="58" height="32" fill="#2E3A5C"/>
+  <rect x="43" y="89" width="38" height="20" fill="#8E2F25"/>
+  <rect class="tl-s2" x="43" y="89" width="38" height="20" fill="#5b7a3c"/>
+  <rect class="tl-s3" x="43" y="89" width="38" height="20" fill="#EDE3CF"/>
+  <rect x="239" y="89" width="38" height="20" fill="#EDE3CF"/>
+  <rect class="tl-s3" x="239" y="89" width="38" height="20" fill="#C08A3E"/>
+  <rect class="tl-s2" x="239" y="89" width="38" height="20" fill="#8E2F25"/>
+</g>
+<!-- the woven cloth: abstract natural-dye bands, held still -->
+<g filter="url(#tl-p)">
+  <path d="M124 12h72v4h-72z" fill="#5a3a22" class="tl-e"/>
+  <path d="M128 16h64v104h-64z" fill="#8E2F25" class="tl-e"/>
+  <path d="M128 22h64v8h-64zM128 58h64v10h-64zM128 98h64v8h-64z" fill="#2E3A5C"/>
+  <path d="M128 34h64v4h-64zM128 74h64v3h-64zM128 110h64v3h-64z" fill="#C08A3E"/>
+  <path d="M128 42h64v12h-64zM128 82h64v12h-64z" fill="#EDE3CF"/>
+  <path d="M128 48l8-5 8 5 8-5 8 5 8-5 8 5 8-5 8 5M128 88l8-5 8 5 8-5 8 5 8-5 8 5 8-5 8 5" fill="none" stroke="#8E2F25" stroke-width="1.6"/>
+  <path d="M128 63l8 0M140 63h8M152 63h8M164 63h8M176 63h8M188 63h4" stroke="#C08A3E" stroke-width="1.2"/>
+  <path d="M136 102l4-3 4 3-4 3zM152 102l4-3 4 3-4 3zM168 102l4-3 4 3-4 3zM184 102l4-3 4 3-4 3z" fill="#EDE3CF"/>
+  <path d="M130 120v6M134 120v5M138 120v6M142 120v5M146 120v6M150 120v5M154 120v6M158 120v5M162 120v6M166 120v5M170 120v6M174 120v5M178 120v6M182 120v5M186 120v6M190 120v5" stroke="#8E2F25" stroke-width="1.2"/>
+</g>
+<!-- speakers, and the wordless bubbles of many languages rising from them -->
+<g filter="url(#tl-p)">
+  <rect x="100" y="104" width="12" height="18" rx="2" fill="#2b2520" class="tl-e"/>
+  <rect x="208" y="104" width="12" height="18" rx="2" fill="#2b2520" class="tl-e"/>
+  <circle class="tl-hum" cx="106" cy="113" r="3.4" fill="#4a4038"/>
+  <circle class="tl-hum" cx="214" cy="113" r="3.4" fill="#4a4038" style="animation-delay:-2s"/>
+</g>
+<g filter="url(#tl-p)">
+  <path class="tl-bub" d="M98 90h14a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-8l-4 4v-4h-2a3 3 0 0 1-3-3v-6a3 3 0 0 1 3-3z" fill="#EDE3CF"/>
+  <path class="tl-bub" style="animation-delay:-3s" d="M106 92h10a3 3 0 0 1 3 3v5a3 3 0 0 1-3 3h-6l-3 3v-3h-1a3 3 0 0 1-3-3v-5a3 3 0 0 1 3-3z" fill="#C08A3E"/>
+  <path class="tl-bub" style="animation-delay:-6s" d="M96 92h12a3 3 0 0 1 3 3v5a3 3 0 0 1-3 3h-7l-3 3v-3h-2a3 3 0 0 1-3-3v-5a3 3 0 0 1 3-3z" fill="#7fb6c2"/>
+  <path class="tl-bub" style="animation-delay:-9s" d="M102 90h14a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-8l-4 4v-4h-2a3 3 0 0 1-3-3v-6a3 3 0 0 1 3-3z" fill="#e3a3a0"/>
+  <path class="tl-bub" style="animation-delay:-1.5s" d="M206 90h14a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-2v4l-4-4h-8a3 3 0 0 1-3-3v-6a3 3 0 0 1 3-3z" fill="#f2d27a"/>
+  <path class="tl-bub" style="animation-delay:-4.5s" d="M210 92h10a3 3 0 0 1 3 3v5a3 3 0 0 1-3 3h-1v3l-3-3h-6a3 3 0 0 1-3-3v-5a3 3 0 0 1 3-3z" fill="#EDE3CF"/>
+  <path class="tl-bub" style="animation-delay:-7.5s" d="M204 92h12a3 3 0 0 1 3 3v5a3 3 0 0 1-3 3h-2v3l-3-3h-7a3 3 0 0 1-3-3v-5a3 3 0 0 1 3-3z" fill="#9cc58a"/>
+  <path class="tl-bub" style="animation-delay:-10.5s" d="M208 90h14a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-2v4l-4-4h-8a3 3 0 0 1-3-3v-6a3 3 0 0 1 3-3z" fill="#C08A3E"/>
+</g>
+</svg>

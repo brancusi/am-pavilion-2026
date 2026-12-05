@@ -4,12 +4,12 @@
      dark-blond bob, a pale-blue lanyard, and a clipboard with the lane timetable. Moving parts carry the shared av-*
      classes: av-head, av-mouth, av-brow, av-arm, av-sweat. -->
 <defs>
-  <filter id="pl-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="73" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+  <filter id="plf-w" x="-6%" y="-6%" width="112%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="73" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
 </defs>
 <style>
   .av-poland .pl-p { stroke: var(--av-ink, #1b1a17); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
 </style>
-<g filter="url(#pl-w)">
+<g filter="url(#plf-w)">
   <!-- hoodie -->
   <path class="pl-p" d="M26 240c0-52 14-82 46-92h56c32 10 46 40 46 92z" fill="#1f6fb2"/>
   <path class="pl-p" d="M66 152c10 14 58 14 68 0l6 10c-14 18-66 18-80 0z" fill="#0a2a4a"/>

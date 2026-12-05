@@ -654,7 +654,7 @@
        "them",
        {
         "en": "Film me! I'm extremely filmable.",
-        "it": "Filma me! Sono filmabilissimo.",
+        "it": "Filma me! In video vengo benissimo.",
         "hy": "Ինձ նկարի՛ր։ Ես չափազանց կադրային եմ։"
        }
       ]
@@ -1540,7 +1540,7 @@
         "us",
         {
          "en": "Which valve are you proudest of?",
-         "it": "Di quale valvola sei più orgoglioso?",
+         "it": "Quale valvola è il tuo orgoglio?",
          "hy": "Ո՞ր փականով ես ամենաշատը հպարտանում։"
         }
        ],
@@ -1929,7 +1929,7 @@
     },
     "friends": {
      "en": "You lost, but you asked about the plumbing. Friends.",
-     "it": "Avete perso, ma avete chiesto dell’impianto. Amici.",
+     "it": "Avete perso, ma avete chiesto dell’impianto. Amicizia.",
      "hy": "Պարտվեցիք, բայց ջրագծի մասին հարցրիք։ Ընկերներ ենք։"
     },
     "cold": {
@@ -2329,7 +2329,7 @@
         "us",
         {
          "en": "Honestly? Being hated at home and loved here sounds lonely.",
-         "it": "Sinceramente? Odiati a casa e amati qui: sembra una cosa solitaria.",
+         "it": "Sinceramente? Odio a casa e amore qui: sembra una cosa solitaria.",
          "hy": "Անկե՞ղծ։ Տանն ատված, այստեղ սիրված։ Միայնակ է հնչում։"
         }
        ],
@@ -2580,7 +2580,7 @@
     },
     "friends": {
      "en": "You lost. But you liked the crane. Friends.",
-     "it": "Avete perso. Ma vi è piaciuta la gru. Amici.",
+     "it": "Avete perso. Ma vi è piaciuta la gru. Amicizia.",
      "hy": "Պարտվեցիք։ Բայց ամբարձիչը ձեզ դուր եկավ։ Ընկերներ ենք։"
     },
     "cold": {
