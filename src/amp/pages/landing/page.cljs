@@ -38,8 +38,17 @@
 
 (def lazy-film (lazy-component amp.ui.video-background/film-player))
 
-;; Hero loop: Carrying (a red unit carried through the Arsenale, Oct 2026).
-(def ^:private hero-playback-id "El6mWAaeWtIxqHERgu7fYE00pcLH7szuH8EG16lbn7CE")
+;; Hero loop: The Last Walk (the flag carried through Venice, 18 Nov 2026).
+;; The edit is letterboxed (2.38:1 inside 16:9) with its titles and
+;; subtitles in the black bars, so the frame is cropped to the picture
+;; (.ap-hero__frame, --band) and the loop plays 20–144 s: past the black
+;; opening and the cut to black at 16 s, before the closing interview and
+;; end cards. Mux clips on 4 s segments, so keep both ends multiples of 4.
+;; :poster is the loop's first frame.
+(def ^:private hero-loop {:playback-id "3c01Wf00iM02lCNyblC001ehBYv3Vjq9Eln9XtpbMPWelYI"
+                          :start 20 :end 144 :poster 20 :band 2.4})
+
+(def ^:private hero-playback-id (:playback-id hero-loop))
 
 (def ^:private media picture/media-host)
 
@@ -63,11 +72,14 @@
                        :on-close #(set-film-open! false)})
      (d/section {:ref ref :class "ap-hero isolate"}
                 (d/div {:class "ap-hero__media" :aria-hidden true}
-                       (d/img {:src (mux-poster hero-playback-id {:w 1600 :time 100})
-                               :alt "" :class "absolute inset-0 w-full h-full object-cover"})
-                       ($ lazy-video {:allow-audio? false
-                                      :playback-id hero-playback-id
-                                      :should-play? (and in-view? (not paused?) (not film-open?))}))
+                       (d/div {:class "ap-hero__frame" :style #js {"--band" (str (:band hero-loop))}}
+                              (d/img {:src (mux-poster hero-playback-id {:w 1600 :time (:poster hero-loop)})
+                                      :alt "" :class "absolute inset-0 w-full h-full object-cover"})
+                              ($ lazy-video {:allow-audio? false
+                                             :playback-id hero-playback-id
+                                             :start (:start hero-loop)
+                                             :end (:end hero-loop)
+                                             :should-play? (and in-view? (not paused?) (not film-open?))})))
                 (d/div {:class "ap-hero__controls"}
                        (d/button {:class "ap-iconbtn"
                                   :aria-label (ts (if paused? :landing/hero.play-bg :landing/hero.pause-bg))

@@ -2,6 +2,14 @@
 
 <!-- Append new entries above this line -->
 
+## 2026-12-06 — Home hero: The Last Walk
+
+- The film behind the home page's title is now The Last Walk (the flag carried through Venice, 18 November), the
+  same Mux asset as in the films reel, in place of Carrying. "Watch the film" opens it.
+- The edit is letterboxed with titles and subtitles in the black bars, so the hero crops to the picture
+  (`.ap-hero__frame`, `--band`) and loops 20–144 s through Mux's clipping (`:start`/`:end` on
+  `video-background`): no black opening, no end cards, no text over the title.
+
 ## 2026-12-05 — THE STUDIO: no pale strip under the title screen
 
 - In the website's overlay, the strip that holds the view buttons stayed paper-coloured and empty under the dark
