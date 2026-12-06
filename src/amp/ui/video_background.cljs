@@ -12,7 +12,7 @@
 (defcatalog "ui")
 
 (defnc video-background
-  [{:keys [should-play? allow-audio? playback-id]
+  [{:keys [should-play? allow-audio? playback-id start end]
     :or  {allow-audio? true}}]
 
   (let [video-ref (hooks/use-ref "video-ref")
@@ -66,6 +66,11 @@
                     "Hi")
            ($ MuxPlayer
               {:playbackId playback-id
+               ;; Optional clip (seconds): Mux serves only that part of the
+               ;; asset, so the loop runs start→end. It snaps to the
+               ;; stream's 4 s segments.
+               :assetStartTime start
+               :assetEndTime end
                :ref video-ref
                :class "w-full h-full object-cover"
                :muted audio-muted?
