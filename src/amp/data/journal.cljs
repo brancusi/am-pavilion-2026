@@ -13,7 +13,14 @@
   "Newest first. :kind is the filter tag (its label is kind.<kind>); :tone
    picks its pigment; :cover-ar is the cover's width / height, so its space
    is held before it loads."
-  [{:slug        "an-alive-gesture"
+  [{:slug        "what-we-carried"
+    :date        "2026-12-06"
+    :kind        "Venice"
+    :tone        :red
+    :cover-image "https://media.armenianpavilion.org/press/572647c5b8"
+    :cover-ar    1.8685}
+
+   {:slug        "an-alive-gesture"
     :date        "2026-11-26"
     :kind        "Venice"
     :tone        :red
@@ -90,7 +97,9 @@
          :title (t (keyword "journal" (str slug ".title")))
          :summary (t (keyword "journal" (str slug ".summary")))
          :kind-label (t (keyword "journal" (str "kind." kind)))
-         :author (t :journal/author)))
+         ;; A post signed by someone in particular has <slug>.author.
+         :author (let [k (keyword "journal" (str slug ".author"))]
+                   (if (i18n/has? k) (t k) (t :journal/author)))))
 
 (defn posts
   "Every listing, newest first, in the current locale. Call it while

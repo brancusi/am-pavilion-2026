@@ -16,10 +16,12 @@
    [amp.pages.blog.posts.the-studio-play-balance :as post-studio]
    [amp.pages.blog.posts.the-weight-of-the-flag :as post-weight]
    [amp.pages.blog.posts.this-fits-this :as post-fits]
-   [amp.pages.blog.posts.off-the-shelf :as post-shelf]))
+   [amp.pages.blog.posts.off-the-shelf :as post-shelf]
+   [amp.pages.blog.posts.what-we-carried :as post-carried-close]))
 
 (def ^:private components
-  {"an-alive-gesture"        post-alive/post-content
+  {"what-we-carried"         post-carried-close/post-content
+   "an-alive-gesture"        post-alive/post-content
    "off-the-shelf"           post-shelf/post-content
    "this-fits-this"          post-fits/post-content
    "the-weight-of-the-flag"  post-weight/post-content

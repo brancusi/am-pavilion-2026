@@ -2,6 +2,15 @@
 
 <!-- Append new entries above this line -->
 
+## 2026-12-06 — Journal: What We Carried
+
+- A closing post in the voice of Zadik and Aram Zadikian (`/blog/what-we-carried`, EN/IT/HY): the living studio,
+  Venice moving the work out into the city, the flag coming together and apart, the deinstall, and the thanks
+  (Tony Shafrazi, the curators and commissioner, the supporters, the Accademia students, Art Events and Eleonora,
+  Julda, the New York team). Photographs from the press set and the team's December photos, graded half-strength
+  to the `mina-2026-11-18` look (R2 `journal/26-12-06/`).
+- A journal listing can carry its own byline: `<slug>.author` in the journal catalog, else "Armenian Pavilion Team".
+
 ## 2026-12-06 — Home hero: The Last Walk
 
 - The film behind the home page's title is now The Last Walk (the flag carried through Venice, 18 November), the
