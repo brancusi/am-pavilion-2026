@@ -337,6 +337,10 @@ body { font-family: var(--font-text); -webkit-font-smoothing: antialiased; }
 .ap-article__body > * + p { margin-top: var(--space-6); }
 .ap-article__body h2 { font: 500 clamp(26px, 3.4vw, 32px)/1.1 var(--font-display); margin-top: var(--space-12); }
 .ap-article__body strong { font-weight: 600; }
+/* A post's list of names (thanks): quiet, in columns from tablet width. */
+.ap-article__body .ap-names { list-style: none; margin-left: 0; padding: var(--space-4) 0; border-block: 1px solid var(--rule); display: grid; gap: var(--space-2) var(--space-6); font: 500 clamp(18px, 2vw, 21px)/1.3 var(--font-display); }
+@media (min-width: 720px) { .ap-article__body .ap-names { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.ap-article__body .ap-sign { font: 500 13px/1.3 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-muted); }
 .ap-dropcap::first-letter { float: left; font: 600 5.2em/.78 var(--font-display); margin: .06em .08em 0 0; color: var(--red-text); }
 .ap-progressbar { position: sticky; top: var(--header-h); height: 3px; background: var(--red); transform-origin: 0 50%; z-index: 10; transform: scaleX(0); }
 @keyframes ap-read { from { transform: scaleX(0); } to { transform: scaleX(1); } }
