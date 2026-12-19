@@ -4,7 +4,7 @@
 name: Deploy
 on:
   push:
-    branches: [main, claude/auto-deploy]
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
