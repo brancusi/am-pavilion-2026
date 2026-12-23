@@ -85,6 +85,9 @@ const PITCHES = {
 // Text of a post or film in the locale, English where it has none.
 const inLocale = (entry, locale) => ({ ...entry, ...Object.fromEntries(Object.entries(entry[locale] || {}).filter(([, v]) => v)) });
 
+// Only the Mux stills are sized to 1200 × 630. Photographs keep their own dimensions.
+const filmImage = (image) => image.startsWith(media) ? { image } : { image, width: 1200, height: 630 };
+
 async function press(request, env, res, path, m, locale) {
   const [, section, item] = m;
   const T = meta[locale];
@@ -95,7 +98,7 @@ async function press(request, env, res, path, m, locale) {
   }
   if (section === "films" && item && films[item]) {
     const f = inLocale(films[item], locale);
-    return preview(res, { path, title: f.title, description: `${T["press.film"]} · ${f.summary}`, image: f.image, width: 1200, height: 630, type: "video.other", locale });
+    return preview(res, { path, title: f.title, description: `${T["press.film"]} · ${f.summary}`, ...filmImage(f.image), type: "video.other", locale });
   }
   if (section === "images" && item) {
     const data = await (await env.ASSETS.fetch(new URL("/data/press/press.json", request.url))).json();
@@ -144,7 +147,7 @@ async function route(request, env, res, path, bare, locale) {
   const fm = bare.match(/^\/films\/([a-z0-9-]+)\/?$/);
   if (fm && films[fm[1]]) {
     const f = inLocale(films[fm[1]], locale);
-    return preview(res, { path: at(locale, `/films/${fm[1]}`), title: f.title, description: f.summary, image: f.image, width: 1200, height: 630, type: "video.other", locale });
+    return preview(res, { path: at(locale, `/films/${fm[1]}`), title: f.title, description: f.summary, ...filmImage(f.image), type: "video.other", locale });
   }
 
   // One walk: /walks/2026-11-18 (walks.json, from build/og-posts.js).

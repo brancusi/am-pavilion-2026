@@ -12,6 +12,7 @@
    [amp.pages.blog.posts.carried-by-hand :as post-carried]
    [amp.pages.blog.posts.carrying :as post-carrying]
    [amp.pages.blog.posts.making-a-flag :as post-flag]
+   [amp.pages.blog.posts.reflections :as post-reflections]
    [amp.pages.blog.posts.seven-steps-to-heaven :as post-steps]
    [amp.pages.blog.posts.the-studio-play-balance :as post-studio]
    [amp.pages.blog.posts.the-weight-of-the-flag :as post-weight]
@@ -20,7 +21,8 @@
    [amp.pages.blog.posts.what-we-carried :as post-carried-close]))
 
 (def ^:private components
-  {"what-we-carried"         post-carried-close/post-content
+  {"reflections"             post-reflections/post-content
+   "what-we-carried"         post-carried-close/post-content
    "an-alive-gesture"        post-alive/post-content
    "off-the-shelf"           post-shelf/post-content
    "this-fits-this"          post-fits/post-content

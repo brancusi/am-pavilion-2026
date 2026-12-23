@@ -2,6 +2,17 @@
 
 <!-- Append new entries above this line -->
 
+## 2026-12-22 — Reflections
+
+- *One More Morning* (`/blog/reflections`, EN/IT/HY) pairs the film with a letter from Zadik and
+  Aram Zadikian. It shares the student and supporter lists with *What We Carried*. The ten stills
+  (`journal/26-12-22-graded/`) use the journal’s `mina-2026-11-18` grade, adjusted for portraits
+  and the film’s monochrome closing sequence. Seven come from camera originals and three from the 4K edit.
+- *Reflections* opens the home film reel and the press film list in English, Italian and Armenian.
+  Both players and link previews use the photograph of Zadik and Aram in Venice.
+- The press overview now counts the films in the reel. Downloads for *Reflections* are available
+  in 1080p, 1440p and 2160p.
+
 ## 2026-12-06 — Journal: What We Carried
 
 - A closing post in the voice of Zadik and Aram Zadikian (`/blog/what-we-carried`, EN/IT/HY): the living studio,

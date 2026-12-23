@@ -592,6 +592,15 @@
   "title": null,
   "films": [
    {
+    "slug": "reflections",
+    "held": false,
+    "title": "Reflections",
+    "date": "December 2026",
+    "credit": "Film: Bibiana Juritz and Aram Zadikian. Edit: Bibiana Juritz. Courtesy Zadik Zadikian Studio",
+    "line": "A toast to Zadik Zadikian in Yerevan opens a conversation about the Armenian Pavilion and the future of art in Armenia.",
+    "html": "<p>At the Yerevan Champagne Wines Factory, friends recall how a suggestion to take part in the Biennale set a year and a half of work in motion. The film returns to the making of <em>The Big Red</em> in Los Angeles and Venice, the opening night in Tesa 41 and the students carrying the Italian flag, panel by panel, across Piazza San Marco. In English and Armenian, with English subtitles.</p>\n"
+   },
+   {
     "slug": "the-last-walk",
     "held": false,
     "title": "The Last Walk",

@@ -20,6 +20,7 @@
    [amp.pages.landing.teasers :refer [portage-teaser story-teaser walks-teaser]]
    [amp.pages.landing.works :as works]
    [amp.pages.venue.map-config :as mc]
+   [amp.ui.film-frame :as frame :refer [film-frame]]
    [amp.ui.fit-gallery :refer [fit-gallery]]
    [amp.ui.lazy-map :refer [mapbox-map]]
    [amp.ui.lightbox :refer [film-lightbox]]
@@ -35,8 +36,6 @@
 (defcatalog "landing")
 
 (def lazy-video (lazy-component amp.ui.video-background/video-background))
-
-(def lazy-film (lazy-component amp.ui.video-background/film-player))
 
 ;; Hero loop: The Last Walk (the flag carried through Venice, 18 Nov 2026).
 ;; The edit is letterboxed (2.38:1 inside 16:9) with its titles and
@@ -261,7 +260,7 @@
   []
   (let [slug (or (second (re-find #"^/films/([a-z0-9-]+)/?$" (second (i18n/split-path (.. js/location -pathname)))))
                  (let [h (.. js/location -hash)] (when (str/starts-with? h "#film-") (subs h 6))))]
-    (some #(when (= (:slug %) slug) %) (films/films))))
+    (films/by-slug slug)))
 
 (defn- scroll-to-film!
   "Bring the films section into view, again once the page above has settled."
@@ -281,7 +280,7 @@
              (.addEventListener js/window "hashchange" on-hash)
              #(.removeEventListener js/window "hashchange" on-hash)))
         [playing? set-playing!] (hooks/use-state false)
-        {:keys [title playback-id poster summary where duration]} current
+        {:keys [title summary where duration]} current
         ;; Picking a film puts its link (/films/<slug>) in the address bar,
         ;; without a navigation, so it can be copied and shared with a preview.
         pick! (fn [f]
@@ -290,9 +289,7 @@
                 (.replaceState js/history (.-state js/history) "" (i18n/href (str "/films/" (:slug f)))))
         ;; Fetch the player's code before anyone presses play.
         [ref {near? :in?}] (use-in-view :root-margin "100% 0px")
-        _ (hooks/use-effect [near?] (when near? (.preload lazy-film)))
-        still (d/img {:src (mux-poster playback-id {:w 1600 :time poster})
-                      :alt "" :loading "lazy"})]
+        _ (hooks/use-effect [near?] (when near? (frame/preload!)))]
     (d/section {:ref ref :class "ap-sec ap-film relative" :id "film"}
                ;; One anchor per film at the top of the section, for #film-<slug>.
                (for [{:keys [slug]} (films/films)]
@@ -306,18 +303,9 @@
                              (d/p {:class "ap-caption m-0 !text-on-night opacity-70"}
                                   (t :landing/films.count {:n (count (films/films))})))
                       (d/figure {:class "ap-figure"}
-                                (d/div {:class "ap-figure__frame" :style #js {"--ar" "16/9"}}
-                                       (if playing?
-                                         ($ lazy-film {:key playback-id :playback-id playback-id :title title
-                                                       :fallback still
-                                                       :poster (mux-poster playback-id {:w 1600 :time poster})})
-                                         (<>
-                                          still
-                                          (d/button {:class "ap-play" :aria-label (ts :landing/films.play {:title title})
-                                                     :on-click #(set-playing! true)}
-                                                    (d/svg {:width 28 :height 28 :viewBox "0 0 16 16"
-                                                            :fill "currentColor" :aria-hidden true}
-                                                           (d/path {:d "M4 2l10 6-10 6z"}))))))
+                                ($ film-frame {:film current :playing? playing?
+                                               :play-label (ts :landing/films.play {:title title})
+                                               :on-play #(set-playing! true)})
                                 (d/figcaption {:class "ap-tomb"}
                                               (d/span {:class "ap-tomb__no"} (films/running-time duration))
                                               (d/span {:class "ap-tomb__title"} title)
@@ -330,7 +318,7 @@
                                                :aria-current (when (= slug (:slug current)) "true")
                                                :on-click #(pick! f)}
                                               (d/span {:class "ap-reel__thumb"}
-                                                      (d/img {:src (mux-poster (:playback-id f) {:w 480 :time (:poster f)})
+                                                      (d/img {:src (picture/film-poster f 480)
                                                               :alt "" :loading "lazy"})
                                                       (d/span {:class "ap-reel__time"} (films/running-time (:duration f))))
                                               (d/span {:class "ap-reel__title"} (:title f))

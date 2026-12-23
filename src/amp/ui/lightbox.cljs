@@ -7,7 +7,7 @@
             [amp.data.films :as films]
             [amp.i18n :refer [ts] :refer-macros [defcatalog]]
             [amp.lib.defnc :refer [defnc]]
-            [amp.ui.picture :refer [mux-poster]]
+            [amp.ui.picture :refer [film-poster]]
             [amp.utils.lazy-loading :refer-macros [lazy-component]]
             [helix.core :refer [$]]
             [helix.dom :as d]
@@ -36,7 +36,7 @@
            (.removeEventListener js/window "keydown" on-key)
            (some-> prev-focus (.focus #js {:preventScroll true}))))))
     (when film
-      (let [{:keys [title playback-id poster where duration]} film]
+      (let [{:keys [title playback-id where duration]} film]
         (createPortal
          (d/div {:class "ap-lightbox" :role "dialog" :aria-modal true :aria-label title
                  :on-click #(when (.matches (.-target %) ".ap-lightbox, .ap-lightbox__stage") (on-close))}
@@ -52,5 +52,5 @@
                                         (d/path {:d "M3 3l10 10M13 3L3 13"}))))
                 (d/div {:class "ap-lightbox__stage"}
                        ($ lazy-film {:key playback-id :playback-id playback-id :title title :fill? true
-                                     :poster (mux-poster playback-id {:w 1600 :time poster})})))
+                                     :poster (film-poster film 1600)})))
          (.-body js/document))))))

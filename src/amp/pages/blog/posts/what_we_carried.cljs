@@ -12,6 +12,7 @@
   (:require
    [amp.i18n :refer [t ts] :refer-macros [defcatalog]]
    [amp.lib.defnc :refer [defnc]]
+   [amp.pages.blog.credits :as credits]
    [amp.ui.fit-gallery :refer [fit-gallery]]
    [amp.ui.picture :refer [picture media-host]]
    [helix.core :refer [$ <>]]
@@ -76,25 +77,6 @@
    [:red-into-crate 0.75 :post-what-we-carried/de.into-crate :post-what-we-carried/credit.team]
    [:boat-crates 0.75 :post-what-we-carried/de.boat :post-what-we-carried/credit.team]])
 
-(def ^:private supporters
-  "As on the home page, in its order."
-  [:post-what-we-carried/sup.shafrazian
-   :post-what-we-carried/sup.armenia-fund
-   :post-what-we-carried/sup.khudikyan
-   :post-what-we-carried/sup.ourfalian
-   :post-what-we-carried/sup.ministry
-   :post-what-we-carried/sup.torosyan])
-
-(def ^:private students
-  "The students of the Accademia's sculpture department, as Notion lists them."
-  ["Alice" "Riccardo" "Lucia" "Mari" "Giulio" "Leonardo C." "Luisa" "Samuele" "Lorenzo" "Leonardo R."])
-
-(defn- names
-  "A quiet list of names, two columns from tablet width up."
-  [xs]
-  (d/ul {:class "ap-names"}
-        (for [n xs] (d/li {:key n} n))))
-
 (defnc post-content
   [_props]
   ;; A fragment, so the body's own spacing applies between the blocks.
@@ -150,10 +132,10 @@
    (d/p (t :post-what-we-carried/p.curators))
 
    (d/p (t :post-what-we-carried/p.supporters))
-   (names (map t supporters))
+   (credits/supporters)
 
    (d/p (t :post-what-we-carried/p.students))
-   (names students)
+   (credits/students)
 
    (figure {:img :students-table :ar 1.7778 :caption :post-what-we-carried/fig.table
             :credit :post-what-we-carried/credit.team})

@@ -13,7 +13,14 @@
   "Newest first. :kind is the filter tag (its label is kind.<kind>); :tone
    picks its pigment; :cover-ar is the cover's width / height, so its space
    is held before it loads."
-  [{:slug        "what-we-carried"
+  [{:slug        "reflections"
+    :date        "2026-12-22"
+    :kind        "Venice"
+    :tone        :red
+    :cover-image "https://media.armenianpavilion.org/journal/26-12-22-graded/around-the-stair.jpg"
+    :cover-ar    1.7778}
+
+   {:slug        "what-we-carried"
     :date        "2026-12-06"
     :kind        "Venice"
     :tone        :red

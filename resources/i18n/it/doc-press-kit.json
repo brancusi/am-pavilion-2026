@@ -592,6 +592,15 @@
   "title": null,
   "films": [
    {
+    "slug": "reflections",
+    "held": false,
+    "title": "Reflections",
+    "date": "dicembre 2026",
+    "credit": "Film: Bibiana Juritz e Aram Zadikian. Montaggio: Bibiana Juritz. Courtesy Zadik Zadikian Studio",
+    "line": "Un brindisi a Zadik Zadikian a Erevan apre una conversazione sul Padiglione Armenia e sul futuro dell’arte in Armenia.",
+    "html": "<p>Alla fabbrica di spumanti di Erevan, gli amici ricordano come dall’idea di partecipare alla Biennale sia nato un anno e mezzo di lavoro. Il film ripercorre la realizzazione di <em>The Big Red</em> tra Los Angeles e Venezia, la serata inaugurale nella Tesa 41 e la passeggiata degli studenti che portano la bandiera italiana, pannello per pannello, attraverso Piazza San Marco. In inglese e armeno, con sottotitoli in inglese.</p>\n"
+   },
+   {
     "slug": "the-last-walk",
     "held": false,
     "title": "The Last Walk",

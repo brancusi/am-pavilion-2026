@@ -5,6 +5,7 @@ Uploaded 29 October 2026 from Dropbox `Else Run/projects/the_studio/media/video/
 
 | Film | Source file | Length | Asset | Playback ID |
 |---|---|---|---|---|
+| Reflections | `12/reflections_edit.MP4` (uploaded 22 Dec, filmed by Bibiana Juritz and Aram Zadikian, edited by Bibiana Juritz) | 5:11 | `bWDF7bg42tCt5JPNjkqKzuR6d02LIE00bbc01IWIEIlBxU` | `JtWfQPErTNhXOn01d100GGU4ANXVrwRS1DP2O9oiY2AGk` |
 | The Last Walk | `11/flagwalk_last.mp4` (uploaded 26 Nov; 14, 18, 21 and 24 Nov footage, edit Bibiana Juritz) | 2:53 | `pge77W76YrV28QSBzK9Re3IZypLZ8ag6HTrIUat55U8` | `3c01Wf00iM02lCNyblC001ehBYv3Vjq9Eln9XtpbMPWelYI` |
 | Building Blocks | `11/packing_edit_4k.mp4` (uploaded 18 Nov; filmed in Tesa 41, edit Bibiana Juritz) | 2:03 | `ZXSDuObzbTWFYHP6aA00jsb39qSYbz01bXxo6dH8yf8Q00` | `02SaO6mNpCpxkPop7I0100PnLh1R9GKCYU2pXo01xY2HEmk` |
 | Jasper Johns | `11/jasper_johns_edit.mp4` (uploaded 13 Nov; filmed 25 Oct, edit Bibiana Juritz) | 2:16 | `pDfjrIn83qZhz8VAQp4021I8bkmEV9NB63uCYX8ATo4c` | `C5R8t1rSof29dpHeXQ00TvXhkm5FMSvpKE1EEsnpqmw4` |
@@ -19,6 +20,11 @@ Uploaded 29 October 2026 from Dropbox `Else Run/projects/the_studio/media/video/
 
 ## What's in them
 
+- **Reflections** opens in snowy Yerevan. Friends gather at the Yerevan Champagne Wines Factory to look
+  back on the pavilion. The film revisits the Los Angeles studio, the opening in Tesa 41, The Big Red
+  and the flag walks in Venice. English and Armenian, with English subtitles in the picture. Music
+  continues over black for the final 26 seconds. The cover is a 16:9 crop of `DSC01650.jpg` on R2
+  under `films/reflections-dsc01650`.
 - **The Last Walk** (title card "the last walk part 1"): the last flag walks. 18 Nov by boat from the
   pavilion across the Bacino, into the Accademia cloister, then Piazza San Marco and the Piazzetta; 21 Nov the
   finale in the Piazza; interviews. Leonardo Costerman (Italian, 18 Nov, Green recorder) opens: Italy "the country

@@ -46,6 +46,13 @@
   [playback-id {:keys [w time] :or {w 1600 time 0}}]
   (str "https://image.mux.com/" playback-id "/thumbnail.webp?width=" w "&time=" time))
 
+(defn film-poster
+  "The film's cover photograph, or its selected Mux frame."
+  [{:keys [cover-image playback-id poster]} w]
+  (if cover-image
+    (image-url cover-image {:w w})
+    (mux-poster playback-id {:w w :time poster})))
+
 (defnc picture
   "Responsive <img>. `sizes` is the CSS sizes attribute (defaults to full
    width); `eager?` is for above-the-fold images. `ar` is accepted for

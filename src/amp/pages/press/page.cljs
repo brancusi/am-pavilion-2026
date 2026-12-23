@@ -32,7 +32,7 @@
             [amp.services.router :refer [flush-scroll!]]
             [amp.state.provider :refer [use-main-state]]
             [amp.ui.lightbox :refer [film-lightbox]]
-            [amp.ui.picture :refer [picture media-host]]
+            [amp.ui.picture :refer [picture media-host film-poster]]
             [amp.ui.studio-mark :refer [studio-mark]]
             [clojure.string :as str]
             [helix.core :refer [$ <>]]
@@ -478,16 +478,16 @@
 
 (defnc film-row
   [{:keys [film text on-play]}]
-  (let [{:keys [slug title playback-id duration poster]} film
+  (let [{:keys [slug title playback-id duration play-top]} film
         tiers (if (= slug "murano") ["1080p"] ["2160p" "1440p" "1080p"])
         {:keys [date credit line held]} text]
     (d/li {:class "ap-kit__film" :id slug}
           ;; Plays here, in the film lightbox.
           (d/button {:type "button" :class "ap-kit__poster" :on-click on-play
                      :aria-label (ts :press/play {:title (or (:title text) title)})}
-                    (d/img {:src (str "https://image.mux.com/" playback-id "/thumbnail.webp?width=640&time=" poster)
+                    (d/img {:src (film-poster film 640)
                             :alt "" :loading "lazy" :width 640 :height 360})
-                    (d/span {:class "ap-kit__play" :aria-hidden true}
+                    (d/span {:class "ap-kit__play" :style #js {:top play-top} :aria-hidden true}
                             (d/svg {:width 20 :height 20 :viewBox "0 0 16 16" :fill "currentColor"}
                                    (d/path {:d "M4 2l10 6-10 6z"}))))
           (d/div {:class "grid gap-2 content-start"}
@@ -761,7 +761,8 @@
                                     (d/li {:key path}
                                           (d/a {:href (page-href path)}
                                                (d/span {:class "ap-h3"} (t label))
-                                               (d/span {:class "ap-kit__blurb"} (t blurb))
+                                               (d/span {:class "ap-kit__blurb"}
+                                                       (t blurb (when (= path "films") {:n (count (films/films))})))
                                                (d/span {:class "ap-kit__arrow" :aria-hidden true} "→"))))))
 
                            "release"

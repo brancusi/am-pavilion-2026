@@ -1,4 +1,17 @@
 {
+ "reflections": {
+  "title": "Reflections",
+  "summary": "Around a table in Yerevan, friends look back on the Armenian Pavilion. From the first casts in Los Angeles to the last walk in Piazza San Marco, what stays with the people who made the work together?",
+  "it": {
+   "title": "Reflections",
+   "summary": "Attorno a un tavolo a Erevan, un gruppo di amici ripensa al Padiglione Armenia. Dai primi calchi a Los Angeles all’ultima passeggiata in Piazza San Marco, che cosa resta a chi ha lavorato insieme?"
+  },
+  "hy": {
+   "title": "Reflections",
+   "summary": "Երևանում սեղանի շուրջ հավաքված ընկերները վերհիշում են Հայաստանի տաղավարը։ Լոս Անջելեսի առաջին ձուլվածքներից մինչև Սան Մարկո հրապարակի վերջին զբոսանքը՝ ի՞նչ է մնացել միասին աշխատած մարդկանց հիշողության մեջ։"
+  },
+  "image": "https://media.armenianpavilion.org/films/reflections-dsc01650.jpg"
+ },
  "the-last-walk": {
   "title": "The Last Walk",
   "summary": "The last flag walks: the tricolore carried through Venice piece by piece, on foot and by boat, to the cloister of the Accademia di Belle Arti and to Piazza San Marco. On pride and the hesitation to show it, and on a flag that stays alive only while people carry it.",
